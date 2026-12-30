@@ -45,7 +45,7 @@ void dateMonthStringFullLowerEN
       uVar1 = 0x2c74b291;
       *param_3 = 0;
     }
-    func_0x0c06b0e8(6,uVar1,0x2c6c299a,0x2c74c64b,param_4);
+    FUN_0c06b0e8(6,uVar1,0x2c6c299a,0x2c74c64b,param_4);
   }
   return;
 }

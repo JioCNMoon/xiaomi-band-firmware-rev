@@ -1,4 +1,4 @@
-//  @ 0xc1d7868  (thumb)
+// FUN_0c1d7868 @ 0xc1d7868  (thumb)
 
 void FUN_0c1d7868(undefined4 param_1,undefined4 param_2,uint param_3,undefined4 param_4,
                  short param_5,undefined4 param_6,byte param_7)

@@ -58,21 +58,21 @@ uint ride_indoor(int param_1)
   FUN_0c0a16cc(0x2c639807);
   FUN_0c0a15d8(0x2c7d0bdf);
   FUN_0c0a15d8(0x2c5e441e);
-  iVar1 = func_0x0c2ffc74(0x2c5e441e,auStack_50);
+  iVar1 = FUN_0c2ffc74(0x2c5e441e,auStack_50);
   if (iVar1 == 0) {
     uVar3 = iStack_48 * iStack_38;
     if (uVar3 <= param_1 + 0x500000U) {
       FUN_0c0a1894(0x2c63af8d,0x2c63af09);
       FUN_0c0a1894(0x2c5dcb6e,0);
-      func_0x0c2ffc74(0x2c5e441e,auStack_50);
+      FUN_0c2ffc74(0x2c5e441e,auStack_50);
       uVar3 = iStack_48 * iStack_38;
     }
-    puVar2 = (undefined4 *)func_0x0c064120();
-    func_0x0c06b0e8(4,0x2c639849,*puVar2,uVar3 >> 10);
+    puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    FUN_0c06b0e8(4,0x2c639849,*puVar2,uVar3 >> 10);
   }
   else {
-    puVar2 = (undefined4 *)func_0x0c064120();
-    func_0x0c06b0e8(4,0x2c639827,*puVar2,iVar1);
+    puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    FUN_0c06b0e8(4,0x2c639827,*puVar2,iVar1);
     uVar3 = 0;
   }
   return uVar3;

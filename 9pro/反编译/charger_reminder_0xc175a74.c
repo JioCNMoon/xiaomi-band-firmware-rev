@@ -24,7 +24,7 @@ ulonglong charger_reminder(undefined4 param_1,int param_2,int param_3,undefined4
   auStack_68[0] = param_1;
   uStack_5c = param_4;
   iStack_30 = param_2;
-  uVar3 = func_0x0c157f50(auStack_68);
+  uVar3 = show_system(auStack_68);
   uVar1 = uVar3 & 0xffffffff00000000;
   if ((int)uVar3 == 0) {
     uVar3 = shutdown_countime_cb(auStack_68);
@@ -34,7 +34,7 @@ ulonglong charger_reminder(undefined4 param_1,int param_2,int param_3,undefined4
       if (aiStack_58[0] == -0x56) {
         return uVar3;
       }
-      uVar4 = func_0x0c1572ea(auStack_68,0x2c6637b1);
+      uVar4 = common_ecb(auStack_68,0x2c6637b1);
       uVar1 = CONCAT44((int)((ulonglong)uVar4 >> 0x20),(int)uVar3);
       if ((int)uVar4 == 0) {
         return uVar3;
@@ -44,8 +44,8 @@ ulonglong charger_reminder(undefined4 param_1,int param_2,int param_3,undefined4
   else {
     iVar2 = 3;
   }
-  func_0x0c14c0d0(param_1,(int)(uVar1 >> 0x20),(int)uVar1,iVar2);
-  func_0x0c157294(auStack_68,aiStack_58);
+  FUN_0c14c0d0(param_1,(int)(uVar1 >> 0x20),(int)uVar1,iVar2);
+  FUN_0c157294(auStack_68,aiStack_58);
   return 0x600000000;
 }
 

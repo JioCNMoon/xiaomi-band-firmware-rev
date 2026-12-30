@@ -1,4 +1,4 @@
-//  @ 0xc3efd34  (thumb)
+// FUN_0c3efd34 @ 0xc3efd34  (thumb)
 
 uint FUN_0c3efd34(float param_1)
 
@@ -17,7 +17,7 @@ LAB_0c3efda6:
     }
     if ((param_1 != 1.8446743e+19 && param_1 < 1.8446743e+19 == NAN(param_1)) ||
        ((int)((uint)(param_1 < -1.8446743e+19) << 0x1f) < 0)) {
-      param_1 = (float)func_0x0c48d570(0x5f7fffff,param_1);
+      param_1 = (float)FUN_0c48d570(0x5f7fffff,param_1);
     }
     fStack_10 = param_1;
     func_0x0c4349f0(&iStack_c,&fStack_10);

@@ -1,4 +1,4 @@
-//  @ 0xc2fede8  (thumb)
+// FUN_0c2fede8 @ 0xc2fede8  (thumb)
 
 int FUN_0c2fede8(int param_1,undefined4 param_2)
 
@@ -22,7 +22,7 @@ int FUN_0c2fede8(int param_1,undefined4 param_2)
     *piStack_11c = iVar2;
   }
   else {
-    piStack_11c = (int *)func_0x0c071140(0xc);
+    piStack_11c = (int *)FUN_0c071140(0xc);
     if (piStack_11c == (int *)0x0) {
       return -0xc;
     }
@@ -30,8 +30,8 @@ int FUN_0c2fede8(int param_1,undefined4 param_2)
     piStack_11c[2] = *(int *)(iVar2 + 8);
     FUN_0c2f9d14();
   }
-  func_0x0c45bbd0(iVar2,auStack_118);
-  iVar2 = func_0x0c0685e8(piStack_11c + 1,0x2c6c81b7,auStack_118,param_2);
+  FUN_0c45bbd0(iVar2,auStack_118);
+  iVar2 = FUN_0c0685e8(piStack_11c + 1,0x2c6c81b7,auStack_118,param_2);
   if (iVar2 < 0) {
     piStack_11c[1] = 0;
   }

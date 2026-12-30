@@ -3,7 +3,7 @@
 void navigate_back(int param_1)
 
 {
-  func_0x0c0783be(param_1 + 0x248);
+  FUN_0c0783be(param_1 + 0x248);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc31f45a  (thumb)
+// FUN_0c31f45a @ 0xc31f45a  (thumb)
 
 void FUN_0c31f45a(int param_1,int param_2,int param_3)
 
@@ -27,7 +27,7 @@ void FUN_0c31f45a(int param_1,int param_2,int param_3)
     cVar1 = '\x01';
   }
   FUN_0c31ef18(param_1,cVar1,bVar2,bVar3);
-  func_0x0c070790(param_1);
+  FUN_0c070790(param_1);
   return;
 }
 

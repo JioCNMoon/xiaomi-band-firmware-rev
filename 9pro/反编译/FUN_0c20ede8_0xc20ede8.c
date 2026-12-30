@@ -1,4 +1,4 @@
-//  @ 0xc20ede8  (thumb)
+// FUN_0c20ede8 @ 0xc20ede8  (thumb)
 
 void FUN_0c20ede8(undefined4 param_1,undefined4 param_2)
 
@@ -12,10 +12,10 @@ void FUN_0c20ede8(undefined4 param_1,undefined4 param_2)
   case 0:
     uRam00000014 = 0x2c6976f4;
     uRam00000018 = 0x2c6976f4;
-    uRam0000001c = func_0x0c0645e0(0x2c697724);
-    uRam00000020 = func_0x0c0645e0(0x2c69773a);
-    uRam00000024 = func_0x0c0645e0(0x2c697751);
-    func_0x0c2ea340(&uStack_18,8);
+    uRam0000001c = FUN_0c0645e0(0x2c697724);
+    uRam00000020 = FUN_0c0645e0(0x2c69773a);
+    uRam00000024 = FUN_0c0645e0(0x2c697751);
+    FUN_0c2ea340(&uStack_18,8);
     puRam00000030 = &UNK_0c296c3d;
     uRam0000000c = uStack_18;
     uRam00000010 = uStack_14;
@@ -23,15 +23,15 @@ void FUN_0c20ede8(undefined4 param_1,undefined4 param_2)
   case 1:
     uRam00000014 = 0x2c697768;
     uRam00000018 = 0x2c697768;
-    uRam00000024 = func_0x0c0645e0(0x2c697795);
+    uRam00000024 = FUN_0c0645e0(0x2c697795);
     uVar1 = 4;
     goto code_r0x0c20ee5c;
   case 2:
     uRam00000014 = 0x2c6977a3;
     uRam00000018 = 0x2c6977a3;
-    uRam0000001c = func_0x0c0645e0(0x2c6977d1);
-    uRam00000020 = func_0x0c0645e0(0x2c6977e8);
-    uRam00000024 = func_0x0c0645e0(0x2c697800);
+    uRam0000001c = FUN_0c0645e0(0x2c6977d1);
+    uRam00000020 = FUN_0c0645e0(0x2c6977e8);
+    uRam00000024 = FUN_0c0645e0(0x2c697800);
     uVar1 = 5;
     goto code_r0x0c20ee5c;
   case 3:
@@ -57,18 +57,18 @@ void FUN_0c20ede8(undefined4 param_1,undefined4 param_2)
   case 7:
     uRam00000014 = 0x2c697921;
     uRam00000018 = 0x2c697921;
-    uRam0000001c = func_0x0c0645e0(0x2c697950);
-    uRam00000020 = func_0x0c0645e0(0x2c697968);
-    uRam00000024 = func_0x0c0645e0(0x2c697981);
+    uRam0000001c = FUN_0c0645e0(0x2c697950);
+    uRam00000020 = FUN_0c0645e0(0x2c697968);
+    uRam00000024 = FUN_0c0645e0(0x2c697981);
     uVar1 = 6;
 code_r0x0c20ee5c:
-    func_0x0c2ea340(&uStack_18,uVar1);
+    FUN_0c2ea340(&uStack_18,uVar1);
     uRam0000000c = uStack_18;
     uRam00000010 = uStack_14;
   default:
     goto LAB_0c20ee44;
   }
-  uRam00000024 = func_0x0c0645e0(uVar1);
+  uRam00000024 = FUN_0c0645e0(uVar1);
 LAB_0c20ee44:
   return;
 }

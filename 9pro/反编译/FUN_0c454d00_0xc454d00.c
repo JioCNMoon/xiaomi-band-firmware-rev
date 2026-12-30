@@ -1,4 +1,4 @@
-//  @ 0xc454d00  (thumb)
+// FUN_0c454d00 @ 0xc454d00  (thumb)
 
 int FUN_0c454d00(int param_1,int param_2)
 
@@ -18,14 +18,14 @@ int FUN_0c454d00(int param_1,int param_2)
   undefined4 uStack_20;
   undefined4 uStack_1c;
   
-  if (((param_1 != 0) && (-1 < param_2)) && (iVar1 = func_0x0c071170(0xb0), iVar1 != 0)) {
+  if (((param_1 != 0) && (-1 < param_2)) && (iVar1 = FUN_0c071170(0xb0), iVar1 != 0)) {
     func_0x0c4349c0(iVar1,0,0xb0);
-    iVar2 = func_0x0c0910f4(param_2);
+    iVar2 = FUN_0c0910f4(param_2);
     if ((iVar2 != 0x11) && (iVar2 != 0)) {
       do {
-        uVar3 = func_0x0c2fdbc0(param_2,2);
+        uVar3 = FUN_0c2fdbc0(param_2,2);
         if (uVar3 != 0xffffffff) {
-          func_0x0c0929b8(param_1,iVar1,0xe);
+          FUN_0c0929b8(param_1,iVar1,0xe);
           FUN_0c45482a(param_2);
           if ((uVar3 & 3) == 2) {
             uVar6 = 0;
@@ -36,13 +36,13 @@ LAB_0c454d6c:
             uVar6 = 0x4000;
             if ((uVar3 & 3) != 1) goto LAB_0c454d6c;
           }
-          func_0x0c093348(iVar1,param_2,uVar6);
+          event_osahs_sync(iVar1,param_2,uVar6);
           *(undefined4 *)(iVar1 + 0xac) = 0;
           goto LAB_0c454d7e;
         }
-        piVar4 = (int *)func_0x0c064120();
+        piVar4 = (int *)nfc_app_bridge_sem_timedwait();
       } while (*piVar4 == 4);
-      piVar4 = (int *)func_0x0c064120();
+      piVar4 = (int *)nfc_app_bridge_sem_timedwait();
       if (*piVar4 == 0) {
 LAB_0c454d7e:
         if (*(int *)(iVar1 + 0xac) == 2) {
@@ -50,7 +50,7 @@ LAB_0c454d7e:
         }
         iVar2 = *(int *)(iVar1 + 0x68);
         if (*(int *)(iVar1 + 0xac) == 0) {
-          iVar5 = func_0x0c06873c(iVar2,(undefined4 *)(iVar1 + 0x8c));
+          iVar5 = FUN_0c06873c(iVar2,(undefined4 *)(iVar1 + 0x8c));
           if (iVar5 != 0) goto LAB_0c454dec;
           while( true ) {
             iVar5 = iRam200e1264;
@@ -75,18 +75,18 @@ LAB_0c454d7e:
         uStack_24 = *(undefined4 *)(iVar1 + 0xa0);
         uStack_20 = *(undefined4 *)(iVar1 + 0xa4);
         uStack_1c = *(undefined4 *)(iVar1 + 0xa8);
-        func_0x0c06870a(&uStack_38);
-        iVar2 = func_0x0c06874c(iVar2,1,&uStack_38);
+        FUN_0c06870a(&uStack_38);
+        iVar2 = FUN_0c06874c(iVar2,1,&uStack_38);
         if (iVar2 == 0) {
           *(undefined4 *)(iVar1 + 0xac) = 2;
           return iVar1;
         }
 LAB_0c454dec:
-        func_0x0c064120();
+        nfc_app_bridge_sem_timedwait();
         return iVar1;
       }
     }
-    func_0x0c070790(iVar1);
+    FUN_0c070790(iVar1);
   }
   return 0;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc426d96  (thumb)
+// FUN_0c426d96 @ 0xc426d96  (thumb)
 
 void FUN_0c426d96(int param_1,int param_2)
 
@@ -20,10 +20,10 @@ LAB_0c426da8:
       ((int)((uint)*(byte *)(param_1 + 0x56) << 0x19) < 0)) &&
      ((int)((uint)*(byte *)(param_1 + 0x5a) << 0x1e) < 0)) {
     bVar1 = *(byte *)(param_1 + 0x4e);
-    func_0x0c3155fa(param_1,param_1 + 0x38,0x41);
+    FUN_0c3155fa(param_1,param_1 + 0x38,0x41);
     bVar2 = bVar1 & 1;
     if ((bVar1 & 1) == 0) {
-      func_0x0c30fe54(5,param_1,bVar2,bVar2,bVar2,bVar2);
+      FUN_0c30fe54(5,param_1,bVar2,bVar2,bVar2,bVar2);
     }
   }
   return;

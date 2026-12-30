@@ -1,4 +1,4 @@
-//  @ 0xc2c6ba8  (thumb)
+// FUN_0c2c6ba8 @ 0xc2c6ba8  (thumb)
 
 void FUN_0c2c6ba8(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -10,7 +10,7 @@ void FUN_0c2c6ba8(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   
   *unaff_r7 = param_3;
   unaff_r7[1] = param_4;
-  func_0x0c0712d4();
+  FUN_0c0712d4();
   unaff_r7[0xe] = 0;
   func_0x0c4349c0(unaff_r7 + 0xf,0,0x3fc);
   if (*unaff_r4 == '\x03') {
@@ -21,9 +21,9 @@ void FUN_0c2c6ba8(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
     uVar2 = 0x2c6da731;
     uVar1 = 0x2c6da74a;
   }
-  uVar2 = func_0x0c0645fa(uVar1,uVar2,unaff_r4[0x10]);
-  func_0x0c068350(unaff_r7 + 0xe,0x400,uVar2,unaff_r7[5]);
-  func_0x0c1e3e08();
+  uVar2 = FUN_0c0645fa(uVar1,uVar2,unaff_r4[0x10]);
+  FUN_0c068350(unaff_r7 + 0xe,0x400,uVar2,unaff_r7[5]);
+  vibrate_custom_timer_cb();
   return;
 }
 

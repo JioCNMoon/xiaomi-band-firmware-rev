@@ -1,5 +1,7 @@
 // view_create_main @ 0xc19b3d8  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 void view_create_main(int param_1,int param_2)
 
 {
@@ -26,9 +28,9 @@ void view_create_main(int param_1,int param_2)
       uStack_50 = 3;
       uStack_58 = create_worldclock_list();
       FUN_0c187aaa(0x2c674c98,*(undefined4 *)(*(int *)(param_1 + 4) + 0x1c),&uStack_58);
-      uVar1 = 0x2c675469;
+      uVar1 = _sleep_reminder_set_regularity;
     }
-    func_0x0c06b0e8(6,uVar1,0x2c674d55);
+    FUN_0c06b0e8(6,uVar1,0x2c674d55);
   }
   return;
 }

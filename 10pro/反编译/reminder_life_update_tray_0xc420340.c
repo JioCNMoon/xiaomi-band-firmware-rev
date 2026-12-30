@@ -1,4 +1,4 @@
-// reminder_life_update_tray @ 0xc420340  (FUN_0c3a2658)
+// reminder_life_update_tray @ 0xc420340  (thumb)
 
 undefined4 reminder_life_update_tray(undefined4 param_1)
 
@@ -9,7 +9,7 @@ undefined4 reminder_life_update_tray(undefined4 param_1)
   
   func_0x0c4c8090();
   uVar1 = func_0x0c4c81e0(param_1,0);
-  sensor_linear_accel_uncal();
+  chartDataSetsParse();
   uVar2 = func_0x0c4c8100(param_1);
   uVar3 = func_0x0c4c79b0(param_1);
   func_0x0c4c8628(uVar1,uVar2,uVar3);

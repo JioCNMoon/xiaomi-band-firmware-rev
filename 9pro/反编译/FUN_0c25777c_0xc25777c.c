@@ -1,11 +1,11 @@
-//  @ 0xc25777c  (thumb)
+// FUN_0c25777c @ 0xc25777c  (thumb)
 
 void FUN_0c25777c(undefined4 param_1)
 
 {
   undefined2 uVar1;
   
-  uVar1 = func_0x0c2606ac(5);
+  uVar1 = FUN_0c2606ac(5);
   switch(uVar1) {
   case 0x80:
     uRam200cd784 = param_1;

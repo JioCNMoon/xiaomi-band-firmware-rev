@@ -1,4 +1,4 @@
-//  @ 0xc2fa034  (thumb)
+// FUN_0c2fa034 @ 0xc2fa034  (thumb)
 
 undefined4 FUN_0c2fa034(int param_1)
 
@@ -32,7 +32,7 @@ undefined4 FUN_0c2fa034(int param_1)
   uVar2 = 0x4e;
 LAB_0c2fa066:
   do {
-    func_0x0c064b8a(0x2c6f04a0,uVar2,0);
+    FUN_0c064b8a(0x2c6f04a0,uVar2,0);
 LAB_0c2fa06c:
     if (iStack_24 == 0) {
       if (iStack_20 == 0) {
@@ -48,7 +48,7 @@ LAB_0c2fa06c:
     puVar3[1] = 0;
 LAB_0c2fa07a:
     if (iStack_18 != 0) {
-      func_0x0c0707a4();
+      FUN_0c0707a4();
     }
     if (puVar3 == (undefined4 *)0x0) {
       return 0xfffffffe;

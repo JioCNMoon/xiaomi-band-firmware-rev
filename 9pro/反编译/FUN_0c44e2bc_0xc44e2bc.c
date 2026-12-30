@@ -1,54 +1,58 @@
-//  @ 0xc44e2bc  (thumb)
+// FUN_0c44e2bc @ 0xc44e2bc  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0c44e2bc(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  uint uVar1;
-  int iVar2;
+  int iVar1;
+  uint uVar2;
   int iVar3;
-  uint uVar4;
+  int iVar4;
   uint uVar5;
-  bool bVar6;
+  uint uVar6;
+  bool bVar7;
   
-  uVar1 = (uint)uRam200bbe3c;
-  if (uVar1 == 0x400) {
+  iVar1 = _FUN_0c44e340;
+  uVar2 = (uint)*(ushort *)(_FUN_0c44e340 + 0xc4);
+  if (uVar2 == 0x400) {
 LAB_0c44e2fe:
-    uVar4 = (uint)uRam200bbe3e;
-    uVar5 = (uVar4 & 1) << 0x12;
-    if ((int)(uVar4 << 0x1e) < 0) {
-      uVar5 = uVar5 | 0x100000;
+    uVar5 = (uint)*(ushort *)(_FUN_0c44e340 + 0xc6);
+    uVar6 = (uVar5 & 1) << 0x12;
+    if ((int)(uVar5 << 0x1e) < 0) {
+      uVar6 = uVar6 | 0x100000;
     }
-    if ((int)(uVar4 << 0x1d) < 0) {
-      uVar5 = uVar5 | 0x200000;
+    if ((int)(uVar5 << 0x1d) < 0) {
+      uVar6 = uVar6 | 0x200000;
     }
-    else if (uVar5 == 0) {
+    else if (uVar6 == 0) {
       return 0;
     }
-    iVar2 = func_0x0c11632c(uVar5,uVar1 & 0xff,&UNK_0c19512d,uVar4 << 0x1d,param_4);
-    if (iVar2 == 0xffff) {
+    iVar3 = FUN_0c11632c(uVar6,uVar2 & 0xff,&UNK_0c19512d,uVar5 << 0x1d,param_4);
+    if (iVar3 == 0xffff) {
       return 3;
     }
-    uRam200bbe2e = (undefined2)iVar2;
-    uRam200bbe40 = uVar5;
+    *(short *)(iVar1 + 0xb6) = (short)iVar3;
+    *(uint *)(iVar1 + 200) = uVar6;
   }
   else {
-    bVar6 = (uVar1 & 0xff00) != 0x400;
-    if (bVar6) {
-      param_1 = uVar1;
+    bVar7 = (uVar2 & 0xff00) != 0x400;
+    if (bVar7) {
+      param_1 = uVar2;
     }
-    iVar2 = 0;
-    iVar3 = 0x200bc0ac;
-    if (!bVar6) {
-      param_1 = uVar1 & 0xff;
+    iVar3 = 0;
+    iVar4 = 0x200bc0ac;
+    if (!bVar7) {
+      param_1 = uVar2 & 0xff;
     }
-    for (; iVar2 < (int)(uint)bRam200bc1ef; iVar2 = iVar2 + 1) {
-      if (*(byte *)(iVar3 + 0x18) == param_1) {
-        if (*(char *)(iVar3 + 0x19) != '\0') {
+    for (; iVar3 < (int)(uint)bRam200bc1ef; iVar3 = iVar3 + 1) {
+      if (*(byte *)(iVar4 + 0x18) == param_1) {
+        if (*(char *)(iVar4 + 0x19) != '\0') {
           return 0;
         }
         goto LAB_0c44e2fe;
       }
-      iVar3 = iVar3 + 0x3c;
+      iVar4 = iVar4 + 0x3c;
     }
   }
   return 0;

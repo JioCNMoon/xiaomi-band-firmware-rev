@@ -1,4 +1,4 @@
-// system_internal_messagecenter_onUnregister @ 0xc3a4908  (FUN_0c3a2658)
+// system_internal_messagecenter_onUnregister @ 0xc3a4908  (thumb)
 
 void system_internal_messagecenter_onUnregister(int param_1)
 

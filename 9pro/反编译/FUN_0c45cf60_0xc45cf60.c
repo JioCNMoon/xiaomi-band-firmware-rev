@@ -1,4 +1,4 @@
-//  @ 0xc45cf60  (thumb)
+// FUN_0c45cf60 @ 0xc45cf60  (thumb)
 
 void FUN_0c45cf60(int param_1,short *param_2,undefined4 param_3,short param_4)
 

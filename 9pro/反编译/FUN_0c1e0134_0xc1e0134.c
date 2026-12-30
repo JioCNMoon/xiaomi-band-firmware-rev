@@ -1,4 +1,4 @@
-//  @ 0xc1e0134  (thumb)
+// FUN_0c1e0134 @ 0xc1e0134  (thumb)
 
 undefined4 FUN_0c1e0134(int param_1,undefined1 *param_2)
 
@@ -12,7 +12,7 @@ undefined4 FUN_0c1e0134(int param_1,undefined1 *param_2)
   }
   else {
     *param_2 = 0;
-    uVar2 = func_0x0c1ba758(iVar1,0);
+    uVar2 = FUN_0c1ba758(iVar1,0);
     uVar3 = 0;
     *(float *)(param_2 + 4) = (float)uVar2 / 255.0;
   }

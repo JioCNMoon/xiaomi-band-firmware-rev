@@ -1,4 +1,4 @@
-// FUN_0c21b940 @ 0xc21b940  (FUN_0c3a2658)
+// FUN_0c21b940 @ 0xc21b940  (thumb)
 
 int FUN_0c21b940(int param_1)
 
@@ -30,9 +30,9 @@ int FUN_0c21b940(int param_1)
     else {
       uVar4 = 1;
       cVar2 = '\0';
-      func_0x0c124180(0x2cb3dcc4,0x106);
+      FUN_0c124180(0x2cb3dcc4,0x106);
     }
-    param_1 = func_0x0c124180(0x2cb3dcc4,0x107);
+    param_1 = FUN_0c124180(0x2cb3dcc4,0x107);
     if ((bool)uVar4 || cVar2 != in_OV) break;
     do {
       if ((~*(uint *)(unaff_r4 + 0x5c) & 1) == 0) {
@@ -43,13 +43,13 @@ int FUN_0c21b940(int param_1)
         }
       }
       else {
-        func_0x0c124180(0x2cb3dcc4,0x106,0);
+        FUN_0c124180(0x2cb3dcc4,0x106,0);
       }
-      func_0x0c124180(0x2cb3dcc4,0x107);
+      FUN_0c124180(0x2cb3dcc4,0x107);
       bVar3 = false;
       cVar2 = '\0';
       in_lr = 0xc21b93d;
-      param_1 = func_0x0c124180(0x2cb3dcc4,0xe3,0);
+      param_1 = FUN_0c124180(0x2cb3dcc4,0xe3,0);
     } while (!bVar3 && cVar2 == in_OV);
     in_OV = SBORROW4(unaff_r4,0xb3);
     unaff_r7 = puVar5;

@@ -1,4 +1,4 @@
-//  @ 0xc4338e8  (thumb)
+// FUN_0c4338e8 @ 0xc4338e8  (thumb)
 
 void FUN_0c4338e8(int param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -23,7 +23,7 @@ void FUN_0c4338e8(int param_1,undefined4 param_2,int param_3,int param_4)
   *(undefined4 *)(unaff_r7 + 0x28) = unaff_r5;
   *(int *)(unaff_r7 + 0x30) = param_3;
   *(undefined **)(unaff_r7 + 0x20) = &UNK_0c25831f;
-  func_0x0c1dbb58(unaff_r7 + 4);
+  FUN_0c1dbb58(unaff_r7 + 4);
   return;
 }
 

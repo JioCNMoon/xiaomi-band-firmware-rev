@@ -1,4 +1,4 @@
-// start_manual_delay_timer @ 0xc4271d0  (FUN_0c3a2658)
+// start_manual_delay_timer @ 0xc4271d0  (thumb)
 
 void start_manual_delay_timer(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

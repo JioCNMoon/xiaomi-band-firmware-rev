@@ -12,7 +12,7 @@ undefined4 hal_uart_get_dma_recv_addr(int param_1,undefined4 param_2,undefined4 
   if ((param_1 == 0) || (param_1 != 0x200ae3c0)) {
     func_0x0c434630(0x11,0x2c64bb12,0x2c7a4600);
     param_3 = (undefined4 *)0x2c7a4135;
-    uVar4 = func_0x0c064b8a(0x2c7a4532,0xdfd);
+    uVar4 = FUN_0c064b8a(0x2c7a4532,0xdfd);
   }
   if ((int)((ulonglong)uVar4 >> 0x20) == 0) {
     puVar3 = (undefined4 *)((int)uVar4 + 0x5c);

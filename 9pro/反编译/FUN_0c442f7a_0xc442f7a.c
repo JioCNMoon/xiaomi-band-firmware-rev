@@ -1,4 +1,4 @@
-//  @ 0xc442f7a  (thumb)
+// FUN_0c442f7a @ 0xc442f7a  (thumb)
 
 undefined4 FUN_0c442f7a(int param_1,undefined4 param_2,uint param_3,int *param_4)
 
@@ -28,7 +28,7 @@ undefined4 FUN_0c442f7a(int param_1,undefined4 param_2,uint param_3,int *param_4
       piVar4 = *(int **)(param_1 + 0xc24);
       for (piVar8 = piVar4; piVar8 != (int *)0x0; piVar8 = (int *)piVar8[2]) {
         iVar11 = *piVar8;
-        iVar3 = func_0x0c12c798(*(undefined4 *)(iVar11 + 0xc));
+        iVar3 = free_incoming_data(*(undefined4 *)(iVar11 + 0xc));
         if (((iVar3 != 0) && ((int)((uint)*(byte *)(iVar11 + 0x18) << 0x1f) < 0)) &&
            (iVar6 == *(int *)(iVar11 + 0x14))) {
           uVar10 = uVar10 + 1;
@@ -56,7 +56,7 @@ LAB_0c44302a:
         uVar5 = 0;
         for (; piVar4 != (int *)0x0; piVar4 = (int *)piVar4[2]) {
           iVar7 = *piVar4;
-          iVar3 = func_0x0c12c798(*(undefined4 *)(iVar7 + 0xc));
+          iVar3 = free_incoming_data(*(undefined4 *)(iVar7 + 0xc));
           if (((iVar3 != 0) && ((int)((uint)*(byte *)(iVar7 + 0x18) << 0x1f) < 0)) &&
              ((iVar6 == *(int *)(iVar7 + 0x14) &&
               (bVar12 = param_3 == uVar5, uVar5 = uVar5 + 1, piVar9 = piVar4, bVar12))))

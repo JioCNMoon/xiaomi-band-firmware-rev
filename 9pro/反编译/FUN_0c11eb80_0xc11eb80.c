@@ -1,4 +1,4 @@
-//  @ 0xc11eb80  (thumb)
+// FUN_0c11eb80 @ 0xc11eb80  (thumb)
 
 void FUN_0c11eb80(void)
 
@@ -16,7 +16,7 @@ void FUN_0c11eb80(void)
   int unaff_r8;
   int unaff_r9;
   
-  iVar1 = func_0x0c06674e(unaff_r5 + 0x96);
+  iVar1 = FUN_0c06674e(unaff_r5 + 0x96);
   if (iVar1 == 0) {
     if (((uint)*(byte *)(unaff_r9 + 0xb) == *(int *)(unaff_r5 + 0x6c) + 0xfU >> 4) &&
        (*(char *)(unaff_r4 + unaff_r6) == '\a')) {
@@ -37,7 +37,7 @@ void FUN_0c11eb80(void)
         *(int *)(unaff_r7 + 0x1c) = unaff_r4;
         (*pcVar6)(0x62,unaff_r7 + 0x18);
         if ((-1 < (int)((uint)*(byte *)(unaff_r5 + 0x9f) << 0x1f)) &&
-           (unaff_r8 = func_0x0c44e0d0(), unaff_r8 == 0)) {
+           (unaff_r8 = FUN_0c44e0d0(), unaff_r8 == 0)) {
           return;
         }
         goto LAB_0c11eba4;

@@ -1,4 +1,4 @@
-//  @ 0xc006e64  (thumb)
+// FUN_0c006e64 @ 0xc006e64  (thumb)
 
 int FUN_0c006e64(uint param_1)
 
@@ -7,7 +7,7 @@ int FUN_0c006e64(uint param_1)
   int iVar2;
   uint uVar3;
   
-  uVar1 = func_0x0c00b14c();
+  uVar1 = LD2OS_writeFile();
   iVar2 = FUN_0c0067c8(1,param_1);
   if ((iVar2 == 0) && (bRam200829f0 == param_1)) {
     uVar3 = func_0x0c00b764(uRam20082d15);
@@ -19,7 +19,7 @@ int FUN_0c006e64(uint param_1)
       bRam200829f0 = 0;
     }
   }
-  func_0x0c00b15a(uVar1);
+  BreamHelper_EnableBlindGalSearch(uVar1);
   return iVar2;
 }
 

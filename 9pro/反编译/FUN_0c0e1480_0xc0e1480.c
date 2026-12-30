@@ -1,4 +1,4 @@
-//  @ 0xc0e1480  (thumb)
+// FUN_0c0e1480 @ 0xc0e1480  (thumb)
 
 int FUN_0c0e1480(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -7,7 +7,7 @@ int FUN_0c0e1480(int param_1,undefined4 param_2,undefined4 param_3,undefined4 pa
   undefined4 uVar2;
   
   if (param_1 == 0) {
-    param_2 = func_0x0c064b8a(0x2c63f304,0xb1,0,param_4,param_4);
+    param_2 = FUN_0c064b8a(0x2c63f304,0xb1,0,param_4,param_4);
   }
   if (*(char *)(param_1 + 0x14) == '\x01') {
     uVar2 = 0;

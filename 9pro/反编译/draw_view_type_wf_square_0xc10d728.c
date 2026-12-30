@@ -8,7 +8,7 @@ draw_view_type_wf_square
   undefined4 uVar1;
   int iVar2;
   
-  uVar1 = fetch_scene_list();
+  uVar1 = FUN_0c10d078();
   iVar2 = FUN_0c10d6e8(param_1,uVar1);
   update_bar_color(param_1,*(undefined4 *)(iVar2 * 4 + 0x2c64fe68),param_3,0x2c64fe68,param_4);
   return 1;

@@ -1,4 +1,4 @@
-//  @ 0xc41e574  (thumb)
+// FUN_0c41e574 @ 0xc41e574  (thumb)
 
 void FUN_0c41e574(void)
 
@@ -17,10 +17,10 @@ void FUN_0c41e574(void)
   uVar2 = *(undefined4 *)(unaff_r7 + 8);
   uStack00000004 = 1;
   uStack00000000 = *unaff_r8;
-  func_0x0c3b6ae0(uVar2);
-  func_0x0c06a1e0();
-  func_0x0c14c22c(uVar2);
-  func_0x0c14cb08(iVar1);
+  healthOxygenSpO2(uVar2);
+  FUN_0c06a1e0();
+  FUN_0c14c22c(uVar2);
+  page_setting_ephemeris_sub(iVar1);
   return;
 }
 

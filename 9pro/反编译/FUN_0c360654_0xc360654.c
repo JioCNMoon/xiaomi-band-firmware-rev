@@ -1,4 +1,4 @@
-//  @ 0xc360654  (thumb)
+// FUN_0c360654 @ 0xc360654  (thumb)
 
 undefined4 FUN_0c360654(void)
 
@@ -7,37 +7,37 @@ undefined4 FUN_0c360654(void)
   int iVar2;
   
   FUN_0c35c634();
-  func_0x0c14ea7a();
+  FUN_0c14ea7a();
   FUN_0c35c634();
   FUN_0c35c634();
-  func_0x0c469ae4();
-  func_0x0c475208(0x200d59dc);
+  FUN_0c469ae4();
+  FUN_0c475208(0x200d59dc);
   FUN_0c35b604();
-  func_0x0c14dd54();
-  func_0x0c170330();
-  func_0x0c469ae4();
-  func_0x0c475208(0x200d59bc);
+  FUN_0c14dd54();
+  FUN_0c170330();
+  FUN_0c469ae4();
+  FUN_0c475208(0x200d59bc);
   FUN_0c35b604();
-  func_0x0c475208(0x200d59b4);
+  FUN_0c475208(0x200d59b4);
   FUN_0c35b604();
-  func_0x0c14dd54();
-  func_0x0c170330();
-  func_0x0c469ae4();
-  func_0x0c475208(0x200d59c0);
+  FUN_0c14dd54();
+  FUN_0c170330();
+  FUN_0c469ae4();
+  FUN_0c475208(0x200d59c0);
   FUN_0c35b604();
-  func_0x0c14dd54();
-  func_0x0c170330();
-  func_0x0c469ae4();
-  func_0x0c475208(0x200d59d8);
+  FUN_0c14dd54();
+  FUN_0c170330();
+  FUN_0c469ae4();
+  FUN_0c475208(0x200d59d8);
   FUN_0c35b604();
-  func_0x0c14dd54();
-  func_0x0c170330();
-  func_0x0c469ae4();
-  func_0x0c475208(0x200d59d4);
+  FUN_0c14dd54();
+  FUN_0c170330();
+  FUN_0c469ae4();
+  FUN_0c475208(0x200d59d4);
   FUN_0c35b604();
-  func_0x0c14dd54();
-  func_0x0c170330();
-  func_0x0c469ae4();
+  FUN_0c14dd54();
+  FUN_0c170330();
+  FUN_0c469ae4();
   iVar1 = iRam200ad9e8;
   iVar2 = *(int *)(iRam200ad9e8 + 4);
   while (iVar1 != 0x200ad9e4) {

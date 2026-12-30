@@ -1,4 +1,4 @@
-//  @ 0xc2f6584  (thumb)
+// FUN_0c2f6584 @ 0xc2f6584  (thumb)
 
 undefined4 FUN_0c2f6584(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -29,7 +29,7 @@ undefined4 FUN_0c2f6584(int param_1,int param_2,undefined4 param_3,undefined4 pa
   *piVar4 = param_2;
   func_0x0c4349f0(piVar4 + 1,param_3,6,piVar2,param_4);
   piVar4[6] = param_1;
-  uVar5 = func_0x0c03a90a();
+  uVar5 = FUN_0c03a90a();
   *(undefined8 *)(piVar4 + 4) = uVar5;
   return 0;
 }

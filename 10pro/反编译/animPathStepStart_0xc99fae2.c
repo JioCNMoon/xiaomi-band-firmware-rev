@@ -1,4 +1,4 @@
-// animPathStepStart @ 0xc99fae2  (FUN_0c3a2658)
+// animPathStepStart @ 0xc99fae2  (thumb)
 
 void animPathStepStart(int param_1,uint param_2,uint param_3)
 

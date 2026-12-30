@@ -1,4 +1,4 @@
-//  @ 0xc2fa9a8  (thumb)
+// FUN_0c2fa9a8 @ 0xc2fa9a8  (thumb)
 
 uint FUN_0c2fa9a8(uint param_1,int *param_2,uint param_3,uint param_4)
 
@@ -39,13 +39,13 @@ uint FUN_0c2fa9a8(uint param_1,int *param_2,uint param_3,uint param_4)
     param_4 = *(uint *)(iVar2 + 0x90);
     if ((param_4 == 0) || (param_4 == param_1)) {
       *(uint *)(iVar2 + 0x90) = param_1;
-      func_0x0c03caf8(param_2 + 2);
+      FUN_0c03caf8(param_2 + 2);
       return param_3;
     }
     uVar1 = 0xfa;
   }
   uVar3 = (undefined2)param_4;
-  param_1 = func_0x0c064b8a(0x2c6f0510,uVar1,0);
+  param_1 = FUN_0c064b8a(0x2c6f0510,uVar1,0);
 LAB_0c2fa9e8:
   *(undefined2 *)(param_1 + 0x3c) = uVar3;
   return param_3 & 0xfffd;

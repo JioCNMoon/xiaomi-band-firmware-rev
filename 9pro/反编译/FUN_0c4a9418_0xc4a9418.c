@@ -1,4 +1,4 @@
-//  @ 0xc4a9418  (thumb)
+// FUN_0c4a9418 @ 0xc4a9418  (thumb)
 
 undefined4 FUN_0c4a9418(ushort param_1,uint param_2,int param_3)
 
@@ -39,7 +39,7 @@ LAB_0c4a9454:
       uVar3 = func_0x0c4347c8();
       if ((bVar2) && (uVar3 = func_0x0c4349e0(uVar6,param_3), uVar6 != 0)) {
         if ((iRam200afb14 == 0) && (4 < bRam200b0e6c)) {
-          func_0x0c06e82c(iVar7 * 1000);
+          FUN_0c06e82c(iVar7 * 1000);
         }
         else {
           func_0x0c4347b0(iVar7 << 4);

@@ -1,4 +1,4 @@
-// FUN_0c174424 @ 0xc174424  (FUN_0c3a2658)
+// FUN_0c174424 @ 0xc174424  (thumb)
 
 /* WARNING: Possible PIC construction at 0x0c17442e: Changing call to branch */
 /* WARNING: Removing unreachable block (ram,0x0c174432) */

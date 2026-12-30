@@ -1,4 +1,4 @@
-//  @ 0xc280fe8  (thumb)
+// FUN_0c280fe8 @ 0xc280fe8  (thumb)
 
 void FUN_0c280fe8(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
@@ -52,8 +52,8 @@ void FUN_0c280fe8(undefined4 param_1,undefined4 param_2,undefined4 param_3)
   *(short *)(unaff_r4 + 0x32) = (short)uVar6;
   uVar5 = FUN_0c279774();
   FUN_0c2807c4();
-  func_0x0c46fa4c(uVar5);
-  func_0x0c0645e0(0x2c6bf9b3);
+  FUN_0c46fa4c(uVar5);
+  FUN_0c0645e0(0x2c6bf9b3);
   FUN_0c280984(uVar5);
   return;
 }

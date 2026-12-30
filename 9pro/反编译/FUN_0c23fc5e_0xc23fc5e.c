@@ -1,4 +1,4 @@
-//  @ 0xc23fc5e  (thumb)
+// FUN_0c23fc5e @ 0xc23fc5e  (thumb)
 
 void FUN_0c23fc5e(undefined4 param_1,undefined4 param_2,uint param_3)
 
@@ -41,9 +41,9 @@ LAB_0c23fc8c:
     uRam200cbf29 = 2;
   }
 LAB_0c23fcb0:
-  func_0x0c251bf8(0x200cbf28);
-  func_0x0c254f28();
-  func_0x0c3c90b8();
+  FUN_0c251bf8(0x200cbf28);
+  FUN_0c254f28();
+  FUN_0c3c90b8();
   return;
 }
 

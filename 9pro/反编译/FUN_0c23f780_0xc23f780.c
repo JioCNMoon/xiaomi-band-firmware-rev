@@ -1,4 +1,4 @@
-//  @ 0xc23f780  (thumb)
+// FUN_0c23f780 @ 0xc23f780  (thumb)
 
 void FUN_0c23f780(int param_1)
 
@@ -22,14 +22,14 @@ void FUN_0c23f780(int param_1)
     else if (iVar2 == 2) {
       uRam200cbf06 = 1;
     }
-    iVar2 = func_0x0c3c88cc();
+    iVar2 = FUN_0c3c88cc();
     if (iVar2 == 0) {
       FUN_0c23f548();
       return;
     }
   }
-  func_0x0c3cb5c4(uRam200cbf06);
-  func_0x0c3b466c(0x16000b,0,1);
+  FUN_0c3cb5c4(uRam200cbf06);
+  bg_img_opa(0x16000b,0,1);
   return;
 }
 

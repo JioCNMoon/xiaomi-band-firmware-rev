@@ -1,4 +1,4 @@
-//  @ 0xc2cee58  (thumb)
+// FUN_0c2cee58 @ 0xc2cee58  (thumb)
 
 undefined4 FUN_0c2cee58(short *param_1,short *param_2)
 
@@ -16,7 +16,7 @@ undefined4 FUN_0c2cee58(short *param_1,short *param_2)
          (*(char *)((int)param_1 + 0xd) == *(char *)((int)param_2 + 0xd))))))) &&
       ((char)param_1[7] == (char)param_2[7])))) {
     if ((*(int *)(param_1 + 8) == 0) || (*(int *)(param_2 + 8) == 0)) {
-      func_0x0c06b0e8(6,0x2c6de15e,0x2c68b3f7,0x2c6e10fe);
+      FUN_0c06b0e8(6,0x2c6de15e,0x2c68b3f7,0x2c6e10fe);
     }
     else {
       iVar1 = func_0x0c434c78();

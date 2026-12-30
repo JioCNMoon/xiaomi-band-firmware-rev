@@ -22,7 +22,7 @@ void health_common_check_overflow
   if (*(short *)(param_1 + 0x633) == 0) {
     pillar_refresh(param_1,0x26);
   }
-  alarm_cb(param_1);
+  FUN_0c194e00(param_1);
   return;
 }
 

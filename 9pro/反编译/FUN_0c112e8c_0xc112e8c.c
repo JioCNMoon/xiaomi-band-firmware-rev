@@ -1,4 +1,4 @@
-//  @ 0xc112e8c  (thumb)
+// FUN_0c112e8c @ 0xc112e8c  (thumb)
 
 uint FUN_0c112e8c(char *param_1)
 
@@ -103,7 +103,7 @@ code_r0x0c112f9c:
   uStack_2c = uStack_34;
   uStack_2b = uStack_33;
   cStack_2a = cVar11;
-  iVar3 = func_0x0c071170(cVar12);
+  iVar3 = FUN_0c071170(cVar12);
   if (iVar3 == 0) {
     return 0xff;
   }
@@ -141,13 +141,13 @@ code_r0x0c112f9c:
     uVar6 = *(undefined4 *)(param_1 + 4);
     cVar11 = param_1[8];
     iVar9 = iVar3 + (uint)(byte)(cVar8 + 7);
-    iVar5 = func_0x0c06674e(iVar9);
+    iVar5 = FUN_0c06674e(iVar9);
     if (iVar5 == 0) goto LAB_0c112f40;
     func_0x0c4349f0(iVar9,uVar6,cVar11);
   }
 LAB_0c113018:
   if (cVar10 == '\x01') {
-    uVar2 = func_0x0c44e5a4(iVar3 + 8);
+    uVar2 = FUN_0c44e5a4(iVar3 + 8);
     *(undefined1 *)(iVar3 + 7) = uVar2;
   }
   while( true ) {
@@ -158,7 +158,7 @@ LAB_0c113018:
   }
   uVar4 = (uint)*(byte *)(iRam200bc97c + 3);
 LAB_0c112f40:
-  func_0x0c07bbb2(iVar3);
+  FUN_0c07bbb2(iVar3);
   return uVar4;
 }
 

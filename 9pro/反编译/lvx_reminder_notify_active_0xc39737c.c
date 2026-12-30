@@ -13,7 +13,7 @@ void lvx_reminder_notify_active(int param_1,int param_2)
   if ((*(byte *)(param_2 + 8) & 0x7f) == 0x1d) {
     uStack_28 = 0x200;
     uStack_24 = 0;
-    iVar1 = func_0x0c37dfc2(param_1 + 0x4c,&uStack_28);
+    iVar1 = apply_touchpad_gesture(param_1 + 0x4c,&uStack_28);
     if (iVar1 != 0) {
       uStack_28 = 0x200;
       uStack_24 = 0;
@@ -24,7 +24,7 @@ void lvx_reminder_notify_active(int param_1,int param_2)
     }
   }
   else {
-    func_0x0c38dfd0();
+    FUN_0c38dfd0();
   }
   return;
 }

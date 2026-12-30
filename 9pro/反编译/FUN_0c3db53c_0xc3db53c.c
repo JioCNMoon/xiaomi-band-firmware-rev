@@ -1,4 +1,4 @@
-//  @ 0xc3db53c  (thumb)
+// FUN_0c3db53c @ 0xc3db53c  (thumb)
 
 void FUN_0c3db53c(void)
 
@@ -14,30 +14,30 @@ void FUN_0c3db53c(void)
     iVar2 = *in_r3;
     for (iVar1 = 0; iVar1 < iVar2; iVar1 = iVar1 + 1) {
       if (*(int *)(unaff_r8 + 4) != 0) {
-        func_0x0c070790();
+        FUN_0c070790();
         *(undefined4 *)(unaff_r8 + 4) = 0;
       }
       unaff_r8 = unaff_r8 + 8;
     }
-    func_0x0c070790();
+    FUN_0c070790();
   }
   if (*(int *)(unaff_r4 + 0xa8) != 0) {
-    func_0x0c070790();
+    FUN_0c070790();
     *(undefined4 *)(unaff_r4 + 0xa8) = 0;
   }
   if (*(int *)(unaff_r4 + 0x98) != 0) {
-    func_0x0c070790();
+    FUN_0c070790();
     *(undefined4 *)(unaff_r4 + 0x98) = 0;
   }
   if (*(int *)(unaff_r4 + 0xa4) != 0) {
-    func_0x0c070790();
+    FUN_0c070790();
     *(undefined4 *)(unaff_r4 + 0xa4) = 0;
   }
   if (*(int *)(unaff_r4 + 0xa0) != 0) {
-    func_0x0c070790();
+    FUN_0c070790();
     *(undefined4 *)(unaff_r4 + 0xa0) = 0;
   }
-  func_0x0c070790();
+  FUN_0c070790();
   return;
 }
 

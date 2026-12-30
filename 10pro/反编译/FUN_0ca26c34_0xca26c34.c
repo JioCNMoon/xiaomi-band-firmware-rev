@@ -1,0 +1,156 @@
+// FUN_0ca26c34 @ 0xca26c34  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0ca26c34(ushort param_1,ushort *param_2,byte *param_3,int param_4)
+
+{
+  undefined1 uVar1;
+  byte bVar2;
+  ushort uVar3;
+  ushort uVar4;
+  int iVar5;
+  int unaff_r4;
+  int iVar6;
+  int unaff_r5;
+  int iVar7;
+  int unaff_r6;
+  int unaff_r8;
+  int in_r12;
+  undefined4 in_cr0;
+  undefined4 in_cr4;
+  undefined4 in_cr7;
+  undefined4 in_cr12;
+  undefined4 in_cr13;
+  int in_stack_000002f8;
+  
+  bVar2 = (byte)unaff_r4;
+  *(byte *)(unaff_r5 + param_4) = bVar2;
+  coprocessor_moveto(0xf,0,7,(uint)param_3 >> 0x1d,in_cr12,in_cr13);
+  param_3[unaff_r4] = bVar2;
+  coprocessor_movefromRt(0xf,0,7,in_cr0,in_cr13);
+  *(byte *)(unaff_r6 + unaff_r4) = bVar2;
+  coprocessor_movefromRt(0xf,0,7,in_cr4,in_cr13);
+  bVar2 = (byte)param_1;
+  param_3[unaff_r5] = bVar2;
+  *param_2 = param_1;
+  uVar4 = (ushort)((uint)param_3 >> 0x10);
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  *(byte *)(unaff_r5 * 2) = bVar2;
+  param_2[0x10] = param_1;
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  *(byte *)((int)param_2 + unaff_r6) = bVar2;
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  uVar3 = (ushort)param_4;
+  param_2[0x10] = uVar3;
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  param_3[4] = 0;
+  param_3[5] = 0;
+  iVar7 = unaff_r5 * 0x400;
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  coprocessor_moveto(0xf,0,7,(uint)param_3 >> 0x1d,in_cr0,in_cr13);
+  iVar5 = *(int *)(*(int *)(param_4 + iVar7) + ((uint)param_3 >> 0x1d));
+  param_2[0x10] = uVar3;
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  coprocessor_loadlong(0xf,in_cr7,in_r12 + 0x3f4);
+  coprocessor_moveto(0xf,0,7,(uint)param_3 >> 0x1d,in_cr0,in_cr13);
+  coprocessor_moveto(0xf,0,7,(uint)param_3 >> 0x1d,in_cr4,in_cr13);
+  param_2[0x10] = *(ushort *)((uint)*(ushort *)(param_3 + iVar5) + param_4);
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  coprocessor_moveto(0xf,0,7,(uint)param_3 >> 0x1d,in_cr0,in_cr13);
+  coprocessor_moveto(0xf,0,7,(uint)param_3 >> 0x1d,in_cr4,in_cr13);
+  *param_2 = *(ushort *)(param_4 * 2);
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  coprocessor_moveto(0xf,0,7,(uint)param_3 >> 0x1d,in_cr0,in_cr13);
+  param_2[0x10] = uVar3;
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  coprocessor_loadlong(0xf,in_cr7,in_r12 + 0x7e8);
+  *param_2 = (ushort)param_2;
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  coprocessor_loadlong(0xf,in_cr7,unaff_r8 + 0x3f4);
+  bVar2 = param_3[(int)param_2];
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  *param_2 = (ushort)bVar2;
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  uVar3 = param_2[unaff_r5 * 0x200];
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  *param_2 = (ushort)(byte)uVar3;
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  iVar6 = (int)*(short *)(param_3 + (int)param_2);
+  coprocessor_loadlong(0xf,in_cr7,in_r12 + 0xbdc);
+  coprocessor_storelong(0xf,in_cr7,*(short *)(((uint)param_3 >> 0x1d) + 0xca26fc4) + 0x3f4);
+  *param_2 = *(ushort *)(((uint)param_3 >> 0x1d) + iVar6);
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  uVar3 = *(ushort *)((int)param_2 + ((uint)param_3 >> 0x1d));
+  iVar5 = (int)(short)uVar3;
+  param_3[4] = 0;
+  param_3[5] = 0;
+  _LAB_0ca26ff8 = iVar5;
+                    /* WARNING: Read-only address (ram,0x0ca26ff8) is written */
+  param_2[0x10] = uVar3;
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  *(int *)(iVar5 + 0x38) = iVar5;
+  *param_2 = uVar3;
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  *(int *)(((uint)param_3 >> 0x1d) + 0x40) = iVar5;
+  param_2[0x10] = uVar3;
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  *(int *)(iVar7 + 0x44) = iVar6;
+  *param_2 = uVar3;
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  *(int *)(((uint)param_3 >> 0x1d) + 0x6c) = iVar6;
+  coprocessor_load(0xf,in_cr7,unaff_r8 + 0x7e8);
+  *(int *)(((uint)param_3 >> 0x1d) + 0x7c) = iVar5;
+  coprocessor_storelong(0xf,in_cr7,iVar5 + 0x3f4);
+  coprocessor_storelong(0xf,in_cr7,unaff_r8 + 0xbdc);
+  iVar5 = *(int *)(param_2 + 0xe);
+  *param_2 = (ushort)*(undefined4 *)(iVar7 + 0xc);
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  iVar5 = *(int *)(iVar5 + 0x34);
+  coprocessor_storelong(0xf,in_cr7,iVar5 + 0x3f4);
+  *param_2 = (ushort)in_stack_000002f8;
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  uVar1 = (undefined1)iVar5;
+  *(undefined1 *)(iVar5 + 3) = uVar1;
+  coprocessor_storelong(0xf,in_cr7,in_stack_000002f8 + 0x3f4);
+  *(undefined1 *)(((uint)param_3 >> 0x1d) + 4) = uVar1;
+  coprocessor_storelong(0xf,in_cr7,iVar5 + 0x3f4);
+  *(undefined1 *)(in_stack_000002f8 + 7) = uVar1;
+  coprocessor_storelong(0xf,in_cr7,unaff_r8 + 0xbdc);
+  *(undefined1 *)((int)param_2 + 9) = uVar1;
+  *param_2 = 0x6fc4;
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  param_3[0x10] = (byte)in_stack_000002f8;
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  *(undefined1 *)(iVar5 + 0x11) = uVar1;
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  param_3[0x19] = (byte)in_stack_000002f8;
+  iVar5 = iVar5 + 0x3f4;
+  coprocessor_load(0xf,in_cr7,iVar5);
+  param_2[0x10] = (ushort)(unaff_r5 << 0xc);
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  param_3[0x1f] = (byte)iVar5;
+  coprocessor_load(0xf,in_cr7,in_stack_000002f8 + 0x3f4);
+  *param_2 = (ushort)*param_3;
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  bVar2 = param_3[1];
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  param_2[0x10] = (short)iVar5 * 0x40;
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  uVar3 = param_2[3];
+  *param_2 = (ushort)bVar2;
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  bVar2 = *(byte *)((byte)uVar3 + 0xb);
+  *(short *)(param_3 + 4) = (short)unaff_r5;
+  param_2[0x10] = (ushort)param_2;
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  *param_2 = (ushort)*(byte *)(bVar2 + 0x19);
+  *(ushort *)(param_3 + 4) = uVar4 >> 0xd;
+  param_3[4] = 0;
+  param_3[5] = 0;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

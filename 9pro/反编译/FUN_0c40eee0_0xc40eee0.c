@@ -1,4 +1,4 @@
-//  @ 0xc40eee0  (thumb)
+// FUN_0c40eee0 @ 0xc40eee0  (thumb)
 
 void FUN_0c40eee0(float param_1,float param_2,int *param_3,int param_4,undefined4 param_5,
                  undefined4 param_6,int param_7,float *param_8)
@@ -203,7 +203,7 @@ LAB_0c40f052:
     uVar15 = (uint)(0.0 < fVar14) * (int)fVar14 & 0xff;
     if (*(char *)(param_8 + 0x3b) == '\0') {
       if (0x6e < uVar15) {
-        func_0x0c18b3e0(4,0x2c7643b1,0x2c764503,0x45,0x2c7643b1);
+        city_list_create(4,0x2c7643b1,0x2c764503,0x45,0x2c7643b1);
         *(undefined1 *)(param_8 + 0x3b) = 1;
         goto LAB_0c40f2fe;
       }
@@ -215,7 +215,7 @@ LAB_0c40f2fe:
         *(short *)(*param_3 + 0x12) = *(short *)(*param_3 + 0x12) + 1;
         goto LAB_0c40f30c;
       }
-      func_0x0c18b3e0(4,0x2c7643b1,0x2c7644df,0x45,0x2c7643b1);
+      city_list_create(4,0x2c7643b1,0x2c7644df,0x45,0x2c7643b1);
       *(undefined1 *)(param_8 + 0x3b) = 0;
     }
     if (uVar15 < 0x28) {

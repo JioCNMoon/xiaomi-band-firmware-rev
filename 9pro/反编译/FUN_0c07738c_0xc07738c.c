@@ -1,4 +1,4 @@
-//  @ 0xc07738c  (thumb)
+// FUN_0c07738c @ 0xc07738c  (thumb)
 
 int * FUN_0c07738c(int *param_1,int param_2,int param_3,int param_4,int param_5,int param_6)
 
@@ -35,7 +35,7 @@ int * FUN_0c07738c(int *param_1,int param_2,int param_3,int param_4,int param_5,
         }
         else {
           uVar7 = iVar6 + 4U & 0xfffffffc;
-          piVar5 = (int *)func_0x0c4916d8(uVar7 << 2);
+          piVar5 = (int *)FUN_0c4916d8(uVar7 << 2);
           uStack_2c = uVar7 | 1;
           iStack_28 = iVar6;
           piStack_24 = piVar5;

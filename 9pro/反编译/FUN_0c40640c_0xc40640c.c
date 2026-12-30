@@ -1,4 +1,4 @@
-//  @ 0xc40640c  (thumb)
+// FUN_0c40640c @ 0xc40640c  (thumb)
 
 void FUN_0c40640c(int param_1)
 
@@ -46,9 +46,9 @@ void FUN_0c40640c(int param_1)
       *(float *)(param_1 + 0x48) = fVar5;
     }
   }
-  uVar7 = func_0x0c486028(fVar5);
-  uVar8 = func_0x0c486028(fVar6);
-  func_0x0c18b3e0(1,0x2c678170,0x2c75e3d2,iVar4,uVar8,uVar7);
+  uVar7 = FUN_0c486028(fVar5);
+  uVar8 = FUN_0c486028(fVar6);
+  city_list_create(1,0x2c678170,0x2c75e3d2,iVar4,uVar8,uVar7);
   return;
 }
 

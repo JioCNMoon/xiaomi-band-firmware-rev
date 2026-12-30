@@ -1,4 +1,4 @@
-// get_post_data_cb @ 0xc88cad4  (FUN_0c3a2658)
+// get_post_data_cb @ 0xc88cad4  (thumb)
 
 undefined4 get_post_data_cb(int param_1)
 
@@ -13,7 +13,7 @@ undefined4 get_post_data_cb(int param_1)
     uStack_24 = *(undefined4 *)(param_1 + 0x25c);
     iStack_28 = 0x2cdb1db0;
     piStack_18 = &iStack_28;
-    func_0x0c88e374(*(int *)(param_1 + 4) + 0x4c,&iStack_28);
+    FUN_0c88e374(*(int *)(param_1 + 4) + 0x4c,&iStack_28);
     if (piStack_18 == &iStack_28) {
       (**(code **)(iStack_28 + 0x10))();
     }

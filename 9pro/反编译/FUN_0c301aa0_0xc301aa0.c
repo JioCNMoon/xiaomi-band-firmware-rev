@@ -1,4 +1,4 @@
-//  @ 0xc301aa0  (thumb)
+// FUN_0c301aa0 @ 0xc301aa0  (thumb)
 
 uint FUN_0c301aa0(void)
 
@@ -50,7 +50,7 @@ uint FUN_0c301aa0(void)
           cVar6 = '\x01';
           uVar5 = *(uint *)(unaff_r7 + 4);
           if ((int)uVar1 < 0) {
-            func_0x0c06b0e8(3,0x2c6f120a,0x2c6f1cf1,uVar1);
+            FUN_0c06b0e8(3,0x2c6f120a,0x2c6f1cf1,uVar1);
             uVar2 = 0x2c6f122e;
             goto LAB_0c301ab2;
           }
@@ -74,9 +74,9 @@ uint FUN_0c301aa0(void)
   }
   uVar2 = 0x2c6f120a;
 LAB_0c301ab2:
-  func_0x0c06b0e8(3,uVar2,0x2c6f1da4,uVar1);
+  FUN_0c06b0e8(3,uVar2,0x2c6f1da4,uVar1);
 LAB_0c301a42:
-  func_0x0c069ed4();
+  FUN_0c069ed4();
   uVar1 = uVar1 & (int)uVar1 >> 0x20;
   if (cVar6 == '\0') {
     uVar1 = *(uint *)(unaff_r7 + 0xc);

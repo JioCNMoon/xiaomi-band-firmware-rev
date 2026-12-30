@@ -1,4 +1,4 @@
-//  @ 0xc2be974  (thumb)
+// FUN_0c2be974 @ 0xc2be974  (thumb)
 
 /* WARNING: Control flow encountered unimplemented instructions */
 

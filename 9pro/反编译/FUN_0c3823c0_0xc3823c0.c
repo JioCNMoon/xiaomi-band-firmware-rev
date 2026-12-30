@@ -1,4 +1,4 @@
-//  @ 0xc3823c0  (thumb)
+// FUN_0c3823c0 @ 0xc3823c0  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c38225c) */
 /* WARNING: Removing unreachable block (ram,0x0c382288) */
@@ -71,7 +71,7 @@ void FUN_0c3823c0(void)
   float fVar16;
   float fVar17;
   
-  func_0x0c34ff16();
+  FUN_0c34ff16();
   uVar9 = unaff_r6[1];
   uVar7 = unaff_r4[1];
   uVar13 = uVar9 - 1;
@@ -106,19 +106,19 @@ void FUN_0c3823c0(void)
   if (*(int *)(unaff_r7 + 0x10) != 0) {
     pbVar11 = (byte *)(unaff_r7 + 0x2c);
   }
-  func_0x0c434d1e(*(int *)(unaff_r7 + 0x10));
+  FUN_0c434d1e(*(int *)(unaff_r7 + 0x10));
   do {
     if (pbVar11 == (byte *)(unaff_r7 + 0x2c)) {
-      func_0x0c0761d8(unaff_r7 + 0x18);
-      func_0x0c07813e(unaff_r7 + 0x18,0x200d5ac4);
+      FUN_0c0761d8(unaff_r7 + 0x18);
+      FUN_0c07813e(unaff_r7 + 0x18,0x200d5ac4);
       FUN_0c380c06(unaff_r7 + 0x18,0x200d5b50,0x200d5980);
-      func_0x0c0761d8(unaff_r7 + 0x18);
-      func_0x0c07813e(unaff_r7 + 0x18,0x200d5ac4);
+      FUN_0c0761d8(unaff_r7 + 0x18);
+      FUN_0c07813e(unaff_r7 + 0x18,0x200d5ac4);
       FUN_0c380ec0(unaff_r7 + 0x18,0x200d5bc8,0x200d59a0);
-      func_0x0c0761d8(unaff_r7 + 0x18);
+      FUN_0c0761d8(unaff_r7 + 0x18);
       return;
     }
-    uVar9 = func_0x0c434d3e(pbVar11);
+    uVar9 = FUN_0c434d3e(pbVar11);
     uVar7 = uRam200d5bcc;
     if (uRam200d5bcc != 0) {
       uVar12 = uRam200d5bcc - 1;
@@ -185,16 +185,16 @@ LAB_0c38245c:
               }
             }
             else {
-              iVar4 = func_0x0c06ee02();
+              iVar4 = FUN_0c06ee02();
               if (iVar4 == 0) goto LAB_0c3824fe;
             }
           }
         }
       }
     }
-    piVar5 = (int *)func_0x0c4916d8(0x1c);
+    piVar5 = (int *)FUN_0c4916d8(0x1c);
     if (piVar5 + 2 != (int *)0x0) {
-      func_0x0c47257c(piVar5 + 2,pbVar11);
+      FUN_0c47257c(piVar5 + 2,pbVar11);
     }
     *piVar5 = 0;
     fVar16 = fRam200d5bd8;
@@ -212,12 +212,12 @@ LAB_0c38245c:
         uVar13 = 0;
       }
       uVar13 = (uVar13 ^ 1) + uVar7 * 2;
-      fVar16 = (float)func_0x0c488238(fVar15 / fVar16);
+      fVar16 = (float)FUN_0c488238(fVar15 / fVar16);
       uVar7 = (uint)(0.0 < fVar16) * (int)fVar16;
       if (uVar7 < uVar13) {
         uVar7 = uVar13;
       }
-      func_0x0c34ff16(0x200d5bc8,uVar7);
+      FUN_0c34ff16(0x200d5bc8,uVar7);
       uVar7 = uRam200d5bcc;
       if ((uRam200d5bcc & uRam200d5bcc - 1) == 0) {
         uVar9 = uRam200d5bcc - 1 & uVar9;

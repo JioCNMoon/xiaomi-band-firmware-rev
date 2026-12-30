@@ -16,7 +16,7 @@ undefined4 sport_set_algo_pause_args(void)
     FUN_0c1584be();
     FUN_0c1584be();
     repeat_end_tc_alarm_callback();
-    update_row_from_list();
+    FUN_0c15849e();
   }
   system_pick_language();
   system_pick_language();
@@ -26,7 +26,7 @@ undefined4 sport_set_algo_pause_args(void)
       create_pwd_set_row_to_list();
     }
 LAB_0c15f792:
-    if ((*(int *)(unaff_r7 + 0x20) == 0) || (iVar1 = func_0x0c161ae4(*unaff_r4), iVar1 != 0)) {
+    if ((*(int *)(unaff_r7 + 0x20) == 0) || (iVar1 = handle_gym_wear_pb(*unaff_r4), iVar1 != 0)) {
       FUN_0c14ae90();
       FUN_0c14ae90();
       goto LAB_0c15f7aa;
@@ -37,7 +37,7 @@ LAB_0c15f792:
     if (-1 < iVar1) {
       FUN_0c1584be();
       repeat_end_tc_alarm_callback();
-      update_row_from_list();
+      FUN_0c15849e();
       goto LAB_0c15f792;
     }
   }

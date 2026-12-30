@@ -1,4 +1,4 @@
-//  @ 0xc3dac58  (thumb)
+// FUN_0c3dac58 @ 0xc3dac58  (thumb)
 
 void FUN_0c3dac58(uint param_1,undefined4 param_2,undefined4 param_3,uint param_4)
 
@@ -33,13 +33,13 @@ void FUN_0c3dac58(uint param_1,undefined4 param_2,undefined4 param_3,uint param_
   if (*(uint *)(unaff_r4 + 100) != param_4) {
     *(uint *)(unaff_r4 + 100) = param_4;
     FUN_0c3d5384();
-    func_0x0c1b90c2();
-    func_0x0c1b90fe();
+    nfccard_add_more_byd_key_success();
+    nfc_nfcid_crack_sector_callback();
     if (*(short *)(unaff_r5 + 0x16) != 0) {
-      func_0x0c1e067c();
-      func_0x0c1dee00();
+      ar_EG();
+      pl_PL();
     }
-    func_0x0c1c1c88(unaff_r4 + 0x3c);
+    FUN_0c1c1c88(unaff_r4 + 0x3c);
   }
   *(undefined4 *)(unaff_r9 + 0x24) = unaff_r6;
   return;

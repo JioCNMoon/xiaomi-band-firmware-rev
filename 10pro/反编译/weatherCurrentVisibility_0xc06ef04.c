@@ -1,4 +1,4 @@
-// weatherCurrentVisibility @ 0xc06ef04  (FUN_0c3a2658)
+// weatherCurrentVisibility @ 0xc06ef04  (thumb)
 
 void weatherCurrentVisibility(undefined2 *param_1,short *param_2,int param_3,int param_4)
 

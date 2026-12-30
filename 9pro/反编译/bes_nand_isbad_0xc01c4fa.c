@@ -89,7 +89,7 @@ void bes_nand_isbad(int *param_1,uint param_2,uint param_3,uint param_4)
   }
   uVar7 = 0x18 - LZCOUNT(param_4);
   uVar5 = param_2 >> (uVar7 & 0xff);
-  piVar2 = (int *)bes_nand_bread(param_1,uVar5,uVar5 + 1,(param_4 >> (uVar7 & 0xff)) + 1);
+  piVar2 = (int *)FUN_0c01c18c(param_1,uVar5,uVar5 + 1,(param_4 >> (uVar7 & 0xff)) + 1);
   uVar3 = piVar2[3];
   uVar9 = piVar2[4];
   uVar6 = uVar7 + uVar9;

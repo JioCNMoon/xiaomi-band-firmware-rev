@@ -1,4 +1,4 @@
-//  @ 0xc4baf34  (thumb)
+// FUN_0c4baf34 @ 0xc4baf34  (thumb)
 
 void FUN_0c4baf34(int param_1,int param_2,int param_3,int param_4,int param_5,int *param_6)
 
@@ -32,7 +32,7 @@ void FUN_0c4baf34(int param_1,int param_2,int param_3,int param_4,int param_5,in
     psVar4 = psVar4 + 1;
   }
   *param_6 = iVar5;
-  func_0x0c4b796c(psVar2);
+  FUN_0c4b796c(psVar2);
   return;
 }
 

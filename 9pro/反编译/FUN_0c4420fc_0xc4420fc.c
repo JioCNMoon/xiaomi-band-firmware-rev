@@ -1,4 +1,4 @@
-//  @ 0xc4420fc  (thumb)
+// FUN_0c4420fc @ 0xc4420fc  (thumb)
 
 int FUN_0c4420fc(int param_1,int param_2)
 
@@ -18,7 +18,7 @@ int FUN_0c4420fc(int param_1,int param_2)
   if (uVar4 <= uVar5) {
     uVar2 = uVar4;
   }
-  iVar1 = func_0x0c14cde6(param_1,param_2,uVar2);
+  iVar1 = FUN_0c14cde6(param_1,param_2,uVar2);
   if ((iVar1 == 0) && (((uVar3 ^ uVar6) & 0x7fffffff) != 0)) {
     if (uVar5 < uVar4) {
       iVar1 = -1;

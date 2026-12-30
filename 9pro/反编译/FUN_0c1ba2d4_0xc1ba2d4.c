@@ -1,4 +1,4 @@
-//  @ 0xc1ba2d4  (thumb)
+// FUN_0c1ba2d4 @ 0xc1ba2d4  (thumb)
 
 int FUN_0c1ba2d4(int param_1,int param_2,int param_3,short param_4)
 
@@ -21,7 +21,7 @@ int FUN_0c1ba2d4(int param_1,int param_2,int param_3,short param_4)
      (bVar1 & 0xc) != 0)) {
     iVar2 = FUN_0c1ba2b8(param_1,0);
     iVar3 = FUN_0c1ba2c6(param_1,0);
-    iVar4 = func_0x0c1c075e(param_1);
+    iVar4 = interconnect_state_clear(param_1);
     uVar5 = 0x1fff;
     for (iVar6 = 0; iVar6 != iVar4; iVar6 = iVar6 + 1) {
       iVar9 = *(int *)(**(int **)(param_1 + 8) + iVar6 * 4);

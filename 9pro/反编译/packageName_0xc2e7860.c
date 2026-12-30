@@ -14,10 +14,10 @@ void packageName(undefined4 param_1,undefined4 param_2,undefined4 param_3)
   VectorRoundHalvingAdd(in_d0,in_d16,1,1);
   uStack00000074 = 0xd;
   uStack00000094 = param_3;
-  func_0x0c06b0e8(6,0x2c6e904b,0x2c68b4f3,0x2c6eb9b4,0,*(undefined2 *)(uRam00000047 + 0x3a),
-                  uRam0000004b);
+  FUN_0c06b0e8(6,0x2c6e904b,0x2c68b4f3,0x2c6eb9b4,0,*(undefined2 *)(uRam00000047 + 0x3a),
+               uRam0000004b);
   uRam200d176c = 0;
-  func_0x0c3b5ca0(uRam200d1764);
+  dateMonthLow(uRam200d1764);
   FUN_0c2e6764();
   uRam200d1764 = 0;
   uRam200d1118 = 0;

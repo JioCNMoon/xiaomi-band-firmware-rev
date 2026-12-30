@@ -57,7 +57,7 @@ int lv_mem_realloc(undefined4 *param_1,byte *param_2,int param_3)
     puVar15 = (undefined4 *)puVar12[0x54];
     puStack_b4 = puVar12;
   } while ((undefined4 *)puVar12[0x54] != (undefined4 *)0x0);
-  iVar2 = func_0x0c07110c(1,0x154);
+  iVar2 = FUN_0c07110c(1,0x154);
   puVar12[0x54] = iVar2;
   if (iVar2 == 0) {
     return -0x2880;
@@ -81,7 +81,7 @@ LAB_0c0bb562:
     iVar2 = iStack_ac;
     if (iVar3 == 0) {
       puVar12[2] = pbStack_a8 + (iStack_ac - (int)param_2);
-      pbStack_a8 = (byte *)func_0x0c07110c(1);
+      pbStack_a8 = (byte *)FUN_0c07110c(1);
       puVar12[3] = pbStack_a8;
       if (pbStack_a8 == (byte *)0x0) {
         iVar2 = -0x2880;
@@ -104,7 +104,7 @@ LAB_0c0bb562:
             iVar2 = lv_disp_get_layer_sys(&pbStack_a8,pbVar10,puVar12 + 7);
             if (iVar2 != 0) {
               iVar2 = iVar2 + -0x2200;
-              goto LAB_0c0bae66;
+              goto FUN_0c0bae66;
             }
             if (pbVar10 != pbStack_a8) {
               iVar2 = -0x2266;
@@ -116,10 +116,10 @@ LAB_0c0bb562:
           }
           else {
             iVar2 = iVar2 + -0x2180;
-LAB_0c0bae66:
+FUN_0c0bae66:
             if (iVar2 != 0) goto LAB_0c0bae8e;
           }
-          iVar2 = func_0x0c0a0e98(&pbStack_a8,pbVar14,puVar12 + 8);
+          iVar2 = FUN_0c0a0e98(&pbStack_a8,pbVar14,puVar12 + 8);
           if (iVar2 == 0) {
             iVar2 = FUN_0c0a0ee8(&pbStack_a8,pbVar14,puVar12 + 0xb,&iStack_94);
             if (iVar2 == 0) {
@@ -145,9 +145,9 @@ LAB_0c0baed0:
                   iVar2 = FUN_0c0a6e2a(&pbStack_a8,pbVar14,&pbStack_58,0x30);
                   if (iVar2 == 0) {
                     pbVar10 = pbStack_a8 + (int)pbStack_58;
-                    iVar2 = func_0x0c0a102c(&pbStack_a8,pbVar10,puVar12 + 0x24);
+                    iVar2 = FUN_0c0a102c(&pbStack_a8,pbVar10,puVar12 + 0x24);
                     if ((iVar2 == 0) &&
-                       (iVar2 = func_0x0c0a102c(&pbStack_a8,pbVar10,puVar12 + 0x2a), iVar2 == 0)) {
+                       (iVar2 = FUN_0c0a102c(&pbStack_a8,pbVar10,puVar12 + 0x2a), iVar2 == 0)) {
                       if (pbVar10 == pbStack_a8) goto LAB_0c0baf16;
                       iVar2 = -0x2466;
                     }
@@ -164,7 +164,7 @@ LAB_0c0baf16:
                          iVar2 == 0)) {
                         puVar12[0x32] = pbStack_a8;
                         puVar12[0x12] = (int)pbStack_a8 - puVar12[0x13];
-                        iVar2 = FUN_0c0a2b90(&pbStack_a8,pbVar14,puVar12 + 0x33);
+                        iVar2 = AlgoAllDayEvent(&pbStack_a8,pbVar14,puVar12 + 0x33);
                         if (iVar2 == 0) {
                           iVar3 = puVar12[7];
                           puVar12[0x31] = (int)pbStack_a8 - puVar12[0x32];
@@ -199,7 +199,7 @@ LAB_0c0bafda:
                                       uStack_70 = 6;
                                       pbStack_68 = pbStack_a8;
                                       pbStack_a8 = pbStack_a8 + iStack_6c;
-                                      iVar2 = func_0x0c0a6ea4(&pbStack_a8,pbVar10,&iStack_a0);
+                                      iVar2 = FUN_0c0a6ea4(&pbStack_a8,pbVar10,&iStack_a0);
                                       if (((iVar2 == 0) || (iVar2 == -0x62)) &&
                                          (iVar2 = FUN_0c0a6e2a(&pbStack_a8,pbVar10,&iStack_a4,4),
                                          iVar2 == 0)) {
@@ -208,7 +208,7 @@ LAB_0c0bafda:
                                         for (piVar11 = (int *)0x2c636dec; pbVar10 = pbVar13,
                                             *piVar11 != 0; piVar11 = piVar11 + 5) {
                                           if ((iVar3 == piVar11[1]) &&
-                                             (iVar2 = func_0x0c06674e(*piVar11,pbVar6,iVar3),
+                                             (iVar2 = FUN_0c06674e(*piVar11,pbVar6,iVar3),
                                              iVar2 == 0)) {
                                             uVar9 = piVar11[4];
                                             pbVar6 = (byte *)(puVar12[0x46] & uVar9);
@@ -243,8 +243,8 @@ LAB_0c0bafda:
                                                                ((uint)puStack_54._1_3_ << 8);
                                                   pbStack_58 = pbVar6;
                                                   pbStack_50 = pbVar6;
-                                                  iVar2 = func_0x0c4508a2(&pbStack_a8,pbVar13,
-                                                                          &pbStack_58);
+                                                  iVar2 = FUN_0c4508a2(&pbStack_a8,pbVar13,
+                                                                       &pbStack_58);
                                                   if (iVar2 != 0) goto LAB_0c0bb210;
                                                   pbVar10 = pbStack_a8;
                                                   if (pbStack_58 == (byte *)0x0) {
@@ -274,8 +274,8 @@ LAB_0c0bafda:
                                                                ((uint)puStack_54._1_3_ << 8);
                                                   pbStack_58 = pbVar6;
                                                   pbStack_50 = pbVar6;
-                                                  iVar2 = func_0x0c4508a2(&pbStack_a8,pbVar13,
-                                                                          &pbStack_58);
+                                                  iVar2 = FUN_0c4508a2(&pbStack_a8,pbVar13,
+                                                                       &pbStack_58);
                                                   if (iVar2 != 0) goto LAB_0c0bb210;
                                                   pbVar10 = pbStack_58;
                                                   if (pbStack_58 != (byte *)0x0) {
@@ -299,7 +299,7 @@ LAB_0c0bafda:
                                             if (iVar2 == 0) {
                                               pbVar10 = pbStack_a8;
                                               if (pbVar13 == pbStack_a8) goto LAB_0c0bafda;
-                                              iVar2 = func_0x0c0a6ea4(&pbStack_a8,pbVar13);
+                                              iVar2 = FUN_0c0a6ea4(&pbStack_a8,pbVar13);
                                               if (iVar2 != 0) {
                                                 if ((iVar2 != -0x62) ||
                                                    (iVar2 = lv_disp_get_layer_sys
@@ -358,10 +358,10 @@ LAB_0c0bb4ce:
                             iVar2 = FUN_0c0a0ee8(&pbStack_a8,pbVar7,auStack_7c,&iStack_88);
                             if (iVar2 == 0) {
                               if (((((puVar12[0xc] != iStack_78) ||
-                                    (iVar2 = func_0x0c06674e(puVar12[0xd],uStack_74), iVar2 != 0))
-                                   || (iStack_94 != iStack_88)) || (iStack_90 != iStack_84)) ||
+                                    (iVar2 = FUN_0c06674e(puVar12[0xd],uStack_74), iVar2 != 0)) ||
+                                   (iStack_94 != iStack_88)) || (iStack_90 != iStack_84)) ||
                                  ((iStack_90 != 0 &&
-                                  (iVar2 = func_0x0c06674e(uStack_8c,uStack_80), iVar2 != 0)))) {
+                                  (iVar2 = FUN_0c06674e(uStack_8c,uStack_80), iVar2 != 0)))) {
                                 lv_font_get_bitmap_fmt_txt(puVar12);
                                 iVar2 = -0x2680;
                                 goto LAB_0c0bad8e;
@@ -407,7 +407,7 @@ LAB_0c0bad8e:
     return iVar2;
   }
 LAB_0c0bb55a:
-  func_0x0c070790(puVar12);
+  FUN_0c070790(puVar12);
   return iVar2;
 LAB_0c0bb278:
   if (pbVar13 <= pbStack_a8) goto code_r0x0c0bb27e;
@@ -415,7 +415,7 @@ LAB_0c0bb278:
     pbStack_a8 = pbStack_a8 + 1;
     iVar2 = lv_disp_set_theme(&pbStack_a8,pbVar13,&uStack_64);
     uVar9 = uStack_64;
-    if ((iVar2 != 0) || (iVar2 = FUN_0c0a4fac(&pbStack_58,6,pbStack_a8,uStack_64), iVar2 != 0))
+    if ((iVar2 != 0) || (iVar2 = DataBase(&pbStack_58,6,pbStack_a8,uStack_64), iVar2 != 0))
     goto LAB_0c0bb210;
     pbStack_a8 = pbStack_a8 + uVar9;
     goto LAB_0c0bb278;
@@ -446,7 +446,7 @@ LAB_0c0bb408:
     pbVar10 = pbStack_a8;
     if (iVar3 != 0) goto LAB_0c0bb42c;
     if (pbStack_58 == (byte *)0x4) {
-      iVar3 = func_0x0c06674e(0x2c6364fa,pbStack_a8);
+      iVar3 = FUN_0c06674e(0x2c6364fa,pbStack_a8);
       if (iVar3 != 0) {
         iVar2 = -0x2080;
       }
@@ -460,7 +460,7 @@ LAB_0c0bb408:
         iVar2 = -0x2500;
         goto LAB_0c0bb3e4;
       }
-      puVar5 = (undefined4 *)func_0x0c07110c(1,0x10);
+      puVar5 = (undefined4 *)FUN_0c07110c(1,0x10);
       puVar15[3] = puVar5;
       if (puVar5 == (undefined4 *)0x0) {
         iVar2 = -0x256a;
@@ -507,14 +507,14 @@ LAB_0c0bb2f4:
   if ((bVar1 & 0xc0) != 0x80) goto LAB_0c0bb0e8;
   iVar2 = FUN_0c0a7890(&uStack_64,&pbStack_58);
   if ((iVar2 != 0) && (iVar2 != -0x2080)) {
-    func_0x0c0a6fe4(puVar12[0x41]);
+    FUN_0c0a6fe4(puVar12[0x41]);
     puVar12[0x41] = 0;
     goto joined_r0x0c0bb214;
   }
   puVar4 = puVar16;
   if (puVar16[2] != 0) {
     if (puVar16[3] != 0) goto LAB_0c0bb58c;
-    puVar4 = (uint *)func_0x0c07110c(1,0x10);
+    puVar4 = (uint *)FUN_0c07110c(1,0x10);
     puVar16[3] = (uint)puVar4;
     if (puVar4 == (uint *)0x0) {
       iVar2 = -0x256a;

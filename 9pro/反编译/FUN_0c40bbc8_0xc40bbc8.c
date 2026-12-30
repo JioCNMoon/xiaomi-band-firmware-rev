@@ -1,4 +1,4 @@
-//  @ 0xc40bbc8  (thumb)
+// FUN_0c40bbc8 @ 0xc40bbc8  (thumb)
 
 byte FUN_0c40bbc8(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -39,7 +39,7 @@ byte FUN_0c40bbc8(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
        (int)((uint)*(ushort *)(iVar2 + 0x740) - (uint)*(ushort *)(iVar2 + 0x1c)) < 0x19)) {
       for (; uVar4 = uVar4 & 0xffff, uVar4 <= *(ushort *)(*(int *)(param_1 + 0xe08) + 0x740);
           uVar4 = uVar4 + 1) {
-        func_0x0c18b3e0(4,0x2c75e582,0x2c763e5a,0x45,0x2c75e582,uVar4 - 1,uVar5,uVar6);
+        city_list_create(4,0x2c75e582,0x2c763e5a,0x45,0x2c75e582,uVar4 - 1,uVar5,uVar6);
         *(undefined1 *)(*(int *)(param_1 + 0xe08) + (uVar4 - 1) + 0x38) = 1;
       }
     }
@@ -49,14 +49,14 @@ byte FUN_0c40bbc8(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
     }
     else {
       bVar3 = *(byte *)((uVar4 - 1) * 0xc + iVar2 + 0x74c);
-      func_0x0c18b3e0(4,0x2c75e582,0x2c763e69,0x45,0x2c75e582,bVar3,uVar4,uVar6);
+      city_list_create(4,0x2c75e582,0x2c763e69,0x45,0x2c75e582,bVar3,uVar4,uVar6);
     }
     iVar2 = *(int *)(param_1 + 0xe08);
     uVar4 = (uint)*(ushort *)(iVar2 + 0x740);
     if (uVar4 != 0) {
       bVar3 = *(byte *)(iVar2 + uVar4 + 0x37);
-      func_0x0c18b3e0(4,0x2c75e582,0x2c763e81,0x45,0x2c75e582,bVar3,uVar4,
-                      *(undefined1 *)(iVar2 + 0x1a));
+      city_list_create(4,0x2c75e582,0x2c763e81,0x45,0x2c75e582,bVar3,uVar4,
+                       *(undefined1 *)(iVar2 + 0x1a));
       if (bVar3 < 2) {
         bVar3 = 1;
         iVar2 = *(int *)(param_1 + 0xe08);

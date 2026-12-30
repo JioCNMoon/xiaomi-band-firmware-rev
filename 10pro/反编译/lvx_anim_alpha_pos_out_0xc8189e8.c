@@ -1,4 +1,4 @@
-// lvx_anim_alpha_pos_out @ 0xc8189e8  (FUN_0c3a2658)
+// lvx_anim_alpha_pos_out @ 0xc8189e8  (thumb)
 
 void lvx_anim_alpha_pos_out(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -20,7 +20,7 @@ void lvx_anim_alpha_pos_out(int *param_1,undefined4 param_2,undefined4 param_3,u
     (*pcVar3)(param_1,4,&UNK_0c8d87d9,pcVar3,param_4);
     return;
   }
-  piVar1 = (int *)func_0x0c83f490();
+  piVar1 = (int *)FUN_0c83f490();
   if (piVar1 != (int *)0x0) {
     pcVar3 = *(code **)(*piVar1 + 0x30);
     if (*(code **)(*param_1 + 0x40) == (code *)&UNK_0c895529) {

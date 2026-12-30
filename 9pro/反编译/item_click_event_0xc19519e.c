@@ -12,7 +12,7 @@ void item_click_event(int param_1,undefined4 param_2,undefined4 param_3,undefine
   if (*(int *)(param_1 + 0x60e) == 0) {
     pillar_refresh(param_1,0x1a,param_3,0,param_4);
   }
-  alarm_cb(param_1);
+  FUN_0c194e00(param_1);
   return;
 }
 

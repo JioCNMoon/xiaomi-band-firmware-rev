@@ -1,4 +1,4 @@
-// close_req_cb @ 0xc93d1d0  (FUN_0c3a2658)
+// close_req_cb @ 0xc93d1d0  (thumb)
 
 void close_req_cb(int param_1,int param_2)
 
@@ -14,7 +14,7 @@ void close_req_cb(int param_1,int param_2)
   if (bVar2) {
     *(int *)(param_1 + 0x25c) = iVar1;
   }
-  func_0x0c8c8fe4();
+  FUN_0c8c8fe4();
   return;
 }
 

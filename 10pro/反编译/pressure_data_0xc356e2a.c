@@ -1,4 +1,4 @@
-// pressure_data @ 0xc356e2a  (FUN_0c3a2658)
+// pressure_data @ 0xc356e2a  (thumb)
 
 void pressure_data(undefined4 param_1,undefined1 *param_2,int param_3,int param_4,undefined4 param_5
                   ,int param_6,int param_7,int param_8)

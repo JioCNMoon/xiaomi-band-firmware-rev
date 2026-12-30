@@ -1,4 +1,4 @@
-//  @ 0xc040324  (thumb)
+// FUN_0c040324 @ 0xc040324  (thumb)
 
 undefined4 FUN_0c040324(int param_1,int param_2)
 
@@ -23,7 +23,7 @@ undefined4 FUN_0c040324(int param_1,int param_2)
       if (iVar3 != 0) {
         uVar4 = *(ushort *)(iVar3 + 0x1e) & 3;
         if (uVar4 == 1) {
-          func_0x0c064b8a(0x2c5d9c3b,0x62,0);
+          FUN_0c064b8a(0x2c5d9c3b,0x62,0);
         }
         if (((*(ushort *)(iVar2 + 0x1e) & 3) == 2) || (uVar4 != 2)) {
           if (param_1 == *(int *)(iVar2 + 0xc)) {

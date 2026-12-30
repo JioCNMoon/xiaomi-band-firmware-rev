@@ -1,4 +1,4 @@
-//  @ 0xc3ed460  (thumb)
+// FUN_0c3ed460 @ 0xc3ed460  (thumb)
 
 void FUN_0c3ed460(char *param_1,int param_2)
 
@@ -104,7 +104,7 @@ LAB_0c3ed692:
         if (*(int *)(param_1 + 0x60) != 3) {
           if ((((((*(int *)(param_1 + 0x78) < 1000) && (0 < (int)cVar9 + (int)cVar1)) &&
                 (0 < (int)cVar2 + (int)cVar3)) && ((0 < iVar15 && (sVar6 < 0x1a)))) &&
-              (0x18 < *(int *)(param_1 + 0x13c) - iVar12)) && (iVar14 = FUN_0c3eccac(param_1), iVar14 == 0))
+              (0x18 < *(int *)(param_1 + 0x13c) - iVar12)) && (iVar14 = tRNS(param_1), iVar14 == 0))
           goto LAB_0c3ed486;
           goto LAB_0c3ed5d2;
         }

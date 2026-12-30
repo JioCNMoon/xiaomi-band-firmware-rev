@@ -1,4 +1,4 @@
-//  @ 0xc0c92c8  (thumb)
+// FUN_0c0c92c8 @ 0xc0c92c8  (thumb)
 
 byte FUN_0c0c92c8(int param_1,byte *param_2,char param_3,byte *param_4)
 

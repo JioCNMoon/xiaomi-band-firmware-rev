@@ -1,4 +1,4 @@
-//  @ 0xc1f10f4  (thumb)
+// FUN_0c1f10f4 @ 0xc1f10f4  (thumb)
 
 void FUN_0c1f10f4(void)
 
@@ -26,21 +26,21 @@ void FUN_0c1f10f4(void)
       }
     } while (iVar4 != 0x30);
     uStack00000000 = uVar6;
-    func_0x0c06b0e8(6,0x2c689ed7,0x2c689e42,0x2c68cc07);
+    FUN_0c06b0e8(6,0x2c689ed7,0x2c689e42,0x2c68cc07);
     if (uVar6 != 0) {
       sVar5 = 2;
       puVar7 = (undefined4 *)0x200c8b78;
       psVar8 = (short *)0x200a02e6;
       do {
-        uVar2 = func_0x0c3beedc();
+        uVar2 = FUN_0c3beedc();
         *puVar7 = uVar2;
-        func_0x0c1c2f3a(uVar2,0xfffd5f2b,0);
-        func_0x0c1c2f4a(*puVar7,0xff,0);
+        FUN_0c1c2f3a(uVar2,0xfffd5f2b,0);
+        FUN_0c1c2f4a(*puVar7,0xff,0);
         if (psVar8[1] != 0) {
           sVar1 = (short)(((uint)(ushort)psVar8[-0x35] * 0x46) / uVar6);
-          func_0x0c1baf58(*puVar7,3,(int)sVar1);
+          FUN_0c1baf58(*puVar7,3,(int)sVar1);
           uStack00000000 = (int)(short)(0x46 - sVar1);
-          func_0x0c1bc8b8(*puVar7);
+          watch_sport_swim_outdoor(*puVar7);
         }
         sVar5 = sVar5 + 7;
         puVar7 = puVar7 + 1;

@@ -1,4 +1,4 @@
-//  @ 0xc39ed94  (thumb)
+// FUN_0c39ed94 @ 0xc39ed94  (thumb)
 
 void FUN_0c39ed94(int param_1)
 
@@ -34,7 +34,7 @@ void FUN_0c39ed94(int param_1)
     else {
       iVar4 = iStack_2c * iVar5;
     }
-    func_0x0c1baf42(piVar2[5],(int)(short)iVar3,(int)(short)iVar4);
+    FUN_0c1baf42(piVar2[5],(int)(short)iVar3,(int)(short)iVar4);
     if (*(char *)(param_1 + 0x26c) == '\0') {
       piVar2[0x2c] = iVar3;
       piVar2[0x2d] = iVar4;
@@ -42,14 +42,14 @@ void FUN_0c39ed94(int param_1)
     else {
       iStack_38 = iVar3;
       iStack_34 = iVar4;
-      func_0x0c418628(piVar2,&iStack_38);
+      FUN_0c418628(piVar2,&iStack_38);
       iVar1 = (**(code **)(*piVar2 + 0xcc))(piVar2);
       if (iVar1 != 0) {
-        func_0x0c3ef868(piVar2[0x8b]);
+        FUN_0c3ef868(piVar2[0x8b]);
       }
-      func_0x0c38ec46(piVar2);
-      func_0x0c4690dc(piVar2[0x8b],&iStack_38);
-      func_0x0c38ec3c(piVar2);
+      fill_base_info(piVar2);
+      FUN_0c4690dc(piVar2[0x8b],&iStack_38);
+      FUN_0c38ec3c(piVar2);
     }
     iVar5 = iVar5 + 1;
   }

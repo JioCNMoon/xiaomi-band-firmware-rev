@@ -7,7 +7,7 @@ undefined4 zMxnJPm2A77YbRJR(int param_1,undefined4 param_2,undefined1 *param_3,u
   undefined4 uVar2;
   
   if (param_1 == 0) {
-    func_0x0c06b0e8(3,0x2c5dac81,param_3,param_4,param_4);
+    FUN_0c06b0e8(3,0x2c5dac81,param_3,param_4,param_4);
     uVar2 = 0xffffffea;
   }
   else {

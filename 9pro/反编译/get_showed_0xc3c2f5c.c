@@ -1,5 +1,7 @@
 // get_showed @ 0xc3c2f5c  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 void get_showed(int param_1,undefined4 param_2,int param_3)
 
 {
@@ -11,7 +13,7 @@ void get_showed(int param_1,undefined4 param_2,int param_3)
   int iStack_64;
   undefined *puStack_60;
   undefined *puStack_58;
-  undefined *puStack_48;
+  undefined4 uStack_48;
   int iStack_44;
   int iStack_40;
   int iStack_3c;
@@ -40,14 +42,14 @@ void get_showed(int param_1,undefined4 param_2,int param_3)
     sVar1 = *(short *)(param_1 + 0xb8);
     iVar5 = (int)sVar1;
     if (4 < (uVar4 & 0xffff)) {
-      func_0x0c1d9218(&iStack_64);
+      FUN_0c1d9218(&iStack_64);
       puStack_60 = &UNK_0c44229d;
       iStack_3c = (int)(short)(sVar2 + sVar1);
       puStack_58 = &UNK_0c442f45;
       iStack_64 = param_1;
       iStack_44 = iVar5;
       iStack_40 = iVar5;
-      uStack_38 = func_0x0c1d79bc(0x78,iVar5);
+      uStack_38 = FUN_0c1d79bc(0x78,iVar5);
       if (1999 < uStack_38) {
         uStack_38 = 2000;
       }
@@ -55,9 +57,9 @@ void get_showed(int param_1,undefined4 param_2,int param_3)
         uStack_38 = 200;
       }
       uStack_24 = 1;
-      puStack_48 = &UNK_0c25831f;
+      uStack_48 = _get_btnm;
       iStack_2c = iVar3;
-      func_0x0c1dbb58(&iStack_64);
+      FUN_0c1dbb58(&iStack_64);
       *(byte *)(param_1 + 199) = *(byte *)(param_1 + 199) | 0x10;
       return;
     }

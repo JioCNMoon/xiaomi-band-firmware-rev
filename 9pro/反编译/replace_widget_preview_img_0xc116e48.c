@@ -8,7 +8,7 @@ void replace_widget_preview_img(void)
     load_app_info(2);
   }
   else {
-    func_0x0c4762c4(1);
+    FUN_0c4762c4(1);
     media_volume_destroy(0x200bc1b8,0x218,20000);
   }
   return;

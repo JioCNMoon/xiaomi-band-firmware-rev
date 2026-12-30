@@ -9,7 +9,7 @@ void nuttx_audio_encode_close
   if (0xfffffff4 < param_4) {
     *param_3 = *param_3 + 1;
   }
-  iVar1 = func_0x0c1526a0(param_1,param_2,param_3,param_4,param_4);
+  iVar1 = FUN_0c1526a0(param_1,param_2,param_3,param_4,param_4);
   if (iVar1 == 0) {
     iVar1 = *param_2;
     if (iVar1 < 0) {

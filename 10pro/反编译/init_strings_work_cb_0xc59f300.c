@@ -1,4 +1,4 @@
-// init_strings_work_cb @ 0xc59f300  (FUN_0c3a2658)
+// init_strings_work_cb @ 0xc59f300  (thumb)
 
 void init_strings_work_cb(void)
 
@@ -8,7 +8,7 @@ void init_strings_work_cb(void)
   if (iRam2011f864 != 0) {
     return;
   }
-  iRam2011f864 = func_0x0c9e5048(0x2cd46464,&UNK_0c6673fd,0,in_r3,in_r3);
+  iRam2011f864 = FUN_0c9e5048(0x2cd46464,&UNK_0c6673fd,0,in_r3,in_r3);
   return;
 }
 

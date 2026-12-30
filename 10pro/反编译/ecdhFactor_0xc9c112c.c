@@ -1,4 +1,4 @@
-// ecdhFactor @ 0xc9c112c  (FUN_0c3a2658)
+// ecdhFactor @ 0xc9c112c  (thumb)
 
 int * ecdhFactor(void)
 
@@ -7,9 +7,9 @@ int * ecdhFactor(void)
   int *piVar2;
   int iVar3;
   
-  piVar2 = (int *)func_0x0c138fcc(1,0x9c);
+  piVar2 = (int *)async_complete_screen_state_change(1,0x9c);
   if (piVar2 == (int *)0x0) {
-    func_0x0c130d20(3,0x2ccb182c,0x2cb8991c,0x2cdbcb80);
+    FUN_0c130d20(3,0x2ccb182c,0x2cb8991c,0x2cdbcb80);
   }
   else {
     piVar2[0xb] = (int)(piVar2 + 0xb);
@@ -42,14 +42,14 @@ int * ecdhFactor(void)
     piVar2[0x24] = (int)(piVar2 + 0x23);
     piVar2[0x25] = (int)(piVar2 + 0x25);
     piVar2[0x26] = (int)(piVar2 + 0x25);
-    iVar3 = func_0x0c138fcc(1,0x88);
+    iVar3 = async_complete_screen_state_change(1,0x88);
     piVar2[2] = iVar3;
     if (iVar3 == 0) {
-      func_0x0c130d20(3,0x2ccb1850,0x2cb8991c,0x2cdbcb80);
+      FUN_0c130d20(3,0x2ccb1850,0x2cb8991c,0x2cdbcb80);
     }
     else {
-      func_0x0c223994(uRam20125700,iVar3);
-      func_0x0c21df84(piVar2[2],piVar2);
+      FUN_0c223994(uRam20125700,iVar3);
+      FUN_0c21df84(piVar2[2],piVar2);
     }
     piVar2[7] = 1000;
     *(undefined1 *)(piVar2 + 8) = 0;

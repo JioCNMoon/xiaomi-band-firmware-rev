@@ -1,4 +1,4 @@
-//  @ 0xc4fceb4  (thumb)
+// FUN_0c4fceb4 @ 0xc4fceb4  (thumb)
 
 int FUN_0c4fceb4(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,int param_5)
 
@@ -26,7 +26,7 @@ int FUN_0c4fceb4(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   uStack_f4 = 0;
   uStack_f0 = 0;
   uVar1 = FUN_0c4fbc28(param_1,&uStack_f0);
-  thunk_FUN_0c5014cc(uVar1,0x2c6797c4,10);
+  FUN_0c4fbaf4(uVar1,0x2c6797c4,10);
   iVar5 = *param_1;
   FUN_0c4fbb2e(auStack_ec);
   FUN_0c4fbb2e(auStack_dc);
@@ -41,8 +41,8 @@ int FUN_0c4fceb4(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   FUN_0c4fbcd4(auStack_4c);
   iVar6 = iVar5 + 0x30;
   uVar2 = FUN_0c4fbb04(iVar6);
-  thunk_FUN_0c5014cc(auStack_9c,0x2c74e79d,0x10);
-  thunk_FUN_0c4fb9d8(auStack_ec,param_3,param_4);
+  FUN_0c4fbaf4(auStack_9c,0x2c74e79d,0x10);
+  FUN_0c4fbaf0(auStack_ec,param_3,param_4);
   do {
     do {
       do {
@@ -50,22 +50,22 @@ int FUN_0c4fceb4(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 p
         iVar3 = FUN_0c4fc860(iVar5,auStack_4c,auStack_dc);
         if (iVar3 != 0) goto LAB_0c4fcff6;
         FUN_0c4fbba8(auStack_cc,auStack_ec,auStack_4c,iVar6);
-        iVar3 = thunk_FUN_0c5003b6(auStack_cc,uVar1);
+        iVar3 = FUN_0c4fbb26(auStack_cc,uVar1);
       } while (iVar3 == 0);
-      thunk_FUN_0c500580(auStack_ac,auStack_cc,auStack_dc);
-      iVar3 = thunk_FUN_0c5003b6(auStack_ac,iVar6);
+      FUN_0c4fbb54(auStack_ac,auStack_cc,auStack_dc);
+      iVar3 = FUN_0c4fbb26(auStack_ac,iVar6);
     } while (iVar3 == 0);
-    thunk_FUN_0c500580(auStack_8c,auStack_9c,param_2);
+    FUN_0c4fbb54(auStack_8c,auStack_9c,param_2);
     iVar3 = FUN_0c4fbb60(auStack_7c,auStack_8c,iVar6);
     if (iVar3 != 0) goto LAB_0c4fcff6;
-    thunk_FUN_0c500c50(auStack_6c,auStack_cc,param_2);
-    thunk_FUN_0c5005a6(auStack_5c,auStack_dc,auStack_6c);
-    thunk_FUN_0c500c50(auStack_bc,auStack_7c,auStack_5c);
-    thunk_FUN_0c500e10(auStack_bc,auStack_bc,iVar6);
-    iVar4 = thunk_FUN_0c5003b6(auStack_bc,uVar1);
+    FUN_0c4fbb5c(auStack_6c,auStack_cc,param_2);
+    FUN_0c4fbb58(auStack_5c,auStack_dc,auStack_6c);
+    FUN_0c4fbb5c(auStack_bc,auStack_7c,auStack_5c);
+    FUN_0c4fbba4(auStack_bc,auStack_bc,iVar6);
+    iVar4 = FUN_0c4fbb26(auStack_bc,uVar1);
   } while (iVar4 == 0);
-  thunk_FUN_0c4fba96(param_5,&uStack_f4,auStack_cc,uVar2);
-  thunk_FUN_0c4fba96(param_5 + 0x20,&uStack_f4,auStack_bc,uVar2);
+  FUN_0c4fbb00(param_5,&uStack_f4,auStack_cc,uVar2);
+  FUN_0c4fbb00(param_5 + 0x20,&uStack_f4,auStack_bc,uVar2);
 LAB_0c4fcff6:
   FUN_0c4fbb38(auStack_ec);
   FUN_0c4fbb38(auStack_dc);

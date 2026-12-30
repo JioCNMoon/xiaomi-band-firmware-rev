@@ -1,4 +1,4 @@
-//  @ 0xc45d3c4  (thumb)
+// FUN_0c45d3c4 @ 0xc45d3c4  (thumb)
 
 void FUN_0c45d3c4(int param_1)
 
@@ -21,7 +21,7 @@ void FUN_0c45d3c4(int param_1)
   *(undefined4 *)(param_1 + 300) = unaff_r6;
   *(undefined4 *)(param_1 + 0x130) = unaff_r6;
   *(undefined4 *)(param_1 + 0x134) = unaff_r6;
-  func_0x0c468fde(param_1 + 0x164);
+  FUN_0c468fde(param_1 + 0x164);
   *(undefined4 *)(unaff_r4 + 0x188) = unaff_r5;
   *(undefined4 *)(unaff_r4 + 0x18c) = unaff_r5;
   *(undefined4 *)(unaff_r4 + 400) = unaff_r5;

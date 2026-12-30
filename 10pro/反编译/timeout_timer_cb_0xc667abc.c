@@ -1,4 +1,4 @@
-// timeout_timer_cb @ 0xc667abc  (FUN_0c3a2658)
+// timeout_timer_cb @ 0xc667abc  (thumb)
 
 void timeout_timer_cb(undefined4 param_1,int param_2,int param_3)
 

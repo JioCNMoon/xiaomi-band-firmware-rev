@@ -1,4 +1,4 @@
-//  @ 0xc2bf7ec  (thumb)
+// FUN_0c2bf7ec @ 0xc2bf7ec  (thumb)
 
 void FUN_0c2bf7ec(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -15,10 +15,10 @@ void FUN_0c2bf7ec(undefined4 param_1,int param_2,undefined4 param_3,undefined4 p
   uRam0000001e = (undefined2)unaff_r5;
   uStack00000030 = param_4;
   if (iRam00000060 != 0) {
-    func_0x0c1d8498();
+    FUN_0c1d8498();
   }
   iRam00000060 = 0;
-  func_0x0c06b0e8(6,0x2c6d7b02,0x2c6d196d,0x2c6d9e15);
+  FUN_0c06b0e8(6,0x2c6d7b02,0x2c6d196d,0x2c6d9e15);
   return;
 }
 

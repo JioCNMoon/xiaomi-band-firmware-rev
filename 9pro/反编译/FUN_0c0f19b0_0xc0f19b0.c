@@ -1,4 +1,4 @@
-//  @ 0xc0f19b0  (thumb)
+// FUN_0c0f19b0 @ 0xc0f19b0  (thumb)
 
 int FUN_0c0f19b0(undefined4 param_1,int param_2)
 
@@ -22,7 +22,7 @@ int FUN_0c0f19b0(undefined4 param_1,int param_2)
     bVar1 = *(byte *)(iVar5 + 0x10);
     for (iVar4 = 0; iVar4 < (int)(uint)bVar1; iVar4 = iVar4 + 1) {
       iVar3 = iVar4 * 0x44 + *(int *)(iVar5 + 0x14);
-      iVar2 = func_0x0c06674e(iVar3 + 1,param_2,0x10,0x44,param_2);
+      iVar2 = FUN_0c06674e(iVar3 + 1,param_2,0x10,0x44,param_2);
       if (iVar2 == 0) {
         return iVar3;
       }

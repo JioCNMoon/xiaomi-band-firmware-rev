@@ -1,4 +1,4 @@
-//  @ 0xc0089f4  (thumb)
+// FUN_0c0089f4 @ 0xc0089f4  (thumb)
 
 void FUN_0c0089f4(ushort *param_1)
 
@@ -16,7 +16,7 @@ void FUN_0c0089f4(ushort *param_1)
   uStack_10 = uRam20080d24;
   uStack_c = uRam20080d28;
   if ((byte)param_1[2] - 1 < 7) goto LAB_0c008a24;
-  func_0x0c00b0ac(0x11,0x20080cc8);
+  BreamLtoData_Init(0x11,0x20080cc8);
   uVar2 = 0x2f7;
   do {
     while( true ) {
@@ -24,8 +24,8 @@ void FUN_0c0089f4(ushort *param_1)
 LAB_0c008a24:
       if (((*(byte *)((int)param_1 + 5) < 0x18) && ((byte)param_1[3] < 0x3c)) &&
          (*(byte *)((int)param_1 + 7) < 0x3c)) break;
-      func_0x0c00b0ac(0x13,0x20080cde,*(byte *)((int)param_1 + 5),(byte)param_1[3],
-                      *(byte *)((int)param_1 + 7));
+      BreamLtoData_Init(0x13,0x20080cde,*(byte *)((int)param_1 + 5),(byte)param_1[3],
+                        *(byte *)((int)param_1 + 7));
       uVar2 = 0x2fb;
     }
     uVar4 = (uint)(byte)param_1[1];
@@ -42,7 +42,7 @@ LAB_0c008a7a:
       }
     }
     else if (uVar4 - 1 < 0xc) goto LAB_0c008a7a;
-    func_0x0c00b0ac(0x12,0x20080d02);
+    BreamLtoData_Init(0x12,0x20080d02);
     uVar2 = 0x307;
   } while( true );
 }

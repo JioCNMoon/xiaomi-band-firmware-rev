@@ -1,4 +1,4 @@
-//  @ 0xc1f7f5c  (thumb)
+// FUN_0c1f7f5c @ 0xc1f7f5c  (thumb)
 
 void FUN_0c1f7f5c(void)
 
@@ -13,7 +13,7 @@ void FUN_0c1f7f5c(void)
   uint uVar6;
   uint uVar7;
   
-  func_0x0c433d7a();
+  FUN_0c433d7a();
   *(undefined4 *)(unaff_r7 + 0x38) = 0;
   FUN_0c1f1f64();
   uVar7 = (uint)uRam200ba45a;
@@ -61,8 +61,8 @@ void FUN_0c1f7f5c(void)
   if (uVar4 < uVar5) {
     *(uint *)(unaff_r7 + 0x60) = uVar4;
   }
-  func_0x0c433fae();
-  func_0x0c433fc4();
+  FUN_0c433fae();
+  FUN_0c433fc4();
   FUN_0c1f0008();
   return;
 }

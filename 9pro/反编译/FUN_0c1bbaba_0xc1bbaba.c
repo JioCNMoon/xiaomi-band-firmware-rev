@@ -1,4 +1,4 @@
-//  @ 0xc1bbaba  (thumb)
+// FUN_0c1bbaba @ 0xc1bbaba  (thumb)
 
 void FUN_0c1bbaba(int param_1,uint param_2)
 
@@ -10,7 +10,7 @@ void FUN_0c1bbaba(int param_1,uint param_2)
   
   iVar1 = FUN_0c1baf70();
   if ((int)(param_2 << 0x1b) < 0) {
-    func_0x0c1c1dfc(param_1,auStack_20,auStack_28);
+    FUN_0c1c1dfc(param_1,auStack_20,auStack_28);
     FUN_0c1bb34e(param_1,auStack_20);
     FUN_0c1bb34e(param_1,auStack_28);
   }

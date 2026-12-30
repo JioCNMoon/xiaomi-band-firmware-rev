@@ -19,7 +19,7 @@ undefined8 new_record_get_category_third(void)
     unaff_r8 = 6;
   }
   else {
-    on_signal();
+    FUN_0c156150();
   }
   return CONCAT44(unaff_r8,unaff_r5);
 }

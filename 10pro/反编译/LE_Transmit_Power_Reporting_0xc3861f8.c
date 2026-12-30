@@ -1,4 +1,4 @@
-// LE_Transmit_Power_Reporting @ 0xc3861f8  (FUN_0c3a2658)
+// LE_Transmit_Power_Reporting @ 0xc3861f8  (thumb)
 
 undefined4 LE_Transmit_Power_Reporting(int *param_1,int param_2)
 
@@ -82,17 +82,17 @@ undefined4 LE_Transmit_Power_Reporting(int *param_1,int param_2)
   *(undefined4 *)((int)param_1 + 0xa3) = *(undefined4 *)(param_2 + 0xc4);
   *(undefined1 *)((int)param_1 + 0xa7) = *(undefined1 *)(param_2 + 0xad);
   (**(code **)(iVar3 + 0x10))();
-  iVar3 = func_0x0c36741c((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30,(int)param_1 + 0x22,0x98);
+  iVar3 = FUN_0c36741c((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30,(int)param_1 + 0x22,0x98);
   if (iVar3 != 0x98) {
     uVar4 = *(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x658);
-    puVar1 = (undefined4 *)func_0x0c1245bc();
-    func_0x0c130d20(3,0x2cb75584,0x2cb71b50,uVar4,*puVar1);
+    puVar1 = (undefined4 *)FUN_0c1245bc();
+    FUN_0c130d20(3,0x2cb75584,0x2cb71b50,uVar4,*puVar1);
   }
   *(uint *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xd8) =
        *(uint *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xd8) & 0xff000000 |
        param_1[0xd] & 0xffffffU;
   FUN_0c366bd4((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30);
-  FUN_0c366ce0((int)param_1 + *(int *)(*param_1 + -0xc) + 8);
+  READCARD((int)param_1 + *(int *)(*param_1 + -0xc) + 8);
   return 1;
 }
 

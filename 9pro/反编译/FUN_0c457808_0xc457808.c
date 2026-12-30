@@ -1,4 +1,4 @@
-//  @ 0xc457808  (thumb)
+// FUN_0c457808 @ 0xc457808  (thumb)
 
 void FUN_0c457808(void)
 
@@ -14,7 +14,7 @@ void FUN_0c457808(void)
   undefined4 uStack_18;
   
   if (iRam200b9194 == 0) {
-    func_0x0c06b0e8(3,0x2c77de9d);
+    FUN_0c06b0e8(3,0x2c77de9d);
   }
   else {
     uStack_20 = 0;
@@ -23,10 +23,10 @@ void FUN_0c457808(void)
     uStack_2c = 0;
     uStack_18 = 0;
     uStack_28 = 0;
-    uVar3 = func_0x0c03dc70(uRam200b9190,0,&uStack_30);
+    uVar3 = sleep_trigger_reminder_for_pilling(uRam200b9190,0,&uStack_30);
     iVar1 = (int)uVar3;
     if (iVar1 == 0) {
-      iVar1 = func_0x0c03d3c8(uRam200b9190,(int)((ulonglong)uVar3 >> 0x20),0);
+      iVar1 = FUN_0c03d3c8(uRam200b9190,(int)((ulonglong)uVar3 >> 0x20),0);
       if (iVar1 == 0) {
         iRam200b9194 = 0;
         return;
@@ -36,7 +36,7 @@ void FUN_0c457808(void)
     else {
       uVar2 = 0x2c77deb6;
     }
-    func_0x0c06b0e8(3,uVar2,iVar1);
+    FUN_0c06b0e8(3,uVar2,iVar1);
   }
   return;
 }

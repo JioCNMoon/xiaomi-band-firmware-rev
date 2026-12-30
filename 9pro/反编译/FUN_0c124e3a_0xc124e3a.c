@@ -1,4 +1,4 @@
-//  @ 0xc124e3a  (thumb)
+// FUN_0c124e3a @ 0xc124e3a  (thumb)
 
 void FUN_0c124e3a(int param_1,undefined4 param_2)
 
@@ -19,8 +19,8 @@ void FUN_0c124e3a(int param_1,undefined4 param_2)
         *(undefined1 *)(iVar3 + 0xe6) = 0;
       }
       uStack_24 = param_2;
-      func_0x0c12d320(iVar1);
-      func_0x0c475b8a(iVar3 + 0x60,&uStack_24);
+      silent_ota_file_is_exist(iVar1);
+      FUN_0c475b8a(iVar3 + 0x60,&uStack_24);
       if (pcVar2 == (code *)0xffffffff) {
         *(undefined1 *)(iVar3 + 0xe8) = 1;
       }

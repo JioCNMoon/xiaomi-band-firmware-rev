@@ -1,4 +1,4 @@
-// hal_gpadc_open @ 0xc642746  (FUN_0c3a2658)
+// hal_gpadc_open @ 0xc642746  (thumb)
 
 undefined4 hal_gpadc_open(undefined4 param_1,byte *param_2)
 
@@ -10,9 +10,9 @@ undefined4 hal_gpadc_open(undefined4 param_1,byte *param_2)
   if (param_2 == (byte *)0x0) {
     return 5;
   }
-  iVar1 = func_0x0c31adb0(0x2cb3ecd8,auStack_118,0);
+  iVar1 = FUN_0c31adb0(0x2cb3ecd8,auStack_118,0);
   if (iVar1 < 0) {
-    func_0x0c130d20(3,0x2cbfa974,0x2cc10980,0x2cd49490,0x2cb3ecd8);
+    FUN_0c130d20(3,0x2cbfa974,0x2cc10980,0x2cd49490,0x2cb3ecd8);
     uVar2 = 2;
   }
   else {

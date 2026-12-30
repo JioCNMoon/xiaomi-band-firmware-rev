@@ -1,4 +1,4 @@
-//  @ 0xc03ae66  (thumb)
+// FUN_0c03ae66 @ 0xc03ae66  (thumb)
 
 void FUN_0c03ae66(int param_1)
 
@@ -16,7 +16,7 @@ void FUN_0c03ae66(int param_1)
   uint uVar12;
   undefined4 uVar8;
   
-  puVar4 = (undefined4 *)func_0x0c064120();
+  puVar4 = (undefined4 *)nfc_app_bridge_sem_timedwait();
   uVar7 = *puVar4;
   uVar2 = *(undefined2 *)(param_1 + 0x22);
   while( true ) {
@@ -32,7 +32,7 @@ void FUN_0c03ae66(int param_1)
     }
     uVar1 = *(ushort *)(param_1 + 0x1e);
     if (((uVar1 & 0x200) != 0) ||
-       (puVar5 = (uint *)func_0x0c064898(param_1 + 0x58), puVar5 == (uint *)0x0)) break;
+       (puVar5 = (uint *)FUN_0c064898(param_1 + 0x58), puVar5 == (uint *)0x0)) break;
     *(ushort *)(param_1 + 0x1e) = *(ushort *)(param_1 + 0x1e) | 0x200;
     *puVar5 = uVar1 & 0x200;
     if (*(int *)(param_1 + 0x60) == 0) {
@@ -74,7 +74,7 @@ void FUN_0c03ae66(int param_1)
       else {
         do {
           if ((uint *)*puVar11 == puVar5) {
-            func_0x0c478604(puVar11,param_1 + 0x60);
+            FUN_0c478604(puVar11,param_1 + 0x60);
           }
           puVar11 = (uint *)*puVar11;
         } while (puVar11 != (uint *)0x0);
@@ -84,14 +84,14 @@ void FUN_0c03ae66(int param_1)
     if (bVar3) {
       setBasePriority(uVar9 & 0xff);
     }
-    func_0x0c47dea0();
+    FUN_0c47dea0();
     FUN_0c03a7b8(puVar5);
   }
   bVar3 = (bool)isCurrentModePrivileged();
   if (bVar3) {
     setBasePriority((uint)bVar6);
   }
-  puVar4 = (undefined4 *)func_0x0c064120();
+  puVar4 = (undefined4 *)nfc_app_bridge_sem_timedwait();
   *puVar4 = uVar7;
   *(undefined2 *)(param_1 + 0x22) = uVar2;
   return;

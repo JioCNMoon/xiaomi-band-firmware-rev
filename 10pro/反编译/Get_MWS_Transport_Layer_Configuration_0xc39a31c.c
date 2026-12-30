@@ -1,4 +1,4 @@
-// Get_MWS_Transport_Layer_Configuration @ 0xc39a31c  (FUN_0c3a2658)
+// Get_MWS_Transport_Layer_Configuration @ 0xc39a31c  (thumb)
 
 void Get_MWS_Transport_Layer_Configuration(int param_1,int param_2)
 
@@ -26,12 +26,12 @@ void Get_MWS_Transport_Layer_Configuration(int param_1,int param_2)
   uStack_7e = uRam2cb7183a;
   func_0x0c4c8980(auStack_7d,0,0x65);
   if (param_2 == 0) {
-    func_0x0c12a8bc(&uStack_7e,0x66,0x2cb72d60,*(undefined4 *)(param_1 + 0x18));
+    FUN_0c12a8bc(&uStack_7e,0x66,0x2cb72d60,*(undefined4 *)(param_1 + 0x18));
     func_0x0c4c8980(auStack_100,0,0x68);
-    iVar1 = func_0x0c111e9c(&uStack_98,auStack_100);
+    iVar1 = FUN_0c111e9c(&uStack_98,auStack_100);
     if (iVar1 != 0) {
-      puVar2 = (undefined4 *)func_0x0c1245bc();
-      func_0x0c130d20(3,0x2cb77560,0x2cb773ec,*puVar2);
+      puVar2 = (undefined4 *)FUN_0c1245bc();
+      FUN_0c130d20(3,0x2cb77560,0x2cb773ec,*puVar2);
     }
   }
   return;

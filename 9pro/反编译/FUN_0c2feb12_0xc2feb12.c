@@ -1,4 +1,4 @@
-//  @ 0xc2feb12  (thumb)
+// FUN_0c2feb12 @ 0xc2feb12  (thumb)
 
 void FUN_0c2feb12(int *param_1)
 
@@ -12,9 +12,9 @@ void FUN_0c2feb12(int *param_1)
       FUN_0c2feb12(*(undefined4 *)(*param_1 + iVar1 * 4));
       iVar1 = iVar1 + 1;
     }
-    func_0x0c070790();
+    FUN_0c070790();
   }
-  func_0x0c070790(param_1);
+  FUN_0c070790(param_1);
   return;
 }
 

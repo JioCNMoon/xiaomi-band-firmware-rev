@@ -1,4 +1,4 @@
-// update_config_file @ 0xc97dac2  (FUN_0c3a2658)
+// update_config_file @ 0xc97dac2  (thumb)
 
 void update_config_file(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 

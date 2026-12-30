@@ -1,4 +1,4 @@
-//  @ 0xc32f6e4  (thumb)
+// FUN_0c32f6e4 @ 0xc32f6e4  (thumb)
 
 void FUN_0c32f6e4(void)
 
@@ -28,7 +28,7 @@ void FUN_0c32f6e4(void)
       }
     }
   }
-  func_0x0c070790();
+  FUN_0c070790();
   return;
 }
 

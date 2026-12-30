@@ -1,4 +1,4 @@
-//  @ 0xc066608  (thumb)
+// FUN_0c066608 @ 0xc066608  (thumb)
 
 int FUN_0c066608(int param_1,byte *param_2,int param_3)
 

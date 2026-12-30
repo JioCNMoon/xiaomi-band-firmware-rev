@@ -1,0 +1,25 @@
+// FUN_0c210274 @ 0xc210274  (thumb)
+
+undefined4 FUN_0c210274(void)
+
+{
+  undefined4 *unaff_r4;
+  int unaff_r5;
+  int unaff_r7;
+  undefined4 *unaff_r8;
+  undefined4 *unaff_r11;
+  
+  (**(code **)(*(int *)(unaff_r5 + 0x10) + 4))
+            (*(int *)(unaff_r5 + 0x10) + 0x10,*(undefined4 *)(unaff_r7 + 0x50));
+  FUN_0c21a344(unaff_r7 + 0x28);
+  *unaff_r8 = 0;
+  if (unaff_r4 != (undefined4 *)0x0) {
+    *unaff_r4 = 0;
+  }
+  if (unaff_r11 != (undefined4 *)0x0) {
+    *unaff_r11 = 0;
+  }
+  return 0;
+}
+
+

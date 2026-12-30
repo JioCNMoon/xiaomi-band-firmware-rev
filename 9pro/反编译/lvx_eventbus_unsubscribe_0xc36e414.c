@@ -23,12 +23,12 @@ lvx_eventbus_unsubscribe
   iVar1 = FUN_0c36e330();
   piVar5 = *(int **)(iVar1 + 0x30);
   if (piVar5 != (int *)0x0) {
-    puVar2 = (undefined1 *)func_0x0c4916d8(8);
+    puVar2 = (undefined1 *)FUN_0c4916d8(8);
     *(undefined4 *)(puVar2 + 4) = 0;
     *puVar2 = 2;
     iVar1 = (**(code **)(*piVar5 + 0xa0))
                       (piVar5,0x2c6a3946,puVar2,*(code **)(*piVar5 + 0xa0),uVar3,uVar4);
-    func_0x0c4908d4(puVar2,8);
+    FUN_0c4908d4(puVar2,8);
     if (iVar1 == 0) {
       uVar3 = 1;
       goto LAB_0c36e464;

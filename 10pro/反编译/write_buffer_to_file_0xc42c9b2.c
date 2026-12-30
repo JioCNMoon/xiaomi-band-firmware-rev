@@ -1,4 +1,4 @@
-// write_buffer_to_file @ 0xc42c9b2  (FUN_0c3a2658)
+// write_buffer_to_file @ 0xc42c9b2  (thumb)
 
 uint write_buffer_to_file(undefined4 param_1,uint param_2,int param_3)
 

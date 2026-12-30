@@ -1,4 +1,4 @@
-//  @ 0xc3100ac  (thumb)
+// FUN_0c3100ac @ 0xc3100ac  (thumb)
 
 void FUN_0c3100ac(void)
 
@@ -13,7 +13,7 @@ void FUN_0c3100ac(void)
   bool bVar6;
   
   iVar5 = *unaff_r5;
-  piVar2 = (int *)func_0x0c071170(0x1c);
+  piVar2 = (int *)FUN_0c071170(0x1c);
   func_0x0c4349c0(piVar2,0,0x1c);
   *(char *)((int)piVar2 + 0x17) = (char)unaff_r8;
   *piVar2 = (int)unaff_r5;

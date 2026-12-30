@@ -1,4 +1,4 @@
-//  @ 0xc2b5da4  (thumb)
+// FUN_0c2b5da4 @ 0xc2b5da4  (thumb)
 
 void FUN_0c2b5da4(void)
 
@@ -23,9 +23,9 @@ void FUN_0c2b5da4(void)
     cStack_142 = cRam200c9316;
     uStack_140 = (ushort)bRam200c9317;
   }
-  iVar1 = func_0x0c44f53e(auStack_158);
+  iVar1 = FUN_0c44f53e(auStack_158);
   if (iVar1 < 0) {
-    func_0x0c06b0e8(3,0x2c6d5963,0x2c6d9425,0x2c6d73d5);
+    FUN_0c06b0e8(3,0x2c6d5963,0x2c6d9425,0x2c6d73d5);
   }
   return;
 }

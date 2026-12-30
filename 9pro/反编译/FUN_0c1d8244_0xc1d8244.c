@@ -1,4 +1,4 @@
-//  @ 0xc1d8244  (thumb)
+// FUN_0c1d8244 @ 0xc1d8244  (thumb)
 
 short FUN_0c1d8244(undefined4 param_1,short param_2,uint param_3,uint param_4)
 

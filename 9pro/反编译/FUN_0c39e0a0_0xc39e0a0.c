@@ -1,4 +1,4 @@
-//  @ 0xc39e0a0  (thumb)
+// FUN_0c39e0a0 @ 0xc39e0a0  (thumb)
 
 void FUN_0c39e0a0(int param_1,int *param_2)
 
@@ -11,7 +11,7 @@ void FUN_0c39e0a0(int param_1,int *param_2)
   else {
     iVar1 = param_1 + 0x295;
   }
-  func_0x0c0783be(param_1 + 0xd8,iVar1);
+  FUN_0c0783be(param_1 + 0xd8,iVar1);
   if ((int)((uint)*(byte *)(param_1 + 0xd8) << 0x1f) < 0) {
     param_1 = *(int *)(param_1 + 0xe0);
   }

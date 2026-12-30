@@ -30,20 +30,20 @@ void gui_release_context_resource(int *param_1)
         uVar2 = FUN_0c35c2f8(uVar6,0xfffffff9,(int)uVar9,0xfffffff9);
         iVar3 = func_0x0c434888();
         if (param_1[6] != 0) {
-          func_0x0c070790();
+          FUN_0c070790();
           param_1[6] = 0;
         }
-        iVar4 = func_0x0c071170(iVar3 + 1);
+        iVar4 = FUN_0c071170(iVar3 + 1);
         param_1[6] = iVar4;
         func_0x0c4349f0(iVar4,uVar2,iVar3);
         *(undefined1 *)(param_1[6] + iVar3) = 0;
         piVar7 = param_1 + 7;
-        func_0x0c14c12c(uVar6,uVar2);
-        func_0x0c0665b6(piVar7,0x2c6aad0e);
-        func_0x0c0665b6(piVar7,0x2c65f041);
-        func_0x0c0665b6(piVar7,0x2c6d039c);
-        func_0x0c0665b6(piVar7,0x2c65f041);
-        func_0x0c0665b6(piVar7,param_1[6]);
+        FUN_0c14c12c(uVar6,uVar2);
+        FUN_0c0665b6(piVar7,0x2c6aad0e);
+        FUN_0c0665b6(piVar7,0x2c65f041);
+        FUN_0c0665b6(piVar7,0x2c6d039c);
+        FUN_0c0665b6(piVar7,0x2c65f041);
+        FUN_0c0665b6(piVar7,param_1[6]);
         iVar3 = extraout_r1;
       }
       FUN_0c35baf8(uVar6,iVar3,(int)uVar9,iVar5);

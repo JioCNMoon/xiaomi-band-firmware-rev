@@ -1,4 +1,4 @@
-//  @ 0xc1ca3ec  (thumb)
+// FUN_0c1ca3ec @ 0xc1ca3ec  (thumb)
 
 void FUN_0c1ca3ec(undefined4 param_1,undefined4 param_2,uint param_3)
 
@@ -16,7 +16,7 @@ void FUN_0c1ca3ec(undefined4 param_1,undefined4 param_2,uint param_3)
   
   uVar4 = param_2;
   if (7 < (param_3 & 0xff)) {
-    func_0x0c064b8a(0x2c68194c,0x25c,0);
+    FUN_0c064b8a(0x2c68194c,0x25c,0);
     uVar4 = extraout_r1;
   }
   uVar1 = FUN_0c1ca100(uVar4);

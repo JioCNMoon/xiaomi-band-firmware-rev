@@ -1,0 +1,15 @@
+// FUN_0c459718 @ 0xc459718  (thumb)
+
+uint FUN_0c459718(void)
+
+{
+  uint uVar1;
+  
+  uVar1 = func_0x0c4c85b0();
+  if (uVar1 < 0x40) {
+    return uVar1 & 0xffff;
+  }
+  return 0x3f;
+}
+
+

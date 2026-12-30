@@ -1,4 +1,4 @@
-// FUN_0c0a4e00 @ 0xc0a4e00  (FUN_0c3a2658)
+// FUN_0c0a4e00 @ 0xc0a4e00  (thumb)
 
 bool FUN_0c0a4e00(void)
 
@@ -11,8 +11,8 @@ bool FUN_0c0a4e00(void)
   undefined8 uVar4;
   
   iVar2 = 0x2cce51e0;
-  func_0x0c0a9fa0(3,0x2cb38774,0x60,0x2cce51e0,0x2cb34b24,0x2cb38608,0x2cb385f0);
-  uVar4 = func_0x0c0a8480();
+  FUN_0c0a9fa0(3,0x2cb38774,0x60,0x2cce51e0,0x2cb34b24,0x2cb38608,0x2cb385f0);
+  uVar4 = FUN_0c0a8480();
   sVar1 = *(short *)(iVar2 + 0x2cb38608);
   *(short *)(unaff_r6 + 0x2e) = (short)uVar4;
   *(short *)((int)((ulonglong)uVar4 >> 0x20) + 0x30) = (short)uVar4;

@@ -1,4 +1,4 @@
-//  @ 0xc3246b0  (thumb)
+// FUN_0c3246b0 @ 0xc3246b0  (thumb)
 
 int FUN_0c3246b0(undefined4 param_1)
 
@@ -19,7 +19,7 @@ int FUN_0c3246b0(undefined4 param_1)
     func_0x0c4349f0(auStack_20,iVar3,6);
     uStack_19 = 3;
     uStack_1a = uVar1;
-    iVar2 = func_0x0c31690c(param_1,auStack_20);
+    iVar2 = FUN_0c31690c(param_1,auStack_20);
     if (iVar2 != 0) break;
     iVar3 = *(int *)(iVar3 + -8);
   }

@@ -16,7 +16,7 @@ undefined4 update_calendar_info(int *param_1,undefined4 param_2,char *param_3)
           -(uint)(0x7f < uVar3) - iVar2 < (uint)(0xff < 0x7f - uVar3)) {
         return 0;
       }
-      on_create();
+      FUN_0c104ae2();
       *(uint *)(*(int *)(*param_1 + 0x34) + (param_1[4] + 0x3fffffff) * 4) =
            *(uint *)(*(int *)(*param_1 + 0x34) + (param_1[4] + 0x3fffffff) * 4) & 0xff00ffff |
            (uVar3 + 0x7f) * 0x10000;

@@ -1,4 +1,4 @@
-// widget12_watchface_update @ 0xc7fc29c  (FUN_0c3a2658)
+// widget12_watchface_update @ 0xc7fc29c  (thumb)
 
 bool widget12_watchface_update(int *param_1,int *param_2)
 

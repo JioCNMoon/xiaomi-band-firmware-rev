@@ -1,4 +1,4 @@
-// FUN_0c4df578 @ 0xc4df578  (FUN_0c3a2658)
+// FUN_0c4df578 @ 0xc4df578  (thumb)
 
 undefined4 FUN_0c4df578(void)
 
@@ -6,9 +6,9 @@ undefined4 FUN_0c4df578(void)
   undefined4 uVar1;
   undefined4 uVar2;
   
-  uVar1 = func_0x0c9a39bc();
-  func_0x0c9a39d8(uVar1,0x2cba5d94);
-  uVar2 = func_0x0c3ff87c(0x2010cd18);
+  uVar1 = FUN_0c9a39bc();
+  FUN_0c9a39d8(uVar1,0x2cba5d94);
+  uVar2 = Keyboard(0x2010cd18);
   func_0x0c4c8e78(uVar1,uVar2,0);
   func_0x0c4c8628(uVar1,0x9a,0x32);
   func_0x0c4c8830(uVar1,2,0);

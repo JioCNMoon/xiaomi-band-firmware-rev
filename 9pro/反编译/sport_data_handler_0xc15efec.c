@@ -14,7 +14,7 @@ undefined8 sport_data_handler(undefined4 param_1)
   uint in_stack_00000008;
   undefined4 *in_stack_0000000c;
   
-  iVar1 = switch_event(*in_stack_0000000c,in_stack_0000000c[1],0x32);
+  iVar1 = FUN_0c152346(*in_stack_0000000c,in_stack_0000000c[1],0x32);
   piVar5 = (int *)*in_stack_00000004;
   uVar6 = in_stack_00000004[1];
   uVar7 = in_stack_00000008 & 1;
@@ -48,14 +48,14 @@ undefined8 sport_data_handler(undefined4 param_1)
     if (*(byte *)(iVar1 + 4) - 4 < 2) goto LAB_0c15f02a;
     uVar3 = 0x4ee1;
   }
-  iVar1 = func_0x0c064b8a(0x2c65dea0,uVar3,0);
+  iVar1 = FUN_0c064b8a(0x2c65dea0,uVar3,0);
 LAB_0c15f02a:
   *(undefined1 *)(iVar1 + 4) = 5;
   if (uVar7 == 0) {
     FUN_0c156ee4(param_1,iVar1);
   }
   else {
-    func_0x0c47505a(param_1,*(undefined4 *)(iVar1 + 0x4c));
+    FUN_0c47505a(param_1,*(undefined4 *)(iVar1 + 0x4c));
   }
   return 0x300000000;
 }

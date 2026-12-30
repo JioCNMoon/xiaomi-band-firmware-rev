@@ -1,4 +1,4 @@
-//  @ 0xc0e0fd4  (thumb)
+// FUN_0c0e0fd4 @ 0xc0e0fd4  (thumb)
 
 int FUN_0c0e0fd4(undefined4 param_1,undefined2 *param_2)
 
@@ -14,8 +14,8 @@ int FUN_0c0e0fd4(undefined4 param_1,undefined2 *param_2)
   else {
     uStack_18 = 0;
     uStack_14 = 0;
-    func_0x0c0e8fe4(param_1,&uStack_18);
-    iVar2 = func_0x0c0e8fc0(&uStack_18,1);
+    FUN_0c0e8fe4(param_1,&uStack_18);
+    iVar2 = FUN_0c0e8fc0(&uStack_18,1);
     if (iVar2 != 0) {
       puVar1 = (undefined2 *)(iVar2 + 0x58);
       iVar2 = 0;

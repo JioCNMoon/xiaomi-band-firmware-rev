@@ -1,4 +1,4 @@
-//  @ 0xc446564  (thumb)
+// FUN_0c446564 @ 0xc446564  (thumb)
 
 undefined4 FUN_0c446564(float param_1)
 
@@ -98,16 +98,16 @@ LAB_0c446348:
   fVar17 = *(float *)(unaff_r4 + 0x24);
   fVar15 = *(float *)(unaff_r4 + 0x28);
   *(float *)(unaff_r4 + 0xa4) = (float)uVar16 / fVar12;
-  uVar16 = func_0x0c402ab0(fVar17);
+  uVar16 = FUN_0c402ab0(fVar17);
   uVar9 = (*(ushort *)(unaff_r4 + 0x98) + 0x1d) / 0x3c;
   uVar10 = uVar9 & 0xff;
   uVar3 = *(ushort *)(unaff_r4 + 0x96);
   if (uVar10 != 0) {
-    fVar12 = (float)func_0x0c402a28(uVar10);
+    fVar12 = (float)xmZll(uVar10);
     if (((fVar15 < fVar17 * 0.77 == (NAN(fVar15) || NAN(fVar17 * 0.77))) &&
         (fVar17 != 0.5 && fVar17 < 0.5 == NAN(fVar17))) &&
        (fVar15 != 0.5 && fVar15 < 0.5 == NAN(fVar15))) {
-      fVar13 = (float)func_0x0c402a28(uVar16);
+      fVar13 = (float)xmZll(uVar16);
     }
     else {
       fVar13 = fVar17;
@@ -133,14 +133,14 @@ LAB_0c446348:
         else {
           fVar13 = fVar13 * 0.86 + fVar12 * 0.37;
         }
-        uVar16 = func_0x0c402ab0(fVar13);
+        uVar16 = FUN_0c402ab0(fVar13);
       }
 LAB_0c4456ac:
       if ((((uVar10 - 0xb < 0x33) && (uVar16 == 0x48)) &&
           (fVar13 != 5.5 && fVar13 < 5.5 == NAN(fVar13))) && (fVar15 < 3.0 == NAN(fVar15))) {
-        uVar7 = func_0x0c486028(-(fVar15 * 89.643) + fVar15 * 16.429 * fVar15 + 193.0);
-        uVar14 = func_0x0c48d444(uVar7);
-        bVar5 = func_0x0c486688((int)uVar14,(int)((ulonglong)uVar14 >> 0x20));
+        uVar7 = FUN_0c486028(-(fVar15 * 89.643) + fVar15 * 16.429 * fVar15 + 193.0);
+        uVar14 = FUN_0c48d444(uVar7);
+        bVar5 = FUN_0c486688((int)uVar14,(int)((ulonglong)uVar14 >> 0x20));
         uVar16 = (uint)bVar5;
         if (0x5f < uVar16) {
           uVar16 = 0x60;
@@ -164,9 +164,9 @@ LAB_0c4456ac:
         if (uVar8 < 0xd) {
           if (((2.3 < fVar13) || (2.3 < fVar12)) || (1 < uVar8)) {
             if (fVar18 < 2.0 == NAN(fVar18)) {
-              uVar7 = func_0x0c486028(fVar18 * 10.0);
-              uVar14 = func_0x0c48d444(uVar7);
-              uVar16 = func_0x0c486688((int)uVar14,(int)((ulonglong)uVar14 >> 0x20));
+              uVar7 = FUN_0c486028(fVar18 * 10.0);
+              uVar14 = FUN_0c48d444(uVar7);
+              uVar16 = FUN_0c486688((int)uVar14,(int)((ulonglong)uVar14 >> 0x20));
               fVar13 = fVar13 + (float)unaff_d9;
               fVar19 = (float)*(byte *)((uVar16 & 0xff) + 0x2c7733a8) / 10.0 + fVar19;
               bVar1 = fVar19 < fVar13 == (NAN(fVar19) || NAN(fVar13));
@@ -185,7 +185,7 @@ LAB_0c4456ac:
         else {
           fVar13 = fVar18 * 0.0443 + fVar19 * 0.8569 + 0.5987;
         }
-        uVar16 = func_0x0c402ab0(fVar13);
+        uVar16 = FUN_0c402ab0(fVar13);
       }
       if (uVar10 < 0x47) {
         if (uVar10 < 0x43) goto LAB_0c4456ac;

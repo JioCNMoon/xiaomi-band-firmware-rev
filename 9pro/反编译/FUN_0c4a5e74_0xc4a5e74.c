@@ -1,4 +1,4 @@
-//  @ 0xc4a5e74  (thumb)
+// FUN_0c4a5e74 @ 0xc4a5e74  (thumb)
 
 void FUN_0c4a5e74(int param_1,char *param_2,uint param_3,undefined4 param_4)
 
@@ -43,7 +43,7 @@ void FUN_0c4a5e74(int param_1,char *param_2,uint param_3,undefined4 param_4)
       puVar1 = puVar1 + 2;
       pcVar3 = pcVar3 + 4;
     }
-    func_0x0c4a8904(0xfcfe,(ushort)(byte)param_2[2] * 4 + 3 & 0xff,param_2,pcVar3 + 4,param_4);
+    FUN_0c4a8904(0xfcfe,(ushort)(byte)param_2[2] * 4 + 3 & 0xff,param_2,pcVar3 + 4,param_4);
     uVar5 = uVar5 + 1 & 0xff;
     func_0x0c4349c0(param_2,0,(byte)param_2[1] + 3);
     if (param_3 / 0x32 < uVar5) break;

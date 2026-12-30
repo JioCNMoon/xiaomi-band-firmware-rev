@@ -1,4 +1,4 @@
-//  @ 0xc312bec  (thumb)
+// FUN_0c312bec @ 0xc312bec  (thumb)
 
 void FUN_0c312bec(int param_1,undefined4 param_2)
 

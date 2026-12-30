@@ -27,7 +27,7 @@ undefined4 nandflash_erase_block(int *param_1,int param_2,int param_3)
     if ((uVar4 < 0x80) && (uVar3 < 0x100)) {
 LAB_0c4523a0:
       iVar2 = uVar4 + 0x5c + uVar3;
-      iVar1 = func_0x0c071170(iVar2);
+      iVar1 = FUN_0c071170(iVar2);
       *param_1 = iVar1;
       if (iVar1 != 0) {
         func_0x0c4349c0(iVar1,0,iVar2);

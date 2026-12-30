@@ -3,7 +3,7 @@
 void flexShrink(void)
 
 {
-  func_0x0c3550b4();
+  FUN_0c3550b4();
   return;
 }
 

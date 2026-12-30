@@ -1,4 +1,4 @@
-// font_manager_t @ 0xc4de860  (FUN_0c3a2658)
+// font_manager_t @ 0xc4de860  (thumb)
 
 void font_manager_t(int param_1,undefined4 param_2)
 
@@ -33,7 +33,7 @@ void font_manager_t(int param_1,undefined4 param_2)
   func_0x0c4c93c0(uVar1,10,param_2);
   func_0x0c4c89c0(uVar1,param_2,param_2);
   func_0x0c4c7c60(uVar1,param_2,param_2);
-  func_0x0c3ff898(uVar1,0x2010cef8,0xff,param_2);
+  FUN_0c3ff898(uVar1,0x2010cef8,0xff,param_2);
   func_0x0c4c8bf8(uVar1,param_2);
   func_0x0c4c8830(uVar1,2,param_2);
   func_0x0c4c9188(uVar1,9,param_2,param_2);

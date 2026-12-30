@@ -1,4 +1,4 @@
-//  @ 0xc2b6960  (thumb)
+// FUN_0c2b6960 @ 0xc2b6960  (thumb)
 
 void FUN_0c2b6960(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -36,7 +36,7 @@ code_r0x0c2b698e:
   uRam200c9316 = SUB41(piVar2,0);
 LAB_0c2b6990:
   FUN_0c2b67e4(0x200c9315,1,piVar2,iVar3,param_4);
-  func_0x0c3b466c(0xe0001,0,1);
+  bg_img_opa(0xe0001,0,1);
   return;
 }
 

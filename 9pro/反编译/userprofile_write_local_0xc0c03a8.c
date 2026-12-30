@@ -1,5 +1,7 @@
 // userprofile_write_local @ 0xc0c03a8  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 uint userprofile_write_local(undefined4 param_1,int param_2,undefined4 param_3,int param_4)
 
 {
@@ -318,8 +320,7 @@ LAB_0c0c05d0:
         }
         if ((((code *)*puVar12 == (code *)0x0) || (iVar2 = (*(code *)*puVar12)(), iVar2 != 0)) ||
            ((*(char *)(unaff_r7 + 0x24) != '.' ||
-            (iVar2 = func_0x0c066608(unaff_r7 + 0x24,0x2c636f81,8), iVar2 != 0))))
-        goto LAB_0c0c055e;
+            (iVar2 = FUN_0c066608(unaff_r7 + 0x24,0x2c636f81,8), iVar2 != 0)))) goto LAB_0c0c055e;
       }
       *(uint *)(unaff_r4 + 8) = *(uint *)(unaff_r4 + 8) & 0xfffffffe;
     }
@@ -334,7 +335,7 @@ LAB_0c0c055e:
     uVar5 = 0;
   }
   *(undefined **)(unaff_r4 + 0x208) = &UNK_0c136d9f;
-  *(undefined **)(unaff_r4 + 0x210) = &UNK_0c134279;
+  *(undefined4 *)(unaff_r4 + 0x210) = _FUN_0c0c07dc;
   *(undefined **)(unaff_r4 + 0x214) = &UNK_0c136855;
   *(undefined **)(unaff_r4 + 0x218) = &UNK_0c136423;
   *(undefined **)(unaff_r4 + 0x20c) = &UNK_0c136f01;

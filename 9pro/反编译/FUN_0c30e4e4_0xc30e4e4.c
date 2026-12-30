@@ -1,4 +1,4 @@
-//  @ 0xc30e4e4  (thumb)
+// FUN_0c30e4e4 @ 0xc30e4e4  (thumb)
 
 undefined4 FUN_0c30e4e4(undefined4 *param_1,int param_2,ushort *param_3,int param_4)
 
@@ -51,7 +51,7 @@ undefined4 FUN_0c30e4e4(undefined4 *param_1,int param_2,ushort *param_3,int para
       iVar7 = iVar7 + uVar9;
     }
     uVar2 = (short)iVar7 - (sVar3 + param_3[1]);
-    func_0x0c46a684(param_3,(int)(short)uVar2);
+    FUN_0c46a684(param_3,(int)(short)uVar2);
     uVar9 = param_1[0x1f];
     uVar8 = (uint)uVar2;
     bVar11 = CARRY4(uVar8,uVar9);
@@ -103,7 +103,7 @@ undefined4 FUN_0c30e4e4(undefined4 *param_1,int param_2,ushort *param_3,int para
       iVar7 = iVar7 + uVar9;
     }
     uVar2 = (short)iVar7 - (sVar3 + param_3[1]);
-    func_0x0c46a684(param_3,(int)(short)uVar2);
+    FUN_0c46a684(param_3,(int)(short)uVar2);
     uVar9 = param_1[0x1f];
     uVar8 = (uint)uVar2;
     iVar7 = uVar8 + uVar9;

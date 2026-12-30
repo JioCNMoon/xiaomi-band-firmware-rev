@@ -1,4 +1,4 @@
-// view_chart_marker_point @ 0xc5c5dc0  (FUN_0c3a2658)
+// view_chart_marker_point @ 0xc5c5dc0  (thumb)
 
 void view_chart_marker_point(int param_1)
 

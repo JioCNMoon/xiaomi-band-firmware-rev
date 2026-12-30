@@ -1,4 +1,4 @@
-//  @ 0xc324758  (thumb)
+// FUN_0c324758 @ 0xc324758  (thumb)
 
 int FUN_0c324758(int param_1,undefined4 param_2,undefined4 param_3)
 
@@ -18,7 +18,7 @@ int FUN_0c324758(int param_1,undefined4 param_2,undefined4 param_3)
       do {
         unaff_r8 = *(int *)(unaff_r8 + -8);
         if ((unaff_r8 == 0) || (unaff_r5 <= unaff_r6)) {
-          func_0x0c338b00(*unaff_r10);
+          FUN_0c338b00(*unaff_r10);
           return unaff_r6;
         }
       } while ((unaff_r9 & *(uint *)(unaff_r8 + 0x108)) == 0);

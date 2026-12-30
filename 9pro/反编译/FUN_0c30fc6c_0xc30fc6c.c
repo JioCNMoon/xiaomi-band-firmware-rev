@@ -1,4 +1,4 @@
-//  @ 0xc30fc6c  (thumb)
+// FUN_0c30fc6c @ 0xc30fc6c  (thumb)
 
 void FUN_0c30fc6c(int param_1,undefined4 param_2,int param_3)
 
@@ -7,7 +7,7 @@ void FUN_0c30fc6c(int param_1,undefined4 param_2,int param_3)
   undefined1 uVar2;
   int iVar3;
   
-  puVar1 = (undefined4 *)func_0x0c071170(0x14);
+  puVar1 = (undefined4 *)FUN_0c071170(0x14);
   func_0x0c4349c0(puVar1,0,0x14);
   if (param_1 != 0) {
     uVar2 = *(undefined1 *)(param_1 + 0x148);

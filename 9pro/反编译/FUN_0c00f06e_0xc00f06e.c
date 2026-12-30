@@ -1,4 +1,4 @@
-//  @ 0xc00f06e  (thumb)
+// FUN_0c00f06e @ 0xc00f06e  (thumb)
 
 int FUN_0c00f06e(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4,
                 undefined4 param_5,byte *param_6)

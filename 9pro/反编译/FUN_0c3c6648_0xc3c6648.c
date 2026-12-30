@@ -1,4 +1,4 @@
-//  @ 0xc3c6648  (thumb)
+// FUN_0c3c6648 @ 0xc3c6648  (thumb)
 
 int * FUN_0c3c6648(int *param_1,uint param_2,uint param_3)
 
@@ -28,16 +28,16 @@ int * FUN_0c3c6648(int *param_1,uint param_2,uint param_3)
           switch(param_3) {
           case 1:
             pcVar3 = *(code **)(iVar4 + 8);
-            goto code_r0x0c3c66a6;
+            goto LAB_0c3c66a6;
           case 2:
             pcVar3 = *(code **)(iVar4 + 0x1c);
-            if (pcVar3 == (code *)0x0) goto code_r0x0c3c66a6;
+            if (pcVar3 == (code *)0x0) goto LAB_0c3c66a6;
             iVar2 = (*pcVar3)(iVar4);
             *piVar5 = iVar2;
             break;
           case 3:
             pcVar3 = *(code **)(iVar4 + 0xc);
-code_r0x0c3c66a6:
+LAB_0c3c66a6:
             *piVar5 = (int)pcVar3;
             break;
           case 4:

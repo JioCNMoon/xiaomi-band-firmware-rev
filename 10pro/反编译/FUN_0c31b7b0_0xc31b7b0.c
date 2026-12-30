@@ -1,4 +1,4 @@
-// FUN_0c31b7b0 @ 0xc31b7b0  (FUN_0c3a2658)
+// FUN_0c31b7b0 @ 0xc31b7b0  (thumb)
 
 void FUN_0c31b7b0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -19,7 +19,7 @@ void FUN_0c31b7b0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
     bVar1 = bVar3;
     break;
   default:
-    func_0x0c130d20(3,0x2cb5f6a8,uVar2,uVar2 - 1,param_4);
+    FUN_0c130d20(3,0x2cb5f6a8,uVar2,uVar2 - 1,param_4);
     bVar3 = 0x84;
     bVar1 = 0x84;
     break;

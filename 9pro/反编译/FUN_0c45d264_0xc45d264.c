@@ -1,4 +1,4 @@
-//  @ 0xc45d264  (thumb)
+// FUN_0c45d264 @ 0xc45d264  (thumb)
 
 void FUN_0c45d264(int param_1)
 
@@ -15,7 +15,7 @@ void FUN_0c45d264(int param_1)
   }
   if (uVar2 != uVar3) {
 LAB_0c45d28c:
-    func_0x0c4743cc(*(undefined4 *)(*(int *)(param_1 + 0xc) + uVar2 * 8));
+    co_mod(*(undefined4 *)(*(int *)(param_1 + 0xc) + uVar2 * 8));
   }
   return;
 }

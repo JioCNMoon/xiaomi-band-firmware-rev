@@ -1,4 +1,4 @@
-// FUN_0c9e5d50 @ 0xc9e5d50  (FUN_0c3a2658)
+// FUN_0c9e5d50 @ 0xc9e5d50  (thumb)
 
 undefined4 FUN_0c9e5d50(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -8,10 +8,10 @@ undefined4 FUN_0c9e5d50(uint param_1,undefined4 param_2,undefined4 param_3,undef
   uint *puVar3;
   
   if (iRam20140aec == 0) {
-    func_0x0c130d20(6,0x2ccb907c,0x2ccb9070,0x2cdc0b2c,param_4);
-    iRam20140aec = func_0x0c9fdb18(uRam20140ae8,0,0xcaa5c71,0);
+    FUN_0c130d20(6,0x2ccb907c,0x2ccb9070,0x2cdc0b2c,param_4);
+    iRam20140aec = FUN_0c9fdb18(uRam20140ae8,0,&UNK_0caa5c71,0);
   }
-  puVar3 = (uint *)func_0x0c13903c(0x10);
+  puVar3 = (uint *)report_screen_on_count_power_event(0x10);
   if (puVar3 != (uint *)0x0) {
     uVar2 = *(ushort *)(param_1 + 5);
     puVar3[1] = param_1;

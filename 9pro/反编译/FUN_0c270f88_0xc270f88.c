@@ -1,4 +1,4 @@
-//  @ 0xc270f88  (thumb)
+// FUN_0c270f88 @ 0xc270f88  (thumb)
 
 void FUN_0c270f88(undefined4 param_1)
 

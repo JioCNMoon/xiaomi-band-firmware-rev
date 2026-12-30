@@ -1,4 +1,4 @@
-//  @ 0xc404168  (thumb)
+// FUN_0c404168 @ 0xc404168  (thumb)
 
 void FUN_0c404168(float param_1,float param_2,float param_3,int param_4,undefined4 param_5,
                  uint param_6,uint param_7)
@@ -35,10 +35,10 @@ void FUN_0c404168(float param_1,float param_2,float param_3,int param_4,undefine
     }
     *(uint *)(param_4 + 0x38) = param_6;
     *(uint *)(param_4 + 0x3c) = param_7;
-    func_0x0c487eb0(param_2 * param_2 + param_1 * param_1 + param_3 * param_3,uVar1,uVar3);
-    func_0x0c3f4368(*(undefined4 *)(param_4 + 0x34));
+    FUN_0c487eb0(param_2 * param_2 + param_1 * param_1 + param_3 * param_3,uVar1,uVar3);
+    analysis_forcast_off_ui_data(*(undefined4 *)(param_4 + 0x34));
     if (*(int *)(*(int *)(param_4 + 0x34) + 4) == *(int *)(*(int *)(param_4 + 0x34) + 8)) {
-      fVar10 = (float)func_0x0c3f488c();
+      fVar10 = (float)draw_updata_week();
       if ((int)((uint)(fVar10 < 0.15) << 0x1f) < 0) {
         uVar8 = 0;
       }
@@ -64,12 +64,12 @@ void FUN_0c404168(float param_1,float param_2,float param_3,int param_4,undefine
          ((bool)*(char *)(param_4 + 0x2d1) != (int)uVar8 < 2)) {
         *(bool *)(param_4 + 0x2d1) = (int)uVar8 < 2;
         *(undefined1 *)(param_4 + 0x2d0) = 1;
-        uVar11 = func_0x0c486028(fVar10);
+        uVar11 = FUN_0c486028(fVar10);
         uVar6 = 0x2c6d183d;
         if (1 < (int)uVar8) {
           uVar6 = 0x2c6d90d5;
         }
-        func_0x0c18b3e0(2,0x2c75e0ff,0x2c75e167,0x49,0x2c75e0ff,uVar8,uVar11,uVar6);
+        city_list_create(2,0x2c75e0ff,0x2c75e167,0x49,0x2c75e0ff,uVar8,uVar11,uVar6);
       }
       iVar2 = *(int *)(param_4 + 0x34);
       if (iVar2 == 0) {
@@ -86,8 +86,8 @@ void FUN_0c404168(float param_1,float param_2,float param_3,int param_4,undefine
         uVar7 = 0x62;
         uVar6 = 0x2c75c4b0;
       }
-      func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,uVar7,uVar6,unaff_r4,in_lr)
-      ;
+      city_list_create(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,uVar7,uVar6,unaff_r4,in_lr
+                      );
       return;
     }
   }

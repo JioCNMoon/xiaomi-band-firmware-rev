@@ -3,7 +3,7 @@
 void share_device_control_send(void)
 
 {
-  list_update_item_content();
+  FUN_0c134bd0();
   return;
 }
 

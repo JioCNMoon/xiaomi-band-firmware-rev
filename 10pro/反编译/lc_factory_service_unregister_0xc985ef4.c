@@ -1,9 +1,9 @@
-// lc_factory_service_unregister @ 0xc985ef4  (FUN_0c3a2658)
+// lc_factory_service_unregister @ 0xc985ef4  (thumb)
 
 void lc_factory_service_unregister(void)
 
 {
-  func_0x0c9854c8();
+  FUN_0c9854c8();
   return;
 }
 

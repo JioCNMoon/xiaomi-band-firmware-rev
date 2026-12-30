@@ -1,4 +1,4 @@
-//  @ 0xc08ac0c  (thumb)
+// FUN_0c08ac0c @ 0xc08ac0c  (thumb)
 
 undefined4
 FUN_0c08ac0c(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
@@ -32,7 +32,7 @@ LAB_0c08ac34:
         if (99999 < (uint)param_1[0x14]) {
           return 0;
         }
-        func_0x0c47794c();
+        FUN_0c47794c();
         return 0;
       }
     }

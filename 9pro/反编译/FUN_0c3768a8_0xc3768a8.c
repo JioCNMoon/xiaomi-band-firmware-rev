@@ -1,4 +1,4 @@
-//  @ 0xc3768a8  (thumb)
+// FUN_0c3768a8 @ 0xc3768a8  (thumb)
 
 void FUN_0c3768a8(int param_1,int param_2,int param_3)
 
@@ -54,22 +54,22 @@ LAB_0c376916:
     uVar8 = ((int)piVar4 - iVar6 >> 2) * -0x55555555 + 1;
     if (0x15555555 < uVar8) {
       iVar10 = 0xc376959;
-      uVar11 = func_0x0c064b80();
+      uVar11 = FUN_0c064b80();
     }
     uVar2 = (int)uVar11 - iVar6;
     uVar3 = (uint)((ulonglong)uVar11 >> 0x20);
     if ((uVar2 < 0x7fffffed) && (uVar3 = iVar10 * ((int)uVar2 >> 2) * 2, uVar3 < uVar8)) {
       uVar3 = uVar8;
     }
-    func_0x0c187e34(auStack_34,uVar3);
+    FUN_0c187e34(auStack_34,uVar3);
     if (piStack_2c != (int *)0x0) {
       *piStack_2c = param_2;
       piStack_2c[1] = param_3;
       piStack_2c[2] = iVar5;
     }
     piStack_2c = piStack_2c + 3;
-    func_0x0c187582(param_1 + 0x50,auStack_34);
-    func_0x0c34d42e(auStack_34);
+    FUN_0c187582(param_1 + 0x50,auStack_34);
+    columnSpan(auStack_34);
   }
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc111748  (thumb)
+// FUN_0c111748 @ 0xc111748  (thumb)
 
 undefined4 FUN_0c111748(uint param_1)
 
@@ -27,10 +27,10 @@ undefined4 FUN_0c111748(uint param_1)
   *(ushort *)(iVar3 * 2 + 0x200bc502) = uVar1 | 0x200;
 LAB_0c111786:
   if ((cRam200bc4f8 == '\f') && (cRam200bc1f8 == '\t')) {
-    iVar3 = list_get_view_type(param_1,0x30);
+    iVar3 = FUN_0c10ce94(param_1,0x30);
     if (iVar3 == 0) {
       uRam200bc4f9 = (char)param_1;
-      iVar3 = list_get_view_type(param_1,5);
+      iVar3 = FUN_0c10ce94(param_1,5);
       if (iVar3 == 0) {
         uStack_120 = extraout_r1;
         uStack_11f = (char)param_1;
@@ -43,7 +43,7 @@ LAB_0c111786:
       do {
         if (((*(byte *)(iVar2 + 0x3a3) == param_1) && (*(char *)(iVar2 + 0x3a4) == '\x05')) &&
            (*(char *)(iVar2 + 0x3a2) == '\x05')) {
-          func_0x0c47658c(*(undefined1 *)(iVar3 * 5 + 0x200bc598));
+          FUN_0c47658c(*(undefined1 *)(iVar3 * 5 + 0x200bc598));
           return 0;
         }
         iVar3 = iVar3 + 1;
@@ -53,9 +53,9 @@ LAB_0c111786:
     else {
       FUN_0c10eda8(0x30,0x800);
     }
-    iVar3 = list_get_view_type(param_1,0x41);
+    iVar3 = FUN_0c10ce94(param_1,0x41);
     if (iVar3 != 1) {
-      func_0x0c4765ac();
+      FUN_0c4765ac();
       return 0;
     }
     FUN_0c10eda8(0x41,0x800);

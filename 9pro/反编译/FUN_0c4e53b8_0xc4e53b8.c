@@ -1,4 +1,4 @@
-//  @ 0xc4e53b8  (thumb)
+// FUN_0c4e53b8 @ 0xc4e53b8  (thumb)
 
 undefined4
 FUN_0c4e53b8(undefined4 param_1,undefined4 param_2,undefined4 param_3,byte param_4,
@@ -31,7 +31,7 @@ FUN_0c4e53b8(undefined4 param_1,undefined4 param_2,undefined4 param_3,byte param
         case 8:
         case 9:
           (*unaff_r9)(uVar1);
-          (*unaff_r9)(0xc565714);
+          (*unaff_r9)(&UNK_0c565714);
           (*UNRECOVERED_JUMPTABLE)();
           uVar1 = (*unaff_r11)();
           (*in_r12)(uVar1,&stack0x000001c8);

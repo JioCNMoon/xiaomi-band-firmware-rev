@@ -8,7 +8,7 @@ void clear_option(void)
   if (-1 < (int)((uint)*(byte *)(unaff_r4 + 0x44) << 0x1f)) {
     if (*(char *)(unaff_r4 + 0x2a) == '\x02') {
       *(byte *)(unaff_r4 + 0x34) = *(byte *)(unaff_r4 + 0x34) | 1;
-      func_0x0c1d8710();
+      FUN_0c1d8710();
       FUN_0c3bc9d4();
     }
     *(undefined2 *)(unaff_r4 + 0x28) = *(undefined2 *)(*(int *)(unaff_r4 + 8) + 0x12);

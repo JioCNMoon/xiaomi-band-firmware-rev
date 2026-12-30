@@ -1,4 +1,4 @@
-// view_chart_min_max_value_render @ 0xc5c5d84  (FUN_0c3a2658)
+// view_chart_min_max_value_render @ 0xc5c5d84  (thumb)
 
 void view_chart_min_max_value_render(int param_1)
 

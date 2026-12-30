@@ -1,4 +1,4 @@
-// logBuff @ 0xc18a0d0  (FUN_0c3a2658)
+// logBuff @ 0xc18a0d0  (thumb)
 
 void logBuff(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -34,7 +34,7 @@ void logBuff(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
   uStack_24 = 0;
   uStack_20 = 0;
   uStack_1c = uStack_1c & 0xff000000;
-  iVar1 = func_0x0c199924(param_1 + 0x84,&uStack_28,0x10 - uVar2);
+  iVar1 = FUN_0c199924(param_1 + 0x84,&uStack_28,0x10 - uVar2);
   if (iVar1 != 0) {
     return;
   }
@@ -45,11 +45,11 @@ void logBuff(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
 LAB_0c18a0f2:
   *(undefined4 *)(param_1 + 0xe0) = 3;
   uStack_1c = uVar3;
-  iVar1 = func_0x0c199924(param_1 + 0x84,&uStack_28,0x10);
+  iVar1 = FUN_0c199924(param_1 + 0x84,&uStack_28,0x10);
   if (iVar1 != 0) {
     return;
   }
-  func_0x0c199b8c(param_1 + 0x84,param_2);
+  FUN_0c199b8c(param_1 + 0x84,param_2);
   return;
 }
 

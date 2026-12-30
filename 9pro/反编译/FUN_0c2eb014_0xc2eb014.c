@@ -1,4 +1,4 @@
-//  @ 0xc2eb014  (thumb)
+// FUN_0c2eb014 @ 0xc2eb014  (thumb)
 
 void FUN_0c2eb014(void)
 
@@ -11,7 +11,7 @@ void FUN_0c2eb014(void)
   *(undefined2 *)((int)unaff_r7 + 10) = 0x101;
   *(undefined1 *)(unaff_r7 + 3) = 1;
   func_0x0c4349f0((int)unaff_r7 + 0xd);
-  func_0x0c433d4c();
+  FUN_0c433d4c();
   return;
 }
 

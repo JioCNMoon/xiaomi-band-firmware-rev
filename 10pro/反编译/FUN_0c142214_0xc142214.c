@@ -1,4 +1,4 @@
-// FUN_0c142214 @ 0xc142214  (FUN_0c3a2658)
+// FUN_0c142214 @ 0xc142214  (thumb)
 
 void FUN_0c142214(undefined4 param_1)
 
@@ -10,9 +10,9 @@ void FUN_0c142214(undefined4 param_1)
   undefined8 uVar5;
   undefined8 uVar6;
   
-  uVar2 = func_0x0c0ee538();
-  uVar5 = func_0x0c67e7f8(0xffffd8f0,4999,uVar2,0);
-  uVar6 = func_0x0c0ee490();
+  uVar2 = FUN_0c0ee538();
+  uVar5 = FUN_0c67e7f8(0xffffd8f0,4999,uVar2,0);
+  uVar6 = FUN_0c0ee490();
   uVar3 = (uint)((ulonglong)uVar6 >> 0x20);
   bVar4 = 0;
   bVar1 = (bool)isCurrentModePrivileged();
@@ -32,8 +32,8 @@ void FUN_0c142214(undefined4 param_1)
     setBasePriority((uint)bVar4);
   }
   uRam200f58a4 = (uint)uVar6;
-  func_0x0c14a18c(param_1,&UNK_0c202215,(int)uVar5,(int)((ulonglong)uVar5 >> 0x20),&UNK_0c202215,
-                  param_1);
+  FUN_0c14a18c(param_1,&UNK_0c202215,(int)uVar5,(int)((ulonglong)uVar5 >> 0x20),&UNK_0c202215,
+               param_1);
   return;
 }
 

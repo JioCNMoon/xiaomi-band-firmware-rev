@@ -1,4 +1,4 @@
-//  @ 0xc36e53c  (thumb)
+// FUN_0c36e53c @ 0xc36e53c  (thumb)
 
 void FUN_0c36e53c(void)
 
@@ -10,11 +10,11 @@ void FUN_0c36e53c(void)
   
   uStack00000000 = 0x2c683bdd;
   uStack00000008 = in_r3;
-  func_0x0c469a90();
+  FUN_0c469a90();
   if (*(int *)(unaff_r4 + 4) != 0) {
-    func_0x0c4908d4(*(int *)(unaff_r4 + 4),0x18);
+    FUN_0c4908d4(*(int *)(unaff_r4 + 4),0x18);
   }
-  func_0x0c4908d4();
+  FUN_0c4908d4();
   return;
 }
 

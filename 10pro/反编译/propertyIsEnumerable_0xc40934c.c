@@ -1,4 +1,4 @@
-// propertyIsEnumerable @ 0xc40934c  (FUN_0c3a2658)
+// propertyIsEnumerable @ 0xc40934c  (thumb)
 
 void propertyIsEnumerable(void)
 

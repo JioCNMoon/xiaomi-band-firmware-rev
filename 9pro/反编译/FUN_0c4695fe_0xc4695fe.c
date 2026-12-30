@@ -1,4 +1,4 @@
-//  @ 0xc4695fe  (thumb)
+// FUN_0c4695fe @ 0xc4695fe  (thumb)
 
 void FUN_0c4695fe(int param_1,undefined4 param_2,undefined4 param_3)
 
@@ -10,7 +10,7 @@ void FUN_0c4695fe(int param_1,undefined4 param_2,undefined4 param_3)
   *(undefined4 *)(param_1 + 0x10) = param_3;
   *(undefined4 *)(param_1 + 0x14) = param_3;
   *(char *)(param_1 + 4) = (char)param_3;
-  func_0x0c370000();
+  FUN_0c370000();
   return;
 }
 

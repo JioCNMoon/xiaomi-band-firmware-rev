@@ -1,4 +1,4 @@
-//  @ 0xc064b98  (thumb)
+// FUN_0c064b98 @ 0xc064b98  (thumb)
 
 void FUN_0c064b98(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -10,7 +10,7 @@ void FUN_0c064b98(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   }
   do {
     iVar1 = *(int *)(param_1 + 0x1c);
-    func_0x0c070790(param_1);
+    FUN_0c070790(param_1);
     param_1 = iVar1;
   } while (iVar1 != 0);
   return;

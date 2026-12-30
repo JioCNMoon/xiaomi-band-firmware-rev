@@ -1,4 +1,4 @@
-//  @ 0xc4ae3a0  (thumb)
+// FUN_0c4ae3a0 @ 0xc4ae3a0  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c4ade8c) */
 
@@ -28,7 +28,7 @@ void FUN_0c4ae3a0(uint param_1,char *param_2)
   if ((uVar5 & 5) == 1) {
     uVar5 = param_1;
     func_0x0c434630(0x12,0x2c7ac9d1,0x2c7accbd);
-    func_0x0c064b8a(0x2c7accbd,0x6b7,0x2c6797c4);
+    FUN_0c064b8a(0x2c7accbd,0x6b7,0x2c6797c4);
   }
   if ((uVar5 & 4) == 0) {
     *puVar6 = *puVar6 & 0xffffffbf;

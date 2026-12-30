@@ -1,4 +1,4 @@
-//  @ 0xc3e1a5c  (thumb)
+// FUN_0c3e1a5c @ 0xc3e1a5c  (thumb)
 
 undefined8 FUN_0c3e1a5c(void)
 
@@ -10,7 +10,7 @@ undefined8 FUN_0c3e1a5c(void)
   int iStack_10;
   
   func_0x0c4349c0(&uStack_18,0,0x10);
-  func_0x0c03b094(4,&uStack_18);
+  FUN_0c03b094(4,&uStack_18);
   uVar1 = (uint)((ulonglong)uStack_18 * 1000);
   uVar2 = iStack_10 / 1000000;
   return CONCAT44(iStack_14 * 1000 + (int)((ulonglong)uStack_18 * 1000 >> 0x20) +

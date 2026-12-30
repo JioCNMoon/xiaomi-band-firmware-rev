@@ -3,7 +3,7 @@
 void write_buffer_to_file(void)
 
 {
-  func_0x0c385dcc();
+  pos_table_index();
   return;
 }
 

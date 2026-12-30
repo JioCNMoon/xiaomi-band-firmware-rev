@@ -1,4 +1,4 @@
-//  @ 0xc1c76fa  (thumb)
+// FUN_0c1c76fa @ 0xc1c76fa  (thumb)
 
 uint FUN_0c1c76fa(uint param_1,uint param_2,uint param_3)
 
@@ -16,7 +16,7 @@ uint FUN_0c1c76fa(uint param_1,uint param_2,uint param_3)
                        (int)(short)(ushort)(byte)(param_2 >> 0x10)) >> 8) << 0x10;
     }
     else {
-      param_2 = func_0x0c4747bc(uVar1);
+      param_2 = FUN_0c4747bc(uVar1);
     }
   }
   return param_2;

@@ -7,7 +7,7 @@ void LD2OS_getDir(int param_1)
   
   if (in_ZR == '\0') {
     if (param_1 == 0x18) {
-      func_0x0c00b4d0(2);
+      FUN_0c00b4d0(2);
     }
     FUN_0c009b3e();
     if (pcRam20082b5c != (code *)0x0) {

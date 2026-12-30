@@ -1,4 +1,4 @@
-//  @ 0xc1700e8  (thumb)
+// FUN_0c1700e8 @ 0xc1700e8  (thumb)
 
 int FUN_0c1700e8(void)
 
@@ -15,7 +15,7 @@ int FUN_0c1700e8(void)
   
   do {
     if (in_r3 != 0) {
-      func_0x0c475160();
+      FUN_0c475160();
       iVar2 = click_btn_event_cb();
       if (iVar2 != 0) {
         iVar2 = -1;

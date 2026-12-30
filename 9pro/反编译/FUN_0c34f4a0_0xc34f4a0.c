@@ -1,4 +1,4 @@
-//  @ 0xc34f4a0  (thumb)
+// FUN_0c34f4a0 @ 0xc34f4a0  (thumb)
 
 int FUN_0c34f4a0(int param_1,undefined4 param_2)
 
@@ -11,7 +11,7 @@ int FUN_0c34f4a0(int param_1,undefined4 param_2)
   if (*(short *)(param_1 + 0xe) == 4) goto LAB_0c34f4b6;
   uVar1 = 0x5d9;
   while( true ) {
-    uVar3 = func_0x0c064b8a(0x2c7071bf,uVar1,0);
+    uVar3 = FUN_0c064b8a(0x2c7071bf,uVar1,0);
 LAB_0c34f4b6:
     uVar2 = (uint)((ulonglong)uVar3 >> 0x20);
     if (uVar2 < *(uint *)uVar3) break;

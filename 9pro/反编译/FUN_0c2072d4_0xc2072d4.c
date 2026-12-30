@@ -1,4 +1,4 @@
-//  @ 0xc2072d4  (thumb)
+// FUN_0c2072d4 @ 0xc2072d4  (thumb)
 
 int FUN_0c2072d4(int param_1,int param_2,uint param_3)
 

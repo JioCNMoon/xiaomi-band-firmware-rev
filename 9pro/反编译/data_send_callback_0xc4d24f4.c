@@ -15,7 +15,7 @@ void data_send_callback(int param_1)
   uVar1 = FUN_0c4c73a8(piVar5);
   uVar2 = FUN_0c4ca1c8(0x2c7b4a10);
   if (1 < uVar2) {
-    func_0x0c0ec318(0x2c7b4a24,0x2c7b4fc0);
+    draw_alipay_select_list(0x2c7b4a24,0x2c7b4fc0);
   }
   if (*(char *)(param_1 + 0xf8) == '\x04') {
     iVar4 = FUN_0c4c7288(piVar5);

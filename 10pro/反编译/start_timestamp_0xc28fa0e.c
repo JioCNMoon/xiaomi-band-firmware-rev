@@ -1,4 +1,4 @@
-// start_timestamp @ 0xc28fa0e  (FUN_0c3a2658)
+// start_timestamp @ 0xc28fa0e  (thumb)
 
 uint start_timestamp(int param_1,uint param_2)
 

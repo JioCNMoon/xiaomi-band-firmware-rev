@@ -1,4 +1,4 @@
-//  @ 0xc20d2ac  (thumb)
+// FUN_0c20d2ac @ 0xc20d2ac  (thumb)
 
 undefined4 FUN_0c20d2ac(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -14,9 +14,9 @@ undefined4 FUN_0c20d2ac(undefined4 param_1,undefined4 param_2,int param_3)
   undefined4 uStack_34;
   undefined4 uStack_30;
   
-  iVar1 = func_0x0c1d2558();
+  iVar1 = FUN_0c1d2558();
   iVar6 = (iVar1 - param_3) + 1;
-  func_0x0c06b0e8(6,0x2c695f95,0x2c695608,0x2c696a99,iVar1,iVar6);
+  FUN_0c06b0e8(6,0x2c695f95,0x2c695608,0x2c696a99,iVar1,iVar6);
   iVar1 = 0;
   do {
     iVar7 = param_3 + iVar1;
@@ -24,13 +24,13 @@ undefined4 FUN_0c20d2ac(undefined4 param_1,undefined4 param_2,int param_3)
       return 0;
     }
     FUN_0c2078d4(&uStack_38,param_1,param_2,iVar7);
-    iVar2 = func_0x0c474084(uStack_38,uStack_34,uStack_30);
+    iVar2 = FUN_0c474084(uStack_38,uStack_34,uStack_30);
     iVar3 = m67_hynitron_register(param_1,param_2,iVar7);
     iVar4 = FUN_0c2072d4(param_1,param_2,iVar7);
     if ((iVar2 != 0 || iVar3 != 0) || iVar4 != 0) {
       iRam200ca804 = iVar7;
       uRam200ca808 = param_2;
-      func_0x0c06b0e8(6,0x2c695fc3,0x2c695608,0x2c6967ac,param_2,iVar7);
+      FUN_0c06b0e8(6,0x2c695fc3,0x2c695608,0x2c6967ac,param_2,iVar7);
       if (iVar2 != 0) {
         uVar5 = 0;
         iVar4 = iVar2;

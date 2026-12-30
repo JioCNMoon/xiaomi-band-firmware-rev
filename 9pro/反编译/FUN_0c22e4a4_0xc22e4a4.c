@@ -1,4 +1,4 @@
-//  @ 0xc22e4a4  (thumb)
+// FUN_0c22e4a4 @ 0xc22e4a4  (thumb)
 
 void FUN_0c22e4a4(void)
 
@@ -26,7 +26,7 @@ void FUN_0c22e4a4(void)
   uStack_144 = uStack_16c;
   uStack_154 = 1;
   uStack_15c = 1;
-  func_0x0c44f53e(auStack_168);
+  FUN_0c44f53e(auStack_168);
   return;
 }
 

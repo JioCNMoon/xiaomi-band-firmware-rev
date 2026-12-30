@@ -1,4 +1,4 @@
-//  @ 0xc450ab8  (thumb)
+// FUN_0c450ab8 @ 0xc450ab8  (thumb)
 
 int FUN_0c450ab8(int param_1,undefined4 param_2,undefined4 param_3,uint *param_4,undefined4 param_5,
                 undefined4 param_6,uint param_7)
@@ -18,22 +18,22 @@ int FUN_0c450ab8(int param_1,undefined4 param_2,undefined4 param_3,uint *param_4
   byte abStack_428 [1028];
   
   if ((((*(int *)(param_1 + 0xa4) == 1) && (uVar6 = *(uint *)(param_1 + 4), uVar6 - 0x10 < 0x3f1))
-      && (iVar1 = func_0x0c0a73ec(*(undefined1 *)(param_1 + 0xa8)), iVar1 != 0)) &&
+      && (iVar1 = FUN_0c0a73ec(*(undefined1 *)(param_1 + 0xa8)), iVar1 != 0)) &&
      (iVar7 = iVar1 + 1, (uint)(iVar7 * 2) <= uVar6)) {
-    iVar2 = func_0x0c0a5c84(param_1,param_2,param_3,param_5,abStack_428);
+    iVar2 = FUN_0c0a5c84(param_1,param_2,param_3,param_5,abStack_428);
     if (iVar2 == 0) {
       pbVar8 = abStack_428 + iVar7;
       iVar9 = (uVar6 - 1) - iVar1;
-      iVar2 = func_0x0c0a91f4(abStack_428 + 1,iVar1,pbVar8,iVar9,*(undefined1 *)(param_1 + 0xa8));
+      iVar2 = FUN_0c0a91f4(abStack_428 + 1,iVar1,pbVar8,iVar9,*(undefined1 *)(param_1 + 0xa8));
       if ((iVar2 == 0) &&
-         (iVar2 = func_0x0c0a91f4(pbVar8,iVar9,abStack_428 + 1,iVar1,*(undefined1 *)(param_1 + 0xa8)
-                                 ), iVar2 == 0)) {
-        iVar2 = func_0x0c0a6150(*(undefined1 *)(param_1 + 0xa8));
+         (iVar2 = FUN_0c0a91f4(pbVar8,iVar9,abStack_428 + 1,iVar1,*(undefined1 *)(param_1 + 0xa8)),
+         iVar2 == 0)) {
+        iVar2 = view_sport_history_update_index(*(undefined1 *)(param_1 + 0xa8));
         if (iVar2 == 0) {
           iVar2 = -0x4080;
         }
         else {
-          iVar2 = func_0x0c0ab878(iVar2,0,0,abStack_468);
+          iVar2 = draw_buf_rotate(iVar2,0,0,abStack_468);
           if (iVar2 == 0) {
             pbVar5 = abStack_428 + iVar1 * 2 + 1;
             pbVar8 = abStack_428 + iVar1 + 1;
@@ -69,8 +69,8 @@ int FUN_0c450ab8(int param_1,undefined4 param_2,undefined4 param_3,uint *param_4
         }
       }
     }
-    func_0x0c0a64b0(abStack_428,0x400);
-    func_0x0c0a64b0(abStack_468,0x40);
+    FUN_0c0a64b0(abStack_428,0x400);
+    FUN_0c0a64b0(abStack_468,0x40);
     return iVar2;
   }
   return -0x4080;

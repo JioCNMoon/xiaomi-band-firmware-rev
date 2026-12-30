@@ -1,4 +1,4 @@
-//  @ 0xc307d80  (thumb)
+// FUN_0c307d80 @ 0xc307d80  (thumb)
 
 int * FUN_0c307d80(int param_1)
 
@@ -17,7 +17,7 @@ int * FUN_0c307d80(int param_1)
     goto LAB_0c307d98;
   }
   if (piVar5[1] == 0) {
-    iVar1 = func_0x0c071170(*(int *)(param_1 + 0xd4) * 100);
+    iVar1 = FUN_0c071170(*(int *)(param_1 + 0xd4) * 100);
     if (iVar1 == 0) {
       uVar2 = 0x2c6f25b1;
     }
@@ -32,7 +32,7 @@ int * FUN_0c307d80(int param_1)
       piVar5[2] = piVar5[2] + 100;
       piVar5[1] = iVar1;
       *piVar5 = *piVar5 + 100;
-      piVar6 = (int *)func_0x0c071170(8);
+      piVar6 = (int *)FUN_0c071170(8);
       if (piVar6 != (int *)0x0) {
         piVar6[1] = iVar1;
         *piVar6 = piVar5[3];
@@ -41,7 +41,7 @@ int * FUN_0c307d80(int param_1)
       }
       uVar2 = 0x2c6f25da;
     }
-    func_0x0c06b0e8(6,uVar2);
+    FUN_0c06b0e8(6,uVar2);
   }
 LAB_0c307dc6:
   piVar6 = (int *)piVar5[1];

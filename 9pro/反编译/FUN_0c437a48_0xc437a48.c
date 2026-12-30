@@ -1,4 +1,4 @@
-//  @ 0xc437a48  (thumb)
+// FUN_0c437a48 @ 0xc437a48  (thumb)
 
 void FUN_0c437a48(int param_1,int param_2,int param_3)
 
@@ -25,7 +25,7 @@ void FUN_0c437a48(int param_1,int param_2,int param_3)
         sVar1 = 100;
       }
       uVar5 = uVar5 + 1;
-      func_0x0c3be688(param_1,uVar7,uVar2,sVar1);
+      FUN_0c3be688(param_1,uVar7,uVar2,sVar1);
     } while (uVar5 != 0x18);
   }
   else {
@@ -52,25 +52,25 @@ void FUN_0c437a48(int param_1,int param_2,int param_3)
       else if (uVar2 == 0) {
         uVar2 = (int)(short)uVar8;
         if (uVar8 == 0) {
-          sVar1 = func_0x0c1f057c(param_2);
+          sVar1 = AlexaResultType_ALEXA_ERROR_UNRECOGNIZABLE_SPEECH(param_2);
           uVar2 = (int)sVar1;
         }
       }
       else {
         uVar2 = 0;
       }
-      func_0x0c3be688(param_1,uVar7,uVar5 & 0xffff,uVar2);
+      FUN_0c3be688(param_1,uVar7,uVar5 & 0xffff,uVar2);
       uVar2 = (int)(short)uVar8;
       if (uVar8 == 0) {
-        sVar1 = func_0x0c1f057c(param_2);
+        sVar1 = AlexaResultType_ALEXA_ERROR_UNRECOGNIZABLE_SPEECH(param_2);
         uVar2 = (int)sVar1;
       }
       uVar5 = uVar5 + 1;
-      func_0x0c3be5f2(param_1,0);
-      func_0x0c3be5f2(param_1,1,0,uVar2);
+      FUN_0c3be5f2(param_1,0);
+      FUN_0c3be5f2(param_1,1,0,uVar2);
     } while (uVar5 != 0x30);
   }
-  func_0x0c3be500(param_1);
+  FUN_0c3be500(param_1);
   return;
 }
 

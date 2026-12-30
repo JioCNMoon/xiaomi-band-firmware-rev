@@ -1,4 +1,4 @@
-//  @ 0xc0ac52e  (thumb)
+// FUN_0c0ac52e @ 0xc0ac52e  (thumb)
 
 void FUN_0c0ac52e(uint *param_1,uint param_2,char *param_3,char param_4)
 

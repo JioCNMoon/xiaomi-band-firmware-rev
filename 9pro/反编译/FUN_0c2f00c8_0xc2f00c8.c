@@ -1,4 +1,4 @@
-//  @ 0xc2f00c8  (thumb)
+// FUN_0c2f00c8 @ 0xc2f00c8  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
@@ -31,7 +31,7 @@ LAB_0c2f0102:
     *(byte *)unaff_r4 = in_r3 + 1;
     *(undefined4 *)register0x00000054 = 0;
     *(undefined4 *)((int)register0x00000054 + 4) = 0;
-    piVar1 = (int *)func_0x0c099a74(0x200d2838,&UNK_0c374201,10,0);
+    piVar1 = (int *)FUN_0c099a74(0x200d2838,&UNK_0c374201,10,0);
     return piVar1;
   }
   if (0x6e < (int)unaff_r4) {
@@ -43,11 +43,11 @@ LAB_0c2f0102:
     register0x00000054 = (BADSPACEBASE *)auStack_18;
     unaff_r4 = (int *)0x200d29ca;
     auStack_18[0] = (uint)bRam200d29ca;
-    func_0x0c06b0e8(6,0x2c6edc8b,0x2c67b27d,0x2c6efb93);
+    FUN_0c06b0e8(6,0x2c6edc8b,0x2c67b27d,0x2c6efb93);
     in_r3 = bRam200d29ca;
     goto LAB_0c2f0102;
   }
-  unaff_r4 = (int *)func_0x0c2feef0(0xd,unaff_r7 + 4);
+  unaff_r4 = (int *)FUN_0c2feef0(0xd,unaff_r7 + 4);
   if (unaff_r4 == (int *)0x0) {
     iVar2 = *(int *)(unaff_r7 + 4);
     if ((iVar2 == 0) || (*(int *)(iVar2 + 4) == 0)) {
@@ -65,7 +65,7 @@ LAB_0c2f0102:
     return unaff_r4;
   }
 LAB_0c2f01a8:
-  piVar1 = (int *)func_0x0c064120();
+  piVar1 = (int *)nfc_app_bridge_sem_timedwait();
   *piVar1 = -(int)unaff_r4;
   return (int *)0xffffffff;
 }

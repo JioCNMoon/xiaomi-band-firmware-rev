@@ -1,4 +1,4 @@
-//  @ 0xc3bc080  (thumb)
+// FUN_0c3bc080 @ 0xc3bc080  (thumb)
 
 void FUN_0c3bc080(int *param_1,int *param_2,undefined4 param_3,int param_4)
 
@@ -13,7 +13,7 @@ LAB_0c3bc078:
       return;
     }
     if (unaff_r4 == *param_2) {
-      func_0x0c1d7ece();
+      FUN_0c1d7ece();
       goto LAB_0c3bc078;
     }
     param_4 = *param_1;

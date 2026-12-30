@@ -1,4 +1,4 @@
-//  @ 0xc00b034  (thumb)
+// FUN_0c00b034 @ 0xc00b034  (thumb)
 
 undefined4 FUN_0c00b034(undefined4 param_1,int param_2)
 
@@ -15,7 +15,7 @@ undefined4 FUN_0c00b034(undefined4 param_1,int param_2)
     uVar5 = 1;
   }
   else {
-    func_0x0c00b14c();
+    LD2OS_writeFile();
     piVar2 = (int *)0x20082c14;
     iVar1 = 0;
     do {
@@ -39,7 +39,7 @@ undefined4 FUN_0c00b034(undefined4 param_1,int param_2)
     bRam20082c46 = bRam20082c46 - 1;
     uVar5 = 0;
 LAB_0c00b04e:
-    func_0x0c00b15a();
+    BreamHelper_EnableBlindGalSearch();
   }
   return uVar5;
 }

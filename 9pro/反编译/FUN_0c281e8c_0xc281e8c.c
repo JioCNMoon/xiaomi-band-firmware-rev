@@ -1,4 +1,4 @@
-//  @ 0xc281e8c  (thumb)
+// FUN_0c281e8c @ 0xc281e8c  (thumb)
 
 void FUN_0c281e8c(void)
 
@@ -9,13 +9,13 @@ void FUN_0c281e8c(void)
   
   uRam200ce61c = 0;
   if (*(int *)(iRam200ce618 + 0x14) < 1) {
-    func_0x0c3ce890();
+    FUN_0c3ce890();
   }
   if (iRam200ce614 == -1) {
     uStack_18 = 0;
     uStack_1c = 0xe;
     uStack_14 = 1;
-    iRam200ce614 = func_0x0c3ddc68(&uStack_1c);
+    iRam200ce614 = FUN_0c3ddc68(&uStack_1c);
   }
   return;
 }

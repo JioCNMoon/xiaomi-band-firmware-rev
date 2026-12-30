@@ -1,0 +1,13 @@
+// FUN_0c00761c @ 0xc00761c  (thumb)
+
+float FUN_0c00761c(float param_1)
+
+{
+  param_1 = param_1 * 1.747694;
+  if (param_1 == 0.0 || param_1 < 0.0 != NAN(param_1)) {
+    param_1 = -param_1;
+  }
+  return param_1 / 2.5;
+}
+
+

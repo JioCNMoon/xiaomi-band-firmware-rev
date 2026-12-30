@@ -1,4 +1,4 @@
-//  @ 0xc107e50  (thumb)
+// FUN_0c107e50 @ 0xc107e50  (thumb)
 
 int FUN_0c107e50(undefined4 param_1)
 
@@ -38,7 +38,7 @@ int FUN_0c107e50(undefined4 param_1)
   uVar4 = (undefined4)((ulonglong)uVar9 >> 0x20);
   uVar5 = (int)uVar9 - 1;
   if (uVar3 < uVar5) {
-    on_destroy(param_1,3,0x2c64bd6b);
+    FUN_0c105334(param_1,3,0x2c64bd6b);
     uVar4 = extraout_r1;
   }
   iVar7 = 0;
@@ -46,11 +46,11 @@ int FUN_0c107e50(undefined4 param_1)
   uStack_54 = 1;
   uStack_5c = param_1;
   while (iVar8 = iVar7 + 1, *pcStack_68 != '\0') {
-    uVar3 = save_to_db(&uStack_5c,uVar5,&pcStack_68,&iStack_60,&iStack_64);
+    uVar3 = FUN_0c1060f0(&uStack_5c,uVar5,&pcStack_68,&iStack_60,&iStack_64);
     iVar1 = iStack_60;
     iVar6 = iStack_64;
     if (uStack_6c - uVar5 < (uint)(iStack_64 + iStack_60)) {
-      on_destroy(param_1,2,0x2c64bd8a);
+      FUN_0c105334(param_1,2,0x2c64bd8a);
     }
     iVar6 = uVar5 + iVar6;
     FUN_0c1009a8(param_1,2,0x2c64bda0);
@@ -58,41 +58,41 @@ int FUN_0c107e50(undefined4 param_1)
     switch(uVar3) {
     case 0:
     case 1:
-      uVar9 = calendar_destroy(param_1,iVar2 + iVar6,uStack_58,iVar1,(uVar3 ^ 1) & 0xff);
+      uVar9 = FUN_0c106024(param_1,iVar2 + iVar6,uStack_58,iVar1,(uVar3 ^ 1) & 0xff);
       uVar4 = (undefined4)((ulonglong)uVar9 >> 0x20);
       FUN_0c107540(param_1,uVar4,(int)uVar9,uVar4);
       uVar4 = extraout_r1_01;
       break;
     case 2:
-      reminder_rtc_alarm_cb(&uStack_50,iVar2 + iVar6,iVar1,uStack_58);
+      FUN_0c1059e0(&uStack_50,iVar2 + iVar6,iVar1,uStack_58);
       uVar9 = CONCAT44(extraout_r1_02,uStack_50);
       uVar4 = uStack_4c;
       if (iVar1 == 4) {
-        uVar9 = func_0x0c486028(uStack_50);
+        uVar9 = FUN_0c486028(uStack_50);
         uVar4 = (int)((ulonglong)uVar9 >> 0x20);
       }
-      calendar_destroy(param_1,(int)((ulonglong)uVar9 >> 0x20),(int)uVar9,uVar4);
+      FUN_0c107232(param_1,(int)((ulonglong)uVar9 >> 0x20),(int)uVar9,uVar4);
       uVar4 = extraout_r1_03;
       break;
     case 3:
-      timer_screen_release(param_1,iVar2 + iVar6,iVar1);
+      FUN_0c107dac(param_1,iVar2 + iVar6,iVar1);
       uVar4 = extraout_r1_04;
       break;
     case 4:
-      uVar3 = calendar_destroy(param_1,iVar2 + iVar6,uStack_58,iVar1,0);
+      uVar3 = FUN_0c106024(param_1,iVar2 + iVar6,uStack_58,iVar1,0);
       if ((uStack_6c - iVar1) - iVar6 < uVar3) {
-        on_destroy(param_1,2,0x2c64bd8a);
+        FUN_0c105334(param_1,2,0x2c64bd8a);
       }
-      timer_screen_release(param_1,iVar1 + iVar6 + iVar2,uVar3);
+      FUN_0c107dac(param_1,iVar1 + iVar6 + iVar2,uVar3);
       iVar6 = iVar6 + uVar3;
       uVar4 = extraout_r1_05;
       break;
     case 5:
       iVar7 = func_0x0c434888(iVar2 + iVar6);
       if (uStack_6c <= (uint)(iVar6 + iVar7)) {
-        on_destroy(param_1,2,0x2c64bdb1);
+        FUN_0c105334(param_1,2,0x2c64bdb1);
       }
-      timer_screen_release(param_1,iVar2 + iVar6,iVar7);
+      FUN_0c107dac(param_1,iVar2 + iVar6,iVar7);
       iVar6 = iVar6 + iVar7 + 1;
       uVar4 = extraout_r1_06;
       break;

@@ -1,4 +1,4 @@
-//  @ 0xc2c53b0  (thumb)
+// FUN_0c2c53b0 @ 0xc2c53b0  (thumb)
 
 char FUN_0c2c53b0(void)
 

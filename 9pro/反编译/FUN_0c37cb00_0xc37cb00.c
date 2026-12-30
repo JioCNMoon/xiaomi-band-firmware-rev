@@ -1,4 +1,4 @@
-//  @ 0xc37cb00  (thumb)
+// FUN_0c37cb00 @ 0xc37cb00  (thumb)
 
 undefined4 FUN_0c37cb00(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -15,7 +15,7 @@ undefined4 FUN_0c37cb00(int param_1,undefined4 param_2,undefined4 param_3,undefi
     (**(code **)(*piVar1 + 0x20))(piVar1,1);
     *(undefined4 *)(param_1 + 600) = 0;
   }
-  func_0x0c382d5a(param_1);
+  FUN_0c382d5a(param_1);
   return 0;
 }
 

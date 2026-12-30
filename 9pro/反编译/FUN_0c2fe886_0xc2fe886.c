@@ -1,4 +1,4 @@
-//  @ 0xc2fe886  (thumb)
+// FUN_0c2fe886 @ 0xc2fe886  (thumb)
 
 undefined4 FUN_0c2fe886(uint param_1,uint param_2,uint param_3,int param_4)
 
@@ -31,8 +31,8 @@ undefined4 FUN_0c2fe886(uint param_1,uint param_2,uint param_3,int param_4)
   *(undefined4 *)(param_4 + 0x1c) = 0;
   *(uint *)(param_4 + 8) = uVar1;
   *(short *)(param_4 + 0x50) = (short)param_3;
-  uVar2 = func_0x0c486984(param_2 + param_3 + -1,
-                          (uint)CARRY4(param_2,param_3) - (uint)(param_2 + param_3 == 0),param_3,0);
+  uVar2 = FUN_0c486984(param_2 + param_3 + -1,
+                       (uint)CARRY4(param_2,param_3) - (uint)(param_2 + param_3 == 0),param_3,0);
   *(undefined8 *)(param_4 + 0x58) = uVar2;
   return 0;
 }

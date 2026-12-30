@@ -1,4 +1,6 @@
-//  @ 0xc464dde  (thumb)
+// FUN_0c464dde @ 0xc464dde  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c464dde(void)
 
@@ -18,22 +20,22 @@ void FUN_0c464dde(void)
   bool bVar6;
   
 code_r0x0c464dde:
-  if (in_NG == in_OV) goto LAB_0c464e40;
+  if (in_NG == in_OV) goto LAB_0c464ca8;
   do {
-    func_0x0c23843c(unaff_r7 + 0x48);
-    func_0x0c06b0e8(6,0x2c77ff2b);
+    FUN_0c23843c(unaff_r7 + 0x48);
+    FUN_0c06b0e8(6,0x2c77ff2b);
     if (unaff_r6 == 0) {
       *(undefined4 *)(unaff_r7 + 0x80) = 0;
-      func_0x0c06b0e8(6,0x2c77ff66);
-      func_0x0c1ba740(unaff_r7 + 0x88,unaff_r7 + 0x48,0x38);
-      func_0x0c23b04c(unaff_r7 + 0x80);
+      FUN_0c06b0e8(6,0x2c77ff66);
+      watch_breath(unaff_r7 + 0x88,unaff_r7 + 0x48,0x38);
+      FUN_0c23b04c(unaff_r7 + 0x80);
     }
     else {
-      func_0x0c23acb4(unaff_r7 + 0x48,unaff_r6 * 0x3c);
-      func_0x0c06b0e8(6,0x2c77ff8f);
+      FUN_0c23acb4(unaff_r7 + 0x48,unaff_r6 * 0x3c);
+      FUN_0c06b0e8(6,0x2c77ff8f);
     }
     unaff_r6 = unaff_r6 + 1;
-LAB_0c464e40:
+LAB_0c464ca8:
     while( true ) {
       do {
         do {
@@ -41,14 +43,14 @@ LAB_0c464e40:
             iVar3 = unaff_r11;
             unaff_r11 = *(int *)(iVar3 + 0x3c) + -0x38;
             if (iVar3 + 0x38 == *(int *)(unaff_r7 + 4)) {
-              func_0x0c06b0e8(6,0x2c77ffb4,0x2c6a5183,0x2c79174b);
+              FUN_0c06b0e8(6,0x2c77ffb4,_FUN_0c464e68,0x2c79174b);
               return;
             }
             uVar4 = *(undefined4 *)(iVar3 + 0xc);
             *(undefined4 *)(unaff_r7 + 8) = *(undefined4 *)(iVar3 + 8);
             *(undefined4 *)(unaff_r7 + 0xc) = uVar4;
-            func_0x0c486984(*(undefined4 *)(unaff_r7 + 8),*(undefined4 *)(unaff_r7 + 0xc));
-            func_0x0c06b0e8(6,0x2c77fdfa);
+            FUN_0c486984(*(undefined4 *)(unaff_r7 + 8),*(undefined4 *)(unaff_r7 + 0xc));
+            FUN_0c06b0e8(6,0x2c77fdfa);
           } while (*(char *)(iVar3 + 0x10) == '\0');
           uVar1 = *(uint *)(iVar3 + 8);
           iVar5 = *(int *)(iVar3 + 0xc);
@@ -59,11 +61,11 @@ LAB_0c464e40:
                         (int)((iVar2 - iVar5) - (uint)bVar6) < 0 !=
                         (SBORROW4(iVar2,iVar5) != SBORROW4(iVar2 - iVar5,(uint)bVar6))));
         func_0x0c4349c0(unaff_r7 + 0x48,0,0x38);
-        uVar4 = func_0x0c23b820(iVar3,unaff_r7 + 0x48);
+        uVar4 = FUN_0c23b820(iVar3,unaff_r7 + 0x48);
         *(undefined4 *)(unaff_r7 + 8) = uVar4;
-        func_0x0c06b0e8(6,0x2c77fe53);
+        FUN_0c06b0e8(6,0x2c77fe53);
       } while (*(int *)(unaff_r7 + 8) == 0);
-      func_0x0c06b0e8(6,0x2c77fee1);
+      FUN_0c06b0e8(6,0x2c77fee1);
       uVar1 = *(uint *)(unaff_r7 + 0x78);
       if ((uVar1 == 0 && *(int *)(unaff_r7 + 0x7c) == 0) || (*(int *)(unaff_r7 + 0x60) == 0)) break;
       iVar5 = *(int *)(iVar3 + 0xc);

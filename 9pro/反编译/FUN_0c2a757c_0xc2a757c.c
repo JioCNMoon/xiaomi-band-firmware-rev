@@ -1,4 +1,4 @@
-//  @ 0xc2a757c  (thumb)
+// FUN_0c2a757c @ 0xc2a757c  (thumb)
 
 undefined4 FUN_0c2a757c(undefined4 param_1,code *param_2,int param_3,uint param_4)
 
@@ -20,15 +20,15 @@ LAB_0c2a758c:
     (*param_2)(param_3);
     bVar1 = true;
   }
-  uVar2 = func_0x0c3b73dc(0x2c6d085d,param_1);
+  uVar2 = weatherCurrentHumidity(0x2c6d085d,param_1);
   if ((((uVar2 <= param_4) && (uVar2 != 0)) || (bVar1)) &&
-     (((uVar2 = func_0x0c3b7514(0x2c6d085d,param_1,param_3,param_4), uVar2 <= param_4 &&
+     (((uVar2 = weatherCurrentChanceOfRain(0x2c6d085d,param_1,param_3,param_4), uVar2 <= param_4 &&
        (uVar2 != 0)) || (bVar1)))) {
     return 0;
   }
   uVar3 = 0x2c6d0878;
 LAB_0c2a7592:
-  func_0x0c06b0e8(3,uVar3,0x2c63f2fc,0x2c6d22a0);
+  FUN_0c06b0e8(3,uVar3,0x2c63f2fc,0x2c6d22a0);
   return 0xffffffff;
 }
 

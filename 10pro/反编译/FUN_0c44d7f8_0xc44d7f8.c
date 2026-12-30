@@ -1,0 +1,10 @@
+// FUN_0c44d7f8 @ 0xc44d7f8  (thumb)
+
+void FUN_0c44d7f8(undefined4 param_1,undefined1 param_2)
+
+{
+  func_0x0c4c83f8(param_1,param_2,0);
+  return;
+}
+
+

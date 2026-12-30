@@ -1,6 +1,7 @@
-// FUN_0c2e9452 @ 0xc2e9452  (FUN_0c3a2658)
+// FUN_0c2e9452 @ 0xc2e9452  (thumb)
 
-undefined4 FUN_0c2e9452(undefined4 param_1,undefined4 *param_2,undefined4 param_3,undefined1 *param_4)
+undefined4
+FUN_0c2e9452(undefined4 param_1,undefined4 *param_2,undefined4 param_3,undefined1 *param_4)
 
 {
   undefined4 uVar1;

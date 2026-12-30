@@ -163,7 +163,7 @@ undefined4 ftl_mtd_bwrite(void)
       uStack_1e = uStack_1e & 0xf300 | 0x8aa;
       func_0x0c002300(0x3003);
     }
-    func_0x0c4a9070();
+    FUN_0c4a9070();
     func_0x0c002230(1);
     func_0x0c002330();
     func_0x0c002298();

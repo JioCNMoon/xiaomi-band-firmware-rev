@@ -18,7 +18,7 @@ int phOsalNfc_ConsumeSemaphore_WithTimeout(int param_1,undefined4 param_2,undefi
   iVar1 = (**(code **)**(undefined4 **)(param_1 + 0x20))
                     (*(undefined4 **)(param_1 + 0x20),&uStack_20,1);
   if (iVar1 != 0) {
-    func_0x0c06b0e8(3,0x2c5dfa36,0x2c5e2d63);
+    FUN_0c06b0e8(3,0x2c5dfa36,0x2c5e2d63);
     iVar1 = -1;
   }
   return iVar1;

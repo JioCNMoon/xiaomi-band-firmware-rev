@@ -1,4 +1,4 @@
-//  @ 0xc2ee6fc  (thumb)
+// FUN_0c2ee6fc @ 0xc2ee6fc  (thumb)
 
 undefined4 FUN_0c2ee6fc(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -20,7 +20,7 @@ undefined4 FUN_0c2ee6fc(undefined4 param_1,undefined4 param_2,int param_3)
   else {
     *(uint *)(param_3 + 0x14) = *(uint *)(param_3 + 0x14) | 0x10000000;
   }
-  func_0x0c2f76e4();
+  FUN_0c2f76e4();
   return 0;
 }
 

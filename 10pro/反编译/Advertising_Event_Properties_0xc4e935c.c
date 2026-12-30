@@ -1,4 +1,4 @@
-// Advertising_Event_Properties @ 0xc4e935c  (FUN_0c3a2658)
+// Advertising_Event_Properties @ 0xc4e935c  (thumb)
 
 void Advertising_Event_Properties(undefined4 *param_1)
 

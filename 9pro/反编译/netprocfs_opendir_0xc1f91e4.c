@@ -23,8 +23,8 @@ void netprocfs_opendir(undefined4 param_1,undefined1 param_2,undefined4 param_3,
   *(char *)(uVar5 + 0x90) = cVar4;
   *(char *)(uVar5 + 0x91) = (char)uVar2 - (char)param_4 * cVar4;
   *(char *)(uVar5 + 0x86) = cVar3;
-  func_0x0c44f53e(uVar5 + 0x60);
-  func_0x0c06b0e8(6,0x2c68e6df,0x2c685930,0x2c690c7e);
+  FUN_0c44f53e(uVar5 + 0x60);
+  FUN_0c06b0e8(6,0x2c68e6df,0x2c685930,0x2c690c7e);
   return;
 }
 

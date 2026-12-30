@@ -1,4 +1,4 @@
-//  @ 0xc2fb21c  (thumb)
+// FUN_0c2fb21c @ 0xc2fb21c  (thumb)
 
 void FUN_0c2fb21c(int *param_1)
 
@@ -12,13 +12,13 @@ void FUN_0c2fb21c(int *param_1)
   undefined4 *puVar7;
   undefined4 *puVar8;
   
-  func_0x0c46a920();
+  FUN_0c46a920();
   if ((char)param_1[0xc] != '\0') {
-    func_0x0c064b8a(0x2c6f0535,0x349,0);
+    FUN_0c064b8a(0x2c6f0535,0x349,0);
   }
-  func_0x0c481db8(1,param_1 + 0x34);
-  func_0x0c481db8(1,param_1 + 0xe);
-  func_0x0c470750(param_1);
+  FUN_0c481db8(1,param_1 + 0x34);
+  FUN_0c481db8(1,param_1 + 0xe);
+  FUN_0c470750(param_1);
   piVar5 = (int *)param_1[2];
   while (piVar5 != (int *)0x0) {
     iVar4 = *piVar5;
@@ -41,17 +41,17 @@ void FUN_0c2fb21c(int *param_1)
     *param_1 = 0;
     param_1[1] = 0;
   }
-  func_0x0c072184(param_1[0x25]);
+  FUN_0c072184(param_1[0x25]);
   param_1[0x25] = 0;
-  while (iVar4 = func_0x0c064898(param_1 + 0x26), iVar4 != 0) {
+  while (iVar4 = FUN_0c064898(param_1 + 0x26), iVar4 != 0) {
     FUN_0c2fadbc();
   }
-  while (iVar4 = func_0x0c064898(param_1 + 0x28), iVar4 != 0) {
+  while (iVar4 = FUN_0c064898(param_1 + 0x28), iVar4 != 0) {
     FUN_0c2fadbc();
   }
   FUN_0c2fabc4(param_1);
   if (param_1[0x2f] != 0) {
-    func_0x0c46a9c4(param_1);
+    FUN_0c46a9c4(param_1);
   }
   if ((param_1[0x2e] != 0) && (piVar5 = *(int **)(param_1[0x2e] + 0xbc), piVar5 != (int *)0x0)) {
     puVar2 = (undefined4 *)piVar5[2];
@@ -59,10 +59,10 @@ void FUN_0c2fb21c(int *param_1)
     while (puVar7 = puVar2, puVar7 != (undefined4 *)0x0) {
       if (param_1 == (int *)puVar7[1]) {
         if (puVar8 == (undefined4 *)0x0) {
-          func_0x0c064898(piVar5 + 2);
+          FUN_0c064898(piVar5 + 2);
         }
         else {
-          func_0x0c478604(puVar8);
+          FUN_0c478604(puVar8);
         }
         *puVar7 = 0;
         puVar7[1] = 0;
@@ -81,7 +81,7 @@ void FUN_0c2fb21c(int *param_1)
   }
   *(undefined1 *)(param_1 + 0xd) = 0;
   if ((param_1 < (int *)0x200b1260) || ((int *)0x200b1a9f < param_1)) {
-    func_0x0c0707a4(param_1);
+    FUN_0c0707a4(param_1);
     piVar5 = piRam200afb30;
     piVar3 = piRam200afb34;
   }

@@ -1,4 +1,4 @@
-//  @ 0xc4a48f4  (thumb)
+// FUN_0c4a48f4 @ 0xc4a48f4  (thumb)
 
 float FUN_0c4a48f4(uint *param_1,uint param_2,uint param_3,int param_4)
 
@@ -35,9 +35,9 @@ float FUN_0c4a48f4(uint *param_1,uint param_2,uint param_3,int param_4)
     if ((int)uVar1 < 0) {
       uVar1 = uVar1 + 7;
     }
-    fVar4 = (float)func_0x0c487eb0((float)(longlong)
-                                          (((int)uVar2 >> 3) * ((int)uVar2 >> 3) +
-                                          ((int)uVar1 >> 3) * ((int)uVar1 >> 3)));
+    fVar4 = (float)FUN_0c487eb0((float)(longlong)
+                                       (((int)uVar2 >> 3) * ((int)uVar2 >> 3) +
+                                       ((int)uVar1 >> 3) * ((int)uVar1 >> 3)));
     fVar5 = fVar5 + fVar4;
   } while (param_4 != iVar3);
   uRamd0220c00 = 0;

@@ -1,10 +1,10 @@
-//  @ 0xc2ddc58  (thumb)
+// FUN_0c2ddc58 @ 0xc2ddc58  (thumb)
 
 void FUN_0c2ddc58(undefined4 param_1,int param_2)
 
 {
   if ((param_2 == 0x15) && (cRam200d088c == '\0')) {
-    func_0x0c1e0d98(&UNK_0c364569);
+    reduce_brightness(&UNK_0c364569);
   }
   return;
 }

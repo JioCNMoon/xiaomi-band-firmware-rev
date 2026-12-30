@@ -30,13 +30,13 @@ LAB_0c05b0b0:
     if (cRam200b3f62 == '\x01') goto LAB_0c05b0ca;
     puVar1 = &UNK_0c0dc8e1;
   }
-  func_0x0c4a2ebc(puVar1,1,0);
+  FUN_0c4a2ebc(puVar1,1,0);
 LAB_0c05b0ca:
   uRam200b3748 = uVar5;
   if (param_2 < 0) {
-    func_0x0c06b0e8(1,0x2c5de208);
+    FUN_0c06b0e8(1,0x2c5de208);
     uRam200b374c = 1;
-    uVar2 = func_0x0c0426ac(0,0x200b3a30,&UNK_0c0d73d1,0,1000,0);
+    uVar2 = FUN_0c0426ac(0,0x200b3a30,&UNK_0c0d73d1,0,1000,0);
   }
   else {
     le_scan_started_callback(param_1,uVar5);

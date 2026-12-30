@@ -1,4 +1,4 @@
-//  @ 0xc1d340c  (thumb)
+// FUN_0c1d340c @ 0xc1d340c  (thumb)
 
 void FUN_0c1d340c(undefined4 param_1,int *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -44,7 +44,7 @@ LAB_0c1d3570:
     else {
       if (iVar12 == 0x11) goto LAB_0c1d3570;
       if (iVar12 != 0x12) {
-        func_0x0c1e4204(iVar5);
+        add_obj_event(iVar5);
         return;
       }
     }
@@ -63,7 +63,7 @@ LAB_0c1d3570:
     iVar11 = *(int *)(iVar5 + 0x44);
     pcVar1 = (char *)(iVar6 + iVar11);
     if (*pcVar1 == '.') {
-      func_0x0c1e38fc(iVar5);
+      notifications_mass_data_page_handle(iVar5);
     }
     else {
       if (iVar12 == iVar11) {
@@ -73,7 +73,7 @@ LAB_0c1d3570:
         if ((iVar11 != 0) || (iVar11 = *(int *)(iVar5 + 0x6c), -1 < iVar11)) goto LAB_0c1d34f0;
         iVar12 = 1;
       }
-      func_0x0c1e381c(iVar5,iVar12,*pcVar1,iVar11,param_4);
+      save_app_icon_file_bin(iVar5,iVar12,*pcVar1,iVar11,param_4);
     }
 LAB_0c1d34f0:
     bVar10 = *(byte *)(iVar5 + 0x74);
@@ -93,7 +93,7 @@ LAB_0c1d34f0:
     *(int *)(iVar5 + 0x70) = iVar6;
     return;
   }
-  func_0x0c47485a(*(undefined4 *)(iVar5 + 8));
+  FUN_0c47485a(*(undefined4 *)(iVar5 + 8));
   uVar15 = FUN_0c1b9ec2();
   if ((int)uVar15 == 0) {
     return;

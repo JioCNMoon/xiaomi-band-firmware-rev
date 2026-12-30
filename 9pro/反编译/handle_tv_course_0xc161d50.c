@@ -32,11 +32,10 @@ undefined4 handle_tv_course(undefined4 param_1,int param_2)
       iVar2 = *(int *)(param_2 + 0x1c);
       iVar4 = iVar2 + iVar6 * 0x14;
       if (((*(char *)(iVar4 + 8) == '\x01') && (*(int *)(iVar4 + 0xc) != 0x7f)) &&
-         (iVar2 = handle_sport_response
-                            (param_1,&iStack_30,apiStack_2c,
-                             *(undefined4 *)
-                              (*(int *)(param_2 + 0x10) + *(int *)(iVar2 + iVar6 * 0x14) * 8 + 4),
-                             *(int *)(iVar4 + 0xc)), iVar2 != 0)) {
+         (iVar2 = FUN_0c160db2(param_1,&iStack_30,apiStack_2c,
+                               *(undefined4 *)
+                                (*(int *)(param_2 + 0x10) + *(int *)(iVar2 + iVar6 * 0x14) * 8 + 4),
+                               *(int *)(iVar4 + 0xc)), iVar2 != 0)) {
         uVar5 = *(undefined4 *)(iVar4 + 0x10);
         goto LAB_0c161e26;
       }
@@ -81,12 +80,12 @@ undefined4 handle_tv_course(undefined4 param_1,int param_2)
           iVar2 = extraout_r1;
         }
         else {
-          iVar2 = handle_sport_response(param_1,&iStack_30,apiStack_2c,iVar8,*(int *)(iVar9 + 4));
+          iVar2 = FUN_0c160db2(param_1,&iStack_30,apiStack_2c,iVar8,*(int *)(iVar9 + 4));
           if (iVar2 != 0) {
             uVar5 = *(undefined4 *)(iVar9 + 4);
             param_2 = iVar8;
 LAB_0c161e26:
-            on_destroy(param_1,iVar2,param_2,uVar5);
+            FUN_0c160b84(param_1,iVar2,param_2,uVar5);
             return 0xffffffff;
           }
           if (apiStack_2c[0][3] == 0x7f) {

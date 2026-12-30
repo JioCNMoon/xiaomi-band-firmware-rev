@@ -59,7 +59,7 @@ int * alipay_rx_data(int param_1,char *param_2,undefined4 *param_3)
     pbStack_40 = pbStack_40 + 1;
     uVar5 = (uint)*pbStack_40;
     if (uVar5 == 0) {
-      iVar2 = func_0x0c0667a4(param_2,0x66);
+      iVar2 = FUN_0c0667a4(param_2,0x66);
       if (iVar2 != 0) {
         uVar3 = puVar11[1];
         puVar6 = *(undefined4 **)(param_1 + 0xc);
@@ -68,7 +68,7 @@ int * alipay_rx_data(int param_1,char *param_2,undefined4 *param_3)
         *(undefined1 *)(puVar6 + 2) = *(undefined1 *)(puVar11 + 2);
         *(int *)(param_1 + 0xc) = *(int *)(param_1 + 0xc) + 0x10;
       }
-      iVar2 = func_0x0c0667a4(param_2,0x4c);
+      iVar2 = FUN_0c0667a4(param_2,0x4c);
       if (iVar2 != 0) {
         if ((unaff_r8 == (int *)0x0) || ((char)unaff_r8[1] == '&')) {
           *(undefined1 *)(*(int *)(param_1 + 0xc) + 8) = 0;
@@ -77,7 +77,7 @@ int * alipay_rx_data(int param_1,char *param_2,undefined4 *param_3)
         else {
           iVar10 = unaff_r8[3];
           iVar2 = *(int *)(iVar10 + 0x28);
-          uVar3 = tileview_event_cb(param_1);
+          uVar3 = FUN_0c0f9e08(param_1);
           puVar11 = *(undefined4 **)(param_1 + 0xc);
           *puVar11 = uVar3;
           *(undefined1 *)(puVar11 + 2) = 0x45;
@@ -91,7 +91,7 @@ int * alipay_rx_data(int param_1,char *param_2,undefined4 *param_3)
             else {
               iVar2 = iVar2 + iVar8;
             }
-            calendar_destroy(param_1,uVar3,iVar2,iVar2 >> 0x1f,auStack_38);
+            FUN_0c0fa54e(param_1,uVar3,iVar2,iVar2 >> 0x1f,auStack_38);
           }
         }
       }
@@ -104,10 +104,10 @@ int * alipay_rx_data(int param_1,char *param_2,undefined4 *param_3)
       switch(puVar6) {
       case (undefined4 *)0x0:
         puStack_44 = unaff_r6;
-        uVar14 = func_0x0c14da68(uVar3,0x18);
+        uVar14 = FUN_0c14da68(uVar3,0x18);
         piVar12 = (int *)uVar14;
         if (piVar12 == (int *)0x0) {
-          func_0x0c14c0d0(uVar3,(int)((ulonglong)uVar14 >> 0x20),unaff_r5,puStack_44);
+          FUN_0c14c0d0(uVar3,(int)((ulonglong)uVar14 >> 0x20),unaff_r5,puStack_44);
           piVar12 = (int *)0xffffffff;
         }
         else {
@@ -139,17 +139,16 @@ int * alipay_rx_data(int param_1,char *param_2,undefined4 *param_3)
       case (undefined4 *)0xd:
         return (int *)0x0;
       case (undefined4 *)0x6:
-        uVar14 = func_0x0c486028(*(undefined4 *)((ulonglong)uVar14 >> 0x20));
+        uVar14 = FUN_0c486028(*(undefined4 *)((ulonglong)uVar14 >> 0x20));
         puStack_44 = (undefined4 *)((ulonglong)uVar14 >> 0x20);
         puVar4 = (undefined *)uVar14;
-        uVar14 = func_0x0c486028(*param_3);
+        uVar14 = FUN_0c486028(*param_3);
         puVar6 = puStack_44;
       case (undefined4 *)0xf:
-        piVar12 = (int *)func_0x0c17a806((int)uVar14,(int)((ulonglong)uVar14 >> 0x20),puVar4,puVar6)
-        ;
+        piVar12 = (int *)FUN_0c17a806((int)uVar14,(int)((ulonglong)uVar14 >> 0x20),puVar4,puVar6);
         return piVar12;
       case (undefined4 *)0x8:
-        iVar2 = func_0x0c15273c(uVar3,&puStack_44,*puVar6,*(undefined4 *)(uVar5 - 0x62));
+        iVar2 = create_timeout_wakelock(uVar3,&puStack_44,*puVar6,*(undefined4 *)(uVar5 - 0x62));
         if (iVar2 == 0) {
           if (((int)puStack_44 - 1U < 2) || (puStack_44 == (undefined4 *)0x4)) {
             piVar12 = (int *)0x1;
@@ -176,7 +175,7 @@ int * alipay_rx_data(int param_1,char *param_2,undefined4 *param_3)
         param_3[5] = 1;
         return (int *)0x0;
       case (undefined4 *)0xe:
-        piVar12 = (int *)func_0x0c14ad54(param_1,param_3);
+        piVar12 = (int *)FUN_0c14ad54(param_1,param_3);
         return piVar12;
       }
       goto LAB_0c0fa7e2;
@@ -217,7 +216,7 @@ int * alipay_rx_data(int param_1,char *param_2,undefined4 *param_3)
         }
         param_3[3] = uVar3;
         param_3[8] = uVar7;
-        uVar14 = func_0x0c101310(param_3 + 0xb,param_3[4],param_3[5]);
+        uVar14 = FUN_0c101310(param_3 + 0xb,param_3[4],param_3[5]);
       }
       else {
 LAB_0c0fa7e2:

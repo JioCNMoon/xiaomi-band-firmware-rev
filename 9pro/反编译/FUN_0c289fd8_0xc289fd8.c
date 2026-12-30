@@ -1,4 +1,4 @@
-//  @ 0xc289fd8  (thumb)
+// FUN_0c289fd8 @ 0xc289fd8  (thumb)
 
 void FUN_0c289fd8(int param_1)
 
@@ -10,7 +10,7 @@ void FUN_0c289fd8(int param_1)
   undefined1 uStack_160;
   
   func_0x0c4349c0(auStack_170,0,0x150);
-  func_0x0c066740(auStack_170,0x150);
+  FUN_0c066740(auStack_170,0x150);
   iVar2 = 0;
   auStack_170[0] = 0x43d02;
   uStack_168 = 0x2b;
@@ -18,7 +18,7 @@ void FUN_0c289fd8(int param_1)
   do {
     if ((int)(uint)*(ushort *)(param_1 + 0x10) <= iVar2) {
 LAB_0c28a024:
-      func_0x0c44f53e(auStack_170);
+      FUN_0c44f53e(auStack_170);
       return;
     }
     iVar1 = FUN_0c289918(*(undefined1 *)(*(int *)(param_1 + 0x14) + iVar2));

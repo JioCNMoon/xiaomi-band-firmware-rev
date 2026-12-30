@@ -32,26 +32,26 @@ int freetype_get_glyph_bitmap_cb
   undefined1 auStack_50 [4];
   undefined1 auStack_4c [40];
   
-  iVar3 = func_0x0c459b78(param_1,param_4,0);
+  iVar3 = FUN_0c459b78(param_1,param_4,0);
   if (iVar3 == 0) {
     func_0x0c4349c0(auStack_68,0,0x40);
     iVar3 = FUN_0c0a7bb0(param_1,0x40,auStack_68);
     if (iVar3 == 0) {
-      uVar4 = func_0x0c083a68(auStack_68);
+      uVar4 = algo_osahs_mem(auStack_68);
       *(uint *)(param_1 + 0x84) = uVar4 & 0xfffffff;
-      uVar4 = func_0x0c083a68(auStack_64);
+      uVar4 = algo_osahs_mem(auStack_64);
       *(uint *)(param_1 + 0x88) = uVar4 & 0xffffffc;
-      uVar4 = func_0x0c083a68(auStack_60);
+      uVar4 = algo_osahs_mem(auStack_60);
       *(uint *)(param_1 + 0x8c) = uVar4 & 0xffffffc;
-      uVar4 = func_0x0c083a68(auStack_5c);
+      uVar4 = algo_osahs_mem(auStack_5c);
       *(uint *)(param_1 + 0x90) = uVar4 & 0xffffffc;
-      uVar5 = func_0x0c083a68(auStack_58);
+      uVar5 = algo_osahs_mem(auStack_58);
       *(undefined4 *)(param_1 + 0x94) = uVar5;
-      uVar5 = func_0x0c083a68(auStack_54);
+      uVar5 = algo_osahs_mem(auStack_54);
       *(undefined4 *)(param_1 + 0x98) = uVar5;
-      uVar5 = func_0x0c083a68(auStack_50);
+      uVar5 = algo_osahs_mem(auStack_50);
       *(undefined4 *)(param_1 + 0x9c) = uVar5;
-      uVar5 = func_0x0c083a68(auStack_4c);
+      uVar5 = algo_osahs_mem(auStack_4c);
       *(undefined4 *)(param_1 + 0xa0) = uVar5;
       *(undefined4 *)(param_1 + 0xa4) = 0;
       *(undefined4 *)(param_1 + 0xa8) = 0;

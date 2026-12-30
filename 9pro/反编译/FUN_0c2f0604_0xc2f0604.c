@@ -1,4 +1,6 @@
-//  @ 0xc2f0604  (thumb)
+// FUN_0c2f0604 @ 0xc2f0604  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 int FUN_0c2f0604(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -13,7 +15,7 @@ int FUN_0c2f0604(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
   if (param_1 != 0) goto LAB_0c2f0616;
   uVar2 = 0x49;
   while( true ) {
-    iVar1 = func_0x0c064b8a(0x2c6eddb3,uVar2,0,param_4,iVar4);
+    iVar1 = FUN_0c064b8a(_FUN_0c2f0644,uVar2,0,param_4,iVar4);
 LAB_0c2f0616:
     param_4 = *(int *)(iVar1 + 4);
     if (param_4 == 0) break;

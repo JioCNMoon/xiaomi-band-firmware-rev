@@ -1,4 +1,4 @@
-//  @ 0xc30c924  (thumb)
+// FUN_0c30c924 @ 0xc30c924  (thumb)
 
 uint FUN_0c30c924(int param_1,int param_2,int param_3,int param_4)
 
@@ -15,7 +15,7 @@ uint FUN_0c30c924(int param_1,int param_2,int param_3,int param_4)
     iVar3 = *(int *)(param_1 + 8);
     if (param_3 == 0) {
       aiStack_24[0] = param_4 << 4;
-      func_0x0c472ca0(*(undefined4 *)(iVar3 + 0xf0),aiStack_24);
+      FUN_0c472ca0(*(undefined4 *)(iVar3 + 0xf0),aiStack_24);
       iVar2 = FUN_0c30c860(iVar3,aiStack_24);
       if (iVar2 == 4) {
         if (*(int *)(iVar3 + 0xf0) != 0) {

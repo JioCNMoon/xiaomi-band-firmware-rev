@@ -1,4 +1,4 @@
-// align_items @ 0xc6f2508  (FUN_0c3a2658)
+// align_items @ 0xc6f2508  (thumb)
 
 undefined4 align_items(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
 

@@ -73,7 +73,7 @@ int notifications_apply_app_icon(int param_1,undefined1 *param_2)
   puVar6[iVar5 + 9] = 0;
   puVar6[iVar5 + 10] = 0x3c;
   if ((0xdU - iVar2 < 0x100) && ((int)((0xdU - iVar2) * -0x80000000) < 0)) {
-    iVar2 = func_0x0c134678(param_1,(int)&uStack_38 + iVar2);
+    iVar2 = add_new_alarming_timer(param_1,(int)&uStack_38 + iVar2);
   }
   else {
     iVar2 = 0x2b;
@@ -83,7 +83,7 @@ int notifications_apply_app_icon(int param_1,undefined1 *param_2)
     puVar6[iVar5 + 0xc] = 0xc;
     puVar6[iVar5 + 0xb] = 0;
     func_0x0c4349f0(puVar6 + iVar5 + 0xd,&uStack_38,0xc);
-    func_0x0c12d600(param_1,0x2c6504c7,&uStack_38);
+    FUN_0c12d600(param_1,0x2c6504c7,&uStack_38);
     iVar7 = uVar3 + iVar5 + 0x19;
     if (uVar3 != 0) {
       if (0xffff < uVar3) {
@@ -115,7 +115,7 @@ int notifications_apply_app_icon(int param_1,undefined1 *param_2)
     uVar3 = func_0x0c434888(&uStack_38);
     uVar8 = 0x2c6504a4;
 LAB_0c11e858:
-    func_0x0c12f298(param_1,uVar8,uVar3);
+    FUN_0c12f298(param_1,uVar8,uVar3);
     iVar2 = 8;
   }
   (*pcRam200a19cc)(puVar6);
@@ -129,7 +129,7 @@ LAB_0c11e858:
     return 0;
   }
 LAB_0c11e7b2:
-  func_0x0c12f298(param_1,0x2c650516,iVar2);
+  FUN_0c12f298(param_1,0x2c650516,iVar2);
   return iVar2;
 }
 

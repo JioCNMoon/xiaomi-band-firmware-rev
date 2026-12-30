@@ -1,4 +1,4 @@
-//  @ 0xc118fd0  (thumb)
+// FUN_0c118fd0 @ 0xc118fd0  (thumb)
 
 void FUN_0c118fd0(undefined4 param_1,char *param_2)
 
@@ -50,7 +50,7 @@ void FUN_0c118fd0(undefined4 param_1,char *param_2)
     }
     else {
       acStack_c4[0] = '\x03';
-      if ((uRam200bbe96 & 8) != 0) goto code_r0x0c119060;
+      if ((uRam200bbe96 & 8) != 0) goto LAB_0c119060;
     }
     cVar5 = *param_2;
     break;
@@ -63,7 +63,7 @@ void FUN_0c118fd0(undefined4 param_1,char *param_2)
       }
       goto LAB_0c11907a;
     }
-    goto code_r0x0c119060;
+    goto LAB_0c119060;
   case 6:
     if ((uRam200bbe96 & 8) != 0) {
       uRam200bbf90 = 1;
@@ -76,12 +76,12 @@ void FUN_0c118fd0(undefined4 param_1,char *param_2)
     uRam200bbe96 = uRam200bbe96 | 0x20;
   default:
 LAB_0c11907a:
-    func_0x0c476214(0);
+    FUN_0c476214(0);
     return;
   case 7:
     uRam200bbe96 = uRam200bbe96 & 0xffdf;
     media_data_update_process(7,param_2);
-    func_0x0c44e380();
+    FUN_0c44e380();
     FUN_0c118b20();
     return;
   case 10:
@@ -90,11 +90,11 @@ LAB_0c11907a:
       launcher_data_reload_app_name(3,acStack_c4);
       return;
     }
-code_r0x0c119060:
-    func_0x0c44e34c();
+LAB_0c119060:
+    FUN_0c44e34c();
     return;
   }
-  func_0x0c44e3cc(cVar5);
+  FUN_0c44e3cc(cVar5);
   return;
 }
 

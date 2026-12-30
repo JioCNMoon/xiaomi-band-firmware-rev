@@ -1,13 +1,14 @@
-// FUN_0c004368 @ 0xc004368  (FUN_0c3a2658)
+// FUN_0c004368 @ 0xc004368  (thumb)
 
-/* WARNING: Possible PIC construction at 0x0c00436a: Changing call to branch */
-/* WARNING: Removing unreachable block (ram,0x0c00436e) */
-
-void FUN_0c004368(int param_1)
+void FUN_0c004368(void)
 
 {
+  int iVar1;
+  
+  iVar1 = FUN_0c004250();
+  *(undefined4 *)(*(int *)(iVar1 * 4 + 0x2009d8f0) + 0x18) = 3;
   do {
-  } while (*(int *)(*(int *)(param_1 * 4 + 0x2009d8f0) + 0xc) << 0x1f < 0);
+  } while (*(int *)(*(int *)(iVar1 * 4 + 0x2009d8f0) + 0xc) << 0x1f < 0);
   return;
 }
 

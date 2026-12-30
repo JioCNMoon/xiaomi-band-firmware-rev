@@ -1,4 +1,4 @@
-//  @ 0xc327fbc  (thumb)
+// FUN_0c327fbc @ 0xc327fbc  (thumb)
 
 void FUN_0c327fbc(undefined4 param_1,undefined4 param_2,undefined1 *param_3)
 
@@ -25,14 +25,14 @@ void FUN_0c327fbc(undefined4 param_1,undefined4 param_2,undefined1 *param_3)
     iStack_28 = iVar1;
     if (iRam200d4eac != 0) {
       uVar2 = FUN_0c322858(0,0x10000500,&uStack_2c,0x14,&UNK_0c39f189);
-      func_0x0c316b88(iRam200d4eac,&UNK_0c3a0f31,&UNK_0c3977b1,uVar2,1);
+      pluginsInstalled(iRam200d4eac,&UNK_0c3a0f31,&UNK_0c3977b1,uVar2,1);
     }
     uRam200d52d4 = uRam200d52d4 | 1;
     if (pcRam200d5184 != (code *)0x0) {
       (*pcRam200d5184)(1);
     }
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

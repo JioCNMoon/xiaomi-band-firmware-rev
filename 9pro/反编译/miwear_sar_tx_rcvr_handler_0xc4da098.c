@@ -19,10 +19,10 @@ miwear_sar_tx_rcvr_handler
   uVar7 = (uint)param_5;
   uVar2 = FUN_0c4ca1c8(0x2c7b9124);
   if (3 < uVar2) {
-    func_0x0c0ec318(0x2c7b94cc,param_2,uVar7);
+    draw_alipay_select_list(0x2c7b94cc,param_2,uVar7);
   }
   if ((*(int *)(param_1 + 800) == 0) ||
-     (piVar3 = (int *)func_0x0c0e0a8c(uVar7 + 0x18), piVar3 == (int *)0x0)) {
+     (piVar3 = (int *)hula_hoop(uVar7 + 0x18), piVar3 == (int *)0x0)) {
     return 0;
   }
   *(undefined1 *)((int)piVar3 + 9) = param_3;

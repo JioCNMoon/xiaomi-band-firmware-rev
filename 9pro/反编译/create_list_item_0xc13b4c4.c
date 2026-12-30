@@ -10,14 +10,14 @@ undefined4 create_list_item(int param_1,int param_2)
   iVar2 = *(int *)(param_1 + 0x658);
   puVar1 = *(undefined4 **)(iVar2 + 0x128);
   puVar1[0x10f] = puVar1[0x10f] + -1;
-  on_create(iVar2,0x2c657464);
+  FUN_0c12d600(iVar2,0x2c657464);
   if (param_2 != 0) {
-    on_create(iVar2,0x2c657489);
+    FUN_0c12d600(iVar2,0x2c657489);
   }
   if (puVar1[0x10f] == 0) {
-    func_0x0c1242c4(*puVar1);
+    FUN_0c1242c4(*puVar1);
     *puVar1 = 0;
-    func_0x0c125168(iVar2,extraout_r1,0,0,8);
+    FUN_0c125168(iVar2,extraout_r1,0,0,8);
   }
   return 0;
 }

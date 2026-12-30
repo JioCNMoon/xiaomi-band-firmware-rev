@@ -15,17 +15,17 @@ int write_after_cb(int param_1,char *param_2,undefined4 param_3,int param_4)
   if ((param_1 != 0) && (param_4 = *(int *)(param_1 + 0x10), param_4 != 0)) goto LAB_0c0442f2;
   uVar3 = 400;
   while( true ) {
-    func_0x0c064b8a(0x2c5da973,uVar3,0);
+    FUN_0c064b8a(0x2c5da973,uVar3,0);
 LAB_0c0442f2:
     iVar8 = *(int *)(param_4 + 0x1c);
     if (iVar8 != 0) break;
     uVar3 = 0x193;
   }
   if ((*(uint *)(iVar8 + 0x3c) & 0x1c0) == 0) {
-    iVar1 = func_0x0c2ff388(iVar8 + 8);
+    iVar1 = FUN_0c2ff388(iVar8 + 8);
   }
   else {
-    while (iVar2 = func_0x0c2ff388(iVar8 + 8,param_2,param_3), iVar1 = iVar2, 0 < iVar2) {
+    while (iVar2 = FUN_0c2ff388(iVar8 + 8,param_2,param_3), iVar1 = iVar2, 0 < iVar2) {
       pcVar5 = param_2;
       iVar1 = 0;
       do {

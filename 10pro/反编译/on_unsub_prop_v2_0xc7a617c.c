@@ -1,4 +1,4 @@
-// on_unsub_prop_v2 @ 0xc7a617c  (FUN_0c3a2658)
+// on_unsub_prop_v2 @ 0xc7a617c  (thumb)
 
 void on_unsub_prop_v2(int param_1)
 

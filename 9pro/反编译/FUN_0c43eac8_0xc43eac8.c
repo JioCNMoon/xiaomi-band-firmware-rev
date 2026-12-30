@@ -1,4 +1,4 @@
-//  @ 0xc43eac8  (thumb)
+// FUN_0c43eac8 @ 0xc43eac8  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c43eb24) */
 
@@ -7,9 +7,9 @@ undefined2 * FUN_0c43eac8(undefined2 param_1)
 {
   undefined2 *puVar1;
   
-  puVar1 = (undefined2 *)func_0x0c17fd9c(0x730);
+  puVar1 = (undefined2 *)FUN_0c17fd9c(0x730);
   if (puVar1 == (undefined2 *)0x0) {
-    func_0x0c18b3bc();
+    FUN_0c18b3bc();
     return (undefined2 *)0x4;
   }
   *puVar1 = param_1;

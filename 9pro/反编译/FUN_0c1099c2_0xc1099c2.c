@@ -1,4 +1,4 @@
-//  @ 0xc1099c2  (thumb)
+// FUN_0c1099c2 @ 0xc1099c2  (thumb)
 
 undefined4 FUN_0c1099c2(void)
 
@@ -16,19 +16,19 @@ undefined4 FUN_0c1099c2(void)
     FUN_0c0ffd9e();
     FUN_0c0ffe22();
     FUN_0c0ffe22();
-    func_0x0c0fa1a0();
+    FUN_0c0fa1a0();
     iVar1 = FUN_0c0ffea4();
     if (iVar1 == 0) {
       FUN_0c0ffd16();
     }
     else {
-      control_btn_click_handler();
+      FUN_0c1097be();
     }
     iVar1 = FUN_0c10889c();
     if (iVar1 == 0) {
-      uVar2 = on_signal();
-      func_0x0c44eb2c(uVar2,0xfffffffe);
-      control_btn_click_handler();
+      uVar2 = FUN_0c108770();
+      FUN_0c44eb2c(uVar2,0xfffffffe);
+      FUN_0c1097be();
     }
     FUN_0c0ffd9e();
     uVar2 = 2;

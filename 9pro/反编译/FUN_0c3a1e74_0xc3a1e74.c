@@ -1,4 +1,4 @@
-//  @ 0xc3a1e74  (thumb)
+// FUN_0c3a1e74 @ 0xc3a1e74  (thumb)
 
 void FUN_0c3a1e74(void)
 
@@ -8,7 +8,7 @@ void FUN_0c3a1e74(void)
   
   if (*(short *)(*(int *)(unaff_r4 + 0x240) + 0x28) != in_r3) {
     *(short *)(*(int *)(unaff_r4 + 0x240) + 0x28) = in_r3;
-    func_0x0c1d1e32();
+    FUN_0c1d1e32();
   }
   return;
 }

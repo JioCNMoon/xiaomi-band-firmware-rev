@@ -1,4 +1,4 @@
-//  @ 0xc2102b6  (thumb)
+// FUN_0c2102b6 @ 0xc2102b6  (thumb)
 
 int FUN_0c2102b6(void)
 
@@ -14,8 +14,9 @@ int FUN_0c2102b6(void)
   SatQ(uVar3,4,1);
   iVar2 = iRam200caa68;
   if (iRam200caa68 != 0) {
-    uVar1 = func_0x0c1c075e(iRam200caa68,unaff_r5 >> 0x10,0x22,0x200caa5c,
-                            *(undefined1 *)((unaff_r5 >> 0x10) + 0xc));
+    uVar1 = interconnect_state_clear
+                      (iRam200caa68,unaff_r5 >> 0x10,0x22,0x200caa5c,
+                       *(undefined1 *)((unaff_r5 >> 0x10) + 0xc));
     if (uVar1 < 7) {
       iVar2 = 1;
     }

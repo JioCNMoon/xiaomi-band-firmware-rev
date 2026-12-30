@@ -1,4 +1,4 @@
-//  @ 0xc106464  (thumb)
+// FUN_0c106464 @ 0xc106464  (thumb)
 
 uint FUN_0c106464(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -18,11 +18,11 @@ uint FUN_0c106464(undefined4 param_1,undefined4 param_2,int param_3)
       iVar2 = FUN_0c0ffef0(param_1,param_3);
       if (iVar2 == 0) {
         uVar5 = logo_text(param_1,param_3,0);
-        iVar2 = func_0x0c06a0ec(param_2,0x2c64b247,(int)uVar5,(int)((ulonglong)uVar5 >> 0x20));
+        iVar2 = FUN_0c06a0ec(param_2,0x2c64b247,(int)uVar5,(int)((ulonglong)uVar5 >> 0x20));
       }
       else {
         uVar5 = FUN_0c1006a4(param_1,param_3,0);
-        iVar2 = func_0x0c06a0ec(param_2,0x2c6af0c5,(int)uVar5,(int)((ulonglong)uVar5 >> 0x20));
+        iVar2 = FUN_0c06a0ec(param_2,0x2c6af0c5,(int)uVar5,(int)((ulonglong)uVar5 >> 0x20));
       }
       if (uVar4 != 0) {
         if (iVar2 < 1) {
@@ -36,7 +36,7 @@ uint FUN_0c106464(undefined4 param_1,undefined4 param_2,int param_3)
     else {
       uVar3 = FUN_0c0fff94(param_1,param_3,aiStack_2c);
       if (uVar4 != 0) {
-        iVar2 = func_0x0c06b7aa(uVar3,1,aiStack_2c[0],param_2);
+        iVar2 = num_redirects(uVar3,1,aiStack_2c[0],param_2);
         uVar4 = (uint)(aiStack_2c[0] == iVar2);
       }
     }

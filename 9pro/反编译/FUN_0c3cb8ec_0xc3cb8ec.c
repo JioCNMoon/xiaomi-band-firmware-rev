@@ -1,4 +1,6 @@
-//  @ 0xc3cb8ec  (thumb)
+// FUN_0c3cb8ec @ 0xc3cb8ec  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c3cb8ec(uint param_1,uint param_2)
 
@@ -32,8 +34,8 @@ void FUN_0c3cb8ec(uint param_1,uint param_2)
     if (sRam200b5ef8._1_1_ == '\0') {
       uVar3 = 0x2c6af372;
     }
-    func_0x0c06b0e8(6,0x2c74f6de,0x2c6eee02,0x2c750f3a,uVar1,uVar3);
-    func_0x0c2fe1b4(iRam200b602c,0x906,&uStack_11);
+    FUN_0c06b0e8(6,0x2c74f6de,0x2c6eee02,_FUN_0c3cb988,uVar1,uVar3);
+    FUN_0c2fe1b4(iRam200b602c,0x906,&uStack_11);
   }
   return;
 }

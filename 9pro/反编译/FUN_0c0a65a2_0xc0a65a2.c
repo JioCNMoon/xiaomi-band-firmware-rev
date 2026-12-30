@@ -1,4 +1,4 @@
-//  @ 0xc0a65a2  (thumb)
+// FUN_0c0a65a2 @ 0xc0a65a2  (thumb)
 
 void FUN_0c0a65a2(int param_1)
 
@@ -15,7 +15,7 @@ void FUN_0c0a65a2(int param_1)
   if (*(int *)(param_1 + 0x40) != 0) {
     lv_init(param_1);
   }
-  FUN_0c0a50c4(param_1,0);
+  ActSlpView(param_1,0);
   if ((*(int *)(param_1 + 0x80) == 0x16) && (**(char **)(param_1 + 0x78) == '\x14')) {
     uVar1 = 3;
     iVar2 = *(int *)(param_1 + 0x40);

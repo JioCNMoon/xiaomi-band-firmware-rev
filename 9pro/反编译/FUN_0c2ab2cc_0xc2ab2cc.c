@@ -1,4 +1,4 @@
-//  @ 0xc2ab2cc  (thumb)
+// FUN_0c2ab2cc @ 0xc2ab2cc  (thumb)
 
 void FUN_0c2ab2cc(uint param_1)
 
@@ -17,7 +17,7 @@ void FUN_0c2ab2cc(uint param_1)
   else {
     uVar1 = 0x2c6d2c65;
   }
-  func_0x0c0645e0(uVar1);
+  FUN_0c0645e0(uVar1);
   return;
 }
 

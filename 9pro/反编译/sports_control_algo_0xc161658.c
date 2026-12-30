@@ -55,17 +55,17 @@ LAB_0c1616d0:
     else {
       if (param_2 != 0x58) {
 LAB_0c1616f0:
-        func_0x0c180da0(param_1,param_2 & 0xff);
+        load_slot_position_from_file(param_1,param_2 & 0xff);
         FUN_0c14abd6(param_1,param_3 & 0xffff);
         return;
       }
       uVar3 = 0xc0;
     }
-    func_0x0c180da0(param_1,uVar3);
+    load_slot_position_from_file(param_1,uVar3);
   }
   uVar2 = (uint)bVar1;
 LAB_0c1616c6:
-  func_0x0c180da0(param_1,uVar2);
+  load_slot_position_from_file(param_1,uVar2);
   return;
 }
 

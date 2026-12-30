@@ -3,12 +3,12 @@
 void test_server_notify_sent_callback(void)
 
 {
-  func_0x0c1bbaba();
-  func_0x0c3bda96();
-  func_0x0c1bafe2();
-  func_0x0c1e4450();
-  func_0x0c473f98();
-  func_0x0c1f0008();
+  FUN_0c1bbaba();
+  FUN_0c3bda96();
+  FUN_0c1bafe2();
+  check_support_language();
+  FUN_0c473f98();
+  FUN_0c1f0008();
   return;
 }
 

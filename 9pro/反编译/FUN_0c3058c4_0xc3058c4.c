@@ -1,4 +1,4 @@
-//  @ 0xc3058c4  (thumb)
+// FUN_0c3058c4 @ 0xc3058c4  (thumb)
 
 void FUN_0c3058c4(int param_1,int param_2,int param_3)
 
@@ -16,7 +16,7 @@ void FUN_0c3058c4(int param_1,int param_2,int param_3)
   if (((param_1 != 0) && (param_2 != 0)) && (iVar1 = param_1, param_3 != 0)) goto LAB_0c3058e2;
   uVar2 = 0xbc;
   while( true ) {
-    iVar1 = func_0x0c064b8a(0x2c6f0dea,uVar2,0);
+    iVar1 = FUN_0c064b8a(0x2c6f0dea,uVar2,0);
 LAB_0c3058e2:
     uStack_28 = *(undefined4 *)(iVar1 + 8);
     uStack_24 = *(undefined4 *)(iVar1 + 0xc);

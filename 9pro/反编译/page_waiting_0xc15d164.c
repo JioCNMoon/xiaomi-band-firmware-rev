@@ -32,22 +32,22 @@ undefined8 page_waiting(void)
        (*(short *)(*(int *)(unaff_r7 + 0x84) + 6) != 0xc)) ||
       ((*(undefined **)(*(int *)(unaff_r7 + 0x84) + 0x2c) != &UNK_0c1ef325 ||
        (*(short *)(*(int *)(unaff_r7 + 0x84) + 0x32) != 0)))) ||
-     (iVar4 = func_0x0c442bbe(unaff_r4[-2],unaff_r4[-1],unaff_r7 + 0xa4,unaff_r7 + 0xa8), iVar4 == 0
-     )) {
+     (iVar4 = nuttx_audio_open(unaff_r4[-2],unaff_r4[-1],unaff_r7 + 0xa4,unaff_r7 + 0xa8),
+     iVar4 == 0)) {
 LAB_0c15d1ee:
-    while (func_0x0c441f5c(), extraout_r1 != 6) {
+    while (FUN_0c441f5c(), extraout_r1 != 6) {
       if (*(int *)(unaff_r7 + 0xb8) != 0) {
         iVar3 = *(int *)(unaff_r7 + 0x78);
         goto LAB_0c15d292;
       }
       iVar7 = *(int *)(unaff_r7 + 0x78);
-      iVar4 = setting_page_item_state();
+      iVar4 = FUN_0c156694();
       if (iVar4 < 0) break;
       *(int *)(unaff_r7 + 0x78) = iVar7 + 1;
     }
   }
   else {
-    iVar4 = func_0x0c16cadc();
+    iVar4 = handle_ctl_result();
     if (iVar4 == 0) {
       iVar4 = *(int *)(unaff_r7 + 0xa8);
       if (*(int *)(unaff_r7 + 0xb8) == iVar4) {
@@ -57,7 +57,7 @@ LAB_0c15d1ee:
           if (0xfffffff4 < *(uint *)(*(int *)(unaff_r7 + 0xa4) + iVar7 * 8 + 4)) {
             *piVar8 = *piVar8 + 1;
           }
-          iVar3 = setting_page_item_state();
+          iVar3 = FUN_0c156694();
           if (iVar3 < 0) goto LAB_0c15d2d6;
         }
 LAB_0c15d292:

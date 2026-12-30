@@ -1,4 +1,4 @@
-// FUN_0c8a9ba8 @ 0xc8a9ba8  (FUN_0c3a2658)
+// FUN_0c8a9ba8 @ 0xc8a9ba8  (thumb)
 
 void FUN_0c8a9ba8(int param_1)
 
@@ -22,7 +22,7 @@ void FUN_0c8a9ba8(int param_1)
       else if (piVar1 != (int *)0x0) {
         (**(code **)(*piVar1 + 0x14))();
       }
-      func_0x0c688864(piVar2,0x20);
+      FUN_0c688864(piVar2,0x20);
       piVar2 = piVar3;
     }
   }

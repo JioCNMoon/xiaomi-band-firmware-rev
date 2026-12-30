@@ -1,4 +1,4 @@
-// FUN_0c31b94c @ 0xc31b94c  (FUN_0c3a2658)
+// FUN_0c31b94c @ 0xc31b94c  (thumb)
 
 void FUN_0c31b94c(undefined4 param_1,undefined1 param_2,undefined4 *param_3)
 
@@ -13,7 +13,7 @@ void FUN_0c31b94c(undefined4 param_1,undefined1 param_2,undefined4 *param_3)
   uStack_90 = 2;
   uStack_8c = param_1;
   uStack_84 = param_2;
-  iVar1 = FUN_unresolved(auStack_94);
+  iVar1 = FUN_0c31b82c(auStack_94);
   if ((-1 < iVar1) && (param_3 != (undefined4 *)0x0)) {
     *param_3 = uStack_88;
   }

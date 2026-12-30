@@ -1,4 +1,4 @@
-// FUN_0c043e3a @ 0xc043e3a  (FUN_0c3a2658)
+// FUN_0c043e3a @ 0xc043e3a  (thumb)
 
 void FUN_0c043e3a(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -50,9 +50,9 @@ void FUN_0c043e3a(undefined4 param_1,undefined4 param_2,int param_3)
       goto LAB_0c043e72;
     }
   }
-  func_0x0c043d88();
+  FUN_0c043d88();
 LAB_0c043e72:
-  (*(code *)&UNK_0c224b4d)();
+  FUN_0c224b4c();
   return;
 }
 

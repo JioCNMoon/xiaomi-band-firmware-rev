@@ -1,4 +1,4 @@
-//  @ 0xc31c4f2  (thumb)
+// FUN_0c31c4f2 @ 0xc31c4f2  (thumb)
 
 void FUN_0c31c4f2(undefined4 *param_1,int param_2,uint param_3)
 
@@ -19,7 +19,7 @@ void FUN_0c31c4f2(undefined4 *param_1,int param_2,uint param_3)
   undefined1 auStack_28 [4];
   
   if (param_3 < 9) {
-    func_0x0c31916e(param_1,*(undefined1 *)(param_2 + 1),0);
+    FUN_0c31916e(param_1,*(undefined1 *)(param_2 + 1),0);
   }
   else {
     iVar5 = param_3 - 8;
@@ -27,8 +27,8 @@ void FUN_0c31c4f2(undefined4 *param_1,int param_2,uint param_3)
       iVar5 = param_3 - 9;
     }
     uVar7 = (uint)(iVar5 * 0x800000) >> 0x18;
-    iVar5 = func_0x0c46a3ee(*param_1);
-    iVar5 = func_0x0c318c10(param_1,*(undefined2 *)(iVar5 + 4));
+    iVar5 = pan_display(*param_1);
+    iVar5 = FUN_0c318c10(param_1,*(undefined2 *)(iVar5 + 4));
     piVar10 = aiStack_40 + 1;
     *(undefined2 *)(iVar5 + 0x76) = *(undefined2 *)(param_2 + 0xc);
     uVar6 = 1;
@@ -38,7 +38,7 @@ void FUN_0c31c4f2(undefined4 *param_1,int param_2,uint param_3)
     piVar11 = piVar10;
     while( true ) {
       uVar12 = uVar6 & 0xff;
-      iVar3 = func_0x0c31984c(*piVar11,uVar2);
+      iVar3 = FUN_0c31984c(*piVar11,uVar2);
       piVar11 = piVar11 + 1;
       *piVar11 = iVar3;
       if ((iVar3 == 0) || (uVar7 <= uVar12)) break;
@@ -66,14 +66,14 @@ void FUN_0c31c4f2(undefined4 *param_1,int param_2,uint param_3)
       else {
         uVar7 = (uint)*(ushort *)(iVar5 + 0x68);
         if (uVar7 != 0) {
-          func_0x0c426b44(iVar5);
+          loader_get_preview_image(iVar5);
           return;
         }
       }
       do {
-        func_0x0c3191c6(aiStack_40[uVar7 + 1]);
+        FUN_0c3191c6(aiStack_40[uVar7 + 1]);
         uVar7 = uVar7 + 1 & 0xff;
-        iVar5 = func_0x0c31984c(aiStack_40[uVar7],uVar2);
+        iVar5 = FUN_0c31984c(aiStack_40[uVar7],uVar2);
         aiStack_40[uVar7 + 1] = iVar5;
       } while (iVar5 != 0);
     }
@@ -82,7 +82,7 @@ void FUN_0c31c4f2(undefined4 *param_1,int param_2,uint param_3)
       do {
         uVar7 = (uint)bVar8;
         puVar4 = auStack_28 + uVar7 * 4;
-        iVar5 = func_0x0c31984c(aiStack_40[uVar7 + 1],uVar2);
+        iVar5 = FUN_0c31984c(aiStack_40[uVar7 + 1],uVar2);
         aiStack_40[uVar7 + 2] = iVar5;
         FUN_0c31bea4(*(undefined4 *)(puVar4 + -0x14),sVar1 + 0x23U | 0x400);
         bVar8 = bVar8 + 1;

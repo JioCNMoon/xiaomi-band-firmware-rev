@@ -1,4 +1,4 @@
-//  @ 0xc06e920  (thumb)
+// FUN_0c06e920 @ 0xc06e920  (thumb)
 
 int * FUN_0c06e920(int *param_1)
 
@@ -27,7 +27,7 @@ int * FUN_0c06e920(int *param_1)
       param_1[1] = 0;
     }
     piVar2 = (int *)piVar2[1];
-    func_0x0c481b20();
+    FUN_0c481b20();
   }
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {

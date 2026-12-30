@@ -1,4 +1,4 @@
-// vg_async_refr_init @ 0xc21e0ea  (FUN_0c3a2658)
+// vg_async_refr_init @ 0xc21e0ea  (thumb)
 
 void vg_async_refr_init(void)
 

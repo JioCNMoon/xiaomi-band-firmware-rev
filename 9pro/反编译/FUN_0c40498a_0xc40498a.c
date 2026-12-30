@@ -1,4 +1,4 @@
-//  @ 0xc40498a  (thumb)
+// FUN_0c40498a @ 0xc40498a  (thumb)
 
 undefined4 FUN_0c40498a(undefined4 param_1,undefined4 param_2,byte param_3,uint param_4)
 
@@ -50,7 +50,7 @@ undefined4 FUN_0c40498a(undefined4 param_1,undefined4 param_2,byte param_3,uint 
         if (unaff_r5 == 1) {
           bVar1 = *(byte *)(unaff_r4 + 0xddd);
           if ((uint)bVar1 != (int)*(char *)(unaff_r4 + 0xdec)) {
-            func_0x0c18b3e0(2,0x2c75e2b1,0x2c75e325,0x49);
+            city_list_create(2,0x2c75e2b1,0x2c75e325,0x49);
             *(byte *)(unaff_r4 + 0xdec) = bVar1;
           }
           return 1;

@@ -21,7 +21,7 @@ void rsa_sign(void)
   uRam200ccb14 = 0;
   uRam200cc8fc = 0;
   if (iRam200cc834 != 0) {
-    func_0x0c3b5ca0();
+    dateMonthLow();
     iRam200cc834 = 0;
   }
   iVar3 = iRam200cca00;
@@ -51,8 +51,8 @@ void rsa_sign(void)
     uStack_1c = 0x2c6797c4;
   }
   uStack_18 = 0x2c6797c4;
-  iVar4 = func_0x0c3e1a9c();
-  func_0x0c3e2870(3,0x44,uVar1,uVar2,iVar4 - iVar3,&uStack_28,6);
+  iVar4 = FUN_0c3e1a9c();
+  FUN_0c3e2870(3,0x44,uVar1,uVar2,iVar4 - iVar3,&uStack_28,6);
   return;
 }
 

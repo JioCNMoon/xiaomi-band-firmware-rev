@@ -49,11 +49,11 @@ undefined4 nfc_data_subscribe_init(void)
     cStack_36 = cVar1;
     cStack_2e = cVar1;
     puStack_20 = &uStack_88;
-    iVar4 = func_0x0c0f110c(auStack_48);
+    iVar4 = FUN_0c0f110c(auStack_48);
     if (iVar4 == 0) {
       uRam200a0918 = auStack_48[0];
-      func_0x0c06b0e8(6,0x2c6424ed,0x2c7439c5,0x2c6463d9,auStack_48[0],
-                      (uint)(iStack_34 * 0x271) / 1000);
+      FUN_0c06b0e8(6,0x2c6424ed,0x2c7439c5,0x2c6463d9,auStack_48[0],(uint)(iStack_34 * 0x271) / 1000
+                  );
       return 0;
     }
     uVar5 = 0x2c6424cf;
@@ -61,7 +61,7 @@ undefined4 nfc_data_subscribe_init(void)
   else {
     uVar5 = 0x2c6424a8;
   }
-  func_0x0c06b0e8(3,uVar5,0x2c7439c5,0x2c6463d9);
+  FUN_0c06b0e8(3,uVar5,0x2c7439c5,0x2c6463d9);
   return 0xffffffff;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc466010  (thumb)
+// FUN_0c466010 @ 0xc466010  (thumb)
 
 void FUN_0c466010(undefined4 param_1,undefined4 param_2)
 
@@ -10,8 +10,8 @@ void FUN_0c466010(undefined4 param_1,undefined4 param_2)
   
   *(undefined4 *)(unaff_r4 + 0x10) = param_1;
   *(undefined4 *)(unaff_r4 + 0x14) = param_2;
-  sVar1 = func_0x0c486a24();
-  sVar2 = func_0x0c486a24();
+  sVar1 = FUN_0c486a24();
+  sVar2 = FUN_0c486a24();
   *(undefined4 *)(unaff_r4 + 0x18) = 0;
   *(undefined4 *)(unaff_r4 + 0x1c) = 0;
   *(short *)(unaff_r4 + 2) = sVar1 - sVar2;

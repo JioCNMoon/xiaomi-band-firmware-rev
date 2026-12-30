@@ -1,4 +1,4 @@
-//  @ 0xc4c6020  (thumb)
+// FUN_0c4c6020 @ 0xc4c6020  (thumb)
 
 undefined4 FUN_0c4c6020(uint *param_1,uint *param_2,short *param_3,int param_4)
 
@@ -19,10 +19,10 @@ undefined4 FUN_0c4c6020(uint *param_1,uint *param_2,short *param_3,int param_4)
       fVar3 = 0.4;
     }
     else {
-      uVar4 = func_0x0c486028((float)(longlong)(int)((ushort)param_3[2] - 0x6e) / 145.0);
-      uVar4 = func_0x0c4860d8((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0x33333332,0x3fd33333);
-      func_0x0c485d6c((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0x9999999a,0x3fd99999);
-      fVar3 = (float)func_0x0c4866c8();
+      uVar4 = FUN_0c486028((float)(longlong)(int)((ushort)param_3[2] - 0x6e) / 145.0);
+      uVar4 = FUN_0c4860d8((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0x33333332,0x3fd33333);
+      FUN_0c485d6c((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0x9999999a,0x3fd99999);
+      fVar3 = (float)FUN_0c4866c8();
     }
     uVar2 = (uint)(0.0 < (float)uVar2 * fVar3) * (int)((float)uVar2 * fVar3);
   }
@@ -71,7 +71,7 @@ LAB_0c4c6142:
   cRam2006e3ec = '\0';
   bRam2006e3ed = 0;
 LAB_0c4c610a:
-  func_0x0c4c6574(0x2006e3f4,&uStack_24);
+  FUN_0c4c6574(0x2006e3f4,&uStack_24);
   *param_2 = uStack_24;
   uRam2006e3f0 = uStack_24;
   return uVar1;

@@ -1,4 +1,4 @@
-//  @ 0xc3ca8d8  (thumb)
+// FUN_0c3ca8d8 @ 0xc3ca8d8  (thumb)
 
 int FUN_0c3ca8d8(undefined4 *param_1)
 
@@ -28,7 +28,7 @@ int FUN_0c3ca8d8(undefined4 *param_1)
   iVar6 = param_1[1];
   if (iVar6 == 0) {
     if (param_1[4] == 0) {
-      func_0x0c06b0e8(3,0x2c74ef38,0x2c64c861,0x2c750b48);
+      FUN_0c06b0e8(3,0x2c74ef38,0x2c64c861,0x2c750b48);
       return iVar1;
     }
     uStack_44 = *param_1;
@@ -61,7 +61,7 @@ int FUN_0c3ca8d8(undefined4 *param_1)
     puVar4 = param_1 + 5;
     uVar3 = param_1[3];
   }
-  func_0x0c41e274(iVar6,uVar3,puVar4,puVar5);
+  lcd_recover_error_pin_init(iVar6,uVar3,puVar4,puVar5);
   FUN_0c3c6a58();
   FUN_0c3c6a58();
   return iVar1;

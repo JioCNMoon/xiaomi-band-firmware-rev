@@ -1,4 +1,4 @@
-//  @ 0xc125168  (thumb)
+// FUN_0c125168 @ 0xc125168  (thumb)
 
 void FUN_0c125168(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,byte param_5)
 
@@ -25,13 +25,13 @@ void FUN_0c125168(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   
   iVar9 = *(int *)(param_1 + 0x6c);
   if (iVar9 != 0) {
-    func_0x0c1309d0(&uStack_48);
+    FUN_0c1309d0(&uStack_48);
     uStack_38._0_4_ = uStack_48;
     uStack_38._4_4_ = uStack_44;
     iStack_30 = iStack_40;
     uStack_2c = uStack_3c;
     iVar5 = 1000;
-    lVar12 = func_0x0c486984(param_3,param_4,1000,0);
+    lVar12 = FUN_0c486984(param_3,param_4,1000,0);
     uStack_38 = lVar12 + CONCAT44(uStack_38._4_4_,uStack_48);
     iStack_30 = iVar5 * 1000 + iStack_30;
     if (999999 < iStack_30) {
@@ -63,7 +63,7 @@ void FUN_0c125168(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
         piVar4 = piVar6;
       }
     }
-    func_0x0c12d11a(param_1 + 0x968,piVar4,iVar5,iVar5);
+    draw_ring(param_1 + 0x968,piVar4,iVar5,iVar5);
     if ((*(int *)(param_1 + 0x930) != 0 || *(int *)(param_1 + 0x934) != 0) ||
        (*(int *)(param_1 + 0x938) != 0)) {
       uVar1 = uStack_38 - *(longlong *)(param_1 + 0x930);
@@ -82,18 +82,18 @@ void FUN_0c125168(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
               ((int)uVar7 >> 0x1f) + (uint)CARRY4(uVar7,uVar8)))) {
         return;
       }
-      iVar5 = func_0x0c12d3e8(*(undefined4 *)(iVar9 + 0x5c),param_1 + 0x940,iVar9 + 0x5c);
+      iVar5 = FUN_0c12d3e8(*(undefined4 *)(iVar9 + 0x5c),param_1 + 0x940,iVar9 + 0x5c);
       if (iVar5 != 0) {
-        func_0x0c12d600(param_1,0x2c653e1b,iVar5);
+        FUN_0c12d600(param_1,0x2c653e1b,iVar5);
       }
     }
     *(longlong *)(param_1 + 0x930) = uStack_38;
     *(int *)(param_1 + 0x938) = iStack_30;
     *(undefined4 *)(param_1 + 0x93c) = uStack_2c;
     *(int *)(param_1 + 0x960) = param_1;
-    uVar2 = func_0x0c12d35c(*(undefined4 *)(param_1 + 0x930),*(undefined4 *)(param_1 + 0x934),
-                            *(undefined4 *)(param_1 + 0x938),*(undefined4 *)(param_1 + 0x93c),
-                            *(undefined4 *)(iVar9 + 0x5c),param_1 + 0x940);
+    uVar2 = show_incoming(*(undefined4 *)(param_1 + 0x930),*(undefined4 *)(param_1 + 0x934),
+                          *(undefined4 *)(param_1 + 0x938),*(undefined4 *)(param_1 + 0x93c),
+                          *(undefined4 *)(iVar9 + 0x5c),param_1 + 0x940);
     *(undefined4 *)(iVar9 + 0x5c) = uVar2;
   }
   return;

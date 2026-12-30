@@ -1,4 +1,4 @@
-//  @ 0xc0add20  (thumb)
+// FUN_0c0add20 @ 0xc0add20  (thumb)
 
 int FUN_0c0add20(int param_1,uint param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5)
 

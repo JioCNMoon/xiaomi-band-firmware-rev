@@ -1,4 +1,4 @@
-//  @ 0xc3c9e6c  (thumb)
+// FUN_0c3c9e6c @ 0xc3c9e6c  (thumb)
 
 void FUN_0c3c9e6c(int *param_1)
 
@@ -8,7 +8,7 @@ void FUN_0c3c9e6c(int *param_1)
   int *piVar3;
   
   if (param_1 == (int *)0x0) {
-    func_0x0c06b0e8(4,0x2c74ec70,0x2c74ea2c,0x2c750970);
+    FUN_0c06b0e8(4,0x2c74ec70,0x2c74ea2c,0x2c750970);
   }
   else {
     if (4 < *(byte *)(param_1 + 9)) {

@@ -1,4 +1,4 @@
-//  @ 0xc0ad314  (thumb)
+// FUN_0c0ad314 @ 0xc0ad314  (thumb)
 
 int FUN_0c0ad314(int param_1)
 
@@ -22,7 +22,7 @@ int FUN_0c0ad314(int param_1)
   uint uVar17;
   uint uVar18;
   
-  iVar1 = func_0x0c48468a(param_1,0xe);
+  iVar1 = FUN_0c48468a(param_1,0xe);
   if (iVar1 == 0) {
     puVar7 = *(uint **)(param_1 + 8);
     uVar8 = puVar7[7];

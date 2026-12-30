@@ -1,4 +1,4 @@
-// extract_string @ 0xc951c40  (FUN_0c3a2658)
+// extract_string @ 0xc951c40  (thumb)
 
 undefined4 extract_string(int param_1,int *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -28,17 +28,17 @@ undefined4 extract_string(int param_1,int *param_2,undefined4 param_3,undefined4
   *(int *)(param_1 + 0x26c) = (int)piVar2 + iVar5;
   (**(code **)(*param_2 + 0xd0))(param_2,0);
   iVar5 = param_2[5];
-  uVar1 = func_0x0c8cdfd0(param_1);
+  uVar1 = FUN_0c8cdfd0(param_1);
   func_0x0ca00748(iVar5,uVar1);
   uVar1 = *(undefined4 *)(param_1 + 0x2d0);
   iVar5 = func_0x0ca00838(uVar1);
   if (iVar5 == 0) {
-    func_0x0c951260(param_1);
+    FUN_0c951260(param_1);
   }
   else {
     func_0x0ca00260(uVar1,iVar5 + -1);
     func_0x0ca008e8();
-    func_0x0c951260(param_1);
+    FUN_0c951260(param_1);
   }
   return 0;
 }

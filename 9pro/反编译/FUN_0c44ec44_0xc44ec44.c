@@ -1,4 +1,4 @@
-//  @ 0xc44ec44  (thumb)
+// FUN_0c44ec44 @ 0xc44ec44  (thumb)
 
 int FUN_0c44ec44(int param_1,undefined4 param_2,int param_3)
 
@@ -18,7 +18,7 @@ int FUN_0c44ec44(int param_1,undefined4 param_2,int param_3)
     if (*(int *)(unaff_r7 + 4) <= unaff_r5) goto LAB_0c44ec26;
     unaff_r10 = param_3 * unaff_r5;
     *(int *)(unaff_r7 + 4) = *(int *)(unaff_r7 + 4);
-    param_1 = func_0x0c3451cc(unaff_r11);
+    param_1 = FUN_0c3451cc(unaff_r11);
     unaff_r11 = unaff_r11 + 0x30;
     param_3 = 0x30;
     unaff_r4 = param_1;
@@ -33,7 +33,7 @@ LAB_0c44ec26:
     if (iVar2 == 0x200a1804) {
       return 0;
     }
-    unaff_r4 = func_0x0c3451cc(iVar2 + 8);
+    unaff_r4 = FUN_0c3451cc(iVar2 + 8);
     if (unaff_r4 != 0) break;
     iVar2 = *(int *)(iVar2 + 4);
   }

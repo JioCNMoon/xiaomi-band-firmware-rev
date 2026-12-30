@@ -1,4 +1,4 @@
-//  @ 0xc3368c0  (thumb)
+// FUN_0c3368c0 @ 0xc3368c0  (thumb)
 
 void FUN_0c3368c0(void)
 
@@ -24,7 +24,7 @@ void FUN_0c3368c0(void)
   if (unaff_r8 != 0) {
     FUN_0c331f98();
   }
-  func_0x0c070790();
+  FUN_0c070790();
   return;
 }
 

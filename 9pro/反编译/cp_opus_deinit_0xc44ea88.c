@@ -3,9 +3,9 @@
 void cp_opus_deinit(void)
 
 {
-  func_0x0c0ffd16();
-  func_0x0c0ffe22();
-  func_0x0c10979e();
+  FUN_0c0ffd16();
+  FUN_0c0ffe22();
+  FUN_0c10979e();
   return;
 }
 

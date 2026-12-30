@@ -27,7 +27,7 @@ void media_player_event_cb(undefined4 param_1,ushort param_2,undefined2 param_3)
     *(int *)(unaff_r7 + 0x1c) = unaff_r4;
     (*pcVar2)(0x62,unaff_r7 + 0x18);
     if ((-1 < (int)((uint)*(byte *)(unaff_r5 + 0x9f) << 0x1f)) &&
-       (unaff_r8 = func_0x0c44e0d0(), unaff_r8 == 0)) {
+       (unaff_r8 = FUN_0c44e0d0(), unaff_r8 == 0)) {
       return;
     }
   }

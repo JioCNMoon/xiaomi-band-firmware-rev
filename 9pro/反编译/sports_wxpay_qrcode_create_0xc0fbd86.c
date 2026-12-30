@@ -9,7 +9,7 @@ void sports_wxpay_qrcode_create
   
   *(undefined1 *)(unaff_r7 + 8) = param_4;
   *(undefined4 *)(unaff_r7 + 0x10) = unaff_r5;
-  func_0x0c104a52(param_1,param_2,unaff_r7 + 8);
+  ignore_btn_event_cb(param_1,param_2,unaff_r7 + 8);
   return;
 }
 

@@ -22,7 +22,7 @@ undefined4 bthci_register(int param_1,uint param_2,undefined4 param_3)
     iVar12 = param_1;
     uStack_2c = param_2;
     uStack_28 = param_3;
-    iVar1 = func_0x0c002bac();
+    iVar1 = FUN_0c002bac();
     if (iVar1 == 0) {
       return 0xffffffff;
     }
@@ -36,8 +36,8 @@ undefined4 bthci_register(int param_1,uint param_2,undefined4 param_3)
     uVar7 = 0;
     uVar8 = 0;
     do {
-      func_0x0c0029fc(param_1);
-      func_0x0c004310(param_1,uVar8);
+      FUN_0c0029fc(param_1);
+      FUN_0c004310(param_1,uVar8);
       if (param_2 == 0) {
         pbVar9 = *(byte **)((uint)*(byte *)(param_1 + 0x200819c8) * 4 + 0x2007fe64);
         FUN_0c003e1c(param_1,0x9f,&uStack_2c,3);
@@ -56,14 +56,14 @@ LAB_0c004454:
           bVar11 = iRam28080000 == -0x41a813e4;
           goto LAB_0c0043d6;
         }
-        func_0x0c00b0ac(0x12,0x2007fdc0,0x2007fe3d,param_1,iVar12);
+        BreamLtoData_Init(0x12,0x2007fdc0,0x2007fe3d,param_1,iVar12);
         uVar3 = 0x734;
         uVar2 = 0x2007fdfc;
         while( true ) {
           func_0x0c00b744(uVar2,uVar3,0x2007fdd5);
 LAB_0c00441e:
           if (param_1 == 0) break;
-          func_0x0c00b0ac(0x12,0x2007fdc0,0x2007fe1c,param_1);
+          BreamLtoData_Init(0x12,0x2007fdc0,0x2007fe1c,param_1);
           uVar3 = 0x77d;
           uVar2 = 0x2007fddb;
         }
@@ -105,7 +105,7 @@ LAB_0c004458:
           }
         }
       }
-      func_0x0c004310(param_1,uVar6 + (uVar7 >> 1));
+      FUN_0c004310(param_1,uVar6 + (uVar7 >> 1));
       return 0;
     }
   }

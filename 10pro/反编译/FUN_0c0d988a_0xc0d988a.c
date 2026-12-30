@@ -1,4 +1,4 @@
-// FUN_0c0d988a @ 0xc0d988a  (FUN_0c3a2658)
+// FUN_0c0d988a @ 0xc0d988a  (thumb)
 
 void FUN_0c0d988a(int param_1,short *param_2,undefined4 param_3,int param_4)
 

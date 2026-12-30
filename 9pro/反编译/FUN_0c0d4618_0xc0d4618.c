@@ -1,4 +1,4 @@
-//  @ 0xc0d4618  (thumb)
+// FUN_0c0d4618 @ 0xc0d4618  (thumb)
 
 undefined4 FUN_0c0d4618(void)
 
@@ -8,15 +8,15 @@ undefined4 FUN_0c0d4618(void)
   undefined4 uVar3;
   uint auStack_14 [2];
   
-  iVar1 = func_0x0c084b9c(0x2c5ebb84,0);
+  iVar1 = FUN_0c084b9c(0x2c5ebb84,0);
   if (iVar1 < 0) {
     FUN_0c0d2228(0x2c63be6a);
     return 0;
   }
-  func_0x0c06e82c(100000);
-  iVar2 = func_0x0c2fe1b4(iVar1,0xa1b,auStack_14);
+  FUN_0c06e82c(100000);
+  iVar2 = FUN_0c2fe1b4(iVar1,0xa1b,auStack_14);
   if (iVar2 != 0) {
-    func_0x0c06b0e8(3,0x2c63be7d,iVar2);
+    FUN_0c06b0e8(3,0x2c63be7d,iVar2);
   }
   if ((auStack_14[0] & 0xffff) == 0xaa12) {
     uVar3 = 0x2c63be97;
@@ -30,8 +30,8 @@ undefined4 FUN_0c0d4618(void)
   }
   FUN_0c0d2228(uVar3,auStack_14[0] & 0xff);
 LAB_0c0d466a:
-  func_0x0c083370(iVar1);
-  func_0x0c06e82c(10000);
+  FUN_0c083370(iVar1);
+  FUN_0c06e82c(10000);
   return 1;
 }
 

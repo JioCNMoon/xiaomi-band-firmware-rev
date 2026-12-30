@@ -1,4 +1,4 @@
-// handle_sport_request @ 0xc74ec2c  (FUN_0c3a2658)
+// handle_sport_request @ 0xc74ec2c  (thumb)
 
 void handle_sport_request(void)
 
@@ -22,19 +22,19 @@ void handle_sport_request(void)
   uStack_14 = uVar3 & 0xf000000;
   if (uStack_14 == 0x1000000) {
     uStack_18 = 0;
-    func_0x0c764c78(&uStack_18,puVar4[4]);
+    FUN_0c764c78(&uStack_18,puVar4[4]);
     uVar3 = *puVar4;
   }
   else if (uStack_14 == 0x2000000) {
     if (*(int *)(puVar4[4] + 0xc) != 0) {
       *(undefined2 *)(*(int *)(puVar4[4] + 0xc) + 2) = 0;
     }
-    puVar2 = (undefined4 *)func_0x0c780c54(8);
+    puVar2 = (undefined4 *)ctrl_data_init(8);
     *puVar2 = &UNK_0c80e7d5;
     uVar1 = *(undefined2 *)(puVar4[4] + 8);
     *(undefined2 *)((int)puVar2 + 6) = 0x100;
     *(undefined2 *)(puVar2 + 1) = uVar1;
-    func_0x0c763ff4();
+    FUN_0c763ff4();
     *puVar4 = *puVar4 & 0xf0ffffff | 0x3000000;
     return;
   }

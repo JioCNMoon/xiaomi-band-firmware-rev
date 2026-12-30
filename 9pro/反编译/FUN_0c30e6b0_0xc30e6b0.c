@@ -1,4 +1,4 @@
-//  @ 0xc30e6b0  (thumb)
+// FUN_0c30e6b0 @ 0xc30e6b0  (thumb)
 
 undefined4 FUN_0c30e6b0(ushort *param_1,ushort *param_2)
 
@@ -32,7 +32,7 @@ undefined4 FUN_0c30e6b0(ushort *param_1,ushort *param_2)
   }
   puVar1 = (undefined1 *)((int)param_1 + uVar3 + 4);
 LAB_0c30e6d4:
-  uVar2 = func_0x0c31a1d4(puVar1,uVar5);
+  uVar2 = FUN_0c31a1d4(puVar1,uVar5);
   return uVar2;
 }
 

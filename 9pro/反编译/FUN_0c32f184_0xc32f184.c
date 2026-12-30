@@ -1,4 +1,4 @@
-//  @ 0xc32f184  (thumb)
+// FUN_0c32f184 @ 0xc32f184  (thumb)
 
 void FUN_0c32f184(int param_1)
 
@@ -14,7 +14,7 @@ void FUN_0c32f184(int param_1)
   if (param_1 != 0) {
     if (unaff_r6 == 0x71) {
       iVar5 = FUN_0c3272b0();
-      iVar5 = func_0x0c335350(iVar5 + 0x20,0x100,0);
+      iVar5 = FUN_0c335350(iVar5 + 0x20,0x100,0);
       if (iVar5 == 0x100) goto LAB_0c32f1b8;
     }
     else if (unaff_r6 == 0x74) {

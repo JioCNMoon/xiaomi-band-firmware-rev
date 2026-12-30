@@ -1,4 +1,4 @@
-//  @ 0xc08ab24  (thumb)
+// FUN_0c08ab24 @ 0xc08ab24  (thumb)
 
 int FUN_0c08ab24(int param_1,undefined4 param_2,int param_3,int *param_4,undefined4 param_5)
 
@@ -19,7 +19,7 @@ int FUN_0c08ab24(int param_1,undefined4 param_2,int param_3,int *param_4,undefin
       FUN_0c08a8ca(iVar1,*(int *)(param_1 + 8) + 4);
       iVar2 = (**(code **)(param_1 + 0x10))(param_1,param_3,iVar1,param_5);
       if (iVar2 != 0) {
-        func_0x0c47784c(param_2,iVar1);
+        FUN_0c47784c(param_2,iVar1);
         iVar1 = 0;
       }
       *param_4 = iVar1;

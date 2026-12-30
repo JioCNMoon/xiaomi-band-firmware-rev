@@ -1,4 +1,4 @@
-//  @ 0xc31654c  (thumb)
+// FUN_0c31654c @ 0xc31654c  (thumb)
 
 void FUN_0c31654c(undefined4 param_1,char *param_2)
 
@@ -25,7 +25,7 @@ void FUN_0c31654c(undefined4 param_1,char *param_2)
       cVar4 = '\x03';
       uStack_2d = 0xc3;
     }
-    func_0x0c426d34(pcVar3 + 9,pcVar3 + (byte)pcVar3[8] + 9,&uStack_2d,auStack_2c);
+    FUN_0c426d34(pcVar3 + 9,pcVar3 + (byte)pcVar3[8] + 9,&uStack_2d,auStack_2c);
     iVar2 = FUN_0c315f9c(pcVar3 + 2,pcVar3[1],uStack_2d);
     FUN_0c30fe54(cVar4,iVar2,0,pcVar3[(byte)pcVar3[8] + 9],pcVar3 + 9,(uint)(byte)pcVar3[8]);
     *(ushort *)(iVar2 + 0x50) = *(ushort *)(iVar2 + 0x50) | 0x20;

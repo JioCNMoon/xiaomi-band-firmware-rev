@@ -1,4 +1,4 @@
-//  @ 0xc1ff2c8  (thumb)
+// FUN_0c1ff2c8 @ 0xc1ff2c8  (thumb)
 
 void FUN_0c1ff2c8(int param_1)
 
@@ -11,9 +11,9 @@ void FUN_0c1ff2c8(int param_1)
     func_0x0c4349c0(auStack_34,0,0x2c);
     uStack_30 = CONCAT22(0x25,(undefined2)uStack_30);
     uStack_28 = 0x200a0204;
-    func_0x0c3ca7b4(auStack_34);
+    FUN_0c3ca7b4(auStack_34);
     uStack_30 = 0x250001;
-    func_0x0c3cd6a8(auStack_34);
+    FUN_0c3cd6a8(auStack_34);
   }
   return;
 }

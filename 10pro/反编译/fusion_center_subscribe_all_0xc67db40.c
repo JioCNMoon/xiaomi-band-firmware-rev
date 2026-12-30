@@ -1,4 +1,4 @@
-// fusion_center_subscribe_all @ 0xc67db40  (FUN_0c3a2658)
+// fusion_center_subscribe_all @ 0xc67db40  (thumb)
 
 ulonglong fusion_center_subscribe_all(uint param_1,uint param_2,uint param_3,uint param_4)
 

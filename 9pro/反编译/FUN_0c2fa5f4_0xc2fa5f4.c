@@ -1,4 +1,4 @@
-//  @ 0xc2fa5f4  (thumb)
+// FUN_0c2fa5f4 @ 0xc2fa5f4  (thumb)
 
 uint FUN_0c2fa5f4(undefined4 param_1,int *param_2,uint param_3,int param_4)
 
@@ -14,7 +14,7 @@ uint FUN_0c2fa5f4(undefined4 param_1,int *param_2,uint param_3,int param_4)
     iVar4 = param_4;
     if ((iVar1 == 0) || (iVar4 = param_2[1], uVar2 = param_3, iVar4 == 0)) {
       uVar2 = 0;
-      iVar1 = func_0x0c064b8a(0x2c6ede1e,0x49,0,iVar4,param_4);
+      iVar1 = FUN_0c064b8a(0x2c6ede1e,0x49,0,iVar4,param_4);
     }
     bVar5 = (uVar2 & 0x22) != 0;
     if ((int)(uVar2 << 0x17) < 0) {

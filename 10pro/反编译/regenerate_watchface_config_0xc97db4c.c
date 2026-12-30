@@ -1,4 +1,4 @@
-// regenerate_watchface_config @ 0xc97db4c  (FUN_0c3a2658)
+// regenerate_watchface_config @ 0xc97db4c  (thumb)
 
 void regenerate_watchface_config(void)
 

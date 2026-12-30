@@ -1,4 +1,4 @@
-//  @ 0xc292204  (thumb)
+// FUN_0c292204 @ 0xc292204  (thumb)
 
 void FUN_0c292204(undefined2 param_1)
 
@@ -14,7 +14,7 @@ void FUN_0c292204(undefined2 param_1)
   puStack_28 = &UNK_0c436481;
   puStack_1c = &UNK_0c4364bd;
   uStack_38 = param_1;
-  func_0x0c3cd6a8(auStack_3c);
+  FUN_0c3cd6a8(auStack_3c);
   return;
 }
 

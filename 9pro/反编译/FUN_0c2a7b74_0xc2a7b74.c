@@ -1,9 +1,9 @@
-//  @ 0xc2a7b74  (thumb)
+// FUN_0c2a7b74 @ 0xc2a7b74  (thumb)
 
 void FUN_0c2a7b74(undefined1 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  func_0x0c06b0e8(6,0x2c6d0826,0x2c6e44b8,0x2c6d1ce1,param_4);
+  FUN_0c06b0e8(6,0x2c6d0826,0x2c6e44b8,0x2c6d1ce1,param_4);
   *param_1 = 1;
   param_1[1] = 1;
   param_1[2] = 1;

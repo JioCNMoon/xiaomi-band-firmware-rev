@@ -1,4 +1,4 @@
-//  @ 0xc466af2  (thumb)
+// FUN_0c466af2 @ 0xc466af2  (thumb)
 
 void FUN_0c466af2(int param_1)
 
@@ -90,7 +90,7 @@ LAB_0c466c88:
         if (iVar4 != 0) {
           iVar19 = unaff_r6 * 0x13c + unaff_r4;
           uVar6 = *(undefined4 *)(iVar19 + 0x48c);
-          iVar4 = func_0x0c401f18(in_stack_00000010,uVar6);
+          iVar4 = FUN_0c401f18(in_stack_00000010,uVar6);
           if (iVar4 != 0) {
             FUN_0c465e98(uVar6,fVar23,fVar25,*(undefined4 *)(iVar19 + 0x510));
             *(undefined1 *)(iVar19 + 0x42a) = 0;
@@ -108,7 +108,7 @@ LAB_0c466c88:
           if ((int)((uint)(*(float *)(iVar4 + 0x464) < fVar24) << 0x1f) < 0) {
             *(float *)(iVar4 + 0x464) = fVar24;
           }
-          gpu_memory_setup();
+          FUN_0c465f5c();
         }
         else if (unaff_r5 == 2) {
           FUN_0c4664da();
@@ -238,7 +238,7 @@ LAB_0c4672ac:
             iVar4 = FUN_0c4401c2(*(undefined4 *)(iVar19 + 0x460),uVar20);
             if (iVar4 != 0) {
               fVar22 = *(float *)(iVar19 + 0x48c);
-              iVar4 = func_0x0c401f18(fVar22,fVar24,1);
+              iVar4 = FUN_0c401f18(fVar22,fVar24,1);
               if (iVar4 != 0) {
                 *(undefined1 *)(iVar19 + 0x428) = 2;
                 fVar30 = *(float *)(iVar19 + 0x510);
@@ -269,7 +269,7 @@ LAB_0c4672ac:
     }
     else if (*(char *)(iVar4 + 0x42a) == '\0') {
       iVar4 = FUN_0c4401c2(in_stack_00000014,uVar20);
-      if (((iVar4 == 0) || (iVar4 = func_0x0c401f18(in_stack_00000010,fVar24), iVar4 == 0)) ||
+      if (((iVar4 == 0) || (iVar4 = FUN_0c401f18(in_stack_00000010,fVar24), iVar4 == 0)) ||
          ((fVar22 = fVar24 * 0.5,
           fVar23 != fVar22 && fVar23 < fVar22 == (NAN(fVar23) || NAN(fVar22)) &&
           (fVar23 != 200.0 && fVar23 < 200.0 == NAN(fVar23))))) {
@@ -295,7 +295,7 @@ LAB_0c4672ac:
       fVar27 = fVar24 * 0.5;
       if (iVar19 != 0) {
         fVar31 = (fVar22 + fVar24) * 0.5;
-        iVar4 = func_0x0c401f18(in_stack_00000010,fVar31);
+        iVar4 = FUN_0c401f18(in_stack_00000010,fVar31);
         if ((iVar4 != 0) &&
            ((fVar23 == fVar27 || fVar23 < fVar27 != (NAN(fVar23) || NAN(fVar27)) ||
             (fVar23 == 200.0 || fVar23 < 200.0 != NAN(fVar23))))) {
@@ -308,11 +308,11 @@ LAB_0c4672ac:
         }
       }
       iVar4 = FUN_0c4401c2(in_stack_00000014,uVar20);
-      if (((iVar4 == 0) || (iVar4 = func_0x0c401f18(in_stack_00000010,fVar24), iVar4 == 0)) ||
+      if (((iVar4 == 0) || (iVar4 = FUN_0c401f18(in_stack_00000010,fVar24), iVar4 == 0)) ||
          ((fVar23 != fVar27 && fVar23 < fVar27 == (NAN(fVar23) || NAN(fVar27)) &&
           (fVar23 != 200.0 && fVar23 < 200.0 == NAN(fVar23))))) {
         iVar4 = FUN_0c4401c2(iVar5,uVar20);
-        if ((iVar4 == 0) || (iVar4 = func_0x0c401f18(fVar22,fVar24), iVar4 == 0)) {
+        if ((iVar4 == 0) || (iVar4 = FUN_0c401f18(fVar22,fVar24), iVar4 == 0)) {
           if ((fVar23 != fVar27 && fVar23 < fVar27 == (NAN(fVar23) || NAN(fVar27))) &&
              (fVar23 != 200.0 && fVar23 < 200.0 == NAN(fVar23))) goto LAB_0c46717a;
           iVar4 = unaff_r6 * 0x13c + unaff_r4;
@@ -425,8 +425,8 @@ LAB_0c46738e:
     pbVar16 = pbVar16 + 1;
     uVar18 = uVar18 + *pbVar16;
   }
-  gpu_memory_setup();
-  gpu_memory_setup();
+  FUN_0c465f5c();
+  FUN_0c465f5c();
   iVar4 = FUN_0c4401c2(in_stack_00000018,in_stack_0000001c);
   if (iVar4 == 0) {
     iVar4 = FUN_0c4401c2(in_stack_00000018 >> 1,in_stack_0000001c);
@@ -438,12 +438,11 @@ LAB_0c46738e:
          ((0x14 < in_stack_00000018 || (-1 < (int)((uint)(in_stack_00000020 < 500.0) << 0x1f))))) {
         if (((int)((uint)((float)in_stack_00000018 * in_stack_00000020 < 20400.0) << 0x1f) < 0) &&
            ((int)((uint)(in_stack_00000020 + in_stack_00000024 < 1500.0) << 0x1f) < 0)) {
-          uVar32 = func_0x0c486028(fVar24 + fVar26 + fVar22);
-          uVar32 = func_0x0c4860d8((int)uVar32,(int)((ulonglong)uVar32 >> 0x20),0x9999999a,
-                                   0x3fd99999);
-          uVar33 = func_0x0c486028(*(undefined4 *)(unaff_r4 + uVar20 * 4 + 0x24));
-          iVar4 = func_0x0c4865e4((int)uVar32,(int)((ulonglong)uVar32 >> 0x20),(int)uVar33,
-                                  (int)((ulonglong)uVar33 >> 0x20));
+          uVar32 = FUN_0c486028(fVar24 + fVar26 + fVar22);
+          uVar32 = FUN_0c4860d8((int)uVar32,(int)((ulonglong)uVar32 >> 0x20),0x9999999a,0x3fd99999);
+          uVar33 = FUN_0c486028(*(undefined4 *)(unaff_r4 + uVar20 * 4 + 0x24));
+          iVar4 = FUN_0c4865e4((int)uVar32,(int)((ulonglong)uVar32 >> 0x20),(int)uVar33,
+                               (int)((ulonglong)uVar33 >> 0x20));
           if (iVar4 != 0) {
             if ((uVar20 == 2) &&
                (in_stack_00000020 != 500.0 && in_stack_00000020 < 500.0 == NAN(in_stack_00000020)))
@@ -466,12 +465,11 @@ LAB_0c46763a:
       goto LAB_0c46763a;
       if (((int)((uint)((float)in_stack_0000001c * in_stack_00000024 < 20400.0) << 0x1f) < 0) &&
          ((int)((uint)(in_stack_00000024 + in_stack_00000020 < 1500.0) << 0x1f) < 0)) {
-        uVar32 = func_0x0c486028(fVar24 + fVar26 + fVar22);
-        uVar32 = func_0x0c4860d8((int)uVar32,(int)((ulonglong)uVar32 >> 0x20),0x9999999a,0x3fd99999)
-        ;
-        uVar33 = func_0x0c486028(*(undefined4 *)(unaff_r4 + uVar17 * 4 + 0x24));
-        iVar4 = func_0x0c4865e4((int)uVar32,(int)((ulonglong)uVar32 >> 0x20),(int)uVar33,
-                                (int)((ulonglong)uVar33 >> 0x20));
+        uVar32 = FUN_0c486028(fVar24 + fVar26 + fVar22);
+        uVar32 = FUN_0c4860d8((int)uVar32,(int)((ulonglong)uVar32 >> 0x20),0x9999999a,0x3fd99999);
+        uVar33 = FUN_0c486028(*(undefined4 *)(unaff_r4 + uVar17 * 4 + 0x24));
+        iVar4 = FUN_0c4865e4((int)uVar32,(int)((ulonglong)uVar32 >> 0x20),(int)uVar33,
+                             (int)((ulonglong)uVar33 >> 0x20));
         if (iVar4 != 0) {
           if ((uVar17 == 2) &&
              (in_stack_00000024 != 500.0 && in_stack_00000024 < 500.0 == NAN(in_stack_00000024))) {

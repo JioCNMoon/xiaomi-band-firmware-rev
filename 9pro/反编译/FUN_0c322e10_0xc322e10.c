@@ -1,4 +1,4 @@
-//  @ 0xc322e10  (thumb)
+// FUN_0c322e10 @ 0xc322e10  (thumb)
 
 void FUN_0c322e10(int param_1,undefined4 param_2,undefined4 param_3)
 
@@ -23,16 +23,16 @@ LAB_0c322e1c:
         unaff_r5 = *(int *)(unaff_r5 + -4);
         if (unaff_r5 == 0) {
           if (*unaff_r8 == 0) {
-            func_0x0c070790();
+            FUN_0c070790();
             if ((-1 < *unaff_r10 << 0x1e) || (iVar2 = FUN_0c3228a8(), iVar2 != 0)) {
               FUN_0c320e48();
             }
           }
           else {
             *(int **)(unaff_r4 + 0xc) = unaff_r8;
-            func_0x0c310398();
+            FUN_0c310398();
           }
-          func_0x0c070790();
+          FUN_0c070790();
           return;
         }
       } while ((*(char *)(unaff_r5 + 0xb) == '\x01') ||
@@ -59,8 +59,8 @@ LAB_0c322e1c:
 LAB_0c322de4:
     } while (pbVar5[1] == 9);
 LAB_0c322dea:
-    iVar2 = func_0x0c310f98();
-    param_1 = func_0x0c071170(10);
+    iVar2 = FUN_0c310f98();
+    param_1 = FUN_0c071170(10);
     *(int *)(iVar2 + 4) = param_1;
     param_3 = 6;
     *(ushort *)(param_1 + 8) =

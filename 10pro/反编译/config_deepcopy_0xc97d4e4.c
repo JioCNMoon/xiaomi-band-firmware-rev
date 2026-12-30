@@ -1,4 +1,4 @@
-// config_deepcopy @ 0xc97d4e4  (FUN_0c3a2658)
+// config_deepcopy @ 0xc97d4e4  (thumb)
 
 int config_deepcopy(undefined4 param_1,int param_2,uint param_3)
 
@@ -15,7 +15,7 @@ int config_deepcopy(undefined4 param_1,int param_2,uint param_3)
   if (param_2 == 0) {
     iVar3 = *unaff_r4;
     if (iVar3 == 0) {
-      func_0x0c130d20(3,0x2cca91ec);
+      FUN_0c130d20(3,0x2cca91ec);
       iVar3 = -1;
     }
     else {
@@ -31,8 +31,8 @@ int config_deepcopy(undefined4 param_1,int param_2,uint param_3)
     piVar4 = (int *)0x2013dbbc;
     iVar3 = iRam2013dbbc;
     if (iRam2013dbbc != 0) goto LAB_0c97d52e;
-    iVar2 = func_0x0c97d368(*unaff_r7,(int)cVar1,(uint)unaff_r4 >> 0x12,(uint)(unaff_r7 + 3) >> 0x12
-                            ,param_3 & 0xff);
+    iVar2 = FUN_0c97d368(*unaff_r7,(int)cVar1,(uint)unaff_r4 >> 0x12,(uint)(unaff_r7 + 3) >> 0x12,
+                         param_3 & 0xff);
     iVar3 = iVar2;
   }
   *piVar4 = iVar2;

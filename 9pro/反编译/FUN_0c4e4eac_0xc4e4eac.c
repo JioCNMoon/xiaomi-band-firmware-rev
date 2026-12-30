@@ -1,4 +1,4 @@
-//  @ 0xc4e4eac  (thumb)
+// FUN_0c4e4eac @ 0xc4e4eac  (thumb)
 
 int FUN_0c4e4eac(void)
 
@@ -6,7 +6,7 @@ int FUN_0c4e4eac(void)
   int iVar1;
   
   FUN_0c4e4dc0(0x2c7be218,0x2c7be210,0x2c7be1fc,0x2c7be290,0x16);
-  iVar1 = func_0x0c4e4f0c();
+  iVar1 = FUN_0c4e4f0c();
   FUN_0c4e4e8c(1);
   if (iVar1 == 0) {
     iVar1 = 0;

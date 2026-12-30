@@ -1,4 +1,4 @@
-//  @ 0xc2f83f0  (thumb)
+// FUN_0c2f83f0 @ 0xc2f83f0  (thumb)
 
 undefined4 FUN_0c2f83f0(uint *param_1,int *param_2)
 
@@ -36,7 +36,7 @@ undefined4 FUN_0c2f83f0(uint *param_1,int *param_2)
   iRam200b0548 = iVar2;
   *(undefined4 *)(iVar3 + 0xc) = 0;
 LAB_0c2f8426:
-  func_0x0c46a920();
+  FUN_0c46a920();
   param_1[3] = 0;
   puVar1 = param_1;
   if (puRam200afb20 != (uint *)0x0) {

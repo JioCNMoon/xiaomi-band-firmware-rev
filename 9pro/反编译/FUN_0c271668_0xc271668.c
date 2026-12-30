@@ -1,4 +1,4 @@
-//  @ 0xc271668  (thumb)
+// FUN_0c271668 @ 0xc271668  (thumb)
 
 ushort * FUN_0c271668(ushort *param_1,uint param_2)
 

@@ -1,4 +1,4 @@
-//  @ 0xc05af34  (thumb)
+// FUN_0c05af34 @ 0xc05af34  (thumb)
 
 void FUN_0c05af34(int param_1)
 
@@ -8,7 +8,7 @@ void FUN_0c05af34(int param_1)
   
   iVar1 = param_1;
   if (param_1 == 0) {
-    iVar1 = func_0x0c064b8a(0x2c5dd567,0x56f,0);
+    iVar1 = FUN_0c064b8a(0x2c5dd567,0x56f,0);
   }
   piVar2 = *(int **)(*(int *)(iVar1 + 0x1a0) + 0x18);
   (**(code **)(*piVar2 + 4))(piVar2,*(undefined1 *)(*(int *)(iVar1 + 0x1a0) + 4),2,6);

@@ -11,9 +11,9 @@ undefined4 refresh_bind_page_for_language(int param_1,byte *param_2)
     uVar2 = 5;
   }
   else {
-    iVar1 = func_0x0c41d7c0(0x2c639d87,auStack_58,0);
+    iVar1 = FUN_0c41d7c0(0x2c639d87,auStack_58,0);
     if (iVar1 < 0) {
-      func_0x0c06b0e8(3,0x2c641a85,0x2c640109,0x2c646043,0x2c639d87);
+      FUN_0c06b0e8(3,0x2c641a85,0x2c640109,0x2c646043,0x2c639d87);
       uVar2 = 2;
     }
     else {
@@ -22,7 +22,7 @@ undefined4 refresh_bind_page_for_language(int param_1,byte *param_2)
         uVar2 = 9;
       }
       else {
-        func_0x0c0669b4(param_1,auStack_58);
+        FUN_0c0669b4(param_1,auStack_58);
         uVar2 = 0;
         *param_2 = (byte)iVar1;
       }

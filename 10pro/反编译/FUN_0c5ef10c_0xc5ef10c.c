@@ -1,11 +1,11 @@
-// FUN_0c5ef10c @ 0xc5ef10c  (FUN_0c3a2658)
+// FUN_0c5ef10c @ 0xc5ef10c  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
 void FUN_0c5ef10c(void)
 
 {
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
   halt_baddata();
 }
 

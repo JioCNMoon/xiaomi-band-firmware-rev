@@ -1,4 +1,4 @@
-//  @ 0xc0909f4  (thumb)
+// FUN_0c0909f4 @ 0xc0909f4  (thumb)
 
 undefined4 FUN_0c0909f4(int param_1,int param_2,uint *param_3)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c0909f4(int param_1,int param_2,uint *param_3)
     uVar3 = 0xffffffea;
   }
   else {
-    iVar1 = func_0x0c03e244();
+    iVar1 = lc_at_alarm_test();
     if (iVar1 == 0) {
       uVar3 = 0xfffffffe;
     }

@@ -1,4 +1,4 @@
-//  @ 0xc0700b4  (thumb)
+// FUN_0c0700b4 @ 0xc0700b4  (thumb)
 
 undefined4 FUN_0c0700b4(int param_1,int param_2)
 
@@ -27,7 +27,7 @@ undefined4 FUN_0c0700b4(int param_1,int param_2)
   }
   *puVar4 = bVar1 | uVar5;
   puVar4[1] = (uint)*(byte *)(iVar2 + 4) * 1000;
-  uVar3 = func_0x0c4b1864(0);
+  uVar3 = FUN_0c4b1864(0);
   *(undefined4 *)(param_2 + 8) = uVar3;
   return 0;
 }

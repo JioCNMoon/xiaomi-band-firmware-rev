@@ -1,4 +1,4 @@
-// src_list @ 0xc2398f6  (FUN_0c3a2658)
+// src_list @ 0xc2398f6  (thumb)
 
 void src_list(int *param_1)
 

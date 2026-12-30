@@ -1,4 +1,4 @@
-// FUN_0c10f160 @ 0xc10f160  (FUN_0c3a2658)
+// FUN_0c10f160 @ 0xc10f160  (thumb)
 
 undefined4 FUN_0c10f160(int param_1,int param_2,int param_3,undefined4 param_4)
 
@@ -59,15 +59,15 @@ LAB_0c10f186:
     if (bVar1) {
       setBasePriority(uVar5 & 0xff);
     }
-    func_0x0c12693c(iVar6 + 8,param_2,iVar4 + 0x14,uVar5 & 0xff,param_4);
+    lv_cache_entry_dec_ref(iVar6 + 8,param_2,iVar4 + 0x14,uVar5 & 0xff,param_4);
     uVar2 = 0;
     for (iVar4 = *(int *)(iVar6 + 0x28); iVar6 + 0x24 != iVar4; iVar4 = *(int *)(iVar4 + 4)) {
       if ((*(char *)(iVar4 + 0x10) != '\0') && (*(int *)(iVar4 + 0x1c) != 0)) {
         uVar2 = 1;
       }
     }
-    func_0x0c12697c(iVar6 + 8);
-    func_0x0c145eb4();
+    FUN_0c12697c(iVar6 + 8);
+    FUN_0c145eb4();
     bVar7 = 0;
     bVar1 = (bool)isCurrentModePrivileged();
     if (bVar1) {
@@ -78,12 +78,12 @@ LAB_0c10f186:
     if (bVar1) {
       setBasePriority(0x80);
     }
-    func_0x0c110b44(iVar6 + 0x50,2,uVar2,0x80);
+    FUN_0c110b44(iVar6 + 0x50,2,uVar2,0x80);
     bVar1 = (bool)isCurrentModePrivileged();
     if (bVar1) {
       setBasePriority((uint)bVar7);
     }
-    func_0x0c145ee8();
+    FUN_0c145ee8();
   }
   return 0;
 }

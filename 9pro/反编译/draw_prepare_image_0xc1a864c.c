@@ -10,13 +10,13 @@ void draw_prepare_image(undefined4 param_1,undefined4 param_2,undefined4 param_3
   undefined4 uStack_28;
   undefined4 uStack_24;
   
-  uStack_30 = func_0x0c19a4f4();
-  uStack_28 = func_0x0c4866c8(param_1,param_2);
-  uStack_24 = func_0x0c4866c8(param_3,param_4);
-  func_0x0c187aaa(0x2c674cb0,*(undefined4 *)(param_5 + 0x1d0),&uStack_30);
-  uVar1 = func_0x0c486028(uStack_24);
-  uVar2 = func_0x0c486028(uStack_28);
-  func_0x0c06b0e8(7,0x2c678b8e,0x2c676d30,param_8,uVar2,uVar1);
+  uStack_30 = FUN_0c19a4f4();
+  uStack_28 = FUN_0c4866c8(param_1,param_2);
+  uStack_24 = FUN_0c4866c8(param_3,param_4);
+  FUN_0c187aaa(0x2c674cb0,*(undefined4 *)(param_5 + 0x1d0),&uStack_30);
+  uVar1 = FUN_0c486028(uStack_24);
+  uVar2 = FUN_0c486028(uStack_28);
+  FUN_0c06b0e8(7,0x2c678b8e,0x2c676d30,param_8,uVar2,uVar1);
   return;
 }
 

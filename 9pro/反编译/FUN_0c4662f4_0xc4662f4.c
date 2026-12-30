@@ -1,4 +1,4 @@
-//  @ 0xc4662f4  (thumb)
+// FUN_0c4662f4 @ 0xc4662f4  (thumb)
 
 void FUN_0c4662f4(void)
 
@@ -128,7 +128,7 @@ void FUN_0c4662f4(void)
   unaff_r4[0x3a] = fVar15;
   unaff_r4[0x39] = fVar16;
   unaff_r4[0x3d] = fVar17;
-  uVar4 = func_0x0c401fe8(fVar10);
+  uVar4 = FUN_0c401fe8(fVar10);
   unaff_r4[0x3e] = uVar4;
   return;
 }

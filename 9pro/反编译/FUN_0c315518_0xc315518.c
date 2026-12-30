@@ -1,4 +1,4 @@
-//  @ 0xc315518  (thumb)
+// FUN_0c315518 @ 0xc315518  (thumb)
 
 void FUN_0c315518(undefined4 param_1,undefined2 *param_2)
 
@@ -9,13 +9,13 @@ void FUN_0c315518(undefined4 param_1,undefined2 *param_2)
   
   iVar1 = FUN_0c31058c(param_1,*param_2);
   if (iVar1 == 0) {
-    puVar2 = (undefined2 *)func_0x0c071170(4);
+    puVar2 = (undefined2 *)FUN_0c071170(4);
     *puVar2 = *param_2;
     *(undefined1 *)(puVar2 + 1) = 0x3b;
     uVar3 = 0x5ba2e021;
   }
   else {
-    puVar2 = (undefined2 *)func_0x0c071170(0xe);
+    puVar2 = (undefined2 *)FUN_0c071170(0xe);
     *puVar2 = *param_2;
     puVar2[1] = param_2[1];
     puVar2[2] = param_2[2];

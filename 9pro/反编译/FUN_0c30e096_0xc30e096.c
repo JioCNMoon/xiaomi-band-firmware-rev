@@ -1,4 +1,4 @@
-//  @ 0xc30e096  (thumb)
+// FUN_0c30e096 @ 0xc30e096  (thumb)
 
 void FUN_0c30e096(int param_1,int param_2)
 

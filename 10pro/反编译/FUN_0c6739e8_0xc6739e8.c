@@ -1,4 +1,4 @@
-// FUN_0c6739e8 @ 0xc6739e8  (FUN_0c3a2658)
+// FUN_0c6739e8 @ 0xc6739e8  (thumb)
 
 undefined4 FUN_0c6739e8(void)
 
@@ -8,7 +8,7 @@ undefined4 FUN_0c6739e8(void)
   ushort uVar3;
   
   if ((((char)uRam20128848 == '\x01') && ((int)((uint)bRam20128886 << 0x1f) < 0)) &&
-     (iVar2 = func_0x0c660800(0x11), iVar2 != 0)) {
+     (iVar2 = FUN_0c660800(0x11), iVar2 != 0)) {
     uVar3 = uRam20128888;
     if (1 < uRam20128888) {
       uVar3 = 2;
@@ -22,9 +22,9 @@ undefined4 FUN_0c6739e8(void)
     *(undefined1 *)(iVar2 + 0xe) = 0;
     *(undefined1 *)(iVar2 + 0xf) = 0;
     *(undefined2 *)(iVar2 + 2) = 5;
-    iVar2 = func_0x0c66ced4(uRam20128a14);
+    iVar2 = FUN_0c66ced4(uRam20128a14);
     if (iVar2 == 0) {
-      func_0x0c66e924(0x2012884c,0x6b,100);
+      FUN_0c66e924(0x2012884c,0x6b,100);
       uRam20128848 = 0x403;
       return 0;
     }

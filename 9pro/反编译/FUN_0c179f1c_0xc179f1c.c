@@ -1,4 +1,4 @@
-//  @ 0xc179f1c  (thumb)
+// FUN_0c179f1c @ 0xc179f1c  (thumb)
 
 undefined8 FUN_0c179f1c(void)
 
@@ -12,7 +12,7 @@ undefined8 FUN_0c179f1c(void)
   int iStack_1c;
   int iStack_18;
   
-  func_0x0c46169c(&uStack_20);
+  FUN_0c46169c(&uStack_20);
   uVar1 = (uint)((ulonglong)uStack_20 * 1000);
   uVar4 = iStack_18 / 1000;
   iVar2 = uVar1 + uVar4;
@@ -21,7 +21,7 @@ undefined8 FUN_0c179f1c(void)
     iVar3 = 0;
   }
   else {
-    uVar5 = func_0x0c48607c();
+    uVar5 = FUN_0c48607c();
     uVar4 = (uint)((ulonglong)uVar5 >> 0x20);
     iVar2 = (int)uVar5;
     uVar1 = uVar4 & 0x7fffffff;

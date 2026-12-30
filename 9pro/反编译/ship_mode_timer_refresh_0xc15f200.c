@@ -16,7 +16,7 @@ ship_mode_timer_refresh
   int iVar8;
   
   iVar8 = *(int *)(param_1 + 0x40);
-  iVar1 = settings_item_get_by_index(iVar8);
+  iVar1 = FUN_0c158432(iVar8);
   if (iVar1 == 0x4a) {
     uVar6 = 0;
     uVar2 = 3;
@@ -56,23 +56,23 @@ LAB_0c15f3aa:
         }
         else {
           if (iVar1 == 0xb6) {
-            uVar5 = setting_page_item_state(param_1);
+            uVar5 = FUN_0c15856e(param_1);
             FUN_0c1584be(param_1,0xb9);
             repeat_end_tc_alarm_callback(param_1,uVar6);
             create_pwd_set_row_to_list(param_1,uVar5);
-            update_row_from_list(param_1,uVar7);
-            bt_status_handler(iVar8,uVar5,1);
+            FUN_0c15849e(param_1,uVar7);
+            FUN_0c15f1c4(iVar8,uVar5,1);
             FUN_0c1584be(param_1,0x3c);
             goto LAB_0c15f36a;
           }
           if (iVar1 == 0xbc) {
             FUN_0c1584be(param_1,0xbd);
             repeat_end_tc_alarm_callback(param_1,uVar6);
-            update_row_from_list(param_1,uVar7);
+            FUN_0c15849e(param_1,uVar7);
             goto LAB_0c15f380;
           }
         }
-        func_0x0c064b80();
+        FUN_0c064b80();
 LAB_0c15f2c6:
         uVar2 = 1;
         uVar6 = *(uint *)(*(int *)(iVar8 + 0x100) + *(int *)(iVar8 + 0x118) + 1);
@@ -84,12 +84,12 @@ LAB_0c15f2d8:
       }
       else {
         if (iVar1 == 0xb6) {
-          uVar5 = setting_page_item_state(param_1);
+          uVar5 = FUN_0c15856e(param_1);
           FUN_0c1584be(param_1,0xb9);
           repeat_end_tc_alarm_callback(param_1,uVar6);
           create_pwd_set_row_to_list(param_1,uVar5);
-          update_row_from_list(param_1,uVar7);
-          bt_status_handler(iVar8,uVar5,1);
+          FUN_0c15849e(param_1,uVar7);
+          FUN_0c15f1c4(iVar8,uVar5,1);
 LAB_0c15f36a:
           iVar1 = 0x3c;
           goto LAB_0c15f380;

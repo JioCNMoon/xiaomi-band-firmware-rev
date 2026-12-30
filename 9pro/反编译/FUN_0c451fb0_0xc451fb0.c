@@ -1,4 +1,4 @@
-//  @ 0xc451fb0  (thumb)
+// FUN_0c451fb0 @ 0xc451fb0  (thumb)
 
 undefined4 FUN_0c451fb0(void)
 
@@ -7,9 +7,9 @@ undefined4 FUN_0c451fb0(void)
   undefined4 uVar2;
   
   if (iRam200a1a08 == 0x2c658db0) {
-    iVar1 = func_0x0c12c280(0x2c77c9bd);
+    iVar1 = icon_click_cb(0x2c77c9bd);
     if (iVar1 != 0) {
-      func_0x0c12c798(iVar1,0x2c6552ad);
+      free_incoming_data(iVar1,0x2c6552ad);
     }
     iRam200a1a08 = 0x2c655348;
     (*pcRam200a19cc)(iVar1);

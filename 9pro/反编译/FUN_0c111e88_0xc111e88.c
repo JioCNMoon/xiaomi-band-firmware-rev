@@ -1,4 +1,4 @@
-//  @ 0xc111e88  (thumb)
+// FUN_0c111e88 @ 0xc111e88  (thumb)
 
 undefined4 FUN_0c111e88(int param_1,uint param_2,int param_3,undefined4 param_4)
 
@@ -32,7 +32,8 @@ undefined4 FUN_0c111e88(int param_1,uint param_2,int param_3,undefined4 param_4)
   }
   auStack_38[1] = 0;
   uStack_24 = 0;
-  iVar2 = func_0x0c03dc70(*(undefined4 *)(uVar1 * 0x2c + 0x200bb80c),0,auStack_38);
+  iVar2 = sleep_trigger_reminder_for_pilling
+                    (*(undefined4 *)(uVar1 * 0x2c + 0x200bb80c),0,auStack_38);
   if (iVar2 != 0) {
     uVar3 = 0xe1;
   }

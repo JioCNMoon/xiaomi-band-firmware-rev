@@ -1,4 +1,4 @@
-//  @ 0xc2ffc74  (thumb)
+// FUN_0c2ffc74 @ 0xc2ffc74  (thumb)
 
 undefined4 FUN_0c2ffc74(char *param_1,undefined4 *param_2)
 
@@ -33,7 +33,7 @@ undefined4 FUN_0c2ffc74(char *param_1,undefined4 *param_2)
     iVar1 = iStack_30;
     if (-1 < iVar2) {
       if (iStack_30 == 0) {
-        func_0x0c064b8a(0x2c6f0ba6,0x6e,0);
+        FUN_0c064b8a(0x2c6f0ba6,0x6e,0);
       }
       if ((*(ushort *)(iVar1 + 0xe) & 0xf) != 3) {
         func_0x0c4349c0(param_2,0,0x38);
@@ -44,7 +44,7 @@ LAB_0c2ffd00:
         if (iStack_20 == 0) {
           return 0;
         }
-        func_0x0c0707a4();
+        FUN_0c0707a4();
         return 0;
       }
       if (((*(int *)(iVar1 + 0x10) == 0) ||
@@ -53,11 +53,11 @@ LAB_0c2ffd00:
       FUN_0c2f9d84(iVar1);
     }
     if (iStack_20 != 0) {
-      func_0x0c0707a4();
+      FUN_0c0707a4();
       iStack_20 = 0;
     }
   }
-  piVar3 = (int *)func_0x0c064120();
+  piVar3 = (int *)nfc_app_bridge_sem_timedwait();
   *piVar3 = -iVar2;
   return 0xffffffff;
 }

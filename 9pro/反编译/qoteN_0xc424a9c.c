@@ -4,7 +4,7 @@ void qoteN(void)
 
 {
   if (iRam200d60d8 != 0) {
-    func_0x0c34d40c();
+    columnReverse();
     FUN_0c422c70();
   }
   return;

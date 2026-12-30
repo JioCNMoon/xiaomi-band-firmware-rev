@@ -19,7 +19,7 @@ undefined8 ui_and_strategy(undefined4 param_1)
     uVar3 = 6;
   }
   else {
-    func_0x0c14c0d0(param_1,iVar2,(int)uVar5,iVar2,uVar3,uVar4);
+    FUN_0c14c0d0(param_1,iVar2,(int)uVar5,iVar2,uVar3,uVar4);
     uVar1 = (uint)(iVar2 != 2);
     uVar3 = 1;
   }

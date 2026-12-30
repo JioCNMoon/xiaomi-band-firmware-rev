@@ -1,4 +1,4 @@
-//  @ 0xc3202c4  (thumb)
+// FUN_0c3202c4 @ 0xc3202c4  (thumb)
 
 void FUN_0c3202c4(undefined4 param_1,undefined4 param_2,undefined1 param_3)
 
@@ -33,8 +33,8 @@ void FUN_0c3202c4(undefined4 param_1,undefined4 param_2,undefined1 param_3)
     unaff_r6 = (undefined1 *)(iVar4 + 1);
     *unaff_r5 = *unaff_r5 + -1;
     if ((*unaff_r5 == '\0') || (unaff_r8 < iVar4 + 0x19U)) {
-      func_0x0c070790(unaff_r4);
-      func_0x0c070790();
+      FUN_0c070790(unaff_r4);
+      FUN_0c070790();
       return;
     }
     uVar3 = (uint)*(byte *)(iVar4 + 9);
@@ -44,10 +44,10 @@ void FUN_0c3202c4(undefined4 param_1,undefined4 param_2,undefined1 param_3)
     unaff_r11 = uVar3 + 0x18;
     if (unaff_r4 == (undefined1 *)0x0) {
 LAB_0c320290:
-      unaff_r4 = (undefined1 *)func_0x0c071170(unaff_r11);
+      unaff_r4 = (undefined1 *)FUN_0c071170(unaff_r11);
     }
     else if (unaff_r10 < unaff_r11) {
-      func_0x0c070790(unaff_r4);
+      FUN_0c070790(unaff_r4);
       unaff_r10 = unaff_r11;
       goto LAB_0c320290;
     }

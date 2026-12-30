@@ -1,4 +1,4 @@
-//  @ 0xc307a60  (thumb)
+// FUN_0c307a60 @ 0xc307a60  (thumb)
 
 void FUN_0c307a60(int param_1)
 

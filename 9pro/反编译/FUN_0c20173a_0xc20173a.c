@@ -1,4 +1,4 @@
-//  @ 0xc20173a  (thumb)
+// FUN_0c20173a @ 0xc20173a  (thumb)
 
 bool FUN_0c20173a(void)
 
@@ -10,8 +10,8 @@ bool FUN_0c20173a(void)
   if (in_stack_00000000 != 0) {
     uStack_110 = 0;
     func_0x0c4349c0(auStack_10c,0,0xfc);
-    func_0x0c068350(&uStack_110,0x100,in_stack_00000000);
-    func_0x0c06b0e8(6,0x2c692833,0x2c63be27,0x2c6944c1,&uStack_110);
+    FUN_0c068350(&uStack_110,0x100,in_stack_00000000);
+    FUN_0c06b0e8(6,0x2c692833,0x2c63be27,0x2c6944c1,&uStack_110);
   }
   return in_stack_00000000 != 0;
 }

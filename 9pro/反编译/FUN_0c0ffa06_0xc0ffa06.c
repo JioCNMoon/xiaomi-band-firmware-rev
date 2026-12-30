@@ -1,4 +1,4 @@
-//  @ 0xc0ffa06  (thumb)
+// FUN_0c0ffa06 @ 0xc0ffa06  (thumb)
 
 undefined4 FUN_0c0ffa06(int param_1,undefined4 param_2,undefined1 *param_3,undefined4 param_4)
 
@@ -27,9 +27,9 @@ undefined4 FUN_0c0ffa06(int param_1,undefined4 param_2,undefined1 *param_3,undef
       case 5:
       case 6:
         if (cStack_38 == '\x03') {
-          uVar4 = func_0x0c48607c(uStack_40,uStack_3c);
+          uVar4 = FUN_0c48607c(uStack_40,uStack_3c);
         }
-        iVar3 = func_0x0c4865a8((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0,0);
+        iVar3 = FUN_0c4865a8((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0,0);
         if (iVar3 != 0) {
           return 0;
         }
@@ -64,11 +64,11 @@ undefined4 FUN_0c0ffa06(int param_1,undefined4 param_2,undefined1 *param_3,undef
         *(undefined4 *)(param_3 + 0xc) = uStack_4c;
       }
       else {
-        iVar3 = func_0x0c4865a8(uStack_50,uStack_4c,uStack_50,uStack_4c);
+        iVar3 = FUN_0c4865a8(uStack_50,uStack_4c,uStack_50,uStack_4c);
         if (iVar3 == 0) {
           return 0;
         }
-        iVar3 = func_0x0c4865a8(uVar1,uVar2,0,0);
+        iVar3 = FUN_0c4865a8(uVar1,uVar2,0,0);
         if (iVar3 != 0) {
           return 0;
         }

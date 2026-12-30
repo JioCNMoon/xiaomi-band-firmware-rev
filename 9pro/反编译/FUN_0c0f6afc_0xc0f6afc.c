@@ -1,4 +1,4 @@
-//  @ 0xc0f6afc  (thumb)
+// FUN_0c0f6afc @ 0xc0f6afc  (thumb)
 
 void FUN_0c0f6afc(void)
 
@@ -29,11 +29,11 @@ void FUN_0c0f6afc(void)
   uStack00000174 = 10;
   puStack000000cc = puStack00000008;
   puStack000001a0 = puStack00000008;
-  func_0x0c0961e8(10,&UNK_0c16f759,puStack00000008,in_stack_00000028,in_stack_00000028,
-                  in_stack_00000028 >> 6,uStack0000019e);
+  FUN_0c0961e8(10,&UNK_0c16f759,puStack00000008,in_stack_00000028,in_stack_00000028,
+               in_stack_00000028 >> 6,uStack0000019e);
   uVar1 = extraout_r1;
   if (iRam200bb72c != 0) {
-    func_0x0c0961e8(iRam200bb72c,&UNK_0c16f759);
+    FUN_0c0961e8(iRam200bb72c,&UNK_0c16f759);
     iRam200bb72c = 0;
     uVar1 = extraout_r1_00;
   }

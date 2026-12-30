@@ -1,4 +1,4 @@
-//  @ 0xc2f1378  (thumb)
+// FUN_0c2f1378 @ 0xc2f1378  (thumb)
 
 undefined4 FUN_0c2f1378(void)
 
@@ -7,7 +7,7 @@ undefined4 FUN_0c2f1378(void)
   undefined4 *unaff_r5;
   int unaff_r6;
   
-  func_0x0c064b8a();
+  FUN_0c064b8a();
   func_0x0c4349c0();
   *unaff_r4 = 0x10;
   *(undefined4 *)(unaff_r4 + 2) = *(undefined4 *)(unaff_r6 + 0x20);

@@ -1,4 +1,4 @@
-//  @ 0xc3132e0  (thumb)
+// FUN_0c3132e0 @ 0xc3132e0  (thumb)
 
 void FUN_0c3132e0(int param_1,int param_2)
 
@@ -31,12 +31,12 @@ LAB_0c313346:
   }
   if ((int)(*(uint *)(param_1 + 0x8c) << 0x19) < 0) {
     *(uint *)(param_1 + 0x8c) = *(uint *)(param_1 + 0x8c) & 0xffffffbf;
-    func_0x0c4285b4(param_1,*(undefined1 *)(param_1 + 0x123),*(undefined1 *)(param_1 + 0x124),
-                    *(undefined1 *)(param_1 + 0x125),*(undefined1 *)(param_1 + 0x126));
+    release_cache_data(param_1,*(undefined1 *)(param_1 + 0x123),*(undefined1 *)(param_1 + 0x124),
+                       *(undefined1 *)(param_1 + 0x125),*(undefined1 *)(param_1 + 0x126));
   }
 LAB_0c313320:
-  func_0x0c4286b8(0,param_2);
-  puVar2 = (undefined1 *)func_0x0c071170(1);
+  FUN_0c4286b8(0,param_2);
+  puVar2 = (undefined1 *)FUN_0c071170(1);
   *puVar2 = (char)param_2;
   uVar3 = FUN_0c310e10(puVar2,0,0x887a00a);
   FUN_0c312aa4(param_1,uVar3);

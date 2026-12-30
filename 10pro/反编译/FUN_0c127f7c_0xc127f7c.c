@@ -1,4 +1,4 @@
-// FUN_0c127f7c @ 0xc127f7c  (FUN_0c3a2658)
+// FUN_0c127f7c @ 0xc127f7c  (thumb)
 
 undefined4 FUN_0c127f7c(char *param_1)
 
@@ -10,7 +10,7 @@ undefined4 FUN_0c127f7c(char *param_1)
     if (2 < (ushort)(*(short *)(param_1 + 0x10) - 1U)) {
       return 0xffffffea;
     }
-    iVar1 = func_0x0c125e90();
+    iVar1 = FUN_0c125e90();
     if (iVar1 != 0) {
       return 0;
     }

@@ -1,4 +1,6 @@
-//  @ 0xc467d1c  (thumb)
+// FUN_0c467d1c @ 0xc467d1c  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c467d1c(int param_1,undefined4 param_2,undefined4 param_3,int param_4,undefined4 param_5,
                  undefined4 param_6,undefined4 param_7,undefined4 param_8,undefined4 param_9,
@@ -45,7 +47,7 @@ void FUN_0c467d1c(int param_1,undefined4 param_2,undefined4 param_3,int param_4,
   uVar10 = (uint)*(ushort *)((int)piVar11 + 0x12);
   puVar12 = *(undefined2 **)((int)piVar11 + 0x16);
   if (*(ushort *)(piVar11 + 4) <= uVar10) {
-    func_0x0c3f4cf8(psVar4,0xc,iVar8,uVar10,0x210ce6c5,param_5);
+    FUN_0c3f4cf8(psVar4,0xc,iVar8,uVar10,0x210ce6c5,param_5);
     uVar10 = (uint)*(ushort *)((int)piVar11 + 0x12);
   }
   if (uVar10 == 0) {
@@ -59,7 +61,7 @@ void FUN_0c467d1c(int param_1,undefined4 param_2,undefined4 param_3,int param_4,
     if ((int)((iVar6 + 1) - (uint)(uVar7 < 0xffff8000)) < 0 !=
         (SBORROW4(iVar6,-1) != SBORROW4(iVar6 + 1,(uint)(uVar7 < 0xffff8000)))) {
       iVar6 = -1;
-      uVar7 = 0xffff8000;
+      uVar7 = _FUN_0c468094;
     }
     if ((int)(uint)(uVar7 < 0x8000) <= iVar6) {
       uVar7 = 0x7fff;
@@ -68,9 +70,9 @@ void FUN_0c467d1c(int param_1,undefined4 param_2,undefined4 param_3,int param_4,
   }
   piVar11[2] = iVar8;
   piVar11[3] = param_4;
-  uVar16 = func_0x0c48632c(param_6,param_7,0,0x40568000);
-  func_0x0c4860d8((int)uVar16,(int)((ulonglong)uVar16 >> 0x20),0,0x42400000);
-  lVar17 = func_0x0c486aa4();
+  uVar16 = FUN_0c48632c(param_6,param_7,0,0x40568000);
+  FUN_0c4860d8((int)uVar16,(int)((ulonglong)uVar16 >> 0x20),0,0x42400000);
+  lVar17 = FUN_0c486aa4();
   iVar8 = (int)((ulonglong)lVar17 >> 0x20);
   sVar15 = 0x1f;
   if (iVar8 < 0x20) {
@@ -96,9 +98,9 @@ void FUN_0c467d1c(int param_1,undefined4 param_2,undefined4 param_3,int param_4,
   }
   puVar12[(uint)*(ushort *)((int)piVar11 + 0x12) * 0xe + 2] = uVar3;
   puVar12[(uint)*(ushort *)((int)piVar11 + 0x12) * 0xe + 1] = uVar9;
-  uVar16 = func_0x0c48632c(param_8,param_9,0,0x40668000);
-  func_0x0c4860d8((int)uVar16,(int)((ulonglong)uVar16 >> 0x20),0,0x42500000);
-  lVar17 = func_0x0c486aa4();
+  uVar16 = FUN_0c48632c(param_8,param_9,0,0x40668000);
+  FUN_0c4860d8((int)uVar16,(int)((ulonglong)uVar16 >> 0x20),0,0x42500000);
+  lVar17 = FUN_0c486aa4();
   iVar8 = (int)((ulonglong)lVar17 >> 0x20);
   if (iVar8 < 0x40) {
     lVar1 = lVar17;
@@ -126,9 +128,9 @@ void FUN_0c467d1c(int param_1,undefined4 param_2,undefined4 param_3,int param_4,
   uVar14 = sVar13 + sVar15;
   puVar12[(uint)*(ushort *)((int)piVar11 + 0x12) * 0xe + 4] = uVar3;
   puVar12[(uint)*(ushort *)((int)piVar11 + 0x12) * 0xe + 3] = uVar9;
-  uVar16 = func_0x0c48632c(param_10,param_11,0,0x40c38800);
-  func_0x0c4860d8((int)uVar16,(int)((ulonglong)uVar16 >> 0x20),0,0x41f00000);
-  lVar17 = func_0x0c486aa4();
+  uVar16 = FUN_0c48632c(param_10,param_11,0,0x40c38800);
+  FUN_0c4860d8((int)uVar16,(int)((ulonglong)uVar16 >> 0x20),0,0x41f00000);
+  lVar17 = FUN_0c486aa4();
   iVar8 = (int)lVar17;
   if (lVar17 < 0x100000000) {
     if (lVar17 < -0x100000000) {
@@ -147,9 +149,9 @@ void FUN_0c467d1c(int param_1,undefined4 param_2,undefined4 param_3,int param_4,
   }
   puVar12[(uint)*(ushort *)((int)piVar11 + 0x12) * 0xe + 6] = uVar9;
   puVar12[(uint)*(ushort *)((int)piVar11 + 0x12) * 0xe + 5] = uVar3;
-  uVar16 = func_0x0c48632c(param_16,param_17,0,0x408f4000);
-  func_0x0c4860d8((int)uVar16,(int)((ulonglong)uVar16 >> 0x20),0,0x41100000);
-  uVar16 = func_0x0c486aa4();
+  uVar16 = FUN_0c48632c(param_16,param_17,0,0x408f4000);
+  FUN_0c4860d8((int)uVar16,(int)((ulonglong)uVar16 >> 0x20),0,0x41100000);
+  uVar16 = FUN_0c486aa4();
   iVar8 = (int)((ulonglong)uVar16 >> 0x20);
   uVar10 = (uint)uVar16;
   if (iVar8 < (int)(uint)(uVar10 < 0x40000)) {
@@ -167,9 +169,9 @@ void FUN_0c467d1c(int param_1,undefined4 param_2,undefined4 param_3,int param_4,
   uVar14 = uVar2 + uVar14;
   puVar12[(uint)*(ushort *)((int)piVar11 + 0x12) * 0xe + 9] = uVar3;
 LAB_0c467f72:
-  uVar16 = func_0x0c48632c(param_12,param_13,0,0x40590000);
-  func_0x0c4860d8((int)uVar16,(int)((ulonglong)uVar16 >> 0x20),0,0x40f00000);
-  uVar16 = func_0x0c486aa4();
+  uVar16 = FUN_0c48632c(param_12,param_13,0,0x40590000);
+  FUN_0c4860d8((int)uVar16,(int)((ulonglong)uVar16 >> 0x20),0,0x40f00000);
+  uVar16 = FUN_0c486aa4();
   iVar8 = (int)((ulonglong)uVar16 >> 0x20);
   if (iVar8 < (int)(uint)((uint)uVar16 < 0x10000)) {
     if (iVar8 < (int)(uint)((uint)uVar16 == 0)) {
@@ -183,9 +185,9 @@ LAB_0c467f72:
     uVar3 = 0xffff;
   }
   puVar12[(uint)*(ushort *)((int)piVar11 + 0x12) * 0xe + 7] = uVar3;
-  uVar16 = func_0x0c48632c(param_14,param_15,0,0x40590000);
-  func_0x0c4860d8((int)uVar16,(int)((ulonglong)uVar16 >> 0x20),0,0x40f00000);
-  uVar16 = func_0x0c486aa4();
+  uVar16 = FUN_0c48632c(param_14,param_15,0,0x40590000);
+  FUN_0c4860d8((int)uVar16,(int)((ulonglong)uVar16 >> 0x20),0,0x40f00000);
+  uVar16 = FUN_0c486aa4();
   iVar8 = (int)((ulonglong)uVar16 >> 0x20);
   if (iVar8 < (int)(uint)((uint)uVar16 < 0x10000)) {
     if (iVar8 < (int)(uint)((uint)uVar16 == 0)) {
@@ -199,9 +201,9 @@ LAB_0c467f72:
     uVar3 = 0xffff;
   }
   puVar12[(uint)*(ushort *)((int)piVar11 + 0x12) * 0xe + 8] = uVar3;
-  uVar16 = func_0x0c48632c(param_18,param_19,0,0x40590000);
-  func_0x0c4860d8((int)uVar16,(int)((ulonglong)uVar16 >> 0x20),0,0x40f00000);
-  lVar17 = func_0x0c486aa4();
+  uVar16 = FUN_0c48632c(param_18,param_19,0,0x40590000);
+  FUN_0c4860d8((int)uVar16,(int)((ulonglong)uVar16 >> 0x20),0,0x40f00000);
+  lVar17 = FUN_0c486aa4();
   if ((int)((ulonglong)lVar17 >> 0x20) < (int)(uint)((uint)lVar17 < 0x10000)) {
     if (lVar17 < 0) {
       uVar3 = 0;
@@ -214,9 +216,9 @@ LAB_0c467f72:
     uVar3 = 0xffff;
   }
   puVar12[(uint)*(ushort *)((int)piVar11 + 0x12) * 0xe + 10] = uVar3;
-  uVar16 = func_0x0c48632c(param_20,param_21,0,0x412e8480);
-  func_0x0c4860d8((int)uVar16,(int)((ulonglong)uVar16 >> 0x20),0,0x41f00000);
-  lVar17 = func_0x0c486aa4();
+  uVar16 = FUN_0c48632c(param_20,param_21,0,0x412e8480);
+  FUN_0c4860d8((int)uVar16,(int)((ulonglong)uVar16 >> 0x20),0,0x41f00000);
+  lVar17 = FUN_0c486aa4();
   if ((int)((ulonglong)lVar17 >> 0x20) < -1) {
     lVar17 = -0x100000000;
   }

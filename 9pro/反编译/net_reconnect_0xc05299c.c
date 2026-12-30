@@ -12,7 +12,7 @@ undefined4 net_reconnect(int param_1,undefined4 param_2,uint *param_3)
   if (((param_1 == 0) || (iVar1 = *(int *)(param_1 + 0x24), iVar1 == 0)) || (param_3 == (uint *)0x0)
      ) {
     param_3 = (uint *)0x0;
-    uVar5 = func_0x0c064b8a(0x2c5dc1d0,0x56a);
+    uVar5 = FUN_0c064b8a(0x2c5dc1d0,0x56a);
     iVar1 = (int)((ulonglong)uVar5 >> 0x20);
     param_1 = (int)uVar5;
   }

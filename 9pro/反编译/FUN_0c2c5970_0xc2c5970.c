@@ -1,4 +1,4 @@
-//  @ 0xc2c5970  (thumb)
+// FUN_0c2c5970 @ 0xc2c5970  (thumb)
 
 void FUN_0c2c5970(int param_1,undefined4 param_2,undefined4 param_3,undefined4 *param_4)
 
@@ -21,13 +21,13 @@ void FUN_0c2c5970(int param_1,undefined4 param_2,undefined4 param_3,undefined4 *
       if (pcVar2[1] != '\v') {
         return;
       }
-      func_0x0c42c828();
+      FUN_0c42c828();
       return;
     }
     uVar1 = 3;
     uVar3 = 0x2c68585a;
   }
-  func_0x0c06b0e8(uVar1,uVar3,0x2c68a9ef,0x2c6dccc4);
+  FUN_0c06b0e8(uVar1,uVar3,0x2c68a9ef,0x2c6dccc4);
   return;
 }
 

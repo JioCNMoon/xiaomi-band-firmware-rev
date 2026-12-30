@@ -1,4 +1,4 @@
-//  @ 0xc0fcfec  (thumb)
+// FUN_0c0fcfec @ 0xc0fcfec  (thumb)
 
 void FUN_0c0fcfec(undefined4 param_1)
 
@@ -17,7 +17,7 @@ void FUN_0c0fcfec(undefined4 param_1)
   *(undefined4 *)(unaff_r7 + 0x20) = param_1;
   *(undefined1 *)(unaff_r7 + 0x18) = 7;
   *(int *)(unaff_r5 + 0x1c) = *(int *)(unaff_r5 + 0x1c) + 1;
-  func_0x0c0fbd18();
+  query_result_timer_cb();
   puVar4 = *(undefined4 **)(unaff_r5 + 0x18);
   uVar1 = puVar4[1];
   uVar2 = puVar4[2];
@@ -29,9 +29,9 @@ void FUN_0c0fcfec(undefined4 param_1)
   uVar1 = puVar4[5];
   *(undefined4 *)(unaff_r7 + 0x40) = puVar4[4];
   *(undefined4 *)(unaff_r7 + 0x44) = uVar1;
-  func_0x0c104a52();
+  ignore_btn_event_cb();
   system_reset_alipay_reset_all();
-  func_0x0c104f38();
+  on_notification_ignore_cb();
   *(undefined1 *)(unaff_r8 + 0x34) = unaff_r9;
   return;
 }

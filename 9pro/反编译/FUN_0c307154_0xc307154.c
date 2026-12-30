@@ -1,4 +1,4 @@
-//  @ 0xc307154  (thumb)
+// FUN_0c307154 @ 0xc307154  (thumb)
 
 undefined4 FUN_0c307154(int param_1)
 
@@ -14,10 +14,10 @@ undefined4 FUN_0c307154(int param_1)
   *(undefined4 *)(param_1 + 0x13c) = 0;
   *(undefined4 *)(param_1 + 0x140) = 0;
   *(undefined4 *)(param_1 + 0x150) = 0xffffffff;
-  iVar1 = func_0x0c071170(iVar5);
+  iVar1 = FUN_0c071170(iVar5);
   *(int *)(param_1 + 0x13c) = iVar1;
   if (iVar1 == 0) {
-    iVar1 = func_0x0c071170(iVar5);
+    iVar1 = FUN_0c071170(iVar5);
     *(int *)(param_1 + 0x13c) = iVar1;
     *(byte *)(param_1 + 0x144) = *(byte *)(param_1 + 0x144) | 1;
     if (iVar1 != 0) goto LAB_0c30719e;
@@ -30,10 +30,10 @@ LAB_0c30720e:
 LAB_0c30719e:
     uVar2 = *(int *)(param_1 + 0xc) + 7U >> 3;
     *(uint *)(param_1 + 0x148) = uVar2;
-    iVar1 = func_0x0c071170(iVar4 * uVar2);
+    iVar1 = FUN_0c071170(iVar4 * uVar2);
     *(int *)(param_1 + 0x140) = iVar1;
     if (iVar1 == 0) {
-      iVar1 = func_0x0c071170(iVar4 * *(int *)(param_1 + 0x148));
+      iVar1 = FUN_0c071170(iVar4 * *(int *)(param_1 + 0x148));
       *(int *)(param_1 + 0x140) = iVar1;
       *(byte *)(param_1 + 0x144) = *(byte *)(param_1 + 0x144) | 2;
       if (iVar1 == 0) goto LAB_0c30720e;

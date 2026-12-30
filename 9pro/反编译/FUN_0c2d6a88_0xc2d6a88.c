@@ -1,4 +1,4 @@
-//  @ 0xc2d6a88  (thumb)
+// FUN_0c2d6a88 @ 0xc2d6a88  (thumb)
 
 void FUN_0c2d6a88(void)
 
@@ -19,7 +19,7 @@ void FUN_0c2d6a88(void)
       unaff_r7[3] = unaff_r11;
       uVar1 = *(undefined4 *)(unaff_r9 + 4);
       *(undefined1 *)unaff_r7 = unaff_r8;
-      func_0x0c266d44(*(undefined2 *)(unaff_r4 + 0xec),uVar1,*unaff_r7,unaff_r7[1]);
+      FUN_0c266d44(*(undefined2 *)(unaff_r4 + 0xec),uVar1,*unaff_r7,unaff_r7[1]);
     }
     unaff_r5 = unaff_r5 + 1;
     unaff_r4 = unaff_r4 + 0xc;

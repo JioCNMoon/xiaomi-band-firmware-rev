@@ -1,4 +1,4 @@
-//  @ 0xc109024  (thumb)
+// FUN_0c109024 @ 0xc109024  (thumb)
 
 void FUN_0c109024(int param_1,undefined4 param_2)
 
@@ -35,7 +35,7 @@ void FUN_0c109024(int param_1,undefined4 param_2)
       FUN_0c100968(param_1,0x2c64c041,param_2,uVar3);
     }
     update_bar_color(param_1,param_2);
-    func_0x0c0fa1a0(param_1,*(int *)(param_1 + 0xc) + -0x20,2);
+    FUN_0c0fa1a0(param_1,*(int *)(param_1 + 0xc) + -0x20,2);
     iVar2 = FUN_0c0ffea4(param_1,0xfffffffe);
     if (iVar2 == 6) break;
     iVar2 = FUN_0c0fff02(param_1,0xfffffffe);

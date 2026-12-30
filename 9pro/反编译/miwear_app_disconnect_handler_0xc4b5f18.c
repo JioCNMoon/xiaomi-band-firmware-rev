@@ -23,7 +23,7 @@ void miwear_app_disconnect_handler
   param_2[6] = param_9;
   *(int *)(param_2 + 0xc) = iVar2;
   *(int *)(param_2 + 0x10) = iVar2 + iVar1 * 4;
-  *(undefined4 *)(param_2 + 0x14) = 0xc534b91;
+  *(undefined **)(param_2 + 0x14) = &UNK_0c534b91;
   return;
 }
 

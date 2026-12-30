@@ -1,4 +1,4 @@
-//  @ 0xc0d4378  (thumb)
+// FUN_0c0d4378 @ 0xc0d4378  (thumb)
 
 int FUN_0c0d4378(char *param_1)
 
@@ -12,14 +12,14 @@ int FUN_0c0d4378(char *param_1)
   }
   else {
     pcStack_14 = (char *)0x0;
-    iVar1 = func_0x0c065a9c(param_1,&pcStack_14,10);
+    iVar1 = FUN_0c065a9c(param_1,&pcStack_14,10);
     if ((((pcStack_14 != (char *)0x0) && (pcStack_14 != param_1)) && (*pcStack_14 == '\0')) &&
-       (piVar2 = (int *)func_0x0c064120(), *piVar2 != 0x22)) {
+       (piVar2 = (int *)nfc_app_bridge_sem_timedwait(), *piVar2 != 0x22)) {
       if (0x30 < iVar1 - 1U) {
         FUN_0c0d2228(0x2c63bce0);
         return 0;
       }
-      iVar1 = func_0x0c0cdd04(0);
+      iVar1 = FUN_0c0cdd04(0);
       if (iVar1 != 0) {
         return iVar1;
       }

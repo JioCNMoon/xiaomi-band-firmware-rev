@@ -1,4 +1,4 @@
-//  @ 0xc44060c  (thumb)
+// FUN_0c44060c @ 0xc44060c  (thumb)
 
 void FUN_0c44060c(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -70,7 +70,7 @@ void FUN_0c44060c(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 LAB_0c44071e:
     if (((unaff_r8 != 0) || (param_4 < 0x5a)) || ((in_stack_00000030 < 0x5a && (in_lr < 0x5f)))) {
 LAB_0c4408e2:
-      iVar6 = func_0x0c3f3b54();
+      iVar6 = general_page_active();
       if (0 < iVar6) {
         *(int *)(unaff_r4 + 0x14c) = in_stack_0000004c + -5;
         FUN_0c4404b8(1,0,1);
@@ -157,16 +157,16 @@ code_r0x0c440b38:
               iVar15 = (int)sVar1 * (int)sVar1 + iVar15;
               psVar16 = psVar16 + 1;
             } while (unaff_r5 != '\a');
-            uVar7 = func_0x0c486028((float)(longlong)iVar6 * (float)(longlong)iVar15);
-            uVar22 = func_0x0c489214(uVar7);
+            uVar7 = FUN_0c486028((float)(longlong)iVar6 * (float)(longlong)iVar15);
+            uVar22 = FUN_0c489214(uVar7);
             if (in_stack_00000030 < 0x5f) {
               in_stack_00000030 = 0x5f;
             }
-            uVar23 = func_0x0c486004(iVar11);
-            uVar22 = func_0x0c48632c((int)uVar23,(int)((ulonglong)uVar23 >> 0x20),(int)uVar22,
-                                     (int)((ulonglong)uVar22 >> 0x20));
-            func_0x0c4860d8((int)uVar22,(int)((ulonglong)uVar22 >> 0x20),0,0x40590000);
-            cVar4 = func_0x0c486638();
+            uVar23 = FUN_0c486004(iVar11);
+            uVar22 = FUN_0c48632c((int)uVar23,(int)((ulonglong)uVar23 >> 0x20),(int)uVar22,
+                                  (int)((ulonglong)uVar22 >> 0x20));
+            FUN_0c4860d8((int)uVar22,(int)((ulonglong)uVar22 >> 0x20),0,0x40590000);
+            cVar4 = FUN_0c486638();
             if (in_stack_00000030 < cVar4) goto LAB_0c440988;
           }
         }
@@ -321,7 +321,7 @@ LAB_0c44088e:
         if ((*(short *)(unaff_r4 + iVar8 * 2 + 0xc0) <= sVar3) &&
            (*(short *)(unaff_r4 + iVar9 * 2 + 0xc0) < sVar3)) {
           if ((5 < iVar6) && (5 < iVar18 - iVar6)) {
-            func_0x0c3f3afc(unaff_r4 + 0xb8);
+            FUN_0c3f3afc(unaff_r4 + 0xb8);
             iVar6 = (char)(*(char *)(unaff_r4 + 0xb8) + -1) * 0x28 + unaff_r4;
             sVar1 = *(short *)(iVar13 + 0xc0);
             *(short *)(iVar6 + 0x168) = sVar10;

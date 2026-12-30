@@ -1,4 +1,4 @@
-//  @ 0xc3f8554  (thumb)
+// FUN_0c3f8554 @ 0xc3f8554  (thumb)
 
 void FUN_0c3f8554(byte *param_1,undefined4 param_2,undefined4 param_3)
 
@@ -7,7 +7,7 @@ void FUN_0c3f8554(byte *param_1,undefined4 param_2,undefined4 param_3)
   ushort uVar2;
   
   if (param_1 == (byte *)0x0) {
-    func_0x0c18b3e0(4,0x2c75c7cc,0x2c75c9eb,0x45,0x2c75c7cc);
+    city_list_create(4,0x2c75c7cc,0x2c75c9eb,0x45,0x2c75c7cc);
   }
   else {
     param_1[2] = 1;

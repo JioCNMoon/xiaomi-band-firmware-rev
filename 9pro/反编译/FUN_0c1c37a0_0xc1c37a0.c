@@ -1,4 +1,4 @@
-//  @ 0xc1c37a0  (thumb)
+// FUN_0c1c37a0 @ 0xc1c37a0  (thumb)
 
 /* WARNING: Type propagation algorithm not settling */
 
@@ -316,7 +316,7 @@ joined_r0x0c1c395e:
     }
   }
 LAB_0c1c3a7e:
-  func_0x0c066740(param_1,iVar4);
+  FUN_0c066740(param_1,iVar4);
   return (bool)2;
 }
 

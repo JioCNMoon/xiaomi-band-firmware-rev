@@ -1,4 +1,4 @@
-// bt_send_to_lcproto_init @ 0xc721594  (FUN_0c3a2658)
+// bt_send_to_lcproto_init @ 0xc721594  (thumb)
 
 undefined4
 bt_send_to_lcproto_init
@@ -10,9 +10,9 @@ bt_send_to_lcproto_init
   int iVar2;
   
   if (*(char *)(param_4 + (uint)*param_5) != '\x01') {
-    iVar2 = func_0x0c714708(0x2cc274c4);
+    iVar2 = FUN_0c714708(0x2cc274c4);
     if (iVar2 != 0) {
-      func_0x0c6427d0(0x2cc279a0);
+      FUN_0c6427d0(0x2cc279a0);
     }
     *param_7 = 1;
     *param_5 = param_6;

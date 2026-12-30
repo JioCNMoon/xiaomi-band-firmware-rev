@@ -1,4 +1,4 @@
-// media_data_free_song_memory @ 0xc9437b8  (FUN_0c3a2658)
+// media_data_free_song_memory @ 0xc9437b8  (thumb)
 
 undefined4
 media_data_free_song_memory(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
@@ -64,7 +64,7 @@ LAB_0c94381c:
     }
   }
 LAB_0c9437c6:
-  uVar2 = func_0x0c8c83e8(param_1,param_2,param_3,piVar4,param_4);
+  uVar2 = FUN_0c8c83e8(param_1,param_2,param_3,piVar4,param_4);
   return uVar2;
 }
 

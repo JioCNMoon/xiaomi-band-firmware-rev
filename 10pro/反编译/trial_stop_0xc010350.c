@@ -1,4 +1,4 @@
-// trial_stop @ 0xc010350  (FUN_0c3a2658)
+// trial_stop @ 0xc010350  (thumb)
 
 undefined4 trial_stop(int param_1)
 

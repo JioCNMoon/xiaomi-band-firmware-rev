@@ -1,4 +1,4 @@
-//  @ 0xc0c7dc4  (thumb)
+// FUN_0c0c7dc4 @ 0xc0c7dc4  (thumb)
 
 undefined4 FUN_0c0c7dc4(uint param_1,byte *param_2,undefined4 param_3,byte *param_4)
 

@@ -1,4 +1,4 @@
-//  @ 0xc361e88  (thumb)
+// FUN_0c361e88 @ 0xc361e88  (thumb)
 
 void FUN_0c361e88(void)
 
@@ -14,10 +14,10 @@ void FUN_0c361e88(void)
   undefined4 unaff_r11;
   
   do {
-    func_0x0c070790();
+    FUN_0c070790();
     *(undefined4 *)(unaff_r6 + 0x10) = unaff_r11;
     do {
-      iVar1 = func_0x0c071170(unaff_r8 + 1);
+      iVar1 = FUN_0c071170(unaff_r8 + 1);
       *(int *)(unaff_r6 + 0x10) = iVar1;
       if (iVar1 == 0) {
         uVar3 = 0x584;

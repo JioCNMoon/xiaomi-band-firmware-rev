@@ -21,8 +21,8 @@ undefined4 hyn_get_bin_addr(int *param_1)
     return 0xfffffffb;
   case 0xfbc:
     func_0x0c034bd4(param_1 + 0xc,0,0x28);
-    func_0x0c022298(iVar1,0xfbc);
-    func_0x0c0249bc((int)param_1 + iVar2);
+    FUN_0c022298(iVar1,0xfbc);
+    sensor_pm10((int)param_1 + iVar2);
     param_1[0xc] = param_1[2];
     param_1[0x10] = param_1[3] / 400;
     return 0;
@@ -44,7 +44,7 @@ undefined4 hyn_get_bin_addr(int *param_1)
         *in_stack_00000004 = param_1[9];
         return 0;
       }
-      func_0x0c022298(iVar1,0xfc1);
+      FUN_0c022298(iVar1,0xfc1);
       return 0;
     }
     break;
@@ -68,13 +68,13 @@ undefined4 hyn_get_bin_addr(int *param_1)
     break;
   case 0xfce:
     if (in_stack_00000004 < (int *)0x2) {
-      func_0x0c022298(iVar1,0xfce);
+      FUN_0c022298(iVar1,0xfce);
       return 0;
     }
     break;
   case 0xfcf:
     if (in_stack_00000004 != (int *)0x0) {
-      func_0x0c022298(iVar1,0xfcf);
+      FUN_0c022298(iVar1,0xfcf);
       return 0;
     }
   }

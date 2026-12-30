@@ -17,9 +17,10 @@ undefined8 app_gap_link_is_encrypted(undefined4 param_1,undefined4 param_2)
   
   uVar4 = CONCAT44(unaff_r7,unaff_r6);
   uVar5 = CONCAT44(param_2,param_1);
-  while (uVar4 = func_0x0c485d68((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),(int)uVar5,
-                                 (int)((ulonglong)uVar5 >> 0x20)), unaff_r4 != unaff_r8) {
-    uVar5 = func_0x0c4860d8(*unaff_r5,unaff_r5[1],unaff_r4[-2],unaff_r4[-1]);
+  while (uVar4 = hal_codec_set_adc_hbf_bypass_cnt
+                           ((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),(int)uVar5,
+                            (int)((ulonglong)uVar5 >> 0x20)), unaff_r4 != unaff_r8) {
+    uVar5 = FUN_0c4860d8(*unaff_r5,unaff_r5[1],unaff_r4[-2],unaff_r4[-1]);
     unaff_r4 = unaff_r4 + -2;
     unaff_r5 = unaff_r5 + 2;
   }
@@ -29,9 +30,9 @@ undefined8 app_gap_link_is_encrypted(undefined4 param_1,undefined4 param_2)
   puVar3 = (undefined4 *)&stack0x00000038;
   do {
     puVar1 = puVar2 + -2;
-    uVar4 = func_0x0c4860d8(*puVar3,puVar3[1],*puVar1,puVar2[-1]);
-    uVar5 = func_0x0c485d6c((int)uVar5,(int)((ulonglong)uVar5 >> 0x20),(int)uVar4,
-                            (int)((ulonglong)uVar4 >> 0x20));
+    uVar4 = FUN_0c4860d8(*puVar3,puVar3[1],*puVar1,puVar2[-1]);
+    uVar5 = FUN_0c485d6c((int)uVar5,(int)((ulonglong)uVar5 >> 0x20),(int)uVar4,
+                         (int)((ulonglong)uVar4 >> 0x20));
     puVar2 = puVar1;
     puVar3 = puVar3 + 2;
   } while (puVar1 != unaff_r8);

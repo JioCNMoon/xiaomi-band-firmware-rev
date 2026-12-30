@@ -41,12 +41,12 @@ undefined4 ts_power_sequence(int *param_1)
     }
     if (in_stack_00000000 == 0x2728) {
       param_1[0x2c] = (int)in_stack_00000004;
-      uVar1 = func_0x0c0197f8(iVar4);
+      uVar1 = miwear_algo_service(iVar4);
       return uVar1;
     }
     if (in_stack_00000000 == 0x272a) {
       param_1[0x41] = (int)in_stack_00000004;
-      uVar1 = func_0x0c0197f8(iVar4);
+      uVar1 = miwear_algo_service(iVar4);
       return uVar1;
     }
     if (in_stack_00000000 != 0x271f) {
@@ -55,7 +55,7 @@ undefined4 ts_power_sequence(int *param_1)
     if (in_stack_00000004 == (int *)0x0) {
       return 0xffffffff;
     }
-    uVar1 = func_0x0c0197f8(iVar4);
+    uVar1 = miwear_algo_service(iVar4);
     return uVar1;
   }
   if (in_stack_00000000 < 4000) {
@@ -166,7 +166,7 @@ code_r0x0c0122dc:
   case 0xfaa:
     if (in_stack_00000004 < (int *)0xb) {
       param_1[0xb] = (int)in_stack_00000004;
-      func_0x0c0197f8(iVar4,0xfaa,in_stack_00000004,&stack0x00000008,&stack0x00000008);
+      miwear_algo_service(iVar4,0xfaa,in_stack_00000004,&stack0x00000008,&stack0x00000008);
       return 0;
     }
     break;
@@ -191,7 +191,7 @@ code_r0x0c0122dc:
   case 0xfae:
     if (in_stack_00000004 < (int *)0x65) {
       param_1[10] = (int)in_stack_00000004;
-      func_0x0c0197f8(iVar4,0xfae,in_stack_00000004,&stack0x00000008,&stack0x00000008);
+      miwear_algo_service(iVar4,0xfae,in_stack_00000004,&stack0x00000008,&stack0x00000008);
       return 0;
     }
     break;
@@ -269,15 +269,15 @@ code_r0x0c0121fc:
   case 0xfbc:
     iVar2 = param_1[1];
     func_0x0c034bd4(param_1 + 0x31,0,0x7dc);
-    func_0x0c0197f8(iVar4,0xfbc);
-    func_0x0c0286a0((int)param_1 + iVar2,param_1[0x2d],auStack_78);
+    miwear_algo_service(iVar4,0xfbc);
+    FUN_0c0286a0((int)param_1 + iVar2,param_1[0x2d],auStack_78);
     param_1[0x31] = param_1[0x1c];
     *(undefined2 *)(param_1 + 0x32) = 0x4000;
     param_1[0x39] = 0x3e9;
     param_1[0x3d] = 0x451;
     *(undefined2 *)(param_1 + 0x34) = 0x7fff;
     param_1[0x40] = 1;
-    iVar4 = func_0x0c02c55c(0x3c);
+    iVar4 = FUN_0c02c55c(0x3c);
     param_1[0x33] = iVar4 << 8;
     return 0;
   case 0xfbd:
@@ -307,7 +307,7 @@ code_r0x0c0121fc:
   case 0xfc8:
     if (in_stack_00000004 + -0x4e2 < (int *)0xa) {
       param_1[0x27] = (int)in_stack_00000004;
-      func_0x0c0197f8(iVar4,0xfc8,in_stack_00000004,&stack0x00000008,&stack0x00000008);
+      miwear_algo_service(iVar4,0xfc8,in_stack_00000004,&stack0x00000008,&stack0x00000008);
       return 0;
     }
     break;
@@ -331,13 +331,13 @@ code_r0x0c0121fc:
     break;
   case 0xfce:
     if (in_stack_00000004 < (int *)0x2) {
-      func_0x0c0197f8(iVar4,0xfce,in_stack_00000004,&stack0x00000008,&stack0x00000008);
+      miwear_algo_service(iVar4,0xfce,in_stack_00000004,&stack0x00000008,&stack0x00000008);
       return 0;
     }
     break;
   case 0xfcf:
     if (in_stack_00000004 != (int *)0x0) {
-      func_0x0c0197f8(iVar4,0xfcf,in_stack_00000004,&stack0x00000008,&stack0x00000008);
+      miwear_algo_service(iVar4,0xfcf,in_stack_00000004,&stack0x00000008,&stack0x00000008);
       return 0;
     }
   }

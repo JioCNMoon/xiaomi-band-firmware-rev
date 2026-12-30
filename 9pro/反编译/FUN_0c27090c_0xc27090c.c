@@ -1,4 +1,4 @@
-//  @ 0xc27090c  (thumb)
+// FUN_0c27090c @ 0xc27090c  (thumb)
 
 void FUN_0c27090c(int param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4)
 

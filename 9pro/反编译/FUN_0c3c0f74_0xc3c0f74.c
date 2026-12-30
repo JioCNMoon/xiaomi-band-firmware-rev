@@ -1,4 +1,4 @@
-//  @ 0xc3c0f74  (thumb)
+// FUN_0c3c0f74 @ 0xc3c0f74  (thumb)
 
 int * FUN_0c3c0f74(int param_1,int param_2,int param_3)
 
@@ -8,14 +8,14 @@ int * FUN_0c3c0f74(int param_1,int param_2,int param_3)
   ushort uVar3;
   uint uVar4;
   
-  piVar1 = (int *)func_0x0c1d7e00(param_1 + 0x24);
+  piVar1 = (int *)FUN_0c1d7e00(param_1 + 0x24);
   if (piVar1 != (int *)0x0) {
-    func_0x0c066740(piVar1,0x1c);
+    FUN_0c066740(piVar1,0x1c);
     piVar1[2] = param_2;
-    iVar2 = func_0x0c1d78e8((uint)*(ushort *)(param_1 + 0x82) << 1);
+    iVar2 = FUN_0c1d78e8((uint)*(ushort *)(param_1 + 0x82) << 1);
     piVar1[1] = iVar2;
     if ((*(byte *)(param_1 + 0x88) & 7) - 3 < 3) {
-      iVar2 = func_0x0c1d78e8((uint)*(ushort *)(param_1 + 0x82) << 1);
+      iVar2 = FUN_0c1d78e8((uint)*(ushort *)(param_1 + 0x82) << 1);
       *piVar1 = iVar2;
       for (uVar3 = 0; uVar3 < *(ushort *)(param_1 + 0x82); uVar3 = uVar3 + 1) {
         *(undefined2 *)(*piVar1 + (uint)uVar3 * 2) = 0x7fff;
@@ -23,11 +23,11 @@ int * FUN_0c3c0f74(int param_1,int param_2,int param_3)
     }
     iVar2 = piVar1[1];
     if (iVar2 == 0) {
-      func_0x0c1d7ece(param_1 + 0x24,piVar1);
+      FUN_0c1d7ece(param_1 + 0x24,piVar1);
       if (piVar1[5] != 0) {
-        func_0x0c1d8498();
+        FUN_0c1d8498();
       }
-      func_0x0c1d8498(piVar1);
+      FUN_0c1d8498(piVar1);
       piVar1 = (int *)0x0;
     }
     else {

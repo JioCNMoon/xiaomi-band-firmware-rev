@@ -1,4 +1,4 @@
-//  @ 0xc31e5b4  (thumb)
+// FUN_0c31e5b4 @ 0xc31e5b4  (thumb)
 
 int FUN_0c31e5b4(int param_1,int param_2,int param_3)
 
@@ -31,14 +31,13 @@ int FUN_0c31e5b4(int param_1,int param_2,int param_3)
         iStack_3c = 0x10;
         iVar3 = FUN_0c31ad64(iVar1,&iStack_30,&iStack_3c,3);
         if (((iStack_30 - 0x1201U < 4) && (iStack_2c == 0x10000000)) &&
-           (iVar1 = func_0x0c06674e(&uStack_28,&uStack_38), iVar1 == 0)) {
+           (iVar1 = FUN_0c06674e(&uStack_28,&uStack_38), iVar1 == 0)) {
           iStack_3c = 0x10;
           FUN_0c31ae74(iVar3 + 3 + param_1,&iStack_30,&iStack_3c,3);
         }
         if (((iStack_3c != 0x10) ||
-            ((iStack_2c == 0x10000000 &&
-             (iVar3 = func_0x0c06674e(&uStack_28,&uStack_38), iVar3 == 0)))) &&
-           ((iStack_30 == 0x1123 || (iStack_30 == 0x1119)))) {
+            ((iStack_2c == 0x10000000 && (iVar3 = FUN_0c06674e(&uStack_28,&uStack_38), iVar3 == 0)))
+            ) && ((iStack_30 == 0x1123 || (iStack_30 == 0x1119)))) {
           iStack_30 = 0x1118;
           if (param_3 != 0) goto LAB_0c31e6c0;
           goto LAB_0c31e686;
@@ -61,8 +60,7 @@ LAB_0c31e6c0:
     if (iStack_30 != 0) {
 LAB_0c31e686:
       if ((iStack_3c == 0x10) &&
-         ((iStack_2c != 0x10000000 || (iVar3 = func_0x0c06674e(&uStack_28,&uStack_38), iVar3 != 0)))
-         ) {
+         ((iStack_2c != 0x10000000 || (iVar3 = FUN_0c06674e(&uStack_28,&uStack_38), iVar3 != 0)))) {
         iStack_30 = 0;
       }
     }

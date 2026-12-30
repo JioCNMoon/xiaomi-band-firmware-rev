@@ -23,7 +23,7 @@ undefined8 create_sp_record_data_widget_detail(void)
       *piVar3 = *piVar3 + 1;
     }
     iStack00000008 = 0;
-    iVar1 = reset_setting();
+    iVar1 = FUN_0c152b88();
     if (iVar1 != 0) {
 LAB_0c16da64:
       FUN_0c14c0d0();
@@ -31,7 +31,7 @@ LAB_0c16da64:
         iVar1 = 0;
       }
       else {
-        uVar5 = func_0x0c48607c(unaff_r4,unaff_r9);
+        uVar5 = FUN_0c48607c(unaff_r4,unaff_r9);
         uVar2 = (uint)((ulonglong)uVar5 >> 0x20);
         unaff_r4 = 0;
         uVar4 = uVar2 & 0x7fffffff;
@@ -60,7 +60,7 @@ LAB_0c16da7a:
       }
       iStack00000008 = unaff_r7 + 0x20;
       uStack00000000 = *(undefined8 *)(unaff_r7 + 0x10);
-      iVar1 = heartrate_record();
+      iVar1 = FUN_0c155034();
       if (iVar1 < 0) {
         FUN_0c14c0d0();
         unaff_r4 = 0;

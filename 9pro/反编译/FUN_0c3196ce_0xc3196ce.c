@@ -1,4 +1,4 @@
-//  @ 0xc3196ce  (thumb)
+// FUN_0c3196ce @ 0xc3196ce  (thumb)
 
 void FUN_0c3196ce(int param_1,int param_2)
 
@@ -51,7 +51,7 @@ void FUN_0c3196ce(int param_1,int param_2)
     puVar2[4] = uVar6;
   }
 LAB_0c31973a:
-  func_0x0c426dfc(auStack_24[0],*(ushort *)(param_1 + 0x26) | 0x10000);
+  FUN_0c426dfc(auStack_24[0],*(ushort *)(param_1 + 0x26) | 0x10000);
   return;
 }
 

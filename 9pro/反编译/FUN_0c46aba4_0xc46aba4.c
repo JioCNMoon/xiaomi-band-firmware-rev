@@ -1,4 +1,4 @@
-//  @ 0xc46aba4  (thumb)
+// FUN_0c46aba4 @ 0xc46aba4  (thumb)
 
 void FUN_0c46aba4(int param_1)
 
@@ -21,7 +21,7 @@ void FUN_0c46aba4(int param_1)
   else {
     iVar1 = 0;
   }
-  func_0x0c1c1c88();
+  FUN_0c1c1c88();
   iVar1 = iVar1 * 0x68 + unaff_r4;
   *(byte *)(iVar1 + 4) = *(byte *)(iVar1 + 4) & 0xfe;
   return;

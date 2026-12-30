@@ -1,4 +1,4 @@
-//  @ 0xc303260  (thumb)
+// FUN_0c303260 @ 0xc303260  (thumb)
 
 undefined4 FUN_0c303260(int param_1,int param_2,int param_3,uint param_4)
 
@@ -38,7 +38,7 @@ undefined4 FUN_0c303260(int param_1,int param_2,int param_3,uint param_4)
     iStack_84 = 0;
     iStack_80 = 0;
     aiStack_70[0] = 0;
-    iVar1 = func_0x0c3078d0(param_2);
+    iVar1 = FUN_0c3078d0(param_2);
     if (iVar1 < 0) {
 LAB_0c3032fc:
       uVar2 = 0xffffffdc;
@@ -46,16 +46,16 @@ LAB_0c3032fc:
     else {
       if ((uVar3 & 0xfffffe00) == 0) {
         FUN_0c3029d4();
-        uVar2 = func_0x0c30ae50(uVar2,param_2,0,1,&iStack_84,&iStack_80,aiStack_70);
-        iVar1 = func_0x0c30aeb8(uVar2,0,aiStack_70);
+        uVar2 = FUN_0c30ae50(uVar2,param_2,0,1,&iStack_84,&iStack_80,aiStack_70);
+        iVar1 = FUN_0c30aeb8(uVar2,0,aiStack_70);
         if ((iStack_84 == 0) && (iStack_80 != 0)) {
-LAB_0c303358:
+FUN_0c303358:
           uVar2 = 0xffffffec;
         }
         else if (aiStack_70[0] == 0) {
           if ((iStack_84 == 0) || (iVar1 == 0)) goto LAB_0c30336c;
           if (*(int *)(*(int *)(iVar1 + 8) + 0xe8) == 0) {
-            iVar1 = func_0x0c30b21c(iVar1,uVar3);
+            iVar1 = FUN_0c30b21c(iVar1,uVar3);
             FUN_0c302580();
             if (iVar1 < 0) goto LAB_0c303386;
             goto LAB_0c30327e;
@@ -79,7 +79,7 @@ LAB_0c30327e:
     if ((param_4 & 0x18) == 0) {
       return 0;
     }
-    iVar1 = func_0x0c30b0e6(iVar4,param_2);
+    iVar1 = FUN_0c30b0e6(iVar4,param_2);
     if (iVar1 < 0) goto LAB_0c303386;
     if ((int)(param_4 << 0x1c) < 0) {
       iStack_80 = *(int *)(param_3 + 0x20);
@@ -105,14 +105,14 @@ LAB_0c30327e:
     uStack_78 = uStack_38;
     uStack_74 = uStack_34;
     if (param_2 != 0) {
-      iVar1 = func_0x0c3078d0(param_2);
+      iVar1 = FUN_0c3078d0(param_2);
       if (-1 < iVar1) {
         FUN_0c3029d4();
-        iVar4 = func_0x0c30ae50(iVar4,param_2,0,1,&iStack_8c,&iStack_88,&iStack_84);
-        if ((iStack_8c == 0) && (iStack_88 != 0)) goto LAB_0c303358;
+        iVar4 = FUN_0c30ae50(iVar4,param_2,0,1,&iStack_8c,&iStack_88,&iStack_84);
+        if ((iStack_8c == 0) && (iStack_88 != 0)) goto FUN_0c303358;
         if (iStack_84 != 0) goto LAB_0c303362;
         if ((iStack_8c != 0) && (iVar4 != 0)) {
-          iVar4 = func_0x0c30b1ce(iVar4,&iStack_80);
+          iVar4 = FUN_0c30b1ce(iVar4,&iStack_80);
           FUN_0c302580();
           if (-1 < iVar4) {
             return 0;

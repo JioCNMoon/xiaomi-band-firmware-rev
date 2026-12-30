@@ -1,4 +1,4 @@
-//  @ 0xc403da4  (thumb)
+// FUN_0c403da4 @ 0xc403da4  (thumb)
 
 undefined4 FUN_0c403da4(void)
 
@@ -9,18 +9,18 @@ undefined4 FUN_0c403da4(void)
   float fVar2;
   float unaff_s16;
   
-  fVar1 = (float)func_0x0c3f44bc();
+  fVar1 = (float)FUN_0c3f44bc();
   fVar1 = unaff_s16 - fVar1;
   if (fVar1 == 0.0 || fVar1 < 0.0 != NAN(fVar1)) {
-    fVar1 = (float)func_0x0c3f44bc(*(undefined4 *)(unaff_r4 + 100),0);
-    fVar2 = (float)func_0x0c3f44bc(*(undefined4 *)(unaff_r4 + 100),2);
+    fVar1 = (float)FUN_0c3f44bc(*(undefined4 *)(unaff_r4 + 100),0);
+    fVar2 = (float)FUN_0c3f44bc(*(undefined4 *)(unaff_r4 + 100),2);
     if (-1 < (int)((uint)(fVar1 - fVar2 < -0.2) << 0x1f)) {
       return unaff_r6;
     }
   }
   else {
-    fVar2 = (float)func_0x0c3f44bc(*(undefined4 *)(unaff_r4 + 100),0);
-    fVar1 = (float)func_0x0c3f44bc(*(undefined4 *)(unaff_r4 + 100),2);
+    fVar2 = (float)FUN_0c3f44bc(*(undefined4 *)(unaff_r4 + 100),0);
+    fVar1 = (float)FUN_0c3f44bc(*(undefined4 *)(unaff_r4 + 100),2);
     fVar2 = fVar2 - fVar1;
     if (fVar2 == 0.2 || fVar2 < 0.2 != NAN(fVar2)) {
       return unaff_r6;

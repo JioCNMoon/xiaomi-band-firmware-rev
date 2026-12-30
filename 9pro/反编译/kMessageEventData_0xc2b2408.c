@@ -35,7 +35,7 @@ void kMessageEventData(int param_1,int param_2,byte param_3,uint param_4)
     in_ZR = param_3 == 4;
   }
   if (param_4 == 0) {
-    func_0x0c06b0e8(4,0x2c6d45e1,0x2c6af358,0x2c6d4a7c);
+    FUN_0c06b0e8(4,0x2c6d45e1,0x2c6af358,0x2c6d4a7c);
   }
   else {
     *(uint *)(unaff_r7 + 0x24) = param_4 & 1;
@@ -44,18 +44,18 @@ void kMessageEventData(int param_1,int param_2,byte param_3,uint param_4)
     iVar9 = *(int *)(unaff_r7 + 0x18);
     iVar10 = *(int *)(unaff_r7 + 0x20);
     iVar11 = *(int *)(unaff_r7 + 0x24);
-    func_0x0c1c3e7c(unaff_r7 + 0x40);
-    func_0x0c1ba83a();
+    long_label(unaff_r7 + 0x40);
+    FUN_0c1ba83a();
     *(undefined4 *)(unaff_r7 + 0x38) = 0;
     *(undefined4 *)(unaff_r7 + 0x3c) = 0;
-    func_0x0c1bb046();
+    FUN_0c1bb046();
     *(int *)(unaff_r7 + 0xc) = (int)*(short *)(unaff_r7 + 0x38);
     *(undefined4 *)(unaff_r7 + 0x30) = 0;
     *(undefined4 *)(unaff_r7 + 0x34) = 0;
     sVar2 = *(short *)(unaff_r7 + 0x3a);
-    iVar6 = func_0x0c1bb002();
-    iVar7 = func_0x0c1bb024();
-    iVar8 = func_0x0c434ef0();
+    iVar6 = watch_sleep();
+    iVar7 = FUN_0c1bb024();
+    iVar8 = FUN_0c434ef0();
     uVar15 = (iVar10 + iVar9 + iVar11) - ((int)(param_4 << 0x1d) >> 0x1f) & 0xff;
     *(int *)(unaff_r7 + 0x10) = (int)(iVar7 - iVar8 * (uVar15 - 1)) / (int)uVar15;
     uVar12 = *(undefined4 *)(unaff_r4 + 0x5a8);
@@ -68,11 +68,11 @@ void kMessageEventData(int param_1,int param_2,byte param_3,uint param_4)
       iVar7 = unaff_r4 + iVar9;
       uVar14 = *(uint *)(iVar7 + 4);
       *(uint *)(unaff_r7 + 0x14) = uVar14;
-      lVar16 = func_0x0c486984(uVar14 - *(uint *)(unaff_r7 + 8),
-                               -*(int *)(unaff_r7 + 4) - (uint)(uVar14 < *(uint *)(unaff_r7 + 8)),
-                               0x3c,0);
-      sVar5 = func_0x0c486984((int)(lVar16 * iVar6),(int)((ulonglong)(lVar16 * iVar6) >> 0x20),
-                              *(undefined4 *)(unaff_r7 + 0x1c),0);
+      lVar16 = FUN_0c486984(uVar14 - *(uint *)(unaff_r7 + 8),
+                            -*(int *)(unaff_r7 + 4) - (uint)(uVar14 < *(uint *)(unaff_r7 + 8)),0x3c,
+                            0);
+      sVar5 = FUN_0c486984((int)(lVar16 * iVar6),(int)((ulonglong)(lVar16 * iVar6) >> 0x20),
+                           *(undefined4 *)(unaff_r7 + 0x1c),0);
       sVar5 = sVar5 + (short)*(undefined4 *)(unaff_r7 + 0xc);
       iVar7 = *(int *)(iVar7 + 8);
       *(short *)(unaff_r7 + 0x30) = sVar5;
@@ -126,7 +126,7 @@ LAB_0c2b2530:
       }
 LAB_0c2b2532:
       *(short *)(unaff_r7 + 0x36) = sVar5 + *(short *)(unaff_r7 + 0x32) + -1;
-      func_0x0c1c1a90();
+      inquire_list_num();
     }
   }
   return;

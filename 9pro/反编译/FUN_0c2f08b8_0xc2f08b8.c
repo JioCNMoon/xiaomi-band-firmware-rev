@@ -1,4 +1,4 @@
-//  @ 0xc2f08b8  (thumb)
+// FUN_0c2f08b8 @ 0xc2f08b8  (thumb)
 
 int FUN_0c2f08b8(void)
 
@@ -9,7 +9,7 @@ int FUN_0c2f08b8(void)
   char in_OV;
   
   if (in_NG != in_OV) {
-    piVar1 = (int *)func_0x0c064120();
+    piVar1 = (int *)nfc_app_bridge_sem_timedwait();
     *piVar1 = -unaff_r4;
     unaff_r4 = -1;
   }

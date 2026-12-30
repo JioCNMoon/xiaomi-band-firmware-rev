@@ -7,7 +7,7 @@ undefined4 update_label(int param_1,undefined4 param_2,uint param_3)
   int *piVar2;
   uint uVar3;
   
-  iVar1 = func_0x0c356b58(param_2);
+  iVar1 = FUN_0c356b58(param_2);
   piVar2 = *(int **)(iVar1 + 0x44);
   while( true ) {
     while( true ) {

@@ -16,7 +16,7 @@ void get_time_state(int param_1)
     get_downkey_appid();
   }
   else {
-    func_0x0c1d9218(&iStack_5c);
+    FUN_0c1d9218(&iStack_5c);
     puStack_58 = &UNK_0c25e99d;
     uStack_30 = (uint)*(ushort *)(param_1 + 0x3c);
     uStack_3c = 0;

@@ -1,4 +1,4 @@
-// FUN_0c015eb4 @ 0xc015eb4  (FUN_0c3a2658)
+// FUN_0c015eb4 @ 0xc015eb4  (thumb)
 
 void FUN_0c015eb4(float *param_1,float *param_2)
 
@@ -36,8 +36,8 @@ void FUN_0c015eb4(float *param_1,float *param_2)
   param_2[5] = fVar1 * (param_1[5] + fVar8 * 0.125);
   param_2[6] = fVar1 * (param_1[6] + fVar8 * 0.125);
   param_2[7] = fVar1 * (param_1[7] + fVar8 * 0.125);
-  func_0x0c01615c(param_2,0x200a3040,param_2,1,8,1,8,0);
-  func_0x0c01615c(param_2,0x200a3020,param_2,1,8,1,8,2);
+  FUN_0c01615c(param_2,0x200a3040,param_2,1,8,1,8,0);
+  FUN_0c01615c(param_2,0x200a3020,param_2,1,8,1,8,2);
   return;
 }
 

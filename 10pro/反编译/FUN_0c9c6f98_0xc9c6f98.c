@@ -1,4 +1,4 @@
-// FUN_0c9c6f98 @ 0xc9c6f98  (FUN_0c3a2658)
+// FUN_0c9c6f98 @ 0xc9c6f98  (thumb)
 
 void FUN_0c9c6f98(undefined4 param_1)
 
@@ -23,11 +23,11 @@ void FUN_0c9c6f98(undefined4 param_1)
   *(undefined1 *)(iVar3 + 0x2f) = 1;
   if (((float)uVar4 == fVar5) && (cVar1 == '\0')) {
     if (cVar2 == '\0') {
-      func_0x0c9c6c90(iVar3);
+      FUN_0c9c6c90(iVar3);
     }
   }
   else {
-    func_0x0c9c6c90(iVar3);
+    FUN_0c9c6c90(iVar3);
   }
   return;
 }

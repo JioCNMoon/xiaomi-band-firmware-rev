@@ -1,4 +1,4 @@
-//  @ 0xc380f34  (thumb)
+// FUN_0c380f34 @ 0xc380f34  (thumb)
 
 void FUN_0c380f34(undefined4 param_1,uint param_2,undefined4 param_3,uint param_4)
 
@@ -49,7 +49,7 @@ void FUN_0c380f34(undefined4 param_1,uint param_2,undefined4 param_3,uint param_
         if (uVar8 != 0) {
           iVar2 = *(int *)(unaff_r7 + 0x10);
         }
-        iVar2 = func_0x0c06ee02(unaff_r9[4],iVar2);
+        iVar2 = FUN_0c06ee02(unaff_r9[4],iVar2);
         uVar8 = *(uint *)(unaff_r7 + 4);
         if (iVar2 == 0) goto LAB_0c380faa;
       }
@@ -70,7 +70,7 @@ void FUN_0c380f34(undefined4 param_1,uint param_2,undefined4 param_3,uint param_
       }
     }
   }
-  piVar10 = (int *)func_0x0c4916d8(0x20);
+  piVar10 = (int *)FUN_0c4916d8(0x20);
   if (piVar10 + 2 != (int *)0x0) {
     iVar2 = *(int *)(unaff_r7 + 0x2c);
     iVar7 = *(int *)(unaff_r7 + 0x30);
@@ -80,7 +80,7 @@ void FUN_0c380f34(undefined4 param_1,uint param_2,undefined4 param_3,uint param_
     *(undefined4 *)(unaff_r7 + 0x28) = 0;
     *(undefined4 *)(unaff_r7 + 0x2c) = 0;
     *(undefined4 *)(unaff_r7 + 0x30) = 0;
-    func_0x0c4691d0(piVar10 + 5,unaff_r7 + 0x34);
+    FUN_0c4691d0(piVar10 + 5,unaff_r7 + 0x34);
   }
   *piVar10 = 0;
   fVar12 = (float)unaff_r5[4];
@@ -88,8 +88,8 @@ void FUN_0c380f34(undefined4 param_1,uint param_2,undefined4 param_3,uint param_
   fVar13 = (float)unaff_r4 * fVar12;
   piVar10[1] = unaff_r8;
   if ((fVar11 != fVar13 && fVar11 < fVar13 == (NAN(fVar11) || NAN(fVar13))) || (unaff_r4 == 0)) {
-    func_0x0c488238(fVar11 / fVar12);
-    func_0x0c34ff16();
+    FUN_0c488238(fVar11 / fVar12);
+    FUN_0c34ff16();
     unaff_r4 = unaff_r5[1];
     if ((unaff_r4 & unaff_r4 - 1) == 0) {
       unaff_r6 = unaff_r8 & unaff_r4 - 1;
@@ -124,10 +124,10 @@ void FUN_0c380f34(undefined4 param_1,uint param_2,undefined4 param_3,uint param_
   }
   unaff_r5[3] = unaff_r5[3] + 1;
 LAB_0c380faa:
-  func_0x0c354dec(unaff_r7 + 0x34);
-  func_0x0c0761d8(unaff_r7 + 0x28);
-  func_0x0c354dec(unaff_r7 + 0x1c);
-  iVar2 = func_0x0c34ccd2();
+  FUN_0c354dec(unaff_r7 + 0x34);
+  FUN_0c0761d8(unaff_r7 + 0x28);
+  FUN_0c354dec(unaff_r7 + 0x1c);
+  iVar2 = FUN_0c34ccd2();
   if (iVar2 != 0) {
     for (piVar10 = *(int **)(*(int *)(unaff_r7 + 8) + 8); piVar10 != (int *)0x0;
         piVar10 = (int *)*piVar10) {

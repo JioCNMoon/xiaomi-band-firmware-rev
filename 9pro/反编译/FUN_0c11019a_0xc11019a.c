@@ -1,4 +1,4 @@
-//  @ 0xc11019a  (thumb)
+// FUN_0c11019a @ 0xc11019a  (thumb)
 
 undefined4 FUN_0c11019a(undefined4 param_1,int param_2,int param_3,uint param_4)
 
@@ -26,17 +26,17 @@ undefined4 FUN_0c11019a(undefined4 param_1,int param_2,int param_3,uint param_4)
   }
   else {
     do {
-      iVar2 = func_0x0c03d81e();
+      iVar2 = FUN_0c03d81e();
       if (iVar2 != -1) {
         if (iVar2 == 0) {
           return 0;
         }
         break;
       }
-      piVar3 = (int *)func_0x0c064120();
+      piVar3 = (int *)nfc_app_bridge_sem_timedwait();
     } while (*piVar3 == 4);
-    func_0x0c064120();
-    func_0x0c06b0e8(7,0x2c64d367,0x2c64effe,0xf2);
+    nfc_app_bridge_sem_timedwait();
+    FUN_0c06b0e8(7,0x2c64d367,0x2c64effe,0xf2);
     uVar4 = 0xf2;
   }
   return uVar4;

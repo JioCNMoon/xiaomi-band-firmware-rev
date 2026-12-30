@@ -36,7 +36,7 @@ void setCharArr(int param_1,undefined4 *param_2,uint param_3)
     }
     FUN_0c3346cc(puVar2,puVar5,uVar1,auStack_40,0);
     FUN_0c3346cc(auStack_40,0x2c6f814f,4,auStack_2a,0);
-    func_0x0c3155fa(param_1,param_1 + 0x38,2);
+    FUN_0c3155fa(param_1,param_1 + 0x38,2);
     if ((*(byte *)(*(int *)(param_1 + 0x14) + 1) & 2) == 0) {
       bStack_1a = 7;
     }
@@ -44,10 +44,10 @@ void setCharArr(int param_1,undefined4 *param_2,uint param_3)
       bStack_1a = 8;
     }
     if ((*(byte *)(param_1 + 0x36) != bStack_1a) ||
-       (iVar3 = func_0x0c06674e(auStack_2a,param_1 + 0x26,0x10), iVar3 != 0)) {
+       (iVar3 = FUN_0c06674e(auStack_2a,param_1 + 0x26,0x10), iVar3 != 0)) {
       func_0x0c4349f0(&uStack_30,param_1 + 0x38,6);
       bStack_1a = bStack_1a | 0x40;
-      func_0x0c315a90(0,&uStack_30);
+      FUN_0c315a90(0,&uStack_30);
     }
   }
   return;

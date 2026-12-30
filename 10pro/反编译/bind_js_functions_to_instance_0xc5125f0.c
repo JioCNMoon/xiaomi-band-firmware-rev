@@ -1,4 +1,4 @@
-// bind_js_functions_to_instance @ 0xc5125f0  (FUN_0c3a2658)
+// bind_js_functions_to_instance @ 0xc5125f0  (thumb)
 
 void bind_js_functions_to_instance
                (undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
@@ -15,11 +15,11 @@ void bind_js_functions_to_instance
     }
     iVar1 = func_0x0c4c8468(param_1,0x2cd2caf4);
     if (iVar1 != 0) {
-      iVar1 = func_0x0c4ba2a4();
+      iVar1 = FUN_0c4ba2a4();
       if (iVar1 != 0) {
         func_0x0c4c7e08(1);
       }
-      func_0x0c512300(param_1);
+      FUN_0c512300(param_1);
     }
   }
   return;

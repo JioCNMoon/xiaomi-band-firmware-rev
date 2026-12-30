@@ -1,12 +1,11 @@
-//  @ 0xc3ef724  (thumb)
+// FUN_0c3ef724 @ 0xc3ef724  (thumb)
 
 undefined4 FUN_0c3ef724(undefined4 param_1,int param_2,int param_3)
 
 {
   int iVar1;
   
-  if ((param_3 - 2U < 2) && (iVar1 = func_0x0c468830(*(undefined4 *)(param_2 + 0x40)), iVar1 == 0))
-  {
+  if ((param_3 - 2U < 2) && (iVar1 = FUN_0c468830(*(undefined4 *)(param_2 + 0x40)), iVar1 == 0)) {
     param_2 = param_2 + 0x40;
   }
   else {

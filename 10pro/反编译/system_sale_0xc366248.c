@@ -1,4 +1,4 @@
-// system_sale @ 0xc366248  (FUN_0c3a2658)
+// system_sale @ 0xc366248  (thumb)
 
 undefined4 *
 system_sale(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
@@ -45,12 +45,12 @@ system_sale(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4
   param_1[0x24] = 0;
   param_1[0x25] = 0;
   func_0x0c4c8980(param_1 + 0x26,0,2000,param_1 + 0x24,param_4);
-  iVar1 = func_0x0c689664(0x270);
+  iVar1 = FUN_0c689664(0x270);
   if (iVar1 != 0) {
     func_0x0c4c8980(iVar1,0,0x270);
   }
   param_1[0x16] = iVar1;
-  func_0x0c21c9a0(iVar1);
+  FUN_0c21c9a0(iVar1);
   return param_1;
 }
 

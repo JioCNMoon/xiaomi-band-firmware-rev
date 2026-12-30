@@ -1,4 +1,4 @@
-// LE_Transmitter_Test_v3 @ 0xc3a1dc2  (FUN_0c3a2658)
+// LE_Transmitter_Test_v3 @ 0xc3a1dc2  (thumb)
 
 undefined4 LE_Transmitter_Test_v3(undefined4 param_1,int param_2,int param_3,int param_4)
 

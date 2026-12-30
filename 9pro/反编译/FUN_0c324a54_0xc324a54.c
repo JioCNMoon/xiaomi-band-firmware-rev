@@ -1,4 +1,4 @@
-//  @ 0xc324a54  (thumb)
+// FUN_0c324a54 @ 0xc324a54  (thumb)
 
 undefined4 FUN_0c324a54(int param_1,undefined4 param_2,undefined4 param_3,undefined2 param_4)
 
@@ -9,12 +9,12 @@ undefined4 FUN_0c324a54(int param_1,undefined4 param_2,undefined4 param_3,undefi
   
   *(undefined2 *)(param_1 + 4) = param_4;
   *(uint *)(unaff_r4 + 8) = *(uint *)(unaff_r4 + 8) | 1;
-  func_0x0c329df0();
+  FUN_0c329df0();
   if (*(short *)(unaff_r5 + 10) == 0) {
     *(int *)(unaff_r6 + 0x1e0) = unaff_r4;
     if (*(int *)(unaff_r6 + 0x1d8) != unaff_r4) {
-      func_0x0c46a6f2(0x200d5320);
-      func_0x0c30e82e(0x200d5320);
+      FUN_0c46a6f2(0x200d5320);
+      FUN_0c30e82e(0x200d5320);
     }
     FUN_0c31f0ac();
   }

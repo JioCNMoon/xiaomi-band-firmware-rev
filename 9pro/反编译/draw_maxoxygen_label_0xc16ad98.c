@@ -10,11 +10,11 @@ void draw_maxoxygen_label
   if (0xfffffff4 < param_6) {
     *param_5 = *param_5 + 1;
   }
-  on_signal();
+  FUN_0c156150();
   if (0xfffffff4 < param_4) {
     *param_3 = *param_3 + 1;
   }
-  on_signal(param_1,extraout_r1,param_5,param_6,0x3e);
+  FUN_0c156150(param_1,extraout_r1,param_5,param_6,0x3e);
   return;
 }
 

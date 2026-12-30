@@ -23,7 +23,7 @@ uint file_upload_suspend_callback(int param_1,uint param_2)
   uVar4 = 0x373;
   uVar5 = 0x2c7abefa;
   while( true ) {
-    iVar2 = func_0x0c064b8a(0x2c7abfad,uVar4,uVar5);
+    iVar2 = FUN_0c064b8a(0x2c7abfad,uVar4,uVar5);
 LAB_0c4ad024:
     if (iVar2 == 0) {
       return 0xff;
@@ -56,7 +56,7 @@ LAB_0c4ad03a:
            (uVar8 = (uVar11 - uVar6) + -1 + (uint)bVar1 & 0xff, param_2 != 2)) ||
           (uVar10 <= uVar8 + 2))))) {
     puVar7 = (undefined1 *)(iVar2 + uVar8);
-    if ((*(char *)(iVar2 + uVar8) == '\0') && (iVar3 = func_0x0c4ac9ac(uVar9,uVar8), iVar3 == 0)) {
+    if ((*(char *)(iVar2 + uVar8) == '\0') && (iVar3 = FUN_0c4ac9ac(uVar9,uVar8), iVar3 == 0)) {
       *puVar7 = 1;
       iVar2 = *(int *)(uVar9 * 4 + 0x2c7ac0f0);
       uVar6 = uVar8 & 0xf | (uVar9 & 0xf) << 4;

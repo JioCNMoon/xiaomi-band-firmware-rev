@@ -9,9 +9,9 @@ void borderRadius(void)
   
   if (*(short *)(in_r3 + 0x10) == 0x2902) {
     FUN_0c31eecc();
-    iVar1 = func_0x0c32a6cc();
+    iVar1 = FUN_0c32a6cc();
     if (iVar1 != 0xc0) {
-      func_0x0c32a64c();
+      FUN_0c32a64c();
     }
   }
   else {

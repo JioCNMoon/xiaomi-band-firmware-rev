@@ -1,4 +1,4 @@
-//  @ 0xc33e1e0  (thumb)
+// FUN_0c33e1e0 @ 0xc33e1e0  (thumb)
 
 int FUN_0c33e1e0(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -8,9 +8,9 @@ int FUN_0c33e1e0(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   iVar1 = iRam200d54c0;
   while( true ) {
     if (iVar1 == 0x200d54bc) {
-      iVar1 = func_0x0c3413d0(4);
+      iVar1 = FUN_0c3413d0(4);
       if (iVar1 != 0) {
-        func_0x0c06b0e8(4,0x2c6faffa,0x2c6fc7a9,param_1,param_4);
+        FUN_0c06b0e8(4,0x2c6faffa,0x2c6fc7a9,param_1,param_4);
         iVar1 = 0;
       }
       return iVar1;

@@ -1,4 +1,4 @@
-// norflash_api_buffer_is_free @ 0xc018d48  (FUN_0c3a2658)
+// norflash_api_buffer_is_free @ 0xc018d48  (thumb)
 
 void norflash_api_buffer_is_free(char *param_1,int param_2)
 

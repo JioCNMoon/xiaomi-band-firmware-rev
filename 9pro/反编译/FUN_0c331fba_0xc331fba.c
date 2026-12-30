@@ -1,4 +1,4 @@
-//  @ 0xc331fba  (thumb)
+// FUN_0c331fba @ 0xc331fba  (thumb)
 
 undefined4 FUN_0c331fba(byte *param_1,uint param_2)
 
@@ -13,14 +13,14 @@ undefined4 FUN_0c331fba(byte *param_1,uint param_2)
       pbVar4 = *(byte **)(pbVar4 + -8)) {
     if ((*pbVar4 == param_2) && (pbVar4[1] == bVar1)) goto LAB_0c331fda;
   }
-  puVar3 = (undefined1 *)func_0x0c30e73e(2);
+  puVar3 = (undefined1 *)FUN_0c30e73e(2);
   if (puVar3 == (undefined1 *)0x0) {
     uVar2 = 0xffffffff;
   }
   else {
     puVar3[1] = bVar1;
     *puVar3 = (char)param_2;
-    func_0x0c30e788(*(undefined4 *)(param_1 + 0x2c));
+    FUN_0c30e788(*(undefined4 *)(param_1 + 0x2c));
 LAB_0c331fda:
     uVar2 = 0;
   }

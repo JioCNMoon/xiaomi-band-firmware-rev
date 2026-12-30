@@ -1,9 +1,9 @@
-//  @ 0xc20e7ce  (thumb)
+// FUN_0c20e7ce @ 0xc20e7ce  (thumb)
 
 void FUN_0c20e7ce(void)
 
 {
-  func_0x0c1c1158();
+  close_sync_timer();
   return;
 }
 

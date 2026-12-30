@@ -1,4 +1,4 @@
-//  @ 0xc2f9dd8  (thumb)
+// FUN_0c2f9dd8 @ 0xc2f9dd8  (thumb)
 
 int FUN_0c2f9dd8(undefined4 *param_1)
 
@@ -18,7 +18,7 @@ int FUN_0c2f9dd8(undefined4 *param_1)
   char *apcStack_2c [2];
   
   if ((param_1 == (undefined4 *)0x0) || (unaff_r11 = (char *)*param_1, unaff_r11 == (char *)0x0)) {
-    func_0x0c064b8a(0x2c6f0474,0xe8,0);
+    FUN_0c064b8a(0x2c6f0474,0xe8,0);
   }
   if (*unaff_r11 == '/') {
     iVar8 = 0;
@@ -50,7 +50,7 @@ LAB_0c2f9e32:
           goto LAB_0c2f9e18;
         }
         if (uVar6 == 8) {
-          iVar3 = func_0x0c2f9f04(iVar10,param_1);
+          iVar3 = _suspendTimers(iVar10,param_1);
           if (iVar3 < 0) {
 LAB_0c2f9ebe:
             apcStack_2c[0] = (char *)0x0;
@@ -68,13 +68,13 @@ LAB_0c2f9ebe:
             }
             else {
               apcStack_2c[0] = (char *)0x0;
-              iVar3 = func_0x0c0685e8(apcStack_2c,0x2c70ab86,(char *)param_1[4],unaff_r11);
+              iVar3 = FUN_0c0685e8(apcStack_2c,0x2c70ab86,(char *)param_1[4],unaff_r11);
               if (iVar3 < 1) {
                 iVar3 = -0xc;
                 apcStack_2c[0] = (char *)0x0;
               }
               else {
-                func_0x0c0707a4(param_1[5]);
+                FUN_0c0707a4(param_1[5]);
                 iVar3 = 0;
                 param_1[5] = apcStack_2c[0];
               }

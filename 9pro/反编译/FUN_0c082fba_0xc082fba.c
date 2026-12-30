@@ -1,4 +1,4 @@
-//  @ 0xc082fba  (thumb)
+// FUN_0c082fba @ 0xc082fba  (thumb)
 
 undefined8 FUN_0c082fba(uint param_1,byte *param_2)
 

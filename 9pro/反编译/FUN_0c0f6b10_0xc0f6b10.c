@@ -1,4 +1,4 @@
-//  @ 0xc0f6b10  (thumb)
+// FUN_0c0f6b10 @ 0xc0f6b10  (thumb)
 
 void FUN_0c0f6b10(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4)
 
@@ -27,11 +27,11 @@ void FUN_0c0f6b10(undefined4 param_1,undefined4 param_2,int param_3,undefined4 p
   iStack00000018 = param_3;
   iStack000000dc = param_3;
   iStack000001b0 = param_3;
-  func_0x0c0961e8(10,&UNK_0c16f759,param_3,in_stack_00000038,in_stack_00000038,
-                  in_stack_00000038 >> 6,uVar1);
+  FUN_0c0961e8(10,&UNK_0c16f759,param_3,in_stack_00000038,in_stack_00000038,in_stack_00000038 >> 6,
+               uVar1);
   uVar2 = extraout_r1;
   if (iRam200bb72c != 0) {
-    func_0x0c0961e8(iRam200bb72c,&UNK_0c16f759);
+    FUN_0c0961e8(iRam200bb72c,&UNK_0c16f759);
     iRam200bb72c = 0;
     uVar2 = extraout_r1_00;
   }

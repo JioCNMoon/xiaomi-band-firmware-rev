@@ -11,12 +11,12 @@ void set_vibrator_effect_item_name(undefined4 param_1)
   int in_stack_00000008;
   
   in_stack_00000008 = in_stack_00000008 + 0x1f;
-  iVar1 = func_0x0c15235c();
+  iVar1 = FUN_0c15235c();
   if (iVar1 != 0) {
     uVar4 = *in_stack_00000004;
     iVar3 = in_stack_00000004[1];
     if ((0x11 < iVar3 + 0xbU) &&
-       (iVar2 = func_0x0c4865a8(uVar4,iVar3 + 0x7ff8000c,0,0,in_stack_00000008), iVar2 != 0)) {
+       (iVar2 = FUN_0c4865a8(uVar4,iVar3 + 0x7ff8000c,0,0,in_stack_00000008), iVar2 != 0)) {
       uVar4 = 0;
       iVar3 = 0;
     }

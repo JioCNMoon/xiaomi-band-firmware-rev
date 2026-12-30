@@ -1,4 +1,4 @@
-// FUN_0c097ddc @ 0xc097ddc  (FUN_0c3a2658)
+// FUN_0c097ddc @ 0xc097ddc  (thumb)
 
 void FUN_0c097ddc(int param_1,int param_2)
 
@@ -19,8 +19,8 @@ void FUN_0c097ddc(int param_1,int param_2)
     uVar1 = 0x86;
     uVar2 = 0x2cb36558;
 LAB_0c097e00:
-    func_0x0c0a9fa0(3,0x2cb3641c,uVar1,0x2cce0f3c,0x2cb348d4,uVar2);
-    func_0x0c0a8480();
+    FUN_0c0a9fa0(3,0x2cb3641c,uVar1,0x2cce0f3c,0x2cb348d4,uVar2);
+    FUN_0c0a8480();
   } while( true );
 }
 

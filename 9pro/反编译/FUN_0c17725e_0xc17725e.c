@@ -1,0 +1,25 @@
+// FUN_0c17725e @ 0xc17725e  (thumb)
+
+uint FUN_0c17725e(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                 int param_5)
+
+{
+  int iVar1;
+  undefined8 uVar2;
+  int iStack_1c;
+  
+  uVar2 = FUN_0c154fe0();
+  iVar1 = (int)((ulonglong)uVar2 >> 0x20);
+  if (iVar1 != 6) {
+    uVar2 = FUN_0c1527ca(param_1,&iStack_1c,(int)uVar2,iVar1,param_2);
+    if ((int)uVar2 == 0) {
+      iVar1 = FUN_0c155330(param_1,(int)((ulonglong)uVar2 >> 0x20),param_3,param_4,0);
+      if (-1 < iVar1) {
+        return (uint)(param_5 + iStack_1c == 0);
+      }
+    }
+  }
+  return 0xffffffff;
+}
+
+

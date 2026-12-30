@@ -1,4 +1,4 @@
-//  @ 0xc3c933c  (thumb)
+// FUN_0c3c933c @ 0xc3c933c  (thumb)
 
 void FUN_0c3c933c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -8,7 +8,7 @@ void FUN_0c3c933c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   int iVar3;
   
   cVar1 = *(char *)(param_1 + 8);
-  iVar3 = func_0x0c1baf34(*(undefined4 *)(param_1 + 4),0,param_3,param_4,param_4);
+  iVar3 = watch_stress(*(undefined4 *)(param_1 + 4),0,param_3,param_4,param_4);
   if (cVar1 == '\f') {
     bVar2 = *(byte *)(iRam200bf388 + 0x40) >> 4;
     if (bVar2 == 1) {
@@ -25,7 +25,7 @@ void FUN_0c3c933c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
       }
     }
     FUN_0c3c90b8();
-    func_0x0c1b9fb8(iRam200bf388);
+    FUN_0c1b9fb8(iRam200bf388);
   }
   return;
 }

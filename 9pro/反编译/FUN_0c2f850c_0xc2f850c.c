@@ -1,4 +1,4 @@
-//  @ 0xc2f850c  (thumb)
+// FUN_0c2f850c @ 0xc2f850c  (thumb)
 
 int FUN_0c2f850c(undefined4 param_1,int param_2,int *param_3,int param_4)
 
@@ -13,13 +13,13 @@ int FUN_0c2f850c(undefined4 param_1,int param_2,int *param_3,int param_4)
   uVar2 = 0x49;
   do {
     piVar3 = (int *)0x0;
-    func_0x0c064b8a(0x2c6f0207,uVar2);
+    FUN_0c064b8a(0x2c6f0207,uVar2);
 LAB_0c2f8526:
     iVar4 = *piVar3;
 LAB_0c2f8528:
     while( true ) {
       if (iVar4 < 1) goto LAB_0c2f855e;
-      iVar1 = func_0x0c2ff388(param_1,param_2,iVar4);
+      iVar1 = FUN_0c2ff388(param_1,param_2,iVar4);
       if (-1 < iVar1) break;
       if (iVar1 != -4) goto LAB_0c2f853e;
     }

@@ -1,6 +1,6 @@
-//  @ 0xc1e609e  (thumb)
+// FUN_0c1e609e @ 0xc1e609e  (thumb)
 
-undefined4 * thunk_FUN_0c1e6164(void)
+undefined4 * FUN_0c1e609e(void)
 
 {
   undefined4 *puVar1;
@@ -13,8 +13,8 @@ undefined4 * thunk_FUN_0c1e6164(void)
   undefined4 *puVar5;
   
   unaff_r5[0xb] = in_r3;
-  puVar1 = (undefined4 *)func_0x0c1d7e00(unaff_r9 + 0xc);
-  func_0x0c066740(puVar1,0x20);
+  puVar1 = (undefined4 *)FUN_0c1d7e00(unaff_r9 + 0xc);
+  FUN_0c066740(puVar1,0x20);
   puVar5 = (undefined4 *)*unaff_r5;
   uVar2 = puVar5[1];
   uVar3 = puVar5[2];

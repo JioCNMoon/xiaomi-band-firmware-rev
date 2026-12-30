@@ -6,7 +6,7 @@ undefined4 start_upload_file(int param_1,undefined1 *param_2)
   undefined1 *extraout_r1;
   
   if ((param_1 == 0) || (param_2 == (undefined1 *)0x0)) {
-    func_0x0c064b8a(0x2c5dd12c,0x13e,0);
+    FUN_0c064b8a(0x2c5dd12c,0x13e,0);
     param_2 = extraout_r1;
   }
   *param_2 = 0xc;

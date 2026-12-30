@@ -1,4 +1,4 @@
-//  @ 0xc0dd0d0  (thumb)
+// FUN_0c0dd0d0 @ 0xc0dd0d0  (thumb)
 
 int FUN_0c0dd0d0(int *param_1,undefined4 param_2,uint param_3,uint param_4)
 
@@ -13,7 +13,7 @@ int FUN_0c0dd0d0(int *param_1,undefined4 param_2,uint param_3,uint param_4)
   
   iVar6 = param_1[1];
   if (1000000000 < param_3) {
-    func_0x0c0d88a8(param_1,9,param_3,1000000000,param_4);
+    FUN_0c0d88a8(param_1,9,param_3,1000000000,param_4);
   }
   uVar4 = param_3 + 0xf & 0xfffffff0;
   if (0x3b9ac9f4 < uVar4) {

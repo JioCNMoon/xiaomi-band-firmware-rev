@@ -1,4 +1,4 @@
-//  @ 0xc0f9008  (thumb)
+// FUN_0c0f9008 @ 0xc0f9008  (thumb)
 
 void FUN_0c0f9008(int param_1,undefined1 param_2)
 
@@ -18,7 +18,7 @@ void FUN_0c0f9008(int param_1,undefined1 param_2)
   }
   else {
     FUN_0c0f8182(iVar1);
-    func_0x0c0f9d14(param_1,iVar1);
+    FUN_0c0f9d14(param_1,iVar1);
   }
   *(undefined1 *)(iVar1 + 0x52) = 0;
   return;

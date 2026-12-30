@@ -37,8 +37,8 @@ int ignoreCase(undefined4 param_1,int param_2,int param_3,undefined4 param_4,int
   FUN_0c076d6a(uStack_118,0x200b7928);
   piVar3 = (int *)FUN_0c0735ec(&uStack_118);
   cStack_119 = '\0';
-  iVar4 = func_0x0c45aa64(aiStack_124,param_3,param_4,&uStack_118,*(undefined4 *)(param_5 + 4),
-                          param_6,&cStack_119,piVar3,&pcStack_110,&pcStack_114,acStack_8c);
+  iVar4 = FUN_0c45aa64(aiStack_124,param_3,param_4,&uStack_118,*(undefined4 *)(param_5 + 4),param_6,
+                       &cStack_119,piVar3,&pcStack_110,&pcStack_114,acStack_8c);
   if (iVar4 != 0) {
     uStack_fc = uRam2c64b24e;
     uStack_f8 = uRam2c64b252;

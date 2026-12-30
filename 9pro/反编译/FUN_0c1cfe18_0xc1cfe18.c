@@ -1,4 +1,4 @@
-//  @ 0xc1cfe18  (thumb)
+// FUN_0c1cfe18 @ 0xc1cfe18  (thumb)
 
 void FUN_0c1cfe18(undefined4 param_1,int param_2)
 
@@ -12,13 +12,13 @@ void FUN_0c1cfe18(undefined4 param_1,int param_2)
     FUN_0c1baf58(param_2,(int)(short)((*(short *)(iVar3 + 0x18) + 1) - *(short *)(iVar3 + 0x14)),
                  (int)(short)((*(short *)(iVar3 + 0x1a) + 1) - *(short *)(iVar3 + 0x16)));
     compass_test(param_2,1);
-    uVar2 = creat_row_to_list(param_2);
+    uVar2 = FUN_0c1bf09c(param_2);
     FUN_0c1baf58(uVar2,0x2064,0);
     compass_test(uVar2,0);
     FUN_0c1c96dc(uVar2,0,2);
-    uVar2 = creat_row_to_list(param_2);
+    uVar2 = FUN_0c1bf09c(param_2);
     FUN_0c1c971c(uVar2,1);
-    nfc_cjson_data_dump(uVar2,0x2064);
+    FUN_0c1b913a(uVar2,0x2064);
     return;
   }
                     /* WARNING: Does not return */

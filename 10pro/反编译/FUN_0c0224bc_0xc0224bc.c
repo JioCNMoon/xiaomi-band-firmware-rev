@@ -1,4 +1,4 @@
-// FUN_0c0224bc @ 0xc0224bc  (FUN_0c3a2658)
+// FUN_0c0224bc @ 0xc0224bc  (thumb)
 
 bool FUN_0c0224bc(int param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
 

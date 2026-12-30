@@ -1,4 +1,4 @@
-// FUN_0c935d7c @ 0xc935d7c  (FUN_0c3a2658)
+// FUN_0c935d7c @ 0xc935d7c  (thumb)
 
 undefined4 FUN_0c935d7c(int *param_1,int *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -18,7 +18,7 @@ undefined4 FUN_0c935d7c(int *param_1,int *param_2,undefined4 param_3,undefined4 
   else {
     iVar1 = (**(code **)(*param_2 + 8))(param_2);
     if (iVar1 != 0x44) {
-      uVar2 = func_0x0c8c93fc(param_1,param_2,param_3);
+      uVar2 = FUN_0c8c93fc(param_1,param_2,param_3);
       return uVar2;
     }
     if (param_1[0x9c] == 0) {

@@ -1,4 +1,4 @@
-//  @ 0xc41dc84  (thumb)
+// FUN_0c41dc84 @ 0xc41dc84  (thumb)
 
 int FUN_0c41dc84(void)
 
@@ -9,7 +9,7 @@ int FUN_0c41dc84(void)
   char in_OV;
   
   if (!in_ZR && in_NG == in_OV) {
-    func_0x0c2fdba4();
+    FUN_0c2fdba4();
   }
   return -unaff_r4;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc0860a8  (thumb)
+// FUN_0c0860a8 @ 0xc0860a8  (thumb)
 
 undefined4 FUN_0c0860a8(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

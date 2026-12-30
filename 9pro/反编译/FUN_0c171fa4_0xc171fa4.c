@@ -1,4 +1,4 @@
-//  @ 0xc171fa4  (thumb)
+// FUN_0c171fa4 @ 0xc171fa4  (thumb)
 
 /* WARNING: Heritage AFTER dead removal. Example location: s1 : 0x0c171fe8 */
 /* WARNING: Restarted to delay deadcode elimination for space: register */
@@ -29,8 +29,8 @@ undefined8 FUN_0c171fa4(void)
       uVar7 = unaff_r7[8];
       uVar9 = unaff_r7[9];
       lVar6 = *(longlong *)(unaff_r7 + 8);
-      uVar8 = func_0x0c486638();
-      lVar13 = func_0x0c486004();
+      uVar8 = FUN_0c486638();
+      lVar13 = FUN_0c486004();
       iVar10 = 0;
       if (lVar13 != lVar6) {
         uVar8 = uVar9 & 0x7fffffff;
@@ -47,7 +47,7 @@ LAB_0c171e86:
       return CONCAT44(iVar10,uVar8);
     }
     unaff_r7[5] = unaff_r7[5] + 8;
-    iVar10 = func_0x0c153df4();
+    iVar10 = FUN_0c153df4();
     if (iVar10 != 0) {
       uVar8 = 0;
       iVar10 = 6;
@@ -58,20 +58,20 @@ LAB_0c171e86:
     uVar7 = unaff_r7[9];
     uVar5 = *(undefined8 *)puVar1;
     uVar3 = *(undefined8 *)puVar1;
-    iVar10 = func_0x0c48660c(uVar8,uVar7,uVar8,uVar7);
+    iVar10 = hal_codec_set_dac_hbf_bypass_cnt(uVar8,uVar7,uVar8,uVar7);
     if (iVar10 == 0) {
       puVar1 = unaff_r7 + 6;
       uVar9 = *puVar1;
       uVar11 = unaff_r7[7];
       uVar4 = *(undefined8 *)puVar1;
       uVar2 = *(undefined8 *)puVar1;
-      iVar10 = func_0x0c48660c(uVar9,uVar11,uVar9,uVar11);
+      iVar10 = hal_codec_set_dac_hbf_bypass_cnt(uVar9,uVar11,uVar9,uVar11);
       if (iVar10 == 0) {
         uVar12 = (undefined4)((ulonglong)in_d0 >> 0x20);
         if (unaff_r7[0x18] == 0) {
-          iVar10 = func_0x0c4865a8(uVar8,uVar7);
-          if ((iVar10 == 0) || (iVar10 = func_0x0c4865a8(uVar9,uVar11), iVar10 == 0)) {
-            in_d0 = func_0x0c4882c8((int)uVar5,uVar12,(int)uVar4);
+          iVar10 = FUN_0c4865a8(uVar8,uVar7);
+          if ((iVar10 == 0) || (iVar10 = FUN_0c4865a8(uVar9,uVar11), iVar10 == 0)) {
+            in_d0 = FUN_0c4882c8((int)uVar5,uVar12,(int)uVar4);
           }
           else {
             *unaff_r7 = uVar8 | uVar9;
@@ -80,9 +80,9 @@ LAB_0c171e86:
           }
         }
         else {
-          iVar10 = func_0x0c4865a8(uVar8,uVar7);
-          if ((iVar10 == 0) || (iVar10 = func_0x0c4865a8(uVar9,uVar11), iVar10 == 0)) {
-            in_d0 = func_0x0c488270((int)uVar3,uVar12,(int)uVar2);
+          iVar10 = FUN_0c4865a8(uVar8,uVar7);
+          if ((iVar10 == 0) || (iVar10 = FUN_0c4865a8(uVar9,uVar11), iVar10 == 0)) {
+            in_d0 = FUN_0c488270((int)uVar3,uVar12,(int)uVar2);
           }
           else {
             unaff_r7[2] = uVar8 & uVar9;

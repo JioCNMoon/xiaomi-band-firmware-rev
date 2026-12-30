@@ -20,11 +20,11 @@ int lcd_test_pass_btn_event_cb(undefined4 param_1,undefined4 param_2,int param_3
   else {
     uVar3 = 0;
   }
-  func_0x0c068350(auStack_110,0x100,0x2c658097,0x7a);
-  iVar1 = func_0x0c2fe30c(auStack_110,uVar3,0x1b6);
+  FUN_0c068350(auStack_110,0x100,0x2c658097,0x7a);
+  iVar1 = clearExcept(auStack_110,uVar3,0x1b6);
   if (iVar1 < 0) {
-    puVar2 = (undefined4 *)func_0x0c064120();
-    func_0x0c1d97ec(2,0x2c681a81,0x7c,0x2c6820ed,0x2c681aa9,auStack_110,uVar3,*puVar2);
+    puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    FUN_0c1d97ec(2,0x2c681a81,0x7c,0x2c6820ed,0x2c681aa9,auStack_110,uVar3,*puVar2);
     iVar1 = 0;
   }
   else {

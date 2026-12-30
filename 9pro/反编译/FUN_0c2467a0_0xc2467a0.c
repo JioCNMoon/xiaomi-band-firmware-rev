@@ -1,4 +1,4 @@
-//  @ 0xc2467a0  (thumb)
+// FUN_0c2467a0 @ 0xc2467a0  (thumb)
 
 /* WARNING: Instruction at (ram,0x0c246808) overlaps instruction at (ram,0x0c246806)
     */
@@ -55,9 +55,9 @@ LAB_0c2467ba:
   in_stack_00000b07 = 0;
   uRam200a4a6d = 0xff;
   uRam200cc13c = 0;
-  func_0x0c066740(uRam200cc138,0x429);
-  func_0x0c4340d0();
-  func_0x0c46e964(0x2c6ab217);
+  FUN_0c066740(uRam200cc138,0x429);
+  FUN_0c4340d0();
+  FUN_0c46e964(0x2c6ab217);
   FUN_0c23e9c4();
                     /* WARNING: Could not recover jumptable at 0x0c246808. Too many branches */
                     /* WARNING: Treating indirect jump as call */
@@ -65,7 +65,7 @@ LAB_0c2467ba:
   param_4 = (int *)0x200cc12c;
 code_r0x0c246810:
   if ((char)param_4[1] != '\0') {
-    uVar1 = func_0x0c3b466c(0x160005,in_stack_00000b07,in_stack_00000b07);
+    uVar1 = bg_img_opa(0x160005,in_stack_00000b07,in_stack_00000b07);
   }
   return uVar1;
 }

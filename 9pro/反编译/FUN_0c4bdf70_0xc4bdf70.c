@@ -1,4 +1,4 @@
-//  @ 0xc4bdf70  (thumb)
+// FUN_0c4bdf70 @ 0xc4bdf70  (thumb)
 
 undefined4 FUN_0c4bdf70(int param_1,int param_2,int param_3,undefined1 param_4)
 
@@ -90,8 +90,7 @@ undefined4 FUN_0c4bdf70(int param_1,int param_2,int param_3,undefined1 param_4)
       uStack_4f = (undefined1)(uStack_3c >> 8);
       uStack_54 = uStack_40;
       uStack_4e = (undefined1)(uStack_3c >> 0x10);
-      if ((param_3 == 1) && (iVar3 = func_0x0c06674e((int)&uStack_54 + 1,0x200aedc0,6), iVar3 == 0))
-      {
+      if ((param_3 == 1) && (iVar3 = FUN_0c06674e((int)&uStack_54 + 1,0x200aedc0,6), iVar3 == 0)) {
         return 2;
       }
       iVar3 = 7;
@@ -114,8 +113,8 @@ undefined4 FUN_0c4bdf70(int param_1,int param_2,int param_3,undefined1 param_4)
       uStack_4a = (undefined2)((uint)uStack_38 >> 0x10);
       uStack_48 = uStack_34;
       uStack_44 = (undefined1)uStack_30;
-      if ((param_3 == 0) &&
-         (iVar3 = func_0x0c06674e((int)&uStack_54 + 1,0x200aedc0,0x10), iVar3 == 0)) {
+      if ((param_3 == 0) && (iVar3 = FUN_0c06674e((int)&uStack_54 + 1,0x200aedc0,0x10), iVar3 == 0))
+      {
         return 3;
       }
       iVar3 = 0x11;

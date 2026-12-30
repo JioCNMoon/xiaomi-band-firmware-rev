@@ -1,10 +1,10 @@
-//  @ 0xc06e54e  (thumb)
+// FUN_0c06e54e @ 0xc06e54e  (thumb)
 
 void FUN_0c06e54e(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
                  undefined4 param_5,undefined4 param_6)
 
 {
-  func_0x0c45dd52(param_2,param_3,param_4,param_5,param_6);
+  FUN_0c45dd52(param_2,param_3,param_4,param_5,param_6);
   return;
 }
 

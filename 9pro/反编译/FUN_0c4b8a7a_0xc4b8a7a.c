@@ -1,9 +1,6 @@
-//  @ 0xc4b8a7a  (thumb)
+// FUN_0c4b8a7a @ 0xc4b8a7a  (thumb)
 
-/* WARNING: Possible PIC construction at 0x0c4b8a88: Changing call to branch */
-/* WARNING: Removing unreachable block (ram,0x0c4b8a8c) */
-
-void FUN_0c4b8a7a(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+void FUN_0c4b8a7a(undefined4 param_1,uint *param_2,undefined4 param_3,undefined4 param_4)
 
 {
   int iVar1;
@@ -12,11 +9,16 @@ void FUN_0c4b8a7a(undefined4 param_1,int param_2,undefined4 param_3,undefined4 p
   uint uVar4;
   int iVar5;
   int iVar6;
+  undefined4 unaff_r4;
+  undefined4 unaff_r5;
   int iVar7;
   
-  FUN_0c4b89c0(param_1,*(undefined4 *)(param_2 + 0x1c),param_3,param_4,param_4);
+  FUN_0c4b89c0(param_1,param_2[7],param_3,param_4,param_4);
+  FUN_0c4b796c(param_2[7]);
+  FUN_0c4b89e4(param_1,param_2 + 1);
+  miwear_gatt_char_write(param_1,*param_2);
   iVar1 = iRam200ec1f4;
-  uVar2 = *(uint *)(param_2 + 0x1c);
+  uVar2 = *param_2;
   if (iRam200ec1f4 == 0) {
     return;
   }
@@ -45,7 +47,8 @@ void FUN_0c4b8a7a(undefined4 param_1,int param_2,undefined4 param_3,undefined4 p
       return;
     }
     iVar6 = iVar6 - *(int *)(uVar2 - 8);
-    iVar1 = FUN_0c4b77d2(iVar1,iVar6,0x400 < (*(uint *)(iVar6 + 4) >> 2) - 8,uVar4,param_2,param_1);
+    iVar1 = FUN_0c4b77d2(iVar1,iVar6,0x400 < (*(uint *)(iVar6 + 4) >> 2) - 8,uVar4,unaff_r4,unaff_r5
+                        );
     *(uint *)(iVar6 + 4) = *(int *)(iVar6 + 4) + *(int *)(uVar2 - 4) & 0xfffffffc;
     *(int *)(iVar1 + 0x1c) = iVar6;
     return;
@@ -62,14 +65,14 @@ void FUN_0c4b8a7a(undefined4 param_1,int param_2,undefined4 param_3,undefined4 p
       return;
     }
 LAB_0c4b7a1e:
-    iVar1 = FUN_0c4b77d2(iRam200ec1f4,iVar7,0x400 < (uVar3 >> 2) - 8,uVar4,param_2,param_1);
+    iVar1 = FUN_0c4b77d2(iRam200ec1f4,iVar7,0x400 < (uVar3 >> 2) - 8,uVar4,unaff_r4,unaff_r5);
     iVar5 = *(int *)(uVar2 - 4);
     *(uint *)(uVar2 - 4) = iVar5 + (*(uint *)(iVar7 + 4) & 0xfffffffc);
     uVar4 = iVar5 * -0x80000000;
     if ((int)uVar4 < 0) goto LAB_0c4b7a6a;
   }
   iVar6 = iVar6 - *(int *)(uVar2 - 8);
-  iVar1 = FUN_0c4b77d2(iVar1,iVar6,0x400 < (*(uint *)(iVar6 + 4) >> 2) - 8,uVar4,param_2,param_1);
+  iVar1 = FUN_0c4b77d2(iVar1,iVar6,0x400 < (*(uint *)(iVar6 + 4) >> 2) - 8,uVar4,unaff_r4,unaff_r5);
   *(uint *)(iVar6 + 4) = *(int *)(iVar6 + 4) + (*(uint *)(uVar2 - 4) & 0xfffffffc);
 LAB_0c4b7a6a:
   uVar2 = *(uint *)(iVar6 + 4);

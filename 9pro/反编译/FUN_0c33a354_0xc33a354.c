@@ -1,4 +1,4 @@
-//  @ 0xc33a354  (thumb)
+// FUN_0c33a354 @ 0xc33a354  (thumb)
 
 void FUN_0c33a354(undefined4 param_1,uint param_2)
 
@@ -30,9 +30,9 @@ void FUN_0c33a354(undefined4 param_1,uint param_2)
   default:
     if ((param_2 & 0xfb) != 2) break;
 LAB_0c33a39c:
-    iVar1 = func_0x0c3413d0(7);
+    iVar1 = FUN_0c3413d0(7);
     if (iVar1 != 0) {
-      func_0x0c06b0e8(7,0x2c6f8993,0x2c6fd0cc);
+      FUN_0c06b0e8(7,0x2c6f8993,0x2c6fd0cc);
     }
   }
   iVar1 = FUN_0c339260(7);

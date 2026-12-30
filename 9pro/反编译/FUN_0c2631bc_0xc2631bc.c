@@ -1,4 +1,4 @@
-//  @ 0xc2631bc  (thumb)
+// FUN_0c2631bc @ 0xc2631bc  (thumb)
 
 int FUN_0c2631bc(void)
 
@@ -23,9 +23,9 @@ int FUN_0c2631bc(void)
   }
   else {
     if (unaff_r4 != 0) {
-      func_0x0c1c11e4();
+      FUN_0c1c11e4();
     }
-    iVar2 = func_0x0c42a370();
+    iVar2 = FUN_0c42a370();
     iVar3 = *(int *)(iVar2 + 0x60);
     *(undefined4 **)(iVar2 + 0x10) = unaff_r11;
     if (iVar3 == 0) {
@@ -33,11 +33,11 @@ int FUN_0c2631bc(void)
       iVar3 = iVar2;
     }
     else {
-      func_0x0c1bba44(iVar3,0x4000);
-      func_0x0c1bbaba(iVar3,2);
+      FUN_0c1bba44(iVar3,0x4000);
+      FUN_0c1bbaba(iVar3,2);
       uVar1 = *unaff_r11;
     }
-    func_0x0c1c1158(iVar3,&UNK_0c2e1cd5,4,uVar1);
+    close_sync_timer(iVar3,&UNK_0c2e1cd5,4,uVar1);
   }
   *unaff_r11 = uVar4;
   return iVar2;

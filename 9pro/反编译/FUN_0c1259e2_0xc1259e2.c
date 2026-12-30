@@ -1,4 +1,4 @@
-//  @ 0xc1259e2  (thumb)
+// FUN_0c1259e2 @ 0xc1259e2  (thumb)
 
 void FUN_0c1259e2(int param_1)
 
@@ -11,7 +11,7 @@ void FUN_0c1259e2(int param_1)
   if (piVar2 != (int *)0x0) {
     iVar1 = *piVar2;
     FUN_0c123590(iVar1,2);
-    func_0x0c12d15a(param_1 + 0x24,piVar2,0);
+    FUN_0c12d15a(param_1 + 0x24,piVar2,0);
     FUN_0c125168(iVar1,extraout_r1,0,0,8);
     *(byte *)(iVar1 + 0xc8d) = *(byte *)(iVar1 + 0xc8d) | 0x20;
   }

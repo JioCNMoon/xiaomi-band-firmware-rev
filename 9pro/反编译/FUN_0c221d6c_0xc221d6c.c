@@ -1,4 +1,4 @@
-//  @ 0xc221d6c  (thumb)
+// FUN_0c221d6c @ 0xc221d6c  (thumb)
 
 undefined2 FUN_0c221d6c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -8,7 +8,7 @@ undefined2 FUN_0c221d6c(int param_1,undefined4 param_2,undefined4 param_3,undefi
   
   if (iRam200cb4c0 != 0) {
     if ((param_1 == 0) || (iRam200cb4c0 != *(int *)(param_1 + 4))) {
-      func_0x0c06b0e8(4,0x2c69c97f,0x2c69c996,0x2c69e78b,param_4);
+      FUN_0c06b0e8(4,0x2c69c97f,0x2c69c996,0x2c69e78b,param_4);
     }
     else {
       for (uVar1 = 0; uVar1 < (*(byte *)(*(int *)(param_1 + 8) + 0x1a) & 0x3f); uVar1 = uVar1 + 1) {

@@ -1,4 +1,4 @@
-//  @ 0xc308c08  (thumb)
+// FUN_0c308c08 @ 0xc308c08  (thumb)
 
 int FUN_0c308c08(int param_1)
 
@@ -11,10 +11,10 @@ int FUN_0c308c08(int param_1)
   if (param_1 != 0) {
     iVar3 = param_1;
   }
-  iVar1 = func_0x0c0675e6(iVar3,0x9f);
-  iVar2 = func_0x0c071170(iVar1 + 1);
+  iVar1 = FUN_0c0675e6(iVar3,0x9f);
+  iVar2 = FUN_0c071170(iVar1 + 1);
   if (iVar2 != 0) {
-    func_0x0c0675c0(iVar2,iVar3,iVar1 + 1);
+    FUN_0c0675c0(iVar2,iVar3,iVar1 + 1);
     *(undefined1 *)(iVar2 + iVar1) = 0;
   }
   return iVar2;

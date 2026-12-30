@@ -1,4 +1,4 @@
-// FUN_0c01b0b0 @ 0xc01b0b0  (FUN_0c3a2658)
+// FUN_0c01b0b0 @ 0xc01b0b0  (thumb)
 
 void FUN_0c01b0b0(undefined1 *param_1,int param_2)
 
@@ -55,10 +55,10 @@ void FUN_0c01b0b0(undefined1 *param_1,int param_2)
   *(undefined4 *)(param_1 + 0x78) = 0;
   *(undefined4 *)(param_1 + 8) = 0;
   *(undefined2 *)(param_1 + 0xc) = 0;
-  func_0x0c016e60(param_1 + 0x7c);
-  func_0x0c016e60(param_1 + 0x88);
-  func_0x0c016e60(param_1 + 0x94);
-  func_0x0c016e60(param_1 + 0xa0);
+  FUN_0c016e60(param_1 + 0x7c);
+  FUN_0c016e60(param_1 + 0x88);
+  FUN_0c016e60(param_1 + 0x94);
+  FUN_0c016e60(param_1 + 0xa0);
   uVar2 = func_0x0c0295a4(9,0x200a4600,0x200a4648);
   *(undefined4 *)(param_1 + 0xac) = uVar2;
   uVar2 = func_0x0c0295a4(5,0x200a45b0,0x200a45d8);
@@ -83,7 +83,7 @@ void FUN_0c01b0b0(undefined1 *param_1,int param_2)
   puVar3 = param_1 + 0x160;
   puVar4 = param_1 + 0x2f0;
   do {
-    uVar8 = func_0x0c016e70(puVar3,puVar4);
+    uVar8 = FUN_0c016e70(puVar3,puVar4);
     puVar4 = (undefined1 *)((ulonglong)uVar8 >> 0x20);
     puVar3 = (undefined1 *)((int)uVar8 + 0x28);
   } while (puVar3 != puVar4);

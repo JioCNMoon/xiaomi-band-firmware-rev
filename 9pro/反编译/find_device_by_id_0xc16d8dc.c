@@ -41,7 +41,7 @@ LAB_0c16d9cc:
                           (param_1,&uStack_38,in_stack_00000004[2],in_stack_00000004[3],0,0,
                            uStack_30,iStack_2c,uStack_30,iStack_2c),
        iVar6 = (int)((ulonglong)uVar8 >> 0x20), (int)uVar8 != 0)) goto LAB_0c16d9cc;
-    uVar8 = func_0x0c442bbe(uVar5,uVar4,&iStack_3c,&uStack_40);
+    uVar8 = nuttx_audio_open(uVar5,uVar4,&iStack_3c,&uStack_40);
     iVar6 = (int)((ulonglong)uVar8 >> 0x20);
     if ((int)uVar8 != 0) {
       while (iVar2 = iStack_34, uVar1 = uStack_38, iStack_34 < (int)(uint)(uStack_38 < uStack_40)) {
@@ -52,7 +52,7 @@ LAB_0c16d9cc:
         if (0xfffffff4 < *(uint *)(iStack_3c + uStack_38 * 8 + 4)) {
           *piVar3 = *piVar3 + 1;
         }
-        uVar8 = reset_setting(param_1);
+        uVar8 = FUN_0c152b88(param_1);
         iVar6 = (int)((ulonglong)uVar8 >> 0x20);
         if ((int)uVar8 != 0) goto LAB_0c16da18;
         uStack_38 = uVar1 + 1;
@@ -63,13 +63,13 @@ LAB_0c16d9cc:
           (int)((iStack_34 - iStack_2c) - (uint)(uStack_38 < uStack_30)) < 0 !=
           (SBORROW4(iStack_34,iStack_2c) !=
           SBORROW4(iStack_34 - iStack_2c,(uint)(uStack_38 < uStack_30)))) {
-      on_language_changed(param_1,iVar6,uVar5,uVar4,uStack_38,iStack_34);
+      FUN_0c1550e8(param_1,iVar6,uVar5,uVar4,uStack_38,iStack_34);
       iVar6 = extraout_r1;
       if (extraout_r1 == 6) goto LAB_0c16d9cc;
       if (0xfffffff4 < (uint)in_stack_00000004[1]) {
         *(int *)*in_stack_00000004 = *(int *)*in_stack_00000004 + 1;
       }
-      uVar8 = reset_setting(param_1);
+      uVar8 = FUN_0c152b88(param_1);
       iVar6 = (int)((ulonglong)uVar8 >> 0x20);
       if ((int)uVar8 != 0) goto LAB_0c16da18;
       uStack_38 = uVar1 + 1;

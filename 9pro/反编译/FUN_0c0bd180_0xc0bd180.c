@@ -1,4 +1,4 @@
-//  @ 0xc0bd180  (thumb)
+// FUN_0c0bd180 @ 0xc0bd180  (thumb)
 
 void FUN_0c0bd180(void)
 
@@ -11,7 +11,7 @@ void FUN_0c0bd180(void)
   int unaff_r5;
   undefined4 *unaff_r6;
   
-  func_0x0c0bce44(unaff_r4 + 0x20,unaff_r5 + 8);
+  FUN_0c0bce44(unaff_r4 + 0x20,unaff_r5 + 8);
   puVar1 = unaff_r6;
   puVar3 = unaff_r4;
   puVar4 = unaff_r6;

@@ -9,7 +9,7 @@ void test_server_service_removed_callback
   
   *unaff_r4 = (char)param_4;
   uStack00000004 = param_4;
-  func_0x0c06b0e8(param_1,0x2c6987be,0x2c6987b2,0x2c69958a);
+  FUN_0c06b0e8(param_1,0x2c6987be,0x2c6987b2,0x2c69958a);
   return;
 }
 

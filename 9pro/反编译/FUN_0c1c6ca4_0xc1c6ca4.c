@@ -1,4 +1,4 @@
-//  @ 0xc1c6ca4  (thumb)
+// FUN_0c1c6ca4 @ 0xc1c6ca4  (thumb)
 
 void FUN_0c1c6ca4(byte *param_1,uint param_2,int param_3,uint param_4)
 
@@ -19,7 +19,7 @@ void FUN_0c1c6ca4(byte *param_1,uint param_2,int param_3,uint param_4)
   if ((bVar3 & 0x1f) != 4) {
     switch(bVar3 & 0x1f) {
     case 5:
-      uVar7 = update_row_from_list(bVar3 & 0x1f);
+      uVar7 = FUN_0c1c13f8(bVar3 & 0x1f);
       uVar4 = (int)uVar7 << 0x15;
       uVar5 = uVar4 >> 0x18;
       iVar2 = uVar5 * (int)(short)(ushort)((uint)(*(int *)param_1 << 0xb) >> 0x15) * (int)sVar1 +
@@ -64,7 +64,7 @@ LAB_0c1c6cf2:
     return;
   }
 LAB_0c1c6ccc:
-  uVar7 = update_row_from_list(bVar3 & 0x1f);
+  uVar7 = FUN_0c1c13f8(bVar3 & 0x1f);
   uVar4 = (int)uVar7 << 0x15;
   uVar5 = uVar4 >> 0x18;
   iVar2 = uVar5 * (int)(short)(ushort)((uint)(*(int *)param_1 << 0xb) >> 0x15) * (int)sVar1 +

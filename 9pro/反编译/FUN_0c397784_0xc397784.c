@@ -1,4 +1,4 @@
-//  @ 0xc397784  (thumb)
+// FUN_0c397784 @ 0xc397784  (thumb)
 
 void FUN_0c397784(int param_1)
 
@@ -18,7 +18,7 @@ void FUN_0c397784(int param_1)
   else {
     uVar2 = 0xc;
   }
-  func_0x0c1bea14(*(undefined4 *)(param_1 + 0x14),uVar1 | uVar2);
+  FUN_0c1bea14(*(undefined4 *)(param_1 + 0x14),uVar1 | uVar2);
   return;
 }
 

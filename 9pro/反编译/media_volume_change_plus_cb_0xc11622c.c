@@ -38,10 +38,10 @@ void media_volume_change_plus_cb(undefined4 param_1,int param_2,undefined4 param
       iVar2 = 8;
     }
   }
-  on_destroy(iVar2,param_2,param_3,uVar1,param_4);
+  FUN_0c1161e8(iVar2,param_2,param_3,uVar1,param_4);
   if ((((iVar2 - 7U < 2) && (cRam200bcd44 != '\0')) && (*(char *)(param_2 + 1) == '\0')) &&
      ((cRam200bbe98 != '\x04' || (iVar2 != 7)))) {
-    button_event_cb(2);
+    FUN_0c115d48(2);
     if (iRam200bcd40 != 2) {
       iRam200bcd40 = 0;
     }

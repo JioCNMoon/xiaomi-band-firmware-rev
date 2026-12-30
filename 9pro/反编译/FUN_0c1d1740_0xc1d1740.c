@@ -1,4 +1,4 @@
-//  @ 0xc1d1740  (thumb)
+// FUN_0c1d1740 @ 0xc1d1740  (thumb)
 
 undefined1 FUN_0c1d1740(int param_1,int param_2,int param_3,undefined4 param_4)
 
@@ -28,7 +28,7 @@ undefined1 FUN_0c1d1740(int param_1,int param_2,int param_3,undefined4 param_4)
       if ((*(byte *)((int)piVar6 + 0xb) & 0xc0) == 0) {
         iVar7 = *piVar6;
         iStack_24 = CONCAT22(iStack_24._2_2_,(short)iVar2 + (short)(iVar4 << 8));
-        iVar4 = func_0x0c1d8b34(&iStack_24,iVar7,piVar6[2] & 0x3fffffff,2,&UNK_0c24fa45);
+        iVar4 = FUN_0c1d8b34(&iStack_24,iVar7,piVar6[2] & 0x3fffffff,2,&UNK_0c24fa45);
         if (iVar4 == 0) goto LAB_0c1d1774;
         iVar4 = iVar4 - iVar7 >> 1;
       }
@@ -36,7 +36,7 @@ undefined1 FUN_0c1d1740(int param_1,int param_2,int param_3,undefined4 param_4)
         if ((*(byte *)((int)piVar6 + 0xb) & 0xc0) != 0x40) goto LAB_0c1d1772;
         iStack_24 = iVar2 + iVar4 * 0x10000;
         iVar7 = *piVar6;
-        iVar4 = func_0x0c1d8b34(&iStack_24,iVar7,piVar6[2] & 0x3fffffff,4,&UNK_0c24fa5b);
+        iVar4 = FUN_0c1d8b34(&iStack_24,iVar7,piVar6[2] & 0x3fffffff,4,&UNK_0c24fa5b);
         if (iVar4 == 0) goto LAB_0c1d1774;
         iVar4 = iVar4 - iVar7 >> 2;
       }

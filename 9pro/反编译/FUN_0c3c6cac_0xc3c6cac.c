@@ -1,4 +1,4 @@
-//  @ 0xc3c6cac  (thumb)
+// FUN_0c3c6cac @ 0xc3c6cac  (thumb)
 
 void FUN_0c3c6cac(int param_1,uint param_2)
 
@@ -49,21 +49,21 @@ void FUN_0c3c6cac(int param_1,uint param_2)
       uVar3 = uVar3 + 1;
     } while (uVar3 != 4);
     if (iVar5 == 2) {
-      func_0x0c1e4450(param_1,iVar2,(byte)uStack_2c,uStack_2c._1_1_);
+      check_support_language(param_1,iVar2,(byte)uStack_2c,uStack_2c._1_1_);
       return;
     }
     if (iVar5 != 3) {
       if (iVar5 != 1) {
         return;
       }
-      func_0x0c1e4450(param_1,iVar2,(byte)uStack_2c);
+      check_support_language(param_1,iVar2,(byte)uStack_2c);
       return;
     }
     uVar6 = (uint)bStack_2a;
     uVar3 = (uint)(byte)uStack_2c;
     uVar4 = (uint)uStack_2c._1_1_;
   }
-  func_0x0c1e4450(param_1,iVar2,uVar3,uVar4,uVar6);
+  check_support_language(param_1,iVar2,uVar3,uVar4,uVar6);
   return;
 }
 

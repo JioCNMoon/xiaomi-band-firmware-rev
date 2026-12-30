@@ -1,4 +1,4 @@
-//  @ 0xc22e438  (thumb)
+// FUN_0c22e438 @ 0xc22e438  (thumb)
 
 void FUN_0c22e438(void)
 
@@ -9,7 +9,7 @@ void FUN_0c22e438(void)
   *(undefined4 *)(*(int *)(iRam200cbafc + 0x68) + 0x40) = 4;
   func_0x0c4349c0(auStack_34,0,0x2c);
   uStack_30 = 0x280001;
-  func_0x0c3ca7b4(auStack_34);
+  FUN_0c3ca7b4(auStack_34);
   return;
 }
 

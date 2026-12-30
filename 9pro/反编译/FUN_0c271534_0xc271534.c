@@ -1,4 +1,4 @@
-//  @ 0xc271534  (thumb)
+// FUN_0c271534 @ 0xc271534  (thumb)
 
 int FUN_0c271534(undefined4 param_1,int param_2,undefined4 param_3)
 
@@ -7,20 +7,20 @@ int FUN_0c271534(undefined4 param_1,int param_2,undefined4 param_3)
   undefined4 uVar2;
   int iVar3;
   
-  func_0x0c27b420(param_3);
-  uVar1 = func_0x0c0645e0();
+  FUN_0c27b420(param_3);
+  uVar1 = FUN_0c0645e0();
   uVar2 = FUN_0c270bd4(param_3);
   if (param_2 == 0) {
-    param_2 = func_0x0c1debbc(param_1);
-    func_0x0c1b913a(param_2,0x5c);
-    func_0x0c1c308a(param_2,2,0);
-    func_0x0c2eee14(param_2,0x200ca510,0xff,0);
-    func_0x0c1e44d8(param_2,1);
-    iVar3 = func_0x0c1ba7f6(param_2,0);
-    func_0x0c1b916c(param_2,(int)*(short *)(iVar3 + 8));
+    param_2 = FUN_0c1debbc(param_1);
+    FUN_0c1b913a(param_2,0x5c);
+    FUN_0c1c308a(param_2,2,0);
+    FUN_0c2eee14(param_2,0x200ca510,0xff,0);
+    get_connect_state(param_2,1);
+    iVar3 = FUN_0c1ba7f6(param_2,0);
+    FUN_0c1b916c(param_2,(int)*(short *)(iVar3 + 8));
   }
-  func_0x0c1c303a(param_2,uVar2,0);
-  func_0x0c1e3e08(param_2,uVar1);
+  FUN_0c1c303a(param_2,uVar2,0);
+  vibrate_custom_timer_cb(param_2,uVar1);
   return param_2;
 }
 

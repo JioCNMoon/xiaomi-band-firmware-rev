@@ -1,4 +1,4 @@
-//  @ 0xc118138  (thumb)
+// FUN_0c118138 @ 0xc118138  (thumb)
 
 undefined4 FUN_0c118138(char *param_1)
 
@@ -60,7 +60,7 @@ undefined4 FUN_0c118138(char *param_1)
           *(undefined2 *)(iVar4 + 0x200bc76a) = 0xfe00;
           puVar3 = (undefined2 *)FUN_0c10e820(0x12);
           if (puVar3 == (undefined2 *)0x0) {
-            func_0x0c11cfc4(iVar4 + 0x200bc74c);
+            update_clear_btn_item(iVar4 + 0x200bc74c);
             return 1;
           }
           *puVar3 = 0x4000;
@@ -104,17 +104,17 @@ undefined4 FUN_0c118138(char *param_1)
       uStack_bc = 0;
       uVar5 = 0x2e;
       uStack_b8 = 8;
-      goto code_r0x0c118278;
+      goto LAB_0c118278;
     }
     uStack_16c = 0;
     uStack_168 = 0;
     uStack_164 = 8;
-    goto code_r0x0c118288;
+    goto LAB_0c118288;
   case '\x02':
     if (cVar10 == '\x03') {
       if (uRam200bc690._1_1_ == '\0') {
         iVar4 = media_data_get_link_init();
-code_r0x0c1182a4:
+LAB_0c1182a4:
         if (iVar4 == 0) {
           return 1;
         }
@@ -122,22 +122,22 @@ code_r0x0c1182a4:
       else {
         iVar4 = 3;
         if (uRam200bc690._1_1_ != '\x02') {
-          on_create();
+          FUN_0c115f5c();
           uRam200bc6a0 = 0;
           if (cVar1 == '\x04') {
-            iVar4 = func_0x0c11d500();
-            goto code_r0x0c1182a4;
+            iVar4 = draw_notifications_message_item();
+            goto LAB_0c1182a4;
           }
         }
       }
       FUN_0c115184();
       uVar5 = 0x2c;
       uStack_c4 = CONCAT31(uStack_c4._1_3_,(char)iVar4);
-code_r0x0c118278:
+LAB_0c118278:
       media_data_write_manage_file(uVar5,&uStack_c4);
       return 1;
     }
-code_r0x0c118288:
+LAB_0c118288:
     uVar5 = 0x2c;
     goto LAB_0c11828a;
   case '\x03':
@@ -146,7 +146,7 @@ code_r0x0c118288:
         return 1;
       }
       uVar5 = *(undefined4 *)(param_1 + 0x10);
-      iVar4 = subscribe_all_protobuf(uVar5,*(undefined4 *)(param_1 + 0xc),0);
+      iVar4 = FUN_0c11520c(uVar5,*(undefined4 *)(param_1 + 0xc),0);
       if (iVar4 == 0) {
         uRam200bc6a8 = *(undefined4 *)(param_1 + 0xc);
         uRam200bc6a4 = uVar5;
@@ -167,7 +167,7 @@ code_r0x0c118288:
         uStack_c4 = CONCAT31(uStack_c4._1_3_,3);
       }
       uVar5 = 0x2d;
-      goto code_r0x0c118278;
+      goto LAB_0c118278;
     }
     uVar5 = 0x2d;
     goto LAB_0c11828a;
@@ -175,8 +175,8 @@ code_r0x0c118288:
     goto LAB_0c1181fa;
   case '\x06':
     if (cVar10 == '\x03') {
-      fetch_data_to_item_ll(&UNK_0c1966f5);
-      func_0x0c4760aa(5);
+      FUN_0c115f44(&UNK_0c1966f5);
+      FUN_0c4760aa(5);
       return 1;
     }
   }

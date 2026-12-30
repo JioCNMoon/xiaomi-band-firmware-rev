@@ -1,4 +1,4 @@
-//  @ 0xc3f47c0  (thumb)
+// FUN_0c3f47c0 @ 0xc3f47c0  (thumb)
 
 float FUN_0c3f47c0(int *param_1,int param_2,int param_3)
 
@@ -9,13 +9,13 @@ float FUN_0c3f47c0(int *param_1,int param_2,int param_3)
   
   if (param_1 == (int *)0x0) {
     fVar3 = 0.0;
-    func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0xbb,0x2c75c4a4);
+    city_list_create(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0xbb,0x2c75c4a4);
   }
   else if (param_2 < param_3) {
     fVar3 = 0.0;
     do {
       while ((*param_1 == 0 || (iVar2 = param_1[2], iVar2 <= param_2))) {
-        func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x7e,0x2c75c4c4);
+        city_list_create(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x7e,0x2c75c4c4);
         param_2 = param_2 + 1;
         fVar3 = fVar3 + 0.0;
         if (param_3 == param_2) {

@@ -49,7 +49,7 @@ void analyze_phone_prepare_icon(void)
           uVar5 = uVar10;
         }
         *(uint *)(unaff_r7 + 0xc) = uVar10;
-        iVar2 = parsing_protobuf(uVar5 * 0x13 + 0xd & 0xffff);
+        iVar2 = FUN_0c11e4e0(uVar5 * 0x13 + 0xd & 0xffff);
         if (iVar2 == 0) {
           unaff_r8 = 0xe9;
           goto LAB_0c11eaf4;
@@ -120,11 +120,11 @@ void analyze_phone_prepare_icon(void)
           puVar7 = puVar7 + iVar6 + uVar12;
         }
         *(short *)(iVar2 + 2) = (short)puVar7 - (short)puVar11;
-        unaff_r8 = func_0x0c44e07c(2,iVar2,uVar8 / 1000000 + uVar8 / 10000000 + 10);
+        unaff_r8 = FUN_0c44e07c(2,iVar2,uVar8 / 1000000 + uVar8 / 10000000 + 10);
       }
       else {
         *(byte *)(unaff_r5 + 0x9f) = bVar1 | 1;
-        unaff_r8 = func_0x0c44e1dc(0);
+        unaff_r8 = FUN_0c44e1dc(0);
       }
       if (unaff_r8 == 0) goto LAB_0c11e9fe;
     }

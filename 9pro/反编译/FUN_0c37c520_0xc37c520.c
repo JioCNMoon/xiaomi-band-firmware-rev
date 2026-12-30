@@ -1,4 +1,4 @@
-//  @ 0xc37c520  (thumb)
+// FUN_0c37c520 @ 0xc37c520  (thumb)
 
 void FUN_0c37c520(int param_1,int *param_2)
 
@@ -17,7 +17,7 @@ void FUN_0c37c520(int param_1,int *param_2)
       *(undefined4 *)(param_1 + 600) = 0;
     }
     else {
-      func_0x0c382c20();
+      FUN_0c382c20();
     }
   }
   return;

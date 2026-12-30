@@ -1,4 +1,4 @@
-// FUN_0c177300 @ 0xc177300  (FUN_0c3a2658)
+// FUN_0c177300 @ 0xc177300  (thumb)
 
 void FUN_0c177300(undefined4 *param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -16,7 +16,7 @@ void FUN_0c177300(undefined4 *param_1,undefined4 *param_2,undefined4 param_3,und
   iVar1 = (int)puVar4 + uVar2 + 1;
   if (0x3f - uVar2 < 8) {
     func_0x0c4c8980(iVar1,0,0x3f - uVar2,uVar2,param_4);
-    func_0x0c176b5c(param_2,puVar4);
+    FUN_0c176b5c(param_2,puVar4);
     func_0x0c4c8980(puVar4,0,0x38);
   }
   else {
@@ -24,7 +24,7 @@ void FUN_0c177300(undefined4 *param_1,undefined4 *param_2,undefined4 param_3,und
   }
   param_2[0x14] = param_2[4];
   param_2[0x15] = param_2[5];
-  func_0x0c176b5c(param_2,puVar4);
+  FUN_0c176b5c(param_2,puVar4);
   uVar6 = *param_2;
   uVar5 = param_2[2];
   uVar3 = param_2[3];

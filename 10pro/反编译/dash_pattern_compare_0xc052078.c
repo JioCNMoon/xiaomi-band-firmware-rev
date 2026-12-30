@@ -1,4 +1,4 @@
-// dash_pattern_compare @ 0xc052078  (FUN_0c3a2658)
+// dash_pattern_compare @ 0xc052078  (thumb)
 
 undefined4 dash_pattern_compare(void)
 
@@ -10,7 +10,7 @@ undefined4 dash_pattern_compare(void)
     uVar1 = 0xffffffff;
   }
   else {
-    uVar1 = func_0x0c051e0c();
+    uVar1 = FUN_0c051e0c();
   }
   return uVar1;
 }

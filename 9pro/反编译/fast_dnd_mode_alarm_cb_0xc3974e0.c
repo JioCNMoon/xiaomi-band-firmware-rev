@@ -11,10 +11,10 @@ void fast_dnd_mode_alarm_cb(int param_1,int *param_2)
   
   iVar2 = *(int *)(*(int *)(param_1 + 0x264) + 0x1c);
   if (iVar2 != 0) {
-    bVar1 = func_0x0c1c427c(iVar2,0,0x46);
-    func_0x0c3b3e8c((float)bVar1 / 255.0,&uStack_24,2);
+    bVar1 = FUN_0c1c427c(iVar2,0,0x46);
+    FUN_0c3b3e8c((float)bVar1 / 255.0,&uStack_24,2);
     if ((int)((uint)*(byte *)(param_1 + 0x298) << 0x1f) < 0) {
-      func_0x0c4908d4(*(undefined4 *)(param_1 + 0x2a0),*(uint *)(param_1 + 0x298) & 0xfffffffe);
+      FUN_0c4908d4(*(undefined4 *)(param_1 + 0x2a0),*(uint *)(param_1 + 0x298) & 0xfffffffe);
     }
     *(undefined4 *)(param_1 + 0x298) = uStack_24;
     *(undefined4 *)(param_1 + 0x29c) = uStack_20;

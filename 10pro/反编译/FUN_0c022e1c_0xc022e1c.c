@@ -1,4 +1,4 @@
-// FUN_0c022e1c @ 0xc022e1c  (FUN_0c3a2658)
+// FUN_0c022e1c @ 0xc022e1c  (thumb)
 
 uint FUN_0c022e1c(uint param_1)
 
@@ -7,12 +7,12 @@ uint FUN_0c022e1c(uint param_1)
   uint uVar2;
   uint uVar3;
   
-  uVar2 = func_0x0c028ce8();
+  uVar2 = FUN_0c028ce8();
   uRam40080084 = uRam40080084 & 0xf7ffffff;
-  func_0x0c0253e4();
-  FUN_0c022c9c(1);
+  ld_ibrt_siwtch_resume_tx_program();
+  CMD_REPORT_SOUND_STOP(1);
   uRam40080004 = 0x14000c;
-  func_0x0c0291f0(0x1e);
+  FUN_0c0291f0(0x1e);
   if ((param_1 & 1) == 0) {
     uVar3 = 0;
     uRam40080008 = 0;
@@ -33,12 +33,12 @@ uint FUN_0c022e1c(uint param_1)
   uVar3 = uVar3 | 0x14000000;
 LAB_0c022e7a:
   uRam40080084 = uRam40080084 & ~uVar3;
-  func_0x0c0291f0(2);
+  FUN_0c0291f0(2);
   uRam40080008 = 0x40000;
-  FUN_0c022cdc(1);
+  CMD_GET_NONCE_FOR_SIGN(1);
   uRam40080008 = 0x100000;
-  func_0x0c022c38();
-  func_0x0c025430();
+  FUN_0c022c38();
+  FUN_0c025430();
   uRam4008001c = uRam4008001c | 0x8000000;
   uRam40000060 = 0x20000;
   bVar1 = (bool)isCurrentModePrivileged();

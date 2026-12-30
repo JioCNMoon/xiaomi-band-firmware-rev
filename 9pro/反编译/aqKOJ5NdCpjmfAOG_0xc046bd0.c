@@ -17,7 +17,7 @@ void aqKOJ5NdCpjmfAOG(int param_1,int param_2)
     FUN_0c03caf8(param_1 + 0x48);
   }
   if (iVar1 != 0) {
-    func_0x0c2fa58c(aiStack_1c,1,param_2);
+    FUN_0c2fa58c(aiStack_1c,1,param_2);
   }
   return;
 }

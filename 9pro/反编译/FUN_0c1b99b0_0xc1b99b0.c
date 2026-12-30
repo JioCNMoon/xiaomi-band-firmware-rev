@@ -1,4 +1,4 @@
-//  @ 0xc1b99b0  (thumb)
+// FUN_0c1b99b0 @ 0xc1b99b0  (thumb)
 
 undefined4 FUN_0c1b99b0(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -12,8 +12,8 @@ undefined4 FUN_0c1b99b0(int param_1,int param_2,undefined4 param_3,undefined4 pa
     uVar1 = 0xffffffff;
   }
   else {
-    uVar3 = func_0x0c18c7c4();
-    uVar1 = func_0x0c068350(iVar2,299,0x2c67c05a,param_4,uVar3,param_2 + 8);
+    uVar3 = city_list_destory();
+    uVar1 = FUN_0c068350(iVar2,299,0x2c67c05a,param_4,uVar3,param_2 + 8);
   }
   return uVar1;
 }

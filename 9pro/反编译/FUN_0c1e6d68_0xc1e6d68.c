@@ -1,4 +1,4 @@
-//  @ 0xc1e6d68  (thumb)
+// FUN_0c1e6d68 @ 0xc1e6d68  (thumb)
 
 void FUN_0c1e6d68(byte *param_1,byte *param_2,int param_3,uint param_4)
 
@@ -18,7 +18,7 @@ void FUN_0c1e6d68(byte *param_1,byte *param_2,int param_3,uint param_4)
   if (uVar6 == 0) {
     pbVar2 = param_2;
     if (param_2 != (byte *)0x0) goto LAB_0c1e6ddc;
-    func_0x0c1d97ec(2,0x2c684ff4,0x66d,0x2c68933d,0x2c685017);
+    FUN_0c1d97ec(2,0x2c684ff4,0x66d,0x2c68933d,0x2c685017);
     param_4 = 0xffffffff;
   }
   uVar9 = ((param_4 << 8) >> 0x18) * uVar6;

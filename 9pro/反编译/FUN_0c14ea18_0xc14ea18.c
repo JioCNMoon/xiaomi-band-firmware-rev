@@ -1,4 +1,4 @@
-//  @ 0xc14ea18  (thumb)
+// FUN_0c14ea18 @ 0xc14ea18  (thumb)
 
 int FUN_0c14ea18(int param_1,byte *param_2,int param_3)
 
@@ -7,7 +7,7 @@ int FUN_0c14ea18(int param_1,byte *param_2,int param_3)
   undefined8 uVar2;
   
   if (((param_3 == 0) || (9 < *param_2 - 0x30)) &&
-     (iVar1 = func_0x0c44cd18(*(undefined4 *)(param_1 + 0x18)), iVar1 != 0)) {
+     (iVar1 = FUN_0c44cd18(*(undefined4 *)(param_1 + 0x18)), iVar1 != 0)) {
     return iVar1;
   }
   uVar2 = FUN_0c14e91c(param_1,param_2,param_3);

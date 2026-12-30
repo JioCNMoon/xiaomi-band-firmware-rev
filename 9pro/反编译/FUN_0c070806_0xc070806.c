@@ -1,4 +1,4 @@
-//  @ 0xc070806  (thumb)
+// FUN_0c070806 @ 0xc070806  (thumb)
 
 int FUN_0c070806(int *param_1,int *param_2)
 
@@ -32,7 +32,7 @@ LAB_0c07084c:
           piVar2 = (int *)*piVar3;
           if (piVar2 == (int *)0x0) goto LAB_0c07083c;
         } while (param_2 != piVar2);
-        func_0x0c478604(piVar3,param_1);
+        FUN_0c478604(piVar3,param_1);
       }
 LAB_0c07083c:
       FUN_0c069ed4(piVar4);

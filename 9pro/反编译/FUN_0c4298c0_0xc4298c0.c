@@ -1,4 +1,4 @@
-//  @ 0xc4298c0  (thumb)
+// FUN_0c4298c0 @ 0xc4298c0  (thumb)
 
 void FUN_0c4298c0(int param_1)
 
@@ -41,21 +41,21 @@ void FUN_0c4298c0(int param_1)
       iVar2 = *(int *)(param_1 + 200);
     }
     if (iVar3 != 0) {
-      uVar1 = func_0x0c1d8286(0xffffffa0,0,0xf0,0,0xff);
-      func_0x0c28b4f0(iVar3,uVar1);
-      func_0x0c1bbaba(iVar3,1);
+      uVar1 = FUN_0c1d8286(0xffffffa0,0,0xf0,0,0xff);
+      FUN_0c28b4f0(iVar3,uVar1);
+      FUN_0c1bbaba(iVar3,1);
       if ((*(char *)(param_1 + 0xc) == '\a') && (*(int *)(iRam200ce858 + 0xcc) != 0)) {
-        func_0x0c28b4f0(*(int *)(iRam200ce858 + 0xcc),uVar1);
-        func_0x0c1bbaba(*(undefined4 *)(iRam200ce858 + 0xcc),1);
+        FUN_0c28b4f0(*(int *)(iRam200ce858 + 0xcc),uVar1);
+        FUN_0c1bbaba(*(undefined4 *)(iRam200ce858 + 0xcc),1);
       }
     }
     if (iVar2 != 0) {
-      uVar1 = func_0x0c1d8286(0x150,0,0xf0,0,0xff);
-      func_0x0c28b4f0(iVar2,uVar1);
-      func_0x0c1bbaba(iVar2,1);
+      uVar1 = FUN_0c1d8286(0x150,0,0xf0,0,0xff);
+      FUN_0c28b4f0(iVar2,uVar1);
+      FUN_0c1bbaba(iVar2,1);
       if ((*(char *)(param_1 + 0xd) == '\a') && (*(int *)(iRam200ce858 + 0xcc) != 0)) {
-        func_0x0c28b4f0(*(int *)(iRam200ce858 + 0xcc),0x19);
-        func_0x0c1bbaba(*(undefined4 *)(iRam200ce858 + 0xcc),1);
+        FUN_0c28b4f0(*(int *)(iRam200ce858 + 0xcc),0x19);
+        FUN_0c1bbaba(*(undefined4 *)(iRam200ce858 + 0xcc),1);
       }
     }
   }

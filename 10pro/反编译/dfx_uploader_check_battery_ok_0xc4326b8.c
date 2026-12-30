@@ -1,4 +1,4 @@
-// dfx_uploader_check_battery_ok @ 0xc4326b8  (FUN_0c3a2658)
+// dfx_uploader_check_battery_ok @ 0xc4326b8  (thumb)
 
 void dfx_uploader_check_battery_ok(undefined4 param_1)
 

@@ -1,4 +1,4 @@
-//  @ 0xc4b45d8  (thumb)
+// FUN_0c4b45d8 @ 0xc4b45d8  (thumb)
 
 void FUN_0c4b45d8(int param_1,uint param_2)
 
@@ -17,7 +17,7 @@ void FUN_0c4b45d8(int param_1,uint param_2)
       fVar3 = fVar3 + (float)(longlong)(iVar2 * iVar2);
       uVar1 = uVar1 + 1;
     }
-    func_0x0c487eb0(fVar3 / (float)(longlong)(int)(param_2 - 1));
+    FUN_0c487eb0(fVar3 / (float)(longlong)(int)(param_2 - 1));
     return;
   }
   return;

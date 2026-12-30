@@ -1,4 +1,4 @@
-//  @ 0xc440ddc  (thumb)
+// FUN_0c440ddc @ 0xc440ddc  (thumb)
 
 void FUN_0c440ddc(int *param_1)
 

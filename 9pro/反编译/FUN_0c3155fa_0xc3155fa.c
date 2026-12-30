@@ -1,4 +1,4 @@
-//  @ 0xc3155fa  (thumb)
+// FUN_0c3155fa @ 0xc3155fa  (thumb)
 
 void FUN_0c3155fa(int param_1,int param_2,uint param_3)
 

@@ -1,4 +1,4 @@
-//  @ 0xc00ae3a  (thumb)
+// FUN_0c00ae3a @ 0xc00ae3a  (thumb)
 
 bool FUN_0c00ae3a(uint param_1)
 
@@ -7,9 +7,9 @@ bool FUN_0c00ae3a(uint param_1)
   bool in_CY;
   
   if (!in_CY || in_ZR) {
-    func_0x0c00b14c();
+    LD2OS_writeFile();
     uRam20082bec = 1 << (param_1 & 0xff) | uRam20082bec;
-    func_0x0c00b15a();
+    BreamHelper_EnableBlindGalSearch();
   }
   return in_CY && !in_ZR;
 }

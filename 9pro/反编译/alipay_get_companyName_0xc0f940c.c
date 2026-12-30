@@ -14,7 +14,7 @@ uint alipay_get_companyName(uint *param_1,undefined4 param_2,undefined4 param_3,
   iVar2 = *(int *)param_1[0xe];
   *(int *)param_1[0xe] = iVar2 + -1;
   if (iVar2 == 0) {
-    uVar1 = func_0x0c10aa68(param_1[0xe]);
+    uVar1 = FUN_0c10aa68(param_1[0xe]);
   }
   else {
     pbVar3 = *(byte **)(param_1[0xe] + 4);
@@ -27,7 +27,7 @@ uint alipay_get_companyName(uint *param_1,undefined4 param_2,undefined4 param_3,
     iVar4 = *(int *)param_1[0xe];
     *(int *)param_1[0xe] = iVar4 + -1;
     if (iVar4 == 0) {
-      uVar1 = func_0x0c10aa68(param_1[0xe]);
+      uVar1 = FUN_0c10aa68(param_1[0xe]);
     }
     else {
       pbVar3 = *(byte **)(param_1[0xe] + 4);

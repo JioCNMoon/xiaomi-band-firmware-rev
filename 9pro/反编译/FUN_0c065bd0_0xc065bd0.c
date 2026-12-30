@@ -1,4 +1,4 @@
-//  @ 0xc065bd0  (thumb)
+// FUN_0c065bd0 @ 0xc065bd0  (thumb)
 
 undefined8 FUN_0c065bd0(char *param_1,undefined4 *param_2,undefined4 param_3)
 
@@ -53,15 +53,15 @@ LAB_0c065c1c:
     }
     else {
       iVar1 = (int)uVar5 >> 0x1f;
-      lVar15 = func_0x0c486a24(0xffffffff,0xffffffff,uVar5,iVar1);
+      lVar15 = FUN_0c486a24(0xffffffff,0xffffffff,uVar5,iVar1);
       uVar7 = (uint)((ulonglong)lVar15 >> 0x20);
       uVar11 = 0;
       uVar8 = uVar5;
-      func_0x0c486a24(0xffffffff,0xffffffff,uVar5,iVar1);
+      FUN_0c486a24(0xffffffff,0xffffffff,uVar5,iVar1);
       uVar10 = 0;
       while( true ) {
         pcVar4 = apcStack_34[0];
-        uVar16 = SeApi_Set_DefaulCard_lower_layer(*apcStack_34[0],uVar5,auStack_2c);
+        uVar16 = FUN_0c063ac0(*apcStack_34[0],uVar5,auStack_2c);
         if ((int)uVar16 == 0) break;
         bVar14 = uVar11 <= (uint)lVar15;
         uVar12 = (uint)((ulonglong)uVar16 >> 0x20);

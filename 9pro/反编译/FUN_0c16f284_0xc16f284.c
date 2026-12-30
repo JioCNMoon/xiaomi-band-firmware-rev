@@ -1,4 +1,4 @@
-//  @ 0xc16f284  (thumb)
+// FUN_0c16f284 @ 0xc16f284  (thumb)
 
 void FUN_0c16f284(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -14,7 +14,7 @@ void FUN_0c16f284(undefined4 param_1,undefined4 param_2,undefined4 param_3,int p
   }
   uStack00000000 = 0x36;
   *(undefined4 *)(unaff_r7 + 4) = param_2;
-  on_signal();
+  FUN_0c156150();
   return;
 }
 

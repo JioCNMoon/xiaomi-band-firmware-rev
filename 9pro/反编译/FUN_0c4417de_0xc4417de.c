@@ -1,4 +1,4 @@
-//  @ 0xc4417de  (thumb)
+// FUN_0c4417de @ 0xc4417de  (thumb)
 
 int FUN_0c4417de(int param_1,int *param_2,undefined4 param_3,undefined4 param_4,uint param_5)
 
@@ -40,9 +40,9 @@ int FUN_0c4417de(int param_1,int *param_2,undefined4 param_3,undefined4 param_4,
   uStack_5a = 0;
   uStack_5b = (undefined1)(param_5 & 1);
   iStack_78 = param_1;
-  func_0x0c14adb0(param_1,&iStack_74);
+  FUN_0c14adb0(param_1,&iStack_74);
   func_0x0c4349c0(auStack_34,0,0x14);
-  iVar1 = func_0x0c16fa00(&iStack_78,extraout_r1,param_3,param_4);
+  iVar1 = click_btn_event_cb(&iStack_78,extraout_r1,param_3,param_4);
   if (iVar1 == 0) {
     iVar1 = *(int *)(iStack_78 + 0x18);
     iStack_90 = iStack_74;
@@ -51,44 +51,43 @@ int FUN_0c4417de(int param_1,int *param_2,undefined4 param_3,undefined4 param_4,
     uStack_84 = uStack_68;
     uStack_80 = uStack_64;
     uStack_7c = uStack_60;
-    func_0x0c14adb0(iStack_78,&iStack_74);
+    FUN_0c14adb0(iStack_78,&iStack_74);
     if (bStack_5c == 0) {
       uVar2 = 1;
     }
     else {
       uVar2 = 0x41;
     }
-    func_0x0c180da0(&iStack_74,uVar2);
-    func_0x0c14bbce(&iStack_74,iStack_48);
+    load_slot_position_from_file(&iStack_74,uVar2);
+    FUN_0c14bbce(&iStack_74,iStack_48);
     for (iVar3 = 0; iVar3 < iStack_48; iVar3 = iVar3 + 1) {
-      func_0x0c16a6ec(&iStack_78,
-                      *(undefined4 *)(*(int *)(iVar1 + 0x38) + *(int *)(iStack_4c + iVar3 * 4) * 4))
-      ;
+      FUN_0c16a6ec(&iStack_78,
+                   *(undefined4 *)(*(int *)(iVar1 + 0x38) + *(int *)(iStack_4c + iVar3 * 4) * 4));
     }
-    iVar1 = func_0x0c180d28(&iStack_90,iStack_8c + iStack_70);
+    iVar1 = FUN_0c180d28(&iStack_90,iStack_8c + iStack_70);
     if (iVar1 == 0) {
       func_0x0c434b28(iStack_90 + iStack_70,iStack_90,iStack_8c);
       func_0x0c4349f0(iStack_90,iStack_74,iStack_70);
       iStack_8c = iStack_8c + iStack_70;
-      func_0x0c180db6(&iStack_74);
+      resource_manager_get_cur_theme_color_group_count(&iStack_74);
       iStack_74 = iStack_90;
       iStack_70 = iStack_8c;
       uStack_6c = uStack_88;
       uStack_68 = uStack_84;
       uStack_64 = uStack_80;
       uStack_60 = uStack_7c;
-      func_0x0c16a51e(param_1,auStack_34);
-      func_0x0c14ad84(param_1,uStack_54);
-      func_0x0c14ad84(param_1,iStack_4c);
+      active_alipay_page(param_1,auStack_34);
+      FUN_0c14ad84(param_1,uStack_54);
+      FUN_0c14ad84(param_1,iStack_4c);
       *param_2 = iStack_70;
       return iStack_74;
     }
-    func_0x0c180db6(&iStack_90);
+    resource_manager_get_cur_theme_color_group_count(&iStack_90);
   }
-  func_0x0c16a51e(param_1,auStack_34);
-  func_0x0c14ad84(param_1,uStack_54);
-  func_0x0c14ad84(param_1,iStack_4c);
-  func_0x0c180db6(&iStack_74);
+  active_alipay_page(param_1,auStack_34);
+  FUN_0c14ad84(param_1,uStack_54);
+  FUN_0c14ad84(param_1,iStack_4c);
+  resource_manager_get_cur_theme_color_group_count(&iStack_74);
   *param_2 = 0;
   return 0;
 }

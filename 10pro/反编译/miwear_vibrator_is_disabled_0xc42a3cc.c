@@ -1,4 +1,4 @@
-// miwear_vibrator_is_disabled @ 0xc42a3cc  (FUN_0c3a2658)
+// miwear_vibrator_is_disabled @ 0xc42a3cc  (thumb)
 
 void miwear_vibrator_is_disabled(undefined4 param_1)
 

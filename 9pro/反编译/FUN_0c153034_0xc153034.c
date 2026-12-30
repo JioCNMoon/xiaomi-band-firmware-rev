@@ -1,4 +1,4 @@
-//  @ 0xc153034  (thumb)
+// FUN_0c153034 @ 0xc153034  (thumb)
 
 void FUN_0c153034(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -20,7 +20,7 @@ void FUN_0c153034(undefined4 param_1,int param_2,undefined4 param_3,undefined4 p
   {
     iStack00000000 = param_3;
     puStack00000004 = (undefined4 *)param_4;
-    uVar3 = func_0x0c15e46c(param_1,param_2,param_2);
+    uVar3 = sport_set_algo_stop_args(param_1,param_2,param_2);
     iVar1 = (int)((ulonglong)uVar3 >> 0x20);
     if (iVar1 != 6) {
       if (iVar1 == -1) {

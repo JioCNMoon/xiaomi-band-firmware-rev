@@ -1,4 +1,4 @@
-// render_real_time_variable_data_cb @ 0xc89cc7c  (FUN_0c3a2658)
+// render_real_time_variable_data_cb @ 0xc89cc7c  (thumb)
 
 undefined4 render_real_time_variable_data_cb(int param_1)
 
@@ -31,12 +31,12 @@ undefined4 render_real_time_variable_data_cb(int param_1)
   func_0x0c4c8c70(uVar1,uStack_40);
   func_0x0c4c8d68(uVar1,0);
   func_0x0c4c83b8(uVar1,0xff);
-  uStack_3c = func_0x0c67e49c(*puVar4,puVar4[1]);
-  uStack_38 = func_0x0c67e49c(puVar4[2],puVar4[3]);
-  uStack_34 = func_0x0c67e49c(puVar4[8],puVar4[9]);
-  uStack_30 = func_0x0c67e49c(puVar4[4],puVar4[5]);
-  uStack_2c = func_0x0c67e49c(puVar4[6],puVar4[7]);
-  uStack_28 = func_0x0c67e49c(puVar4[10],puVar4[0xb]);
+  uStack_3c = FUN_0c67e49c(*puVar4,puVar4[1]);
+  uStack_38 = FUN_0c67e49c(puVar4[2],puVar4[3]);
+  uStack_34 = FUN_0c67e49c(puVar4[8],puVar4[9]);
+  uStack_30 = FUN_0c67e49c(puVar4[4],puVar4[5]);
+  uStack_2c = FUN_0c67e49c(puVar4[6],puVar4[7]);
+  uStack_28 = FUN_0c67e49c(puVar4[10],puVar4[0xb]);
   uStack_24 = 0;
   uStack_20 = 0;
   uStack_1c = 0x3f800000;

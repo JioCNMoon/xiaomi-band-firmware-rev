@@ -1,4 +1,4 @@
-//  @ 0xc04a0d8  (thumb)
+// FUN_0c04a0d8 @ 0xc04a0d8  (thumb)
 
 void FUN_0c04a0d8(int param_1)
 
@@ -17,7 +17,7 @@ void FUN_0c04a0d8(int param_1)
   uVar2 = FUN_0c049e40(iVar6);
   iVar5 = *(int *)(param_1 + 0x28);
   if (iVar5 == -1) {
-    func_0x0c064b8a(0x2c5d9d99,0x166,0);
+    FUN_0c064b8a(0x2c5d9d99,0x166,0);
   }
   *(int *)(param_1 + 0x28) = iVar5 + 1;
   if (iVar5 == 0) {

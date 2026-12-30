@@ -1,4 +1,4 @@
-// FUN_0c21c4fc @ 0xc21c4fc  (FUN_0c3a2658)
+// FUN_0c21c4fc @ 0xc21c4fc  (thumb)
 
 uint FUN_0c21c4fc(int param_1,uint param_2)
 
@@ -30,10 +30,10 @@ uint FUN_0c21c4fc(int param_1,uint param_2)
   else {
     uVar11 = 1;
     cVar9 = '\0';
-    func_0x0c124180(0x2cb3dcc4,0x3e9);
+    FUN_0c124180(0x2cb3dcc4,0x3e9);
     param_2 = extraout_r1;
   }
-  uVar12 = func_0x0c124180(0x2cb3dcc4,0x3ea);
+  uVar12 = FUN_0c124180(0x2cb3dcc4,0x3ea);
   iVar8 = (int)((ulonglong)uVar12 >> 0x20);
   if ((bool)uVar11 || cVar9 != in_OV) {
     if (param_2 < *(uint *)((int)uVar12 + 0x3c)) {
@@ -48,11 +48,11 @@ uint FUN_0c21c4fc(int param_1,uint param_2)
     return 0;
   }
 LAB_0c21c4b8:
-  func_0x0c124180(0x2cb3dcc4,iVar8);
+  FUN_0c124180(0x2cb3dcc4,iVar8);
   bVar10 = true;
   cVar9 = '\0';
   iVar8 = 0xc21c4cb;
-  uVar12 = func_0x0c124180(0x2cb3dcc4,0x3ba);
+  uVar12 = FUN_0c124180(0x2cb3dcc4,0x3ba);
   piVar3 = (int *)((ulonglong)uVar12 >> 0x20);
   uVar1 = (uint)uVar12;
   piVar6 = piVar7;
@@ -92,7 +92,7 @@ LAB_0c21c4b8:
       if (piVar3[9] == -1) {
         return uVar1;
       }
-      uVar1 = func_0x0c21d67c();
+      uVar1 = FUN_0c21d67c();
       return uVar1;
     }
   } while( true );

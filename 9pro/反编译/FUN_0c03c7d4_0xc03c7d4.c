@@ -1,4 +1,4 @@
-//  @ 0xc03c7d4  (thumb)
+// FUN_0c03c7d4 @ 0xc03c7d4  (thumb)
 
 void FUN_0c03c7d4(undefined4 *param_1)
 
@@ -25,7 +25,7 @@ void FUN_0c03c7d4(undefined4 *param_1)
   }
   uVar7 = (uint)*(byte *)(param_1 + 7);
   if (4 < uVar7 - 4) {
-    uVar8 = func_0x0c064b8a(0x2c5d8fd5,0x3e,0);
+    uVar8 = FUN_0c064b8a(0x2c5d8fd5,0x3e,0);
   }
   iVar3 = *(int *)uVar8;
   piVar2 = (int *)((int *)uVar8)[1];
@@ -55,7 +55,7 @@ void FUN_0c03c7d4(undefined4 *param_1)
   *(undefined1 *)(param_1 + 7) = 0;
   iVar3 = FUN_0c03b590(param_1);
   if (iVar3 != 0) {
-    func_0x0c06ec7c(param_1,(int)((ulonglong)uVar8 >> 0x20));
+    FUN_0c06ec7c(param_1,(int)((ulonglong)uVar8 >> 0x20));
   }
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {

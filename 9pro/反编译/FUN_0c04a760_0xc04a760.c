@@ -1,4 +1,4 @@
-//  @ 0xc04a760  (thumb)
+// FUN_0c04a760 @ 0xc04a760  (thumb)
 
 uint FUN_0c04a760(uint *param_1,char *param_2,uint param_3)
 
@@ -18,7 +18,7 @@ uint FUN_0c04a760(uint *param_1,char *param_2,uint param_3)
   iVar9 = *(int *)(param_1[4] + 0x1c);
   uVar3 = param_3;
   if ((iRam200afb14 == 0) && (iVar2 = FUN_0c03bd08(), iVar2 == 0)) {
-    uVar3 = func_0x0c069dfc(iVar9 + 0x4c);
+    uVar3 = ftp_entry_path(iVar9 + 0x4c);
     if (-1 < (int)uVar3) {
       uVar3 = *param_1;
       (**(code **)(*(int *)(iVar9 + 0xac) + 0x34))(iVar9,0);
@@ -55,7 +55,7 @@ LAB_0c04a812:
         }
         (**(code **)(*(int *)(iVar9 + 0xac) + 0x34))(iVar9,1);
       }
-      func_0x0c069e8c(iVar9 + 0x4c);
+      FUN_0c069e8c(iVar9 + 0x4c);
     }
   }
   else {

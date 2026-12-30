@@ -1,4 +1,4 @@
-//  @ 0xc4420c2  (thumb)
+// FUN_0c4420c2 @ 0xc4420c2  (thumb)
 
 uint FUN_0c4420c2(int param_1)
 
@@ -11,13 +11,13 @@ uint FUN_0c4420c2(int param_1)
   if (uVar2 != 0) {
     iVar3 = *(int *)(uVar2 + 8);
     if (*(int *)(uVar2 + 0xc) == -1) {
-      uVar2 = func_0x0c14b124(*(undefined2 *)(iVar3 + 6));
+      uVar2 = FUN_0c14b124(*(undefined2 *)(iVar3 + 6));
       if (uVar2 != 0) {
         iVar3 = *(int *)(iVar3 + 0x28);
         bVar1 = *(byte *)(iVar3 + 0x1a);
         uVar2 = bVar1 & 4;
         if ((bVar1 & 4) != 0) {
-          uVar2 = func_0x0c14ae6c(param_1,*(undefined4 *)(iVar3 + 0x48));
+          uVar2 = FUN_0c14ae6c(param_1,*(undefined4 *)(iVar3 + 0x48));
         }
       }
     }

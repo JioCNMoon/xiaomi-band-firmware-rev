@@ -1,4 +1,4 @@
-//  @ 0xc28cd18  (thumb)
+// FUN_0c28cd18 @ 0xc28cd18  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c28cd86) */
 
@@ -20,7 +20,7 @@ void FUN_0c28cd18(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
   uint uStack_14;
   int iStack_10;
   
-  pcVar6 = (code *)0xc28cd1e;
+  pcVar6 = FUN_0c28cd18;
   uStack_18 = param_2;
   uStack_14 = param_3;
   iStack_10 = param_4;
@@ -32,26 +32,26 @@ void FUN_0c28cd18(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
   *(undefined1 *)(param_4 + 0x1a) = unaff_r4;
   iVar4 = func_0x0c434c78(unaff_r5 + 9,0x2c6af358);
   if (iVar4 == 0) {
-    func_0x0c0645e0(*(undefined4 *)(iRam200ce8e4 + 0xc4));
+    FUN_0c0645e0(*(undefined4 *)(iRam200ce8e4 + 0xc4));
   }
   bVar1 = *(byte *)(unaff_r9 + 0x40);
   if ((bVar1 & 8) == 0) {
-    uVar3 = func_0x0c3be1e4();
+    uVar3 = FUN_0c3be1e4();
     uStack_14 = bVar1 & 8;
   }
   else {
-    uVar3 = func_0x0c3be1e4();
+    uVar3 = FUN_0c3be1e4();
     uStack_14 = 0;
   }
   iStack_10 = 6;
   uStack_18 = uStack_14;
-  func_0x0c1f5ad4();
+  system_network_init();
   uVar5 = *(undefined4 *)(unaff_r6 + 0x60);
-  func_0x0c3be218(uVar3,uVar5);
-  func_0x0c1c1158(uVar5,&UNK_0c30af55,7,unaff_r8 + unaff_r9);
-  func_0x0c1bbaba();
-  func_0x0c1f02ec();
-  func_0x0c1f67f8();
+  FUN_0c3be218(uVar3,uVar5);
+  close_sync_timer(uVar5,&UNK_0c30af55,7,unaff_r8 + unaff_r9);
+  FUN_0c1bbaba();
+  FUN_0c1f02ec();
+  FUN_0c1f67f8();
   return;
 }
 

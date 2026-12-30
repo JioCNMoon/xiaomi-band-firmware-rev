@@ -1,4 +1,4 @@
-//  @ 0xc4b9f24  (thumb)
+// FUN_0c4b9f24 @ 0xc4b9f24  (thumb)
 
 void FUN_0c4b9f24(int param_1,int param_2,short *param_3)
 
@@ -29,7 +29,7 @@ void FUN_0c4b9f24(int param_1,int param_2,short *param_3)
   if ((int)((uint)(fVar5 < 0.0) << 0x1f) < 0) {
     fVar5 = 0.0;
   }
-  fVar5 = (float)func_0x0c487eb0(fVar5);
+  fVar5 = (float)FUN_0c487eb0(fVar5);
   fVar5 = (float)*(uint *)(param_1 + 0x2c) * fVar5;
   fVar6 = (float)*(uint *)(param_1 + 0x28);
   fVar7 = (float)*(uint *)(param_1 + 0x24);

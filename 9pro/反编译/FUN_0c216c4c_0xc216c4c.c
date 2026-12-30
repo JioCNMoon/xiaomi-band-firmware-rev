@@ -1,4 +1,4 @@
-//  @ 0xc216c4c  (thumb)
+// FUN_0c216c4c @ 0xc216c4c  (thumb)
 
 void FUN_0c216c4c(void)
 
@@ -9,7 +9,7 @@ void FUN_0c216c4c(void)
   int unaff_r7;
   
   *in_r3 = 1;
-  func_0x0c1d9218(unaff_r7 + 4);
+  FUN_0c1d9218(unaff_r7 + 4);
   *(undefined4 *)(unaff_r7 + 0x2c) = 0x3e;
   *(undefined4 *)(unaff_r7 + 0x30) = 0x5dc;
   *(undefined4 *)(unaff_r7 + 0x34) = 0xffffffce;
@@ -19,7 +19,7 @@ void FUN_0c216c4c(void)
   *(undefined4 *)(unaff_r7 + 4) = unaff_r4;
   *(short *)(unaff_r7 + 0x44) = (short)unaff_r5;
   *(undefined **)(unaff_r7 + 0x10) = &UNK_0c296c21;
-  func_0x0c1dbb58(unaff_r7 + 4);
+  FUN_0c1dbb58(unaff_r7 + 4);
   return;
 }
 

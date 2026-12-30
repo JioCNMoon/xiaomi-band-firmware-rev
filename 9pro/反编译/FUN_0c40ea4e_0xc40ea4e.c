@@ -1,4 +1,4 @@
-//  @ 0xc40ea4e  (thumb)
+// FUN_0c40ea4e @ 0xc40ea4e  (thumb)
 
 undefined4 FUN_0c40ea4e(void)
 
@@ -32,18 +32,18 @@ undefined4 FUN_0c40ea4e(void)
        (int)((0xf - iVar1) - (uint)bVar2) < 0 !=
        (SBORROW4(0xf,iVar1) != SBORROW4(0xf - iVar1,(uint)bVar2)))) goto LAB_0c40e8d2;
     *(undefined1 *)(unaff_r4 + 0xdcc) = 1;
-    func_0x0c18b3e0(4,0x2c75e582,0x2c76434d,0x45);
+    city_list_create(4,0x2c75e582,0x2c76434d,0x45);
   }
   if ((*(char *)(unaff_r4 + 0xda8) == '\x02') && (0 < *(short *)(unaff_r4 + 0xdb0))) {
     *(undefined1 *)(unaff_r4 + 0xdcc) = 1;
-    func_0x0c18b3e0(4,0x2c75e582,0x2c764362,0x45);
+    city_list_create(4,0x2c75e582,0x2c764362,0x45);
   }
 LAB_0c40e8d2:
   if (*(char *)(unaff_r4 + 0xdcc) != '\0') {
     *(uint *)(unaff_r4 + 0xdf8) = unaff_r6;
     *(int *)(unaff_r4 + 0xdfc) = unaff_r7;
-    func_0x0c486a24();
-    func_0x0c18b3e0(4,0x2c75e582,0x2c764376,0x45);
+    FUN_0c486a24();
+    city_list_create(4,0x2c75e582,0x2c764376,0x45);
   }
   return 3;
 }

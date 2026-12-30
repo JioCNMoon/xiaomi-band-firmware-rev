@@ -1,4 +1,4 @@
-//  @ 0xc45200c  (thumb)
+// FUN_0c45200c @ 0xc45200c  (thumb)
 
 void FUN_0c45200c(byte *param_1,undefined4 param_2,undefined1 *param_3)
 
@@ -17,7 +17,7 @@ void FUN_0c45200c(byte *param_1,undefined4 param_2,undefined1 *param_3)
     *puVar3 = *(undefined1 *)(*param_1 + 0x2c6567e9);
     puVar3 = puVar3 + 1;
   }
-  func_0x0c13665c(param_3 + uVar1,7,0x2c75c928,param_2);
+  FUN_0c13665c(param_3 + uVar1,7,0x2c75c928,param_2);
   return;
 }
 

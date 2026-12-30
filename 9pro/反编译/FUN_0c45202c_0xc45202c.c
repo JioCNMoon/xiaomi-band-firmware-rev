@@ -1,4 +1,4 @@
-//  @ 0xc45202c  (thumb)
+// FUN_0c45202c @ 0xc45202c  (thumb)
 
 void FUN_0c45202c(int param_1,byte *param_2,undefined1 *param_3)
 
@@ -14,7 +14,7 @@ void FUN_0c45202c(int param_1,byte *param_2,undefined1 *param_3)
     param_3 = param_3 + 1;
     unaff_r4 = unaff_r4 + 1;
   }
-  func_0x0c13665c(param_1 + unaff_r5,7,0x2c75c928);
+  FUN_0c13665c(param_1 + unaff_r5,7,0x2c75c928);
   return;
 }
 

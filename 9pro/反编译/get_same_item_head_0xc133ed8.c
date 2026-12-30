@@ -16,7 +16,7 @@ undefined4 get_same_item_head(undefined4 param_1,int param_2)
         return 0;
       }
     } while (-1 < (int)((uint)*pbVar2 << 0x18));
-    on_create(param_1,0x2c65693e);
+    FUN_0c12d600(param_1,0x2c65693e);
   }
   return 0;
 }

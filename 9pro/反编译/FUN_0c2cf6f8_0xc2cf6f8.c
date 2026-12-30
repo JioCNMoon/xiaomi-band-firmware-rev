@@ -1,4 +1,4 @@
-//  @ 0xc2cf6f8  (thumb)
+// FUN_0c2cf6f8 @ 0xc2cf6f8  (thumb)
 
 void FUN_0c2cf6f8(void)
 
@@ -15,7 +15,7 @@ void FUN_0c2cf6f8(void)
   undefined4 *unaff_r7;
   bool bVar8;
   
-  iVar1 = func_0x0c0712b4();
+  iVar1 = FUN_0c0712b4();
   iVar3 = 0;
   iVar4 = *(int *)(iVar1 + 0x18);
   uVar7 = 0;
@@ -59,7 +59,7 @@ LAB_0c2cf74c:
       *(undefined4 *)(unaff_r4 + 0x28) = *unaff_r7;
       *(undefined4 *)(unaff_r4 + 0x2c) = uVar6;
       FUN_0c2cf414();
-      func_0x0c46e9f0();
+      FUN_0c46e9f0();
       return;
     }
     if (iVar1 < *piVar2) {

@@ -39,8 +39,8 @@ void update_battery(void)
   unaff_r5[0xd] = uVar1;
   unaff_r5[0xe] = uVar2;
   unaff_r5[0xf] = uVar3;
-  func_0x0c2f40fc(unaff_r7 + 0x48);
-  func_0x0c06b0e8(6,0x2c68a3ed,0x2c685446,0x2c68d0d4);
+  FUN_0c2f40fc(unaff_r7 + 0x48);
+  FUN_0c06b0e8(6,0x2c68a3ed,0x2c685446,0x2c68d0d4);
   return;
 }
 

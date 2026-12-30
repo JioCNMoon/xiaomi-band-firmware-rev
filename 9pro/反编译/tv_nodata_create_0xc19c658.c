@@ -48,7 +48,7 @@ int tv_nodata_create(int param_1,byte *param_2,undefined4 param_3,undefined4 par
   }
   iVar4 = *piVar1;
   if (iVar4 == 0) {
-    iVar4 = func_0x0c4916d8(0x20);
+    iVar4 = FUN_0c4916d8(0x20);
     if (iVar4 != -0x10) {
       *(undefined2 *)(iVar4 + 0x10) = *(undefined2 *)param_2;
       *(undefined4 *)(iVar4 + 0x18) = 0;

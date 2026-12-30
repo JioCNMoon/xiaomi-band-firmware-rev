@@ -1,0 +1,31 @@
+// FUN_0c174650 @ 0xc174650  (thumb)
+
+int FUN_0c174650(undefined4 param_1,undefined4 param_2,int *param_3,uint param_4)
+
+{
+  uint uVar1;
+  int iVar2;
+  int iVar3;
+  int unaff_r6;
+  
+  uVar1 = FUN_0c442be8();
+  uVar1 = *(int *)(unaff_r6 + 0x14) - 1U & uVar1;
+  iVar3 = *(int *)(*(int *)(unaff_r6 + 0x10) + uVar1 * 8 + 4);
+  while( true ) {
+    if (iVar3 == *(int *)(unaff_r6 + 0x10) + uVar1 * 8) {
+      return 0;
+    }
+    if (0xfffffff4 < *(uint *)(iVar3 + 0xc)) {
+      **(int **)(iVar3 + 8) = **(int **)(iVar3 + 8) + 1;
+    }
+    if (0xfffffff4 < param_4) {
+      *param_3 = *param_3 + 1;
+    }
+    iVar2 = FUN_0c152b88();
+    if (iVar2 != 0) break;
+    iVar3 = *(int *)(iVar3 + 4);
+  }
+  return iVar3 + -0x18;
+}
+
+

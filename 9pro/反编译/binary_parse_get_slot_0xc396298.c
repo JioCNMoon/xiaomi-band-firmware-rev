@@ -3,7 +3,7 @@
 void binary_parse_get_slot(int param_1)
 
 {
-  func_0x0c0761d8(param_1 + 8);
+  FUN_0c0761d8(param_1 + 8);
   return;
 }
 

@@ -3,7 +3,7 @@
 void check_file_header(void)
 
 {
-  func_0x0c1dca2a();
+  FUN_0c1dca2a();
   return;
 }
 

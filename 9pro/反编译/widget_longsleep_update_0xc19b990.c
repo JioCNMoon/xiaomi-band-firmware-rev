@@ -8,7 +8,7 @@ void widget_longsleep_update(int param_1,int param_2,undefined4 param_3,int para
   *(undefined1 *)(*(int *)(param_1 + 8) + 0x46) = *(undefined1 *)(param_2 + 0x25);
   *(undefined2 *)(*(int *)(param_1 + 8) + 0x48) = *(undefined2 *)(param_2 + 0x26);
   *(undefined2 *)(*(int *)(param_1 + 8) + 0x4a) = *(undefined2 *)(param_2 + 0x28);
-  widget12_update(*(undefined4 *)(param_1 + 4));
+  FUN_0c19b8d8(*(undefined4 *)(param_1 + 4));
   return;
 }
 

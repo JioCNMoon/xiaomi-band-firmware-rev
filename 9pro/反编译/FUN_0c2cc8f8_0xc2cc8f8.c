@@ -1,4 +1,4 @@
-//  @ 0xc2cc8f8  (thumb)
+// FUN_0c2cc8f8 @ 0xc2cc8f8  (thumb)
 
 void FUN_0c2cc8f8(undefined4 param_1,int param_2,undefined4 param_3)
 
@@ -50,11 +50,11 @@ void FUN_0c2cc8f8(undefined4 param_1,int param_2,undefined4 param_3)
           *(undefined2 *)(unaff_r7 + 0x30) = 0x10;
           *(int *)(unaff_r7 + 0x34) = unaff_r5;
           func_0x0c4349f0(unaff_r7 + 0x70,unaff_r7 + 0x1c,0x4c);
-          func_0x0c44f53e(unaff_r7 + 0x68);
-          func_0x0c070790();
-          func_0x0c070790();
+          FUN_0c44f53e(unaff_r7 + 0x68);
+          FUN_0c070790();
+          FUN_0c070790();
           if (unaff_r5 != 0) {
-            func_0x0c070790();
+            FUN_0c070790();
           }
           return;
         }

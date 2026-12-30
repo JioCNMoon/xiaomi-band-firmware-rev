@@ -1,4 +1,4 @@
-// FUN_0c0c0f82 @ 0xc0c0f82  (FUN_0c3a2658)
+// FUN_0c0c0f82 @ 0xc0c0f82  (thumb)
 
 int FUN_0c0c0f82(int param_1,int param_2)
 
@@ -13,7 +13,7 @@ int FUN_0c0c0f82(int param_1,int param_2)
       }
       iVar2 = -1;
       do {
-        iVar1 = func_0x0c0a9e4c(param_1 + 0x44);
+        iVar1 = FUN_0c0a9e4c(param_1 + 0x44);
         iVar2 = iVar2 + -1;
         if (iVar1 == 0) {
           return 0;
@@ -28,7 +28,7 @@ int FUN_0c0c0f82(int param_1,int param_2)
     }
     iVar2 = 0;
     while( true ) {
-      iVar1 = func_0x0c0a9e38(param_1 + 0x44);
+      iVar1 = FUN_0c0a9e38(param_1 + 0x44);
       iVar2 = iVar2 + 1;
       if (iVar1 == 0) break;
       if (param_2 == iVar2) {

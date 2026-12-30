@@ -4,7 +4,7 @@ void __setTo(void)
 
 {
   if (iRam200cc1c0 != 0) {
-    func_0x0c3b5ca0();
+    dateMonthLow();
   }
   uRam200cbf0c = 0;
   uRam200cbf10 = 0;
@@ -17,9 +17,9 @@ void __setTo(void)
   uRam200cc078 = 0;
   uRam200cc120 = 0;
   uRam200cc190 = 0;
-  func_0x0c1d8498(uRam200cc148);
+  FUN_0c1d8498(uRam200cc148);
   uRam200cc148 = 0;
-  func_0x0c3be1fa(uRam200cc04c);
+  FUN_0c3be1fa(uRam200cc04c);
   uRam200cc04c = 0;
   return;
 }

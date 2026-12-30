@@ -10,8 +10,8 @@ undefined4 next_click_cb(int param_1)
     unaff_r4 = 0;
   }
   else {
-    func_0x0c10889c();
-    iVar1 = release_timer();
+    FUN_0c10889c();
+    iVar1 = FUN_0c104fc6();
     if (iVar1 == 0) {
       unaff_r4 = 0;
     }

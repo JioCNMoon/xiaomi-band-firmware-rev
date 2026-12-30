@@ -12,9 +12,9 @@ void log_manager_compress_log_work(void)
   if (in_ZR || in_NG != in_OV) {
     unaff_r4 = unaff_r6 / unaff_r4;
   }
-  func_0x0c37db2e();
+  remove_app_from_list();
   if (0 < unaff_r4) {
-    func_0x0c1def2c();
+    FUN_0c1def2c();
   }
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc2f92c8  (thumb)
+// FUN_0c2f92c8 @ 0xc2f92c8  (thumb)
 
 undefined4 FUN_0c2f92c8(void)
 
@@ -15,7 +15,7 @@ undefined4 FUN_0c2f92c8(void)
   if (unaff_r8 == 0x30a) {
     pcVar3 = *(code **)(unaff_r6 + 8);
     if ((pcVar3 == (code *)0x0) || (pcVar3 = *(code **)(pcVar3 + 4), pcVar3 == (code *)0x0)) {
-      func_0x0c064b8a(0x2c6f02a6,0x5e9,0);
+      FUN_0c064b8a(0x2c6f02a6,0x5e9,0);
     }
     iVar4 = *(int *)(unaff_r6 + 4);
     iVar1 = (*pcVar3)();

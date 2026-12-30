@@ -1,4 +1,4 @@
-//  @ 0xc333ca4  (thumb)
+// FUN_0c333ca4 @ 0xc333ca4  (thumb)
 
 void FUN_0c333ca4(int param_1,undefined1 param_2)
 
@@ -45,7 +45,7 @@ void FUN_0c333ca4(int param_1,undefined1 param_2)
     uStack_1f = 0;
     puVar3 = &uStack_20;
     uStack_20 = param_2;
-    goto LAB_0c333d1a;
+    goto code_r0x0c333d1a;
   case 9:
     uVar2 = 0xc;
     pcVar4 = (code *)puVar5[1];
@@ -55,7 +55,7 @@ void FUN_0c333ca4(int param_1,undefined1 param_2)
   }
   puVar3 = &uStack_21;
   uVar1 = *puVar5;
-LAB_0c333d1a:
+code_r0x0c333d1a:
   (*pcVar4)(uVar1,uVar2,puVar3);
 LAB_0c333cee:
   FUN_0c333c78(param_1);

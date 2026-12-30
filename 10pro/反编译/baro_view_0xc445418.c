@@ -1,4 +1,4 @@
-// baro_view @ 0xc445418  (FUN_0c3a2658)
+// baro_view @ 0xc445418  (thumb)
 
 void baro_view(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 

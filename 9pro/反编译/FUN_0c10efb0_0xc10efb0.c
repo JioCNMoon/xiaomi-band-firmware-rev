@@ -1,4 +1,4 @@
-//  @ 0xc10efb0  (thumb)
+// FUN_0c10efb0 @ 0xc10efb0  (thumb)
 
 void FUN_0c10efb0(void)
 
@@ -20,8 +20,8 @@ void FUN_0c10efb0(void)
     bVar2 = bVar2 + 1;
     iVar3 = iVar3 + 0x1a;
   }
-  func_0x0c47628c(cVar1,3);
-  func_0x0c11cfd0(cVar1,1);
+  FUN_0c47628c(cVar1,3);
+  FUN_0c11cfd0(cVar1,1);
   return;
 }
 

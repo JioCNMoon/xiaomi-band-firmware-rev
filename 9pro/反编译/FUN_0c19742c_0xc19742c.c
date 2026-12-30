@@ -1,4 +1,6 @@
-//  @ 0xc19742c  (thumb)
+// FUN_0c19742c @ 0xc19742c  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c19742c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -78,12 +80,12 @@ void FUN_0c19742c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   if (*(char *)(param_1 + 0x9c) == '\0') {
     if (uVar2 == 0) goto LAB_0c1975de;
     uVar2 = *(uint *)(param_1 + 0x98);
-    fVar7 = 3600.0 / (float)uVar2;
+    fVar7 = _FUN_0c197638 / (float)uVar2;
   }
   else {
     fVar7 = *(float *)(param_1 + 0xa0);
     if (uVar2 == 0) {
-      uVar2 = (uint)(0.0 < 3600.0 / fVar7) * (int)(3600.0 / fVar7);
+      uVar2 = (uint)(0.0 < _FUN_0c197638 / fVar7) * (int)(_FUN_0c197638 / fVar7);
     }
     else {
       uVar2 = *(uint *)(param_1 + 0x98);

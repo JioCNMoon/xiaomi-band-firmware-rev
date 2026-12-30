@@ -1,0 +1,28 @@
+// IBRTAPP @ 0xc88e0a0  (thumb)
+
+void IBRTAPP(int param_1,int param_2)
+
+{
+  int iStack_30;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  int *piStack_20;
+  
+  piStack_20 = &iStack_30;
+  iStack_30 = 0x2cdb1c6c;
+  uStack_2c = *(undefined4 *)(param_1 + 0x25c);
+  uStack_28 = *(undefined4 *)(param_2 + 0x25c);
+  FUN_0c88e374(*(int *)(param_1 + 4) + 0x4c,&iStack_30);
+  if (piStack_20 != &iStack_30) {
+    if (piStack_20 != (int *)0x0) {
+      (**(code **)(*piStack_20 + 0x14))();
+    }
+    lv_timer(param_1,param_2);
+    return;
+  }
+  (**(code **)(iStack_30 + 0x10))();
+  lv_timer(param_1,param_2);
+  return;
+}
+
+

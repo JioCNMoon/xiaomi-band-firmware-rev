@@ -10,9 +10,9 @@ void pwd_set(void)
     *(undefined1 *)(unaff_r4 + 0x68) = 1;
     while (unaff_r5 != *(int *)(unaff_r4 + 0x5c)) {
       if (*(int *)(*(int *)(unaff_r4 + 0x5c) + -8) != 0) {
-        func_0x0c064b8a(0x2c65dea0,0x1652,0);
+        FUN_0c064b8a(0x2c65dea0,0x1652,0);
       }
-      func_0x0c14c57c();
+      FUN_0c14c57c();
     }
     *(undefined1 *)(unaff_r4 + 0x68) = 0;
   }

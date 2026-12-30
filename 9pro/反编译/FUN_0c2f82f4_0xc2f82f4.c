@@ -1,4 +1,4 @@
-//  @ 0xc2f82f4  (thumb)
+// FUN_0c2f82f4 @ 0xc2f82f4  (thumb)
 
 int FUN_0c2f82f4(int param_1,undefined4 *param_2)
 
@@ -20,7 +20,7 @@ int FUN_0c2f82f4(int param_1,undefined4 *param_2)
       if (0xff < iVar2 + 1 + iVar1) {
         return -0x24;
       }
-      func_0x0c068350(iVar1 + 8 + (int)param_2,0x100 - iVar1,0x2c658097,param_1 + 0x20);
+      FUN_0c068350(iVar1 + 8 + (int)param_2,0x100 - iVar1,0x2c658097,param_1 + 0x20);
       iVar2 = FUN_0c2f82f4(*(undefined4 *)(param_1 + 8),param_2);
       *(undefined1 *)((int)param_2 + iVar1 + 8) = 0;
       if (iVar2 != 0) {

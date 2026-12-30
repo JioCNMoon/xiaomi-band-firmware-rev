@@ -1,4 +1,4 @@
-//  @ 0xc1593a0  (thumb)
+// FUN_0c1593a0 @ 0xc1593a0  (thumb)
 
 int FUN_0c1593a0(undefined4 *param_1,int param_2,int param_3,int param_4)
 
@@ -14,7 +14,7 @@ int FUN_0c1593a0(undefined4 *param_1,int param_2,int param_3,int param_4)
   if (param_4 == 5) {
     uVar4 = 3;
 LAB_0c1593c6:
-    iVar1 = on_destroy(uVar6,param_2,param_3,uVar4);
+    iVar1 = FUN_0c158a80(uVar6,param_2,param_3,uVar4);
     return iVar1;
   }
   if (param_4 != 6) {
@@ -22,7 +22,7 @@ LAB_0c1593c6:
       uVar4 = 0;
       goto LAB_0c1593c6;
     }
-    iVar1 = func_0x0c442166(param_2,param_3,*(undefined4 *)(param_2 + 0xc0),1);
+    iVar1 = FUN_0c442166(param_2,param_3,*(undefined4 *)(param_2 + 0xc0),1);
     iVar5 = *(int *)(param_2 + 0xbc);
     if (-1 < iVar1) {
       if (iVar1 < 0x40000000) {
@@ -67,7 +67,7 @@ LAB_0c159450:
         }
       }
     }
-    if ((*(int *)(param_2 + 0x28) != 0) && (iVar1 = on_create(param_2,param_3), iVar1 != 0)) {
+    if ((*(int *)(param_2 + 0x28) != 0) && (iVar1 = FUN_0c1588b2(param_2,param_3), iVar1 != 0)) {
       for (iVar1 = *(int *)(iVar1 + 8); -1 < iVar1;
           iVar1 = *(int *)(*(int *)(param_2 + 0xcc) + iVar1 * 8)) {
         if (iVar5 == iVar1) {
@@ -78,7 +78,7 @@ LAB_0c159450:
     }
     if (((*(int *)(param_2 + 0x20) != 0) && (*(uint *)(param_2 + 0x24) < 2)) &&
        (iVar5 == *(int *)(param_2 + 0xf0))) {
-      iVar1 = on_destroy(uVar6,param_2,param_3);
+      iVar1 = FUN_0c158bc8(uVar6,param_2,param_3);
       if (iVar1 == 0) {
         return -1;
       }
@@ -91,7 +91,7 @@ LAB_0c159450:
     else {
       cVar3 = (param_4 == 4) * '\x02';
     }
-    iVar1 = on_destroy(uVar6,param_2,param_3,cVar3);
+    iVar1 = FUN_0c158a80(uVar6,param_2,param_3,cVar3);
     if (-1 < iVar1) {
       iVar5 = *(int *)(param_2 + 0x74) + iVar1 * 0x10;
       *(byte *)(iVar5 + 0xc) = param_4 == 2 | 2U | *(byte *)(iVar5 + 0xc) & 0xfc;
@@ -99,10 +99,10 @@ LAB_0c159450:
     }
     return iVar1;
   }
-  iVar1 = func_0x0c442166(param_2,param_3,*(undefined4 *)(param_2 + 0xc0),0);
+  iVar1 = FUN_0c442166(param_2,param_3,*(undefined4 *)(param_2 + 0xc0),0);
   if (iVar1 < 0) {
     if (*(int *)(param_2 + 0x28) == 0) {
-      iVar1 = update_row_from_list(uVar6,param_2,param_3);
+      iVar1 = FUN_0c15886a(uVar6,param_2,param_3);
       if (-1 < iVar1) {
         return iVar1;
       }
@@ -117,10 +117,10 @@ LAB_0c159450:
       }
       return iVar1;
     }
-    iVar1 = on_create(param_2,param_3);
+    iVar1 = FUN_0c1588b2(param_2,param_3);
     if ((((iVar1 == 0) || (-1 < (int)((uint)*(byte *)(iVar1 + 4) << 0x1e))) ||
         (*(int *)(iVar1 + 8) != *(int *)(param_2 + 0xbc))) || (*(int *)(param_2 + 0x24) != 1)) {
-      iVar1 = on_destroy(uVar6,param_2,param_3);
+      iVar1 = FUN_0c158bc8(uVar6,param_2,param_3);
       if (iVar1 == 0) {
         return -1;
       }

@@ -1,5 +1,7 @@
 // dateWeekStringShortPascalEN @ 0xc3b6158  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 void dateWeekStringShortPascalEN(undefined4 param_1,char *param_2)
 
 {
@@ -9,7 +11,7 @@ void dateWeekStringShortPascalEN(undefined4 param_1,char *param_2)
   short *psVar4;
   int iVar5;
   
-  func_0x0c06b0e8(6,0x2c74b215,0x2c6c299a,0x2c74c7e2,param_1);
+  FUN_0c06b0e8(6,_dateWeekStringShortUpperEN,0x2c6c299a,0x2c74c7e2,param_1);
   if (*param_2 == '\0') {
     for (iVar3 = 0; psVar1 = psRam200c9acc, iVar3 < *(int *)(param_2 + 8); iVar3 = iVar3 + 1) {
       psVar2 = (short *)(*(int *)(param_2 + 4) + iVar3 * 8);

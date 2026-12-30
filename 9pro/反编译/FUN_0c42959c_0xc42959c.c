@@ -1,4 +1,4 @@
-//  @ 0xc42959c  (thumb)
+// FUN_0c42959c @ 0xc42959c  (thumb)
 
 void FUN_0c42959c(int param_1,int param_2)
 
@@ -9,7 +9,7 @@ void FUN_0c42959c(int param_1,int param_2)
     *(undefined2 *)(*(int *)(param_2 + 4) + (uint)uVar1 * 2) = 0x7fff;
   }
   *(undefined2 *)(param_2 + 0x18) = 0;
-  func_0x0c3be500();
+  FUN_0c3be500();
   return;
 }
 

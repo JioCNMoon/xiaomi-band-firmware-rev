@@ -1,4 +1,4 @@
-//  @ 0xc2b6976  (thumb)
+// FUN_0c2b6976 @ 0xc2b6976  (thumb)
 
 void FUN_0c2b6976(int param_1,int param_2,int *param_3,int param_4)
 
@@ -28,7 +28,7 @@ void FUN_0c2b6976(int param_1,int param_2,int *param_3,int param_4)
   uRam200c9316 = 1;
 LAB_0c2b6990:
   FUN_0c2b67e4(0x200c9315,1);
-  func_0x0c3b466c(0xe0001,0,1);
+  bg_img_opa(0xe0001,0,1);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc22ecf8  (thumb)
+// FUN_0c22ecf8 @ 0xc22ecf8  (thumb)
 
 void FUN_0c22ecf8(void)
 
@@ -18,9 +18,9 @@ void FUN_0c22ecf8(void)
     *piVar2 = 0;
     piVar2[1] = 0;
     FUN_0c22ecc4(piVar2[-1]);
-    func_0x0c3b75b8(0x2c68a7c3,0x200c90e0);
+    weatherCurrentDressIndex(0x2c68a7c3,0x200c90e0);
     iRam200c90dc = iRam200c90dc + -1;
-    func_0x0c3b7478(0x2c68a7c3,0x2c68a7a6,0x200c90dc,4,in_r3);
+    weatherCurrentWindSpeed(0x2c68a7c3,0x2c68a7a6,0x200c90dc,4,in_r3);
     *(undefined4 *)((piVar2[-1] + 0x1c) * 4 + 0x200c90e0) = 0;
     piVar3 = (int *)piVar1[1];
     piVar2 = piVar1;

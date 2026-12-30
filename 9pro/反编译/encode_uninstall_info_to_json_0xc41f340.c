@@ -31,7 +31,7 @@ void encode_uninstall_info_to_json(float param_1)
   else {
     param_1 = param_1 + *(float *)(unaff_r4 + 0x108);
   }
-  fVar3 = (float)func_0x0c3f028c(param_1);
+  fVar3 = (float)FUN_0c3f028c(param_1);
   bVar1 = (unaff_r9 & 0xfd) == 0;
   *(float *)(unaff_r4 + 0x1d8) = fVar3;
   fVar4 = extraout_s15;
@@ -50,7 +50,7 @@ void encode_uninstall_info_to_json(float param_1)
   else {
     fVar3 = (float)((ulonglong)unaff_d9 >> 0x20) - (float)unaff_d9;
   }
-  uVar2 = func_0x0c3f028c(fVar3);
+  uVar2 = FUN_0c3f028c(fVar3);
   *(undefined4 *)(unaff_r4 + 0x1dc) = uVar2;
   return;
 }

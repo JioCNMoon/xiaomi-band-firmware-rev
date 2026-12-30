@@ -1,4 +1,4 @@
-//  @ 0xc08c034  (thumb)
+// FUN_0c08c034 @ 0xc08c034  (thumb)
 
 int FUN_0c08c034(undefined4 *param_1,undefined4 param_2,uint param_3,undefined4 param_4,uint param_5
                 ,int param_6,undefined4 param_7,int param_8)
@@ -16,10 +16,10 @@ int FUN_0c08c034(undefined4 *param_1,undefined4 param_2,uint param_3,undefined4 
   piVar4 = (int *)*param_1;
   iVar1 = (**(code **)(*piVar4 + 0x14))(param_1[1]);
   if (iVar1 == 0) {
-    iStack_38 = func_0x0c08b3b2(param_1,&uStack_2e,param_3 + 0x1a + param_5,
-                                param_6 + (uint)CARRY4(param_3 + 0x1a,param_5),&uStack_2e);
+    iStack_38 = FUN_0c08b3b2(param_1,&uStack_2e,param_3 + 0x1a + param_5,
+                             param_6 + (uint)CARRY4(param_3 + 0x1a,param_5),&uStack_2e);
     if (iStack_38 != 0) {
-      uVar5 = func_0x0c08b3b2(param_1,&uStack_2e,0x1a,0,&uStack_2e);
+      uVar5 = FUN_0c08b3b2(param_1,&uStack_2e,0x1a,0,&uStack_2e);
       if ((int)uVar5 != 0) {
         if (param_8 == 0) {
           return -0x49;
@@ -46,25 +46,25 @@ int FUN_0c08c034(undefined4 *param_1,undefined4 param_2,uint param_3,undefined4 
       puVar2[3] = param_6;
       *puVar2 = param_7;
       if (param_3 < 0x40000) {
-        func_0x0c08b180(puVar2 + 0xd,param_2,param_3);
+        FUN_0c08b180(puVar2 + 0xd,param_2,param_3);
       }
       iVar1 = FUN_0c08bde4(puVar2);
       if (iVar1 == 0) {
         if (iStack_38 == 0) {
           iVar3 = **(int **)(puVar2[8] + 4) + *(ushort *)(puVar2 + 9) + 0x1a;
-          func_0x0c08a8f8(param_2,iVar3,param_3);
+          FUN_0c08a8f8(param_2,iVar3,param_3);
           if ((int)(uint)(param_5 == 0) <= param_6) {
-            func_0x0c08a8f8(param_4,iVar3 + param_3,param_5);
+            FUN_0c08a8f8(param_4,iVar3 + param_3,param_5);
           }
         }
         else {
           iVar3 = FUN_0c08b9dc(puVar2,param_2,param_3,param_4,param_5,param_6,0);
           if (iVar3 != 0) {
-            func_0x0c089dac(puVar2);
+            FUN_0c089dac(puVar2);
             return iVar3;
           }
         }
-        func_0x0c4775dc(puVar2);
+        FUN_0c4775dc(puVar2);
       }
     }
   }

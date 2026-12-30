@@ -1,4 +1,4 @@
-//  @ 0xc456870  (thumb)
+// FUN_0c456870 @ 0xc456870  (thumb)
 
 void FUN_0c456870(int *param_1)
 
@@ -22,7 +22,7 @@ void FUN_0c456870(int *param_1)
   param_1[3] = iVar4;
   param_1[4] = 1;
   iStack_3c = 0;
-  puVar2 = (undefined4 *)func_0x0c071170(0x54);
+  puVar2 = (undefined4 *)FUN_0c071170(0x54);
   if (puVar2 == (undefined4 *)0x0) {
     *(undefined4 *)(*param_1 + 0x14) = 0x36;
     *(undefined4 *)(*param_1 + 0x18) = 0;
@@ -51,19 +51,19 @@ void FUN_0c456870(int *param_1)
   puVar2[0x13] = 0x54;
   param_1[1] = (int)puVar2;
   func_0x0c4349c0(auStack_34,0,0x1a);
-  iVar4 = func_0x0c03e244(0x2c77dae9);
+  iVar4 = lc_at_alarm_test(0x2c77dae9);
   if (iVar4 == 0) {
     uStack_38 = uStack_38 & 0xffffff00;
   }
   else {
     iVar5 = func_0x0c434888();
     if (0x1e < iVar5 + 1U) goto LAB_0c45695a;
-    func_0x0c0675c0(&uStack_38,iVar4,0x1e);
+    FUN_0c0675c0(&uStack_38,iVar4,0x1e);
   }
   iVar4 = func_0x0c434888(&uStack_38);
   if (iVar4 != 0) {
     bStack_3d = 0x78;
-    iVar4 = func_0x0c0674b4(&uStack_38,0x2c77daf1,&iStack_3c,&bStack_3d);
+    iVar4 = CURL_SSLVERSION_TLSv1_2(&uStack_38,0x2c77daf1,&iStack_3c,&bStack_3d);
     if (0 < iVar4) {
       if ((bStack_3d & 0xdf) == 0x4d) {
         iStack_3c = iStack_3c * 1000;
@@ -89,10 +89,10 @@ LAB_0c45695a:
   param_1[0x4c] = 0;
   puVar3 = (undefined4 *)(**(code **)param_1[1])(param_1,0,0xac);
   param_1[0x6e] = (int)puVar3;
-  *puVar3 = 0xc14d9db;
-  puVar3[1] = 0xc14e119;
+  *puVar3 = &UNK_0c14d9db;
+  puVar3[1] = &UNK_0c14e119;
   puVar3[7] = &UNK_0c14d78b;
-  puVar3[2] = 0xc14d971;
+  puVar3[2] = &UNK_0c14d971;
   puVar3[0x18] = 0;
   puVar2 = puVar3 + 7;
   do {
@@ -103,7 +103,7 @@ LAB_0c45695a:
   } while (puVar1 != puVar3 + 0x17);
   puVar3[8] = &UNK_0c14d4f5;
   puVar3[0x16] = &UNK_0c14d4f5;
-  func_0x0c0cd9da(param_1);
+  FUN_0c0cd9da(param_1);
   puVar2 = (undefined4 *)(**(code **)param_1[1])(param_1,0,0x1c);
   param_1[0x6d] = (int)puVar2;
   *puVar2 = &UNK_0c15cc69;

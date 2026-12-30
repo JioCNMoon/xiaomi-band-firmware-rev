@@ -1,4 +1,4 @@
-// snap_mode @ 0xc59eac4  (FUN_0c3a2658)
+// snap_mode @ 0xc59eac4  (thumb)
 
 void snap_mode(void)
 
@@ -22,7 +22,7 @@ void snap_mode(void)
   func_0x0c4c8980(auStack_158,0,0x150);
   uStack_150 = 8;
   auStack_158[0] = 0xa0a08;
-  pbVar2 = (byte *)func_0x0c59e700();
+  pbVar2 = (byte *)FUN_0c59e700();
   iVar3 = *pbVar2 - 1;
   if (iVar3 != 0) {
     iVar3 = 1;
@@ -69,12 +69,12 @@ void snap_mode(void)
   if (bStack_12f != 1) {
     bStack_12f = 2;
   }
-  func_0x0c57b61c(&uStack_148);
-  iVar3 = func_0x0c9e5204(auStack_158,0);
+  FUN_0c57b61c(&uStack_148);
+  iVar3 = FUN_0c9e5204(auStack_158,0);
   if (-1 < iVar3) {
     return;
   }
-  func_0x0c130d20(3,0x2cbe4e20,0x2cb8d474,0x2cd3d788);
+  FUN_0c130d20(3,0x2cbe4e20,0x2cb8d474,0x2cd3d788);
   return;
 }
 

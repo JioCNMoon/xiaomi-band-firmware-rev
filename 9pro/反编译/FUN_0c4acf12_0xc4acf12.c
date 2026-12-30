@@ -1,4 +1,4 @@
-//  @ 0xc4acf12  (thumb)
+// FUN_0c4acf12 @ 0xc4acf12  (thumb)
 
 void FUN_0c4acf12(uint param_1)
 
@@ -22,7 +22,7 @@ void FUN_0c4acf12(uint param_1)
   uVar2 = 0x34a;
   uVar3 = 0x2c7abded;
   while( true ) {
-    uVar1 = func_0x0c064b8a(0x2c7abfd4,uVar2);
+    uVar1 = FUN_0c064b8a(0x2c7abfd4,uVar2);
 LAB_0c4acf36:
     if ((uVar1 & 8) == 0) break;
     func_0x0c434630(0x12,0x2c7abe05);
@@ -50,7 +50,7 @@ LAB_0c4acf36:
   uVar2 = 0x338;
   uVar1 = 0x2c7abded;
   while( true ) {
-    param_1 = func_0x0c064b8a(0x2c7abfe1,uVar2);
+    param_1 = FUN_0c064b8a(0x2c7abfe1,uVar2);
 LAB_0c4acebe:
     if (-1 < (int)(param_1 << 0x1c)) break;
     func_0x0c434630(0x12,0x2c7abe05);

@@ -1,4 +1,4 @@
-//  @ 0xc30ea58  (thumb)
+// FUN_0c30ea58 @ 0xc30ea58  (thumb)
 
 int FUN_0c30ea58(byte *param_1,int param_2,byte *param_3,int param_4,int param_5)
 

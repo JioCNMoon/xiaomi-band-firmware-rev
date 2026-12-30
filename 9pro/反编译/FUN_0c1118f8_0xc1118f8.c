@@ -1,4 +1,4 @@
-//  @ 0xc1118f8  (thumb)
+// FUN_0c1118f8 @ 0xc1118f8  (thumb)
 
 void FUN_0c1118f8(int param_1,undefined4 param_2,uint param_3)
 
@@ -12,9 +12,9 @@ void FUN_0c1118f8(int param_1,undefined4 param_2,uint param_3)
   undefined1 uStack_127;
   char cStack_126;
   
-  uVar5 = on_cpevent_changed();
+  uVar5 = FUN_0c10eca8();
   iVar2 = (int)uVar5;
-  if ((cRam200bc562 == '\x02') && (func_0x0c116ab0(0x200bc258), cRam200bc563 != '\0')) {
+  if ((cRam200bc562 == '\x02') && (FUN_0c116ab0(0x200bc258), cRam200bc563 != '\0')) {
 LAB_0c11192a:
     cStack_128 = '\x03';
     uRam200bc1f8 = 3;
@@ -50,9 +50,9 @@ LAB_0c11192a:
       uVar3 = 2;
       if (cRam200bc284 == '\x01') goto LAB_0c111976;
       if (cRam200bc284 != '\x02') goto LAB_0c11197c;
-      iVar2 = list_get_view_type(uRam200bc4f9,0x41);
+      iVar2 = FUN_0c10ce94(uRam200bc4f9,0x41);
       if (iVar2 != 1) {
-        func_0x0c4765ac();
+        FUN_0c4765ac();
         goto LAB_0c11197c;
       }
       FUN_0c10eda8(0x41,0x800);

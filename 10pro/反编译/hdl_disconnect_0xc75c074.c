@@ -1,4 +1,4 @@
-// hdl_disconnect @ 0xc75c074  (FUN_0c3a2658)
+// hdl_disconnect @ 0xc75c074  (thumb)
 
 undefined4 hdl_disconnect(undefined4 param_1,int *param_2)
 
@@ -7,18 +7,18 @@ undefined4 hdl_disconnect(undefined4 param_1,int *param_2)
   
   if (*param_2 != 0) {
     if (iRam2013c2e8 != 0) {
-      func_0x0c74a75c(param_2[2],iRam2013c2e8,0x100);
-      func_0x0c780c60(iRam2013c2e8);
+      FUN_0c74a75c(param_2[2],iRam2013c2e8,0x100);
+      status_init(iRam2013c2e8);
       iRam2013c2e8 = 0;
     }
     if (iRam2013c2ec != 0) {
-      func_0x0c74a75c(param_2[2],iRam2013c2ec,0x101);
-      func_0x0c780c60(iRam2013c2ec);
+      FUN_0c74a75c(param_2[2],iRam2013c2ec,0x101);
+      status_init(iRam2013c2ec);
       iRam2013c2ec = 0;
     }
     if (iRam2013c2f0 != 0) {
-      func_0x0c74a75c(param_2[2],iRam2013c2f0,0x102);
-      func_0x0c780c60(iRam2013c2f0);
+      FUN_0c74a75c(param_2[2],iRam2013c2f0,0x102);
+      status_init(iRam2013c2f0);
       iRam2013c2f0 = 0;
     }
   }
@@ -34,7 +34,7 @@ undefined4 hdl_disconnect(undefined4 param_1,int *param_2)
         break;
         iVar1 = *(int *)(iVar1 + -8);
       }
-      func_0x0c72a0f0(0x2cc823a0);
+      FUN_0c72a0f0(0x2cc823a0);
       uRam2013c2a8 = uRam2013c2a8 | 0x4000;
     }
     else {

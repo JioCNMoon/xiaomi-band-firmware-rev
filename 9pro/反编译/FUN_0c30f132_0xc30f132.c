@@ -1,4 +1,4 @@
-//  @ 0xc30f132  (thumb)
+// FUN_0c30f132 @ 0xc30f132  (thumb)
 
 uint FUN_0c30f132(char *param_1,char *param_2,undefined4 param_3,uint param_4)
 

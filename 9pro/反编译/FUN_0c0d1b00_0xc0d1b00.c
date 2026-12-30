@@ -1,4 +1,4 @@
-//  @ 0xc0d1b00  (thumb)
+// FUN_0c0d1b00 @ 0xc0d1b00  (thumb)
 
 undefined4 FUN_0c0d1b00(undefined4 param_1,undefined4 param_2)
 
@@ -11,14 +11,14 @@ undefined4 FUN_0c0d1b00(undefined4 param_1,undefined4 param_2)
   undefined1 auStack_190 [128];
   undefined1 auStack_110 [256];
   
-  func_0x0c0675c0(auStack_190,param_2,0x80);
-  uVar1 = func_0x0c0666e8(auStack_190);
-  func_0x0c068350(auStack_110,0x100,0x2c63adfa,param_1,uVar1);
-  puVar2 = (undefined4 *)func_0x0c064120();
-  func_0x0c06b0e8(4,0x2c63ae0c,*puVar2,auStack_110);
-  iVar3 = func_0x0c084dac(auStack_110);
+  FUN_0c0675c0(auStack_190,param_2,0x80);
+  uVar1 = CURL_SSLVERSION_TLSv1_1(auStack_190);
+  FUN_0c068350(auStack_110,0x100,0x2c63adfa,param_1,uVar1);
+  puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+  FUN_0c06b0e8(4,0x2c63ae0c,*puVar2,auStack_110);
+  iVar3 = FUN_0c084dac(auStack_110);
   if (iVar3 == 0) {
-    iVar3 = func_0x0c2ffc38(param_2,auStack_1f0);
+    iVar3 = maxSize(param_2,auStack_1f0);
     if (iVar3 == 0) {
       if (iStack_1d8 == 0) {
         return 0;
@@ -28,8 +28,8 @@ undefined4 FUN_0c0d1b00(undefined4 param_1,undefined4 param_2)
     }
   }
   else {
-    puVar2 = (undefined4 *)func_0x0c064120();
-    func_0x0c06b0e8(4,0x2c63ae15,*puVar2,iVar3);
+    puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    FUN_0c06b0e8(4,0x2c63ae15,*puVar2,iVar3);
   }
   return 0;
 }

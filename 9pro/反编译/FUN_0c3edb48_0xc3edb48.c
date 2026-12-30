@@ -1,4 +1,4 @@
-//  @ 0xc3edb48  (thumb)
+// FUN_0c3edb48 @ 0xc3edb48  (thumb)
 
 undefined4 FUN_0c3edb48(undefined4 param_1)
 
@@ -7,12 +7,12 @@ undefined4 FUN_0c3edb48(undefined4 param_1)
   int iVar2;
   
   uVar1 = FUN_0c3e7720(param_1,1);
-  iVar2 = func_0x0c0ffea4(param_1,0xffffffff);
+  iVar2 = FUN_0c0ffea4(param_1,0xffffffff);
   if (iVar2 == 5) {
     inter_reminder_start(param_1,0xffffffff,&UNK_0c473e35,uVar1);
   }
   else {
-    func_0x0c100968(param_1,0x2c759ae2);
+    FUN_0c100968(param_1,0x2c759ae2);
   }
   return 0;
 }

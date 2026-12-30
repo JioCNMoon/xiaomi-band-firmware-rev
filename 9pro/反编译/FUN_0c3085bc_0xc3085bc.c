@@ -1,4 +1,4 @@
-//  @ 0xc3085bc  (thumb)
+// FUN_0c3085bc @ 0xc3085bc  (thumb)
 
 void FUN_0c3085bc(int param_1,byte *param_2)
 
@@ -6,12 +6,12 @@ void FUN_0c3085bc(int param_1,byte *param_2)
   int iVar1;
   
   if (param_1 == 0) {
-    func_0x0c06b0e8(6,0x2c6f28c3);
+    FUN_0c06b0e8(6,0x2c6f28c3);
     FUN_0c30241c(0x2c6f156c,0x541);
   }
   else {
     if (*(int *)(param_1 + 0x78) != 3) {
-      func_0x0c06b0e8(6,0x2c6f2908);
+      FUN_0c06b0e8(6,0x2c6f2908);
       FUN_0c30241c(0x2c6f156c,0x548);
     }
     if (*(int *)(param_2 + 0x24) == 0) {

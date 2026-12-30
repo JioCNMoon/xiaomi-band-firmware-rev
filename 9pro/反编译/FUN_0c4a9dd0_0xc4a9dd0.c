@@ -1,4 +1,4 @@
-//  @ 0xc4a9dd0  (thumb)
+// FUN_0c4a9dd0 @ 0xc4a9dd0  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c4a971a) */
 /* WARNING: Removing unreachable block (ram,0x0c4a9504) */
@@ -47,9 +47,9 @@ void FUN_0c4a9dd0(int param_1,undefined4 param_2,uint param_3,undefined4 param_4
   func_0x0c434750(0x111e,&stack0xfffffff6);
   uStack_14 = uStack_14 | 0x60010000;
   func_0x0c434ca0(0x110e);
-  func_0x0c4980c4(1);
+  FUN_0c4980c4(1);
   func_0x0c434ca0(0x1116);
-  func_0x0c4980c4(1);
+  FUN_0c4980c4(1);
   uStack_10 = uStack_10 | 0x50000;
   uStack_18 = uStack_18 | 0x10000;
   uStack_14 = uStack_14 | 1;
@@ -59,12 +59,12 @@ void FUN_0c4a9dd0(int param_1,undefined4 param_2,uint param_3,undefined4 param_4
   uStack_10._0_2_ = (ushort)uStack_10 | 0x8000;
   func_0x0c434ca0(0x1112);
   func_0x0c434ca0(0x1116);
-  func_0x0c4980c4(1);
+  FUN_0c4980c4(1);
   uStack_10 = CONCAT22(uStack_10._2_2_,(ushort)uStack_10) | 0x400000;
   func_0x0c434ca0(0x1115);
   func_0x0c434ca0(0x111e,uVar1 | 0x200);
   FUN_0c4a9494(1);
-  func_0x0c4980c4(1);
+  FUN_0c4980c4(1);
   return;
 }
 

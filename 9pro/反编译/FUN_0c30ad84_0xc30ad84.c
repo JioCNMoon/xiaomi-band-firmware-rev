@@ -1,4 +1,4 @@
-//  @ 0xc30ad84  (thumb)
+// FUN_0c30ad84 @ 0xc30ad84  (thumb)
 
 undefined8 FUN_0c30ad84(void)
 
@@ -19,7 +19,7 @@ undefined8 FUN_0c30ad84(void)
         uVar3 = 0;
         goto LAB_0c30ad96;
       }
-      uVar2 = func_0x0c0675e6(*(int *)(iVar1 + 0x80),0x9f);
+      uVar2 = FUN_0c0675e6(*(int *)(iVar1 + 0x80),0x9f);
     }
     else {
       uVar2 = *(undefined4 *)(*(int *)(iVar1 + 8) + 0xc0);

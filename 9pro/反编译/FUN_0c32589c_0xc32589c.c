@@ -1,4 +1,4 @@
-//  @ 0xc32589c  (thumb)
+// FUN_0c32589c @ 0xc32589c  (thumb)
 
 void FUN_0c32589c(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4)
 
@@ -10,9 +10,9 @@ void FUN_0c32589c(undefined4 param_1,undefined4 param_2,int param_3,undefined4 p
     puVar1 = (undefined4 *)FUN_0c325850(param_3,1,param_3,param_4,param_4);
   }
   if (puVar1 != (undefined4 *)0x0) {
-    func_0x0c3355ec(*puVar1);
+    FUN_0c3355ec(*puVar1);
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

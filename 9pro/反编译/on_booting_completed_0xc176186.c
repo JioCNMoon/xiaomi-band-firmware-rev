@@ -29,44 +29,43 @@ on_booting_completed
   puVar1 = (undefined4 *)uVar5;
   if (puVar1 != (undefined4 *)0x0) {
     if (iStack_64 == 3) {
-      uVar5 = func_0x0c14ec14(param_1,(int)((ulonglong)uVar5 >> 0x20),*puVar1,puVar1[1],param_5);
+      uVar5 = FUN_0c14ec14(param_1,(int)((ulonglong)uVar5 >> 0x20),*puVar1,puVar1[1],param_5);
       return uVar5;
     }
-    uStack_58 = func_0x0c14eb9c(param_1,param_5);
+    uStack_58 = FUN_0c14eb9c(param_1,param_5);
     iVar3 = (int)((ulonglong)uStack_58 >> 0x20);
     uVar2 = (undefined4)uStack_58;
     if (iVar3 == 6) {
-      func_0x0c14c0d0(param_1);
+      FUN_0c14c0d0(param_1);
     }
     else {
       uStack_60 = *puVar1;
       uStack_5c = puVar1[1];
       uStack_50 = param_7;
       uStack_4c = param_8;
-      uVar5 = func_0x0c15e496(param_1,puVar1[3],uStack_68,iStack_64,puVar1[2],puVar1[3],3,&uStack_60
-                             );
+      uVar5 = sports_stats_stop(param_1,puVar1[3],uStack_68,iStack_64,puVar1[2],puVar1[3],3,
+                                &uStack_60);
       iVar4 = (int)((ulonglong)uVar5 >> 0x20);
-      func_0x0c14c0d0(param_1,iVar4,uVar2,iVar3);
+      FUN_0c14c0d0(param_1,iVar4,uVar2,iVar3);
       if (iVar4 != 6) {
-        uVar6 = func_0x0c14d7a0(param_1,auStack_48,*puVar1,param_5);
+        uVar6 = FUN_0c14d7a0(param_1,auStack_48,*puVar1,param_5);
         if (-1 < (int)uVar6) {
           if ((int)uVar6 == 0) {
             return uVar5;
           }
           if ((auStack_48[0] & 0x13) == 0) {
-            iVar3 = func_0x0c152ce0(param_1,(int)((ulonglong)uVar6 >> 0x20),uStack_40,uStack_3c,
-                                    uVar5);
+            iVar3 = FUN_0c152ce0(param_1,(int)((ulonglong)uVar6 >> 0x20),uStack_40,uStack_3c,uVar5);
             if (iVar3 != 0) {
 LAB_0c176292:
-              func_0x0c1521ee(param_1,auStack_48);
+              FUN_0c1521ee(param_1,auStack_48);
               return uVar5;
             }
           }
           else if ((((auStack_48[0] & 0x11) != 0x10) || (iStack_34 != 3)) || (iVar4 == 3))
           goto LAB_0c176292;
-          func_0x0c1521ee(param_1,auStack_48);
-          func_0x0c14c0d0(param_1,extraout_r1,(int)uVar5,iVar4);
-          uVar5 = func_0x0c14d222(param_1,0x2c6637e4);
+          FUN_0c1521ee(param_1,auStack_48);
+          FUN_0c14c0d0(param_1,extraout_r1,(int)uVar5,iVar4);
+          uVar5 = FUN_0c14d222(param_1,0x2c6637e4);
           return uVar5;
         }
       }

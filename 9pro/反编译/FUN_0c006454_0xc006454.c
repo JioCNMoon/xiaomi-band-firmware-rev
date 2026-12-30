@@ -1,4 +1,4 @@
-//  @ 0xc006454  (thumb)
+// FUN_0c006454 @ 0xc006454  (thumb)
 
 int FUN_0c006454(uint param_1,undefined2 *param_2)
 
@@ -19,21 +19,21 @@ int FUN_0c006454(uint param_1,undefined2 *param_2)
   }
   uStack_28 = param_1;
   puStack_24 = param_2;
-  uVar1 = func_0x0c00b14c();
+  uVar1 = LD2OS_writeFile();
   if (bRam20082c98 == uVar6) goto LAB_0c00649c;
   uVar4 = bRam20082c98 - 3 & 0xff;
   if (uVar6 - 3 < 2) {
     if (1 < uVar4) {
       uVar2 = 0x20082c9c;
 LAB_0c00648e:
-      func_0x0c006de0(uVar2);
+      FUN_0c006de0(uVar2);
     }
   }
   else if (uVar4 < 2) {
     uVar2 = 0x20082cb0;
     goto LAB_0c00648e;
   }
-  func_0x0c006da4(uVar6);
+  FUN_0c006da4(uVar6);
   bRam20082c98 = (byte)uVar6;
 LAB_0c00649c:
   if (uVar5 != 0) {
@@ -41,14 +41,14 @@ LAB_0c00649c:
   }
   puStack_24 = (undefined2 *)((param_1 & 0xff) << 0x12 | 0x4000000);
   uStack_28 = 0;
-  iVar3 = func_0x0c006e00(&puStack_24,&uStack_28);
+  iVar3 = FUN_0c006e00(&puStack_24,&uStack_28);
   if (iVar3 == 0) {
     *param_2 = (short)(uStack_28 >> 2);
   }
   if (uVar5 != 0) {
     FUN_0c006438(0,0xa000);
   }
-  func_0x0c00b15a(uVar1);
+  BreamHelper_EnableBlindGalSearch(uVar1);
   return iVar3;
 }
 

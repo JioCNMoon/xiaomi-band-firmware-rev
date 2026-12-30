@@ -21,7 +21,7 @@ void pageTransformOrigin(int param_1,char *param_2,int param_3,int param_4)
     }
   }
   else {
-    func_0x0c06b0e8(6,0x2c706ab0,0x2c706aa1,0x2c70a957);
+    FUN_0c06b0e8(6,0x2c706ab0,0x2c706aa1,0x2c70a957);
   }
   return;
 }

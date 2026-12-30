@@ -1,4 +1,4 @@
-//  @ 0xc41820c  (thumb)
+// FUN_0c41820c @ 0xc41820c  (thumb)
 
 void FUN_0c41820c(undefined4 param_1,int param_2,undefined4 param_3,int param_4)
 
@@ -22,7 +22,7 @@ void FUN_0c41820c(undefined4 param_1,int param_2,undefined4 param_3,int param_4)
     }
     iVar1 = (*unaff_r5)();
     *(undefined4 *)(iVar1 + param_4 * 4 + 0x14) = *(undefined4 *)(unaff_r7 + 0x38);
-    func_0x0c3ef840();
+    FUN_0c3ef840();
   }
   return;
 }

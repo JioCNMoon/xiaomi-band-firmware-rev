@@ -1,4 +1,4 @@
-//  @ 0xc4a6402  (thumb)
+// FUN_0c4a6402 @ 0xc4a6402  (thumb)
 
 void FUN_0c4a6402(int param_1,uint param_2,uint param_3)
 
@@ -27,7 +27,7 @@ void FUN_0c4a6402(int param_1,uint param_2,uint param_3)
       if (param_1 != 1) {
         func_0x0c434630(0x10,0x2c7a98a0);
         uVar4 = 0xc4a64cd;
-        func_0x0c064b8a(0x2c7a9957,0x48c,0x2c6797c4);
+        FUN_0c064b8a(0x2c7a9957,0x48c,0x2c6797c4);
         uStack_24 = in_stack_00000144 & 0xffff;
         uStack_20 = uVar3;
         uStack_1c = uVar4;

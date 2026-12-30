@@ -1,4 +1,6 @@
-//  @ 0xc0f4e08  (thumb)
+// FUN_0c0f4e08 @ 0xc0f4e08  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 int FUN_0c0f4e08(int param_1,undefined4 param_2,undefined4 param_3,byte param_4)
 
@@ -34,7 +36,7 @@ int FUN_0c0f4e08(int param_1,undefined4 param_2,undefined4 param_3,byte param_4)
     if (iVar2 == 0) {
       iVar2 = 0x2c62996e;
     }
-    func_0x0c068350(param_1,8,0x2c64bb12,iVar2);
+    FUN_0c068350(param_1,8,0x2c64bb12,iVar2);
     uVar1 = *(undefined4 *)(unaff_r4 + 0x18);
     *(undefined4 *)(unaff_r5 + 8) = uVar1;
     if (*unaff_r4 == '\0') {
@@ -49,16 +51,16 @@ int FUN_0c0f4e08(int param_1,undefined4 param_2,undefined4 param_3,byte param_4)
     iVar2 = 0x200badc9;
     iVar3 = param_1;
   }
-  func_0x0c068350(iVar2,8,0x2c64bb12,iVar3);
+  FUN_0c068350(iVar2,8,0x2c64bb12,iVar3);
 LAB_0c0f4e5a:
   uVar1 = 0x2c6af372;
   if (unaff_r6 != 0) {
     uVar1 = 0x2c68ec59;
   }
-  iVar2 = func_0x0c090670(*unaff_r11,0x2c648662,uVar1,&UNK_0c1700e9);
+  iVar2 = algo_run_gesture(*unaff_r11,0x2c648662,uVar1,&UNK_0c1700e9);
   if (iVar2 != 0) {
-    func_0x0c06b0e8(3,0x2c64854a,0x2c7439c5,0x2c64a055);
-    func_0x0c070790();
+    FUN_0c06b0e8(3,0x2c64854a,0x2c7439c5,_FUN_0c0f4f54);
+    FUN_0c070790();
     iVar2 = -1;
   }
   return iVar2;

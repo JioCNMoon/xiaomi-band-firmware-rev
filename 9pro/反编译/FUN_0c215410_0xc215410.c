@@ -1,4 +1,4 @@
-//  @ 0xc215410  (thumb)
+// FUN_0c215410 @ 0xc215410  (thumb)
 
 void FUN_0c215410(int param_1)
 
@@ -12,9 +12,9 @@ void FUN_0c215410(int param_1)
   int *unaff_r10;
   
 code_r0x0c215410:
-  func_0x0c20eca4(param_1);
-  func_0x0c1bef54(unaff_r5,0);
-  func_0x0c1bef78(unaff_r5,1);
+  FUN_0c20eca4(param_1);
+  start_sport_cb(unaff_r5,0);
+  FUN_0c1bef78(unaff_r5,1);
 LAB_0c215424:
   do {
     puVar2 = unaff_r4;
@@ -22,7 +22,7 @@ LAB_0c215424:
     if (unaff_r6 == unaff_r4) {
       return;
     }
-    param_1 = func_0x0c1c073c(*unaff_r4,0);
+    param_1 = FUN_0c1c073c(*unaff_r4,0);
   } while (param_1 == 0);
   cVar1 = *(char *)(puVar2 + 0x11);
   unaff_r5 = param_1;
@@ -51,13 +51,13 @@ LAB_0c215424:
     }
   }
   if (*unaff_r8 == '\0') {
-    func_0x0c1c2f3a(param_1);
+    FUN_0c1c2f3a(param_1);
   }
   else {
-    func_0x0c20eca4(param_1);
+    FUN_0c20eca4(param_1);
   }
-  func_0x0c1bef78(param_1,0);
-  func_0x0c1bef54(param_1,1);
+  FUN_0c1bef78(param_1,0);
+  start_sport_cb(param_1,1);
   goto LAB_0c215424;
 code_r0x0c21543c:
   if ((int)((uint)*(ushort *)(param_1 + 0x20) << 0x1f) < 0) {

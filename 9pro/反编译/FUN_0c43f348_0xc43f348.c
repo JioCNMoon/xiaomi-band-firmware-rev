@@ -1,4 +1,4 @@
-//  @ 0xc43f348  (thumb)
+// FUN_0c43f348 @ 0xc43f348  (thumb)
 
 void FUN_0c43f348(ushort *param_1,float *param_2,int param_3)
 
@@ -226,10 +226,10 @@ LAB_0c43f58e:
       fVar23 = *pfStack_60;
       *pfStack_5c = fVar31 * fVar24 + fVar12 * fVar23;
       pfStack_5c[1] = -(fVar24 * fVar12) + fVar31 * fVar23;
-      func_0x0c4177bc(param_2,uVar4,*(undefined4 *)(param_1 + 2),4);
-      func_0x0c4177bc(pfVar7,uVar4,*(undefined4 *)(param_1 + 2),4);
-      func_0x0c4177bc(pfVar17,uVar4,*(undefined4 *)(param_1 + 2),4);
-      func_0x0c4177bc(pfVar14,uVar4,*(undefined4 *)(param_1 + 2),4);
+      FUN_0c4177bc(param_2,uVar4,*(undefined4 *)(param_1 + 2),4);
+      FUN_0c4177bc(pfVar7,uVar4,*(undefined4 *)(param_1 + 2),4);
+      FUN_0c4177bc(pfVar17,uVar4,*(undefined4 *)(param_1 + 2),4);
+      FUN_0c4177bc(pfVar14,uVar4,*(undefined4 *)(param_1 + 2),4);
     }
     else {
       if (uVar11 < 0x101) {
@@ -303,8 +303,8 @@ LAB_0c43f3f2:
             } while (pfVar18 != pfVar10);
             pfVar7 = *(float **)(param_1 + 2);
           }
-          func_0x0c4177bc(param_2,uVar2,pfVar7,2);
-          func_0x0c4177bc(pfVar14,uVar2,*(undefined4 *)(param_1 + 2),2);
+          FUN_0c4177bc(param_2,uVar2,pfVar7,2);
+          FUN_0c4177bc(pfVar14,uVar2,*(undefined4 *)(param_1 + 2),2);
         }
         goto LAB_0c43f38a;
       }
@@ -315,7 +315,7 @@ LAB_0c43f3f2:
       }
       else if (uVar11 == 0x1000) {
 LAB_0c43f37c:
-        func_0x0c4177bc(param_2,uVar11,*(undefined4 *)(param_1 + 2),1);
+        FUN_0c4177bc(param_2,uVar11,*(undefined4 *)(param_1 + 2),1);
       }
     }
 LAB_0c43f38a:

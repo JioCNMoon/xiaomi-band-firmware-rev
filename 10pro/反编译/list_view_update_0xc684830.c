@@ -1,4 +1,4 @@
-// list_view_update @ 0xc684830  (FUN_0c3a2658)
+// list_view_update @ 0xc684830  (thumb)
 
 ulonglong list_view_update(int param_1)
 

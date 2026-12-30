@@ -1,4 +1,4 @@
-//  @ 0xc2f7000  (thumb)
+// FUN_0c2f7000 @ 0xc2f7000  (thumb)
 
 void FUN_0c2f7000(int param_1)
 

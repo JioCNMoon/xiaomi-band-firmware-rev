@@ -1,4 +1,4 @@
-//  @ 0xc150154  (thumb)
+// FUN_0c150154 @ 0xc150154  (thumb)
 
 undefined8
 FUN_0c150154(int param_1,undefined4 param_2,undefined4 param_3,undefined2 param_4,int param_5,

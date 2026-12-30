@@ -1,4 +1,4 @@
-//  @ 0xc375e70  (thumb)
+// FUN_0c375e70 @ 0xc375e70  (thumb)
 
 void FUN_0c375e70(undefined4 param_1,int param_2,undefined4 param_3)
 
@@ -9,7 +9,7 @@ void FUN_0c375e70(undefined4 param_1,int param_2,undefined4 param_3)
   
   iVar1 = FUN_0c375cb0();
   if (param_2 == iVar1) {
-    func_0x0c064b80();
+    FUN_0c064b80();
   }
   do {
     iVar2 = FUN_0c375cb0(param_1,iVar1,param_3);

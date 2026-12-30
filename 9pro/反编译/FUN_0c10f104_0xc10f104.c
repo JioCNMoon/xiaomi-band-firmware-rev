@@ -1,4 +1,4 @@
-//  @ 0xc10f104  (thumb)
+// FUN_0c10f104 @ 0xc10f104  (thumb)
 
 void FUN_0c10f104(int param_1,int param_2)
 
@@ -17,7 +17,7 @@ void FUN_0c10f104(int param_1,int param_2)
   }
   else {
     if (*(char *)(unaff_r4 + 1) == '\0') {
-      func_0x0c47658c();
+      FUN_0c47658c();
       return;
     }
     unaff_r7[1] = unaff_r5;

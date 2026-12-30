@@ -1,50 +1,54 @@
-//  @ 0xc110dfc  (thumb)
+// FUN_0c110dfc @ 0xc110dfc  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c110dfc(void)
 
 {
-  undefined4 *puVar1;
+  int *piVar1;
   undefined4 *puVar2;
   int iVar3;
   int iVar4;
+  int iVar5;
   undefined4 *unaff_r8;
   
-  if (puRam200bcc08 != (undefined4 *)0x0) {
-    FUN_0c110ddc(puRam200bcc08 + 1);
-    func_0x0c480378(*puRam200bcc08);
-    FUN_0c110ddc(puRam200bcc08);
+  piVar1 = _FUN_0c110ea0;
+  if (*_FUN_0c110ea0 != 0) {
+    FUN_0c110ddc(*_FUN_0c110ea0 + 4);
+    FUN_0c480378(*(undefined4 *)*piVar1);
+    FUN_0c110ddc(*piVar1);
     while( true ) {
-      puVar1 = puRam200bcc08;
-      func_0x0c476708(puRam200bcc08[3]);
-      puVar2 = (undefined4 *)puVar1[2];
+      iVar5 = *piVar1;
+      FUN_0c476708(*(undefined4 *)(iVar5 + 0xc));
+      puVar2 = *(undefined4 **)(iVar5 + 8);
       if (puVar2 != (undefined4 *)0x0) {
         unaff_r8 = (undefined4 *)*puVar2;
-        puVar1[2] = puVar2[1];
-        func_0x0c07bbb2();
+        *(undefined4 *)(iVar5 + 8) = puVar2[1];
+        FUN_0c07bbb2();
       }
-      for (iVar3 = puVar1[2]; iVar3 != 0; iVar3 = *(int *)(iVar3 + 4)) {
+      for (iVar3 = *(int *)(iVar5 + 8); iVar3 != 0; iVar3 = *(int *)(iVar3 + 4)) {
       }
-      func_0x0c480378(puVar1[3]);
-      puVar1 = puRam200bcc08;
+      FUN_0c480378(*(undefined4 *)(iVar5 + 0xc));
       if (puVar2 == (undefined4 *)0x0) break;
       *(undefined2 *)(unaff_r8 + 1) = 0xff;
-      func_0x0c480384(*unaff_r8);
+      FUN_0c480384(*unaff_r8);
     }
+    iVar5 = *piVar1;
     do {
-      func_0x0c476708(puVar1[3]);
-      iVar3 = puVar1[2];
+      FUN_0c476708(*(undefined4 *)(iVar5 + 0xc));
+      iVar3 = *(int *)(iVar5 + 8);
       if (iVar3 != 0) {
-        puVar1[2] = *(undefined4 *)(iVar3 + 4);
-        func_0x0c07bbb2();
+        *(undefined4 *)(iVar5 + 8) = *(undefined4 *)(iVar3 + 4);
+        FUN_0c07bbb2();
       }
-      for (iVar4 = puVar1[2]; iVar4 != 0; iVar4 = *(int *)(iVar4 + 4)) {
+      for (iVar4 = *(int *)(iVar5 + 8); iVar4 != 0; iVar4 = *(int *)(iVar4 + 4)) {
       }
-      func_0x0c480378(puVar1[3]);
+      FUN_0c480378(*(undefined4 *)(iVar5 + 0xc));
     } while (iVar3 != 0);
-    FUN_0c110ddc(puVar1 + 3);
+    FUN_0c110ddc(iVar5 + 0xc);
   }
-  func_0x0c07bbb2(puRam200bcc08);
-  puRam200bcc08 = (undefined4 *)0x0;
+  FUN_0c07bbb2(*piVar1);
+  *piVar1 = 0;
   return;
 }
 

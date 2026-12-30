@@ -1,4 +1,4 @@
-//  @ 0xc090172  (thumb)
+// FUN_0c090172 @ 0xc090172  (thumb)
 
 void FUN_0c090172(int *param_1,int param_2)
 
@@ -12,7 +12,7 @@ void FUN_0c090172(int *param_1,int param_2)
   (**(code **)(iVar1 + 0x40))
             (param_2,*(undefined4 *)(iVar1 + 0x4c),*(undefined4 *)(iVar1 + 0x50),
              *(undefined4 *)(iVar1 + 0x44));
-  func_0x0c070790(iVar1);
+  FUN_0c070790(iVar1);
   return;
 }
 

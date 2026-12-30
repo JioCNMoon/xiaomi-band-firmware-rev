@@ -1,4 +1,4 @@
-//  @ 0xc31e5d8  (thumb)
+// FUN_0c31e5d8 @ 0xc31e5d8  (thumb)
 
 undefined4 FUN_0c31e5d8(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -27,13 +27,13 @@ undefined4 FUN_0c31e5d8(undefined4 param_1,undefined4 param_2,undefined4 param_3
         *(undefined4 *)(unaff_r7 + 4) = 0x10;
         iVar1 = FUN_0c31ad64();
         if (((*(int *)(unaff_r7 + 0x10) - 0x1201U < 4) && (*(int *)(unaff_r7 + 0x14) == 0x10000000))
-           && (iVar3 = func_0x0c06674e(unaff_r7 + 0x18,unaff_r7 + 8), iVar3 == 0)) {
+           && (iVar3 = FUN_0c06674e(unaff_r7 + 0x18,unaff_r7 + 8), iVar3 == 0)) {
           *(undefined4 *)(unaff_r7 + 4) = 0x10;
           FUN_0c31ae74(iVar1 + 3 + iVar4);
         }
         if (((*(int *)(unaff_r7 + 4) != 0x10) ||
             ((*(int *)(unaff_r7 + 0x14) == 0x10000000 &&
-             (iVar1 = func_0x0c06674e(unaff_r7 + 0x18,unaff_r7 + 8), iVar1 == 0)))) &&
+             (iVar1 = FUN_0c06674e(unaff_r7 + 0x18,unaff_r7 + 8), iVar1 == 0)))) &&
            ((*(int *)(unaff_r7 + 0x10) == 0x1123 || (*(int *)(unaff_r7 + 0x10) == 0x1119)))) {
           *(undefined4 *)(unaff_r7 + 0x10) = 0x1118;
           if (unaff_r8 == 0) goto LAB_0c31e686;
@@ -59,7 +59,7 @@ LAB_0c31e6c0:
 LAB_0c31e686:
       if ((*(int *)(unaff_r7 + 4) == 0x10) &&
          ((*(int *)(unaff_r7 + 0x14) != 0x10000000 ||
-          (iVar1 = func_0x0c06674e(unaff_r7 + 0x18,unaff_r7 + 8), iVar1 != 0)))) {
+          (iVar1 = FUN_0c06674e(unaff_r7 + 0x18,unaff_r7 + 8), iVar1 != 0)))) {
         *(undefined4 *)(unaff_r7 + 0x10) = 0;
       }
     }

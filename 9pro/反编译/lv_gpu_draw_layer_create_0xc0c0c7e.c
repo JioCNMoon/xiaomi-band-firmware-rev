@@ -1,5 +1,7 @@
 // lv_gpu_draw_layer_create @ 0xc0c0c7e  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 void lv_gpu_draw_layer_create(uint param_1,uint param_2,uint param_3)
 
 {
@@ -108,12 +110,13 @@ LAB_0c0c0b64:
                 uVar18 = ((uint)(iVar14 * 0x239b961b) >> 0x11 | iVar14 * -0x34f28000) * -0x54f16877
                          ^ uVar18;
                 uVar18 = (uVar5 + (uVar18 >> 0xd | uVar18 << 0x13)) * 5 + 0x561ccd1b;
-                uVar5 = ((uint)(unaff_r7[1] * -0x54f16877) >> 0x10 | unaff_r7[1] * -0x68770000) *
-                        0x38b34ae5 ^ uVar5;
+                uVar5 = _FUN_0c0c0af0 *
+                        ((uint)(unaff_r7[1] * -0x54f16877) >> 0x10 | unaff_r7[1] * -0x68770000) ^
+                        uVar5;
                 uVar5 = (uVar19 + (uVar5 >> 0xf | uVar5 << 0x11)) * 5 + 0xbcaa747;
-                uVar19 = ((uint)(iVar21 * 0x38b34ae5) >> 0xf | iVar21 * -0x6a360000) * -0x5e1c746d ^
-                         uVar19;
-                uVar19 = (uVar17 + (uVar19 >> 0x11 | uVar19 << 0xf)) * 5 + 0x96cd1c35;
+                uVar19 = ((uint)(_FUN_0c0c0af0 * iVar21) >> 0xf | _FUN_0c0c0af0 * iVar21 * 0x20000)
+                         * -0x5e1c746d ^ uVar19;
+                uVar19 = iRam0c0c0af4 + (uVar17 + (uVar19 >> 0x11 | uVar19 << 0xf)) * 5;
                 uVar17 = ((uint)(*unaff_r7 * -0x5e1c746d) >> 0xe | *unaff_r7 * 0x2e4c0000) *
                          0x239b961b ^ uVar17;
                 uVar17 = (uVar18 + (uVar17 >> 0x13 | uVar17 << 0xd)) * 5 + 0x32ac3b17;
@@ -124,7 +127,7 @@ LAB_0c0c0b64:
                 goto code_r0x0c0c0d56;
               case 2:
                 uVar3 = 0;
-                goto code_r0x0c0c0d50;
+                goto lv_gpu_load_vgbuf;
               case 3:
                 uVar3 = 0;
                 goto code_r0x0c0c0d4a;
@@ -175,8 +178,8 @@ code_r0x0c0c0d04:
 code_r0x0c0c0d0a:
               uVar3 = uVar3 ^ (uint)pbVar13[9] << 8;
 code_r0x0c0c0d10:
-              uVar19 = uVar19 ^ ((pbVar13[8] ^ uVar3) * 0x38b34ae5 >> 0xf |
-                                (pbVar13[8] ^ uVar3) * -0x6a360000) * -0x5e1c746d;
+              uVar3 = _FUN_0c0c0af0 * (pbVar13[8] ^ uVar3);
+              uVar19 = uVar19 ^ (uVar3 >> 0xf | uVar3 * 0x20000) * -0x5e1c746d;
 code_r0x0c0c0d24:
               uVar3 = (uint)pbVar13[7] << 0x18;
 code_r0x0c0c0d28:
@@ -184,13 +187,14 @@ code_r0x0c0c0d28:
 code_r0x0c0c0d2e:
               uVar3 = uVar3 ^ (uint)pbVar13[5] << 8;
 code_r0x0c0c0d34:
-              uVar5 = uVar5 ^ ((uVar3 ^ pbVar13[4]) * -0x54f16877 >> 0x10 |
-                              (uVar3 ^ pbVar13[4]) * -0x68770000) * 0x38b34ae5;
+              uVar5 = uVar5 ^ _FUN_0c0c0af0 *
+                              ((uVar3 ^ pbVar13[4]) * -0x54f16877 >> 0x10 |
+                              (uVar3 ^ pbVar13[4]) * -0x68770000);
 code_r0x0c0c0d46:
               uVar3 = (uint)pbVar13[3] << 0x18;
 code_r0x0c0c0d4a:
               uVar3 = uVar3 | (uint)pbVar13[2] << 0x10;
-code_r0x0c0c0d50:
+lv_gpu_load_vgbuf:
               uVar3 = uVar3 ^ (uint)pbVar13[1] << 8;
 code_r0x0c0c0d56:
               uVar18 = uVar18 ^ ((*pbVar13 ^ uVar3) * 0x239b961b >> 0x11 |
@@ -198,10 +202,10 @@ code_r0x0c0c0d56:
 LAB_0c0c0d6a:
               iVar21 = (uVar4 ^ uVar17) + (uVar4 ^ uVar18) + (uVar4 ^ uVar5) + (uVar4 ^ uVar19);
               iVar6 = (uVar4 ^ uVar5) + iVar21;
-              iVar14 = func_0x0c0be6b0(iVar21,(uVar4 ^ uVar17) + iVar21,iVar6);
-              iVar6 = func_0x0c0be6b0(iVar6);
-              uVar23 = func_0x0c0be6b0((uVar4 ^ uVar19) + iVar21);
-              iVar21 = func_0x0c0be6b0((int)((ulonglong)uVar23 >> 0x20));
+              iVar14 = FUN_0c0be6b0(iVar21,(uVar4 ^ uVar17) + iVar21,iVar6);
+              iVar6 = FUN_0c0be6b0(iVar6);
+              uVar23 = FUN_0c0be6b0((uVar4 ^ uVar19) + iVar21);
+              iVar21 = FUN_0c0be6b0((int)((ulonglong)uVar23 >> 0x20));
               iVar14 = iVar14 + iVar6 + (int)uVar23 + iVar21;
               unaff_r7[0xb] = iVar6 + iVar14;
               unaff_r7[10] = iVar14;

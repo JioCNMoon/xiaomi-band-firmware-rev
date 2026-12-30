@@ -1,4 +1,4 @@
-//  @ 0xc292990  (thumb)
+// FUN_0c292990 @ 0xc292990  (thumb)
 
 void FUN_0c292990(void)
 
@@ -8,11 +8,11 @@ void FUN_0c292990(void)
   
   uVar1 = in_r3;
   if (iRam200cec84 != 0) {
-    func_0x0c1d8698();
+    FUN_0c1d8698();
     in_r3 = 0;
     iRam200cec84 = 0;
   }
-  iRam200cec84 = func_0x0c1da288(&UNK_0c312649,300,0,in_r3,uVar1);
+  iRam200cec84 = FUN_0c1da288(&UNK_0c312649,300,0,in_r3,uVar1);
   return;
 }
 

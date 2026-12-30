@@ -1,4 +1,4 @@
-//  @ 0xc3db48a  (thumb)
+// FUN_0c3db48a @ 0xc3db48a  (thumb)
 
 bool FUN_0c3db48a(undefined4 param_1)
 
@@ -17,7 +17,7 @@ bool FUN_0c3db48a(undefined4 param_1)
   int iStack_2c;
   
   FUN_0c3da956(param_1,auStack_34,auStack_60);
-  func_0x0c28b398(auStack_8c);
+  FUN_0c28b398(auStack_8c);
   uVar2 = iStack_30 + iStack_2c * 0x3c & 0xffff;
   uVar1 = iStack_5c + iStack_58 * 0x3c & 0xffff;
   uVar3 = iStack_88 + iStack_84 * 0x3c & 0xffff;

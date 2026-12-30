@@ -1,4 +1,4 @@
-//  @ 0xc3bdc34  (thumb)
+// FUN_0c3bdc34 @ 0xc3bdc34  (thumb)
 
 int FUN_0c3bdc34(void)
 
@@ -13,12 +13,12 @@ int FUN_0c3bdc34(void)
   sVar3 = *(short *)(unaff_r5 + 0x80);
   sVar1 = *(short *)(unaff_r5 + 0x82);
   while (((int)sVar3 <= (int)sVar1 && (unaff_r6 != 0))) {
-    iVar2 = func_0x0c468b4c(*(undefined4 *)(unaff_r6 + 0x1c));
+    iVar2 = FUN_0c468b4c(*(undefined4 *)(unaff_r6 + 0x1c));
     if (iVar2 == 0) {
       if (unaff_r9 == unaff_r6) {
         return (int)sVar3;
       }
-      unaff_r6 = func_0x0c1c073c();
+      unaff_r6 = FUN_0c1c073c();
     }
     else {
       sVar3 = sVar3 + -1;

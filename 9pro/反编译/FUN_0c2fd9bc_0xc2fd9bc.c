@@ -1,4 +1,4 @@
-//  @ 0xc2fd9bc  (thumb)
+// FUN_0c2fd9bc @ 0xc2fd9bc  (thumb)
 
 int FUN_0c2fd9bc(short *param_1,int param_2,undefined4 param_3,undefined1 *param_4,
                 undefined1 *param_5)
@@ -21,7 +21,7 @@ int FUN_0c2fd9bc(short *param_1,int param_2,undefined4 param_3,undefined1 *param
 LAB_0c2fd9e0:
   do {
     while( true ) {
-      psVar2 = (short *)func_0x0c064b8a(0x2c6f08e0,uVar7,0);
+      psVar2 = (short *)FUN_0c064b8a(0x2c6f08e0,uVar7,0);
 LAB_0c2fd9e6:
       if ((puVar8 != (undefined1 *)0x0) && (*(int *)(puVar8 + 4) == 0)) break;
       uVar7 = 0x70;
@@ -30,7 +30,7 @@ LAB_0c2fd9e6:
       return -0x5f;
     }
     while( true ) {
-      iVar3 = func_0x0c0648b0(unaff_r9 + 0x160);
+      iVar3 = FUN_0c0648b0(unaff_r9 + 0x160);
       cVar1 = *(char *)(unaff_r9 + 0x15c);
       if (iVar3 != 0) break;
       if (cVar1 != '\0') {
@@ -62,7 +62,7 @@ LAB_0c2fd9e6:
     *(short **)(iVar4 + 0xf0) = param_1;
     unaff_r9 = (uint)((int)param_5 << 0x14) >> 0x1f;
     puVar8 = param_5;
-    func_0x0c0669c8(iVar4 + 0x58,iVar3 + -0x108,0x6c);
+    FUN_0c0669c8(iVar4 + 0x58,iVar3 + -0x108,0x6c);
     *(undefined4 *)(iVar4 + 0xc4) = *(undefined4 *)(iVar3 + -0x9c);
     iVar5 = FUN_0c2fd0ec(iVar4,unaff_r9);
     if (iVar5 != 0) goto LAB_0c2fdaa2;
@@ -92,7 +92,7 @@ LAB_0c2fdaa2:
           }
           FUN_0c2fa58c(iVar3 + -0x6c,2,4);
         }
-        func_0x0c03caf8(iVar3 + -0x88);
+        FUN_0c03caf8(iVar3 + -0x88);
         if (iVar5 == 0) {
           iVar5 = FUN_0c2fd564(iVar3 + -0x7c,1,0xffffffff);
         }

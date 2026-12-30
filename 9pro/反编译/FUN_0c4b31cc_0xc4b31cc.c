@@ -1,4 +1,4 @@
-//  @ 0xc4b31cc  (thumb)
+// FUN_0c4b31cc @ 0xc4b31cc  (thumb)
 
 void FUN_0c4b31cc(void)
 
@@ -18,8 +18,8 @@ void FUN_0c4b31cc(void)
   func_0x0c4349c0(puVar1 + 2,0,0x240,0,in_r3);
   func_0x0c4349c0(puVar1 + 0x122,0,0x120);
   func_0x0c4349c0(puVar1 + 0x1b2,0,0x8c);
-  func_0x0c4b392c();
-  func_0x0c4b4504();
+  miwear_unlock_phone_info();
+  FUN_0c4b4504();
   puVar1 = puRam200ec1e8;
   func_0x0c4349c0(puRam200ec1e8 + 0x214,0,0x578,0x200ec1e8,in_r3,unaff_r4,unaff_r5,in_lr);
   *(undefined4 *)(puVar1 + 0x4d0) = 0;

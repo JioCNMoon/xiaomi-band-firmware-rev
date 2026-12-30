@@ -1,9 +1,9 @@
-// FUN_0c7d6dfc @ 0xc7d6dfc  (FUN_0c3a2658)
+// FUN_0c7d6dfc @ 0xc7d6dfc  (thumb)
 
 void FUN_0c7d6dfc(void)
 
 {
-  func_0x0c1d6ecc();
+  gnss_thread();
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc11945c  (thumb)
+// FUN_0c11945c @ 0xc11945c  (thumb)
 
 void FUN_0c11945c(int param_1,char *param_2)
 
@@ -68,10 +68,10 @@ void FUN_0c11945c(int param_1,char *param_2)
     uStack_b8 = uRam200bc694;
     uStack_b4 = uRam200bc698;
     if (cRam200bc665 == '\x02') {
-      on_create();
+      FUN_0c115f5c();
       uRam200bc6a0 = 0;
       if (cVar1 == '\x04') {
-        iVar2 = func_0x0c11d500();
+        iVar2 = draw_notifications_message_item();
         cStack_bc = (char)iVar2;
         if (iVar2 == 0) {
           return;
@@ -81,7 +81,7 @@ void FUN_0c11945c(int param_1,char *param_2)
         cStack_bc = '\x03';
       }
       FUN_0c115184();
-      goto code_r0x0c1194ea;
+      goto LAB_0c1194ea;
     }
     if (cRam200bc665 == '\x03') {
       iVar2 = FUN_0c115cc4();
@@ -90,14 +90,14 @@ void FUN_0c11945c(int param_1,char *param_2)
         return;
       }
       FUN_0c115184();
-      goto code_r0x0c119512;
+      goto LAB_0c119512;
     }
     cRam200bc665 = '\a';
     uVar3 = FUN_0c115184(0x2e);
     break;
   case 0x81:
     uRam200bc698 = *(undefined4 *)(param_2 + 8);
-    iRam200bc69c = func_0x0c071170();
+    iRam200bc69c = FUN_0c071170();
     if (iRam200bc69c == 0) {
       *param_2 = '\x03';
       return;
@@ -124,16 +124,16 @@ void FUN_0c11945c(int param_1,char *param_2)
     FUN_0c115184();
     cRam200bc665 = 7;
     media_data_write_manage_file(0x2c,&cStack_bc);
-    on_create();
+    FUN_0c115f5c();
     return;
   case 0x84:
     if (cRam200bc665 == '\x02') {
-      on_create();
+      FUN_0c115f5c();
     }
     FUN_0c115184();
     cRam200bc665 = '\a';
     cStack_bc = *param_2;
-code_r0x0c1194ea:
+LAB_0c1194ea:
     uVar3 = 0x2c;
     break;
   case 0x85:
@@ -149,7 +149,7 @@ code_r0x0c1194ea:
     }
     FUN_0c115184();
     *(undefined1 *)(extraout_r1_01 + 1) = 7;
-code_r0x0c119512:
+LAB_0c119512:
     uVar3 = 0x2d;
     break;
   default:

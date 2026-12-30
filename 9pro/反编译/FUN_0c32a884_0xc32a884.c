@@ -1,4 +1,4 @@
-//  @ 0xc32a884  (thumb)
+// FUN_0c32a884 @ 0xc32a884  (thumb)
 
 void FUN_0c32a884(int param_1,int param_2,int param_3,uint param_4,undefined2 param_5)
 
@@ -50,7 +50,7 @@ LAB_0c32a8ee:
   for (puVar6 = *(undefined4 **)(*piRam200d513c + 0x18); puVar6 != (undefined4 *)0x0;
       puVar6 = (undefined4 *)puVar6[-1]) {
     if (*(char *)(puVar6 + 1) == '\0') {
-      iVar2 = func_0x0c071170(0x12);
+      iVar2 = FUN_0c071170(0x12);
       func_0x0c4349c0(iVar2,0,0x12);
       func_0x0c4349f0(iVar2,param_1 + 0x20,8);
       if (param_2 == 0) {

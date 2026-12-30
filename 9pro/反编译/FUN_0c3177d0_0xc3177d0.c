@@ -1,4 +1,4 @@
-//  @ 0xc3177d0  (thumb)
+// FUN_0c3177d0 @ 0xc3177d0  (thumb)
 
 int * FUN_0c3177d0(int param_1,undefined4 param_2,undefined4 *param_3)
 
@@ -38,7 +38,7 @@ int * FUN_0c3177d0(int param_1,undefined4 param_2,undefined4 *param_3)
   if (puVar14 < (undefined4 *)0x42) {
     if (puVar14 == (undefined4 *)0x26) {
       uVar2 = (uint)pbVar12[1];
-      puVar3 = (undefined1 *)func_0x0c071170(uVar2);
+      puVar3 = (undefined1 *)FUN_0c071170(uVar2);
       func_0x0c4349f0(puVar3,param_3[1] + 2,(param_3[2] - param_3[1]) + -2);
       puVar3[8] = *(char *)(param_3[1] + 1) + -0xf;
     }
@@ -49,7 +49,7 @@ int * FUN_0c3177d0(int param_1,undefined4 param_2,undefined4 *param_3)
       if (uVar2 == 0) goto LAB_0c317990;
       uVar5 = param_3[2];
       piVar17 = (int *)0x0;
-      puVar3 = (undefined1 *)func_0x0c071170();
+      puVar3 = (undefined1 *)FUN_0c071170();
       uVar18 = FUN_0c30f330(pbVar11,uVar5,puVar3,iVar9,0);
       piVar6 = (int *)((ulonglong)uVar18 >> 0x20);
       piVar4 = (int *)uVar18;
@@ -61,8 +61,8 @@ int * FUN_0c3177d0(int param_1,undefined4 param_2,undefined4 *param_3)
               while( true ) {
                 (**(code **)(*piVar17 + 0xbc))(piVar17,0);
                 iVar16 = piVar17[5];
-                uVar5 = func_0x0c38e47c(pbVar11);
-                func_0x0c1c2840(iVar16,uVar5);
+                uVar5 = update_temperature_unit(pbVar11);
+                FUN_0c1c2840(iVar16,uVar5);
                 (**(code **)(*piVar17 + 0x20))(piVar17,1);
                 if (puVar14 == puVar1) break;
                 piVar17 = (int *)*puVar14;
@@ -93,8 +93,8 @@ int * FUN_0c3177d0(int param_1,undefined4 param_2,undefined4 *param_3)
               piVar4[0x91] = (int)piVar15 + iVar16;
               (**(code **)(*piVar6 + 0xbc))(piVar6,0);
               iVar16 = piVar6[5];
-              uVar5 = func_0x0c38e47c(piVar4);
-              func_0x0c1c2840(iVar16,uVar5);
+              uVar5 = update_temperature_unit(piVar4);
+              FUN_0c1c2840(iVar16,uVar5);
               (**(code **)(*piVar4 + 200))(piVar4,0x10);
               return (int *)0x0;
             }
@@ -113,7 +113,7 @@ LAB_0c317916:
           if (puVar14 == (undefined4 *)0x11) {
             puVar8 = puVar3 + 1;
 LAB_0c3178cc:
-            iVar16 = func_0x0c4286e0(puVar1,puVar8);
+            iVar16 = write_wdata_citylist(puVar1,puVar8);
             goto LAB_0c3178d2;
           }
           if (puVar14 != (undefined4 *)0x13) goto LAB_0c317876;
@@ -161,14 +161,14 @@ LAB_0c3178d2:
     if (pbVar12[1] == 0) {
       uVar2 = 3;
     }
-    puVar3 = (undefined1 *)func_0x0c071170(uVar2);
+    puVar3 = (undefined1 *)FUN_0c071170(uVar2);
     func_0x0c4349f0(puVar3,param_3[1],*(byte *)(param_3[1] + 1) + 2);
     puVar14 = (undefined4 *)0x7f;
   }
   FUN_0c30fba8(puVar1,0,puVar3,uVar2,puVar14);
 LAB_0c317990:
-  func_0x0c070790(param_3[1]);
-  piVar4 = (int *)func_0x0c070790(param_3);
+  FUN_0c070790(param_3[1]);
+  piVar4 = (int *)FUN_0c070790(param_3);
   return piVar4;
 LAB_0c317972:
   if ((puVar14 == (undefined4 *)0x2f) || (puVar14 == (undefined4 *)0x41)) {

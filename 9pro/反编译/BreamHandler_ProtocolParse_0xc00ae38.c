@@ -4,9 +4,9 @@ bool BreamHandler_ProtocolParse(uint param_1)
 
 {
   if (0x1f >= param_1) {
-    func_0x0c00b14c();
+    LD2OS_writeFile();
     uRam20082bec = 1 << (param_1 & 0xff) | uRam20082bec;
-    func_0x0c00b15a();
+    BreamHelper_EnableBlindGalSearch();
   }
   return 0x1f < param_1;
 }

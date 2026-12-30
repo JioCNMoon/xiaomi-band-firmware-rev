@@ -13,7 +13,7 @@ void borderColor(int param_1,undefined4 param_2,int *param_3)
   
   if ((char)param_3[7] == '\0') {
     uVar2 = param_2;
-    func_0x0c35e5e0(1,0x2c706241,0x2c70620b,0x71,param_1,param_2);
+    FUN_0c35e5e0(1,0x2c706241,0x2c70620b,0x71,param_1,param_2);
     if (param_1 == 0) {
       bVar3 = (param_3[2] & 0xfffffffdU) != 0;
       if (bVar3) {
@@ -30,8 +30,8 @@ void borderColor(int param_1,undefined4 param_2,int *param_3)
       uVar2 = extraout_r1_01;
     }
     else {
-      func_0x0c35e5e0(3,0x2c70582f,0x2c70620b,0x73,0x73,uVar2);
-      uVar4 = func_0x0c14da0e(param_3[6],0x2c706281);
+      FUN_0c35e5e0(3,0x2c70582f,0x2c70620b,0x73,0x73,uVar2);
+      uVar4 = FUN_0c14da0e(param_3[6],0x2c706281);
       FUN_0c34caa8(param_3[6],(int)((ulonglong)uVar4 >> 0x20),param_3[4],param_3[5],uVar4);
       uVar2 = extraout_r1_00;
     }
@@ -41,10 +41,10 @@ void borderColor(int param_1,undefined4 param_2,int *param_3)
     *(int *)(iVar1 + 4) = param_3[1];
     *param_3 = 0;
     param_3[1] = 0;
-    func_0x0c070790(param_3);
+    FUN_0c070790(param_3);
   }
   else {
-    func_0x0c35e5e0(1,0x2c706219,0x2c70620b,0x6d);
+    FUN_0c35e5e0(1,0x2c706219,0x2c70620b,0x6d);
   }
   return;
 }

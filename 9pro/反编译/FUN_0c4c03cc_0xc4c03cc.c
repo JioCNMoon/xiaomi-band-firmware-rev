@@ -1,4 +1,4 @@
-//  @ 0xc4c03cc  (thumb)
+// FUN_0c4c03cc @ 0xc4c03cc  (thumb)
 
 undefined4 FUN_0c4c03cc(int *param_1)
 
@@ -18,7 +18,7 @@ undefined4 FUN_0c4c03cc(int *param_1)
   if (iVar1 != 0) {
     iStack_228 = 0;
     iStack_224 = 0;
-    func_0x0c4bf2c4(1,&iStack_228,&iStack_224);
+    FUN_0c4bf2c4(1,&iStack_228,&iStack_224);
     if (iStack_224 == 0) {
       iStack_224 = 0x10;
     }
@@ -29,7 +29,7 @@ undefined4 FUN_0c4c03cc(int *param_1)
       FUN_0c4bdbd0(param_1 + 0x12,iStack_224,iStack_228,auStack_120,0xc);
     }
     else {
-      iVar3 = func_0x0c4bf26c(0x20);
+      iVar3 = FUN_0c4bf26c(0x20);
       if (iVar3 == 0) {
         if (iStack_228 == 0) {
           iStack_228 = 3;
@@ -40,12 +40,12 @@ undefined4 FUN_0c4c03cc(int *param_1)
       }
       net_idle_timeout(param_1 + 1,iStack_224,iStack_228,auStack_120);
     }
-    func_0x0c068300(auStack_220,0x2c7af26a,iStack_228,auStack_120);
-    uVar2 = func_0x0c486984((int)uVar5,(int)((ulonglong)uVar5 >> 0x20),1000000,0);
+    FUN_0c068300(auStack_220,0x2c7af26a,iStack_228,auStack_120);
+    uVar2 = FUN_0c486984((int)uVar5,(int)((ulonglong)uVar5 >> 0x20),1000000,0);
     FUN_0c4bf18c(0x2c7af275,iRam200ee1e0,*param_1,iVar1,auStack_220,uVar2);
     iRam200ee1e0 = iRam200ee1e0 + 1;
   }
-  iVar1 = func_0x0c4bf280(4);
+  iVar1 = FUN_0c4bf280(4);
   uVar2 = uRam200edcc4;
   if (iVar1 == 0) {
     iVar1 = *param_1;

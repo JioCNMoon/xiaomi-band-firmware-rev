@@ -1,4 +1,4 @@
-//  @ 0xc0a4cec  (thumb)
+// FUN_0c0a4cec @ 0xc0a4cec  (thumb)
 
 int FUN_0c0a4cec(uint *param_1,int param_2)
 
@@ -18,7 +18,7 @@ int FUN_0c0a4cec(uint *param_1,int param_2)
   }
   else {
     func_0x0c4349c0((uint *)((int)puVar5 + uVar3),0,0x40 - uVar3);
-    iVar4 = FUN_0c0a3cf4(param_1,puVar5);
+    iVar4 = AlgoOffBody(param_1,puVar5);
     if (iVar4 != 0) {
       return iVar4;
     }
@@ -28,21 +28,21 @@ int FUN_0c0a4cec(uint *param_1,int param_2)
   func_0x0c4349c0(puVar1,0,iVar4);
   uVar3 = *param_1;
   uVar2 = FUN_0c09f98c(uVar3 >> 0x1d | param_1[1] << 3);
-  func_0x0c0a6498(param_1 + 0x15,uVar2);
+  _lv_indev_read_core(param_1 + 0x15,uVar2);
   uVar2 = FUN_0c09f98c(uVar3 << 3);
-  func_0x0c0a6498(param_1 + 0x16,uVar2);
-  iVar4 = FUN_0c0a3cf4(param_1,puVar5);
+  _lv_indev_read_core(param_1 + 0x16,uVar2);
+  iVar4 = AlgoOffBody(param_1,puVar5);
   if (iVar4 == 0) {
     uVar2 = FUN_0c09f98c(param_1[2]);
-    func_0x0c0a6498(param_2,uVar2);
+    _lv_indev_read_core(param_2,uVar2);
     uVar2 = FUN_0c09f98c(param_1[3]);
-    func_0x0c0a6498(param_2 + 4,uVar2);
+    _lv_indev_read_core(param_2 + 4,uVar2);
     uVar2 = FUN_0c09f98c(param_1[4]);
-    func_0x0c0a6498(param_2 + 8,uVar2);
+    _lv_indev_read_core(param_2 + 8,uVar2);
     uVar2 = FUN_0c09f98c(param_1[5]);
-    func_0x0c0a6498(param_2 + 0xc,uVar2);
+    _lv_indev_read_core(param_2 + 0xc,uVar2);
     uVar2 = FUN_0c09f98c(param_1[6]);
-    func_0x0c0a6498(param_2 + 0x10,uVar2);
+    _lv_indev_read_core(param_2 + 0x10,uVar2);
   }
   return iVar4;
 }

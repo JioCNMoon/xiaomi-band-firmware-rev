@@ -1,4 +1,6 @@
-//  @ 0xc2a44f0  (thumb)
+// FUN_0c2a44f0 @ 0xc2a44f0  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c2a44f0(undefined4 param_1,undefined4 *param_2)
 
@@ -23,15 +25,15 @@ void FUN_0c2a44f0(undefined4 param_1,undefined4 *param_2)
   iVar5 = param_2[1];
   sVar1 = *(short *)(iVar5 + 0x16);
   iVar4 = (int)sVar1;
-  piVar2 = (int *)func_0x0c1c073c(*param_2,0);
+  piVar2 = (int *)FUN_0c1c073c(*param_2,0);
   if ((piVar2 != (int *)0x0) && (*piVar2 == 0x2c68da38)) {
     iVar4 = 0;
   }
-  func_0x0c1b9f2c(uRam200bf388,&sStack_4c);
+  FUN_0c1b9f2c(uRam200bf388,&sStack_4c);
   uStack_48 = CONCAT22(sVar1 + ((short)((*(short *)(iVar5 + 0x1a) + 1) - sVar1) >> 1),
                        *(short *)(iVar5 + 0x14) +
                        ((short)((*(short *)(iVar5 + 0x18) + 1) - *(short *)(iVar5 + 0x14)) >> 1));
-  iVar5 = func_0x0c2e6c74();
+  iVar5 = FUN_0c2e6c74();
   iVar3 = (int)sStack_4c;
   if (iVar5 == 0) {
     if (0x14 < iVar3) {
@@ -47,7 +49,7 @@ LAB_0c2a45fe:
     uStack_40 = CONCAT22(4,(undefined2)uStack_40);
     puStack_30 = &UNK_0c43b139;
     puStack_24 = &UNK_0c43b1dd;
-    func_0x0c3ca7b4(auStack_44);
+    FUN_0c3ca7b4(auStack_44);
     (**(code **)(iRam200a1d40 + 0x2c))(0x100000,uStack_48);
   }
   else {
@@ -59,7 +61,7 @@ LAB_0c2a45b8:
       func_0x0c4349c0(auStack_44,0,0x2c);
       uStack_40 = CONCAT22(4,(undefined2)uStack_40);
       uStack_38 = 1;
-      puStack_30 = (undefined *)0xc436481;
+      puStack_30 = (undefined *)_FUN_0c2a4638;
       puStack_24 = (undefined *)0xc4364bd;
     }
     else {
@@ -67,12 +69,12 @@ LAB_0c2a45b8:
 LAB_0c2a4572:
       func_0x0c4349c0(auStack_44,0,0x2c);
       uStack_40 = CONCAT22(4,(undefined2)uStack_40);
-      puStack_30 = (undefined *)0xc436481;
+      puStack_30 = (undefined *)_FUN_0c2a4638;
       puStack_24 = (undefined *)0xc4364bd;
-      func_0x0c3ca7b4(auStack_44);
+      FUN_0c3ca7b4(auStack_44);
       uStack_40 = 0x40001;
     }
-    func_0x0c3ca7b4(auStack_44);
+    FUN_0c3ca7b4(auStack_44);
   }
   return;
 }

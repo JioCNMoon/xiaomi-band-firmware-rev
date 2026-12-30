@@ -12,13 +12,13 @@ void get_ble_resolvinglist_devices(void)
   undefined4 unaff_r10;
   undefined4 unaff_r11;
   
-  uVar1 = func_0x0c0645e0();
-  uVar2 = func_0x0c0645e0(0x2c69769a);
-  uVar3 = func_0x0c0645e0(0x2c6980dc);
+  uVar1 = FUN_0c0645e0();
+  uVar2 = FUN_0c0645e0(0x2c69769a);
+  uVar3 = FUN_0c0645e0(0x2c6980dc);
   unaff_r7[3] = uVar3;
-  uVar3 = func_0x0c0645e0();
+  uVar3 = FUN_0c0645e0();
   unaff_r7[2] = uVar3;
-  uRam200caa50 = func_0x0c0645e0();
+  uRam200caa50 = FUN_0c0645e0();
   uRam200caa10 = unaff_r7[1];
   uRam200caa14 = 0x2a8;
   uRam200caa1c = 0x46a;

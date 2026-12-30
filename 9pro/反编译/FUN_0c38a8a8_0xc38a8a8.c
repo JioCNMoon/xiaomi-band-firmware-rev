@@ -1,4 +1,4 @@
-//  @ 0xc38a8a8  (thumb)
+// FUN_0c38a8a8 @ 0xc38a8a8  (thumb)
 
 void FUN_0c38a8a8(int param_1,undefined4 param_2)
 
@@ -25,15 +25,15 @@ void FUN_0c38a8a8(int param_1,undefined4 param_2)
   iStack_48 = 0;
   uStack_44 = 0;
   uVar3 = func_0x0c434888(param_2);
-  func_0x0c0781a8(auStack_34,param_2,uVar3);
-  func_0x0c3945bc(auStack_34,&iStack_4c,0x2c,1);
-  func_0x0c0761d8(auStack_34);
+  FUN_0c0781a8(auStack_34,param_2,uVar3);
+  FUN_0c3945bc(auStack_34,&iStack_4c,0x2c,1);
+  FUN_0c0761d8(auStack_34);
   iVar1 = iStack_48;
   iStack_40 = 0;
   puStack_3c = (undefined1 *)0x0;
   puStack_38 = (undefined1 *)0x0;
   for (iVar8 = iStack_4c; iVar1 != iVar8; iVar8 = iVar8 + 0xc) {
-    iVar4 = func_0x0c34ccd2(0x200d5d64,iVar8);
+    iVar4 = FUN_0c34ccd2(0x200d5d64,iVar8);
     if (iVar4 == 0) {
       uVar7 = 0;
     }
@@ -50,7 +50,7 @@ void FUN_0c38a8a8(int param_1,undefined4 param_2)
       uVar9 = CONCAT44(puStack_38,puStack_3c + (1 - iStack_40));
       iVar4 = iStack_40;
       if ((int)(puStack_3c + (1 - iStack_40)) < 0) {
-        uVar9 = func_0x0c064b80();
+        uVar9 = FUN_0c064b80();
       }
       uVar6 = (int)((ulonglong)uVar9 >> 0x20) - iVar4;
       if (uVar6 < 0x3fffffff) {
@@ -62,13 +62,13 @@ void FUN_0c38a8a8(int param_1,undefined4 param_2)
       else {
         uVar6 = 0x7fffffff;
       }
-      func_0x0c474b38(auStack_34,uVar6);
+      FUN_0c474b38(auStack_34,uVar6);
       if (puStack_2c != (undefined1 *)0x0) {
         *puStack_2c = uVar7;
       }
       puStack_2c = puStack_2c + 1;
-      func_0x0c187582(&iStack_40,auStack_34);
-      func_0x0c474b16(auStack_34);
+      FUN_0c187582(&iStack_40,auStack_34);
+      FUN_0c474b16(auStack_34);
       puVar2 = puStack_3c;
     }
     puStack_3c = puVar2;
@@ -82,8 +82,8 @@ void FUN_0c38a8a8(int param_1,undefined4 param_2)
     *(undefined1 *)(*(int *)(*(int *)(param_1 + 0x1a4) + uVar6 * 4) + 0x41) =
          *(undefined1 *)(iStack_40 + uVar5);
   }
-  func_0x0c187518(&iStack_40);
-  func_0x0c1812d2(&iStack_4c);
+  FUN_0c187518(&iStack_40);
+  recover_dnd_mode(&iStack_4c);
   return;
 }
 

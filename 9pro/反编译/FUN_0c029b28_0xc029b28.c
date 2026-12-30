@@ -1,4 +1,6 @@
-//  @ 0xc029b28  (thumb)
+// FUN_0c029b28 @ 0xc029b28  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0c029b28(int param_1,int param_2,int param_3,int param_4)
 
@@ -55,9 +57,10 @@ undefined4 FUN_0c029b28(int param_1,int param_2,int param_3,int param_4)
   }
   else if (param_3 < param_2) {
     *(undefined4 *)(param_1 + 0x108) = 3;
+    uVar5 = _FUN_0c029d7c;
     if (param_2 * 3 == param_3 * 4) {
       *(undefined4 *)(param_1 + 0x118) = 3;
-      *(undefined4 *)(param_1 + 0x128) = 0x3c02b5b0;
+      *(undefined4 *)(param_1 + 0x128) = uVar5;
       iVar3 = 0;
       iVar4 = 0xe;
       *(undefined4 *)(param_1 + 0x114) = 0x12;
@@ -66,7 +69,7 @@ undefined4 FUN_0c029b28(int param_1,int param_2,int param_3,int param_4)
       if (param_3 * 3 == param_2 << 1) {
         uVar1 = 2;
         uVar2 = 0x12;
-        uVar5 = 0x3c02b57c;
+        uVar5 = _sha384WithRSAEncryption;
       }
       else if (param_3 << 1 == param_2) {
         uVar1 = 1;
@@ -76,12 +79,12 @@ undefined4 FUN_0c029b28(int param_1,int param_2,int param_3,int param_4)
       else if (param_3 * 3 == param_2) {
         uVar1 = 1;
         uVar2 = 0x24;
-        uVar5 = 0x3c02b504;
+        uVar5 = _FUN_0c029d84;
       }
       else if (param_3 << 2 == param_2) {
         uVar1 = 1;
         uVar2 = 0x24;
-        uVar5 = 0x3c02b52c;
+        uVar5 = _FUN_0c029d8c;
       }
       else {
         if (param_2 != param_3 * 6) {
@@ -89,7 +92,7 @@ undefined4 FUN_0c029b28(int param_1,int param_2,int param_3,int param_4)
         }
         uVar1 = 1;
         uVar2 = 0x24;
-        uVar5 = 0x3c02b554;
+        uVar5 = _FUN_0c029d78;
       }
       *(undefined4 *)(param_1 + 0x128) = uVar5;
       iVar3 = 0;

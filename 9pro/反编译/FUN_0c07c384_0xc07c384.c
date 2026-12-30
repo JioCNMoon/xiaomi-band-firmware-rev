@@ -1,4 +1,4 @@
-//  @ 0xc07c384  (thumb)
+// FUN_0c07c384 @ 0xc07c384  (thumb)
 
 undefined4 * FUN_0c07c384(undefined4 *param_1,undefined4 param_2)
 
@@ -24,7 +24,7 @@ undefined4 * FUN_0c07c384(undefined4 *param_1,undefined4 param_2)
   param_1[2] = 0;
   if ((puVar3 != (undefined4 *)0x2c5e9c60) && (iVar1 = func_0x0c434c78(param_2,*puVar3), iVar1 == 0)
      ) {
-    func_0x0c477e16(param_1,*(undefined1 *)(puVar3 + 1));
+    FUN_0c477e16(param_1,*(undefined1 *)(puVar3 + 1));
   }
   return param_1;
 }

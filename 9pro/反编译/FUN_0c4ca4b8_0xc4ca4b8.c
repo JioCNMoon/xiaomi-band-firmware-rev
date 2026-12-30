@@ -1,4 +1,4 @@
-//  @ 0xc4ca4b8  (thumb)
+// FUN_0c4ca4b8 @ 0xc4ca4b8  (thumb)
 
 int FUN_0c4ca4b8(int *param_1,int param_2,int param_3,int param_4)
 
@@ -21,7 +21,7 @@ int FUN_0c4ca4b8(int *param_1,int param_2,int param_3,int param_4)
     }
   }
   else {
-    func_0x0c0ec354();
+    FUN_0c0ec354();
     iVar1 = param_1[10];
     iVar2 = *(int *)(iVar1 + 4);
     if (iVar1 == iVar2) {
@@ -52,7 +52,7 @@ int FUN_0c4ca4b8(int *param_1,int param_2,int param_3,int param_4)
   }
 LAB_0c4ca50e:
   if (*param_1 != 0) {
-    func_0x0c0ec37c();
+    activity_widget_create();
   }
   return iVar3;
 }

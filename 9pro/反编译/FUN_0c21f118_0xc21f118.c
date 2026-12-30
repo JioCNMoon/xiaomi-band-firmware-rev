@@ -1,4 +1,4 @@
-//  @ 0xc21f118  (thumb)
+// FUN_0c21f118 @ 0xc21f118  (thumb)
 
 bool FUN_0c21f118(undefined4 param_1,int *param_2)
 
@@ -9,7 +9,7 @@ bool FUN_0c21f118(undefined4 param_1,int *param_2)
     bVar1 = false;
   }
   else if (*param_2 == 0x1000003) {
-    func_0x0c3c90b8();
+    FUN_0c3c90b8();
     bVar1 = true;
   }
   else {

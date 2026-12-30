@@ -44,7 +44,7 @@ LAB_0c170026:
       }
       goto LAB_0c16ffc6;
     }
-    uVar2 = on_language_changed(*unaff_r5);
+    uVar2 = FUN_0c154fe0(*unaff_r5);
     if ((int)((ulonglong)uVar2 >> 0x20) == 6) goto LAB_0c16ffc6;
     *(undefined8 *)(unaff_r7 + 8) = uVar2;
   } while( true );

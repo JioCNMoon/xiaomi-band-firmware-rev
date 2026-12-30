@@ -1,4 +1,4 @@
-//  @ 0xc27cd8c  (thumb)
+// FUN_0c27cd8c @ 0xc27cd8c  (thumb)
 
 void FUN_0c27cd8c(undefined4 param_1,undefined1 *param_2)
 
@@ -23,27 +23,27 @@ void FUN_0c27cd8c(undefined4 param_1,undefined1 *param_2)
       return;
     }
     if (*(short *)(puVar7 + 0x16) == 1) goto LAB_0c27cedc;
-    iVar4 = func_0x0c1bef90(0x2c6b96b4,uVar3);
-    func_0x0c1be908();
+    iVar4 = FUN_0c1bef90(0x2c6b96b4,uVar3);
+    pag_main_anim_state_changed_cb();
     *(uint *)(iVar4 + 0x10) = (uint)*(ushort *)(puVar7 + 0x16);
-    func_0x0c1baf58(iVar4,0x128,0x70);
+    FUN_0c1baf58(iVar4,0x128,0x70);
     if ((((bRam200c9008 < 2) || (bRam200c9008 == 0x1d)) || (bRam200c9008 == 0x24)) &&
        ((*(short *)(puVar7 + 0x16) == 0x76 || (*(short *)(puVar7 + 0x16) == 0x12)))) {
       uVar5 = FUN_0c268f30(iVar4);
-      func_0x0c1e44d8(uVar5,0);
-      func_0x0c1bafe2(uVar5,1,0,0x46);
-      func_0x0c1b916c(iVar4,0x27d1);
+      get_connect_state(uVar5,0);
+      FUN_0c1bafe2(uVar5,1,0,0x46);
+      FUN_0c1b916c(iVar4,0x27d1);
     }
-    func_0x0c1bafe2(iVar4,2,0,(int)(short)(uVar8 * 0x84 + 0x6e));
+    FUN_0c1bafe2(iVar4,2,0,(int)(short)(uVar8 * 0x84 + 0x6e));
     uVar5 = FUN_0c268f10(iVar4);
-    func_0x0c2eee14(uVar5,0x200ba284,0xff,0);
+    FUN_0c2eee14(uVar5,0x200ba284,0xff,0);
     bVar2 = bRam200c9008;
     func_0x0c4349c0(auStack_50,0,0x20);
     FUN_0c27201c(*(undefined2 *)(puVar7 + 0x16),iVar6 + 0x4c,auStack_50);
     to_attr_key(iVar4,auStack_50);
     FUN_0c269252(iVar4,uStack_38);
-    func_0x0c06b0e8(6,0x2c6bdd53,0x2c6bf31a,0x2c6bfe69,*(undefined2 *)(puVar7 + 0x16),auStack_50,
-                    uStack_38,bVar2);
+    FUN_0c06b0e8(6,0x2c6bdd53,0x2c6bf31a,0x2c6bfe69,*(undefined2 *)(puVar7 + 0x16),auStack_50,
+                 uStack_38,bVar2);
     uVar1 = *(ushort *)(puVar7 + 0x16);
     if (uVar1 == 0x18) {
       uVar5 = 0x2c6bdd7d;
@@ -70,7 +70,7 @@ LAB_0c27cef4:
         uVar5 = 0x2c6bddfb;
       }
 LAB_0c27ceaa:
-      uVar5 = func_0x0c0645e0(uVar5);
+      uVar5 = FUN_0c0645e0(uVar5);
       FUN_0c269252(iVar4,uVar5);
     }
     else {

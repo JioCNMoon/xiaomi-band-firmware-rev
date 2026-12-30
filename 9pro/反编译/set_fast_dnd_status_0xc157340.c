@@ -57,7 +57,7 @@ LAB_0c15737a:
       }
       else if (uVar2 != 10) {
         if ((0x7f < uVar2) &&
-           (uVar2 = func_0x0c180e78(pbVar4 + -1,6,&pbStack_34), pbVar4 = pbStack_34,
+           (uVar2 = switch_watchface_position(pbVar4 + -1,6,&pbStack_34), pbVar4 = pbStack_34,
            0x10ffff < uVar2)) {
           uVar3 = 0x2c6618aa;
           goto LAB_0c1573f0;

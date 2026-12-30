@@ -8,10 +8,10 @@ int * bg_grad_stop(int param_1,int param_2,int param_3,int param_4)
   int *piVar3;
   int iVar4;
   
-  piVar1 = (int *)func_0x0c44f550();
+  piVar1 = (int *)FUN_0c44f550();
   piVar2 = piVar1;
   if (piVar1 == (int *)0x0) {
-    piVar2 = (int *)func_0x0c071170(0x30);
+    piVar2 = (int *)FUN_0c071170(0x30);
     if (piVar2 == (int *)0x0) {
       return (int *)0x0;
     }
@@ -25,7 +25,7 @@ int * bg_grad_stop(int param_1,int param_2,int param_3,int param_4)
     piVar2[2] = param_1;
     *(undefined1 *)(piVar2 + 3) = 0;
   }
-  piVar3 = (int *)func_0x0c071170(0x1c);
+  piVar3 = (int *)FUN_0c071170(0x1c);
   if (piVar3 == (int *)0x0) {
     if (piVar1 != (int *)0x0) {
       return (int *)0x0;
@@ -35,7 +35,7 @@ int * bg_grad_stop(int param_1,int param_2,int param_3,int param_4)
     *(int *)(iVar4 + 4) = piVar2[1];
     *piVar2 = 0;
     piVar2[1] = 0;
-    func_0x0c070790(piVar2);
+    FUN_0c070790(piVar2);
     return (int *)0x0;
   }
   *piVar3 = piVar2[5];

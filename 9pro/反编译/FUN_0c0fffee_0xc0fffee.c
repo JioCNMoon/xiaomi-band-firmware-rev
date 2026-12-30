@@ -1,4 +1,4 @@
-//  @ 0xc0fffee  (thumb)
+// FUN_0c0fffee @ 0xc0fffee  (thumb)
 
 uint FUN_0c0fffee(void)
 
@@ -21,7 +21,7 @@ uint FUN_0c0fffee(void)
         uVar3 = (uint)*(byte *)(*piVar2 + 7);
       }
       else if (uVar4 == 5) {
-        uVar3 = func_0x0c0f7c68(*piVar2);
+        uVar3 = FUN_0c0f7c68(*piVar2);
       }
     }
     else if (uVar4 == 0x14) {

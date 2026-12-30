@@ -1,4 +1,4 @@
-// FUN_0c03d0fc @ 0xc03d0fc  (FUN_0c3a2658)
+// FUN_0c03d0fc @ 0xc03d0fc  (thumb)
 
 int FUN_0c03d0fc(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -14,7 +14,7 @@ int FUN_0c03d0fc(int param_1,undefined4 param_2,undefined4 param_3,undefined4 pa
   uStack_1c = param_2;
   iStack_18 = param_3;
   iStack_14 = param_4;
-  iVar1 = func_0x0c03c6cc();
+  iVar1 = FUN_0c03c6cc();
   if (iVar1 == 0) {
     iVar1 = 3;
   }
@@ -38,9 +38,9 @@ int FUN_0c03d0fc(int param_1,undefined4 param_2,undefined4 param_3,undefined4 pa
       *(int *)(iVar1 + 0x6f8) = iStack_18;
       uStack_1c = *(undefined4 *)(iVar1 + 0x6ec);
       iStack_20 = param_1;
-      if ((iRam200f9178 == 0) || (iVar1 = func_0x0c03d0bc(0x200f917c), iVar1 == 0)) {
+      if ((iRam200f9178 == 0) || (iVar1 = FUN_0c03d0bc(0x200f917c), iVar1 == 0)) {
         func_0x0c04ceec();
-        iVar1 = func_0x0c04424c(4,&iStack_20);
+        iVar1 = FUN_0c04424c(4,&iStack_20);
         if (iVar1 == 0) {
           func_0x0c04cc5c();
           iRam200f9178 = 1;

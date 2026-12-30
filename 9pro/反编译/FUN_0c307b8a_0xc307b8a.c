@@ -1,4 +1,4 @@
-//  @ 0xc307b8a  (thumb)
+// FUN_0c307b8a @ 0xc307b8a  (thumb)
 
 void FUN_0c307b8a(int param_1,int param_2)
 
@@ -15,7 +15,7 @@ void FUN_0c307b8a(int param_1,int param_2)
     iVar1 = iVar1 + 1;
   } while (iVar1 != 6);
   if (param_2 != 0) {
-    func_0x0c070790();
+    FUN_0c070790();
     *(int *)(param_1 + 0xe18) = *(int *)(param_1 + 0xe18) + 1;
   }
   return;

@@ -1,9 +1,9 @@
-// system_fetch_onDetached @ 0xc4a50a4  (FUN_0c3a2658)
+// system_fetch_onDetached @ 0xc4a50a4  (thumb)
 
 void system_fetch_onDetached(void)
 
 {
-  func_0x0c4032ec();
+  FUN_0c4032ec();
   return;
 }
 

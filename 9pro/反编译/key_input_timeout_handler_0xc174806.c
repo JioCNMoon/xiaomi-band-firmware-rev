@@ -25,7 +25,7 @@ undefined8 key_input_timeout_handler(void)
   }
   puVar1 = (undefined4 *)lockscreen_manager_exit_unlocking();
   if (puVar1 == (undefined4 *)0x0) {
-    puVar1 = (undefined4 *)func_0x0c14da68();
+    puVar1 = (undefined4 *)FUN_0c14da68();
     if (puVar1 == (undefined4 *)0x0) {
       unaff_r6 = (int *)0x0;
       unaff_r7[3] = 6;
@@ -35,7 +35,7 @@ undefined8 key_input_timeout_handler(void)
     puVar1[2] = unaff_r5;
     puVar1[1] = 0;
     if (*unaff_r5 == 0) {
-      func_0x0c442d48();
+      FUN_0c442d48();
     }
     else {
       puVar1[3] = *(undefined4 *)(unaff_r8 + 0x20);
@@ -43,7 +43,7 @@ undefined8 key_input_timeout_handler(void)
     }
     puVar1[8] = unaff_r8;
     puVar1[9] = unaff_r9;
-    uVar4 = func_0x0c442be8();
+    uVar4 = FUN_0c442be8();
     iVar3 = unaff_r5[4];
     uVar4 = uVar4 & unaff_r5[5] - 1U;
     iVar7 = *(int *)(iVar3 + uVar4 * 8);
@@ -66,7 +66,7 @@ undefined8 key_input_timeout_handler(void)
       else {
         iVar3 = unaff_r5[5] << 1;
       }
-      iVar7 = func_0x0c14e3dc();
+      iVar7 = FUN_0c14e3dc();
       if (iVar7 != 0) {
         uVar4 = unaff_r7[5];
         iVar5 = iVar7;
@@ -79,7 +79,7 @@ undefined8 key_input_timeout_handler(void)
         *unaff_r7 = iVar6 - 1;
         for (; unaff_r7[1] != uVar4; uVar4 = *(uint *)(uVar4 + 4)) {
           if (*(int *)(uVar4 - 0xc) == 0) {
-            uVar2 = func_0x0c442be8(*(undefined4 *)(uVar4 + 0x10),*(undefined4 *)(uVar4 + 0x14));
+            uVar2 = FUN_0c442be8(*(undefined4 *)(uVar4 + 0x10),*(undefined4 *)(uVar4 + 0x14));
             uVar2 = uVar2 & *unaff_r7;
             iVar3 = *(int *)(iVar7 + uVar2 * 8);
             *(uint *)(iVar3 + 4) = uVar4 + 8;
@@ -95,7 +95,7 @@ undefined8 key_input_timeout_handler(void)
     }
   }
   else {
-    func_0x0c14c0d0();
+    FUN_0c14c0d0();
   }
   if (0xfffffff4 < unaff_r7[2]) {
     *unaff_r11 = *unaff_r11 + 1;

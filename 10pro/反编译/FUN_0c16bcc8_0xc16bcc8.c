@@ -1,4 +1,4 @@
-// FUN_0c16bcc8 @ 0xc16bcc8  (FUN_0c3a2658)
+// FUN_0c16bcc8 @ 0xc16bcc8  (thumb)
 
 void FUN_0c16bcc8(undefined4 param_1,uint param_2,undefined4 param_3)
 
@@ -44,7 +44,7 @@ void FUN_0c16bcc8(undefined4 param_1,uint param_2,undefined4 param_3)
   func_0x0c4c9010(0x1112,(int)&uStack_18 + 2);
   uStack_18 = CONCAT22(uStack_18._2_2_ & 0xc000 | (ushort)uStack_14 & 0x3fff,(undefined2)uStack_18);
   func_0x0c4c8878(0x1112);
-  func_0x0c16bc90(1);
+  FUN_0c16bc90(1);
   func_0x0c4c8818();
   uVar2 = uRam200fe446;
   uRam200fe446 = uRam200fe446 | 1;

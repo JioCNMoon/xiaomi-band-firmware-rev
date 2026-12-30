@@ -1,4 +1,4 @@
-// Broadcast_Name @ 0xc18a46c  (FUN_0c3a2658)
+// Broadcast_Name @ 0xc18a46c  (thumb)
 
 void Broadcast_Name(int param_1,int param_2,int param_3)
 

@@ -1,4 +1,4 @@
-//  @ 0xc1c4fb0  (thumb)
+// FUN_0c1c4fb0 @ 0xc1c4fb0  (thumb)
 
 undefined4 FUN_0c1c4fb0(int param_1,int param_2,int param_3,uint param_4)
 
@@ -102,7 +102,7 @@ undefined4 FUN_0c1c4fb0(int param_1,int param_2,int param_3,uint param_4)
           uVar8 = param_4;
         }
         uVar8 = uVar8 & ~((int)uVar8 >> 0x1f);
-        func_0x0c066740(param_1 + uVar8,param_4 - uVar8);
+        FUN_0c066740(param_1 + uVar8,param_4 - uVar8);
         uVar12 = (iVar11 - iVar16) + 1;
         if ((int)param_4 <= (int)uVar12) {
           uVar12 = param_4;
@@ -155,7 +155,7 @@ LAB_0c1c5222:
       return 0;
     }
     if (-1 < (int)uVar12) {
-      func_0x0c066740(param_1,uVar12);
+      FUN_0c066740(param_1,uVar12);
     }
     uVar8 = ((short)unaff_r7[3] - param_2) + 1;
     if ((int)uVar8 < 1) {
@@ -187,7 +187,7 @@ LAB_0c1c5222:
   }
   param_1 = uVar8 + param_1;
 LAB_0c1c5050:
-  func_0x0c066740(param_1,uVar12);
+  FUN_0c066740(param_1,uVar12);
   return 2;
 }
 

@@ -17,7 +17,7 @@ void start_state_handle_event(byte param_1,undefined1 param_2)
   (**(code **)*puVar2)(puVar2,1);
   iVar3 = FUN_0c04b958(iVar1);
   if (iVar3 < 0) {
-    func_0x0c06b0e8(3,0x2c5dc032,0x2c5dcf57);
+    FUN_0c06b0e8(3,0x2c5dc032,0x2c5dcf57);
   }
   else {
     piVar4 = *(int **)(*(int *)(iVar1 + 0x148) + 0xc);

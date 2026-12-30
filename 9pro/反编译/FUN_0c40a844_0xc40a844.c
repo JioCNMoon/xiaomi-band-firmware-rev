@@ -1,4 +1,4 @@
-//  @ 0xc40a844  (thumb)
+// FUN_0c40a844 @ 0xc40a844  (thumb)
 
 void FUN_0c40a844(float param_1,float param_2,float param_3,undefined4 *param_4,undefined4 param_5,
                  uint param_6,uint param_7)
@@ -28,11 +28,11 @@ void FUN_0c40a844(float param_1,float param_2,float param_3,undefined4 *param_4,
     }
     param_4[2] = param_6;
     param_4[3] = param_7;
-    func_0x0c487eb0(param_2 * param_2 + param_1 * param_1 + param_3 * param_3,uVar2,uVar3,param_6,
-                    param_7,param_7);
-    func_0x0c3f4368(param_4[4]);
+    FUN_0c487eb0(param_2 * param_2 + param_1 * param_1 + param_3 * param_3,uVar2,uVar3,param_6,
+                 param_7,param_7);
+    analysis_forcast_off_ui_data(param_4[4]);
     if (*(int *)(param_4[4] + 4) == *(int *)(param_4[4] + 8)) {
-      fVar7 = (float)func_0x0c3f488c();
+      fVar7 = (float)draw_updata_week();
       if ((int)((uint)(fVar7 < 0.15) << 0x1f) < 0) {
         iVar5 = 0;
       }
@@ -51,7 +51,7 @@ void FUN_0c40a844(float param_1,float param_2,float param_3,undefined4 *param_4,
           iVar5 = 4;
         }
       }
-      func_0x0c3f4418(param_4[4],0x34);
+      FUN_0c3f4418(param_4[4],0x34);
       param_4[iVar5 + 5] = (float)param_4[iVar5 + 5] + 1.0;
       iVar5 = param_4[10];
       param_4[10] = iVar5 + 1;

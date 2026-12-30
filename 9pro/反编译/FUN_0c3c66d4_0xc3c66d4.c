@@ -1,4 +1,4 @@
-//  @ 0xc3c66d4  (thumb)
+// FUN_0c3c66d4 @ 0xc3c66d4  (thumb)
 
 code * FUN_0c3c66d4(code *param_1)
 

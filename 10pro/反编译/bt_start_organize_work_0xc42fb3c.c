@@ -1,4 +1,4 @@
-// bt_start_organize_work @ 0xc42fb3c  (FUN_0c3a2658)
+// bt_start_organize_work @ 0xc42fb3c  (thumb)
 
 void bt_start_organize_work(int param_1,undefined4 *param_2)
 

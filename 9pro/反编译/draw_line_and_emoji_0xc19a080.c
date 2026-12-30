@@ -31,16 +31,16 @@ undefined4 draw_line_and_emoji(int param_1,int param_2,undefined4 param_3,undefi
   *(char *)(param_1 + 0x633) =
        (0.0 < *(float *)(param_2 + 0xac)) * (char)(int)*(float *)(param_2 + 0xac);
   (**(code **)(*unaff_r5 + 0x44))();
-  iVar1 = on_signal(unaff_r5 + 0xb,unaff_r4 + 0x5c6,0x9b);
+  iVar1 = FUN_0c1895bc(unaff_r5 + 0xb,unaff_r4 + 0x5c6,0x9b);
   if (iVar1 != 0x9b) {
     *(undefined4 *)(unaff_r7 + 4) = *(undefined4 *)(unaff_r4 + 0x540);
-    func_0x0c064120();
-    func_0x0c06b0e8(3,0x2c6731e9,0x2c670e35,*(undefined4 *)(unaff_r7 + 4));
+    nfc_app_bridge_sem_timedwait();
+    FUN_0c06b0e8(3,0x2c6731e9,0x2c670e35,*(undefined4 *)(unaff_r7 + 4));
   }
   *(uint *)(unaff_r4 + 0xcc) =
        *(uint *)(unaff_r4 + 0xcc) & 0xff000000 | (uint)*(ushort *)(unaff_r4 + 0x5d6);
   app_watchface_get_support_data_cb(unaff_r5 + 0xb);
-  on_signal(unaff_r4 + 4);
+  FUN_0c189714(unaff_r4 + 4);
   return 1;
 }
 

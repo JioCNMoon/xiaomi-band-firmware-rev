@@ -1,4 +1,4 @@
-// FUN_0c168168 @ 0xc168168  (FUN_0c3a2658)
+// FUN_0c168168 @ 0xc168168  (thumb)
 
 void FUN_0c168168(undefined4 param_1,ushort param_2)
 
@@ -7,7 +7,7 @@ void FUN_0c168168(undefined4 param_1,ushort param_2)
   undefined4 uStack_c;
   
   uStack_c = (uint)param_2;
-  iVar1 = func_0x0c5f76c0((int)&uStack_c + 2);
+  iVar1 = FUN_0c5f76c0((int)&uStack_c + 2);
   if (iVar1 == 0) {
     if (uStack_c._2_2_ != 0) {
       sRam200fe2a2 = uStack_c._2_2_;

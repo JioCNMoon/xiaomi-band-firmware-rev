@@ -1,4 +1,4 @@
-//  @ 0xc0b585e  (thumb)
+// FUN_0c0b585e @ 0xc0b585e  (thumb)
 
 int FUN_0c0b585e(int *param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -10,7 +10,7 @@ int FUN_0c0b585e(int *param_1,int param_2,undefined4 param_3,undefined4 param_4)
   param_1[0x1d] = param_2;
   if (*(int *)(iVar1 + 8) << 0x1f < 0) {
     FUN_0c0b57f8();
-    func_0x0c0c66a6(param_1,0);
+    FUN_0c0c66a6(param_1,0);
     iVar1 = 0;
   }
   else {

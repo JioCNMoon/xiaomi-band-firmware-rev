@@ -1,4 +1,4 @@
-//  @ 0xc189d20  (thumb)
+// FUN_0c189d20 @ 0xc189d20  (thumb)
 
 undefined4 FUN_0c189d20(int param_1,undefined4 *param_2)
 
@@ -7,7 +7,7 @@ undefined4 FUN_0c189d20(int param_1,undefined4 *param_2)
   uint uVar2;
   byte bVar3;
   
-  on_destroy(param_1,*param_2);
+  FUN_0c189b00(param_1,*param_2);
   *(undefined4 *)(param_1 + 0x4c) = *param_2;
   **(undefined4 **)(param_1 + 0x9c) = param_2[1];
   *(undefined2 *)(*(int *)(param_1 + 0x9c) + 4) = *(undefined2 *)(param_2 + 2);
@@ -41,12 +41,11 @@ undefined4 FUN_0c189d20(int param_1,undefined4 *param_2)
   *(undefined1 *)(*(int *)(param_1 + 0x9c) + 0x34) = *(undefined1 *)((int)param_2 + 0x39);
   iVar1 = *(int *)(param_1 + 0x9c);
   *(undefined1 *)(param_1 + 0x52) = 1;
-  func_0x0c06b0e8(6,0x2c6716ed,0x2c6710f8,*(undefined1 *)(iVar1 + 0x2e),
-                  *(undefined1 *)(iVar1 + 0x2f),*(undefined1 *)(iVar1 + 0x30),
-                  *(undefined2 *)(iVar1 + 0x31),*(undefined1 *)(iVar1 + 0x33),
-                  *(undefined1 *)(iVar1 + 0x34),*(undefined4 *)(param_1 + 0x4c),
-                  *(undefined1 *)(iVar1 + 0x16),*(undefined1 *)(iVar1 + 0x17),
-                  *(undefined1 *)(iVar1 + 0x18));
+  FUN_0c06b0e8(6,0x2c6716ed,0x2c6710f8,*(undefined1 *)(iVar1 + 0x2e),*(undefined1 *)(iVar1 + 0x2f),
+               *(undefined1 *)(iVar1 + 0x30),*(undefined2 *)(iVar1 + 0x31),
+               *(undefined1 *)(iVar1 + 0x33),*(undefined1 *)(iVar1 + 0x34),
+               *(undefined4 *)(param_1 + 0x4c),*(undefined1 *)(iVar1 + 0x16),
+               *(undefined1 *)(iVar1 + 0x17),*(undefined1 *)(iVar1 + 0x18));
   func_0x0c4349c0(*(undefined4 *)(param_1 + 0x98),0,5);
   iVar1 = **(int **)(param_1 + 0x9c);
   if (iVar1 != 0) {

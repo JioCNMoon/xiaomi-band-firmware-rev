@@ -35,7 +35,7 @@ LAB_0c3b5786:
     iVar1 = early_apply(param_1,param_5,0,0);
     if (iVar1 == 0) {
       if (param_1[0x1b] != 0) {
-        func_0x0c06b0e8(6,0x2c74adc1,0x2c6eea2e,0x2c74c52b,*param_1,param_1[1],uVar4);
+        FUN_0c06b0e8(6,0x2c74adc1,0x2c6eea2e,0x2c74c52b,*param_1,param_1[1],uVar4);
         *(undefined1 *)(param_1[0x1b] + uVar4 * 0x10 + 8) = 1;
         *(undefined1 *)(param_1[0x1b] + uVar4 * 0x10 + 9) = 1;
         *(ushort *)(param_1 + 0x1d) = (ushort)param_6;
@@ -46,7 +46,7 @@ LAB_0c3b5786:
   else {
     if (uRam200adad0 == 5 && uRam200adad4 == 0) goto LAB_0c3b5786;
 LAB_0c3b5706:
-    lVar7 = func_0x0c3e1a5c();
+    lVar7 = FUN_0c3e1a5c();
     lVar7 = lVar7 + CONCAT44(param_4,param_3);
     uVar2 = (uint)((ulonglong)lVar7 >> 0x20);
     if (uRam200d6acc < uVar2 || uVar2 - uRam200d6acc < (uint)(uRam200d6ac8 <= (uint)lVar7))
@@ -59,7 +59,7 @@ LAB_0c3b5726:
         timeHour(uRam200adad0,uRam200adad4,0,0);
       }
       if (param_1[0x1b] != 0) {
-        func_0x0c06b0e8(6,0x2c74adf9,0x2c6eea2e,0x2c74c52b,*param_1,param_1[1],uVar4);
+        FUN_0c06b0e8(6,0x2c74adf9,0x2c6eea2e,0x2c74c52b,*param_1,param_1[1],uVar4);
         *(undefined1 *)(param_1[0x1b] + uVar4 * 0x10 + 8) = 1;
         *(undefined1 *)(param_1[0x1b] + uVar4 * 0x10 + 9) = 1;
         *(ushort *)(param_1 + 0x1d) = (ushort)param_6;

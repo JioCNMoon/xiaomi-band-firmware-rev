@@ -1,4 +1,4 @@
-//  @ 0xc0ef784  (thumb)
+// FUN_0c0ef784 @ 0xc0ef784  (thumb)
 
 int FUN_0c0ef784(undefined4 param_1,undefined2 *param_2)
 
@@ -16,7 +16,7 @@ int FUN_0c0ef784(undefined4 param_1,undefined2 *param_2)
   func_0x0c4349c0(auStack_200,0,0x1e0);
   iVar3 = 0;
   bStack_201 = 10;
-  func_0x0c4d3e64(auStack_200,&bStack_201);
+  FUN_0c4d3e64(auStack_200,&bStack_201);
   uVar6 = (uint)bStack_201;
   puVar5 = auStack_200;
   do {
@@ -26,7 +26,7 @@ int FUN_0c0ef784(undefined4 param_1,undefined2 *param_2)
         if (iVar4 == 0x200a1804) {
           return 0;
         }
-        iVar1 = func_0x0c3451cc(iVar4 + 8,param_1);
+        iVar1 = FUN_0c3451cc(iVar4 + 8,param_1);
         if (iVar1 != 0) break;
         iVar4 = *(int *)(iVar4 + 4);
       }
@@ -35,7 +35,7 @@ LAB_0c0ef7e4:
       *param_2 = uVar2;
       return iVar1;
     }
-    iVar1 = func_0x0c3451cc(puVar5,param_1);
+    iVar1 = FUN_0c3451cc(puVar5,param_1);
     puVar5 = puVar5 + 0x30;
     if (iVar1 != 0) {
       uVar2 = auStack_1f4[iVar3 * 0x18];

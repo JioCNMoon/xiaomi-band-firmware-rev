@@ -1,4 +1,4 @@
-//  @ 0xc10f154  (thumb)
+// FUN_0c10f154 @ 0xc10f154  (thumb)
 
 undefined4 FUN_0c10f154(int param_1)
 
@@ -11,10 +11,10 @@ undefined4 FUN_0c10f154(int param_1)
   undefined1 uStack_120;
   undefined1 uStack_11f;
   
-  puVar3 = (undefined1 *)on_cpevent_changed(*(undefined1 *)(param_1 + 10));
+  puVar3 = (undefined1 *)FUN_0c10eca8(*(undefined1 *)(param_1 + 10));
   if (puVar3 != (undefined1 *)0x0) {
     cVar2 = puVar3[2];
-    iVar4 = root_pos_change_cb(cVar2);
+    iVar4 = FUN_0c10ed80(cVar2);
     if (iVar4 == 0) {
       sVar5 = -1;
     }
@@ -44,7 +44,7 @@ undefined4 FUN_0c10f154(int param_1)
             if (*(int *)(param_1 + 0x1c) != 0) {
               uRam200bc1f8 = 4;
               cRam200bc27d = cVar2;
-              func_0x0c116838(0x200bc258,0x514,*(undefined4 *)(param_1 + 0x1c));
+              media_volume_destroy(0x200bc258,0x514,*(undefined4 *)(param_1 + 0x1c));
             }
           }
         }

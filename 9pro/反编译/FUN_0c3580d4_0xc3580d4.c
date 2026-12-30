@@ -1,14 +1,14 @@
-//  @ 0xc3580d4  (thumb)
+// FUN_0c3580d4 @ 0xc3580d4  (thumb)
 
 void FUN_0c3580d4(void)
 
 {
-  func_0x0c35e5e0();
-  func_0x0c14c12c();
-  func_0x0c14c12c();
-  func_0x0c070790();
-  func_0x0c070790();
-  func_0x0c14da0e();
+  FUN_0c35e5e0();
+  FUN_0c14c12c();
+  FUN_0c14c12c();
+  FUN_0c070790();
+  FUN_0c070790();
+  FUN_0c14da0e();
   return;
 }
 

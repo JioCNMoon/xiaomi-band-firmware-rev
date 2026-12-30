@@ -1,4 +1,4 @@
-// lvx_anim_scale_pos_in @ 0xc818db2  (FUN_0c3a2658)
+// lvx_anim_scale_pos_in @ 0xc818db2  (thumb)
 
 bool lvx_anim_scale_pos_in(int param_1,undefined4 param_2,undefined4 param_3,uint param_4)
 
@@ -31,22 +31,22 @@ bool lvx_anim_scale_pos_in(int param_1,undefined4 param_2,undefined4 param_3,uin
   uStack_24 = param_4;
   uStack_20 = param_4;
   uStack_1c = param_4;
-  func_0x0c82ca30(&uStack_48);
+  FUN_0c82ca30(&uStack_48);
   uStack_18 = CONCAT11(1,(undefined1)uStack_18);
   iVar1 = (**(code **)(**(int **)(param_1 + 0x108) + 8))(*(int **)(param_1 + 0x108),&uStack_48);
   if ((int)(uStack_24 << 0x1f) < 0) {
-    func_0x0c688864(uStack_1c,uStack_24 & 0xfffffffe);
+    FUN_0c688864(uStack_1c,uStack_24 & 0xfffffffe);
   }
   if ((int)(uStack_30 << 0x1f) < 0) {
-    func_0x0c688864(uStack_28,uStack_30 & 0xfffffffe);
+    FUN_0c688864(uStack_28,uStack_30 & 0xfffffffe);
   }
   if ((int)(uStack_3c << 0x1f) < 0) {
-    func_0x0c688864(uStack_34,uStack_3c & 0xfffffffe);
+    FUN_0c688864(uStack_34,uStack_3c & 0xfffffffe);
   }
   if (-1 < (int)(uStack_48 << 0x1f)) {
     return iVar1 == 0;
   }
-  func_0x0c688864(uStack_40,uStack_48 & 0xfffffffe);
+  FUN_0c688864(uStack_40,uStack_48 & 0xfffffffe);
   return iVar1 == 0;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc4a9d6a  (thumb)
+// FUN_0c4a9d6a @ 0xc4a9d6a  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c4a98d6) */
 /* WARNING: Removing unreachable block (ram,0x0c4a98e2) */
@@ -22,7 +22,7 @@ undefined4 FUN_0c4a9d6a(undefined4 param_1,uint param_2,int param_3,undefined4 p
   undefined4 uStack_18;
   
   uStack_18 = param_4;
-  uVar1 = func_0x0c4afd28();
+  uVar1 = FUN_0c4afd28();
   if (param_3 != 0) {
     FUN_0c4a9418(2,uVar1,1);
     FUN_0c4a94f4(2,1);
@@ -83,7 +83,7 @@ undefined4 FUN_0c4a9d6a(undefined4 param_1,uint param_2,int param_3,undefined4 p
   uVar2 = func_0x0c4347c8();
   if ((bVar4) && (uVar2 = func_0x0c4349e0(uVar7,0), uVar7 != 0)) {
     if ((iRam200afb14 == 0) && (4 < bRam200b0e6c)) {
-      func_0x0c06e82c(iVar5 * 1000);
+      FUN_0c06e82c(iVar5 * 1000);
     }
     else {
       func_0x0c4347b0(iVar5 << 4);

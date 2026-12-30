@@ -1,4 +1,4 @@
-//  @ 0xc1e7498  (thumb)
+// FUN_0c1e7498 @ 0xc1e7498  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c267588) */
 
@@ -39,12 +39,12 @@ int * FUN_0c1e7498(int *param_1,int *param_2,undefined2 *param_3)
     switch(iVar4) {
     case 0:
       *puVar5 = param_1;
-      puVar5[1] = 0xc1e7518;
+      puVar5[1] = &UNK_0c1e7518;
       puVar5[2] = iVar4;
       puVar5[3] = 0;
       iVar4 = 1;
     case 2:
-      piVar3 = (int *)func_0x0c42e904(0x1c,param_3,iVar4,&stack0xffffffe0);
+      piVar3 = (int *)bt_event_setupwizard_status_update(0x1c,param_3,iVar4,&stack0xffffffe0);
       return piVar3;
     case 1:
     case 5:
@@ -57,42 +57,42 @@ int * FUN_0c1e7498(int *param_1,int *param_2,undefined2 *param_3)
       param_1[4] = iVar4;
       param_1[5] = (int)unaff_d9;
       param_1[6] = iVar8;
-      func_0x0c06b0e8(6,0x2c6b62b0,0x2c6bf31a,0x2c6b6a77);
-      piVar3 = (int *)func_0x0c25b500(0xe,&stack0xffffffe0);
+      FUN_0c06b0e8(6,0x2c6b62b0,0x2c6bf31a,0x2c6b6a77);
+      piVar3 = (int *)FUN_0c25b500(0xe,&stack0xffffffe0);
       return piVar3;
     case 3:
       iVar4 = param_1[3];
-      func_0x0c1bbaba(0,2);
-      piVar3 = (int *)func_0x0c2673d4(iVar4);
+      FUN_0c1bbaba(0,2);
+      piVar3 = (int *)FUN_0c2673d4(iVar4);
       return piVar3;
     case 4:
-      piVar3 = (int *)func_0x0c3cd6a8();
+      piVar3 = (int *)FUN_0c3cd6a8();
       return piVar3;
     case 6:
       if (*piVar3 - 0x2c4U < 3) {
         func_0x0c4349c0(&stack0xffffffc4,0,0x2c);
-        func_0x0c3ca7b4(&stack0xffffffc4);
+        FUN_0c3ca7b4(&stack0xffffffc4);
       }
       else {
-        func_0x0c2673d4(piVar3);
+        FUN_0c2673d4(piVar3);
       }
-      func_0x0c2605a4(3,1,0,0xe);
+      FUN_0c2605a4(3,1,0,0xe);
       return (int *)0x1;
     case 7:
       puVar5 = (undefined4 *)param_1[0x11];
-      func_0x0c266104(param_2,*puVar5,puVar5[2],puVar5[3],puVar5[4]);
+      FUN_0c266104(param_2,*puVar5,puVar5[2],puVar5[3],puVar5[4]);
       uVar1 = *(undefined1 *)(puVar5 + 1);
       uVar6 = *puVar5;
-      func_0x0c259d88(1,uVar6,puVar5[2],puVar5[3],uVar1);
-      piVar3 = (int *)func_0x0c260dd4(uVar1,uVar6,0,0,param_2);
+      FUN_0c259d88(1,uVar6,puVar5[2],puVar5[3],uVar1);
+      piVar3 = (int *)FUN_0c260dd4(uVar1,uVar6,0,0,param_2);
       return piVar3;
     case 8:
-      func_0x0c1f0074();
-      func_0x0c1c2eea(piVar3,0x38,0);
-      func_0x0c1c2efa(piVar3,0x20,0);
-      func_0x0c434f50(piVar3,8);
-      func_0x0c3be6bc(piVar3,1);
-      func_0x0c3c1ff2(piVar3);
+      FUN_0c1f0074();
+      FUN_0c1c2eea(piVar3,0x38,0);
+      FUN_0c1c2efa(piVar3,0x20,0);
+      FUN_0c434f50(piVar3,8);
+      FUN_0c3be6bc(piVar3,1);
+      is_group_def(piVar3);
       return piVar3;
     }
   } while( true );

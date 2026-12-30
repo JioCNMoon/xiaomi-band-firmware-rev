@@ -1,9 +1,9 @@
-// rainbow_create_value @ 0xc333010  (FUN_0c3a2658)
+// rainbow_create_value @ 0xc333010  (thumb)
 
 undefined4 rainbow_create_value(void)
 
 {
-  func_0x0c32437c();
+  FUN_0c32437c();
   return 1;
 }
 

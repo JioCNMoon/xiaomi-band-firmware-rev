@@ -1,4 +1,4 @@
-//  @ 0xc402b78  (thumb)
+// FUN_0c402b78 @ 0xc402b78  (thumb)
 
 uint FUN_0c402b78(void)
 
@@ -17,13 +17,13 @@ uint FUN_0c402b78(void)
   fVar3 = (float)unaff_d8;
   if (((bool)(bVar1 >> 5 & 1) && !(bool)(bVar1 >> 6 & 1)) || (in_s15 < fVar3)) {
     if (((unaff_r4 < unaff_r5) && (fVar3 <= 4.0)) && (fVar3 < 1.6 == NAN(fVar3))) {
-      uVar2 = func_0x0c486028(in_s15 + (float)((ulonglong)unaff_d8 >> 0x20) * 7.0);
-      uVar4 = func_0x0c48d444(uVar2);
-      func_0x0c48632c((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0,0x40240000);
-      fVar3 = (float)func_0x0c4866c8();
-      uVar2 = func_0x0c486028((fVar3 * 2.412 * fVar3 + fVar3 * 9.6) - 9.5);
-      uVar4 = func_0x0c48d444(uVar2);
-      bVar1 = func_0x0c486688((int)uVar4,(int)((ulonglong)uVar4 >> 0x20));
+      uVar2 = FUN_0c486028(in_s15 + (float)((ulonglong)unaff_d8 >> 0x20) * 7.0);
+      uVar4 = FUN_0c48d444(uVar2);
+      FUN_0c48632c((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0,0x40240000);
+      fVar3 = (float)FUN_0c4866c8();
+      uVar2 = FUN_0c486028((fVar3 * 2.412 * fVar3 + fVar3 * 9.6) - 9.5);
+      uVar4 = FUN_0c48d444(uVar2);
+      bVar1 = FUN_0c486688((int)uVar4,(int)((ulonglong)uVar4 >> 0x20));
       if (unaff_r4 < bVar1) {
         unaff_r5 = (unaff_r4 + 1 + unaff_r5) - (uint)bVar1 & 0xff;
       }

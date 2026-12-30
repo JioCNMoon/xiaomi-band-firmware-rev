@@ -1,4 +1,4 @@
-// mishow_mode @ 0xc440f18  (FUN_0c3a2658)
+// mishow_mode @ 0xc440f18  (thumb)
 
 undefined4 mishow_mode(undefined4 param_1,int *param_2)
 
@@ -36,48 +36,48 @@ undefined4 mishow_mode(undefined4 param_1,int *param_2)
   switch(iRam200d0404) {
   case 0:
     uRam2010fda8 = *(undefined4 *)(iRam2010fdb8 + 8);
-    func_0x0c982ed4();
+    FUN_0c982ed4();
     iVar1 = func_0x0c4c8210(&uStack_34);
     if (iVar1 == 9) {
-      func_0x0c440cc8();
+      FUN_0c440cc8();
     }
     break;
   case 1:
     uRam2010fda8 = *(undefined4 *)(iRam2010fdb8 + 0xc);
-    func_0x0c982ed4();
+    FUN_0c982ed4();
     iVar1 = func_0x0c4c8210(&uStack_34);
     if (iVar1 == 9) {
-      FUN_0c440d8c();
+      Aachieve();
     }
     break;
   case 2:
     uRam2010fda8 = *(undefined4 *)(iRam2010fdb8 + 0x10);
-    func_0x0c982ed4();
+    FUN_0c982ed4();
     iVar1 = func_0x0c4c8210(&uStack_34);
     if (iVar1 == 9) {
-      func_0x0c440e50();
+      FUN_0c440e50();
     }
     break;
   case 3:
     uRam2010fda8 = *(undefined4 *)(iRam2010fdb8 + 0x14);
-    func_0x0c982ed4();
+    FUN_0c982ed4();
     if (iRam2010fdb0 != 0) {
       func_0x0c4c9490(iRam2010fdb0,0x2cb31d9c);
     }
     func_0x0c4c8a70(*(undefined4 *)(iRam2010fdb8 + 8),0xffffff,0);
     func_0x0c4c8a70(*(undefined4 *)(iRam2010fdb8 + 0xc),0xffffff,0);
     func_0x0c4c8a70(*(undefined4 *)(iRam2010fdb8 + 0x10),0xffffff,0);
-    func_0x0c9a7cdc(*(undefined4 *)(iRam2010fdb8 + 8));
-    func_0x0c9a7cdc(*(undefined4 *)(iRam2010fdb8 + 0xc));
-    func_0x0c9a7cdc(*(undefined4 *)(iRam2010fdb8 + 0x10));
+    FUN_0c9a7cdc(*(undefined4 *)(iRam2010fdb8 + 8));
+    FUN_0c9a7cdc(*(undefined4 *)(iRam2010fdb8 + 0xc));
+    FUN_0c9a7cdc(*(undefined4 *)(iRam2010fdb8 + 0x10));
     iRam200d0404 = 3;
     break;
   case 4:
-    func_0x0c440bd0(&uStack_34);
+    FUN_0c440bd0(&uStack_34);
     iRam200d0404 = 3;
     break;
   case -1:
-    func_0x0c9b6fb4();
+    FUN_0c9b6fb4();
     break;
   default:
     iRam200d0404 = 3;

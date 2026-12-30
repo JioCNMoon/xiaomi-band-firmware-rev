@@ -1,4 +1,4 @@
-//  @ 0xc4b66d4  (thumb)
+// FUN_0c4b66d4 @ 0xc4b66d4  (thumb)
 
 undefined4 FUN_0c4b66d4(int *param_1,int *param_2,int *param_3)
 
@@ -188,7 +188,7 @@ undefined4 FUN_0c4b66d4(int *param_1,int *param_2,int *param_3)
       fVar28 = *pfVar3;
       fVar31 = 1.6516363e+38;
       if (fVar28 != -88.0 && fVar28 < -88.0 == NAN(fVar28)) {
-        fVar31 = (float)func_0x0c48c028(-fVar28);
+        fVar31 = (float)FUN_0c48c028(-fVar28);
       }
       *pfVar3 = 1.0 / (fVar31 + 1.0);
       pfVar3 = pfVar3 + 1;
@@ -222,7 +222,7 @@ undefined4 FUN_0c4b66d4(int *param_1,int *param_2,int *param_3)
     }
     pfVar3 = pfVar7;
     for (iVar9 = 0; iVar9 < iVar14; iVar9 = iVar9 + 1) {
-      fVar31 = (float)func_0x0c487f48(*pfVar3);
+      fVar31 = (float)FUN_0c487f48(*pfVar3);
       *pfVar3 = fVar31;
       pfVar3 = pfVar3 + 1;
     }

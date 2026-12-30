@@ -18,7 +18,7 @@ LAB_0c165896:
   }
   else {
     *unaff_r5 = *unaff_r5 + 1;
-    func_0x0c16a18c();
+    sp_count_down_del_timer();
     if (extraout_r1 == 6) goto LAB_0c165896;
     FUN_0c14c0d0();
   }
@@ -32,7 +32,7 @@ LAB_0c165896:
       goto LAB_0c1658da;
     }
   }
-  uVar2 = func_0x0c4751f4(*(undefined4 *)(unaff_r4 + 0x18));
+  uVar2 = FUN_0c4751f4(*(undefined4 *)(unaff_r4 + 0x18));
   unaff_r7[1] = uVar2;
   sport_set_algo_stop_args();
   FUN_0c14c0d0();

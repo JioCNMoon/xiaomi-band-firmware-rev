@@ -1,4 +1,4 @@
-// FUN_0c117170 @ 0xc117170  (FUN_0c3a2658)
+// FUN_0c117170 @ 0xc117170  (thumb)
 
 int FUN_0c117170(int param_1,uint param_2)
 
@@ -18,7 +18,7 @@ int FUN_0c117170(int param_1,uint param_2)
       }
     }
   }
-  iVar1 = func_0x0c116d34();
+  iVar1 = FUN_0c116d34();
   return iVar1;
 }
 

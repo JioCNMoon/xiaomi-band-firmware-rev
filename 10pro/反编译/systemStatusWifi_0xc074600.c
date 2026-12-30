@@ -1,4 +1,4 @@
-// systemStatusWifi @ 0xc074600  (FUN_0c3a2658)
+// systemStatusWifi @ 0xc074600  (thumb)
 
 undefined4 systemStatusWifi(undefined4 param_1,undefined4 param_2)
 
@@ -8,7 +8,7 @@ undefined4 systemStatusWifi(undefined4 param_1,undefined4 param_2)
   int iVar3;
   
   if (sRam200f7714 != 0) {
-    iVar3 = mibeacon_get_seqnum(1,param_1,param_2,sRam200f7714,param_1,param_2);
+    iVar3 = FUN_0c0741f8(1,param_1,param_2,sRam200f7714,param_1,param_2);
     if (iVar3 == 0) {
       func_0x0c0c8010(0x43,0x2cccc456,0x2ccd4221,0x2a6,1);
     }
@@ -18,7 +18,7 @@ undefined4 systemStatusWifi(undefined4 param_1,undefined4 param_2)
     }
     pcVar2 = pcRam200f771c;
     uVar1 = uRam200f7710;
-    iVar3 = func_0x0c074284(1,uRam200f7710,uRam200f7716);
+    iVar3 = FUN_0c074284(1,uRam200f7710,uRam200f7716);
     if ((iVar3 != 0) && (pcVar2 != (code *)0x0)) {
       (*pcVar2)(uVar1,iVar3);
     }

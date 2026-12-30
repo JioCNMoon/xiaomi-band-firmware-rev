@@ -91,9 +91,9 @@ void get_category_info_by_index(int param_1,uint param_2)
     }
     if (iVar13 != 0) {
 LAB_0c1bebfe:
-      puVar3 = (ushort *)func_0x0c1d9a5c(0x280);
+      puVar3 = (ushort *)FUN_0c1d9a5c(0x280);
       uVar14 = 0;
-      func_0x0c066740(puVar3,0x280);
+      FUN_0c066740(puVar3,0x280);
       iVar15 = 0;
       while ((uVar14 < ((uint)*(ushort *)(param_1 + 0x22) << 0x17) >> 0x1a && (iVar15 != 0x20))) {
         iVar4 = *(int *)(param_1 + 0xc) + uVar14 * 8;
@@ -129,16 +129,16 @@ LAB_0c1bedb0:
         uVar14 = *(uint *)(puVar8 + 2) & 0xff0000;
         *(byte *)(param_1 + 0x22) = *(byte *)(param_1 + 0x22) | 4;
         *(ushort *)(param_1 + 0x20) = uVar1;
-        iVar4 = func_0x0c1c427c(param_1,uVar14,puVar8[4]);
+        iVar4 = FUN_0c1c427c(param_1,uVar14,puVar8[4]);
         *(undefined2 *)(param_1 + 0x20) = uVar2;
-        iVar5 = func_0x0c1c427c(param_1,uVar14,puVar8[4]);
+        iVar5 = FUN_0c1c427c(param_1,uVar14,puVar8[4]);
         *(byte *)(param_1 + 0x22) = *(byte *)(param_1 + 0x22) & 0xfb;
         if (iVar4 != iVar5) {
           *(ushort *)(param_1 + 0x20) = uVar1;
-          iVar4 = func_0x0c1c427c(param_1,uVar14,puVar8[4]);
+          iVar4 = FUN_0c1c427c(param_1,uVar14,puVar8[4]);
           *(undefined2 *)(param_1 + 0x20) = uVar2;
-          puVar6 = (undefined4 *)func_0x0c1c30ba(param_1,uVar14);
-          func_0x0c1d9dd0(*puVar6,puVar8[4],iVar4);
+          puVar6 = (undefined4 *)FUN_0c1c30ba(param_1,uVar14);
+          FUN_0c1d9dd0(*puVar6,puVar8[4],iVar4);
           if ((puVar8[4] == 0xb) && ((iVar4 == 0x7fff || (iVar5 == 0x7fff)))) {
             iVar9 = (*(ushort *)(param_1 + 0x18) + 1) - (uint)*(ushort *)(param_1 + 0x14);
             iVar11 = (*(ushort *)(param_1 + 0x1a) + 1) - (uint)*(ushort *)(param_1 + 0x16);
@@ -163,14 +163,14 @@ LAB_0c1bee78:
               iVar5 = (int)(short)((short)iVar9 + 1);
             }
           }
-          piVar7 = (int *)func_0x0c1d7e00(0x200bf300);
+          piVar7 = (int *)FUN_0c1d7e00(0x200bf300);
           if (piVar7 != (int *)0x0) {
             piVar7[3] = iVar4;
             piVar7[4] = iVar5;
             *piVar7 = param_1;
             *(ushort *)(piVar7 + 1) = puVar8[4];
             piVar7[2] = uVar14;
-            func_0x0c1d9218(&piStack_74);
+            FUN_0c1d9218(&piStack_74);
             uStack_4c = 0xff;
             puStack_70 = &UNK_0c244451;
             puStack_6c = &UNK_0c24440b;
@@ -183,17 +183,17 @@ LAB_0c1bee78:
             bStack_32 = bStack_32 & 0xfe;
             uStack_5c = *(undefined4 *)(puVar8 + 8);
             piStack_74 = piVar7;
-            func_0x0c1dbb58(&piStack_74);
+            FUN_0c1dbb58(&piStack_74);
           }
         }
         puVar8 = puVar8 + 10;
       }
-      func_0x0c1d99dc(puVar3);
+      FUN_0c1d99dc(puVar3);
       if (iVar13 == 1) {
         FUN_0c1bb38a(param_1);
       }
       else if (iVar13 == 3) {
-        func_0x0c1c0bcc(param_1,0xf0000,0xffff);
+        FUN_0c1c0bcc(param_1,0xf0000,0xffff);
       }
       else {
         FUN_0c1bb38a(param_1);

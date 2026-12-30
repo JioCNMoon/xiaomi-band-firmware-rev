@@ -1,4 +1,4 @@
-//  @ 0xc2e6720  (thumb)
+// FUN_0c2e6720 @ 0xc2e6720  (thumb)
 
 void FUN_0c2e6720(void)
 
@@ -19,7 +19,7 @@ void FUN_0c2e6720(void)
   else {
     *(char *)(iVar1 + 6) = cRam200b5c99;
   }
-  func_0x0c3b466c(7,0);
+  bg_img_opa(7,0);
   return;
 }
 

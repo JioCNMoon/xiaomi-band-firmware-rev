@@ -1,4 +1,4 @@
-// battery_state_cb @ 0xc9ee6bc  (FUN_0c3a2658)
+// battery_state_cb @ 0xc9ee6bc  (thumb)
 
 void battery_state_cb(undefined4 param_1)
 

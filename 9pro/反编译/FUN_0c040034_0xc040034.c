@@ -1,4 +1,4 @@
-//  @ 0xc040034  (thumb)
+// FUN_0c040034 @ 0xc040034  (thumb)
 
 int FUN_0c040034(undefined4 param_1,undefined4 param_2)
 
@@ -15,7 +15,7 @@ int FUN_0c040034(undefined4 param_1,undefined4 param_2)
   uStack00000008 = param_2;
   iVar1 = _at_port_thread_new();
   if (iVar1 < 0) {
-    func_0x0c0707a4();
+    FUN_0c0707a4();
   }
   else {
     iVar1 = *(int *)(unaff_r4 + 0xc);

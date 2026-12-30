@@ -1,4 +1,4 @@
-//  @ 0xc3e09cc  (thumb)
+// FUN_0c3e09cc @ 0xc3e09cc  (thumb)
 
 undefined4 FUN_0c3e09cc(undefined4 param_1,undefined4 param_2,int *param_3,int *param_4)
 
@@ -38,14 +38,14 @@ undefined4 FUN_0c3e09cc(undefined4 param_1,undefined4 param_2,int *param_3,int *
       uVar4 = 0x2c7568d0;
       goto LAB_0c3e0a26;
     }
-    func_0x0c068350(&uStack_a8,0x80,0x2c77db45,*(undefined4 *)(uVar8 * 4 + 0x2c75928c),
-                    *(undefined4 *)(uVar5 * 4 + 0x2c759374));
+    FUN_0c068350(&uStack_a8,0x80,0x2c77db45,*(undefined4 *)(uVar8 * 4 + 0x2c75928c),
+                 *(undefined4 *)(uVar5 * 4 + 0x2c759374));
   }
   else {
     uVar4 = 0x2c7568ab;
     uVar5 = uVar8;
 LAB_0c3e0a26:
-    func_0x0c06b0e8(3,uVar4,0x2c69dc67,0x2c7590e3,uVar5);
+    FUN_0c06b0e8(3,uVar4,0x2c69dc67,0x2c7590e3,uVar5);
     iVar10 = -1;
   }
   iVar11 = 0;
@@ -74,10 +74,10 @@ LAB_0c3e0a50:
     puVar9 = &uStack_a8;
   }
   param_4[8] = uVar5;
-  iVar10 = func_0x0c1e65f0(puVar9,(char)param_3[1],0);
+  iVar10 = FUN_0c1e65f0(puVar9,(char)param_3[1],0);
   *param_4 = iVar10;
   if (iVar10 == 0) {
-    func_0x0c06b0e8(3,0x2c7568f9,0x2c69dc67,0x2c75913e,puVar9);
+    FUN_0c06b0e8(3,0x2c7568f9,0x2c69dc67,0x2c75913e,puVar9);
     return 0xffffffff;
   }
   *(byte *)(param_4 + 1) = ~*(byte *)((int)param_3 + 3);
@@ -138,7 +138,7 @@ LAB_0c3e0a50:
   }
   if ((bVar1 & 4) == 0) {
     piVar12 = (int *)((int)(param_3 + 10) + (uint)*(byte *)(param_3 + 9));
-    iVar10 = func_0x0c07112c(*(byte *)(param_3 + 9) + 1);
+    iVar10 = FUN_0c07112c(*(byte *)(param_3 + 9) + 1);
     param_4[0xc] = iVar10;
     if (iVar10 == 0) {
       uVar4 = 0x2c75691a;
@@ -157,7 +157,7 @@ LAB_0c3e0a50:
   if ((bVar1 & 0xf) == 0) {
     return 0;
   }
-  iVar10 = func_0x0c07112c((*(byte *)((int)param_3 + 0x25) & 0xf) << 2);
+  iVar10 = FUN_0c07112c((*(byte *)((int)param_3 + 0x25) & 0xf) << 2);
   param_4[7] = iVar10;
   if (iVar10 != 0) {
     for (iVar10 = 0; iVar10 < (int)(uint)*(byte *)((int)param_4 + 0x1a); iVar10 = iVar10 + 1) {
@@ -166,12 +166,12 @@ LAB_0c3e0a50:
     return 0;
   }
   if (param_4[0xc] != 0) {
-    func_0x0c070790();
+    FUN_0c070790();
     param_4[0xc] = 0;
   }
   uVar4 = 0x2c756944;
 LAB_0c3e0bd4:
-  func_0x0c06b0e8(3,uVar4,0x2c69dc67,0x2c75913e);
+  FUN_0c06b0e8(3,uVar4,0x2c69dc67,0x2c75913e);
   return 0xffffffff;
 }
 

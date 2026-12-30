@@ -1,4 +1,4 @@
-// get_algo_id @ 0xc1abdf2  (FUN_0c3a2658)
+// get_algo_id @ 0xc1abdf2  (thumb)
 
 int get_algo_id(undefined4 param_1,undefined4 param_2,uint *param_3,byte *param_4)
 
@@ -14,7 +14,7 @@ int get_algo_id(undefined4 param_1,undefined4 param_2,uint *param_3,byte *param_
   uStack_18 = SUB41(param_4,0);
   pbStack_1c = param_4;
   pbStack_14 = param_4;
-  iVar4 = FUN_0c183744(param_1,param_2,&pbStack_1c);
+  iVar4 = ALIPAY_QZB6T(param_1,param_2,&pbStack_1c);
   if (iVar4 != 0) {
     return iVar4 + -0x2500;
   }

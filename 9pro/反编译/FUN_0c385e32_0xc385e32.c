@@ -1,4 +1,4 @@
-//  @ 0xc385e32  (thumb)
+// FUN_0c385e32 @ 0xc385e32  (thumb)
 
 undefined4 FUN_0c385e32(int *param_1,int *param_2,int param_3)
 
@@ -22,10 +22,10 @@ undefined4 FUN_0c385e32(int *param_1,int *param_2,int param_3)
     piVar3 = piVar1 + 1;
   } while (*piVar1 != param_3);
   apiStack_1c[0] = param_2;
-  func_0x0c364848(param_1 + 0x90,piVar1,apiStack_1c);
+  FUN_0c364848(param_1 + 0x90,piVar1,apiStack_1c);
   piVar2 = apiStack_1c[0];
   (**(code **)(*apiStack_1c[0] + 0xbc))(apiStack_1c[0],param_1);
-  func_0x0c1c2840(piVar2[5],param_1[5]);
+  FUN_0c1c2840(piVar2[5],param_1[5]);
   (**(code **)(*param_1 + 200))(param_1,0x10);
   return 0;
 }

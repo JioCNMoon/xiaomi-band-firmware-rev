@@ -1,4 +1,4 @@
-// fusion_image_init @ 0xc67de58  (FUN_0c3a2658)
+// fusion_image_init @ 0xc67de58  (thumb)
 
 ulonglong fusion_image_init(uint param_1,uint param_2)
 

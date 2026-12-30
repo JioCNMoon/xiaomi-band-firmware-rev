@@ -1,4 +1,4 @@
-//  @ 0xc35e454  (thumb)
+// FUN_0c35e454 @ 0xc35e454  (thumb)
 
 undefined8 FUN_0c35e454(void)
 
@@ -9,17 +9,17 @@ undefined8 FUN_0c35e454(void)
   undefined4 uVar4;
   
   uVar3 = uRam200d59dc;
-  iVar1 = func_0x0c15235c();
+  iVar1 = FUN_0c15235c();
   if (iVar1 != 0) {
-    iVar2 = func_0x0c09996e(iVar1 + 0x10);
+    iVar2 = FUN_0c09996e(iVar1 + 0x10);
     if (-1 < iVar2) {
       *(undefined4 *)(iVar1 + 4) = 0;
-      func_0x0c06b0e8(7,0x2c70c008,0xc2,0,uVar3);
+      FUN_0c06b0e8(7,0x2c70c008,0xc2,0,uVar3);
       uVar3 = 1;
       uVar4 = 1;
       goto LAB_0c35e494;
     }
-    func_0x0c06b0e8(3,0x2c70bfe7,0xbd);
+    FUN_0c06b0e8(3,0x2c70bfe7,0xbd);
   }
   uVar3 = 0;
   uVar4 = 6;

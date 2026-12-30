@@ -1,6 +1,6 @@
-//  @ 0xc271c20  (thumb)
+// FUN_0c271c20 @ 0xc271c20  (thumb)
 
-uint thunk_FUN_0c271be0(void)
+uint FUN_0c271c20(void)
 
 {
   uint uVar1;

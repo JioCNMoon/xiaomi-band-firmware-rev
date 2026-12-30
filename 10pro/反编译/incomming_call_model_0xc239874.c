@@ -1,4 +1,4 @@
-// incomming_call_model @ 0xc239874  (FUN_0c3a2658)
+// incomming_call_model @ 0xc239874  (thumb)
 
 undefined4 incomming_call_model(int param_1,int *param_2,undefined4 param_3,int param_4)
 

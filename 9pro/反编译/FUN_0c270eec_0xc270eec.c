@@ -1,4 +1,4 @@
-//  @ 0xc270eec  (thumb)
+// FUN_0c270eec @ 0xc270eec  (thumb)
 
 void FUN_0c270eec(undefined1 *param_1,int param_2)
 
@@ -13,11 +13,11 @@ void FUN_0c270eec(undefined1 *param_1,int param_2)
       FUN_0c270c9a(iVar2 + 0x4d0,puVar1);
       break;
     case 5:
-      func_0x0c27c260(puVar1,*(undefined1 *)(iVar2 + 0x198));
+      FUN_0c27c260(puVar1,*(undefined1 *)(iVar2 + 0x198));
       *(undefined4 *)(param_1 + 0x58) = 2;
       *(int *)(param_1 + 0x50) = iVar2 + 0x198;
       *(int *)(param_1 + 0x54) = iVar2 + 0x19a;
-      func_0x0c27c238(puVar1,*(undefined4 *)(iVar2 + 0x264));
+      FUN_0c27c238(puVar1,*(undefined4 *)(iVar2 + 0x264));
       param_1[0x4e] = 3;
       break;
     case 6:

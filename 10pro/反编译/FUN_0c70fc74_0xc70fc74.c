@@ -1,4 +1,4 @@
-// FUN_0c70fc74 @ 0xc70fc74  (FUN_0c3a2658)
+// FUN_0c70fc74 @ 0xc70fc74  (thumb)
 
 undefined4 FUN_0c70fc74(undefined4 param_1)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c70fc74(undefined4 param_1)
   int iStack_24;
   undefined4 *puStack_18;
   
-  iVar1 = func_0x0c70d2d4(auStack_28);
+  iVar1 = FUN_0c70d2d4(auStack_28);
   do {
     if (iVar1 == 0) {
       return 1;
@@ -40,7 +40,7 @@ LAB_0c70fcc4:
             else {
               piVar2 = (int *)piVar4[1];
             }
-            iVar1 = func_0x0c70f9e8(param_1,*(int *)(iVar1 + 8),piVar2);
+            iVar1 = FUN_0c70f9e8(param_1,*(int *)(iVar1 + 8),piVar2);
             if (iVar1 == 0) {
               return 0;
             }
@@ -49,13 +49,13 @@ LAB_0c70fcc4:
       }
     }
     else {
-      iVar1 = func_0x0c70f9e8(param_1);
+      iVar1 = FUN_0c70f9e8(param_1);
       if (iVar1 == 0) {
         return 0;
       }
     }
 LAB_0c70fc8c:
-    iVar1 = func_0x0c70d2f8(auStack_28);
+    iVar1 = FUN_0c70d2f8(auStack_28);
   } while( true );
 }
 

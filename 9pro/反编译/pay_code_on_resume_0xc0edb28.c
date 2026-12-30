@@ -7,7 +7,7 @@ void pay_code_on_resume(void)
   uint uStack00000000;
   
   uStack00000000 = (uint)*(ushort *)(unaff_r4 + 0x38);
-  func_0x0c4d2f98();
+  notification_switch_load();
   return;
 }
 

@@ -16,7 +16,7 @@ int lv_label_set_dot_tmp(int param_1,int param_2,uint param_3)
   }
   else {
     if (((param_3 != 0) && (*(char *)(param_2 + param_3 + -1) == '\0')) &&
-       (iVar2 = func_0x0c06683a(param_2,0x2c6361f7), iVar2 != 0)) {
+       (iVar2 = FUN_0c06683a(param_2,0x2c6361f7), iVar2 != 0)) {
       iVar2 = 0;
       iVar4 = 0;
       bVar1 = false;
@@ -27,7 +27,7 @@ int lv_label_set_dot_tmp(int param_1,int param_2,uint param_3)
           param_3 = param_3 - iStack_38;
           param_2 = param_2 + iStack_38;
           iVar3 = lv_mem_realloc(param_1,uStack_34,uStack_30);
-          func_0x0c0af478(&uStack_34);
+          FUN_0c0af478(&uStack_34);
           if (iVar3 != 0) {
             if (iVar3 == -0x2880) {
               return -0x2880;
@@ -41,7 +41,7 @@ int lv_label_set_dot_tmp(int param_1,int param_2,uint param_3)
             return -0x1480;
           }
           if (iVar3 == -0x1080) break;
-          func_0x0c0af478(&uStack_34);
+          FUN_0c0af478(&uStack_34);
           param_3 = param_3 - iStack_38;
           param_2 = param_2 + iStack_38;
 LAB_0c0bc0ca:

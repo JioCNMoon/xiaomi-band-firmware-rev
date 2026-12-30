@@ -1,4 +1,4 @@
-// __runApplicationExt @ 0xc5554d8  (FUN_0c3a2658)
+// __runApplicationExt @ 0xc5554d8  (thumb)
 
 int __runApplicationExt(int param_1)
 
@@ -7,12 +7,12 @@ int __runApplicationExt(int param_1)
   int iVar2;
   
   if (param_1 == 0) {
-    func_0x0c130d20(3,0x2cbd4b00,0x2cbd4ddc,0x2cd365a8);
+    FUN_0c130d20(3,0x2cbd4b00,0x2cbd4ddc,0x2cd365a8);
   }
   else {
     iVar2 = iRam2011c67c;
     if (iRam2011c67c == 0) {
-      func_0x0c130d20(4,0x2cbd4b1c,0x2cbd4ddc,0x2cd365a8);
+      FUN_0c130d20(4,0x2cbd4b1c,0x2cbd4ddc,0x2cd365a8);
     }
     else {
       do {

@@ -17,7 +17,7 @@ void on_ui_destroy(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
     *(undefined1 *)(param_1 + 0x240) = uVar2;
   }
   else {
-    func_0x0c398e48(1,0x2c742798,0x2c742775);
+    FUN_0c398e48(1,0x2c742798,0x2c742775);
   }
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc35f898  (thumb)
+// FUN_0c35f898 @ 0xc35f898  (thumb)
 
 longlong FUN_0c35f898(void)
 
@@ -13,7 +13,7 @@ longlong FUN_0c35f898(void)
   undefined4 *unaff_r7;
   code *pcVar6;
   
-  func_0x0c470138();
+  em_bt_txccmpldcnt2_getf();
   if (unaff_r5 == 1) {
     iVar1 = FUN_0c35c486();
     if (iVar1 != 0) {
@@ -24,7 +24,7 @@ longlong FUN_0c35f898(void)
       while( true ) {
         if (unaff_r7[3] == unaff_r7[1]) break;
         FUN_0c35cfb4();
-        func_0x0c1520f8();
+        FUN_0c1520f8();
         if (extraout_r1 == 3) {
           uVar5 = 0x1cc;
           uVar2 = 0x2c70c5ca;
@@ -34,19 +34,19 @@ LAB_0c35f94c:
           FUN_0c35baf8();
         }
         else {
-          iVar3 = func_0x0c36e1a4();
+          iVar3 = send_btmsg_to_server_by_id_with_conn_hdl();
           if ((iVar3 == 0) || (*(int *)(iVar3 + 0x30) == 0)) {
             uVar5 = 0x1d3;
             uVar2 = 0x2c70c94b;
             goto LAB_0c35f946;
           }
-          func_0x0c45d604();
+          FUN_0c45d604();
           unaff_r7[2] = *(undefined4 *)(iVar3 + 0x30);
-          iVar3 = func_0x0c07110c(1,0x18);
+          iVar3 = FUN_0c07110c(1,0x18);
           if (iVar3 == 0) goto LAB_0c35f94c;
           iVar1 = FUN_0c35f5a0();
           if (iVar1 == 0) {
-            func_0x0c070790(iVar3);
+            FUN_0c070790(iVar3);
             iVar3 = 0;
           }
           FUN_0c35ce5e();
@@ -55,14 +55,14 @@ LAB_0c35f94c:
           *unaff_r7 = uVar2;
           (*pcVar6)(unaff_r7[2],uVar2,iVar3,0);
           FUN_0c35baf8();
-          func_0x0c14c12c();
+          FUN_0c14c12c();
           iVar1 = *(int *)(unaff_r7[2] + 4);
         }
         FUN_0c35baf8();
         unaff_r7[3] = unaff_r7[3] + 1;
       }
       if (iVar1 != 0) {
-        func_0x0c3a9504(iVar1);
+        FUN_0c3a9504(iVar1);
       }
       uVar4 = 3;
       goto LAB_0c35f8bc;

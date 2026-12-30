@@ -1,4 +1,4 @@
-//  @ 0xc38e0c0  (thumb)
+// FUN_0c38e0c0 @ 0xc38e0c0  (thumb)
 
 int * FUN_0c38e0c0(undefined4 param_1,int param_2,uint param_3)
 
@@ -33,7 +33,7 @@ int * FUN_0c38e0c0(undefined4 param_1,int param_2,uint param_3)
     in_ZR = unaff_r6 == uVar2;
   }
 LAB_0c38e0f2:
-  unaff_r5 = (int *)func_0x0c4916d8(0x14);
+  unaff_r5 = (int *)FUN_0c4916d8(0x14);
   if (unaff_r5 != (int *)0xfffffff8) {
     unaff_r5[2] = *unaff_r10;
     *(undefined1 *)(unaff_r5 + 3) = 0;
@@ -45,7 +45,7 @@ LAB_0c38e0f2:
   fVar6 = (float)unaff_r4 * fVar5;
   unaff_r5[1] = unaff_r9;
   if ((fVar4 != fVar6 && fVar4 < fVar6 == (NAN(fVar4) || NAN(fVar6))) || (unaff_r4 == 0)) {
-    func_0x0c488238(fVar4 / fVar5);
+    FUN_0c488238(fVar4 / fVar5);
     FUN_0c37ee90();
     unaff_r4 = unaff_r8[1];
     if ((unaff_r4 & unaff_r4 - 1) == 0) {

@@ -1,4 +1,4 @@
-//  @ 0xc4d7e64  (thumb)
+// FUN_0c4d7e64 @ 0xc4d7e64  (thumb)
 
 void FUN_0c4d7e64(uint *param_1)
 
@@ -58,7 +58,7 @@ LAB_0c4d7f26:
       FUN_0c4d7a2c(param_1[2],&uStack_158);
       uVar2 = FUN_0c4ca1c8(0x2c7b758c);
       if (1 < uVar2) {
-        func_0x0c0ec318(0x2c7b777c,uStack_158 & 0xff);
+        draw_alipay_select_list(0x2c7b777c,uStack_158 & 0xff);
       }
       goto LAB_0c4d7ed0;
     }
@@ -94,7 +94,7 @@ LAB_0c4d7f7e:
     iVar1 = FUN_0c4ca1c8(0x2c7b758c);
     iVar5 = iStack_174;
     if (iVar1 != 0) {
-      func_0x0c0ec318(0x2c7b7744);
+      draw_alipay_select_list(0x2c7b7744);
       iVar5 = iStack_174;
     }
   }
@@ -116,16 +116,16 @@ LAB_0c4d7eae:
     auStack_168[0] = (undefined2)param_1[8];
     iStack_164 = iStack_174;
     iStack_15c = iStack_16c;
-    thunk_FUN_0c4cd6ec(iVar1,auStack_168);
+    FUN_0c4cc838(iVar1,auStack_168);
   }
   if (iVar5 != 0) {
-    func_0x0c0e0aa0(iVar5);
+    FUN_0c0e0aa0(iVar5);
   }
 LAB_0c4d7ed0:
   if (iStack_16c == 0) {
     return;
   }
-  func_0x0c0e0aa0();
+  FUN_0c0e0aa0();
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc1874a6  (thumb)
+// FUN_0c1874a6 @ 0xc1874a6  (thumb)
 
 undefined4 FUN_0c1874a6(int param_1,int param_2)
 
@@ -13,7 +13,7 @@ undefined4 FUN_0c1874a6(int param_1,int param_2)
   *(undefined4 *)(param_1 + 0x78c) = uVar2;
   *(undefined4 *)(param_1 + 0x790) = uVar2;
   *(undefined4 *)(param_1 + 0x794) = uVar2;
-  uVar1 = func_0x0c44997c(*(undefined1 *)(param_1 + 0x67));
+  uVar1 = FUN_0c44997c(*(undefined1 *)(param_1 + 0x67));
   *(undefined1 *)(param_1 + 0x79b) = uVar1;
   if ((param_2 != 0) && (*(char *)(param_1 + 0x3d) != '\0')) {
     if (*(int *)(param_1 + 0x78c) == 0) {

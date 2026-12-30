@@ -1,4 +1,6 @@
-// proc_tomatotimer_newday_cb @ 0xc51f0a0  (FUN_0c3a2658)
+// proc_tomatotimer_newday_cb @ 0xc51f0a0  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void proc_tomatotimer_newday_cb(void)
 
@@ -13,8 +15,7 @@ void proc_tomatotimer_newday_cb(void)
   uint uStack_18;
   undefined1 *puStack_14;
   
-  func_0x0c130d20(6,0x2cbc605c,0x2cbc5fe8,0x2cd2daf4,CONCAT44(uRam20118cc4,uRam20118cc0),
-                  bRam20118974);
+  FUN_0c130d20(6,0x2cbc605c,0x2cbc5fe8,0x2cd2daf4,CONCAT44(uRam20118cc4,uRam20118cc0),bRam20118974);
   uVar2 = (uint)bRam20118974;
   if (uVar2 == 0) {
     uStack_28 = uVar2;
@@ -23,17 +24,17 @@ void proc_tomatotimer_newday_cb(void)
     uStack_1c = uVar2;
     uStack_18 = uVar2;
     puStack_14 = (undefined1 *)uVar2;
-    iVar1 = func_0x0c603830();
+    iVar1 = FUN_0c603830();
     uStack_24 = *(undefined4 *)(iVar1 + 8);
-    iVar1 = func_0x0c603830();
+    iVar1 = FUN_0c603830();
     uStack_20 = *(undefined4 *)(iVar1 + 0x20);
     puStack_14 = auStack_30;
     (**(code **)(iRam20118cb8 + 0x18))
               (uRam20118cbc,*(code **)(iRam20118cb8 + 0x18),uRam20118cc0,uRam20118cc4,&uStack_28);
   }
-  func_0x0c2239dc(0x20118978);
+  FUN_0c2239dc(_FUN_0c51f12c);
   if (-1 < iRam200d8850) {
-    func_0x0c229650();
+    FUN_0c229650();
   }
   return;
 }

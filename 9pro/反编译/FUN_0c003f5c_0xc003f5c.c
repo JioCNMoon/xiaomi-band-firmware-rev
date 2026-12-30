@@ -1,4 +1,4 @@
-//  @ 0xc003f5c  (thumb)
+// FUN_0c003f5c @ 0xc003f5c  (thumb)
 
 byte FUN_0c003f5c(int param_1,uint param_2)
 
@@ -28,15 +28,15 @@ byte FUN_0c003f5c(int param_1,uint param_2)
       }
     } while (param_2 == 0);
     if (*(char *)(param_1 + 0x200819d8) == '\0') {
-      iVar2 = func_0x0c00fb00();
+      iVar2 = FUN_0c00fb00();
     }
     else {
-      iVar2 = func_0x0c00fb18(param_1 * 0xc + 0x200819a8,3);
+      iVar2 = FUN_0c00fb18(param_1 * 0xc + 0x200819a8,3);
     }
   } while (iVar2 == 0);
   FUN_0c002b34(param_1);
   FUN_0c002a8c(param_1,0x75,0);
-  func_0x0c00b4e4(0x28);
+  w11xx_check_dataready(0x28);
   return bVar3;
 }
 

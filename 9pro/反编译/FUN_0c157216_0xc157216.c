@@ -1,4 +1,4 @@
-//  @ 0xc157216  (thumb)
+// FUN_0c157216 @ 0xc157216  (thumb)
 
 void FUN_0c157216(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
                  undefined4 param_5)
@@ -13,7 +13,7 @@ void FUN_0c157216(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   int iVar3;
   undefined8 uVar4;
   
-  uVar4 = switch_event(param_3,param_4,0x32);
+  uVar4 = FUN_0c152346(param_3,param_4,0x32);
   uVar2 = (undefined4)((ulonglong)uVar4 >> 0x20);
   iVar1 = (int)uVar4;
   if (iVar1 != 0) {

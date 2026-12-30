@@ -1,4 +1,4 @@
-//  @ 0xc343ee0  (thumb)
+// FUN_0c343ee0 @ 0xc343ee0  (thumb)
 
 int FUN_0c343ee0(void)
 
@@ -12,7 +12,7 @@ int FUN_0c343ee0(void)
     uRam200d5611 = 0;
     iVar1 = FUN_0c3413d0(7);
     if (iVar1 != 0) {
-      func_0x0c06b0e8(7,0x2c6ffbe8);
+      FUN_0c06b0e8(7,0x2c6ffbe8);
       iVar1 = 0;
     }
   }

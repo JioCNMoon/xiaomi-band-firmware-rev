@@ -1,4 +1,4 @@
-// lc_gatts_write_request_callback @ 0xc8bba64  (FUN_0c3a2658)
+// lc_gatts_write_request_callback @ 0xc8bba64  (thumb)
 
 void lc_gatts_write_request_callback(int *param_1)
 
@@ -27,23 +27,23 @@ LAB_0c8bba74:
       uVar5 = uVar3;
     }
     if (uVar5 == 0) {
-      func_0x0c138ff8(uVar4);
+      aod_alarm_cb(uVar4);
       param_1[2] = 0;
       param_1[3] = iVar1;
       param_1[4] = 0;
     }
     else {
-      iVar2 = func_0x0c139090(uVar4,uVar5);
+      iVar2 = power_event_report_callback(uVar4,uVar5);
       uVar4 = iVar2 + iVar1 + 1;
       param_1[2] = iVar2;
       param_1[3] = iVar2 + iVar1;
       param_1[4] = uVar5 + iVar2;
       if (uVar4 <= uVar5 + iVar2) goto LAB_0c8bba74;
     }
-    iVar1 = func_0x0c124180(0x2cc8eb74,0x81,0);
+    iVar1 = FUN_0c124180(0x2cc8eb74,0x81,0);
 LAB_0c8bbab4:
     if (*param_1 == 0) {
-      iVar2 = func_0x0c689664(1);
+      iVar2 = FUN_0c689664(1);
       uVar4 = param_1[2];
       iVar1 = param_1[3];
       *param_1 = iVar2;

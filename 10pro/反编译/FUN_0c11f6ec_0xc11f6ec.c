@@ -1,4 +1,4 @@
-// FUN_0c11f6ec @ 0xc11f6ec  (FUN_0c3a2658)
+// FUN_0c11f6ec @ 0xc11f6ec  (thumb)
 
 uint FUN_0c11f6ec(int param_1)
 
@@ -43,7 +43,7 @@ LAB_0c11f762:
           if (-1 < iRam200c8568 << 0x19) {
             return uVar7;
           }
-          func_0x0c130d20(6,0x2cb29054,iVar4,uVar7,uVar8);
+          FUN_0c130d20(6,0x2cb29054,iVar4,uVar7,uVar8);
           return uVar7;
         }
       }

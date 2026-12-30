@@ -1,4 +1,4 @@
-//  @ 0xc03abe0  (thumb)
+// FUN_0c03abe0 @ 0xc03abe0  (thumb)
 
 void FUN_0c03abe0(undefined4 *param_1)
 
@@ -29,7 +29,7 @@ void FUN_0c03abe0(undefined4 *param_1)
       if (cVar1 != '\x01') {
         return;
       }
-      func_0x0c0707a4();
+      FUN_0c0707a4();
       return;
     }
     bVar3 = 0;

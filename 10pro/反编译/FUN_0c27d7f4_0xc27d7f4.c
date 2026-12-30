@@ -1,4 +1,4 @@
-// FUN_0c27d7f4 @ 0xc27d7f4  (FUN_0c3a2658)
+// FUN_0c27d7f4 @ 0xc27d7f4  (thumb)
 
 uint FUN_0c27d7f4(uint param_1,uint param_2,uint param_3)
 

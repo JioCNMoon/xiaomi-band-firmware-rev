@@ -1,4 +1,4 @@
-//  @ 0xc39d348  (thumb)
+// FUN_0c39d348 @ 0xc39d348  (thumb)
 
 undefined4 FUN_0c39d348(int param_1,undefined4 param_2,uint param_3,uint param_4,undefined4 param_5)
 
@@ -43,11 +43,11 @@ undefined4 FUN_0c39d348(int param_1,undefined4 param_2,uint param_3,uint param_4
       uStack_44 = uVar3;
       uStack_40 = uVar2;
       uStack_3c = uVar3;
-      func_0x0c38eb08(apiStack_64,param_1 + 0x4c,&uStack_48);
+      FUN_0c38eb08(apiStack_64,param_1 + 0x4c,&uStack_48);
       piVar1 = apiStack_64[0];
       iStack_70 = apiStack_64[0][2];
       iStack_6c = apiStack_64[0][3];
-      uVar2 = func_0x0c452ae0(&iStack_70,8);
+      uVar2 = FUN_0c452ae0(&iStack_70,8);
       piVar1[1] = uVar2;
       uVar3 = *(uint *)(param_1 + 0x50);
       if (uVar3 == 0) {
@@ -65,12 +65,12 @@ LAB_0c39d4a6:
             uVar2 = 0;
           }
           uVar3 = (uVar2 ^ 1) + uVar3 * 2;
-          fVar10 = (float)func_0x0c488238(fVar10 / *(float *)(param_1 + 0x5c));
+          fVar10 = (float)FUN_0c488238(fVar10 / *(float *)(param_1 + 0x5c));
           uVar2 = (uint)(0.0 < fVar10) * (int)fVar10;
           if (uVar2 < uVar3) {
             uVar2 = uVar3;
           }
-          func_0x0c38f138(param_1 + 0x4c,uVar2);
+          watchface_resume_update_data(param_1 + 0x4c,uVar2);
         }
         uVar9 = *(uint *)(param_1 + 0x50);
         uVar3 = piVar1[1];
@@ -130,7 +130,7 @@ LAB_0c39d4a6:
       piVar1 = apiStack_64[0];
       apiStack_64[0] = (int *)0x0;
       if (piVar1 != (int *)0x0) {
-        func_0x0c4908d4(piVar1,0x20);
+        FUN_0c4908d4(piVar1,0x20);
       }
     }
     uVar6 = uVar6 + 1;
@@ -138,13 +138,13 @@ LAB_0c39d4a6:
       uVar8 = *(undefined4 *)(param_1 + 0x240);
       iVar7 = *(int *)(param_1 + 4);
       puStack_38 = (undefined4 *)0x0;
-      puStack_38 = (undefined4 *)func_0x0c4916d8(0x18);
+      puStack_38 = (undefined4 *)FUN_0c4916d8(0x18);
       *puStack_38 = 0x2c7460a8;
       puStack_38[2] = uVar8;
       puStack_38[4] = param_3;
       puStack_38[5] = param_4;
-      func_0x0c3a09c8(iVar7 + 4,&uStack_48);
-      func_0x0c37de68(&uStack_48);
+      FUN_0c3a09c8(iVar7 + 4,&uStack_48);
+      stay_normal(&uStack_48);
       return 0;
     }
   } while( true );

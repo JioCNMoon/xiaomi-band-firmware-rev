@@ -1,4 +1,4 @@
-//  @ 0xc431854  (thumb)
+// FUN_0c431854 @ 0xc431854  (thumb)
 
 int FUN_0c431854(undefined4 param_1,uint param_2,undefined *param_3)
 
@@ -29,20 +29,20 @@ int FUN_0c431854(undefined4 param_1,uint param_2,undefined *param_3)
       *(int *)((int)register0x00000054 + -0x20) = iVar6;
       *(uint *)((int)register0x00000054 + -0x24) = param_2 >> 0x1d;
       *(uint **)((int)register0x00000054 + -0x28) = puVar4;
-      iVar6 = func_0x0c1bf09c();
-      func_0x0c1c309a(iVar6,0x18,0);
-      func_0x0c1baf58(iVar6,0x144,0x27d1);
-      uVar2 = func_0x0c1c13ec();
-      func_0x0c1c2f3a(iVar6,uVar2,0);
-      func_0x0c1f0074(iVar6,0);
-      func_0x0c1c2efa(iVar6,0x14,0);
-      func_0x0c1c2f4a(iVar6,0x19,0);
-      func_0x0c1be9ee(iVar6,0);
-      func_0x0c1c2faa(iVar6,0);
-      uVar2 = func_0x0c1c073c(0xc,param_2);
+      iVar6 = FUN_0c1bf09c();
+      FUN_0c1c309a(iVar6,0x18,0);
+      FUN_0c1baf58(iVar6,0x144,0x27d1);
+      uVar2 = async_cb();
+      FUN_0c1c2f3a(iVar6,uVar2,0);
+      FUN_0c1f0074(iVar6,0);
+      FUN_0c1c2efa(iVar6,0x14,0);
+      FUN_0c1c2f4a(iVar6,0x19,0);
+      render_categories_list_item(iVar6,0);
+      FUN_0c1c2faa(iVar6,0);
+      uVar2 = FUN_0c1c073c(0xc,param_2);
       *(undefined4 *)((int)register0x00000054 + -0x34) = 0x10;
-      func_0x0c1bc8b8(iVar6,uVar2,0xe,0);
-      func_0x0c269448(iVar6);
+      watch_sport_swim_outdoor(iVar6,uVar2,0xe,0);
+      FUN_0c269448(iVar6);
       return iVar6;
     }
     param_2 = *puVar4;
@@ -60,21 +60,21 @@ int FUN_0c431854(undefined4 param_1,uint param_2,undefined *param_3)
     *(undefined4 *)register0x00000054 = 10;
     unaff_r5 = uVar5 >> 0x10;
   }
-  func_0x0c1e4450(unaff_r4);
-  func_0x0c1bafe2(unaff_r4,8,0xfffffff0,0);
-  iVar1 = func_0x0c2e6c74();
+  check_support_language(unaff_r4);
+  FUN_0c1bafe2(unaff_r4,8,0xfffffff0,0);
+  iVar1 = FUN_0c2e6c74();
   if (iVar1 != 0) {
-    func_0x0c1e17d8();
-    func_0x0c44f130();
-    func_0x0c1c13ec();
-    func_0x0c44f140();
+    ingore_call_or_msg();
+    FUN_0c44f130();
+    async_cb();
+    FUN_0c44f140();
     if (iVar6 != 0) {
-      func_0x0c1e4450(uVar5,0x2c68410e,iVar6);
+      check_support_language(uVar5,0x2c68410e,iVar6);
     }
-    func_0x0c1bafe2();
-    func_0x0c1bafe2(uVar5,8,0xffffffd6,0);
-    func_0x0c1bafe2(unaff_r4,7,0x10,0);
-    iVar1 = func_0x0c1c308a(unaff_r4,1,0);
+    FUN_0c1bafe2();
+    FUN_0c1bafe2(uVar5,8,0xffffffd6,0);
+    FUN_0c1bafe2(unaff_r4,7,0x10,0);
+    iVar1 = FUN_0c1c308a(unaff_r4,1,0);
   }
   return iVar1;
 }

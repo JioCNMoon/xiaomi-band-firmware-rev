@@ -1,4 +1,4 @@
-// FUN_0c0b3f6a @ 0xc0b3f6a  (FUN_0c3a2658)
+// FUN_0c0b3f6a @ 0xc0b3f6a  (thumb)
 
 void FUN_0c0b3f6a(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -13,7 +13,7 @@ void FUN_0c0b3f6a(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   *(undefined4 *)(param_1 + 0x48) = 0xffff;
   *(undefined4 *)(param_1 + 0x3c) = 0;
   *(byte *)(param_1 + 0x4c) = bVar1;
-  func_0x0c0b3be8(param_1,0x200c97c0,bVar1,0,param_4);
+  FUN_0c0b3be8(param_1,0x200c97c0,bVar1,0,param_4);
   return;
 }
 

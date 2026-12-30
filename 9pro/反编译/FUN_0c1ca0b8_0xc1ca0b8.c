@@ -1,4 +1,4 @@
-//  @ 0xc1ca0b8  (thumb)
+// FUN_0c1ca0b8 @ 0xc1ca0b8  (thumb)
 
 int FUN_0c1ca0b8(int param_1,uint param_2)
 
@@ -6,7 +6,7 @@ int FUN_0c1ca0b8(int param_1,uint param_2)
   int iVar1;
   
   if (3 < param_2) {
-    func_0x0c064b8a(0x2c68194c,0x146,0);
+    FUN_0c064b8a(0x2c68194c,0x146,0);
   }
   iVar1 = FUN_0c1ca06c();
   if (iVar1 < 0) {

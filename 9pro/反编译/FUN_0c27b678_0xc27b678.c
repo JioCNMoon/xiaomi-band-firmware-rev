@@ -1,4 +1,4 @@
-//  @ 0xc27b678  (thumb)
+// FUN_0c27b678 @ 0xc27b678  (thumb)
 
 uint FUN_0c27b678(undefined4 param_1)
 
@@ -7,7 +7,7 @@ uint FUN_0c27b678(undefined4 param_1)
   int iVar2;
   bool bVar3;
   
-  iVar2 = func_0x0c2d5f5c();
+  iVar2 = FUN_0c2d5f5c();
   if (iVar2 != 0) {
     cVar1 = *(char *)(iVar2 + 1);
     iVar2 = FUN_0c27b630(&UNK_0c2f8f97,param_1);

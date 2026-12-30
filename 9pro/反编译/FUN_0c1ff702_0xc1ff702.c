@@ -1,4 +1,4 @@
-//  @ 0xc1ff702  (thumb)
+// FUN_0c1ff702 @ 0xc1ff702  (thumb)
 
 void FUN_0c1ff702(void)
 
@@ -7,7 +7,7 @@ void FUN_0c1ff702(void)
   
   uRam200ca4ed = in_r3;
   uRam200ca77c = in_r3;
-  func_0x0c435a0c();
+  get_streamid_by_devicetype();
   return;
 }
 

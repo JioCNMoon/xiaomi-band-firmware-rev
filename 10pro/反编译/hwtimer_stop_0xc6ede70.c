@@ -1,4 +1,4 @@
-// hwtimer_stop @ 0xc6ede70  (FUN_0c3a2658)
+// hwtimer_stop @ 0xc6ede70  (thumb)
 
 void hwtimer_stop(undefined4 param_1,undefined4 param_2,char param_3,undefined1 param_4)
 

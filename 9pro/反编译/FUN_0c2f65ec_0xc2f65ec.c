@@ -1,4 +1,4 @@
-//  @ 0xc2f65ec  (thumb)
+// FUN_0c2f65ec @ 0xc2f65ec  (thumb)
 
 void FUN_0c2f65ec(int *param_1,int *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -23,7 +23,7 @@ void FUN_0c2f65ec(int *param_1,int *param_2,undefined4 param_3,undefined4 param_
     *param_2 = (int)param_1;
   }
   else {
-    func_0x0c064840(piVar4,param_1,param_2,piVar3,param_4);
+    FUN_0c064840(piVar4,param_1,param_2,piVar3,param_4);
   }
   return;
 }

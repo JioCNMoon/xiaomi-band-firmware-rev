@@ -1,4 +1,4 @@
-//  @ 0xc4b4250  (thumb)
+// FUN_0c4b4250 @ 0xc4b4250  (thumb)
 
 undefined4 FUN_0c4b4250(int param_1,uint param_2)
 
@@ -21,7 +21,7 @@ undefined4 FUN_0c4b4250(int param_1,uint param_2)
       fVar6 = (float)*(ushort *)(param_1 + iVar1) - fVar4;
       fVar5 = fVar5 + fVar6 * fVar6;
     } while (param_2 != uVar2);
-    uVar3 = func_0x0c487eb0(fVar5 / (float)param_2);
+    uVar3 = FUN_0c487eb0(fVar5 / (float)param_2);
     return uVar3;
   }
   return 0;

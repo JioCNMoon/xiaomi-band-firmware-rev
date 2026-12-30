@@ -1,5 +1,7 @@
 // incoming_start_vibration @ 0xc12bb18  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 undefined4
 incoming_start_vibration(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,11 +13,12 @@ incoming_start_vibration(undefined4 param_1,int param_2,undefined4 param_3,undef
   if (*(int *)(param_2 + 4) == 0) {
     return 0x17;
   }
-  *(undefined **)(param_2 + 0x30) = &UNK_0c1ab5d9;
-  *(undefined **)(param_2 + 0x34) = &UNK_0c1ab5ed;
-  iVar1 = func_0x0c434c78(0x2c65565d,0x2c655655,param_3,&UNK_0c1ab5ed,param_4);
+  *(undefined4 *)(param_2 + 0x30) = _notification_reply_sms_data_module_insert_item;
+  uVar2 = _remove_notify_cb;
+  *(undefined4 *)(param_2 + 0x34) = _remove_notify_cb;
+  iVar1 = func_0x0c434c78(0x2c65565d,0x2c655655,param_3,uVar2,param_4);
   if (iVar1 < 0) {
-    iVar1 = func_0x0c4513e4(param_2 + 0x10,0xfffffff1);
+    iVar1 = FUN_0c4513e4(param_2 + 0x10,0xfffffff1);
     if (iVar1 == 0) {
       *(undefined4 *)(param_2 + 0xc) = 8;
       uVar3 = 1;
@@ -23,7 +26,7 @@ incoming_start_vibration(undefined4 param_1,int param_2,undefined4 param_3,undef
     }
   }
   else {
-    iVar1 = func_0x0c4513e4(param_2 + 0x10,0x2f);
+    iVar1 = FUN_0c4513e4(param_2 + 0x10,0x2f);
     if (iVar1 == 0) {
       uVar3 = 6;
 LAB_0c12bb52:
@@ -31,7 +34,7 @@ LAB_0c12bb52:
       return 0;
     }
   }
-  uVar2 = func_0x0c475bd8(param_1,*(undefined4 *)(param_2 + 0x28));
+  uVar2 = FUN_0c475bd8(param_1,*(undefined4 *)(param_2 + 0x28));
   return uVar2;
 }
 

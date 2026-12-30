@@ -1,4 +1,4 @@
-//  @ 0xc2cf754  (thumb)
+// FUN_0c2cf754 @ 0xc2cf754  (thumb)
 
 void FUN_0c2cf754(int *param_1,int param_2,int param_3)
 
@@ -31,7 +31,7 @@ LAB_0c2cf74c:
       *(undefined4 *)(unaff_r4 + 0x28) = *unaff_r7;
       *(undefined4 *)(unaff_r4 + 0x2c) = uVar2;
       FUN_0c2cf414();
-      func_0x0c46e9f0();
+      FUN_0c46e9f0();
       return;
     }
     if (param_3 < *param_1) {

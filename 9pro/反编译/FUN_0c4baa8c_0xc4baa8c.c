@@ -1,4 +1,4 @@
-//  @ 0xc4baa8c  (thumb)
+// FUN_0c4baa8c @ 0xc4baa8c  (thumb)
 
 void FUN_0c4baa8c(uint *param_1,int param_2,undefined4 *param_3,int *param_4)
 
@@ -54,9 +54,9 @@ LAB_0c4baae6:
     iVar7 = *(int *)(iVar11 + 4);
     cVar4 = (char)param_1[0x12];
     uVar8 = (uint)(byte)param_1[0x11];
-    uVar18 = func_0x0c486028(*(undefined4 *)(iVar7 + (uint)uVar1 * 4 + -4));
-    func_0x0c485d6c((int)uVar18,(int)((ulonglong)uVar18 >> 0x20),0,0x3fe00000);
-    iVar2 = func_0x0c486638();
+    uVar18 = FUN_0c486028(*(undefined4 *)(iVar7 + (uint)uVar1 * 4 + -4));
+    FUN_0c485d6c((int)uVar18,(int)((ulonglong)uVar18 >> 0x20),0,0x3fe00000);
+    iVar2 = FUN_0c486638();
     uVar9 = uVar8;
     if ((int)uVar8 <= iVar2) {
       uVar9 = (uint)*(byte *)((int)param_1 + 0x49);

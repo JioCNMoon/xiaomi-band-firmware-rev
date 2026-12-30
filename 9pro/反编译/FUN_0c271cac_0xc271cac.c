@@ -5,7 +5,7 @@ void FUN_0c271cac(undefined1 *param_1,int param_2)
 {
   undefined4 uVar1;
   
-  func_0x0c06b0e8(6,0x2c6b9a4a,0x2c6bf31a,0x2c6bcdc1,*(undefined2 *)(param_2 + 0x72));
+  FUN_0c06b0e8(6,0x2c6b9a4a,0x2c6bf31a,0x2c6bcdc1,*(undefined2 *)(param_2 + 0x72));
   *param_1 = 8;
   *(undefined4 *)(param_1 + 0x14) = 0xff9f1d;
   *(undefined4 *)(param_1 + 0x80) = 0xff9f1d;

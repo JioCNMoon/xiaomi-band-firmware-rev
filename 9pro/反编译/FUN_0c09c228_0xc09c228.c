@@ -1,4 +1,4 @@
-//  @ 0xc09c228  (thumb)
+// FUN_0c09c228 @ 0xc09c228  (thumb)
 
 undefined4 FUN_0c09c228(int param_1,int param_2)
 
@@ -36,15 +36,14 @@ undefined4 FUN_0c09c228(int param_1,int param_2)
       if (0x3fffffff < uVar6) {
         uVar6 = 0x40000000;
       }
-      iVar19 = func_0x0c2ff0fc(*(undefined4 *)(param_1 + 0x14),*(undefined4 *)(param_1 + 0x6c),uVar6
-                              );
+      iVar19 = FUN_0c2ff0fc(*(undefined4 *)(param_1 + 0x14),*(undefined4 *)(param_1 + 0x6c),uVar6);
       if (iVar19 < 0) break;
       *(int *)(param_1 + 0x70) = *(int *)(param_1 + 0x70) - iVar19;
       *(int *)(param_1 + 0x6c) = *(int *)(param_1 + 0x6c) + iVar19;
     }
 LAB_0c09c2e4:
-    puVar5 = (undefined4 *)func_0x0c064120();
-    uVar9 = func_0x0c068494(*puVar5);
+    puVar5 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    uVar9 = CURL_SSLVERSION_TLSv1_3(*puVar5);
     uVar7 = 0xffffffff;
 LAB_0c09c2f4:
     FUN_0c099744(param_1,uVar7,uVar9);
@@ -68,7 +67,7 @@ LAB_0c09c25a:
       if (0x3fffffff < iVar4) {
         iVar4 = 0x40000000;
       }
-      iVar4 = func_0x0c2ff0fc(*(undefined4 *)(param_1 + 0x14),uVar6,iVar4);
+      iVar4 = FUN_0c2ff0fc(*(undefined4 *)(param_1 + 0x14),uVar6,iVar4);
       if (iVar4 < 0) goto LAB_0c09c2e4;
       *(int *)(param_1 + 4) = *(int *)(param_1 + 4) + iVar4;
     }

@@ -1,4 +1,4 @@
-// lb_app_name @ 0xc33b670  (FUN_0c3a2658)
+// lb_app_name @ 0xc33b670  (thumb)
 
 undefined4 lb_app_name(void)
 
@@ -10,7 +10,7 @@ undefined4 lb_app_name(void)
     uRam20106e41 = 0;
     return 1;
   }
-  func_0x0c130d20(3,0x2cb66ab0,0x2cd063c0);
+  FUN_0c130d20(3,0x2cb66ab0,0x2cd063c0);
   uRam20106e41 = 0;
   return 1;
 }

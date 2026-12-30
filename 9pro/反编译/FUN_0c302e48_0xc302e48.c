@@ -1,4 +1,4 @@
-//  @ 0xc302e48  (thumb)
+// FUN_0c302e48 @ 0xc302e48  (thumb)
 
 uint FUN_0c302e48(void)
 
@@ -10,7 +10,7 @@ uint FUN_0c302e48(void)
   int unaff_r8;
   int unaff_r10;
   
-  func_0x0c46a73c();
+  FUN_0c46a73c();
   if ((int)unaff_r4 < 1) {
     FUN_0c2ff1ae(0xffffffea);
   }

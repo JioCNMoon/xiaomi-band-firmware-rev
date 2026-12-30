@@ -1,4 +1,4 @@
-//  @ 0xc334108  (thumb)
+// FUN_0c334108 @ 0xc334108  (thumb)
 
 void FUN_0c334108(undefined4 param_1,undefined4 param_2,undefined1 *param_3)
 
@@ -23,10 +23,10 @@ void FUN_0c334108(undefined4 param_1,undefined4 param_2,undefined1 *param_3)
         }
       }
     }
-    func_0x0c46a6f2(*piRam200d5144 + 8,pbVar1);
-    func_0x0c070790(pbVar1 + -8);
+    FUN_0c46a6f2(*piRam200d5144 + 8,pbVar1);
+    FUN_0c070790(pbVar1 + -8);
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

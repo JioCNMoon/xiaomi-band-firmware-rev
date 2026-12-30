@@ -1,4 +1,4 @@
-// hal_codec_set_adc_hbf_bypass_cnt @ 0xc5000ce  (FUN_0c3a2658)
+// hal_codec_set_adc_hbf_bypass_cnt @ 0xc5000ce  (thumb)
 
 void hal_codec_set_adc_hbf_bypass_cnt(undefined4 param_1)
 

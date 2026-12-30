@@ -1,0 +1,37 @@
+// unsubscribed @ 0xc637a8c  (thumb)
+
+undefined4 unsubscribed(int param_1,undefined4 *param_2)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  char cStack_15;
+  undefined4 uStack_14;
+  
+  uStack_14 = 0;
+  if (param_2 == (undefined4 *)0x0) {
+    FUN_0c130d20(3,0x2cc0c478,0x2cd48d50);
+    return 0xffffffff;
+  }
+  iVar1 = FUN_0c1101a4(*(undefined4 *)(param_1 + 0x370),0xe03,&cStack_15);
+  if (iVar1 < 0) {
+    puVar2 = (undefined4 *)FUN_0c1245bc();
+    FUN_0c130d20(3,0x2cc0c2d8,0x2cd48da4,*puVar2);
+  }
+  else if (cStack_15 == '\0') {
+    FUN_0c130d20(3,0x2cc0c374,0x2cd48d50);
+  }
+  else {
+    iVar1 = FUN_0c1101a4(*(undefined4 *)(param_1 + 0x370),0xe05,&uStack_14);
+    if (-1 < iVar1) {
+      *param_2 = uStack_14;
+      return 0;
+    }
+    puVar2 = (undefined4 *)FUN_0c1245bc();
+    FUN_0c130d20(3,0x2cc0c49c,0x2cd48d50,*puVar2);
+  }
+  *param_2 = *(undefined4 *)(param_1 + 600);
+  return 0;
+}
+
+

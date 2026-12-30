@@ -1,4 +1,4 @@
-// shuttlecock_kicking @ 0xc352520  (FUN_0c3a2658)
+// shuttlecock_kicking @ 0xc352520  (thumb)
 
 void shuttlecock_kicking(uint param_1,uint param_2)
 
@@ -27,7 +27,7 @@ void shuttlecock_kicking(uint param_1,uint param_2)
         uStack_b4 = uRam2cb6f09c;
         uStack_b0 = uRam2cb6f0a0;
         uStack_ac = uRam2cb6f0a4;
-        func_0x0c352810(&uStack_cc);
+        electronic(&uStack_cc);
         return;
       }
       func_0x0c4c8980(&uStack_cc,0,0xb4);
@@ -39,7 +39,7 @@ void shuttlecock_kicking(uint param_1,uint param_2)
       uStack_b8 = uRam2cb6f0bc;
       uStack_b4 = uRam2cb6f0c0;
       uStack_b0 = CONCAT22(uStack_b0._2_2_,(short)uRam2cb6f0c4);
-      func_0x0c352810(&uStack_cc);
+      electronic(&uStack_cc);
       uRam20107e02 = 1;
       return;
     }
@@ -56,7 +56,7 @@ void shuttlecock_kicking(uint param_1,uint param_2)
       uStack_b4 = uRam2cb6f078;
       uStack_b0 = uRam2cb6f07c;
       uStack_ac = CONCAT31(uStack_ac._1_3_,(char)uRam2cb6f080);
-      func_0x0c352810(&uStack_cc);
+      electronic(&uStack_cc);
       uRam20107e02 = 0;
       return;
     }
@@ -71,7 +71,7 @@ void shuttlecock_kicking(uint param_1,uint param_2)
     uStack_b0 = uRam2cb6f054;
     uStack_ac = uRam2cb6f058;
     uStack_a8 = uRam2cb6f05c;
-    func_0x0c352810(&uStack_cc);
+    electronic(&uStack_cc);
   }
   return;
 }

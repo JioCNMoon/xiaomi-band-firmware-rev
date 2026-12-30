@@ -1,4 +1,4 @@
-//  @ 0xc4b9a58  (thumb)
+// FUN_0c4b9a58 @ 0xc4b9a58  (thumb)
 
 void FUN_0c4b9a58(int *param_1,uint param_2,int param_3,float *param_4)
 
@@ -15,21 +15,21 @@ void FUN_0c4b9a58(int *param_1,uint param_2,int param_3,float *param_4)
   float fVar7;
   undefined8 uVar8;
   
-  fVar6 = (float)func_0x0c487eb0((float)(longlong)(param_1[2] * param_1[2]) +
-                                 (float)(longlong)(param_1[1] * param_1[1]) +
-                                 (float)(longlong)*param_1 * (float)(longlong)*param_1);
-  fVar7 = (float)func_0x0c487eb0((float)(longlong)(param_1[1] * param_1[1]) +
-                                 (float)(longlong)*param_1 * (float)(longlong)*param_1);
+  fVar6 = (float)FUN_0c487eb0((float)(longlong)(param_1[2] * param_1[2]) +
+                              (float)(longlong)(param_1[1] * param_1[1]) +
+                              (float)(longlong)*param_1 * (float)(longlong)*param_1);
+  fVar7 = (float)FUN_0c487eb0((float)(longlong)(param_1[1] * param_1[1]) +
+                              (float)(longlong)*param_1 * (float)(longlong)*param_1);
   iVar5 = param_1[2];
   if (iVar5 == 0) {
     fVar7 = 90.0;
   }
   else {
-    uVar2 = func_0x0c486028(fVar7 / (float)(longlong)iVar5);
-    uVar8 = func_0x0c489468(uVar2);
-    uVar8 = func_0x0c4860d8((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),0,0x40668000);
-    func_0x0c48632c((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),0x2e48e8a7,0x400921ff);
-    fVar7 = (float)func_0x0c4866c8();
+    uVar2 = FUN_0c486028(fVar7 / (float)(longlong)iVar5);
+    uVar8 = FUN_0c489468(uVar2);
+    uVar8 = FUN_0c4860d8((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),0,0x40668000);
+    FUN_0c48632c((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),0x2e48e8a7,0x400921ff);
+    fVar7 = (float)FUN_0c4866c8();
     if (iVar5 < 0) {
       fVar7 = fVar7 + 180.0;
     }

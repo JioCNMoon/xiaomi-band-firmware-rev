@@ -1,4 +1,4 @@
-//  @ 0xc3ca624  (thumb)
+// FUN_0c3ca624 @ 0xc3ca624  (thumb)
 
 void FUN_0c3ca624(uint param_1,int param_2,int param_3,int *param_4)
 
@@ -14,7 +14,7 @@ void FUN_0c3ca624(uint param_1,int param_2,int param_3,int *param_4)
   for (piVar1 = *(int **)(param_3 + 0x10); (piVar1 != (int *)0x0 && (unaff_r4 != *piVar1));
       piVar1 = *(int **)((int)piVar1 + *(int *)(param_3 + 0xc) + 4)) {
   }
-  func_0x0c41e274();
+  lcd_recover_error_pin_init();
   return;
 }
 

@@ -1,4 +1,4 @@
-// lv_keyboard @ 0xc3f13bc  (FUN_0c3a2658)
+// lv_keyboard @ 0xc3f13bc  (thumb)
 
 int lv_keyboard(undefined4 param_1,undefined4 param_2,code *param_3)
 

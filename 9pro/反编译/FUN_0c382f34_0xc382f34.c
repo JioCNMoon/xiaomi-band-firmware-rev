@@ -1,4 +1,4 @@
-//  @ 0xc382f34  (thumb)
+// FUN_0c382f34 @ 0xc382f34  (thumb)
 
 void FUN_0c382f34(int param_1,int param_2)
 
@@ -12,7 +12,7 @@ void FUN_0c382f34(int param_1,int param_2)
   if ((*(byte *)(param_1 + 600) & 0xfd) != 0) {
     uVar1 = (uint)(short)-(short)*puVar2;
   }
-  func_0x0c1c25d8(*(undefined4 *)(param_1 + 0x14),uVar1);
+  FUN_0c1c25d8(*(undefined4 *)(param_1 + 0x14),uVar1);
   return;
 }
 

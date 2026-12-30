@@ -1,4 +1,4 @@
-// activities_reminder @ 0xc21a122  (FUN_0c3a2658)
+// activities_reminder @ 0xc21a122  (thumb)
 
 undefined4 activities_reminder(int *param_1,uint param_2,undefined4 param_3,int param_4)
 

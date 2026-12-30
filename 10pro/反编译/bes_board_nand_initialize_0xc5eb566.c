@@ -1,4 +1,4 @@
-// bes_board_nand_initialize @ 0xc5eb566  (FUN_0c3a2658)
+// bes_board_nand_initialize @ 0xc5eb566  (thumb)
 
 void bes_board_nand_initialize(void)
 

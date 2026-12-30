@@ -1,4 +1,4 @@
-// miwear_report_data_check @ 0xc434cf8  (FUN_0c3a2658)
+// miwear_report_data_check @ 0xc434cf8  (thumb)
 
 void miwear_report_data_check(int param_1,int param_2)
 
@@ -15,7 +15,7 @@ void miwear_report_data_check(int param_1,int param_2)
     }
     uVar1 = 0x2cbda394;
   }
-  func_0x0c130d20(3,0x2cb88760,0x2cb9406c,0x2cd1e410,uVar1);
+  FUN_0c130d20(3,0x2cb88760,0x2cb9406c,0x2cd1e410,uVar1);
   return;
 }
 

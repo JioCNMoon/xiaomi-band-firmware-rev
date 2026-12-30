@@ -1,4 +1,4 @@
-//  @ 0xc2a4638  (thumb)
+// FUN_0c2a4638 @ 0xc2a4638  (thumb)
 
 /* WARNING: Instruction at (ram,0x0c2a4682) overlaps instruction at (ram,0x0c2a4680)
     */
@@ -55,11 +55,11 @@ code_r0x0c2a4668:
   unaff_r7[6] = sVar2 + 9;
   unaff_r7[7] = sVar3 + 9;
   func_0x0c4349c0(unaff_r7 + 0x30,0,0x50);
-  func_0x0c1c3e7c(unaff_r7 + 0x30);
+  long_label(unaff_r7 + 0x30);
   unaff_r7[0x30] = 0x7fff;
   unaff_r7[0x32] = -0x2339;
   unaff_r7[0x33] = -0x100;
-  func_0x0c1c1a90(*param_1,unaff_r7 + 0x30,unaff_r7 + 4);
+  inquire_list_num(*param_1,unaff_r7 + 0x30,unaff_r7 + 4);
   puVar5 = (ushort *)param_1[3];
   unaff_r7[2] = 3;
   unaff_r7[3] = 3;
@@ -75,11 +75,11 @@ code_r0x0c2a4668:
   unaff_r7[2] = sVar2 + 3;
   unaff_r7[3] = sVar3 + 3;
   func_0x0c4349c0(unaff_r7 + 8,0,0x50);
-  func_0x0c1c3e7c(unaff_r7 + 8);
+  long_label(unaff_r7 + 8);
   unaff_r7[8] = 0x7fff;
   unaff_r7[10] = 0x1f1f;
   unaff_r7[0xb] = -0xe1;
-  func_0x0c1c1a90(*param_1,unaff_r7 + 8,unaff_r7);
+  inquire_list_num(*param_1,unaff_r7 + 8,unaff_r7);
   return;
 }
 

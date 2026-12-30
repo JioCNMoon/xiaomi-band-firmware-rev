@@ -1,4 +1,4 @@
-// create_user_dir @ 0xc97db1e  (FUN_0c3a2658)
+// create_user_dir @ 0xc97db1e  (thumb)
 
 void create_user_dir(byte param_1,undefined4 param_2,uint param_3)
 

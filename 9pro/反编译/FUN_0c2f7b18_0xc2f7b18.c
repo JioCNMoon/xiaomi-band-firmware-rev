@@ -1,4 +1,4 @@
-//  @ 0xc2f7b18  (thumb)
+// FUN_0c2f7b18 @ 0xc2f7b18  (thumb)
 
 uint FUN_0c2f7b18(undefined4 param_1,uint param_2,int *param_3)
 
@@ -6,7 +6,7 @@ uint FUN_0c2f7b18(undefined4 param_1,uint param_2,int *param_3)
   ushort uVar1;
   int *piVar2;
   
-  func_0x0c46a920();
+  FUN_0c46a920();
   while ((piVar2 = param_3, piVar2 != (int *)0x0 && (param_2 != 0))) {
     param_3 = (int *)*piVar2;
     if ((code *)piVar2[3] != (code *)0x0) {

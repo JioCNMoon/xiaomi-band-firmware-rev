@@ -19,7 +19,7 @@ void draw_report_point(void)
     FUN_0c18795c();
   }
   uStack00000000 = (uint)*(byte *)(unaff_r5 + 0x38);
-  func_0x0c06b0e8(6,0x2c673c03,0x2c670e35,0x2c6730f8);
+  FUN_0c06b0e8(6,0x2c673c03,0x2c670e35,0x2c6730f8);
   if (*(char *)(unaff_r5 + 0x38) != '\0') {
     cmp_string();
   }

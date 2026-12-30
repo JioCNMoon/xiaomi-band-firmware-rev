@@ -1,4 +1,4 @@
-// Truncated_Page_Complete @ 0xc38c088  (FUN_0c3a2658)
+// Truncated_Page_Complete @ 0xc38c088  (thumb)
 
 void Truncated_Page_Complete(int param_1)
 
@@ -13,7 +13,7 @@ void Truncated_Page_Complete(int param_1)
   undefined4 uVar8;
   float fVar9;
   
-  func_0x0c38e6f8();
+  Flow_Spec_Modify_Complete();
   uVar1 = (uint)*(byte *)(param_1 + 0x67e);
   uVar3 = (uint)*(byte *)(param_1 + 0x67d);
   iVar6 = *(int *)(param_1 + 0x854);
@@ -38,12 +38,12 @@ void Truncated_Page_Complete(int param_1)
   }
   uVar7 = *(undefined4 *)(param_1 + 0x752);
   *(short *)(param_1 + 0x763) = (short)uVar4;
-  func_0x0c130d20(6,0x2cb75e44,0x2cb71b50,iVar5,iVar6,uVar3,uVar1,uVar7);
-  iVar6 = func_0x0c36741c(param_1 + 8,param_1 + 0x752,0x13);
+  FUN_0c130d20(6,0x2cb75e44,0x2cb71b50,iVar5,iVar6,uVar3,uVar1,uVar7);
+  iVar6 = FUN_0c36741c(param_1 + 8,param_1 + 0x752,0x13);
   if (iVar6 != 0x13) {
     uVar8 = *(undefined4 *)(param_1 + 0x658);
-    puVar2 = (undefined4 *)func_0x0c1245bc();
-    func_0x0c130d20(3,0x2cb75510,0x2cb71b50,uVar8,*puVar2,uVar3,uVar1,uVar7);
+    puVar2 = (undefined4 *)FUN_0c1245bc();
+    FUN_0c130d20(3,0x2cb75510,0x2cb71b50,uVar8,*puVar2,uVar3,uVar1,uVar7);
   }
   *(undefined4 *)(param_1 + 0x854) = 0;
   *(undefined2 *)(param_1 + 0x752) = 0;

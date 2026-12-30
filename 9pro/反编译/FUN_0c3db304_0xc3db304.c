@@ -1,4 +1,4 @@
-//  @ 0xc3db304  (thumb)
+// FUN_0c3db304 @ 0xc3db304  (thumb)
 
 void FUN_0c3db304(void)
 
@@ -28,7 +28,7 @@ void FUN_0c3db304(void)
   unaff_r7[0xb] = *(undefined1 *)(iVar2 + 0xf);
   unaff_r7[0xc] = *(undefined1 *)(iVar2 + 0x11);
   unaff_r7[0xd] = *(undefined1 *)(iVar2 + 0x12);
-  func_0x0c065cf0();
+  FUN_0c065cf0();
   return;
 }
 

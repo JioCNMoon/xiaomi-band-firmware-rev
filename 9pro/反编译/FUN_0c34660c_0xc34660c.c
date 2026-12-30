@@ -1,4 +1,4 @@
-//  @ 0xc34660c  (thumb)
+// FUN_0c34660c @ 0xc34660c  (thumb)
 
 undefined4 FUN_0c34660c(void)
 
@@ -10,11 +10,11 @@ undefined4 FUN_0c34660c(void)
   
   do {
     FUN_0c3451e0(unaff_r5 * 0xf0 + unaff_r4);
-    func_0x0c06b0e8(7);
+    FUN_0c06b0e8(7);
     do {
       unaff_r5 = unaff_r5 + 1;
       if (unaff_r6 <= unaff_r5) {
-        func_0x0c070790();
+        FUN_0c070790();
         return 0;
       }
       iVar1 = FUN_0c3413d0(7);

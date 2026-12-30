@@ -9,14 +9,14 @@ void on_bts_gattc_phy_update_cb(void)
       uRam200cac04 = uRam200caab4;
       uRam200caab8 = (uint)bRam200cac14;
       test_server_read_request_callback();
-      func_0x0c20eb08();
+      read_phy();
     }
     else {
       FUN_0c211f9c();
     }
   }
   else {
-    func_0x0c20eb08();
+    read_phy();
     test_server_read_request_callback();
   }
   return;

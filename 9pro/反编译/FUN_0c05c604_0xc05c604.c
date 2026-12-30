@@ -1,4 +1,4 @@
-//  @ 0xc05c604  (thumb)
+// FUN_0c05c604 @ 0xc05c604  (thumb)
 
 undefined4 FUN_0c05c604(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
@@ -23,7 +23,7 @@ undefined4 FUN_0c05c604(undefined4 param_1,undefined4 param_2,undefined4 param_3
     if (-1 < iVar1 << 0x10) {
       return 0;
     }
-    func_0x0c049d4c(200);
+    wzpgUPdkovAeDCtl(200);
     if (iVar2 == 1) break;
     iVar2 = 1;
   }

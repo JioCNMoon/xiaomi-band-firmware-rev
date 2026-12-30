@@ -1,4 +1,4 @@
-//  @ 0xc3235b4  (thumb)
+// FUN_0c3235b4 @ 0xc3235b4  (thumb)
 
 void FUN_0c3235b4(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
                  code *param_5)
@@ -20,7 +20,7 @@ void FUN_0c3235b4(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   else {
     iVar1 = FUN_0c322858(param_1,0x50000400,param_3,param_4,param_5);
     *(undefined4 *)(iVar1 + 0x14) = param_2;
-    func_0x0c316b88(iRam200d4eac,&UNK_0c3a0415,&UNK_0c3977b1,iVar1,1);
+    pluginsInstalled(iRam200d4eac,&UNK_0c3a0415,&UNK_0c3977b1,iVar1,1);
   }
   return;
 }

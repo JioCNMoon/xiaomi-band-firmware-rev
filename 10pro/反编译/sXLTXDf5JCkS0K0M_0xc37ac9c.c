@@ -1,4 +1,4 @@
-// sXLTXDf5JCkS0K0M @ 0xc37ac9c  (FUN_0c3a2658)
+// sXLTXDf5JCkS0K0M @ 0xc37ac9c  (thumb)
 
 void sXLTXDf5JCkS0K0M(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -29,9 +29,9 @@ void sXLTXDf5JCkS0K0M(int param_1,int param_2,undefined4 param_3,undefined4 para
     *(undefined1 *)(param_1 + 0x67d) = 1;
     *(uint *)(param_1 + 0x68c) = uVar2;
     *(undefined1 *)(param_1 + 0xaad) = 0;
-    func_0x0c130d20(6,0x2cb736c4,0x2cb7325c,uVar2,param_4);
-    func_0x0c37a444(param_1,5);
-    func_0x0c37a9f8(param_1,param_1 + 0x670);
+    FUN_0c130d20(6,0x2cb736c4,0x2cb7325c,uVar2,param_4);
+    FUN_0c37a444(param_1,5);
+    FUN_0c37a9f8(param_1,param_1 + 0x670);
     return;
   case 5:
     *(undefined1 *)(param_1 + 0xaad) = 0;
@@ -40,7 +40,7 @@ void sXLTXDf5JCkS0K0M(int param_1,int param_2,undefined4 param_3,undefined4 para
   uVar3 = uVar3 + (*(uint *)(param_1 + 0x688) / 0x3c) * -0x3c;
   uVar2 = uVar3 / 0x3c;
   if (599 < uVar3) {
-    func_0x0c130d20(4,0x2cb736b0,0x2cb7325c,uVar2,param_4);
+    FUN_0c130d20(4,0x2cb736b0,0x2cb7325c,uVar2,param_4);
     return;
   }
   param_1 = param_1 + ((*(uint *)(param_2 + 8) >> 5 | *(int *)(param_2 + 0xc) << 0x1b) + uVar2 * 8)

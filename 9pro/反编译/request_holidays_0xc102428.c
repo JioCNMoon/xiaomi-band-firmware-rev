@@ -12,9 +12,9 @@ void request_holidays(void)
   undefined8 uVar1;
   
   if (in_ZR != '\0') {
-    uVar1 = func_0x0c48607c(*unaff_r4,unaff_r4[1]);
-    uVar1 = func_0x0c48632c(*(undefined4 *)(unaff_r7 + 0x20),*(undefined4 *)(unaff_r7 + 0x24),
-                            (int)uVar1,(int)((ulonglong)uVar1 >> 0x20));
+    uVar1 = FUN_0c48607c(*unaff_r4,unaff_r4[1]);
+    uVar1 = FUN_0c48632c(*(undefined4 *)(unaff_r7 + 0x20),*(undefined4 *)(unaff_r7 + 0x24),
+                         (int)uVar1,(int)((ulonglong)uVar1 >> 0x20));
     *unaff_r8 = uVar1;
     unaff_r5 = unaff_r5 + 1;
     *(undefined1 *)(unaff_r8 + 1) = 0x13;

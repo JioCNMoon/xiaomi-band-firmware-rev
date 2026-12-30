@@ -145,7 +145,7 @@ LAB_0c44088e:
         if ((*(short *)(unaff_r4 + iVar12 * 2 + 0xc0) <= sVar5) &&
            (*(short *)(unaff_r4 + iVar13 * 2 + 0xc0) < sVar5)) {
           if ((5 < iVar17) && (5 < iVar22 - iVar17)) {
-            func_0x0c3f3afc(unaff_r4 + 0xb8);
+            FUN_0c3f3afc(unaff_r4 + 0xb8);
             iVar17 = (char)(*(char *)(unaff_r4 + 0xb8) + -1) * 0x28 + unaff_r4;
             sVar1 = *(short *)(iVar19 + 0xc0);
             *(short *)(iVar17 + 0x168) = sVar6;

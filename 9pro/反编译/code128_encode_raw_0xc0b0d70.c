@@ -15,8 +15,8 @@ int code128_encode_raw(int *param_1,undefined4 param_2,undefined4 param_3,undefi
     else {
       param_1[9] = 0;
       iVar1 = lv_freetype_drop_face_id(param_1,param_4,param_5,param_6,param_7);
-      if ((iVar1 == 0) &&
-         (iVar1 = func_0x0c0af5a4(param_1,*param_7 + param_6,&iStack_1c), iVar1 == 0)) {
+      if ((iVar1 == 0) && (iVar1 = FUN_0c0af5a4(param_1,*param_7 + param_6,&iStack_1c), iVar1 == 0))
+      {
         *param_7 = *param_7 + iStack_1c;
       }
     }

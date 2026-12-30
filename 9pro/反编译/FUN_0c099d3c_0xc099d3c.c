@@ -1,4 +1,4 @@
-//  @ 0xc099d3c  (thumb)
+// FUN_0c099d3c @ 0xc099d3c  (thumb)
 
 undefined4 FUN_0c099d3c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -10,11 +10,11 @@ undefined4 FUN_0c099d3c(int param_1,undefined4 param_2,undefined4 param_3,undefi
   int iVar5;
   uint uVar6;
   
-  iVar1 = func_0x0c071170(*(int *)(param_1 + 0x20) << 1);
+  iVar1 = FUN_0c071170(*(int *)(param_1 + 0x20) << 1);
   *(int *)(param_1 + 0x24) = iVar1;
   if (iVar1 == 0) goto LAB_0c099d50;
   if (*(int *)(param_1 + 0x2c) != 0) goto LAB_0c099e8e;
-  iVar1 = func_0x0c071170(*(undefined4 *)(param_1 + 0x20));
+  iVar1 = FUN_0c071170(*(undefined4 *)(param_1 + 0x20));
   *(int *)(param_1 + 0x28) = iVar1;
   if (iVar1 != 0) {
     uVar4 = *(uint *)(param_1 + 0x48);
@@ -57,7 +57,7 @@ LAB_0c099da8:
         if ((piVar2[0xe] == 0) || (((piVar2[0x10] == 0 || (piVar2[0x11] == 0)) || (iVar1 == 0)))) {
           piVar2[1] = 0x29a;
           *(undefined4 *)(param_1 + 0x84) = 0x2c6261b4;
-          func_0x0c4770c0(iVar5);
+          FUN_0c4770c0(iVar5);
         }
         else {
           piVar2[0x5a9] = iVar3 * 3 + -3;
@@ -82,9 +82,9 @@ LAB_0c099e8e:
       }
     }
     else if (uVar4 < 10) goto LAB_0c099da8;
-    func_0x0c070790(*(undefined4 *)(param_1 + 0x28));
+    FUN_0c070790(*(undefined4 *)(param_1 + 0x28));
   }
-  func_0x0c070790(*(undefined4 *)(param_1 + 0x24));
+  FUN_0c070790(*(undefined4 *)(param_1 + 0x24));
 LAB_0c099d50:
   FUN_0c099744(param_1,0xfffffffc,0x2c67df9c);
   return 0xffffffff;

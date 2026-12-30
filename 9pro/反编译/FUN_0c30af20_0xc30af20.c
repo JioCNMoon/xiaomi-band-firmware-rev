@@ -1,4 +1,4 @@
-//  @ 0xc30af20  (thumb)
+// FUN_0c30af20 @ 0xc30af20  (thumb)
 
 int FUN_0c30af20(int param_1,char *param_2,undefined4 *param_3,int param_4,undefined4 *param_5,
                 undefined4 *param_6)

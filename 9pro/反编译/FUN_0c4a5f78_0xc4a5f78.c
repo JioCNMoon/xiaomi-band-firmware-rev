@@ -1,4 +1,4 @@
-//  @ 0xc4a5f78  (thumb)
+// FUN_0c4a5f78 @ 0xc4a5f78  (thumb)
 
 void FUN_0c4a5f78(void)
 
@@ -119,7 +119,7 @@ LAB_0c4a609c:
             }
             uRam200aecfa = uStack_122;
             func_0x0c4349f0(auStack_11e,iVar10,iVar12);
-            func_0x0c4a8904(0xfcff,iVar12 + 6U & 0xfe,&uStack_124);
+            FUN_0c4a8904(0xfcff,iVar12 + 6U & 0xfe,&uStack_124);
             func_0x0c4347b0(0x10);
             uVar11 = uVar11 + 1;
             iVar14 = iVar14 + uVar2 * 8;
@@ -148,7 +148,7 @@ LAB_0c4a609c:
     }
 LAB_0c4a5fb4:
     uVar2 = 0x2c6797c4;
-    func_0x0c064b8a(0x2c7a947a,uVar4);
+    FUN_0c064b8a(0x2c7a947a,uVar4);
 LAB_0c4a5fba:
     if (uVar2 != 1) goto LAB_0c4a5fe6;
     cVar9 = -0x30;
@@ -157,7 +157,7 @@ LAB_0c4a5fba:
     uStack_124 = CONCAT11(0x34,(undefined1)uStack_124);
   }
   func_0x0c4349f0(&uStack_122,*(undefined4 *)(uVar8 + 4),cVar9);
-  func_0x0c4a8904(0xfcff,cVar9 + '\x02',&uStack_124);
+  FUN_0c4a8904(0xfcff,cVar9 + '\x02',&uStack_124);
 LAB_0c4a5fe6:
   func_0x0c4347b0(0x10);
   return;

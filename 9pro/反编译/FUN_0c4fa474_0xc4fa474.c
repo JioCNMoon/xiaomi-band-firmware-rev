@@ -1,4 +1,4 @@
-//  @ 0xc4fa474  (thumb)
+// FUN_0c4fa474 @ 0xc4fa474  (thumb)
 
 void FUN_0c4fa474(undefined4 *param_1,undefined1 *param_2)
 
@@ -47,7 +47,7 @@ void FUN_0c4fa474(undefined4 *param_1,undefined1 *param_2)
     }
     func_0x0c4349f0(param_2 + 8,iRam200efd7c + 0x110,0x82);
     uVar1 = 0x82;
-    goto code_r0x0c4fa524;
+    goto LAB_0c4fa524;
   case 8:
     FUN_0c4fa38c();
     *param_2 = 9;
@@ -77,11 +77,11 @@ void FUN_0c4fa474(undefined4 *param_1,undefined1 *param_2)
     param_2[1] = 0;
     param_2[2] = 0;
     param_2[3] = 0;
-    func_0x0c1ffca0();
-    uVar3 = func_0x0c4faa60();
+    FUN_0c1ffca0();
+    uVar3 = FUN_0c4faa60();
     uVar1 = 8;
     *(undefined8 *)(param_2 + 8) = uVar3;
-code_r0x0c4fa524:
+LAB_0c4fa524:
     param_2[4] = uVar1;
     param_2[5] = 0;
     param_2[6] = 0;

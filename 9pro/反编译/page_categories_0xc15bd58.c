@@ -21,13 +21,13 @@ undefined8 page_categories(void)
   iVar3 = *(int *)(unaff_r4 + -8);
   pbVar7 = (byte *)(unaff_r10 + 1);
   if (3 < *(uint *)(unaff_r4 + -4)) {
-    iVar3 = on_language_changed();
+    iVar3 = FUN_0c152500();
   }
   puVar6 = (undefined4 *)(unaff_r4 + -8);
   if (iVar3 != 0) {
     pbVar7 = (byte *)(*unaff_r10 + (int)unaff_r10);
   }
-  iVar3 = main_reflush();
+  iVar3 = FUN_0c150a38();
   if (iVar3 != 0) {
     iVar3 = *(int *)(*(int *)(unaff_r7 + 0x88) + 0x80);
     if ((*(int *)(*(int *)(unaff_r7 + 0x88) + 0x84) == -1) && (*(short *)(iVar3 + 6) == 3)) {

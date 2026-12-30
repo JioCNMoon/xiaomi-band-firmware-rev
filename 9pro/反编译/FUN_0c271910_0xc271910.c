@@ -1,4 +1,4 @@
-//  @ 0xc271910  (thumb)
+// FUN_0c271910 @ 0xc271910  (thumb)
 
 uint FUN_0c271910(undefined4 param_1,int param_2)
 
@@ -50,20 +50,20 @@ uint FUN_0c271910(undefined4 param_1,int param_2)
        (fVar2 = *(float *)(param_2 + 10), fVar3 = fVar2, fVar2 != 0.0)) {
       uVar1 = *(uint *)(param_2 + 0xe);
       fVar3 = ((float)uVar1 * 3.6) / (float)(uint)fVar2;
-      uVar4 = func_0x0c486028(fVar3);
-      func_0x0c06b0e8(6,0x2c6b99e8,0x2c6bf31a,0x2c6bc484,uVar4,uVar1,fVar2);
+      uVar4 = FUN_0c486028(fVar3);
+      FUN_0c06b0e8(6,0x2c6b99e8,0x2c6bf31a,0x2c6bc484,uVar4,uVar1,fVar2);
       if (4 < ((uint)(0.0 < fVar3 * 1000.0) * (int)(fVar3 * 1000.0)) % 10) {
-        uVar4 = func_0x0c486028(fVar3 * 100.0);
-        func_0x0c485d6c((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0,0x3fe00000);
-        func_0x0c486638();
-        uVar4 = func_0x0c486004();
-        func_0x0c48632c((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0,0x40590000);
-        fVar3 = (float)func_0x0c4866c8();
+        uVar4 = FUN_0c486028(fVar3 * 100.0);
+        FUN_0c485d6c((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0,0x3fe00000);
+        FUN_0c486638();
+        uVar4 = FUN_0c486004();
+        FUN_0c48632c((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0,0x40590000);
+        fVar3 = (float)FUN_0c4866c8();
       }
     }
-    uVar4 = func_0x0c486028(fVar3);
-    uVar5 = func_0x0c486028(*(undefined4 *)(param_2 + 0x81));
-    func_0x0c06b0e8(6,0x2c6b9a24,0x2c6bf31a,0x2c6bc484,uVar5,uVar4);
+    uVar4 = FUN_0c486028(fVar3);
+    uVar5 = FUN_0c486028(*(undefined4 *)(param_2 + 0x81));
+    FUN_0c06b0e8(6,0x2c6b9a24,0x2c6bf31a,0x2c6bc484,uVar5,uVar4);
     break;
   case 0x16:
   case 0x5b:

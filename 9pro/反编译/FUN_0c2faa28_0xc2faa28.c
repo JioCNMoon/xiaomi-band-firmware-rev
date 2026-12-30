@@ -1,4 +1,4 @@
-//  @ 0xc2faa28  (thumb)
+// FUN_0c2faa28 @ 0xc2faa28  (thumb)
 
 undefined4 FUN_0c2faa28(int param_1,int param_2)
 
@@ -22,7 +22,7 @@ undefined4 FUN_0c2faa28(int param_1,int param_2)
     if (puVar4 != (undefined4 *)0x0) goto LAB_0c2faa4a;
     uVar2 = 0x57;
     while( true ) {
-      uVar6 = func_0x0c064b8a(0x2c6edeed,uVar2,puVar4);
+      uVar6 = FUN_0c064b8a(0x2c6edeed,uVar2,puVar4);
       iVar3 = (int)((ulonglong)uVar6 >> 0x20);
       puVar1 = (undefined2 *)uVar6;
 LAB_0c2faa4a:
@@ -38,7 +38,7 @@ LAB_0c2faa66:
       if (*(char *)(param_2 + 0x30) == '\x01') break;
       uVar2 = 0xa9;
     }
-    func_0x0c03caf8(iVar5);
+    FUN_0c03caf8(iVar5);
     uVar2 = 0;
     *(undefined4 *)(param_1 + 0xf4) = 0;
     *(undefined4 *)(param_1 + 0xf8) = 0;

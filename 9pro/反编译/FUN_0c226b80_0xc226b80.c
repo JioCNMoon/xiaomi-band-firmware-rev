@@ -1,4 +1,6 @@
-//  @ 0xc226b80  (thumb)
+// FUN_0c226b80 @ 0xc226b80  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c226b80(int param_1,int param_2,uint param_3)
 
@@ -15,18 +17,18 @@ void FUN_0c226b80(int param_1,int param_2,uint param_3)
   int *piStack_2c;
   
   if ((param_1 == 0) || (param_2 == 0)) {
-    func_0x0c06b0e8(3,0x2c69dd15,0x2c6ea7f5,0x2c69e61f);
+    FUN_0c06b0e8(3,0x2c69dd15,0x2c6ea7f5,0x2c69e61f);
   }
   else {
     uVar7 = param_3 & 0xffff;
     uRam200caf10 = param_3;
+    *_FUN_0c226cd0 = param_2;
     iRam200cb4c8 = param_1;
-    iRam200cb558 = param_2;
     iVar2 = (**(code **)(iRam200a1de8 + 0x78))(uVar7);
     if (iVar2 != 0) {
-      iVar3 = func_0x0c1d78e8(iVar2 << 2);
+      iVar3 = FUN_0c1d78e8(iVar2 << 2);
       if (iVar3 == 0) {
-        func_0x0c06b0e8(4,0x2c69a986,0x2c6ea7f5,0x2c69e523);
+        FUN_0c06b0e8(4,0x2c69a986,0x2c6ea7f5,0x2c69e523);
       }
       else {
         iVar2 = (**(code **)(iRam200a1de8 + 0x7c))(uVar7,iVar3,iVar2);
@@ -48,7 +50,7 @@ LAB_0c226c80:
                   if (((*pcVar5 == '\x02') && (*pcVar8 == '\0')) &&
                      (iVar2 = (**(code **)(pcVar5 + 0x28))(0), iVar2 != 0)) {
                     *pcVar8 = '\x01';
-                    puStack_30 = (undefined4 *)func_0x0c1d7e94(0x200a4044);
+                    puStack_30 = (undefined4 *)FUN_0c1d7e94(0x200a4044);
                     func_0x0c4349c0(puStack_30,0,8);
                     *puStack_30 = *(undefined4 *)(*piVar6 + 4);
                     puStack_30[1] = 0;
@@ -60,7 +62,7 @@ LAB_0c226c80:
             pcVar8 = pcVar8 + 1;
           } while (piVar6 != piStack_2c);
         }
-        func_0x0c070790(iVar3);
+        FUN_0c070790(iVar3);
       }
     }
     FUN_0c2268cc(param_2);

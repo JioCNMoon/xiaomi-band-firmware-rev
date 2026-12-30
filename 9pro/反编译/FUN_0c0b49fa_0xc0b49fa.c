@@ -1,4 +1,4 @@
-//  @ 0xc0b49fa  (thumb)
+// FUN_0c0b49fa @ 0xc0b49fa  (thumb)
 
 void FUN_0c0b49fa(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -15,7 +15,7 @@ void FUN_0c0b49fa(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 
   if (param_1[0xe] != 0) {
     *(undefined4 *)(param_1[0xf] + 0x7c) = *(undefined4 *)(param_1[0xe] + 0x7c);
     FUN_0c0afb62(param_1[0xe]);
-    func_0x0c070790(param_1[0xe]);
+    FUN_0c070790(param_1[0xe]);
   }
   iVar2 = param_1[0xf];
   param_1[0xe] = iVar2;
@@ -25,7 +25,7 @@ void FUN_0c0b49fa(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 
     (*pcVar3)(*(undefined4 *)(*param_1 + 0x30),iVar2 + 0x18,*(int *)(iVar2 + 0x14),iVar2,param_4);
   }
   if ((*(char *)(*param_1 + 5) == '\x01') && (*(int *)(param_1[0x10] + 0x288) != 0)) {
-    FUN_0c0a50c4(param_1,0);
+    ActSlpView(param_1,0);
   }
   else {
     FUN_0c0b49ce(param_1);

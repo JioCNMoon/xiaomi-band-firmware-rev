@@ -1,4 +1,4 @@
-//  @ 0xc032658  (thumb)
+// FUN_0c032658 @ 0xc032658  (thumb)
 
 void FUN_0c032658(int *param_1,uint *param_2,int param_3,short *param_4,uint param_5,int param_6,
                  int param_7,uint param_8,undefined4 param_9)

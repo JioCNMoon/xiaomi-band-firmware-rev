@@ -1,4 +1,4 @@
-// iMKNJTI @ 0xc1691d8  (FUN_0c3a2658)
+// iMKNJTI @ 0xc1691d8  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c16ef84) */
 /* WARNING: Removing unreachable block (ram,0x0c16ef42) */
@@ -29,17 +29,17 @@ uint iMKNJTI(void)
       func_0x0c4c8878(0x301f);
       uRam200fe4f4 = uStack_1c._2_2_;
       uRam200fe53b = 1;
-      func_0x0c16eb24();
+      FUN_0c16eb24();
     }
     func_0x0c4c9010(0x3020,(int)&uStack_1c + 2);
     uStack_1c = uStack_1c | 0x10000;
     func_0x0c4c8878(0x3020);
     func_0x0c4c8878(0x3051,1);
-    func_0x0c16ea3c();
+    FUN_0c16ea3c();
     if (cRam200fe4ec != '\0') {
       uRam200fe4ed = 0;
     }
-    func_0x0c16ea7c(0,1);
+    h00020090(0,1);
     func_0x0c4c9010(0x304f,(int)&uStack_1c + 2);
     uStack_1c = uStack_1c | 0x200000;
     func_0x0c4c8878(0x304f);

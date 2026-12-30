@@ -1,4 +1,4 @@
-// FUN_0c935fac @ 0xc935fac  (FUN_0c3a2658)
+// FUN_0c935fac @ 0xc935fac  (thumb)
 
 undefined4 FUN_0c935fac(int *param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 
@@ -53,7 +53,7 @@ LAB_0c936006:
     }
   }
 LAB_0c936076:
-  uVar2 = func_0x0c8c7a9c(param_1);
+  uVar2 = FUN_0c8c7a9c(param_1);
   return uVar2;
 LAB_0c936010:
   if ((int)((uint)*(byte *)(piVar4 + 5) << 0x1f) < 0) {

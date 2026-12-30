@@ -1,4 +1,4 @@
-//  @ 0xc469c54  (thumb)
+// FUN_0c469c54 @ 0xc469c54  (thumb)
 
 void FUN_0c469c54(undefined4 *param_1,undefined4 *param_2)
 
@@ -11,7 +11,7 @@ void FUN_0c469c54(undefined4 *param_1,undefined4 *param_2)
   
   puVar2 = param_2;
   if (param_1 == param_2) {
-    func_0x0c355378();
+    FUN_0c355378();
     puVar2 = extraout_r1;
   }
   uVar1 = puVar2[1];

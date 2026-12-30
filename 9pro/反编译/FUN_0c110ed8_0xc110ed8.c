@@ -1,4 +1,4 @@
-//  @ 0xc110ed8  (thumb)
+// FUN_0c110ed8 @ 0xc110ed8  (thumb)
 
 void FUN_0c110ed8(int *param_1,undefined4 param_2,undefined4 param_3,int *param_4)
 
@@ -12,12 +12,12 @@ void FUN_0c110ed8(int *param_1,undefined4 param_2,undefined4 param_3,int *param_
     piVar1 = param_1;
     if (in_ZR != '\0') {
 LAB_0c110eda:
-      func_0x0c480378(*(undefined4 *)(unaff_r4 + 0xc));
+      FUN_0c480378(*(undefined4 *)(unaff_r4 + 0xc));
       return;
     }
     if (unaff_r5 == *piVar1) {
       param_4[1] = piVar1[1];
-      func_0x0c07bbb2();
+      FUN_0c07bbb2();
       goto LAB_0c110eda;
     }
     in_ZR = (int *)piVar1[1] == (int *)0x0;

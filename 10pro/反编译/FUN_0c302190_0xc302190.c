@@ -1,4 +1,4 @@
-// FUN_0c302190 @ 0xc302190  (FUN_0c3a2658)
+// FUN_0c302190 @ 0xc302190  (thumb)
 
 void FUN_0c302190(undefined4 *param_1,undefined2 param_2,undefined1 param_3)
 
@@ -7,11 +7,11 @@ void FUN_0c302190(undefined4 *param_1,undefined2 param_2,undefined1 param_3)
   undefined1 *puVar2;
   int iVar3;
   
-  puVar2 = (undefined1 *)func_0x0c13903c(0x14);
+  puVar2 = (undefined1 *)report_screen_on_count_power_event(0x14);
   if (puVar2 == (undefined1 *)0x0) {
-    iVar3 = func_0x0c3042a4(3);
+    iVar3 = FUN_0c3042a4(3);
     if (iVar3 != 0) {
-      func_0x0c130d20(3,0x2cb56f2c,0x2ccfff8c);
+      FUN_0c130d20(3,0x2cb56f2c,0x2ccfff8c);
       return;
     }
   }
@@ -22,7 +22,7 @@ void FUN_0c302190(undefined4 *param_1,undefined2 param_2,undefined1 param_3)
     *(undefined2 *)(puVar2 + 2) = param_2;
     *(undefined2 *)(puVar2 + 0x10) = uVar1;
     *puVar2 = 0;
-    func_0x0c2f2a00(&UNK_0c3c1a49);
+    FUN_0c2f2a00(&UNK_0c3c1a49);
   }
   return;
 }

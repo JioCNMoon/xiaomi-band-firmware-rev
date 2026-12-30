@@ -1,4 +1,4 @@
-// FUN_0c8f96cc @ 0xc8f96cc  (FUN_0c3a2658)
+// FUN_0c8f96cc @ 0xc8f96cc  (thumb)
 
 void FUN_0c8f96cc(int param_1)
 
@@ -10,7 +10,7 @@ void FUN_0c8f96cc(int param_1)
   
   iVar4 = *(int *)(param_1 + 4);
   if (*(int *)(iVar4 + 0x48) == 0) {
-    piVar1 = (int *)func_0x0c689664(0xc);
+    piVar1 = (int *)FUN_0c689664(0xc);
     piVar1[1] = iVar4 + 0x40;
     piVar1[2] = param_1;
     iVar2 = *(int *)(iVar4 + 0x40);
@@ -18,7 +18,7 @@ void FUN_0c8f96cc(int param_1)
     *(int **)(iVar2 + 4) = piVar1;
     *(int **)(iVar4 + 0x40) = piVar1;
     *(int *)(iVar4 + 0x48) = *(int *)(iVar4 + 0x48) + 1;
-    func_0x0c8a99c4(iVar4,&UNK_0c9ab355,iVar4,0);
+    FUN_0c8a99c4(iVar4,&UNK_0c9ab355,iVar4,0);
     return;
   }
   iVar2 = *(int *)(iVar4 + 0x44);
@@ -26,7 +26,7 @@ void FUN_0c8f96cc(int param_1)
   do {
     if (iVar3 == iVar2) {
 LAB_0c8f96f6:
-      piVar1 = (int *)func_0x0c689664(0xc);
+      piVar1 = (int *)FUN_0c689664(0xc);
       piVar1[1] = iVar3;
       piVar1[2] = param_1;
       iVar2 = *(int *)(iVar4 + 0x40);

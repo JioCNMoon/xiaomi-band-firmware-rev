@@ -1,4 +1,4 @@
-//  @ 0xc38edec  (thumb)
+// FUN_0c38edec @ 0xc38edec  (thumb)
 
 void FUN_0c38edec(undefined4 *param_1)
 
@@ -15,7 +15,7 @@ void FUN_0c38edec(undefined4 *param_1)
   int iStack_2c;
   short sStack_24;
   
-  func_0x0c1d9218(&uStack_64);
+  FUN_0c1d9218(&uStack_64);
   uStack_4c = param_1[3];
   sStack_24 = *(short *)(param_1 + 8);
   iStack_34 = -param_1[6];
@@ -37,7 +37,7 @@ void FUN_0c38edec(undefined4 *param_1)
     (*pcStack_60)();
   }
   else {
-    func_0x0c1dbb58(&uStack_64);
+    FUN_0c1dbb58(&uStack_64);
   }
   return;
 }

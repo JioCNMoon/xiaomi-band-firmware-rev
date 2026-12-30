@@ -9,7 +9,7 @@ void board_bmi220_initialize(int param_1,undefined4 param_2,undefined4 param_3,u
   int iVar4;
   undefined4 uVar5;
   
-  func_0x0c1baf58(param_1,0x148,0x27d1,param_4,param_4);
+  FUN_0c1baf58(param_1,0x148,0x27d1,param_4,param_4);
   iVar3 = *(int *)(param_1 + 0x2c);
   if (iVar3 != 0) {
     uVar2 = *(uint *)(param_1 + 0x30);
@@ -73,7 +73,7 @@ void board_bmi220_initialize(int param_1,undefined4 param_2,undefined4 param_3,u
     else {
       uVar5 = 0x141;
     }
-    func_0x0c1baf58(param_1,0x148,uVar5,iVar4,param_4);
+    FUN_0c1baf58(param_1,0x148,uVar5,iVar4,param_4);
   }
   return;
 }

@@ -4,12 +4,12 @@ void on_destroy_failure(int param_1,int param_2)
 
 {
   if (*(char *)(param_1 + 0xac) != '\x01') {
-    setting_page_item_state();
+    FUN_0c1a8058();
     draw_card_img(param_1);
     if (param_2 == 0x5a0) {
       *(undefined1 *)(param_1 + 0xa0) = 1;
-      on_reminder_destroy(param_1);
-      setting_page_item_state(param_1);
+      FUN_0c1a92dc(param_1);
+      FUN_0c1a8058(param_1);
       draw_card_img(param_1);
     }
   }

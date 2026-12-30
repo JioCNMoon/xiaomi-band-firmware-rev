@@ -1,4 +1,4 @@
-//  @ 0xc3c67e2  (thumb)
+// FUN_0c3c67e2 @ 0xc3c67e2  (thumb)
 
 code * FUN_0c3c67e2(void)
 

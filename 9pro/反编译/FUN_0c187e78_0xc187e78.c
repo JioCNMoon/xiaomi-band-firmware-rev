@@ -1,4 +1,4 @@
-//  @ 0xc187e78  (thumb)
+// FUN_0c187e78 @ 0xc187e78  (thumb)
 
 int * FUN_0c187e78(int *param_1,byte *param_2,byte *param_3)
 
@@ -56,7 +56,7 @@ int * FUN_0c187e78(int *param_1,byte *param_2,byte *param_3)
     if (pbVar12 < pbVar8) {
 LAB_0c187ebe:
       pbVar11 = (byte *)&uStack_48;
-      func_0x0c45e832(pbVar11,param_2,pbVar8,(int)pbVar12 - (int)pbVar8);
+      FUN_0c45e832(pbVar11,param_2,pbVar8,(int)pbVar12 - (int)pbVar8);
       puVar9 = (undefined4 *)param_1[1];
       if (puVar9 < (undefined4 *)param_1[2]) {
         if (puVar9 != (undefined4 *)0x0) {
@@ -91,11 +91,11 @@ LAB_0c187ebe:
         FUN_0c187908(param_1,auStack_3c);
         FUN_0c1878e0(auStack_3c);
 LAB_0c188036:
-        func_0x0c0761d8(pbVar11);
+        FUN_0c0761d8(pbVar11);
         return param_1;
       }
 LAB_0c187f5a:
-      uVar15 = func_0x0c064b80();
+      uVar15 = FUN_0c064b80();
 LAB_0c187f5e:
       uVar7 = (int)((ulonglong)uVar15 >> 0x20) - iVar13;
       if (uVar7 < 0x7fffffed) {
@@ -125,14 +125,14 @@ LAB_0c187f5e:
     else {
       pbVar11 = pbVar8;
       if (uVar7 != 0) {
-        pbVar5 = (byte *)func_0x0c076fb6(pbVar10 + (int)pbVar8,pbVar10 + (int)pbVar12,pbVar5,
-                                         pbVar5 + uVar7);
+        pbVar5 = (byte *)__proto__(pbVar10 + (int)pbVar8,pbVar10 + (int)pbVar12,pbVar5,
+                                   pbVar5 + uVar7);
         if (pbVar10 + (int)pbVar12 == pbVar5) goto LAB_0c187ebe;
         pbVar11 = pbVar5 + -(int)pbVar10;
       }
       if (pbVar11 == (byte *)0xffffffff) goto LAB_0c187ebe;
       pbVar12 = (byte *)&uStack_54;
-      func_0x0c45e832(pbVar12,param_2,pbVar8,(int)pbVar11 - (int)pbVar8);
+      FUN_0c45e832(pbVar12,param_2,pbVar8,(int)pbVar11 - (int)pbVar8);
       puVar9 = (undefined4 *)param_1[1];
       if ((undefined4 *)param_1[2] <= puVar9) {
         iVar13 = *param_1;
@@ -151,7 +151,7 @@ LAB_0c187f5e:
       }
       param_1[1] = (int)(puVar9 + 3);
     }
-    func_0x0c0761d8(pbVar12);
+    FUN_0c0761d8(pbVar12);
     if ((int)((uint)*param_3 << 0x1f) < 0) {
       uVar7 = *(uint *)(param_3 + 4);
     }

@@ -1,4 +1,4 @@
-//  @ 0xc03edb8  (thumb)
+// FUN_0c03edb8 @ 0xc03edb8  (thumb)
 
 undefined4 FUN_0c03edb8(int param_1,int param_2,int param_3,int param_4)
 
@@ -19,7 +19,7 @@ undefined4 FUN_0c03edb8(int param_1,int param_2,int param_3,int param_4)
   uVar4 = 0x293;
   while( true ) {
     param_3 = 0;
-    func_0x0c064b8a(0x2c5d9172,uVar4);
+    FUN_0c064b8a(0x2c5d9172,uVar4);
     iVar3 = extraout_r1;
 LAB_0c03edd6:
     iVar2 = aiStack_1c[0];
@@ -47,7 +47,7 @@ LAB_0c03edd6:
     iVar5 = *(int *)(iVar3 + 0x54);
     if (iVar5 != 0) {
       if (*(int *)(iVar3 + 0x58) != 0) {
-        func_0x0c06b0e8(3,0x2c5d9813,0x2c5da3f3);
+        FUN_0c06b0e8(3,0x2c5d9813,0x2c5da3f3);
         uVar4 = 0xfffffff0;
         *(undefined4 *)(iVar2 + 0x14) = 0;
         goto LAB_0c03ee0a;
@@ -57,7 +57,7 @@ LAB_0c03edd6:
     *(int *)(iVar3 + iVar5 * 4 + 0x54) = aiStack_1c[0];
     *(int *)(aiStack_1c[0] + 0x14) = iVar3 + (iVar5 + 0x15) * 4;
     if (*(char *)(iVar3 + 0x50) != '\0') {
-      func_0x0c2fa58c(aiStack_1c,1);
+      FUN_0c2fa58c(aiStack_1c,1);
     }
   }
   FUN_0c03de3c(iVar7);

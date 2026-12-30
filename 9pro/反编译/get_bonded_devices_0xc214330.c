@@ -24,16 +24,16 @@ void get_bonded_devices(int param_1)
     iRam200cab70 = iRam200cac00;
     iRam200cab74 = iRam200cac04;
     if ((cRam200ca9f9 == '\x01') &&
-       (puVar2 = (undefined4 *)func_0x0c06e718(0x200cac00), iRam200cac08 != 0)) {
+       (puVar2 = (undefined4 *)FUN_0c06e718(0x200cac00), iRam200cac08 != 0)) {
       if (puVar2[2] == 0) {
-        func_0x0c1e4450(iRam200cac08,0x2c6bc2c8);
+        check_support_language(iRam200cac08,0x2c6bc2c8);
       }
       else {
-        func_0x0c1e4450(iRam200cac08,0x2c657cad,puVar2[2],puVar2[1],*puVar2);
+        check_support_language(iRam200cac08,0x2c657cad,puVar2[2],puVar2[1],*puVar2);
       }
     }
-    func_0x0c3dceac(0x2c699998);
-    func_0x0c3dceac(0x2c6999d0);
+    FUN_0c3dceac(0x2c699998);
+    FUN_0c3dceac(0x2c6999d0);
   }
   return;
 }

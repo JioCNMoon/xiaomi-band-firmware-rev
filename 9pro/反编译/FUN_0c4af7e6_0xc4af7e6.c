@@ -1,4 +1,4 @@
-//  @ 0xc4af7e6  (thumb)
+// FUN_0c4af7e6 @ 0xc4af7e6  (thumb)
 
 int FUN_0c4af7e6(int param_1,uint param_2,undefined4 param_3,int param_4)
 
@@ -37,7 +37,7 @@ int FUN_0c4af7e6(int param_1,uint param_2,undefined4 param_3,int param_4)
       *(undefined4 *)(param_1 * 4 + 0x200eae9c) = 0;
       *(undefined4 *)(param_1 * 0x10 + 0x200eae78) = 0;
       if (cRam200eae61 == '\0' && cRam200eae62 == '\0') {
-        func_0x0c434c28(0,0xc52f495);
+        func_0x0c434c28(0,&UNK_0c52f495);
       }
     }
     param_4 = 0;

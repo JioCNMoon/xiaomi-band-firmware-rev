@@ -1,4 +1,4 @@
-//  @ 0xc186b74  (thumb)
+// FUN_0c186b74 @ 0xc186b74  (thumb)
 
 void FUN_0c186b74(undefined4 param_1,int param_2,int param_3,uint param_4)
 
@@ -19,8 +19,8 @@ void FUN_0c186b74(undefined4 param_1,int param_2,int param_3,uint param_4)
     uVar1 = *(uint *)(param_2 + iVar5 * 4);
     uVar3 = uVar1 - 0xac00;
     if (uVar3 < 0x2ba4) {
-      func_0x0c14abec(param_1,uVar3 / 0x24c + 0x1100);
-      func_0x0c14abec(param_1,(uVar3 % 0x24c) / 0x1c + 0x1161);
+      FUN_0c14abec(param_1,uVar3 / 0x24c + 0x1100);
+      FUN_0c14abec(param_1,(uVar3 % 0x24c) / 0x1c + 0x1161);
       if (uVar3 % 0x1c != 0) {
         uVar1 = uVar3 % 0x1c + 0x11a7;
         goto LAB_0c186be4;
@@ -43,7 +43,7 @@ void FUN_0c186b74(undefined4 param_1,int param_2,int param_3,uint param_4)
               iVar4 = 1;
             }
             else {
-              iVar4 = on_signal(auStack_70);
+              iVar4 = FUN_0c180b74(auStack_70);
               if (iVar4 == 0) break;
             }
             FUN_0c186b74(param_1,auStack_70,iVar4,param_4);
@@ -53,7 +53,7 @@ void FUN_0c186b74(undefined4 param_1,int param_2,int param_3,uint param_4)
         }
       } while (iVar6 <= iVar4);
 LAB_0c186be4:
-      func_0x0c14abec(param_1,uVar1);
+      FUN_0c14abec(param_1,uVar1);
     }
 LAB_0c186c4c:
     iVar5 = iVar5 + 1;

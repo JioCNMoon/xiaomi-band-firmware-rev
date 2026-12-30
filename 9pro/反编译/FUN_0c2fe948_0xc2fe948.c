@@ -1,4 +1,4 @@
-//  @ 0xc2fe948  (thumb)
+// FUN_0c2fe948 @ 0xc2fe948  (thumb)
 
 /* WARNING: Instruction at (ram,0x0c37ea0c) overlaps instruction at (ram,0x0c37ea0a)
     */
@@ -34,7 +34,7 @@ int FUN_0c2fe948(int param_1,undefined4 param_2,uint param_3)
     return 0;
   }
   iVar1 = 0xc2fe987;
-  uVar2 = func_0x0c0669c8(unaff_r4 + 1,*(int *)(unaff_r6 + 8) + 0x20,0x61);
+  uVar2 = FUN_0c0669c8(unaff_r4 + 1,*(int *)(unaff_r6 + 8) + 0x20,0x61);
   *unaff_r4 = 0;
   if (*(int *)(*(int *)(unaff_r6 + 8) + 0x10) == 0) {
 LAB_0c2fe99e:
@@ -65,19 +65,19 @@ LAB_0c2fe964:
   iVar4 = uVar3 - 1;
   switch(iVar4) {
   case 0:
-    goto code_r0x0c37ea04;
+    goto FUN_0c37ea04;
   case 1:
                     /* WARNING: Could not recover jumptable at 0x0c37e99e. Too many branches */
                     /* WARNING: Treating indirect jump as call */
     iVar1 = (**(code **)(iVar1 + (int)unaff_r4 * 4))();
     return iVar1;
   case 3:
-    goto code_r0x0c37ea08;
+    goto exec_pop_lifecycle_with_cachepolicy;
   case 4:
                     /* WARNING: Bad instruction - Truncating control flow here */
     halt_baddata();
   case 5:
-    goto code_r0x0c37ea10;
+    goto FUN_0c37ea10;
   case 6:
     *(undefined4 *)(unaff_r7 + -0xfc) = uVar2;
     *(undefined4 *)(unaff_r7 + -0xf8) = in_r12;
@@ -89,17 +89,17 @@ LAB_0c2fe964:
   default:
     goto LAB_0c2fe99e;
   }
-code_r0x0c37ea04:
+FUN_0c37ea04:
   if (iVar4 == 0) {
-    func_0x0c37d7bc(uVar2,7);
+    FUN_0c37d7bc(uVar2,7);
     unaff_r5 = unaff_r6;
   }
   else {
-code_r0x0c37ea08:
-    func_0x0c477e16(iVar4);
+exec_pop_lifecycle_with_cachepolicy:
+    FUN_0c477e16(iVar4);
     unaff_r5 = unaff_r6;
   }
-code_r0x0c37ea10:
+FUN_0c37ea10:
   return unaff_r5;
 }
 

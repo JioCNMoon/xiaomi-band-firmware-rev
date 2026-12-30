@@ -14,7 +14,7 @@ void watchface_config_remove_unused_font
     if (iVar2 == 0x29) {
       puVar3 = (undefined4 *)param_2[10];
       func_0x0c4349c0(puVar3,0,0x1a8,0x29,param_4);
-      uVar1 = func_0x0c06b470(0);
+      uVar1 = num_connects(0);
       *puVar3 = uVar1;
       *(char *)(puVar3 + 1) = (char)uRam200be260;
       uVar1 = widget_day22_enable();
@@ -33,7 +33,7 @@ void watchface_config_remove_unused_font
         iVar4 = param_2[10];
       }
       func_0x0c4349c0(iVar4,0,uVar1,iVar2,param_4);
-      uVar1 = func_0x0c06b470(0);
+      uVar1 = num_connects(0);
       *(undefined4 *)(iVar4 + 4) = uVar1;
       *(char *)(iVar4 + 8) = (char)uRam200be260;
     }

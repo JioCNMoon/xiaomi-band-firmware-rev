@@ -1,4 +1,4 @@
-//  @ 0xc4ca5d8  (thumb)
+// FUN_0c4ca5d8 @ 0xc4ca5d8  (thumb)
 
 void FUN_0c4ca5d8(int param_1)
 
@@ -13,7 +13,7 @@ void FUN_0c4ca5d8(int param_1)
   if (iVar4 == 0) {
     iVar4 = FUN_0c4ca1c8(0x2c7b13ec);
     if (iVar4 != 0) {
-      func_0x0c06aeb8(6,0x2c7b13f4);
+      FUN_0c06aeb8(6,0x2c7b13f4);
       return;
     }
   }
@@ -21,7 +21,7 @@ void FUN_0c4ca5d8(int param_1)
     uVar3 = *(ushort *)(iVar4 + 4) + 8 & 0xffff;
     if (*(char *)(*(int *)(param_1 + 0x20) + 0x3c) == '\0') {
       uVar5 = (uint)*(ushort *)(param_1 + 0x48);
-      iVar1 = func_0x0c0e0a8c(uVar5);
+      iVar1 = hula_hoop(uVar5);
       if (iVar1 != 0) {
         func_0x0c4349c0(iVar1,0,uVar5);
         iVar2 = *(int *)(param_1 + 0x18);
@@ -48,7 +48,7 @@ void FUN_0c4ca5d8(int param_1)
         if (*(code **)(param_1 + 8) != (code *)0x0) {
           (**(code **)(param_1 + 8))(*(undefined2 *)(param_1 + 6),iVar1,uVar5);
         }
-        func_0x0c070790(iVar1);
+        FUN_0c070790(iVar1);
         return;
       }
     }

@@ -1,4 +1,4 @@
-//  @ 0xc1005f6  (thumb)
+// FUN_0c1005f6 @ 0xc1005f6  (thumb)
 
 undefined4 FUN_0c1005f6(undefined4 *param_1,undefined8 *param_2)
 
@@ -21,7 +21,7 @@ undefined4 FUN_0c1005f6(undefined4 *param_1,undefined8 *param_2)
     }
     if (cStack_18 != '\x03') goto LAB_0c10060c;
   }
-  uVar2 = func_0x0c48607c(uStack_20,uStack_1c);
+  uVar2 = FUN_0c48607c(uStack_20,uStack_1c);
 LAB_0c10060c:
   *param_2 = uVar2;
   return 1;

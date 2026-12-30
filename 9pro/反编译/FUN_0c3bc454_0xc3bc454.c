@@ -1,4 +1,4 @@
-//  @ 0xc3bc454  (thumb)
+// FUN_0c3bc454 @ 0xc3bc454  (thumb)
 
 void FUN_0c3bc454(undefined2 *param_1,int param_2,int param_3,uint param_4)
 
@@ -24,7 +24,7 @@ void FUN_0c3bc454(undefined2 *param_1,int param_2,int param_3,uint param_4)
   for (; param_1 != puVar2; puVar2 = puVar2 + 1) {
     *puVar2 = 0x7fff;
   }
-  func_0x0c1d8498(*unaff_r6);
+  FUN_0c1d8498(*unaff_r6);
   *unaff_r6 = (int)unaff_r10;
   return;
 }

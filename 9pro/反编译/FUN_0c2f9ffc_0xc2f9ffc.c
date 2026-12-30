@@ -1,4 +1,4 @@
-//  @ 0xc2f9ffc  (thumb)
+// FUN_0c2f9ffc @ 0xc2f9ffc  (thumb)
 
 int FUN_0c2f9ffc(int param_1)
 
@@ -12,7 +12,7 @@ int FUN_0c2f9ffc(int param_1)
     if (-1 < iVar1) {
       iVar2 = *(int *)(param_1 + 4);
       if (iVar2 == 0) {
-        func_0x0c064b8a(0x2c6f048b,0x46);
+        FUN_0c064b8a(0x2c6f048b,0x46);
       }
       *(short *)(iVar2 + 0xc) = *(short *)(iVar2 + 0xc) + 1;
     }

@@ -1,4 +1,4 @@
-//  @ 0xc060f08  (thumb)
+// FUN_0c060f08 @ 0xc060f08  (thumb)
 
 bool FUN_0c060f08(undefined4 param_1,undefined1 param_2,undefined4 param_3)
 
@@ -20,9 +20,9 @@ bool FUN_0c060f08(undefined4 param_1,undefined1 param_2,undefined4 param_3)
   uStack_13 = 0;
   uStack_1a = param_2;
   iVar1 = FUN_0c05c7e8(param_1,&uStack_1c,10);
-  func_0x0c06e82c(10);
+  FUN_0c06e82c(10);
   if (iVar1 != 0) {
-    func_0x0c06b0e8(3,0x2c5dfa5d);
+    FUN_0c06b0e8(3,0x2c5dfa5d);
   }
   return iVar1 == 0;
 }

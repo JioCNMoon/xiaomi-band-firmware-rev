@@ -1,6 +1,6 @@
-// void @ 0xc37f304  (FUN_0c3a2658)
+// FUN_0c37f304 @ 0xc37f304  (thumb)
 
-undefined4 * void(undefined4 *param_1)
+undefined4 * FUN_0c37f304(undefined4 *param_1)
 
 {
   uint uVar1;
@@ -26,7 +26,7 @@ undefined4 * void(undefined4 *param_1)
       while( true ) {
         if (uVar2 <= uVar1) {
           param_1[4] = uVar5;
-          func_0x0c688860(param_1[1]);
+          FUN_0c688860(param_1[1]);
           return param_1;
         }
         bVar6 = uVar1 + 1 == uVar2;
@@ -42,7 +42,7 @@ undefined4 * void(undefined4 *param_1)
       }
     }
   }
-  func_0x0c688860(param_1[1]);
+  FUN_0c688860(param_1[1]);
   return param_1;
 }
 

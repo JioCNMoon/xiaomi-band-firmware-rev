@@ -1,4 +1,4 @@
-//  @ 0xc0de24a  (thumb)
+// FUN_0c0de24a @ 0xc0de24a  (thumb)
 
 int FUN_0c0de24a(int *param_1,int *param_2,uint param_3,uint param_4,int param_5)
 
@@ -45,7 +45,7 @@ LAB_0c0de2ee:
       iVar2 = param_2[6];
       iVar1 = param_2[2];
       for (uVar3 = uVar3 - iVar2; uVar3 < uVar4 - iVar2; uVar3 = uVar3 + 1) {
-        func_0x0c066740(*(undefined4 *)(*param_2 + uVar3 * 4),iVar1 << 7);
+        FUN_0c066740(*(undefined4 *)(*param_2 + uVar3 * 4),iVar1 << 7);
       }
       goto LAB_0c0de312;
     }

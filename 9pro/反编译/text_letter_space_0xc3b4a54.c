@@ -22,16 +22,16 @@ void text_letter_space(int param_1,int param_2,int param_3,int param_4)
     sVar2 = sVar1 * 5;
   }
   *(short *)(param_1 + 0x2d6) = sVar2;
-  iVar3 = func_0x0c1d78e8((int)sVar2 << 3);
+  iVar3 = FUN_0c1d78e8((int)sVar2 << 3);
   for (iVar6 = 0; iVar6 < *(short *)(param_1 + 0x2d6); iVar6 = iVar6 + 1) {
-    uVar4 = func_0x0c071170(8);
+    uVar4 = FUN_0c071170(8);
     func_0x0c4349c0(uVar4,0,8);
-    func_0x0c068350(uVar4,8);
+    FUN_0c068350(uVar4,8);
     *(undefined4 *)(iVar3 + iVar6 * 8) = uVar4;
     *(short *)(iVar3 + 4 + iVar6 * 8) = (short)iVar6 - sVar1 * (short)(iVar6 / iVar5);
   }
   *(int *)(param_1 + 0x2d0) = iVar3;
-  func_0x0c3c2118(param_1);
+  mark_layout_as_dirty(param_1);
   text_color(param_1,0);
   return;
 }

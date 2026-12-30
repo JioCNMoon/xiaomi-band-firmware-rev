@@ -1,4 +1,4 @@
-//  @ 0xc0a09fc  (thumb)
+// FUN_0c0a09fc @ 0xc0a09fc  (thumb)
 
 int FUN_0c0a09fc(int *param_1)
 
@@ -24,13 +24,13 @@ int FUN_0c0a09fc(int *param_1)
   iVar7 = *(int *)(param_1[0x10] + 0xc);
   uStack_78 = 0;
   if (*(char *)(iVar7 + 10) == '\x01') goto LAB_0c0a0a14;
-  iVar1 = func_0x0c0aa470(param_1,1);
+  iVar1 = FUN_0c0aa470(param_1,1);
   if (iVar1 != 0) {
     return iVar1;
   }
   if (param_1[0x20] != 0x16) {
 LAB_0c0a0a2e:
-    func_0x0c0aa374(param_1,2,10);
+    FUN_0c0aa374(param_1,2,10);
     return -0x7700;
   }
   uVar5 = (uint)*(byte *)(iVar7 + 10);
@@ -49,7 +49,7 @@ LAB_0c0a0a2e:
   if (uVar5 - 5 < 4) {
     if (param_1[0x2a] - iVar1 < 2) {
 LAB_0c0a0aae:
-      func_0x0c0aa374(param_1,2,0x32);
+      FUN_0c0aa374(param_1,2,0x32);
       return -0x7300;
     }
     uVar8 = (*(ushort *)(iVar10 + iVar1) & 0xff) << 8 | (uint)(*(ushort *)(iVar10 + iVar1) >> 8);
@@ -61,16 +61,16 @@ LAB_0c0a0aae:
     return -0x6c00;
   }
   iVar10 = param_1[0x10];
-  iVar1 = func_0x0c0af67c(iVar10 + 0x50,&uStack_78,uVar9);
-  if ((iVar1 != 0) || (iVar1 = func_0x0c0af67c(iVar10 + 0x5c,&uStack_78,uVar9), iVar1 != 0)) {
+  iVar1 = FUN_0c0af67c(iVar10 + 0x50,&uStack_78,uVar9);
+  if ((iVar1 != 0) || (iVar1 = FUN_0c0af67c(iVar10 + 0x5c,&uStack_78,uVar9), iVar1 != 0)) {
 LAB_0c0a0ad2:
-    func_0x0c0aa374(param_1,2,0x2f);
+    FUN_0c0aa374(param_1,2,0x2f);
     return -0x6600;
   }
-  iVar1 = func_0x0c0af67c(iVar10 + 0x80,&uStack_78,uVar9);
+  iVar1 = FUN_0c0af67c(iVar10 + 0x80,&uStack_78,uVar9);
   if ((iVar1 != 0) ||
-     ((iVar1 = func_0x0c0af6bc(iVar10 + 0x80,iVar10 + 0x50), iVar1 != 0 ||
-      (uVar5 = func_0x0c4848d8(param_1[0x10] + 0x50), uVar5 < *(uint *)(*param_1 + 0xd0)))))
+     ((iVar1 = FUN_0c0af6bc(iVar10 + 0x80,iVar10 + 0x50), iVar1 != 0 ||
+      (uVar5 = codec_int_stream_start(param_1[0x10] + 0x50), uVar5 < *(uint *)(*param_1 + 0xd0)))))
   goto LAB_0c0a0ad2;
   if (2 < *(byte *)(iVar7 + 10) - 2) goto LAB_0c0a0a14;
   iVar1 = param_1[0x1e];
@@ -85,7 +85,7 @@ LAB_0c0a0ad2:
     param_1[0x2e] = -0x7300;
     return -0x7300;
   }
-  uVar2 = func_0x0c0a6414(uStack_78);
+  uVar2 = lv_obj_class_create_obj(uStack_78);
   uVar8 = uVar2 & 0xff;
   uVar6 = uVar2 >> 8 & 0xff;
   uVar2 = uVar8 << 8 | uVar2 >> 8 & 0xff;
@@ -131,7 +131,7 @@ LAB_0c0a0bf2:
 LAB_0c0a0b84:
   iVar10 = iVar10 + 0xcc;
   uStack_78 = uVar5 + 2;
-  iVar3 = func_0x0c0ae6e4(iVar10,cVar11);
+  iVar3 = FUN_0c0ae6e4(iVar10,cVar11);
   if (iVar3 != 0) {
     if (uVar5 + 2 <= uVar9 - 2) {
       uVar2 = (*(ushort *)(uVar5 + 2) & 0xff) << 8 | (uint)(*(ushort *)(uVar5 + 2) >> 8);
@@ -141,29 +141,29 @@ LAB_0c0a0b84:
         if (uVar8 == 0) {
           return -0x6c00;
         }
-        iVar7 = func_0x0c0bbf90(param_1,auStack_68,&uStack_74,iVar1 + iVar7,uVar5 - (iVar1 + iVar7),
-                                uVar8);
+        iVar7 = FUN_0c0bbf90(param_1,auStack_68,&uStack_74,iVar1 + iVar7,uVar5 - (iVar1 + iVar7),
+                             uVar8);
         if (iVar7 != 0) {
           return iVar7;
         }
-        iVar7 = func_0x0c0ae6e4(iVar10,cVar11);
+        iVar7 = FUN_0c0ae6e4(iVar10,cVar11);
         if (iVar7 == 0) {
-          func_0x0c0aa374(param_1,2,0x28);
+          FUN_0c0aa374(param_1,2,0x28);
           return -0x6d00;
         }
         if (cVar11 == '\x06') {
           auStack_70[0] = (undefined1)uVar8;
-          iStack_6c = func_0x0c0a73ec(uVar8);
+          iStack_6c = FUN_0c0a73ec(uVar8);
           if (iStack_6c == 0) {
             return -0x6c00;
           }
-          iVar7 = func_0x0c0ae71c(6,auStack_70,iVar10,uVar8,auStack_68,uStack_74,uVar6,uVar2);
+          iVar7 = lv_event_get_draw_ctx(6,auStack_70,iVar10,uVar8,auStack_68,uStack_74,uVar6,uVar2);
         }
         else {
-          iVar7 = func_0x0c452114(iVar10,uVar8,auStack_68,uStack_74,uVar6,uVar2);
+          iVar7 = FUN_0c452114(iVar10,uVar8,auStack_68,uStack_74,uVar6,uVar2);
         }
         if (iVar7 != 0) {
-          func_0x0c0aa374(param_1,2,0x33);
+          FUN_0c0aa374(param_1,2,0x33);
           return iVar7;
         }
 LAB_0c0a0a14:
@@ -171,11 +171,11 @@ LAB_0c0a0a14:
         return 0;
       }
     }
-    func_0x0c0aa374(param_1,2,0x32);
+    FUN_0c0aa374(param_1,2,0x32);
     return -0x7300;
   }
 LAB_0c0a0bfc:
-  func_0x0c0aa374(param_1,2,0x2f);
+  FUN_0c0aa374(param_1,2,0x2f);
   return -0x6600;
 }
 

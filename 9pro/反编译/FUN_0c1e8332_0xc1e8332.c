@@ -1,4 +1,4 @@
-//  @ 0xc1e8332  (thumb)
+// FUN_0c1e8332 @ 0xc1e8332  (thumb)
 
 bool FUN_0c1e8332(int param_1,char *param_2)
 

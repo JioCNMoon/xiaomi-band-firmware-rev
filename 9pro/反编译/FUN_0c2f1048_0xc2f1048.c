@@ -1,4 +1,4 @@
-//  @ 0xc2f1048  (thumb)
+// FUN_0c2f1048 @ 0xc2f1048  (thumb)
 
 undefined4 FUN_0c2f1048(void)
 
@@ -13,7 +13,7 @@ undefined4 FUN_0c2f1048(void)
       uVar1 = 0xfffffff7;
     }
     else {
-      uVar1 = func_0x0c471b70(*(undefined4 *)(unaff_r4 + 4));
+      uVar1 = FUN_0c471b70(*(undefined4 *)(unaff_r4 + 4));
     }
   }
   else {

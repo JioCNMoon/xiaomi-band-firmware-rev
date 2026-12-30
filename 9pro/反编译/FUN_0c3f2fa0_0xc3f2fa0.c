@@ -1,4 +1,4 @@
-//  @ 0xc3f2fa0  (thumb)
+// FUN_0c3f2fa0 @ 0xc3f2fa0  (thumb)
 
 void FUN_0c3f2fa0(float *param_1,float *param_2,float *param_3,float *param_4,undefined4 param_5,
                  char *param_6,uint param_7,uint param_8,uint param_9,short *param_10,int param_11)
@@ -155,7 +155,7 @@ LAB_0c3f339c:
                     bVar2 = false;
                     bVar4 = false;
                     if (iVar26 < 0) goto LAB_0c3f33a6;
-LAB_0c3f30fc:
+FUN_0c3f30fc:
                     bVar2 = bVar4;
                     if (iVar26 < param_11) {
                       bVar4 = true;
@@ -176,7 +176,7 @@ LAB_0c3f30e8:
                     bVar1 = bVar2;
                     bVar2 = iVar6 < param_11;
                     bVar4 = bVar2;
-                    if (-1 < iVar26) goto LAB_0c3f30fc;
+                    if (-1 < iVar26) goto FUN_0c3f30fc;
 LAB_0c3f33a6:
                     bVar4 = false;
                   }

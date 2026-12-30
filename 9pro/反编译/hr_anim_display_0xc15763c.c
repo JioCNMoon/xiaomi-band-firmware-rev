@@ -69,7 +69,7 @@ LAB_0c15773e:
         }
         pbVar9 = pbVar2;
         if (0x7f < uVar6) {
-          uVar6 = func_0x0c180e78(pbVar3,6,&pbStack_4c);
+          uVar6 = switch_watchface_position(pbVar3,6,&pbStack_4c);
           if (0x10ffff < uVar6) goto LAB_0c157722;
           pbVar9 = pbStack_4c;
           if (uVar6 - 0x2028 < 2) goto LAB_0c15773e;
@@ -102,7 +102,8 @@ LAB_0c15766e:
 LAB_0c1576a2:
     pbStack_4c = pbVar7 + 1;
     uVar6 = (uint)*pbVar7;
-    if ((0x7f < uVar6) && (uVar6 = func_0x0c180e78(pbVar7,6,&pbStack_4c), 0x10ffff < uVar6))
+    if ((0x7f < uVar6) &&
+       (uVar6 = switch_watchface_position(pbVar7,6,&pbStack_4c), 0x10ffff < uVar6))
     goto LAB_0c157722;
   }
 LAB_0c157674:

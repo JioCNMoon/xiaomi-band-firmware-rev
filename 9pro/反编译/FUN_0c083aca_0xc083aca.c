@@ -1,4 +1,4 @@
-//  @ 0xc083aca  (thumb)
+// FUN_0c083aca @ 0xc083aca  (thumb)
 
 undefined4 FUN_0c083aca(int param_1)
 
@@ -14,9 +14,9 @@ undefined4 FUN_0c083aca(int param_1)
   uStack_20 = 0;
   uStack_28 = 0;
   iStack_1c = param_1 + 0x44;
-  func_0x0c45bf68(&uStack_28,in_stack_00000000,&stack0x00000004,0,&stack0x00000004);
+  FUN_0c45bf68(&uStack_28,in_stack_00000000,&stack0x00000004,0,&stack0x00000004);
   uVar1 = uStack_28;
-  func_0x0c08b180(param_1 + 0x44,0x2c62929c,1);
+  FUN_0c08b180(param_1 + 0x44,0x2c62929c,1);
   return uVar1;
 }
 

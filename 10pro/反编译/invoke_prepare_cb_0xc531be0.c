@@ -1,4 +1,4 @@
-// invoke_prepare_cb @ 0xc531be0  (FUN_0c3a2658)
+// invoke_prepare_cb @ 0xc531be0  (thumb)
 
 void invoke_prepare_cb(void)
 

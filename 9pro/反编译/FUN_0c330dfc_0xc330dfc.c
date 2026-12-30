@@ -1,4 +1,4 @@
-//  @ 0xc330dfc  (thumb)
+// FUN_0c330dfc @ 0xc330dfc  (thumb)
 
 void FUN_0c330dfc(byte *param_1,int param_2,undefined4 param_3,byte param_4)
 

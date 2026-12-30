@@ -1,4 +1,4 @@
-//  @ 0xc2381b4  (thumb)
+// FUN_0c2381b4 @ 0xc2381b4  (thumb)
 
 char FUN_0c2381b4(void)
 
@@ -14,7 +14,7 @@ char FUN_0c2381b4(void)
       cVar1 = '\0';
     }
   }
-  func_0x0c06b0e8(6,0x2c6a5315,0x2c6a5183,0x2c6a872d,cRam200c9008,cVar1);
+  FUN_0c06b0e8(6,0x2c6a5315,0x2c6a5183,0x2c6a872d,cRam200c9008,cVar1);
   return cVar1;
 }
 

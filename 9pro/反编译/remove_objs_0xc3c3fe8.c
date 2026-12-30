@@ -29,33 +29,33 @@ void remove_objs(undefined4 param_1,int param_2)
           ((*(ushort *)(iVar6 + 0x26) & 0xffe0) != 0)) && (*(int *)(iVar6 + 0x30) != 0)) {
         sVar1 = *(short *)(iVar6 + 0x18);
         sVar2 = *(short *)(iVar6 + 0x14);
-        iVar3 = func_0x0c1ba668(iVar6,0);
+        iVar3 = FUN_0c1ba668(iVar6,0);
         sStack_2e = (short)((uint)(((short)((sVar1 + 1) - sVar2) + iVar3) * 0x100) /
                            ((uint)(*(int *)(iVar6 + 0x24) << 0xb) >> 0x15));
         if (sStack_2e != 0) {
-          func_0x0c1c3df4(&uStack_30);
-          func_0x0c1bab84(iVar6,0,&uStack_30);
+          FUN_0c1c3df4(&uStack_30);
+          FUN_0c1bab84(iVar6,0,&uStack_30);
           bStack_1c = bStack_1c | 1;
           uStack_30 = 0;
           uStack_2c = 0;
-          uStack_23 = func_0x0c1ba758(iVar6);
-          iVar3 = func_0x0c1c12d0(param_2);
-          func_0x0c1ba580(auStack_38,iVar6 + 0x14);
-          iVar4 = func_0x0c1d7a44(auStack_38,*(undefined4 *)(iVar3 + 0xc),auStack_38);
+          uStack_23 = FUN_0c1ba758(iVar6);
+          iVar3 = sort_devices(param_2);
+          FUN_0c1ba580(auStack_38,iVar6 + 0x14);
+          iVar4 = FUN_0c1d7a44(auStack_38,*(undefined4 *)(iVar3 + 0xc),auStack_38);
           if (iVar4 != 0) {
-            func_0x0c1ba580(&sStack_40,iVar6 + 0x14);
+            FUN_0c1ba580(&sStack_40,iVar6 + 0x14);
             sStack_3c = sStack_40 + -1 + (ushort)((uint)(*(int *)(iVar6 + 0x24) << 0xb) >> 0x15);
             uVar7 = *(undefined4 *)(iVar3 + 0xc);
             sStack_3a = sStack_3e + -1 + (*(ushort *)(iVar6 + 0x26) >> 5);
             *(undefined1 **)(iVar3 + 0xc) = auStack_38;
-            func_0x0c1c6378(iVar3,&uStack_30,&sStack_40,iVar6 + 0x24);
+            FUN_0c1c6378(iVar3,&uStack_30,&sStack_40,iVar6 + 0x24);
             *(undefined4 *)(iVar3 + 0xc) = uVar7;
           }
         }
       }
     }
     else {
-      iVar3 = func_0x0c1c098c(0x2c69c324,param_2);
+      iVar3 = FUN_0c1c098c(0x2c69c324,param_2);
       if (iVar3 == 1) {
         if (bVar5 == 1) {
           bVar5 = *(byte *)(iVar6 + 100);
@@ -70,8 +70,8 @@ void remove_objs(undefined4 param_1,int param_2)
           *(byte *)(iVar6 + 100) = *(byte *)(iVar6 + 100) & 0xfb;
           if (iVar3 != 0) {
             *(undefined4 *)(iVar6 + 0x30) = *(undefined4 *)(iVar3 + 8);
-            func_0x0c1ba740(iVar6 + 0x24,iVar3,0xc);
-            func_0x0c1d8498(iVar3);
+            watch_breath(iVar6 + 0x24,iVar3,0xc);
+            FUN_0c1d8498(iVar3);
           }
           bVar5 = *(byte *)(iVar6 + 100) | 2;
         }
@@ -81,14 +81,14 @@ void remove_objs(undefined4 param_1,int param_2)
               return;
             }
             if (bVar5 == 0x17) {
-              func_0x0c1ba580(iVar6 + 0x34,iVar6 + 0x14);
-              func_0x0c066740(iVar6 + 0x14,8);
+              FUN_0c1ba580(iVar6 + 0x34,iVar6 + 0x14);
+              FUN_0c066740(iVar6 + 0x14,8);
               return;
             }
             if (bVar5 != 0x18) {
               return;
             }
-            func_0x0c1ba580(iVar6 + 0x14,iVar6 + 0x34);
+            FUN_0c1ba580(iVar6 + 0x14,iVar6 + 0x34);
             return;
           }
           lv_keyboard(iVar6);
@@ -99,7 +99,7 @@ void remove_objs(undefined4 param_1,int param_2)
     }
   }
   else {
-    func_0x0c1c098c(0x2c69c324);
+    FUN_0c1c098c(0x2c69c324);
   }
   return;
 }

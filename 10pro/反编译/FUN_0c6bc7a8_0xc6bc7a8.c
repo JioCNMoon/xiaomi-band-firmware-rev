@@ -1,0 +1,28 @@
+// FUN_0c6bc7a8 @ 0xc6bc7a8  (thumb)
+
+float FUN_0c6bc7a8(void)
+
+{
+  float *pfVar1;
+  float *pfVar2;
+  float *pfVar3;
+  float fVar4;
+  float fVar5;
+  float fVar6;
+  
+  fVar4 = 0.0;
+  pfVar1 = (float *)0x2cd60d28;
+  pfVar2 = (float *)(iRam2012cb0c + 0xdcc);
+  pfVar3 = (float *)(iRam2012cb0c + 0xf60);
+  do {
+    fVar5 = *pfVar2;
+    *pfVar2 = fVar5 / 69.0;
+    pfVar2 = pfVar2 + 1;
+    fVar6 = *pfVar1;
+    pfVar1 = pfVar1 + 1;
+    fVar4 = fVar4 + ABS(fVar5 / 69.0 - fVar6);
+  } while (pfVar2 != pfVar3);
+  return fVar4;
+}
+
+

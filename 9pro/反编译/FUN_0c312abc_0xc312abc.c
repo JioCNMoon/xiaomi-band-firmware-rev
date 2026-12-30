@@ -1,4 +1,4 @@
-//  @ 0xc312abc  (thumb)
+// FUN_0c312abc @ 0xc312abc  (thumb)
 
 void FUN_0c312abc(void)
 
@@ -19,7 +19,7 @@ void FUN_0c312abc(void)
     }
     FUN_0c30f4f0();
   }
-  func_0x0c3134ac();
+  FUN_0c3134ac();
   return;
 }
 

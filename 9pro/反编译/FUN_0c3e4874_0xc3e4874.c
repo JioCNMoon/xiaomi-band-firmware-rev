@@ -1,4 +1,6 @@
-//  @ 0xc3e4874  (thumb)
+// FUN_0c3e4874 @ 0xc3e4874  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c3e4874(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -7,12 +9,12 @@ void FUN_0c3e4874(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   int iVar2;
   undefined *puVar3;
   
-  iVar1 = func_0x0c0fff02(param_2,0xffffffff,param_3,param_4,param_4);
+  iVar1 = FUN_0c0fff02(param_2,0xffffffff,param_3,param_4,param_4);
   if (iVar1 == 0) {
     *(undefined **)(param_1 + 0x1c) = &UNK_0c2582bd;
   }
   else {
-    iVar1 = func_0x0c0fff38(param_2,0xffffffff,0);
+    iVar1 = FUN_0c0fff38(param_2,0xffffffff,0);
     *(undefined **)(param_1 + 0x1c) = &UNK_0c2582bd;
     if ((iVar1 != 0) && (iVar2 = func_0x0c434c78(iVar1,0x2c707858), iVar2 != 0)) {
       iVar2 = func_0x0c434c78(iVar1,0x2c7593f3);
@@ -40,7 +42,7 @@ void FUN_0c3e4874(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
                 puVar3 = &UNK_0c2583cb;
               }
               else {
-                iVar1 = func_0x0c434c78(iVar1,0x2c64b5ae);
+                iVar1 = func_0x0c434c78(iVar1,_FUN_0c3e4934);
                 if (iVar1 != 0) {
                   return;
                 }

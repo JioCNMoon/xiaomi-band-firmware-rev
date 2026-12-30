@@ -1,4 +1,4 @@
-//  @ 0xc34467c  (thumb)
+// FUN_0c34467c @ 0xc34467c  (thumb)
 
 void FUN_0c34467c(undefined4 param_1,int param_2,uint param_3)
 
@@ -15,7 +15,7 @@ void FUN_0c34467c(undefined4 param_1,int param_2,uint param_3)
     if (iVar1 == 0) {
       return;
     }
-    func_0x0c06b0e8(4,0x2c6fffee,0x2c704b1a);
+    FUN_0c06b0e8(4,0x2c6fffee,0x2c704b1a);
     return;
   }
   iVar1 = FUN_0c344650();
@@ -28,7 +28,7 @@ void FUN_0c34467c(undefined4 param_1,int param_2,uint param_3)
   }
   else {
     func_0x0c4349c0(&iStack_28,0,8);
-    iVar1 = func_0x0c071170(param_3 << 5);
+    iVar1 = FUN_0c071170(param_3 << 5);
     if (iVar1 == 0) {
       iVar1 = FUN_0c3413d0(3);
       if (iVar1 == 0) {
@@ -57,7 +57,7 @@ void FUN_0c34467c(undefined4 param_1,int param_2,uint param_3)
         FUN_0c341220();
         return;
       }
-      func_0x0c070790(iVar1);
+      FUN_0c070790(iVar1);
       iVar1 = FUN_0c3413d0(3);
       if (iVar1 == 0) {
         return;
@@ -65,7 +65,7 @@ void FUN_0c34467c(undefined4 param_1,int param_2,uint param_3)
       uVar3 = 0x2c70006f;
     }
   }
-  func_0x0c06b0e8(3,uVar3);
+  FUN_0c06b0e8(3,uVar3);
   return;
 }
 

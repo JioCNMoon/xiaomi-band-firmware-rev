@@ -1,4 +1,4 @@
-//  @ 0xc28f8dc  (thumb)
+// FUN_0c28f8dc @ 0xc28f8dc  (thumb)
 
 void FUN_0c28f8dc(int param_1)
 
@@ -25,8 +25,8 @@ void FUN_0c28f8dc(int param_1)
           return;
         }
         func_0x0c4349c0(0x200c8ef8,0,0x40);
-        func_0x0c094de8(uRam200c8d8c);
-        func_0x0c099a74(0x200c8e60,&UNK_0c30b9dd,10,0,0,0);
+        FUN_0c094de8(uRam200c8d8c);
+        FUN_0c099a74(0x200c8e60,&UNK_0c30b9dd,10,0,0,0);
         return;
       }
       uVar1 = 6;
@@ -39,7 +39,7 @@ void FUN_0c28f8dc(int param_1)
   uVar4 = 0x2c6c620b;
   uVar1 = 3;
 LAB_0c28f8ec:
-  func_0x0c06b0e8(uVar1,uVar3,0x2c69dc67,uVar4);
+  FUN_0c06b0e8(uVar1,uVar3,0x2c69dc67,uVar4);
   return;
 }
 

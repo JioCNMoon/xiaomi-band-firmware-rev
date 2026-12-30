@@ -1,4 +1,4 @@
-// camera_anim_ @ 0xc267310  (FUN_0c3a2658)
+// camera_anim_ @ 0xc267310  (thumb)
 
 void camera_anim_(undefined4 *param_1)
 

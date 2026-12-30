@@ -1,4 +1,4 @@
-//  @ 0xc03cc28  (thumb)
+// FUN_0c03cc28 @ 0xc03cc28  (thumb)
 
 int FUN_0c03cc28(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -15,7 +15,7 @@ int FUN_0c03cc28(int param_1,undefined4 param_2,undefined4 param_3,undefined4 pa
   if (param_1 != 0) goto LAB_0c03cc38;
   uVar3 = 0x6b;
   while( true ) {
-    param_1 = func_0x0c064b8a(0x2c5d9073,uVar3,iVar4,param_4,uVar6);
+    param_1 = FUN_0c064b8a(0x2c5d9073,uVar3,iVar4,param_4,uVar6);
 LAB_0c03cc38:
     bVar5 = 0;
     bVar1 = (bool)isCurrentModePrivileged();

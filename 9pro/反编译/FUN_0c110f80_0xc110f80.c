@@ -1,4 +1,6 @@
-//  @ 0xc110f80  (thumb)
+// FUN_0c110f80 @ 0xc110f80  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 uint FUN_0c110f80(void)
 
@@ -8,11 +10,11 @@ uint FUN_0c110f80(void)
   int unaff_r5;
   int unaff_r7;
   
-  iVar1 = func_0x0c454bb0();
+  iVar1 = FUN_0c454bb0();
   if (iVar1 == 0) {
     *(undefined1 *)(unaff_r5 + 9) = 0;
     *(char *)(unaff_r5 + 0xc) = *(char *)(unaff_r5 + 0xc) + '\x01';
-    uVar2 = func_0x0c44e7e0();
+    uVar2 = FUN_0c44e7e0();
     if (uVar2 == 0xd) {
       uVar2 = FUN_0c10fcfc(*(undefined4 *)(unaff_r7 + 4));
       uVar2 = uVar2 & 0xffff | (uint)*(ushort *)(unaff_r7 + 8);

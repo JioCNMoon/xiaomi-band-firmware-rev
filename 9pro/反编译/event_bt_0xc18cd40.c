@@ -9,7 +9,7 @@ void event_bt(int *param_1)
   uVar1 = (**(code **)(*param_1 + 0x44))();
   iVar2 = detail_get_time();
   if (iVar2 == 0) {
-    func_0x0c06b0e8(3,0x2c6724e4,0x2c6710ab,uVar1);
+    FUN_0c06b0e8(3,0x2c6724e4,0x2c6710ab,uVar1);
   }
   else {
     (**(code **)(*param_1 + 0x54))(param_1,0x2c6724f5);

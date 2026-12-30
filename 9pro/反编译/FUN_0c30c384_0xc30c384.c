@@ -1,4 +1,4 @@
-//  @ 0xc30c384  (thumb)
+// FUN_0c30c384 @ 0xc30c384  (thumb)
 
 void FUN_0c30c384(int param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -22,7 +22,7 @@ void FUN_0c30c384(int param_1,undefined4 param_2,int param_3,int param_4)
   else if (*(int *)(param_1 + 4) == 0) {
     FUN_0c30b538(param_1,auStack_3c,param_4);
     if (iVar3 == 0) {
-      func_0x0c428944(auStack_3c,auStack_2c);
+      uninstall_db_write(auStack_3c,auStack_2c);
     }
   }
   else {

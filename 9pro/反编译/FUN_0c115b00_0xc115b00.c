@@ -1,4 +1,4 @@
-//  @ 0xc115b00  (thumb)
+// FUN_0c115b00 @ 0xc115b00  (thumb)
 
 void FUN_0c115b00(int param_1)
 
@@ -12,7 +12,7 @@ void FUN_0c115b00(int param_1)
   char cStack_14;
   
   iVar3 = *(int *)(param_1 + 8);
-  iVar1 = func_0x0c11cfd0(*(undefined1 *)(iVar3 + 0x18),*(undefined1 *)(param_1 + 0xd));
+  iVar1 = FUN_0c11cfd0(*(undefined1 *)(iVar3 + 0x18),*(undefined1 *)(param_1 + 0xd));
   cStack_14 = *(char *)(param_1 + 0xd);
   auStack_18[0] = (undefined1)iVar1;
   if (iVar1 == 0) {
@@ -34,7 +34,7 @@ void FUN_0c115b00(int param_1)
     }
     if (*(char *)(iVar3 + 0x10) == '\x02') {
       *(undefined1 *)(iVar3 + 0x10) = 3;
-      func_0x0c4760aa(*(undefined1 *)(iVar3 + 0x11));
+      FUN_0c4760aa(*(undefined1 *)(iVar3 + 0x11));
     }
   }
   else {

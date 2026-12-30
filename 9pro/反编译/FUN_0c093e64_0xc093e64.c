@@ -1,4 +1,4 @@
-//  @ 0xc093e64  (thumb)
+// FUN_0c093e64 @ 0xc093e64  (thumb)
 
 int FUN_0c093e64(int *param_1,char *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -19,7 +19,7 @@ int FUN_0c093e64(int *param_1,char *param_2,undefined4 param_3,undefined4 param_
   if (*(char *)(iVar6 + 0xdc) == '\x01') {
     if (*param_2 == '\0') {
 LAB_0c093e96:
-      iVar1 = func_0x0c071170(0x90);
+      iVar1 = FUN_0c071170(0x90);
       if (iVar1 != 0) {
         *(undefined4 *)(iVar1 + 0x6c) = param_3;
         *(undefined4 *)(iVar1 + 0x70) = param_4;

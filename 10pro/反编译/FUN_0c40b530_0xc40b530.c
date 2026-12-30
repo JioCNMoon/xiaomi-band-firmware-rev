@@ -1,4 +1,4 @@
-// FUN_0c40b530 @ 0xc40b530  (FUN_0c3a2658)
+// FUN_0c40b530 @ 0xc40b530  (thumb)
 
 void FUN_0c40b530(undefined4 param_1)
 
@@ -8,24 +8,24 @@ void FUN_0c40b530(undefined4 param_1)
   undefined1 auStack_3c [6];
   undefined2 uStack_36;
   int iStack_30;
-  undefined4 uStack_28;
-  undefined4 uStack_1c;
+  undefined *puStack_28;
+  undefined *puStack_1c;
   
   iVar1 = func_0x0c4c8210();
   if (iVar1 == 4) {
-    iVar1 = func_0x0c44a720();
+    iVar1 = FUN_0c44a720();
     if (iVar1 != 0) {
       iVar2 = func_0x0c4c8310(param_1);
-      func_0x0c412fac(iVar2 + 1);
+      FUN_0c412fac(iVar2 + 1);
       func_0x0c4c8980(auStack_3c,0,0x2c);
       uStack_36 = 0x13;
-      uStack_28 = 0xca461f1;
-      uStack_1c = 0xca461f1;
+      puStack_28 = &UNK_0ca461f1;
+      puStack_1c = &UNK_0ca461f1;
       iStack_30 = iVar1;
       (*pcRam200eb6e4)(auStack_3c);
       return;
     }
-    func_0x0c130d20(3,0x2cb8c018,0x2cb8c000,0x2cd1ae38);
+    FUN_0c130d20(3,0x2cb8c018,0x2cb8c000,0x2cd1ae38);
   }
   return;
 }

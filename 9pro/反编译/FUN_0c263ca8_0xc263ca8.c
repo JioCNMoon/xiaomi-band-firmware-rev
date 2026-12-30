@@ -1,4 +1,4 @@
-//  @ 0xc263ca8  (thumb)
+// FUN_0c263ca8 @ 0xc263ca8  (thumb)
 
 void FUN_0c263ca8(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 
@@ -27,7 +27,7 @@ void FUN_0c263ca8(int param_1,uint param_2,undefined4 param_3,undefined4 param_4
       iVar3 = iVar3 + 0x14;
     } while (uVar2 != 0x9f);
   }
-  func_0x0c06b0e8(3,0x2c6b5868,0x2c6bf31a,0x2c6b6b0c,param_1);
+  FUN_0c06b0e8(3,0x2c6b5868,0x2c6bf31a,0x2c6b6b0c,param_1);
   return;
 }
 

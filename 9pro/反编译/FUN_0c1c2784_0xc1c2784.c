@@ -1,4 +1,4 @@
-//  @ 0xc1c2784  (thumb)
+// FUN_0c1c2784 @ 0xc1c2784  (thumb)
 
 void FUN_0c1c2784(int param_1)
 
@@ -38,7 +38,7 @@ void FUN_0c1c2784(int param_1)
       FUN_0c1c0ad4(iVar3,0x26,bVar5);
     }
     if (uVar2 != 0) {
-      func_0x0c1d97ec(2,0x2c67d9f8,0x54,0x2c67e16e,0x2c67db75);
+      FUN_0c1d97ec(2,0x2c67d9f8,0x54,0x2c67e16e,0x2c67db75);
       *(undefined4 *)(uVar1 + 0x10) = 0;
     }
   }

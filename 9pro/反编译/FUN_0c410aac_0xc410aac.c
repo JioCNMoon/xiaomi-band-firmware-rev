@@ -1,4 +1,4 @@
-//  @ 0xc410aac  (thumb)
+// FUN_0c410aac @ 0xc410aac  (thumb)
 
 void FUN_0c410aac(void)
 
@@ -45,7 +45,7 @@ LAB_0c410abe:
     }
     unaff_r4 = iStack0000003c;
     if (unaff_r8 <= iStack0000003c) {
-      iVar5 = func_0x0c0653c0();
+      iVar5 = FUN_0c0653c0();
       unaff_r4 = (iVar5 % 6) * 0x3c + unaff_r8;
     }
     do {

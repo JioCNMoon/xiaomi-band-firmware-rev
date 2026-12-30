@@ -1,4 +1,4 @@
-//  @ 0xc3b352c  (thumb)
+// FUN_0c3b352c @ 0xc3b352c  (thumb)
 
 uint FUN_0c3b352c(undefined4 param_1)
 
@@ -16,7 +16,7 @@ uint FUN_0c3b352c(undefined4 param_1)
   }
   else if (iRam200c9ac8 == 0) {
     for (iVar4 = 0; iVar4 < iVar2; iVar4 = iVar4 + 1) {
-      uVar3 = func_0x0c1d7a9a(iVar1 + iVar4 * 8,param_1,0);
+      uVar3 = FUN_0c1d7a9a(iVar1 + iVar4 * 8,param_1,0);
       if (uVar3 != 0) {
         return uVar3;
       }

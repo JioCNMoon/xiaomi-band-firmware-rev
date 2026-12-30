@@ -1,4 +1,4 @@
-//  @ 0xc03a98c  (thumb)
+// FUN_0c03a98c @ 0xc03a98c  (thumb)
 
 undefined4 FUN_0c03a98c(undefined8 *param_1)
 
@@ -9,9 +9,9 @@ undefined4 FUN_0c03a98c(undefined8 *param_1)
   undefined4 uStack_18;
   undefined4 uStack_14;
   
-  uVar1 = func_0x0c044558(&uStack_18);
+  uVar1 = miwear_fb_pthread_func(&uStack_18);
   iVar2 = 10000;
-  uVar3 = func_0x0c486a24(uStack_18,uStack_14,10000,0);
+  uVar3 = FUN_0c486a24(uStack_18,uStack_14,10000,0);
   *param_1 = uVar3;
   *(int *)(param_1 + 1) = iVar2 * 100000;
   return uVar1;

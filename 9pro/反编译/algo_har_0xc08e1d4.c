@@ -4,7 +4,7 @@ void algo_har(void)
 
 {
   uRam200981a0 = 4;
-  func_0x0c06b56e(0x20098188);
+  FUN_0c06b56e(0x20098188);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc159094  (thumb)
+// FUN_0c159094 @ 0xc159094  (thumb)
 
 int FUN_0c159094(int param_1,uint *param_2,int param_3)
 
@@ -69,7 +69,7 @@ LAB_0c1591e8:
           else if (iVar2 == 0x7d) {
             uVar9 = uVar8 - 1;
             if (acStack_128[uVar8 - 1] == '`') {
-              creat_row_to_list(param_1,param_1 + 0x10);
+              FUN_0c157294(param_1,param_1 + 0x10);
               *(undefined4 *)(param_1 + 0x30) = 0;
               *(undefined4 *)(param_1 + 4) = *(undefined4 *)(param_1 + 0x14);
               iVar2 = set_fast_dnd_status(param_1,*(undefined4 *)(param_1 + 0x38));
@@ -125,9 +125,9 @@ LAB_0c159216:
 LAB_0c1590ea:
     uVar7 = *(uint *)(param_1 + 0x10);
     if (uVar7 == 0xffffff83) {
-      iVar2 = create_row_to_list(param_1,0x45);
+      iVar2 = FUN_0c15761c(param_1,0x45);
       if (iVar2 == 0) {
-        iVar2 = create_row_to_list(param_1,0x2f);
+        iVar2 = FUN_0c15761c(param_1,0x2f);
         if (iVar2 != 0) {
           uVar7 = 0xffffffdb;
         }
@@ -136,10 +136,10 @@ LAB_0c1590ea:
         uVar7 = 0xffffffdb;
       }
     }
-    iVar2 = on_create(param_1);
+    iVar2 = FUN_0c157794(param_1);
     if (iVar2 != 0) goto LAB_0c1591d4;
   } while (1 < uVar8);
-  iVar2 = create_row_to_list(param_1,0x45);
+  iVar2 = FUN_0c15761c(param_1,0x45);
   if (iVar2 == 0) {
     iVar2 = *(int *)(param_1 + 0x10);
   }
@@ -157,7 +157,7 @@ LAB_0c159150:
   *(undefined4 *)(param_1 + 8) = uVar3;
   *(undefined4 *)(param_1 + 0x38) = uVar4;
   *(undefined4 *)(param_1 + 0x30) = uVar5;
-  iVar1 = on_create(param_1);
+  iVar1 = FUN_0c157794(param_1);
   if (iVar1 != 0) {
     iVar2 = -1;
   }

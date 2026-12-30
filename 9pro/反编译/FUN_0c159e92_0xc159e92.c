@@ -1,4 +1,4 @@
-//  @ 0xc159e92  (thumb)
+// FUN_0c159e92 @ 0xc159e92  (thumb)
 
 undefined8 FUN_0c159e92(undefined4 param_1,uint param_2,undefined4 param_3,int *param_4)
 
@@ -33,7 +33,7 @@ undefined8 FUN_0c159e92(undefined4 param_1,uint param_2,undefined4 param_3,int *
     uStack00000010 = 7;
     piStack00000008 = param_4;
     uStack0000000c = param_2;
-    iVar3 = setting_page_item_state();
+    iVar3 = FUN_0c156694();
     puVar7 = unaff_r8 + 2;
     if (iVar3 < 0) break;
     *(int *)(unaff_r7 + 0x84) = *(int *)(unaff_r7 + 0x84) + 1;
@@ -45,7 +45,7 @@ undefined8 FUN_0c159e92(undefined4 param_1,uint param_2,undefined4 param_3,int *
       }
       piStack00000000 = (int *)0xc8;
       uStack00000010 = 3;
-      on_signal();
+      FUN_0c156150();
       iVar3 = *(int *)(*(int *)(unaff_r11 + 0x18) + 0x8c);
       piStack00000008 = *(int **)(iVar3 + 8);
       uStack0000000c = *(uint *)(iVar3 + 0xc);
@@ -54,7 +54,7 @@ undefined8 FUN_0c159e92(undefined4 param_1,uint param_2,undefined4 param_3,int *
       }
       piStack00000000 = (int *)0x50;
       uStack00000010 = 3;
-      uVar11 = on_signal();
+      uVar11 = FUN_0c156150();
       goto LAB_0c159e28;
     }
     param_4 = (int *)*puVar7;

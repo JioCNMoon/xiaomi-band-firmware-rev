@@ -27,7 +27,7 @@ int media_data_init(int param_1,int param_2,undefined1 param_3,int param_4)
     *(undefined2 *)(*(int *)(unaff_r6 + 0xc) + 0x2a4) = 0x200;
   }
   else {
-    func_0x0c12f298();
+    FUN_0c12f298();
   }
   return unaff_r5;
 }

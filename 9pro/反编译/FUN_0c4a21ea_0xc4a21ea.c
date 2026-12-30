@@ -1,4 +1,4 @@
-//  @ 0xc4a21ea  (thumb)
+// FUN_0c4a21ea @ 0xc4a21ea  (thumb)
 
 void FUN_0c4a21ea(int param_1)
 
@@ -28,7 +28,7 @@ void FUN_0c4a21ea(int param_1)
       iVar2 = iVar2 << 1;
     } while ((~uVar1 & 0xb05) != 0);
     uVar1 = FUN_0c4a2150(0);
-    func_0x0c4a2a50();
+    FUN_0c4a2a50();
     *(uint *)*puRam200e53b4 = uVar1 & 0xfffff7ff;
     return;
   }

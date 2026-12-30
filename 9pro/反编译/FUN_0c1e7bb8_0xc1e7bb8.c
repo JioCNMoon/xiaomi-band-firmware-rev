@@ -1,4 +1,4 @@
-//  @ 0xc1e7bb8  (thumb)
+// FUN_0c1e7bb8 @ 0xc1e7bb8  (thumb)
 
 void FUN_0c1e7bb8(undefined1 *param_1,int param_2,undefined4 param_3)
 
@@ -30,11 +30,11 @@ void FUN_0c1e7bb8(undefined1 *param_1,int param_2,undefined4 param_3)
   *param_1 = *(undefined1 *)(param_2 + 0x24);
   *(byte *)(*piRam200bf4a4 + 0x10) =
        *(byte *)(*piRam200bf4a4 + 0x10) & 0xbf | (byte)((*(byte *)(param_2 + 0x25) & 1) << 6);
-  func_0x0c1ba580(auStack_2c,param_2 + 0x2c);
+  FUN_0c1ba580(auStack_2c,param_2 + 0x2c);
   uStack_28 = *(undefined2 *)(param_2 + 0xc);
-  func_0x0c1c6378(param_1,param_3,auStack_2c,&uStack_24);
-  func_0x0c1c13e0(param_1);
-  func_0x0c1c1c88(&uStack_24);
+  FUN_0c1c6378(param_1,param_3,auStack_2c,&uStack_24);
+  FUN_0c1c13e0(param_1);
+  FUN_0c1c1c88(&uStack_24);
   return;
 }
 

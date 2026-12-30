@@ -9,8 +9,8 @@ void screenHeight(void)
   int unaff_r8;
   code *unaff_r9;
   
-  func_0x0c1c2cf2();
-  func_0x0c1d84c4(unaff_r8 + 0xc);
+  FUN_0c1c2cf2();
+  FUN_0c1d84c4(unaff_r8 + 0xc);
   if (cRam200cbd1c != '\x01') {
     FUN_0c236b38();
   }

@@ -1,4 +1,4 @@
-//  @ 0xc3647a8  (thumb)
+// FUN_0c3647a8 @ 0xc3647a8  (thumb)
 
 void FUN_0c3647a8(void)
 
@@ -44,7 +44,7 @@ void FUN_0c3647a8(void)
   *(int *)(unaff_r7 + 0x20) = unaff_r6;
   (*pcVar2)();
   setAttrIndex(unaff_r7 + 0x10);
-  func_0x0c3701f0();
+  longpress_timer_cb();
   return;
 }
 

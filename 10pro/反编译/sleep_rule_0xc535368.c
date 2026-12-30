@@ -1,4 +1,4 @@
-// sleep_rule @ 0xc535368  (FUN_0c3a2658)
+// sleep_rule @ 0xc535368  (thumb)
 
 undefined1 sleep_rule(int param_1,int param_2,int param_3)
 
@@ -19,7 +19,7 @@ undefined1 sleep_rule(int param_1,int param_2,int param_3)
     }
     uVar2 = 0x2cb98ef0;
   }
-  func_0x0c130d20(3,0x2cb88760,0x2cb988f8,0x2cd2f204,uVar2);
+  FUN_0c130d20(3,0x2cb88760,0x2cb988f8,0x2cd2f204,uVar2);
   return 0;
 }
 

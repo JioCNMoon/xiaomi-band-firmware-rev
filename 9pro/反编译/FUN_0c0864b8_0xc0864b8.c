@@ -1,4 +1,4 @@
-//  @ 0xc0864b8  (thumb)
+// FUN_0c0864b8 @ 0xc0864b8  (thumb)
 
 int FUN_0c0864b8(int param_1,int param_2,undefined4 *param_3)
 
@@ -39,7 +39,7 @@ int FUN_0c0864b8(int param_1,int param_2,undefined4 *param_3)
       else {
         iVar1 = FUN_0c07c894(param_1,param_3[1]);
         if (iVar1 != 0) {
-          iVar3 = func_0x0c2ffc38(iVar1,apcStack_80);
+          iVar3 = maxSize(iVar1,apcStack_80);
           FUN_0c07bbb2(iVar1);
           if (iVar3 == 0) {
             iVar1 = func_0x0c434c78(*param_3,0x2c5ea74a);

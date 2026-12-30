@@ -1,8 +1,8 @@
-// FUN_0c02fdf8 @ 0xc02fdf8  (FUN_0c3a2658)
+// FUN_0c02fdf8 @ 0xc02fdf8  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c02fca0) */
 /* WARNING: Removing unreachable block (ram,0x0c02fca4) */
-/* WARNING: Restarted to FUN_0c44e4a8 deadcode elimination for FUN_0c7a3fd0: stack */
+/* WARNING: Restarted to delay deadcode elimination for space: stack */
 
 ulonglong FUN_0c02fdf8(undefined4 *****param_1,uint param_2,uint param_3)
 
@@ -159,11 +159,11 @@ code_r0x0c02fba0:
   case 0xc02fbc4:
     puVar3 = (undefined *)((uint)puStack_24 >> 9);
   case 0xc02fbc6:
-LAB_0c02fbc8:
+code_r0x0c02fbc8:
 code_r0x0c02fbca:
     return CONCAT44(ppppuStack_34,puVar3);
   case 0xc02fbc8:
-    goto LAB_0c02fbc8;
+    goto code_r0x0c02fbc8;
   case 0xc02fbca:
     goto code_r0x0c02fbca;
   case 0xc02fbcc:
@@ -243,11 +243,11 @@ code_r0x0c02fbf2:
   case 0xc02fbf4:
   case 0xc02fbf6:
 code_r0x0c02fbf8:
-    goto LAB_0c02fbfa;
+    goto code_r0x0c02fbfa;
   case 0xc02fbf8:
     goto code_r0x0c02fbf8;
   case 0xc02fbfa:
-    goto LAB_0c02fbfa;
+    goto code_r0x0c02fbfa;
   case 0xc02fbfc:
     goto code_r0x0c02fbfc;
   case 0xc02fbfe:
@@ -273,7 +273,7 @@ code_r0x0c02fc10:
     param_3 = 0xc9;
 code_r0x0c02fc12:
     software_bkpt(0x5d);
-sh:
+FUN_0c02fc14:
     piStack_2c = (int *)&stack0x000002dc;
     uStack_30 = param_3;
     pppppuVar8 = &ppppuStack_34;
@@ -294,7 +294,7 @@ code_r0x0c02fc1c:
   case 0xc02fc12:
     goto code_r0x0c02fc12;
   case 0xc02fc14:
-    goto sh;
+    goto FUN_0c02fc14;
   case 0xc02fc16:
     goto code_r0x0c02fc16;
   case 0xc02fc18:
@@ -351,7 +351,7 @@ code_r0x0c02fc62:
     software_bkpt(0x80);
     return CONCAT44(*(undefined4 *)((int)ppppuStack_34 >> 5),*(undefined4 *)register0x00000054);
   }
-LAB_0c02fbfa:
+code_r0x0c02fbfa:
 code_r0x0c02fbfc:
 code_r0x0c02fbfe:
 code_r0x0c02fc00:

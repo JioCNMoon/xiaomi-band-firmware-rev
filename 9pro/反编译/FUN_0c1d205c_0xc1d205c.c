@@ -1,4 +1,4 @@
-//  @ 0xc1d205c  (thumb)
+// FUN_0c1d205c @ 0xc1d205c  (thumb)
 
 void FUN_0c1d205c(int param_1,uint param_2)
 
@@ -11,7 +11,7 @@ void FUN_0c1d205c(int param_1,uint param_2)
     if (uVar1 == 3) {
       for (puVar2 = *(undefined4 **)(param_1 + 0x2c); puVar2 != (undefined4 *)0x0;
           puVar2 = *(undefined4 **)((int)puVar2 + *(int *)(param_1 + 0x24))) {
-        func_0x0c1d8498(*puVar2);
+        FUN_0c1d8498(*puVar2);
         *puVar2 = 0;
       }
     }

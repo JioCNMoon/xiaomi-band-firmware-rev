@@ -22,8 +22,8 @@ uint watchface_pause_update_data(int *param_1,undefined4 param_2,undefined1 *par
   *(undefined4 *)(param_3 + 4) = 0;
   *param_3 = 1;
   uVar2 = func_0x0c434888(param_2);
-  func_0x0c0781a8(auStack_a4,param_2,uVar2);
-  uVar6 = func_0x0c3a95b8(auStack_a4);
+  FUN_0c0781a8(auStack_a4,param_2,uVar2);
+  uVar6 = FUN_0c3a95b8(auStack_a4);
   puVar3 = (undefined1 *)((ulonglong)uVar6 >> 0x20);
   iVar1 = (int)uVar6;
   if (puStack_a8 == (undefined1 *)0x0) goto LAB_0c38f2ea;
@@ -40,13 +40,13 @@ uint watchface_pause_update_data(int *param_1,undefined4 param_2,undefined1 *par
         case 8:
         case 10:
         case 0xb:
-          goto code_r0x0c40f46e;
+          goto FUN_0c40f46e;
         case 1:
         case 2:
         case 4:
         case 6:
         case 9:
-          goto code_r0x0c40f2ea;
+          goto FUN_0c40f2ea;
         default:
           break;
         }
@@ -71,7 +71,7 @@ uint watchface_pause_update_data(int *param_1,undefined4 param_2,undefined1 *par
     case 0x2d:
     case 0x2e:
     case 0x2f:
-      goto code_r0x0c40f46e;
+      goto FUN_0c40f46e;
     case 3:
     case 4:
     case 5:
@@ -104,9 +104,9 @@ uint watchface_pause_update_data(int *param_1,undefined4 param_2,undefined1 *par
     case 0x27:
     case 0x29:
     case 0x2a:
-code_r0x0c40f2ea:
+FUN_0c40f2ea:
       puStack_a8 = puVar3;
-      uVar4 = func_0x0c18b3e0(4,puVar3,0x2c764503);
+      uVar4 = city_list_create(4,puVar3,0x2c764503);
       param_3[0xec] = 1;
       *(short *)(puStack_a8 + 0x12) = *(short *)(puStack_a8 + 0x12) + 1;
       param_3[0xed] = 0;
@@ -116,12 +116,12 @@ code_r0x0c40f2ea:
       param_3[0x3c] = 0;
       return uVar4;
     case 0x28:
-code_r0x0c40f460:
+FUN_0c40f460:
       *(int *)(param_3 + 0x40) = iVar1;
       *(undefined4 *)(param_3 + 0x44) = uRam0000000c;
       if (*(uint *)(param_3 + 0x44) < 3) goto code_r0x0c40f42e;
       bVar5 = *(uint *)(param_3 + 0x44) == 5;
-code_r0x0c40f46e:
+FUN_0c40f46e:
       if (!bVar5) {
         *(int *)(param_3 + 0x48) =
              (*(int *)(param_3 + 0x48) + iRam00000000) - *(int *)(param_3 + 0x40);
@@ -130,7 +130,7 @@ code_r0x0c40f42e:
       *(int *)(param_3 + 0x40) = iRam00000000;
       *(undefined4 *)(param_3 + 0x44) = uRam0000000c;
       uRam0000000c = *(undefined4 *)(param_3 + 0x48);
-      func_0x0c4620a0(param_3,0);
+      FUN_0c4620a0(param_3,0);
       uVar2 = uRam00000008;
       *(undefined4 *)(param_3 + 0x34) = uRam00000004;
       *(short *)(param_3 + 0x38) = (short)uVar2;
@@ -145,15 +145,15 @@ code_r0x0c40f42e:
     bVar5 = iVar1 == 6;
     switch(iVar1) {
     case 0:
-      goto code_r0x0c40f46e;
+      goto FUN_0c40f46e;
     case 1:
     case 4:
     case 5:
     case 6:
-      goto code_r0x0c40f460;
+      goto FUN_0c40f460;
     case 2:
     case 3:
-      goto code_r0x0c40f2ea;
+      goto FUN_0c40f2ea;
     default:
       goto LAB_0c38f2ea;
     }
@@ -170,10 +170,10 @@ code_r0x0c40f42e:
   }
 LAB_0c38f448:
   *param_3 = 1;
-  iVar1 = func_0x0c065b16();
+  iVar1 = FUN_0c065b16();
   *(float *)(param_3 + 4) = (float)(longlong)iVar1;
 LAB_0c38f2ea:
-  func_0x0c0761d8(auStack_a4);
+  FUN_0c0761d8(auStack_a4);
   return 0;
 }
 

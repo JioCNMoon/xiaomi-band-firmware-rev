@@ -21,7 +21,7 @@ void hwtimer_stop(void)
 
 {
   FUN_0c4a4414();
-  func_0x0c4afb74();
+  FUN_0c4afb74();
   func_0x0c4349d0();
   (*(code *)0x27f367)();
   return;

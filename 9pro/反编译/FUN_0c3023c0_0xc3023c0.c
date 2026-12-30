@@ -1,4 +1,4 @@
-//  @ 0xc3023c0  (thumb)
+// FUN_0c3023c0 @ 0xc3023c0  (thumb)
 
 bool FUN_0c3023c0(int param_1,int param_2,int param_3,uint param_4,int param_5,int param_6)
 
@@ -22,7 +22,7 @@ bool FUN_0c3023c0(int param_1,int param_2,int param_3,uint param_4,int param_5,i
     bVar3 = param_4 == uVar1;
   }
   if ((param_5 != 0) && (0 < param_6)) {
-    func_0x0c06b0e8(3,0x2c6f1391,0x2c6f1e04);
+    FUN_0c06b0e8(3,0x2c6f1391,0x2c6f1e04);
   }
   return bVar3;
 }

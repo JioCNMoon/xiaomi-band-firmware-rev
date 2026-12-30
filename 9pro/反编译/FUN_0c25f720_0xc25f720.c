@@ -1,4 +1,4 @@
-//  @ 0xc25f720  (thumb)
+// FUN_0c25f720 @ 0xc25f720  (thumb)
 
 undefined8 FUN_0c25f720(int param_1)
 

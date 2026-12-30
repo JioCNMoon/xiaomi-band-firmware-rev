@@ -1,4 +1,4 @@
-//  @ 0xc1261e2  (thumb)
+// FUN_0c1261e2 @ 0xc1261e2  (thumb)
 
 int FUN_0c1261e2(int param_1,undefined4 param_2,undefined4 param_3)
 

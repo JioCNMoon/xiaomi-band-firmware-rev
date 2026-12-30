@@ -1,4 +1,4 @@
-//  @ 0xc2aba6c  (thumb)
+// FUN_0c2aba6c @ 0xc2aba6c  (thumb)
 
 void FUN_0c2aba6c(int param_1)
 
@@ -13,7 +13,7 @@ void FUN_0c2aba6c(int param_1)
   else {
     uVar2 = 0;
   }
-  func_0x0c1f02ec(*(undefined4 *)(iRam200cf3ac + 8),uVar2);
+  FUN_0c1f02ec(*(undefined4 *)(iRam200cf3ac + 8),uVar2);
   return;
 }
 

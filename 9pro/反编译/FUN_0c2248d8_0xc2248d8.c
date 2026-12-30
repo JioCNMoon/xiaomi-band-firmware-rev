@@ -1,4 +1,4 @@
-//  @ 0xc2248d8  (thumb)
+// FUN_0c2248d8 @ 0xc2248d8  (thumb)
 
 void FUN_0c2248d8(void)
 
@@ -10,7 +10,7 @@ void FUN_0c2248d8(void)
   bool bVar5;
   
   (*(code *)*puRam200a1de8)(&UNK_0c2a308d);
-  uVar2 = func_0x0c1d7f7a(0x200a3938);
+  uVar2 = FUN_0c1d7f7a(0x200a3938);
   if (1 < uVar2) {
     FUN_0c2246d4();
     puVar1 = puRam200a3940;
@@ -21,7 +21,7 @@ void FUN_0c2248d8(void)
       }
       puVar4 = *(ushort **)((int)puVar3 + iRam200a3938 + 4);
       if (0x51 < *puVar3) {
-        func_0x0c1d7f1e(0x200a3938,0x200a3938,puVar3,0);
+        FUN_0c1d7f1e(0x200a3938,0x200a3938,puVar3,0);
       }
       bVar5 = puVar3 != puVar1;
       puVar3 = puVar4;

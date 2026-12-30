@@ -1,4 +1,4 @@
-//  @ 0xc14bff0  (thumb)
+// FUN_0c14bff0 @ 0xc14bff0  (thumb)
 
 undefined4 FUN_0c14bff0(int param_1,int param_2)
 
@@ -25,7 +25,7 @@ undefined4 FUN_0c14bff0(int param_1,int param_2)
     else if (bVar1 == 1) {
       return 0;
     }
-    func_0x0c064b80();
+    FUN_0c064b80();
   }
   return 1;
 }

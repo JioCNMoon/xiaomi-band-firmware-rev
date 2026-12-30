@@ -1,4 +1,4 @@
-//  @ 0xc0dd1e4  (thumb)
+// FUN_0c0dd1e4 @ 0xc0dd1e4  (thumb)
 
 void FUN_0c0dd1e4(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -21,7 +21,7 @@ void FUN_0c0dd1e4(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 
       uVar6 = piVar4[3] * piVar4[2] + uVar6;
       uVar2 = uVar3 + uVar5;
       if (CARRY4(uVar3,uVar5)) {
-        func_0x0c0d88a8(param_1,10,uVar5,uVar3,param_4);
+        FUN_0c0d88a8(param_1,10,uVar5,uVar3,param_4);
       }
     }
     uVar3 = uVar2;
@@ -33,7 +33,7 @@ void FUN_0c0dd1e4(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 
       uVar2 = uVar3 + uVar5;
       uVar6 = uVar6 + piVar4[3] * piVar4[2] * 0x80;
       if (CARRY4(uVar3,uVar5)) {
-        func_0x0c0d88a8(param_1,0xb,uVar5,uVar3,param_4);
+        FUN_0c0d88a8(param_1,0xb,uVar5,uVar3,param_4);
       }
     }
     uVar3 = uVar2;

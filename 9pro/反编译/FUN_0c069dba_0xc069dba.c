@@ -1,4 +1,4 @@
-//  @ 0xc069dba  (thumb)
+// FUN_0c069dba @ 0xc069dba  (thumb)
 
 int FUN_0c069dba(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -21,7 +21,7 @@ int FUN_0c069dba(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
       iVar1 = 0x10;
     }
     else {
-      iVar2 = func_0x0c03c04c(param_1);
+      iVar2 = battery_state(param_1);
       if (iVar2 != 0) {
         piVar3 = (int *)nfc_app_bridge_sem_timedwait();
         iVar1 = *piVar3;

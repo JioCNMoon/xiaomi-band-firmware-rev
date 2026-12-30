@@ -1,4 +1,4 @@
-//  @ 0xc2211b4  (thumb)
+// FUN_0c2211b4 @ 0xc2211b4  (thumb)
 
 void FUN_0c2211b4(void)
 
@@ -23,7 +23,7 @@ void FUN_0c2211b4(void)
       }
     }
     FUN_0c2210d0();
-    func_0x0c3b466c(0x100005,1);
+    bg_img_opa(0x100005,1);
     FUN_0c21ef84();
   }
   return;

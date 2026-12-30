@@ -1,4 +1,4 @@
-//  @ 0xc341298  (thumb)
+// FUN_0c341298 @ 0xc341298  (thumb)
 
 void FUN_0c341298(void)
 
@@ -15,7 +15,7 @@ void FUN_0c341298(void)
     *(int *)(iVar2 + 4) = piVar1[1];
     *piVar1 = 0;
     piVar1[1] = 0;
-    func_0x0c070790();
+    FUN_0c070790();
     piVar1 = piVar3;
     piVar3 = (int *)piVar3[1];
   }

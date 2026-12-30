@@ -28,7 +28,7 @@ void SeApi_DeactiveCard_upper_layer(int param_1)
   if (param_1 != 0) goto LAB_0c061cf8;
   uVar2 = 0x28f;
   while( true ) {
-    func_0x0c064b8a(0x2c5e2267,uVar2,0);
+    FUN_0c064b8a(0x2c5e2267,uVar2,0);
 LAB_0c061cf8:
     iVar5 = *(int *)(param_1 + 0x1c);
     if (iVar5 != 0) break;
@@ -39,10 +39,10 @@ LAB_0c061cf8:
   if (cRam200b6778 == '\x01') {
     iVar1 = FUN_0c05ca20(0x126,iRam200b5bc4,&sStack_4e);
     if (iVar1 == 0) {
-      func_0x0c06b0e8(3,0x2c5e2280);
+      FUN_0c06b0e8(3,0x2c5e2280);
       goto LAB_0c061d3a;
     }
-    func_0x0c06b0e8(5,0x2c5e22ac,sStack_4e);
+    FUN_0c06b0e8(5,0x2c5e22ac,sStack_4e);
     if (sStack_4e == 1) {
       if (cRam200b5ca0 == '\0') {
         uVar6 = 0;
@@ -59,7 +59,7 @@ LAB_0c061cf8:
         uVar6 = 6;
       }
     }
-    func_0x0c45f66c(3,iRam200b5bc4);
+    FUN_0c45f66c(3,iRam200b5bc4);
     sStack_48 = 0;
     sStack_46 = 0;
 LAB_0c061d7a:
@@ -71,15 +71,15 @@ LAB_0c061d7a:
     FUN_0c05c7e8(iRam200b5bc4,&uStack_50,2);
     phOsalNfc_ConsumeSemaphore_WithTimeout(iRam200b5bc4,auStack_4c,10);
     if (0xfffd < (auStack_4c[0] - 1 & 0xffff)) {
-      func_0x0c45f66c(3,iRam200b5bc4);
+      FUN_0c45f66c(3,iRam200b5bc4);
       goto LAB_0c061d3a;
     }
     if (-1 < (int)((uint)auStack_4c[0] << 0x1b)) {
       uVar6 = (uint)bStack_43;
       if ((int)(uVar6 << 0x1e) < 0) {
-        iRam200b59b0 = func_0x0c03a90a();
+        iRam200b59b0 = FUN_0c03a90a();
         uVar6 = 1;
-        func_0x0c06b0e8(7,0x2c5e230d,sStack_48,sStack_46,1,iRam200b59b0);
+        FUN_0c06b0e8(7,0x2c5e230d,sStack_48,sStack_46,1,iRam200b59b0);
         uRam200b3f70 = 1;
       }
       else if ((int)(uVar6 << 0x1d) < 0) {
@@ -89,21 +89,21 @@ LAB_0c061d7a:
       else {
         uVar6 = uVar6 & 8;
         if ((bStack_43 & 8) != 0) {
-          iVar1 = func_0x0c03a90a();
+          iVar1 = FUN_0c03a90a();
           uVar6 = 4;
-          func_0x0c06b0e8(7,0x2c5e2348,sStack_48,sStack_46,4,iVar1 - iRam200b59b0);
+          FUN_0c06b0e8(7,0x2c5e2348,sStack_48,sStack_46,4,iVar1 - iRam200b59b0);
           uRam200b3f70 = 2;
         }
       }
-      func_0x0c45f66c(3,iRam200b5bc4);
+      FUN_0c45f66c(3,iRam200b5bc4);
       goto LAB_0c061d7a;
     }
     uVar4 = 3;
     sStack_48 = 0;
     (**(code **)(*(int *)(iRam200b5bc4 + 0x1c) + 0x1c))();
     (**(code **)(*(int *)(iRam200b5bc4 + 0x1c) + 0x18))(*(int *)(iRam200b5bc4 + 0x1c),0);
-    func_0x0c06b0e8(5,0x2c5e22d5);
-    func_0x0c45f66c(3,iRam200b5bc4);
+    FUN_0c06b0e8(5,0x2c5e22d5);
+    FUN_0c45f66c(3,iRam200b5bc4);
     sStack_46 = 0;
   }
   sStack_34 = sStack_46;
@@ -125,7 +125,7 @@ LAB_0c061d7a:
   uStack_2c = 1;
   uStack_30 = 0xff0001;
   sStack_36 = sStack_48;
-  uStack_28 = func_0x0c043d90();
+  uStack_28 = FUN_0c043d90();
   if (*(char *)(param_1 + 0x49) == '\x04') {
     uStack_37 = 0x1c;
     goto LAB_0c061eec;
@@ -139,21 +139,21 @@ LAB_0c061d7a:
     break;
   case '\x03':
     uVar3 = 5;
-    goto code_r0x0c061eea;
+    goto LAB_0c061eea;
   default:
     uStack_37 = 0xc;
     break;
   case '\x05':
     uVar3 = 0;
-    goto code_r0x0c061eea;
+    goto LAB_0c061eea;
   case '\x06':
     uVar3 = 1;
-code_r0x0c061eea:
+LAB_0c061eea:
     uStack_37 = 0x88;
     uStack_30 = CONCAT22(uVar3,(undefined2)uStack_30);
   }
 LAB_0c061eec:
-  func_0x0c040cde(*(undefined4 *)(param_1 + 0x58),auStack_40);
+  charger_vbus_online_get(*(undefined4 *)(param_1 + 0x58),auStack_40);
 LAB_0c061d3a:
   (**(code **)(iVar5 + 0x18))(iVar5,1);
   return;

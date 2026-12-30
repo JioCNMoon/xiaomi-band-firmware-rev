@@ -1,4 +1,6 @@
-//  @ 0xc0f51f4  (thumb)
+// FUN_0c0f51f4 @ 0xc0f51f4  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 bool FUN_0c0f51f4(int param_1,int param_2,undefined4 param_3,byte param_4)
 
@@ -30,15 +32,15 @@ bool FUN_0c0f51f4(int param_1,int param_2,undefined4 param_3,byte param_4)
     in_ZR = param_4 == 0x39;
     param_2 = iVar1;
   }
-  func_0x0c06b008(0x2c6486e0,0x200bb470,0x10);
-  iRam200a1434 = func_0x0c2fe30c();
-  func_0x0c06b0e8(6,0x2c6477c8,0x2c7439c5,0x2c64a0c9);
+  local_port(0x2c6486e0,_FUN_0c0f5244,0x10);
+  iRam200a1434 = clearExcept();
+  FUN_0c06b0e8(6,0x2c6477c8,0x2c7439c5,0x2c64a0c9);
   bVar3 = -1 < iRam200a1434;
   if (bVar3) {
-    func_0x0c2fe1f4(iRam200a1434,extraout_r1,0,0);
+    FUN_0c2fe1f4(iRam200a1434,extraout_r1,0,0);
   }
   else {
-    func_0x0c06b0e8(6,0x2c6477fb,0x2c7439c5,0x2c64a0c9);
+    FUN_0c06b0e8(6,0x2c6477fb,0x2c7439c5,0x2c64a0c9);
   }
   return bVar3;
 }

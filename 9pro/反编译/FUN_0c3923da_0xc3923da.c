@@ -1,4 +1,4 @@
-//  @ 0xc3923da  (thumb)
+// FUN_0c3923da @ 0xc3923da  (thumb)
 
 void FUN_0c3923da(int param_1,int param_2)
 
@@ -16,13 +16,13 @@ void FUN_0c3923da(int param_1,int param_2)
   short sStack_2c;
   short sStack_2a;
   
-  func_0x0c1ba580(&sStack_30,*(int *)(param_1 + 0x14) + 0x14);
-  iVar1 = func_0x0c1c076c(*(undefined4 *)(param_1 + 0x14));
-  iVar2 = func_0x0c1c0824(*(undefined4 *)(param_1 + 0x14));
+  FUN_0c1ba580(&sStack_30,*(int *)(param_1 + 0x14) + 0x14);
+  iVar1 = interconnect_state_set(*(undefined4 *)(param_1 + 0x14));
+  iVar2 = FUN_0c1c0824(*(undefined4 *)(param_1 + 0x14));
   uVar8 = *(undefined4 *)(param_1 + 0x14);
-  iVar3 = func_0x0c1bbd02(uVar8);
+  iVar3 = FUN_0c1bbd02(uVar8);
   iVar5 = ((int)sStack_2a - (int)sStack_2e) + 1;
-  iVar4 = func_0x0c1c1d68(uVar8);
+  iVar4 = FUN_0c1c1d68(uVar8);
   iVar7 = ((int)sStack_2c - (int)sStack_30) + 1;
   if (-1 < iVar4 + iVar3) {
     iVar5 = iVar5 + iVar4 + iVar3;
@@ -31,10 +31,10 @@ void FUN_0c3923da(int param_1,int param_2)
     iVar7 = iVar7 + iVar1 + iVar2;
   }
   puVar6 = *(undefined4 **)(param_2 + 4);
-  uVar8 = func_0x0c46913a(*(undefined4 *)(param_1 + 4),iVar7);
+  uVar8 = FUN_0c46913a(*(undefined4 *)(param_1 + 4),iVar7);
   *puVar6 = uVar8;
   iVar1 = *(int *)(param_2 + 4);
-  uVar8 = func_0x0c46913a(*(undefined4 *)(param_1 + 4),iVar5);
+  uVar8 = FUN_0c46913a(*(undefined4 *)(param_1 + 4),iVar5);
   *(undefined4 *)(iVar1 + 4) = uVar8;
   return;
 }

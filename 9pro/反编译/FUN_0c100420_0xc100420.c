@@ -1,4 +1,4 @@
-//  @ 0xc100420  (thumb)
+// FUN_0c100420 @ 0xc100420  (thumb)
 
 byte * FUN_0c100420(byte *param_1,uint *param_2)
 
@@ -44,7 +44,7 @@ byte * FUN_0c100420(byte *param_1,uint *param_2)
       pbVar8 = pbVar6 + 1;
       if ((*(byte *)(*pbVar6 + 0x2c64b11d) & 0x10) == 0) break;
       uVar2 = uVar4 >> 0x1c;
-      uVar14 = func_0x0c0fec4c((uint)*pbVar6,uVar4 << 4);
+      uVar14 = FUN_0c0fec4c((uint)*pbVar6,uVar4 << 4);
       uVar5 = (uint)((ulonglong)uVar14 >> 0x20);
       uVar9 = (uint)uVar14;
       uVar4 = uVar9 + uVar5;
@@ -78,7 +78,7 @@ byte * FUN_0c100420(byte *param_1,uint *param_2)
   } while ((*(byte *)(*pbVar8 + 0x2c64b11d) & 8) != 0);
   if ((bVar13) || (*pbVar8 != 0)) {
 LAB_0c10052c:
-    pbVar8 = (byte *)func_0x0c0667dc(param_1,0x2c64b460);
+    pbVar8 = (byte *)FUN_0c0667dc(param_1,0x2c64b460);
     if (pbVar8 == (byte *)0x0) {
       bVar10 = 0;
 LAB_0c10054c:
@@ -90,10 +90,10 @@ LAB_0c1005a8:
         uVar7 = 0x13;
         goto LAB_0c1004a6;
       }
-      iVar3 = func_0x0c0667a4(param_1,0x2e);
+      iVar3 = FUN_0c0667a4(param_1,0x2e);
       uVar4 = func_0x0c434888(param_1);
       if ((uVar4 < 0xc9) && (iVar3 != 0)) {
-        func_0x0c0669b4(auStack_f4,param_1);
+        FUN_0c0669b4(auStack_f4,param_1);
         auStack_f4[iVar3 - (int)param_1] = *puRam20097ea0;
         iVar3 = FUN_0c1003e4(auStack_f4,&uStack_100,bVar10);
         if ((iVar3 != 0) && (pbVar8 = param_1 + (iVar3 - (int)auStack_f4), pbVar8 != (byte *)0x0))

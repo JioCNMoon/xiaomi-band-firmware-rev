@@ -1,11 +1,11 @@
-//  @ 0xc2b6400  (thumb)
+// FUN_0c2b6400 @ 0xc2b6400  (thumb)
 
 void FUN_0c2b6400(void)
 
 {
-  func_0x0c1e4450();
-  func_0x0c07bbb2();
-  func_0x0c1f0008();
+  check_support_language();
+  FUN_0c07bbb2();
+  FUN_0c1f0008();
   return;
 }
 

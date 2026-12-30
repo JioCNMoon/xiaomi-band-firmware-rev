@@ -1,4 +1,4 @@
-//  @ 0xc4a6950  (thumb)
+// FUN_0c4a6950 @ 0xc4a6950  (thumb)
 
 void FUN_0c4a6950(ushort *param_1,uint param_2,undefined4 param_3)
 

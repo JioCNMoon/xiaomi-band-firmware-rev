@@ -1,4 +1,4 @@
-//  @ 0xc45d878  (thumb)
+// FUN_0c45d878 @ 0xc45d878  (thumb)
 
 void FUN_0c45d878(uint *param_1,int param_2,uint param_3,int param_4,int param_5)
 
@@ -10,7 +10,7 @@ void FUN_0c45d878(uint *param_1,int param_2,uint param_3,int param_4,int param_5
   
   uVar4 = CONCAT44(param_2,param_1);
   if (-param_2 - 0x11U < param_3) {
-    uVar4 = func_0x0c064b80();
+    uVar4 = FUN_0c064b80();
   }
   iVar2 = (int)(uVar4 >> 0x20);
   pbVar3 = (byte *)uVar4;
@@ -36,15 +36,15 @@ void FUN_0c45d878(uint *param_1,int param_2,uint param_3,int param_4,int param_5
   else {
     iVar2 = -0x12;
   }
-  uVar1 = func_0x0c4916d8(iVar2 + 1U);
+  uVar1 = FUN_0c4916d8(iVar2 + 1U);
   if (param_5 != 0) {
-    func_0x0c06edf0(uVar1,pbVar3,param_5);
+    FUN_0c06edf0(uVar1,pbVar3,param_5);
   }
   if (param_4 != param_5) {
-    func_0x0c06edf0(uVar1 + param_5,pbVar3 + param_5);
+    FUN_0c06edf0(uVar1 + param_5,pbVar3 + param_5);
   }
   if (param_2 != 10) {
-    func_0x0c4908d4(pbVar3,param_2 + 1);
+    FUN_0c4908d4(pbVar3,param_2 + 1);
   }
   param_1[2] = uVar1;
   *param_1 = iVar2 + 1U | 1;

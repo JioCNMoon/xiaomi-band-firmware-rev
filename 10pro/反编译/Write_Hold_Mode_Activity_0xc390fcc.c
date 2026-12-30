@@ -1,4 +1,6 @@
-// Write_Hold_Mode_Activity @ 0xc390fcc  (FUN_0c3a2658)
+// Write_Hold_Mode_Activity @ 0xc390fcc  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 Write_Hold_Mode_Activity(int *param_1,int param_2)
 
@@ -92,7 +94,7 @@ undefined4 Write_Hold_Mode_Activity(int *param_1,int param_2)
   *(undefined1 *)((int)param_1 + 0xae) = *(undefined1 *)(param_2 + 0x78);
   *(undefined1 *)((int)param_1 + 0xaf) = *(undefined1 *)(param_2 + 0x79);
   (**(code **)(*param_1 + 0x24))(param_1);
-  iVar6 = func_0x0c36741c((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30,(int)param_1 + 0x2f,0x81);
+  iVar6 = FUN_0c36741c((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30,(int)param_1 + 0x2f,0x81);
   bVar4 = iVar6 != 0x81;
   if (bVar4) {
     iVar6 = 1;
@@ -103,10 +105,10 @@ undefined4 Write_Hold_Mode_Activity(int *param_1,int param_2)
   }
   if (cVar2 != '\0') {
     uVar3 = *(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x658);
-    puVar1 = (undefined4 *)func_0x0c1245bc();
-    func_0x0c130d20(3,0x2cd122ec,0x2cd12334,uVar3,*puVar1);
+    puVar1 = (undefined4 *)FUN_0c1245bc();
+    FUN_0c130d20(3,0x2cd122ec,_FUN_0c3913f0,uVar3,*puVar1);
   }
-  func_0x0c130d20(3,0x2cd12304,0x2cd12334,*(undefined4 *)((int)param_1 + 0x3b));
+  FUN_0c130d20(3,0x2cd12304,_FUN_0c3913f0,*(undefined4 *)((int)param_1 + 0x3b));
   *(uint *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xd8) =
        *(uint *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xd8) & 0xff000000 |
        *(uint *)((int)param_1 + 0x3b) & 0xffffff;

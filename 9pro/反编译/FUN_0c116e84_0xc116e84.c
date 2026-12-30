@@ -1,4 +1,4 @@
-//  @ 0xc116e84  (thumb)
+// FUN_0c116e84 @ 0xc116e84  (thumb)
 
 void FUN_0c116e84(int param_1)
 
@@ -21,13 +21,13 @@ void FUN_0c116e84(int param_1)
     iVar1 = iRam200bc1e0;
     if (iRam200bc1e0 == 0) {
       uStack_68 = 0x300;
-      func_0x0c45cac4((int)&uStack_68 + 1,auStack_66);
+      FUN_0c45cac4((int)&uStack_68 + 1,auStack_66);
       get_watchface_slot_app_widget_index(0,&uStack_68);
     }
     else {
       iRam200bc1e0 = 0;
       uStack_68 = 0x300;
-      on_create((int)&uStack_68 + 1,auStack_66);
+      FUN_0c1165ac((int)&uStack_68 + 1,auStack_66);
       FUN_0c114fe4(iVar1,0,&uStack_68);
     }
   }

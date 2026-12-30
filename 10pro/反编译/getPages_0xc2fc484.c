@@ -1,9 +1,9 @@
-// getPages @ 0xc2fc484  (FUN_0c3a2658)
+// getPages @ 0xc2fc484  (thumb)
 
 void getPages(void)
 
 {
-  func_0x0c7580d8();
+  FUN_0c7580d8();
   return;
 }
 

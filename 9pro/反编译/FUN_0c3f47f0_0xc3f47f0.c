@@ -1,4 +1,4 @@
-//  @ 0xc3f47f0  (thumb)
+// FUN_0c3f47f0 @ 0xc3f47f0  (thumb)
 
 float FUN_0c3f47f0(int param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -24,7 +24,7 @@ float FUN_0c3f47f0(int param_1,undefined4 param_2,int param_3,int param_4)
       if ((param_1 != 0) && (in_r12 = unaff_r5[2], unaff_r4 < in_r12)) break;
       uStack00000004 = 0x2c75c448;
       uStack00000008 = 0x7e;
-      func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45);
+      city_list_create(4,0x2c75c420,0x2c75c3fc,0x45);
       fVar1 = (float)((ulonglong)unaff_d8 >> 0x20);
       unaff_d8 = CONCAT44(fVar1,(float)unaff_d8 + fVar1);
     }

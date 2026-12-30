@@ -1,4 +1,4 @@
-//  @ 0xc0295f0  (thumb)
+// FUN_0c0295f0 @ 0xc0295f0  (thumb)
 
 uint FUN_0c0295f0(char *param_1,int param_2,int param_3,int param_4,int param_5,int param_6,
                  short param_7,short param_8,short param_9,short param_10)

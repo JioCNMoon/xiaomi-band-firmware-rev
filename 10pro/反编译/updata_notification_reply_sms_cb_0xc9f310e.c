@@ -1,4 +1,4 @@
-// updata_notification_reply_sms_cb @ 0xc9f310e  (FUN_0c3a2658)
+// updata_notification_reply_sms_cb @ 0xc9f310e  (thumb)
 
 void updata_notification_reply_sms_cb(undefined4 *param_1)
 

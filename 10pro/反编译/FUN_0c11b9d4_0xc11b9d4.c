@@ -1,4 +1,4 @@
-// FUN_0c11b9d4 @ 0xc11b9d4  (FUN_0c3a2658)
+// FUN_0c11b9d4 @ 0xc11b9d4  (thumb)
 
 undefined4 FUN_0c11b9d4(int param_1)
 
@@ -16,7 +16,7 @@ undefined4 FUN_0c11b9d4(int param_1)
   }
   if (iVar3 == 4) {
     param_1 = *(int *)(param_1 + 0x80);
-    func_0x0c116514(param_1);
+    FUN_0c116514(param_1);
     iVar3 = *(int *)(param_1 + 0x78);
   }
   if (iVar3 == 3) {

@@ -47,47 +47,47 @@ int watchface_config_add_portrait_album_image(int param_1,undefined4 param_2,int
     uVar8 = 0x2c67b4db;
     iVar12 = param_1 + 0x18;
   }
-  func_0x0c068350(iVar4 + (int)auStack_a0,0x80 - iVar4,uVar8,*(undefined4 *)(param_1 + 0x20));
-  iVar4 = func_0x0c2fe30c(auStack_a0,1);
+  FUN_0c068350(iVar4 + (int)auStack_a0,0x80 - iVar4,uVar8,*(undefined4 *)(param_1 + 0x20));
+  iVar4 = clearExcept(auStack_a0,1);
   if (iVar4 < 0) {
-    puVar5 = (undefined4 *)func_0x0c064120();
-    func_0x0c06b0e8(3,0x2c671841,0x2c671623,*puVar5);
+    puVar5 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    FUN_0c06b0e8(3,0x2c671841,0x2c671623,*puVar5);
     return -1;
   }
-  uVar13 = func_0x0c2ff458(iVar4,&uStack_a4);
+  uVar13 = FUN_0c2ff458(iVar4,&uStack_a4);
   if (((int)uVar13 == 4) &&
-     (uVar6 = func_0x0c2fe1f4(iVar4,(int)((ulonglong)uVar13 >> 0x20),0,0,2), 4 < uVar6)) {
+     (uVar6 = FUN_0c2fe1f4(iVar4,(int)((ulonglong)uVar13 >> 0x20),0,0,2), 4 < uVar6)) {
     sVar2 = (short)uVar6 + -4;
     *(undefined4 *)(iVar12 + 4) = uStack_a4;
     *(short *)(iVar12 + 2) = sVar2;
-    func_0x0c06b0e8(6,0x2c671860,0x2c671623,param_3,uStack_a4,sVar2);
-    iVar7 = func_0x0c2ff0fc(param_2,iVar12,8);
+    FUN_0c06b0e8(6,0x2c671860,0x2c671623,param_3,uStack_a4,sVar2);
+    iVar7 = FUN_0c2ff0fc(param_2,iVar12,8);
     if (iVar7 == 8) {
       iVar7 = 0;
-      iVar12 = on_destroy(param_2,iVar4,4,0,*(undefined2 *)(iVar12 + 2),0);
+      iVar12 = FUN_0c18a2d0(param_2,iVar4,4,0,*(undefined2 *)(iVar12 + 2),0);
       if (iVar12 < 0) {
-        puVar5 = (undefined4 *)func_0x0c064120();
-        func_0x0c06b0e8(3,0x2c67188f,0x2c671623,*puVar5);
+        puVar5 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+        FUN_0c06b0e8(3,0x2c67188f,0x2c671623,*puVar5);
         iVar7 = iVar12;
       }
       else {
-        func_0x0c2ffe20(param_2);
+        FUN_0c2ffe20(param_2);
       }
       goto LAB_0c18a60e;
     }
-    puVar5 = (undefined4 *)func_0x0c064120();
+    puVar5 = (undefined4 *)nfc_app_bridge_sem_timedwait();
     uVar10 = *puVar5;
     uVar8 = 0x2c671877;
   }
   else {
-    puVar5 = (undefined4 *)func_0x0c064120();
+    puVar5 = (undefined4 *)nfc_app_bridge_sem_timedwait();
     uVar10 = *puVar5;
     uVar8 = 0x2c671850;
   }
-  func_0x0c06b0e8(3,uVar8,0x2c671623,uVar10);
+  FUN_0c06b0e8(3,uVar8,0x2c671623,uVar10);
   iVar7 = -1;
 LAB_0c18a60e:
-  func_0x0c2fdba4(iVar4);
+  FUN_0c2fdba4(iVar4);
   return iVar7;
 }
 

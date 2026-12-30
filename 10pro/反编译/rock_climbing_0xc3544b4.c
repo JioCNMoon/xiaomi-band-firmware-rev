@@ -1,4 +1,4 @@
-// rock_climbing @ 0xc3544b4  (FUN_0c3a2658)
+// rock_climbing @ 0xc3544b4  (thumb)
 
 void rock_climbing(int param_1,byte param_2,undefined4 param_3)
 
@@ -11,9 +11,9 @@ void rock_climbing(int param_1,byte param_2,undefined4 param_3)
   abStack_1c[0] = param_2 | 0x80;
   puVar1 = *(undefined4 **)(*(int *)(param_1 + 0x158) + 0xc);
   (**(code **)*puVar1)(puVar1,1);
-  iVar2 = FUN_unresolved(param_1);
+  iVar2 = equesttrian(param_1);
   if (iVar2 < 0) {
-    func_0x0c130d20(3,0x2cb6f298,0x2cd0bc44);
+    FUN_0c130d20(3,0x2cb6f298,0x2cd0bc44);
   }
   else {
     piVar3 = *(int **)(*(int *)(param_1 + 0x158) + 0xc);

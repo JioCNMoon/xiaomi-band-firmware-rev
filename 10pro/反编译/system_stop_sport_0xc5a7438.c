@@ -1,4 +1,4 @@
-// system_stop_sport @ 0xc5a7438  (FUN_0c3a2658)
+// system_stop_sport @ 0xc5a7438  (thumb)
 
 void system_stop_sport(void)
 
@@ -8,14 +8,14 @@ void system_stop_sport(void)
   undefined4 uVar3;
   int aiStack_24 [4];
   
-  iVar2 = func_0x0c59e700();
+  iVar2 = FUN_0c59e700();
   if (((*(char *)(iVar2 + 0x12) != '\0') && (iRam2011f99c != 0)) &&
      (*(char *)(iRam2011f99c + 0x24) != '\0')) {
-    func_0x0c130d20(6,0x2cbe6820,0x2cb8d474,0x2cd3e088);
+    FUN_0c130d20(6,0x2cbe6820,0x2cb8d474,0x2cd3e088);
     aiStack_24[0] = 0;
     aiStack_24[1] = 0;
     aiStack_24[2] = 0;
-    func_0x0c5a4b68(aiStack_24);
+    FUN_0c5a4b68(aiStack_24);
     if (aiStack_24[0] == 1) {
       uVar3 = *(undefined4 *)(iRam2011f96c + 0x18);
       *(undefined4 *)(iVar2 + 0xe) = 0;
@@ -34,9 +34,9 @@ void system_stop_sport(void)
     iVar1 = iRam2011f99c;
     *(undefined1 *)(iVar2 + 0x12) = 0;
     *(undefined1 *)(iVar1 + 0x24) = 0;
-    func_0x0c5a1b28();
-    func_0x0c5684ec(iVar2,0x15);
-    func_0x0c130d20(6,0x2cbe683c,0x2cb8d474,0x2cd3e088);
+    FUN_0c5a1b28();
+    FUN_0c5684ec(iVar2,0x15);
+    FUN_0c130d20(6,0x2cbe683c,0x2cb8d474,0x2cd3e088);
     return;
   }
   return;

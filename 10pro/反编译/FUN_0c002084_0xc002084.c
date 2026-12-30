@@ -1,4 +1,4 @@
-// FUN_0c002084 @ 0xc002084  (FUN_0c3a2658)
+// FUN_0c002084 @ 0xc002084  (thumb)
 
 undefined4 FUN_0c002084(int param_1)
 
@@ -15,7 +15,7 @@ undefined4 FUN_0c002084(int param_1)
     }
     iVar2 = 0x7ffc000;
   }
-  uVar1 = func_0x0c001f14();
+  uVar1 = FUN_0c001f14();
   if (uVar1 < 0xe) {
     uVar1 = *(uint *)(iVar2 + 8) | 10;
   }

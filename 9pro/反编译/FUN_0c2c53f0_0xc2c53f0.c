@@ -1,4 +1,4 @@
-//  @ 0xc2c53f0  (thumb)
+// FUN_0c2c53f0 @ 0xc2c53f0  (thumb)
 
 void FUN_0c2c53f0(void)
 
@@ -11,15 +11,15 @@ void FUN_0c2c53f0(void)
   for (iVar3 = 0; iVar3 < iRam200cffac; iVar3 = iVar3 + 1) {
     if ((int *)*piVar2 != (int *)0x0) {
       if (*(int *)*piVar2 != 0) {
-        func_0x0c070790();
+        FUN_0c070790();
         *(undefined4 *)*piVar2 = 0;
       }
       if (*(int *)(*piVar2 + 8) != 0) {
-        func_0x0c070790();
+        FUN_0c070790();
         *(undefined4 *)(*piVar2 + 8) = 0;
       }
       if (*(int *)(*piVar2 + 4) != 0) {
-        func_0x0c070790();
+        FUN_0c070790();
         *(undefined4 *)(*piVar2 + 4) = 0;
       }
       *(undefined4 *)(*piVar2 + 0x24) = 0;
@@ -32,7 +32,7 @@ void FUN_0c2c53f0(void)
       *(undefined4 *)(iVar1 + 0x14) = 0;
     }
     if (*piVar2 != 0) {
-      func_0x0c070790();
+      FUN_0c070790();
       *piVar2 = 0;
     }
     piVar2 = piVar2 + 1;

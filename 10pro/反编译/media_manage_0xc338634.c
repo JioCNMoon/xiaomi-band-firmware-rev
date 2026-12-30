@@ -1,4 +1,4 @@
-// media_manage @ 0xc338634  (FUN_0c3a2658)
+// media_manage @ 0xc338634  (thumb)
 
 void media_manage(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -17,18 +17,18 @@ void media_manage(undefined4 param_1,int param_2,undefined4 param_3,undefined4 p
   if (bVar1) {
     setBasePriority(0x80);
   }
-  uVar2 = func_0x0c0de130(0x1004c,param_2,param_3,0x80,param_4);
+  uVar2 = FUN_0c0de130(0x1004c,param_2,param_3,0x80,param_4);
   if (param_2 != 0) {
-    piVar3 = (int *)func_0x0c0de0e8();
+    piVar3 = (int *)FUN_0c0de0e8();
     (**(code **)(*piVar3 + 0x14))(piVar3,uVar2,uRam20106d08,uRam20106d0c);
-    func_0x0c0de09c(uVar2);
+    FUN_0c0de09c(uVar2);
     bVar1 = (bool)isCurrentModePrivileged();
     if (bVar1) {
       setBasePriority(uVar4 & 0xff);
     }
     return;
   }
-  func_0x0c0de0c4();
+  FUN_0c0de0c4();
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {
     setBasePriority(uVar4 & 0xff);

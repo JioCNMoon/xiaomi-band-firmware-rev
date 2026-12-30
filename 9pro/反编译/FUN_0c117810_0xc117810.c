@@ -1,4 +1,4 @@
-//  @ 0xc117810  (thumb)
+// FUN_0c117810 @ 0xc117810  (thumb)
 
 int FUN_0c117810(void)
 
@@ -29,7 +29,7 @@ int FUN_0c117810(void)
           cVar1 = '\x04';
         }
         uRam200bcef0._0_2_ = CONCAT11(uVar3,1);
-        iVar2 = func_0x0c11d5b0(cVar1);
+        iVar2 = FUN_0c11d5b0(cVar1);
         if (iVar2 == 0) {
           uRam200bcef0 = CONCAT31(uRam200bcef0._1_3_,5);
           return 0;
@@ -45,7 +45,7 @@ int FUN_0c117810(void)
       if (cRam200bcf04 != '\x01') {
         return 3;
       }
-      iVar2 = func_0x0c44e018(0x12fc,0);
+      iVar2 = FUN_0c44e018(0x12fc,0);
       if (iVar2 != 0) {
         return iVar2;
       }
@@ -61,7 +61,7 @@ int FUN_0c117810(void)
       return 0xea;
     }
     if ((uRam200bcef0 & 0xff) == 1) {
-      iVar2 = func_0x0c11d57c();
+      iVar2 = apply_icon_manager();
       return iVar2;
     }
   }

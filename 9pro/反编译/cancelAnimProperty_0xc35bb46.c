@@ -3,7 +3,7 @@
 void cancelAnimProperty(void)
 
 {
-  func_0x0c1502ec();
+  FUN_0c1502ec();
   return;
 }
 

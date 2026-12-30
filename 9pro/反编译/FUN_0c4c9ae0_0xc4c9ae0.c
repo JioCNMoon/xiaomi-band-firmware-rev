@@ -1,4 +1,4 @@
-//  @ 0xc4c9ae0  (thumb)
+// FUN_0c4c9ae0 @ 0xc4c9ae0  (thumb)
 
 undefined4 FUN_0c4c9ae0(undefined4 param_1,ushort *param_2,int param_3,uint param_4)
 
@@ -23,12 +23,12 @@ undefined4 FUN_0c4c9ae0(undefined4 param_1,ushort *param_2,int param_3,uint para
   undefined4 uStack_30;
   undefined4 uStack_2c;
   
-  iVar1 = func_0x0c4cfc9c();
+  iVar1 = FUN_0c4cfc9c();
   auStack_78[0] = 8;
   uVar2 = (uint)bRam200a1744;
   uRam200ee440 = (undefined1)param_4;
   uStack_74 = 0;
-  func_0x0c0e1006(auStack_70);
+  FUN_0c0e1006(auStack_70);
   uStack_46 = uRam200a1740;
   uVar2 = (uVar2 << 0x19) >> 0x1f | 0x5800 | ((uVar2 << 0x1c) >> 0x1f) << 1 |
           (param_4 & 0x3fffffc1) << 2 | (uint)(iVar1 == 1) << 8;
@@ -60,11 +60,11 @@ undefined4 FUN_0c4c9ae0(undefined4 param_1,ushort *param_2,int param_3,uint para
     uVar5 = 0;
   }
   else {
-    iVar1 = func_0x0c4ca1c8(0x2c7b118c);
+    iVar1 = FUN_0c4ca1c8(0x2c7b118c);
     if (iVar1 == 0) {
       return 9;
     }
-    func_0x0c0ec318(0x2c7b11b4,0x2c7b11e0,*param_2,uVar4);
+    draw_alipay_select_list(0x2c7b11b4,0x2c7b11e0,*param_2,uVar4);
     uVar5 = 9;
   }
   return uVar5;

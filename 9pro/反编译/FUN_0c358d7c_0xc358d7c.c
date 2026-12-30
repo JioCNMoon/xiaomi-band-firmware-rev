@@ -1,4 +1,4 @@
-//  @ 0xc358d7c  (thumb)
+// FUN_0c358d7c @ 0xc358d7c  (thumb)
 
 void FUN_0c358d7c(undefined4 param_1,int param_2,int *param_3)
 
@@ -13,22 +13,22 @@ void FUN_0c358d7c(undefined4 param_1,int param_2,int *param_3)
   char *pcVar8;
   undefined1 auStack_128 [260];
   
-  iVar1 = func_0x0c064138();
+  iVar1 = FUN_0c064138();
   if (iVar1 == 0) {
-    piVar3 = (int *)func_0x0c064120();
+    piVar3 = (int *)nfc_app_bridge_sem_timedwait();
     *(int *)(param_2 + 0x44) = -*piVar3;
-    puVar4 = (undefined4 *)func_0x0c064120();
+    puVar4 = (undefined4 *)nfc_app_bridge_sem_timedwait();
     uVar7 = *puVar4;
-    puVar4 = (undefined4 *)func_0x0c064120();
-    uVar5 = func_0x0c090b8c(*puVar4);
-    func_0x0c35e5e0(3,0x2c70b0c8,0x2c70b0bb,0x37a,uVar7,uVar5,param_1);
+    puVar4 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    uVar5 = FUN_0c090b8c(*puVar4);
+    FUN_0c35e5e0(3,0x2c70b0c8,0x2c70b0bb,0x37a,uVar7,uVar5,param_1);
   }
   else {
-    while (pcVar2 = (char *)func_0x0c064198(iVar1), pcVar2 != (char *)0x0) {
+    while (pcVar2 = (char *)FUN_0c064198(iVar1), pcVar2 != (char *)0x0) {
       pcVar8 = pcVar2 + 1;
       iVar6 = func_0x0c434c78(pcVar8,0x2c62b00f);
       if ((iVar6 != 0) && (iVar6 = func_0x0c434c78(pcVar8,0x2c6f6a08), iVar6 != 0)) {
-        func_0x0c068350(auStack_128,0x100,0x2c70ab86,param_1,pcVar8);
+        FUN_0c068350(auStack_128,0x100,0x2c70ab86,param_1,pcVar8);
         iVar6 = FUN_0c358c84(auStack_128,param_2);
         if (iVar6 != 0) {
           if ((*(int *)(param_2 + 0x4c) == 7) && (*pcVar2 == '\x04')) {
@@ -41,7 +41,7 @@ void FUN_0c358d7c(undefined4 param_1,int param_2,int *param_3)
         }
       }
     }
-    func_0x0c064170(iVar1);
+    tms_cityConfig_update_data(iVar1);
   }
   return;
 }

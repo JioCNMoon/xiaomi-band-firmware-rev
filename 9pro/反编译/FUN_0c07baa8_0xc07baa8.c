@@ -1,4 +1,4 @@
-//  @ 0xc07baa8  (thumb)
+// FUN_0c07baa8 @ 0xc07baa8  (thumb)
 
 undefined4 FUN_0c07baa8(int *param_1)
 
@@ -11,9 +11,8 @@ undefined4 FUN_0c07baa8(int *param_1)
   iVar4 = param_1[7];
   *(undefined2 *)(param_1 + 6) = 0;
   do {
-    iVar1 = func_0x0c2ff458(param_1[1],iVar4,
-                            (uint)*(ushort *)((int)param_1 + 0x16) - (uint)*(ushort *)(param_1 + 6))
-    ;
+    iVar1 = FUN_0c2ff458(param_1[1],iVar4,
+                         (uint)*(ushort *)((int)param_1 + 0x16) - (uint)*(ushort *)(param_1 + 6));
     if (iVar1 < 0) {
       (**(code **)(*param_1 + 0x14))(*param_1,0x2c5ea2c5,0x2c5ea25c,0x2c654db4,-iVar1);
       return 0xffffffff;

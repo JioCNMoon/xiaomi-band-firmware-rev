@@ -1,0 +1,28 @@
+// FUN_0c4916de @ 0xc4916de  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0c4916de(undefined4 param_1)
+
+{
+  int iVar1;
+  code *pcVar2;
+  undefined4 *puVar3;
+  
+  while( true ) {
+    iVar1 = FUN_0c071170(param_1);
+    if (iVar1 != 0) {
+      return;
+    }
+    pcVar2 = (code *)FUN_0c4916cc();
+    if (pcVar2 == (code *)0x0) break;
+    (*pcVar2)();
+  }
+  puVar3 = (undefined4 *)FUN_0c4909b8(4);
+  *puVar3 = 0x2c79fa6c;
+  FUN_0c49158c(puVar3,0x2c79fa48,&UNK_0c5107a1);
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+

@@ -1,4 +1,4 @@
-// FUN_0c504a70 @ 0xc504a70  (FUN_0c3a2658)
+// FUN_0c504a70 @ 0xc504a70  (thumb)
 
 void FUN_0c504a70(undefined4 param_1,int param_2)
 
@@ -19,9 +19,9 @@ void FUN_0c504a70(undefined4 param_1,int param_2)
   func_0x0c4c8a70(*(undefined4 *)(iRam20117584 + 4),uStack_1c,0);
   func_0x0c4c8628(*(undefined4 *)(iRam20117584 + 4),0x200007d1,0x30);
   uVar3 = *(undefined4 *)(iRam20117584 + 4);
-  uVar1 = func_0x0c125c38(*(undefined4 *)((uint)bRam20117538 * 0x14 + 0x200d829c));
+  uVar1 = FUN_0c125c38(*(undefined4 *)((uint)bRam20117538 * 0x14 + 0x200d829c));
   func_0x0c4c9490(uVar3,uVar1);
-  func_0x0c3ff898(*(undefined4 *)(iRam20117584 + 4),0x2010ce2c,0xff,0);
+  FUN_0c3ff898(*(undefined4 *)(iRam20117584 + 4),0x2010ce2c,0xff,0);
   func_0x0c4c9188(*(undefined4 *)(iRam20117584 + 4),2,0,0x46);
   func_0x0c4c8090(*(undefined4 *)(iRam20117584 + 4));
   iVar2 = func_0x0c4c8100(*(undefined4 *)(iRam20117584 + 4));

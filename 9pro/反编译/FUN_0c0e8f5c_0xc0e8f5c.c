@@ -1,4 +1,4 @@
-//  @ 0xc0e8f5c  (thumb)
+// FUN_0c0e8f5c @ 0xc0e8f5c  (thumb)
 
 void FUN_0c0e8f5c(int param_1)
 
@@ -11,13 +11,13 @@ void FUN_0c0e8f5c(int param_1)
       while( true ) {
         if ((int)(uint)*(byte *)(param_1 + 0x58) <= iVar1) break;
         if (*(int *)(iVar1 * 0x18 + *(int *)(param_1 + 0x5c) + 0x14) != 0) {
-          func_0x0c070790();
+          FUN_0c070790();
         }
         iVar1 = iVar1 + 1;
       }
-      func_0x0c070790();
+      FUN_0c070790();
     }
-    func_0x0c070790(param_1);
+    FUN_0c070790(param_1);
   }
   return;
 }

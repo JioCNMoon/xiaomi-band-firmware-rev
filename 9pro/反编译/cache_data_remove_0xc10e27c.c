@@ -4,7 +4,7 @@ void cache_data_remove(void)
 
 {
   if (iRam200bbd08 != 0) {
-    func_0x0c07bbb2();
+    FUN_0c07bbb2();
     iRam200bbd08 = 0;
   }
   return;

@@ -19,7 +19,7 @@ int watchface_manager_generate_preview_file_in_canvas(int param_1,undefined4 par
       return -1;
     }
     iVar2 = func_0x0c434888(uVar4);
-    if ((iVar1 == iVar2) && (iVar3 = func_0x0c06674e(param_2,uVar4,iVar1), iVar3 == 0)) break;
+    if ((iVar1 == iVar2) && (iVar3 = FUN_0c06674e(param_2,uVar4,iVar1), iVar3 == 0)) break;
     uVar4 = uVar4 + iVar2 + 1;
     iVar5 = iVar5 + 1;
   }

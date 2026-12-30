@@ -4,7 +4,7 @@ void btm_bond_state_changed_callback(void)
 
 {
   if (iRam200ca78c != 0) {
-    func_0x0c1d8698();
+    FUN_0c1d8698();
     iRam200ca78c = 0;
   }
   if (cRam200ca838 != '\0') {

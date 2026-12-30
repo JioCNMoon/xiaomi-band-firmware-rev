@@ -1,4 +1,4 @@
-//  @ 0xc454eb0  (thumb)
+// FUN_0c454eb0 @ 0xc454eb0  (thumb)
 
 void FUN_0c454eb0(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -26,7 +26,7 @@ void FUN_0c454eb0(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   uStack_1d8 = 0x10101;
   uStack_18c = 1;
   uStack_188 = param_4;
-  iVar2 = func_0x0c3b5020(9,0xb,auStack_1dc,0xc4,auStack_118,0x100);
+  iVar2 = bg_grad(9,0xb,auStack_1dc,0xc4,auStack_118,0x100);
   if (iVar2 != 0) {
     FUN_0c454e8c(auStack_118,iVar2);
   }

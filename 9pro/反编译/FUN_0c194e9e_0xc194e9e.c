@@ -1,4 +1,4 @@
-//  @ 0xc194e9e  (thumb)
+// FUN_0c194e9e @ 0xc194e9e  (thumb)
 
 void FUN_0c194e9e(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -12,7 +12,7 @@ void FUN_0c194e9e(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   if (*(short *)(param_1 + 0x628) == 0) {
     pillar_refresh(param_1,0x22,param_3,0,param_4);
   }
-  alarm_cb(param_1);
+  FUN_0c194e00(param_1);
   return;
 }
 

@@ -7,7 +7,7 @@ void GH3x2xSlotTimeInfo(undefined4 *param_1,uint param_2)
   undefined4 *puVar3;
   undefined4 *puVar2;
   
-  func_0x0c00d3e8();
+  FUN_0c00d3e8();
   *param_1 = uRame000e100;
   param_1[1] = uRame000e104;
   puVar3 = param_1 + 2;

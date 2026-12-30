@@ -1,4 +1,4 @@
-//  @ 0xc068302  (thumb)
+// FUN_0c068302 @ 0xc068302  (thumb)
 
 void FUN_0c068302(undefined1 *param_1)
 

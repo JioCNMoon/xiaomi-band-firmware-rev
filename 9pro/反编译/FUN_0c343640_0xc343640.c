@@ -1,4 +1,4 @@
-//  @ 0xc343640  (thumb)
+// FUN_0c343640 @ 0xc343640  (thumb)
 
 int FUN_0c343640(int param_1)
 
@@ -10,7 +10,7 @@ int FUN_0c343640(int param_1)
     if (iVar1 == 0x200ad4f0) {
       iVar1 = FUN_0c3413d0(4);
       if (iVar1 != 0) {
-        func_0x0c06b0e8(4,0x2c6ff3fd);
+        FUN_0c06b0e8(4,0x2c6ff3fd);
         iVar1 = 0;
       }
       return iVar1;

@@ -1,4 +1,4 @@
-//  @ 0xc311238  (thumb)
+// FUN_0c311238 @ 0xc311238  (thumb)
 
 void FUN_0c311238(int *param_1,undefined4 param_2,undefined4 param_3,code *param_4)
 
@@ -19,10 +19,10 @@ void FUN_0c311238(int *param_1,undefined4 param_2,undefined4 param_3,code *param
   ushort uStack_34;
   char cStack_31;
   
-  piVar1 = (int *)func_0x0c4a3d7c(0);
+  piVar1 = (int *)hal_uart_irq_set_dma_handler(0);
   if (((piVar1 == (int *)0x0) || (param_4 = (code *)*piVar1, param_4 == (code *)0x0)) ||
      (param_4 = (code *)piVar1[1], piVar2 = piVar1, param_4 == (code *)0x0)) {
-    piVar2 = (int *)func_0x0c064b8a(0x2c6f69a2,0x432,0);
+    piVar2 = (int *)FUN_0c064b8a(0x2c6f69a2,0x432,0);
   }
   (*param_4)(piVar2,0,aiStack_3c);
   (*(code *)*piVar1)(piVar1,auStack_44);
@@ -76,7 +76,7 @@ void FUN_0c311238(int *param_1,undefined4 param_2,undefined4 param_3,code *param
       iVar8 = iVar8 + iVar4;
     }
   }
-  func_0x0c4a3dc0();
+  FUN_0c4a3dc0();
   return;
 }
 

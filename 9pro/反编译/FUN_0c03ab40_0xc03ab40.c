@@ -1,4 +1,4 @@
-//  @ 0xc03ab40  (thumb)
+// FUN_0c03ab40 @ 0xc03ab40  (thumb)
 
 undefined4 FUN_0c03ab40(undefined4 *param_1,byte *param_2)
 
@@ -17,7 +17,7 @@ undefined4 FUN_0c03ab40(undefined4 *param_1,byte *param_2)
       bVar2 = (byte)(((uint)*param_2 << 0x1d) >> 0x1e);
     }
     param_1[4] = 0xffffffff;
-    func_0x0c45ba94(param_1 + 1,1);
+    FUN_0c45ba94(param_1 + 1,1);
     uVar1 = 0;
     *param_1 = 0;
     *(undefined1 *)(param_1 + 5) = 1;

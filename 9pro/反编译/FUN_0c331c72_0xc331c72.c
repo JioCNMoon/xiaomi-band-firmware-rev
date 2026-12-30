@@ -1,4 +1,4 @@
-//  @ 0xc331c72  (thumb)
+// FUN_0c331c72 @ 0xc331c72  (thumb)
 
 void FUN_0c331c72(int param_1,undefined4 param_2,int param_3,uint param_4)
 
@@ -20,7 +20,7 @@ void FUN_0c331c72(int param_1,undefined4 param_2,int param_3,uint param_4)
   if (param_4 >> 8 != 0) {
     *(char *)(iVar3 + 7) = (char)(param_4 >> 8);
   }
-  func_0x0c31a1a8(iVar1,*(undefined2 *)(param_1 + 0x10));
+  FUN_0c31a1a8(iVar1,*(undefined2 *)(param_1 + 0x10));
   return;
 }
 

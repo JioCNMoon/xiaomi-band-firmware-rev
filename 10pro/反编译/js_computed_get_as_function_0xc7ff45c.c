@@ -1,4 +1,4 @@
-// js_computed_get_as_function @ 0xc7ff45c  (FUN_0c3a2658)
+// js_computed_get_as_function @ 0xc7ff45c  (thumb)
 
 undefined4 *
 js_computed_get_as_function
@@ -9,7 +9,7 @@ js_computed_get_as_function
   if ((uint)param_1[5] < 0xfffffff5) {
     return param_1;
   }
-  func_0x0c7d63f8(param_1[6],param_2,param_1[4],param_1[5],param_4);
+  FUN_0c7d63f8(param_1[6],param_2,param_1[4],param_1[5],param_4);
   return param_1;
 }
 

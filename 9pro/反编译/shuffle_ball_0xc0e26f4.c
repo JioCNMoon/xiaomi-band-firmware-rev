@@ -50,7 +50,7 @@ void shuffle_ball(int param_1,uint param_2,undefined4 param_3,int param_4)
         *unaff_r5 = (char)unaff_r4;
         *(uint *)(unaff_r5 + 0x13c) = uVar2;
         unaff_r5[0x6c] = (char)unaff_r11;
-        func_0x0c06b0e8(6,0x2c63f46c,0x2c63f466,0x2c640f42);
+        FUN_0c06b0e8(6,0x2c63f46c,0x2c63f466,0x2c640f42);
         uVar2 = (uint)unaff_r7[4] / (uint)unaff_r7[6] & 0xff;
         if (uVar2 < 100) {
           puVar5 = unaff_r5 + uVar2;
@@ -59,14 +59,14 @@ void shuffle_ball(int param_1,uint param_2,undefined4 param_3,int param_4)
           puVar5 = unaff_r5 + 99;
         }
         puVar5[1] = (char)unaff_r7[5];
-        func_0x0c476a88();
+        FUN_0c476a88();
         return;
       }
       *unaff_r7 = param_1;
       unaff_r7[3] = unaff_r7[8] + iVar4;
       unaff_r7[9] = iVar4;
       unaff_r7[2] = iVar4 + 9;
-      func_0x0c45c9c4();
+      FUN_0c45c9c4();
       param_1 = *unaff_r7;
       in_r12 = unaff_r10 + unaff_r7[9];
       unaff_r7[9] = 0;

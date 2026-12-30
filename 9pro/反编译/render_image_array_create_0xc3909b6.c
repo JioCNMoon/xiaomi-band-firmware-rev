@@ -13,7 +13,7 @@ void render_image_array_create
   *(undefined4 *)(unaff_r7 + 0x70) = param_3;
   *(undefined4 *)(unaff_r7 + 0x74) = param_4;
   *(undefined4 *)(unaff_r7 + 0x78) = unaff_r6;
-  func_0x0c3a6cb4();
+  FUN_0c3a6cb4();
   stay_normal();
   return;
 }

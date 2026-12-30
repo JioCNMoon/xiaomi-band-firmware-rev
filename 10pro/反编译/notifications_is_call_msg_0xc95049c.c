@@ -1,4 +1,4 @@
-// notifications_is_call_msg @ 0xc95049c  (FUN_0c3a2658)
+// notifications_is_call_msg @ 0xc95049c  (thumb)
 
 undefined4 notifications_is_call_msg(int param_1)
 

@@ -1,4 +1,4 @@
-//  @ 0xc009298  (thumb)
+// FUN_0c009298 @ 0xc009298  (thumb)
 
 uint FUN_0c009298(uint param_1,uint param_2)
 
@@ -13,7 +13,7 @@ uint FUN_0c009298(uint param_1,uint param_2)
   
   uStack_20 = param_1;
   uStack_1c = param_2;
-  uVar2 = func_0x0c00b14c();
+  uVar2 = LD2OS_writeFile();
   if (param_1 == 0) {
     param_1 = (uint)bRam2008123a;
   }
@@ -93,7 +93,7 @@ LAB_0c0093a6:
     FUN_0c008778(uVar3,uRam20081238);
     if (uVar5 <= uVar4) goto LAB_0c00936a;
   }
-  func_0x0c00b4e4(10);
+  w11xx_check_dataready(10);
 LAB_0c00936a:
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {

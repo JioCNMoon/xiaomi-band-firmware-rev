@@ -13,7 +13,7 @@ hal_uart_get_flag(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
     uVar2 = 1;
   }
   else {
-    func_0x0c4a2a80();
+    FUN_0c4a2a80();
     func_0x0c4349c0(param_5 + 4,0,0x38);
     *param_5 = param_1;
     param_5[1] = param_2;

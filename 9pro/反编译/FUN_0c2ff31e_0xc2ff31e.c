@@ -1,4 +1,4 @@
-//  @ 0xc2ff31e  (thumb)
+// FUN_0c2ff31e @ 0xc2ff31e  (thumb)
 
 undefined4 FUN_0c2ff31e(int param_1,undefined4 param_2,undefined4 *param_3)
 
@@ -21,7 +21,7 @@ undefined4 FUN_0c2ff31e(int param_1,undefined4 param_2,undefined4 *param_3)
   undefined4 uStack_18;
   undefined4 uStack_14;
   
-  iVar1 = func_0x0c30b0e6(*(undefined4 *)(*(int *)(param_1 + 0x1c) + 8),param_2,&uStack_58);
+  iVar1 = FUN_0c30b0e6(*(undefined4 *)(*(int *)(param_1 + 0x1c) + 8),param_2,&uStack_58);
   if (iVar1 < 0) {
     uVar2 = FUN_0c2ff1be();
   }

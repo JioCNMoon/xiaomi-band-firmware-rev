@@ -11,15 +11,15 @@ undefined4 render_devices_view_sync(int param_1,int param_2,undefined4 param_3,c
   
   if (param_2 != 0) {
     if (*(int *)(param_1 + 0x74) != 0) {
-      func_0x0c45c87c(param_1,5);
+      FUN_0c45c87c(param_1,5);
     }
     aiStack_2c[1] = 0;
     aiStack_2c[2] = 0;
     aiStack_2c[0] = param_2;
-    iVar1 = func_0x0c12c596(aiStack_2c);
+    iVar1 = draw_message_empty(aiStack_2c);
     while (iVar1 != 0) {
       iVar3 = *(int *)(iVar1 + 0xc);
-      iVar1 = func_0x0c12c596(aiStack_2c);
+      iVar1 = draw_message_empty(aiStack_2c);
       puVar4 = *(undefined4 **)(iVar3 + 8);
       while (puVar4 != (undefined4 *)0x0) {
         uVar2 = *puVar4;

@@ -1,4 +1,4 @@
-//  @ 0xc072a98  (thumb)
+// FUN_0c072a98 @ 0xc072a98  (thumb)
 
 void FUN_0c072a98(undefined4 param_1)
 
@@ -21,7 +21,7 @@ void FUN_0c072a98(undefined4 param_1)
       *piVar2 = iVar1;
       FUN_0c064c94(piVar2 + 1);
       FUN_0c068350(auStack_2c,0xc,0x2c5e666f,param_1);
-      iVar3 = func_0x0c4703f0(auStack_2c,0x2c5e718c,piVar2);
+      iVar3 = FUN_0c4703f0(auStack_2c,0x2c5e718c,piVar2);
       if (-1 < iVar3) {
         return;
       }
@@ -29,7 +29,7 @@ void FUN_0c072a98(undefined4 param_1)
       FUN_0c0707a4(piVar2);
     }
     FUN_0c06b0e8(3,0x2c5e667a,param_1,iVar3);
-    func_0x0c481ad8(iVar1);
+    FUN_0c481ad8(iVar1);
   }
   return;
 }

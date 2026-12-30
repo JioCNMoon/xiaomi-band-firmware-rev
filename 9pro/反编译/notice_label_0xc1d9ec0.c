@@ -3,7 +3,7 @@
 void notice_label(undefined4 param_1,undefined4 param_2)
 
 {
-  func_0x0c1d9dd0(param_1,0x49,param_2);
+  FUN_0c1d9dd0(param_1,0x49,param_2);
   return;
 }
 

@@ -1,4 +1,4 @@
-// m1_sector_gather @ 0xc2f15bc  (FUN_0c3a2658)
+// m1_sector_gather @ 0xc2f15bc  (thumb)
 
 char m1_sector_gather(int param_1,undefined4 param_2,undefined4 *param_3,undefined2 param_4,
                      undefined4 *param_5,undefined2 *param_6)
@@ -26,7 +26,7 @@ char m1_sector_gather(int param_1,undefined4 param_2,undefined4 *param_3,undefin
     uStack_280 = param_5[3];
     uStack_27c = param_5[4];
     uStack_28e = param_4;
-    cVar1 = func_0x0c2ec47c(param_1,auStack_2d4,0xf6);
+    cVar1 = FUN_0c2ec47c(param_1,auStack_2d4,0xf6);
     if (cVar1 == '\0' && cStack_2c8 == '\0') {
       *param_6 = uStack_278;
       cStack_2c8 = '\0';

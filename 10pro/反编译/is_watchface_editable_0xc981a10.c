@@ -1,4 +1,4 @@
-// is_watchface_editable @ 0xc981a10  (FUN_0c3a2658)
+// is_watchface_editable @ 0xc981a10  (thumb)
 
 void is_watchface_editable(void)
 

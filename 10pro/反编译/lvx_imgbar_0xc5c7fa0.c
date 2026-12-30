@@ -1,4 +1,4 @@
-// lvx_imgbar @ 0xc5c7fa0  (FUN_0c3a2658)
+// lvx_imgbar @ 0xc5c7fa0  (thumb)
 
 void lvx_imgbar(undefined4 param_1)
 

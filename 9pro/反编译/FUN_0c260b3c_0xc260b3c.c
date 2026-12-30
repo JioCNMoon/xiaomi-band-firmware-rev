@@ -1,4 +1,4 @@
-//  @ 0xc260b3c  (thumb)
+// FUN_0c260b3c @ 0xc260b3c  (thumb)
 
 void FUN_0c260b3c(undefined4 param_1,undefined4 param_2,uint param_3,undefined4 param_4,
                  undefined4 param_5,undefined4 param_6,undefined1 param_7)
@@ -32,7 +32,7 @@ void FUN_0c260b3c(undefined4 param_1,undefined4 param_2,uint param_3,undefined4 
       func_0x0c4349c0(&uStack_50,0,0x2c);
       uStack_4c = 0x2f0002;
       puStack_44 = (undefined1 *)auStack_70;
-      func_0x0c3ca7b4(&uStack_50);
+      FUN_0c3ca7b4(&uStack_50);
       return;
     }
     uStack_40 = param_5;

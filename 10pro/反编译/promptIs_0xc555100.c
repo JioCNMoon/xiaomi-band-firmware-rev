@@ -1,4 +1,4 @@
-// promptIs @ 0xc555100  (FUN_0c3a2658)
+// promptIs @ 0xc555100  (thumb)
 
 void promptIs(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

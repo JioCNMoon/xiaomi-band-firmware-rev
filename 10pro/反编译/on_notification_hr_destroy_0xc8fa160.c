@@ -1,4 +1,4 @@
-// on_notification_hr_destroy @ 0xc8fa160  (FUN_0c3a2658)
+// on_notification_hr_destroy @ 0xc8fa160  (thumb)
 
 undefined4 on_notification_hr_destroy(int param_1)
 

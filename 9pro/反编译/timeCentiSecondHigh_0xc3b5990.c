@@ -23,7 +23,7 @@ LAB_0c3b596a:
       if (param_1 <= (param_4 & 0xff)) {
         *(undefined1 *)(unaff_r4 + 0x89) = 1;
         uRam200d6a5a = 1;
-        func_0x0c3b2b38();
+        FUN_0c3b2b38();
         uRam200d6a5a = 0;
         isShown();
         goto LAB_0c3b596a;

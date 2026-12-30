@@ -1,4 +1,4 @@
-//  @ 0xc376aa0  (thumb)
+// FUN_0c376aa0 @ 0xc376aa0  (thumb)
 
 void FUN_0c376aa0(int *param_1,uint param_2,undefined4 *param_3)
 
@@ -28,7 +28,7 @@ void FUN_0c376aa0(int *param_1,uint param_2,undefined4 *param_3)
       uVar9 = 0x15555555;
       if (0x15555555 < param_2) {
         iVar10 = 0xc376b15;
-        uVar11 = func_0x0c064b80();
+        uVar11 = FUN_0c064b80();
         param_2 = (uint)((ulonglong)uVar11 >> 0x20);
         iVar1 = (int)uVar11;
       }
@@ -36,7 +36,7 @@ void FUN_0c376aa0(int *param_1,uint param_2,undefined4 *param_3)
          (uVar2 = (iVar1 - iVar10 >> 2) * 0x55555556, uVar9 = param_2, param_2 < uVar2)) {
         uVar9 = uVar2;
       }
-      func_0x0c187e34(auStack_2c,uVar9);
+      FUN_0c187e34(auStack_2c,uVar9);
       for (puVar8 = puStack_24; puStack_24 + uVar5 * 3 != puVar8; puVar8 = puVar8 + 3) {
         if (puVar8 != (undefined4 *)0x0) {
           uVar3 = param_3[1];
@@ -47,8 +47,8 @@ void FUN_0c376aa0(int *param_1,uint param_2,undefined4 *param_3)
         }
       }
       puStack_24 = puStack_24 + ((uVar5 * 0xc >> 2) * 0x2aaaaaab & 0x3fffffff) * 3;
-      func_0x0c187582(param_1,auStack_2c);
-      func_0x0c34d42e(auStack_2c);
+      FUN_0c187582(param_1,auStack_2c);
+      columnSpan(auStack_2c);
       return;
     }
     for (puVar7 = puVar8; puVar8 + uVar5 * 3 != puVar7; puVar7 = puVar7 + 3) {

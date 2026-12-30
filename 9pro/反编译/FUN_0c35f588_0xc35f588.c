@@ -1,4 +1,4 @@
-//  @ 0xc35f588  (thumb)
+// FUN_0c35f588 @ 0xc35f588  (thumb)
 
 bool FUN_0c35f588(void)
 

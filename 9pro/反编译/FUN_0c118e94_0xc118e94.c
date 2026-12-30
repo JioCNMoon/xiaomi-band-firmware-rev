@@ -1,4 +1,4 @@
-//  @ 0xc118e94  (thumb)
+// FUN_0c118e94 @ 0xc118e94  (thumb)
 
 void FUN_0c118e94(undefined4 param_1,undefined1 *param_2)
 
@@ -9,7 +9,7 @@ void FUN_0c118e94(undefined4 param_1,undefined1 *param_2)
   switch(param_1) {
   case 2:
     if (param_2[0x25] == '\x01') {
-      func_0x0c476214(0);
+      FUN_0c476214(0);
     }
     else {
       uRam200bbe98 = 2;
@@ -39,11 +39,11 @@ void FUN_0c118e94(undefined4 param_1,undefined1 *param_2)
     uRam200bbe96 = uRam200bbe96 | 0x20;
     uVar1 = *param_2;
 code_r0x0c118ebe:
-    func_0x0c476214(uVar1);
+    FUN_0c476214(uVar1);
     break;
   case 7:
     uRam200bbe96 = uRam200bbe96 & 0xffdf;
-    func_0x0c44e380();
+    FUN_0c44e380();
     FUN_0c118b20();
   }
   return;

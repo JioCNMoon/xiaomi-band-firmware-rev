@@ -1,4 +1,4 @@
-// FUN_0c8b1a48 @ 0xc8b1a48  (FUN_0c3a2658)
+// FUN_0c8b1a48 @ 0xc8b1a48  (thumb)
 
 void FUN_0c8b1a48(int param_1,undefined4 param_2)
 
@@ -49,7 +49,7 @@ void FUN_0c8b1a48(int param_1,undefined4 param_2)
     }
   }
 LAB_0c8b1ac6:
-  func_0x0c8c7964(param_1,param_2);
+  FUN_0c8c7964(param_1,param_2);
   return;
 LAB_0c8b1ab0:
   (*(code *)piVar3[3])(param_1,param_2);

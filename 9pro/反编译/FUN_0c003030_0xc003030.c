@@ -1,4 +1,4 @@
-//  @ 0xc003030  (thumb)
+// FUN_0c003030 @ 0xc003030  (thumb)
 
 int FUN_0c003030(int param_1,uint param_2,uint param_3,undefined4 param_4)
 
@@ -45,16 +45,16 @@ int FUN_0c003030(int param_1,uint param_2,uint param_3,undefined4 param_4)
       if (uVar1 != 0) {
         uVar4 = (uVar4 + uVar8) - uVar1;
       }
-      func_0x0c003d74(param_1,param_4,uVar1,param_4,param_1,param_2,param_3);
+      FUN_0c003d74(param_1,param_4,uVar1,param_4,param_1,param_2,param_3);
       if ((uVar5 == 0) && (uVar6 <= uVar4)) {
-        iVar7 = func_0x0c00465c(param_1,0,4,param_4);
+        iVar7 = FUN_0c00465c(param_1,0,4,param_4);
       }
       else {
         iVar7 = 0;
         uVar6 = uVar9 - 1;
         while ((uVar4 != 0 && (iVar7 == 0))) {
           if ((uVar4 < uVar9) || ((uVar6 & uVar5) != 0)) {
-            iVar7 = func_0x0c00465c(param_1,uVar5,1,param_4);
+            iVar7 = FUN_0c00465c(param_1,uVar5,1,param_4);
             if (uVar8 < uVar4) {
               uVar4 = uVar4 - uVar8;
             }
@@ -64,13 +64,13 @@ int FUN_0c003030(int param_1,uint param_2,uint param_3,undefined4 param_4)
             uVar5 = uVar5 + uVar8;
           }
           else {
-            iVar7 = func_0x0c00465c(param_1,uVar5,2,param_4);
+            iVar7 = FUN_0c00465c(param_1,uVar5,2,param_4);
             uVar4 = uVar4 - uVar9;
             uVar5 = uVar5 + uVar9;
           }
         }
       }
-      func_0x0c003dcc(param_1,param_4);
+      show_stacks(param_1,param_4);
       bVar10 = iVar7 == 1;
       if (bVar10) {
         uVar2 = 2;

@@ -1,4 +1,4 @@
-//  @ 0xc4fcb28  (thumb)
+// FUN_0c4fcb28 @ 0xc4fcb28  (thumb)
 
 void FUN_0c4fcb28(undefined4 param_1,undefined4 param_2)
 
@@ -13,14 +13,14 @@ void FUN_0c4fcb28(undefined4 param_1,undefined4 param_2)
   uStack_10 = param_1;
   uStack_c = param_2;
   if (pcRam200f018c == (code *)0x0) {
-    func_0x0c0657dc(&uStack_10);
-    iRam200f0190 = func_0x0c0653c0();
+    FUN_0c0657dc(&uStack_10);
+    iRam200f0190 = FUN_0c0653c0();
     iRam200f0190 = (int)&uStack_c + iRam200f0190;
-    iRam200f0194 = func_0x0c0653c0();
+    iRam200f0194 = FUN_0c0653c0();
     iRam200f0194 = (int)&uStack_c + iRam200f0194;
-    iRam200f0198 = func_0x0c0653c0();
+    iRam200f0198 = FUN_0c0653c0();
     iRam200f0198 = (int)&uStack_c + iRam200f0198;
-    iRam200f019c = func_0x0c0653c0();
+    iRam200f019c = FUN_0c0653c0();
     iRam200f019c = (int)&uStack_c + iRam200f019c;
   }
   else {

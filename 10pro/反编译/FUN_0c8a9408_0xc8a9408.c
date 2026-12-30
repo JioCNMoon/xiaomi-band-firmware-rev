@@ -1,4 +1,4 @@
-// FUN_0c8a9408 @ 0xc8a9408  (FUN_0c3a2658)
+// FUN_0c8a9408 @ 0xc8a9408  (thumb)
 
 int FUN_0c8a9408(int param_1)
 
@@ -31,7 +31,7 @@ int FUN_0c8a9408(int param_1)
     else if (piVar6 != (int *)0x0) {
       (**(code **)(*piVar6 + 0x14))();
     }
-    iVar5 = func_0x0c688864(piVar8,0x20);
+    iVar5 = FUN_0c688864(piVar8,0x20);
     iVar7 = *(int *)(param_1 + 0x25c);
   }
   while( true ) {
@@ -54,12 +54,12 @@ int FUN_0c8a9408(int param_1)
     else if (piVar6 != (int *)0x0) {
       (**(code **)(*piVar6 + 0x14))();
     }
-    iVar5 = func_0x0c688864(piVar8,0x20);
+    iVar5 = FUN_0c688864(piVar8,0x20);
   }
 LAB_0c8a94bc:
-  iVar5 = func_0x0c12bcb8();
-  func_0x0c978b38();
-  func_0x0c9798c0(iVar5 + 0x10);
+  iVar5 = heapcheck();
+  FUN_0c978b38();
+  FUN_0c9798c0(iVar5 + 0x10);
   *(undefined4 *)(iVar5 + 0x30) = 0;
   *(int *)(iVar5 + 0x34) = iVar5 + 0x34;
   *(int *)(iVar5 + 0x38) = iVar5 + 0x34;
@@ -69,16 +69,16 @@ LAB_0c8a94bc:
   *(int *)(iVar5 + 0x28) = iVar5 + 0x28;
   *(int *)(iVar5 + 0x2c) = iVar5 + 0x28;
   *(undefined4 *)(iVar5 + 0x48) = 0;
-  func_0x0c88e33c(iVar5 + 0x4c);
+  FUN_0c88e33c(iVar5 + 0x4c);
   iVar7 = iVar5 + 200;
   *(undefined4 *)(iVar5 + 0x98) = 0x3f800000;
   *(undefined4 *)(iVar5 + 0x8c) = 0;
   *(undefined4 *)(iVar5 + 0x90) = 0;
   *(undefined4 *)(iVar5 + 0x88) = 0;
   *(undefined4 *)(iVar5 + 0x94) = 0;
-  func_0x0c88ed6c(iVar5 + 0x9c,iVar5 + 0x88);
-  func_0x0c88f3a4(iVar7);
-  func_0x0c88f224(iVar5 + 0x1c0);
+  FUN_0c88ed6c(iVar5 + 0x9c,iVar5 + 0x88);
+  FUN_0c88f3a4(iVar7);
+  FUN_0c88f224(iVar5 + 0x1c0);
   *(int *)(iVar5 + 0x1fc) = iVar5 + 0x1fc;
   *(int *)(iVar5 + 0x200) = iVar5 + 0x1fc;
   uVar4 = uRam2cdb310c;
@@ -123,8 +123,8 @@ LAB_0c8a94bc:
   *(undefined4 *)(iVar5 + 0x274) = 0;
   *(undefined4 *)(iVar5 + 0x278) = 0;
   *(undefined4 *)(iVar5 + 0x27c) = 0;
-  func_0x0c88f418(iVar7,&UNK_0c9692b9);
-  func_0x0c88f408(iVar7,&UNK_0c969269,&UNK_0c969211);
+  FUN_0c88f418(iVar7,&UNK_0c9692b9);
+  FUN_0c88f408(iVar7,&UNK_0c969269,&UNK_0c969211);
   return iVar5;
 }
 

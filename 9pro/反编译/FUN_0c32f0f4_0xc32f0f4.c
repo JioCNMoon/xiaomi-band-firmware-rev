@@ -1,4 +1,4 @@
-//  @ 0xc32f0f4  (thumb)
+// FUN_0c32f0f4 @ 0xc32f0f4  (thumb)
 
 void FUN_0c32f0f4(int param_1,undefined4 param_2,int param_3)
 
@@ -14,10 +14,10 @@ void FUN_0c32f0f4(int param_1,undefined4 param_2,int param_3)
   
   if (param_1 == 0) {
     FUN_0c328a7c(param_3);
-    func_0x0c070790(param_3 + -4);
+    FUN_0c070790(param_3 + -4);
     return;
   }
-  func_0x0c30e976(*piRam200d513c + 0x20,param_3);
+  FUN_0c30e976(*piRam200d513c + 0x20,param_3);
   uVar8 = (uint)*(byte *)(param_3 + 9);
   if (uVar8 - 0x11 < 2) {
     puVar3 = (undefined2 *)FUN_0c3288f8(param_3 + 0xc);
@@ -52,7 +52,7 @@ void FUN_0c32f0f4(int param_1,undefined4 param_2,int param_3)
   else {
     if (uVar8 == 0x71) {
       iVar7 = FUN_0c3272b0(uVar2);
-      iVar7 = func_0x0c335350(iVar7 + 0x20,0x100,0);
+      iVar7 = FUN_0c335350(iVar7 + 0x20,0x100,0);
       if (iVar7 == 0x100) {
         uVar5 = 0xc5;
         goto LAB_0c32f1b8;

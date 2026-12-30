@@ -1,4 +1,4 @@
-//  @ 0xc13eb58  (thumb)
+// FUN_0c13eb58 @ 0xc13eb58  (thumb)
 
 uint FUN_0c13eb58(undefined4 *param_1,undefined4 *param_2)
 
@@ -14,7 +14,7 @@ LAB_0c13eb62:
   else {
     if (param_2 != (undefined4 *)0x0) {
       if (param_1[1] == param_2[1]) {
-        uVar2 = func_0x0c06674e(*param_1,*param_2);
+        uVar2 = FUN_0c06674e(*param_1,*param_2);
         uVar1 = LZCOUNT(uVar2);
         goto LAB_0c13eb62;
       }

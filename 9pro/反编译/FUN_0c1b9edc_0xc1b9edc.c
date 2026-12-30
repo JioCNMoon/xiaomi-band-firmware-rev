@@ -1,4 +1,4 @@
-//  @ 0xc1b9edc  (thumb)
+// FUN_0c1b9edc @ 0xc1b9edc  (thumb)
 
 int FUN_0c1b9edc(int param_1)
 
@@ -30,7 +30,7 @@ int FUN_0c1b9edc(int param_1)
         iVar4 = iVar3;
       }
     }
-    iVar3 = func_0x0c1d797c(iVar3);
+    iVar3 = FUN_0c1d797c(iVar3);
   } while( true );
 }
 

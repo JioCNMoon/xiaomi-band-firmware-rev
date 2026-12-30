@@ -1,9 +1,9 @@
-// bthci_register @ 0xc36f0cc  (FUN_0c3a2658)
+// bthci_register @ 0xc36f0cc  (thumb)
 
 void bthci_register(void)
 
 {
-  func_0x0c138ff8();
+  aod_alarm_cb();
   return;
 }
 

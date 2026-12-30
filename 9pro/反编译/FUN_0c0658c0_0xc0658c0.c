@@ -1,4 +1,4 @@
-//  @ 0xc0658c0  (thumb)
+// FUN_0c0658c0 @ 0xc0658c0  (thumb)
 
 undefined4 FUN_0c0658c0(uint *param_1,undefined4 param_2,int param_3)
 
@@ -10,14 +10,14 @@ undefined4 FUN_0c0658c0(uint *param_1,undefined4 param_2,int param_3)
   byte *pbStack_14;
   
   if (-1 < param_3 + -1) {
-    pbVar1 = (byte *)nfc_smart_switch_init(param_2);
+    pbVar1 = (byte *)FUN_0c0645c8(param_2);
     uVar4 = (uint)*pbVar1;
     if (uVar4 - 0x30 < 10) {
       uVar4 = FUN_0c0657ec(pbVar1,&pbStack_14,10);
       *param_1 = uVar4;
       if ((pbStack_14 != pbVar1) && (uVar4 != 0xffffffff)) {
 LAB_0c065902:
-        uVar2 = nfc_smart_switch_init(pbStack_14);
+        uVar2 = FUN_0c0645c8(pbStack_14);
         return uVar2;
       }
     }
@@ -28,7 +28,7 @@ LAB_0c065902:
         goto LAB_0c065902;
       }
       if (uVar4 == 0x28) {
-        pcVar3 = (char *)func_0x0c065a4c(param_1,pbVar1 + 1);
+        pcVar3 = (char *)FUN_0c065a4c(param_1,pbVar1 + 1);
         if (*pcVar3 == ')') {
           pbStack_14 = (byte *)(pcVar3 + 1);
           goto LAB_0c065902;

@@ -1,4 +1,4 @@
-//  @ 0xc251f7c  (thumb)
+// FUN_0c251f7c @ 0xc251f7c  (thumb)
 
 void FUN_0c251f7c(void)
 
@@ -13,9 +13,9 @@ void FUN_0c251f7c(void)
   int unaff_r7;
   
   if (unaff_r6 == 0) goto LAB_0c251f04;
-  iVar1 = func_0x0c3c88ec();
+  iVar1 = FUN_0c3c88ec();
   if (((iVar1 == 0) || (iVar1 == 2)) || (iVar1 == 1)) {
-    func_0x0c1f6acc();
+    FUN_0c1f6acc();
   }
   iVar1 = *(int *)(*unaff_r4 + 0x14);
   if (iVar1 == 0) goto LAB_0c251f04;
@@ -27,41 +27,41 @@ void FUN_0c251f7c(void)
       else {
         iVar1 = 5;
       }
-      func_0x0c06b0e8(6,0x2c6ae6fe,0x2c683d27,0x2c6afd60);
-      uVar2 = func_0x0c0645fa(0x2c6ae6e7,0x2c6ae6cc,iVar1);
+      FUN_0c06b0e8(6,0x2c6ae6fe,0x2c683d27,0x2c6afd60);
+      uVar2 = FUN_0c0645fa(0x2c6ae6e7,0x2c6ae6cc,iVar1);
       goto LAB_0c251fda;
     }
-    iVar4 = func_0x0c0645e0(0x2c6ade33);
+    iVar4 = FUN_0c0645e0(0x2c6ade33);
   }
   else {
-    uVar2 = func_0x0c0645fa(0x2c6ae6e7,0x2c6ae6cc,5);
+    uVar2 = FUN_0c0645fa(0x2c6ae6e7,0x2c6ae6cc,5);
     iVar1 = 5;
 LAB_0c251fda:
-    func_0x0c068350(unaff_r7 + 8,0x80,uVar2,iVar1);
+    FUN_0c068350(unaff_r7 + 8,0x80,uVar2,iVar1);
     iVar4 = unaff_r7 + 8;
     iVar1 = *(int *)(*unaff_r4 + 0x14);
   }
-  func_0x0c1f6acc(iVar1,iVar4);
+  FUN_0c1f6acc(iVar1,iVar4);
   if (*(int *)(*unaff_r4 + 0x18) != 0) {
     cVar3 = *(char *)(unaff_r5 + 0xd2);
     if (cVar3 != '\0') {
       cVar3 = '\x01';
     }
-    func_0x0c1f02ec(*(int *)(*unaff_r4 + 0x18),cVar3);
+    FUN_0c1f02ec(*(int *)(*unaff_r4 + 0x18),cVar3);
     iVar1 = *(int *)(*unaff_r4 + 0x1c);
     if (iVar1 != 0) {
-      iVar4 = func_0x0c3c88cc();
+      iVar4 = FUN_0c3c88cc();
       uVar2 = uRam200cd190;
       if (((iVar4 != 0) && (uVar2 = uRam200cd198, iVar4 != 1)) && (uVar2 = uRam200cd19c, iVar4 != 2)
          ) {
         return;
       }
-      func_0x0c1f6acc(iVar1,uVar2);
+      FUN_0c1f6acc(iVar1,uVar2);
       return;
     }
   }
 LAB_0c251f04:
-  func_0x0c06b0e8(3,0x2c69f2c0,0x2c6b1b91,0x2c6afd60);
+  FUN_0c06b0e8(3,0x2c69f2c0,0x2c6b1b91,0x2c6afd60);
   return;
 }
 

@@ -19,9 +19,9 @@ void notification_manager_poll_cb(float param_1)
   if (in_ZR || in_NG != in_OV) {
     param_1 = (float)(longlong)unaff_s16;
   }
-  func_0x0c3b3e8c(param_1 / (float)(longlong)in_s15);
+  FUN_0c3b3e8c(param_1 / (float)(longlong)in_s15);
   if ((int)((uint)*(byte *)(unaff_r4 + 0x298) << 0x1f) < 0) {
-    func_0x0c4908d4(*(undefined4 *)(unaff_r4 + 0x2a0),*(uint *)(unaff_r4 + 0x298) & 0xfffffffe);
+    FUN_0c4908d4(*(undefined4 *)(unaff_r4 + 0x2a0),*(uint *)(unaff_r4 + 0x298) & 0xfffffffe);
   }
   uVar1 = unaff_r5[1];
   uVar2 = unaff_r5[2];

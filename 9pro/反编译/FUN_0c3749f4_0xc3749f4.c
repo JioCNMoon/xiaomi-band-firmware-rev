@@ -1,4 +1,4 @@
-//  @ 0xc3749f4  (thumb)
+// FUN_0c3749f4 @ 0xc3749f4  (thumb)
 
 void FUN_0c3749f4(int param_1)
 
@@ -12,7 +12,7 @@ void FUN_0c3749f4(int param_1)
     iVar3 = *(int *)(param_1 + 0x10) + 1;
     *(int *)(param_1 + 0x10) = iVar3;
     uVar4 = *(undefined4 *)(*(int *)(param_1 + 0x24) + 4);
-    puVar1 = (undefined4 *)func_0x0c4916d8(0xc);
+    puVar1 = (undefined4 *)FUN_0c4916d8(0xc);
     puVar1[1] = uVar4;
     *puVar1 = 0x2c742744;
     iVar2 = *(int *)(param_1 + 0x24);

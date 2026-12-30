@@ -36,7 +36,7 @@ int evt_sendconfirm(int param_1,uint param_2,int *param_3,int param_4)
     if (iStack_c != 0) {
       uVar1 = FUN_0c4dd584(&iStack_28);
       uVar1 = FUN_0c4dd50e(uVar1);
-      iVar2 = func_0x0c4dd884(iStack_c,uVar1);
+      iVar2 = FUN_0c4dd884(iStack_c,uVar1);
       if ((iVar2 != 0) &&
          ((param_4 == 0 ||
           ((FUN_0c4dd50e(&iStack_28), uStack_20 < uStack_24 &&

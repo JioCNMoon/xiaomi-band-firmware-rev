@@ -1,4 +1,4 @@
-//  @ 0xc1f967c  (thumb)
+// FUN_0c1f967c @ 0xc1f967c  (thumb)
 
 void FUN_0c1f967c(undefined4 param_1,undefined4 param_2,undefined1 param_3,int param_4)
 
@@ -14,17 +14,17 @@ void FUN_0c1f967c(undefined4 param_1,undefined4 param_2,undefined1 param_3,int p
   *(undefined4 *)(unaff_r7 + 0x60) = 0xa2a08;
   *(undefined2 *)(unaff_r7 + 0x68) = 0x26;
   func_0x0c4349f0(unaff_r7 + 0x70);
-  func_0x0c44f53e(unaff_r7 + 0x60);
-  func_0x0c06b0e8(6,0x2c68e627,0x2c685930,0x2c690d4a);
+  FUN_0c44f53e(unaff_r7 + 0x60);
+  FUN_0c06b0e8(6,0x2c68e627,0x2c685930,0x2c690d4a);
   if (*(int *)(unaff_r4 + 4) != 0) {
-    func_0x0c1d8498();
+    FUN_0c1d8498();
     *(undefined4 *)(unaff_r4 + 4) = 0;
   }
   if (*(int *)(unaff_r4 + 0xc) != 0) {
-    func_0x0c1d8498();
+    FUN_0c1d8498();
     *(undefined4 *)(unaff_r4 + 0xc) = 0;
   }
-  func_0x0c1d8498();
+  FUN_0c1d8498();
   return;
 }
 

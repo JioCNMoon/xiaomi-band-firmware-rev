@@ -1,4 +1,4 @@
-// set_cont_data @ 0xc8fa0c0  (FUN_0c3a2658)
+// set_cont_data @ 0xc8fa0c0  (thumb)
 
 undefined4 set_cont_data(int param_1)
 

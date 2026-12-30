@@ -1,4 +1,4 @@
-//  @ 0xc045da8  (thumb)
+// FUN_0c045da8 @ 0xc045da8  (thumb)
 
 /* WARNING: Restarted to delay deadcode elimination for space: ram */
 
@@ -42,7 +42,7 @@ void FUN_0c045da8(int param_1)
   undefined4 uStack_2c;
   
   if (param_1 == 0) {
-    func_0x0c06b0e8(3,0x2c5dac33);
+    FUN_0c06b0e8(3,0x2c5dac33);
     return;
   }
   uStack_38 = FUN_0c043d90();
@@ -71,7 +71,7 @@ void FUN_0c045da8(int param_1)
   bRam200978c6 = (byte)(uVar12 / 0x510);
   bRam200978c4 = (byte)(uVar5 / 0x510);
   bRam200978c5 = (byte)(uVar7 / 0x510);
-  bVar4 = func_0x0c3c8a2c();
+  bVar4 = FUN_0c3c8a2c();
   uVar7 = (uint)bVar4;
   uVar5 = uVar7;
   if (uVar7 == 0) {
@@ -164,7 +164,7 @@ LAB_0c045e76:
   abStack_48[0] = 0;
   monkey_create(0x31,abStack_48,1);
   abStack_48[0] = abStack_48[0] | 2;
-  func_0x0c47d5e8(0x31);
+  FUN_0c47d5e8(0x31);
   iVar8 = monkey_create(1,&uStack_44,0xc);
   if (iVar8 == 0) {
     uRam200b3efc = (uint)uStack_43;
@@ -176,7 +176,7 @@ LAB_0c045e76:
   abStack_48[0] = 0;
   monkey_create(0x31,abStack_48,1);
   abStack_48[0] = abStack_48[0] & 0xfd;
-  func_0x0c47d5e8(0x31);
+  FUN_0c47d5e8(0x31);
   uVar12 = uRam200b3f0c;
   uVar7 = uRam200b3efc;
   uVar5 = uRam200b3ee8;
@@ -579,9 +579,9 @@ LAB_0c04698a:
   uRam200b3edc = 0;
 LAB_0c04613a:
   fStack_30 = (float)uRam200b3f0c;
-  func_0x0c06b0e8(6,0x2c5dac49,cRam200b3f40);
+  FUN_0c06b0e8(6,0x2c5dac49,cRam200b3f40);
   if (cRam200b3f40 == '\0') {
-    func_0x0c06b0e8(6,0x2c5dac67);
+    FUN_0c06b0e8(6,0x2c5dac67);
     if (*(char *)(param_1 + 0x24) == '\0') {
       return;
     }
@@ -607,7 +607,7 @@ LAB_0c04613a:
     }
     uVar5 = *(uint *)(param_1 + 0x28) / 100;
   }
-  dots_sample(1,param_1 + 0x30,&UNK_0c0c5da9,param_1,uVar5,0);
+  FUN_0c0426ac(1,param_1 + 0x30,&UNK_0c0c5da9,param_1,uVar5,0);
   return;
 }
 

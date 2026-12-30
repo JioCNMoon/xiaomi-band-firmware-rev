@@ -1,4 +1,4 @@
-// invisible_reminder_remove @ 0xc421fe6  (FUN_0c3a2658)
+// invisible_reminder_remove @ 0xc421fe6  (thumb)
 
 void invisible_reminder_remove(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
@@ -6,14 +6,14 @@ void invisible_reminder_remove(undefined4 param_1,undefined4 param_2,undefined4 
   char cVar1;
   
   uRam2010e9c0 = param_3;
-  cVar1 = func_0x0c6f8960();
+  cVar1 = FUN_0c6f8960();
   if ((byte)(cVar1 - 2U) < 2) {
-    create_slot_group_config_obj();
+    FUN_0c41e970();
   }
-  deal_json_write_watchface_config();
-  parse_literal_obj();
+  FUN_0c41e994();
+  FUN_0c41e9a0();
   if (iRam2010e9c4 != 0) {
-    func_0x0c9b2acc();
+    FUN_0c9b2acc();
     iRam2010e9c4 = 0;
   }
   if (iRam2010e9c8 != 0) {

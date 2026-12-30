@@ -1,4 +1,4 @@
-//  @ 0xc321df8  (thumb)
+// FUN_0c321df8 @ 0xc321df8  (thumb)
 
 void FUN_0c321df8(undefined4 param_1,undefined4 param_2,int param_3,undefined2 *param_4)
 
@@ -13,7 +13,7 @@ void FUN_0c321df8(undefined4 param_1,undefined4 param_2,int param_3,undefined2 *
   pcVar1 = pcRam200d5264;
   if ((((uint)(param_3 << 8) >> 0x18 == 2) && (pcRam200d5264 != (code *)0x0)) &&
      (FUN_0c321c04(param_1,param_2,&iStack_1c), iStack_1c != 0)) {
-    iVar2 = func_0x0c32a4b0(*param_4);
+    iVar2 = FUN_0c32a4b0(*param_4);
     if (iVar2 == 0) {
       uVar3 = 0;
     }
@@ -40,7 +40,7 @@ LAB_0c321e48:
     }
     (*pcVar1)(iStack_1c,uVar3,cVar4);
   }
-  func_0x0c070790(param_4);
+  FUN_0c070790(param_4);
   return;
 }
 

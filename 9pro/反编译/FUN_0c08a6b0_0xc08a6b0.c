@@ -1,4 +1,4 @@
-//  @ 0xc08a6b0  (thumb)
+// FUN_0c08a6b0 @ 0xc08a6b0  (thumb)
 
 undefined4 FUN_0c08a6b0(undefined4 param_1,char *param_2,int param_3,int param_4)
 
@@ -40,7 +40,7 @@ undefined4 FUN_0c08a6b0(undefined4 param_1,char *param_2,int param_3,int param_4
     }
     else {
       iVar1 = FUN_0c08a4d0(param_4);
-      func_0x0c452510(iVar1 + param_4,param_3 - iVar1,0x2c658097,param_2);
+      FUN_0c452510(iVar1 + param_4,param_3 - iVar1,0x2c658097,param_2);
     }
   }
   return uVar2;

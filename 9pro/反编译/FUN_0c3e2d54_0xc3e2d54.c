@@ -1,4 +1,4 @@
-//  @ 0xc3e2d54  (thumb)
+// FUN_0c3e2d54 @ 0xc3e2d54  (thumb)
 
 void FUN_0c3e2d54(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
                  undefined4 param_5,undefined1 param_6)
@@ -14,7 +14,7 @@ void FUN_0c3e2d54(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   
   func_0x0c4349c0(auStack_70,0,0x58);
   auStack_70[0] = 2;
-  func_0x0c0675c0(auStack_68,param_1,0x3f);
+  FUN_0c0675c0(auStack_68,param_1,0x3f);
   uStack_29 = 0;
   uStack_20 = param_5;
   uStack_1c = param_6;

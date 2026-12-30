@@ -1,4 +1,4 @@
-// LE_Read_Maximum_Data_Length @ 0xc39e1d2  (FUN_0c3a2658)
+// LE_Read_Maximum_Data_Length @ 0xc39e1d2  (thumb)
 
 void LE_Read_Maximum_Data_Length
                (int *param_1,undefined1 param_2,undefined4 param_3,undefined4 param_4,
@@ -22,9 +22,9 @@ LAB_0c39e244:
         return;
       }
       uRam2010b120 = 0x100;
-      func_0x0c39da08(param_1);
+      FUN_0c39da08(param_1);
       if (param_1[5] != 0) {
-        func_0x0c39d4d8();
+        FUN_0c39d4d8();
       }
       param_1[5] = 0;
       param_1[6] = 0;
@@ -38,8 +38,8 @@ LAB_0c39e244:
     bVar2 = *(byte *)(param_1 + 7);
   }
   uRam2010b120 = CONCAT11(param_2,bVar2);
-  func_0x0c12aa44(0x2010b122,400,param_5);
-  func_0x0c39da08(param_1,0x2010b118);
+  FUN_0c12aa44(0x2010b122,400,param_5);
+  FUN_0c39da08(param_1,0x2010b118);
   return;
 }
 

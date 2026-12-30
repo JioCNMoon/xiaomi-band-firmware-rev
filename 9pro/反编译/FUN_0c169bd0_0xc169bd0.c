@@ -1,4 +1,6 @@
-//  @ 0xc169bd0  (thumb)
+// FUN_0c169bd0 @ 0xc169bd0  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined8 FUN_0c169bd0(undefined4 param_1)
 
@@ -21,15 +23,16 @@ undefined8 FUN_0c169bd0(undefined4 param_1)
     uVar3 = 6;
     goto LAB_0c169c5e;
   }
-  iVar1 = func_0x0c48660c(uStack_20,uStack_1c & 0x7fffffff,0xffffffff,0x7fefffff);
+  iVar1 = hal_codec_set_dac_hbf_bypass_cnt
+                    (uStack_20,uStack_1c & 0x7fffffff,0xffffffff,_projection_state_set);
   if ((iVar1 == 0) &&
-     (iVar1 = func_0x0c4865f8(uStack_20,uStack_1c & 0x7fffffff,0xffffffff,0x7fefffff), iVar1 == 0))
-  {
-    uVar4 = func_0x0c48cd10(uStack_20);
-    iVar1 = func_0x0c4865a8(uStack_20,uStack_1c,(int)uVar4,(int)((ulonglong)uVar4 >> 0x20));
+     (iVar1 = FUN_0c4865f8(uStack_20,uStack_1c & 0x7fffffff,0xffffffff,_projection_state_set),
+     iVar1 == 0)) {
+    uVar4 = FUN_0c48cd10(uStack_20);
+    iVar1 = FUN_0c4865a8(uStack_20,uStack_1c,(int)uVar4,(int)((ulonglong)uVar4 >> 0x20));
     if (iVar1 == 0) goto LAB_0c169c54;
-    uVar4 = func_0x0c48a3a4(uStack_20);
-    iVar1 = func_0x0c4865d0((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xffffffff,0x433fffff);
+    uVar4 = FUN_0c48a3a4(uStack_20);
+    iVar1 = FUN_0c4865d0((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xffffffff,0x433fffff);
     if (iVar1 == 0) goto LAB_0c169c54;
     uVar2 = 1;
   }

@@ -1,4 +1,4 @@
-//  @ 0xc048074  (thumb)
+// FUN_0c048074 @ 0xc048074  (thumb)
 
 int FUN_0c048074(int param_1)
 
@@ -12,18 +12,18 @@ int FUN_0c048074(int param_1)
   uVar2 = 0xf3;
   while( true ) {
     while( true ) {
-      param_1 = func_0x0c064b8a(0x2c5d9d69,uVar2,0);
+      param_1 = FUN_0c064b8a(0x2c5d9d69,uVar2,0);
 LAB_0c048084:
       if ((*(int *)(param_1 + 0x10) != 0) &&
          (iVar4 = *(int *)(*(int *)(param_1 + 0x10) + 0x1c), iVar4 != 0)) break;
       uVar2 = 0xf5;
     }
-    iVar1 = func_0x0c069dfc(iVar4 + 4);
+    iVar1 = ftp_entry_path(iVar4 + 4);
     if (iVar1 < 0) break;
     cVar3 = *(char *)(iVar4 + 0x14) + '\x01';
     *(char *)(iVar4 + 0x14) = cVar3;
     if (cVar3 != '\0') {
-      func_0x0c069e8c(iVar4 + 4);
+      FUN_0c069e8c(iVar4 + 4);
       return 0;
     }
     uVar2 = 0x103;

@@ -1,9 +1,9 @@
-//  @ 0xc1ffe38  (thumb)
+// FUN_0c1ffe38 @ 0xc1ffe38  (thumb)
 
-void thunk_FUN_0c1ffe16(void)
+void FUN_0c1ffe38(void)
 
 {
-  func_0x0c1baf58();
+  FUN_0c1baf58();
   return;
 }
 

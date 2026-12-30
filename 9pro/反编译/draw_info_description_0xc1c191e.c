@@ -11,7 +11,7 @@ int draw_info_description(undefined4 param_1,undefined4 param_2,undefined4 param
     }
     param_4 = param_4 + 1;
   } while (param_4 != 0x10);
-  func_0x0c1d97ec(2,0x2c67db30,0x5a,0x2c67e0b0,0x2c67db4f);
+  FUN_0c1d97ec(2,0x2c67db30,0x5a,0x2c67e0b0,0x2c67db4f);
   return -1;
 }
 

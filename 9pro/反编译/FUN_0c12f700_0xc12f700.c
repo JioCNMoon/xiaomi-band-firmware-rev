@@ -1,4 +1,4 @@
-//  @ 0xc12f700  (thumb)
+// FUN_0c12f700 @ 0xc12f700  (thumb)
 
 undefined4 FUN_0c12f700(int param_1,uint param_2,char *param_3,uint param_4)
 
@@ -30,7 +30,7 @@ undefined4 FUN_0c12f700(int param_1,uint param_2,char *param_3,uint param_4)
     uVar8 = param_4;
     if (*(int *)(param_1 + 0xec) << 0x1b < 0) {
 LAB_0c12f738:
-      uVar7 = func_0x0c12bc0c(param_1,param_2,pcVar5,uVar8);
+      uVar7 = receive_silent_ota_mass_data(param_1,param_2,pcVar5,uVar8);
       return uVar7;
     }
     if ((param_2 & 1) == 0) {
@@ -51,9 +51,9 @@ LAB_0c12f738:
         uVar16 = 0x4000;
       }
       if (pcVar12 != (code *)0x0) {
-        func_0x0c125ee4(param_1,1);
+        FUN_0c125ee4(param_1,1);
         uVar3 = (*pcVar12)(pcVar5,1,uVar16,uVar7);
-        func_0x0c125ee4(param_1,0);
+        FUN_0c125ee4(param_1,0);
         if (uVar3 == 0x10000001) {
           if (-1 < *(int *)(*(int *)(iVar15 + 0x230) + 0x4c) << 0x1b) goto LAB_0c12f738;
           uVar7 = 0x2c655b6c;
@@ -86,8 +86,8 @@ LAB_0c12f738:
       }
       cVar1 = *param_3;
       if ((cVar1 != '\r') && (cVar1 != '\n')) {
-        iVar15 = func_0x0c0667a4(param_3,0xd);
-        if ((iVar15 == 0) && (iVar15 = func_0x0c0667a4(param_3,10), iVar15 == 0)) {
+        iVar15 = FUN_0c0667a4(param_3,0xd);
+        if ((iVar15 == 0) && (iVar15 = FUN_0c0667a4(param_3,10), iVar15 == 0)) {
           return 0x2b;
         }
         iVar15 = iVar15 - (int)param_3;
@@ -111,8 +111,8 @@ LAB_0c12f738:
             pcVar5 = pcVar5 + 1;
           }
 LAB_0c12f89a:
-          on_create(param_1 + 0xc24,iVar15,0);
-          iVar15 = func_0x0c1245bc(iVar15,iVar13 + 0x1e + iVar4 + iVar10);
+          FUN_0c12d15a(param_1 + 0xc24,iVar15,0);
+          iVar15 = FUN_0c1245bc(iVar15,iVar13 + 0x1e + iVar4 + iVar10);
           if (iVar15 == 0) {
             return 0x1b;
           }
@@ -163,9 +163,9 @@ LAB_0c12f89a:
       }
     }
     if (pcStack_38 != (code *)0x0) {
-      func_0x0c125ee4(param_1,1);
+      FUN_0c125ee4(param_1,1);
       uVar8 = (*pcStack_38)(param_3,1,param_4,*(undefined4 *)(param_1 + 0x148));
-      func_0x0c125ee4(param_1,0);
+      FUN_0c125ee4(param_1,0);
       if (uVar8 == 0x10000001) {
         param_2 = param_2 & 0x3c | 2;
         pcVar5 = param_3;

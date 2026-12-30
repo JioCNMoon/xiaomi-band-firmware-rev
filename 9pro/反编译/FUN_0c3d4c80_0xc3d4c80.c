@@ -1,4 +1,4 @@
-//  @ 0xc3d4c80  (thumb)
+// FUN_0c3d4c80 @ 0xc3d4c80  (thumb)
 
 void FUN_0c3d4c80(int param_1)
 
@@ -21,7 +21,7 @@ void FUN_0c3d4c80(int param_1)
     }
     else {
       if (sVar1 != 0x5110) {
-        func_0x0c06b0e8(3,0x2c752198,0x2c69dc67,0x2c753b80,sVar1);
+        FUN_0c06b0e8(3,0x2c752198,0x2c69dc67,0x2c753b80,sVar1);
         return;
       }
       iStack_10 = iRam200adbf0 % 0x3c;

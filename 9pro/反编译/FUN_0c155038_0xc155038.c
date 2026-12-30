@@ -1,4 +1,4 @@
-//  @ 0xc155038  (thumb)
+// FUN_0c155038 @ 0xc155038  (thumb)
 
 int FUN_0c155038(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -14,8 +14,8 @@ int FUN_0c155038(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefi
     uVar3 = FUN_0c14d940();
     iVar2 = (int)uVar3;
     if (0 < iVar2) {
-      uVar3 = refresh_ui(param_1,(int)((ulonglong)uVar3 >> 0x20),param_3,param_4,in_stack_00000024,
-                         in_stack_00000028);
+      uVar3 = FUN_0c154eb4(param_1,(int)((ulonglong)uVar3 >> 0x20),param_3,param_4,in_stack_00000024
+                           ,in_stack_00000028);
       if ((int)((ulonglong)uVar3 >> 0x20) == 6) {
         iVar2 = -1;
       }

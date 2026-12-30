@@ -1,4 +1,4 @@
-//  @ 0xc39bd2c  (thumb)
+// FUN_0c39bd2c @ 0xc39bd2c  (thumb)
 
 void FUN_0c39bd2c(void)
 
@@ -13,11 +13,11 @@ void FUN_0c39bd2c(void)
   
   if ((0 < unaff_r6) && (iVar2 = *unaff_r7, 0 < iVar2)) {
     uVar3 = *(undefined4 *)(unaff_r4 + 0x14);
-    iVar1 = func_0x0c4335f8(uVar3);
-    func_0x0c433608(uVar3);
+    iVar1 = FUN_0c4335f8(uVar3);
+    FUN_0c433608(uVar3);
     unaff_r5 = (iVar2 * iVar1) / unaff_r6;
   }
-  func_0x0c469070(unaff_r4 + 0x224,0x42,unaff_r5,0);
+  FUN_0c469070(unaff_r4 + 0x224,0x42,unaff_r5,0);
   return;
 }
 

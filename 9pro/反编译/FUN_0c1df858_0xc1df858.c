@@ -1,4 +1,4 @@
-//  @ 0xc1df858  (thumb)
+// FUN_0c1df858 @ 0xc1df858  (thumb)
 
 void FUN_0c1df858(undefined1 *param_1,undefined4 *param_2,short *param_3,short *param_4)
 
@@ -46,7 +46,7 @@ void FUN_0c1df858(undefined1 *param_1,undefined4 *param_2,short *param_3,short *
   iVar10 = (int)(short)(*(short *)(param_2 + 2) + sVar1);
   fVar18 = (float)(longlong)((int)*param_4 - (int)*param_3);
   fVar19 = (float)(longlong)((int)param_4[1] - (int)param_3[1]);
-  fVar13 = (float)func_0x0c487eb0(fVar19 * fVar19 + fVar18 * fVar18);
+  fVar13 = (float)FUN_0c487eb0(fVar19 * fVar19 + fVar18 * fVar18);
   if ((*(byte *)((int)param_2 + 0xb) & 8) == 0) {
     iVar12 = 4;
   }
@@ -67,8 +67,8 @@ void FUN_0c1df858(undefined1 *param_1,undefined4 *param_2,short *param_3,short *
     iStack_84 = (int)(short)(int)(((fVar13 + fVar14) - 1.0) / fVar14);
     iVar12 = (int)(short)((short)iVar12 + (short)(iStack_84 << 2));
     if (10 < iVar12) {
-      pfVar5 = (float *)func_0x0c1d9b80(iVar12 << 3);
-      puVar6 = (undefined1 *)func_0x0c1d9b80(iVar12);
+      pfVar5 = (float *)FUN_0c1d9b80(iVar12 << 3);
+      puVar6 = (undefined1 *)FUN_0c1d9b80(iVar12);
       goto LAB_0c1df94a;
     }
   }
@@ -176,10 +176,10 @@ LAB_0c1df94a:
   iStack_60 = iVar12;
   puStack_5c = puVar6;
   puStack_58 = auStack_7c;
-  func_0x0c1ebf04(&uStack_68,&uStack_54);
+  FUN_0c1ebf04(&uStack_68,&uStack_54);
   if (10 < iVar12) {
-    func_0x0c1d99dc(pfVar5);
-    func_0x0c1d99dc(puVar6);
+    FUN_0c1d99dc(pfVar5);
+    FUN_0c1d99dc(puVar6);
   }
   return;
 }

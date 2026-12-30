@@ -1,4 +1,4 @@
-//  @ 0xc2a776c  (thumb)
+// FUN_0c2a776c @ 0xc2a776c  (thumb)
 
 void FUN_0c2a776c(void)
 
@@ -10,14 +10,14 @@ void FUN_0c2a776c(void)
   if (cRam200cf185 == '\0') {
     cRam200cf185 = '\x01';
     cStack_11 = cVar1;
-    setInterval(&cStack_11,1,0x2c6d0930);
+    FUN_0c2a76fc(&cStack_11,1,0x2c6d0930);
     cRam200cf186 = cStack_11;
     cStack_11 = cVar1;
-    setInterval(&cStack_11,1,0x2c6d094c);
+    FUN_0c2a76fc(&cStack_11,1,0x2c6d094c);
     cRam200cf187 = cStack_11;
-    func_0x0c3dbca6(0x2c67300c,&UNK_0c328fb5,0);
-    func_0x0c3dbca6(0x2c673054,&UNK_0c328fb5,0);
-    func_0x0c06b0e8(6,0x2c6d0969,0x2c6d2a03,0x2c6d22f8);
+    FUN_0c3dbca6(0x2c67300c,&UNK_0c328fb5,0);
+    FUN_0c3dbca6(0x2c673054,&UNK_0c328fb5,0);
+    FUN_0c06b0e8(6,0x2c6d0969,0x2c6d2a03,0x2c6d22f8);
   }
   return;
 }

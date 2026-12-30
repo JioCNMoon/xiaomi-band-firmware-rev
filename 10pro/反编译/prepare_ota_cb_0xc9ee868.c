@@ -1,4 +1,4 @@
-// prepare_ota_cb @ 0xc9ee868  (FUN_0c3a2658)
+// prepare_ota_cb @ 0xc9ee868  (thumb)
 
 undefined4 prepare_ota_cb(void)
 

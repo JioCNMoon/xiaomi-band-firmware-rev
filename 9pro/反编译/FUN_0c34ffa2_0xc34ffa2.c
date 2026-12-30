@@ -1,4 +1,4 @@
-//  @ 0xc34ffa2  (thumb)
+// FUN_0c34ffa2 @ 0xc34ffa2  (thumb)
 
 int * FUN_0c34ffa2(int *param_1,byte *param_2)
 
@@ -23,7 +23,7 @@ int * FUN_0c34ffa2(int *param_1,byte *param_2)
   float fVar17;
   float fVar18;
   
-  uVar3 = func_0x0c434d3e(param_2);
+  uVar3 = FUN_0c434d3e(param_2);
   uVar12 = param_1[1];
   if (uVar12 != 0) {
     uVar14 = uVar12 - 1;
@@ -85,14 +85,14 @@ int * FUN_0c34ffa2(int *param_1,byte *param_2)
             }
           }
           else {
-            iVar5 = func_0x0c06ee02();
+            iVar5 = FUN_0c06ee02();
             if (iVar5 == 0) goto LAB_0c350064;
           }
         }
       }
     }
   }
-  piVar13 = (int *)func_0x0c4916d8(0x1c);
+  piVar13 = (int *)FUN_0c4916d8(0x1c);
   if (piVar13 + 2 != (int *)0x0) {
     iVar5 = *(int *)(param_2 + 4);
     iVar9 = *(int *)(param_2 + 8);
@@ -130,7 +130,7 @@ int * FUN_0c34ffa2(int *param_1,byte *param_2)
       uVar14 = 0;
     }
     uVar14 = (uVar14 ^ 1) + uVar12 * 2;
-    fVar16 = (float)func_0x0c488238(fVar16 / fVar17);
+    fVar16 = (float)FUN_0c488238(fVar16 / fVar17);
     uVar12 = (uint)(0.0 < fVar16) * (int)fVar16;
     if (uVar12 < uVar14) {
       uVar12 = uVar14;

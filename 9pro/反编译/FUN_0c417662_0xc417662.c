@@ -1,4 +1,4 @@
-//  @ 0xc417662  (thumb)
+// FUN_0c417662 @ 0xc417662  (thumb)
 
 void FUN_0c417662(int param_1,undefined4 param_2,int param_3)
 
@@ -42,15 +42,15 @@ void FUN_0c417662(int param_1,undefined4 param_2,int param_3)
   puVar3 = *(undefined4 **)(param_1 + 0x10);
   while (puVar2 = puVar3, puVar2 != (undefined4 *)0x0) {
     puVar3 = (undefined4 *)puVar2[1];
-    iVar1 = func_0x0c47e638(puVar2 + 3,param_2);
-    if ((iVar1 == 0) && (iVar1 = func_0x0c45f2d2(*puVar2,auStack_34), iVar1 < 0)) {
+    iVar1 = FUN_0c47e638(puVar2 + 3,param_2);
+    if ((iVar1 == 0) && (iVar1 = FUN_0c45f2d2(*puVar2,auStack_34), iVar1 < 0)) {
       if (puVar2[1] != 0) {
         *(undefined4 *)(puVar2[1] + 8) = puVar2[2];
       }
       *(undefined4 *)puVar2[2] = puVar2[1];
-      func_0x0c2fdce8(*(undefined4 *)(param_1 + 0xc),2,*puVar2,0);
-      func_0x0c2fdba4(*puVar2);
-      func_0x0c070790(puVar2);
+      emitHide(*(undefined4 *)(param_1 + 0xc),2,*puVar2,0);
+      FUN_0c2fdba4(*puVar2);
+      FUN_0c070790(puVar2);
     }
   }
   return;

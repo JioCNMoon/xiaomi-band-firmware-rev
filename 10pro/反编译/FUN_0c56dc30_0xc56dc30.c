@@ -1,0 +1,78 @@
+// FUN_0c56dc30 @ 0xc56dc30  (thumb)
+
+void FUN_0c56dc30(void)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  int unaff_r7;
+  
+  uVar1 = FUN_0c56d9ac();
+  func_0x0c4c8ef0();
+  FUN_0c125c38(0x2cbdad40);
+  uVar2 = FUN_0c56d9ac();
+  func_0x0c4c8ef0(uVar2,uVar1,0xe);
+  FUN_0c125c38(0x2cbdad90);
+  uVar1 = FUN_0c56d9ac();
+  func_0x0c4c8ef0(uVar1,uVar2,0xe);
+  uVar2 = FUN_0c9a66bc();
+  uVar3 = Keyboard();
+  func_0x0c4c8e78(uVar2,uVar3);
+  func_0x0c4c8bf8(uVar2);
+  func_0x0c4c8420(uVar2,0x144);
+  uVar3 = FUN_0c125c38(0x2cbdadd8);
+  func_0x0c4c9490(uVar2,uVar3);
+  func_0x0c4c8ef0(uVar2,uVar1,0xe);
+  FUN_0c9a66d8(uVar2);
+  uVar1 = FUN_0c9a66bc();
+  uVar3 = Keyboard();
+  func_0x0c4c8e78(uVar1,uVar3);
+  func_0x0c4c8bf8(uVar1);
+  func_0x0c4c8420(uVar1,0x144);
+  uVar3 = FUN_0c125c38(0x2cbdadf0);
+  func_0x0c4c9490(uVar1,uVar3);
+  func_0x0c4c8ef0(uVar1,uVar2,0xe);
+  FUN_0c9a66d8(uVar1);
+  uVar2 = func_0x0c4c8f30();
+  FUN_0c3ff898();
+  func_0x0c4c8bf8(uVar2);
+  func_0x0c4c8420(uVar2,0x144);
+  uVar3 = FUN_0c125c38(0x2cbdae08);
+  func_0x0c4c9490(uVar2,uVar3);
+  func_0x0c4c8ef0(uVar2,uVar1,0xe);
+  uVar1 = func_0x0c4c8f30();
+  uVar3 = Keyboard();
+  func_0x0c4c8e78(uVar1,uVar3);
+  func_0x0c4c8bf8(uVar1);
+  func_0x0c4c8420(uVar1,0x144);
+  uVar3 = FUN_0c125c38(0x2cbdae20);
+  func_0x0c4c8d60(uVar1,0x2cb4c494,0x2cbdae38,uVar3);
+  func_0x0c4c8ef0(uVar1,uVar2,0xe);
+  uVar1 = FUN_0c566f4c();
+  *(undefined4 *)(unaff_r7 + 4) = uVar1;
+  uVar1 = func_0x0c4c8d58();
+  func_0x0c4c7fa0(uVar1,0x2cbd93a4);
+  func_0x0c4c8ef0(uVar1,*(undefined4 *)(unaff_r7 + 4),0xe);
+  uVar2 = func_0x0c4c8f30();
+  uVar3 = Keyboard();
+  func_0x0c4c8e78(uVar2,uVar3);
+  func_0x0c4c8bf8(uVar2);
+  func_0x0c4c8420(uVar2,0x144);
+  uVar3 = FUN_0c125c38(0x2cbdae3c);
+  func_0x0c4c8d60(uVar2,0x2cb4c494,0x2cbdae54,uVar3);
+  func_0x0c4c8ef0(uVar2,uVar1,0xe);
+  uVar1 = func_0x0c4c8d58();
+  func_0x0c4c7fa0(uVar1,0x2cbd93d4);
+  func_0x0c4c8ef0(uVar1,uVar2,0xe);
+  uVar2 = func_0x0c4c8f30();
+  FUN_0c3ff898(uVar2,0x2010ce5c,0xe5);
+  func_0x0c4c8bf8(uVar2);
+  func_0x0c4c8420(uVar2,0x144);
+  uVar3 = FUN_0c125c38(0x2cbdae58);
+  func_0x0c4c9490(uVar2,uVar3);
+  func_0x0c4c8ef0(uVar2,uVar1,0xe);
+  return;
+}
+
+

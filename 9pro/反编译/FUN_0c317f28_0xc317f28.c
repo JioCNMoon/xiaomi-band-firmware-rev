@@ -1,4 +1,4 @@
-//  @ 0xc317f28  (thumb)
+// FUN_0c317f28 @ 0xc317f28  (thumb)
 
 void FUN_0c317f28(undefined4 param_1,int param_2)
 
@@ -7,7 +7,7 @@ void FUN_0c317f28(undefined4 param_1,int param_2)
   
   if (iRam200d4edc == 0) {
 LAB_0c317f80:
-    func_0x0c070790(param_2);
+    FUN_0c070790(param_2);
   }
   else {
     switch(param_1) {

@@ -1,4 +1,4 @@
-// logLevel @ 0xc2fc680  (FUN_0c3a2658)
+// logLevel @ 0xc2fc680  (thumb)
 
 void logLevel(undefined4 *param_1,undefined4 param_2,undefined4 param_3)
 
@@ -19,13 +19,13 @@ void logLevel(undefined4 *param_1,undefined4 param_2,undefined4 param_3)
   case 7:
     break;
   default:
-    iVar1 = func_0x0c3042a4(3);
+    iVar1 = FUN_0c3042a4(3);
     if (iVar1 != 0) {
-      func_0x0c130d20(3,0x2cb55978,param_3);
+      FUN_0c130d20(3,0x2cb55978,param_3);
     }
     param_3 = 1;
   }
-  func_0x0c2ff214(&uStack_18,param_2,param_3);
+  FUN_0c2ff214(&uStack_18,param_2,param_3);
   return;
 }
 

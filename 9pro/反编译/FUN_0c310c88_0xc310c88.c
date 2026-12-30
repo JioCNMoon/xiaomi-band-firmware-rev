@@ -1,4 +1,4 @@
-//  @ 0xc310c88  (thumb)
+// FUN_0c310c88 @ 0xc310c88  (thumb)
 
 int FUN_0c310c88(undefined4 param_1,int param_2,undefined4 param_3,uint param_4)
 
@@ -12,7 +12,7 @@ int FUN_0c310c88(undefined4 param_1,int param_2,undefined4 param_3,uint param_4)
   if (param_4 < uVar3) {
     if (uVar3 == 0x43e) {
 LAB_0c310d1c:
-      iVar1 = func_0x0c4286e0(param_1,*(undefined2 **)(param_2 + 4));
+      iVar1 = write_wdata_citylist(param_1,*(undefined2 **)(param_2 + 4));
       return iVar1;
     }
     if (uVar3 < 0x43f) {

@@ -1,4 +1,4 @@
-// sport_dot_data_get @ 0xc00544c  (FUN_0c3a2658)
+// sport_dot_data_get @ 0xc00544c  (thumb)
 
 undefined4 sport_dot_data_get(int param_1,int param_2)
 
@@ -17,9 +17,9 @@ undefined4 sport_dot_data_get(int param_1,int param_2)
         param_2 = 4;
       }
     }
-    miui_logo(param_1,param_2);
-    func_0x0c0047b8(param_1,0xffffffff);
-    func_0x0c0291f0(2);
+    create_edit_btn(param_1,param_2);
+    FUN_0c0047b8(param_1,0xffffffff);
+    FUN_0c0291f0(2);
     uVar1 = 0;
   }
   return uVar1;

@@ -1,4 +1,4 @@
-//  @ 0xc26d3e4  (thumb)
+// FUN_0c26d3e4 @ 0xc26d3e4  (thumb)
 
 byte * FUN_0c26d3e4(byte *param_1,uint param_2)
 
@@ -26,7 +26,7 @@ byte * FUN_0c26d3e4(byte *param_1,uint param_2)
     } while ((uVar2 & 0xff) < uVar4);
   }
   else {
-    func_0x0c06b0e8(3,0x2c6b8176,0x2c6bf31a,0x2c6b8f84,param_2,uVar4);
+    FUN_0c06b0e8(3,0x2c6b8176,0x2c6bf31a,0x2c6b8f84,param_2,uVar4);
     pbVar1 = (byte *)0x0;
   }
   return pbVar1;

@@ -1,4 +1,4 @@
-//  @ 0xc119280  (thumb)
+// FUN_0c119280 @ 0xc119280  (thumb)
 
 undefined4 FUN_0c119280(byte *param_1,byte *param_2)
 
@@ -40,7 +40,7 @@ undefined4 FUN_0c119280(byte *param_1,byte *param_2)
     }
   }
   else {
-    iVar2 = subscribe_all_protobuf(param_1,param_2,1);
+    iVar2 = FUN_0c11520c(param_1,param_2,1);
     if (iVar2 != 0) {
       return 3;
     }

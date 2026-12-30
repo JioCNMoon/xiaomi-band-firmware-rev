@@ -1,4 +1,4 @@
-// FUN_0c13d2da @ 0xc13d2da  (FUN_0c3a2658)
+// FUN_0c13d2da @ 0xc13d2da  (thumb)
 
 undefined4 FUN_0c13d2da(int param_1,int param_2,int param_3,undefined4 param_4)
 
@@ -18,7 +18,7 @@ undefined4 FUN_0c13d2da(int param_1,int param_2,int param_3,undefined4 param_4)
       }
       return 0xffffffa1;
     }
-    func_0x0c124180(0x2cb2b08c,0x65,0,0,param_4);
+    FUN_0c124180(0x2cb2b08c,0x65,0,0,param_4);
   }
   return 0xffffffea;
 }

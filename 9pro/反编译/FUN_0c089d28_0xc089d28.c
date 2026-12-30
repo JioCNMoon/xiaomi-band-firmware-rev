@@ -1,4 +1,4 @@
-//  @ 0xc089d28  (thumb)
+// FUN_0c089d28 @ 0xc089d28  (thumb)
 
 undefined4 FUN_0c089d28(int param_1)
 
@@ -49,8 +49,8 @@ undefined4 FUN_0c089d28(int param_1)
       *(int **)(iVar3 + 0x5c) = piVar2;
     }
     *(int *)(iVar3 + 0x50) = *(int *)(iVar3 + 0x50) + -1;
-    func_0x0c47784c(iVar3 + 4,piVar4[4]);
-    func_0x0c47784c(iVar3 + 4,piVar4);
+    FUN_0c47784c(iVar3 + 4,piVar4[4]);
+    FUN_0c47784c(iVar3 + 4,piVar4);
     uVar1 = 0;
     *(int *)(param_1 + 4) = iVar5;
   }

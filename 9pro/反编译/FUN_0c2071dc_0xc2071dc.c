@@ -1,4 +1,4 @@
-//  @ 0xc2071dc  (thumb)
+// FUN_0c2071dc @ 0xc2071dc  (thumb)
 
 undefined4 FUN_0c2071dc(void)
 

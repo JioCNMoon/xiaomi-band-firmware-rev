@@ -1,4 +1,4 @@
-//  @ 0xc19f5e8  (thumb)
+// FUN_0c19f5e8 @ 0xc19f5e8  (thumb)
 
 void FUN_0c19f5e8(int param_1,int param_2,int param_3)
 
@@ -32,16 +32,16 @@ void FUN_0c19f5e8(int param_1,int param_2,int param_3)
       } while ((int *)*piVar3 != (int *)0x0);
     }
   }
-  piStack_28 = (int *)func_0x0c1811c4(1,0xc);
+  piStack_28 = (int *)switch_watchface_dial(1,0xc);
   *piStack_28 = param_2;
   piStack_28[1] = param_3;
-  piVar3 = (int *)func_0x0c181558(param_1 + 0x1c,auStack_24,&piStack_28);
+  piVar3 = (int *)loader_get_cur_theme_color_group_table(param_1 + 0x1c,auStack_24,&piStack_28);
   if (*piVar3 == 0) {
-    iVar1 = func_0x0c4916d8(0x14);
+    iVar1 = FUN_0c4916d8(0x14);
     *(int **)(iVar1 + 0x10) = piStack_28;
-    func_0x0c1815ca(param_1 + 0x1c,auStack_24[0],piVar3,iVar1);
+    trial_restore_last_wf(param_1 + 0x1c,auStack_24[0],piVar3,iVar1);
   }
-  func_0x0c18795c(param_1,param_2,0,0,param_3);
+  FUN_0c18795c(param_1,param_2,0,0,param_3);
   piVar2 = piStack_28;
 LAB_0c19f65e:
   piStack_28 = piVar2;

@@ -1,4 +1,4 @@
-//  @ 0xc3bd224  (thumb)
+// FUN_0c3bd224 @ 0xc3bd224  (thumb)
 
 void FUN_0c3bd224(int param_1,undefined4 param_2)
 
@@ -17,29 +17,29 @@ void FUN_0c3bd224(int param_1,undefined4 param_2)
   int iVar12;
   
   if (param_1 == 0) {
-    sVar4 = func_0x0c1c08d0(param_2);
-    func_0x0c1c08d0(0);
-    func_0x0c1c0ed0(0,(int)sVar4);
-    func_0x0c434ef0(0);
-    func_0x0c1c96b0(0,0);
-    func_0x0c1baf34(0,0);
+    sVar4 = FUN_0c1c08d0(param_2);
+    FUN_0c1c08d0(0);
+    FUN_0c1c0ed0(0,(int)sVar4);
+    FUN_0c434ef0(0);
+    FUN_0c1c96b0(0,0);
+    watch_stress(0,0);
                     /* WARNING: Does not return */
     pcVar1 = (code *)software_udf(0xff,0xc3bd2fc);
     (*pcVar1)();
   }
-  sVar4 = func_0x0c1c08d0(param_2);
+  sVar4 = FUN_0c1c08d0(param_2);
   iVar10 = (int)sVar4;
-  sVar4 = func_0x0c1c08d0(param_1);
+  sVar4 = FUN_0c1c08d0(param_1);
   iVar12 = *(int *)(param_1 + 4);
   iVar11 = (int)sVar4;
-  func_0x0c1c0ed0(param_1,iVar10);
+  FUN_0c1c0ed0(param_1,iVar10);
   sVar4 = *(short *)(param_1 + 0x16);
   sVar2 = *(short *)(param_1 + 0x1a);
-  sVar5 = func_0x0c434ef0(iVar12);
+  sVar5 = FUN_0c434ef0(iVar12);
   sVar9 = *(short *)(param_1 + 0x14);
   sVar3 = *(short *)(param_1 + 0x18);
-  sVar6 = func_0x0c1c96b0(iVar12,0);
-  iVar7 = func_0x0c1baf34(iVar12,0);
+  sVar6 = FUN_0c1c96b0(iVar12,0);
+  iVar7 = watch_stress(iVar12,0);
   iVar8 = *(int *)(iVar12 + 8);
   if (*(char *)(iVar12 + 0x5a) != '\0') {
     sVar9 = *(short *)(iVar8 + 0x12);

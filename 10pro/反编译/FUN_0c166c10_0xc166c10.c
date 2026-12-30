@@ -1,4 +1,4 @@
-// FUN_0c166c10 @ 0xc166c10  (FUN_0c3a2658)
+// FUN_0c166c10 @ 0xc166c10  (thumb)
 
 /* WARNING: Possible PIC construction at 0x0c166c40: Changing call to branch */
 /* WARNING: Possible PIC construction at 0x0c166c5c: Changing call to branch */

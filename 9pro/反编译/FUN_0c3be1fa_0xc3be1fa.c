@@ -1,4 +1,4 @@
-//  @ 0xc3be1fa  (thumb)
+// FUN_0c3be1fa @ 0xc3be1fa  (thumb)
 
 void FUN_0c3be1fa(int *param_1)
 
@@ -10,7 +10,7 @@ void FUN_0c3be1fa(int *param_1)
         piVar1 = *(int **)((int)piVar1 + *param_1 + 4)) {
       *(undefined4 *)(*piVar1 + 0x2c) = 0;
     }
-    func_0x0c1d84c4();
+    FUN_0c1d84c4();
   }
   return;
 }

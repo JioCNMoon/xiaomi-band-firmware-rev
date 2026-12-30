@@ -1,4 +1,4 @@
-//  @ 0xc3da5ac  (thumb)
+// FUN_0c3da5ac @ 0xc3da5ac  (thumb)
 
 void FUN_0c3da5ac(void)
 
@@ -29,7 +29,7 @@ void FUN_0c3da5ac(void)
           *(undefined1 *)(unaff_r8 + 0x90) = 1;
           uVar2 = 0x2c75312d;
         }
-        func_0x0c06b0e8(6,uVar2,0x2c69dc67,0x2c754307);
+        FUN_0c06b0e8(6,uVar2,0x2c69dc67,0x2c754307);
         return;
       }
     } while (*(char *)(unaff_r6 + 0x88) == '\x02');

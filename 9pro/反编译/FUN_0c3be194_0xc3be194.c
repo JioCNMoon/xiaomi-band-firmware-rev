@@ -1,4 +1,4 @@
-//  @ 0xc3be194  (thumb)
+// FUN_0c3be194 @ 0xc3be194  (thumb)
 
 void FUN_0c3be194(void)
 
@@ -7,11 +7,11 @@ void FUN_0c3be194(void)
   int iVar1;
   int unaff_r8;
   
-  func_0x0c472330(*(undefined4 *)(unaff_r8 + 8));
+  FUN_0c472330(*(undefined4 *)(unaff_r8 + 8));
   iVar1 = (int)*(char *)(unaff_r4 + 0xb5);
   while (iVar1 = iVar1 + 1, iVar1 < (int)(uint)*(ushort *)(unaff_r4 + 0x98)) {
     FUN_0c3bcc20();
-    func_0x0c472330(*(undefined4 *)(*(int *)(unaff_r4 + 0x94) + iVar1 * 0x14 + 8));
+    FUN_0c472330(*(undefined4 *)(*(int *)(unaff_r4 + 0x94) + iVar1 * 0x14 + 8));
   }
   return;
 }

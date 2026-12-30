@@ -1,4 +1,4 @@
-//  @ 0xc3ca492  (thumb)
+// FUN_0c3ca492 @ 0xc3ca492  (thumb)
 
 int FUN_0c3ca492(undefined4 param_1,int param_2,uint param_3,uint param_4)
 
@@ -31,7 +31,7 @@ int FUN_0c3ca492(undefined4 param_1,int param_2,uint param_3,uint param_4)
   else {
     uStack00000000 = param_1;
     uStack00000004 = param_4;
-    func_0x0c06b0e8(4,0x2c74ee57,0x2c74ea2c,0x2c750eec);
+    FUN_0c06b0e8(4,0x2c74ee57,0x2c74ea2c,0x2c750eec);
     iVar1 = 0;
   }
   return iVar1;

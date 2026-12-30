@@ -1,4 +1,6 @@
-//  @ 0xc11f9fc  (thumb)
+// FUN_0c11f9fc @ 0xc11f9fc  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 int FUN_0c11f9fc(int param_1,undefined1 param_2,undefined4 param_3)
 
@@ -12,13 +14,13 @@ int FUN_0c11f9fc(int param_1,undefined1 param_2,undefined4 param_3)
   uStack_14 = 0;
   auStack_1c[0] = param_2;
   uStack_18 = param_3;
-  func_0x0c03c146(param_1 + 0xc);
-  iVar1 = func_0x0c0429b4(*(undefined4 *)(param_1 + 0x18),auStack_1c,0xc,0xff);
+  FUN_0c03c146(param_1 + 0xc);
+  iVar1 = FUN_0c0429b4(*(undefined4 *)(param_1 + 0x18),auStack_1c,0xc,0xff);
   if (iVar1 < 0) {
-    puVar2 = (undefined4 *)func_0x0c064120();
-    func_0x0c06b0e8(7,0x2c6508e6,*puVar2);
+    puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    FUN_0c06b0e8(7,_media_main_on_create,*puVar2);
   }
-  func_0x0c03cc94(param_1 + 0xc);
+  FUN_0c03cc94(param_1 + 0xc);
   return iVar1;
 }
 

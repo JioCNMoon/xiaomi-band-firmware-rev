@@ -1,4 +1,4 @@
-//  @ 0xc177edc  (thumb)
+// FUN_0c177edc @ 0xc177edc  (thumb)
 
 undefined4 FUN_0c177edc(int param_1,int *param_2,int *param_3)
 
@@ -19,7 +19,7 @@ undefined4 FUN_0c177edc(int param_1,int *param_2,int *param_3)
       iVar4 = 0;
       pbVar2 = pbVar5;
       while( true ) {
-        uVar1 = func_0x0c14b04c(param_1,iVar4 + iVar6);
+        uVar1 = FUN_0c14b04c(param_1,iVar4 + iVar6);
         if (uVar1 != *pbVar2) break;
         iVar4 = iVar4 + 1;
         pbVar2 = pbVar2 + 1;

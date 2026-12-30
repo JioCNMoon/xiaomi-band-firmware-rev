@@ -1,4 +1,4 @@
-//  @ 0xc306fd4  (thumb)
+// FUN_0c306fd4 @ 0xc306fd4  (thumb)
 
 void FUN_0c306fd4(int param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -42,8 +42,8 @@ void FUN_0c306fd4(int param_1,undefined4 param_2,int param_3,int param_4)
     uStack_40 = (uVar3 & 3) << 0x14 | uVar2 & 0xfffff | iVar6 << 0x16;
     uVar1 = FUN_0c306e94(&uStack_40);
     uVar4 = *(undefined4 *)(param_1 + 0xf0);
-    func_0x0c472ca0(uVar4,uVar1);
-    func_0x0c472ca0(uVar4,&uStack_3c);
+    FUN_0c472ca0(uVar4,uVar1);
+    FUN_0c472ca0(uVar4,&uStack_3c);
     uStack_38 = uStack_40;
     uStack_32 = (undefined2)uStack_3c;
     uStack_2d = uStack_3c._2_1_;

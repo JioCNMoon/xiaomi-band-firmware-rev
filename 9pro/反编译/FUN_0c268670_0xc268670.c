@@ -1,4 +1,4 @@
-//  @ 0xc268670  (thumb)
+// FUN_0c268670 @ 0xc268670  (thumb)
 
 undefined1 * FUN_0c268670(void)
 
@@ -6,7 +6,7 @@ undefined1 * FUN_0c268670(void)
   undefined1 *puVar1;
   undefined4 in_r3;
   
-  puVar1 = (undefined1 *)func_0x0c071170(0x6f);
+  puVar1 = (undefined1 *)FUN_0c071170(0x6f);
   if (puVar1 != (undefined1 *)0x0) {
     *puVar1 = 1;
     puVar1[1] = 1;

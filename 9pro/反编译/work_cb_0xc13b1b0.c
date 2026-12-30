@@ -8,9 +8,9 @@ void work_cb(int param_1)
   
   if (param_1 != 0) {
     aiStack_24[0] = param_1;
-    func_0x0c124b5c(param_1,auStack_1c);
-    func_0x0c47ef10(aiStack_24);
-    func_0x0c124ba6(auStack_1c);
+    logo_page(param_1,auStack_1c);
+    FUN_0c47ef10(aiStack_24);
+    FUN_0c124ba6(auStack_1c);
   }
   return;
 }

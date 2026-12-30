@@ -1,4 +1,4 @@
-//  @ 0xc3f10ec  (thumb)
+// FUN_0c3f10ec @ 0xc3f10ec  (thumb)
 
 void FUN_0c3f10ec(int param_1,int *param_2,int param_3,int param_4,undefined4 param_5,int param_6)
 

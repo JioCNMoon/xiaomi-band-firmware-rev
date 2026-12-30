@@ -8,7 +8,7 @@ undefined4 on_charging_reminder_destory(void)
   undefined4 uStack00000008;
   
   uStack00000008 = in_r3;
-  uVar1 = func_0x0c15e496();
+  uVar1 = sports_stats_stop();
   return uVar1;
 }
 

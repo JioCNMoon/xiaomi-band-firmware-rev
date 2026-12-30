@@ -1,4 +1,4 @@
-//  @ 0xc1791e4  (thumb)
+// FUN_0c1791e4 @ 0xc1791e4  (thumb)
 
 undefined8 FUN_0c1791e4(undefined4 param_1)
 
@@ -11,8 +11,8 @@ undefined8 FUN_0c1791e4(undefined4 param_1)
   
   iVar1 = FUN_0c179198(param_1,&iStack_20);
   if (iVar1 == 0) {
-    iVar2 = func_0x0c486638();
-    lVar3 = func_0x0c486004();
+    iVar2 = FUN_0c486638();
+    lVar3 = FUN_0c486004();
     if (lVar3 == CONCAT44(uStack_1c,iStack_20)) {
       iVar1 = 0;
       iStack_20 = iVar2;

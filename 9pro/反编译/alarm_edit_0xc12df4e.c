@@ -8,9 +8,9 @@ undefined4 alarm_edit(void)
   undefined4 uVar3;
   int *in_r3;
   
-  iVar1 = func_0x0c45f2c0();
+  iVar1 = FUN_0c45f2c0();
   if (iVar1 == -1) {
-    piVar2 = (int *)func_0x0c064120();
+    piVar2 = (int *)nfc_app_bridge_sem_timedwait();
     iVar1 = 0;
     if (*piVar2 == 0xb) {
       uVar3 = 0x51;

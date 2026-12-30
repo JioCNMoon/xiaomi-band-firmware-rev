@@ -1,4 +1,4 @@
-// FUN_0c4023f0 @ 0xc4023f0  (FUN_0c3a2658)
+// FUN_0c4023f0 @ 0xc4023f0  (thumb)
 
 void FUN_0c4023f0(undefined4 param_1,int param_2)
 
@@ -43,7 +43,7 @@ void FUN_0c4023f0(undefined4 param_1,int param_2)
   }
   func_0x0c4c89f0(param_2,0x2010d364,0);
   func_0x0c4c89f0(param_2,0x2010d358,0x20000);
-  FUN_0c3ffe7c(param_2,0x20000);
+  PanelModel(param_2,0x20000);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc2a7a0c  (thumb)
+// FUN_0c2a7a0c @ 0xc2a7a0c  (thumb)
 
 void FUN_0c2a7a0c(void)
 
@@ -20,9 +20,9 @@ void FUN_0c2a7a0c(void)
     software_hlt(0x1c);
     in_r3 = 0xf8;
   }
-  func_0x0c06b0e8(6,0x2c6d0826,0x2c6af358,0x2c6d1cae,in_r3);
+  FUN_0c06b0e8(6,0x2c6d0826,0x2c6af358,0x2c6d1cae,in_r3);
   (&UNK_0c000db3)[unaff_r8] = 0;
-  (&UNK_0c000db0)[unaff_r8] = 2;
+  FUN_0c000db0[unaff_r8] = (code)0x2;
   (&UNK_0c000db1)[unaff_r8] = 2;
   (&UNK_0c000db4)[unaff_r8] = 0;
   (&UNK_0c000db5)[unaff_r8] = 0;

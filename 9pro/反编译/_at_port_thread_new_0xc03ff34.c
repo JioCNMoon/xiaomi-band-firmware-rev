@@ -9,7 +9,7 @@ int _at_port_thread_new(int param_1,undefined4 param_2,undefined4 param_3,int pa
   
   bVar2 = *(byte *)(param_1 + 0x1e) & 3;
   if (bVar2 == 1) {
-    func_0x0c064b8a(0x2c5d9bc2,99,0);
+    FUN_0c064b8a(0x2c5d9bc2,99,0);
   }
   iVar1 = FUN_0c03e2fc();
   if (iVar1 < 0) {
@@ -23,12 +23,12 @@ LAB_0c03fffc:
   else {
     if (param_4 != 0) {
       if (*(int *)(param_1 + 0x44) != 0) {
-        func_0x0c070866(param_1,*(ushort *)(param_1 + 0x1e) & 3);
+        FUN_0c070866(param_1,*(ushort *)(param_1 + 0x1e) & 3);
       }
       *(int *)(param_1 + 0x44) = param_4;
       *(int *)(param_1 + 0x48) = param_4;
       *(uint *)(param_1 + 0x40) = (param_5 + param_4 & 0xfffffff8U) - param_4;
-      func_0x0c06eca4(param_4);
+      FUN_0c06eca4(param_4);
 LAB_0c03ffa4:
       iVar1 = daily_remind(param_1);
       if (((-1 < iVar1) &&
@@ -39,11 +39,11 @@ LAB_0c03ffa4:
       }
       goto LAB_0c03fffc;
     }
-    iVar1 = func_0x0c0713bc(param_1,param_5,bVar2);
+    iVar1 = FUN_0c0713bc(param_1,param_5,bVar2);
     if (-1 < iVar1) goto LAB_0c03ffa4;
   }
   if (*(int *)(param_1 + 0x44) != 0) {
-    func_0x0c070866(param_1,bVar2);
+    FUN_0c070866(param_1,bVar2);
   }
 LAB_0c040000:
   FUN_0c03f608(param_1);

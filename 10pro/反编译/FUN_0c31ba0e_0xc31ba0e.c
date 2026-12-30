@@ -1,4 +1,4 @@
-// FUN_0c31ba0e @ 0xc31ba0e  (FUN_0c3a2658)
+// FUN_0c31ba0e @ 0xc31ba0e  (thumb)
 
 void FUN_0c31ba0e(void)
 
@@ -8,7 +8,7 @@ void FUN_0c31ba0e(void)
   undefined1 uStack_88;
   
   uStack_88 = in_r3;
-  FUN_unresolved(auStack_8c);
+  FUN_0c31b82c(auStack_8c);
   return;
 }
 

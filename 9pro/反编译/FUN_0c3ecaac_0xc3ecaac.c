@@ -1,4 +1,4 @@
-//  @ 0xc3ecaac  (thumb)
+// FUN_0c3ecaac @ 0xc3ecaac  (thumb)
 
 undefined8 FUN_0c3ecaac(ushort *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -24,8 +24,8 @@ undefined8 FUN_0c3ecaac(ushort *param_1,undefined4 param_2,undefined4 param_3,un
       *puVar9 = param_3;
       puVar9[1] = param_4;
       puVar9 = (undefined4 *)(*(int *)(param_1 + 4) + (iVar4 + 0x1fffffff) * 8);
-      uVar11 = func_0x0c4860d8(*puVar9,puVar9[1],**(undefined4 **)(param_1 + 2),
-                               (*(undefined4 **)(param_1 + 2))[1]);
+      uVar11 = FUN_0c4860d8(*puVar9,puVar9[1],**(undefined4 **)(param_1 + 2),
+                            (*(undefined4 **)(param_1 + 2))[1]);
     }
     else {
       iVar2 = *(int *)(param_1 + 6);
@@ -34,9 +34,10 @@ undefined8 FUN_0c3ecaac(ushort *param_1,undefined4 param_2,undefined4 param_3,un
       puVar5 = (undefined4 *)(iVar8 + (iVar4 + -2) * 8);
       do {
         puVar3 = puVar9 + 2;
-        uVar10 = func_0x0c4860d8(*puVar9,puVar9[1],*puVar5,puVar5[1]);
-        uVar11 = func_0x0c485d68((int)uVar11,(int)((ulonglong)uVar11 >> 0x20),(int)uVar10,
-                                 (int)((ulonglong)uVar10 >> 0x20));
+        uVar10 = FUN_0c4860d8(*puVar9,puVar9[1],*puVar5,puVar5[1]);
+        uVar11 = hal_codec_set_adc_hbf_bypass_cnt
+                           ((int)uVar11,(int)((ulonglong)uVar11 >> 0x20),(int)uVar10,
+                            (int)((ulonglong)uVar10 >> 0x20));
         puVar9 = puVar3;
         puVar5 = puVar5 + -2;
       } while ((undefined4 *)(iVar2 + 0x10 + (uVar1 - 2 & 0xffff) * 8) != puVar3);
@@ -45,16 +46,16 @@ undefined8 FUN_0c3ecaac(ushort *param_1,undefined4 param_2,undefined4 param_3,un
       iVar2 = *(int *)(param_1 + 4);
       puVar9 = *(undefined4 **)(param_1 + 2);
       puVar5 = (undefined4 *)(iVar2 + iVar4 * 8);
-      uVar11 = func_0x0c4860d8(*puVar5,puVar5[1],*puVar9,puVar9[1]);
+      uVar11 = FUN_0c4860d8(*puVar5,puVar5[1],*puVar9,puVar9[1]);
       iVar8 = 8;
       while( true ) {
         puVar9 = (undefined4 *)((int)puVar9 + iVar8);
         puVar5 = (undefined4 *)((iVar4 * 8 - iVar8) + iVar2);
         uVar6 = *puVar9;
         uVar7 = puVar9[1];
-        uVar10 = func_0x0c4860d8(uVar6,uVar7,*puVar5,puVar5[1]);
-        uVar11 = func_0x0c485d6c((int)uVar11,(int)((ulonglong)uVar11 >> 0x20),(int)uVar10,
-                                 (int)((ulonglong)uVar10 >> 0x20));
+        uVar10 = FUN_0c4860d8(uVar6,uVar7,*puVar5,puVar5[1]);
+        uVar11 = FUN_0c485d6c((int)uVar11,(int)((ulonglong)uVar11 >> 0x20),(int)uVar10,
+                              (int)((ulonglong)uVar10 >> 0x20));
         iVar8 = iVar8 + 8;
         puVar9[-2] = uVar6;
         puVar9[-1] = uVar7;

@@ -1,4 +1,4 @@
-//  @ 0xc3a78d0  (thumb)
+// FUN_0c3a78d0 @ 0xc3a78d0  (thumb)
 
 undefined4 * FUN_0c3a78d0(undefined4 *param_1)
 
@@ -12,12 +12,12 @@ undefined4 * FUN_0c3a78d0(undefined4 *param_1)
     iVar1 = param_1[0x96];
     while (iVar2 != iVar1) {
       iVar1 = iVar1 + -0x1c;
-      func_0x0c0761d8(iVar1);
+      FUN_0c0761d8(iVar1);
     }
     param_1[0x96] = iVar2;
-    func_0x0c4908d4(param_1[0x95],param_1[0x97] - param_1[0x95]);
+    FUN_0c4908d4(param_1[0x95],param_1[0x97] - param_1[0x95]);
   }
-  func_0x0c38a1f4(param_1);
+  FUN_0c38a1f4(param_1);
   return param_1;
 }
 

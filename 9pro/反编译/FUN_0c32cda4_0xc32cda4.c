@@ -1,4 +1,4 @@
-//  @ 0xc32cda4  (thumb)
+// FUN_0c32cda4 @ 0xc32cda4  (thumb)
 
 void FUN_0c32cda4(void)
 
@@ -14,11 +14,11 @@ void FUN_0c32cda4(void)
   if (unaff_r5 != 0) {
     for (; iVar1 != 0; iVar1 = *(int *)(iVar1 + -8)) {
       if (*(short *)(iVar1 + 0x10c) != -1) {
-        func_0x0c3104a0(iVar1);
+        FUN_0c3104a0(iVar1);
       }
     }
   }
-  func_0x0c070790();
+  FUN_0c070790();
   return;
 }
 

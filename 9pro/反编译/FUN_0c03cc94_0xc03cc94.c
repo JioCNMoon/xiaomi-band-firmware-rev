@@ -1,4 +1,4 @@
-//  @ 0xc03cc94  (thumb)
+// FUN_0c03cc94 @ 0xc03cc94  (thumb)
 
 int FUN_0c03cc94(int param_1)
 
@@ -12,7 +12,7 @@ int FUN_0c03cc94(int param_1)
   else {
     iVar1 = FUN_0c03caf8();
     if (iVar1 < 0) {
-      piVar2 = (int *)func_0x0c064120();
+      piVar2 = (int *)nfc_app_bridge_sem_timedwait();
       *piVar2 = -iVar1;
       iVar1 = -1;
     }

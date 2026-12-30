@@ -9,12 +9,12 @@ draw_low_battery_reminder_view
   undefined4 uVar1;
   undefined8 uVar2;
   
-  uVar2 = func_0x0c156764(param_1,param_2,*param_6,param_6[1],param_4);
+  uVar2 = FUN_0c156764(param_1,param_2,*param_6,param_6[1],param_4);
   if ((int)((ulonglong)uVar2 >> 0x20) == 6) {
     uVar1 = 0;
   }
   else {
-    uVar1 = func_0x0c1509b4(param_1,(int)uVar2,2);
+    uVar1 = FUN_0c1509b4(param_1,(int)uVar2,2);
   }
   return uVar1;
 }

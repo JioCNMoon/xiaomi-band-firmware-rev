@@ -1,4 +1,4 @@
-//  @ 0xc32cf78  (thumb)
+// FUN_0c32cf78 @ 0xc32cf78  (thumb)
 
 void FUN_0c32cf78(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4)
 
@@ -11,7 +11,7 @@ void FUN_0c32cf78(undefined4 param_1,undefined4 param_2,int param_3,undefined4 p
       if (param_3 == 0) {
         for (iVar1 = *(int *)(*piRam200d4e84 + 0x14); iVar1 != 0; iVar1 = *(int *)(iVar1 + -4)) {
           if ((int)((uint)*(ushort *)(*(int *)(iVar1 + 4) + 0x50) << 0x17) < 0) {
-            func_0x0c310524();
+            FUN_0c310524();
             break;
           }
         }
@@ -21,10 +21,10 @@ void FUN_0c32cf78(undefined4 param_1,undefined4 param_2,int param_3,undefined4 p
       }
     }
     else {
-      func_0x0c3104f0(*(short *)(iVar1 + 0xc));
+      FUN_0c3104f0(*(short *)(iVar1 + 0xc));
     }
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

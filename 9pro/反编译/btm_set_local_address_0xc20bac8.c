@@ -12,10 +12,10 @@ uint btm_set_local_address(void)
   char cStack_24;
   int iStack_20;
   
-  func_0x0c03b094(0,&uStack_48);
+  FUN_0c03b094(0,&uStack_48);
   uStack_50 = uStack_48;
   uStack_4c = uStack_44;
-  func_0x0c0712d4(&uStack_50,auStack_34);
+  FUN_0c0712d4(&uStack_50,auStack_34);
   return iStack_20 + 0x76cU & 0xffff | (uint)CONCAT11(uStack_28,cStack_24 + '\x01') << 0x10;
 }
 

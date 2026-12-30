@@ -1,4 +1,4 @@
-//  @ 0xc124034  (thumb)
+// FUN_0c124034 @ 0xc124034  (thumb)
 
 char * FUN_0c124034(void)
 

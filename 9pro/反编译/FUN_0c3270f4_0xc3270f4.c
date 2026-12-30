@@ -1,4 +1,4 @@
-//  @ 0xc3270f4  (thumb)
+// FUN_0c3270f4 @ 0xc3270f4  (thumb)
 
 uint FUN_0c3270f4(int param_1,code *param_2)
 

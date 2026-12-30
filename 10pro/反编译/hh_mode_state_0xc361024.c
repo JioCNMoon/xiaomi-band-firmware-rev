@@ -1,4 +1,4 @@
-// hh_mode_state @ 0xc361024  (FUN_0c3a2658)
+// hh_mode_state @ 0xc361024  (thumb)
 
 void hh_mode_state(int param_1)
 

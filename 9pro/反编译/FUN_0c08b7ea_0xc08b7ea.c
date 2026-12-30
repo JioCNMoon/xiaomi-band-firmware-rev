@@ -1,4 +1,4 @@
-//  @ 0xc08b7ea  (thumb)
+// FUN_0c08b7ea @ 0xc08b7ea  (thumb)
 
 int FUN_0c08b7ea(int *param_1,undefined4 *param_2)
 
@@ -17,13 +17,13 @@ int FUN_0c08b7ea(int *param_1,undefined4 *param_2)
     }
   }
   else {
-    func_0x0c08b62c(*apuStack_1c[0],param_1 + 0x22);
+    FUN_0c08b62c(*apuStack_1c[0],param_1 + 0x22);
     uVar2 = (**(code **)(*param_1 + 0x14))(param_1[0x14]);
     if ((int)uVar2 != 0) {
       return (int)uVar2;
     }
-    func_0x0c08b390(*(int *)param_1[0x14] + 8,(int)((ulonglong)uVar2 >> 0x20),param_1[0x22],
-                    param_1[0x23],ppuVar3);
+    FUN_0c08b390(*(int *)param_1[0x14] + 8,(int)((ulonglong)uVar2 >> 0x20),param_1[0x22],
+                 param_1[0x23],ppuVar3);
     (**(code **)(*param_1 + 0x1c))(apuStack_1c[0]);
     iVar1 = 0;
   }

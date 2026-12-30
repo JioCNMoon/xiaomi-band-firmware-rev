@@ -1,4 +1,4 @@
-//  @ 0xc004f38  (thumb)
+// FUN_0c004f38 @ 0xc004f38  (thumb)
 
 uint FUN_0c004f38(int param_1)
 
@@ -13,7 +13,7 @@ uint FUN_0c004f38(int param_1)
   else {
     uVar3 = 0xc0;
   }
-  bVar2 = func_0x0c00b14c();
+  bVar2 = LD2OS_writeFile();
   uRam40000074 = uRam40000074 & 0xffffff3f | uVar3;
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {

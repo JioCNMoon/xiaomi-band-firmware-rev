@@ -4,7 +4,7 @@ undefined4 * Nfc_NfcID_COMMAND_BATCH(undefined4 *param_1)
 
 {
   *param_1 = 0x2c67c4e4;
-  func_0x0c474934();
+  FUN_0c474934();
   return param_1;
 }
 

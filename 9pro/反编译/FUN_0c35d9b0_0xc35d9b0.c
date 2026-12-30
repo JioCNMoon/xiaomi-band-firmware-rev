@@ -1,4 +1,6 @@
-//  @ 0xc35d9b0  (thumb)
+// FUN_0c35d9b0 @ 0xc35d9b0  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0c35d9b0(undefined4 *param_1,undefined4 param_2,uint param_3,uint param_4)
 
@@ -51,7 +53,7 @@ undefined4 FUN_0c35d9b0(undefined4 *param_1,undefined4 param_2,uint param_3,uint
   puVar2 = (undefined1 *)FUN_0c34d780(*param_1,0x19);
   iVar8 = param_1[7];
   if (iVar8 < 1) {
-    func_0x0c064b8a(0x2c70bf6b,0xd9,0);
+    FUN_0c064b8a(0x2c70bf6b,0xd9,0);
   }
   if ((param_4 & 0x7fffffff) == 0 && param_3 == 0) {
     puVar3 = puVar2;
@@ -65,7 +67,7 @@ undefined4 FUN_0c35d9b0(undefined4 *param_1,undefined4 param_2,uint param_3,uint
     puVar3 = puVar3 + 3;
     goto LAB_0c35da04;
   }
-  iVar4 = func_0x0c4865bc(param_3,param_4,0,0);
+  iVar4 = FUN_0c4865bc(param_3,param_4,0,0);
   puVar3 = puVar2;
   if (iVar4 != 0) {
     puVar3 = puVar2 + 1;
@@ -109,14 +111,15 @@ undefined4 FUN_0c35d9b0(undefined4 *param_1,undefined4 param_2,uint param_3,uint
   uStack_84 = iVar5 << (uVar22 & 0xff) | uVar9 << (uVar22 - 0x20 & 0xff) |
               uVar9 >> (0x20 - uVar22 & 0xff);
   iStack_70 = iStack_80;
-  uVar24 = func_0x0c486004(-0x3d - iStack_80);
-  uVar24 = func_0x0c4860d8((int)uVar24,(int)((ulonglong)uVar24 >> 0x20),0x509f79fe,0x3fd34413);
-  uVar24 = func_0x0c485d6c((int)uVar24,(int)((ulonglong)uVar24 >> 0x20),0,0x4075b000);
-  iVar5 = func_0x0c486638();
-  uVar25 = func_0x0c486004();
-  uVar24 = func_0x0c485d68((int)uVar24,(int)((ulonglong)uVar24 >> 0x20),(int)uVar25,
-                           (int)((ulonglong)uVar25 >> 0x20));
-  iVar21 = func_0x0c4865f8((int)uVar24,(int)((ulonglong)uVar24 >> 0x20),0,0);
+  uVar24 = FUN_0c486004(-0x3d - iStack_80);
+  uVar24 = FUN_0c4860d8((int)uVar24,(int)((ulonglong)uVar24 >> 0x20),0x509f79fe,0x3fd34413);
+  uVar24 = FUN_0c485d6c((int)uVar24,(int)((ulonglong)uVar24 >> 0x20),0,0x4075b000);
+  iVar5 = FUN_0c486638();
+  uVar25 = FUN_0c486004();
+  uVar24 = hal_codec_set_adc_hbf_bypass_cnt
+                     ((int)uVar24,(int)((ulonglong)uVar24 >> 0x20),(int)uVar25,
+                      (int)((ulonglong)uVar25 >> 0x20));
+  iVar21 = FUN_0c4865f8((int)uVar24,(int)((ulonglong)uVar24 >> 0x20),0,0);
   if (iVar21 != 0) {
     iVar5 = iVar5 + 1;
   }
@@ -168,17 +171,19 @@ undefined4 FUN_0c35d9b0(undefined4 *param_1,undefined4 param_2,uint param_3,uint
     else if (uVar22 < 100000) {
       iVar4 = 5;
     }
-    else if (uVar22 < 1000000) {
-      iVar4 = 6;
-    }
-    else if (uVar22 < 10000000) {
-      iVar4 = 7;
-    }
-    else if (uVar22 < 100000000) {
-      iVar4 = 8;
+    else if (_FUN_0c35dce4 < uVar22) {
+      if (uVar22 < 10000000) {
+        iVar4 = 7;
+      }
+      else if (uVar22 < 100000000) {
+        iVar4 = 8;
+      }
+      else {
+        iVar4 = 9;
+      }
     }
     else {
-      iVar4 = 9;
+      iVar4 = 6;
     }
   }
   iStack_8c = 0;

@@ -14,7 +14,7 @@ goto_sp_record_details
   undefined4 uVar5;
   undefined8 uVar6;
   
-  uVar6 = on_language_changed(param_1,param_2,*param_6,param_6[1],param_4);
+  uVar6 = FUN_0c154e5c(param_1,param_2,*param_6,param_6[1],param_4);
   iVar1 = (int)uVar6;
   if (iVar1 != 0) {
     uVar6 = sport_record_list_data_release(param_1,(int)((ulonglong)uVar6 >> 0x20),param_3,param_4);

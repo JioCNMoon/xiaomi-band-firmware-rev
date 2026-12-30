@@ -16,9 +16,9 @@ void longpress_timer_cb(int param_1,int param_2)
     iStack_18 = *(int *)(param_2 + 4);
     *(int *)(param_2 + 0x20) = param_1;
     iStack_14 = param_2;
-    piVar1 = (int *)func_0x0c354dfc(param_1 + 0xa0,&uStack_1c,&iStack_18);
+    piVar1 = (int *)yAxis(param_1 + 0xa0,&uStack_1c,&iStack_18);
     if (*piVar1 == 0) {
-      uVar5 = func_0x0c4916d8(0x18);
+      uVar5 = FUN_0c4916d8(0x18);
       iVar2 = (int)uVar5;
       bVar4 = iVar2 != -0x10;
       iVar3 = (int)((ulonglong)uVar5 >> 0x20);
@@ -32,7 +32,7 @@ void longpress_timer_cb(int param_1,int param_2)
       if (bVar4) {
         *(int *)(iVar2 + 0x14) = iVar3;
       }
-      func_0x0c1815ca(param_1 + 0xa0,uStack_1c,piVar1,iVar2);
+      trial_restore_last_wf(param_1 + 0xa0,uStack_1c,piVar1,iVar2);
     }
   }
   return;

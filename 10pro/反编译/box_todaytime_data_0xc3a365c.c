@@ -1,4 +1,4 @@
-// box_todaytime_data @ 0xc3a365c  (FUN_0c3a2658)
+// box_todaytime_data @ 0xc3a365c  (thumb)
 
 undefined1 box_todaytime_data(int param_1)
 

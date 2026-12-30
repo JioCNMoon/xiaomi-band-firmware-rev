@@ -1,9 +1,9 @@
-// updateStyles @ 0xc9c697c  (FUN_0c3a2658)
+// updateStyles @ 0xc9c697c  (thumb)
 
 undefined4 updateStyles(void)
 
 {
-  func_0x0c9c6758();
+  FUN_0c9c6758();
   return 0;
 }
 

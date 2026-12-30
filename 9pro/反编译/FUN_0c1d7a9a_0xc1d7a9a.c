@@ -1,4 +1,4 @@
-//  @ 0xc1d7a9a  (thumb)
+// FUN_0c1d7a9a @ 0xc1d7a9a  (thumb)
 
 undefined4 FUN_0c1d7a9a(ushort *param_1,short *param_2,int param_3)
 
@@ -76,7 +76,7 @@ undefined4 FUN_0c1d7a9a(ushort *param_1,short *param_2,int param_3)
       else {
         uStack_2c = sVar6 + sVar5;
       }
-      uVar8 = func_0x0c474580(&uStack_30,iVar10,iVar11);
+      uVar8 = FUN_0c474580(&uStack_30,iVar10,iVar11);
       return uVar8;
     }
   }

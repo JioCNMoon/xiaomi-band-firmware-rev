@@ -1,4 +1,4 @@
-// update_row_from_list @ 0xc418d24  (FUN_0c3a2658)
+// update_row_from_list @ 0xc418d24  (thumb)
 
 undefined4 update_row_from_list(undefined4 param_1,int param_2)
 
@@ -7,7 +7,7 @@ undefined4 update_row_from_list(undefined4 param_1,int param_2)
   undefined1 auStack_44 [4];
   undefined4 uStack_40;
   
-  func_0x0c130d20(4,0x2cb90290,0x2cb8e884,0x2cd1c9bc,cRam2010e675,cRam2010e674);
+  FUN_0c130d20(4,0x2cb90290,0x2cb8e884,0x2cd1c9bc,cRam2010e675,cRam2010e674);
   if (*(char *)(param_2 + 8) != 'J') {
     return 0;
   }

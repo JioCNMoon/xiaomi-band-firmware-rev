@@ -1,4 +1,4 @@
-//  @ 0xc21a188  (thumb)
+// FUN_0c21a188 @ 0xc21a188  (thumb)
 
 void FUN_0c21a188(uint *param_1)
 
@@ -25,7 +25,7 @@ code_r0x0c21a188:
   do {
     unaff_r9 = unaff_r9 + 1;
     if (unaff_r9 == 0x14) {
-      func_0x0c070790();
+      FUN_0c070790();
 LAB_0c21a04e:
       FUN_0c217664(uRam200cadfc);
       return;
@@ -37,10 +37,10 @@ LAB_0c21a04e:
       puVar8 = puVar8 + 1;
       if ((unaff_r7[1] == (uint)*puVar8) &&
          (iVar3 = (**(code **)(iRam200a1de8 + 0x78))(unaff_r7[1]), iVar3 != 0)) {
-        iVar4 = func_0x0c1d78e8(iVar3 << 2);
+        iVar4 = FUN_0c1d78e8(iVar3 << 2);
         if (iVar4 == 0) {
-          func_0x0c06b0e8(4,0x2c69a986,0x2c6ea7f5,0x2c69bc70);
-          func_0x0c070790();
+          FUN_0c06b0e8(4,0x2c69a986,0x2c6ea7f5,0x2c69bc70);
+          FUN_0c070790();
           goto LAB_0c21a04e;
         }
         uVar2 = (**(code **)(iRam200a1de8 + 0x7c))(*puVar8,iVar4,iVar3);
@@ -77,14 +77,14 @@ LAB_0c21a1d4:
               }
               uVar5 = uVar5 + 1;
             } while ((uVar5 & 0xffff) < uVar2);
-            func_0x0c070790(iVar4);
+            FUN_0c070790(iVar4);
             if (unaff_r10 == 0) goto LAB_0c21a0ce;
-            param_1 = (uint *)func_0x0c1d7e94(0x200a3708);
+            param_1 = (uint *)FUN_0c1d7e94(0x200a3708);
             unaff_r4 = param_1;
             goto code_r0x0c21a188;
           }
         }
-        func_0x0c070790(iVar4);
+        FUN_0c070790(iVar4);
       }
 LAB_0c21a0ce:
       unaff_r7[5] = unaff_r7[5] + 1 & 0xffff;

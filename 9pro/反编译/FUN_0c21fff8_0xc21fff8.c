@@ -1,4 +1,4 @@
-//  @ 0xc21fff8  (thumb)
+// FUN_0c21fff8 @ 0xc21fff8  (thumb)
 
 void FUN_0c21fff8(int param_1)
 
@@ -14,15 +14,15 @@ void FUN_0c21fff8(int param_1)
   
   iVar8 = 0;
   while( true ) {
-    iVar4 = func_0x0c1c073c(param_1,iVar8);
+    iVar4 = FUN_0c1c073c(param_1,iVar8);
     if (iVar4 == 0) {
       return;
     }
-    sVar1 = func_0x0c1bae24(iVar4,0);
-    sVar2 = func_0x0c1bae32(iVar4,0);
-    iVar5 = func_0x0c1ba64c(iVar4,0);
-    iVar6 = func_0x0c1ba65a(iVar4,0);
-    iVar7 = func_0x0c44f210(iVar4);
+    sVar1 = FUN_0c1bae24(iVar4,0);
+    sVar2 = FUN_0c1bae32(iVar4,0);
+    iVar5 = FUN_0c1ba64c(iVar4,0);
+    iVar6 = FUN_0c1ba65a(iVar4,0);
+    iVar7 = mcu_opus_evt_handler(iVar4);
     if (iVar7 == 5) {
       *(short *)(iVar4 + 0x14) =
            *(short *)(param_1 + 0x14) + sVar1 +
@@ -42,12 +42,12 @@ void FUN_0c21fff8(int param_1)
     if (iVar8 != 0) break;
     iVar8 = 1;
   }
-  iVar8 = func_0x0c1c073c(param_1,2);
+  iVar8 = FUN_0c1c073c(param_1,2);
   if (iVar8 == 0) {
     return;
   }
-  sVar2 = func_0x0c1bae24(iVar8,0);
-  sVar3 = func_0x0c1bae32(iVar8,0);
+  sVar2 = FUN_0c1bae24(iVar8,0);
+  sVar3 = FUN_0c1bae32(iVar8,0);
   sVar2 = (*(short *)(param_1 + 0x18) - *(short *)(iVar8 + 0x2c)) + sVar2;
   *(short *)(iVar8 + 0x14) = sVar2;
   sVar1 = *(short *)(param_1 + 0x16);

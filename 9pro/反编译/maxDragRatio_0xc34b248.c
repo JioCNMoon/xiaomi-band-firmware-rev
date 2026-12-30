@@ -24,18 +24,18 @@ undefined8 maxDragRatio(void)
     puVar3 = puVar1 + 2;
     do {
       if (*(char *)(puVar3 + 0x1e) != '\0') {
-        func_0x0c093088(puVar3);
+        gnss_dl_status(puVar3);
         puVar3[0xb] = puVar3[0xb] | 0x10;
-        func_0x0c0961e8(puVar3,0);
+        FUN_0c0961e8(puVar3,0);
         uVar2 = extraout_r1;
       }
       uVar4 = puVar3[0x1c];
       uVar5 = puVar3[0x1d];
       uVar6 = *puVar1;
-      uVar7 = func_0x0c35c476(uVar6,uVar2,uVar4,uVar5);
+      uVar7 = FUN_0c35c476(uVar6,uVar2,uVar4,uVar5);
       uVar2 = (undefined4)((ulonglong)uVar7 >> 0x20);
       if ((int)uVar7 != 0) {
-        func_0x0c35baf8(uVar6,uVar2,uVar4,uVar5);
+        FUN_0c35baf8(uVar6,uVar2,uVar4,uVar5);
         uVar2 = extraout_r1_00;
       }
       puVar3 = puVar3 + 0x24;

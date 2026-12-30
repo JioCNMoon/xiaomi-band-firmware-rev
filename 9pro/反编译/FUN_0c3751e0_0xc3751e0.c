@@ -1,4 +1,4 @@
-//  @ 0xc3751e0  (thumb)
+// FUN_0c3751e0 @ 0xc3751e0  (thumb)
 
 void FUN_0c3751e0(int param_1,undefined4 *param_2,undefined4 *param_3)
 
@@ -27,11 +27,11 @@ LAB_0c3751ee:
       if (piVar3 == piVar2) {
         iVar4 = *(int *)(param_1 + 0x20) + 0xbc;
         piStack_28 = piVar3;
-        piVar3 = (int *)func_0x0c181558(iVar4,auStack_24,&piStack_28);
+        piVar3 = (int *)loader_get_cur_theme_color_group_table(iVar4,auStack_24,&piStack_28);
         if (*piVar3 == 0) {
-          iVar1 = func_0x0c4916d8(0x14);
+          iVar1 = FUN_0c4916d8(0x14);
           *(int **)(iVar1 + 0x10) = piStack_28;
-          func_0x0c1815ca(iVar4,auStack_24[0],piVar3,iVar1);
+          trial_restore_last_wf(iVar4,auStack_24[0],piVar3,iVar1);
         }
         goto LAB_0c3751ee;
       }

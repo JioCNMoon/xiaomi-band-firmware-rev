@@ -1,4 +1,4 @@
-//  @ 0xc26075c  (thumb)
+// FUN_0c26075c @ 0xc26075c  (thumb)
 
 void FUN_0c26075c(int param_1)
 
@@ -21,7 +21,7 @@ void FUN_0c26075c(int param_1)
     if (bRam200cd848 != '\x01') goto LAB_0c2607e0;
     iVar4 = FUN_0c260674();
     if (iVar4 != 0) {
-      func_0x0c42e904(0x28,bVar1 & 2,1);
+      bt_event_setupwizard_status_update(0x28,bVar1 & 2,1);
       uVar2 = FUN_0c2606ac(2);
       uVar7 = FUN_0c2606ac(3);
       uVar5 = FUN_0c2606ac(0xc);
@@ -30,8 +30,8 @@ void FUN_0c26075c(int param_1)
     }
   }
   else if (bRam200cd848 != '\0') goto LAB_0c2607e0;
-  func_0x0c2694b8();
-  func_0x0c3b466c(0xf0019,0);
+  FUN_0c2694b8();
+  bg_img_opa(0xf0019,0);
 LAB_0c2607e0:
   bRam200cd848 = (byte)(((uint)(byte)pcVar6[4] << 0x1e) >> 0x1f);
   return;

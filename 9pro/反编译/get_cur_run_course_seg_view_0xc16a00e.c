@@ -13,7 +13,7 @@ undefined8 get_cur_run_course_seg_view(undefined4 param_1,undefined4 param_2)
     uVar3 = 0x600000000;
   }
   else {
-    iVar2 = reset_setting();
+    iVar2 = FUN_0c1525ae();
     uVar3 = FUN_0c1544d8(param_1,iVar1 + iVar2,0,10,0);
     FUN_0c14c12c(param_1,iVar1);
   }

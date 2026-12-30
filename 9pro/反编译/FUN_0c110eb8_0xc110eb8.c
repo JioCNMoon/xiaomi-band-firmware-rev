@@ -1,4 +1,4 @@
-//  @ 0xc110eb8  (thumb)
+// FUN_0c110eb8 @ 0xc110eb8  (thumb)
 
 void FUN_0c110eb8(void)
 
@@ -21,10 +21,10 @@ void FUN_0c110eb8(void)
       } while (unaff_r5 != *piVar1);
       piVar2[1] = piVar1[1];
     }
-    func_0x0c07bbb2();
+    FUN_0c07bbb2();
   }
 LAB_0c110eda:
-  func_0x0c480378(*(undefined4 *)(unaff_r4 + 0xc));
+  FUN_0c480378(*(undefined4 *)(unaff_r4 + 0xc));
   return;
 }
 

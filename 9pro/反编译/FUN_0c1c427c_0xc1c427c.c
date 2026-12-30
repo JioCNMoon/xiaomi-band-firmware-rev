@@ -1,4 +1,4 @@
-//  @ 0xc1c427c  (thumb)
+// FUN_0c1c427c @ 0xc1c427c  (thumb)
 
 int FUN_0c1c427c(int *param_1,uint param_2,uint param_3)
 
@@ -16,7 +16,7 @@ int FUN_0c1c427c(int *param_1,uint param_2,uint param_3)
   undefined8 uVar11;
   int aiStack_2c [2];
   
-  uVar11 = draw_reminder_delay(param_3,1);
+  uVar11 = FUN_0c1c0408(param_3,1);
   iVar4 = (int)uVar11;
   uVar5 = (param_3 << 0x17) >> 0x1b;
   if ((param_3 >> 4 & 0x18) != 0) {
@@ -86,7 +86,7 @@ LAB_0c1c42aa:
     iVar4 = 0;
   }
   else {
-    iVar4 = func_0x0c1d85f0(param_3);
+    iVar4 = FUN_0c1d85f0(param_3);
   }
   return iVar4;
 LAB_0c1c432e:

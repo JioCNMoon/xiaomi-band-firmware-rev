@@ -11,7 +11,7 @@ void app_widget_create_main(undefined4 param_1,undefined4 param_2,uint param_3,i
   
   while( true ) {
     if ((in_ZR != '\0') && (unaff_r4 = param_3, *(char *)(param_4 + -0x32) == '\x01')) {
-      func_0x0c11cfd0(*(undefined1 *)(param_4 + -0x34),1);
+      FUN_0c11cfd0(*(undefined1 *)(param_4 + -0x34),1);
       unaff_r4 = 1;
     }
     unaff_r5 = unaff_r5 + 1;

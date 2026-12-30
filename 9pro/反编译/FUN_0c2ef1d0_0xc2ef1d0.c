@@ -1,11 +1,11 @@
-//  @ 0xc2ef1d0  (thumb)
+// FUN_0c2ef1d0 @ 0xc2ef1d0  (thumb)
 
 undefined4 *
 FUN_0c2ef1d0(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
   *param_1 = 0x2c6ef720;
-  func_0x0c06b0e8(6,0x2c6ed3c9,param_3,0x2c6ef720,param_4);
+  FUN_0c06b0e8(6,0x2c6ed3c9,param_3,0x2c6ef720,param_4);
   if ((int *)param_1[1] != (int *)0x0) {
     (**(code **)(*(int *)param_1[1] + 4))();
   }

@@ -1,4 +1,4 @@
-//  @ 0xc31a446  (thumb)
+// FUN_0c31a446 @ 0xc31a446  (thumb)
 
 int * FUN_0c31a446(ushort *param_1,ushort *param_2)
 
@@ -20,7 +20,7 @@ int * FUN_0c31a446(ushort *param_1,ushort *param_2)
     func_0x0c4349f0(puVar3 + 2,param_1 + 2,uVar4);
   }
   if ((piVar2 != (int *)0x0) && (*piVar2 == 0)) {
-    func_0x0c070790(piVar2 + -1);
+    FUN_0c070790(piVar2 + -1);
   }
   return piVar2;
 }

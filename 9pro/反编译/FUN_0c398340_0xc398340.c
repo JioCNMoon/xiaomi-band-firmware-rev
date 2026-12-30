@@ -1,4 +1,4 @@
-//  @ 0xc398340  (thumb)
+// FUN_0c398340 @ 0xc398340  (thumb)
 
 int * FUN_0c398340(uint param_1,int param_2,uint param_3,uint param_4)
 
@@ -25,7 +25,7 @@ code_r0x0c398340:
   do {
     if (unaff_r6 != param_4) {
 LAB_0c398346:
-      unaff_r5 = (int *)func_0x0c4916d8(0x18);
+      unaff_r5 = (int *)FUN_0c4916d8(0x18);
       if (unaff_r5 != (int *)0xfffffff8) {
         unaff_r5[2] = *unaff_r10;
         unaff_r5[3] = 0;
@@ -38,8 +38,8 @@ LAB_0c398346:
       fVar6 = (float)unaff_r4 * fVar5;
       unaff_r5[1] = unaff_r9;
       if ((fVar4 != fVar6 && fVar4 < fVar6 == (NAN(fVar4) || NAN(fVar6))) || (unaff_r4 == 0)) {
-        func_0x0c488238(fVar4 / fVar5);
-        func_0x0c37ee90();
+        FUN_0c488238(fVar4 / fVar5);
+        FUN_0c37ee90();
         unaff_r4 = unaff_r8[1];
         if ((unaff_r4 & unaff_r4 - 1) == 0) {
           unaff_r6 = unaff_r9 & unaff_r4 - 1;

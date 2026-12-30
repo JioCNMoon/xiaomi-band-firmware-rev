@@ -1,4 +1,4 @@
-//  @ 0xc110eb0  (thumb)
+// FUN_0c110eb0 @ 0xc110eb0  (thumb)
 
 void FUN_0c110eb0(void)
 
@@ -10,7 +10,7 @@ void FUN_0c110eb0(void)
   int unaff_r5;
   
   iVar3 = *in_r3;
-  func_0x0c476708(*(undefined4 *)(iVar3 + 0xc));
+  FUN_0c476708(*(undefined4 *)(iVar3 + 0xc));
   piVar1 = *(int **)(iVar3 + 8);
   if (piVar1 != (int *)0x0) {
     if (unaff_r5 == *piVar1) {
@@ -24,10 +24,10 @@ void FUN_0c110eb0(void)
       } while (unaff_r5 != *piVar1);
       piVar2[1] = piVar1[1];
     }
-    func_0x0c07bbb2();
+    FUN_0c07bbb2();
   }
 LAB_0c110eda:
-  func_0x0c480378(*(undefined4 *)(iVar3 + 0xc));
+  FUN_0c480378(*(undefined4 *)(iVar3 + 0xc));
   return;
 }
 

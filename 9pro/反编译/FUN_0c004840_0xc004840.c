@@ -1,4 +1,4 @@
-//  @ 0xc004840  (thumb)
+// FUN_0c004840 @ 0xc004840  (thumb)
 
 undefined4 FUN_0c004840(int param_1,undefined4 param_2)
 
@@ -14,7 +14,7 @@ undefined4 FUN_0c004840(int param_1,undefined4 param_2)
   else {
     uVar1 = 100;
   }
-  func_0x0c00b4e4(uVar1);
+  w11xx_check_dataready(uVar1);
   uVar1 = FUN_0c003f5c(param_1,param_2);
   FUN_0c003e14(param_1);
   return uVar1;

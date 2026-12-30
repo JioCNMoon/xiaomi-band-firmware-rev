@@ -1,4 +1,4 @@
-// switch_theme_font_slot_info @ 0xc00723c  (FUN_0c3a2658)
+// switch_theme_font_slot_info @ 0xc00723c  (thumb)
 
 void switch_theme_font_slot_info
                (int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,byte param_5)

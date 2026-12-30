@@ -1,4 +1,4 @@
-//  @ 0xc25b1f8  (thumb)
+// FUN_0c25b1f8 @ 0xc25b1f8  (thumb)
 
 uint FUN_0c25b1f8(uint param_1)
 
@@ -8,7 +8,7 @@ uint FUN_0c25b1f8(uint param_1)
   float fVar4;
   uint uVar3;
   
-  uVar2 = func_0x0c2606ac(7);
+  uVar2 = FUN_0c2606ac(7);
   if (uVar2 != 0) {
     if (param_1 < 9) {
       uVar1 = *(undefined1 *)(param_1 + 0x2c6b3728);

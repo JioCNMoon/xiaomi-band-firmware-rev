@@ -1,9 +1,9 @@
-// FUN_0c07c7c0 @ 0xc07c7c0  (FUN_0c3a2658)
+// FUN_0c07c7c0 @ 0xc07c7c0  (thumb)
 
 void FUN_0c07c7c0(void)
 
 {
-  lvx_notification_remove_all_appid_message();
+  FUN_0c0776a0();
   return;
 }
 

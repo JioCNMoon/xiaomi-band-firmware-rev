@@ -1,4 +1,6 @@
-//  @ 0xc18829c  (thumb)
+// FUN_0c18829c @ 0xc18829c  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c18829c(void)
 
@@ -15,7 +17,7 @@ void FUN_0c18829c(void)
   iVar6 = unaff_r4 * 4;
   iVar5 = unaff_r6 * 0x200;
   *(undefined1 *)(unaff_r4 * 0x40 + 0x3c) = *(undefined1 *)(iVar5 + 0x48);
-  func_0x0c06b0e8(6,0x2c67108f,0x2c670e35,*(undefined4 *)(unaff_r6 + 8));
+  FUN_0c06b0e8(6,0x2c67108f,_FUN_0c18841c,*(undefined4 *)(unaff_r6 + 8));
   *(undefined1 *)(iVar6 + 200) = 0x2a;
   *(undefined1 *)(iVar6 + 0x70) = *(undefined1 *)(iVar5 + 8);
   *(undefined1 *)(iVar6 + 0x68) = 7;

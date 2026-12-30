@@ -1,4 +1,4 @@
-//  @ 0xc28a5cc  (thumb)
+// FUN_0c28a5cc @ 0xc28a5cc  (thumb)
 
 void FUN_0c28a5cc(int param_1,int param_2)
 
@@ -11,11 +11,11 @@ void FUN_0c28a5cc(int param_1,int param_2)
   if ((param_2 != param_1) && (param_2 != 2)) {
     func_0x0c4349c0(auStack_60,0,0x2c);
     uStack_5c = 0x20002;
-    func_0x0c3cd6a8(auStack_60);
+    FUN_0c3cd6a8(auStack_60);
     func_0x0c4349c0(auStack_34,0);
     uStack_30 = 0x20001;
-    func_0x0c3cd6a8(auStack_34);
-    func_0x0c3c6b18(0);
+    FUN_0c3cd6a8(auStack_34);
+    FUN_0c3c6b18(0);
   }
   return;
 }

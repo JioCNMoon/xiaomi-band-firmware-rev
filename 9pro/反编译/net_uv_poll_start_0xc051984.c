@@ -10,7 +10,7 @@ undefined4 net_uv_poll_start(int param_1,undefined4 param_2,uint *param_3)
   byte abStack_19 [5];
   
   if (param_1 == 0) {
-    func_0x0c064b8a(0x2c5dc122,0x339,0);
+    FUN_0c064b8a(0x2c5dc122,0x339,0);
   }
   else {
     uVar2 = *param_3;
@@ -36,8 +36,8 @@ LAB_0c0519ac:
   abStack_19[0] = 0;
   remove_bonded_dev_by_lru(param_1,10,abStack_19,1);
   bVar4 = bVar4 | abStack_19[0] & 0xf3;
-  func_0x0c06b0e8(6,0x2c5dc145,abStack_19[0],bVar4);
-  func_0x0c47d59c(*(undefined4 *)(param_1 + 0x2c),10,bVar4);
+  FUN_0c06b0e8(6,0x2c5dc145,abStack_19[0],bVar4);
+  bt_drv_reg_op_data_backup_write(*(undefined4 *)(param_1 + 0x2c),10,bVar4);
   return 0;
 }
 

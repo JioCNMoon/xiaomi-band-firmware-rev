@@ -1,0 +1,28 @@
+// FUN_0c014310 @ 0xc014310  (thumb)
+
+undefined4 FUN_0c014310(float *param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  float fVar2;
+  undefined4 uVar3;
+  float fVar4;
+  float fVar5;
+  
+  if (1 < param_2) {
+    fVar2 = (float)FUN_0c01429c();
+    fVar4 = 0.0;
+    iVar1 = 0;
+    do {
+      fVar5 = *param_1;
+      param_1 = param_1 + 1;
+      iVar1 = iVar1 + 1;
+      fVar4 = fVar4 + (fVar5 - fVar2) * (fVar5 - fVar2);
+    } while (param_2 != iVar1);
+    uVar3 = FUN_0c42f0d8(fVar4 / (float)(longlong)(param_2 - param_3));
+    return uVar3;
+  }
+  return 0xbf800000;
+}
+
+

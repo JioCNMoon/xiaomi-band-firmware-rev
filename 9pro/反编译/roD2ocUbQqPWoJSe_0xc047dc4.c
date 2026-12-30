@@ -16,9 +16,9 @@ int roD2ocUbQqPWoJSe(int param_1,int param_2,int param_3,undefined4 param_4)
   
   iVar7 = *(int *)(param_1 + 0x10);
   if ((iVar7 == 0) || (unaff_r4 = *(int **)(iVar7 + 0x1c), unaff_r4 == (int *)0x0)) {
-    func_0x0c064b8a(0x2c5dad54,0x2a5,0,iVar7,param_4);
+    FUN_0c064b8a(0x2c5dad54,0x2a5,0,iVar7,param_4);
   }
-  iVar7 = func_0x0c069dfc(unaff_r4 + 2);
+  iVar7 = ftp_entry_path(unaff_r4 + 2);
   if (-1 < iVar7) {
     if (param_3 == 0) {
       if (*(undefined4 **)(param_2 + 0x14) != (undefined4 *)0x0) {
@@ -71,7 +71,7 @@ int roD2ocUbQqPWoJSe(int param_1,int param_2,int param_3,undefined4 param_4)
       *(undefined4 *)(param_2 + 0x14) = 0;
     }
 LAB_0c047e5e:
-    func_0x0c069e8c(unaff_r4 + 2);
+    FUN_0c069e8c(unaff_r4 + 2);
   }
   return iVar7;
 }

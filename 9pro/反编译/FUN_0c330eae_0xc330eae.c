@@ -1,4 +1,4 @@
-//  @ 0xc330eae  (thumb)
+// FUN_0c330eae @ 0xc330eae  (thumb)
 
 void FUN_0c330eae(byte *param_1,uint param_2,undefined4 param_3,byte param_4)
 

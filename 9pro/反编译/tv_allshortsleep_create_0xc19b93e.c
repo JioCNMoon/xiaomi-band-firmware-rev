@@ -17,7 +17,7 @@ void tv_allshortsleep_create(undefined4 param_1,int param_2)
   *(undefined1 *)(iRam00000012 + 0x46) = *(undefined1 *)(param_2 + 0x25);
   *(undefined2 *)(iRam00000012 + 0x48) = *(undefined2 *)(param_2 + 0x26);
   *(undefined2 *)(iRam00000012 + 0x4a) = *(undefined2 *)(param_2 + 0x28);
-  widget12_update(uRam0000000e);
+  FUN_0c19b8d8(uRam0000000e);
   return;
 }
 

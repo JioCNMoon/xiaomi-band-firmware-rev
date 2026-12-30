@@ -1,4 +1,4 @@
-//  @ 0xc1ff47e  (thumb)
+// FUN_0c1ff47e @ 0xc1ff47e  (thumb)
 
 void FUN_0c1ff47e(undefined4 param_1,undefined4 param_2,undefined1 param_3)
 
@@ -16,7 +16,7 @@ void FUN_0c1ff47e(undefined4 param_1,undefined4 param_2,undefined1 param_3)
   uStack_d0 = 0;
   uStack_cc = 0;
   uRam200ca529 = param_3;
-  func_0x0c433d4c(auStack_d8);
+  FUN_0c433d4c(auStack_d8);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc000c3e  (thumb)
+// FUN_0c000c3e @ 0xc000c3e  (thumb)
 
 void FUN_0c000c3e(uint param_1,ushort param_2,undefined4 param_3)
 

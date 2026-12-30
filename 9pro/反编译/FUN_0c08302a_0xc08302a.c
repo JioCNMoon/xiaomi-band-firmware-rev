@@ -1,4 +1,4 @@
-//  @ 0xc08302a  (thumb)
+// FUN_0c08302a @ 0xc08302a  (thumb)
 
 uint FUN_0c08302a(uint param_1,int param_2)
 

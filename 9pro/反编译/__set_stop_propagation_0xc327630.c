@@ -15,7 +15,7 @@ void __set_stop_propagation(undefined4 param_1,undefined1 param_2)
     *(undefined4 *)(*(int *)(iVar1 + 8) + 4) = 0;
     FUN_0c3274d0(2,uVar2,iVar1);
   }
-  func_0x0c070790((undefined4 *)((uint)unaff_r7 >> 0x10));
+  FUN_0c070790((undefined4 *)((uint)unaff_r7 >> 0x10));
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc069e40  (thumb)
+// FUN_0c069e40 @ 0xc069e40  (thumb)
 
 int FUN_0c069e40(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -6,7 +6,7 @@ int FUN_0c069e40(int param_1,undefined4 param_2,undefined4 param_3,undefined4 pa
   int iVar1;
   int iVar2;
   
-  iVar1 = func_0x0c03acec();
+  iVar1 = FUN_0c03acec();
   if (*(int *)(param_1 + 0xc) == iVar1) {
     iVar1 = 0;
   }

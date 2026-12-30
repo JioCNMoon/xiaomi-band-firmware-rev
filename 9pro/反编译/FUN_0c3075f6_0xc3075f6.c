@@ -1,4 +1,4 @@
-//  @ 0xc3075f6  (thumb)
+// FUN_0c3075f6 @ 0xc3075f6  (thumb)
 
 void FUN_0c3075f6(undefined4 param_1,int *param_2)
 

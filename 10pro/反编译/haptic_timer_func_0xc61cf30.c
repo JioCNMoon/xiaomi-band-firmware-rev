@@ -1,4 +1,4 @@
-// haptic_timer_func @ 0xc61cf30  (FUN_0c3a2658)
+// haptic_timer_func @ 0xc61cf30  (thumb)
 
 void haptic_timer_func(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -19,7 +19,7 @@ void haptic_timer_func(int param_1,undefined4 param_2,undefined4 param_3,undefin
         *(int *)(iVar3 + 0xc) = iVar4;
         iVar2 = *(ushort *)(param_1 + 8) - 1;
         *(short *)(param_1 + 8) = (short)iVar2;
-        func_0x0c6188c8(param_1,iVar1,0x24,iVar2,param_4);
+        FUN_0c6188c8(param_1,iVar1,0x24,iVar2,param_4);
         if (iVar4 == 0) break;
         iVar1 = *(int *)(iVar4 + 0xc);
         *(int *)(iVar4 + 8) = iVar3;

@@ -1,4 +1,4 @@
-//  @ 0xc381104  (thumb)
+// FUN_0c381104 @ 0xc381104  (thumb)
 
 void FUN_0c381104(void)
 
@@ -17,10 +17,10 @@ void FUN_0c381104(void)
   }
   *(undefined4 *)(*unaff_r5 + in_r3 * 4) = unaff_r9;
   unaff_r5[3] = unaff_r5[3] + 1;
-  func_0x0c354dec(unaff_r7 + 0x34);
-  func_0x0c0761d8(unaff_r7 + 0x28);
-  func_0x0c354dec(unaff_r7 + 0x1c);
-  iVar1 = func_0x0c34ccd2();
+  FUN_0c354dec(unaff_r7 + 0x34);
+  FUN_0c0761d8(unaff_r7 + 0x28);
+  FUN_0c354dec(unaff_r7 + 0x1c);
+  iVar1 = FUN_0c34ccd2();
   if (iVar1 != 0) {
     for (piVar2 = *(int **)(*(int *)(unaff_r7 + 8) + 8); piVar2 != (int *)0x0;
         piVar2 = (int *)*piVar2) {

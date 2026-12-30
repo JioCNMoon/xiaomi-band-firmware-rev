@@ -1,4 +1,4 @@
-//  @ 0xc1128d8  (thumb)
+// FUN_0c1128d8 @ 0xc1128d8  (thumb)
 
 uint FUN_0c1128d8(void)
 
@@ -11,9 +11,9 @@ uint FUN_0c1128d8(void)
   
   uVar3 = (uint)bRam200bbceb;
   if (uVar3 != 0) {
-    uVar3 = func_0x0c11ee84(0x8003);
+    uVar3 = FUN_0c11ee84(0x8003);
     if (uVar3 == 0) {
-      iVar2 = func_0x0c454bb0(&uStack_1c);
+      iVar2 = FUN_0c454bb0(&uStack_1c);
       iVar1 = iRam200bbd08;
       if (iVar2 == 0) {
         if (*(char *)(iRam200bbd08 + 0x11) == '\0') {

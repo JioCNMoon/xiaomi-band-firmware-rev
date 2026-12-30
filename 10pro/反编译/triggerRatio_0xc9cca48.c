@@ -1,4 +1,4 @@
-// triggerRatio @ 0xc9cca48  (FUN_0c3a2658)
+// triggerRatio @ 0xc9cca48  (thumb)
 
 void triggerRatio(undefined4 param_1,undefined4 param_2)
 
@@ -11,7 +11,7 @@ void triggerRatio(undefined4 param_1,undefined4 param_2)
   iVar1 = func_0x0ca004b0(param_2);
   iVar2 = func_0x0ca01068(param_2);
   if (iVar2 == iRam200eb89c) {
-    func_0x0c9cc9b8(iVar1);
+    FUN_0c9cc9b8(iVar1);
     return;
   }
   if (iVar2 == iRam200eb888) {
@@ -28,7 +28,7 @@ void triggerRatio(undefined4 param_1,undefined4 param_2)
   }
   if (((*(int *)(iVar1 + 0x68) != 0) && (*(char *)(*(int *)(iVar1 + 0x68) + 0x1c) == '\x01')) &&
      (*(int *)(iVar1 + 0x38) != 0)) {
-    func_0x0c99000c();
+    FUN_0c99000c();
     return;
   }
   return;

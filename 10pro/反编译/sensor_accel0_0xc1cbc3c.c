@@ -1,4 +1,4 @@
-// sensor_accel0 @ 0xc1cbc3c  (FUN_0c3a2658)
+// sensor_accel0 @ 0xc1cbc3c  (thumb)
 
 undefined8 sensor_accel0(undefined4 param_1)
 
@@ -10,7 +10,7 @@ undefined8 sensor_accel0(undefined4 param_1)
   
   if (in_stack_00000004[1] == -1) {
     if (*(short *)(*in_stack_00000004 + 6) == 0x29) {
-      uVar1 = func_0x0c1c8248();
+      uVar1 = FUN_0c1c8248();
       if ((int)uVar1 < 0) {
         return 0x600000000;
       }
@@ -23,7 +23,7 @@ undefined8 sensor_accel0(undefined4 param_1)
     }
   }
   else if (in_stack_00000008 != 0) {
-    uVar2 = FUN_0c1ca20c(param_1,0x2cb3bc8c);
+    uVar2 = ActResBP(param_1,0x2cb3bc8c);
     return uVar2;
   }
   return 0x100000000;

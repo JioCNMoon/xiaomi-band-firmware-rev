@@ -1,4 +1,4 @@
-// data_appdata_register_src @ 0xc98560a  (FUN_0c3a2658)
+// data_appdata_register_src @ 0xc98560a  (thumb)
 
 void data_appdata_register_src
                (undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)

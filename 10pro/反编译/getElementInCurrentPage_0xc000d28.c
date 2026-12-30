@@ -1,4 +1,4 @@
-// getElementInCurrentPage @ 0xc000d28  (FUN_0c3a2658)
+// getElementInCurrentPage @ 0xc000d28  (thumb)
 
 void getElementInCurrentPage(uint param_1)
 

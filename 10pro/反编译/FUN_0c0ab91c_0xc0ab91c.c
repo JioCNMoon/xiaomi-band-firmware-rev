@@ -1,4 +1,4 @@
-// FUN_0c0ab91c @ 0xc0ab91c  (FUN_0c3a2658)
+// FUN_0c0ab91c @ 0xc0ab91c  (thumb)
 
 undefined4 FUN_0c0ab91c(uint *param_1,uint *param_2)
 
@@ -33,7 +33,7 @@ LAB_0c0ab990:
     if (puVar2 != (undefined4 *)0x1) {
 LAB_0c0ab9a0:
       uVar5 = param_2[4];
-      func_0x0c0adae4(param_2,puVar2,puVar3);
+      FUN_0c0adae4(param_2,puVar2,puVar3);
       goto joined_r0x0c0ab9aa;
     }
   }
@@ -82,14 +82,14 @@ LAB_0c0ab9a0:
     puVar4 = puVar2;
     if ((char)uVar5 != '\x01') goto LAB_0c0ab9a0;
   }
-  func_0x0c0ab420(param_1,puVar4);
+  FUN_0c0ab420(param_1,puVar4);
   uVar5 = param_2[4];
-  func_0x0c0adae4(param_2);
+  FUN_0c0adae4(param_2);
 joined_r0x0c0ab9aa:
   if (uVar5 == 0) {
     return 0;
   }
-  func_0x0c0adae4(uVar5);
+  FUN_0c0adae4(uVar5);
   return 1;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc3a950e  (thumb)
+// FUN_0c3a950e @ 0xc3a950e  (thumb)
 
 undefined4 FUN_0c3a950e(int *param_1)
 
@@ -22,12 +22,12 @@ undefined4 FUN_0c3a950e(int *param_1)
   else {
     iVar2 = (int)param_1 + 0x11;
   }
-  aiStack_14[0] = func_0x0c1e0b70(iVar3,iVar2);
+  aiStack_14[0] = gesture_ignore(iVar3,iVar2);
   if (aiStack_14[0] == 0) {
     uVar1 = 2;
   }
   else {
-    func_0x0c19f738(iVar4 + 0x144,aiStack_14);
+    create_zoon_view(iVar4 + 0x144,aiStack_14);
     uVar1 = 0;
   }
   return uVar1;

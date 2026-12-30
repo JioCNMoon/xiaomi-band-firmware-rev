@@ -1,4 +1,4 @@
-//  @ 0xc08bde4  (thumb)
+// FUN_0c08bde4 @ 0xc08bde4  (thumb)
 
 undefined4 FUN_0c08bde4(uint *param_1)
 
@@ -13,11 +13,11 @@ undefined4 FUN_0c08bde4(uint *param_1)
   
   piVar7 = *(int **)(param_1[8] + 0x2c);
   if (piVar7[9] == 0) {
-    iVar1 = func_0x0c08a9b8(*piVar7 + 4,0x80);
+    iVar1 = FUN_0c08a9b8(*piVar7 + 4,0x80);
     if (iVar1 == 0) {
       return 0xffffffff;
     }
-    func_0x0c08a8ca(iVar1,0x80);
+    FUN_0c08a8ca(iVar1,0x80);
     piVar7[6] = iVar1;
     piVar7[10] = 0x20;
   }
@@ -44,9 +44,9 @@ undefined4 FUN_0c08bde4(uint *param_1)
   uVar5 = piVar7[9] + 1;
   piVar7[9] = uVar5;
   if (((uint)(iVar1 * 3) <= uVar5) && (uVar5 < 100000)) {
-    iVar2 = func_0x0c08a9b8(*piVar7 + 4);
+    iVar2 = FUN_0c08a9b8(*piVar7 + 4);
     if (iVar2 != 0) {
-      func_0x0c08a8ca(iVar2,iVar1 << 3);
+      FUN_0c08a8ca(iVar2,iVar1 << 3);
       puVar6 = (uint *)piVar7[7];
       for (uVar5 = 0; uVar5 < (uint)piVar7[9]; uVar5 = uVar5 + 1) {
         puVar6[0x14] = 0;
@@ -60,7 +60,7 @@ undefined4 FUN_0c08bde4(uint *param_1)
         *(uint **)(iVar2 + uVar4 * 4) = puVar6;
         puVar6 = (uint *)puVar6[0x12];
       }
-      func_0x0c47784c(*piVar7 + 4,piVar7[6]);
+      FUN_0c47784c(*piVar7 + 4,piVar7[6]);
       piVar7[6] = iVar2;
       piVar7[10] = iVar1 * 2;
     }

@@ -1,4 +1,4 @@
-// mem_copy_dma_start @ 0xc5034ac  (FUN_0c3a2658)
+// mem_copy_dma_start @ 0xc5034ac  (thumb)
 
 void mem_copy_dma_start(void)
 
@@ -12,7 +12,7 @@ void mem_copy_dma_start(void)
   uStack_94 = uRam2cd2c194;
   uStack_90 = uRam2cd2c198;
   (*pcRam200eb674)(0x200d80e8,&uStack_94,2);
-  func_0x0c50df0c();
+  FUN_0c50df0c();
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc318204  (thumb)
+// FUN_0c318204 @ 0xc318204  (thumb)
 
 int FUN_0c318204(void)
 
@@ -18,7 +18,7 @@ int FUN_0c318204(void)
         if (puVar3 == (undefined4 *)0x0) {
           return iVar2;
         }
-        iVar1 = func_0x0c46a320(*puVar3);
+        iVar1 = FUN_0c46a320(*puVar3);
         if (iVar1 == iVar2) break;
         puVar3 = (undefined4 *)puVar3[-1];
       }

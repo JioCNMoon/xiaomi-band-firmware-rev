@@ -1,4 +1,4 @@
-//  @ 0xc064d28  (thumb)
+// FUN_0c064d28 @ 0xc064d28  (thumb)
 
 undefined4 FUN_0c064d28(undefined1 *param_1)
 
@@ -9,10 +9,10 @@ undefined4 FUN_0c064d28(undefined1 *param_1)
   undefined1 auStack_1c [8];
   
   *param_1 = 0;
-  iVar1 = func_0x0c03bc74(0,auStack_1c);
+  iVar1 = FUN_0c03bc74(0,auStack_1c);
   if (-1 < iVar1) {
     param_1[1] = auStack_1c[0];
-    iVar1 = func_0x0c03abb8(0);
+    iVar1 = FUN_0c03abb8(0);
     if (-1 < iVar1) {
       *(undefined4 *)(param_1 + 8) = 0x800;
       *(undefined4 *)(param_1 + 0xc) = 0;

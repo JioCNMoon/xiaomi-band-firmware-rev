@@ -1,4 +1,4 @@
-//  @ 0xc37bb3c  (thumb)
+// FUN_0c37bb3c @ 0xc37bb3c  (thumb)
 
 void FUN_0c37bb3c(undefined4 param_1,int param_2,undefined4 param_3)
 
@@ -9,7 +9,7 @@ void FUN_0c37bb3c(undefined4 param_1,int param_2,undefined4 param_3)
   
   iVar1 = packagemanager_app_unregister();
   if (param_2 == iVar1) {
-    func_0x0c064b80();
+    FUN_0c064b80();
   }
   do {
     iVar2 = packagemanager_app_unregister(param_1,iVar1,param_3);

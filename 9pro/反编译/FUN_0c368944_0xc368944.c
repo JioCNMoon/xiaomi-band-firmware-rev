@@ -1,4 +1,4 @@
-//  @ 0xc368944  (thumb)
+// FUN_0c368944 @ 0xc368944  (thumb)
 
 void FUN_0c368944(void)
 
@@ -12,7 +12,7 @@ void FUN_0c368944(void)
   
 LAB_0c368948:
   if (unaff_r6 == *(undefined4 **)(unaff_r7 + 0x10)) {
-    func_0x0c187518(unaff_r7 + 0xc);
+    FUN_0c187518(unaff_r7 + 0xc);
     return;
   }
   uVar2 = *unaff_r6;
@@ -26,10 +26,10 @@ LAB_0c368948:
     if (iVar1 != 0) {
       iVar1 = (**(code **)(*unaff_r4 + 0x28))();
       if (*(char *)(iVar1 + 0x5c) == '\0') {
-        func_0x0c36e0ac(iVar1,0x2c7117e1);
+        FUN_0c36e0ac(iVar1,0x2c7117e1);
         *(undefined1 *)(iVar1 + 0x5c) = 1;
       }
-      func_0x0c36e0ac(iVar1);
+      FUN_0c36e0ac(iVar1);
     }
     (**(code **)(*unaff_r4 + 0x30))();
     goto LAB_0c368948;

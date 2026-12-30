@@ -1,4 +1,4 @@
-//  @ 0xc4295aa  (thumb)
+// FUN_0c4295aa @ 0xc4295aa  (thumb)
 
 void FUN_0c4295aa(int param_1,int param_2,undefined4 param_3,ushort param_4)
 
@@ -11,7 +11,7 @@ void FUN_0c4295aa(int param_1,int param_2,undefined4 param_3,ushort param_4)
     unaff_r4 = (uint)*(ushort *)(param_1 + 0x82);
   }
   *(undefined2 *)(param_2 + 0x18) = 0;
-  func_0x0c3be500();
+  FUN_0c3be500();
   return;
 }
 

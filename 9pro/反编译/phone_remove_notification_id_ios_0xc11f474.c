@@ -27,10 +27,10 @@ void phone_remove_notification_id_ios(void)
     piVar1 = (int *)(iRam200bcd7c + 0x38);
     *(undefined4 *)(iRam200bcd7c + 0x58) = 0;
     if (*piVar1 != 0) {
-      func_0x0c2fdba4();
+      FUN_0c2fdba4();
     }
     *(undefined4 *)(iRam200bcd7c + 0x38) = 0;
-    func_0x0c07bbb2();
+    FUN_0c07bbb2();
     iRam200bcd7c = 0;
   }
   return;

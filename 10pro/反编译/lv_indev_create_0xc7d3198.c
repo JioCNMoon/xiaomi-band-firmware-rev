@@ -1,4 +1,4 @@
-// lv_indev_create @ 0xc7d3198  (FUN_0c3a2658)
+// lv_indev_create @ 0xc7d3198  (thumb)
 
 void lv_indev_create(void)
 

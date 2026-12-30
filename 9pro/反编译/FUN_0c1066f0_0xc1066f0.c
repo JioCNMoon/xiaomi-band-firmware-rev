@@ -1,4 +1,6 @@
-//  @ 0xc1066f0  (thumb)
+// FUN_0c1066f0 @ 0xc1066f0  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0c1066f0(int param_1)
 
@@ -26,20 +28,20 @@ undefined4 FUN_0c1066f0(int param_1)
     iStack_244 = param_1;
     puStack_23c = auStack_230;
     uStack_238 = uVar1;
-    iStack_234 = refresh_lanuages(param_1,0x2c64adb0,4);
-    logo_to_detail_anim_cb(&iStack_244,0x54);
-    logo_to_detail_anim_cb(&iStack_244,0);
+    iStack_234 = FUN_0c1066c4(param_1,0x2c64adb0,4);
+    FUN_0c10565c(&iStack_244,0x54);
+    FUN_0c10565c(&iStack_244,0);
     reminder_register_delay(&iStack_244,0x2c64add6,6);
-    logo_to_detail_anim_cb(&iStack_244,4);
-    logo_to_detail_anim_cb(&iStack_244,8);
-    logo_to_detail_anim_cb(&iStack_244,8);
+    FUN_0c10565c(&iStack_244,4);
+    FUN_0c10565c(&iStack_244,8);
+    FUN_0c10565c(&iStack_244,8);
     uStack_250 = 0x5678;
     uStack_24c = 0;
     reminder_register_delay(&iStack_244,&uStack_250,8);
     uStack_250 = 0;
-    uStack_24c = 0x40772800;
+    uStack_24c = _FUN_0c1067f4;
     reminder_register_delay(&iStack_244,&uStack_250,8);
-    logo_to_detail_anim_cb(&iStack_244,*(undefined4 *)(iVar2 + 0xc));
+    FUN_0c10565c(&iStack_244,*(undefined4 *)(iVar2 + 0xc));
     init_data_holidays(&iStack_244,iVar2,0);
     if (iStack_234 == 0) {
       FUN_0c0ffd6e(auStack_228);

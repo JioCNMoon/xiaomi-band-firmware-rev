@@ -1,4 +1,4 @@
-//  @ 0xc261804  (thumb)
+// FUN_0c261804 @ 0xc261804  (thumb)
 
 void FUN_0c261804(undefined4 param_1)
 

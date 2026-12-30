@@ -1,4 +1,4 @@
-//  @ 0xc3bced4  (thumb)
+// FUN_0c3bced4 @ 0xc3bced4  (thumb)
 
 void FUN_0c3bced4(int param_1,uint param_2,undefined4 param_3,int param_4)
 
@@ -23,11 +23,10 @@ void FUN_0c3bced4(int param_1,uint param_2,undefined4 param_3,int param_4)
   longlong lVar12;
   
   lVar12 = ((longlong)param_1 * (longlong)param_4 & 0xffffffffU) * (ulonglong)param_2;
-  uVar11 = func_0x0c486984((int)lVar12,
-                           param_2 * (int)((ulonglong)((longlong)param_1 * (longlong)param_4) >>
-                                          0x20) + (int)((ulonglong)lVar12 >> 0x20),
-                           *(undefined2 *)(unaff_r5 + 0xca));
-  lVar12 = func_0x0c486984((int)uVar11,(int)((ulonglong)uVar11 >> 0x20),0xfffffc18,0xffffffff);
+  uVar11 = FUN_0c486984((int)lVar12,
+                        param_2 * (int)((ulonglong)((longlong)param_1 * (longlong)param_4) >> 0x20)
+                        + (int)((ulonglong)lVar12 >> 0x20),*(undefined2 *)(unaff_r5 + 0xca));
+  lVar12 = FUN_0c486984((int)uVar11,(int)((ulonglong)uVar11 >> 0x20),0xfffffc18,0xffffffff);
   iVar7 = (int)(lVar12 + 0x100);
   lVar12 = (lVar12 + 0x100) * (longlong)(int)*(short *)(unaff_r4 + 4);
   iVar5 = (int)((ulonglong)lVar12 >> 0x20);
@@ -38,14 +37,14 @@ void FUN_0c3bced4(int param_1,uint param_2,undefined4 param_3,int param_4)
   uVar1 = *(ushort *)(unaff_r5 + 0xa8);
   *(int *)(unaff_r7 + 0x14) = sVar3 * iVar7;
   *(uint *)(unaff_r7 + 0x10) = (uint)uVar1;
-  uVar4 = func_0x0c1ba18c();
+  uVar4 = FUN_0c1ba18c();
   *(undefined4 *)(unaff_r7 + 8) = uVar4;
-  func_0x0c1ba2b8();
+  FUN_0c1ba2b8();
   uVar8 = (uint)(short)((unaff_r6 - (short)*(undefined4 *)(unaff_r7 + 8)) -
                        (short)(unaff_r8 * uVar9 >> 8));
-  func_0x0c1baf42();
-  func_0x0c1baf58();
-  sVar3 = func_0x0c434ef0();
+  FUN_0c1baf42();
+  FUN_0c1baf58();
+  sVar3 = FUN_0c434ef0();
   sVar3 = *(short *)(unaff_r5 + 0xb0) * (*(short *)(unaff_r4 + 4) + sVar3);
   if ((int)uVar8 <=
       (int)sVar3 + (int)(short)((*(short *)(unaff_r5 + 0x1a) + 1) - *(short *)(unaff_r5 + 0x16))) {

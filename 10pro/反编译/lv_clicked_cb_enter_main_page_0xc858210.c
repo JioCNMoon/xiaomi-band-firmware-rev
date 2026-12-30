@@ -1,4 +1,4 @@
-// lv_clicked_cb_enter_main_page @ 0xc858210  (FUN_0c3a2658)
+// lv_clicked_cb_enter_main_page @ 0xc858210  (thumb)
 
 undefined4
 lv_clicked_cb_enter_main_page(int *param_1,char *param_2,undefined4 param_3,undefined4 param_4)
@@ -14,7 +14,7 @@ lv_clicked_cb_enter_main_page(int *param_1,char *param_2,undefined4 param_3,unde
   if (*pcVar5 == '\0') {
     return 0;
   }
-  pcVar2 = (char *)func_0x0c130bb0(pcVar5,0x3d,param_3,*pcVar5,param_4);
+  pcVar2 = (char *)FUN_0c130bb0(pcVar5,0x3d,param_3,*pcVar5,param_4);
   if (pcVar2 == (char *)0x0) {
     iVar3 = func_0x0c4c85b0(pcVar5);
     pcVar2 = pcVar5 + iVar3;

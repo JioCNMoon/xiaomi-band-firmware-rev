@@ -1,4 +1,4 @@
-// card_id @ 0xc378264  (FUN_0c3a2658)
+// card_id @ 0xc378264  (thumb)
 
 void card_id(int param_1,char *param_2)
 
@@ -17,7 +17,7 @@ void card_id(int param_1,char *param_2)
     uStack_48 = *(undefined4 *)(param_1 + 0x68);
     uStack_44 = 0;
     func_0x0c4c8980(auStack_3c,0,0x2c);
-    func_0x0c36f52c(&uStack_48,auStack_3c);
+    FUN_0c36f52c(&uStack_48,auStack_3c);
     iVar2 = iStack_38;
     if (iStack_38 < 0x1e) {
       iVar2 = 0;
@@ -36,13 +36,13 @@ void card_id(int param_1,char *param_2)
     *(undefined1 *)(iVar2 + 0x149) = 0;
     *(ushort *)(*(int *)(param_1 + 0x44) + 0x14a) =
          *(short *)(param_1 + 0x5e) - (ushort)*(byte *)(*(int *)(param_1 + 0x44) + 10);
-    FUN_0c366c5c(param_1 + 0x20);
+    RF_MSG(param_1 + 0x20);
   }
   puVar3 = *(undefined4 **)(param_1 + 0x44);
-  func_0x0c130d20(6,0x2cb7317c,0x2cb7304c,*(undefined1 *)((int)puVar3 + 0xb),*puVar3,
-                  *(undefined2 *)(puVar3 + 0x51),puVar3[1],*(undefined2 *)((int)puVar3 + 0x146),
-                  *(undefined2 *)(puVar3 + 2),*(undefined2 *)(puVar3 + 0x52),
-                  *(undefined1 *)((int)puVar3 + 10),*(undefined2 *)((int)puVar3 + 0x14a));
+  FUN_0c130d20(6,0x2cb7317c,0x2cb7304c,*(undefined1 *)((int)puVar3 + 0xb),*puVar3,
+               *(undefined2 *)(puVar3 + 0x51),puVar3[1],*(undefined2 *)((int)puVar3 + 0x146),
+               *(undefined2 *)(puVar3 + 2),*(undefined2 *)(puVar3 + 0x52),
+               *(undefined1 *)((int)puVar3 + 10),*(undefined2 *)((int)puVar3 + 0x14a));
   return;
 }
 

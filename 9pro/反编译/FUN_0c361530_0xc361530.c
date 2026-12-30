@@ -1,10 +1,11 @@
-//  @ 0xc361530  (thumb)
+// FUN_0c361530 @ 0xc361530  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c3614de) */
 /* WARNING: Removing unreachable block (ram,0x0c3614f0) */
 /* WARNING: Removing unreachable block (ram,0x0c36153a) */
 /* WARNING: Removing unreachable block (ram,0x0c361546) */
 /* WARNING: Removing unreachable block (ram,0x0c361570) */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c361530(void)
 

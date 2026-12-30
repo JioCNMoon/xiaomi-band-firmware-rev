@@ -1,4 +1,4 @@
-// check_is_low_version @ 0xc9ee71c  (FUN_0c3a2658)
+// check_is_low_version @ 0xc9ee71c  (thumb)
 
 undefined4 check_is_low_version(undefined4 param_1)
 
@@ -10,21 +10,21 @@ undefined4 check_is_low_version(undefined4 param_1)
   uint uStack_20;
   undefined4 uStack_1c;
   
-  iVar1 = func_0x0c609598(param_1,1);
+  iVar1 = FUN_0c609598(param_1,1);
   if (iVar1 == 0) {
     return 1;
   }
-  iVar1 = func_0x0c609a48(param_1,1,0);
+  iVar1 = FUN_0c609a48(param_1,1,0);
   if (iVar1 == 0) {
-    iVar1 = func_0x0c60c990(param_1,1,0x2cc045b8);
-    if ((iVar1 != 0) && (iVar1 = func_0x0c6093a8(param_1,0xffffffff), iVar1 == 4)) {
+    iVar1 = FUN_0c60c990(param_1,1,0x2cc045b8);
+    if ((iVar1 != 0) && (iVar1 = FUN_0c6093a8(param_1,0xffffffff), iVar1 == 4)) {
       return 1;
     }
-    uVar3 = func_0x0c6093a8(param_1,1);
-    uVar3 = func_0x0c609428(param_1,uVar3);
-    iVar1 = func_0x0c609e7c(param_1,0x2cc045c4,uVar3);
+    uVar3 = FUN_0c6093a8(param_1,1);
+    uVar3 = FUN_0c609428(param_1,uVar3);
+    iVar1 = FUN_0c609e7c(param_1,0x2cc045c4,uVar3);
   }
-  func_0x0c60bbd4(param_1,param_1,iVar1,1);
+  FUN_0c60bbd4(param_1,param_1,iVar1,1);
   piVar2 = (int *)device_is_active(param_1);
   iVar1 = *piVar2;
   if (iVar1 == 0) {
@@ -46,7 +46,7 @@ undefined4 check_is_low_version(undefined4 param_1)
   func_0x0ca010d0(uVar3,uStack_1c,0);
   func_0x0ca00a58(uVar3,0x20000050);
   func_0x0ca000e8(uVar3,9,0,0);
-  uVar4 = func_0x0c609a48(param_1,0xffffffff,0);
+  uVar4 = FUN_0c609a48(param_1,0xffffffff,0);
   func_0x0ca01328(uVar3,uVar4);
   return 1;
 }

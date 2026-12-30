@@ -1,4 +1,4 @@
-//  @ 0xc468320  (thumb)
+// FUN_0c468320 @ 0xc468320  (thumb)
 
 void FUN_0c468320(undefined4 param_1)
 
@@ -7,7 +7,7 @@ void FUN_0c468320(undefined4 param_1)
   
   if (unaff_r5 != (undefined1 *)0x0) {
     if (*(ushort *)(unaff_r5 + 0x10) <= *(ushort *)(unaff_r5 + 0x12)) {
-      func_0x0c3f1060(param_1,0x12);
+      FUN_0c3f1060(param_1,0x12);
       *unaff_r5 = 0;
       unaff_r5[1] = 0;
       unaff_r5[2] = 0;
@@ -27,7 +27,7 @@ void FUN_0c468320(undefined4 param_1)
       unaff_r5[0x12] = 0;
       unaff_r5[0x13] = 0;
     }
-    func_0x0c3f10ec();
+    FUN_0c3f10ec();
   }
   return;
 }

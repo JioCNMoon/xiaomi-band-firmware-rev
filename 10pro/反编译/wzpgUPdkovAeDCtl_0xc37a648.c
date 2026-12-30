@@ -1,4 +1,4 @@
-// wzpgUPdkovAeDCtl @ 0xc37a648  (FUN_0c3a2658)
+// wzpgUPdkovAeDCtl @ 0xc37a648  (thumb)
 
 void wzpgUPdkovAeDCtl(int param_1,undefined4 param_2)
 
@@ -16,7 +16,7 @@ void wzpgUPdkovAeDCtl(int param_1,undefined4 param_2)
   if (uRam2010a142 == 0) {
     uVar4 = 0xb4;
   }
-  iVar2 = func_0x0c5fce40(param_2,uVar4 & 0xff);
+  iVar2 = FUN_0c5fce40(param_2,uVar4 & 0xff);
   if ((iVar2 != 6) && (iVar2 != 0)) {
     sVar5 = *(short *)(param_1 + 0x46);
     sVar3 = *(short *)(param_1 + 0x44);
@@ -50,7 +50,7 @@ void wzpgUPdkovAeDCtl(int param_1,undefined4 param_2)
       *(short *)(param_1 + 0x3e) = sVar6;
     }
     *(undefined1 *)(param_1 + 0x3d) = 1;
-    func_0x0c130d20(6,0x2cb73540,0x2cb73538,iVar2,sVar5,sVar3,sVar7,sVar1,sVar8);
+    FUN_0c130d20(6,0x2cb73540,0x2cb73538,iVar2,sVar5,sVar3,sVar7,sVar1,sVar8);
   }
   return;
 }

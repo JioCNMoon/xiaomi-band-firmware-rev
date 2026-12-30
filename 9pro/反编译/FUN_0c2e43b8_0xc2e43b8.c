@@ -1,4 +1,4 @@
-//  @ 0xc2e43b8  (thumb)
+// FUN_0c2e43b8 @ 0xc2e43b8  (thumb)
 
 void FUN_0c2e43b8(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
@@ -12,11 +12,11 @@ void FUN_0c2e43b8(undefined4 param_1,undefined4 param_2,undefined4 param_3)
   int unaff_r5;
   uint *unaff_r7;
   
-  func_0x0c3b466c(param_1,param_3);
+  bg_img_opa(param_1,param_3);
   if ((*(char *)(unaff_r5 + 7) == '\x04') &&
-     ((*(char *)(unaff_r5 + 0x8d) != '\x04' || (iVar2 = func_0x0c2606c8(), iVar2 != 0)))) {
+     ((*(char *)(unaff_r5 + 0x8d) != '\x04' || (iVar2 = FUN_0c2606c8(), iVar2 != 0)))) {
     bVar1 = *(byte *)(unaff_r5 + 0x8d);
-    func_0x0c06b0e8(4,0x2c6e70bb,0x2c68b4ac,0x2c6e82c0);
+    FUN_0c06b0e8(4,0x2c6e70bb,0x2c68b4ac,0x2c6e82c0);
     if (bVar1 != 9) {
       func_0x0c4349c0(unaff_r7 + 1,0,0x5c);
       *unaff_r7 = (uint)bVar1;
@@ -45,7 +45,7 @@ void FUN_0c2e43b8(undefined4 param_1,undefined4 param_2,undefined4 param_3)
       unaff_r7[0xe] = unaff_r4[0xc];
       unaff_r7[0xf] = uVar3;
       iVar2 = FUN_0c2d5234();
-      func_0x0c42e7f0(iVar2 + 0x430003);
+      gnss_mq_send(iVar2 + 0x430003);
     }
   }
   uVar3 = ((uint)(byte)unaff_r4[0xc] << 0x1b) >> 0x1d;

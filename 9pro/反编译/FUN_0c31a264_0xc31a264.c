@@ -1,4 +1,4 @@
-//  @ 0xc31a264  (thumb)
+// FUN_0c31a264 @ 0xc31a264  (thumb)
 
 void FUN_0c31a264(int *param_1,undefined4 *param_2)
 
@@ -11,7 +11,7 @@ void FUN_0c31a264(int *param_1,undefined4 *param_2)
   int iVar6;
   
   iVar6 = *param_1;
-  uVar1 = func_0x0c46a3cc(*param_2);
+  uVar1 = FUN_0c46a3cc(*param_2);
   iVar2 = pageFuncCache(iVar6,6,uVar1);
   puVar4 = (undefined1 *)(iVar6 + iVar2);
   for (psVar3 = (short *)*param_2; psVar3 != (short *)0x0; psVar3 = *(short **)(psVar3 + -4)) {

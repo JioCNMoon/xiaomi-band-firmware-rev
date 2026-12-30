@@ -1,4 +1,4 @@
-//  @ 0xc0cb09c  (thumb)
+// FUN_0c0cb09c @ 0xc0cb09c  (thumb)
 
 undefined4 FUN_0c0cb09c(void)
 
@@ -29,7 +29,7 @@ undefined4 FUN_0c0cb09c(void)
     iVar7 = 6;
     goto LAB_0c0cb0b4;
   }
-  in_r3 = (byte *)func_0x0c44f778(**(undefined4 **)(unaff_r7 + 0xc),1,0,uVar13 * uVar10);
+  in_r3 = (byte *)FUN_0c44f778(**(undefined4 **)(unaff_r7 + 0xc),1,0,uVar13 * uVar10);
   iVar7 = *(int *)(unaff_r7 + 0x14);
   if (iVar7 != 0) goto LAB_0c0cb0b4;
   pbVar12 = (byte *)unaff_r4[3];

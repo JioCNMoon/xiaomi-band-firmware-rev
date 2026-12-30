@@ -1,4 +1,6 @@
-//  @ 0xc0c093c  (thumb)
+// FUN_0c0c093c @ 0xc0c093c  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c0c093c(undefined4 param_1,int param_2,undefined4 param_3,uint param_4)
 
@@ -37,10 +39,11 @@ void FUN_0c0c093c(undefined4 param_1,int param_2,undefined4 param_3,uint param_4
     pbVar12 = pbVar12 + 0x10;
     uVar14 = ((uint)(iVar10 * 0x239b961b) >> 0x11 | iVar10 * -0x34f28000) * -0x54f16877 ^ uVar14;
     uVar14 = (uVar1 + (uVar14 >> 0xd | uVar14 << 0x13)) * 5 + 0x561ccd1b;
-    uVar1 = ((uint)(unaff_r7[1] * -0x54f16877) >> 0x10 | unaff_r7[1] * -0x68770000) * 0x38b34ae5 ^
-            uVar1;
+    uVar1 = _FUN_0c0c0af0 * ((uint)(unaff_r7[1] * -0x54f16877) >> 0x10 | unaff_r7[1] * -0x68770000)
+            ^ uVar1;
     uVar1 = (uVar15 + (uVar1 >> 0xf | uVar1 << 0x11)) * 5 + 0xbcaa747;
-    uVar15 = ((uint)(iVar9 * 0x38b34ae5) >> 0xf | iVar9 * -0x6a360000) * -0x5e1c746d ^ uVar15;
+    uVar15 = ((uint)(_FUN_0c0c0af0 * iVar9) >> 0xf | _FUN_0c0c0af0 * iVar9 * 0x20000) * -0x5e1c746d
+             ^ uVar15;
     uVar15 = (uVar13 + (uVar15 >> 0x11 | uVar15 << 0xf)) * 5 + 0x96cd1c35;
     uVar13 = ((uint)(*unaff_r7 * -0x5e1c746d) >> 0xe | *unaff_r7 * 0x2e4c0000) * 0x239b961b ^ uVar13
     ;
@@ -52,7 +55,7 @@ void FUN_0c0c093c(undefined4 param_1,int param_2,undefined4 param_3,uint param_4
     goto code_r0x0c0c0d56;
   case 2:
     uVar3 = 0;
-    goto code_r0x0c0c0d50;
+    goto lv_gpu_load_vgbuf;
   case 3:
     uVar3 = 0;
     goto code_r0x0c0c0d4a;
@@ -103,8 +106,8 @@ code_r0x0c0c0d04:
 code_r0x0c0c0d0a:
   uVar3 = uVar3 ^ (uint)pbVar4[9] << 8;
 code_r0x0c0c0d10:
-  uVar15 = uVar15 ^ ((pbVar4[8] ^ uVar3) * 0x38b34ae5 >> 0xf | (pbVar4[8] ^ uVar3) * -0x6a360000) *
-                    -0x5e1c746d;
+  uVar3 = _FUN_0c0c0af0 * (pbVar4[8] ^ uVar3);
+  uVar15 = uVar15 ^ (uVar3 >> 0xf | uVar3 * 0x20000) * -0x5e1c746d;
 code_r0x0c0c0d24:
   uVar3 = (uint)pbVar4[7] << 0x18;
 code_r0x0c0c0d28:
@@ -112,13 +115,13 @@ code_r0x0c0c0d28:
 code_r0x0c0c0d2e:
   uVar3 = uVar3 ^ (uint)pbVar4[5] << 8;
 code_r0x0c0c0d34:
-  uVar1 = uVar1 ^ ((uVar3 ^ pbVar4[4]) * -0x54f16877 >> 0x10 | (uVar3 ^ pbVar4[4]) * -0x68770000) *
-                  0x38b34ae5;
+  uVar1 = uVar1 ^ _FUN_0c0c0af0 *
+                  ((uVar3 ^ pbVar4[4]) * -0x54f16877 >> 0x10 | (uVar3 ^ pbVar4[4]) * -0x68770000);
 code_r0x0c0c0d46:
   uVar3 = (uint)pbVar4[3] << 0x18;
 code_r0x0c0c0d4a:
   uVar3 = uVar3 | (uint)pbVar4[2] << 0x10;
-code_r0x0c0c0d50:
+lv_gpu_load_vgbuf:
   uVar3 = uVar3 ^ (uint)pbVar4[1] << 8;
 code_r0x0c0c0d56:
   uVar14 = uVar14 ^ ((*pbVar4 ^ uVar3) * 0x239b961b >> 0x11 | (*pbVar4 ^ uVar3) * -0x34f28000) *
@@ -126,10 +129,10 @@ code_r0x0c0c0d56:
 LAB_0c0c0d6a:
   iVar9 = (param_4 ^ uVar13) + (param_4 ^ uVar14) + (param_4 ^ uVar1) + (param_4 ^ uVar15);
   iVar5 = (param_4 ^ uVar1) + iVar9;
-  iVar10 = func_0x0c0be6b0(iVar9,(param_4 ^ uVar13) + iVar9,iVar5);
-  iVar5 = func_0x0c0be6b0(iVar5);
-  uVar16 = func_0x0c0be6b0((param_4 ^ uVar15) + iVar9);
-  iVar9 = func_0x0c0be6b0((int)((ulonglong)uVar16 >> 0x20));
+  iVar10 = FUN_0c0be6b0(iVar9,(param_4 ^ uVar13) + iVar9,iVar5);
+  iVar5 = FUN_0c0be6b0(iVar5);
+  uVar16 = FUN_0c0be6b0((param_4 ^ uVar15) + iVar9);
+  iVar9 = FUN_0c0be6b0((int)((ulonglong)uVar16 >> 0x20));
   iVar10 = iVar10 + iVar5 + (int)uVar16 + iVar9;
   unaff_r7[0xb] = iVar5 + iVar10;
   unaff_r7[10] = iVar10;

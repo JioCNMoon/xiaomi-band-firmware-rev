@@ -1,9 +1,9 @@
-//  @ 0xc09ebb0  (thumb)
+// FUN_0c09ebb0 @ 0xc09ebb0  (thumb)
 
 void FUN_0c09ebb0(void)
 
 {
-  func_0x0c0bd140();
+  generate_path();
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc001e68  (thumb)
+// FUN_0c001e68 @ 0xc001e68  (thumb)
 
 void FUN_0c001e68(void)
 

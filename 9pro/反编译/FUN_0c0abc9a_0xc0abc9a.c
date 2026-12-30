@@ -1,4 +1,4 @@
-//  @ 0xc0abc9a  (thumb)
+// FUN_0c0abc9a @ 0xc0abc9a  (thumb)
 
 int FUN_0c0abc9a(int *param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -82,7 +82,7 @@ int FUN_0c0abc9a(int *param_1,undefined4 param_2,undefined4 param_3,int param_4)
     uVar1 = *puVar6;
     if (*(int *)puVar6 == 0) break;
     uVar4 = FUN_0c09f07c();
-    iVar11 = func_0x0c0b4b64(param_1,uVar4,*(undefined2 *)(param_1[0x10] + 6),(short)param_1[4]);
+    iVar11 = FUN_0c0b4b64(param_1,uVar4,*(undefined2 *)(param_1[0x10] + 6),(short)param_1[4]);
     if (iVar11 == 0) {
       uVar9 = FUN_0c09f0be(uVar4);
       if (puVar7 < puVar8) {
@@ -389,11 +389,11 @@ LAB_0c0abef8:
   uVar9 = (int)puStack_34 - (int)puVar5;
   if (*(char *)(*param_1 + 5) == '\x01') {
     param_1[0x38] = uVar9 + 4;
-    FUN_0c0a50f2(param_1);
+    ActStrView(param_1);
     param_1[1] = 2;
     iVar11 = FUN_0c0a093e(param_1);
     if (iVar11 == 0) {
-      iVar11 = func_0x0c0a9e9c(param_1);
+      iVar11 = FUN_0c0a9e9c(param_1);
       return iVar11;
     }
     return iVar11;
@@ -408,7 +408,7 @@ LAB_0c0abef8:
   iVar11 = (**(code **)(param_1[0x10] + 0x10))(param_1,puVar5,uVar9);
   if (iVar11 == 0) {
     param_1[0x38] = uVar9 + 4;
-    iVar11 = func_0x0c0aa1f0(param_1,0,0);
+    iVar11 = FUN_0c0aa1f0(param_1,0,0);
     if (iVar11 == 0) {
       param_1[1] = 2;
       return 0;

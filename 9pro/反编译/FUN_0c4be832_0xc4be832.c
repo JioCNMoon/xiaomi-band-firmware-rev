@@ -1,4 +1,4 @@
-//  @ 0xc4be832  (thumb)
+// FUN_0c4be832 @ 0xc4be832  (thumb)
 
 int FUN_0c4be832(undefined4 param_1)
 
@@ -15,7 +15,7 @@ int FUN_0c4be832(undefined4 param_1)
   }
   iVar2 = FUN_0c4be7f8(param_1);
   if (iVar2 != 0) {
-    iVar2 = func_0x0c06860c(auStack_114,0x100,in_stack_00000000);
+    iVar2 = FUN_0c06860c(auStack_114,0x100,in_stack_00000000);
     pcVar1 = pcRam200ed9c8;
     if (pcRam200ed9c8 != (code *)0x0) {
       FUN_0c4be7be(auStack_114);
@@ -23,7 +23,7 @@ int FUN_0c4be832(undefined4 param_1)
     }
     pcVar1 = pcRam200ed9cc;
     if (pcRam200ed9cc != (code *)0x0) {
-      iVar3 = func_0x0c0667a4(auStack_114,0x20);
+      iVar3 = FUN_0c0667a4(auStack_114,0x20);
       if (iVar3 == 0) {
         puVar4 = auStack_114;
       }

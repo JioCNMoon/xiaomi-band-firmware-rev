@@ -1,4 +1,4 @@
-//  @ 0xc3357d4  (thumb)
+// FUN_0c3357d4 @ 0xc3357d4  (thumb)
 
 void FUN_0c3357d4(void)
 
@@ -8,7 +8,7 @@ void FUN_0c3357d4(void)
   uint uVar3;
   int *piVar4;
   
-  while (iVar2 = func_0x0c30e9ca(*piRam200d5140 + 0x28), iVar2 != 0) {
+  while (iVar2 = FUN_0c30e9ca(*piRam200d5140 + 0x28), iVar2 != 0) {
     uVar3 = (uint)*(byte *)(iVar2 + 9);
     if (uVar3 < 3) {
       if (uVar3 != 0) {
@@ -40,8 +40,8 @@ void FUN_0c3357d4(void)
       FUN_0c333408(*piVar4,0);
     }
   }
-  func_0x0c31a0b8(0x11,0);
-  func_0x0c31a0b8(0x13,0);
+  FUN_0c31a0b8(0x11,0);
+  FUN_0c31a0b8(0x13,0);
   startPullUpRefresh(&UNK_0c3b37c1);
   if ((int)((uint)*(ushort *)(*piRam200d5140 + 6) << 0x1e) < 0) {
     FUN_0c332d80();

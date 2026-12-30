@@ -1,4 +1,4 @@
-//  @ 0xc46a3cc  (thumb)
+// FUN_0c46a3cc @ 0xc46a3cc  (thumb)
 
 short FUN_0c46a3cc(short *param_1)
 

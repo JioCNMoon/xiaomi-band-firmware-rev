@@ -1,4 +1,4 @@
-//  @ 0xc306538  (thumb)
+// FUN_0c306538 @ 0xc306538  (thumb)
 
 void FUN_0c306538(int param_1,uint param_2,uint *param_3,undefined4 param_4)
 
@@ -12,7 +12,7 @@ void FUN_0c306538(int param_1,uint param_2,uint *param_3,undefined4 param_4)
   bool bVar7;
   undefined1 auStack_a0 [128];
   
-  uVar1 = func_0x0c06860c(auStack_a0,0x80,param_4);
+  uVar1 = FUN_0c06860c(auStack_a0,0x80,param_4);
   uVar4 = *param_3;
   uVar2 = param_3[1];
   if (0x7e < uVar1) {

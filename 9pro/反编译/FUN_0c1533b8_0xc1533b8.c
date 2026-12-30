@@ -1,4 +1,4 @@
-//  @ 0xc1533b8  (thumb)
+// FUN_0c1533b8 @ 0xc1533b8  (thumb)
 
 int FUN_0c1533b8(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -30,7 +30,7 @@ int FUN_0c1533b8(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
         FUN_0c14c1bc(*(undefined4 *)(unaff_r8 + 0x18),*(undefined4 *)(unaff_r4 + 0x18));
         *(int **)(unaff_r4 + 0x18) = piVar2;
         if (**(int **)(unaff_r4 + 0x18) != 1) {
-          uVar5 = func_0x0c064b8a(0x2c65dea0,0x2133,0);
+          uVar5 = FUN_0c064b8a(0x2c65dea0,0x2133,0);
           goto LAB_0c153420;
         }
       }

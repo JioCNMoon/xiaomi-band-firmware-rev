@@ -1,4 +1,4 @@
-// FUN_0c12a5a8 @ 0xc12a5a8  (FUN_0c3a2658)
+// FUN_0c12a5a8 @ 0xc12a5a8  (thumb)
 
 undefined4 * FUN_0c12a5a8(uint param_1,int param_2)
 
@@ -17,7 +17,7 @@ undefined4 * FUN_0c12a5a8(uint param_1,int param_2)
   
   if (((param_1 < 0x40) && (param_1 != 9)) && (param_1 != 0x13)) {
     if ((param_2 == -1) || (param_2 == 1)) {
-      uVar7 = func_0x0c124180(0x2cb29e98,0x48,0);
+      uVar7 = FUN_0c124180(0x2cb29e98,0x48,0);
       puVar4 = (undefined4 *)((ulonglong)uVar7 >> 0x20);
       puVar3 = (undefined4 *)uVar7;
       puVar6 = (undefined4 *)*puVar3;
@@ -36,9 +36,9 @@ undefined4 * FUN_0c12a5a8(uint param_1,int param_2)
     }
     uStack_2c = 0;
     iStack_38 = param_2;
-    func_0x0c12a4b0(auStack_34);
-    if (((param_2 == 0) || (iVar1 = FUN_0c12a448(auStack_34,param_1), -1 < iVar1)) &&
-       (iVar1 = func_0x0c1478b4(param_1,&iStack_38,apuStack_24), iVar1 == 0)) {
+    FUN_0c12a4b0(auStack_34);
+    if (((param_2 == 0) || (iVar1 = STATE_SEND_START(auStack_34,param_1), -1 < iVar1)) &&
+       (iVar1 = FUN_0c1478b4(param_1,&iStack_38,apuStack_24), iVar1 == 0)) {
       return apuStack_24[0];
     }
     iVar1 = -iVar1;
@@ -46,7 +46,7 @@ undefined4 * FUN_0c12a5a8(uint param_1,int param_2)
   else {
     iVar1 = 0x16;
   }
-  piVar2 = (int *)func_0x0c1245bc();
+  piVar2 = (int *)FUN_0c1245bc();
   *piVar2 = iVar1;
   return (undefined4 *)0xffffffff;
 }

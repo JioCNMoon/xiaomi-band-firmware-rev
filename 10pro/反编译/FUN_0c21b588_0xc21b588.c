@@ -1,4 +1,4 @@
-// FUN_0c21b588 @ 0xc21b588  (FUN_0c3a2658)
+// FUN_0c21b588 @ 0xc21b588  (thumb)
 
 void FUN_0c21b588(int *param_1,int param_2)
 
@@ -11,7 +11,7 @@ void FUN_0c21b588(int *param_1,int param_2)
   
   if (0 < param_2) {
     if (*param_1 <= param_2) {
-      func_0x0c21b6ac();
+      FUN_0c21b6ac();
       return;
     }
     iVar4 = 0;

@@ -1,4 +1,4 @@
-// FUN_0c33b1d8 @ 0xc33b1d8  (FUN_0c3a2658)
+// FUN_0c33b1d8 @ 0xc33b1d8  (thumb)
 
 void FUN_0c33b1d8(void)
 
@@ -7,7 +7,7 @@ void FUN_0c33b1d8(void)
     (**(code **)(iRam20106e3c + 0xac))();
     return;
   }
-  func_0x0c130d20(3,0x2cb66754,0x2cd063ec);
+  FUN_0c130d20(3,0x2cb66754,0x2cd063ec);
   return;
 }
 

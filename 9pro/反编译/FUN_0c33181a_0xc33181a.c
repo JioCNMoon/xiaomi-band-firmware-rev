@@ -1,4 +1,4 @@
-//  @ 0xc33181a  (thumb)
+// FUN_0c33181a @ 0xc33181a  (thumb)
 
 byte * FUN_0c33181a(int param_1)
 
@@ -13,7 +13,7 @@ byte * FUN_0c33181a(int param_1)
   iVar5 = *(int *)(param_1 + 0xc);
   pbVar4 = *(byte **)(iVar5 + 0x14);
   if (pbVar4 == (byte *)0x0) {
-    pbVar4 = (byte *)func_0x0c071170(0x3e);
+    pbVar4 = (byte *)FUN_0c071170(0x3e);
     func_0x0c4349c0(pbVar4,0,0x3e);
     *(byte **)(iVar5 + 0x14) = pbVar4;
   }

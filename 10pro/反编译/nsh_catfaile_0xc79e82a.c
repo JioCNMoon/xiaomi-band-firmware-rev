@@ -1,4 +1,4 @@
-// nsh_catfaile @ 0xc79e82a  (FUN_0c3a2658)
+// nsh_catfaile @ 0xc79e82a  (thumb)
 
 void nsh_catfaile(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

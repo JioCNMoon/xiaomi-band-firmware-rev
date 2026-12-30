@@ -1,4 +1,4 @@
-//  @ 0xc07066c  (thumb)
+// FUN_0c07066c @ 0xc07066c  (thumb)
 
 void FUN_0c07066c(int param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -31,7 +31,7 @@ LAB_0c070686:
           FUN_0c064b8a(0x2c5e5bad,uVar4,0,puVar7,param_4);
           param_2 = puVar8;
 LAB_0c07068c:
-          iVar2 = FUN_unresolved();
+          iVar2 = FUN_0c07053c();
           if (iVar2 < 0) {
             bVar6 = 0;
             bVar1 = (bool)isCurrentModePrivileged();

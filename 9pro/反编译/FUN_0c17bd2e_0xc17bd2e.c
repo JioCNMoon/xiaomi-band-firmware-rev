@@ -1,4 +1,4 @@
-//  @ 0xc17bd2e  (thumb)
+// FUN_0c17bd2e @ 0xc17bd2e  (thumb)
 
 undefined8
 FUN_0c17bd2e(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
@@ -25,12 +25,12 @@ FUN_0c17bd2e(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4
   iVar1 = FUN_0c17b934();
   if (iVar1 != 0) {
     iVar5 = *(int *)(iVar1 + 0x30);
-    uVar6 = func_0x0c441d04(param_1,&iStack_4c,*param_6,param_6[1],iVar5,iVar5);
+    uVar6 = nuttx_audio_encode_close(param_1,&iStack_4c,*param_6,param_6[1],iVar5,iVar5);
     uVar2 = (undefined4)((ulonglong)uVar6 >> 0x20);
     if ((int)uVar6 == 0) {
       iStack_50 = iVar5;
       if (param_6[3] != 3) {
-        uVar6 = func_0x0c441d04(param_1,&iStack_50,param_6[2],param_6[3],iVar5,iVar5);
+        uVar6 = nuttx_audio_encode_close(param_1,&iStack_50,param_6[2],param_6[3],iVar5,iVar5);
         uVar2 = (undefined4)((ulonglong)uVar6 >> 0x20);
         if ((int)uVar6 != 0) {
           return 0x600000000;
@@ -42,7 +42,7 @@ FUN_0c17bd2e(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4
       uStack_30 = iVar5 - iStack_4c & ~(iVar5 - iStack_4c >> 0x1f);
       if (iVar3 != 6) {
         uVar4 = (uint)*(byte *)(*(ushort *)(iVar1 + 6) + 0x2c66107f);
-        func_0x0c14c0d0(param_1,uVar4,(int)uVar6,iVar3);
+        FUN_0c14c0d0(param_1,uVar4,(int)uVar6,iVar3);
         uStack_40 = FUN_0c17bae2(param_1,extraout_r1,param_3,param_4,0);
         iVar1 = (int)((ulonglong)uStack_40 >> 0x20);
         uVar2 = (undefined4)uStack_40;
@@ -52,8 +52,8 @@ FUN_0c17bd2e(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4
           uStack_48 = param_3;
           uStack_44 = param_4;
           iStack_38 = (iStack_4c << uVar4) + (int)uVar6;
-          uVar6 = func_0x0c441744(param_1,4,&uStack_48);
-          func_0x0c14c0d0(param_1,(int)((ulonglong)uVar6 >> 0x20),uVar2,iVar1);
+          uVar6 = nuttx_audio_malloc(param_1,4,&uStack_48);
+          FUN_0c14c0d0(param_1,(int)((ulonglong)uVar6 >> 0x20),uVar2,iVar1);
           return uVar6;
         }
       }

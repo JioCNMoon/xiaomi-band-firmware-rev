@@ -1,4 +1,4 @@
-//  @ 0xc456550  (thumb)
+// FUN_0c456550 @ 0xc456550  (thumb)
 
 uint FUN_0c456550(undefined4 *param_1,int param_2,int *param_3)
 
@@ -37,7 +37,7 @@ uint FUN_0c456550(undefined4 *param_1,int param_2,int *param_3)
   }
   else {
     uVar13 = *param_1;
-    puVar1 = (undefined4 *)func_0x0c0b6364(uVar13,0x28,auStack_2c);
+    puVar1 = (undefined4 *)lv_chart_get_point_pos_by_id(uVar13,0x28,auStack_2c);
     if (auStack_2c[0] == 0) {
       puVar1[3] = 0;
       puVar1[4] = param_2;
@@ -46,21 +46,21 @@ uint FUN_0c456550(undefined4 *param_1,int param_2,int *param_3)
       puVar1[7] = uVar13;
       *puVar1 = 0;
       puVar1[2] = 0;
-      uVar15 = func_0x0c2fe30c(param_2,0x401);
+      uVar15 = clearExcept(param_2,0x401);
       iVar3 = (int)uVar15;
       if (iVar3 < 0) {
         auStack_2c[0] = 1;
       }
       else {
-        func_0x0c2fe1f4(iVar3,(int)((ulonglong)uVar15 >> 0x20),0,0,2);
-        uVar15 = func_0x0c2fe1f4(iVar3,extraout_r1,0,0,1);
+        FUN_0c2fe1f4(iVar3,(int)((ulonglong)uVar15 >> 0x20),0,0,2);
+        uVar15 = FUN_0c2fe1f4(iVar3,extraout_r1,0,0,1);
         puVar1[1] = (int)uVar15;
         if ((int)uVar15 == 0) {
-          func_0x0c2fdba4(iVar3);
+          FUN_0c2fdba4(iVar3);
           auStack_2c[0] = 0x51;
         }
         else {
-          func_0x0c2fe1f4(iVar3,(int)((ulonglong)uVar15 >> 0x20),0,0,0);
+          FUN_0c2fe1f4(iVar3,(int)((ulonglong)uVar15 >> 0x20),0,0,0);
           puVar1[3] = iVar3 + 1;
           puVar1[5] = &UNK_0c13cbd5;
           puVar1[6] = &UNK_0c13492b;
@@ -72,7 +72,7 @@ uint FUN_0c456550(undefined4 *param_1,int param_2,int *param_3)
         puStack_34 = puVar1;
       }
       else {
-        func_0x0c0b66ba(uVar13,puVar1);
+        FUN_0c0b66ba(uVar13,puVar1);
         puStack_34 = (undefined4 *)0x0;
       }
     }
@@ -93,10 +93,10 @@ uint FUN_0c456550(undefined4 *param_1,int param_2,int *param_3)
         } while (-1 < *(int *)*puVar10 << 0x1f);
         uStack_38 = FUN_0c44d6d0(puVar10,&puStack_34,0,0,0,&iStack_30);
         if (uStack_38 == 0) {
-          iVar3 = func_0x0c0b6364(puVar12,0xc,&uStack_38);
+          iVar3 = lv_chart_get_point_pos_by_id(puVar12,0xc,&uStack_38);
           if (uStack_38 == 0) {
             *(int *)(iVar3 + 8) = iStack_30;
-            func_0x0c0b8598(*(int *)(iStack_30 + 0x60) + 0x10,iVar3);
+            lv_fs_open(*(int *)(iStack_30 + 0x60) + 0x10,iVar3);
             uStack_38 = FUN_0c44f7e2(iStack_30);
             if (uStack_38 == 0) {
               if (iStack_30 == 0) {
@@ -106,7 +106,7 @@ uint FUN_0c456550(undefined4 *param_1,int param_2,int *param_3)
                 uStack_38 = 0x22;
               }
               else {
-                uStack_38 = func_0x0c0b9fe8(iStack_30,auStack_2c);
+                uStack_38 = lv_txt_get_size(iStack_30,auStack_2c);
                 if (uStack_38 == 0) {
                   iVar3 = *(int *)(iStack_30 + 8);
                   *(uint *)(iStack_30 + 0x58) = auStack_2c[0];
@@ -182,7 +182,7 @@ uint FUN_0c456550(undefined4 *param_1,int param_2,int *param_3)
             }
           }
           else if (iVar3 == 0) goto LAB_0c45662e;
-          func_0x0c476e8c(iStack_30);
+          FUN_0c476e8c(iStack_30);
           return uStack_38;
         }
         puVar1 = puVar10;
@@ -196,10 +196,10 @@ LAB_0c456612:
   if (((uStack_38 & 0xfb) == 0x51) || ((uStack_38 & 0xff) == 2)) {
     uStack_38 = 2;
   }
-  func_0x0c0b6ac8(puStack_34,0);
+  FUN_0c0b6ac8(puStack_34,0);
 LAB_0c45662e:
   if (iStack_30 != 0) {
-    func_0x0c0b9f60(puVar12,iStack_30,puVar10);
+    FUN_0c0b9f60(puVar12,iStack_30,puVar10);
     return uStack_38;
   }
   return uStack_38;

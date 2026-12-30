@@ -1,4 +1,4 @@
-// FUN_0c0b77b8 @ 0xc0b77b8  (FUN_0c3a2658)
+// FUN_0c0b77b8 @ 0xc0b77b8  (thumb)
 
 void FUN_0c0b77b8(int param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -20,13 +20,13 @@ void FUN_0c0b77b8(int param_1,undefined4 param_2,int param_3,int param_4)
     *(int *)(param_1 + 0xa4) = param_4;
     break;
   default:
-    func_0x0c0a9fa0(2,0x2cb39dc8,0x9b,0x2cce6108,0x2cb39e04,param_2);
+    FUN_0c0a9fa0(2,0x2cb39dc8,0x9b,0x2cce6108,0x2cb39e04,param_2);
     return;
   case 4:
     *(int *)(param_1 + 0xa0) = param_3;
     *(int *)(param_1 + 0xa8) = param_4;
   }
-  func_0x0c078744();
+  FUN_0c078744();
   return;
 }
 

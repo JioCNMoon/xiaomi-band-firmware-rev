@@ -1,4 +1,4 @@
-//  @ 0xc44e55c  (thumb)
+// FUN_0c44e55c @ 0xc44e55c  (thumb)
 
 void FUN_0c44e55c(uint param_1,undefined4 param_2)
 
@@ -22,7 +22,7 @@ LAB_0c44e578:
   uRam200e125c = 0;
   uRam200e1254 = param_1;
   uRam200e1258 = param_2;
-  func_0x0c4619b0(*(undefined4 *)(iRam200bcd70 + 4),0x200e1254);
+  FUN_0c4619b0(*(undefined4 *)(iRam200bcd70 + 4),0x200e1254);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc0f7f2c  (thumb)
+// FUN_0c0f7f2c @ 0xc0f7f2c  (thumb)
 
 undefined4 FUN_0c0f7f2c(int param_1,uint param_2)
 
@@ -37,7 +37,7 @@ undefined4 FUN_0c0f7f2c(int param_1,uint param_2)
       iVar5 = FUN_0c0f76d4(*(undefined4 *)(iVar5 + 0xc),uVar2,iVar3 >> 4,aiStack_1c);
       if (iVar5 != 0) {
 LAB_0c0f7f9a:
-        uVar2 = func_0x0c100dfc(param_1,0x2c64a780,iVar5,aiStack_1c[0]);
+        uVar2 = FUN_0c100dfc(param_1,0x2c64a780,iVar5,aiStack_1c[0]);
         return uVar2;
       }
     }

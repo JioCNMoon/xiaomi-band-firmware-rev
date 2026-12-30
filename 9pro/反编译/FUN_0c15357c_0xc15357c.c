@@ -1,4 +1,4 @@
-//  @ 0xc15357c  (thumb)
+// FUN_0c15357c @ 0xc15357c  (thumb)
 
 undefined4
 FUN_0c15357c(int param_1,int param_2,uint param_3,undefined4 param_4,int *param_5,uint param_6,
@@ -33,7 +33,7 @@ LAB_0c1535d0:
           return uVar2;
         }
         if ((int)uVar5 < 0) {
-          uVar8 = func_0x0c485fe4();
+          uVar8 = FUN_0c485fe4();
           uVar3 = (uint)((ulonglong)uVar8 >> 0x20);
           uVar5 = (uint)uVar8;
           uVar7 = uVar3 & 0x7fffffff;
@@ -70,7 +70,7 @@ LAB_0c1535d0:
     iVar1 = FUN_0c14beec(param_1,auStack_2c);
     if (iVar1 == 0) goto LAB_0c15364c;
 LAB_0c1535c2:
-    iVar1 = on_create(param_1,param_2);
+    iVar1 = FUN_0c1534f8(param_1,param_2);
     if (iVar1 == 0) goto LAB_0c1535d0;
 LAB_0c15372e:
     uVar2 = 0xffffffff;
@@ -103,7 +103,7 @@ LAB_0c15364c:
         else {
           uVar5 = param_11 & 5 | 0x10;
         }
-        puVar6 = (undefined4 *)reset_setting(param_1,param_2,param_3,uVar5);
+        puVar6 = (undefined4 *)FUN_0c1533a0(param_1,param_2,param_3,uVar5);
         if (puVar6 != (undefined4 *)0x0) {
           if ((param_11 & 0x1800) == 0) {
             if ((int)(param_11 << 0x12) < 0) {

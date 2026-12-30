@@ -1,4 +1,4 @@
-//  @ 0xc42d2d4  (thumb)
+// FUN_0c42d2d4 @ 0xc42d2d4  (thumb)
 
 byte * FUN_0c42d2d4(byte *param_1,uint param_2)
 
@@ -9,7 +9,7 @@ byte * FUN_0c42d2d4(byte *param_1,uint param_2)
   char cVar4;
   
   if (*param_1 == 0) {
-    func_0x0c06b0e8(3,0x2c6b8176,0x2c6bf31a,0x2c76d524,0,0);
+    FUN_0c06b0e8(3,0x2c6b8176,0x2c6bf31a,0x2c76d524,0,0);
     pbVar1 = (byte *)0x0;
   }
   else {

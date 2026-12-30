@@ -1,4 +1,4 @@
-//  @ 0xc341c1c  (thumb)
+// FUN_0c341c1c @ 0xc341c1c  (thumb)
 
 void FUN_0c341c1c(int param_1)
 
@@ -11,7 +11,7 @@ void FUN_0c341c1c(int param_1)
        (pcVar2 = *(code **)(*(int *)(param_1 + 8) + 0x18), pcVar2 == (code *)0x0)) {
       iVar1 = FUN_0c3413d0(3);
       if (iVar1 != 0) {
-        func_0x0c06b0e8(3,0x2c6fe08f,0x2c7051db);
+        FUN_0c06b0e8(3,0x2c6fe08f,0x2c7051db);
       }
     }
     else {

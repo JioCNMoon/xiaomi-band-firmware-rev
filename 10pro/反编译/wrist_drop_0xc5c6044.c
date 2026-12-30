@@ -1,4 +1,4 @@
-// wrist_drop @ 0xc5c6044  (FUN_0c3a2658)
+// wrist_drop @ 0xc5c6044  (thumb)
 
 void wrist_drop(int param_1,undefined4 param_2)
 

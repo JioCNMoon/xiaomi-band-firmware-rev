@@ -1,4 +1,4 @@
-// work_data @ 0xc33ae80  (FUN_0c3a2658)
+// work_data @ 0xc33ae80  (thumb)
 
 uint work_data(void)
 

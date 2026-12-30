@@ -8,7 +8,7 @@ void get_selected(void)
   int unaff_r4;
   
   (*in_r3)();
-  if (((*(short *)(unaff_r4 + 0x80) == 0) && (iVar1 = func_0x0c1bbd02(), iVar1 < 0)) &&
+  if (((*(short *)(unaff_r4 + 0x80) == 0) && (iVar1 = FUN_0c1bbd02(), iVar1 < 0)) &&
      (*(code **)(unaff_r4 + 0x60) != (code *)0x0)) {
     (**(code **)(unaff_r4 + 0x60))();
   }

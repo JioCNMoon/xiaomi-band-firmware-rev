@@ -1,4 +1,4 @@
-// FUN_0c33bfec @ 0xc33bfec  (FUN_0c3a2658)
+// FUN_0c33bfec @ 0xc33bfec  (thumb)
 
 void FUN_0c33bfec(int param_1)
 
@@ -9,7 +9,7 @@ void FUN_0c33bfec(int param_1)
   byte abStack_11 [5];
   
   abStack_11[0] = in_r12;
-  func_0x0c33d3c8(param_1,0xe,1,abStack_11);
+  FUN_0c33d3c8(param_1,0xe,1,abStack_11);
   bVar1 = ~abStack_11[0] & 1;
   switch(abStack_11[0] & 0x3c) {
   case 4:

@@ -1,4 +1,4 @@
-//  @ 0xc03b470  (thumb)
+// FUN_0c03b470 @ 0xc03b470  (thumb)
 
 void FUN_0c03b470(int param_1)
 
@@ -19,7 +19,7 @@ void FUN_0c03b470(int param_1)
     piVar1 = piVar3;
     piVar3 = (int *)piVar3[1];
   }
-  func_0x0c0707a4(param_1);
+  FUN_0c0707a4(param_1);
   return;
 }
 

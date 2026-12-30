@@ -1,4 +1,4 @@
-//  @ 0xc084bac  (thumb)
+// FUN_0c084bac @ 0xc084bac  (thumb)
 
 void FUN_0c084bac(undefined4 param_1)
 

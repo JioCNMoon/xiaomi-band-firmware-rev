@@ -1,4 +1,4 @@
-//  @ 0xc06e7ec  (thumb)
+// FUN_0c06e7ec @ 0xc06e7ec  (thumb)
 
 uint FUN_0c06e7ec(uint param_1)
 
@@ -15,7 +15,7 @@ uint FUN_0c06e7ec(uint param_1)
     auStack_30[1] = 0;
     auStack_30[2] = 0;
     auStack_30[0] = param_1;
-    iVar1 = func_0x0c45f23c(auStack_30,auStack_20);
+    iVar1 = FUN_0c45f23c(auStack_30,auStack_20);
     if (((iVar1 < 0) && (uVar2 = auStack_20[0], auStack_20[0] < param_1)) && (499999999 < iStack_18)
        ) {
       uVar2 = auStack_20[0] + 1;

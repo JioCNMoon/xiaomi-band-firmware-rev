@@ -1,4 +1,4 @@
-// dfx_aes @ 0xc1aeffc  (FUN_0c3a2658)
+// dfx_aes @ 0xc1aeffc  (thumb)
 
 int dfx_aes(undefined1 *param_1,int param_2)
 

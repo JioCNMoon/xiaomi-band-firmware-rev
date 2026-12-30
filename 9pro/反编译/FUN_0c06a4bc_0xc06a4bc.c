@@ -1,4 +1,4 @@
-//  @ 0xc06a4bc  (thumb)
+// FUN_0c06a4bc @ 0xc06a4bc  (thumb)
 
 int FUN_0c06a4bc(void)
 
@@ -28,10 +28,10 @@ int FUN_0c06a4bc(void)
     iVar3 = 0;
   }
   else {
-    func_0x0c2ffe00(auStack_38);
+    FUN_0c2ffe00(auStack_38);
     iVar3 = FUN_0c064e74(iVar2,0x2c5e4338);
     if (iVar3 == 0) {
-      func_0x0c2fdba4(iVar2);
+      FUN_0c2fdba4(iVar2);
     }
   }
   return iVar3;

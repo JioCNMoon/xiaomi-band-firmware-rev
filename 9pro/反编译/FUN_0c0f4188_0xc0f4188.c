@@ -1,4 +1,4 @@
-//  @ 0xc0f4188  (thumb)
+// FUN_0c0f4188 @ 0xc0f4188  (thumb)
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
@@ -19,22 +19,22 @@ void FUN_0c0f4188(undefined4 param_1,int param_2,undefined2 param_3,int param_4)
   *(short *)(unaff_r7 + 0x18) = (short)unaff_r5;
   *(short *)(param_2 + 0x11b) = (short)param_2 + 0xf6;
   if (unaff_r5 == 3) {
-    func_0x0c06b0e8(6,0x2c64836f,0x2c7439c5,0x2c649b3b,in_stack_000000e0,&UNK_0c0f453c);
+    FUN_0c06b0e8(6,0x2c64836f,0x2c7439c5,0x2c649b3b,in_stack_000000e0,&UNK_0c0f453c);
     *(undefined4 *)(unaff_r7 + 0x130) = 0;
     *(undefined2 *)(unaff_r7 + 0x134) = 0;
-    iVar1 = func_0x0c06674e(0x200bb208,unaff_r7 + 0x130,6);
+    iVar1 = FUN_0c06674e(0x200bb208,unaff_r7 + 0x130,6);
     if (iVar1 != 0) {
       uRam200baf78 = 1;
-      if (iRam200bb5c8 == 0) {
-        func_0x0c06b0e8();
+      if (*_alipay_index_18_key == 0) {
+        FUN_0c06b0e8();
       }
-      else if (iRam200bb5c0 != 0) {
-        (**(code **)(iRam200bb5c8 + 0x10))(iRam200bb5c0,0x200bb208,uRam200bb20e);
+      else if (*_FUN_0c0f446c != 0) {
+        (**(code **)(*_alipay_index_18_key + 0x10))(*_FUN_0c0f446c,0x200bb208,uRam200bb20e);
       }
     }
   }
   else if (unaff_r5 == 4) {
-    func_0x0c06b0e8(6,0x2c648392,0x2c7439c5,0x2c649b3b,in_stack_000000e0,&UNK_0c0f453c);
+    FUN_0c06b0e8(6,0x2c648392,0x2c7439c5,0x2c649b3b,in_stack_000000e0,&UNK_0c0f453c);
     iVar1 = FUN_0c0f2a34(6,*(undefined2 **)(param_2 + 0x109) + 1,**(undefined2 **)(param_2 + 0x109),
                          &UNK_0c16b139,0);
     if (iVar1 != 0) {

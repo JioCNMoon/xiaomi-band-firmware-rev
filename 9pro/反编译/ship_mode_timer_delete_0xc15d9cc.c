@@ -15,7 +15,7 @@ undefined8 ship_mode_timer_delete(void)
   byte *unaff_r10;
   undefined8 uVar7;
   
-  uVar7 = setting_page_item_state();
+  uVar7 = FUN_0c152acc();
   iVar3 = (int)((ulonglong)uVar7 >> 0x20);
   if ((int)uVar7 == 0) {
     UNRECOVERED_JUMPTABLE = *(code **)((uint)*unaff_r10 * 4 + 0x2c662160);

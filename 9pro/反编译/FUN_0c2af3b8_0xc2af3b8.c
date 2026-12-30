@@ -1,4 +1,4 @@
-//  @ 0xc2af3b8  (thumb)
+// FUN_0c2af3b8 @ 0xc2af3b8  (thumb)
 
 void FUN_0c2af3b8(int param_1)
 
@@ -16,8 +16,8 @@ void FUN_0c2af3b8(int param_1)
       uStack_14 = *(undefined4 *)(iRam200cf3ac + 0xc);
       uVar2 = 0x2c6d3a35;
 LAB_0c2af404:
-      uVar2 = func_0x0c0645e0(uVar2);
-      func_0x0c46aee8(uVar4,uStack_14,&UNK_0c32ba45,&UNK_0c32f359,uVar2);
+      uVar2 = FUN_0c0645e0(uVar2);
+      FUN_0c46aee8(uVar4,uStack_14,&UNK_0c32ba45,&UNK_0c32f359,uVar2);
       goto LAB_0c2af3e8;
     }
     uVar1 = 0;
@@ -34,10 +34,10 @@ LAB_0c2af404:
     uVar1 = 1;
   }
   FUN_0c2af2d4(uVar1);
-  func_0x0c1f02ec(*(undefined4 *)(iRam200cf3ac + 8),0);
+  FUN_0c1f02ec(*(undefined4 *)(iRam200cf3ac + 8),0);
 LAB_0c2af3e8:
-  func_0x0c45d29c(0x200c8ac8);
-  func_0x0c3b466c(0xc0004,0,1);
+  FUN_0c45d29c(0x200c8ac8);
+  bg_img_opa(0xc0004,0,1);
   return;
 }
 

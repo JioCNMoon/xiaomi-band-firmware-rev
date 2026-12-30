@@ -1,4 +1,4 @@
-//  @ 0xc4bf438  (thumb)
+// FUN_0c4bf438 @ 0xc4bf438  (thumb)
 
 void FUN_0c4bf438(undefined4 *param_1)
 
@@ -22,7 +22,7 @@ void FUN_0c4bf438(undefined4 *param_1)
     param_1[3] = iVar1;
     param_1[6] = iVar1;
     param_1[9] = iVar3;
-    uVar2 = func_0x0c4bf48c();
+    uVar2 = FUN_0c4bf48c();
     param_1[10] = uVar2;
   }
   return;

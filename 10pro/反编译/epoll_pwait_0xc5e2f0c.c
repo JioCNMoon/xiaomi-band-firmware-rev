@@ -1,4 +1,4 @@
-// epoll_pwait @ 0xc5e2f0c  (FUN_0c3a2658)
+// epoll_pwait @ 0xc5e2f0c  (thumb)
 
 void epoll_pwait(void)
 
@@ -28,7 +28,7 @@ void epoll_pwait(void)
     if (iVar1 != 0) {
       func_0x0c4c8960(iVar1,2);
     }
-    func_0x0c5e2d28();
+    FUN_0c5e2d28();
     return;
   }
   func_0x0c4c7d88(uRam201243a0,0x99,0);
@@ -41,8 +41,8 @@ void epoll_pwait(void)
   if (iVar1 != 0) {
     func_0x0c4c91b0(iVar1,2);
   }
-  func_0x0c408af0(uRam200de238,0x2cb2de68);
-  func_0x0c408b40(uRam200de238,uRam200de240);
+  widget_allday_result_enable(uRam200de238,0x2cb2de68);
+  FUN_0c408b40(uRam200de238,uRam200de240);
   return;
 }
 

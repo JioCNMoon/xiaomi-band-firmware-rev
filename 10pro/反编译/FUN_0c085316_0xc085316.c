@@ -1,4 +1,4 @@
-// FUN_0c085316 @ 0xc085316  (FUN_0c3a2658)
+// FUN_0c085316 @ 0xc085316  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
@@ -27,7 +27,7 @@ void FUN_0c085316(int param_1,undefined4 *param_2)
   undefined1 uStack_1a;
   
   if (((param_2[6] == 0) || (*(char *)(param_2 + 7) != '\0')) &&
-     (iVar2 = func_0x0c0a7814(&iStack_4c,*param_2,*(undefined4 *)(param_1 + 8)), iVar2 != 0)) {
+     (iVar2 = FUN_0c0a7814(&iStack_4c,*param_2,*(undefined4 *)(param_1 + 8)), iVar2 != 0)) {
     piVar4 = *(int **)(param_1 + 4);
     uVar1 = *(ushort *)(*piVar4 + 8);
     uStack_30 = (uint)uVar1;
@@ -41,26 +41,25 @@ void FUN_0c085316(int param_1,undefined4 *param_2)
       if ((param_2[6] != 0) && (*(char *)(param_2 + 7) != '\x01')) {
         iStack_2c = param_2[6];
       }
-      pL(piVar4,iStack_4c - piVar4[1],iStack_48 - piVar4[2]);
+      FUN_0c07e380(piVar4,iStack_4c - piVar4[1],iStack_48 - piVar4[2]);
       switch((char)piVar4[5]) {
       case '\x0f':
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
         halt_baddata();
       case '\x10':
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
         halt_baddata();
       case '\x11':
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
         halt_baddata();
       case '\x12':
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
         halt_baddata();
       }
     }
     else {
-      iVar2 = func_0x0c0a7814(&iStack_4c,&iStack_4c,param_2[4]);
-      if ((iVar2 != 0) && ((param_2[8] == 0 || (iVar2 = func_0x0c0a7814(&iStack_4c), iVar2 != 0))))
-      {
+      iVar2 = FUN_0c0a7814(&iStack_4c,&iStack_4c,param_2[4]);
+      if ((iVar2 != 0) && ((param_2[8] == 0 || (iVar2 = FUN_0c0a7814(&iStack_4c), iVar2 != 0)))) {
         uStack_1b = *(undefined1 *)(param_2 + 5);
         iStack_38 = (iStack_44 - iStack_4c) + 1;
         uStack_1a = *(undefined1 *)(param_2 + 10);
@@ -68,7 +67,7 @@ void FUN_0c085316(int param_1,undefined4 *param_2)
         iStack_34 = (iStack_40 - iStack_48) + 1;
         iVar5 = param_2[1];
         iStack_20 = param_2[2];
-        iVar2 = func_0x0c0a9518();
+        iVar2 = FUN_0c0a9518();
         uStack_24 = iVar5 + (iVar2 + 7 >> 3) * (iStack_4c - *(int *)param_2[4]) +
                             iStack_20 * (iStack_48 - ((int *)param_2[4])[1]);
         iStack_2c = param_2[6];
@@ -85,20 +84,20 @@ void FUN_0c085316(int param_1,undefined4 *param_2)
             iStack_2c = iStack_2c + iStack_28 * (iStack_48 - piVar3[1]) + (iStack_4c - *piVar3);
           }
         }
-        uStack_3c = pL(piVar4,iStack_4c - piVar4[1],iStack_48 - piVar4[2]);
+        uStack_3c = FUN_0c07e380(piVar4,iStack_4c - piVar4[1],iStack_48 - piVar4[2]);
         switch((char)piVar4[5]) {
         case '\x0f':
-          func_0x0c08a6e0(&uStack_3c,3);
+          FUN_0c08a6e0(&uStack_3c,3);
           break;
         case '\x10':
-          func_0x0c0868e4(&uStack_3c);
+          FUN_0c0868e4(&uStack_3c);
           break;
         case '\x11':
-          func_0x0c08a6e0(&uStack_3c,4);
+          FUN_0c08a6e0(&uStack_3c,4);
           break;
         case '\x12':
         case '\x14':
-          func_0x0c088f58(&uStack_3c);
+          FUN_0c088f58(&uStack_3c);
         }
       }
     }

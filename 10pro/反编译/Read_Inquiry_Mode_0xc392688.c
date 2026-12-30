@@ -1,4 +1,4 @@
-// Read_Inquiry_Mode @ 0xc392688  (FUN_0c3a2658)
+// Read_Inquiry_Mode @ 0xc392688  (thumb)
 
 void Read_Inquiry_Mode(int *param_1)
 
@@ -10,7 +10,7 @@ void Read_Inquiry_Mode(int *param_1)
     Write_Automatic_Flush_Timeout();
     return;
   }
-  LE_Accept_CIS_Request(*(int *)(*param_1 + -0xc) + (int)param_1);
+  FUN_0c38ef94(*(int *)(*param_1 + -0xc) + (int)param_1);
   return;
 }
 

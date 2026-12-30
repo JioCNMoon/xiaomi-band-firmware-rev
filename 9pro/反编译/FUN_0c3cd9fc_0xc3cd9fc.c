@@ -1,4 +1,4 @@
-//  @ 0xc3cd9fc  (thumb)
+// FUN_0c3cd9fc @ 0xc3cd9fc  (thumb)
 
 void FUN_0c3cd9fc(undefined4 *param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -9,10 +9,10 @@ void FUN_0c3cd9fc(undefined4 *param_1,int param_2,undefined4 param_3,undefined4 
   
   iVar1 = FUN_0c3ca5ac(0xffffffff);
   if (param_1[2] == 0x200d120c) {
-    func_0x0c1d7f98(0x200d1210,param_1,0);
+    FUN_0c1d7f98(0x200d1210,param_1,0);
   }
   else {
-    func_0x0c1d7f1e(0x200d1104,0x200d1210,param_1,0,param_4);
+    FUN_0c1d7f1e(0x200d1104,0x200d1210,param_1,0,param_4);
     param_1[2] = 0x200d120c;
     sRam200d120e = sRam200d120e + *(short *)(param_1 + 1);
     sRam200d1102 = sRam200d1102 - *(short *)(param_1 + 1);

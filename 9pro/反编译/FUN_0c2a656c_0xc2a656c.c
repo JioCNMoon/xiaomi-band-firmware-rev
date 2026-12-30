@@ -1,4 +1,4 @@
-//  @ 0xc2a656c  (thumb)
+// FUN_0c2a656c @ 0xc2a656c  (thumb)
 
 void FUN_0c2a656c(void)
 
@@ -14,10 +14,10 @@ void FUN_0c2a656c(void)
     if ((*unaff_r4 != 0) && (unaff_r5 == *unaff_r4)) break;
     unaff_r4 = *(int **)((int)unaff_r4 + in_r3);
   }
-  func_0x0c1c11e4();
-  func_0x0c1c11e4();
-  func_0x0c1d7ece(0x200c8b6c,unaff_r4);
-  func_0x0c1d8498(unaff_r4);
+  FUN_0c1c11e4();
+  FUN_0c1c11e4();
+  FUN_0c1d7ece(0x200c8b6c,unaff_r4);
+  FUN_0c1d8498(unaff_r4);
   return;
 }
 

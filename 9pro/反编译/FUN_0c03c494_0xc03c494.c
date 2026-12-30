@@ -1,4 +1,4 @@
-//  @ 0xc03c494  (thumb)
+// FUN_0c03c494 @ 0xc03c494  (thumb)
 
 ulonglong FUN_0c03c494(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -18,7 +18,7 @@ ulonglong FUN_0c03c494(int param_1,undefined4 param_2,undefined4 param_3,undefin
   }
   iVar5 = *(int *)(param_1 + 8);
   if (iVar5 == 0) {
-    func_0x0c064b8a(0x2c5d8f94,0x5b,0,uVar6,param_4);
+    FUN_0c064b8a(0x2c5d8f94,0x5b,0,uVar6,param_4);
   }
   bVar4 = 0;
   bVar2 = (bool)isCurrentModePrivileged();

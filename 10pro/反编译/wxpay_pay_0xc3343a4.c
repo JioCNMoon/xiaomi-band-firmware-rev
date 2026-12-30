@@ -1,4 +1,4 @@
-// wxpay_pay @ 0xc3343a4  (FUN_0c3a2658)
+// wxpay_pay @ 0xc3343a4  (thumb)
 
 bool wxpay_pay(undefined4 param_1)
 

@@ -1,4 +1,4 @@
-//  @ 0xc2fa6d0  (thumb)
+// FUN_0c2fa6d0 @ 0xc2fa6d0  (thumb)
 
 undefined4 FUN_0c2fa6d0(int param_1,undefined4 param_2,int param_3)
 
@@ -10,7 +10,7 @@ undefined4 FUN_0c2fa6d0(int param_1,undefined4 param_2,int param_3)
   
   auStack_1c[0] = param_2;
   if (param_1 == 0) {
-    param_1 = func_0x0c064b8a(0x2c6f0502,300,0);
+    param_1 = FUN_0c064b8a(0x2c6f0502,300,0);
   }
   iVar3 = *(int *)(param_1 + 0x10);
   if (iVar3 == 0) {

@@ -22,15 +22,15 @@ void renderer_set_zoom(int param_1,int param_2,int param_3)
       if (iVar4 == iVar3 - iVar2 >> 2) {
         return;
       }
-      iVar1 = func_0x0c3f407a(iVar5,iVar4);
+      iVar1 = app_launcher_hidden(iVar5,iVar4);
       iVar4 = iVar4 + 1;
     } while (*(int *)(param_3 + 0x22c) != iVar1);
     watchface_refresh_async_render(*(undefined4 *)(param_1 + 0x228));
   }
-  func_0x0c3fa6b8(*(undefined4 *)(param_1 + 0x22c),*(undefined4 *)(param_2 + 0x22c),iVar4);
+  FUN_0c3fa6b8(*(undefined4 *)(param_1 + 0x22c),*(undefined4 *)(param_2 + 0x22c),iVar4);
   iVar4 = (**(code **)(**(int **)(param_1 + 0x228) + 0x168))();
   if ((iVar4 != 0) || (iVar4 = (**(code **)(**(int **)(param_1 + 0x228) + 0x16c))(), iVar4 != 0)) {
-    func_0x0c3f003a(0,*(undefined4 *)(param_2 + 0x22c));
+    FUN_0c3f003a(0,*(undefined4 *)(param_2 + 0x22c));
   }
   return;
 }

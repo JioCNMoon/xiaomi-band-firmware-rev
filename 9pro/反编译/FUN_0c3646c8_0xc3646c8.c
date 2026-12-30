@@ -1,4 +1,4 @@
-//  @ 0xc3646c8  (thumb)
+// FUN_0c3646c8 @ 0xc3646c8  (thumb)
 
 int * FUN_0c3646c8(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
                   int param_5,undefined4 param_6,undefined4 param_7,undefined4 param_8,
@@ -21,8 +21,8 @@ int * FUN_0c3646c8(undefined4 param_1,undefined4 param_2,undefined4 param_3,unde
   undefined4 uStack_30;
   
   uVar1 = FUN_0c35c2f8(param_1,param_2,param_7,param_8);
-  func_0x0c14c12c(param_1,uVar1);
-  uVar6 = func_0x0c1520f8(param_1,extraout_r1,param_3,param_4,0x2c709d99);
+  FUN_0c14c12c(param_1,uVar1);
+  uVar6 = FUN_0c1520f8(param_1,extraout_r1,param_3,param_4,0x2c709d99);
   uVar3 = (undefined4)((ulonglong)uVar6 >> 0x20);
   uVar1 = (undefined4)uVar6;
   uVar6 = FUN_0c35c476(param_1,uVar3,uVar1,uVar3);
@@ -35,7 +35,7 @@ int * FUN_0c3646c8(undefined4 param_1,undefined4 param_2,undefined4 param_3,unde
     uStack_4c = param_8;
     uStack_48 = param_9;
     uStack_44 = param_10;
-    uVar6 = func_0x0c15e46c(param_1,uVar4,uVar1,uVar3,param_3,param_4,2,&uStack_50);
+    uVar6 = sport_set_algo_stop_args(param_1,uVar4,uVar1,uVar3,param_3,param_4,2,&uStack_50);
     iVar5 = (int)((ulonglong)uVar6 >> 0x20);
     FUN_0c35baf8(param_1,iVar5,(int)uVar6,iVar5);
     FUN_0c35baf8(param_1,extraout_r1_00,uVar1,uVar3);
@@ -44,8 +44,8 @@ int * FUN_0c3646c8(undefined4 param_1,undefined4 param_2,undefined4 param_3,unde
     }
     else {
       if (iVar5 != 3) {
-        piVar2 = (int *)func_0x0c4916d8(0xe8);
-        func_0x0c46932c(piVar2,param_1,param_5);
+        piVar2 = (int *)FUN_0c4916d8(0xe8);
+        FUN_0c46932c(piVar2,param_1,param_5);
         piVar2[0x12] = 0;
         piVar2[0x13] = 3;
         piVar2[0x14] = 0;
@@ -80,7 +80,7 @@ int * FUN_0c3646c8(undefined4 param_1,undefined4 param_2,undefined4 param_3,unde
         uStack_30 = 0;
         (**(code **)(*piVar2 + 0x38))(piVar2,param_1,auStack_40);
         setAttrIndex(auStack_40);
-        func_0x0c3701f0(param_5,piVar2);
+        longpress_timer_cb(param_5,piVar2);
         return piVar2;
       }
       FUN_0c35e5e0(3,0x2c711875,0x2c709d83,0x122,0x2c709d83);

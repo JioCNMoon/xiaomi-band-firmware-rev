@@ -19,7 +19,7 @@ int sunRise(undefined4 param_1,int *param_2,uint *param_3,uint *param_4,int para
     iVar3 = *(int *)(*(int *)(*(int *)(param_5 + 0x28) + 0xc) + 0x28);
     if (*(char *)(iVar3 + 5) == '\0') {
       if (param_9 == 2) {
-        func_0x0c14d222(param_1,0x2c665770);
+        FUN_0c14d222(param_1,0x2c665770);
         return 0;
       }
       if (*(char *)(iVar3 + 4) != '\0') {
@@ -27,11 +27,11 @@ int sunRise(undefined4 param_1,int *param_2,uint *param_3,uint *param_4,int para
         return 0;
       }
     }
-    iVar1 = func_0x0c1529e0(param_1,&uStack_30,param_7,param_8);
+    iVar1 = FUN_0c1529e0(param_1,&uStack_30,param_7,param_8);
     if (iVar1 == 0) {
       bVar4 = *(uint *)(param_5 + 0x30) <= uStack_30;
       if (uStack_2c != 0 || uStack_2c < bVar4) {
-        func_0x0c14d9ea(param_1,0x2c665793,uStack_2c - !bVar4);
+        FUN_0c14d9ea(param_1,0x2c665793,uStack_2c - !bVar4);
         return 0;
       }
       uVar2 = (uint)*(byte *)(*(ushort *)(param_5 + 6) + 0x2c66107f);
@@ -51,7 +51,7 @@ int sunRise(undefined4 param_1,int *param_2,uint *param_3,uint *param_4,int para
   }
   else {
 LAB_0c17b70e:
-    func_0x0c14d222(param_1,0x2c665754);
+    FUN_0c14d222(param_1,0x2c665754);
   }
   return 0;
 }

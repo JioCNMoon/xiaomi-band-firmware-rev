@@ -1,10 +1,10 @@
-//  @ 0xc40bf84  (thumb)
+// FUN_0c40bf84 @ 0xc40bf84  (thumb)
 
 void FUN_0c40bf84(void)
 
 {
-  func_0x0c486a24();
-  func_0x0c18b3e0(4,0x2c75e582,0x2c763f01,0x45);
+  FUN_0c486a24();
+  city_list_create(4,0x2c75e582,0x2c763f01,0x45);
   return;
 }
 

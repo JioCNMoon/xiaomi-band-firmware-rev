@@ -21,7 +21,7 @@ LAB_0c37c3ce:
   else {
     iVar1 = (**(code **)(*param_2 + 8))(param_2);
     if (iVar1 != 0x42) {
-      uVar3 = func_0x0c382fc4(param_1,param_2,param_3);
+      uVar3 = FUN_0c382fc4(param_1,param_2,param_3);
       return uVar3;
     }
     if (param_1[0x96] == 0) {

@@ -1,4 +1,4 @@
-// lockscreen_manager_delete_pin @ 0xc8184f0  (FUN_0c3a2658)
+// lockscreen_manager_delete_pin @ 0xc8184f0  (thumb)
 
 void lockscreen_manager_delete_pin(int *param_1,undefined4 param_2)
 
@@ -8,7 +8,7 @@ void lockscreen_manager_delete_pin(int *param_1,undefined4 param_2)
   int *piStack_24;
   int *piStack_18;
   
-  func_0x0c85475c(1,0x2cc9c1e8,0x2cc9c1d8,0x242,param_2);
+  FUN_0c85475c(1,0x2cc9c1e8,0x2cc9c1d8,0x242,param_2);
   switch(param_2) {
   case 0:
     iVar1 = *param_1;
@@ -20,7 +20,7 @@ void lockscreen_manager_delete_pin(int *param_1,undefined4 param_2)
     break;
   case 2:
   case 3:
-    func_0x0c85a7c8(0);
+    FUN_0c85a7c8(0);
     iStack_28 = 0x2cda7e44;
     iVar1 = *param_1;
     break;

@@ -1,4 +1,4 @@
-//  @ 0xc0ba6b0  (thumb)
+// FUN_0c0ba6b0 @ 0xc0ba6b0  (thumb)
 
 uint FUN_0c0ba6b0(undefined4 param_1,undefined4 param_2,uint param_3,uint param_4)
 
@@ -214,7 +214,7 @@ LAB_0c0ba8e8:
       if (unaff_r7[5] != 2) goto LAB_0c0ba80a;
       FUN_0c0b66ba();
       *(undefined4 *)(unaff_r4 + 0x2c0) = 0;
-      uVar5 = func_0x0c0bfee0();
+      uVar5 = FUN_0c0bfee0();
     }
     unaff_r7[6] = uVar5;
   }

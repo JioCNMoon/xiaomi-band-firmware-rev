@@ -1,4 +1,4 @@
-//  @ 0xc08a01e  (thumb)
+// FUN_0c08a01e @ 0xc08a01e  (thumb)
 
 int FUN_0c08a01e(undefined4 *param_1,undefined4 param_2)
 
@@ -20,8 +20,8 @@ int FUN_0c08a01e(undefined4 *param_1,undefined4 param_2)
       param_2 = extraout_r1;
     }
     param_1[5] = *(undefined4 *)(iVar1 + 0x10);
-    iVar1 = func_0x0c4526f8(*param_1,param_2,*(undefined4 *)(iVar1 + 8),*(undefined4 *)(iVar1 + 0xc)
-                            ,0,&puStack_1c);
+    iVar1 = FUN_0c4526f8(*param_1,param_2,*(undefined4 *)(iVar1 + 8),*(undefined4 *)(iVar1 + 0xc),0,
+                         &puStack_1c);
     if (iVar1 != 0) break;
     if (puStack_1c[8] != 0) {
       param_1[3] = puStack_1c[8];

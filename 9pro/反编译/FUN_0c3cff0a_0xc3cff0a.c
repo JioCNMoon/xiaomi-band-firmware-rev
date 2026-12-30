@@ -1,4 +1,4 @@
-//  @ 0xc3cff0a  (thumb)
+// FUN_0c3cff0a @ 0xc3cff0a  (thumb)
 
 undefined4
 FUN_0c3cff0a(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,int param_5
@@ -25,7 +25,7 @@ FUN_0c3cff0a(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4
       param_6 = (int)((ulonglong)lVar4 >> 0x20);
       param_5 = (int)lVar4;
       uVar2 = param_9;
-      func_0x0c486a24(param_5,param_6,param_9,param_10);
+      FUN_0c486a24(param_5,param_6,param_9,param_10);
       bStack_d = (byte)uVar2;
       if (bStack_d < 10) {
         cVar3 = bStack_d + 0x30;
@@ -42,7 +42,7 @@ FUN_0c3cff0a(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4
       pcVar1 = acStack_30 + uStack_c;
       uStack_c = uStack_c + 1;
       *pcVar1 = cVar3;
-      lVar4 = func_0x0c486a24(param_5,param_6,param_9,param_10);
+      lVar4 = FUN_0c486a24(param_5,param_6,param_9,param_10);
     } while ((lVar4 != 0) && (uStack_c < 0x20));
   }
   uVar2 = FUN_0c3cfc86(param_1,param_2,param_3,param_4,acStack_30,uStack_c,param_7,param_9,param_11,

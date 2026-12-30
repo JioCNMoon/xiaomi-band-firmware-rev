@@ -1,4 +1,4 @@
-//  @ 0xc3bf1b2  (thumb)
+// FUN_0c3bf1b2 @ 0xc3bf1b2  (thumb)
 
 void FUN_0c3bf1b2(undefined4 param_1,int param_2,undefined4 param_3,int param_4)
 
@@ -47,9 +47,9 @@ code_r0x0c3bf1b2:
     *(short *)((int)unaff_r7 + 0x2a) = sVar2 + (short)unaff_r7[7];
     unaff_r7[0x20] = (int)*(short *)(iVar5 + iVar4 * 2);
     unaff_r7[0x1d] = 0x80000;
-    func_0x0c1c0ad4();
-    func_0x0c1c1a90();
-    func_0x0c1c0ad4();
+    FUN_0c1c0ad4();
+    inquire_list_num();
+    FUN_0c1c0ad4();
     unaff_r7[0x1d] = 0x50000;
     sVar2 = *(short *)(*(int *)(unaff_r6 + 4) + iVar4 * 2);
     if (sVar2 == 0x7fff) goto LAB_0c3bf2e0;
@@ -59,9 +59,9 @@ code_r0x0c3bf1b2:
     unaff_r7[0x14] = (int)(unaff_r7 + 0x36);
     unaff_r7[0x21] = unaff_r6;
     unaff_r7[0x20] = (int)*(short *)(*(int *)(unaff_r6 + 4) + iVar4 * 2);
-    func_0x0c1c0ad4();
-    func_0x0c1c1a90();
-    func_0x0c1c0ad4();
+    FUN_0c1c0ad4();
+    inquire_list_num();
+    FUN_0c1c0ad4();
     goto LAB_0c3bf2e0;
   }
   do {

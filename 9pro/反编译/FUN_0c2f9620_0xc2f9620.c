@@ -1,4 +1,4 @@
-//  @ 0xc2f9620  (thumb)
+// FUN_0c2f9620 @ 0xc2f9620  (thumb)
 
 undefined4 FUN_0c2f9620(int param_1)
 
@@ -12,7 +12,7 @@ undefined4 FUN_0c2f9620(int param_1)
     return 0xfffffffe;
   }
   if (*(short *)(param_1 + 0x28) == 0) {
-    uVar1 = func_0x0c46a95c(param_1 + 0x20);
+    uVar1 = FUN_0c46a95c(param_1 + 0x20);
     *(ushort *)(param_1 + 0x28) = (ushort)((uVar1 & 0xff) << 8) | (ushort)(uVar1 >> 8) & 0xff;
   }
   iVar3 = FUN_0c2f7a08(param_1,iVar3 + 4);

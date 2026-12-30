@@ -1,32 +1,34 @@
-//  @ 0xc110ea0  (thumb)
+// FUN_0c110ea0 @ 0xc110ea0  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c110ea0(void)
 
 {
-  int iVar1;
+  int *piVar1;
   int *piVar2;
-  int *piVar3;
+  int iVar3;
   
   FUN_0c110ddc();
-  iVar1 = iRam200bcc08;
-  func_0x0c476708(*(undefined4 *)(iRam200bcc08 + 0xc));
-  piVar2 = *(int **)(iVar1 + 8);
-  if (piVar2 != (int *)0x0) {
-    if (*piVar2 == 0xb) {
-      *(int *)(iVar1 + 8) = piVar2[1];
+  iVar3 = *_FUN_0c110ee8;
+  FUN_0c476708(*(undefined4 *)(iVar3 + 0xc));
+  piVar1 = *(int **)(iVar3 + 8);
+  if (piVar1 != (int *)0x0) {
+    if (*piVar1 == 0xb) {
+      *(int *)(iVar3 + 8) = piVar1[1];
     }
     else {
       do {
-        piVar3 = piVar2;
-        piVar2 = (int *)piVar3[1];
-        if (piVar2 == (int *)0x0) goto LAB_0c110eda;
-      } while (*piVar2 != 0xb);
-      piVar3[1] = piVar2[1];
+        piVar2 = piVar1;
+        piVar1 = (int *)piVar2[1];
+        if (piVar1 == (int *)0x0) goto LAB_0c110eda;
+      } while (*piVar1 != 0xb);
+      piVar2[1] = piVar1[1];
     }
-    func_0x0c07bbb2();
+    FUN_0c07bbb2();
   }
 LAB_0c110eda:
-  func_0x0c480378(*(undefined4 *)(iVar1 + 0xc));
+  FUN_0c480378(*(undefined4 *)(iVar3 + 0xc));
   return;
 }
 

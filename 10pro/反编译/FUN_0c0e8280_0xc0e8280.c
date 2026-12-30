@@ -1,4 +1,4 @@
-// FUN_0c0e8280 @ 0xc0e8280  (FUN_0c3a2658)
+// FUN_0c0e8280 @ 0xc0e8280  (thumb)
 
 undefined4 FUN_0c0e8280(char *param_1,int param_2)
 
@@ -13,9 +13,9 @@ undefined4 FUN_0c0e8280(char *param_1,int param_2)
   }
   else {
     param_1 = param_1 + 3;
-    iVar1 = func_0x0c130c48(param_1,0x2cb6604c,5);
-    if (((iVar1 != 0) && (iVar1 = func_0x0c130c48(param_1,0x2cb24d2c,8), iVar1 != 0)) &&
-       (iVar1 = func_0x0c130c48(param_1,0x2cb24d38,0xb), iVar1 != 0)) {
+    iVar1 = FUN_0c130c48(param_1,0x2cb6604c,5);
+    if (((iVar1 != 0) && (iVar1 = FUN_0c130c48(param_1,0x2cb24d2c,8), iVar1 != 0)) &&
+       (iVar1 = FUN_0c130c48(param_1,0x2cb24d38,0xb), iVar1 != 0)) {
       return 0xfffffffe;
     }
     uVar2 = 0x8124;

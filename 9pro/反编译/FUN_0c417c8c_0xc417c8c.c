@@ -1,4 +1,4 @@
-//  @ 0xc417c8c  (thumb)
+// FUN_0c417c8c @ 0xc417c8c  (thumb)
 
 void FUN_0c417c8c(undefined4 param_1,undefined4 param_2,float *param_3,int param_4,
                  undefined4 param_5,float *param_6,float *param_7,float *param_8,float *param_9,

@@ -1,7 +1,7 @@
 // FUN_0c076b64 @ 0xc076b64  (thumb)
 
 int FUN_0c076b64(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4,
-              undefined4 param_5,char param_6,char param_7)
+                undefined4 param_5,char param_6,char param_7)
 
 {
   int iVar1;
@@ -26,7 +26,7 @@ int FUN_0c076b64(undefined4 param_1,int param_2,undefined4 param_3,undefined4 pa
   puVar3 = auStack_7c;
   while (auStack_7c + iVar1 != puVar3) {
     puVar4 = puVar3 + 1;
-    if ((param_2 == 0) || (iVar2 = FUN_unresolved(param_2,*puVar3), puVar3 = puVar4, iVar2 == -1)) {
+    if ((param_2 == 0) || (iVar2 = FUN_0c076b42(param_2,*puVar3), puVar3 = puVar4, iVar2 == -1)) {
       param_2 = 0;
       puVar3 = puVar4;
     }

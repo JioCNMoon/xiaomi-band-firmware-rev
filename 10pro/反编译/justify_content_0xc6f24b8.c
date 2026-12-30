@@ -1,4 +1,4 @@
-// justify_content @ 0xc6f24b8  (FUN_0c3a2658)
+// justify_content @ 0xc6f24b8  (thumb)
 
 void justify_content(undefined4 param_1,undefined4 param_2,undefined1 param_3,undefined1 param_4)
 

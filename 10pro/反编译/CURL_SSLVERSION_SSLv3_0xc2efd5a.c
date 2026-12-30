@@ -1,4 +1,4 @@
-// CURL_SSLVERSION_SSLv3 @ 0xc2efd5a  (FUN_0c3a2658)
+// CURL_SSLVERSION_SSLv3 @ 0xc2efd5a  (thumb)
 
 char CURL_SSLVERSION_SSLv3(undefined4 param_1,undefined4 *param_2,undefined1 param_3)
 
@@ -13,7 +13,7 @@ char CURL_SSLVERSION_SSLv3(undefined4 param_1,undefined4 *param_2,undefined1 par
   uStack_290 = *param_2;
   uStack_28c = *(undefined2 *)(param_2 + 1);
   uStack_28a = param_3;
-  cVar1 = func_0x0c2ec47c(param_1,auStack_2cc,0x5b);
+  cVar1 = FUN_0c2ec47c(param_1,auStack_2cc,0x5b);
   if (cVar1 == '\0') {
     if (cStack_2c0 != '\0') {
       cStack_2c0 = '\x01';

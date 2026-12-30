@@ -1,4 +1,4 @@
-// recreate_builtin_watchface_cfg @ 0xc97b7e8  (FUN_0c3a2658)
+// recreate_builtin_watchface_cfg @ 0xc97b7e8  (thumb)
 
 undefined4
 recreate_builtin_watchface_cfg(int param_1,undefined4 param_2,int param_3,undefined4 param_4)
@@ -6,7 +6,7 @@ recreate_builtin_watchface_cfg(int param_1,undefined4 param_2,int param_3,undefi
 {
   int iVar1;
   
-  func_0x0c130d20(7,0x2cca8e94,0x2cdb903c,param_2,param_4);
+  FUN_0c130d20(7,0x2cca8e94,0x2cdb903c,param_2,param_4);
   iVar1 = (**(code **)(param_1 + 0x60))
                     (param_1,*(undefined4 *)(param_3 + 0xc),*(undefined4 *)(param_3 + 0x10),
                      *(undefined4 *)(param_3 + 0x14));

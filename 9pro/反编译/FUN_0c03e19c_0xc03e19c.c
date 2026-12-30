@@ -1,4 +1,4 @@
-//  @ 0xc03e19c  (thumb)
+// FUN_0c03e19c @ 0xc03e19c  (thumb)
 
 void FUN_0c03e19c(int param_1,undefined4 param_2,uint param_3,int param_4)
 
@@ -12,7 +12,7 @@ void FUN_0c03e19c(int param_1,undefined4 param_2,uint param_3,int param_4)
   if ((int)((param_4 - iVar2) - (uint)(param_3 < uVar1)) < 0 ==
       (SBORROW4(param_4,iVar2) != SBORROW4(param_4 - iVar2,(uint)(param_3 < uVar1)))) {
     param_3 = 0;
-    uVar3 = func_0x0c064b8a(0x2c5d91ba,0x9d,0);
+    uVar3 = FUN_0c064b8a(0x2c5d91ba,0x9d,0);
     uVar1 = (uint)((ulonglong)uVar3 >> 0x20);
     param_1 = (int)uVar3;
   }

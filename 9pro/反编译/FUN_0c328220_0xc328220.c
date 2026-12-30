@@ -1,4 +1,4 @@
-//  @ 0xc328220  (thumb)
+// FUN_0c328220 @ 0xc328220  (thumb)
 
 undefined4 FUN_0c328220(void)
 
@@ -6,7 +6,7 @@ undefined4 FUN_0c328220(void)
   int unaff_r4;
   int unaff_r5;
   
-  func_0x0c46a450(unaff_r4 + 0x20);
+  FUN_0c46a450(unaff_r4 + 0x20);
   *(uint *)(unaff_r4 + 8) = *(uint *)(unaff_r4 + 8) | 1;
   if (unaff_r5 == 0) {
     FUN_0c327020();

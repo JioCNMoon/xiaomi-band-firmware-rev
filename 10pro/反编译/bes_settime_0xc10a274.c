@@ -1,4 +1,4 @@
-// bes_settime @ 0xc10a274  (FUN_0c3a2658)
+// bes_settime @ 0xc10a274  (thumb)
 
 int bes_settime(int *param_1,int *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -17,7 +17,7 @@ int bes_settime(int *param_1,int *param_2,undefined4 param_3,undefined4 param_4)
     uVar6 = uVar3;
   }
   iVar5 = *param_2 + 0x13;
-  iVar2 = func_0x0c130b48(iVar4,iVar5,uVar6,uVar3,param_4);
+  iVar2 = FUN_0c130b48(iVar4,iVar5,uVar6,uVar3,param_4);
   if (iVar2 == 0) {
     cVar1 = *(char *)(iVar4 + uVar6);
     if ((cVar1 != '/') && (cVar1 != '\0')) {

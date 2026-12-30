@@ -1,4 +1,4 @@
-//  @ 0xc30fe54  (thumb)
+// FUN_0c30fe54 @ 0xc30fe54  (thumb)
 
 void FUN_0c30fe54(undefined1 param_1,int param_2,int param_3,undefined1 param_4,undefined4 param_5,
                  byte param_6)
@@ -10,7 +10,7 @@ void FUN_0c30fe54(undefined1 param_1,int param_2,int param_3,undefined1 param_4,
   
   uVar2 = (uint)param_6;
   iVar3 = uVar2 + 0xf;
-  iVar1 = func_0x0c071170(iVar3);
+  iVar1 = FUN_0c071170(iVar3);
   func_0x0c4349c0(iVar1,0,iVar3);
   FUN_0c30f108(param_2,iVar1);
   if (param_3 != 0) {

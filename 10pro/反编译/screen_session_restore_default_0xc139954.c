@@ -1,4 +1,4 @@
-// screen_session_restore_default @ 0xc139954  (FUN_0c3a2658)
+// screen_session_restore_default @ 0xc139954  (thumb)
 
 undefined4
 screen_session_restore_default
@@ -8,7 +8,7 @@ screen_session_restore_default
   undefined4 uVar1;
   
   if (param_2 == 0) {
-    uVar1 = func_0x0c13a028(param_1,param_3,param_4,param_5,param_4);
+    uVar1 = FUN_0c13a028(param_1,param_3,param_4,param_5,param_4);
     return uVar1;
   }
   return 0xffffffa4;

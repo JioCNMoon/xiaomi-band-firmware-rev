@@ -1,4 +1,4 @@
-//  @ 0xc114f34  (thumb)
+// FUN_0c114f34 @ 0xc114f34  (thumb)
 
 void FUN_0c114f34(int param_1)
 
@@ -26,7 +26,7 @@ void FUN_0c114f34(int param_1)
   auStack_60[0] = 0;
 LAB_0c114f70:
   (*pcVar2)(1,auStack_60);
-  func_0x0c114ebc(auStack_60);
+  FUN_0c114ebc(auStack_60);
   (*pcVar2)(0xf,auStack_60);
   return;
 }

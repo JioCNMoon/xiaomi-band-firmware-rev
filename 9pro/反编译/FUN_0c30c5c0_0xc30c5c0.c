@@ -1,4 +1,4 @@
-//  @ 0xc30c5c0  (thumb)
+// FUN_0c30c5c0 @ 0xc30c5c0  (thumb)
 
 int FUN_0c30c5c0(void)
 

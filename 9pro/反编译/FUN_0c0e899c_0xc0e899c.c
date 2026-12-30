@@ -1,4 +1,4 @@
-//  @ 0xc0e899c  (thumb)
+// FUN_0c0e899c @ 0xc0e899c  (thumb)
 
 undefined4 FUN_0c0e899c(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -29,9 +29,9 @@ undefined4 FUN_0c0e899c(undefined4 param_1,undefined4 param_2,int param_3)
       return 1;
     }
   }
-  func_0x0c44ed60(auStack_c8,param_2);
-  func_0x0c44ed60(auStack_68,param_3);
-  func_0x0c44ed60(auStack_48,param_3 + 0x20);
+  FUN_0c44ed60(auStack_c8,param_2);
+  FUN_0c44ed60(auStack_68,param_3);
+  FUN_0c44ed60(auStack_48,param_3 + 0x20);
   return 0;
 }
 

@@ -6,7 +6,7 @@ void hr_main_create(int param_1,undefined4 param_2,undefined4 param_3,undefined4
   undefined4 uVar1;
   
   func_0x0c4349c0(param_1 + 8,0,0x98,param_4,param_4);
-  uVar1 = func_0x0c18b546();
+  uVar1 = widget_day22_enable();
   *(undefined2 *)(param_1 + 0x44) = 0xff00;
   *(undefined2 *)(param_1 + 0x48) = 0xff00;
   *(undefined4 *)(param_1 + 0x5c) = 0xff00;

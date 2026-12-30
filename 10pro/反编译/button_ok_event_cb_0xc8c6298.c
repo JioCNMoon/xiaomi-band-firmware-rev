@@ -1,4 +1,4 @@
-// button_ok_event_cb @ 0xc8c6298  (FUN_0c3a2658)
+// button_ok_event_cb @ 0xc8c6298  (thumb)
 
 void button_ok_event_cb(int param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
 

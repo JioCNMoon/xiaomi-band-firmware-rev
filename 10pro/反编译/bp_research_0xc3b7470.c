@@ -1,4 +1,4 @@
-// bp_research @ 0xc3b7470  (FUN_0c3a2658)
+// bp_research @ 0xc3b7470  (thumb)
 
 undefined4 *
 bp_research(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)

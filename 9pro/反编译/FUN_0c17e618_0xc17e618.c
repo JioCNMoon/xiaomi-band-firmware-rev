@@ -1,4 +1,4 @@
-//  @ 0xc17e618  (thumb)
+// FUN_0c17e618 @ 0xc17e618  (thumb)
 
 undefined4 FUN_0c17e618(int param_1,int param_2,uint param_3)
 
@@ -9,7 +9,7 @@ undefined4 FUN_0c17e618(int param_1,int param_2,uint param_3)
   
   iVar3 = param_2 + -1;
   if (iVar3 == 0) {
-    iVar1 = func_0x0c1637f4(param_1,param_3 & 4 | 8);
+    iVar1 = join_course_cb(param_1,param_3 & 4 | 8);
   }
   else {
     iVar1 = FUN_0c17e618(param_1,iVar3);
@@ -105,16 +105,16 @@ undefined4 FUN_0c17e618(int param_1,int param_2,uint param_3)
       cVar2 = -0x51;
       break;
     default:
-      func_0x0c064b80();
+      FUN_0c064b80();
 code_r0x0c17e704:
       cVar2 = -0x66;
     }
-    iVar1 = func_0x0c157794(param_1);
+    iVar1 = FUN_0c157794(param_1);
     if (iVar1 != 0) {
       return 0xffffffff;
     }
     if (iVar3 == 0) {
-      iVar1 = func_0x0c1637f4(param_1,8);
+      iVar1 = join_course_cb(param_1,8);
     }
     else {
       iVar1 = FUN_0c17e618(param_1,iVar3,param_3 & 0xfffffffb);
@@ -122,7 +122,7 @@ code_r0x0c17e704:
     if (iVar1 != 0) {
       return 0xffffffff;
     }
-    func_0x0c1584be(param_1,cVar2);
+    FUN_0c1584be(param_1,cVar2);
   } while( true );
 }
 

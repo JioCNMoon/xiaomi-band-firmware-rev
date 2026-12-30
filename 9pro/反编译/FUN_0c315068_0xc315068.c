@@ -1,4 +1,4 @@
-//  @ 0xc315068  (thumb)
+// FUN_0c315068 @ 0xc315068  (thumb)
 
 void FUN_0c315068(int param_1,int param_2)
 
@@ -7,9 +7,9 @@ void FUN_0c315068(int param_1,int param_2)
   undefined4 uVar2;
   
   if ((param_2 == 0) && (*(int *)(param_1 + 0x24) == 0)) {
-    piVar1 = (int *)func_0x0c071170(4);
+    piVar1 = (int *)FUN_0c071170(4);
     *piVar1 = param_1;
-    uVar2 = func_0x0c4288ec(uRam200d4e84,100,1,&UNK_0c395049,piVar1,1);
+    uVar2 = FUN_0c4288ec(uRam200d4e84,100,1,&UNK_0c395049,piVar1,1);
     *(undefined4 *)(param_1 + 0x24) = uVar2;
   }
   else {

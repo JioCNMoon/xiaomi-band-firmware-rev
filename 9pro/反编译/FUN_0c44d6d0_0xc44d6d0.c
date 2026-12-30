@@ -1,4 +1,4 @@
-//  @ 0xc44d6d0  (thumb)
+// FUN_0c44d6d0 @ 0xc44d6d0  (thumb)
 
 int FUN_0c44d6d0(int param_1,undefined4 *param_2,int param_3,int param_4,int param_5,int *param_6)
 
@@ -19,7 +19,7 @@ int FUN_0c44d6d0(int param_1,undefined4 *param_2,int param_3,int param_4,int par
   
   uVar9 = *(undefined4 *)(param_1 + 8);
   iVar10 = *(int *)(param_1 + 0xc);
-  iVar1 = func_0x0c0b6364(uVar9,*(undefined4 *)(iVar10 + 0x24),aiStack_2c);
+  iVar1 = lv_chart_get_point_pos_by_id(uVar9,*(undefined4 *)(iVar10 + 0x24),aiStack_2c);
   if (aiStack_2c[0] != 0) {
     iVar2 = 0;
     goto LAB_0c44d7d2;
@@ -30,7 +30,7 @@ int FUN_0c44d6d0(int param_1,undefined4 *param_2,int param_3,int param_4,int par
   if (param_3 != 0) {
     *(uint *)(iVar1 + 8) = *(uint *)(iVar1 + 8) | 0x400;
   }
-  iVar2 = func_0x0c0b6364(uVar9,0x44,aiStack_2c);
+  iVar2 = lv_chart_get_point_pos_by_id(uVar9,0x44,aiStack_2c);
   if (aiStack_2c[0] != 0) goto LAB_0c44d7d2;
   *(int *)(iVar1 + 0x80) = iVar2;
   *(undefined4 *)(iVar2 + 0x34) = 0;
@@ -79,13 +79,13 @@ LAB_0c44d7ce:
 LAB_0c44d7d2:
   if (aiStack_2c[0] != 0) {
     if (iVar1 != 0) {
-      func_0x0c0b9f28(iVar1,uVar9);
+      lv_style_set_prop_internal(iVar1,uVar9);
     }
     if (*(code **)(iVar10 + 0x34) != (code *)0x0) {
       (**(code **)(iVar10 + 0x34))(iVar1);
     }
-    func_0x0c0b66ba(uVar9,iVar2);
-    func_0x0c0b66ba(uVar9,iVar1);
+    FUN_0c0b66ba(uVar9,iVar2);
+    FUN_0c0b66ba(uVar9,iVar1);
     *param_6 = 0;
   }
   return aiStack_2c[0];

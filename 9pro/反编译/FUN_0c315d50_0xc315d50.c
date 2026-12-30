@@ -1,4 +1,4 @@
-//  @ 0xc315d50  (thumb)
+// FUN_0c315d50 @ 0xc315d50  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c315cd4) */
 /* WARNING: Removing unreachable block (ram,0x0c315d5c) */
@@ -32,19 +32,19 @@ void FUN_0c315d50(undefined4 param_1,undefined4 param_2,int *param_3)
     if (iVar1 != 0) {
       *(ushort *)(unaff_r4 + 0x50) = *(ushort *)(unaff_r4 + 0x50) | 0x80;
       *(byte *)(unaff_r4 + 1) = (byte)iVar4 | 2;
-      iVar4 = func_0x0c071170(8);
+      iVar4 = FUN_0c071170(8);
       func_0x0c4349f0();
       *(undefined1 *)(iVar4 + 6) = 1;
       *(byte *)(iVar4 + 7) = (byte)*(undefined4 *)(unaff_r8 + 0x8c) >> 7;
       FUN_0c30fba8();
-      func_0x0c070790();
+      FUN_0c070790();
       return;
     }
     uVar2 = 0x3097842b;
   }
   else {
-    func_0x0c070790();
-    unaff_r5 = func_0x0c071170(7);
+    FUN_0c070790();
+    unaff_r5 = FUN_0c071170(7);
     func_0x0c4349f0();
     uVar2 = 0x30970434;
     *(undefined1 *)(unaff_r5 + 6) = 0x18;

@@ -1,4 +1,4 @@
-//  @ 0xc4fd898  (thumb)
+// FUN_0c4fd898 @ 0xc4fd898  (thumb)
 
 undefined4 FUN_0c4fd898(int param_1,int param_2)
 
@@ -23,7 +23,7 @@ undefined4 FUN_0c4fd898(int param_1,int param_2)
     FUN_0c4fd6cc(param_1,param_2,0x20);
     FUN_0c4fd74e(param_1,param_2);
     func_0x0c4349c0(param_1,0,0xa8);
-    func_0x0c4fc934(param_1);
+    FUN_0c4fc934(param_1);
     uVar1 = 0;
   }
   return uVar1;

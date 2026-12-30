@@ -51,12 +51,12 @@ uint battery_touch_palm(int param_1,uint param_2)
   uVar1 = uRam200bd7f4;
   if (param_2 != 0) {
     if (uRam200bd7f4 < param_2) {
-      func_0x0c0669b4(param_1,0x200bd729);
+      FUN_0c0669b4(param_1,0x200bd729);
       param_2 = uVar1;
     }
     else {
       param_2 = param_2 - 1;
-      func_0x0c0675c0(param_1,0x200bd729,param_2);
+      FUN_0c0675c0(param_1,0x200bd729,param_2);
       *(undefined1 *)(param_1 + param_2) = 0;
     }
   }

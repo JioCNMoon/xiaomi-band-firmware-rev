@@ -1,4 +1,4 @@
-// FUN_0c13d61c @ 0xc13d61c  (FUN_0c3a2658)
+// FUN_0c13d61c @ 0xc13d61c  (thumb)
 
 void FUN_0c13d61c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -22,7 +22,7 @@ void FUN_0c13d61c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   uStack_34 = 0;
   uStack_40 = param_2;
   uStack_3c = param_3;
-  func_0x0c13d8a0(param_1,&uStack_38,param_4);
+  FUN_0c13d8a0(param_1,&uStack_38,param_4);
   return;
 }
 

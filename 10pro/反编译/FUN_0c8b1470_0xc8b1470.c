@@ -1,4 +1,4 @@
-// FUN_0c8b1470 @ 0xc8b1470  (FUN_0c3a2658)
+// FUN_0c8b1470 @ 0xc8b1470  (thumb)
 
 void FUN_0c8b1470(int *param_1)
 
@@ -47,11 +47,11 @@ void FUN_0c8b1470(int *param_1)
   }
   while (piVar4 != (int *)0x0) {
     iVar5 = *piVar4;
-    func_0x0c688864(piVar4,0x10);
+    FUN_0c688864(piVar4,0x10);
     piVar4 = (int *)iVar5;
   }
   if (iVar6 != 0) {
-    func_0x0c688864(iVar6,uVar1 << 2);
+    FUN_0c688864(iVar6,uVar1 << 2);
   }
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc1dbc38  (thumb)
+// FUN_0c1dbc38 @ 0xc1dbc38  (thumb)
 
 void FUN_0c1dbc38(int param_1,int param_2,int param_3,undefined4 param_4)
 
@@ -19,7 +19,7 @@ void FUN_0c1dbc38(int param_1,int param_2,int param_3,undefined4 param_4)
     if (*(int *)(param_1 + 0x24) != iVar1) {
       if (param_3 == 0) {
         *(int *)(param_1 + 0x24) = iVar1;
-        func_0x0c1bb38a();
+        FUN_0c1bb38a();
       }
       else {
         FUN_0c1dbbdc(param_1,iVar1,param_1 + 0x24,param_1 + 0x3c,param_4);

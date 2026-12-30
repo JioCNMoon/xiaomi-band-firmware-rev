@@ -1,4 +1,4 @@
-// draw_demonstrate_reminder_view @ 0xc5c62a8  (FUN_0c3a2658)
+// draw_demonstrate_reminder_view @ 0xc5c62a8  (thumb)
 
 undefined4 draw_demonstrate_reminder_view(void)
 
@@ -24,13 +24,13 @@ undefined4 draw_demonstrate_reminder_view(void)
       return 0;
     }
     uVar2 = (**(code **)(*(int *)piRam20121108[10] + 0x10))();
-    if (*(code **)(*piVar6 + 0x10) == (code *)0xc685905) {
+    if (*(code **)(*piVar6 + 0x10) == (code *)&UNK_0c685905) {
       uVar5 = 0x2cbf1570;
     }
     else {
-      uVar5 = (**(code **)(*piVar6 + 0x10))(piVar6,0xc685905,uVar2);
+      uVar5 = (**(code **)(*piVar6 + 0x10))(piVar6,&UNK_0c685905,uVar2);
     }
-    func_0x0c130d20(6,0x2cbf15ac,uVar2,uVar5);
+    FUN_0c130d20(6,0x2cbf15ac,uVar2,uVar5);
     piVar3 = (int *)piVar1[10];
     if (piVar6 != piVar3) {
       (**(code **)(*piVar3 + 0xc))();

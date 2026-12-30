@@ -1,4 +1,4 @@
-// on_notification_calendar_destroy @ 0xc139f98  (FUN_0c3a2658)
+// on_notification_calendar_destroy @ 0xc139f98  (thumb)
 
 undefined4 on_notification_calendar_destroy(void)
 
@@ -12,9 +12,9 @@ undefined4 on_notification_calendar_destroy(void)
   undefined8 uVar6;
   
   puVar3 = (uint *)0x0;
-  uVar6 = func_0x0c124180(0x2cb2ac78,0x9c9);
+  uVar6 = FUN_0c124180(0x2cb2ac78,0x9c9);
   iVar4 = (int)((ulonglong)uVar6 >> 0x20);
-  func_0x0c141b40();
+  FUN_0c141b40();
   if (iVar4 == 0x1c) {
     if ((puVar3 != (uint *)0x0) && (in_r3 != 0)) {
       iVar4 = *(int *)((int)uVar6 + 4);
@@ -35,7 +35,7 @@ undefined4 on_notification_calendar_destroy(void)
 LAB_0c13a020:
     uVar5 = 0xffffffea;
 LAB_0c139fce:
-    func_0x0c141b50();
+    truncated();
     return uVar5;
   }
   if (iVar4 != 0x1d) {
@@ -51,7 +51,7 @@ LAB_0c139fce:
   }
   *(byte *)(*(int *)((int)uVar6 + 4) + 0x25) = bVar1;
 LAB_0c139fe6:
-  func_0x0c141b50();
+  truncated();
   return 0;
 }
 

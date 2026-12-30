@@ -1,4 +1,4 @@
-//  @ 0xc03deb0  (thumb)
+// FUN_0c03deb0 @ 0xc03deb0  (thumb)
 
 undefined4 FUN_0c03deb0(int param_1,int param_2,undefined4 *param_3,code *param_4)
 
@@ -20,7 +20,7 @@ undefined4 FUN_0c03deb0(int param_1,int param_2,undefined4 *param_3,code *param_
   do {
     while( true ) {
       puVar3 = (undefined4 *)0x0;
-      func_0x0c064b8a(0x2c5d9172,uVar2);
+      FUN_0c064b8a(0x2c5d9172,uVar2);
       param_2 = extraout_r1;
 LAB_0c03dece:
       piVar6 = *(int **)(param_4 + 0x1c);

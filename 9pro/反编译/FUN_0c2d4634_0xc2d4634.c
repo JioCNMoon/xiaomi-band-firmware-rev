@@ -1,4 +1,4 @@
-//  @ 0xc2d4634  (thumb)
+// FUN_0c2d4634 @ 0xc2d4634  (thumb)
 
 void FUN_0c2d4634(void)
 
@@ -26,15 +26,15 @@ void FUN_0c2d4634(void)
   uStack_34 = 0;
   uStack_30 = 0;
   uStack_2c = 0;
-  func_0x0c06b470(&uStack_40);
+  num_connects(&uStack_40);
   iVar7 = *(int *)(iVar4 + 0x34) + iVar5 * 0xc;
   if (*(char *)(iVar7 + 1) == '\x02') {
     *(undefined1 *)(iVar7 + 1) = 1;
-    func_0x0c1ba740(&uStack_34,*(int *)(iVar4 + 0x34) + iVar5 * 0xc);
+    watch_breath(&uStack_34,*(int *)(iVar4 + 0x34) + iVar5 * 0xc);
     for (; iVar7 = *(int *)(iVar4 + 0x34), 0 < iVar5; iVar5 = iVar5 + -1) {
-      func_0x0c1ba740(iVar7 + iVar5 * 0xc,iVar5 * 0xc + -0xc + iVar7,0xc);
+      watch_breath(iVar7 + iVar5 * 0xc,iVar5 * 0xc + -0xc + iVar7,0xc);
     }
-    func_0x0c1ba740(iVar7,&uStack_34);
+    watch_breath(iVar7,&uStack_34);
     uVar3 = uRam200d0290;
     uVar2 = uRam200d01b4;
     if (*(char *)(iVar4 + 0x21) == '\x02') {
@@ -51,7 +51,7 @@ LAB_0c2d4710:
     isBigInt(uRam200d0290,uVar2);
   }
   else {
-    func_0x0c1ba740(&uStack_34,iVar7,0xc);
+    watch_breath(&uStack_34,iVar7,0xc);
     uStack_34._0_2_ = CONCAT11(2,(undefined1)uStack_34);
     iVar7 = 0;
     while ((iVar7 < (int)(uint)uVar1 &&
@@ -59,9 +59,9 @@ LAB_0c2d4710:
       iVar7 = iVar7 + 1;
     }
     for (; iVar6 = *(int *)(iVar4 + 0x34), iVar5 < iVar7 + -1; iVar5 = iVar5 + 1) {
-      func_0x0c1ba740(iVar6 + iVar5 * 0xc,iVar5 * 0xc + 0xc + iVar6,0xc);
+      watch_breath(iVar6 + iVar5 * 0xc,iVar5 * 0xc + 0xc + iVar6,0xc);
     }
-    func_0x0c1ba740(iVar6 + iVar7 * 0xc + -0xc,&uStack_34);
+    watch_breath(iVar6 + iVar7 * 0xc + -0xc,&uStack_34);
     if (*(char *)(*(int *)(iVar4 + 0x34) + 1) != '\x02') {
       *(undefined1 *)(iVar4 + 0x22) = 1;
       goto LAB_0c2d4710;
@@ -77,13 +77,13 @@ LAB_0c2d46c2:
   uRam200d01ac = uRam200d0290;
   iVar5 = FUN_0c2cd078();
   if (iVar5 == 0) {
-    func_0x0c06b0e8(3,0x2c6de0f8,0x2c6e4987,0x2c6e14da);
+    FUN_0c06b0e8(3,0x2c6de0f8,0x2c6e4987,0x2c6e14da);
   }
   else {
     iRam200d02b0 = iVar5 + 8;
   }
 LAB_0c2d46ea:
-  func_0x0c3c90b8();
+  FUN_0c3c90b8();
   return;
 }
 

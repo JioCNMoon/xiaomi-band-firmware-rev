@@ -1,4 +1,4 @@
-// reminder_stop_bell @ 0xc421470  (FUN_0c3a2658)
+// reminder_stop_bell @ 0xc421470  (thumb)
 
 void reminder_stop_bell(void)
 

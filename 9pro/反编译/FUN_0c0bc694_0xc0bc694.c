@@ -1,4 +1,4 @@
-//  @ 0xc0bc694  (thumb)
+// FUN_0c0bc694 @ 0xc0bc694  (thumb)
 
 int FUN_0c0bc694(int *param_1)
 
@@ -9,15 +9,15 @@ int FUN_0c0bc694(int *param_1)
   if (*param_1 < 0) {
     return -0x45;
   }
-  iVar1 = func_0x0c2ff458();
+  iVar1 = FUN_0c2ff458();
   if (iVar1 < 0) {
     iVar1 = FUN_0c0bc660(param_1);
     if (iVar1 == 0) {
-      piVar2 = (int *)func_0x0c064120();
-      if ((*piVar2 == 0x20) || (piVar2 = (int *)func_0x0c064120(), *piVar2 == 0x68)) {
+      piVar2 = (int *)nfc_app_bridge_sem_timedwait();
+      if ((*piVar2 == 0x20) || (piVar2 = (int *)nfc_app_bridge_sem_timedwait(), *piVar2 == 0x68)) {
         return -0x50;
       }
-      piVar2 = (int *)func_0x0c064120();
+      piVar2 = (int *)nfc_app_bridge_sem_timedwait();
       if (*piVar2 != 4) {
         return -0x4c;
       }

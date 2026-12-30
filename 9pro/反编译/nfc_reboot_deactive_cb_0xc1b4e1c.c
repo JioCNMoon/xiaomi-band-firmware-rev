@@ -27,10 +27,10 @@ int nfc_reboot_deactive_cb(int *param_1)
           uStack_20 = 0xd002c;
           uStack_1c = 1;
           if (param_1[5] < 0) {
-            iVar1 = func_0x0c441070(0x2c67c6f8);
+            iVar1 = get_audbits_by_samplebits(0x2c67c6f8);
             param_1[5] = iVar1;
           }
-          func_0x0c187aaa(0x2c67c6f8,param_1[5],&uStack_20);
+          FUN_0c187aaa(0x2c67c6f8,param_1[5],&uStack_20);
         }
       }
       else {

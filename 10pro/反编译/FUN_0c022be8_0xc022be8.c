@@ -1,4 +1,4 @@
-// FUN_0c022be8 @ 0xc022be8  (FUN_0c3a2658)
+// FUN_0c022be8 @ 0xc022be8  (thumb)
 
 uint FUN_0c022be8(uint param_1)
 
@@ -11,7 +11,7 @@ uint FUN_0c022be8(uint param_1)
   if ((int)(param_1 << 0x1e) < 0) {
     uVar3 = uVar3 | 0x2000000;
   }
-  bVar2 = func_0x0c028ce8();
+  bVar2 = FUN_0c028ce8();
   uRam4008004c = uRam4008004c | uVar3;
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {

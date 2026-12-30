@@ -1,4 +1,4 @@
-//  @ 0xc0e256c  (thumb)
+// FUN_0c0e256c @ 0xc0e256c  (thumb)
 
 void FUN_0c0e256c(int param_1)
 
@@ -24,11 +24,11 @@ void FUN_0c0e256c(int param_1)
   *(undefined2 *)(unaff_r4 + 0x99) = *(undefined2 *)(param_1 + 0x4f);
   *(uint *)(unaff_r4 + 0x9f) = (uint)*(byte *)(param_1 + 0x52);
   *(undefined1 *)(unaff_r4 + 0xa3) = *(undefined1 *)(param_1 + 0x53);
-  func_0x0c476a88();
+  FUN_0c476a88();
   if (unaff_r5 != (undefined1 *)0x0) {
     iVar7 = 0;
     unaff_r7[0xc] = 0;
-    iVar2 = func_0x0c456478(unaff_r7 + 0xe,unaff_r7 + 0xc);
+    iVar2 = FUN_0c456478(unaff_r7 + 0xe,unaff_r7 + 0xc);
     if (-1 < iVar2) {
       iVar12 = unaff_r7[0xc];
       unaff_r7[8] = iVar12 + 3;
@@ -39,14 +39,14 @@ void FUN_0c0e256c(int param_1)
         iVar3 = iVar3 + *piVar4;
         iVar7 = *piVar4 * 3 + 9 + iVar7;
         if ((iVar7 < 0) || (unaff_r7[7] < iVar7)) {
-          func_0x0c06b0e8(3,0x2c63f44c,0x2c6bb27d,0x2c6410d8);
+          FUN_0c06b0e8(3,0x2c63f44c,0x2c6bb27d,0x2c6410d8);
           return;
         }
         piVar4 = (int *)(unaff_r7[8] + iVar7);
       }
       *(undefined1 *)((int)unaff_r7 + 0x2f) = 0;
       unaff_r7[0xd] = 0;
-      func_0x0c453bdc(iVar3,(int)unaff_r7 + 0x2f,unaff_r7 + 0xd);
+      FUN_0c453bdc(iVar3,(int)unaff_r7 + 0x2f,unaff_r7 + 0xd);
       uVar13 = 0xff;
       unaff_r7[6] = unaff_r7[0xd];
       iVar2 = 0;
@@ -62,7 +62,7 @@ void FUN_0c0e256c(int param_1)
         unaff_r7[3] = unaff_r7[8] + iVar7;
         unaff_r7[9] = iVar7;
         unaff_r7[2] = iVar7 + 9;
-        func_0x0c45c9c4();
+        FUN_0c45c9c4();
         iVar2 = *unaff_r7;
         iVar7 = iVar12 + unaff_r7[9];
         unaff_r7[9] = 0;
@@ -99,7 +99,7 @@ void FUN_0c0e256c(int param_1)
       *unaff_r5 = (char)uVar8;
       *(uint *)(unaff_r5 + 0x13c) = uVar11;
       unaff_r5[0x6c] = (char)uVar13;
-      func_0x0c06b0e8(6,0x2c63f46c,0x2c63f466,0x2c640f42);
+      FUN_0c06b0e8(6,0x2c63f46c,0x2c63f466,0x2c640f42);
       uVar8 = (uint)unaff_r7[4] / (uint)unaff_r7[6] & 0xff;
       if (uVar8 < 100) {
         puVar9 = unaff_r5 + uVar8;
@@ -108,7 +108,7 @@ void FUN_0c0e256c(int param_1)
         puVar9 = unaff_r5 + 99;
       }
       puVar9[1] = (char)unaff_r7[5];
-      func_0x0c476a88(iVar12);
+      FUN_0c476a88(iVar12);
     }
   }
   return;

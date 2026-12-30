@@ -1,4 +1,4 @@
-// FUN_0c360eec @ 0xc360eec  (FUN_0c3a2658)
+// FUN_0c360eec @ 0xc360eec  (thumb)
 
 void FUN_0c360eec(int param_1,undefined4 param_2,undefined4 param_3)
 

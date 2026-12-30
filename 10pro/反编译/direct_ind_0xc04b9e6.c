@@ -1,4 +1,4 @@
-// direct_ind @ 0xc04b9e6  (FUN_0c3a2658)
+// direct_ind @ 0xc04b9e6  (thumb)
 
 void direct_ind(void)
 

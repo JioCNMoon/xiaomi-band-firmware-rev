@@ -1,4 +1,4 @@
-//  @ 0xc41f37c  (thumb)
+// FUN_0c41f37c @ 0xc41f37c  (thumb)
 
 void FUN_0c41f37c(float param_1)
 
@@ -24,7 +24,7 @@ void FUN_0c41f37c(float param_1)
   else {
     param_1 = param_1 + *(float *)(unaff_r4 + 0x10c);
   }
-  uVar1 = func_0x0c3f028c(param_1);
+  uVar1 = FUN_0c3f028c(param_1);
   *(undefined4 *)(unaff_r4 + 0x1dc) = uVar1;
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc1d846c  (thumb)
+// FUN_0c1d846c @ 0xc1d846c  (thumb)
 
 int FUN_0c1d846c(int param_1,int param_2)
 

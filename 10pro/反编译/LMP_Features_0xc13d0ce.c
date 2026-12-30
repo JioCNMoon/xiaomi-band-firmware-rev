@@ -1,4 +1,4 @@
-// LMP_Features @ 0xc13d0ce  (FUN_0c3a2658)
+// LMP_Features @ 0xc13d0ce  (thumb)
 
 int LMP_Features(int param_1,int param_2)
 
@@ -13,7 +13,7 @@ int LMP_Features(int param_1,int param_2)
     return -0xe;
   }
   if (*(int *)(param_1 + 8) == 0) {
-    func_0x0c124180(0x2cb2b048,100,0);
+    FUN_0c124180(0x2cb2b048,100,0);
     return -9;
   }
   pcVar2 = *(code **)(*(int *)(param_1 + 8) + 0xc);

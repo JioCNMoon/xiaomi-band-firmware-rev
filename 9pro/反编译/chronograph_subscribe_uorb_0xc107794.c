@@ -3,8 +3,8 @@
 undefined4 chronograph_subscribe_uorb(void)
 
 {
-  func_0x0c4891a8();
-  calendar_destroy();
+  FUN_0c4891a8();
+  FUN_0c107232();
   return 1;
 }
 

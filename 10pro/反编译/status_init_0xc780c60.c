@@ -1,9 +1,9 @@
-// status_init @ 0xc780c60  (FUN_0c3a2658)
+// status_init @ 0xc780c60  (thumb)
 
 void status_init(void)
 
 {
-  func_0x0c138ff8();
+  aod_alarm_cb();
   return;
 }
 

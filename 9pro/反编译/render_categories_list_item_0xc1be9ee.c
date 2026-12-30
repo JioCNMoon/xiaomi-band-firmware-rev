@@ -5,7 +5,7 @@ void render_categories_list_item(int param_1,uint param_2)
 {
   byte bVar1;
   
-  on_create();
+  FUN_0c1be870();
   bVar1 = *(byte *)(*(int *)(param_1 + 8) + 0x18);
   if ((bVar1 & 3) != param_2) {
     *(byte *)(*(int *)(param_1 + 8) + 0x18) = bVar1 & 0xfc | (byte)param_2 & 3;

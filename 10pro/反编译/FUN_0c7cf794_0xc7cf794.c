@@ -1,4 +1,4 @@
-// FUN_0c7cf794 @ 0xc7cf794  (FUN_0c3a2658)
+// FUN_0c7cf794 @ 0xc7cf794  (thumb)
 
 undefined4 FUN_0c7cf794(undefined4 param_1,int param_2)
 
@@ -26,7 +26,7 @@ undefined4 FUN_0c7cf794(undefined4 param_1,int param_2)
       return uVar1;
     }
   }
-  func_0x0c7ceee0(3,0x2cc94bbc,0x2cc94bac,0x3d);
+  FUN_0c7ceee0(3,0x2cc94bbc,0x2cc94bac,0x3d);
   return 0;
 }
 

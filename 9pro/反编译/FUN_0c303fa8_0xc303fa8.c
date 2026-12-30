@@ -1,4 +1,4 @@
-//  @ 0xc303fa8  (thumb)
+// FUN_0c303fa8 @ 0xc303fa8  (thumb)
 
 int FUN_0c303fa8(void)
 
@@ -14,7 +14,7 @@ int FUN_0c303fa8(void)
       FUN_0c300a3c(uStack_1c);
       if (in_stack_00000000 != (int *)0x0) {
         *(char *)(*in_stack_00000000 + 0x19) = *(char *)(*in_stack_00000000 + 0x19) + -1;
-        func_0x0c069ed4();
+        FUN_0c069ed4();
       }
       iVar1 = -0x14;
     }

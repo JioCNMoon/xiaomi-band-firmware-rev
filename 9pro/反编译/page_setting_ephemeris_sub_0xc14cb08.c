@@ -47,10 +47,10 @@ void page_setting_ephemeris_sub(int param_1,undefined4 param_2)
   for (iVar3 = *(int *)(param_1 + 0x54); iVar5 != iVar3; iVar3 = *(int *)(iVar3 + 4)) {
     if (*(int *)(iVar3 + -8) != 0) {
       if (!bVar2) {
-        func_0x0c06a09c(0x2c65def8);
-        func_0x0c44ccd8();
+        http_code(0x2c65def8);
+        FUN_0c44ccd8();
       }
-      func_0x0c156ac8(param_1,iVar3 + -8);
+      dnd_mode_change_cb(param_1,iVar3 + -8);
       bVar2 = true;
     }
   }
@@ -61,7 +61,7 @@ void page_setting_ephemeris_sub(int param_1,undefined4 param_2)
     }
   }
   if (iVar3 != 0) {
-    func_0x0c06a09c(0x2c65df07);
+    http_code(0x2c65df07);
   }
   iVar3 = 0;
   while( true ) {

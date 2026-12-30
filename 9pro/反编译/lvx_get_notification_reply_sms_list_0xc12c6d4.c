@@ -58,8 +58,8 @@ undefined4 lvx_get_notification_reply_sms_list(undefined1 *param_1)
         uStack00000004 = (uint)*(byte *)(uVar2 + 0x2c6566b9);
         uVar4 = 0x2c640eea;
       }
-      iVar5 = func_0x0c13665c(param_1,5,uVar4,
-                              *(undefined1 *)((*(byte *)(unaff_r7 + 4) >> 2) + 0x2c6566b9));
+      iVar5 = FUN_0c13665c(param_1,5,uVar4,
+                           *(undefined1 *)((*(byte *)(unaff_r7 + 4) >> 2) + 0x2c6566b9));
       param_1 = param_1 + iVar5;
     }
     *param_1 = 0;

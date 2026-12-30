@@ -1,4 +1,4 @@
-//  @ 0xc03d704  (thumb)
+// FUN_0c03d704 @ 0xc03d704  (thumb)
 
 int FUN_0c03d704(int param_1,undefined4 param_2)
 
@@ -15,7 +15,7 @@ int FUN_0c03d704(int param_1,undefined4 param_2)
   uVar5 = 0x56;
   bVar6 = 0;
   while( true ) {
-    func_0x0c064b8a(0x2c5d9124,uVar5,bVar6);
+    FUN_0c064b8a(0x2c5d9124,uVar5,bVar6);
 LAB_0c03d71a:
     iVar3 = FUN_0c03acec();
     bVar7 = 0;

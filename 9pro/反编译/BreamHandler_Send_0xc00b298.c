@@ -21,7 +21,7 @@ undefined4 BreamHandler_Send(uint param_1,ushort *param_2,undefined4 param_3)
     uStack_18 = CONCAT22(0x4000,(undefined2)uStack_18);
     iVar1 = FUN_0c006504(0x3147);
     if (iVar1 != 0) goto LAB_0c00b268;
-    func_0x0c00b4e4(100);
+    w11xx_check_dataready(100);
   }
   uStack_18 = CONCAT22(8,(undefined2)uStack_18);
   iVar1 = FUN_0c006504(0x30b7);

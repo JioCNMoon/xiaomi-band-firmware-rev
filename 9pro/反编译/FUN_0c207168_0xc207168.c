@@ -1,4 +1,4 @@
-//  @ 0xc207168  (thumb)
+// FUN_0c207168 @ 0xc207168  (thumb)
 
 int FUN_0c207168(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 

@@ -1,4 +1,4 @@
-//  @ 0xc4606ec  (thumb)
+// FUN_0c4606ec @ 0xc4606ec  (thumb)
 
 void FUN_0c4606ec(int *param_1,undefined *param_2)
 
@@ -21,7 +21,7 @@ void FUN_0c4606ec(int *param_1,undefined *param_2)
   byte abStack_3c [24];
   
   if (param_1 == (int *)0x0) {
-    puVar2 = (undefined4 *)func_0x0c064120();
+    puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
     *puVar2 = 0x16;
   }
   else {
@@ -55,8 +55,8 @@ void FUN_0c4606ec(int *param_1,undefined *param_2)
           bVar1 = *(byte *)(iVar7 + 0xba8 + iVar9);
           uVar12 = (uint)bVar1;
           if ((acStack_50[uVar12] == '\0') &&
-             (iVar10 = func_0x0c06674e(*(int *)(uVar12 * 0x14 + iVar7 + 0xd24) + 0xeac + iVar7,
-                                       0x2c5e427c,4), iVar10 != 0)) {
+             (iVar10 = FUN_0c06674e(*(int *)(uVar12 * 0x14 + iVar7 + 0xd24) + 0xeac + iVar7,
+                                    0x2c5e427c,4), iVar10 != 0)) {
             acStack_50[uVar12] = '\x01';
             abStack_3c[iVar6] = bVar1;
             iVar6 = iVar6 + 1;

@@ -1,4 +1,4 @@
-//  @ 0xc45eba4  (thumb)
+// FUN_0c45eba4 @ 0xc45eba4  (thumb)
 
 uint FUN_0c45eba4(int param_1,int param_2,char *param_3,undefined4 param_4,undefined4 param_5,
                  char param_6)
@@ -13,7 +13,7 @@ uint FUN_0c45eba4(int param_1,int param_2,char *param_3,undefined4 param_4,undef
   byte *pbVar7;
   uint uVar8;
   
-  puVar2 = (undefined4 *)func_0x0c06f508();
+  puVar2 = (undefined4 *)FUN_0c06f508();
   if (puVar2 == (undefined4 *)0x0) {
 LAB_0c45ec00:
     uVar8 = 0x3f;
@@ -53,7 +53,7 @@ LAB_0c45ec00:
               else {
                 uVar6 = 0x3f;
               }
-              pbVar3 = (byte *)func_0x0c0667a4(param_3,uVar8,param_4);
+              pbVar3 = (byte *)FUN_0c0667a4(param_3,uVar8,param_4);
               if (pbVar3 != (byte *)0x0) {
                 if (pbVar3[1] == 0x3a) {
                   iVar5 = puVar2[2] + 1;

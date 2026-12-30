@@ -1,4 +1,4 @@
-//  @ 0xc25f1c0  (thumb)
+// FUN_0c25f1c0 @ 0xc25f1c0  (thumb)
 
 void FUN_0c25f1c0(void)
 
@@ -7,20 +7,20 @@ void FUN_0c25f1c0(void)
   undefined4 uVar2;
   int unaff_r7;
   
-  func_0x0c1baf58();
-  func_0x0c1bafe2();
-  func_0x0c1f0074();
-  func_0x0c1c309a();
-  func_0x0c1c13ec();
-  func_0x0c1c2f3a();
-  uVar1 = func_0x0c1c13ec();
+  FUN_0c1baf58();
+  FUN_0c1bafe2();
+  FUN_0c1f0074();
+  FUN_0c1c309a();
+  async_cb();
+  FUN_0c1c2f3a();
+  uVar1 = async_cb();
   *(undefined4 *)(unaff_r7 + 4) = uVar1;
-  uVar1 = func_0x0c1c13a8();
-  uVar2 = func_0x0c1c9738();
-  func_0x0c1efff6();
-  func_0x0c1ca570(uVar2);
-  func_0x0c1c2f9a(uVar2,uVar1,0);
-  func_0x0c1c2faa(uVar2,0);
+  uVar1 = FUN_0c1c13a8();
+  uVar2 = FUN_0c1c9738();
+  FUN_0c1efff6();
+  FUN_0c1ca570(uVar2);
+  FUN_0c1c2f9a(uVar2,uVar1,0);
+  FUN_0c1c2faa(uVar2,0);
   return;
 }
 

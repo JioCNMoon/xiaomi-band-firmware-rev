@@ -1,4 +1,4 @@
-//  @ 0xc33c584  (thumb)
+// FUN_0c33c584 @ 0xc33c584  (thumb)
 
 undefined4 FUN_0c33c584(undefined4 param_1,int param_2,uint param_3,uint param_4)
 
@@ -35,9 +35,9 @@ LAB_0c33c5fa:
     else {
       uVar2 = 0x101;
     }
-    iVar1 = func_0x0c3413d0(3);
+    iVar1 = FUN_0c3413d0(3);
     if (iVar1 != 0) {
-      func_0x0c06b0e8(3,0x2c6f97e0,0x2c6fcdbe,uVar2);
+      FUN_0c06b0e8(3,0x2c6f97e0,0x2c6fcdbe,uVar2);
     }
   }
   return 0xffffffff;

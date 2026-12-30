@@ -1,4 +1,4 @@
-// mark_btn_set @ 0xc5f6eb0  (FUN_0c3a2658)
+// mark_btn_set @ 0xc5f6eb0  (thumb)
 
 void mark_btn_set(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4)
 
@@ -28,14 +28,14 @@ void mark_btn_set(undefined4 param_1,undefined4 param_2,int param_3,undefined4 p
     bVar4 = *(byte *)(iVar2 + 0x960) | 0xf;
     *(byte *)(iVar2 + 0x960) = bVar4;
     bRam20124ee3 = 0;
-    func_0x0c130d20(1,0x2cbffab8,bVar4,0,param_4);
+    FUN_0c130d20(1,0x2cbffab8,bVar4,0,param_4);
     cVar1 = *(char *)(iRam201252e4 + 0x960);
   }
   if (cVar1 != '\x0f') {
     return;
   }
-  func_0x0c2239dc(uRam201252dc);
-  func_0x0c21e6b4(uRam201252e0);
+  FUN_0c2239dc(uRam201252dc);
+  FUN_0c21e6b4(uRam201252e0);
   return;
 }
 

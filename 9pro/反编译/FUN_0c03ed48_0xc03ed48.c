@@ -1,4 +1,4 @@
-//  @ 0xc03ed48  (thumb)
+// FUN_0c03ed48 @ 0xc03ed48  (thumb)
 
 undefined4 FUN_0c03ed48(int param_1,undefined4 param_2,uint param_3)
 
@@ -14,7 +14,7 @@ undefined4 FUN_0c03ed48(int param_1,undefined4 param_2,uint param_3)
   while( true ) {
     while( true ) {
       param_3 = 0;
-      iVar2 = func_0x0c064b8a(0x2c5d9172,uVar3);
+      iVar2 = FUN_0c064b8a(0x2c5d9172,uVar3);
 LAB_0c03ed60:
       if (*(int **)(iVar2 + 0x1c) != (int *)0x0) break;
       uVar3 = 0x1e3;
@@ -47,7 +47,7 @@ LAB_0c03ed60:
     }
     uVar3 = 0x1f9;
   }
-  func_0x0c06b0e8(3,0x2c5d97f1,0x2c5da3cb);
+  FUN_0c06b0e8(3,0x2c5d97f1,0x2c5da3cb);
   return 0xffffffea;
 }
 

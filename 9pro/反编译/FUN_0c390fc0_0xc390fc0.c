@@ -1,4 +1,4 @@
-//  @ 0xc390fc0  (thumb)
+// FUN_0c390fc0 @ 0xc390fc0  (thumb)
 
 void FUN_0c390fc0(int param_1)
 
@@ -49,7 +49,7 @@ void FUN_0c390fc0(int param_1)
             uVar5 = uVar3 - uVar5;
             if ((uint)(*(int *)(iVar12 + 0x14) - (int)puVar11 >> 1) < uVar5) {
               if ((int)uVar3 < 0) {
-                uVar21 = func_0x0c064b80();
+                uVar21 = FUN_0c064b80();
               }
               uVar3 = (int)((ulonglong)uVar21 >> 0x20) - iVar18;
               if (uVar3 < 0x7ffffffd) {
@@ -60,15 +60,15 @@ void FUN_0c390fc0(int param_1)
               else {
                 uVar3 = 0x7fffffff;
               }
-              func_0x0c470f12(auStack_3c,uVar3);
+              FUN_0c470f12(auStack_3c,uVar3);
               puVar11 = puStack_34 + uVar5;
               for (; puStack_34 != puVar11; puStack_34 = puStack_34 + 1) {
                 if (puStack_34 != (undefined2 *)0x0) {
                   *puStack_34 = 0x7fff;
                 }
               }
-              func_0x0c187582(iVar12 + 0xc,auStack_3c);
-              func_0x0c469118(auStack_3c);
+              FUN_0c187582(iVar12 + 0xc,auStack_3c);
+              FUN_0c469118(auStack_3c);
             }
             else {
               puVar14 = puVar11 + uVar5;
@@ -92,13 +92,13 @@ void FUN_0c390fc0(int param_1)
         iVar17 = *(int *)(iVar17 + iVar16);
         uVar13 = *(undefined4 *)(iVar12 + 0xc);
         if ((-1 < (int)((uint)*(byte *)(iVar17 + 0xe) << 0x1d)) && (*(int *)(iVar17 + 4) != 0)) {
-          func_0x0c1d8498();
+          FUN_0c1d8498();
         }
         *(byte *)(iVar17 + 0xe) = *(byte *)(iVar17 + 0xe) | 4;
         *(undefined4 *)(iVar17 + 4) = uVar13;
-        func_0x0c1bb38a(iVar15);
+        FUN_0c1bb38a(iVar15);
         if (*(short *)(iVar15 + 0x82) != *(short *)(param_1 + 0x24a)) {
-          func_0x0c1d24c8(iVar15);
+          FUN_0c1d24c8(iVar15);
         }
       }
       else {
@@ -112,7 +112,7 @@ void FUN_0c390fc0(int param_1)
           uVar3 = 1;
         }
         if ((uint)*(ushort *)(iVar15 + 0x82) != (uVar3 & 0xffff)) {
-          func_0x0c1d24c8(iVar15);
+          FUN_0c1d24c8(iVar15);
         }
         uVar5 = (uint)*(byte *)(param_1 + 0x264);
         iVar18 = *(int *)(*(int *)(iVar17 + iVar16) + 4);
@@ -176,7 +176,7 @@ void FUN_0c390fc0(int param_1)
         }
       }
       *(undefined4 *)(*(int *)(*(int *)(param_1 + 0x278) + iVar16) + 8) = uStack_48;
-      func_0x0c1bb38a(iVar15);
+      FUN_0c1bb38a(iVar15);
     }
   }
   return;

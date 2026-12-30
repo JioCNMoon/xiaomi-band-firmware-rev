@@ -1,4 +1,4 @@
-//  @ 0xc117c40  (thumb)
+// FUN_0c117c40 @ 0xc117c40  (thumb)
 
 void FUN_0c117c40(int param_1,int param_2)
 
@@ -42,7 +42,7 @@ void FUN_0c117c40(int param_1,int param_2)
   }
   iRam200bbe80 = FUN_0c10e820(0x9b);
   if (iRam200bbe80 == 0) {
-    func_0x0c4763e4(3);
+    bes_struct_combin_restore_table_patch(3);
     return;
   }
   func_0x0c4349f0(iRam200bbe80,param_2,0x9b);

@@ -1,4 +1,4 @@
-//  @ 0xc469fd2  (thumb)
+// FUN_0c469fd2 @ 0xc469fd2  (thumb)
 
 void FUN_0c469fd2(int param_1,uint param_2,uint param_3)
 

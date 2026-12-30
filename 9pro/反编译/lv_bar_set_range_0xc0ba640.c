@@ -214,7 +214,7 @@ LAB_0c0ba8e8:
       if (unaff_r7[5] != 2) goto LAB_0c0ba80a;
       FUN_0c0b66ba();
       *(undefined4 *)(unaff_r4 + 0x2c0) = 0;
-      uVar4 = func_0x0c0bfee0();
+      uVar4 = FUN_0c0bfee0();
     }
     unaff_r7[6] = uVar4;
   }

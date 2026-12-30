@@ -1,0 +1,14 @@
+// FUN_0c3ea5d8 @ 0xc3ea5d8  (thumb)
+
+void FUN_0c3ea5d8(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  FUN_0c130d20(3,0x2cb81008,0x2cb80fd0,param_4,param_4);
+  demostrate(param_1,0x2ccf2e2c,0x32,0);
+  demostrate(param_1,0x2ccf2efc,0x32,0);
+  demostrate(param_1,0x2ccf2f54,0x32,0);
+  FUN_0c6e93e0(0);
+  return;
+}
+
+

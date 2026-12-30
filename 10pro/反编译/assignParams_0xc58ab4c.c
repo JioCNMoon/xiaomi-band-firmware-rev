@@ -1,4 +1,4 @@
-// assignParams @ 0xc58ab4c  (FUN_0c3a2658)
+// assignParams @ 0xc58ab4c  (thumb)
 
 void assignParams(void)
 

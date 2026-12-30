@@ -1,4 +1,4 @@
-//  @ 0xc32cff0  (thumb)
+// FUN_0c32cff0 @ 0xc32cff0  (thumb)
 
 void FUN_0c32cff0(undefined4 param_1,undefined4 param_2)
 
@@ -13,7 +13,7 @@ void FUN_0c32cff0(undefined4 param_1,undefined4 param_2)
   if (unaff_r8 == 0) {
     if (*unaff_r6 == '\x02') {
       *(undefined4 *)(unaff_r7 + 4) = param_2;
-      iVar1 = func_0x0c071170(9);
+      iVar1 = FUN_0c071170(9);
       FUN_0c323da8(*(undefined4 *)(unaff_r6 + 4));
       uVar2 = *(undefined4 *)(unaff_r7 + 4);
       unaff_r6[4] = '\0';
@@ -23,12 +23,12 @@ void FUN_0c32cff0(undefined4 param_1,undefined4 param_2)
       func_0x0c4349f0(iVar1,uVar2,8);
       *(undefined1 *)(iVar1 + 8) = *(undefined1 *)(unaff_r4 + 6);
       *unaff_r6 = '\0';
-      func_0x0c335408(iVar1);
+      FUN_0c335408(iVar1);
     }
   }
   else if ((unaff_r8 == 1) && (*unaff_r6 == '\x03')) {
     *(undefined4 *)(unaff_r7 + 4) = param_2;
-    iVar1 = func_0x0c071170(0x19);
+    iVar1 = FUN_0c071170(0x19);
     FUN_0c323da8(*(undefined4 *)(unaff_r6 + 4));
     uVar2 = *(undefined4 *)(unaff_r7 + 4);
     unaff_r6[4] = '\0';
@@ -48,9 +48,9 @@ void FUN_0c32cff0(undefined4 param_1,undefined4 param_2)
       *(char *)(iVar1 + 9) = (char)*(undefined4 *)(unaff_r4 + 8);
     }
     *unaff_r6 = '\0';
-    func_0x0c3353e4(iVar1);
+    FUN_0c3353e4(iVar1);
   }
-  func_0x0c070790();
+  FUN_0c070790();
   return;
 }
 

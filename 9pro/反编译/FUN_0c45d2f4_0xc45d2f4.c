@@ -1,4 +1,4 @@
-//  @ 0xc45d2f4  (thumb)
+// FUN_0c45d2f4 @ 0xc45d2f4  (thumb)
 
 void FUN_0c45d2f4(undefined4 *param_1,undefined4 param_2)
 
@@ -92,7 +92,7 @@ void FUN_0c45d2f4(undefined4 *param_1,undefined4 param_2)
   param_1[0x4b] = 0x3f800000;
   param_1[0x4c] = 0x3f800000;
   param_1[0x4d] = 0x3f800000;
-  func_0x0c468fde(param_1 + 0x59);
+  FUN_0c468fde(param_1 + 0x59);
   param_1[0x62] = 0;
   param_1[99] = 0;
   param_1[100] = 0;

@@ -1,4 +1,4 @@
-//  @ 0xc31ed24  (thumb)
+// FUN_0c31ed24 @ 0xc31ed24  (thumb)
 
 void FUN_0c31ed24(undefined4 param_1,ushort param_2,int *param_3)
 

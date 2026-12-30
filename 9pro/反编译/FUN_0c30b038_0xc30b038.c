@@ -1,4 +1,4 @@
-//  @ 0xc30b038  (thumb)
+// FUN_0c30b038 @ 0xc30b038  (thumb)
 
 undefined4
 FUN_0c30b038(undefined4 param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
@@ -45,9 +45,9 @@ LAB_0c30b064:
   uVar5 = *(uint *)(*(int *)(pbVar1 + 8) + 0xc0);
   iVar4 = (uint)uVar6 + uVar5;
   param_2[10] = uVar5;
-  uVar2 = func_0x0c486984(iVar4 + -1,
-                          ((int)((ulonglong)uVar6 >> 0x20) + (uint)CARRY4((uint)uVar6,uVar5)) -
-                          (uint)(iVar4 == 0),uVar5,0,param_4);
+  uVar2 = FUN_0c486984(iVar4 + -1,
+                       ((int)((ulonglong)uVar6 >> 0x20) + (uint)CARRY4((uint)uVar6,uVar5)) -
+                       (uint)(iVar4 == 0),uVar5,0,param_4);
   param_2[0xb] = uVar2;
   uVar2 = *(undefined4 *)(pbVar1 + 0x5c);
   param_2[0xc] = *(undefined4 *)(pbVar1 + 0x58);

@@ -36,7 +36,7 @@ undefined4 sepak_takraw(int param_1)
       uVar8 = *(int *)(param_1 + 0x94) + 1;
       *(uint *)(param_1 + 0x94) = uVar8;
       if (uVar8 < *(uint *)(param_1 + 0x140)) {
-        func_0x0c0cea82(param_1);
+        FUN_0c0cea82(param_1);
         uVar2 = 3;
       }
       else {

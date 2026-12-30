@@ -13,7 +13,7 @@ void add_btn(int param_1)
   undefined8 uVar8;
   int iStack_74;
   undefined *puStack_70;
-  undefined4 uStack_68;
+  undefined *puStack_68;
   undefined *puStack_58;
   int iStack_54;
   int iStack_50;
@@ -50,10 +50,10 @@ LAB_0c3c2eee:
       sVar3 = *(short *)(param_1 + 0xa2);
     }
     iVar6 = (int)sVar3;
-    sVar3 = func_0x0c434ef0(param_1);
+    sVar3 = FUN_0c434ef0(param_1);
     for (uVar7 = 0; (int)uVar7 < (int)(uint)*(ushort *)(param_1 + 0x98); uVar7 = uVar7 + 1) {
-      iVar5 = func_0x0c472324(*(undefined4 *)(*(int *)(param_1 + 0x94) + uVar7 * 0x14 + 8));
-      sVar4 = func_0x0c472330(*(undefined4 *)(*(int *)(param_1 + 0x94) + uVar7 * 0x14 + 8));
+      iVar5 = FUN_0c472324(*(undefined4 *)(*(int *)(param_1 + 0x94) + uVar7 * 0x14 + 8));
+      sVar4 = FUN_0c472330(*(undefined4 *)(*(int *)(param_1 + 0x94) + uVar7 * 0x14 + 8));
       if ((iVar5 <= iVar6) && (iVar6 <= (short)(sVar4 + (short)iVar5 + sVar3))) break;
     }
     if (uVar7 == *(ushort *)(param_1 + 0x98)) {
@@ -61,10 +61,10 @@ LAB_0c3c2eee:
       goto LAB_0c3c2d8a;
     }
     sVar3 = FUN_0c3bc63c(*(int *)(param_1 + 0x94) + uVar7 * 0x14);
-    func_0x0c472330(*(undefined4 *)(*(int *)(param_1 + 0x94) + uVar7 * 0x14 + 8));
-    uVar8 = func_0x0c486004();
-    func_0x0c4860d8((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),0x9999999a,0x3fd99999);
-    sVar4 = func_0x0c486638();
+    FUN_0c472330(*(undefined4 *)(*(int *)(param_1 + 0x94) + uVar7 * 0x14 + 8));
+    uVar8 = FUN_0c486004();
+    FUN_0c4860d8((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),0x9999999a,0x3fd99999);
+    sVar4 = FUN_0c486638();
     if (cVar2 != '\0') {
       if (uVar7 == 0) goto LAB_0c3c2e06;
       if ((short)(sVar3 - sVar4) <= iVar6) goto LAB_0c3c2eee;
@@ -96,9 +96,9 @@ LAB_0c3c2ef8:
                       (short)((int)(short)iVar6 - (iVar6 * 0x10000 >> 0x1f) >> 1));
   if (sVar3 != iVar6) {
     *(byte *)(param_1 + 199) = *(byte *)(param_1 + 199) | 8;
-    func_0x0c1d9218(&iStack_74);
+    FUN_0c1d9218(&iStack_74);
     puStack_70 = &UNK_0c44229d;
-    uStack_68 = 0xc442d59;
+    puStack_68 = &UNK_0c442d59;
     uStack_48 = 700;
     uStack_34 = 1;
     uStack_3c = 0;
@@ -107,7 +107,7 @@ LAB_0c3c2ef8:
     iStack_54 = iVar6;
     iStack_50 = iVar6;
     iStack_4c = (int)sVar3;
-    func_0x0c1dbb58(&iStack_74);
+    FUN_0c1dbb58(&iStack_74);
     return;
   }
 LAB_0c3c2efe:

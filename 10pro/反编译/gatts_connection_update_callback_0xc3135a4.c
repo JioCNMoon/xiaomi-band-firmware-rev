@@ -1,4 +1,4 @@
-// gatts_connection_update_callback @ 0xc3135a4  (FUN_0c3a2658)
+// gatts_connection_update_callback @ 0xc3135a4  (thumb)
 
 int gatts_connection_update_callback(int param_1)
 
@@ -24,9 +24,9 @@ int gatts_connection_update_callback(int param_1)
     } while (*pcVar2 == '/');
     iVar3 = iVar3 + 1;
 LAB_0c3135c6:
-    iVar1 = func_0x0c13903c(iVar3);
+    iVar1 = report_screen_on_count_power_event(iVar3);
     if (iVar1 != 0) {
-      func_0x0c130ab8(iVar1,param_1,iVar3);
+      FUN_0c130ab8(iVar1,param_1,iVar3);
     }
   }
   return iVar1;

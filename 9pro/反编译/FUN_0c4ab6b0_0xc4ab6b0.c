@@ -1,4 +1,4 @@
-//  @ 0xc4ab6b0  (thumb)
+// FUN_0c4ab6b0 @ 0xc4ab6b0  (thumb)
 
 void FUN_0c4ab6b0(void)
 
@@ -13,7 +13,7 @@ void FUN_0c4ab6b0(void)
   uint auStack_2c [4];
   
   puVar5 = auStack_2c;
-  for (uVar1 = thunk_FUN_0c4ab5b0(puVar5,3); uVar1 < 3; uVar1 = uVar1 + 1) {
+  for (uVar1 = FUN_0c4ab5f8(puVar5,3); uVar1 < 3; uVar1 = uVar1 + 1) {
     uVar2 = *(uint *)(uVar1 * 4 + 0x2c7abc34);
     if (uVar2 != 0) {
       uVar2 = *(uint *)(uVar2 + 0x44);
@@ -26,7 +26,7 @@ void FUN_0c4ab6b0(void)
     if (*piVar7 != 0) {
       *(uint *)(*piVar7 + 0x4c) = *puVar5;
       while (*puVar5 != 0) {
-        uVar1 = func_0x0c49d8b4();
+        uVar1 = FUN_0c49d8b4();
         iVar3 = iVar6;
         if (uVar1 < *(byte *)(iVar6 + 0x2c7abc40)) {
           if (iVar6 != 0) {
@@ -41,7 +41,7 @@ void FUN_0c4ab6b0(void)
         else {
           func_0x0c434630(0x14,0x2c7aba57,0x2c7abc05,iVar6,uVar1,(uint)*(byte *)(iVar6 + 0x2c7abc40)
                          );
-          func_0x0c064b8a(0x2c7abb1d,0xa1,0x2c7aba82);
+          FUN_0c064b8a(0x2c7abb1d,0xa1,0x2c7aba82);
         }
         pcVar4 = *(code **)((iVar3 + uVar1 & 0xff) * 4 + 0x200e9e64);
         if (pcVar4 != (code *)0x0) {

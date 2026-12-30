@@ -1,4 +1,4 @@
-//  @ 0xc0fdc9a  (thumb)
+// FUN_0c0fdc9a @ 0xc0fdc9a  (thumb)
 
 void FUN_0c0fdc9a(int param_1,int *param_2,int param_3)
 
@@ -70,7 +70,7 @@ void FUN_0c0fdc9a(int param_1,int *param_2,int param_3)
           iVar4 = param_3;
         }
         iVar2 = *(int *)(param_1 + 0x20);
-        func_0x0c10ab7c(param_1,puVar1,0);
+        app_widget_on_pause(param_1,puVar1,0);
         puVar1 = (undefined4 *)((int)puVar1 + (*(int *)(param_1 + 0x20) - iVar2));
       }
       puVar7 = puVar1;

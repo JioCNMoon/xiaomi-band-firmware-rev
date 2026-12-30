@@ -1,4 +1,4 @@
-//  @ 0xc279fd4  (thumb)
+// FUN_0c279fd4 @ 0xc279fd4  (thumb)
 
 bool FUN_0c279fd4(int param_1)
 
@@ -8,7 +8,7 @@ bool FUN_0c279fd4(int param_1)
   
   iVar2 = **(int **)(param_1 + 0xc);
   if ((iVar2 == 0x2000003) || (iVar2 == 0x1000003)) {
-    func_0x0c3c903c();
+    FUN_0c3c903c();
     bVar1 = true;
   }
   else {

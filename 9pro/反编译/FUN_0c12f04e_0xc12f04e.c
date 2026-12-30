@@ -1,4 +1,4 @@
-//  @ 0xc12f04e  (thumb)
+// FUN_0c12f04e @ 0xc12f04e  (thumb)
 
 int FUN_0c12f04e(byte *param_1,uint param_2,byte *param_3,int param_4)
 
@@ -24,7 +24,7 @@ int FUN_0c12f04e(byte *param_1,uint param_2,byte *param_3,int param_4)
       unaff_r4 = (byte *)(*pcVar1)(param_4);
       iVar3 = *unaff_r7;
       if (unaff_r4 == (byte *)0x0) {
-        func_0x0c13bf3c();
+        FUN_0c13bf3c();
         return 0x1b;
       }
       unaff_r4[(iVar3 + -1) - *unaff_r8] = 0x3a;
@@ -45,7 +45,7 @@ LAB_0c12f03c:
         }
         iVar3 = *unaff_r8;
         *unaff_r7 = iVar3;
-        param_1 = (byte *)func_0x0c0667a4(iVar3,0x3a);
+        param_1 = (byte *)FUN_0c0667a4(iVar3,0x3a);
         if (param_1 != (byte *)0x0) {
           unaff_r4 = (byte *)0x0;
 LAB_0c12f072:
@@ -77,7 +77,7 @@ LAB_0c12f092:
              (((iVar3 = alarm_del_cb(pbVar4,0x2c655a4d,0xe), iVar3 == 0 &&
                (iVar3 = alarm_del_cb(pbVar4,0x2c65416a,7), iVar3 == 0)) ||
               (iVar3 = focus_systray_push(), iVar3 != 0)))) {
-            iVar3 = func_0x0c13c7d0();
+            iVar3 = reinstall_app();
             if (unaff_r4 != (byte *)0x0) goto LAB_0c12f0be;
           }
           else {
@@ -93,7 +93,7 @@ LAB_0c12f0be:
           }
           goto LAB_0c12f03c;
         }
-        param_1 = (byte *)func_0x0c0667a4(*unaff_r7,0x3b);
+        param_1 = (byte *)FUN_0c0667a4(*unaff_r7,0x3b);
         param_4 = *unaff_r7;
       } while (param_1 == (byte *)0x0);
       unaff_r4 = (byte *)0x0;

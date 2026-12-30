@@ -1,4 +1,4 @@
-//  @ 0xc429e24  (thumb)
+// FUN_0c429e24 @ 0xc429e24  (thumb)
 
 void FUN_0c429e24(int param_1,int param_2,int param_3,int param_4)
 
@@ -69,13 +69,13 @@ LAB_0c429e78:
 LAB_0c429eb6:
   *(short *)(iVar10 + 0x5e) = sVar6;
   *(short *)(iVar10 + 0x60) = sVar7;
-  func_0x0c1bb38a(iVar10);
+  FUN_0c1bb38a(iVar10);
   if (param_4 != 0) {
-    func_0x0c1baf42(*(undefined4 *)(param_1 + 0x50),
-                    (int)(short)(sVar6 + (*(short *)(param_2 + 0x30) -
-                                         (ushort)((uint)(*(int *)(param_1 + 0x54) << 0xb) >> 0x16)))
-                    ,(int)(short)(sVar7 + (*(short *)(param_2 + 0x32) -
-                                          (*(ushort *)(param_1 + 0x56) >> 6))));
+    FUN_0c1baf42(*(undefined4 *)(param_1 + 0x50),
+                 (int)(short)(sVar6 + (*(short *)(param_2 + 0x30) -
+                                      (ushort)((uint)(*(int *)(param_1 + 0x54) << 0xb) >> 0x16))),
+                 (int)(short)(sVar7 + (*(short *)(param_2 + 0x32) -
+                                      (*(ushort *)(param_1 + 0x56) >> 6))));
   }
   return;
 }

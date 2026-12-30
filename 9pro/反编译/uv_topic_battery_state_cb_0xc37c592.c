@@ -6,7 +6,7 @@ void uv_topic_battery_state_cb
 {
   int *piVar1;
   
-  func_0x0c38c7a4();
+  FUN_0c38c7a4();
   piVar1 = *(int **)(param_1 + 0x254);
   if (piVar1 != (int *)0x0) {
     (**(code **)(*piVar1 + 0xf8))(piVar1,0,0,param_4,*(undefined4 *)(param_1 + 0x24c));

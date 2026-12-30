@@ -1,4 +1,4 @@
-//  @ 0xc06d28c  (thumb)
+// FUN_0c06d28c @ 0xc06d28c  (thumb)
 
 int FUN_0c06d28c(undefined4 param_1,undefined4 param_2,int *param_3,int *param_4,int *param_5,
                 undefined1 *param_6,undefined1 *param_7,int *param_8)
@@ -46,7 +46,7 @@ int FUN_0c06d28c(undefined4 param_1,undefined4 param_2,int *param_3,int *param_4
       if (3 < uVar6) {
         puVar4 = puVar9;
       }
-      uVar3 = func_0x0c45ecde(puVar4);
+      uVar3 = FUN_0c45ecde(puVar4);
       uVar8 = uVar3;
       if ((int)uVar3 < 0) goto LAB_0c06d34c;
       if (puVar9 != (undefined1 *)0x0) {
@@ -101,7 +101,7 @@ LAB_0c06d37a:
     *param_5 = (int)param_3;
     return 2;
   }
-  iVar2 = func_0x0c45ecde(param_6,*param_3);
+  iVar2 = FUN_0c45ecde(param_6,*param_3);
   if (iVar2 == -1) goto LAB_0c06d37a;
   param_6 = (undefined1 *)(*param_8 + iVar2);
   param_3 = param_3 + 1;

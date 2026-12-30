@@ -1,4 +1,4 @@
-//  @ 0xc4a03e0  (thumb)
+// FUN_0c4a03e0 @ 0xc4a03e0  (thumb)
 
 undefined4 FUN_0c4a03e0(uint *param_1)
 
@@ -27,7 +27,7 @@ undefined4 FUN_0c4a03e0(uint *param_1)
   uint uStack_50;
   
   uVar10 = param_1[0x32];
-  func_0x0c4a2a80();
+  FUN_0c4a2a80();
   if (param_1[0x10] == 0) {
     param_1[0x11] = 0;
     *param_1 = 0xff000000;

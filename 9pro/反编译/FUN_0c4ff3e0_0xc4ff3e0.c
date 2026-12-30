@@ -1,4 +1,4 @@
-//  @ 0xc4ff3e0  (thumb)
+// FUN_0c4ff3e0 @ 0xc4ff3e0  (thumb)
 
 /* WARNING: Type propagation algorithm not settling */
 
@@ -23,7 +23,7 @@ void FUN_0c4ff3e0(undefined4 *param_1,undefined4 param_2)
     puVar3[1] = uVar2;
     puVar3 = puVar3 + 2;
   } while (param_1 != puVar4);
-  thunk_FUN_0c5014cc(param_2,auStack_54,0x10);
+  FUN_0c4fbaf4(param_2,auStack_54,0x10);
   return;
 }
 

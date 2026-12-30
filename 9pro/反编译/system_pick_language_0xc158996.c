@@ -13,7 +13,7 @@ void system_pick_language(int param_1,undefined4 param_2,undefined4 param_3,unde
   if (iVar4 != 0) {
     uVar5 = *(uint *)(iVar4 + 0xbc);
     FUN_0c1584be(param_1,0xb3,param_3,param_4,param_4);
-    update_row_from_list(param_1,uVar5 & 0xffff);
+    FUN_0c15849e(param_1,uVar5 & 0xffff);
     iVar1 = *(int *)(iVar4 + 0xcc);
     iVar3 = *(int *)(iVar1 + uVar5 * 8);
     *(int *)(iVar4 + 0xbc) = iVar3;

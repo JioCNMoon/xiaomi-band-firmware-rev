@@ -1,4 +1,4 @@
-//  @ 0xc2eeec4  (thumb)
+// FUN_0c2eeec4 @ 0xc2eeec4  (thumb)
 
 void FUN_0c2eeec4(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -12,17 +12,17 @@ void FUN_0c2eeec4(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
   while( true ) {
     if (in_ZR != '\0') {
       iVar2 = *(int *)(unaff_r5 + 8);
-      func_0x0c1d7ece(0x200acdc4,unaff_r4);
+      FUN_0c1d7ece(0x200acdc4,unaff_r4);
       if ((code *)unaff_r4[4] != (code *)0x0) {
         (*(code *)unaff_r4[4])(unaff_r4,unaff_r4[6],unaff_r4[1]);
       }
       if (unaff_r4[6] != 0) {
-        func_0x0c47454c(&UNK_0c242835);
+        FUN_0c47454c(&UNK_0c242835);
       }
-      func_0x0c1d8498(unaff_r4);
+      FUN_0c1d8498(unaff_r4);
       iVar1 = *(int *)(unaff_r5 + 8);
       if (((iVar1 != 0) && (iVar1 != iVar2)) && (*(int *)(iVar1 + 0x18) != 0)) {
-        func_0x0c1bbaba(*(int *)(iVar1 + 0x18),1);
+        FUN_0c1bbaba(*(int *)(iVar1 + 0x18),1);
       }
       return;
     }

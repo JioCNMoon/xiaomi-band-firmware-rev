@@ -1,4 +1,4 @@
-// codePointAt @ 0xc4066c0  (FUN_0c3a2658)
+// codePointAt @ 0xc4066c0  (thumb)
 
 uint codePointAt(void)
 
@@ -9,7 +9,7 @@ uint codePointAt(void)
   undefined1 auStack_110 [256];
   
   func_0x0c4c8980(auStack_110,0,0xff);
-  FUN_0c3fb654(auStack_110);
+  ROW_REVERSE(auStack_110);
   uVar2 = 0;
   puVar3 = (undefined4 *)0x2cd1a194;
   do {

@@ -1,4 +1,4 @@
-//  @ 0xc44d5e4  (thumb)
+// FUN_0c44d5e4 @ 0xc44d5e4  (thumb)
 
 void FUN_0c44d5e4(int param_1)
 
@@ -17,13 +17,13 @@ void FUN_0c44d5e4(int param_1)
   func_0x0c4349c0(auStack_168,0,0x150);
   auStack_168[0] = 0x2e08;
   auStack_180[0] = 0x2e08;
-  puVar1 = (undefined4 *)func_0x0c19c658(param_1 + 0x13c,auStack_180);
+  puVar1 = (undefined4 *)tv_nodata_create(param_1 + 0x13c,auStack_180);
   aiStack_170[0] = 0;
   aiStack_170[1] = 0;
   piVar2 = (int *)*puVar1;
   piStack_174 = aiStack_170;
   while (piVar4 = piStack_174, puVar1 + 1 != piVar2) {
-    func_0x0c19c6fe(auStack_17c,&piStack_174,aiStack_170,piVar2 + 4,piVar2 + 4);
+    update_allday_label_tick_zero_hour(auStack_17c,&piStack_174,aiStack_170,piVar2 + 4,piVar2 + 4);
     piVar4 = (int *)piVar2[1];
     piVar3 = piVar2;
     if ((int *)piVar2[1] == (int *)0x0) {
@@ -58,7 +58,7 @@ void FUN_0c44d5e4(int param_1)
       } while ((int *)*piVar4 != (int *)0x0);
     }
   }
-  func_0x0c1814d0(&piStack_174);
+  page_out_timer_cb(&piStack_174);
   return;
 }
 

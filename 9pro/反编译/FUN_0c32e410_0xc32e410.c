@@ -1,4 +1,4 @@
-//  @ 0xc32e410  (thumb)
+// FUN_0c32e410 @ 0xc32e410  (thumb)
 
 ushort * FUN_0c32e410(ushort *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
                      undefined4 param_5,ushort param_6)
@@ -27,7 +27,7 @@ ushort * FUN_0c32e410(ushort *param_1,undefined4 param_2,undefined4 param_3,unde
     else {
       iVar1 = 0x11;
     }
-    iVar1 = func_0x0c06674e((int)param_1 + iVar1 + 6,param_5,param_6);
+    iVar1 = FUN_0c06674e((int)param_1 + iVar1 + 6,param_5,param_6);
   } while (iVar1 != 0);
   return param_1;
 }

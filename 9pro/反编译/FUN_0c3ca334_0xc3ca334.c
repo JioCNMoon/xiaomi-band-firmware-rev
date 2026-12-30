@@ -1,4 +1,6 @@
-//  @ 0xc3ca334  (thumb)
+// FUN_0c3ca334 @ 0xc3ca334  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c3ca334(int param_1,undefined4 param_2,uint param_3,uint param_4)
 
@@ -22,7 +24,7 @@ void FUN_0c3ca334(int param_1,undefined4 param_2,uint param_3,uint param_4)
     if (param_1 == 0) {
       if (cVar1 == '\0') {
 LAB_0c3ca350:
-        func_0x0c06b0e8(6,0x2c74edfa,0x2c74ea2c,0x2c750b7a);
+        FUN_0c06b0e8(6,0x2c74edfa,_FUN_0c3ca390,0x2c750b7a);
         return;
       }
     }

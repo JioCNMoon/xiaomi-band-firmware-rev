@@ -1,4 +1,4 @@
-// FUN_0c097f40 @ 0xc097f40  (FUN_0c3a2658)
+// FUN_0c097f40 @ 0xc097f40  (thumb)
 
 void FUN_0c097f40(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 
@@ -21,14 +21,14 @@ void FUN_0c097f40(int param_1,uint param_2,undefined4 param_3,undefined4 param_4
       uVar1 = uVar2 * 3 >> 1;
     } while (uVar2 * 3 >> 1 < uVar4);
     *(uint *)(param_1 + 0x7c) = uVar1;
-    iVar3 = func_0x0c0adaa8();
+    iVar3 = FUN_0c0adaa8();
     uVar1 = iVar3 + 0x3fU & 0xffffffc0;
     iVar5 = uVar1 + 8;
     if (*(int *)(param_1 + 0x2c) != 0) {
-      func_0x0c0ada18(iVar5,*(int *)(param_1 + 0x2c),*(undefined4 *)(param_1 + 0x28),uVar1,param_4);
+      FUN_0c0ada18(iVar5,*(int *)(param_1 + 0x2c),*(undefined4 *)(param_1 + 0x28),uVar1,param_4);
     }
     if (*(int *)(param_1 + 0x78) != 0) {
-      func_0x0c0adae4();
+      FUN_0c0adae4();
     }
     *(int *)(param_1 + 0x2c) = iVar5;
     *(int *)(param_1 + 0x78) = iVar3;

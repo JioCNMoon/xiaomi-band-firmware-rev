@@ -1,4 +1,4 @@
-// FUN_0c096810 @ 0xc096810  (FUN_0c3a2658)
+// FUN_0c096810 @ 0xc096810  (thumb)
 
 undefined4 FUN_0c096810(int *param_1,int *param_2)
 
@@ -55,14 +55,14 @@ LAB_0c096856:
       goto LAB_0c09692c;
     }
     if (bVar1 != 1) {
-      func_0x0c0a9fa0(3,0x2cb35ccc,0x332,0x2cce0d20,0x2cb35d10,bVar1);
+      FUN_0c0a9fa0(3,0x2cb35ccc,0x332,0x2cce0d20,0x2cb35d10,bVar1);
     }
   }
   uVar2 = (uint)*(ushort *)(iVar3 + 0x5a);
   bVar6 = *(ushort *)(iVar4 + 0x5a) <= uVar2;
   bVar5 = uVar2 == *(ushort *)(iVar4 + 0x5a);
   if (bVar5) {
-    iVar3 = func_0x0c0ada3c(iVar3 + 9,iVar4 + 9,uVar2 * 5);
+    iVar3 = Fyc(iVar3 + 9,iVar4 + 9,uVar2 * 5);
     if (iVar3 == 0) {
       return 0;
     }

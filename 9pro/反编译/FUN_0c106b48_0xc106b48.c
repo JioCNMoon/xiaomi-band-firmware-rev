@@ -1,4 +1,4 @@
-//  @ 0xc106b48  (thumb)
+// FUN_0c106b48 @ 0xc106b48  (thumb)
 
 undefined4 FUN_0c106b48(int param_1,int param_2,int param_3)
 
@@ -8,8 +8,8 @@ undefined4 FUN_0c106b48(int param_1,int param_2,int param_3)
   undefined4 *puVar3;
   int iVar4;
   
-  iVar1 = update_language(param_1,1);
-  if ((iVar1 == 0) || (iVar1 = update_language(param_1,2), iVar1 == 0)) {
+  iVar1 = FUN_0c106420(param_1,1);
+  if ((iVar1 == 0) || (iVar1 = FUN_0c106420(param_1,2), iVar1 == 0)) {
     FUN_0c0ffd16(param_1,2);
     iVar1 = FUN_0c0ffea4(param_1,2);
     if ((iVar1 == 4) || (iVar1 = FUN_0c0ffdda(param_1,2,param_3), iVar1 == 0)) {
@@ -19,7 +19,7 @@ undefined4 FUN_0c106b48(int param_1,int param_2,int param_3)
                    *(undefined4 *)((iVar2 + 1) * 4 + 0x2c64b968));
     }
     FUN_0c0ffd9e(param_1,0xfffffffd,1);
-    func_0x0c0fa1a0(param_1,*(int *)(param_1 + 0xc) + -0x30,1);
+    FUN_0c0fa1a0(param_1,*(int *)(param_1 + 0xc) + -0x30,1);
   }
   else {
     if (param_2 - 0xcU < 2) {

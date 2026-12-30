@@ -1,4 +1,4 @@
-//  @ 0xc3166b0  (thumb)
+// FUN_0c3166b0 @ 0xc3166b0  (thumb)
 
 void FUN_0c3166b0(undefined4 param_1,char *param_2)
 
@@ -29,10 +29,10 @@ void FUN_0c3166b0(undefined4 param_1,char *param_2)
     *(ushort *)(iVar1 + 0x50) = *(ushort *)(iVar1 + 0x50) | 0x100;
     FUN_0c310096(iVar2,2);
     *(ushort *)(iVar1 + 0x50) = *(ushort *)(iVar1 + 0x50) & 0xfeff;
-    func_0x0c46a6f2(*piRam200d4e84 + 8,iVar4);
-    func_0x0c070790(iVar4 + -8);
-    func_0x0c46a6f2(*piRam200d4e84 + 0x10,iVar2);
-    func_0x0c070790(iVar2 + -8);
+    FUN_0c46a6f2(*piRam200d4e84 + 8,iVar4);
+    FUN_0c070790(iVar4 + -8);
+    FUN_0c46a6f2(*piRam200d4e84 + 0x10,iVar2);
+    FUN_0c070790(iVar2 + -8);
   }
   else {
 LAB_0c3166d2:

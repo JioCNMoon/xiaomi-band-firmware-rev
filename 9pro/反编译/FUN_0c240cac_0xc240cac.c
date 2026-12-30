@@ -1,4 +1,4 @@
-//  @ 0xc240cac  (thumb)
+// FUN_0c240cac @ 0xc240cac  (thumb)
 
 void FUN_0c240cac(void)
 
@@ -7,7 +7,7 @@ void FUN_0c240cac(void)
   int iVar2;
   char acStack_18 [8];
   
-  func_0x0c2ea340(acStack_18,2);
+  FUN_0c2ea340(acStack_18,2);
   if (cRam200a4cc4 != acStack_18[0]) {
     cRam200a4cc4 = acStack_18[0];
     if (acStack_18[0] == '\x01') {

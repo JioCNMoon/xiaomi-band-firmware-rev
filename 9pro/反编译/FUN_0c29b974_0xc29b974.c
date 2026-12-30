@@ -1,11 +1,11 @@
-//  @ 0xc29b974  (thumb)
+// FUN_0c29b974 @ 0xc29b974  (thumb)
 
 void FUN_0c29b974(void)
 
 {
   char cVar1;
   
-  func_0x0c1f1f64();
+  FUN_0c1f1f64();
   if ((cRam200ba457 == '\0') && (cRam200c98fc == '\0')) {
     if (cRam200cb420 != '\0') {
       return;
@@ -18,7 +18,7 @@ void FUN_0c29b974(void)
       return;
     }
   }
-  func_0x0c436aa8(cVar1);
+  FUN_0c436aa8(cVar1);
   return;
 }
 

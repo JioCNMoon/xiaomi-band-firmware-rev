@@ -1,4 +1,4 @@
-// nfc_sn100 @ 0xc497318  (FUN_0c3a2658)
+// nfc_sn100 @ 0xc497318  (thumb)
 
 void nfc_sn100(void)
 
@@ -9,7 +9,7 @@ void nfc_sn100(void)
   if (iVar1 != 7) {
     return;
   }
-  func_0x0c49724c();
+  FUN_0c49724c();
   return;
 }
 

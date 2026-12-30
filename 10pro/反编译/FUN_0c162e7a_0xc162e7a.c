@@ -1,4 +1,4 @@
-// FUN_0c162e7a @ 0xc162e7a  (FUN_0c3a2658)
+// FUN_0c162e7a @ 0xc162e7a  (thumb)
 
 int * FUN_0c162e7a(undefined4 param_1,int *param_2,int *param_3,int *param_4)
 
@@ -16,7 +16,7 @@ int * FUN_0c162e7a(undefined4 param_1,int *param_2,int *param_3,int *param_4)
   piVar2 = (int *)0x2cccc506;
 LAB_0c162e8a:
   do {
-    func_0x0c124180(0x2ccd42c4,uVar1);
+    FUN_0c124180(0x2ccd42c4,uVar1);
     param_2 = extraout_r1;
     do {
       if (-1 < *piVar2 << 0x1f) {

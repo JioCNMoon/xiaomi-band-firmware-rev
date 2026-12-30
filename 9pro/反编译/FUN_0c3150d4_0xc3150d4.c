@@ -1,4 +1,4 @@
-//  @ 0xc3150d4  (thumb)
+// FUN_0c3150d4 @ 0xc3150d4  (thumb)
 
 byte FUN_0c3150d4(int param_1,int param_2)
 
@@ -37,9 +37,9 @@ byte FUN_0c3150d4(int param_1,int param_2)
     }
     if (param_2 == 0) {
       if (*(int *)(param_1 + 0x20) == 0) {
-        piVar2 = (int *)func_0x0c071170(4);
+        piVar2 = (int *)FUN_0c071170(4);
         *piVar2 = param_1;
-        uVar3 = func_0x0c4288ec(uRam200d4e84,1000,1,&UNK_0c3932c1,piVar2,1);
+        uVar3 = FUN_0c4288ec(uRam200d4e84,1000,1,&UNK_0c3932c1,piVar2,1);
         *(undefined4 *)(param_1 + 0x20) = uVar3;
       }
     }

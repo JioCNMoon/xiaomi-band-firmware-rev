@@ -1,4 +1,4 @@
-//  @ 0xc07c484  (thumb)
+// FUN_0c07c484 @ 0xc07c484  (thumb)
 
 undefined4 FUN_0c07c484(int param_1,int param_2,int param_3)
 
@@ -25,7 +25,7 @@ undefined4 FUN_0c07c484(int param_1,int param_2,int param_3)
   if (param_2 < 2) {
 LAB_0c07c69c:
     iVar1 = 0;
-    func_0x0c477cec(param_1,0x2c68f642);
+    FUN_0c477cec(param_1,0x2c68f642);
     (**(code **)(param_1 + 0x18))(param_1,0x2c62929c);
     uVar13 = 0;
     do {
@@ -162,7 +162,7 @@ LAB_0c07c4b4:
         (**(code **)(param_1 + 0x18))(param_1,0x2c5e7f63);
         piVar11 = (int *)0x2c5e9dfc;
         do {
-          setFloat64(param_1,piVar11);
+          FUN_0c07c464(param_1,piVar11);
           piVar11 = piVar11 + 4;
         } while (*piVar11 != 0);
         goto LAB_0c07c580;
@@ -176,7 +176,7 @@ LAB_0c07c4aa:
       if (bVar8) goto LAB_0c07c4b4;
       if (iVar1 == 0) goto LAB_0c07c69c;
     }
-    func_0x0c477cec(param_1,iVar1);
+    FUN_0c477cec(param_1,iVar1);
   }
   return 0;
 }

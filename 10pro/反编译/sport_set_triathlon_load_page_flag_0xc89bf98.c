@@ -1,4 +1,4 @@
-// sport_set_triathlon_load_page_flag @ 0xc89bf98  (FUN_0c3a2658)
+// sport_set_triathlon_load_page_flag @ 0xc89bf98  (thumb)
 
 void sport_set_triathlon_load_page_flag(int param_1,undefined4 param_2,undefined4 *param_3)
 
@@ -23,16 +23,16 @@ void sport_set_triathlon_load_page_flag(int param_1,undefined4 param_2,undefined
     } while (!bVar1);
     *piVar3 = *piVar3 + 1;
   }
-  func_0x0c8948e4(auStack_20,&uStack_28,1);
+  FUN_0c8948e4(auStack_20,&uStack_28,1);
   piVar3 = piStack_24;
   if ((piStack_24 != (int *)0x0) && (iVar2 = piStack_24[1], piStack_24[1] = iVar2 + -1, iVar2 == 0))
   {
     (**(code **)(*piStack_24 + 8))(piStack_24);
-    func_0x0c15ca60(piVar3);
+    FUN_0c15ca60(piVar3);
   }
   *(undefined4 *)(*(int *)(*(int *)(param_1 + 0x14) + 0x10) + 0x24) = uVar4;
   (**(code **)(**(int **)(param_1 + 0x14) + 0x68))(*(int **)(param_1 + 0x14),auStack_20);
-  func_0x0c894928(auStack_20);
+  FUN_0c894928(auStack_20);
   return;
 }
 

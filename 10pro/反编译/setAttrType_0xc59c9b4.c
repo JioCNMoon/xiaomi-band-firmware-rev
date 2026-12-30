@@ -1,4 +1,4 @@
-// setAttrType @ 0xc59c9b4  (FUN_0c3a2658)
+// setAttrType @ 0xc59c9b4  (thumb)
 
 void setAttrType(undefined4 param_1,undefined1 param_2)
 

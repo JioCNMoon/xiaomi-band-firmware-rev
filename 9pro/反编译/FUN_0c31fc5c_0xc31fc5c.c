@@ -1,4 +1,4 @@
-//  @ 0xc31fc5c  (thumb)
+// FUN_0c31fc5c @ 0xc31fc5c  (thumb)
 
 void FUN_0c31fc5c(uint param_1,int param_2)
 
@@ -20,7 +20,7 @@ void FUN_0c31fc5c(uint param_1,int param_2)
   if ((uint)*(ushort *)(iVar2 + 8) != param_1 >> 0x10) {
     return;
   }
-  puVar1 = (undefined1 *)func_0x0c312630(*piRam200d4eac + 0x58,0,1,&uStack_1a);
+  puVar1 = (undefined1 *)FUN_0c312630(*piRam200d4eac + 0x58,0,1,&uStack_1a);
   if (puVar1 == (undefined1 *)0x0) {
     return;
   }
@@ -41,7 +41,7 @@ LAB_0c31fce2:
     }
     else if (*(char *)(iVar2 + 6) != '\a') {
       if ((param_2 != 0) && (puVar3 = *(undefined4 **)(iVar2 + 0xc), puVar3 != (undefined4 *)0x0)) {
-        func_0x0c070790(*(undefined4 *)(puVar1 + 0x1c));
+        FUN_0c070790(*(undefined4 *)(puVar1 + 0x1c));
         *(undefined4 *)(puVar1 + 0x1c) = 0;
         *puVar3 = 0;
         if (0xfb < *(ushort *)(puVar3 + 2)) {

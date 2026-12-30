@@ -1,4 +1,4 @@
-//  @ 0xc0bd2dc  (thumb)
+// FUN_0c0bd2dc @ 0xc0bd2dc  (thumb)
 
 undefined4 FUN_0c0bd2dc(int param_1,int param_2,int param_3)
 
@@ -11,9 +11,9 @@ undefined4 FUN_0c0bd2dc(int param_1,int param_2,int param_3)
   uint uVar6;
   uint uVar7;
   
-  func_0x0c083a68(param_2);
+  algo_osahs_mem(param_2);
   uVar1 = FUN_0c09f98c();
-  func_0x0c083a68(param_2 + 4);
+  algo_osahs_mem(param_2 + 4);
   uVar2 = FUN_0c09f98c();
   uVar6 = (uVar2 ^ uVar1 >> 4) & 0xf0f0f0f;
   uVar2 = uVar2 ^ uVar6;

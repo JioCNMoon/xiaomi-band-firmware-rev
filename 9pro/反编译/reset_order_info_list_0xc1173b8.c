@@ -50,7 +50,7 @@ void reset_order_info_list(uint param_1,int param_2,undefined4 param_3,undefined
       if ((bRam200bbe98 & 0xfb) != 0) {
         return;
       }
-      button_event_cb(1);
+      FUN_0c115d48(1);
       iRam200bcd40 = 1;
       return;
     }

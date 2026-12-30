@@ -1,4 +1,4 @@
-//  @ 0xc119c24  (thumb)
+// FUN_0c119c24 @ 0xc119c24  (thumb)
 
 undefined4 FUN_0c119c24(int param_1)
 
@@ -75,7 +75,7 @@ LAB_0c119ce4:
               return 1;
             }
             FUN_0c117b74(&UNK_0c19e1a9);
-            func_0x0c11d6d0();
+            draw_notifications_main_list();
             uRam200bcf48 = 0;
           }
           else if (cVar1 == '\x03') {

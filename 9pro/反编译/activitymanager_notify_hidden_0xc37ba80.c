@@ -24,9 +24,9 @@ char * activitymanager_notify_hidden(void)
     if (cVar1 == '(') {
       FUN_0c3749f4();
       *(int *)(unaff_r4 + 0x18) = *(int *)(unaff_r4 + 0x18) + 1;
-      pcVar3 = (char *)func_0x0c37bb68();
+      pcVar3 = (char *)async_apply_screen_state_change();
       if ((unaff_r9 == pcVar3) || (*pcVar3 != ')')) {
-        func_0x0c064b80();
+        FUN_0c064b80();
         goto LAB_0c37b9c8;
       }
       FUN_0c374a28();
@@ -42,7 +42,7 @@ char * activitymanager_notify_hidden(void)
         else {
           bVar5 = 0;
         }
-        puVar2 = (undefined4 *)func_0x0c4916d8(0xc);
+        puVar2 = (undefined4 *)FUN_0c4916d8(0xc);
         puVar2[1] = uVar6;
         *puVar2 = 0x2c7426cc;
         iVar4 = *(int *)(unaff_r4 + 0x24);

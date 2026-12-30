@@ -1,4 +1,4 @@
-//  @ 0xc4188e8  (thumb)
+// FUN_0c4188e8 @ 0xc4188e8  (thumb)
 
 void FUN_0c4188e8(int *param_1,int *param_2)
 
@@ -7,7 +7,7 @@ void FUN_0c4188e8(int *param_1,int *param_2)
   int *piVar2;
   int iVar3;
   
-  piVar1 = (int *)func_0x0c4916d8(0x20);
+  piVar1 = (int *)FUN_0c4916d8(0x20);
   *piVar1 = 0;
   piVar2 = (int *)param_2[4];
   if (piVar2 == (int *)0x0) {

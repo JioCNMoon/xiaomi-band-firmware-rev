@@ -1,4 +1,4 @@
-//  @ 0xc3ef360  (thumb)
+// FUN_0c3ef360 @ 0xc3ef360  (thumb)
 
 float FUN_0c3ef360(float param_1,float param_2)
 

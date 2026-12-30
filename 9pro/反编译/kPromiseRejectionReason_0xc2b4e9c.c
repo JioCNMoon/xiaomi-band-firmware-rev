@@ -25,10 +25,10 @@ void kPromiseRejectionReason(void)
   *(undefined4 *)(unaff_r7 + 0x17) = *(undefined4 *)((int)unaff_r7 + 0x6c);
   *(undefined4 *)((int)unaff_r7 + 0xbc) = *(undefined4 *)(unaff_r7 + 0xe);
   *(undefined4 *)(unaff_r7 + 0x18) = *(undefined4 *)((int)unaff_r7 + 0x74);
-  func_0x0c2f40fc(unaff_r7 + 0xf);
-  func_0x0c06b0e8(6,0x2c6d5544,0x2c6c1982,0x2c6d7362);
+  FUN_0c2f40fc(unaff_r7 + 0xf);
+  FUN_0c06b0e8(6,0x2c6d5544,0x2c6c1982,0x2c6d7362);
   if (unaff_r6 == 0xff) {
-    func_0x0c06b0e8(6,0x2c6d556b,0x2c6c1982,0x2c6d7362);
+    FUN_0c06b0e8(6,0x2c6d556b,0x2c6c1982,0x2c6d7362);
     uVar1 = CONCAT44(uRam200c9188._4_4_,(undefined4)uRam200c9188);
   }
   else {
@@ -36,14 +36,14 @@ void kPromiseRejectionReason(void)
       uRam200c9188 = 0;
     }
     else {
-      uVar1 = func_0x0c06b470(0);
+      uVar1 = num_connects(0);
       *unaff_r7 = uVar1;
       func_0x0c4349c0((int)unaff_r7 + 0xc,0,0x2c);
-      func_0x0c0712d4();
+      FUN_0c0712d4();
       *(undefined4 *)(unaff_r7 + 2) = 0;
       *(undefined4 *)((int)unaff_r7 + 0x14) = 0;
       *(undefined4 *)((int)unaff_r7 + 0xc) = 0;
-      uRam200c9188 = func_0x0c06e73c((int)unaff_r7 + 0xc);
+      uRam200c9188 = FUN_0c06e73c((int)unaff_r7 + 0xc);
     }
     uRam200c9190 = (undefined1)unaff_r6;
     FUN_0c2b4d8c();

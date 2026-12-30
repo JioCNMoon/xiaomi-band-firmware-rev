@@ -1,4 +1,4 @@
-//  @ 0xc416d18  (thumb)
+// FUN_0c416d18 @ 0xc416d18  (thumb)
 
 undefined4 FUN_0c416d18(undefined4 param_1,undefined4 param_2)
 
@@ -10,7 +10,7 @@ undefined4 FUN_0c416d18(undefined4 param_1,undefined4 param_2)
   uint unaff_r7;
   undefined1 unaff_r8;
   
-  func_0x0c18b3e0(4,param_2,0x2c7650cb);
+  city_list_create(4,param_2,0x2c7650cb);
   *(undefined1 *)(unaff_r5 + 0x19) = unaff_r8;
   *(undefined1 *)(unaff_r5 + 0x48) = 1;
   uVar1 = *(int *)(unaff_r5 + 0x3c) + (uint)(0xffff7747 < *(uint *)(unaff_r5 + 0x38));
@@ -19,8 +19,8 @@ undefined4 FUN_0c416d18(undefined4 param_1,undefined4 param_2)
        (*(char *)(unaff_r4 + 0x10) == '\x01')) && (*(char *)(unaff_r4 + 0xf) == '\x01')) &&
      (4 < *(ushort *)(*(int *)(unaff_r4 + 0x60c) + 2))) {
     *(undefined1 *)(unaff_r5 + 0x48) = 1;
-    func_0x0c486a24();
-    func_0x0c18b3e0(4,0x2c76456c,0x2c7650e9,0x45);
+    FUN_0c486a24();
+    city_list_create(4,0x2c76456c,0x2c7650e9,0x45);
     *(undefined1 *)(unaff_r5 + 0x19) = 0;
   }
   return 0;

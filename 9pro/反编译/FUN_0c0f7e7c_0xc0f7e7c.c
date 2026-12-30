@@ -1,4 +1,4 @@
-//  @ 0xc0f7e7c  (thumb)
+// FUN_0c0f7e7c @ 0xc0f7e7c  (thumb)
 
 int FUN_0c0f7e7c(int param_1,undefined4 *param_2,int param_3,undefined4 *param_4)
 
@@ -24,7 +24,7 @@ int FUN_0c0f7e7c(int param_1,undefined4 *param_2,int param_3,undefined4 *param_4
       return 0x2c64a777;
     }
     uVar2 = FUN_0c0f70fe(param_2);
-    iVar4 = func_0x0c10acce(iVar4,param_3,uVar2);
+    iVar4 = cross_view_force_show_watchface(iVar4,param_3,uVar2);
     if (iVar4 != 0) goto LAB_0c0f7f06;
   }
   if (*(undefined4 **)(param_1 + 0x14) == param_2) {

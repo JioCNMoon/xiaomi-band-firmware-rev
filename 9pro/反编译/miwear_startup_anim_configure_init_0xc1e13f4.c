@@ -25,9 +25,9 @@ void miwear_startup_anim_configure_init(int param_1,int param_2,int param_3,uint
       *(short *)(iVar5 + 0x20) = (short)param_4;
       *(byte *)(iVar5 + 0x22) = *(byte *)(iVar5 + 0x22) | 4;
     }
-    func_0x0c1c3e1c(auStack_4c);
-    func_0x0c1baae4(iVar5,0x40000,auStack_4c);
-    iVar3 = func_0x0c1ba810(iVar5,0x40000);
+    FUN_0c1c3e1c(auStack_4c);
+    FUN_0c1baae4(iVar5,0x40000,auStack_4c);
+    iVar3 = FUN_0c1ba810(iVar5,0x40000);
     sVar2 = (short)iVar3;
     sStack_30 = sVar2;
     iVar4 = FUN_0c1e066c(param_1);
@@ -38,10 +38,10 @@ void miwear_startup_anim_configure_init(int param_1,int param_2,int param_3,uint
       sStack_4e = sStack_52 + sVar2 + *(short *)(iStack_48 + 8) + -1;
       uVar6 = *(undefined4 *)(param_2 + 0xc);
       uStack_50 = *(undefined2 *)(iVar5 + 0x18);
-      iVar3 = func_0x0c1d7a44(auStack_5c,uVar6,&uStack_54);
+      iVar3 = FUN_0c1d7a44(auStack_5c,uVar6,&uStack_54);
       if (iVar3 != 0) {
         *(undefined1 **)(param_2 + 0xc) = auStack_5c;
-        func_0x0c1c5d14(param_2,auStack_4c,iVar4 + 0x14,*(undefined4 *)(iVar4 + 0x24),0);
+        FUN_0c1c5d14(param_2,auStack_4c,iVar4 + 0x14,*(undefined4 *)(iVar4 + 0x24),0);
         *(undefined4 *)(param_2 + 0xc) = uVar6;
       }
       *(ushort *)(iVar5 + 0x20) = uVar1;

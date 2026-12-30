@@ -1,4 +1,4 @@
-//  @ 0xc2eeb78  (thumb)
+// FUN_0c2eeb78 @ 0xc2eeb78  (thumb)
 
 void FUN_0c2eeb78(int param_1,int param_2)
 
@@ -10,16 +10,16 @@ void FUN_0c2eeb78(int param_1,int param_2)
   uint uVar5;
   
   if (param_2 != param_1) {
-    uVar1 = func_0x0c210038();
-    for (uVar5 = 0; uVar2 = func_0x0c1c075e(uVar1), uVar5 < uVar2; uVar5 = uVar5 + 1) {
-      puVar3 = (undefined4 *)func_0x0c1c073c(uVar1,uVar5);
-      iVar4 = func_0x0c474846(*puVar3,0x2c6effbc);
+    uVar1 = FUN_0c210038();
+    for (uVar5 = 0; uVar2 = interconnect_state_clear(uVar1), uVar5 < uVar2; uVar5 = uVar5 + 1) {
+      puVar3 = (undefined4 *)FUN_0c1c073c(uVar1,uVar5);
+      iVar4 = FUN_0c474846(*puVar3,0x2c6effbc);
       if (iVar4 != 0) {
         if (param_2 == 2) {
-          func_0x0c1bbaba();
+          FUN_0c1bbaba();
         }
         else {
-          func_0x0c1bba44(puVar3,1);
+          FUN_0c1bba44(puVar3,1);
         }
       }
     }

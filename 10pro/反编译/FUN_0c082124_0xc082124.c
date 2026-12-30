@@ -1,4 +1,4 @@
-// FUN_0c082124 @ 0xc082124  (FUN_0c3a2658)
+// FUN_0c082124 @ 0xc082124  (thumb)
 
 void FUN_0c082124(int param_1,undefined4 *param_2,undefined4 *param_3,undefined4 param_4)
 
@@ -12,7 +12,7 @@ void FUN_0c082124(int param_1,undefined4 *param_2,undefined4 *param_3,undefined4
   }
   uVar2 = *(int *)(param_1 + 8) + 2;
   if (*(uint *)(param_1 + 0xc) < uVar2) {
-    func_0x0c0a83a0(param_1 + 4,*(uint *)(param_1 + 0xc) << 1,param_3,uVar2,param_4);
+    tCt(param_1 + 4,*(uint *)(param_1 + 0xc) << 1,param_3,uVar2,param_4);
     uVar2 = *(uint *)(param_1 + 0x1c);
     if (*(int *)(param_1 + 0x18) + 2U <= uVar2) goto LAB_0c082144;
   }
@@ -20,7 +20,7 @@ void FUN_0c082124(int param_1,undefined4 *param_2,undefined4 *param_3,undefined4
     uVar2 = *(uint *)(param_1 + 0x1c);
     if (*(int *)(param_1 + 0x18) + 2U <= uVar2) goto LAB_0c082144;
   }
-  func_0x0c0a83a0(param_1 + 0x14,uVar2 << 1);
+  tCt(param_1 + 0x14,uVar2 << 1);
 LAB_0c082144:
   *(undefined1 *)(*(int *)(param_1 + 4) + *(int *)(param_1 + 8)) = 2;
   *(int *)(param_1 + 8) = *(int *)(param_1 + 8) + 1;

@@ -1,4 +1,4 @@
-//  @ 0xc17b7dc  (thumb)
+// FUN_0c17b7dc @ 0xc17b7dc  (thumb)
 
 undefined8
 FUN_0c17b7dc(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,int param_5
@@ -31,7 +31,7 @@ FUN_0c17b7dc(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4
     uStack_40 = 0;
     uStack_3c = 0;
     if (1 < param_5) {
-      uVar10 = func_0x0c1529e0(param_1,&uStack_40,param_6[2],param_6[3]);
+      uVar10 = FUN_0c1529e0(param_1,&uStack_40,param_6[2],param_6[3]);
       uVar4 = (undefined4)((ulonglong)uVar10 >> 0x20);
       if ((int)uVar10 != 0) {
         return 0x600000000;
@@ -49,13 +49,13 @@ FUN_0c17b7dc(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4
       uStack_34 = uStack_3c;
       uStack_38 = (uVar7 - uStack_3c) - (uint)(uStack_40 > uVar8);
 LAB_0c17b862:
-      uVar10 = func_0x0c14d9ea(param_1,uVar4,uStack_34,uStack_38);
+      uVar10 = FUN_0c14d9ea(param_1,uVar4,uStack_34,uStack_38);
       return uVar10;
     }
     uVar8 = uVar8 - uStack_40;
     uVar7 = uVar8;
     if ((2 < param_5) && (param_6[5] != 3)) {
-      uVar10 = func_0x0c1529e0(param_1,&uStack_38,param_6[4]);
+      uVar10 = FUN_0c1529e0(param_1,&uStack_38,param_6[4]);
       uVar4 = (undefined4)((ulonglong)uVar10 >> 0x20);
       if ((int)uVar10 != 0) {
         return 0x600000000;
@@ -66,12 +66,12 @@ LAB_0c17b862:
         goto LAB_0c17b862;
       }
     }
-    uVar10 = func_0x0c157124(param_1,uVar4,param_3,param_4,0x1e);
+    uVar10 = item_list_create(param_1,uVar4,param_3,param_4,0x1e);
     iVar5 = (int)((ulonglong)uVar10 >> 0x20);
     uVar8 = (uint)uVar10;
     if (iVar5 != 6) {
       if ((char)puVar2[1] == '\0') {
-        uVar11 = func_0x0c14da68(param_1,0x18);
+        uVar11 = FUN_0c14da68(param_1,0x18);
         uVar4 = (undefined4)((ulonglong)uVar11 >> 0x20);
         puVar3 = (uint *)uVar11;
         if (puVar3 != (uint *)0x0) {
@@ -95,7 +95,7 @@ LAB_0c17b862:
         FUN_0c17afc4(param_1);
         uVar4 = extraout_r1;
       }
-      func_0x0c14c0d0(param_1,uVar4,uVar8,iVar5);
+      FUN_0c14c0d0(param_1,uVar4,uVar8,iVar5);
     }
   }
   return 0x600000000;

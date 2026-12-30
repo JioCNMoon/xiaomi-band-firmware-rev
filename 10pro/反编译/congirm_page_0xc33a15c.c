@@ -1,4 +1,4 @@
-// congirm_page @ 0xc33a15c  (FUN_0c3a2658)
+// congirm_page @ 0xc33a15c  (thumb)
 
 undefined4 congirm_page(void)
 
@@ -38,21 +38,21 @@ undefined4 congirm_page(void)
         uStack_90 = 0x500;
         sVar1 = (**(code **)(iRam20106e3c + 0x68))(0x5a,&uStack_90,3);
         if (sVar1 == 0) {
-          func_0x0c339f54(auStack_70,&uStack_8c,&uStack_80);
+          FUN_0c339f54(auStack_70,&uStack_8c,&uStack_80);
           return 0;
         }
-        func_0x0c130d20(3,0x2cb66380,0x2cd0612c);
+        FUN_0c130d20(3,0x2cb66380,0x2cd0612c);
       }
       else {
-        func_0x0c130d20(3,0x2cb66364,0x2cd0612c);
+        FUN_0c130d20(3,0x2cb66364,0x2cd0612c);
       }
     }
     else {
-      func_0x0c130d20(3,0x2cb66348,0x2cd0612c);
+      FUN_0c130d20(3,0x2cb66348,0x2cd0612c);
     }
   }
   else {
-    func_0x0c130d20(3,0x2cb6632c,0x2cd0612c);
+    FUN_0c130d20(3,0x2cb6632c,0x2cd0612c);
   }
   return 0xffffffff;
 }

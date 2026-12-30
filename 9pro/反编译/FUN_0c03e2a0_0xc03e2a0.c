@@ -1,4 +1,4 @@
-//  @ 0xc03e2a0  (thumb)
+// FUN_0c03e2a0 @ 0xc03e2a0  (thumb)
 
 undefined4 FUN_0c03e2a0(char *param_1)
 
@@ -12,11 +12,11 @@ undefined4 FUN_0c03e2a0(char *param_1)
   iVar5 = *(int *)(iRam200b11d0 + 8);
   pcVar1 = param_1;
   if (iVar5 == 0) {
-    pcVar1 = (char *)func_0x0c064b8a(0x2c5d91c4,0x42,0);
+    pcVar1 = (char *)FUN_0c064b8a(0x2c5d91c4,0x42,0);
   }
   if (((pcVar1 == (char *)0x0) || (*pcVar1 == '\0')) ||
-     (iVar2 = func_0x0c0667a4(pcVar1,0x3d), iVar2 != 0)) {
-    puVar3 = (undefined4 *)func_0x0c064120();
+     (iVar2 = FUN_0c0667a4(pcVar1,0x3d), iVar2 != 0)) {
+    puVar3 = (undefined4 *)nfc_app_bridge_sem_timedwait();
     *puVar3 = 0x16;
     uVar4 = 0xffffffff;
   }

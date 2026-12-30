@@ -1,4 +1,4 @@
-//  @ 0xc380ae8  (thumb)
+// FUN_0c380ae8 @ 0xc380ae8  (thumb)
 
 char FUN_0c380ae8(int *param_1,undefined4 param_2,undefined4 param_3)
 
@@ -6,7 +6,7 @@ char FUN_0c380ae8(int *param_1,undefined4 param_2,undefined4 param_3)
   int iVar1;
   char cVar2;
   
-  iVar1 = func_0x0c34ccd2(param_2,param_3);
+  iVar1 = FUN_0c34ccd2(param_2,param_3);
   if (iVar1 == 0) {
     cVar2 = '\x01';
   }

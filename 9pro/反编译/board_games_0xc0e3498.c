@@ -23,10 +23,10 @@ int board_games(int param_1,int param_2)
     uStack_12c = *(undefined1 *)(param_1 + 0xd);
     uStack_12b = *(undefined1 *)(param_1 + 0xf);
     FUN_0c0e0e6c(&uStack_130,&uStack_128,0x100);
-    iVar1 = func_0x0c06e7a6(&uStack_128,0);
+    iVar1 = FUN_0c06e7a6(&uStack_128,0);
     iVar3 = iVar3 + (uint)(iVar1 == 0);
     if (iVar1 == 0) {
-      func_0x0c06b0e8(6,0x2c63f802,0x2c63f7f5,0x2c640f72,&uStack_128);
+      FUN_0c06b0e8(6,0x2c63f802,0x2c63f7f5,0x2c640f72,&uStack_128);
     }
     param_1 = param_1 + 0x3c;
   }

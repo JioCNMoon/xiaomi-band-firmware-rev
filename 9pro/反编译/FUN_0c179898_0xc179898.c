@@ -1,4 +1,4 @@
-//  @ 0xc179898  (thumb)
+// FUN_0c179898 @ 0xc179898  (thumb)
 
 undefined4
 FUN_0c179898(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,int param_5
@@ -42,14 +42,14 @@ LAB_0c1798ec:
       puVar7 = auStack_80 + uVar6;
       puVar5 = (undefined4 *)(param_6 + -8);
       for (iVar8 = 0; iVar8 < iVar1; iVar8 = iVar8 + 1) {
-        iVar3 = func_0x0c153df4(param_1,&uStack_88,puVar5[2],puVar5[3],puVar10,uVar11,uVar4);
+        iVar3 = FUN_0c153df4(param_1,&uStack_88,puVar5[2],puVar5[3],puVar10,uVar11,uVar4);
         uVar2 = uStack_88;
         if (iVar3 != 0) goto LAB_0c1798da;
         uVar6 = uStack_84 & 0x7fffffff;
-        iVar3 = func_0x0c48660c(uStack_88,uVar6,0xffffffff,0x7fefffff);
-        if ((iVar3 != 0) || (iVar3 = func_0x0c4865f8(uVar2,uVar6,0xffffffff,0x7fefffff), iVar3 != 0)
-           ) goto LAB_0c1798ec;
-        uVar9 = func_0x0c48d4e8(uVar2);
+        iVar3 = hal_codec_set_dac_hbf_bypass_cnt(uStack_88,uVar6,0xffffffff,0x7fefffff);
+        if ((iVar3 != 0) || (iVar3 = FUN_0c4865f8(uVar2,uVar6,0xffffffff,0x7fefffff), iVar3 != 0))
+        goto LAB_0c1798ec;
+        uVar9 = FUN_0c48d4e8(uVar2);
         *puVar7 = uVar9;
         puVar7 = puVar7 + 1;
         puVar5 = puVar5 + 2;

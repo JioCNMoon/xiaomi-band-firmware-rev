@@ -1,4 +1,4 @@
-//  @ 0xc0ef8ec  (thumb)
+// FUN_0c0ef8ec @ 0xc0ef8ec  (thumb)
 
 int FUN_0c0ef8ec(void)
 
@@ -11,7 +11,7 @@ int FUN_0c0ef8ec(void)
     if (iVar2 == 0x200a1640) {
       return 0;
     }
-    iVar1 = func_0x0c3451cc(*(undefined4 *)(iVar2 + 0x2c),0xb);
+    iVar1 = FUN_0c3451cc(*(undefined4 *)(iVar2 + 0x2c),0xb);
     if (iVar1 != 0) break;
     iVar2 = *(int *)(iVar2 + 4);
   }

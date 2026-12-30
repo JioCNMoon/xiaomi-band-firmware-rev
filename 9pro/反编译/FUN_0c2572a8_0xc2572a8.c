@@ -1,4 +1,4 @@
-//  @ 0xc2572a8  (thumb)
+// FUN_0c2572a8 @ 0xc2572a8  (thumb)
 
 void FUN_0c2572a8(float *param_1,undefined4 param_2)
 
@@ -17,7 +17,7 @@ void FUN_0c2572a8(float *param_1,undefined4 param_2)
     uVar1 = 0;
     uVar4 = uVar4 + 1;
   }
-  func_0x0c068350(param_2,0x14,0x2c6b0225,uVar4,uVar1);
+  FUN_0c068350(param_2,0x14,0x2c6b0225,uVar4,uVar1);
   return;
 }
 

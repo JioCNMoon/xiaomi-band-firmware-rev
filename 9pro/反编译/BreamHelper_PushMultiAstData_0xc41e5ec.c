@@ -8,7 +8,7 @@ float BreamHelper_PushMultiAstData(undefined4 param_1)
   
   fVar1 = (float)(*unaff_r6)(param_1,0);
   if (NAN(fVar1)) {
-    func_0x0c3f4040();
+    womenhealth_check_remider();
   }
   return fVar1;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc0720f4  (thumb)
+// FUN_0c0720f4 @ 0xc0720f4  (thumb)
 
 int FUN_0c0720f4(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -41,12 +41,12 @@ LAB_0c07211c:
       }
       *param_1 = *piVar4;
       *piVar4 = (int)param_1;
-      func_0x0c03caf8(0x20097edc);
+      FUN_0c03caf8(0x20097edc);
       uVar3 = (uint)(short)uRam20097edc;
       if ((int)uVar3 < 0x801) break;
       uVar2 = 0x93;
     }
-    func_0x0c03caf8(0x200980bc);
+    FUN_0c03caf8(0x200980bc);
     uVar3 = (uint)sRam200980bc;
     if ((int)uVar3 < 0x701) break;
     uVar2 = 0x97;

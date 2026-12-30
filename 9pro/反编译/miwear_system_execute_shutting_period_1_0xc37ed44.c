@@ -19,7 +19,7 @@ void miwear_system_execute_shutting_period_1(int param_1,int param_2)
   iVar8 = *(int *)(param_2 + 0x10);
   uVar4 = *(uint *)(param_1 + 8);
   if ((uint)((*(int *)(param_2 + 0x14) - iVar8 >> 2) * -0x55555555) < uVar4) {
-    uVar11 = func_0x0c064b80();
+    uVar11 = FUN_0c064b80();
   }
   puVar2 = (undefined4 *)((ulonglong)uVar11 >> 0x20);
   iVar5 = (uVar4 - 1) * 0xc;

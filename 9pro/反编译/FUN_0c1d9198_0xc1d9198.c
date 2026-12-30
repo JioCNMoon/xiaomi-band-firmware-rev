@@ -1,4 +1,4 @@
-//  @ 0xc1d9198  (thumb)
+// FUN_0c1d9198 @ 0xc1d9198  (thumb)
 
 void FUN_0c1d9198(int param_1,int param_2,undefined4 param_3,undefined2 param_4)
 
@@ -29,7 +29,7 @@ void FUN_0c1d9198(int param_1,int param_2,undefined4 param_3,undefined2 param_4)
   iVar2 = FUN_0c1d78e8(iVar2 + 1);
   *(int *)(param_1 + 0x30) = iVar2;
   if (iVar2 != 0) {
-    func_0x0c0669b4(iVar2,param_2);
+    FUN_0c0669b4(iVar2,param_2);
     *(byte *)(param_1 + 0x3c) = *(byte *)(param_1 + 0x3c) & 0xef;
     FUN_0c1bb38a(param_1);
     if (*(int *)(param_1 + 0x24) != 0) {

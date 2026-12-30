@@ -1,4 +1,4 @@
-//  @ 0xc318628  (thumb)
+// FUN_0c318628 @ 0xc318628  (thumb)
 
 void FUN_0c318628(undefined4 param_1,undefined4 param_2,ushort *param_3)
 
@@ -25,9 +25,9 @@ void FUN_0c318628(undefined4 param_1,undefined4 param_2,ushort *param_3)
   }
   uStack_14 = *param_3;
   uStack_12 = 2;
-  func_0x0c322c28(5,auStack_1c,0xc,0);
+  FUN_0c322c28(5,auStack_1c,0xc,0);
 LAB_0c318670:
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

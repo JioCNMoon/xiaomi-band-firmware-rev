@@ -1,4 +1,4 @@
-//  @ 0xc37ecd8  (thumb)
+// FUN_0c37ecd8 @ 0xc37ecd8  (thumb)
 
 int FUN_0c37ecd8(undefined4 param_1,undefined4 param_2,uint param_3,uint *param_4)
 
@@ -12,15 +12,15 @@ int FUN_0c37ecd8(undefined4 param_1,undefined4 param_2,uint param_3,uint *param_
   uint uStack_24;
   
   uStack_30 = 0x5d2e;
-  func_0x0c425c5e(&uStack_2c,param_2,param_3,&uStack_30,auStack_2e);
+  FUN_0c425c5e(&uStack_2c,param_2,param_3,&uStack_30,auStack_2e);
   uVar1 = uStack_2c;
   if (param_3 != uStack_2c) goto LAB_0c37ed06;
   do {
-    func_0x0c064b80();
+    FUN_0c064b80();
 LAB_0c37ed06:
-    func_0x0c425cba(&uStack_2c,param_1,param_2,uVar1);
+    FUN_0c425cba(&uStack_2c,param_1,param_2,uVar1);
     if ((int)((uint)(byte)*param_4 << 0x1f) < 0) {
-      func_0x0c4908d4(param_4[2],*param_4 & 0xfffffffe);
+      FUN_0c4908d4(param_4[2],*param_4 & 0xfffffffe);
     }
     *param_4 = uStack_2c;
     param_4[1] = uStack_28;

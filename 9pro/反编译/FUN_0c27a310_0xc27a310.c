@@ -1,4 +1,4 @@
-//  @ 0xc27a310  (thumb)
+// FUN_0c27a310 @ 0xc27a310  (thumb)
 
 void FUN_0c27a310(void)
 
@@ -13,10 +13,10 @@ void FUN_0c27a310(void)
     uStack_18 = 0;
     uStack_14 = 0;
     uStack_1c = 6;
-    func_0x0c3ddc68(&uStack_1c);
+    FUN_0c3ddc68(&uStack_1c);
   }
   if (iRam200cdf24 != 0) {
-    func_0x0c1d8698();
+    FUN_0c1d8698();
   }
   iRam200cdf24 = 0;
   return;

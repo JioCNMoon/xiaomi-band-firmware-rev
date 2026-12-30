@@ -1,4 +1,4 @@
-// close_fast_dnd_mode @ 0xc422db4  (FUN_0c3a2658)
+// close_fast_dnd_mode @ 0xc422db4  (thumb)
 
 uint close_fast_dnd_mode(int param_1,uint param_2,int param_3)
 

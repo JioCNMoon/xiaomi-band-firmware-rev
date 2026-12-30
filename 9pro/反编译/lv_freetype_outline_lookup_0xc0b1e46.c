@@ -11,7 +11,7 @@ int lv_freetype_outline_lookup
   
   FUN_0c0ae7e4(auStack_138);
   iVar1 = FUN_0c0add20(auStack_158,param_2,param_1,param_5,param_6);
-  if ((iVar1 == 0) && (iVar1 = fs_tell(auStack_138,auStack_158,param_2 << 3), iVar1 == 0)) {
+  if ((iVar1 == 0) && (iVar1 = FUN_0c0b1378(auStack_138,auStack_158,param_2 << 3), iVar1 == 0)) {
     iVar1 = FUN_0c0b1da2(auStack_138,0,param_4,param_1,param_3,param_3);
   }
   FUN_0c0ae7f4(auStack_138);

@@ -1,4 +1,4 @@
-//  @ 0xc45b9ac  (thumb)
+// FUN_0c45b9ac @ 0xc45b9ac  (thumb)
 
 void FUN_0c45b9ac(void)
 
@@ -46,12 +46,12 @@ void FUN_0c45b9ac(void)
       uStack_4c = uStack_20;
     }
     else if (iVar4 < 0) goto LAB_0c45b9f0;
-    lRam200af820 = func_0x0c06e73c(&uStack_74);
+    lRam200af820 = FUN_0c06e73c(&uStack_74);
     iRam200af828 = 0;
   }
 LAB_0c45b9f0:
   bVar1 = false;
-  func_0x0c03a98c(&uStack_48);
+  FUN_0c03a98c(&uStack_48);
   lVar2 = lRam200af820 - CONCAT44(uStack_44,uStack_48);
   iVar4 = iRam200af828 - iStack_40;
   lVar3 = lVar2;

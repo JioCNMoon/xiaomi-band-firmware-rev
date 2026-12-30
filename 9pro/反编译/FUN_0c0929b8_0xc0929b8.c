@@ -1,4 +1,4 @@
-//  @ 0xc0929b8  (thumb)
+// FUN_0c0929b8 @ 0xc0929b8  (thumb)
 
 void FUN_0c0929b8(int param_1,int param_2,undefined1 param_3)
 
@@ -30,8 +30,8 @@ void FUN_0c0929b8(int param_1,int param_2,undefined1 param_3)
   *(undefined4 *)(param_2 + 0x80) = 0;
   *(undefined4 *)(param_2 + 0x30) = 0;
   if ((*(int *)(param_1 + 0x1c8) == -1) &&
-     ((iVar1 = func_0x0c4517e4(0x2c624680), -1 < iVar1 ||
-      (iVar1 = func_0x0c4517e4(0x2c65f041), -1 < iVar1)))) {
+     ((iVar1 = FUN_0c4517e4(0x2c624680), -1 < iVar1 ||
+      (iVar1 = FUN_0c4517e4(0x2c65f041), -1 < iVar1)))) {
     *(int *)(param_1 + 0x1c8) = iVar1;
   }
   FUN_0c0928c4(param_2 + 0x44,&UNK_0c113b2d,0xffffffff);

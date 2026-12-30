@@ -17,10 +17,10 @@ int stack_dump(int param_1,uint param_2,int param_3,uint param_4,undefined4 para
     }
     else {
       uVar2 = *(uint *)(param_1 * 0x18 + 0x20081964);
-      uVar1 = func_0x0c003d74(param_1,param_5);
+      uVar1 = FUN_0c003d74(param_1,param_5);
       if (param_1 == 0) {
         if (iRam20081968 << 0x1c < 0) {
-          func_0x0c002f18(0,0);
+          FUN_0c002f18(0,0);
         }
       }
       iVar5 = 0;
@@ -33,15 +33,15 @@ int stack_dump(int param_1,uint param_2,int param_3,uint param_4,undefined4 para
         if (uVar3 <= uVar4) {
           uVar4 = uVar3;
         }
-        iVar5 = func_0x0c004770(param_1,param_2,param_3,uVar4,param_5);
+        iVar5 = FUN_0c004770(param_1,param_2,param_3,uVar4,param_5);
         param_2 = param_2 + uVar4;
         param_3 = param_3 + uVar4;
         param_4 = param_4 - uVar4;
       }
       if ((param_1 == 0) && (iRam20081968 << 0x1c < 0)) {
-        func_0x0c002f18(0,1);
+        FUN_0c002f18(0,1);
       }
-      func_0x0c003dcc(param_1,param_5,uVar1);
+      show_stacks(param_1,param_5,uVar1);
       if (iVar5 == 1) {
         *(undefined1 *)(param_1 + 0x200819a4) = 4;
         *(uint *)(param_1 * 4 + 0x2008198c) = param_2;

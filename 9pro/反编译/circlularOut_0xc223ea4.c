@@ -7,7 +7,7 @@ void circlularOut(void)
   int iVar2;
   
   if (iRam200cb3e0 == 0) {
-    func_0x0c06b0e8(3,0x2c69d0b6,0x2c69cf80,0x2c69e822);
+    FUN_0c06b0e8(3,0x2c69d0b6,0x2c69cf80,0x2c69e822);
   }
   else {
     func_0x0c4349c0(0x200cb071,0,0x40);

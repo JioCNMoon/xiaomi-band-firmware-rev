@@ -1,4 +1,4 @@
-// stack_enable @ 0xc16690c  (FUN_0c3a2658)
+// stack_enable @ 0xc16690c  (thumb)
 
 void stack_enable(void)
 

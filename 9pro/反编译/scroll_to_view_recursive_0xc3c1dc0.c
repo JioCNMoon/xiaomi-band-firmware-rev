@@ -27,8 +27,8 @@ void scroll_to_view_recursive(void)
         return;
       }
       FUN_0c3bde8c();
-      iVar1 = func_0x0c1d998c(*(undefined4 *)(unaff_r4 + 0x94),
-                              unaff_r8 * (*(ushort *)(unaff_r4 + 0x98) - 1));
+      iVar1 = FUN_0c1d998c(*(undefined4 *)(unaff_r4 + 0x94),
+                           unaff_r8 * (*(ushort *)(unaff_r4 + 0x98) - 1));
     } while (iVar1 == 0);
     in_r3 = (uint)*(ushort *)(unaff_r4 + 0x98);
     *(int *)(unaff_r4 + 0x94) = iVar1;

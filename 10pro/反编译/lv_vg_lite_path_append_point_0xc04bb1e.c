@@ -1,4 +1,4 @@
-// lv_vg_lite_path_append_point @ 0xc04bb1e  (FUN_0c3a2658)
+// lv_vg_lite_path_append_point @ 0xc04bb1e  (thumb)
 
 void lv_vg_lite_path_append_point(void)
 

@@ -1,4 +1,4 @@
-//  @ 0xc0f8ed4  (thumb)
+// FUN_0c0f8ed4 @ 0xc0f8ed4  (thumb)
 
 int FUN_0c0f8ed4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -19,11 +19,11 @@ int FUN_0c0f8ed4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 pa
       iVar6 = 0;
     }
     else {
-      iVar6 = func_0x0c0f9628(iVar4);
+      iVar6 = FUN_0c0f9628(iVar4);
     }
     break;
   case 1:
-    iVar6 = func_0x0c0f9a96();
+    iVar6 = app_alipay_register();
     FUN_0c0f83f6(param_1);
     *(int *)(iVar4 + 0x10) = *(int *)(iVar4 + 8) + *(int *)(iVar4 + 0xc);
     break;
@@ -52,7 +52,7 @@ code_r0x0c0f8f72:
       }
       if (*(int *)(iVar4 + 0x1c) < iVar6 >> 2) {
         iVar5 = *(int *)(iVar4 + 0xc);
-        func_0x0c0f9bfc(param_1,iVar1 / 2,*(int *)(iVar4 + 0x1c),iVar6,param_4);
+        nfc_tap_nfc_timeout_timer_cb(param_1,iVar1 / 2,*(int *)(iVar4 + 0x1c),iVar6,param_4);
         *(int *)(iVar4 + 0x10) = *(int *)(iVar4 + 0x10) + (*(int *)(iVar4 + 0xc) - iVar5);
       }
     }

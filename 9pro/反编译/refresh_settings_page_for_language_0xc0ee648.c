@@ -3,7 +3,7 @@
 undefined4 refresh_settings_page_for_language(void)
 
 {
-  on_details_destroy();
+  FUN_0c0e7c10();
   return 1;
 }
 

@@ -9,7 +9,7 @@ void class_chart_set_point_cnt(void)
   if (in_ZR == '\0') {
     *unaff_r4 = 0x79;
   }
-  func_0x0c14e91c();
+  FUN_0c14e91c();
   return;
 }
 

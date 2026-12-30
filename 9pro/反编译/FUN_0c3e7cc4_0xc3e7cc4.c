@@ -1,4 +1,4 @@
-//  @ 0xc3e7cc4  (thumb)
+// FUN_0c3e7cc4 @ 0xc3e7cc4  (thumb)
 
 undefined4 FUN_0c3e7cc4(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -10,16 +10,16 @@ undefined4 FUN_0c3e7cc4(undefined4 param_1,undefined4 param_2,undefined4 param_3
   
   FUN_0c3e7720(param_1,1,param_3,param_4,param_4);
   uVar1 = FUN_0c3e7720(param_1,2);
-  iVar2 = func_0x0c1c075e();
+  iVar2 = interconnect_state_clear();
   iVar4 = 0;
   do {
     if (iVar4 == iVar2) {
       iVar2 = 0x2c62996e;
 LAB_0c3e7d02:
-      func_0x0c107ff0(param_1,iVar2);
+      update_bar_color(param_1,iVar2);
       return 1;
     }
-    piVar3 = (int *)func_0x0c1c073c(uVar1,iVar4);
+    piVar3 = (int *)FUN_0c1c073c(uVar1,iVar4);
     if ((piVar3 != (int *)0x0) && (*piVar3 == 0x2c6834b0)) {
       iVar2 = piVar3[9];
       goto LAB_0c3e7d02;

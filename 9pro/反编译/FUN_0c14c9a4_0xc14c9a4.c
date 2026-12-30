@@ -1,4 +1,4 @@
-//  @ 0xc14c9a4  (thumb)
+// FUN_0c14c9a4 @ 0xc14c9a4  (thumb)
 
 void FUN_0c14c9a4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -18,7 +18,7 @@ void FUN_0c14c9a4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   while (piVar3 != (int *)(param_1 + 0x50)) {
     piVar1 = piVar3 + -2;
     if ((*(byte *)(piVar3 + -1) & 0xf0) != 0) {
-      func_0x0c064b8a(0x2c65dea0,0x17a4,0,*(byte *)(piVar3 + -1),param_4);
+      FUN_0c064b8a(0x2c65dea0,0x17a4,0,*(byte *)(piVar3 + -1),param_4);
       piVar1 = extraout_r1;
     }
     FUN_0c14c71c(param_1,piVar1,&UNK_0c1cbf99);

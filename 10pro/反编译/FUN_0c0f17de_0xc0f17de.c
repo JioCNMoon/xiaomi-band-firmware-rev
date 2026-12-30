@@ -1,4 +1,4 @@
-// FUN_0c0f17de @ 0xc0f17de  (FUN_0c3a2658)
+// FUN_0c0f17de @ 0xc0f17de  (thumb)
 
 uint FUN_0c0f17de(void)
 
@@ -34,13 +34,13 @@ uint FUN_0c0f17de(void)
   short sStack_c0;
   int iStack_28;
   
-  iVar1 = func_0x0c124180(0x2cb25830,0x641,0);
+  iVar1 = FUN_0c124180(0x2cb25830,0x641,0);
   VectorHalvingAdd(extraout_d4,unaff_d14,4,0);
   if (*(uint *)(unaff_r6 + iVar1) < 10) {
     return (uint)(*(int *)(*(uint *)(unaff_r6 + iVar1) * 8 + 0x200eef24) == 0);
   }
   uVar4 = 0;
-  uVar7 = func_0x0c124180(0x2cb25830,0x641,0);
+  uVar7 = FUN_0c124180(0x2cb25830,0x641,0);
   VectorHalvingAdd(extraout_d4_00,unaff_d14,4,0);
   uVar2 = *(uint *)(unaff_r6 + (int)uVar7);
   if (uVar2 < 10) {
@@ -54,11 +54,11 @@ uint FUN_0c0f17de(void)
     if (iVar1 == (int)&stack0xfffffff8 * uVar2) {
       return 0;
     }
-    func_0x0c130d20(3,0x2cb23ffc,0x2ccbeda0,iVar1);
+    FUN_0c130d20(3,0x2cb23ffc,0x2ccbeda0,iVar1);
     return 1;
   }
   uVar4 = 0;
-  uVar7 = func_0x0c124180(0x2cb25830,0x674,0);
+  uVar7 = FUN_0c124180(0x2cb25830,0x674,0);
   VectorHalvingAdd(extraout_d4_01,unaff_d14,4,0);
   iVar1 = (int)uVar7 + 0x32c;
   coprocessor_store(0xc,in_cr2,iVar1);
@@ -74,11 +74,11 @@ uint FUN_0c0f17de(void)
     if (iVar1 == iStack_28 * uVar2) {
       return 0;
     }
-    func_0x0c130d20(3,0x2cb23fa4,0x2ccbed94,iVar1);
+    FUN_0c130d20(3,0x2cb23fa4,0x2ccbed94,iVar1);
     return 1;
   }
   piVar5 = (int *)0x0;
-  uVar7 = func_0x0c124180(0x2cb25830,0x698);
+  uVar7 = FUN_0c124180(0x2cb25830,0x698);
   iVar1 = (int)((ulonglong)uVar7 >> 0x20);
   VectorHalvingAdd(extraout_d4_02,unaff_d14,4,0);
   coprocessor_load(0xc,in_cr2,unaff_r4 + 0x32c);
@@ -97,7 +97,7 @@ uint FUN_0c0f17de(void)
       if (-1 < iVar3) {
         iVar3 = *(int *)(uVar2 * 8 + 0x200eef28);
         if (iVar1 == 1) {
-          uVar7 = func_0x0c67e7f8(uStack_c8,uStack_c4,iVar3,iVar3 >> 0x1f);
+          uVar7 = FUN_0c67e7f8(uStack_c8,uStack_c4,iVar3,iVar3 >> 0x1f);
           *(undefined8 *)piVar5 = uVar7;
           return 0;
         }
@@ -108,15 +108,15 @@ uint FUN_0c0f17de(void)
         *(short *)piVar5 = sStack_c0 * (short)iVar3;
         return 0;
       }
-      func_0x0c130d20(3,0x2cb23ed4,0x2ccbed88);
+      FUN_0c130d20(3,0x2cb23ed4,0x2ccbed88);
     }
     return 1;
   }
-  func_0x0c124180(0x2cb25830,0x6bb,0);
+  FUN_0c124180(0x2cb25830,0x6bb,0);
   VectorHalvingAdd(extraout_d4_03,unaff_d14,4,0);
   coprocessor_store(0xc,in_cr2,unaff_r8 + 0x32c);
-  uStack_118 = func_0x0c131664(0);
-  func_0x0c134a70(&uStack_118,&iStack_10c);
+  uStack_118 = FUN_0c131664(0);
+  FUN_0c134a70(&uStack_118,&iStack_10c);
   return (iStack_108 << 5 | iStack_104 << 0xb | iStack_10c >> 1) & 0xffffU |
          ((iStack_fc + 1) * 0x20 | (iStack_f8 + -0x50) * 0x200 | uStack_100) << 0x10;
 }

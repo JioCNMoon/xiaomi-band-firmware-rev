@@ -1,4 +1,4 @@
-//  @ 0xc280984  (thumb)
+// FUN_0c280984 @ 0xc280984  (thumb)
 
 void FUN_0c280984(undefined4 param_1,int param_2,undefined4 param_3)
 
@@ -19,7 +19,7 @@ void FUN_0c280984(undefined4 param_1,int param_2,undefined4 param_3)
   uVar1 = (uint)*(ushort *)(param_2 + 0x68);
   if (uVar1 == 7) {
     if ((*(int *)(param_2 + 0x20) == 0) && (*(char *)(param_2 + 0x24) != '\0')) {
-      func_0x0c068350(auStack_40,0x14,0x2c64bb12,0x2c65575d);
+      FUN_0c068350(auStack_40,0x14,0x2c64bb12,0x2c65575d);
       goto LAB_0c2809d4;
     }
 LAB_0c280aa0:
@@ -30,30 +30,30 @@ LAB_0c280aa0:
     goto LAB_0c280aa0;
     uVar2 = *(undefined4 *)(param_2 + 0x18);
   }
-  func_0x0c258844(uVar1,uVar2,auStack_40);
+  FUN_0c258844(uVar1,uVar2,auStack_40);
 LAB_0c2809d4:
-  uVar2 = func_0x0c1f0224(param_1);
-  func_0x0c1f0240(uVar2,4);
-  uVar3 = func_0x0c2f3b20(0x200ba28c);
-  func_0x0c1f1e9c(uVar2,uVar3,uVar4 | 0xff000000,0x2c64bb12,param_3);
+  uVar2 = FUN_0c1f0224(param_1);
+  FUN_0c1f0240(uVar2,4);
+  uVar3 = FUN_0c2f3b20(0x200ba28c);
+  FUN_0c1f1e9c(uVar2,uVar3,uVar4 | 0xff000000,0x2c64bb12,param_3);
   uVar4 = *(ushort *)(param_2 + 0x68) - 0x82;
   if (((uVar4 & 0xffff) < 7) && (-1 < (-0x4a >> (uVar4 & 0xff)) << 0x1f)) {
-    uStack_44 = func_0x0c2f3b20(0x200ba28c);
-    uVar3 = func_0x0c1c13ec();
+    uStack_44 = FUN_0c2f3b20(0x200ba28c);
+    uVar3 = async_cb();
   }
   else {
-    uStack_44 = func_0x0c2f3b20(0x200ba28c);
-    uVar3 = func_0x0c1c13ec();
+    uStack_44 = FUN_0c2f3b20(0x200ba28c);
+    uVar3 = async_cb();
     puStack_24 = auStack_40;
   }
-  func_0x0c1f1e9c(uVar2,uStack_44,uVar3,0x2c64bb12,puStack_24);
-  uVar3 = func_0x0c1f0218(uVar2,1);
-  func_0x0c1c30aa(uVar3,0);
-  func_0x0c1b913a(uVar2,0x128);
-  func_0x0c1bafe2(uVar2,2,0,0x1a6);
+  FUN_0c1f1e9c(uVar2,uStack_44,uVar3,0x2c64bb12,puStack_24);
+  uVar3 = AlexaResultType_ALEXA_ERROR_AUTH(uVar2,1);
+  FUN_0c1c30aa(uVar3,0);
+  FUN_0c1b913a(uVar2,0x128);
+  FUN_0c1bafe2(uVar2,2,0,0x1a6);
   uVar2 = *(undefined4 *)(param_2 + 0x20);
-  func_0x0c486028(uVar2);
-  func_0x0c06b0e8(6,0x2c6bf48c,0x2c6bf31a,0x2c6bffa1,param_3,auStack_40,uVar2);
+  FUN_0c486028(uVar2);
+  FUN_0c06b0e8(6,0x2c6bf48c,0x2c6bf31a,0x2c6bffa1,param_3,auStack_40,uVar2);
   return;
 }
 

@@ -1,6 +1,4 @@
-//  @ 0xc4fbd06  (thumb)
-
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+// FUN_0c4fbd06 @ 0xc4fbd06  (thumb)
 
 void FUN_0c4fbd06(int param_1)
 
@@ -30,7 +28,7 @@ void FUN_0c4fbd06(int param_1)
   *(undefined2 *)(iVar1 + 0x2c) = 0;
   *(undefined4 *)(iVar1 + 0x20) = 0;
   *(undefined4 *)(iVar1 + 0x24) = 0;
-  *(undefined4 *)(iVar1 + 0x28) = _DAT_0c50029c;
+  *(undefined4 *)(iVar1 + 0x28) = 0x2c7c30a4;
   return;
 }
 

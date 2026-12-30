@@ -1,4 +1,4 @@
-//  @ 0xc4614a8  (thumb)
+// FUN_0c4614a8 @ 0xc4614a8  (thumb)
 
 void FUN_0c4614a8(uint param_1,int param_2,int param_3,int param_4,byte param_5,ushort param_6)
 
@@ -8,7 +8,7 @@ void FUN_0c4614a8(uint param_1,int param_2,int param_3,int param_4,byte param_5,
   int iVar3;
   int iVar4;
   
-  puVar1 = (undefined1 *)func_0x0c04b8a4(0x18);
+  puVar1 = (undefined1 *)FUN_0c04b8a4(0x18);
   if (puVar1 == (undefined1 *)0x0) {
     FUN_0c460ac4(1,1,0x2c5dbb99,0x2c791734,0x271);
   }
@@ -66,9 +66,9 @@ void FUN_0c4614a8(uint param_1,int param_2,int param_3,int param_4,byte param_5,
          (longlong)((short)(ushort)param_5 * 0x3c) +
          (longlong)(iVar2 + *(int *)((iVar3 * 0xc + iVar4) * 4 + 0x2c791b14) + param_3 + -0xaf93b) *
          0x15180 + (ulonglong)(uint)(param_4 * 0xe10) + (ulonglong)param_6;
-    func_0x0c06b0e8(6,0x2c77f578,(int)*plRam200b45b4,*(undefined4 *)((int)plRam200b45b4 + 4));
-    func_0x0c051c10(0x1340,3,puVar1,0x18);
-    func_0x0c04b8ae(puVar1);
+    FUN_0c06b0e8(6,0x2c77f578,(int)*plRam200b45b4,*(undefined4 *)((int)plRam200b45b4 + 4));
+    bind_new_phone_stage_1(0x1340,3,puVar1,0x18);
+    FUN_0c04b8ae(puVar1);
   }
   return;
 }

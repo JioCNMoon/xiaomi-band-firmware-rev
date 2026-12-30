@@ -1,4 +1,4 @@
-//  @ 0xc2e7d08  (thumb)
+// FUN_0c2e7d08 @ 0xc2e7d08  (thumb)
 
 void FUN_0c2e7d08(void)
 
@@ -10,7 +10,7 @@ void FUN_0c2e7d08(void)
   *(undefined2 *)(unaff_r7 + 8) = in_r3;
   *(undefined1 *)(unaff_r7 + 0x10) = 1;
   *(char *)(unaff_r7 + 0x11) = '\x02' - *unaff_r4;
-  func_0x0c44f53e();
+  FUN_0c44f53e();
   return;
 }
 

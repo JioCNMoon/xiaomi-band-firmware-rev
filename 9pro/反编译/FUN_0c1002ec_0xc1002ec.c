@@ -1,4 +1,4 @@
-//  @ 0xc1002ec  (thumb)
+// FUN_0c1002ec @ 0xc1002ec  (thumb)
 
 undefined4 FUN_0c1002ec(undefined4 param_1)
 
@@ -11,10 +11,10 @@ undefined4 FUN_0c1002ec(undefined4 param_1)
   if (iVar1 != 0) {
     iVar2 = iVar1;
   }
-  iVar1 = func_0x0c06f4ac();
-  func_0x0c06a0ec(iVar1 + 0x1ac,0x2c64b417,iVar2);
-  iVar2 = func_0x0c06f4ac();
-  func_0x0c06a2d0(iVar2 + 0x1ac);
+  iVar1 = FUN_0c06f4ac();
+  FUN_0c06a0ec(iVar1 + 0x1ac,0x2c64b417,iVar2);
+  iVar2 = FUN_0c06f4ac();
+  FUN_0c06a2d0(iVar2 + 0x1ac);
   return 0;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc3922f6  (thumb)
+// FUN_0c3922f6 @ 0xc3922f6  (thumb)
 
 void FUN_0c3922f6(int *param_1,int param_2)
 
@@ -36,7 +36,7 @@ void FUN_0c3922f6(int *param_1,int param_2)
     uStack_34 = 0;
     puStack_38 = &uStack_30;
     (**(code **)(iVar1 + 0x18))(param_1,&uStack_40);
-    func_0x0c187518(&uStack_4c);
+    FUN_0c187518(&uStack_4c);
   }
   return;
 }

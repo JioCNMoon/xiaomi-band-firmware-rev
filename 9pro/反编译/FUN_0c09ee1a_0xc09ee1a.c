@@ -1,4 +1,4 @@
-//  @ 0xc09ee1a  (thumb)
+// FUN_0c09ee1a @ 0xc09ee1a  (thumb)
 
 undefined4 FUN_0c09ee1a(undefined4 param_1,undefined4 param_2)
 
@@ -9,7 +9,7 @@ undefined4 FUN_0c09ee1a(undefined4 param_1,undefined4 param_2)
   
   uStack_10 = param_1;
   uStack_c = param_2;
-  iVar1 = func_0x0c0ae710(&uStack_10);
+  iVar1 = FUN_0c0ae710(&uStack_10);
   if (2 < iVar1 - 2U) {
     uStack_c = 0;
   }

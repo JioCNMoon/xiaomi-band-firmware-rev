@@ -1,4 +1,4 @@
-// FUN_0c033678 @ 0xc033678  (FUN_0c3a2658)
+// FUN_0c033678 @ 0xc033678  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
@@ -19,14 +19,14 @@ longlong FUN_0c033678(undefined4 param_1,int param_2,int param_3,undefined4 para
       *(short *)(unaff_r6 + 0xe) = (short)*(undefined4 *)(unaff_r5 + 0x48);
       return (ulonglong)param_6 << 0x20;
     }
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
     halt_baddata();
   }
   if (param_5 == 0) {
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
     halt_baddata();
   }
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
   halt_baddata();
 }
 

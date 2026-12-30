@@ -1,4 +1,4 @@
-//  @ 0xc01a220  (thumb)
+// FUN_0c01a220 @ 0xc01a220  (thumb)
 
 int FUN_0c01a220(short *param_1,int *param_2,int param_3,int param_4,undefined4 param_5,uint param_6
                 )
@@ -94,7 +94,7 @@ LAB_0c01a2dc:
       }
       iVar17 = 0x4000;
     }
-    iVar4 = func_0x0c01c0dc(iVar17);
+    iVar4 = up_progmem_write(iVar17);
     iVar17 = 0;
     iVar11 = 0;
     iVar18 = 0;

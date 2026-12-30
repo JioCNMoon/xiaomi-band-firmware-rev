@@ -1,4 +1,4 @@
-//  @ 0xc32153c  (thumb)
+// FUN_0c32153c @ 0xc32153c  (thumb)
 
 void FUN_0c32153c(int param_1,undefined4 param_2,int param_3)
 
@@ -75,7 +75,7 @@ code_r0x0c32163c:
                                       (int)piVar7 + *(ushort *)(piVar7 + 2) + 0x10);
                       uVar13 = *(undefined2 *)((int)piVar7 + 10);
                     }
-                    func_0x0c070790(*piVar10);
+                    FUN_0c070790(*piVar10);
                     *piVar10 = *piVar7;
                     *piVar7 = 0;
                     *(short *)(piVar10 + 2) = (short)uVar9;
@@ -85,7 +85,7 @@ code_r0x0c32163c:
                     *(undefined1 *)((int)piVar10 + 0xf) = *(undefined1 *)((int)piVar7 + 0xf);
                     goto code_r0x0c3216cc;
                   }
-                  uVar6 = func_0x0c071170(uVar5 + 0x10);
+                  uVar6 = FUN_0c071170(uVar5 + 0x10);
                   *(undefined4 *)(param_3 + 0xc) = uVar6;
                   func_0x0c4349f0(uVar6,piVar7,0x14);
                   if ((short)piVar7[2] == 0) {
@@ -109,7 +109,7 @@ code_r0x0c32163c:
                     func_0x0c4349f0(*(int *)(param_3 + 0xc) + 0x10 + uVar9,
                                     (int)piVar7 + *(ushort *)(piVar7 + 2) + 0x10);
                   }
-                  func_0x0c070790(piVar7);
+                  FUN_0c070790(piVar7);
                 }
               }
               else if (uVar9 != 0) {
@@ -136,7 +136,7 @@ code_r0x0c3216cc:
                   (bVar2 = *(byte *)(piVar10 + 2), bVar1 = *(byte *)(piVar7 + 2),
                   *(byte *)(piVar7 + 2) = bVar2 & 0x10 | bVar1,
                   (bVar2 & 0x10) == 0 && (bVar1 & 0x10) == 0)) && (sVar3 != 0)) {
-                func_0x0c070790(*piVar10);
+                FUN_0c070790(*piVar10);
                 *piVar10 = *piVar7;
                 *piVar7 = 0;
                 *(short *)((int)piVar10 + 6) = sVar3;
@@ -182,11 +182,11 @@ LAB_0c3217f0:
 LAB_0c3215ee:
       iVar12 = iVar8;
     }
-    uVar4 = func_0x0c46a728();
+    uVar4 = FUN_0c46a728();
     if (uVar4 < 10) {
       *(short *)(param_3 + 8) = sRam200d534c;
       sRam200d534c = sRam200d534c + 1;
-      func_0x0c30e788(*piVar7 + 0x50,param_3);
+      FUN_0c30e788(*piVar7 + 0x50,param_3);
       if (*(int *)(param_3 + -4) != 0) {
         return;
       }

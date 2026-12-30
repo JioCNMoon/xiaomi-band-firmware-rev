@@ -1,4 +1,4 @@
-//  @ 0xc28f0cc  (thumb)
+// FUN_0c28f0cc @ 0xc28f0cc  (thumb)
 
 void FUN_0c28f0cc(int param_1)
 
@@ -15,7 +15,7 @@ void FUN_0c28f0cc(int param_1)
   if ((*(byte *)(param_1 + 8) & 0x7f) == 7) {
     FUN_0c28f068();
     if (iRam200cea20 == 0) {
-      func_0x0c3c6b18(1);
+      FUN_0c3c6b18(1);
     }
     else {
       func_0x0c4349c0(auStack_68,0,0x2c);
@@ -25,13 +25,13 @@ void FUN_0c28f0cc(int param_1)
         iStack_5c = iRam200cea34 + 8;
         uStack_64 = 0x20008;
         uStack_60 = 9;
-        func_0x0c3ca7b4(auStack_68);
+        FUN_0c3ca7b4(auStack_68);
       }
       else {
         FUN_0c28f068();
         func_0x0c4349c0(auStack_3c,0);
         uStack_38 = 0x20002;
-        func_0x0c3cd6a8(auStack_3c);
+        FUN_0c3cd6a8(auStack_3c);
       }
     }
   }

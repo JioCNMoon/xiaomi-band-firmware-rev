@@ -1,4 +1,4 @@
-//  @ 0xc44ee6c  (thumb)
+// FUN_0c44ee6c @ 0xc44ee6c  (thumb)
 
 int FUN_0c44ee6c(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -51,7 +51,7 @@ code_r0x0c44f00a:
     if (iVar1 == 2) {
       *(undefined4 *)(*param_1 + 0x14) = 0x33;
       (**(code **)*param_1)(param_1);
-      func_0x0c0dea2c(param_1);
+      FUN_0c0dea2c(param_1);
       return 2;
     }
     return iVar1;

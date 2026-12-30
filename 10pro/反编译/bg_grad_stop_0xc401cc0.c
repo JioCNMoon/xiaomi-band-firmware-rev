@@ -1,4 +1,4 @@
-// bg_grad_stop @ 0xc401cc0  (FUN_0c3a2658)
+// bg_grad_stop @ 0xc401cc0  (thumb)
 
 void bg_grad_stop(int param_1,int param_2,uint param_3)
 

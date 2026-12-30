@@ -1,4 +1,4 @@
-//  @ 0xc4567a0  (thumb)
+// FUN_0c4567a0 @ 0xc4567a0  (thumb)
 
 /* WARNING: Instruction at (ram,0x0c456812) overlaps instruction at (ram,0x0c456810)
     */
@@ -37,20 +37,20 @@ code_r0x0c4567a0:
   *(undefined4 *)((int)register0x00000054 + -4) = in_lr;
   register0x00000054 = (BADSPACEBASE *)((int)register0x00000054 + -8);
   *(undefined4 **)register0x00000054 = unaff_r7;
-  func_0x0c06a09c(0x2c77d912,param_1);
-  func_0x0c06a09c(0x2c5e80ee);
+  http_code(0x2c77d912,param_1);
+  http_code(0x2c5e80ee);
   iVar6 = 2;
   uVar5 = 1;
   uVar13 = 0x102c77d951;
   unaff_r7 = (undefined4 *)register0x00000054;
 LAB_0c4567ba:
-  func_0x0c06a09c((int)uVar13,(int)((ulonglong)uVar13 >> 0x20));
-  func_0x0c06a09c(0x2c77d9a7);
-  func_0x0c06a09c(0x2c77d9d3);
-  func_0x0c06a09c(0x2c77da1c);
+  http_code((int)uVar13,(int)((ulonglong)uVar13 >> 0x20));
+  http_code(0x2c77d9a7);
+  http_code(0x2c77d9d3);
+  http_code(0x2c77da1c);
   uVar11 = 0;
   in_lr = 0xc4567d7;
-  param_1 = (int *)func_0x0c06a344();
+  param_1 = (int *)FUN_0c06a344();
   puVar3 = (undefined4 *)register0x00000054;
 LAB_0c4567d8:
   if (!(bool)in_CY || (bool)uVar11) goto LAB_0c456800;
@@ -74,7 +74,7 @@ code_r0x0c45686e:
     param_1[3] = iVar6;
     param_1[4] = 1;
     *(undefined4 *)((int)puVar3 + -0x3c) = 0;
-    unaff_r5 = (undefined4 *)func_0x0c071170(0x54);
+    unaff_r5 = (undefined4 *)FUN_0c071170(0x54);
     if (unaff_r5 == (undefined4 *)0x0) {
       *(undefined4 *)(*param_1 + 0x14) = 0x36;
       *(undefined4 *)(*param_1 + 0x18) = 0;
@@ -103,21 +103,21 @@ code_r0x0c45686e:
     unaff_r5[0x13] = 0x54;
     param_1[1] = (int)unaff_r5;
     func_0x0c4349c0((undefined1 *)((int)puVar3 + -0x34),0,0x1a);
-    iVar6 = func_0x0c03e244(0x2c77dae9);
+    iVar6 = lc_at_alarm_test(0x2c77dae9);
     if (iVar6 == 0) {
       *(undefined1 *)((int)puVar3 + -0x38) = 0;
     }
     else {
       iVar8 = func_0x0c434888();
       if (0x1e < iVar8 + 1U) goto LAB_0c45695a;
-      func_0x0c0675c0((undefined1 *)((int)puVar3 + -0x38),iVar6,0x1e);
+      FUN_0c0675c0((undefined1 *)((int)puVar3 + -0x38),iVar6,0x1e);
     }
     iVar6 = func_0x0c434888((undefined1 *)((int)puVar3 + -0x38));
     unaff_r4 = param_1;
     if (iVar6 != 0) {
 LAB_0c456924:
       *(undefined1 *)((int)unaff_r7 + 3) = 0x78;
-      iVar6 = func_0x0c0674b4(unaff_r7 + 2,0x2c77daf1,unaff_r7 + 1,(int)unaff_r7 + 3);
+      iVar6 = CURL_SSLVERSION_TLSv1_2(unaff_r7 + 2,0x2c77daf1,unaff_r7 + 1,(int)unaff_r7 + 3);
       param_1 = unaff_r4;
       if (0 < iVar6) {
         uVar5 = *(byte *)((int)unaff_r7 + 3) & 0xdf;
@@ -149,10 +149,10 @@ LAB_0c45695a:
     param_1[0x4c] = 0;
     puVar2 = (undefined4 *)(**(code **)param_1[1])(param_1,0,0xac);
     param_1[0x6e] = (int)puVar2;
-    *puVar2 = 0xc14d9db;
-    puVar2[1] = 0xc14e119;
+    *puVar2 = &UNK_0c14d9db;
+    puVar2[1] = &UNK_0c14e119;
     puVar2[7] = &UNK_0c14d78b;
-    puVar2[2] = 0xc14d971;
+    puVar2[2] = &UNK_0c14d971;
     puVar2[0x18] = 0;
     puVar3 = puVar2 + 7;
     do {
@@ -163,7 +163,7 @@ LAB_0c45695a:
     } while (puVar1 != puVar2 + 0x17);
     puVar2[8] = &UNK_0c14d4f5;
     puVar2[0x16] = &UNK_0c14d4f5;
-    func_0x0c0cd9da(param_1);
+    FUN_0c0cd9da(param_1);
     puVar3 = (undefined4 *)(**(code **)param_1[1])(param_1,0,0x1c);
     param_1[0x6d] = (int)puVar3;
     *puVar3 = &UNK_0c15cc69;
@@ -194,27 +194,27 @@ LAB_0c4567f2:
     puVar3 = (undefined4 *)((int)register0x00000054 + -8);
     unaff_r7 = (undefined4 *)((int)register0x00000054 + -8);
     *(int **)((int)register0x00000054 + -4) = param_1;
-    func_0x0c06a09c(0x2c77da6e,param_1);
+    http_code(0x2c77da6e,param_1);
 LAB_0c456800:
-    func_0x0c06a09c(0x2c5e8abe,unaff_r7[1]);
-    func_0x0c06a09c(0x2c5e80ee);
-    func_0x0c06a09c(0x2c77da8c);
+    http_code(0x2c5e8abe,unaff_r7[1]);
+    http_code(0x2c5e80ee);
+    http_code(0x2c77da8c);
     param_1 = (int *)0x2c77da97;
     register0x00000054 = (BADSPACEBASE *)puVar3;
     do {
-      func_0x0c06a09c(param_1);
-      func_0x0c06a09c(0x2c77daa1);
-      func_0x0c06a09c(0x2c77daad);
+      http_code(param_1);
+      http_code(0x2c77daa1);
+      http_code(0x2c77daad);
       param_1 = (int *)0x2c77daba;
 LAB_0c456828:
-      func_0x0c06a09c(param_1);
+      http_code(param_1);
       while( true ) {
-        func_0x0c06a09c(0x2c77dac5);
-        func_0x0c06a09c(0x2c77dad3);
-        func_0x0c06a09c(0x2c77dade);
+        http_code(0x2c77dac5);
+        http_code(0x2c77dad3);
+        http_code(0x2c77dade);
         cVar9 = '\0';
         in_lr = 0xc456845;
-        uVar13 = func_0x0c06a344();
+        uVar13 = FUN_0c06a344();
         uVar4 = (undefined4)((ulonglong)uVar13 >> 0x20);
         param_1 = (int *)uVar13;
         if (cVar9 == in_OV) goto LAB_0c456924;

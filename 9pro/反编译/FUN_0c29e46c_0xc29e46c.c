@@ -1,4 +1,4 @@
-//  @ 0xc29e46c  (thumb)
+// FUN_0c29e46c @ 0xc29e46c  (thumb)
 
 void FUN_0c29e46c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -6,9 +6,9 @@ void FUN_0c29e46c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   byte bVar1;
   uint uVar2;
   
-  func_0x0c06b0e8(6,0x2c6cceb1,0x2c6ccdd8,0x2c6cf7ec,param_4);
+  FUN_0c06b0e8(6,0x2c6cceb1,0x2c6ccdd8,0x2c6cf7ec,param_4);
   if (*(int *)(param_1 + 0x1c) != 0) {
-    func_0x0c06b0e8(6,0x2c6cced1,0x2c6ccdd8,0x2c6cf7ec,param_4);
+    FUN_0c06b0e8(6,0x2c6cced1,0x2c6ccdd8,0x2c6cf7ec,param_4);
     if (**(char **)(param_1 + 0x18) == '\0') {
       bVar1 = (*(char **)(param_1 + 0x18))[4];
       uVar2 = (uint)bVar1 << 0x1e;
@@ -17,14 +17,14 @@ void FUN_0c29e46c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
         if ((bVar1 & 2) == 0) {
           if (iRam200ceffc != 0) {
             *(byte *)(iRam200ceffc + 0x14) = *(byte *)(iRam200ceffc + 0x14) | 1;
-            func_0x0c06b0e8(6,0x2c6ccf21,0x2c6ccdd8,0x2c6cf7ec,param_4);
+            FUN_0c06b0e8(6,0x2c6ccf21,0x2c6ccdd8,0x2c6cf7ec,param_4);
           }
         }
         else if (iRam200ceffc != 0) {
           *(byte *)(iRam200ceffc + 0x14) = *(byte *)(iRam200ceffc + 0x14) & 0xfe;
-          func_0x0c1d86bc();
-          func_0x0c06b0e8(6,0x2c6ccefa,0x2c6ccdd8,0x2c6cf7ec,param_4);
-          func_0x0c1da340(iRam200ceffc);
+          FUN_0c1d86bc();
+          FUN_0c06b0e8(6,0x2c6ccefa,0x2c6ccdd8,0x2c6cf7ec,param_4);
+          FUN_0c1da340(iRam200ceffc);
         }
       }
     }

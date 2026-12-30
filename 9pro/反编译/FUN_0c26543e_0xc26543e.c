@@ -1,4 +1,4 @@
-//  @ 0xc26543e  (thumb)
+// FUN_0c26543e @ 0xc26543e  (thumb)
 
 void FUN_0c26543e(int param_1)
 
@@ -10,7 +10,7 @@ void FUN_0c26543e(int param_1)
   
   if (in_ZR == '\0') {
     param_1 = param_1 + 5;
-    iVar1 = func_0x0c25f814(param_1,0,3,5);
+    iVar1 = FUN_0c25f814(param_1,0,3,5);
     iVar2 = param_1 + iVar1 * 0x12;
     *(undefined1 *)(param_1 + iVar1 * 0x12) = 0x18;
     *(undefined1 *)(iVar2 + 1) = 0;

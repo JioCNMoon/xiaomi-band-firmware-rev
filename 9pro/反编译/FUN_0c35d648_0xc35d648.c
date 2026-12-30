@@ -1,6 +1,6 @@
-//  @ 0xc35d648  (thumb)
+// FUN_0c35d648 @ 0xc35d648  (thumb)
 
-undefined4 thunk_FUN_0c35d636(void)
+undefined4 FUN_0c35d648(void)
 
 {
   undefined4 uVar1;

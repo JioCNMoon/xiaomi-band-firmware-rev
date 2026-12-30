@@ -38,7 +38,7 @@ undefined8 sport_stop_cb(undefined4 param_1,undefined4 param_2)
             uVar3 = (undefined4)((ulonglong)uVar8 >> 0x20);
             if (-1 < (int)uVar8) {
               if ((int)uVar8 != 0) {
-                on_language_changed(param_1,auStack_50);
+                FUN_0c1521ee(param_1,auStack_50);
                 uVar3 = extraout_r1;
               }
               goto LAB_0c169048;
@@ -48,7 +48,7 @@ LAB_0c1690a4:
             goto LAB_0c168fe2;
           }
 LAB_0c169048:
-          uVar8 = on_create(param_1,uVar3,piVar4,0xffffffff,uVar6);
+          uVar8 = FUN_0c15540c(param_1,uVar3,piVar4,0xffffffff,uVar6);
           uVar3 = (undefined4)((ulonglong)uVar8 >> 0x20);
           if ((int)uVar8 < 0) goto LAB_0c1690a4;
         }

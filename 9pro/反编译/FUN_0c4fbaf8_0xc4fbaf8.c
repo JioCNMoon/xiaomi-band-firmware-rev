@@ -1,66 +1,63 @@
-//  @ 0xc4fbaf8  (thumb)
+// FUN_0c4fbaf8 @ 0xc4fbaf8  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c5013e4) */
 /* WARNING: Removing unreachable block (ram,0x0c5013e6) */
 /* WARNING: Removing unreachable block (ram,0x0c5013fc) */
 /* WARNING: Removing unreachable block (ram,0x0c501400) */
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined1 * FUN_0c4fbaf8(undefined1 *param_1,int param_2)
 
 {
   int iVar1;
   int iVar2;
-  int iVar3;
+  undefined4 uVar3;
   undefined4 uVar4;
-  undefined4 uVar5;
-  uint uVar6;
-  byte *pbVar7;
-  uint uVar8;
-  bool bVar9;
+  uint uVar5;
+  byte *pbVar6;
+  uint uVar7;
+  bool bVar8;
   int iStack_30;
   uint uStack_2c;
   
-  iVar1 = _DAT_0c5014c8;
-  uVar6 = 0x10;
-  iVar2 = func_0x0c501328(param_2,0x10);
+  uVar5 = 0x10;
+  iVar1 = func_0x0c501328(param_2,0x10);
   if (param_1 == (undefined1 *)0x0) {
-    param_1 = (undefined1 *)(*(code *)*_DAT_0c5014bc)(iVar2 + 2);
+    param_1 = (undefined1 *)(*pcRam200af780)(iVar1 + 2);
   }
-  iVar2 = *(int *)(param_2 + 4);
-  bVar9 = iVar2 < 0;
-  if (iVar2 == 0) {
+  iVar1 = *(int *)(param_2 + 4);
+  bVar8 = iVar1 < 0;
+  if (iVar1 == 0) {
     param_1[1] = 0;
     *param_1 = 0x30;
   }
   else {
-    if (bVar9) {
+    if (bVar8) {
       *param_1 = 0x2d;
-      iVar2 = -iVar2;
+      iVar1 = -iVar1;
     }
-    uVar8 = (uint)bVar9;
-    iVar3 = func_0x0c4ff5f4(0x10);
-    pbVar7 = param_1 + uVar8;
-    if (iVar3 == 0) {
+    uVar7 = (uint)bVar8;
+    iVar2 = func_0x0c4ff5f4(0x10);
+    pbVar6 = param_1 + uVar7;
+    if (iVar2 == 0) {
       iStack_30 = 1;
       do {
-        uVar6 = uVar6 * 0x10;
+        uVar5 = uVar5 * 0x10;
         iStack_30 = iStack_30 + 1;
-      } while ((int)((ulonglong)uVar6 * 0x10 >> 0x20) == 0);
-      uStack_2c = uVar6;
-      uVar4 = func_0x0c4ff590(iVar2);
-      uVar5 = func_0x0c4ff898(uVar4,*(undefined4 *)(param_2 + 8),iVar2);
-      iVar2 = func_0x0c50009e(pbVar7,0x10,&iStack_30,uVar5,iVar2);
-      (*(code *)*_DAT_0c5014c0)(uVar4,0);
+      } while ((int)((ulonglong)uVar5 * 0x10 >> 0x20) == 0);
+      uStack_2c = uVar5;
+      uVar3 = FUN_0c4ff590(iVar1);
+      uVar4 = func_0x0c4ff898(uVar3,*(undefined4 *)(param_2 + 8),iVar1);
+      iVar1 = func_0x0c50009e(pbVar6,0x10,&iStack_30,uVar4,iVar1);
+      (*pcRam200af784)(uVar3,0);
     }
     else {
-      iVar2 = func_0x0c4ff65e(pbVar7,iVar3,*(undefined4 *)(param_2 + 8),iVar2);
+      iVar1 = FUN_0c4ff65e(pbVar6,iVar2,*(undefined4 *)(param_2 + 8),iVar1);
     }
-    uVar8 = uVar8 + iVar2;
-    for (; (uint)((int)pbVar7 - (int)param_1) < uVar8; pbVar7 = pbVar7 + 1) {
-      *pbVar7 = *(byte *)(iVar1 + (uint)*pbVar7);
+    uVar7 = uVar7 + iVar1;
+    for (; (uint)((int)pbVar6 - (int)param_1) < uVar7; pbVar6 = pbVar6 + 1) {
+      *pbVar6 = *(byte *)(*pbVar6 + 0x2c7c307d);
     }
-    param_1[uVar8] = 0;
+    param_1[uVar7] = 0;
   }
   return param_1;
 }

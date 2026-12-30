@@ -1,4 +1,4 @@
-//  @ 0xc41a3d8  (thumb)
+// FUN_0c41a3d8 @ 0xc41a3d8  (thumb)
 
 undefined1 * FUN_0c41a3d8(void)
 
@@ -32,7 +32,7 @@ undefined1 * FUN_0c41a3d8(void)
   undefined1 *in_stack_00000028;
   
   do {
-    iVar4 = func_0x0c486a24();
+    iVar4 = FUN_0c486a24();
     uVar5 = iVar4 + 200;
     if (uVar5 < 400) {
       uVar5 = 400;
@@ -196,7 +196,7 @@ undefined1 * FUN_0c41a3d8(void)
       *(int *)(unaff_r4 + 0x68) = iVar2;
       if (in_stack_0000001c == (undefined4 *)0x2) break;
       *(int *)(unaff_r4 + 0x5c) = iVar4;
-      iVar4 = func_0x0c486a24();
+      iVar4 = FUN_0c486a24();
       if (in_stack_0000001c == (undefined4 *)0x3) {
         uVar5 = iVar4 + 600;
         if (uVar5 < 0x960) {

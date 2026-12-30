@@ -1,4 +1,4 @@
-// show_no_value_measuring_view @ 0xc8f97e8  (FUN_0c3a2658)
+// show_no_value_measuring_view @ 0xc8f97e8  (thumb)
 
 void show_no_value_measuring_view(int *param_1)
 
@@ -47,11 +47,11 @@ void show_no_value_measuring_view(int *param_1)
   }
   while (piVar4 != (int *)0x0) {
     iVar5 = *piVar4;
-    func_0x0c688864(piVar4,0x10);
+    FUN_0c688864(piVar4,0x10);
     piVar4 = (int *)iVar5;
   }
   if (iVar6 != 0) {
-    func_0x0c688864(iVar6,uVar1 << 2);
+    FUN_0c688864(iVar6,uVar1 << 2);
   }
   return;
 }

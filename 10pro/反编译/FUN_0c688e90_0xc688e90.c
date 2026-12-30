@@ -1,0 +1,146 @@
+// FUN_0c688e90 @ 0xc688e90  (thumb)
+
+/* WARNING: Type propagation algorithm not settling */
+
+ushort * FUN_0c688e90(uint param_1,ushort *param_2,ushort *param_3,int *param_4)
+
+{
+  byte bVar1;
+  uint uVar2;
+  ushort uVar3;
+  int iVar4;
+  ushort *puVar5;
+  undefined4 *puVar6;
+  ushort *puVar7;
+  uint uVar8;
+  byte *pbVar9;
+  int **ppiVar10;
+  int *piVar11;
+  float fVar12;
+  undefined8 unaff_d8;
+  undefined8 uVar13;
+  int *piStack_18;
+  int *piStack_14;
+  
+  if (param_1 == 0x50) {
+    piVar11 = (int *)((uint)((int)param_3 + 3) & 0xfffffffc);
+    *param_4 = *piVar11;
+    return (ushort *)(piVar11 + 1);
+  }
+  switch(param_1 & 0xf) {
+  case 0:
+  case 3:
+  case 0xb:
+    puVar5 = param_3 + 2;
+    pbVar9 = *(byte **)param_3;
+    break;
+  case 1:
+    pbVar9 = (byte *)0x0;
+    uVar8 = 0;
+    puVar7 = param_3;
+    do {
+      puVar5 = (ushort *)((int)puVar7 + 1);
+      uVar3 = *puVar7;
+      uVar2 = uVar8 & 0xff;
+      uVar8 = uVar8 + 7;
+      pbVar9 = (byte *)((uint)pbVar9 | ((byte)uVar3 & 0x7f) << uVar2);
+      puVar7 = puVar5;
+    } while ((int)((uint)(byte)uVar3 << 0x18) < 0);
+    break;
+  case 2:
+    puVar5 = param_3 + 1;
+    pbVar9 = (byte *)(uint)*param_3;
+    break;
+  case 4:
+  case 0xc:
+    puVar5 = param_3 + 4;
+    pbVar9 = *(byte **)param_3;
+    break;
+  default:
+    piVar11 = (int *)0xc688f51;
+    uVar13 = heapcheck();
+    if ((uint)uVar13 == 0xff) {
+      return (ushort *)0x0;
+    }
+    uVar8 = (uint)uVar13 & 0x70;
+    piStack_18 = param_4;
+    piStack_14 = piVar11;
+    if (uVar8 != 0x30) {
+      if (uVar8 < 0x31) {
+        if (uVar8 == 0x20) {
+          ppiVar10 = (int **)&stack0xfffffff0;
+          goto fusion_center_request_only_audio;
+        }
+        if (uVar8 < 0x21) {
+          return (ushort *)0x0;
+        }
+      }
+      else {
+        if (uVar8 == 0x40) {
+          iVar4 = FUN_0c67f874((int)((ulonglong)uVar13 >> 0x20));
+          return *(ushort **)(iVar4 + 0x48);
+        }
+        if (uVar8 == 0x50) {
+          return (ushort *)0x0;
+        }
+      }
+      heapcheck();
+    }
+    ppiVar10 = &piStack_18;
+    piVar11 = (int *)0xc67fbcb;
+    param_4 = piStack_18;
+    heapcheck();
+fusion_center_request_only_audio:
+    ppiVar10[-1] = piVar11;
+    ppiVar10[-2] = param_4;
+    piVar11 = (int *)0xc67fbd1;
+    fVar12 = (float)fusion_center_subscribe();
+    ppiVar10[-3] = piVar11;
+    ppiVar10[-4] = param_4;
+    *(undefined8 *)(ppiVar10 + -6) = unaff_d8;
+    puVar5 = (ushort *)FUN_0c687e98();
+    if (fVar12 == 0.0 || fVar12 < 0.0 != NAN(fVar12)) {
+      if (fVar12 != 0.0) {
+        puVar6 = (undefined4 *)FUN_0c1245bc();
+        *puVar6 = 0x21;
+        return (ushort *)0x2cb31d9c;
+      }
+      puVar5 = (ushort *)FUN_0c1245bc();
+      puVar5[0] = 0x22;
+      puVar5[1] = 0;
+    }
+    return puVar5;
+  case 9:
+    pbVar9 = (byte *)0x0;
+    uVar8 = 0;
+    puVar7 = param_3;
+    do {
+      puVar5 = (ushort *)((int)puVar7 + 1);
+      bVar1 = (byte)*puVar7;
+      uVar2 = uVar8 & 0xff;
+      uVar8 = uVar8 + 7;
+      pbVar9 = (byte *)((uint)pbVar9 | (bVar1 & 0x7f) << uVar2);
+      puVar7 = puVar5;
+    } while ((bVar1 & 0x80) != 0);
+    if ((0x1f < uVar8) || (-1 < (int)((uint)bVar1 << 0x19))) break;
+    pbVar9 = (byte *)((uint)pbVar9 | -1 << (uVar8 & 0xff));
+    goto code_r0x0c688eba;
+  case 10:
+    puVar5 = param_3 + 1;
+    pbVar9 = (byte *)(int)(short)*param_3;
+  }
+  if (pbVar9 != (byte *)0x0) {
+code_r0x0c688eba:
+    if ((param_1 & 0x70) == 0x10) {
+      param_2 = param_3;
+    }
+    pbVar9 = pbVar9 + (int)param_2;
+    if ((param_1 & 0x80) != 0) {
+      pbVar9 = *(byte **)pbVar9;
+    }
+  }
+  *param_4 = (int)pbVar9;
+  return puVar5;
+}
+
+

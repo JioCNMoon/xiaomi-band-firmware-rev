@@ -1,4 +1,4 @@
-//  @ 0xc312b8c  (thumb)
+// FUN_0c312b8c @ 0xc312b8c  (thumb)
 
 void FUN_0c312b8c(void)
 
@@ -8,10 +8,10 @@ void FUN_0c312b8c(void)
   char in_NG;
   
   if (in_NG == '\0') {
-    func_0x0c312bec();
+    FUN_0c312bec();
   }
   else {
-    puVar1 = (undefined2 *)func_0x0c071170(4);
+    puVar1 = (undefined2 *)FUN_0c071170(4);
     *puVar1 = *(undefined2 *)(unaff_r4 + 8);
     *(undefined1 *)(puVar1 + 1) = 1;
     FUN_0c310e10();

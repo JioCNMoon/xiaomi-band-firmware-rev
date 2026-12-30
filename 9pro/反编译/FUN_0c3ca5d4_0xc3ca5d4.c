@@ -1,4 +1,4 @@
-//  @ 0xc3ca5d4  (thumb)
+// FUN_0c3ca5d4 @ 0xc3ca5d4  (thumb)
 
 void FUN_0c3ca5d4(void)
 
@@ -26,7 +26,7 @@ void FUN_0c3ca5d4(void)
     *(undefined1 *)(unaff_r4 + 0x25) = 1;
   }
 LAB_0c3ca638:
-  func_0x0c41e274();
+  lcd_recover_error_pin_init();
   return;
 LAB_0c3ca62a:
   for (; (piVar3 != (int *)0x0 && (*(short *)(*piVar3 + 0x10) != *(short *)(unaff_r4 + 0x16)));

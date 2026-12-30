@@ -1,4 +1,4 @@
-//  @ 0xc3b2e28  (thumb)
+// FUN_0c3b2e28 @ 0xc3b2e28  (thumb)
 
 void FUN_0c3b2e28(int *param_1,undefined4 param_2,int param_3)
 
@@ -15,7 +15,7 @@ void FUN_0c3b2e28(int *param_1,undefined4 param_2,int param_3)
   if ((*(byte *)(param_3 + 8) & 0x7f) == 7) {
     uStack_20 = 0x400;
     uStack_1c = 0;
-    iVar1 = func_0x0c37dfc2(param_2,&uStack_20);
+    iVar1 = apply_touchpad_gesture(param_2,&uStack_20);
     if (iVar1 != 0) {
       iStack_28 = param_1[1];
       if ((int)((uint)*(byte *)(iStack_28 + 0x24c) << 0x1f) < 0) {

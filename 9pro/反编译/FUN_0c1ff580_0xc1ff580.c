@@ -1,4 +1,4 @@
-//  @ 0xc1ff580  (thumb)
+// FUN_0c1ff580 @ 0xc1ff580  (thumb)
 
 undefined4 FUN_0c1ff580(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4)
 
@@ -6,7 +6,7 @@ undefined4 FUN_0c1ff580(undefined4 param_1,undefined4 param_2,int param_3,undefi
   int iVar1;
   undefined4 uVar2;
   
-  iVar1 = func_0x0c3b7478(0x2c6919d7,param_1,param_2,param_3,param_4);
+  iVar1 = weatherCurrentWindSpeed(0x2c6919d7,param_1,param_2,param_3,param_4);
   if (param_3 == iVar1) {
     uVar2 = 0;
   }

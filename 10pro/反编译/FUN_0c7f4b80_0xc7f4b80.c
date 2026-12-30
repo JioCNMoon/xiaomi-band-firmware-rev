@@ -1,4 +1,4 @@
-// FUN_0c7f4b80 @ 0xc7f4b80  (FUN_0c3a2658)
+// FUN_0c7f4b80 @ 0xc7f4b80  (thumb)
 
 undefined4 FUN_0c7f4b80(undefined4 param_1)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c7f4b80(undefined4 param_1)
   undefined4 *puStack_14;
   
   uVar3 = uRam2013ceb4;
-  iVar1 = set_flex_grow();
+  iVar1 = execute_scene();
   piVar2 = *(int **)(iVar1 + 0x28);
   if (piVar2 == (int *)0x0) {
     return 0;
@@ -22,10 +22,10 @@ undefined4 FUN_0c7f4b80(undefined4 param_1)
   iVar1 = (**(code **)(*piVar2 + 0xac))
                     (piVar2,0x2cc9504c,auStack_18,*(code **)(*piVar2 + 0xac),uVar3);
   if (iVar1 != 0) {
-    uVar3 = is_scrolling(param_1,0x2cb31d9c);
+    uVar3 = heartrate_measure_cb(param_1,0x2cb31d9c);
     return uVar3;
   }
-  uVar3 = is_scrolling(param_1,*puStack_14);
+  uVar3 = heartrate_measure_cb(param_1,*puStack_14);
   return uVar3;
 }
 

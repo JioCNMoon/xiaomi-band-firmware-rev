@@ -1,4 +1,4 @@
-//  @ 0xc29c518  (thumb)
+// FUN_0c29c518 @ 0xc29c518  (thumb)
 
 void FUN_0c29c518(void)
 
@@ -14,12 +14,12 @@ void FUN_0c29c518(void)
     iVar4 = piRam200b9684[1];
     *piRam200b9684 = iVar4;
     if (iVar4 == 0) {
-      func_0x0c06b0e8(3,0x2c6c205d,0x2c6cd062,0x2c6cf83d);
+      FUN_0c06b0e8(3,0x2c6c205d,0x2c6cd062,0x2c6cf83d);
       return;
     }
   }
-  uStack_18 = func_0x0c06b470(0);
-  iVar1 = func_0x0c0712b4(&uStack_18);
+  uStack_18 = num_connects(0);
+  iVar1 = FUN_0c0712b4(&uStack_18);
   uVar2 = *(uint *)(iVar1 + 8);
   if (((int)uVar2 < (int)(uint)*(byte *)(iVar4 + 0xd6)) ||
      (((uVar2 == *(byte *)(iVar4 + 0xd6) &&

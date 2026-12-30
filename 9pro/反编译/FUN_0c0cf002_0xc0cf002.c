@@ -1,4 +1,4 @@
-//  @ 0xc0cf002  (thumb)
+// FUN_0c0cf002 @ 0xc0cf002  (thumb)
 
 void FUN_0c0cf002(void)
 
@@ -19,7 +19,7 @@ void FUN_0c0cf002(void)
     unaff_r11 = unaff_r11 + unaff_r5;
   }
   unaff_r6[10] = 0;
-  func_0x0c2fe1b4(*unaff_r6,0x2816,unaff_r6 + 4);
+  FUN_0c2fe1b4(*unaff_r6,0x2816,unaff_r6 + 4);
   return;
 }
 

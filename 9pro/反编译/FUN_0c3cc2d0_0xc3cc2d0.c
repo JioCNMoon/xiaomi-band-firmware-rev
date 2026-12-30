@@ -1,4 +1,4 @@
-//  @ 0xc3cc2d0  (thumb)
+// FUN_0c3cc2d0 @ 0xc3cc2d0  (thumb)
 
 void FUN_0c3cc2d0(void)
 
@@ -13,7 +13,7 @@ void FUN_0c3cc2d0(void)
   if ((cRam200ca379 != '\0') && (uRam200ca370 != uRam200ca374)) {
     cVar1 = cRam200ca478;
     if (cRam200ca478 != '\0') {
-      func_0x0c2e79b0();
+      FUN_0c2e79b0();
       if (uRam200ca374 != uRam200ca370) {
         if (uRam200ca374 < uRam200ca370) {
           iVar3 = 0;

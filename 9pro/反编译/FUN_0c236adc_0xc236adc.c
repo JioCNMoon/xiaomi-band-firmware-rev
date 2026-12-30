@@ -1,13 +1,13 @@
-//  @ 0xc236adc  (thumb)
+// FUN_0c236adc @ 0xc236adc  (thumb)
 
 void FUN_0c236adc(void)
 
 {
-  func_0x0c2f3b20();
-  func_0x0c3bdb54();
-  func_0x0c3bdaba();
-  func_0x0c1bafe2();
-  func_0x0c1c1158();
+  FUN_0c2f3b20();
+  FUN_0c3bdb54();
+  FUN_0c3bdaba();
+  FUN_0c1bafe2();
+  close_sync_timer();
   return;
 }
 

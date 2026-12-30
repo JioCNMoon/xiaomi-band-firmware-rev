@@ -1,4 +1,4 @@
-// Set_MWS_Transport_Layer @ 0xc3940d0  (FUN_0c3a2658)
+// Set_MWS_Transport_Layer @ 0xc3940d0  (thumb)
 
 void Set_MWS_Transport_Layer(int param_1)
 
@@ -25,12 +25,12 @@ void Set_MWS_Transport_Layer(int param_1)
   if (bVar2 < bVar1) {
     uStack_14._0_2_ = CONCAT11(bVar5,(undefined1)uStack_14);
   }
-  iVar3 = func_0x0c112640(*(undefined4 *)(param_1 + 0xcc),&uStack_18,8);
+  iVar3 = FUN_0c112640(*(undefined4 *)(param_1 + 0xcc),&uStack_18,8);
   if (iVar3 != 8) {
-    puVar4 = (undefined4 *)func_0x0c1245bc();
-    func_0x0c130d20(3,0x2cb76794,0x2cb71b50,*puVar4);
+    puVar4 = (undefined4 *)FUN_0c1245bc();
+    FUN_0c130d20(3,0x2cb76794,0x2cb71b50,*puVar4);
   }
-  func_0x0c112640(*(undefined4 *)(param_1 + 0xcc),param_1 + 0x48,0x78);
+  FUN_0c112640(*(undefined4 *)(param_1 + 0xcc),param_1 + 0x48,0x78);
   return;
 }
 

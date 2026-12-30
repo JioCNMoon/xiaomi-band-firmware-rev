@@ -1,4 +1,4 @@
-// heartrate_event_track_page_exit @ 0xc792d24  (FUN_0c3a2658)
+// heartrate_event_track_page_exit @ 0xc792d24  (thumb)
 
 void heartrate_event_track_page_exit(int *param_1,ushort *param_2,int param_3)
 
@@ -11,7 +11,7 @@ void heartrate_event_track_page_exit(int *param_1,ushort *param_2,int param_3)
   uint uVar6;
   
   if ((param_2 == (ushort *)0x0) || (param_3 == 0)) {
-    func_0x0c130d20(4,0x2cc870e4,0x2cc87118,0x2cc87114);
+    FUN_0c130d20(4,0x2cc870e4,0x2cc87118,0x2cc87114);
     return;
   }
   uVar1 = (uint)*param_2;

@@ -1,9 +1,9 @@
-// task_mq @ 0xc4a1412  (FUN_0c3a2658)
+// task_mq @ 0xc4a1412  (thumb)
 
 void task_mq(void)
 
 {
-  func_0x0c138ff8();
+  aod_alarm_cb();
   return;
 }
 

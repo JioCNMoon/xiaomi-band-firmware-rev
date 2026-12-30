@@ -1,4 +1,4 @@
-//  @ 0xc426aee  (thumb)
+// FUN_0c426aee @ 0xc426aee  (thumb)
 
 void FUN_0c426aee(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -12,8 +12,8 @@ void FUN_0c426aee(undefined4 param_1,undefined4 param_2,undefined4 param_3,int p
     if (0xfffb < uVar1) {
       uVar1 = 0xfffc;
     }
-    uVar2 = func_0x0c31a21c(auStack_24,param_3,uVar1);
-    iVar3 = func_0x0c31a32e(param_1,param_2,uVar2 & 0xffff,uVar1 & 0xffff,param_4);
+    uVar2 = pageFuncCache(auStack_24,param_3,uVar1);
+    iVar3 = FUN_0c31a32e(param_1,param_2,uVar2 & 0xffff,uVar1 & 0xffff,param_4);
     func_0x0c4349f0(iVar3 - uVar2,auStack_24,uVar2);
   }
   return;

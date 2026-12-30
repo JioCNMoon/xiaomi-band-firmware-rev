@@ -14,7 +14,7 @@ undefined4 show_pay_ing(void)
   iVar3 = *(int *)unaff_r4[0xe];
   *(int *)unaff_r4[0xe] = iVar3 + -1;
   if (iVar3 == 0) {
-    uVar1 = func_0x0c10aa68(unaff_r4[0xe]);
+    uVar1 = FUN_0c10aa68(unaff_r4[0xe]);
   }
   else {
     pbVar4 = *(byte **)(unaff_r4[0xe] + 4);

@@ -1,4 +1,4 @@
-// healthBloodSugarUpdateTsString @ 0xc05c220  (FUN_0c3a2658)
+// healthBloodSugarUpdateTsString @ 0xc05c220  (thumb)
 
 int healthBloodSugarUpdateTsString(int param_1,int param_2,int param_3,int param_4,int param_5)
 

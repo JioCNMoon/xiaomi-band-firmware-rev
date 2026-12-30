@@ -1,4 +1,4 @@
-//  @ 0xc44c0e0  (thumb)
+// FUN_0c44c0e0 @ 0xc44c0e0  (thumb)
 
 undefined4 FUN_0c44c0e0(int param_1,int *param_2,int param_3,uint param_4)
 
@@ -34,7 +34,7 @@ LAB_0c44bfc2:
           if (unaff_r10 != 0) goto LAB_0c44c034;
           goto LAB_0c44c152;
         }
-        iVar3 = func_0x0c135848();
+        iVar3 = FUN_0c135848();
         if (iVar3 < 0) {
           uVar2 = 0xc;
         }
@@ -43,9 +43,10 @@ LAB_0c44bfc2:
              (*(int *)(unaff_r8 * 0x18 + unaff_r4 + 8) << 0x1f < 0)) {
             do {
               do {
-                iVar3 = func_0x0c45f2c0(unaff_r6[0x37],unaff_r7 + 0x20,0x40);
+                iVar3 = FUN_0c45f2c0(unaff_r6[0x37],unaff_r7 + 0x20,0x40);
               } while (0 < iVar3);
-            } while ((iVar3 != 0) && (piVar1 = (int *)func_0x0c064120(), *piVar1 == 4));
+            } while ((iVar3 != 0) && (piVar1 = (int *)nfc_app_bridge_sem_timedwait(), *piVar1 == 4))
+            ;
           }
           if (unaff_r10 != 0) {
 LAB_0c44c034:
@@ -55,12 +56,12 @@ LAB_0c44c152:
               iVar3 = *unaff_r6;
               *(undefined4 *)(unaff_r7 + 0x20) = 0;
               if (((iVar3 == 0xbab1e) && (*(char *)((int)unaff_r6 + 0xe6) == '\0')) &&
-                 ((iVar3 = func_0x0c124fec(), iVar3 == 0 &&
+                 ((iVar3 = FUN_0c124fec(), iVar3 == 0 &&
                   (iVar3 = *(int *)(unaff_r7 + 0x20), iVar3 != 0)))) {
                 if ((unaff_r9 < iVar3) || (iVar3 < 0)) {
                   *(int *)(unaff_r7 + 0x20) = unaff_r9;
                 }
-                func_0x0c134bd0(*(int *)(unaff_r7 + 0x20),*(int *)(unaff_r7 + 0x20) >> 0x1f);
+                FUN_0c134bd0(*(int *)(unaff_r7 + 0x20),*(int *)(unaff_r7 + 0x20) >> 0x1f);
               }
             }
           }
@@ -68,7 +69,7 @@ LAB_0c44c152:
         }
         return uVar2;
       }
-      uVar2 = func_0x0c1254a8(unaff_r11,unaff_r7 + 0xc);
+      uVar2 = FUN_0c1254a8(unaff_r11,unaff_r7 + 0xc);
       param_4 = 0;
       *(undefined4 *)(unaff_r7 + 4) = uVar2;
       param_2 = (int *)(unaff_r7 + 0xc);

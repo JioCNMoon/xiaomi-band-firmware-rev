@@ -1,4 +1,4 @@
-//  @ 0xc2f2150  (thumb)
+// FUN_0c2f2150 @ 0xc2f2150  (thumb)
 
 int FUN_0c2f2150(undefined2 param_1)
 
@@ -20,14 +20,14 @@ int FUN_0c2f2150(undefined2 param_1)
     }
   }
   *(undefined2 *)(unaff_r7 + 0x1e) = param_1;
-  func_0x0c2f95c8();
-  func_0x0c03bfe0(unaff_r7 + 8);
-  func_0x0c2f76e4();
+  FUN_0c2f95c8();
+  FUN_0c03bfe0(unaff_r7 + 8);
+  FUN_0c2f76e4();
   sVar1 = *(short *)(unaff_r7 + 0x1e);
   if (sVar1 < 0) {
     *(undefined2 *)(unaff_r4 + 0x20) = 0;
     *(undefined4 *)(unaff_r4 + 0x24) = 0;
-    func_0x0c072194(unaff_r4 + 0x28);
+    FUN_0c072194(unaff_r4 + 0x28);
     unaff_r6 = (int)sVar1;
   }
   return unaff_r6;

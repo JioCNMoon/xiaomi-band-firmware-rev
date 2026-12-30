@@ -1,4 +1,4 @@
-//  @ 0xc4695ac  (thumb)
+// FUN_0c4695ac @ 0xc4695ac  (thumb)
 
 void FUN_0c4695ac(undefined4 param_1)
 
@@ -25,9 +25,9 @@ void FUN_0c4695ac(undefined4 param_1)
       *(int *)(unaff_r7 + 4) = unaff_r5 * 4;
       unaff_r6 = unaff_r6 + 1;
       if ((*unaff_r6 != 0) && (*(int *)(*(int *)(*unaff_r6 + 0xc) + 0x10) != 0)) break;
-      func_0x0c35e5e0(3);
+      FUN_0c35e5e0(3);
     }
-    param_1 = func_0x0c4916d8(0x20);
+    param_1 = FUN_0c4916d8(0x20);
   } while( true );
 }
 

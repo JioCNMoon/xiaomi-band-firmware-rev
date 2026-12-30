@@ -1,4 +1,4 @@
-//  @ 0xc3ca140  (thumb)
+// FUN_0c3ca140 @ 0xc3ca140  (thumb)
 
 void FUN_0c3ca140(int param_1)
 
@@ -10,7 +10,7 @@ void FUN_0c3ca140(int param_1)
         cRam200d6bda = cRam200d6bda + '\x01';
       }
       else {
-        func_0x0c06b0e8(6,0x2c74edbf,0x2c74ea2c,0x2c750ab4,0x2c74edea);
+        FUN_0c06b0e8(6,0x2c74edbf,0x2c74ea2c,0x2c750ab4,0x2c74edea);
       }
     }
     else {

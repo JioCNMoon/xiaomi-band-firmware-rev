@@ -1,4 +1,4 @@
-//  @ 0xc45bdec  (thumb)
+// FUN_0c45bdec @ 0xc45bdec  (thumb)
 
 void FUN_0c45bdec(int param_1)
 
@@ -8,7 +8,7 @@ void FUN_0c45bdec(int param_1)
   int iVar3;
   int iVar4;
   
-  func_0x0c46a920();
+  FUN_0c46a920();
   uVar2 = 0x1000;
   iVar4 = *(int *)(param_1 + 0x88);
   while ((iVar3 = iVar4, iVar3 != 0 && (uVar2 != 0))) {
@@ -21,7 +21,7 @@ void FUN_0c45bdec(int param_1)
       }
     }
   }
-  func_0x0c2f76e4();
+  FUN_0c2f76e4();
   return;
 }
 

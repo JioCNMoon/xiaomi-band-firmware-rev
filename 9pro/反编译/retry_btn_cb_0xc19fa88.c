@@ -14,7 +14,7 @@ void retry_btn_cb(int *param_1)
     param_1[2] = 0;
     while (param_1 != piVar1) {
       piVar2 = (int *)piVar1[1];
-      func_0x0c4908d4(piVar1,0xc);
+      FUN_0c4908d4(piVar1,0xc);
       piVar1 = piVar2;
     }
   }

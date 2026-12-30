@@ -1,4 +1,4 @@
-//  @ 0xc45ba48  (thumb)
+// FUN_0c45ba48 @ 0xc45ba48  (thumb)
 
 void FUN_0c45ba48(char *param_1)
 
@@ -14,7 +14,7 @@ void FUN_0c45ba48(char *param_1)
     if (*pcVar3 == '\0') break;
     pcVar4 = pcVar3 + 1;
   } while (*pcVar3 != '/');
-  iVar2 = func_0x0c071140(pcVar3 + (0x24 - (int)param_1));
+  iVar2 = FUN_0c071140(pcVar3 + (0x24 - (int)param_1));
   if (iVar2 != 0) {
     param_1 = param_1 + -1;
     *(short *)(iVar2 + 0x14) = sRam200e1cd0;

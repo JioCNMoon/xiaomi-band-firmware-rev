@@ -1,5 +1,7 @@
 // page_sport @ 0xc110f7c  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 uint page_sport(void)
 
 {
@@ -13,11 +15,11 @@ uint page_sport(void)
     uVar2 = 0;
   }
   else {
-    iVar1 = func_0x0c454bb0(unaff_r7 + 4);
+    iVar1 = FUN_0c454bb0(unaff_r7 + 4);
     if (iVar1 == 0) {
       *(undefined1 *)(unaff_r5 + 9) = 0;
       *(char *)(unaff_r5 + 0xc) = *(char *)(unaff_r5 + 0xc) + '\x01';
-      uVar2 = func_0x0c44e7e0();
+      uVar2 = FUN_0c44e7e0();
       if (uVar2 == 0xd) {
         uVar2 = FUN_0c10fcfc(*(undefined4 *)(unaff_r7 + 4));
         uVar2 = uVar2 & 0xffff | (uint)*(ushort *)(unaff_r7 + 8);

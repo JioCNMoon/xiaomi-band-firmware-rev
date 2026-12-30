@@ -1,4 +1,4 @@
-// FUN_0c145ed2 @ 0xc145ed2  (FUN_0c3a2658)
+// FUN_0c145ed2 @ 0xc145ed2  (thumb)
 
 uint FUN_0c145ed2(void)
 
@@ -10,7 +10,7 @@ uint FUN_0c145ed2(void)
   bool bVar6;
   undefined4 uVar5;
   
-  func_0x0c124180(0x2cb2bf5c,0x95);
+  FUN_0c124180(0x2cb2bf5c,0x95);
   if (uRam200b24d4 != 0) {
     uVar2 = 0;
     bVar6 = (bool)isCurrentModePrivileged();
@@ -32,7 +32,7 @@ uint FUN_0c145ed2(void)
       piVar3 = (int *)(int)*(short *)(uRam200b24d4 + 0x44);
       bVar6 = true;
       if ((int)piVar3 < 1) {
-        func_0x0c124180(0x2cb2bf84,0xe5);
+        FUN_0c124180(0x2cb2bf84,0xe5);
         if (bVar6) {
           bVar6 = false;
         }
@@ -41,7 +41,7 @@ uint FUN_0c145ed2(void)
         }
         if (*piVar3 == 0) {
           if (1 < bRam200b2460) {
-            func_0x0c124180(0x2cb2bfac,0x43);
+            FUN_0c124180(0x2cb2bfac,0x43);
             return uRam200b24d4;
           }
           return 1;
@@ -50,7 +50,7 @@ uint FUN_0c145ed2(void)
       }
       *(short *)(uRam200b24d4 + 0x44) = (short)((int)piVar3 - 1U);
       if (((((int)piVar3 - 1U & 0xffff) == 0) && (iRam200b24c8 != 0)) &&
-         (iVar1 = func_0x0c145814(), iVar1 != 0)) {
+         (iVar1 = FUN_0c145814(), iVar1 != 0)) {
         uVar2 = 0;
         bVar6 = (bool)isCurrentModePrivileged();
         if (bVar6) {

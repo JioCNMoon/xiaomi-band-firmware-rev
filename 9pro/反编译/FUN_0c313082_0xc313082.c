@@ -1,4 +1,4 @@
-//  @ 0xc313082  (thumb)
+// FUN_0c313082 @ 0xc313082  (thumb)
 
 void FUN_0c313082(int *param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4)
 
@@ -11,7 +11,7 @@ void FUN_0c313082(int *param_1,undefined4 param_2,undefined4 param_3,undefined1 
   *(undefined1 *)((int)param_1 + 0x29) = param_4;
   iVar4 = *param_1;
   iVar3 = param_1[1];
-  iVar1 = func_0x0c071170(0xe);
+  iVar1 = FUN_0c071170(0xe);
   func_0x0c4349f0(iVar1,iVar3 + 0x38,6);
   *(undefined1 *)(iVar1 + 8) = *(undefined1 *)(iVar3 + 0x4f);
   *(undefined1 *)(iVar1 + 9) = 0;

@@ -1,4 +1,4 @@
-//  @ 0xc324ca4  (thumb)
+// FUN_0c324ca4 @ 0xc324ca4  (thumb)
 
 void FUN_0c324ca4(undefined4 param_1,undefined4 param_2,ushort *param_3)
 
@@ -11,7 +11,7 @@ void FUN_0c324ca4(undefined4 param_1,undefined4 param_2,ushort *param_3)
   code *unaff_r5;
   bool bVar6;
   
-  iVar3 = func_0x0c329990(param_3 + 1);
+  iVar3 = FUN_0c329990(param_3 + 1);
   if (iVar3 == 0) goto LAB_0c324cf0;
   uVar2 = *param_3;
   uVar1 = param_3[5];
@@ -88,7 +88,7 @@ LAB_0c324d22:
   }
   translateY(iVar3,0);
 LAB_0c324cf0:
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

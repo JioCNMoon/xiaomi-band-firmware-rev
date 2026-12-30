@@ -1,4 +1,4 @@
-//  @ 0xc334988  (thumb)
+// FUN_0c334988 @ 0xc334988  (thumb)
 
 void FUN_0c334988(int param_1,int param_2)
 
@@ -33,12 +33,12 @@ LAB_0c3349d2:
       }
       goto LAB_0c3349d2;
     }
-    func_0x0c30eb8c(param_2 + 0x1e,0x10);
+    FUN_0c30eb8c(param_2 + 0x1e,0x10);
     uVar3 = *(uint *)(param_1 + 0x20) & 0x40;
     if (*(char *)(param_2 + (uint)(uVar3 == 0) * 7 + 0x12) == '\x01') {
-      uVar1 = func_0x0c071170(0x28);
+      uVar1 = FUN_0c071170(0x28);
       func_0x0c4349c0(uVar1,0,0x28);
-      func_0x0c30f108(*(undefined4 *)(param_1 + 0xc),uVar1);
+      FUN_0c30f108(*(undefined4 *)(param_1 + 0xc),uVar1);
       FUN_0c330e1e(*(undefined4 *)(*piRam200d5350 + 0x18),8,uVar1);
 LAB_0c334a22:
       if (*(int *)(param_1 + 0x20) << 0x19 < 0) {

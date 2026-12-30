@@ -1,4 +1,4 @@
-//  @ 0xc2a3448  (thumb)
+// FUN_0c2a3448 @ 0xc2a3448  (thumb)
 
 void FUN_0c2a3448(void)
 
@@ -8,13 +8,13 @@ void FUN_0c2a3448(void)
   
   if (((*pcRam200cf228 != '\0') && (cRam200cf140 == '\x03')) &&
      (*(int *)(pcRam200cf228 + 0x1c) != 0)) {
-    func_0x0c1bba44(*(int *)(pcRam200cf228 + 0x1c),1);
-    func_0x0c1bafe2(*(undefined4 *)(pcRam200cf228 + 0x18),5,0,0xffffffdc);
+    FUN_0c1bba44(*(int *)(pcRam200cf228 + 0x1c),1);
+    FUN_0c1bafe2(*(undefined4 *)(pcRam200cf228 + 0x18),5,0,0xffffffdc);
   }
   uVar2 = *(undefined4 *)(pcRam200cf228 + 0x18);
-  uVar1 = func_0x0c0645e0(0x2c6cfc75);
-  func_0x0c1e3e08(uVar2,uVar1);
-  func_0x0c1bbaba(*(undefined4 *)(pcRam200cf228 + 0x18),1);
+  uVar1 = FUN_0c0645e0(0x2c6cfc75);
+  vibrate_custom_timer_cb(uVar2,uVar1);
+  FUN_0c1bbaba(*(undefined4 *)(pcRam200cf228 + 0x18),1);
   return;
 }
 

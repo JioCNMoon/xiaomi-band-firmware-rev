@@ -1,4 +1,4 @@
-//  @ 0xc362b94  (thumb)
+// FUN_0c362b94 @ 0xc362b94  (thumb)
 
 int * FUN_0c362b94(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 *param_4)
 
@@ -12,7 +12,7 @@ int * FUN_0c362b94(int *param_1,undefined4 param_2,undefined4 param_3,undefined4
   piVar1 = (int *)FUN_0c35babe(param_2,auStack_24);
   iVar4 = *piVar1;
   if (iVar4 == 0) {
-    iVar4 = func_0x0c4916d8(0x20);
+    iVar4 = FUN_0c4916d8(0x20);
     if (iVar4 != -0x10) {
       uVar2 = param_4[1];
       *(undefined4 *)(iVar4 + 0x10) = *param_4;
@@ -21,7 +21,7 @@ int * FUN_0c362b94(int *param_1,undefined4 param_2,undefined4 param_3,undefined4
       *(undefined4 *)(iVar4 + 0x18) = param_4[2];
       *(undefined4 *)(iVar4 + 0x1c) = uVar2;
     }
-    func_0x0c1815ca(param_2,auStack_24[0],piVar1,iVar4);
+    trial_restore_last_wf(param_2,auStack_24[0],piVar1,iVar4);
     uVar3 = 1;
   }
   else {

@@ -1,5 +1,7 @@
 // edit_request_take_snapshot @ 0xc1809bc  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 undefined4 edit_request_take_snapshot(undefined4 param_1,int param_2)
 
 {
@@ -13,7 +15,7 @@ undefined4 edit_request_take_snapshot(undefined4 param_1,int param_2)
   int iVar8;
   
   bVar3 = false;
-  pbVar5 = *(byte **)(param_2 * 4 + 0x2c670b44);
+  pbVar5 = *(byte **)(_FUN_0c180a70 + param_2 * 4);
   iVar4 = 0;
   pbVar6 = pbVar5 + *(ushort *)(param_2 * 2 + 0x2c670ae0);
   while( true ) {

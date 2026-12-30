@@ -1,4 +1,4 @@
-//  @ 0xc06fb9c  (thumb)
+// FUN_0c06fb9c @ 0xc06fb9c  (thumb)
 
 undefined4 FUN_0c06fb9c(int param_1,int param_2,int param_3)
 
@@ -65,7 +65,7 @@ LAB_0c06fc06:
     puVar1[0xc] = (char)uVar5;
     puVar1[0xe] = (byte)((uint)(*(int *)(param_3 + 8) << 0x19) >> 0x1f);
     *(undefined4 *)(puVar1 + 4) = *(undefined4 *)(param_3 + 0x1c);
-    func_0x0c498802(*puVar1);
+    FUN_0c498802(*puVar1);
   }
   return 0;
 }

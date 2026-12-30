@@ -1,4 +1,4 @@
-//  @ 0xc35fa90  (thumb)
+// FUN_0c35fa90 @ 0xc35fa90  (thumb)
 
 longlong FUN_0c35fa90(undefined4 param_1,int param_2,undefined4 param_3)
 
@@ -14,12 +14,12 @@ longlong FUN_0c35fa90(undefined4 param_1,int param_2,undefined4 param_3)
   int iStack00000000;
   
   iStack00000000 = param_3;
-  func_0x0c1520f8();
+  FUN_0c1520f8();
   iStack00000000 = 0x2c7072ac;
   iVar1 = FUN_0c35f55e();
   if (iVar1 != 0) {
     iStack00000000 = 0x2c7072ac;
-    func_0x0c45d604();
+    FUN_0c45d604();
   }
   if ((param_2 == 3) || (extraout_r1 == 3)) {
     uVar5 = 0xac;
@@ -31,16 +31,16 @@ LAB_0c35fad0:
   }
   else {
     iStack00000000 = param_1;
-    iVar1 = func_0x0c36e1a4();
+    iVar1 = send_btmsg_to_server_by_id_with_conn_hdl();
     if ((iVar1 == 0) || (*(int *)(iVar1 + 0x30) == 0)) {
       uVar5 = 0xb3;
       uVar3 = 0x2c70c996;
       goto LAB_0c35fad0;
     }
     iStack00000000 = 0x2c6b2cb2;
-    func_0x0c45d604();
+    FUN_0c45d604();
     unaff_r7[1] = *(int *)(iVar1 + 0x30);
-    iVar1 = func_0x0c07110c(1,0x18);
+    iVar1 = FUN_0c07110c(1,0x18);
     if (iVar1 == 0) {
       FUN_0c35baf8();
       FUN_0c35baf8();
@@ -51,7 +51,7 @@ LAB_0c35fad0:
     iVar2 = FUN_0c35f5a0();
     if (iVar2 == 0) {
       *unaff_r7 = 0;
-      func_0x0c070790(iVar1);
+      FUN_0c070790(iVar1);
       iVar1 = *unaff_r7;
     }
     FUN_0c35ce5e();
@@ -61,7 +61,7 @@ LAB_0c35fad0:
     (*pcVar6)(unaff_r7[1],iVar2,iVar1,1);
     FUN_0c35baf8();
     FUN_0c35baf8();
-    func_0x0c14c12c();
+    FUN_0c14c12c();
   }
   uVar4 = 3;
 LAB_0c35fa5e:

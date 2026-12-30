@@ -1,4 +1,4 @@
-//  @ 0xc1e88e6  (thumb)
+// FUN_0c1e88e6 @ 0xc1e88e6  (thumb)
 
 undefined4 FUN_0c1e88e6(uint param_1,uint param_2)
 
@@ -139,7 +139,7 @@ LAB_0c1e8626:
     *(uint *)(unaff_r7 + 0x28) = (uint)*(byte *)(*(int *)(unaff_r7 + 0x30) + -1);
   } while( true );
 code_r0x0c1e870a:
-  if (unaff_r4 != (byte *)0x0) goto code_r0x0c1e87ba;
+  if (unaff_r4 != (byte *)0x0) goto LAB_0c1e87ba;
   for (uVar7 = 0; unaff_r6 != uVar7; uVar7 = uVar7 + 1) {
     pbVar9[uVar7] = *(byte *)(unaff_r9 + uVar7);
   }
@@ -149,7 +149,7 @@ code_r0x0c1e870a:
     pbVar9[uVar7] = *(char *)(unaff_r9 + uVar7) + *pbVar6;
   }
   goto LAB_0c1e8626;
-code_r0x0c1e87ba:
+LAB_0c1e87ba:
   iVar8 = 0;
   while (*(int *)(unaff_r7 + 0x34) = iVar8, unaff_r6 != *(uint *)(unaff_r7 + 0x34)) {
     iVar8 = *(int *)(unaff_r7 + 0x34);

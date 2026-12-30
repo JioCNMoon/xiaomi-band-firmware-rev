@@ -1,4 +1,4 @@
-// sports_send_report_to_spec @ 0xc5aa28a  (FUN_0c3a2658)
+// sports_send_report_to_spec @ 0xc5aa28a  (thumb)
 
 void sports_send_report_to_spec(void)
 
@@ -7,7 +7,7 @@ void sports_send_report_to_spec(void)
   
   uRam2011fa30 = uRam2011fecc;
   uRam2011fa34 = in_r3;
-  func_0x0c9a8fc8();
+  FUN_0c9a8fc8();
   return;
 }
 

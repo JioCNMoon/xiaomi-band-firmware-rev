@@ -1,4 +1,4 @@
-// FUN_0c9e5078 @ 0xc9e5078  (FUN_0c3a2658)
+// FUN_0c9e5078 @ 0xc9e5078  (thumb)
 
 void FUN_0c9e5078(undefined4 param_1,undefined4 param_2)
 
@@ -16,7 +16,7 @@ void FUN_0c9e5078(undefined4 param_1,undefined4 param_2)
   uStack_14 = 0;
   uStack_24 = param_1;
   uStack_20 = param_2;
-  func_0x0c9e4d60(&uStack_28,0);
+  FUN_0c9e4d60(&uStack_28,0);
   return;
 }
 

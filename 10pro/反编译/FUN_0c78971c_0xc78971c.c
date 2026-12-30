@@ -1,9 +1,9 @@
-// FUN_0c78971c @ 0xc78971c  (FUN_0c3a2658)
+// FUN_0c78971c @ 0xc78971c  (thumb)
 
 void FUN_0c78971c(void)
 
 {
-  func_0x0c138ff8();
+  aod_alarm_cb();
   return;
 }
 

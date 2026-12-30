@@ -1,4 +1,4 @@
-//  @ 0xc2700a2  (thumb)
+// FUN_0c2700a2 @ 0xc2700a2  (thumb)
 
 void FUN_0c2700a2(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -16,7 +16,7 @@ void FUN_0c2700a2(undefined4 param_1,undefined4 param_2,int param_3)
   uint uVar6;
   
   do {
-    func_0x0c1c303a();
+    FUN_0c1c303a();
     do {
       unaff_r4 = unaff_r4 + 1;
       uVar6 = (uint)unaff_r4;
@@ -31,8 +31,8 @@ void FUN_0c2700a2(undefined4 param_1,undefined4 param_2,int param_3)
           }
           *(int *)(unaff_r7 + 4) = (int)(short)((short)iVar5 * 0x4c + 0x99);
           *(int *)(unaff_r7 + 8) = param_3;
-          iVar1 = func_0x0c1bef90(0x2c6b9808);
-          func_0x0c1be908();
+          iVar1 = FUN_0c1bef90(0x2c6b9808);
+          pag_main_anim_state_changed_cb();
           FUN_0c26f05c(iVar1,*(undefined4 *)(unaff_r7 + 8));
           FUN_0c268eec(iVar1,0x38);
           iVar2 = *(int *)(iVar1 + 0x28);
@@ -48,15 +48,15 @@ void FUN_0c2700a2(undefined4 param_1,undefined4 param_2,int param_3)
             *(undefined2 *)(iVar2 + 0x36) = uVar3;
           }
           *(undefined4 *)(unaff_r7 + 8) = uVar4;
-          func_0x0c1bef78(iVar1,1);
+          FUN_0c1bef78(iVar1,1);
           param_3 = 0x16;
-          func_0x0c1bafe2(iVar1,1,0x16,*(undefined4 *)(unaff_r7 + 8));
+          FUN_0c1bafe2(iVar1,1,0x16,*(undefined4 *)(unaff_r7 + 8));
           if (*(int *)(unaff_r7 + 0xc) < iVar5) {
             param_3 = 0xffff;
-            func_0x0c1c2f3a(iVar1,0xff000000);
+            FUN_0c1c2f3a(iVar1,0xff000000);
             *(undefined4 *)(unaff_r7 + 8) = *(undefined4 *)(iVar1 + 0x28);
-            func_0x0c44f140();
-            func_0x0c44f130(*(undefined4 *)(unaff_r7 + 8),0xff);
+            FUN_0c44f140();
+            FUN_0c44f130(*(undefined4 *)(unaff_r7 + 8),0xff);
           }
           iVar5 = iVar5 + 1;
         } while (iVar5 != 4);

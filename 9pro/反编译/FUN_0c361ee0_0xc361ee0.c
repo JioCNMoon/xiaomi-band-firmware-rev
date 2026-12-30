@@ -1,4 +1,4 @@
-//  @ 0xc361ee0  (thumb)
+// FUN_0c361ee0 @ 0xc361ee0  (thumb)
 
 void FUN_0c361ee0(void)
 
@@ -26,10 +26,10 @@ LAB_0c361e64:
         return;
       }
       if (*(int *)(unaff_r6 + 0x10) != 0) {
-        func_0x0c070790();
+        FUN_0c070790();
         *(undefined4 *)(unaff_r6 + 0x10) = unaff_r11;
       }
-      iVar1 = func_0x0c071170(iVar2 + 1);
+      iVar1 = FUN_0c071170(iVar2 + 1);
       *(int *)(unaff_r6 + 0x10) = iVar1;
       if (iVar1 == 0) {
         uVar4 = 0x584;

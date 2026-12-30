@@ -1,4 +1,4 @@
-//  @ 0xc0ddebc  (thumb)
+// FUN_0c0ddebc @ 0xc0ddebc  (thumb)
 
 undefined4 FUN_0c0ddebc(int param_1,int param_2)
 
@@ -33,7 +33,7 @@ undefined4 FUN_0c0ddebc(int param_1,int param_2)
       uVar7 = *(int *)(param_1 + 0x94) + 1;
       *(uint *)(param_1 + 0x94) = uVar7;
       if (uVar7 < *(uint *)(param_1 + 0x140)) {
-        func_0x0c0cea82(param_1);
+        FUN_0c0cea82(param_1);
         uVar1 = 3;
       }
       else {
@@ -43,7 +43,7 @@ undefined4 FUN_0c0ddebc(int param_1,int param_2)
       return uVar1;
     }
     for (uVar9 = *(uint *)(iVar13 + 0x14); uVar9 <= uVar7; uVar9 = uVar9 + 1) {
-      func_0x0c066740(*(undefined4 *)(iVar13 + 0x20),*(int *)(param_1 + 0x164) << 7);
+      FUN_0c066740(*(undefined4 *)(iVar13 + 0x20),*(int *)(param_1 + 0x164) << 7);
       if (*(int *)(*(int *)(param_1 + 0x1bc) + 8) == 0) {
         *(undefined4 *)(*(int *)(param_1 + 0x1a4) + 0x68) = *(undefined4 *)(param_1 + 0x94);
       }

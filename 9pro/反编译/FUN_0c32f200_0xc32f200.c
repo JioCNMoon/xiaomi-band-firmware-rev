@@ -1,4 +1,4 @@
-//  @ 0xc32f200  (thumb)
+// FUN_0c32f200 @ 0xc32f200  (thumb)
 
 void FUN_0c32f200(int param_1,int param_2,int param_3)
 
@@ -26,7 +26,7 @@ void FUN_0c32f200(int param_1,int param_2,int param_3)
     iVar1 = 199;
   }
   if ((-1 < (int)((uint)*(byte *)(param_1 + 0x12) << 0x1f)) ||
-     (iVar2 = func_0x0c335350(param_2 + 0x20,8,0), iVar2 << 0x1c < 0)) {
+     (iVar2 = FUN_0c335350(param_2 + 0x20,8,0), iVar2 << 0x1c < 0)) {
     FUN_0c32934c(param_1,param_3,0,iVar1);
   }
   return;

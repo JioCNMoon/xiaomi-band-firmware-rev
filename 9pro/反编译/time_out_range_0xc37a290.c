@@ -15,9 +15,9 @@ void time_out_range(undefined4 param_1,undefined4 *param_2,undefined4 *param_3,u
     *unaff_r5 = (int)param_4;
   }
   unaff_r5[2] = unaff_r5[2] + -1;
-  func_0x0c18761a(unaff_r5[1]);
-  func_0x0c0761d8();
-  func_0x0c4908d4();
+  FUN_0c18761a(unaff_r5[1]);
+  FUN_0c0761d8();
+  FUN_0c4908d4();
   return;
 }
 

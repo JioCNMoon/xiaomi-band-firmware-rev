@@ -1,4 +1,4 @@
-//  @ 0xc2f64e4  (thumb)
+// FUN_0c2f64e4 @ 0xc2f64e4  (thumb)
 
 int FUN_0c2f64e4(uint param_1,uint param_2,uint param_3,undefined4 param_4)
 
@@ -16,7 +16,7 @@ int FUN_0c2f64e4(uint param_1,uint param_2,uint param_3,undefined4 param_4)
   uVar3 = param_2;
   do {
     if ((puVar4[6] == param_2) && (*puVar4 == param_1)) {
-      lVar6 = func_0x0c03a90a(uVar1,uVar3,param_3,*puVar4,param_4);
+      lVar6 = FUN_0c03a90a(uVar1,uVar3,param_3,*puVar4,param_4);
       param_3 = puVar4[5];
       uVar1 = (uint)(lVar6 - *(longlong *)(puVar4 + 4));
       iVar2 = (int)((ulonglong)(lVar6 - *(longlong *)(puVar4 + 4)) >> 0x20);

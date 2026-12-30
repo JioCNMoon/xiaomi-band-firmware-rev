@@ -9,9 +9,9 @@ undefined4 createHistoryEle(int param_1,undefined4 param_2,uint param_3)
   if ((param_3 & 3) == 1) {
     iVar1 = func_0x0c434c78(param_2,0x2c6f0b04);
     if (iVar1 == 0) {
-      iVar1 = func_0x0c071140(0x44);
+      iVar1 = FUN_0c071140(0x44);
       if (iVar1 == 0) {
-        func_0x0c06b0e8(3,0x2c6f05fc,0x2c6f09aa);
+        FUN_0c06b0e8(3,0x2c6f05fc,0x2c6f09aa);
         uVar2 = 0xfffffff4;
       }
       else {
@@ -22,12 +22,12 @@ undefined4 createHistoryEle(int param_1,undefined4 param_2,uint param_3)
       }
     }
     else {
-      func_0x0c06b0e8(3,0x2c6f05de,0x2c6f09aa,param_2);
+      FUN_0c06b0e8(3,0x2c6f05de,0x2c6f09aa,param_2);
       uVar2 = 0xfffffffe;
     }
   }
   else {
-    func_0x0c06b0e8(3,0x2c5daa60,0x2c6f09aa);
+    FUN_0c06b0e8(3,0x2c5daa60,0x2c6f09aa);
     uVar2 = 0xfffffff3;
   }
   return uVar2;

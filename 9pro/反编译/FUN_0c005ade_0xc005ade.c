@@ -1,4 +1,4 @@
-//  @ 0xc005ade  (thumb)
+// FUN_0c005ade @ 0xc005ade  (thumb)
 
 void FUN_0c005ade(void)
 
@@ -10,7 +10,7 @@ void FUN_0c005ade(void)
   uRam40000144 = 0x40;
   uRam40000014 = 0x200000;
   FUN_0c0053a4();
-  (*(code *)&UNK_0c081e15)(2);
+  FUN_0c081e14(2);
   return;
 }
 

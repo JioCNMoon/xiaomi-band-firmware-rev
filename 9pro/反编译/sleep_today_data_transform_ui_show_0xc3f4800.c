@@ -19,7 +19,7 @@ undefined4 sleep_today_data_transform_ui_show(void)
     while ((*unaff_r5 == 0 || (iVar1 = unaff_r5[2], iVar1 <= unaff_r4))) {
       uStack00000004 = 0x2c75c448;
       uStack00000008 = 0x7e;
-      func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45);
+      city_list_create(4,0x2c75c420,0x2c75c3fc,0x45);
       fVar2 = (float)((ulonglong)unaff_d8 >> 0x20);
       unaff_r4 = unaff_r4 + 1;
       unaff_d8 = CONCAT44(fVar2,(float)unaff_d8 + fVar2);

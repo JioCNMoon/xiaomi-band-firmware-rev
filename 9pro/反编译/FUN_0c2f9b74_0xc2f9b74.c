@@ -1,4 +1,4 @@
-//  @ 0xc2f9b74  (thumb)
+// FUN_0c2f9b74 @ 0xc2f9b74  (thumb)
 
 uint FUN_0c2f9b74(int param_1,undefined4 param_2,undefined4 param_3)
 
@@ -20,7 +20,7 @@ uint FUN_0c2f9b74(int param_1,undefined4 param_2,undefined4 param_3)
   iVar3 = *(int *)(param_1 + 0x14);
   iVar1 = param_1;
   if (iVar3 == 0) {
-    iVar1 = func_0x0c064b8a(0x2c6f041c,0x212,0);
+    iVar1 = FUN_0c064b8a(0x2c6f041c,0x212,0);
   }
   if (*(char *)(iVar3 + 8) == '\x01') {
     uVar4 = *(undefined4 *)(iVar1 + 8);

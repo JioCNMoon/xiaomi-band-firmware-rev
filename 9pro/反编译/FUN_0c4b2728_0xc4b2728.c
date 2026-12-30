@@ -1,4 +1,4 @@
-//  @ 0xc4b2728  (thumb)
+// FUN_0c4b2728 @ 0xc4b2728  (thumb)
 
 void FUN_0c4b2728(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
@@ -9,9 +9,9 @@ void FUN_0c4b2728(undefined4 param_1,undefined4 param_2,undefined4 param_3)
   
   iStack_c = 0;
   uStack_8 = param_3;
-  func_0x0c064a16(0x200eb1b8,&iStack_c,param_3,0,param_1);
-  if ((iStack_c < 1) && (iVar1 = func_0x0c03cc94(0x200eb1b8), iVar1 < 0)) {
-    func_0x0c06b0e8(2,0x2c7adadc,iVar1,iStack_c);
+  FUN_0c064a16(0x200eb1b8,&iStack_c,param_3,0,param_1);
+  if ((iStack_c < 1) && (iVar1 = FUN_0c03cc94(0x200eb1b8), iVar1 < 0)) {
+    FUN_0c06b0e8(2,0x2c7adadc,iVar1,iStack_c);
   }
   return;
 }

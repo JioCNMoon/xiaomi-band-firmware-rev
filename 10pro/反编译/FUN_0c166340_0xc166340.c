@@ -1,4 +1,4 @@
-// FUN_0c166340 @ 0xc166340  (FUN_0c3a2658)
+// FUN_0c166340 @ 0xc166340  (thumb)
 
 undefined4 FUN_0c166340(void)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c166340(void)
   func_0x0c4c8818();
   iVar1 = iRam200c8e4c;
   func_0x0c4c8bb0();
-  iVar2 = func_0x0c0ef950(0x200c8d0c,auStack_58,0xffffffff);
+  iVar2 = FUN_0c0ef950(0x200c8d0c,auStack_58,0xffffffff);
   if ((iVar2 == 0) || (iRam200c8e54 != 0)) {
     uVar3 = 1;
   }

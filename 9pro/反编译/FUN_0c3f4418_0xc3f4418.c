@@ -1,4 +1,4 @@
-//  @ 0xc3f4418  (thumb)
+// FUN_0c3f4418 @ 0xc3f4418  (thumb)
 
 void FUN_0c3f4418(int param_1,int param_2)
 
@@ -21,7 +21,7 @@ void FUN_0c3f4418(int param_1,int param_2)
     uVar3 = 0x62;
     uVar1 = 0x2c75c4b0;
   }
-  func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,uVar3,uVar1);
+  city_list_create(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,uVar3,uVar1);
   return;
 }
 

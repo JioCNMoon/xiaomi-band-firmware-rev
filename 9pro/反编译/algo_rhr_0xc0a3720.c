@@ -9,7 +9,7 @@ int algo_rhr(int param_1)
     iVar1 = -0x1c;
   }
   else {
-    iVar1 = func_0x0c03cc28();
+    iVar1 = FUN_0c03cc28();
     if (iVar1 != 0) {
       iVar1 = -0x1e;
     }

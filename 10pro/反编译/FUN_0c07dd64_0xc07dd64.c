@@ -1,4 +1,4 @@
-// FUN_0c07dd64 @ 0xc07dd64  (FUN_0c3a2658)
+// FUN_0c07dd64 @ 0xc07dd64  (thumb)
 
 void FUN_0c07dd64(void)
 
@@ -17,7 +17,7 @@ void FUN_0c07dd64(void)
   if (pcVar1 == (code *)0x0) goto LAB_0c07dd8e;
   do {
     (*pcVar1)(piVar2);
-    func_0x0c0adae4(piVar2);
+    FUN_0c0adae4(piVar2);
     piVar2 = piVar3;
     while( true ) {
       if (piVar2 == (int *)0x0) {
@@ -28,7 +28,7 @@ void FUN_0c07dd64(void)
       piVar3 = (int *)*piVar2;
       if (pcVar1 != (code *)0x0) break;
 LAB_0c07dd8e:
-      func_0x0c0adae4();
+      FUN_0c0adae4();
       piVar2 = piVar3;
     }
   } while( true );

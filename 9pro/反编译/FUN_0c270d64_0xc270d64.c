@@ -1,4 +1,4 @@
-//  @ 0xc270d64  (thumb)
+// FUN_0c270d64 @ 0xc270d64  (thumb)
 
 void FUN_0c270d64(char *param_1,int param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5
                  )

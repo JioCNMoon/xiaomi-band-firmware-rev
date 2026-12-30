@@ -1,4 +1,4 @@
-//  @ 0xc2f84c4  (thumb)
+// FUN_0c2f84c4 @ 0xc2f84c4  (thumb)
 
 uint FUN_0c2f84c4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -8,9 +8,9 @@ uint FUN_0c2f84c4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   
   uVar2 = param_1 - 1;
   if (0x1f < uVar2) {
-    func_0x0c064b8a(0x2c6f01eb,0x89,0,param_4,param_4);
+    FUN_0c064b8a(0x2c6f01eb,0x89,0,param_4,param_4);
   }
-  func_0x0c46a920();
+  FUN_0c46a920();
   do {
     uVar1 = uVar2 & 0xff;
     uVar2 = uVar2 + 1;

@@ -1,0 +1,47 @@
+// FUN_0c431964 @ 0xc431964  (thumb)
+
+void FUN_0c431964(void)
+
+{
+  int iVar1;
+  undefined4 in_r3;
+  int unaff_r5;
+  int unaff_r7;
+  int unaff_r8;
+  int *unaff_r9;
+  int unaff_r10;
+  undefined4 uStack00000000;
+  
+  uStack00000000 = in_r3;
+  FUN_0c4300c0();
+  FUN_0c4302ec();
+  func_0x0c4c7e08(1);
+  func_0x0c4c8d90();
+  iVar1 = *unaff_r9;
+  if ((*(int *)(iVar1 + 0x14) + 0x76c == unaff_r5) && (unaff_r8 == *(int *)(iVar1 + 0x10) + 1)) {
+    if ((*(int *)(iVar1 + 0xc) <= *(int *)(unaff_r7 + 0x24)) &&
+       (*(int *)(unaff_r7 + 0x24) <= *(int *)(iVar1 + 0xc) + 6)) {
+LAB_0c431a22:
+      FUN_0c430414();
+      func_0x0c4c8960();
+      func_0x0c4c9570();
+      func_0x0c4c83f0();
+      return;
+    }
+  }
+  else if ((*(int *)(unaff_r7 + 0xc) == unaff_r5) && (unaff_r8 == unaff_r10)) {
+    if (*(int *)(unaff_r7 + 4) < iRam2010f078) {
+      iRam2010f078 = iRam2010f078 - *(int *)(unaff_r7 + 4);
+    }
+    if ((*(int *)(unaff_r7 + 0x24) < 7 - iRam2010f078) &&
+       (iVar1 = FUN_0c42fc74(uRam2010f060), iVar1 != 0)) goto LAB_0c431a22;
+  }
+  func_0x0c4c83f8();
+  func_0x0c4c8770();
+  func_0x0c4c8500();
+  func_0x0c4c91b0();
+  func_0x0c4c8628();
+  return;
+}
+
+

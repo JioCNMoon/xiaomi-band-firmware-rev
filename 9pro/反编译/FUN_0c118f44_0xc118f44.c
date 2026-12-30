@@ -1,4 +1,4 @@
-//  @ 0xc118f44  (thumb)
+// FUN_0c118f44 @ 0xc118f44  (thumb)
 
 void FUN_0c118f44(undefined4 param_1,int param_2)
 
@@ -38,13 +38,13 @@ void FUN_0c118f44(undefined4 param_1,int param_2)
   case 7:
     uRam200bbe96 = uRam200bbe96 & 0xffdf;
     media_data_update_process(7);
-    func_0x0c44e380();
+    FUN_0c44e380();
     FUN_0c118b20();
     goto LAB_0c118f8e;
   }
   uVar1 = 0;
 code_r0x0c118f6c:
-  func_0x0c476214(uVar1);
+  FUN_0c476214(uVar1);
 LAB_0c118f8e:
   return;
 }

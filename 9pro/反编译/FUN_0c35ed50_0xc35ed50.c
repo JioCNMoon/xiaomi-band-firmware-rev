@@ -1,4 +1,4 @@
-//  @ 0xc35ed50  (thumb)
+// FUN_0c35ed50 @ 0xc35ed50  (thumb)
 
 undefined8
 FUN_0c35ed50(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,int param_5
@@ -34,7 +34,7 @@ FUN_0c35ed50(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4
   longlong lVar18;
   char *apcStack_34 [2];
   
-  func_0x0c470138();
+  em_bt_txccmpldcnt2_getf();
   if (param_5 != 1) {
     FUN_0c35e5e0(2,0x2c70c563,0x2c70c558,0x18c,1,param_5);
     return 0x600000000;
@@ -44,10 +44,10 @@ FUN_0c35ed50(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4
     FUN_0c35e5e0(2,0x2c70c5a0,0x2c70c558,0x18c);
     return 0x600000000;
   }
-  uVar15 = func_0x0c1520f8(param_1);
+  uVar15 = FUN_0c1520f8(param_1);
   iVar3 = (int)((ulonglong)uVar15 >> 0x20);
   uVar4 = (undefined4)uVar15;
-  uVar16 = func_0x0c1520f8(param_1,0x2c6eeccb,uVar7,0xffffffff,0x2c6eeccb);
+  uVar16 = FUN_0c1520f8(param_1,0x2c6eeccb,uVar7,0xffffffff,0x2c6eeccb);
   iVar11 = (int)((ulonglong)uVar16 >> 0x20);
   uVar7 = (undefined4)uVar16;
   if ((iVar3 == 3) || (iVar11 == 3)) {
@@ -57,23 +57,23 @@ FUN_0c35ed50(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4
   else {
     if (iVar11 == -7) {
       iVar11 = iVar3;
-      uVar15 = func_0x0c36e1a4(param_1,0xfffffff9,param_3,param_4,uVar15);
+      uVar15 = send_btmsg_to_server_by_id_with_conn_hdl(param_1,0xfffffff9,param_3,param_4,uVar15);
       if (((int)uVar15 != 0) && (piVar12 = *(int **)((int)uVar15 + 0x30), piVar12 != (int *)0x0)) {
         uVar1 = FUN_0c35c2f8(param_1,(int)((ulonglong)uVar15 >> 0x20),uVar7,0xfffffff9);
-        pcVar2 = (char *)func_0x0c4916d8(0x10);
+        pcVar2 = (char *)FUN_0c4916d8(0x10);
         func_0x0c4349c0(pcVar2,0,0x10);
         apcStack_34[0] = pcVar2;
         func_0x0c4349c0(pcVar2,0,0x10);
         (**(code **)(*piVar12 + 0xb4))(piVar12,uVar1,apcStack_34);
-        uVar15 = func_0x0c14dd6e(param_1,extraout_r1_02,0,2);
+        uVar15 = FUN_0c14dd6e(param_1,extraout_r1_02,0,2);
         uVar5 = (undefined4)((ulonglong)uVar15 >> 0x20);
         if (*apcStack_34[0] == '\0') {
           fVar14 = *(float *)(apcStack_34[0] + 4);
-          lVar17 = func_0x0c486028(fVar14);
+          lVar17 = FUN_0c486028(fVar14);
           uVar6 = (uint)((ulonglong)lVar17 >> 0x20);
           iVar9 = (int)lVar17;
           iVar13 = (int)fVar14;
-          lVar18 = func_0x0c486004(iVar13);
+          lVar18 = FUN_0c486004(iVar13);
           if (lVar17 == lVar18) {
             iVar10 = 0;
             iVar9 = iVar13;
@@ -92,10 +92,10 @@ FUN_0c35ed50(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4
         }
         FUN_0c35c634(param_1,7,(int)uVar15,uVar5,0x2c70bc60,iVar11,apcStack_34[0][0xc] == '\x05',1,7
                     );
-        func_0x0c14c12c(param_1,uVar1);
+        FUN_0c14c12c(param_1,uVar1);
         uVar1 = extraout_r1_03;
         if (apcStack_34[0] != (char *)0x0) {
-          func_0x0c4908d4(apcStack_34[0],0x10);
+          FUN_0c4908d4(apcStack_34[0],0x10);
           uVar1 = extraout_r1_04;
         }
         apcStack_34[0] = (char *)0x0;

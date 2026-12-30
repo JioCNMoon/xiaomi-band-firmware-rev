@@ -1,4 +1,4 @@
-//  @ 0xc109758  (thumb)
+// FUN_0c109758 @ 0xc109758  (thumb)
 
 undefined4 FUN_0c109758(undefined4 param_1)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c109758(undefined4 param_1)
   if (iVar2 == 7) {
     iVar2 = FUN_0c10970c(param_1,1,uVar1);
     if (iVar2 != -1) {
-      on_signal(param_1,1);
+      FUN_0c108770(param_1,1);
       return 2;
     }
   }

@@ -1,4 +1,4 @@
-// check_tmp_file @ 0xc42d104  (FUN_0c3a2658)
+// check_tmp_file @ 0xc42d104  (thumb)
 
 int check_tmp_file(undefined4 param_1,int param_2,int param_3,undefined4 param_4,int param_5,
                   int param_6,int param_7,int param_8)
@@ -54,10 +54,10 @@ int check_tmp_file(undefined4 param_1,int param_2,int param_3,undefined4 param_4
         iStack_20 = param_6 + -0x76c;
         iStack_24 = param_7 + -1;
         iStack_28 = param_8;
-        func_0x0c134b24(auStack_34);
+        FUN_0c134b24(auStack_34);
         iStack_28 = iStack_28 + 1;
-        func_0x0c134b24(auStack_34);
-        func_0x0c431378(auStack_44,iStack_20 + 0x76c,iStack_24 + 1,iStack_28);
+        FUN_0c134b24(auStack_34);
+        FUN_0c431378(auStack_44,iStack_20 + 0x76c,iStack_24 + 1,iStack_28);
         if ((iStack_40 == 1) && (iStack_3c == 1)) {
           return 10;
         }

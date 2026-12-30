@@ -3,7 +3,7 @@
 void formatValue(void)
 
 {
-  func_0x0c0645e0(0x2c6da1d3);
+  FUN_0c0645e0(0x2c6da1d3);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc080804  (thumb)
+// FUN_0c080804 @ 0xc080804  (thumb)
 
 void FUN_0c080804(void)
 
@@ -8,7 +8,7 @@ void FUN_0c080804(void)
   int unaff_r4;
   code *pcVar3;
   
-  iVar2 = func_0x0c2fe1f4();
+  iVar2 = FUN_0c2fe1f4();
   if (iVar2 < 0) {
     pcVar3 = *(code **)(unaff_r4 + 0x14);
     nfc_app_bridge_sem_timedwait();

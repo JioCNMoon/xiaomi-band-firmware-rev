@@ -1,4 +1,4 @@
-//  @ 0xc46148c  (thumb)
+// FUN_0c46148c @ 0xc46148c  (thumb)
 
 void FUN_0c46148c(void)
 
@@ -14,7 +14,7 @@ void FUN_0c46148c(void)
   byte in_stack_00000010;
   ushort in_stack_00000014;
   
-  puVar1 = (undefined1 *)func_0x0c04b8a4(0x18);
+  puVar1 = (undefined1 *)FUN_0c04b8a4(0x18);
   if (puVar1 == (undefined1 *)0x0) {
     FUN_0c460ac4(1,1,0x2c5dbb99,0x2c791734,0x271);
   }
@@ -74,9 +74,9 @@ void FUN_0c46148c(void)
          (longlong)
          (iVar3 + *(int *)((iVar4 * 0xc + iVar5) * 4 + 0x2c791b14) + in_stack_00000004 + -0xaf93b) *
          0x15180 + (ulonglong)(uint)(in_r3 * 0xe10) + (ulonglong)in_stack_00000014;
-    func_0x0c06b0e8(6,0x2c77f578,(int)*plRam200b45b4,*(undefined4 *)((int)plRam200b45b4 + 4));
-    func_0x0c051c10(0x1340,3,puVar1,0x18);
-    func_0x0c04b8ae(puVar1);
+    FUN_0c06b0e8(6,0x2c77f578,(int)*plRam200b45b4,*(undefined4 *)((int)plRam200b45b4 + 4));
+    bind_new_phone_stage_1(0x1340,3,puVar1,0x18);
+    FUN_0c04b8ae(puVar1);
   }
   return;
 }

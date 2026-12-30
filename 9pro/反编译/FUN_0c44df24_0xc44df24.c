@@ -1,4 +1,4 @@
-//  @ 0xc44df24  (thumb)
+// FUN_0c44df24 @ 0xc44df24  (thumb)
 
 void FUN_0c44df24(char *param_1)
 
@@ -27,36 +27,36 @@ void FUN_0c44df24(char *param_1)
     uStack_b8 = uRam200bc6e4;
     uStack_b4 = uRam200bc6e8;
     if (cRam200bc6b0 == '\x01') {
-      iVar1 = func_0x0c1199a0();
+      iVar1 = lb_total();
       cStack_bc = (char)iVar1;
       if (iVar1 == 0) {
         return;
       }
-      func_0x0c1173a0();
+      launcher_page_get_icon_appid();
       uVar2 = 0xb;
     }
     else if (cRam200bc6b0 == '\x02') {
-      iVar1 = func_0x0c117280();
+      iVar1 = FUN_0c117280();
       cStack_bc = (char)iVar1;
       if (iVar1 == 0) {
         return;
       }
-      func_0x0c1173a0();
+      launcher_page_get_icon_appid();
       uVar2 = 0xc;
     }
     else {
       cRam200bc6b0 = '%';
-      func_0x0c1173a0();
+      launcher_page_get_icon_appid();
       uVar2 = 8;
     }
-    func_0x0c1163ec(uVar2,&cStack_bc);
+    media_data_write_manage_file(uVar2,&cStack_bc);
     return;
   }
-  func_0x0c1173a0();
+  launcher_page_get_icon_appid();
   uRam200bc6e1 = 2;
   cStack_bc = *param_1;
   if (cRam200bc6b0 == '\x01') {
-    func_0x0c119280(0);
+    FUN_0c119280(0);
     uVar2 = 0xb;
   }
   else if (cRam200bc6b0 == '\x02') {
@@ -83,7 +83,7 @@ void FUN_0c44df24(char *param_1)
     }
     uVar2 = 8;
   }
-  func_0x0c1163ec(uVar2,&cStack_bc);
+  media_data_write_manage_file(uVar2,&cStack_bc);
   cRam200bc6b0 = 0x25;
   return;
 }

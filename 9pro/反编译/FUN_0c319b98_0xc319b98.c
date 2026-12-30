@@ -1,4 +1,4 @@
-//  @ 0xc319b98  (thumb)
+// FUN_0c319b98 @ 0xc319b98  (thumb)
 
 void FUN_0c319b98(int param_1,int param_2,uint param_3)
 
@@ -63,7 +63,7 @@ void FUN_0c319b98(int param_1,int param_2,uint param_3)
       iVar5 = 0xc;
     }
 LAB_0c319c92:
-    func_0x0c426e36(param_1,0,auStack_34,uVar8,*(undefined1 *)(param_2 + 1),iVar5);
+    check_update(param_1,0,auStack_34,uVar8,*(undefined1 *)(param_2 + 1),iVar5);
   }
   return;
 }

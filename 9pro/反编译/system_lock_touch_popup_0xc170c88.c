@@ -7,7 +7,7 @@ undefined8 system_lock_touch_popup(uint param_1,int param_2)
   int unaff_r7;
   
   if (param_2 != 6) {
-    iVar1 = func_0x0c15273c();
+    iVar1 = create_timeout_wakelock();
     if (iVar1 == 0) {
       iVar1 = *(int *)(unaff_r7 + 4);
       if ((iVar1 < 0) || ((int)(*(uint *)(param_1 + 4) & 0x7fffffff) <= iVar1)) {
@@ -23,10 +23,10 @@ undefined8 system_lock_touch_popup(uint param_1,int param_2)
           param_1 = (uint)*(byte *)(iVar1 + param_1 + 0x10);
         }
       }
-      func_0x0c14c0d0();
+      FUN_0c14c0d0();
     }
     else {
-      func_0x0c14c0d0();
+      FUN_0c14c0d0();
       param_1 = 0;
       param_2 = 6;
     }

@@ -1,4 +1,4 @@
-//  @ 0xc1caa84  (thumb)
+// FUN_0c1caa84 @ 0xc1caa84  (thumb)
 
 undefined4 FUN_0c1caa84(void)
 
@@ -80,8 +80,8 @@ code_r0x0c1caa84:
         do {
           unaff_r7[4] = (int)(pbVar14 + unaff_r7[3]);
           if ((int)(pbVar14 + unaff_r7[3]) <= (int)pbVar10) {
-            func_0x0c1d8498();
-            func_0x0c1d8498(unaff_s16);
+            FUN_0c1d8498();
+            FUN_0c1d8498(unaff_s16);
             return 1;
           }
           unaff_r7[9] = unaff_r7[8] * (int)pbVar10;
@@ -149,7 +149,7 @@ LAB_0c1ca644:
               while( true ) {
                 while( true ) {
                   while( true ) {
-                    func_0x0c064b8a(0x2c68194c,uVar7);
+                    FUN_0c064b8a(0x2c68194c,uVar7);
                     do {
                       accel_test((int)(uint)*(byte *)(unaff_s16 + ((int)pbVar14 >> 3)) >>
                                  (~(uint)pbVar14 & 7) & 1);
@@ -317,9 +317,9 @@ LAB_0c1ca644:
             }
             if ((int)((0x14U >> (uVar5 & 0xff)) << 0x1f) < 0) {
               unaff_r7[4] = uVar6 + 3;
-              func_0x0c434e92();
-              func_0x0c434e92();
-              func_0x0c434e92();
+              nuttx_audio_close();
+              nuttx_audio_close();
+              nuttx_audio_close();
             }
             bVar16 = iVar12 != 0;
             iVar12 = iVar12 + -1;

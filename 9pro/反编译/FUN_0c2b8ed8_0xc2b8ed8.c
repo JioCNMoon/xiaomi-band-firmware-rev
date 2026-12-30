@@ -1,4 +1,4 @@
-//  @ 0xc2b8ed8  (thumb)
+// FUN_0c2b8ed8 @ 0xc2b8ed8  (thumb)
 
 void FUN_0c2b8ed8(void)
 
@@ -8,38 +8,38 @@ void FUN_0c2b8ed8(void)
   int iVar3;
   uint uVar4;
   
-  iRam200cf748 = func_0x0c071170(0x1c);
+  iRam200cf748 = FUN_0c071170(0x1c);
   if (iRam200cf748 == 0) {
-    func_0x0c06b0e8(3,0x2c6d64b0,0x2c6d2b51,0x2c6d707b);
+    FUN_0c06b0e8(3,0x2c6d64b0,0x2c6d2b51,0x2c6d707b);
   }
   else {
-    func_0x0c066740(iRam200cf748,0x1c);
-    func_0x0c0645e0(0x2c6d64d5);
-    func_0x0c1f5500();
+    FUN_0c066740(iRam200cf748,0x1c);
+    FUN_0c0645e0(0x2c6d64d5);
+    miwear_dfx_file_manager_set_sync_buffer_to_file_space();
     iVar3 = iRam200cf748;
-    uVar1 = func_0x0c1f02b4();
+    uVar1 = FUN_0c1f02b4();
     *(undefined4 *)(iVar3 + 0x14) = uVar1;
     iVar3 = iRam200cf748;
-    uVar1 = func_0x0c1f02b4();
+    uVar1 = FUN_0c1f02b4();
     *(undefined4 *)(iVar3 + 0x18) = uVar1;
-    func_0x0c1bafe2(*(undefined4 *)(iRam200cf748 + 0x14),2,0,0x38);
+    FUN_0c1bafe2(*(undefined4 *)(iRam200cf748 + 0x14),2,0,0x38);
     uVar1 = *(undefined4 *)(iRam200cf748 + 0x14);
     if (cRam200c9315 == '\x01') {
-      uVar2 = func_0x0c0645e0(0x2c6d64ea);
-      func_0x0c1f5ad4(uVar1,0,uVar2,0);
-      func_0x0c1f02ec(*(undefined4 *)(iRam200cf748 + 0x14),1);
-      func_0x0c1bbaba(*(undefined4 *)(iRam200cf748 + 0x18),1);
+      uVar2 = FUN_0c0645e0(0x2c6d64ea);
+      system_network_init(uVar1,0,uVar2,0);
+      FUN_0c1f02ec(*(undefined4 *)(iRam200cf748 + 0x14),1);
+      FUN_0c1bbaba(*(undefined4 *)(iRam200cf748 + 0x18),1);
     }
     else {
-      uVar2 = func_0x0c0645e0(0x2c6d64ea);
-      func_0x0c1f5ad4(uVar1,0,uVar2,0);
-      func_0x0c1f02ec(*(undefined4 *)(iRam200cf748 + 0x14),0);
-      func_0x0c1bba44(*(undefined4 *)(iRam200cf748 + 0x18),1);
+      uVar2 = FUN_0c0645e0(0x2c6d64ea);
+      system_network_init(uVar1,0,uVar2,0);
+      FUN_0c1f02ec(*(undefined4 *)(iRam200cf748 + 0x14),0);
+      FUN_0c1bba44(*(undefined4 *)(iRam200cf748 + 0x18),1);
     }
-    func_0x0c1f67f8(*(undefined4 *)(iRam200cf748 + 0x14),2);
+    FUN_0c1f67f8(*(undefined4 *)(iRam200cf748 + 0x14),2);
     uVar1 = *(undefined4 *)(*(int *)(iRam200cf748 + 0x14) + 0x60);
-    func_0x0c1bbaba(*(int *)(iRam200cf748 + 0x14),2);
-    func_0x0c1c1158(uVar1,&UNK_0c3368c1,7,0);
+    FUN_0c1bbaba(*(int *)(iRam200cf748 + 0x14),2);
+    close_sync_timer(uVar1,&UNK_0c3368c1,7,0);
     iVar3 = iRam200cf748;
     if (cRam200c9316 == '\x01') {
       uVar4 = (uint)bRam200c9317;
@@ -51,23 +51,24 @@ void FUN_0c2b8ed8(void)
     else {
       uVar1 = 0x2c6d5237;
     }
-    uVar1 = func_0x0c0645e0(uVar1);
+    uVar1 = FUN_0c0645e0(uVar1);
     *(undefined4 *)(iVar3 + 0xc) = uVar1;
     uVar2 = *(undefined4 *)(iRam200cf748 + 0x18);
-    uVar1 = func_0x0c0645e0(0x2c6d5212);
-    func_0x0c1f5ad4(uVar2,0,uVar1,*(undefined4 *)(iRam200cf748 + 0xc));
-    iVar3 = func_0x0c2e6c74();
+    uVar1 = FUN_0c0645e0(0x2c6d5212);
+    system_network_init(uVar2,0,uVar1,*(undefined4 *)(iRam200cf748 + 0xc));
+    iVar3 = FUN_0c2e6c74();
     if ((iVar3 != 0) && (cRam200c9316 == '\x01')) {
       iVar3 = *(int *)(iRam200cf748 + 0x18);
-      func_0x0c1c30aa(*(undefined4 *)(iVar3 + 0x54),0,0);
-      func_0x0c1c308a(*(undefined4 *)(iVar3 + 0x54),3,0);
+      FUN_0c1c30aa(*(undefined4 *)(iVar3 + 0x54),0,0);
+      FUN_0c1c308a(*(undefined4 *)(iVar3 + 0x54),3,0);
     }
-    func_0x0c1e4450(*(undefined4 *)(*(int *)(iRam200cf748 + 0x18) + 0x54),
-                    *(undefined4 *)(iRam200cf748 + 0xc),*(undefined4 *)(iRam200cf748 + 0x10));
-    func_0x0c1f67f8(*(undefined4 *)(iRam200cf748 + 0x18),2);
-    func_0x0c1bc8b8(*(undefined4 *)(iRam200cf748 + 0x18),*(undefined4 *)(iRam200cf748 + 0x14),0xe,0)
-    ;
-    func_0x0c1c1158(*(undefined4 *)(iRam200cf748 + 0x18),&UNK_0c3368c1,7,1);
+    check_support_language
+              (*(undefined4 *)(*(int *)(iRam200cf748 + 0x18) + 0x54),
+               *(undefined4 *)(iRam200cf748 + 0xc),*(undefined4 *)(iRam200cf748 + 0x10));
+    FUN_0c1f67f8(*(undefined4 *)(iRam200cf748 + 0x18),2);
+    watch_sport_swim_outdoor
+              (*(undefined4 *)(iRam200cf748 + 0x18),*(undefined4 *)(iRam200cf748 + 0x14),0xe,0);
+    close_sync_timer(*(undefined4 *)(iRam200cf748 + 0x18),&UNK_0c3368c1,7,1);
   }
   return;
 }

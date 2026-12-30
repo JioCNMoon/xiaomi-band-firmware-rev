@@ -1,4 +1,4 @@
-//  @ 0xc21ec1c  (thumb)
+// FUN_0c21ec1c @ 0xc21ec1c  (thumb)
 
 undefined4
 FUN_0c21ec1c(float param_1,float param_2,undefined4 param_3,undefined4 param_4,float param_5,

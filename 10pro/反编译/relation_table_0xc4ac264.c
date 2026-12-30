@@ -1,17 +1,17 @@
-// relation_table @ 0xc4ac264  (FUN_0c3a2658)
+// relation_table @ 0xc4ac264  (thumb)
 
 void relation_table(void)
 
 {
   undefined4 in_r3;
   
-  func_0x0c130d20(4,0x2cba99e4,0x2cbae288,0x2cd25bf4,in_r3);
+  FUN_0c130d20(4,0x2cba99e4,0x2cbae288,0x2cd25bf4,in_r3);
   uRam201132d0 = 0;
   uRam201132c8 = 0;
   uRam201132c0 = 0;
   uRam201132d9 = 0;
   uRam201132d8 = 0;
-  func_0x0c9b2f88(&UNK_0c56c935);
+  backOut(&UNK_0c56c935);
   uRam20113358 = 0;
   uRam20113320 = 0;
   uRam20113324 = 0;
@@ -40,7 +40,7 @@ void relation_table(void)
   }
   iRam201132fc = 0;
   if (iRam201132f8 != 0) {
-    func_0x0c98151c();
+    FUN_0c98151c();
   }
   uRam2011333c = 0;
   uRam2011332c = 0;

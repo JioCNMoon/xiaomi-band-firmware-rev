@@ -1,4 +1,4 @@
-//  @ 0xc3eed70  (thumb)
+// FUN_0c3eed70 @ 0xc3eed70  (thumb)
 
 undefined4 FUN_0c3eed70(void)
 
@@ -18,7 +18,7 @@ undefined4 FUN_0c3eed70(void)
     else {
       cVar1 = *(char *)(unaff_r6 + unaff_r4) + '\x02';
     }
-    func_0x0c4404b8(1,0,(int)*unaff_r5 - (int)cVar1);
+    FUN_0c4404b8(1,0,(int)*unaff_r5 - (int)cVar1);
     unaff_r4 = unaff_r4 + -1;
     in_r3 = (int)(char)unaff_r4;
   }

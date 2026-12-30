@@ -1,4 +1,4 @@
-//  @ 0xc43fe88  (thumb)
+// FUN_0c43fe88 @ 0xc43fe88  (thumb)
 
 byte FUN_0c43fe88(undefined4 param_1,undefined4 param_2,undefined4 param_3,uint param_4,
                  undefined8 param_5)

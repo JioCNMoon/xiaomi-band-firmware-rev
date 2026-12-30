@@ -1,6 +1,6 @@
-//  @ 0xc4fbb22  (thumb)
+// FUN_0c4fbb22 @ 0xc4fbb22  (thumb)
 
-void thunk_FUN_0c500304(int *param_1,int *param_2,undefined4 param_3)
+void FUN_0c4fbb22(int *param_1,int *param_2,undefined4 param_3)
 
 {
   int iVar1;
@@ -12,7 +12,7 @@ void thunk_FUN_0c500304(int *param_1,int *param_2,undefined4 param_3)
       iVar2 = -iVar2;
     }
     if (*param_1 < iVar2) {
-      iVar1 = func_0x0c4ff7c0(param_1,iVar2,iVar2,*param_1,param_1,iVar2,param_3);
+      iVar1 = alipay_HOTP(param_1,iVar2,iVar2,*param_1,param_1,iVar2,param_3);
     }
     else {
       iVar1 = param_1[2];

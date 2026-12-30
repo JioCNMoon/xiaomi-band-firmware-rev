@@ -1,4 +1,4 @@
-//  @ 0xc09d700  (thumb)
+// FUN_0c09d700 @ 0xc09d700  (thumb)
 
 undefined4 FUN_0c09d700(int param_1,int param_2,int param_3,int param_4)
 
@@ -22,7 +22,7 @@ undefined4 FUN_0c09d700(int param_1,int param_2,int param_3,int param_4)
     *(int *)(param_2 + 0x28) = param_4;
     iVar1 = param_3;
     if (param_3 == 0) {
-      param_3 = func_0x0c064b8a(0x2c626395,0x82e);
+      param_3 = FUN_0c064b8a(0x2c626395,0x82e);
     }
     if (param_4 == 0) {
       *(int *)(param_2 + 0x34) = iVar1;

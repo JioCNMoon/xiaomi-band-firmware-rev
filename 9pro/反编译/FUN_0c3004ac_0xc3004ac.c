@@ -1,4 +1,4 @@
-//  @ 0xc3004ac  (thumb)
+// FUN_0c3004ac @ 0xc3004ac  (thumb)
 
 bool FUN_0c3004ac(int param_1,int param_2,int param_3)
 
@@ -9,7 +9,7 @@ bool FUN_0c3004ac(int param_1,int param_2,int param_3)
   
   if (((param_1 == 0) || (param_2 == 0)) || (iVar2 = param_3, param_3 == 0)) {
     iVar2 = 0;
-    func_0x0c064b8a(0x2c6f0c82,0xf3);
+    FUN_0c064b8a(0x2c6f0c82,0xf3);
   }
   if (*(char *)(iVar2 + 0x20) == '\0') {
     FUN_0c2fd458(iVar2,0x2c6f0ca8);

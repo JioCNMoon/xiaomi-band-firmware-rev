@@ -1,4 +1,4 @@
-//  @ 0xc320984  (thumb)
+// FUN_0c320984 @ 0xc320984  (thumb)
 
 void FUN_0c320984(undefined4 param_1,undefined4 param_2,ushort *param_3,uint param_4)
 
@@ -10,7 +10,7 @@ void FUN_0c320984(undefined4 param_1,undefined4 param_2,ushort *param_3,uint par
   uint uVar5;
   
   piVar1 = piRam200d4eac;
-  if ((piRam200d4eac != (int *)0x0) && (iVar2 = func_0x0c310bd4(0xc), iVar2 == 0)) {
+  if ((piRam200d4eac != (int *)0x0) && (iVar2 = FUN_0c310bd4(0xc), iVar2 == 0)) {
     if ((param_4 & 0xffff) == 0x70) {
       uVar3 = *param_3;
     }
@@ -53,7 +53,7 @@ void FUN_0c320984(undefined4 param_1,undefined4 param_2,ushort *param_3,uint par
     }
   }
 LAB_0c3209b8:
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

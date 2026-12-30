@@ -1,4 +1,4 @@
-//  @ 0xc45ce34  (thumb)
+// FUN_0c45ce34 @ 0xc45ce34  (thumb)
 
 void FUN_0c45ce34(void)
 
@@ -36,7 +36,7 @@ void FUN_0c45ce34(void)
     }
     pfVar5 = (float *)0x200e1d94;
     uStack00000000 = 0x200e1d94;
-    iVar1 = func_0x0c3fc27e(0x3ca3d70a);
+    iVar1 = FUN_0c3fc27e(0x3ca3d70a);
     if (iVar1 == 0) {
       pfVar2 = (float *)0x200e1d94;
       for (pfVar6 = unaff_r5; pfVar6 != unaff_r10; pfVar6 = pfVar6 + 1) {
@@ -47,7 +47,7 @@ void FUN_0c45ce34(void)
       }
       pfVar6 = (float *)0x200e1da8;
       uStack00000000 = 0x200e1da8;
-      iVar1 = func_0x0c3fc27e(0x3d23d70a);
+      iVar1 = FUN_0c3fc27e(0x3d23d70a);
       if (iVar1 == 0) {
         for (; unaff_r11 != unaff_r10; unaff_r11 = unaff_r11 + 1) {
           fVar8 = *unaff_r6;

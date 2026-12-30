@@ -1,12 +1,14 @@
-//  @ 0xc217066  (thumb)
+// FUN_0c217066 @ 0xc217066  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c217066(void)
 
 {
-  func_0x0c3bdb78();
-  func_0x0c1baf58();
-  func_0x0c1bc8b8();
-  func_0x0c1c1158();
+  FUN_0c3bdb78();
+  FUN_0c1baf58();
+  watch_sport_swim_outdoor();
+  close_sync_timer();
   return;
 }
 

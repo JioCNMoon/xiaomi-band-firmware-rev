@@ -1,4 +1,6 @@
-//  @ 0xc43ff74  (thumb)
+// FUN_0c43ff74 @ 0xc43ff74  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 int FUN_0c43ff74(short *param_1)
 
@@ -28,7 +30,7 @@ int FUN_0c43ff74(short *param_1)
     }
   }
   else if (cVar2 == '\0') {
-    fVar4 = (float)((uint)(sVar3 == 4) * 0x3eae147b + (uint)(sVar3 != 4) * 0x3ee66666);
+    fVar4 = (float)((uint)(sVar3 == 4) * 0x3eae147b + (uint)(sVar3 != 4) * _FUN_0c440008);
   }
   fVar5 = fVar5 * fVar4;
   if (-1 < (int)((uint)(fVar5 < 30.0) << 0x1f)) {

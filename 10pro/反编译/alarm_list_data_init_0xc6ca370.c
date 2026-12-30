@@ -1,4 +1,4 @@
-// alarm_list_data_init @ 0xc6ca370  (FUN_0c3a2658)
+// alarm_list_data_init @ 0xc6ca370  (thumb)
 
 float alarm_list_data_init(undefined4 param_1,uint param_2)
 
@@ -14,7 +14,7 @@ float alarm_list_data_init(undefined4 param_1,uint param_2)
   float fStack_14;
   
   iVar2 = -(param_2 * 4 + 7 & 0xfffffff8);
-  func_0x0c36f0a8(&stack0xfffffff0 + iVar2,param_1);
+  start_btmsg_client(&stack0xfffffff0 + iVar2,param_1);
   if (1 < (int)param_2) {
     iVar6 = 0;
     pfVar7 = (float *)(&stack0xfffffff4 + iVar2);

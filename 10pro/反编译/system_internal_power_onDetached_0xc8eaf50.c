@@ -1,4 +1,4 @@
-// system_internal_power_onDetached @ 0xc8eaf50  (FUN_0c3a2658)
+// system_internal_power_onDetached @ 0xc8eaf50  (thumb)
 
 void system_internal_power_onDetached(int param_1,int param_2,int param_3)
 
@@ -7,14 +7,14 @@ void system_internal_power_onDetached(int param_1,int param_2,int param_3)
   
   uVar1 = *(undefined4 *)(param_1 + 8);
   if (param_3 == 0) {
-    func_0x0c2e1c80((float)(longlong)param_2,uVar1,2);
+    FUN_0c2e1c80((float)(longlong)param_2,uVar1,2);
     return;
   }
   if (param_3 != 1) {
-    func_0x0c2e1e3c(uVar1,2);
+    FUN_0c2e1e3c(uVar1,2);
     return;
   }
-  func_0x0c2e1d5c((float)(longlong)param_2,uVar1,2);
+  FUN_0c2e1d5c((float)(longlong)param_2,uVar1,2);
   return;
 }
 

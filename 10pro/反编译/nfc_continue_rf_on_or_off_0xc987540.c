@@ -1,4 +1,4 @@
-// nfc_continue_rf_on_or_off @ 0xc987540  (FUN_0c3a2658)
+// nfc_continue_rf_on_or_off @ 0xc987540  (thumb)
 
 void nfc_continue_rf_on_or_off(int param_1)
 

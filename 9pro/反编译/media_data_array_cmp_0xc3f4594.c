@@ -10,7 +10,7 @@ void media_data_array_cmp(undefined4 param_1,int *param_2,int param_3)
      (*param_2 + ((param_3 + param_2[3]) - iVar1 * ((param_3 + param_2[3]) / iVar1)) * 4) = param_1;
     return;
   }
-  func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x84,0x2c75c4c4);
+  city_list_create(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x84,0x2c75c4c4);
   return;
 }
 

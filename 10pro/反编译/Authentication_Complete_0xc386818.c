@@ -1,4 +1,4 @@
-// Authentication_Complete @ 0xc386818  (FUN_0c3a2658)
+// Authentication_Complete @ 0xc386818  (thumb)
 
 void Authentication_Complete(int *param_1)
 
@@ -27,19 +27,19 @@ void Authentication_Complete(int *param_1)
   *(int *)((int)param_1 + 0x15) = param_1[2];
   uVar4 = *(uint *)((int)param_1 + *(int *)(iVar6 + -0xc) + 0x710);
   if (uVar4 != 0) {
-    uVar8 = func_0x0c67ddfc(((float)*(uint *)((int)param_1 + *(int *)(iVar6 + -0xc) + 0x714) * 36.0)
-                            / (float)uVar4);
-    func_0x0c67db40((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),0,0x3fe00000);
-    uVar3 = func_0x0c67e45c();
+    uVar8 = FUN_0c67ddfc(((float)*(uint *)((int)param_1 + *(int *)(iVar6 + -0xc) + 0x714) * 36.0) /
+                         (float)uVar4);
+    fusion_center_subscribe_all((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),0,0x3fe00000);
+    uVar3 = FUN_0c67e45c();
     uVar4 = (uint)uVar3;
   }
   *(short *)((int)param_1 + 0x19) = (short)uVar4;
   iVar6 = *(int *)(iVar6 + -0xc) + (int)param_1;
-  iVar6 = func_0x0c1110fc(*(undefined4 *)(iVar6 + 0xc),param_1 + 1,0x17,iVar6,
-                          *(undefined8 *)(iVar6 + 0x660));
+  iVar6 = FUN_0c1110fc(*(undefined4 *)(iVar6 + 0xc),param_1 + 1,0x17,iVar6,
+                       *(undefined8 *)(iVar6 + 0x660));
   if (iVar6 != 0x17) {
-    puVar5 = (undefined4 *)func_0x0c1245bc();
-    func_0x0c130d20(6,0x2cb75570,0x2cb71b50,*puVar5);
+    puVar5 = (undefined4 *)FUN_0c1245bc();
+    FUN_0c130d20(6,0x2cb75570,0x2cb71b50,*puVar5);
   }
   return;
 }

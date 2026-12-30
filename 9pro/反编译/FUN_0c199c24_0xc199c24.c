@@ -1,4 +1,4 @@
-//  @ 0xc199c24  (thumb)
+// FUN_0c199c24 @ 0xc199c24  (thumb)
 
 void FUN_0c199c24(void)
 
@@ -14,7 +14,7 @@ void FUN_0c199c24(void)
   piVar2 = *(int **)(unaff_r6 + 0x4c);
   do {
     if ((int *)(unaff_r6 + 0x50) == piVar2) {
-      func_0x0c06b0e8(6,0x2c6750ac,0x2c674d55);
+      FUN_0c06b0e8(6,0x2c6750ac,0x2c674d55);
       if (*(byte *)(unaff_r4 + 0x20) < 2) {
         (**(code **)(**(int **)(unaff_r4 + 0x14) + 0x20))();
         (**(code **)(**(int **)(unaff_r4 + 0x14) + 0x24))();
@@ -34,12 +34,12 @@ void FUN_0c199c24(void)
       return;
     }
     if (piVar2[5] != 0) {
-      func_0x0c06b0e8(6,0x2c675064);
+      FUN_0c06b0e8(6,0x2c675064);
       if (*(char *)(piVar2[5] + 0x1c) == '\0') {
-        func_0x0c06b0e8(6,0x2c67507d,0x2c674d55,*(undefined4 *)piVar2[4]);
+        FUN_0c06b0e8(6,0x2c67507d,0x2c674d55,*(undefined4 *)piVar2[4]);
         return;
       }
-      func_0x0c06b0e8(6,0x2c675096);
+      FUN_0c06b0e8(6,0x2c675096);
     }
     piVar1 = (int *)piVar2[1];
     piVar4 = piVar2;

@@ -1,0 +1,25 @@
+// FUN_0c224de2 @ 0xc224de2  (thumb)
+
+int FUN_0c224de2(int param_1,char param_2,int param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  undefined1 auStack_5c [4];
+  undefined1 auStack_58 [64];
+  
+  if (param_3 == 0) {
+    iVar2 = -0x16;
+  }
+  else {
+    func_0x0c4c8980(auStack_58,0,0x40);
+    uVar1 = func_0x0c4c85b0(param_3);
+    iVar2 = FUN_0c18444c(auStack_58,0x40,auStack_5c,param_3,uVar1);
+    if (iVar2 == 0) {
+      iVar2 = FUN_0c18a6c4(param_1 + 0x60,auStack_58,param_4,(int)param_2);
+    }
+  }
+  return iVar2;
+}
+
+

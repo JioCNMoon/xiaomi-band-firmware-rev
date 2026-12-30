@@ -1,4 +1,4 @@
-//  @ 0xc1d9b8c  (thumb)
+// FUN_0c1d9b8c @ 0xc1d9b8c  (thumb)
 
 void FUN_0c1d9b8c(undefined4 *param_1)
 
@@ -10,7 +10,7 @@ void FUN_0c1d9b8c(undefined4 *param_1)
     if (1 < *(byte *)((int)param_1 + 7)) {
       FUN_0c1d8498(*param_1);
     }
-    func_0x0c066740(param_1,8);
+    FUN_0c066740(param_1,8);
   }
   return;
 }

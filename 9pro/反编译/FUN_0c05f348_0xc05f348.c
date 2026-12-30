@@ -1,4 +1,4 @@
-//  @ 0xc05f348  (thumb)
+// FUN_0c05f348 @ 0xc05f348  (thumb)
 
 uint FUN_0c05f348(int param_1,undefined1 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -36,7 +36,7 @@ uint FUN_0c05f348(int param_1,undefined1 param_2,undefined4 param_3,undefined4 p
     puVar1 = *(undefined4 **)(*(int *)(param_1 + 0x28) + 8);
     uVar2 = (**(code **)*puVar1)(puVar1,&uStack_38,2);
     if (-1 < (int)uVar2) break;
-    func_0x0c06b0e8(1,0x2c5e1a07,uVar2);
+    FUN_0c06b0e8(1,0x2c5e1a07,uVar2);
     iVar4 = iVar4 + -1;
   } while (iVar4 != 0);
   return uVar2 & (int)uVar2 >> 0x1f;

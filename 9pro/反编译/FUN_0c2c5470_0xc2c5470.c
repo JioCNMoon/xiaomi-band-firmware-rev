@@ -1,4 +1,4 @@
-//  @ 0xc2c5470  (thumb)
+// FUN_0c2c5470 @ 0xc2c5470  (thumb)
 
 void FUN_0c2c5470(undefined4 *param_1)
 
@@ -19,7 +19,7 @@ void FUN_0c2c5470(undefined4 *param_1)
   undefined *puStack_90;
   undefined *puStack_8c;
   
-  puVar1 = (undefined4 *)func_0x0c07110c(1,0x28);
+  puVar1 = (undefined4 *)FUN_0c07110c(1,0x28);
   uVar2 = param_1[1];
   uVar3 = param_1[2];
   uVar4 = param_1[3];
@@ -37,11 +37,11 @@ void FUN_0c2c5470(undefined4 *param_1)
   uVar2 = param_1[9];
   puVar1[8] = param_1[8];
   puVar1[9] = uVar2;
-  uVar2 = func_0x0c06756c(*param_1);
+  uVar2 = FUN_0c06756c(*param_1);
   *puVar1 = uVar2;
-  uVar2 = func_0x0c06756c(param_1[1]);
+  uVar2 = FUN_0c06756c(param_1[1]);
   puVar1[1] = uVar2;
-  uVar2 = func_0x0c06756c(param_1[2]);
+  uVar2 = FUN_0c06756c(param_1[2]);
   puVar1[2] = uVar2;
   func_0x0c4349c0(auStack_b4,0,0x9c);
   uStack_b8 = 0x2b0000;
@@ -59,7 +59,7 @@ void FUN_0c2c5470(undefined4 *param_1)
   puStack_8c = &UNK_0c348665;
   uStack_93 = 0x82;
   puStack_b0 = puVar1;
-  func_0x0c3e39b4(&uStack_b8);
+  FUN_0c3e39b4(&uStack_b8);
   return;
 }
 

@@ -1,4 +1,6 @@
-//  @ 0xc1ffb1c  (thumb)
+// FUN_0c1ffb1c @ 0xc1ffb1c  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0c1ffb1c(void)
 
@@ -20,7 +22,7 @@ undefined4 FUN_0c1ffb1c(void)
   FUN_0c1ff5d4(0x2c691bb2);
   FUN_0c1ff5d4(0x2c691bc6);
   FUN_0c1ff5d4(0x2c691bda);
-  FUN_0c1ff5d4(0x2c691bee);
+  FUN_0c1ff5d4(_FUN_0c1ffbe8);
   FUN_0c1ff5d4(0x2c691c02);
   FUN_0c1ff5d4(0x2c691c16);
   FUN_0c1ff5d4(0x2c691c2a);

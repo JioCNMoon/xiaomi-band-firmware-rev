@@ -1,11 +1,11 @@
-//  @ 0xc2681c0  (thumb)
+// FUN_0c2681c0 @ 0xc2681c0  (thumb)
 
 void FUN_0c2681c0(void)
 
 {
   char cVar1;
   
-  cVar1 = func_0x0c2606ac(0);
+  cVar1 = FUN_0c2606ac(0);
   if (cVar1 == '\x03') {
     if (bRam200cd957 == '\0') {
       return;
@@ -27,7 +27,7 @@ void FUN_0c2681c0(void)
     }
     bRam200cd957 = bRam200cd957 & 1;
   }
-  func_0x0c3b466c(0xf0019,0);
+  bg_img_opa(0xf0019,0);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc1d194e  (thumb)
+// FUN_0c1d194e @ 0xc1d194e  (thumb)
 
 void FUN_0c1d194e(int param_1)
 
@@ -32,8 +32,8 @@ void FUN_0c1d194e(int param_1)
   }
   sVar1 = (short)(((uint)bVar6 * 0x168) / 100);
 LAB_0c1d1996:
-  iVar4 = func_0x0c1d8000((int)sVar1);
-  iVar5 = func_0x0c1d8000((int)(short)(sVar1 + 0x5a));
+  iVar4 = FUN_0c1d8000((int)sVar1);
+  iVar5 = FUN_0c1d8000((int)(short)(sVar1 + 0x5a));
   sVar1 = (short)((uint)((iVar7 - (iVar7 >> 0x1f)) * 0x8000) >> 0x10);
   *(short *)(param_1 + 0x28) = sVar1 + (short)(iVar4 * iVar3 >> 0xf);
   *(short *)(param_1 + 0x2a) = sVar1 + (short)(iVar5 * iVar3 >> 0xf);

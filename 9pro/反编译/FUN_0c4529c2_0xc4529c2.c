@@ -1,4 +1,4 @@
-//  @ 0xc4529c2  (thumb)
+// FUN_0c4529c2 @ 0xc4529c2  (thumb)
 
 void FUN_0c4529c2(void)
 
@@ -13,7 +13,7 @@ void FUN_0c4529c2(void)
   }
   *(undefined4 *)(unaff_r4 + 0x28) = unaff_r6;
   *(undefined4 *)(unaff_r4 + 0xc) = unaff_r8;
-  func_0x0c083590();
+  FUN_0c083590();
   return;
 }
 

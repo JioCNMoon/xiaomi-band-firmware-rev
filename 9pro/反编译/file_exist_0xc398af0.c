@@ -5,7 +5,7 @@ void file_exist(int param_1,undefined4 param_2)
 {
   uint uVar1;
   
-  uVar1 = func_0x0c065b16(param_2);
+  uVar1 = FUN_0c065b16(param_2);
   uVar1 = uVar1 & ~((int)uVar1 >> 0x1f);
   if (0x167 < (int)uVar1) {
     uVar1 = 0x168;

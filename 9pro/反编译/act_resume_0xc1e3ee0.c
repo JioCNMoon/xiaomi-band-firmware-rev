@@ -18,10 +18,10 @@ void act_resume(undefined4 param_1,int param_2,undefined4 param_3,undefined2 par
   *(undefined2 *)(param_2 + 0x40) = 0;
   uVar1 = FUN_0c1debbc(param_2);
   *(undefined4 *)(param_2 + 0x24) = uVar1;
-  func_0x0c1b913a(uVar1,0x2064);
+  FUN_0c1b913a(uVar1,0x2064);
   vibrate_custom_timer_cb(*(undefined4 *)(param_2 + 0x24),0x2c62996e);
-  func_0x0c1c1158(*(undefined4 *)(param_2 + 0x24),&UNK_0c263f61,0,0);
-  func_0x0c1bba44(param_2,0x400);
+  close_sync_timer(*(undefined4 *)(param_2 + 0x24),&UNK_0c263f61,0,0);
+  FUN_0c1bba44(param_2,0x400);
   save_app_icon_file_bin(param_2,0);
   FUN_0c1df100(param_2);
   return;

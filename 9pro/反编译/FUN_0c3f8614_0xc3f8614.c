@@ -1,4 +1,4 @@
-//  @ 0xc3f8614  (thumb)
+// FUN_0c3f8614 @ 0xc3f8614  (thumb)
 
 void FUN_0c3f8614(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -100,7 +100,7 @@ void FUN_0c3f8614(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   hmacSHA384(*(undefined4 *)(param_1 + 0x2a0c));
   pbVar2 = *(byte **)(param_1 + 0x2a08);
   if (pbVar2 == (byte *)0x0) {
-    func_0x0c18b3e0(4,0x2c75c7cc,0x2c75c9eb,0x45,0x2c75c7cc);
+    city_list_create(4,0x2c75c7cc,0x2c75c9eb,0x45,0x2c75c7cc);
   }
   else {
     pbVar2[2] = 1;

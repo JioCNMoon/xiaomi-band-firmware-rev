@@ -1,4 +1,4 @@
-//  @ 0xc40efbc  (thumb)
+// FUN_0c40efbc @ 0xc40efbc  (thumb)
 
 void FUN_0c40efbc(int param_1,undefined4 param_2,int param_3)
 
@@ -169,7 +169,7 @@ LAB_0c40f052:
     uVar3 = (uint)(0.0 < fVar16) * (int)fVar16 & 0xff;
     if (*(char *)(unaff_r4 + 0xec) == '\0') {
       if (0x6e < uVar3) {
-        func_0x0c18b3e0(4,0x2c7643b1,0x2c764503,0x45);
+        city_list_create(4,0x2c7643b1,0x2c764503,0x45);
         *(undefined1 *)(unaff_r4 + 0xec) = 1;
         goto LAB_0c40f2fe;
       }
@@ -181,7 +181,7 @@ LAB_0c40f2fe:
         *(short *)(*unaff_r7 + 0x12) = *(short *)(*unaff_r7 + 0x12) + 1;
         goto LAB_0c40f30c;
       }
-      func_0x0c18b3e0(4,0x2c7643b1,0x2c7644df,0x45);
+      city_list_create(4,0x2c7643b1,0x2c7644df,0x45);
       *(undefined1 *)(unaff_r4 + 0xec) = 0;
     }
     if (uVar3 < 0x28) {

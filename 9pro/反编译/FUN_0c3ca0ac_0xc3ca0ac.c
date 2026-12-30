@@ -1,4 +1,4 @@
-//  @ 0xc3ca0ac  (thumb)
+// FUN_0c3ca0ac @ 0xc3ca0ac  (thumb)
 
 void FUN_0c3ca0ac(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -45,7 +45,7 @@ void FUN_0c3ca0ac(undefined4 *param_1,undefined4 param_2,undefined4 param_3,unde
     } while ((iVar7 != 0) || (cVar1 != '\0'));
     cRam200d6bd9 = '\0';
 LAB_0c3ca0fa:
-    func_0x0c06b0e8(6,0x2c74ed9c,0x2c74ea2c,0x2c750baf);
+    FUN_0c06b0e8(6,0x2c74ed9c,0x2c74ea2c,0x2c750baf);
   }
   return;
 }

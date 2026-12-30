@@ -8,7 +8,7 @@ undefined4 FUN_0c07053c(undefined4 param_1)
   int aiStack_14 [2];
   
   if (iRam200afb14 == 0) {
-    iVar1 = func_0x0c03acec();
+    iVar1 = FUN_0c03acec();
     if (iVar1 < 0) {
       uVar2 = 0xfffffffd;
     }

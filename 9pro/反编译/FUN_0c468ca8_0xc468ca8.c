@@ -1,4 +1,4 @@
-//  @ 0xc468ca8  (thumb)
+// FUN_0c468ca8 @ 0xc468ca8  (thumb)
 
 void FUN_0c468ca8(undefined4 param_1,undefined4 param_2,undefined2 param_3,undefined4 param_4)
 
@@ -12,7 +12,7 @@ void FUN_0c468ca8(undefined4 param_1,undefined4 param_2,undefined2 param_3,undef
   *unaff_r8 = param_4;
   uStack00000004 = param_2;
   uVar1 = func_0x0c434888(param_2);
-  func_0x0c0781a8(unaff_r8 + 1,uStack00000004,uVar1);
+  FUN_0c0781a8(unaff_r8 + 1,uStack00000004,uVar1);
   *(undefined2 *)(unaff_r4 + 0x10) = param_3;
   *(undefined2 *)(unaff_r4 + 0x12) = unaff_r5;
   return;

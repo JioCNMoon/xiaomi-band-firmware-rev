@@ -33,26 +33,26 @@ int * init_watchface(int param_1,int *param_2,uint param_3)
   iVar5 = switch_watchface_dial(*(undefined2 *)(*param_2 + 4),1);
   piVar2[0x23] = param_1;
   piVar2[8] = iVar5;
-  iVar5 = func_0x0c084b9c(*param_2,param_2[1]);
+  iVar5 = FUN_0c084b9c(*param_2,param_2[1]);
   *piVar2 = iVar5;
   if (iVar5 < 0) {
     uVar6 = *(undefined4 *)*param_2;
-    puVar3 = (undefined4 *)func_0x0c064120();
-    func_0x0c06b0e8(3,0x2c667739,0x2c667670,uVar6,*puVar3);
+    puVar3 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    FUN_0c06b0e8(3,0x2c667739,0x2c667670,uVar6,*puVar3);
     FUN_0c17fdac(piVar2[8]);
-    func_0x0c474f58(piVar2 + 0x20);
+    FUN_0c474f58(piVar2 + 0x20);
     FUN_0c17fdac(piVar2);
     piStack_20 = (int *)0x0;
   }
   else {
     if (param_3 != 0) {
-      func_0x0c083410(iVar5,1000000 / param_3);
+      topic_data_hr(iVar5,1000000 / param_3);
     }
-    func_0x0c092900(*(undefined4 *)(param_1 + 0x58),piVar2 + 9,*piVar2);
-    func_0x0c0930c0(piVar2 + 9,1,&UNK_0c202c8d);
+    sport_base(*(undefined4 *)(param_1 + 0x58),piVar2 + 9,*piVar2);
+    FUN_0c0930c0(piVar2 + 9,1,&UNK_0c202c8d);
     piVar4 = (int *)loader_get_cur_theme_color_group_table(param_1 + 0x28,&uStack_1c,&piStack_20);
     if (*piVar4 == 0) {
-      iVar5 = func_0x0c4916d8(0x14);
+      iVar5 = FUN_0c4916d8(0x14);
       *(int **)(iVar5 + 0x10) = piVar2;
       trial_restore_last_wf(param_1 + 0x28,uStack_1c,piVar4,iVar5);
     }

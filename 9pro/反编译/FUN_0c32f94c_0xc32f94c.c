@@ -1,4 +1,4 @@
-//  @ 0xc32f94c  (thumb)
+// FUN_0c32f94c @ 0xc32f94c  (thumb)
 
 void FUN_0c32f94c(void)
 
@@ -60,7 +60,7 @@ void FUN_0c32f94c(void)
     FUN_0c329522(4,*(undefined2 *)(unaff_r7 + 0x20));
   }
   FUN_0c3288a6();
-  func_0x0c070790(*(undefined4 *)(unaff_r7 + 0xc));
+  FUN_0c070790(*(undefined4 *)(unaff_r7 + 0xc));
   return;
 }
 

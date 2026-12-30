@@ -1,4 +1,4 @@
-//  @ 0xc31a620  (thumb)
+// FUN_0c31a620 @ 0xc31a620  (thumb)
 
 undefined4
 FUN_0c31a620(int param_1,undefined4 param_2,undefined4 param_3,char param_4,undefined4 param_5)
@@ -16,7 +16,7 @@ FUN_0c31a620(int param_1,undefined4 param_2,undefined4 param_3,char param_4,unde
   if (param_1 != 0) {
     iVar4 = param_1;
   }
-  func_0x0c426aa0(uVar2,iVar4);
+  watchface_free_resource(uVar2,iVar4);
   puVar3 = (undefined1 *)FUN_0c31a32e(uVar2,1,3,2,0);
   uVar1 = (undefined1)((uint)param_2 >> 8);
   *puVar3 = uVar1;
@@ -29,7 +29,7 @@ FUN_0c31a620(int param_1,undefined4 param_2,undefined4 param_3,char param_4,unde
   puVar3[1] = (char)param_2;
   puVar3[3] = (char)((uint)param_3 >> 8);
   puVar3[4] = (char)param_3;
-  func_0x0c426aee(uVar2,0x100,4,param_5);
+  FUN_0c426aee(uVar2,0x100,4,param_5);
   return uVar2;
 }
 

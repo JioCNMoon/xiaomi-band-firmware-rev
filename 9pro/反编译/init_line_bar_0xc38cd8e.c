@@ -9,11 +9,11 @@ void init_line_bar(int param_1,int *param_2)
   undefined4 uStack_20;
   undefined4 uStack_1c;
   
-  sVar1 = func_0x0c1c427c(*(undefined4 *)(param_1 + 0x14),0,0x6b);
-  uVar2 = func_0x0c46913a(*(undefined4 *)(param_1 + 4),(int)sVar1);
-  func_0x0c3b3fa0(&uStack_24,uVar2);
+  sVar1 = FUN_0c1c427c(*(undefined4 *)(param_1 + 0x14),0,0x6b);
+  uVar2 = FUN_0c46913a(*(undefined4 *)(param_1 + 4),(int)sVar1);
+  FUN_0c3b3fa0(&uStack_24,uVar2);
   if ((int)((uint)*(byte *)(param_1 + 0xd8) << 0x1f) < 0) {
-    func_0x0c4908d4(*(undefined4 *)(param_1 + 0xe0),*(uint *)(param_1 + 0xd8) & 0xfffffffe);
+    FUN_0c4908d4(*(undefined4 *)(param_1 + 0xe0),*(uint *)(param_1 + 0xd8) & 0xfffffffe);
   }
   *(undefined4 *)(param_1 + 0xd8) = uStack_24;
   *(undefined4 *)(param_1 + 0xdc) = uStack_20;

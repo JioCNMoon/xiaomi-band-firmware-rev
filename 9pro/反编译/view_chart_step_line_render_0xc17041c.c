@@ -11,10 +11,10 @@ void view_chart_step_line_render(void)
   undefined8 uVar4;
   
 code_r0x0c17041c:
-  func_0x0c064b80();
+  FUN_0c064b80();
 code_r0x0c170420:
 LAB_0c17042a:
-  on_resume();
+  FUN_0c153d00();
   puVar3 = unaff_r4;
 LAB_0c1704f0:
   do {
@@ -24,14 +24,14 @@ LAB_0c1704f0:
     if (*(int *)(unaff_r7 + 0x8c) <= *(int *)(unaff_r7 + 8)) {
       return;
     }
-    render_target_value_view();
+    FUN_0c1702d0();
     switch(*(undefined1 *)((int)puVar3 + 0x15)) {
     case 0:
       goto code_r0x0c170420;
     case 1:
     case 2:
       if (puVar3[6] != 0) {
-        func_0x0c068350(unaff_r7 + 0x10,0x40,0x2c663616,*unaff_r4);
+        FUN_0c068350(unaff_r7 + 0x10,0x40,0x2c663616,*unaff_r4);
         FUN_0c14f128();
       }
       if (puVar3[7] == 0) {
@@ -39,13 +39,13 @@ LAB_0c1704f0:
         *(undefined4 *)(unaff_r7 + 0xc) = 0;
       }
       else {
-        func_0x0c068350(unaff_r7 + 0x10,0x40,0x2c66361d,*unaff_r4);
+        FUN_0c068350(unaff_r7 + 0x10,0x40,0x2c66361d,*unaff_r4);
         uVar4 = FUN_0c14f128();
         uVar1 = (undefined4)((ulonglong)uVar4 >> 0x20);
         *(int *)(unaff_r7 + 0xc) = (int)uVar4;
       }
       *(undefined4 *)(unaff_r7 + 4) = uVar1;
-      on_create();
+      FUN_0c15540c();
       FUN_0c14c0d0();
       FUN_0c14c0d0();
       puVar3 = unaff_r4;
@@ -57,7 +57,7 @@ LAB_0c1704f0:
       break;
     case 5:
       if (puVar3[7] != (int)puVar3[6] >> 0x1f) {
-        func_0x0c48607c();
+        FUN_0c48607c();
       }
       break;
     case 6:
@@ -65,7 +65,7 @@ LAB_0c1704f0:
     case 7:
       break;
     case 9:
-      uVar1 = render_target_value_view();
+      uVar1 = FUN_0c1702d0();
       iVar2 = puVar3[7];
       *(undefined4 *)(unaff_r7 + 0xc) = uVar1;
       if (((iVar2 != 0) && (iVar2 != 1)) && (iVar2 != -1)) goto code_r0x0c17041c;
@@ -75,7 +75,7 @@ LAB_0c1704f0:
     default:
       goto code_r0x0c17041c;
     }
-    on_signal();
+    FUN_0c156150();
     puVar3 = unaff_r4;
   } while( true );
 }

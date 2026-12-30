@@ -1,20 +1,24 @@
-//  @ 0xc461fa8  (thumb)
-
-/* WARNING: Possible PIC construction at 0x0c461fa8: Changing call to branch */
-/* WARNING: Possible PIC construction at 0x0c461fc2: Changing call to branch */
-/* WARNING: Possible PIC construction at 0x0c461fd6: Changing call to branch */
-/* WARNING: Possible PIC construction at 0x0c461fe6: Changing call to branch */
-/* WARNING: Removing unreachable block (ram,0x0c461fda) */
-/* WARNING: Removing unreachable block (ram,0x0c461fac) */
-/* WARNING: Removing unreachable block (ram,0x0c461fb2) */
-/* WARNING: Removing unreachable block (ram,0x0c461fb6) */
-/* WARNING: Removing unreachable block (ram,0x0c461fc6) */
-/* WARNING: Removing unreachable block (ram,0x0c461fc2) */
-/* WARNING: Removing unreachable block (ram,0x0c461fea) */
+// FUN_0c461fa8 @ 0xc461fa8  (thumb)
 
 void FUN_0c461fa8(void)
 
 {
+  int unaff_r4;
+  
+  FUN_0c17fdac();
+  if (*(int *)(unaff_r4 + 0xd4) != 0) {
+    FUN_0c17fdac();
+  }
+  *(undefined4 *)(unaff_r4 + 0xd4) = 0;
+  if (*(int *)(unaff_r4 + 0xd8) != 0) {
+    FUN_0c17fdac();
+  }
+  *(undefined4 *)(unaff_r4 + 0xd8) = 0;
+  FUN_0c17fdac(*(undefined4 *)(unaff_r4 + 0x54));
+  FUN_0c17fdac(**(undefined4 **)(unaff_r4 + 0x58));
+  FUN_0c17fdac(*(undefined4 *)(*(int *)(unaff_r4 + 0x58) + 4));
+  FUN_0c17fdac(*(undefined4 *)(*(int *)(unaff_r4 + 0x58) + 8));
+  FUN_0c17fdac(*(undefined4 *)(unaff_r4 + 0x58));
   (*pcRam200a08f4)();
   return;
 }

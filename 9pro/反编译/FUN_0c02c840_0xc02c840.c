@@ -1,4 +1,4 @@
-//  @ 0xc02c840  (thumb)
+// FUN_0c02c840 @ 0xc02c840  (thumb)
 
 void FUN_0c02c840(undefined1 *param_1,int *param_2,int *param_3,uint *param_4,int *param_5,
                  int *param_6,char *param_7,int param_8,int param_9,short param_10,int param_11,

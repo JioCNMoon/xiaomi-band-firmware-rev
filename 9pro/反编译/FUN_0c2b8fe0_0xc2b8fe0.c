@@ -1,4 +1,4 @@
-//  @ 0xc2b8fe0  (thumb)
+// FUN_0c2b8fe0 @ 0xc2b8fe0  (thumb)
 
 void FUN_0c2b8fe0(void)
 
@@ -10,10 +10,10 @@ void FUN_0c2b8fe0(void)
   int unaff_r6;
   undefined4 uVar4;
   
-  func_0x0c1f67f8(*(undefined4 *)(*unaff_r4 + 0x14),2);
+  FUN_0c1f67f8(*(undefined4 *)(*unaff_r4 + 0x14),2);
   uVar2 = *(undefined4 *)(*(int *)(*unaff_r4 + 0x14) + 0x60);
-  func_0x0c1bbaba(*(int *)(*unaff_r4 + 0x14),2);
-  func_0x0c1c1158(uVar2,&UNK_0c3368c1,7,0);
+  FUN_0c1bbaba(*(int *)(*unaff_r4 + 0x14),2);
+  close_sync_timer(uVar2,&UNK_0c3368c1,7,0);
   if (*(char *)(unaff_r6 + 1) == '\x01') {
     uVar1 = (uint)*(byte *)(unaff_r6 + 2);
     iVar3 = *unaff_r4;
@@ -26,23 +26,25 @@ void FUN_0c2b8fe0(void)
     iVar3 = *unaff_r4;
     uVar2 = 0x2c6d5237;
   }
-  uVar2 = func_0x0c0645e0(uVar2);
+  uVar2 = FUN_0c0645e0(uVar2);
   *(undefined4 *)(iVar3 + 0xc) = uVar2;
   uVar4 = *(undefined4 *)(*unaff_r4 + 0x18);
-  uVar2 = func_0x0c0645e0(0x2c6d5212);
-  func_0x0c1f5ad4(uVar4,0,uVar2,*(undefined4 *)(*unaff_r4 + 0xc));
-  iVar3 = func_0x0c2e6c74();
+  uVar2 = FUN_0c0645e0(0x2c6d5212);
+  system_network_init(uVar4,0,uVar2,*(undefined4 *)(*unaff_r4 + 0xc));
+  iVar3 = FUN_0c2e6c74();
   if ((iVar3 != 0) && (*(char *)(unaff_r6 + 1) == '\x01')) {
     iVar3 = *(int *)(*unaff_r4 + 0x18);
-    func_0x0c1c30aa(*(undefined4 *)(iVar3 + 0x54),0,0);
-    func_0x0c1c308a(*(undefined4 *)(iVar3 + 0x54),3,0);
+    FUN_0c1c30aa(*(undefined4 *)(iVar3 + 0x54),0,0);
+    FUN_0c1c308a(*(undefined4 *)(iVar3 + 0x54),3,0);
   }
   iVar3 = *unaff_r4;
-  func_0x0c1e4450(*(undefined4 *)(*(int *)(iVar3 + 0x18) + 0x54),*(undefined4 *)(iVar3 + 0xc),
-                  *(undefined4 *)(iVar3 + 0x10));
-  func_0x0c1f67f8(*(undefined4 *)(*unaff_r4 + 0x18),2);
-  func_0x0c1bc8b8(*(undefined4 *)(*unaff_r4 + 0x18),*(undefined4 *)(*unaff_r4 + 0x14),0xe,0);
-  func_0x0c1c1158(*(undefined4 *)(*unaff_r4 + 0x18),&UNK_0c3368c1,7,1);
+  check_support_language
+            (*(undefined4 *)(*(int *)(iVar3 + 0x18) + 0x54),*(undefined4 *)(iVar3 + 0xc),
+             *(undefined4 *)(iVar3 + 0x10));
+  FUN_0c1f67f8(*(undefined4 *)(*unaff_r4 + 0x18),2);
+  watch_sport_swim_outdoor
+            (*(undefined4 *)(*unaff_r4 + 0x18),*(undefined4 *)(*unaff_r4 + 0x14),0xe,0);
+  close_sync_timer(*(undefined4 *)(*unaff_r4 + 0x18),&UNK_0c3368c1,7,1);
   return;
 }
 

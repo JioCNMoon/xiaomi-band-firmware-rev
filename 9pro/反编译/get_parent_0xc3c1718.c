@@ -13,7 +13,7 @@ void get_parent(undefined4 param_1,short param_2)
   
   do {
     *(short *)(unaff_r4 + 0x80) = param_2;
-    func_0x0c4721a8();
+    FUN_0c4721a8();
     do {
       unaff_r6 = (int)(short)((short)unaff_r6 + 1);
       if (*(short *)(unaff_r4 + 0xb0) <= unaff_r6) {
@@ -22,7 +22,7 @@ void get_parent(undefined4 param_1,short param_2)
           do {
             if ((int)*(short *)(unaff_r4 + 0x82) < unaff_r8 + -1) {
               *(short *)(unaff_r4 + 0x82) = *(short *)(unaff_r4 + 0x82) + 1;
-              func_0x0c4721a8();
+              FUN_0c4721a8();
             }
             unaff_r5 = (int)(short)((short)unaff_r5 + 1);
           } while (unaff_r5 < *(short *)(unaff_r4 + 0xb0));
@@ -37,8 +37,8 @@ void get_parent(undefined4 param_1,short param_2)
               return;
             }
             FUN_0c3bde8c();
-            iVar1 = func_0x0c1d998c(*(undefined4 *)(unaff_r4 + 0x94),
-                                    (*(ushort *)(unaff_r4 + 0x98) - 1) * 0x14);
+            iVar1 = FUN_0c1d998c(*(undefined4 *)(unaff_r4 + 0x94),
+                                 (*(ushort *)(unaff_r4 + 0x98) - 1) * 0x14);
             if (iVar1 != 0) {
               uVar2 = (uint)*(ushort *)(unaff_r4 + 0x98);
               *(int *)(unaff_r4 + 0x94) = iVar1;

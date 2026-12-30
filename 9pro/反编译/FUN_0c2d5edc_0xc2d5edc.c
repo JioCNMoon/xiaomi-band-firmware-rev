@@ -1,4 +1,4 @@
-//  @ 0xc2d5edc  (thumb)
+// FUN_0c2d5edc @ 0xc2d5edc  (thumb)
 
 undefined4 FUN_0c2d5edc(void)
 
@@ -10,7 +10,7 @@ undefined4 FUN_0c2d5edc(void)
   bool bVar2;
   
   if (in_ZR == '\0') {
-    cVar1 = func_0x0c2606ac(1);
+    cVar1 = FUN_0c2606ac(1);
     if (cVar1 == '\x03') {
       bVar2 = *unaff_r5 == '\x02';
     }

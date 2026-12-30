@@ -1,4 +1,4 @@
-// on_backpress @ 0xc3b19c0  (FUN_0c3a2658)
+// on_backpress @ 0xc3b19c0  (thumb)
 
 void on_backpress(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 

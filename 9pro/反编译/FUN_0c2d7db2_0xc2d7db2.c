@@ -1,4 +1,4 @@
-//  @ 0xc2d7db2  (thumb)
+// FUN_0c2d7db2 @ 0xc2d7db2  (thumb)
 
 void FUN_0c2d7db2(void)
 
@@ -12,7 +12,7 @@ void FUN_0c2d7db2(void)
   ushort *puVar5;
   
   *unaff_r4 = in_r3;
-  func_0x0c1e0c7c(&UNK_0c357e41,0);
+  FUN_0c1e0c7c(&UNK_0c357e41,0);
   curr_idx(0);
   FUN_0c2d5f84(&UNK_0c3583d5,0);
   puVar1 = puRam200d05c4;
@@ -27,9 +27,9 @@ void FUN_0c2d7db2(void)
       }
     }
     *puVar1 = (ushort)uVar3;
-    func_0x0c06b0e8(6,0x2c6e2a6c,0x2c68b4ac,0x2c6e4ae4);
+    FUN_0c06b0e8(6,0x2c6e2a6c,0x2c68b4ac,0x2c6e4ae4);
   }
-  func_0x0c06b0e8(6,0x2c6e2a90,0x2c68b4ac,0x2c6e4bf7);
+  FUN_0c06b0e8(6,0x2c6e2a90,0x2c68b4ac,0x2c6e4bf7);
   FUN_0c2d7c2c(0);
   return;
 }

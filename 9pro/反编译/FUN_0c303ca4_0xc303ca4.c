@@ -1,4 +1,4 @@
-//  @ 0xc303ca4  (thumb)
+// FUN_0c303ca4 @ 0xc303ca4  (thumb)
 
 int FUN_0c303ca4(int *param_1,int *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -17,7 +17,7 @@ int FUN_0c303ca4(int *param_1,int *param_2,undefined4 param_3,undefined4 param_4
   if (uVar3 <= uVar4) {
     uVar4 = uVar3;
   }
-  iVar2 = func_0x0c066608(iVar6,iVar5,uVar4,uVar3,param_4);
+  iVar2 = FUN_0c066608(iVar6,iVar5,uVar4,uVar3,param_4);
   if (iVar2 == 0) {
     cVar1 = *(char *)(iVar6 + uVar4);
     if ((cVar1 == '/') || (cVar1 == '\0')) {

@@ -1,4 +1,4 @@
-// __defineGetter__ @ 0xc409668  (FUN_0c3a2658)
+// __defineGetter__ @ 0xc409668  (thumb)
 
 uint __defineGetter__(int param_1,uint *param_2,undefined4 param_3,undefined4 param_4)
 

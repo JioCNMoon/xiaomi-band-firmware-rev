@@ -1,4 +1,4 @@
-// norflash_api_get_base_addr @ 0xc004b1a  (FUN_0c3a2658)
+// norflash_api_get_base_addr @ 0xc004b1a  (thumb)
 
 undefined4 norflash_api_get_base_addr(int param_1,uint param_2,int param_3)
 

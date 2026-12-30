@@ -1,4 +1,4 @@
-//  @ 0xc3ba930  (thumb)
+// FUN_0c3ba930 @ 0xc3ba930  (thumb)
 
 void FUN_0c3ba930(void)
 
@@ -32,14 +32,14 @@ void FUN_0c3ba930(void)
       if (unaff_r8 <= unaff_r5) {
         *(short *)(unaff_r4 + 0x7a) = (short)unaff_r6;
         *(short *)(unaff_r4 + 0x7c) = (short)unaff_r9;
-        uVar1 = func_0x0c3b2c1c();
+        uVar1 = FUN_0c3b2c1c();
         *(undefined4 *)(unaff_r7 + 0xc) = uVar1;
-        func_0x0c1c1b86(unaff_r4 + 0x72,unaff_r6,unaff_r9,(int)*(short *)(unaff_r4 + 0x7e));
+        app_timer_create_new(unaff_r4 + 0x72,unaff_r6,unaff_r9,(int)*(short *)(unaff_r4 + 0x7e));
         return;
       }
       iVar2 = FUN_0c3b385c();
     } while (iVar2 == 0);
-    iVar2 = func_0x0c1c4020(iVar2,unaff_r7 + 0xc);
+    iVar2 = FUN_0c1c4020(iVar2,unaff_r7 + 0xc);
     in_ZR = iVar2 == 1;
   } while( true );
 }

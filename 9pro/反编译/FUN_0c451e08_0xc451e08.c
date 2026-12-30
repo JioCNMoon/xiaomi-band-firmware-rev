@@ -1,4 +1,4 @@
-//  @ 0xc451e08  (thumb)
+// FUN_0c451e08 @ 0xc451e08  (thumb)
 
 uint FUN_0c451e08(uint param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 
@@ -10,7 +10,7 @@ uint FUN_0c451e08(uint param_1,uint param_2,undefined4 param_3,undefined4 param_
   
   if (param_1 == 0xffffffff) {
     if (param_2 == 0xffffffff) {
-      uVar1 = func_0x0c134bd0(param_3,param_4);
+      uVar1 = FUN_0c134bd0(param_3,param_4);
       return uVar1;
     }
     iVar3 = 0;
@@ -28,7 +28,7 @@ uint FUN_0c451e08(uint param_1,uint param_2,undefined4 param_3,undefined4 param_
   auStack_60[iVar3 * 6 + 2] = 0;
   iVar2 = iVar3 + 1;
 LAB_0c451e54:
-  uVar1 = func_0x0c135848(auStack_60,iVar2);
+  uVar1 = FUN_0c135848(auStack_60,iVar2);
   if (0 < (int)uVar1) {
     if (param_1 == 0xffffffff) {
       uVar1 = 0;

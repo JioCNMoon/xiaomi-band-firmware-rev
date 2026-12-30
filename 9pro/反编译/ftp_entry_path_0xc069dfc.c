@@ -7,14 +7,14 @@ int ftp_entry_path(int param_1)
   undefined4 uVar2;
   int *piVar3;
   
-  iVar1 = func_0x0c03acec();
+  iVar1 = FUN_0c03acec();
   if (*(int *)(param_1 + 0xc) == iVar1) {
     FUN_0c064b8a(0x2c5e4305,0xc6,0);
   }
   do {
-    iVar1 = func_0x0c03c146(param_1);
+    iVar1 = FUN_0c03c146(param_1);
     if (-1 < iVar1) {
-      uVar2 = func_0x0c03acec();
+      uVar2 = FUN_0c03acec();
       *(undefined4 *)(param_1 + 0xc) = uVar2;
       return iVar1;
     }

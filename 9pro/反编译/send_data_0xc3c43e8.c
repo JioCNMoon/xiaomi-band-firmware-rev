@@ -1,5 +1,7 @@
 // send_data @ 0xc3c43e8  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 void send_data(short param_1,int param_2,int param_3,short param_4)
 
 {
@@ -24,16 +26,16 @@ void send_data(short param_1,int param_2,int param_3,short param_4)
     while( true ) {
       *(short *)(unaff_r7 + 0x34) = param_4;
       if ((*(short *)(unaff_r4 + 0x16) <= param_3) && (param_2 <= *(short *)(unaff_r4 + 0x1a))) {
-        func_0x0c1c5d14();
+        FUN_0c1c5d14();
       }
       while( true ) {
         iVar4 = (int)*(short *)(unaff_r7 + 0x3c) / 2;
         if (((int)*(short *)(unaff_r4 + 0x16) <= *(short *)(unaff_r7 + 0x2a) + iVar4) &&
            (*(short *)(unaff_r7 + 0x26) - iVar4 <= (int)*(short *)(unaff_r4 + 0x1a))) {
-          func_0x0c1c1904();
+          disconnect_all_devices();
         }
         unaff_r9 = unaff_r9 + 1;
-        func_0x0c1c0ad4();
+        FUN_0c1c0ad4();
         if (unaff_r6 < unaff_r9) {
           return;
         }
@@ -53,19 +55,19 @@ void send_data(short param_1,int param_2,int param_3,short param_4)
         *(undefined2 *)(unaff_r7 + 0x24) = uVar5;
         *(int *)(unaff_r7 + 0xa4) = unaff_r7 + 0x28;
         *(int *)(unaff_r7 + 0xa8) = unaff_r7 + 0x24;
-        uVar3 = func_0x0c1d8286(unaff_r6 - unaff_r9,0);
+        uVar3 = FUN_0c1d8286(unaff_r6 - unaff_r9,0);
         *(undefined4 *)(unaff_r7 + 0xc0) = uVar3;
         if ((!bVar7) && (*(char *)(unaff_r5 + 9) < '\0')) break;
         *(undefined4 *)(unaff_r7 + 0x94) = 0;
         *(undefined4 *)(unaff_r7 + 0xac) = 0;
-        func_0x0c1c0ad4();
+        FUN_0c1c0ad4();
       }
-      func_0x0c068350(unaff_r7 + 0x44,0x10,0x2c683dc1,uVar3);
+      FUN_0c068350(unaff_r7 + 0x44,0x10,_set_focus_cb,uVar3);
       *(int *)(unaff_r7 + 0x94) = unaff_r7 + 0x54;
       *(int *)(unaff_r7 + 0xac) = unaff_r7 + 0x44;
-      func_0x0c1c0ad4();
-      func_0x0c1d9f40(unaff_r7 + 0x2c,*(undefined4 *)(unaff_r7 + 0xac),
-                      *(undefined4 *)(unaff_r7 + 0x58),(int)*(short *)(unaff_r7 + 0x72));
+      FUN_0c1c0ad4();
+      FUN_0c1d9f40(unaff_r7 + 0x2c,*(undefined4 *)(unaff_r7 + 0xac),*(undefined4 *)(unaff_r7 + 0x58)
+                   ,(int)*(short *)(unaff_r7 + 0x72));
       sVar2 = (short)((uint)(((int)*(short *)(unaff_r7 + 0x2e) -
                              ((int)*(short *)(unaff_r7 + 0x2e) >> 0x1f)) * 0x8000) >> 0x10);
       sVar1 = *(short *)(unaff_r7 + 0x26) - sVar2;

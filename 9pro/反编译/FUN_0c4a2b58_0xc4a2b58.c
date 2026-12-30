@@ -1,4 +1,4 @@
-//  @ 0xc4a2b58  (thumb)
+// FUN_0c4a2b58 @ 0xc4a2b58  (thumb)
 
 undefined4 FUN_0c4a2b58(void)
 
@@ -18,12 +18,12 @@ undefined4 FUN_0c4a2b58(void)
   if (bVar1) {
     setBasePriority(0x80);
   }
-  iVar2 = func_0x0c4a3e90();
+  iVar2 = FUN_0c4a3e90();
   if (iVar2 == 0) {
-    func_0x0c4a4038();
+    FUN_0c4a4038();
   }
   else {
-    func_0x0c4a4038(1);
+    FUN_0c4a4038(1);
   }
   uRam200e9b0c = (uint)(iVar2 != 0);
   bVar1 = (bool)isCurrentModePrivileged();

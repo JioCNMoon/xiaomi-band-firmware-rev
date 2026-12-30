@@ -1,4 +1,4 @@
-//  @ 0xc2d7520  (thumb)
+// FUN_0c2d7520 @ 0xc2d7520  (thumb)
 
 void FUN_0c2d7520(undefined4 param_1,int param_2)
 
@@ -19,12 +19,12 @@ void FUN_0c2d7520(undefined4 param_1,int param_2)
         return;
       }
       (**(code **)(iRam200a1d40 + 0xc))();
-      func_0x0c42f900();
+      notify_set_user_data();
       return;
     }
     uVar1 = 1;
   }
-  func_0x0c2d74c8(uVar1);
+  FUN_0c2d74c8(uVar1);
   return;
 }
 

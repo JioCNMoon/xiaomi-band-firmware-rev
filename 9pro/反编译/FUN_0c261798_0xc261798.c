@@ -1,4 +1,4 @@
-//  @ 0xc261798  (thumb)
+// FUN_0c261798 @ 0xc261798  (thumb)
 
 void FUN_0c261798(undefined4 param_1,undefined4 param_2,undefined4 param_3,int *param_4)
 
@@ -25,10 +25,10 @@ void FUN_0c261798(undefined4 param_1,undefined4 param_2,undefined4 param_3,int *
     *unaff_r8 = *puVar3;
     unaff_r8[1] = uVar1;
     *unaff_r7 = uVar4;
-    func_0x0c06b0e8(6,0x2c6b51af,0x2c6bf31a,0x2c6b6874);
+    FUN_0c06b0e8(6,0x2c6b51af,0x2c6bf31a,0x2c6b6874);
     FUN_0c25b500();
     if (unaff_r5 != 0) {
-      func_0x0c3b4944();
+      arc_img_src();
     }
   }
   return;

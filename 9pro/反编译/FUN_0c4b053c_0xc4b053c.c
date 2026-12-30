@@ -1,4 +1,4 @@
-//  @ 0xc4b053c  (thumb)
+// FUN_0c4b053c @ 0xc4b053c  (thumb)
 
 undefined4 FUN_0c4b053c(uint param_1,undefined1 *param_2)
 
@@ -19,7 +19,7 @@ undefined4 FUN_0c4b053c(uint param_1,undefined1 *param_2)
   uVar5 = 0x113;
   uVar6 = 0x2c7ad00e;
 LAB_0c4b0558:
-  func_0x0c064b8a(0x2c7ad30b,uVar5,uVar6);
+  FUN_0c064b8a(0x2c7ad30b,uVar5,uVar6);
 LAB_0c4b055e:
   if (cRam200eaeb6 == '\0') {
     cRam200eaeb6 = '\x01';
@@ -126,11 +126,11 @@ code_r0x0c4b065c:
     if (cVar3 != 'N') {
       iVar4 = func_0x0c434708();
       if (iVar4 == 1) {
-        *(undefined4 *)(iRame000ed08 + (cVar3 + 0x10) * 4) = 0xc52fde9;
+        *(undefined **)(iRame000ed08 + (cVar3 + 0x10) * 4) = &UNK_0c52fde9;
         DataSynchronizationBarrier(0xf);
       }
       else {
-        func_0x0c498a40((int)cVar3,0xc518a25,0xc52fde9);
+        FUN_0c498a40((int)cVar3,&UNK_0c518a25,&UNK_0c52fde9);
       }
       iVar4 = (int)*(char *)(param_1 * 0xc + 0x2c7ad3c4);
       if (iVar4 < 0) {

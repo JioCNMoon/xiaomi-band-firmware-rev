@@ -1,4 +1,4 @@
-//  @ 0xc03caf8  (thumb)
+// FUN_0c03caf8 @ 0xc03caf8  (thumb)
 
 undefined4 FUN_0c03caf8(short *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c03caf8(short *param_1,undefined4 param_2,undefined4 param_3,und
   undefined4 uVar6;
   
   if (param_1 == (short *)0x0) {
-    param_1 = (short *)func_0x0c064b8a(0x2c5d9029,0x4f,0,param_4,param_4);
+    param_1 = (short *)FUN_0c064b8a(0x2c5d9029,0x4f,0,param_4,param_4);
   }
   bVar5 = 0;
   bVar1 = (bool)isCurrentModePrivileged();
@@ -33,14 +33,14 @@ undefined4 FUN_0c03caf8(short *param_1,undefined4 param_2,undefined4 param_3,und
   else {
     sVar4 = *param_1 + 1;
     *param_1 = sVar4;
-    if ((sVar4 < 1) && (iVar2 = func_0x0c0648b0(param_1 + 2), uVar6 = uRam200b11d0, iVar2 != 0)) {
+    if ((sVar4 < 1) && (iVar2 = FUN_0c0648b0(param_1 + 2), uVar6 = uRam200b11d0, iVar2 != 0)) {
       if (*(int *)(iVar2 + 0x30) != 0) {
         FUN_0c03c938(iVar2 + 0x28);
       }
       *(undefined4 *)(iVar2 + 0x4c) = 0;
       iVar3 = FUN_0c03b590(iVar2);
       if (iVar3 != 0) {
-        func_0x0c06ec7c(iVar2,uVar6);
+        FUN_0c06ec7c(iVar2,uVar6);
       }
     }
     bVar1 = (bool)isCurrentModePrivileged();

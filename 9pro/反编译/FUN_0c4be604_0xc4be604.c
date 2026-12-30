@@ -1,4 +1,4 @@
-//  @ 0xc4be604  (thumb)
+// FUN_0c4be604 @ 0xc4be604  (thumb)
 
 undefined4 FUN_0c4be604(undefined4 param_1,undefined4 *param_2,int param_3,undefined1 param_4)
 
@@ -14,7 +14,7 @@ undefined4 FUN_0c4be604(undefined4 param_1,undefined4 *param_2,int param_3,undef
   undefined4 auStack_78 [4];
   undefined1 auStack_68 [80];
   
-  iVar1 = func_0x0c4bdd68();
+  iVar1 = FUN_0c4bdd68();
   if (iVar1 == -1) {
     uVar2 = 0;
   }

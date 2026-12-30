@@ -1,4 +1,6 @@
-//  @ 0xc3cbd80  (thumb)
+// FUN_0c3cbd80 @ 0xc3cbd80  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c3cbd80(void)
 
@@ -25,7 +27,7 @@ void FUN_0c3cbd80(void)
     *(uint *)(unaff_r4 + 0x324) = uVar3;
     *(uint *)(unaff_r4 + 0x1c0) = uVar1;
     FUN_0c3c87e8(0x2c6eecb8);
-    FUN_0c3c87e8(0x2c6eed12,*(undefined4 *)(unaff_r4 + 0x26c));
+    FUN_0c3c87e8(_FUN_0c3cbe0c,*(undefined4 *)(unaff_r4 + 0x26c));
     FUN_0c3c87e8(0x2c6eed8b,*(undefined4 *)(unaff_r4 + 0x324));
     FUN_0c3cb3cc(0);
     FUN_0c3cb6a8(0);

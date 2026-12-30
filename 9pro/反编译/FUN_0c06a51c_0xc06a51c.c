@@ -1,4 +1,4 @@
-//  @ 0xc06a51c  (thumb)
+// FUN_0c06a51c @ 0xc06a51c  (thumb)
 
 int FUN_0c06a51c(int param_1,undefined4 param_2,undefined4 param_3,undefined2 param_4,
                 undefined4 param_5)
@@ -6,7 +6,7 @@ int FUN_0c06a51c(int param_1,undefined4 param_2,undefined4 param_3,undefined2 pa
 {
   int iVar1;
   
-  iVar1 = func_0x0c07112c(0x90);
+  iVar1 = FUN_0c07112c(0x90);
   if (iVar1 != 0) {
     *(int *)(iVar1 + 4) = param_1;
     *(undefined4 *)(iVar1 + 8) = param_2;

@@ -1,4 +1,4 @@
-//  @ 0xc4452d0  (thumb)
+// FUN_0c4452d0 @ 0xc4452d0  (thumb)
 
 undefined4 FUN_0c4452d0(int param_1,uint param_2,undefined4 param_3)
 
@@ -13,7 +13,7 @@ undefined4 FUN_0c4452d0(int param_1,uint param_2,undefined4 param_3)
   else {
     if (*(byte *)(param_1 + 0xdc0) != param_2) {
       *(char *)(param_1 + 0xdc0) = (char)param_2;
-      func_0x0c18b3e0(4,0x2c75e582,0x2c7708c0,0x45,0x2c75e582,param_2,param_3);
+      city_list_create(4,0x2c75e582,0x2c7708c0,0x45,0x2c75e582,param_2,param_3);
       if (param_2 == 2) {
         if (*(char *)(param_1 + 0xdc2) == '\x05') {
           *(undefined1 *)(param_1 + 0xdc2) = 6;

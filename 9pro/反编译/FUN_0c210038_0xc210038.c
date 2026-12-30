@@ -1,9 +1,9 @@
-//  @ 0xc210038  (thumb)
+// FUN_0c210038 @ 0xc210038  (thumb)
 
 void FUN_0c210038(void)
 
 {
-  func_0x0c1b9c54(uRam200b3750);
+  FUN_0c1b9c54(uRam200b3750);
   return;
 }
 

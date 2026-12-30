@@ -1,9 +1,9 @@
-//  @ 0xc110edc  (thumb)
+// FUN_0c110edc @ 0xc110edc  (thumb)
 
 void FUN_0c110edc(void)
 
 {
-  func_0x0c480378();
+  FUN_0c480378();
   return;
 }
 

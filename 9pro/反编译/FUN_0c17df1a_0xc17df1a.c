@@ -1,4 +1,4 @@
-//  @ 0xc17df1a  (thumb)
+// FUN_0c17df1a @ 0xc17df1a  (thumb)
 
 void FUN_0c17df1a(undefined4 param_1,int *param_2,undefined4 param_3,int param_4)
 
@@ -20,8 +20,8 @@ void FUN_0c17df1a(undefined4 param_1,int *param_2,undefined4 param_3,int param_4
     *puVar3 = *(undefined8 *)(param_4 + *param_2 * 8);
     param_2 = piVar1;
   } while (piVar1 != (int *)(iVar2 + unaff_r5));
-  func_0x0c14ad84();
-  func_0x0c14ad84();
+  FUN_0c14ad84();
+  FUN_0c14ad84();
   if (0xfffffff4 < unaff_r11) {
     *unaff_r6 = *unaff_r6 + 1;
   }

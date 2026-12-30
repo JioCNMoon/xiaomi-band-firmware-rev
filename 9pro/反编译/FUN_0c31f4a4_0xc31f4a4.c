@@ -1,4 +1,4 @@
-//  @ 0xc31f4a4  (thumb)
+// FUN_0c31f4a4 @ 0xc31f4a4  (thumb)
 
 void FUN_0c31f4a4(int param_1)
 
@@ -18,8 +18,8 @@ void FUN_0c31f4a4(int param_1)
     *(undefined4 *)(iVar1 + 0xc) = 0;
   }
   else {
-    func_0x0c46a6f2(0x200d5320,iVar1);
-    func_0x0c070790(iVar1 + -8);
+    FUN_0c46a6f2(0x200d5320,iVar1);
+    FUN_0c070790(iVar1 + -8);
   }
   if (iRam200d5328 != iVar1) {
     return;

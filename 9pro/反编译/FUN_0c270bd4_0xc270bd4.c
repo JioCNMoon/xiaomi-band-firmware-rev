@@ -1,4 +1,4 @@
-//  @ 0xc270bd4  (thumb)
+// FUN_0c270bd4 @ 0xc270bd4  (thumb)
 
 undefined4 FUN_0c270bd4(void)
 
@@ -6,7 +6,7 @@ undefined4 FUN_0c270bd4(void)
   int iVar1;
   undefined4 uVar2;
   
-  iVar1 = func_0x0c27b374();
+  iVar1 = FUN_0c27b374();
   if (iVar1 == 0) {
 LAB_0c270c1a:
     uVar2 = 0xffffffff;

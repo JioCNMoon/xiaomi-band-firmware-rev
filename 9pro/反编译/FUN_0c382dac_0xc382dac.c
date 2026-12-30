@@ -1,4 +1,4 @@
-//  @ 0xc382dac  (thumb)
+// FUN_0c382dac @ 0xc382dac  (thumb)
 
 void FUN_0c382dac(int *param_1,undefined4 param_2,int param_3)
 

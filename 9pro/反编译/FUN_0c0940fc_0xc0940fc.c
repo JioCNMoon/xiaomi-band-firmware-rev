@@ -1,4 +1,4 @@
-//  @ 0xc0940fc  (thumb)
+// FUN_0c0940fc @ 0xc0940fc  (thumb)
 
 /* WARNING: Type propagation algorithm not settling */
 
@@ -18,7 +18,7 @@ void FUN_0c0940fc(int *param_1,int param_2)
   int aiStack_a4 [33];
   
   iVar10 = *param_1;
-  if ((param_2 < 0) || (iVar2 = func_0x0c07112c(0xf0), iVar2 == 0)) {
+  if ((param_2 < 0) || (iVar2 = FUN_0c07112c(0xf0), iVar2 == 0)) {
     return;
   }
   iVar9 = iVar2 + 8;
@@ -31,7 +31,7 @@ void FUN_0c0940fc(int *param_1,int param_2)
   if (iVar6 == *(int *)(iVar2 + 0xc)) goto LAB_0c094148;
   uVar5 = 0x252;
   do {
-    func_0x0c064b8a(0x2c62468a,uVar5);
+    FUN_0c064b8a(0x2c62468a,uVar5);
 LAB_0c094148:
     uVar8 = param_1[0x21];
     if (uVar8 == 0xffffffff) {
@@ -63,24 +63,24 @@ LAB_0c094228:
             }
           }
         }
-        iVar3 = func_0x0c45482a(uVar8);
+        iVar3 = FUN_0c45482a(uVar8);
         if (iVar3 != 0) goto LAB_0c094174;
         aiStack_a4[1] = 1;
-        iVar6 = func_0x0c2f08d0(uVar8,1,0xb,aiStack_a4 + 1,4);
+        iVar6 = FUN_0c2f08d0(uVar8,1,0xb,aiStack_a4 + 1,4);
         if (iVar6 != 0) {
-          piVar7 = (int *)func_0x0c064120();
+          piVar7 = (int *)nfc_app_bridge_sem_timedwait();
           iVar3 = -*piVar7;
           if (*piVar7 != 0) goto LAB_0c094174;
         }
         *(uint *)(iVar2 + 0x6c) = uVar8;
         if ((*(char *)(iVar2 + 0x10) == '\x0f') && ((*(uint *)(iVar2 + 0x34) & 3) == 0)) {
           aiStack_a4[0] = 0x80;
-          iVar6 = func_0x0c2f0598(uVar8,aiStack_a4 + 1,aiStack_a4);
+          iVar6 = FUN_0c2f0598(uVar8,aiStack_a4 + 1,aiStack_a4);
           if (iVar6 == 0) {
             if (0 < aiStack_a4[0]) goto LAB_0c09420c;
           }
           else {
-            piVar7 = (int *)func_0x0c064120();
+            piVar7 = (int *)nfc_app_bridge_sem_timedwait();
             if (*piVar7 == 0) {
 LAB_0c09420c:
               *(uint *)(iVar2 + 0x34) = *(uint *)(iVar2 + 0x34) | 0x2000000;
@@ -123,7 +123,7 @@ LAB_0c094288:
       *(int *)(iVar2 + 0xe0) = iVar2 + 0xe0;
       *(int *)(iVar2 + 0xe4) = iVar2 + 0xe0;
       iVar10 = *(int *)(iVar10 + 0xa0);
-      uVar5 = func_0x0c457874(iVar9,iVar2);
+      uVar5 = FUN_0c457874(iVar9,iVar2);
       *(undefined4 *)(iVar10 + 0xc) = uVar5;
       return;
     }

@@ -1,11 +1,11 @@
-//  @ 0xc2e78c0  (thumb)
+// FUN_0c2e78c0 @ 0xc2e78c0  (thumb)
 
 void FUN_0c2e78c0(void)
 
 {
-  func_0x0c06b0e8(6,0x2c6e904b,0x2c68b4f3,0x2c6eb9b4);
+  FUN_0c06b0e8(6,0x2c6e904b,0x2c68b4f3,0x2c6eb9b4);
   uRam200d176c = 0;
-  func_0x0c3b5ca0(uRam200d1764);
+  dateMonthLow(uRam200d1764);
   FUN_0c2e6764();
   uRam200d1764 = 0;
   uRam200d1118 = 0;

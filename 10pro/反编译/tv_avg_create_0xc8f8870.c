@@ -1,4 +1,4 @@
-// tv_avg_create @ 0xc8f8870  (FUN_0c3a2658)
+// tv_avg_create @ 0xc8f8870  (thumb)
 
 void tv_avg_create(int param_1)
 
@@ -13,10 +13,10 @@ void tv_avg_create(int param_1)
   int iStack_28;
   int iStack_24;
   
-  iVar1 = func_0x0c2e183c(*(undefined4 *)(param_1 + 0x230));
+  iVar1 = FUN_0c2e183c(*(undefined4 *)(param_1 + 0x230));
   if (iVar1 == 0) {
     iVar4 = *(int *)(param_1 + 0x22c);
-    iVar2 = func_0x0c2e0d08(*(undefined4 *)(param_1 + 0x230));
+    iVar2 = FUN_0c2e0d08(*(undefined4 *)(param_1 + 0x230));
     if (iVar2 != 0) {
       uVar5 = *(undefined4 *)(param_1 + 0x230);
       iVar1 = *(int *)(*(int *)(param_1 + 0x22c) + 0x250);
@@ -32,8 +32,8 @@ void tv_avg_create(int param_1)
       else {
         fVar7 = NAN;
       }
-      uVar3 = func_0x0c2e1558(uVar5);
-      func_0x0c2e8be0(fVar6,fVar7,uVar5,uVar3);
+      uVar3 = FUN_0c2e1558(uVar5);
+      FUN_0c2e8be0(fVar6,fVar7,uVar5,uVar3);
       iVar2 = *(int *)(param_1 + 0x3c);
       iStack_28 = *(int *)(param_1 + 0x84) + *(int *)(param_1 + 0x94);
       iStack_24 = *(int *)(param_1 + 0x8c) + *(int *)(param_1 + 0x9c);
@@ -51,9 +51,9 @@ void tv_avg_create(int param_1)
 LAB_0c8f892a:
       do {
         iVar4 = *(int *)(iVar2 + 8);
-        iVar1 = func_0x0c2e14a8(*(undefined4 *)(iVar4 + 0x230));
+        iVar1 = FUN_0c2e14a8(*(undefined4 *)(iVar4 + 0x230));
         if (iVar1 != 0) {
-          func_0x0c8eab88(iVar4,*(undefined4 *)(iVar4 + 0x230),&iStack_28);
+          FUN_0c8eab88(iVar4,*(undefined4 *)(iVar4 + 0x230),&iStack_28);
         }
         heartrate_measure_reminder_cb(iVar4);
         iVar2 = *(int *)(iVar2 + 4);

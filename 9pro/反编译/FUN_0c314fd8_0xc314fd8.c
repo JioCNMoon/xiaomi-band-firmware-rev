@@ -1,4 +1,4 @@
-//  @ 0xc314fd8  (thumb)
+// FUN_0c314fd8 @ 0xc314fd8  (thumb)
 
 void FUN_0c314fd8(int param_1,undefined4 param_2,undefined4 *param_3)
 
@@ -9,7 +9,7 @@ void FUN_0c314fd8(int param_1,undefined4 param_2,undefined4 *param_3)
   
   if (param_1 != 0) {
     iVar3 = *(int *)*puRam200d4e84;
-    if ((iVar3 != 0) && (iVar2 = func_0x0c4286e0(iVar3,*param_3), iVar2 != 0)) {
+    if ((iVar3 != 0) && (iVar2 = write_wdata_citylist(iVar3,*param_3), iVar2 != 0)) {
       cVar1 = *(char *)(iVar2 + 0x2b);
       if (cVar1 != '\0') {
         if ((*(char *)(param_3 + 1) == '\0') || (*(char *)(iVar2 + 0x2d) == '\x02')) {
@@ -27,8 +27,8 @@ void FUN_0c314fd8(int param_1,undefined4 param_2,undefined4 *param_3)
       }
     }
   }
-  func_0x0c070790(*param_3);
-  func_0x0c070790(param_3);
+  FUN_0c070790(*param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

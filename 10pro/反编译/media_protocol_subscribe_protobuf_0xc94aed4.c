@@ -1,4 +1,4 @@
-// media_protocol_subscribe_protobuf @ 0xc94aed4  (FUN_0c3a2658)
+// media_protocol_subscribe_protobuf @ 0xc94aed4  (thumb)
 
 undefined4
 media_protocol_subscribe_protobuf
@@ -40,7 +40,7 @@ LAB_0c94af32:
       }
       else {
         uVar2 = piVar3[1];
-        if (param_2 == uVar2) goto LAB_0c94af28;
+        if (param_2 == uVar2) goto FUN_0c94af28;
         while( true ) {
           if (uRam2013d974 <= uVar2) {
             uVar2 = uVar2 - uRam2013d974 * (uVar2 / uRam2013d974);
@@ -51,7 +51,7 @@ LAB_0c94af32:
             if (piVar3 == (int *)0x0) goto LAB_0c94af66;
             uVar2 = piVar3[1];
             if (param_2 != uVar2) break;
-LAB_0c94af28:
+FUN_0c94af28:
             if (piVar3[2] == param_2) goto LAB_0c94af32;
           }
         }
@@ -59,7 +59,7 @@ LAB_0c94af28:
     }
   }
 LAB_0c94af66:
-  uVar1 = func_0x0c8c8480(param_1,param_2,param_3,piVar3,param_4);
+  uVar1 = FUN_0c8c8480(param_1,param_2,param_3,piVar3,param_4);
   return uVar1;
 }
 

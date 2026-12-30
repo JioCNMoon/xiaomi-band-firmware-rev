@@ -7,7 +7,7 @@ void gap_bt_update_io_capability(void)
   char in_ZR;
   
   if (in_ZR == '\0') {
-    func_0x0c1d8698();
+    FUN_0c1d8698();
     *unaff_r4 = 0;
   }
   return;

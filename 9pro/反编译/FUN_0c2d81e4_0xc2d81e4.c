@@ -1,4 +1,4 @@
-//  @ 0xc2d81e4  (thumb)
+// FUN_0c2d81e4 @ 0xc2d81e4  (thumb)
 
 void FUN_0c2d81e4(void)
 
@@ -13,7 +13,7 @@ void FUN_0c2d81e4(void)
   uStack00000008 = (uint)unaff_r4[1];
   uStack00000004 = (uint)unaff_r4[2];
   uStack00000000 = (uint)unaff_r4[3];
-  func_0x0c068300();
+  FUN_0c068300();
   return;
 }
 

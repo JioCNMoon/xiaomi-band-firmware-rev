@@ -1,4 +1,4 @@
-//  @ 0xc14ac98  (thumb)
+// FUN_0c14ac98 @ 0xc14ac98  (thumb)
 
 void FUN_0c14ac98(undefined4 param_1,undefined4 param_2)
 
@@ -11,7 +11,7 @@ void FUN_0c14ac98(undefined4 param_1,undefined4 param_2)
   uStack00000008 = *(undefined4 *)(unaff_r7 + 0x18);
   uStack0000000c = *(undefined4 *)(unaff_r7 + 0x1c);
   uStack00000000 = param_2;
-  func_0x0c155c18();
+  win_state_event_handler();
   return;
 }
 

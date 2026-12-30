@@ -1,4 +1,4 @@
-// weatherCurrentChanceOfRain @ 0xc06b552  (FUN_0c3a2658)
+// weatherCurrentChanceOfRain @ 0xc06b552  (thumb)
 
 void weatherCurrentChanceOfRain(int param_1,int param_2,int param_3)
 

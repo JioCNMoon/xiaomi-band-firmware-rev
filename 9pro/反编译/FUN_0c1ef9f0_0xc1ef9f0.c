@@ -1,4 +1,4 @@
-//  @ 0xc1ef9f0  (thumb)
+// FUN_0c1ef9f0 @ 0xc1ef9f0  (thumb)
 
 void FUN_0c1ef9f0(int param_1)
 
@@ -16,25 +16,25 @@ void FUN_0c1ef9f0(int param_1)
   
   bVar2 = *(byte *)(param_1 + 8) & 0x7f;
   if (bVar2 == 5) {
-    func_0x0c1c1260();
-    func_0x0c1b9fb8();
+    move_device_to_index();
+    FUN_0c1b9fb8();
     func_0x0c4349c0(auStack_3c,0,0x2c);
     uStack_38 = 0x100002;
-    func_0x0c3ca7b4(auStack_3c);
+    FUN_0c3ca7b4(auStack_3c);
     uStack_44 = 0;
     uStack_40 = 0;
     uStack_48 = 3;
-    func_0x0c3ddc68(&uStack_48);
+    FUN_0c3ddc68(&uStack_48);
   }
   else if (bVar2 == 4) {
-    uVar1 = func_0x0c21936c();
+    uVar1 = FUN_0c21936c();
     iRam200c91dc = *(int *)(param_1 + 0xc) + 1;
     func_0x0c4349c0(auStack_3c,0,0x2c);
     uStack_38 = CONCAT22(0x13,(undefined2)uStack_38);
     puStack_28 = &UNK_0c436481;
     puStack_1c = &UNK_0c436481;
     uStack_30 = uVar1;
-    func_0x0c3ca7b4(auStack_3c);
+    FUN_0c3ca7b4(auStack_3c);
   }
   return;
 }

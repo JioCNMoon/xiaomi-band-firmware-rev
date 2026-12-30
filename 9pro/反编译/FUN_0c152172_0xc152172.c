@@ -1,4 +1,4 @@
-//  @ 0xc152172  (thumb)
+// FUN_0c152172 @ 0xc152172  (thumb)
 
 undefined4
 FUN_0c152172(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5
@@ -24,7 +24,7 @@ FUN_0c152172(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_
     *puVar2 = uVar4;
   }
   if (*(uint *)(param_2 + 0x28) < uVar4) {
-    uVar6 = on_language_changed(param_1,param_2,uVar4,*(uint *)(param_2 + 0x28),param_4);
+    uVar6 = FUN_0c152138(param_1,param_2,uVar4,*(uint *)(param_2 + 0x28),param_4);
     if ((int)uVar6 != 0) {
       FUN_0c14c0d0(param_1,(int)((ulonglong)uVar6 >> 0x20),param_3,param_4);
       return 0xffffffff;

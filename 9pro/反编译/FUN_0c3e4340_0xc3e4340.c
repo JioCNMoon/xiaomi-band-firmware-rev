@@ -1,4 +1,4 @@
-//  @ 0xc3e4340  (thumb)
+// FUN_0c3e4340 @ 0xc3e4340  (thumb)
 
 uint FUN_0c3e4340(int param_1)
 

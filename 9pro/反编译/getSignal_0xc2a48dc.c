@@ -10,8 +10,8 @@ void getSignal(int param_1,undefined4 param_2,undefined4 param_3,undefined4 para
     if (iVar1 != 0) {
       iVar1 = *(int *)(iVar1 + 4);
     }
-    func_0x0c1f02ec(*(undefined4 *)(iRam200cf230 + 0xc),0,param_3,iRam200cf230,param_4);
-    func_0x0c1c2784(iVar1);
+    FUN_0c1f02ec(*(undefined4 *)(iRam200cf230 + 0xc),0,param_3,iRam200cf230,param_4);
+    FUN_0c1c2784(iVar1);
   }
   return;
 }

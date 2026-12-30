@@ -1,4 +1,4 @@
-//  @ 0xc1baf70  (thumb)
+// FUN_0c1baf70 @ 0xc1baf70  (thumb)
 
 uint FUN_0c1baf70(int param_1)
 
@@ -9,7 +9,7 @@ uint FUN_0c1baf70(int param_1)
   if ((*(uint *)(param_1 + 0x1c) & 0x60001) == 0) {
     uVar2 = *(uint *)(param_1 + 4);
     if (uVar2 != 0) {
-      uVar1 = func_0x0c1c427c(uVar2,0,10);
+      uVar1 = FUN_0c1c427c(uVar2,0,10);
       uVar2 = (uint)uVar1;
       if (uVar2 != 0) {
         uVar2 = 1;

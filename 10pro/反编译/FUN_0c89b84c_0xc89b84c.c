@@ -1,4 +1,4 @@
-// FUN_0c89b84c @ 0xc89b84c  (FUN_0c3a2658)
+// FUN_0c89b84c @ 0xc89b84c  (thumb)
 
 void FUN_0c89b84c(int param_1,undefined4 param_2)
 
@@ -12,16 +12,16 @@ void FUN_0c89b84c(int param_1,undefined4 param_2)
   uStack_24 = *(undefined4 *)(param_1 + 0x10);
   iStack_28 = 0x2cdb28a8;
   uStack_20 = param_2;
-  func_0x0c88e374(*(int *)(param_1 + 8) + 0x4c,&iStack_28);
+  FUN_0c88e374(*(int *)(param_1 + 8) + 0x4c,&iStack_28);
   if (piStack_18 != &iStack_28) {
     if (piStack_18 != (int *)0x0) {
       (**(code **)(*piStack_18 + 0x14))();
     }
-    func_0x0c8a9cf8(*(undefined4 *)(param_1 + 8));
+    FUN_0c8a9cf8(*(undefined4 *)(param_1 + 8));
     return;
   }
   (**(code **)(iStack_28 + 0x10))();
-  func_0x0c8a9cf8(*(undefined4 *)(param_1 + 8));
+  FUN_0c8a9cf8(*(undefined4 *)(param_1 + 8));
   return;
 }
 

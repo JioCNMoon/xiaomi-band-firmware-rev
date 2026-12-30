@@ -1,4 +1,4 @@
-//  @ 0xc30be6c  (thumb)
+// FUN_0c30be6c @ 0xc30be6c  (thumb)
 
 void FUN_0c30be6c(void)
 
@@ -24,7 +24,7 @@ void FUN_0c30be6c(void)
   piVar7 = (int *)(unaff_r7[6] + 1);
   unaff_r7[6] = (int)piVar7;
   for (; *unaff_r7 <= (int)piVar7; piVar7 = (int *)((int)piVar7 + -1)) {
-    iVar8 = func_0x0c428b0c(unaff_r4 + 0x80,piVar7);
+    iVar8 = addcardinfo_debug(unaff_r4 + 0x80,piVar7);
     uVar2 = *(undefined4 *)(unaff_r4 + 8);
     if (iVar8 != 0) {
       uVar3 = FUN_0c307576(uVar2,iVar8,piVar7);
@@ -39,7 +39,7 @@ void FUN_0c30be6c(void)
           FUN_0c30b790();
         }
         else {
-          func_0x0c06b0e8(6,0x2c6f39e1,uVar4,piVar7);
+          FUN_0c06b0e8(6,0x2c6f39e1,uVar4,piVar7);
         }
       }
     }
@@ -47,7 +47,7 @@ void FUN_0c30be6c(void)
   iVar8 = unaff_r7[3];
   if (iVar8 != 0) {
     iVar1 = FUN_0c307b3a();
-    func_0x0c46e8aa();
+    FUN_0c46e8aa();
     func_0x0c4349c0(iVar1 + iVar8,0,*(int *)(unaff_r5 + 0xc0) - iVar8);
     piStack00000000 = (int *)0x1;
     FUN_0c30bd24();

@@ -1,4 +1,4 @@
-//  @ 0xc3cea2c  (thumb)
+// FUN_0c3cea2c @ 0xc3cea2c  (thumb)
 
 void FUN_0c3cea2c(int *param_1)
 
@@ -14,7 +14,7 @@ void FUN_0c3cea2c(int *param_1)
   if (param_1[8] != 0) {
     FUN_0c3ccae8();
   }
-  func_0x0c070790(param_1);
+  FUN_0c070790(param_1);
   return;
 }
 

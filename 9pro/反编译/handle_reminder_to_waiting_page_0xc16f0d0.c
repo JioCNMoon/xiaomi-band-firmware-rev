@@ -44,10 +44,10 @@ handle_reminder_to_waiting_page(undefined4 param_1,uint *param_2,int param_3,int
         else {
           puVar6 = (undefined8 *)(puVar2 + -2);
           for (uVar3 = 0; auStack_2c[0] != uVar3; uVar3 = uVar3 + 1) {
-            uVar7 = on_language_changed(param_1,iVar1,param_3,0xffffffff,uVar3);
+            uVar7 = FUN_0c154fe0(param_1,iVar1,param_3,0xffffffff,uVar3);
             iVar1 = (int)((ulonglong)uVar7 >> 0x20);
             if (iVar1 == 6) {
-              on_create(param_1,puVar2,uVar3);
+              FUN_0c16f09c(param_1,puVar2,uVar3);
               return (undefined4 *)0x0;
             }
             puVar6 = puVar6 + 1;

@@ -3,7 +3,7 @@
 void Nfc_NfcID_CAPABILITY_SET(undefined4 param_1)
 
 {
-  func_0x0c1879ac(param_1,0x2c5eba9c,0x19,0);
+  FUN_0c1879ac(param_1,0x2c5eba9c,0x19,0);
   return;
 }
 

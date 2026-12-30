@@ -15,19 +15,19 @@ void calendar_get_info_num_in_day(void)
   draw_rebind();
   draw_rebind();
   query_result_timer_cb();
-  func_0x0c0fd5f2();
+  FUN_0c0fd5f2();
   query_result_timer_cb();
-  func_0x0c0fd5f2();
+  FUN_0c0fd5f2();
   iVar2 = lc_wxpay_secure_read();
   if (iVar2 == 0) {
-    func_0x0c0ff660();
-    func_0x0c0ff7a4();
+    FUN_0c0ff660();
+    FUN_0c0ff7a4();
   }
   else {
-    func_0x0c0fd5f2();
+    FUN_0c0fd5f2();
   }
   FUN_0c0fac68();
-  func_0x0c0fd634();
+  cal_reminder();
   get_next_next_solar_festival();
   wxpay_send2bt();
   iVar2 = *(int *)(unaff_r4 + 0x30);

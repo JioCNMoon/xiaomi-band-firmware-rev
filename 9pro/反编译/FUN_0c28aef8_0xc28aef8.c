@@ -1,4 +1,4 @@
-//  @ 0xc28aef8  (thumb)
+// FUN_0c28aef8 @ 0xc28aef8  (thumb)
 
 void FUN_0c28aef8(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -33,7 +33,7 @@ void FUN_0c28aef8(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
     *(undefined4 *)(param_1 + 0x2c) = *(undefined4 *)(iVar3 + *(int *)(param_1 + 0x30));
     uVar4 = 1;
   }
-  func_0x0c1d7f1e(param_1 + 0x30,param_1 + 0x30,uVar2,uVar4,param_4);
+  FUN_0c1d7f1e(param_1 + 0x30,param_1 + 0x30,uVar2,uVar4,param_4);
 LAB_0c28af2e:
   FUN_0c28adf4(param_1);
   FUN_0c28ae3e(param_1);

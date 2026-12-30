@@ -21,7 +21,7 @@ int device_open_wrist(int param_1,int param_2,int param_3,short param_4)
      (bVar1 & 0x30) != 0)) {
     iVar2 = FUN_0c1ba18c(param_1,0);
     iVar3 = FUN_0c1ba19a(param_1,0);
-    iVar4 = func_0x0c1c075e(param_1);
+    iVar4 = interconnect_state_clear(param_1);
     uVar5 = 0x1fff;
     for (iVar6 = 0; iVar6 != iVar4; iVar6 = iVar6 + 1) {
       iVar9 = *(int *)(**(int **)(param_1 + 8) + iVar6 * 4);

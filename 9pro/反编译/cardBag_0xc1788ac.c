@@ -10,13 +10,13 @@ undefined8 cardBag(void)
   uint uVar5;
   undefined8 uVar6;
   
-  piVar1 = (int *)func_0x0c15235c();
+  piVar1 = (int *)FUN_0c15235c();
   if (piVar1 == (int *)0x0) {
     iVar3 = 6;
     iVar2 = 0;
   }
   else if (*piVar1 < 0) {
-    uVar6 = func_0x0c485fe4();
+    uVar6 = FUN_0c485fe4();
     uVar4 = (uint)((ulonglong)uVar6 >> 0x20);
     iVar2 = 0;
     uVar5 = uVar4 & 0x7fffffff;

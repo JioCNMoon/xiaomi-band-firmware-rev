@@ -1,17 +1,17 @@
-// hwtimer_alloc @ 0xc6edf38  (FUN_0c3a2658)
+// hwtimer_alloc @ 0xc6edf38  (thumb)
 
 undefined4 hwtimer_alloc(int *param_1)
 
 {
   int iVar1;
   
-  iVar1 = func_0x0c6ee010();
+  iVar1 = FUN_0c6ee010();
   *param_1 = iVar1;
-  func_0x0c6f2da4(0x2cd88354,0x2cd88304,0x2cd882f5,0x2cd883cc,0x15,*param_1);
+  FUN_0c6f2da4(0x2cd88354,0x2cd88304,0x2cd882f5,0x2cd883cc,0x15,*param_1);
   iVar1 = *param_1;
   if (iVar1 == 0xa5) {
     *param_1 = 0xa5;
-    func_0x0c6ee394();
+    FUN_0c6ee394();
     return 0;
   }
   if (iVar1 < 0xa6) {
@@ -25,7 +25,7 @@ undefined4 hwtimer_alloc(int *param_1)
     }
   }
   *param_1 = 0;
-  func_0x0c6ee394();
+  FUN_0c6ee394();
   return 0;
 }
 

@@ -24,7 +24,7 @@ undefined4 sports_control_abandon_device(undefined4 param_1,int param_2)
         FUN_0c14c12c(param_1,iVar1);
         return 0xffffffff;
       }
-      iVar3 = on_resume(param_1,iVar1,iVar2);
+      iVar3 = FUN_0c165620(param_1,iVar1,iVar2);
       FUN_0c14c12c(param_1,iVar1);
       FUN_0c14c12c(param_1,iVar2);
       if (iVar3 == 0) {

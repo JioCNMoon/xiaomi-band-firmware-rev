@@ -1,9 +1,9 @@
-// Link_Key_Request_Reply @ 0xc4fa530  (FUN_0c3a2658)
+// Link_Key_Request_Reply @ 0xc4fa530  (thumb)
 
 void Link_Key_Request_Reply(void)
 
 {
-  func_0x0c4fa3e8();
+  FUN_0c4fa3e8();
   return;
 }
 

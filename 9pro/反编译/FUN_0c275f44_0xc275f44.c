@@ -1,4 +1,4 @@
-//  @ 0xc275f44  (thumb)
+// FUN_0c275f44 @ 0xc275f44  (thumb)
 
 void FUN_0c275f44(int param_1)
 
@@ -42,7 +42,7 @@ void FUN_0c275f44(int param_1)
   if ((*(byte *)(param_1 + 8) & 0x7f) != 7) {
     return;
   }
-  iVar1 = func_0x0c1c1260();
+  iVar1 = move_device_to_index();
   if (iVar1 != 0) {
     uVar4 = *(ushort *)(iVar1 + 0x18);
     if ((short)uVar4 < 0) {
@@ -56,7 +56,7 @@ void FUN_0c275f44(int param_1)
       if (uVar4 < 10) {
         func_0x0c4349c0(&uStack_94,0,0x3c);
         func_0x0c4349c0(auStack_58,0,0x48);
-        iVar1 = func_0x0c435fd0(*(undefined4 *)(param_1 + 0xc),&uStack_94);
+        iVar1 = FUN_0c435fd0(*(undefined4 *)(param_1 + 0xc),&uStack_94);
         if (-1 < iVar1) {
           uStack_4c = uStack_94;
           uStack_48 = uStack_90;
@@ -73,9 +73,9 @@ void FUN_0c275f44(int param_1)
           uStack_1c = uStack_64;
           uStack_18 = uStack_60;
           uStack_14 = uStack_5c;
-          uVar2 = func_0x0c0e10b8();
-          func_0x0c06b0e8(6,0x2c6bb238,0x2c63f68f,0x2c6bcd56,uStack_90,uVar2);
-          ownKeys(auStack_58,1);
+          uVar2 = FUN_0c0e10b8();
+          FUN_0c06b0e8(6,0x2c6bb238,0x2c63f68f,0x2c6bcd56,uStack_90,uVar2);
+          FUN_0c27093c(auStack_58,1);
           return;
         }
         uVar2 = 3;
@@ -87,7 +87,7 @@ void FUN_0c275f44(int param_1)
   uVar2 = 6;
   uVar3 = 0x2c6bb1f4;
 LAB_0c275f84:
-  func_0x0c06b0e8(uVar2,uVar3,0x2c63f68f,0x2c6bcd56);
+  FUN_0c06b0e8(uVar2,uVar3,0x2c63f68f,0x2c6bcd56);
   return;
 }
 

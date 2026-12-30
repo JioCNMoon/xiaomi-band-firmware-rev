@@ -1,4 +1,4 @@
-// notifications_free_focus_data @ 0xc95239c  (FUN_0c3a2658)
+// notifications_free_focus_data @ 0xc95239c  (thumb)
 
 int notifications_free_focus_data(int param_1)
 

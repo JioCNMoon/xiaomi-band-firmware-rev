@@ -1,4 +1,4 @@
-//  @ 0xc41a31c  (thumb)
+// FUN_0c41a31c @ 0xc41a31c  (thumb)
 
 void FUN_0c41a31c(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4)
 
@@ -17,7 +17,7 @@ void FUN_0c41a31c(undefined4 param_1,undefined4 param_2,int param_3,undefined4 p
   
   *(undefined4 *)(unaff_r4 + 0xb0) = param_4;
   if (param_3 == 0) {
-    func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45);
+    city_list_create(4,0x2c75c420,0x2c75c3fc,0x45);
   }
   else {
     *(undefined4 *)(param_3 + 0xc) = param_4;
@@ -28,7 +28,7 @@ void FUN_0c41a31c(undefined4 param_1,undefined4 param_2,int param_3,undefined4 p
   if (0 < *(int *)(iVar7 + 8)) {
     iVar6 = 0;
     do {
-      func_0x0c3f4368(0x40c00000,iVar7);
+      analysis_forcast_off_ui_data(0x40c00000,iVar7);
       iVar6 = iVar6 + 1;
     } while (iVar6 < *(int *)(iVar7 + 8));
   }

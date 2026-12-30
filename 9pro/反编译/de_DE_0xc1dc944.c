@@ -48,7 +48,7 @@ void de_DE(int param_1,uint param_2,uint param_3,undefined4 param_4)
     }
   }
   else {
-    func_0x0c1bb38a(param_1);
+    FUN_0c1bb38a(param_1);
   }
   *(short *)(param_1 + 0x2c) = (short)uVar10;
   FUN_0c1dc830(param_1);
@@ -86,7 +86,7 @@ void de_DE(int param_1,uint param_2,uint param_3,undefined4 param_4)
     }
   }
   else {
-    func_0x0c1bb38a(param_1);
+    FUN_0c1bb38a(param_1);
   }
   *(short *)(param_1 + 0x2a) = sVar4;
   FUN_0c1dc830(param_1);

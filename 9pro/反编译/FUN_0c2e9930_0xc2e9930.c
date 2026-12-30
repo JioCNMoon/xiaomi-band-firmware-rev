@@ -1,4 +1,4 @@
-//  @ 0xc2e9930  (thumb)
+// FUN_0c2e9930 @ 0xc2e9930  (thumb)
 
 void FUN_0c2e9930(char *param_1)
 
@@ -23,7 +23,7 @@ void FUN_0c2e9930(char *param_1)
     if (cVar1 == '\x02') goto LAB_0c2e9964;
     uVar2 = 400;
     while( true ) {
-      func_0x0c064b8a(0x2c6e9eb6,uVar2,uVar3);
+      FUN_0c064b8a(0x2c6e9eb6,uVar2,uVar3);
       uVar3 = extraout_r1;
 LAB_0c2e9964:
       if (pcVar4[1] == '\t') break;
@@ -42,11 +42,11 @@ LAB_0c2e9964:
       uStack_147 = uRam200c9ab5;
       cStack_150 = cVar1;
     }
-    func_0x0c44f53e(&cStack_160);
-    func_0x0c06b0e8(6,0x2c6ea061,0x2c6e919f,0x2c6ebcf2);
+    FUN_0c44f53e(&cStack_160);
+    FUN_0c06b0e8(6,0x2c6ea061,0x2c6e919f,0x2c6ebcf2);
   }
   else {
-    func_0x0c06b0e8(3,0x2c69264e,0x2c6e919f,0x2c6ebcf2,*param_1);
+    FUN_0c06b0e8(3,0x2c69264e,0x2c6e919f,0x2c6ebcf2,*param_1);
   }
   return;
 }

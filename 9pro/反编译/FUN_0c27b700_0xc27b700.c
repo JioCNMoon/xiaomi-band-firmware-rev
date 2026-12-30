@@ -1,4 +1,4 @@
-//  @ 0xc27b700  (thumb)
+// FUN_0c27b700 @ 0xc27b700  (thumb)
 
 void FUN_0c27b700(byte param_1,undefined2 param_2,ushort param_3)
 

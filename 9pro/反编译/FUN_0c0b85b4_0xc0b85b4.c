@@ -1,4 +1,4 @@
-//  @ 0xc0b85b4  (thumb)
+// FUN_0c0b85b4 @ 0xc0b85b4  (thumb)
 
 /* WARNING: Type propagation algorithm not settling */
 
@@ -86,7 +86,7 @@ uint FUN_0c0b85b4(int *param_1,int param_2,uint param_3,uint param_4)
   }
   puVar21 = *(undefined4 **)(*(int *)(iVar27 + 0x80) + 0x34);
   if (puVar21 == (undefined4 *)0x0) {
-    iVar6 = func_0x0c0be53c(iVar27,param_2,param_1 + 7);
+    iVar6 = font_utils_json_obj_create(iVar27,param_2,param_1 + 7);
     bVar4 = false;
   }
   else {
@@ -673,8 +673,8 @@ LAB_0c0b9256:
               else {
                 iVar22 = param_1[0x27];
                 uStack_80 = *(uint *)(iVar22 + 0x188);
-                uStack_a0 = func_0x0c0bfbf4(*(undefined4 *)(iVar22 + 8),&uStack_80,1,iVar22 + 0x18c,
-                                            uVar5);
+                uStack_a0 = FUN_0c0bfbf4(*(undefined4 *)(iVar22 + 8),&uStack_80,1,iVar22 + 0x18c,
+                                         uVar5);
                 *(uint *)(param_1[0x27] + 0x188) = uStack_80 & 0xffff;
                 uVar19 = uStack_a0;
                 if (uStack_a0 == 0) goto LAB_0c0b9360;

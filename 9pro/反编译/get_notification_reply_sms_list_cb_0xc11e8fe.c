@@ -15,7 +15,7 @@ int get_notification_reply_sms_list_cb(void)
   iVar2 = *(int *)(unaff_r7 + 4);
   if (unaff_r11 != 0) {
     if (0xffff < unaff_r11) {
-      func_0x0c12f298();
+      FUN_0c12f298();
       unaff_r5 = 8;
       goto LAB_0c11e860;
     }
@@ -39,7 +39,7 @@ LAB_0c11e860:
     *(undefined2 *)(*(int *)(unaff_r6 + 0xc) + 0x2a4) = 0x200;
   }
   else {
-    func_0x0c12f298();
+    FUN_0c12f298();
   }
   return unaff_r5;
 }

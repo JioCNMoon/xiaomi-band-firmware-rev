@@ -1,4 +1,4 @@
-//  @ 0xc263e54  (thumb)
+// FUN_0c263e54 @ 0xc263e54  (thumb)
 
 void FUN_0c263e54(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -15,7 +15,7 @@ void FUN_0c263e54(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
     }
     FUN_0c263d18(*(undefined4 *)(piVar3[4] + 4),0x26,param_3,piVar3[4],param_4);
     if (piVar3[0x18] != 0) {
-      func_0x0c3be240();
+      FUN_0c3be240();
     }
     return;
   }

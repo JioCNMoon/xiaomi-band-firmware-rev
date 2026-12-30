@@ -1,4 +1,4 @@
-//  @ 0xc4289e6  (thumb)
+// FUN_0c4289e6 @ 0xc4289e6  (thumb)
 
 int FUN_0c4289e6(void)
 
@@ -7,7 +7,7 @@ int FUN_0c4289e6(void)
   char *pcStack_c;
   
   pcStack_c = (char *)0x0;
-  iVar1 = func_0x0c307788(0,&pcStack_c);
+  iVar1 = FUN_0c307788(0,&pcStack_c);
   if (((iVar1 != 0) && (pcStack_c != (char *)0x0)) && (*pcStack_c != '\0')) {
     iVar1 = 0;
   }

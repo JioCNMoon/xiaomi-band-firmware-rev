@@ -1,4 +1,4 @@
-//  @ 0xc3a7f0c  (thumb)
+// FUN_0c3a7f0c @ 0xc3a7f0c  (thumb)
 
 void FUN_0c3a7f0c(undefined4 param_1,int param_2)
 
@@ -12,7 +12,7 @@ void FUN_0c3a7f0c(undefined4 param_1,int param_2)
     }
   }
   else {
-    func_0x0c38dfd0();
+    FUN_0c38dfd0();
   }
   return;
 }

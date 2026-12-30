@@ -1,4 +1,4 @@
-// FUN_0c7a1654 @ 0xc7a1654  (FUN_0c3a2658)
+// FUN_0c7a1654 @ 0xc7a1654  (thumb)
 
 int * FUN_0c7a1654(int *param_1,undefined4 param_2,int param_3)
 
@@ -9,7 +9,7 @@ int * FUN_0c7a1654(int *param_1,undefined4 param_2,int param_3)
   undefined8 uVar4;
   
   if (param_3 < 0) {
-    uVar4 = func_0x0c67ddb8();
+    uVar4 = FUN_0c67ddb8();
     uVar1 = (uint)((ulonglong)uVar4 >> 0x20);
     param_3 = 0;
     uVar3 = uVar1 & 0x7fffffff;

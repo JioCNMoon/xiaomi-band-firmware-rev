@@ -3,7 +3,7 @@
 void media_volume_on_create(void)
 
 {
-  on_create();
+  FUN_0c115f5c();
   if (iRam200bc684 != 0) {
     FUN_0c10e620();
     iRam200bc684 = 0;

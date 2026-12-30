@@ -12,14 +12,14 @@ sport_get_screen_by_type
   
   uVar1 = FUN_0c3e7720(param_1,1,param_3,param_4,param_4);
   uVar2 = FUN_0c3e82b4(param_1,2);
-  iVar3 = func_0x0c1c073c(uVar1,uVar2);
+  iVar3 = FUN_0c1c073c(uVar1,uVar2);
   if (iVar3 == 0) {
-    func_0x0c106ea8(param_1);
+    FUN_0c106ea8(param_1);
   }
   else {
-    func_0x0c108804(param_1,iVar3);
-    func_0x0c108f0e(param_1,0xfff0b9d8);
-    iVar4 = func_0x0c0ffea4(param_1,0xffffffff);
+    FUN_0c108804(param_1,iVar3);
+    create_compass_view(param_1,0xfff0b9d8);
+    iVar4 = FUN_0c0ffea4(param_1,0xffffffff);
     if (iVar4 == 0) {
       iVar3 = FUN_0c3e7444(param_1,iVar3);
       *(undefined1 *)(iVar3 + 4) = 0;

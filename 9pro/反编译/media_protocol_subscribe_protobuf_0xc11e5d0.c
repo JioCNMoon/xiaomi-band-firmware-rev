@@ -26,7 +26,7 @@ media_protocol_subscribe_protobuf
       *(undefined1 *)(iVar1 + 0xb) = 0;
     }
     *(undefined1 *)(iVar1 + 0x24) = 1;
-    func_0x0c480384(*(undefined4 *)(iVar1 + 0x48));
+    FUN_0c480384(*(undefined4 *)(iVar1 + 0x48));
     uVar2 = 0xd;
   }
   else {

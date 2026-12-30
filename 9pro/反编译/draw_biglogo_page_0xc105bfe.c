@@ -10,7 +10,7 @@ void draw_biglogo_page(int param_1,undefined4 param_2,undefined4 param_3)
   
   apuStack_24[0] = (undefined4 *)0x0;
   uVar1 = FUN_0c0ffbb0();
-  iVar2 = func_0x0c44e958(uVar1,param_3,apuStack_24,0);
+  iVar2 = FUN_0c44e958(uVar1,param_3,apuStack_24,0);
   if (iVar2 != 0) {
     puVar3 = *(undefined4 **)(param_1 + 0xc);
     uVar1 = apuStack_24[0][1];

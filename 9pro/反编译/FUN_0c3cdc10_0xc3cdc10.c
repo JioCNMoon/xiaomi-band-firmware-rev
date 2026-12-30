@@ -1,4 +1,4 @@
-//  @ 0xc3cdc10  (thumb)
+// FUN_0c3cdc10 @ 0xc3cdc10  (thumb)
 
 void FUN_0c3cdc10(undefined4 param_1,int param_2,undefined4 param_3,uint param_4)
 
@@ -57,7 +57,7 @@ void FUN_0c3cdc10(undefined4 param_1,int param_2,undefined4 param_3,uint param_4
           piVar7 = *(int **)(puVar6 + 8);
         }
         if (iVar2 != 0) {
-          func_0x0c1d7f1e(0x200d1210,0x200d1104,puVar5,0);
+          FUN_0c1d7f1e(0x200d1210,0x200d1104,puVar5,0);
           sRam200d120e = sRam200d120e - *(short *)(puVar5 + 1);
           puVar5[2] = 0x200d1100;
           sRam200d1102 = *(short *)(puVar5 + 1) + sRam200d1102;

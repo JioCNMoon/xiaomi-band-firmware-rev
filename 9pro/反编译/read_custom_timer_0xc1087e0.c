@@ -11,7 +11,7 @@ int read_custom_timer(undefined4 param_1,uint param_2,int param_3,undefined4 par
     iVar2 = iVar2 - param_3;
   }
   else {
-    uVar1 = on_signal(param_1,0,param_3,param_4,param_4);
+    uVar1 = FUN_0c108770(param_1,0,param_3,param_4,param_4);
     FUN_0c0ffe22(uVar1,0xfffffffe);
     iVar2 = 2;
   }

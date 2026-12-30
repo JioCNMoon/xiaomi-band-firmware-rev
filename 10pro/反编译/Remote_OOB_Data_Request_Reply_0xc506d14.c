@@ -1,4 +1,4 @@
-// Remote_OOB_Data_Request_Reply @ 0xc506d14  (FUN_0c3a2658)
+// Remote_OOB_Data_Request_Reply @ 0xc506d14  (thumb)
 
 void Remote_OOB_Data_Request_Reply(int *param_1)
 
@@ -10,10 +10,10 @@ void Remote_OOB_Data_Request_Reply(int *param_1)
   if (*param_1 != 0x1d0002) {
     return;
   }
-  uVar2 = func_0x0c125c38(0x2cbc087c);
-  func_0x0c40a950(uVar1,uVar2);
-  func_0x0c50645c(uRam201175bc,1);
-  func_0x0c5064f0(uRam20117594,1);
+  uVar2 = FUN_0c125c38(0x2cbc087c);
+  FUN_0c40a950(uVar1,uVar2);
+  FUN_0c50645c(uRam201175bc,1);
+  FUN_0c5064f0(uRam20117594,1);
   return;
 }
 

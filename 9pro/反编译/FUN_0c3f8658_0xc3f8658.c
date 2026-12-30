@@ -1,4 +1,4 @@
-//  @ 0xc3f8658  (thumb)
+// FUN_0c3f8658 @ 0xc3f8658  (thumb)
 
 void FUN_0c3f8658(void)
 
@@ -62,7 +62,7 @@ void FUN_0c3f8658(void)
   hmacSHA384(*(undefined4 *)(unaff_r6 + 0xa0c));
   pbVar2 = *(byte **)(unaff_r6 + 0xa08);
   if (pbVar2 == (byte *)0x0) {
-    func_0x0c18b3e0(4,0x2c75c7cc,0x2c75c9eb,0x45);
+    city_list_create(4,0x2c75c7cc,0x2c75c9eb,0x45);
   }
   else {
     pbVar2[2] = 1;

@@ -1,4 +1,4 @@
-// freetype_get_glyph_bitmap_cb @ 0xc58fd20  (FUN_0c3a2658)
+// freetype_get_glyph_bitmap_cb @ 0xc58fd20  (thumb)
 
 void freetype_get_glyph_bitmap_cb
                (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)

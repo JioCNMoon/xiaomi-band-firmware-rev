@@ -1,4 +1,4 @@
-// str_val @ 0xc2fdde4  (FUN_0c3a2658)
+// str_val @ 0xc2fdde4  (thumb)
 
 undefined4 str_val(int param_1,int param_2)
 
@@ -10,11 +10,11 @@ undefined4 str_val(int param_1,int param_2)
   iVar2 = *(int *)(param_1 * 8 + 0x2010463c);
   if (param_2 == 0) {
     if ((iVar2 == 0) || (pcVar3 = *(code **)(iVar2 + 0x24), pcVar3 == (code *)0x0)) {
-      iVar2 = func_0x0c3042a4(3);
+      iVar2 = FUN_0c3042a4(3);
       if (iVar2 == 0) {
         return 6;
       }
-      func_0x0c130d20(3,0x2cb5601c);
+      FUN_0c130d20(3,0x2cb5601c);
       return 6;
     }
   }
@@ -23,9 +23,9 @@ undefined4 str_val(int param_1,int param_2)
       return 0;
     }
     if ((iVar2 == 0) || (pcVar3 = *(code **)(iVar2 + 0x28), pcVar3 == (code *)0x0)) {
-      iVar2 = func_0x0c3042a4(3);
+      iVar2 = FUN_0c3042a4(3);
       if (iVar2 != 0) {
-        func_0x0c130d20(3,0x2cb56050);
+        FUN_0c130d20(3,0x2cb56050);
       }
       return 6;
     }

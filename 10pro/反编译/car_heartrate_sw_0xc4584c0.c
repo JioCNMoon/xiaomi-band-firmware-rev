@@ -1,4 +1,4 @@
-// car_heartrate_sw @ 0xc4584c0  (FUN_0c3a2658)
+// car_heartrate_sw @ 0xc4584c0  (thumb)
 
 void car_heartrate_sw(void)
 

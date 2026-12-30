@@ -1,4 +1,4 @@
-// FUN_0c1d2998 @ 0xc1d2998  (FUN_0c3a2658)
+// FUN_0c1d2998 @ 0xc1d2998  (thumb)
 
 int FUN_0c1d2998(int param_1,int param_2,int param_3)
 
@@ -13,7 +13,7 @@ int FUN_0c1d2998(int param_1,int param_2,int param_3)
   if (iVar2 < 0x10000) {
     iVar5 = iVar2 + 1;
     if (*(int *)(param_2 + 0x78) < iVar5) {
-      iVar2 = func_0x0c1d05bc(param_1,param_2 + 0x74,0x10,param_2 + 0x78,iVar5);
+      iVar2 = FUN_0c1d05bc(param_1,param_2 + 0x74,0x10,param_2 + 0x78,iVar5);
       if (iVar2 != 0) goto LAB_0c1d2a18;
       iVar2 = *(int *)(param_2 + 0x7c);
       iVar5 = iVar2 + 1;
@@ -34,7 +34,7 @@ int FUN_0c1d2998(int param_1,int param_2,int param_3)
     iVar2 = *(int *)(param_2 + 0x7c) + -1;
   }
   else {
-    func_0x0c1cfd50(param_1,0x2cb3b1b4);
+    FUN_0c1cfd50(param_1,0x2cb3b1b4);
 LAB_0c1d2a18:
     iVar2 = -1;
   }

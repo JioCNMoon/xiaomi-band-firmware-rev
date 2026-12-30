@@ -1,4 +1,4 @@
-//  @ 0xc1f1656  (thumb)
+// FUN_0c1f1656 @ 0xc1f1656  (thumb)
 
 void FUN_0c1f1656(int param_1,uint param_2,int param_3,int param_4)
 
@@ -46,7 +46,7 @@ void FUN_0c1f1656(int param_1,uint param_2,int param_3,int param_4)
   piStack00000004 = (int *)*unaff_r4;
   uStack00000010 = uVar8;
   iStack00000014 = iVar9;
-  func_0x0c06b0e8(6,0x2c68a061,0x2c6cd178,0x2c68ccb6);
+  FUN_0c06b0e8(6,0x2c68a061,0x2c6cd178,0x2c68ccb6);
   if ((unaff_r9 == 0) || ((int)(uint)(uVar8 < (uint)(unaff_r11 * unaff_r9)) <= iVar9)) {
     func_0x0c4349c0(unaff_r7 + 2,0,0x18);
     if ((unaff_r8 != (int *)0x0) && (unaff_r7[1] != 0)) {
@@ -59,15 +59,15 @@ void FUN_0c1f1656(int param_1,uint param_2,int param_3,int param_4)
     }
     uStack00000008 = 0x18;
     piStack00000004 = unaff_r7 + 2;
-    uVar10 = func_0x0c486984(uVar8,iVar9,1000,0);
+    uVar10 = FUN_0c486984(uVar8,iVar9,1000,0);
     uStack00000000 = (uint)uVar10;
-    func_0x0c3e23c4(*unaff_r4,(int)((ulonglong)uVar10 >> 0x20),unaff_r4[2],unaff_r4[3]);
+    loadBinaryValue(*unaff_r4,(int)((ulonglong)uVar10 >> 0x20),unaff_r4[2],unaff_r4[3]);
   }
   else {
     uStack00000000 = uVar8;
     piStack00000004 = (int *)iVar9;
     uStack00000008 = unaff_r11 * unaff_r9;
-    func_0x0c06b0e8(6,0x2c68a0a5,0x2c6cd178,0x2c68ccb6);
+    FUN_0c06b0e8(6,0x2c68a0a5,0x2c6cd178,0x2c68ccb6);
   }
   return;
 }

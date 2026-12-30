@@ -12,7 +12,7 @@ void BreamHelper_SetLogging(int param_1,int param_2,undefined4 param_3)
   if (param_1 - 0x50U < 2) {
     iVar4 = param_1;
     uStack_14 = param_2;
-    uVar1 = func_0x0c00b14c();
+    uVar1 = LD2OS_writeFile();
     if (param_1 == 0x50) {
       FUN_0c006454(0x302b,(int)&uStack_14 + 2);
       uVar3 = uStack_14._2_2_ & 0xebff;
@@ -38,7 +38,7 @@ void BreamHelper_SetLogging(int param_1,int param_2,undefined4 param_3)
       uVar2 = 0x303e;
     }
     FUN_0c006504(uVar2,uVar3,param_3,uVar3,iVar4);
-    func_0x0c00b15a(uVar1);
+    BreamHelper_EnableBlindGalSearch(uVar1);
   }
   return;
 }

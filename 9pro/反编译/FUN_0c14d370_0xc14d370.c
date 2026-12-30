@@ -1,4 +1,4 @@
-//  @ 0xc14d370  (thumb)
+// FUN_0c14d370 @ 0xc14d370  (thumb)
 
 ulonglong FUN_0c14d370(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -20,7 +20,7 @@ ulonglong FUN_0c14d370(undefined4 param_1,undefined4 param_2,int param_3,int par
   if (param_4 == -1) {
     uVar8 = (uint)*(ushort *)(param_3 + 6);
     if (uVar8 == uRam200bdc34) {
-      uVar9 = func_0x0c152346(param_3,0xffffffff,uVar8);
+      uVar9 = FUN_0c152346(param_3,0xffffffff,uVar8);
       uVar1 = (undefined4)((ulonglong)uVar9 >> 0x20);
       puVar6 = (undefined4 *)uVar9;
       if (puVar6 != (undefined4 *)0x0) {
@@ -40,7 +40,7 @@ LAB_0c14d39e:
         uVar10 = CONCAT44(0xffffffff,iVar7);
         goto LAB_0c14d45e;
       }
-      uVar9 = func_0x0c17602c(param_1,&uStack_28,param_3,0xffffffff,0x61);
+      uVar9 = algo_sleep_status_change_cb(param_1,&uStack_28,param_3,0xffffffff,0x61);
       uVar1 = (undefined4)((ulonglong)uVar9 >> 0x20);
       puVar6 = (undefined4 *)uVar9;
       if (puVar6 != (undefined4 *)0x0) {
@@ -49,8 +49,8 @@ LAB_0c14d39e:
           uVar5 = puVar6[1];
           goto LAB_0c14d39e;
         }
-        uVar10 = func_0x0c15e496(param_1,puVar6[3],uStack_28,iStack_24,puVar6[2],puVar6[3],1,puVar6)
-        ;
+        uVar10 = sports_stats_stop(param_1,puVar6[3],uStack_28,iStack_24,puVar6[2],puVar6[3],1,
+                                   puVar6);
         iVar2 = (int)(uVar10 >> 0x20);
         iVar7 = (int)uVar10;
         if (iVar2 == 6) {

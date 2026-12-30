@@ -1,4 +1,4 @@
-//  @ 0xc03b900  (thumb)
+// FUN_0c03b900 @ 0xc03b900  (thumb)
 
 undefined4 FUN_0c03b900(void)
 
@@ -27,7 +27,7 @@ undefined4 FUN_0c03b900(void)
          *(short *)(iRam200b11d0 + 0x20) = (short)uVar4, (uVar4 & 0xffff) == 0)) &&
         (*(undefined2 *)(iVar2 + 0x20) = 0, iRam200b0e74 != 0)) &&
        (iVar3 = FUN_0c03b6f4(), iVar3 != 0)) {
-      func_0x0c06ec7c(iRam200b11d0,iVar2);
+      FUN_0c06ec7c(iRam200b11d0,iVar2);
     }
     bVar1 = (bool)isCurrentModePrivileged();
     if (bVar1) {

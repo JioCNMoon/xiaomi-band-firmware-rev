@@ -1,4 +1,4 @@
-// __brightness_keepscreenon @ 0xc69052e  (FUN_0c3a2658)
+// __brightness_keepscreenon @ 0xc69052e  (thumb)
 
 void __brightness_keepscreenon(int param_1,int param_2,int param_3)
 

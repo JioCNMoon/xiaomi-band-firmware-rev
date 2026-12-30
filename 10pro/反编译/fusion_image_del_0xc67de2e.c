@@ -1,4 +1,4 @@
-// fusion_image_del @ 0xc67de2e  (FUN_0c3a2658)
+// fusion_image_del @ 0xc67de2e  (thumb)
 
 ulonglong fusion_image_del(uint param_1,uint param_2)
 

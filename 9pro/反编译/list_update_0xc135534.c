@@ -12,7 +12,7 @@ int list_update(char *param_1,int *param_2,undefined4 *param_3)
   iStack_1c = 0;
   if (param_1 != (char *)0x0) {
     uVar1 = func_0x0c434888();
-    iVar2 = on_create(param_1,uVar1,&iStack_1c,&uStack_20,0);
+    iVar2 = FUN_0c135348(param_1,uVar1,&iStack_1c,&uStack_20,0);
     if (iVar2 != 0) {
       return iVar2;
     }

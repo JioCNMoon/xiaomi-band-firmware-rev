@@ -1,4 +1,4 @@
-//  @ 0xc260188  (thumb)
+// FUN_0c260188 @ 0xc260188  (thumb)
 
 void FUN_0c260188(int param_1)
 
@@ -10,10 +10,10 @@ void FUN_0c260188(int param_1)
   piVar2 = *(int **)(param_1 + 8);
   if (piVar2 != (int *)0x0) {
     if (*piVar2 == 9) {
-      func_0x0c3c1ff2();
+      is_group_def();
     }
     if (*piVar2 == 0x1e) {
-      func_0x0c3c1ff2(uVar1);
+      is_group_def(uVar1);
     }
   }
   return;

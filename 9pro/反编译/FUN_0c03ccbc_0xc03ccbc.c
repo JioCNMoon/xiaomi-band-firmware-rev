@@ -1,4 +1,4 @@
-//  @ 0xc03ccbc  (thumb)
+// FUN_0c03ccbc @ 0xc03ccbc  (thumb)
 
 undefined4 FUN_0c03ccbc(ushort *param_1,int param_2)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c03ccbc(ushort *param_1,int param_2)
   if ((param_1 != (ushort *)0x0) && (-1 < param_2)) goto LAB_0c03ccd4;
   uVar3 = 0x3e;
   do {
-    func_0x0c064b8a(0x2c5d9091,uVar3,0);
+    FUN_0c064b8a(0x2c5d9091,uVar3,0);
 LAB_0c03ccd4:
     FUN_0c03bacc();
     bVar4 = 0;

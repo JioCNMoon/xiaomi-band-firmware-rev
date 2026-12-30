@@ -11,7 +11,7 @@ void run_course_sort_default(undefined4 param_1,int param_2,undefined2 param_3)
   else {
     uVar1 = 0x5e;
   }
-  func_0x0c180da0(param_1,uVar1);
+  load_slot_position_from_file(param_1,uVar1);
   FUN_0c14abd6(param_1,param_3);
   return;
 }

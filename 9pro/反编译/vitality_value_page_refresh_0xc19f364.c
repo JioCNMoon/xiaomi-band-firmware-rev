@@ -5,7 +5,7 @@ void vitality_value_page_refresh(void)
 {
   int unaff_r4;
   
-  func_0x0c19f34c();
+  on_notification_oxygen_create();
   *(undefined4 *)(unaff_r4 + 0x4c) = 0;
   return;
 }

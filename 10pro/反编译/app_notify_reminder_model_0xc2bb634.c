@@ -1,4 +1,4 @@
-// app_notify_reminder_model @ 0xc2bb634  (FUN_0c3a2658)
+// app_notify_reminder_model @ 0xc2bb634  (thumb)
 
 undefined4 app_notify_reminder_model(int param_1,uint param_2,uint param_3)
 
@@ -23,7 +23,7 @@ undefined4 app_notify_reminder_model(int param_1,uint param_2,uint param_3)
   if (8 < param_3 + param_2) {
     param_3 = 8 - param_2;
   }
-  uVar1 = func_0x0c130b48(param_1 + param_2,(int)&uStack_10 + param_2,param_3);
+  uVar1 = FUN_0c130b48(param_1 + param_2,(int)&uStack_10 + param_2,param_3);
   return uVar1;
 }
 

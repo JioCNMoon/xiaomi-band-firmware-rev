@@ -1,0 +1,20 @@
+// MIWEAR_PSK_BIND_FSM_WAIT_DID @ 0xc9588b0  (thumb)
+
+void MIWEAR_PSK_BIND_FSM_WAIT_DID(int param_1,undefined4 *param_2)
+
+{
+  undefined4 uVar1;
+  uint auStack_1c [2];
+  undefined4 uStack_14;
+  
+  FUN_0c9712d8(auStack_1c,*(undefined1 *)(param_1 + 0x2cc));
+  uVar1 = FUN_0c8da194(param_1,auStack_1c);
+  *param_2 = uVar1;
+  if (-1 < (int)(auStack_1c[0] << 0x1f)) {
+    return;
+  }
+  FUN_0c688864(uStack_14,auStack_1c[0] & 0xfffffffe);
+  return;
+}
+
+

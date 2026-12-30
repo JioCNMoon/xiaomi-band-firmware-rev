@@ -1,4 +1,4 @@
-//  @ 0xc159d52  (thumb)
+// FUN_0c159d52 @ 0xc159d52  (thumb)
 
 undefined8 FUN_0c159d52(undefined4 param_1,undefined4 param_2,undefined4 param_3,uint param_4)
 
@@ -25,7 +25,7 @@ undefined8 FUN_0c159d52(undefined4 param_1,undefined4 param_2,undefined4 param_3
   
   uStack00000000 = param_4;
   uStack00000020 = param_2;
-  uVar10 = on_create();
+  uVar10 = FUN_0c15540c();
   *unaff_r4 = unaff_r5;
   unaff_r4[1] = unaff_r6;
   if (unaff_r6 != 6) {

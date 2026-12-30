@@ -1,4 +1,4 @@
-//  @ 0xc1d3888  (thumb)
+// FUN_0c1d3888 @ 0xc1d3888  (thumb)
 
 int FUN_0c1d3888(int param_1,int param_2)
 
@@ -70,13 +70,13 @@ LAB_0c1d38e8:
       iVar4 = 0;
     }
     else {
-      iVar4 = func_0x0c1d880e(pcVar13,iStack_34,(int)sStack_2a,iVar9,&sStack_46,0);
+      iVar4 = shadow_btm(pcVar13,iStack_34,(int)sStack_2a,iVar9,&sStack_46,0);
       if ((pcVar13[iVar4] != '\0') || (bVar1 = false, iVar9 <= sStack_46)) {
         if (((iVar4 != 0) && (iStack_5c != 0)) &&
            ((iVar9 < sStack_46 ||
-            (((((iStack_40 = iVar4, uVar5 = func_0x0c1d72b4(pcVar13,&iStack_40), 0xd < uVar5 ||
+            (((((iStack_40 = iVar4, uVar5 = FUN_0c1d72b4(pcVar13,&iStack_40), 0xd < uVar5 ||
                 ((-0x2402 >> (uVar5 & 0xff)) << 0x1f < 0)) && (iVar6 = FUN_0c1d1dc8(), iVar6 == 0))
-              && ((iStack_40 = iVar6, uVar5 = func_0x0c1d71dc(iVar7 + iVar12 + iVar4,&iStack_40),
+              && ((iStack_40 = iVar6, uVar5 = FUN_0c1d71dc(iVar7 + iVar12 + iVar4,&iStack_40),
                   0xd < uVar5 || ((-0x2402 >> (uVar5 & 0xff)) << 0x1f < 0)))) &&
              (iVar7 = FUN_0c1d1dc8(), iVar7 == 0)))))) break;
         bVar1 = true;

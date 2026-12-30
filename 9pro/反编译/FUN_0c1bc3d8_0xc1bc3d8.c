@@ -1,4 +1,4 @@
-//  @ 0xc1bc3d8  (thumb)
+// FUN_0c1bc3d8 @ 0xc1bc3d8  (thumb)
 
 void FUN_0c1bc3d8(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -18,7 +18,7 @@ void FUN_0c1bc3d8(undefined4 param_1,int param_2,undefined4 param_3,undefined4 p
     uVar7 = 0x1002;
   }
   else {
-    sVar2 = func_0x0c1c076c(iVar9);
+    sVar2 = interconnect_state_set(iVar9);
     sVar3 = FUN_0c1bbd02(iVar9);
     sVar1 = *(short *)(iVar9 + 0x16);
     sVar4 = FUN_0c1ba18c(iVar9,0);

@@ -15,8 +15,8 @@ int interconnect_state_set(int param_1,undefined4 param_2,undefined4 param_3,und
   
   iVar6 = watch_stress(param_1,0,param_3,param_4,param_4);
   if (iVar6 == 1) {
-    sVar2 = func_0x0c4597e2(param_1);
-    sVar3 = func_0x0c4597b6(param_1);
+    sVar2 = FUN_0c4597e2(param_1);
+    sVar3 = FUN_0c4597b6(param_1);
     iVar6 = interconnect_state_clear(param_1);
     sVar9 = 0x1fff;
     for (iVar7 = 0; iVar6 != iVar7; iVar7 = iVar7 + 1) {

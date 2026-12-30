@@ -1,4 +1,4 @@
-// Enhanced_Flush_Complete @ 0xc38b208  (FUN_0c3a2658)
+// Enhanced_Flush_Complete @ 0xc38b208  (thumb)
 
 void Enhanced_Flush_Complete(int param_1)
 
@@ -10,7 +10,7 @@ void Enhanced_Flush_Complete(int param_1)
   undefined4 uVar5;
   undefined4 uVar6;
   
-  func_0x0c38e6f8();
+  Flow_Spec_Modify_Complete();
   uVar3 = (uint)*(byte *)(param_1 + 0x67d);
   uVar5 = *(undefined4 *)(param_1 + 0x66c);
   iVar2 = *(int *)(param_1 + 2000);
@@ -29,12 +29,12 @@ void Enhanced_Flush_Complete(int param_1)
       *(uint *)(param_1 + 0x7d4) = uVar4;
     }
   }
-  func_0x0c130d20(6,0x2cb75e00,0x2cb71b50,*(undefined4 *)(param_1 + 0x752),iVar2,uVar5);
-  iVar2 = func_0x0c36741c(param_1 + 8,param_1 + 0x752,0xd);
+  FUN_0c130d20(6,0x2cb75e00,0x2cb71b50,*(undefined4 *)(param_1 + 0x752),iVar2,uVar5);
+  iVar2 = FUN_0c36741c(param_1 + 8,param_1 + 0x752,0xd);
   if (iVar2 != 0xd) {
     uVar6 = *(undefined4 *)(param_1 + 0x658);
-    puVar1 = (undefined4 *)func_0x0c1245bc();
-    func_0x0c130d20(3,0x2cb75510,0x2cb71b50,uVar6,*puVar1,uVar5);
+    puVar1 = (undefined4 *)FUN_0c1245bc();
+    FUN_0c130d20(3,0x2cb75510,0x2cb71b50,uVar6,*puVar1,uVar5);
   }
   *(undefined4 *)(param_1 + 2000) = 0;
   *(undefined2 *)(param_1 + 0x752) = 0;

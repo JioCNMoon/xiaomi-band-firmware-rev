@@ -1,4 +1,4 @@
-//  @ 0xc4c61f8  (thumb)
+// FUN_0c4c61f8 @ 0xc4c61f8  (thumb)
 
 undefined4 FUN_0c4c61f8(uint *param_1,short *param_2)
 
@@ -14,10 +14,10 @@ undefined4 FUN_0c4c61f8(uint *param_1,short *param_2)
         fVar1 = 0.4;
       }
       else {
-        uVar2 = func_0x0c486028((float)(longlong)(int)((ushort)param_2[2] - 0x6e) / 145.0);
-        uVar2 = func_0x0c4860d8((int)uVar2,(int)((ulonglong)uVar2 >> 0x20),0x33333332,0x3fd33333);
-        func_0x0c485d6c((int)uVar2,(int)((ulonglong)uVar2 >> 0x20),0x9999999a,0x3fd99999);
-        fVar1 = (float)func_0x0c4866c8();
+        uVar2 = FUN_0c486028((float)(longlong)(int)((ushort)param_2[2] - 0x6e) / 145.0);
+        uVar2 = FUN_0c4860d8((int)uVar2,(int)((ulonglong)uVar2 >> 0x20),0x33333332,0x3fd33333);
+        FUN_0c485d6c((int)uVar2,(int)((ulonglong)uVar2 >> 0x20),0x9999999a,0x3fd99999);
+        fVar1 = (float)FUN_0c4866c8();
       }
       uStack_14 = (uint)(0.0 < (float)uStack_14 * fVar1) * (int)((float)uStack_14 * fVar1);
     }

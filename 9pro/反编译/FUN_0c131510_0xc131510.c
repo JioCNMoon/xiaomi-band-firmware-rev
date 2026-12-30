@@ -1,4 +1,4 @@
-//  @ 0xc131510  (thumb)
+// FUN_0c131510 @ 0xc131510  (thumb)
 
 undefined4 FUN_0c131510(int param_1,char *param_2,uint param_3)
 
@@ -19,13 +19,13 @@ undefined4 FUN_0c131510(int param_1,char *param_2,uint param_3)
     if (3 < param_3) {
       param_2 = param_2 + 1;
       if (param_2[param_3 - 2] == ']') {
-        iVar2 = func_0x0c06681c(param_2,0x2c65601e);
+        iVar2 = FUN_0c06681c(param_2,0x2c65601e);
         if (param_3 - 2 == iVar2) {
           return 0;
         }
         if (param_2[iVar2] == '%') {
           pcVar7 = param_2 + iVar2 + 1;
-          iVar3 = func_0x0c066608(pcVar7,0x2c656b25,2);
+          iVar3 = FUN_0c066608(pcVar7,0x2c656b25,2);
           if (((iVar3 == 0) && (pcVar7[2] != '\0')) && (pcVar7[2] != ']')) {
             pcVar7 = pcVar7 + 2;
           }
@@ -62,7 +62,7 @@ undefined4 FUN_0c131510(int param_1,char *param_2,uint param_3)
     uVar5 = 0x16;
   }
   else {
-    uVar4 = func_0x0c0667be(param_2,0x2c656037);
+    uVar4 = FUN_0c0667be(param_2,0x2c656037);
     if (uVar4 == param_3) {
       uVar5 = 0;
     }

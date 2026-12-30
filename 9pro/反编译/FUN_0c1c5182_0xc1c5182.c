@@ -1,9 +1,9 @@
-//  @ 0xc1c5182  (thumb)
+// FUN_0c1c5182 @ 0xc1c5182  (thumb)
 
 undefined4 FUN_0c1c5182(void)
 
 {
-  func_0x0c066740();
+  FUN_0c066740();
   return 2;
 }
 

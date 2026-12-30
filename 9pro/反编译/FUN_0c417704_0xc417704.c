@@ -1,4 +1,4 @@
-//  @ 0xc417704  (thumb)
+// FUN_0c417704 @ 0xc417704  (thumb)
 
 void FUN_0c417704(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -14,10 +14,10 @@ void FUN_0c417704(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
     iVar4 = *(int *)(param_1 + 0x200);
     iVar1 = iVar4 - iVar3;
     if ((uint)(iVar1 >> 2) <= uVar2) break;
-    iVar1 = func_0x0c3f407a(param_1,uVar2,param_3,iVar1,param_4);
+    iVar1 = app_launcher_hidden(param_1,uVar2,param_3,iVar1,param_4);
     if (param_1 == *(int *)(iVar1 + 0x1f8)) {
       if (iVar4 != iVar3) {
-        func_0x0c3f06d4(param_1,iVar1);
+        FUN_0c3f06d4(param_1,iVar1);
       }
       FUN_0c417704(iVar1);
     }
@@ -25,7 +25,7 @@ void FUN_0c417704(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
       uVar2 = uVar2 + 1;
     }
   }
-  func_0x0c3fa638(param_1);
+  FUN_0c3fa638(param_1);
   return;
 }
 

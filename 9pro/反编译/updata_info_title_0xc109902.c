@@ -1,5 +1,7 @@
 // updata_info_title @ 0xc109902  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 undefined4 updata_info_title(void)
 
 {
@@ -27,7 +29,7 @@ undefined4 updata_info_title(void)
   }
   FUN_0c0ffd16();
   *(undefined4 *)(unaff_r7 + 0x24) = uVar1;
-  lVar3 = func_0x0c0712f4(unaff_r7 + 4);
+  lVar3 = FUN_0c0712f4(unaff_r7 + 4);
   stop_button_cb();
   if (lVar3 == -1) {
     uVar1 = FUN_0c100968();

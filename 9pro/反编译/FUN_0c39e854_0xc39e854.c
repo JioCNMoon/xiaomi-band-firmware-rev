@@ -1,4 +1,4 @@
-//  @ 0xc39e854  (thumb)
+// FUN_0c39e854 @ 0xc39e854  (thumb)
 
 void FUN_0c39e854(void)
 
@@ -12,7 +12,7 @@ void FUN_0c39e854(void)
   char in_NG;
   
   if (in_NG != '\0') {
-    func_0x0c4908d4(*(undefined4 *)(unaff_r4 + 0xe0),*(uint *)(unaff_r4 + 0xd8) & 0xfffffffe);
+    FUN_0c4908d4(*(undefined4 *)(unaff_r4 + 0xe0),*(uint *)(unaff_r4 + 0xd8) & 0xfffffffe);
   }
   uVar1 = unaff_r5[1];
   uVar2 = unaff_r5[2];

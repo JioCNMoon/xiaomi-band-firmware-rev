@@ -1,4 +1,4 @@
-//  @ 0xc260a36  (thumb)
+// FUN_0c260a36 @ 0xc260a36  (thumb)
 
 bool FUN_0c260a36(undefined4 *param_1)
 

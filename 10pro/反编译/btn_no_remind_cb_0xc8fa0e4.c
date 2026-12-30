@@ -1,4 +1,4 @@
-// btn_no_remind_cb @ 0xc8fa0e4  (FUN_0c3a2658)
+// btn_no_remind_cb @ 0xc8fa0e4  (thumb)
 
 undefined4 * btn_no_remind_cb(int param_1)
 
@@ -8,7 +8,7 @@ undefined4 * btn_no_remind_cb(int param_1)
   undefined4 uVar3;
   undefined4 uVar4;
   
-  puVar1 = (undefined4 *)func_0x0c689664(0x18);
+  puVar1 = (undefined4 *)FUN_0c689664(0x18);
   if (puVar1 != (undefined4 *)0x0) {
     *puVar1 = 0x2cdb4230;
     uVar2 = *(undefined4 *)(param_1 + 8);

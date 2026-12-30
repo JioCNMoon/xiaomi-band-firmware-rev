@@ -1,4 +1,4 @@
-//  @ 0xc3b3160  (thumb)
+// FUN_0c3b3160 @ 0xc3b3160  (thumb)
 
 void FUN_0c3b3160(int *param_1)
 
@@ -23,7 +23,7 @@ void FUN_0c3b3160(int *param_1)
     else if (*(char *)(iVar1 + 0x28) == '\0') {
       return;
     }
-    func_0x0c37e0ac(*(undefined4 *)(iVar1 + 0xc));
+    FUN_0c37e0ac(*(undefined4 *)(iVar1 + 0xc));
   }
   return;
 }

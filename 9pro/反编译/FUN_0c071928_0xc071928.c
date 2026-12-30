@@ -1,4 +1,4 @@
-//  @ 0xc071928  (thumb)
+// FUN_0c071928 @ 0xc071928  (thumb)
 
 uint FUN_0c071928(int param_1,undefined4 param_2,uint param_3,int param_4,uint param_5,int param_6)
 
@@ -33,7 +33,7 @@ uint FUN_0c071928(int param_1,undefined4 param_2,uint param_3,int param_4,uint p
     iVar2 = 1 << (*(byte *)(param_1 + 0x22) - uVar1 & 0xff);
     iVar4 = uVar3 - iVar2 * ((int)uVar3 / iVar2);
     iVar6 = uVar7 << uVar1;
-    iVar2 = func_0x0c49acc8(1,iVar5,iVar4,param_6 + iVar6,iVar8);
+    iVar2 = FUN_0c49acc8(1,iVar5,iVar4,param_6 + iVar6,iVar8);
     bVar10 = 0xfffffffe < uVar7;
     uVar7 = uVar7 + 1;
     iVar9 = iVar9 + (uint)bVar10;

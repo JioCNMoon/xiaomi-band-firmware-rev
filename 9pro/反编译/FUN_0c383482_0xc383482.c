@@ -1,4 +1,4 @@
-//  @ 0xc383482  (thumb)
+// FUN_0c383482 @ 0xc383482  (thumb)
 
 void FUN_0c383482(undefined4 param_1,int param_2,int param_3,uint param_4)
 
@@ -40,14 +40,14 @@ LAB_0c3834ce:
       unaff_r7[5] = unaff_r7[5] + unaff_r9;
       if ((int)unaff_r7[7] <= unaff_r8) {
         if (*(int *)(unaff_r5 + 0x74) != 0) {
-          func_0x0c1c2f1a(*(undefined4 *)(unaff_r4 + 0x14),
-                          (int)(short)((short)*(undefined4 *)(unaff_r4 + 0x94) +
-                                      (short)*(int *)(unaff_r5 + 0x74)),0);
+          FUN_0c1c2f1a(*(undefined4 *)(unaff_r4 + 0x14),
+                       (int)(short)((short)*(undefined4 *)(unaff_r4 + 0x94) +
+                                   (short)*(int *)(unaff_r5 + 0x74)),0);
         }
         if (*(int *)(unaff_r5 + 0x7c) != 0) {
-          func_0x0c1c2efa(*(undefined4 *)(unaff_r4 + 0x14),
-                          (int)(short)((short)*(undefined4 *)(unaff_r4 + 0x9c) +
-                                      (short)*(int *)(unaff_r5 + 0x7c)),0);
+          FUN_0c1c2efa(*(undefined4 *)(unaff_r4 + 0x14),
+                       (int)(short)((short)*(undefined4 *)(unaff_r4 + 0x9c) +
+                                   (short)*(int *)(unaff_r5 + 0x7c)),0);
         }
         return;
       }

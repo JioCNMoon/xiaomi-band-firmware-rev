@@ -1,0 +1,21 @@
+// FUN_0c571010 @ 0xc571010  (thumb)
+
+undefined4 FUN_0c571010(void)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = FUN_0c9a7244();
+  func_0x0c4c89c0(uVar1,0);
+  func_0x0c4c7c60(uVar1,0);
+  func_0x0c4c80a0(uVar1,0);
+  func_0x0c4c93c0(uVar1,0);
+  func_0x0c4c83f8(uVar1,0);
+  func_0x0c4c8770(uVar1,0);
+  func_0x0c4c8628(uVar1,0x150,0x1a8);
+  func_0x0c4c9188(uVar1,2,0,0x38);
+  func_0x0c4c93c0(uVar1,0x20,0);
+  return uVar1;
+}
+
+

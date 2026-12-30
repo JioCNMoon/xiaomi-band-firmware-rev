@@ -28,7 +28,7 @@ undefined8 page_skiing_lock_tips(void)
     iVar6 = FUN_0c15322c();
     *(int *)(unaff_r7 + 0x78) = iVar6;
     if (iVar6 == 0) goto LAB_0c159e64;
-    puVar8 = (undefined4 *)reset_setting();
+    puVar8 = (undefined4 *)FUN_0c1533a0();
     if (puVar8 == (undefined4 *)0x0) {
       FUN_0c14c3ec(*(undefined4 *)(unaff_r11 + 0x18),*(undefined4 *)(unaff_r7 + 0x78));
       goto LAB_0c159e64;
@@ -40,7 +40,7 @@ undefined8 page_skiing_lock_tips(void)
     if (0xfffffff4 < (uint)puVar8[1]) {
       *(int *)*puVar8 = *(int *)*puVar8 + 1;
     }
-    iVar6 = setting_page_item_state();
+    iVar6 = FUN_0c156694();
     puVar8 = puVar8 + 2;
     if (iVar6 < 0) goto LAB_0c159e64;
     *(int *)(unaff_r7 + 0x84) = *(int *)(unaff_r7 + 0x84) + 1;
@@ -48,13 +48,13 @@ undefined8 page_skiing_lock_tips(void)
   if (0xfffffff4 < *(uint *)(unaff_r11 + 0xb4)) {
     **(int **)(unaff_r11 + 0xb0) = **(int **)(unaff_r11 + 0xb0) + 1;
   }
-  on_signal();
+  FUN_0c156150();
   iVar6 = *(int *)(*(int *)(unaff_r11 + 0x18) + 0x8c);
   piVar4 = *(int **)(iVar6 + 8);
   if (0xfffffff4 < *(uint *)(iVar6 + 0xc)) {
     *piVar4 = *piVar4 + 1;
   }
-  uVar11 = on_signal();
+  uVar11 = FUN_0c156150();
 LAB_0c159e28:
   *unaff_r4 = unaff_r6;
   unaff_r4[1] = unaff_r5;

@@ -21,7 +21,7 @@ void pageOnPause(void)
   unaff_r7[4] = *(uint *)(unaff_r5 + 0xbc);
   unaff_r7[2] = *(int *)(unaff_r5 + 0x78) + unaff_r7[4] + *(int *)(unaff_r5 + 0x7c);
   unaff_r7[3] = unaff_r6 / unaff_r11;
-  iVar1 = func_0x0c41874c();
+  iVar1 = FUN_0c41874c();
   if (iVar1 == 0) {
     unaff_r7[9] = (unaff_r7[3] - *(int *)(unaff_r5 + 0x70)) - *(int *)(unaff_r5 + 0x74);
   }
@@ -32,14 +32,14 @@ void pageOnPause(void)
   do {
     if ((int)unaff_r7[7] <= (int)unaff_r7[6]) {
       if (*(int *)(unaff_r5 + 0x74) != 0) {
-        func_0x0c1c2f1a(*(undefined4 *)(unaff_r4 + 0x14),
-                        (int)(short)((short)*(undefined4 *)(unaff_r4 + 0x94) +
-                                    (short)*(int *)(unaff_r5 + 0x74)),0);
+        FUN_0c1c2f1a(*(undefined4 *)(unaff_r4 + 0x14),
+                     (int)(short)((short)*(undefined4 *)(unaff_r4 + 0x94) +
+                                 (short)*(int *)(unaff_r5 + 0x74)),0);
       }
       if (*(int *)(unaff_r5 + 0x7c) != 0) {
-        func_0x0c1c2efa(*(undefined4 *)(unaff_r4 + 0x14),
-                        (int)(short)((short)*(undefined4 *)(unaff_r4 + 0x9c) +
-                                    (short)*(int *)(unaff_r5 + 0x7c)),0);
+        FUN_0c1c2efa(*(undefined4 *)(unaff_r4 + 0x14),
+                     (int)(short)((short)*(undefined4 *)(unaff_r4 + 0x9c) +
+                                 (short)*(int *)(unaff_r5 + 0x7c)),0);
       }
       return;
     }

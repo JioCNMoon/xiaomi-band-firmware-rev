@@ -1,4 +1,4 @@
-//  @ 0xc352f6c  (thumb)
+// FUN_0c352f6c @ 0xc352f6c  (thumb)
 
 void FUN_0c352f6c(int param_1)
 
@@ -15,10 +15,10 @@ void FUN_0c352f6c(int param_1)
         FUN_0c352f6c();
       }
       if (*(int *)(iVar3 + -0x14) != 0) {
-        func_0x0c070790();
+        FUN_0c070790();
       }
       FUN_0c3526b2(iVar3);
-      func_0x0c070790(iVar3 + -0x18);
+      FUN_0c070790(iVar3 + -0x18);
       iVar2 = *(int *)(iVar1 + 4);
       iVar3 = iVar1;
     }

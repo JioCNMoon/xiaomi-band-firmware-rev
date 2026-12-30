@@ -1,4 +1,4 @@
-// FUN_0c43defc @ 0xc43defc  (FUN_0c3a2658)
+// FUN_0c43defc @ 0xc43defc  (thumb)
 
 void FUN_0c43defc(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -24,9 +24,9 @@ void FUN_0c43defc(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
     uVar3 = 0x130;
   }
   func_0x0c4c8420(uVar2,uVar3);
-  uVar3 = sensor_hinge_angle(0x2010d06c);
+  uVar3 = Keyboard(0x2010d06c);
   func_0x0c4c8e78(uVar2,uVar3,0);
-  uVar3 = func_0x0c125c38(0x2cb95834);
+  uVar3 = FUN_0c125c38(0x2cb95834);
   func_0x0c4c9490(uVar2,uVar3);
   func_0x0c4c8830(uVar2,2,0);
   func_0x0c4c9188(uVar2,2,0,0x10c);

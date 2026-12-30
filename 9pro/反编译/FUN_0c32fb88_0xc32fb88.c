@@ -1,4 +1,4 @@
-//  @ 0xc32fb88  (thumb)
+// FUN_0c32fb88 @ 0xc32fb88  (thumb)
 
 void FUN_0c32fb88(void)
 
@@ -21,7 +21,7 @@ void FUN_0c32fb88(void)
     unaff_r8 = unaff_r8 + 1 & 0xffff;
     in_CY = unaff_r8 <= unaff_r6;
   }
-  func_0x0c070790(*(undefined4 *)(unaff_r7 + 0xc));
+  FUN_0c070790(*(undefined4 *)(unaff_r7 + 0xc));
   return;
 }
 

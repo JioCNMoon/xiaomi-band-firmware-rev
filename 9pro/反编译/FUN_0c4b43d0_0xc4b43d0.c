@@ -1,4 +1,4 @@
-//  @ 0xc4b43d0  (thumb)
+// FUN_0c4b43d0 @ 0xc4b43d0  (thumb)
 
 float FUN_0c4b43d0(int param_1,uint param_2)
 
@@ -10,7 +10,7 @@ float FUN_0c4b43d0(int param_1,uint param_2)
     fVar2 = 0.0;
   }
   else {
-    func_0x0c3f11b8();
+    FUN_0c3f11b8();
     if ((int)(param_2 << 0x1f) < 0) {
       fVar2 = *(float *)(param_1 + ((int)(param_2 - 1) >> 1) * 4);
     }

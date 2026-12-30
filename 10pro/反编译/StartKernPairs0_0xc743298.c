@@ -1,4 +1,4 @@
-// StartKernPairs0 @ 0xc743298  (FUN_0c3a2658)
+// StartKernPairs0 @ 0xc743298  (thumb)
 
 void StartKernPairs0(int param_1,int param_2,short param_3,undefined4 param_4)
 
@@ -13,11 +13,11 @@ void StartKernPairs0(int param_1,int param_2,short param_3,undefined4 param_4)
       do {
         if ((short)piVar3[0x1d] == *(short *)(param_2 + 4)) {
 LAB_0c7432c4:
-          iVar2 = func_0x0c73fc08(piVar3,0,param_2 + 10,param_3 + -6,param_4);
+          iVar2 = FUN_0c73fc08(piVar3,0,param_2 + 10,param_3 + -6,param_4);
           if (iVar2 == 0) {
             if (*(short *)(param_2 + 8) == 0) {
               if ((int)((uint)*(ushort *)(param_2 + 6) << 0x1f) < 0) {
-                func_0x0c740890(param_1,piVar3);
+                FUN_0c740890(param_1,piVar3);
                 return;
               }
               uVar1 = *(ushort *)((int)piVar3 + 0x72);
@@ -25,15 +25,15 @@ LAB_0c7432c4:
               if ((uVar1 & 3 | 1) != 3) {
                 return;
               }
-              PCC(piVar3);
+              FUN_0c741fd4(piVar3);
               return;
             }
             if (*(short *)(param_2 + 8) == 1) {
-              func_0x0c740890(param_1,piVar3,*(undefined2 *)((int)piVar3 + 0x36));
+              FUN_0c740890(param_1,piVar3,*(undefined2 *)((int)piVar3 + 0x36));
               return;
             }
           }
-          func_0x0c740a94(piVar3);
+          FUN_0c740a94(piVar3);
           return;
         }
         piVar3 = (int *)piVar3[-2];

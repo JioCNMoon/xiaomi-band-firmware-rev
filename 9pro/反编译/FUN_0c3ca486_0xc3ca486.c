@@ -1,4 +1,4 @@
-//  @ 0xc3ca486  (thumb)
+// FUN_0c3ca486 @ 0xc3ca486  (thumb)
 
 int FUN_0c3ca486(uint param_1,int param_2)
 
@@ -41,7 +41,7 @@ int FUN_0c3ca486(uint param_1,int param_2)
       } while( true );
     }
     uStack00000000 = param_1;
-    func_0x0c06b0e8(4,0x2c74ee57,0x2c74ea2c,0x2c750eec);
+    FUN_0c06b0e8(4,0x2c74ee57,0x2c74ea2c,0x2c750eec);
   }
   return 0;
 }

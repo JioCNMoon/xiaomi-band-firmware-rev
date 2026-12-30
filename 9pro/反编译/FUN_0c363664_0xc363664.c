@@ -1,4 +1,4 @@
-//  @ 0xc363664  (thumb)
+// FUN_0c363664 @ 0xc363664  (thumb)
 
 int FUN_0c363664(void)
 
@@ -9,7 +9,7 @@ int FUN_0c363664(void)
   int unaff_r5;
   
   FUN_0c35baf8();
-  iVar1 = func_0x0c15235c(*(undefined4 *)(*(int *)(unaff_r5 + 0x128) + 0x14));
+  iVar1 = FUN_0c15235c(*(undefined4 *)(*(int *)(unaff_r5 + 0x128) + 0x14));
   FUN_0c35baf8(*(undefined4 *)(*(int *)(unaff_r5 + 0x128) + 0x14));
   piVar3 = *(int **)(unaff_r5 + 0x138);
   do {

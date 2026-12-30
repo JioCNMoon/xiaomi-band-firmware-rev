@@ -1,4 +1,4 @@
-//  @ 0xc467ba6  (thumb)
+// FUN_0c467ba6 @ 0xc467ba6  (thumb)
 
 void FUN_0c467ba6(undefined4 param_1,int param_2)
 

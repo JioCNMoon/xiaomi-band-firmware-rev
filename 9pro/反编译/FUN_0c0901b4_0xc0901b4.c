@@ -1,4 +1,4 @@
-//  @ 0xc0901b4  (thumb)
+// FUN_0c0901b4 @ 0xc0901b4  (thumb)
 
 undefined4 FUN_0c0901b4(int param_1,undefined4 *param_2)
 
@@ -33,10 +33,10 @@ undefined4 FUN_0c0901b4(int param_1,undefined4 *param_2)
       }
       (*(code *)*puVar7)(uVar1,uVar2,puVar7[2]);
     }
-    func_0x0c070790(puVar7);
+    FUN_0c070790(puVar7);
     iVar5 = iVar5 + 1;
   }
-  func_0x0c070790(iVar6);
+  FUN_0c070790(iVar6);
   return 0;
 }
 

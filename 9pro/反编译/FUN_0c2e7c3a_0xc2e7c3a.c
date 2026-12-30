@@ -1,4 +1,4 @@
-//  @ 0xc2e7c3a  (thumb)
+// FUN_0c2e7c3a @ 0xc2e7c3a  (thumb)
 
 void FUN_0c2e7c3a(void)
 
@@ -7,7 +7,7 @@ void FUN_0c2e7c3a(void)
   
   do {
     unaff_r4 = unaff_r4 + 1;
-    func_0x0c06b0e8(6);
+    FUN_0c06b0e8(6);
   } while (unaff_r4 != 3);
   return;
 }

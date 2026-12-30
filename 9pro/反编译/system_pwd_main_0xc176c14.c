@@ -24,15 +24,15 @@ system_pwd_main(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefin
     piVar1 = (int *)uVar4;
     if (piVar1 == (int *)0x0) goto LAB_0c176d98;
     if ((char)piVar1[4] == '\0') {
-      func_0x0c14c0d0(param_1,uVar2,uStack_50);
+      FUN_0c14c0d0(param_1,uVar2,uStack_50);
       uVar2 = 0x2c663784;
       goto LAB_0c176c56;
     }
     if (iStack_4c == 3) {
-      uVar4 = func_0x0c15e46c(param_1,uVar2,*piVar1,piVar1[1],param_5,param_6,param_7);
+      uVar4 = sport_set_algo_stop_args(param_1,uVar2,*piVar1,piVar1[1],param_5,param_6,param_7);
       return uVar4;
     }
-    uVar4 = func_0x0c16f2aa(param_1,param_6,param_7);
+    uVar4 = sport_course_type_get_by_order(param_1,param_6,param_7);
     if ((int)((ulonglong)uVar4 >> 0x20) == 6) {
       uVar5 = 0x600000000;
     }
@@ -41,8 +41,8 @@ system_pwd_main(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefin
       iStack_44 = piVar1[1];
       uStack_40 = param_5;
       uStack_38 = uVar4;
-      uVar5 = func_0x0c15e46c(param_1,piVar1[3],uStack_50,iStack_4c,piVar1[2],piVar1[3],3,&iStack_48
-                             );
+      uVar5 = sport_set_algo_stop_args
+                        (param_1,piVar1[3],uStack_50,iStack_4c,piVar1[2],piVar1[3],3,&iStack_48);
     }
   }
   else {
@@ -54,14 +54,14 @@ LAB_0c176d98:
     if ((piVar1[1] != -1) || (-1 < (int)((uint)*(byte *)(*piVar1 + 5) << 0x1b))) {
       uVar2 = 0x2c661eb4;
 LAB_0c176c56:
-      uVar4 = func_0x0c14d222(param_1,uVar2);
+      uVar4 = FUN_0c14d222(param_1,uVar2);
       return uVar4;
     }
     if (iStack_4c == 3) {
-      uVar4 = func_0x0c15e558(param_1);
+      uVar4 = sports_send_report_to_tv(param_1);
       return uVar4;
     }
-    uVar4 = func_0x0c16f2aa(param_1,param_6,param_7);
+    uVar4 = sport_course_type_get_by_order(param_1,param_6,param_7);
     iVar3 = (int)((ulonglong)uVar4 >> 0x20);
     if (iVar3 == 6) {
       uVar5 = 0x600000000;
@@ -71,16 +71,17 @@ LAB_0c176c56:
       iStack_44 = piVar1[1];
       uStack_38 = param_5;
       uStack_40 = uVar4;
-      uVar5 = func_0x0c15e46c(param_1,iVar3,uStack_50,iStack_4c,piVar1[2],piVar1[3],3,&iStack_48);
+      uVar5 = sport_set_algo_stop_args
+                        (param_1,iVar3,uStack_50,iStack_4c,piVar1[2],piVar1[3],3,&iStack_48);
       iVar3 = (int)((ulonglong)uVar5 >> 0x20);
       if ((iVar3 != 6) && (iVar3 != -1)) {
-        func_0x0c14c0d0(param_1,iVar3,(int)uVar5,iVar3);
-        uVar5 = func_0x0c14d2cc(param_1);
+        FUN_0c14c0d0(param_1,iVar3,(int)uVar5,iVar3);
+        uVar5 = FUN_0c14d2cc(param_1);
       }
     }
   }
-  func_0x0c14c0d0(param_1,(int)((ulonglong)uVar5 >> 0x20),uStack_50,iStack_4c);
-  func_0x0c14c0d0(param_1,extraout_r1,(int)uVar4,(int)((ulonglong)uVar4 >> 0x20));
+  FUN_0c14c0d0(param_1,(int)((ulonglong)uVar5 >> 0x20),uStack_50,iStack_4c);
+  FUN_0c14c0d0(param_1,extraout_r1,(int)uVar4,(int)((ulonglong)uVar4 >> 0x20));
   return uVar5;
 }
 

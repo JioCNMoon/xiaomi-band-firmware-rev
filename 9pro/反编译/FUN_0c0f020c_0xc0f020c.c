@@ -1,4 +1,4 @@
-//  @ 0xc0f020c  (thumb)
+// FUN_0c0f020c @ 0xc0f020c  (thumb)
 
 void FUN_0c0f020c(int *param_1)
 
@@ -10,7 +10,7 @@ void FUN_0c0f020c(int *param_1)
   int iVar5;
   
   iVar5 = *param_1;
-  func_0x0c06b0e8(6,0x2c6473d9,0x2c7439c5,0x2c649f8a,*(undefined1 *)(iVar5 + 0xb));
+  FUN_0c06b0e8(6,0x2c6473d9,0x2c7439c5,0x2c649f8a,*(undefined1 *)(iVar5 + 0xb));
   bVar1 = *(byte *)(iVar5 + 0xb);
   bVar2 = *(byte *)(*(int *)(iVar5 + 0x2c) + 0x41);
   if (bVar1 < bVar2) {

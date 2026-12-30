@@ -1,4 +1,4 @@
-// FUN_0c7f4054 @ 0xc7f4054  (FUN_0c3a2658)
+// FUN_0c7f4054 @ 0xc7f4054  (thumb)
 
 void FUN_0c7f4054(int param_1)
 
@@ -17,13 +17,13 @@ void FUN_0c7f4054(int param_1)
     iVar2 = *(int *)(param_1 + 8);
   }
   if (*(int *)(iVar2 + 4) != 0) {
-    func_0x0c688868();
+    FUN_0c688868();
     iVar2 = *(int *)(param_1 + 8);
     if (iVar2 == 0) {
       return;
     }
   }
-  func_0x0c688864(iVar2,0xc);
+  FUN_0c688864(iVar2,0xc);
   return;
 }
 

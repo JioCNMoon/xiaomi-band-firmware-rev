@@ -68,7 +68,7 @@ LAB_0c0a6206:
   case 8:
     uVar1 = 0;
 code_r0x0c0a62b4:
-    uVar1 = func_0x0c0aeea8(param_1[1],uVar1);
+    uVar1 = FUN_0c0aeea8(param_1[1],uVar1);
     break;
   default:
     goto LAB_0c0a6206;

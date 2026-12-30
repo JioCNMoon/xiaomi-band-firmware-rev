@@ -1,4 +1,4 @@
-//  @ 0xc111ca8  (thumb)
+// FUN_0c111ca8 @ 0xc111ca8  (thumb)
 
 void FUN_0c111ca8(int param_1)
 
@@ -7,7 +7,7 @@ void FUN_0c111ca8(int param_1)
   undefined1 uStack_118;
   undefined1 uStack_117;
   
-  func_0x0c116ab0(0x200bc258);
+  FUN_0c116ab0(0x200bc258);
   if (1 < bRam200bc1f8 - 7) {
     uStack_118 = (undefined1)param_1;
     if (bRam200bc1f8 == 9) {

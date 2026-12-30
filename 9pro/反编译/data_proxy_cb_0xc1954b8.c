@@ -22,23 +22,23 @@ void data_proxy_cb(int param_1)
   uint uVar14;
   
   do {
-    widget_update(param_1);
+    FUN_0c1903e8(param_1);
     while( true ) {
       while( true ) {
         do {
           iVar13 = unaff_r4 + 0x2c8;
-          iVar2 = tv_weather_create(iVar13);
+          iVar2 = FUN_0c1903a4(iVar13);
           if (iVar2 != 0) {
             return;
           }
           param_1 = unaff_r4 + 0x2d8;
-          iVar2 = tv_weather_create(param_1);
+          iVar2 = FUN_0c1903a4(param_1);
           if (iVar2 != 0) {
             return;
           }
-          widget_update();
+          FUN_0c1903b4();
           puVar12 = *(uint **)(unaff_r7 + 4);
-          widget_update(unaff_r7 + 0xe0,param_1);
+          FUN_0c1903b4(unaff_r7 + 0xe0,param_1);
           puVar3 = *(uint **)(unaff_r7 + 0xe4);
         } while ((*unaff_r7 == '\0') || (unaff_r7[0xe0] == '\0'));
         uVar4 = *puVar12;
@@ -50,8 +50,8 @@ void data_proxy_cb(int param_1)
         uVar7 = uVar6 - uVar4;
         uVar6 = (uVar9 - uVar14) - (uint)(uVar6 < uVar4);
         if (uVar6 == 0 && (99 < uVar7) <= uVar6) goto LAB_0c195b20;
-        widget_update(iVar13,uVar4,uVar7,uVar6 - (99 >= uVar7));
-        func_0x0c06b0e8(7,0x2c673b6f,0x2c670e35,0x2c6730f8);
+        FUN_0c1903e8(iVar13,uVar4,uVar7,uVar6 - (99 >= uVar7));
+        FUN_0c06b0e8(7,0x2c673b6f,0x2c670e35,0x2c6730f8);
       }
       if (uVar14 - uVar9 != (uint)(uVar4 < uVar6) ||
           (uVar14 - uVar9) - (uint)(uVar4 < uVar6) < (uint)(99 < uVar4 - uVar6)) break;
@@ -72,8 +72,8 @@ LAB_0c195b20:
       *(uint *)(iVar2 + 0x1d8) = puVar3[4];
       *(short *)(unaff_r4 + 0xcc) = sVar1;
       *(int *)(unaff_r4 + 0xd0) = unaff_r4 + 0x1c8;
-      widget_update(iVar13);
-      widget_update(param_1);
+      FUN_0c1903e8(iVar13);
+      FUN_0c1903e8(param_1);
       if (8 < iVar11) {
         func_0x0c4349c0(unaff_r7 + 0x1c8,0,0x150);
         unaff_r7[0x1c8] = '\b';
@@ -100,7 +100,7 @@ LAB_0c195b20:
       }
       *unaff_r5 = iVar2;
     }
-    func_0x0c06b0e8(7,0x2c673b58,0x2c670e35,0x2c6730f8);
+    FUN_0c06b0e8(7,0x2c673b58,0x2c670e35,0x2c6730f8);
   } while( true );
 }
 

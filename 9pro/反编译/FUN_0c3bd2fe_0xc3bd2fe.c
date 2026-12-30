@@ -1,4 +1,4 @@
-//  @ 0xc3bd2fe  (thumb)
+// FUN_0c3bd2fe @ 0xc3bd2fe  (thumb)
 
 void FUN_0c3bd2fe(int param_1,short *param_2,short *param_3)
 
@@ -16,7 +16,7 @@ void FUN_0c3bd2fe(int param_1,short *param_2,short *param_3)
   *param_3 = sVar1;
   *param_2 = *(short *)(param_1 + 0x14) + sVar1;
   param_2[1] = *(short *)(param_1 + 0x16) + sVar1;
-  func_0x0c1ba7ae(param_1,0x20000);
+  watch_temp(param_1,0x20000);
   return;
 }
 

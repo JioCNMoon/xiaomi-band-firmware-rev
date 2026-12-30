@@ -1,4 +1,4 @@
-//  @ 0xc2b24a4  (thumb)
+// FUN_0c2b24a4 @ 0xc2b24a4  (thumb)
 
 void FUN_0c2b24a4(void)
 
@@ -34,13 +34,12 @@ void FUN_0c2b24a4(void)
     iVar9 = unaff_r4 + iVar8;
     uVar7 = *(uint *)(iVar9 + 4);
     *(uint *)(unaff_r7 + 0x14) = uVar7;
-    uVar10 = func_0x0c486984(uVar7 - *(uint *)(unaff_r7 + 8),
-                             -*(int *)(unaff_r7 + 4) - (uint)(uVar7 < *(uint *)(unaff_r7 + 8)),0x3c,
-                             0);
+    uVar10 = FUN_0c486984(uVar7 - *(uint *)(unaff_r7 + 8),
+                          -*(int *)(unaff_r7 + 4) - (uint)(uVar7 < *(uint *)(unaff_r7 + 8)),0x3c,0);
     lVar2 = (uVar10 & 0xffffffff) * (ulonglong)unaff_r8;
-    sVar3 = func_0x0c486984((int)lVar2,
-                            unaff_r8 * (int)(uVar10 >> 0x20) + (int)uVar10 * ((int)unaff_r8 >> 0x1f)
-                            + (int)((ulonglong)lVar2 >> 0x20),*(undefined4 *)(unaff_r7 + 0x1c),0);
+    sVar3 = FUN_0c486984((int)lVar2,
+                         unaff_r8 * (int)(uVar10 >> 0x20) + (int)uVar10 * ((int)unaff_r8 >> 0x1f) +
+                         (int)((ulonglong)lVar2 >> 0x20),*(undefined4 *)(unaff_r7 + 0x1c),0);
     sVar3 = sVar3 + (short)*(undefined4 *)(unaff_r7 + 0xc);
     iVar9 = *(int *)(iVar9 + 8);
     *(short *)(unaff_r7 + 0x30) = sVar3;
@@ -95,7 +94,7 @@ LAB_0c2b2530:
 LAB_0c2b2532:
     *(short *)(unaff_r7 + 0x36) = sVar3 + *(short *)(unaff_r7 + 0x32) + -1;
     unaff_r10 = unaff_r10 + 1;
-    func_0x0c1c1a90();
+    inquire_list_num();
   } while( true );
 }
 

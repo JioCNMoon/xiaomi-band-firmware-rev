@@ -6,14 +6,14 @@ void dateWeek(undefined4 param_1,char *param_2)
   int iVar1;
   int iVar2;
   
-  func_0x0c06b0e8(6,0x2c74b138,0x2c6c299a,0x2c74c4a0,param_1);
+  FUN_0c06b0e8(6,0x2c74b138,0x2c6c299a,0x2c74c4a0,param_1);
   if (*param_2 == '\0') {
     iVar2 = *(int *)(param_2 + 8) + iRam200c9ac4;
     if (iRam200c9ac0 < iVar2) {
-      iRam200c9abc = func_0x0c0710bc(iRam200c9abc,iVar2 * 8);
+      iRam200c9abc = FUN_0c0710bc(iRam200c9abc,iVar2 * 8);
       iVar1 = iVar2 * 2;
       if (iRam200c9abc == 0) {
-        func_0x0c06b0e8(3,0x2c74b15c,0x2c6c299a,0x2c74c4a0,param_1);
+        FUN_0c06b0e8(3,0x2c74b15c,0x2c6c299a,0x2c74c4a0,param_1);
         iRam200c9ac4 = 0;
         iVar1 = 0;
       }

@@ -1,4 +1,4 @@
-//  @ 0xc2c8a58  (thumb)
+// FUN_0c2c8a58 @ 0xc2c8a58  (thumb)
 
 undefined4 FUN_0c2c8a58(int param_1,int param_2)
 
@@ -11,16 +11,16 @@ undefined4 FUN_0c2c8a58(int param_1,int param_2)
   }
   else {
     if (param_2 != 0) {
-      iVar1 = func_0x0c3b7478(0x2c652694,param_1,param_2,1000);
+      iVar1 = weatherCurrentWindSpeed(0x2c652694,param_1,param_2,1000);
       if (iVar1 != 1000) {
-        func_0x0c06b0e8(3,0x2c6dad8f,0x2c6526b4,0x2c6dcc75);
+        FUN_0c06b0e8(3,0x2c6dad8f,0x2c6526b4,0x2c6dcc75);
         return 0xffffffff;
       }
       return 0;
     }
     uVar2 = 0x2c6549c4;
   }
-  func_0x0c06b0e8(3,0x2c63b1de,0x2c6526b4,0x2c6dcc75,uVar2);
+  FUN_0c06b0e8(3,0x2c63b1de,0x2c6526b4,0x2c6dcc75,uVar2);
   return 0xffffffff;
 }
 

@@ -1,4 +1,4 @@
-// FUN_0c9361f8 @ 0xc9361f8  (FUN_0c3a2658)
+// FUN_0c9361f8 @ 0xc9361f8  (thumb)
 
 undefined4 FUN_0c9361f8(undefined4 param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 
@@ -57,7 +57,7 @@ LAB_0c93624c:
     }
   }
 LAB_0c93628a:
-  uVar1 = func_0x0c8c8480(param_1,param_2,param_3,piVar3,param_4);
+  uVar1 = FUN_0c8c8480(param_1,param_2,param_3,piVar3,param_4);
   return uVar1;
 }
 

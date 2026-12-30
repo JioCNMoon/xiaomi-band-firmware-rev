@@ -1,4 +1,4 @@
-// miwear_ble_fast_conn_req_by_hdl @ 0xc7939a0  (FUN_0c3a2658)
+// miwear_ble_fast_conn_req_by_hdl @ 0xc7939a0  (thumb)
 
 undefined4 *
 miwear_ble_fast_conn_req_by_hdl
@@ -11,9 +11,9 @@ miwear_ble_fast_conn_req_by_hdl
   *param_1 = 0x2cda1ae4;
   if (iVar1 != 0) {
     param_1[0xb] = iVar1;
-    func_0x0c688864(iVar1,param_1[0xc] - iVar1,param_3,0x2cda1ae4,param_4);
+    FUN_0c688864(iVar1,param_1[0xc] - iVar1,param_3,0x2cda1ae4,param_4);
   }
-  func_0x0c688864(param_1,0x38);
+  FUN_0c688864(param_1,0x38);
   return param_1;
 }
 

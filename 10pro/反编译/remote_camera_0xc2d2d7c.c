@@ -1,4 +1,4 @@
-// remote_camera @ 0xc2d2d7c  (FUN_0c3a2658)
+// remote_camera @ 0xc2d2d7c  (thumb)
 
 void remote_camera(uint *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -48,18 +48,18 @@ void remote_camera(uint *param_1,undefined4 param_2,undefined4 param_3,undefined
   }
   piVar3[9] = iVar4 + -1;
   if (iVar4 + -1 == 0) {
-    func_0x0c2d1f94(*piVar3 + 4,piVar3[6],uVar1,puVar2,param_4);
+    FUN_0c2d1f94(*piVar3 + 4,piVar3[6],uVar1,puVar2,param_4);
     piVar3[6] = 0;
     piVar3[10] = 0;
   }
   if (((param_1[0x11] & 6) == 0) && (param_1[0x10] != 0)) {
-    func_0x0c2d1f94(param_1[0xd],param_1[0xe]);
+    FUN_0c2d1f94(param_1[0xd],param_1[0xe]);
   }
   param_1[0xe] = 0;
   param_1[0xf] = 0;
   param_1[0x10] = 0;
   param_1[0x11] = 0;
-  func_0x0c2d1c10(*piVar3 + 4,param_1);
+  FUN_0c2d1c10(*piVar3 + 4,param_1);
   return;
 }
 

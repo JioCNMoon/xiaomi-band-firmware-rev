@@ -1,4 +1,4 @@
-//  @ 0xc2d7518  (thumb)
+// FUN_0c2d7518 @ 0xc2d7518  (thumb)
 
 void FUN_0c2d7518(undefined4 param_1,uint param_2)
 
@@ -6,7 +6,7 @@ void FUN_0c2d7518(undefined4 param_1,uint param_2)
   undefined4 uVar1;
   
   if (param_2 == 0x15) {
-    func_0x0c1e0d98(&UNK_0c357e41,0);
+    reduce_brightness(&UNK_0c357e41,0);
   }
   else {
     if (0x15 < param_2) {
@@ -21,13 +21,13 @@ void FUN_0c2d7518(undefined4 param_1,uint param_2)
         return;
       }
       (**(code **)(iRam200a1d40 + 0xc))();
-      func_0x0c42f900();
+      notify_set_user_data();
       return;
     }
   }
   uVar1 = 1;
 LAB_0c2d754c:
-  func_0x0c2d74c8(uVar1);
+  FUN_0c2d74c8(uVar1);
   return;
 }
 

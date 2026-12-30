@@ -1,4 +1,4 @@
-//  @ 0xc01db50  (thumb)
+// FUN_0c01db50 @ 0xc01db50  (thumb)
 
 void FUN_0c01db50(int param_1,int param_2,int param_3,uint param_4,int param_5,int param_6,
                  int param_7,int param_8,int param_9,int param_10,int param_11,int param_12,

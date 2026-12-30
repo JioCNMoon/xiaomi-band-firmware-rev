@@ -1,6 +1,7 @@
-//  @ 0xc3fcce8  (thumb)
+// FUN_0c3fcce8 @ 0xc3fcce8  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c3fcce8(int *param_1,undefined4 param_2,undefined4 param_3,int *param_4)
 
@@ -33,8 +34,8 @@ void FUN_0c3fcce8(int *param_1,undefined4 param_2,undefined4 param_3,int *param_
     uVar2 = (uint)*(ushort *)(param_1 + 5);
   }
   *(short *)param_1 = (short)param_1;
-  iRam0c3fce5d = uVar2 + 0xec;
-  *param_1 = iRam0c3fce5d;
+  _UNK_0c3fce5d = uVar2 + 0xec;
+  *param_1 = _UNK_0c3fce5d;
   param_1[1] = uVar3 ^ 0xc3fcea4;
   param_1[2] = unaff_r6 >> 0x17;
   param_1[3] = (int)&UNK_0c3fce41;

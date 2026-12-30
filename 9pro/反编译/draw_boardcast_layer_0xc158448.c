@@ -6,7 +6,7 @@ uint draw_boardcast_layer(int param_1)
   int iVar1;
   uint uVar2;
   
-  iVar1 = settings_item_get_by_index(*(undefined4 *)(param_1 + 0x40));
+  iVar1 = FUN_0c158432(*(undefined4 *)(param_1 + 0x40));
   if (iVar1 < 0x31) {
     if (iVar1 < 0x23) {
       uVar2 = 1;

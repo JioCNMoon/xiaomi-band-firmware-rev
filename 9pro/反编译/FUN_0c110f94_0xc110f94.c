@@ -1,4 +1,4 @@
-//  @ 0xc110f94  (thumb)
+// FUN_0c110f94 @ 0xc110f94  (thumb)
 
 uint FUN_0c110f94(void)
 
@@ -10,7 +10,7 @@ uint FUN_0c110f94(void)
   int unaff_r7;
   
   *(undefined1 *)(unaff_r5 + 0xc) = in_r3;
-  uVar1 = func_0x0c44e7e0();
+  uVar1 = FUN_0c44e7e0();
   if (uVar1 == 0xd) {
     uVar1 = FUN_0c10fcfc(*(undefined4 *)(unaff_r7 + 4));
     uVar1 = uVar1 & 0xffff | (uint)*(ushort *)(unaff_r7 + 8);

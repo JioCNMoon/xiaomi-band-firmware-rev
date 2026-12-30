@@ -1,4 +1,4 @@
-//  @ 0xc2fe34c  (thumb)
+// FUN_0c2fe34c @ 0xc2fe34c  (thumb)
 
 int FUN_0c2fe34c(int *param_1,int param_2,int param_3)
 
@@ -17,7 +17,7 @@ int FUN_0c2fe34c(int *param_1,int param_2,int param_3)
   undefined4 uStack_2c;
   
   if ((param_2 != 0) && (param_1 == (int *)0x0)) {
-    func_0x0c064b8a(0x2c6f0502,0x17e,0);
+    FUN_0c064b8a(0x2c6f0502,0x17e,0);
   }
   uStack_30 = 0;
   uStack_2c = 0;
@@ -41,12 +41,12 @@ int FUN_0c2fe34c(int *param_1,int param_2,int param_3)
   }
   if (param_3 != 0) {
     if (param_3 < 1) {
-      uVar3 = func_0x0c03c074(&uStack_34);
+      uVar3 = FUN_0c03c074(&uStack_34);
       goto LAB_0c2fe3ac;
     }
     lVar1 = (longlong)param_3 * 1000 + 99;
-    uVar2 = func_0x0c486a24((int)lVar1,(int)((ulonglong)lVar1 >> 0x20),100,0);
-    uVar3 = func_0x0c03d518(&uStack_34,uVar2);
+    uVar2 = FUN_0c486a24((int)lVar1,(int)((ulonglong)lVar1 >> 0x20),100,0);
+    uVar3 = at_activities_dispatch(&uStack_34,uVar2);
     if (uVar3 != 0xffffff92) goto LAB_0c2fe3ac;
   }
   uVar3 = 0;
@@ -73,9 +73,9 @@ LAB_0c2fe3ac:
     uVar5 = uVar3;
   }
 LAB_0c2fe402:
-  func_0x0c03bfe0(&uStack_34);
+  FUN_0c03bfe0(&uStack_34);
   if ((int)uVar5 < 0) {
-    piVar6 = (int *)func_0x0c064120();
+    piVar6 = (int *)nfc_app_bridge_sem_timedwait();
     iVar7 = -1;
     *piVar6 = -uVar5;
   }

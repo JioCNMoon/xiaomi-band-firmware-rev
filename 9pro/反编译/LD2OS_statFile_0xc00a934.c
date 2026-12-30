@@ -16,7 +16,7 @@ undefined4 LD2OS_statFile(int *param_1)
   float fVar10;
   uint uStack_24;
   
-  func_0x0c00b0ac(0x42,0x20080ddf,0x20080fda,cRam20082bdd);
+  BreamLtoData_Init(0x42,0x20080ddf,0x20080fda,cRam20082bdd);
   cVar1 = cRam20082bdd;
   *param_1 = 0;
   if (cVar1 == '\0') {
@@ -25,33 +25,33 @@ LAB_0c00a95c:
   }
   else {
     if (cVar1 == '\x01') {
-      iVar3 = func_0x0c00b4b8();
+      iVar3 = FUN_0c00b4b8();
       if ((uint)(iVar3 - iRam20082be0) < 0xc80) {
         uVar6 = 2;
         *param_1 = 200 - ((uint)(iVar3 - iRam20082be0) >> 4);
         goto LAB_0c00a97a;
       }
-      iVar3 = func_0x0c00b554();
-      func_0x0c00ae64(0x1e);
+      iVar3 = FUN_0c00b554();
+      BreamAstData_Init(0x1e);
       if (iVar3 != 0) {
-        func_0x0c00b0ac(0x42,0x20080df0,0x20080fda,iVar3);
+        BreamLtoData_Init(0x42,0x20080df0,0x20080fda,iVar3);
         uVar6 = 0xffffffff;
         cRam20082bdd = '\0';
         goto LAB_0c00a97a;
       }
-      fVar8 = (float)func_0x0c00b5e4();
+      fVar8 = (float)FUN_0c00b5e4();
       FUN_0c00a916(&uStack_24);
       iVar3 = (uint)(0.0 < fVar8) * (int)fVar8;
       if (cRam20082bdc == '\0') {
         iVar4 = (uint)(0.0 < fVar8 * 100.0) * (int)(fVar8 * 100.0) + iVar3 * -100;
-        func_0x0c00b0ac(0x43,0x20080e46,0x20080fda,iVar3,iVar4);
+        BreamLtoData_Init(0x43,0x20080e46,0x20080fda,iVar3,iVar4);
       }
       else {
         iVar9 = (uint)(0.0 < fRam20082bd8) * (int)fRam20082bd8;
         iVar4 = (uint)(0.0 < fVar8 * 100.0) * (int)(fVar8 * 100.0) + iVar3 * -100;
-        func_0x0c00b0ac(0x47,0x20080e0d,0x20080fda,iVar3,iVar4,uStack_24,iVar9,
-                        (uint)(0.0 < fRam20082bd8 * 100.0) * (int)(fRam20082bd8 * 100.0) +
-                        iVar9 * -100,uRam20082bd6);
+        BreamLtoData_Init(0x47,0x20080e0d,0x20080fda,iVar3,iVar4,uStack_24,iVar9,
+                          (uint)(0.0 < fRam20082bd8 * 100.0) * (int)(fRam20082bd8 * 100.0) +
+                          iVar9 * -100,uRam20082bd6);
       }
       fVar10 = fVar8 - 16384.0;
       uVar6 = 0;
@@ -70,7 +70,7 @@ LAB_0c00ab1a:
           fRam20082bd8 = fVar8;
           if (fVar8 == 16384.0 || fVar8 < 16384.0 != NAN(fVar8)) {
             if (uStack_24 < 2) {
-              func_0x0c00b0ac(0x42,0x20080ed3,0x20080fda,uStack_24,iVar4);
+              BreamLtoData_Init(0x42,0x20080ed3,0x20080fda,uStack_24,iVar4);
               uVar6 = 0xfffffffd;
               cRam20082bdd = '\0';
               goto LAB_0c00a97a;
@@ -84,7 +84,7 @@ LAB_0c00ab1a:
           }
           else {
             if (0x1fe < uStack_24) {
-              func_0x0c00b0ac(0x42,0x20080eb8,0x20080fda,uStack_24,iVar4);
+              BreamLtoData_Init(0x42,0x20080eb8,0x20080fda,uStack_24,iVar4);
               uVar6 = 0xfffffffe;
               cRam20082bdd = '\0';
               goto LAB_0c00a97a;
@@ -95,10 +95,10 @@ LAB_0c00ab1a:
             }
           }
           uVar2 = uStack_24;
-          func_0x0c00b0ac(0x42,0x20080eee,0x20080fda,uStack_24,iVar4);
-          FUN_0c00a8e8(uVar2);
+          BreamLtoData_Init(0x42,0x20080eee,0x20080fda,uStack_24,iVar4);
+          ReadOneBatchPacket(uVar2);
           cRam20082bdd = '\x02';
-          iRam20082be0 = func_0x0c00b4b8();
+          iRam20082be0 = FUN_0c00b4b8();
           uVar6 = 3;
           *param_1 = 300;
           goto LAB_0c00a97a;
@@ -115,25 +115,25 @@ LAB_0c00ab1a:
                   (byte)(((uint)(16384.0 - fRam20082bd8 <= fVar10) << 0x1d) >> 0x18);
         }
         if ((bool)(bVar7 >> 5 & 1) && !(bool)(bVar7 >> 6)) {
-          func_0x0c00b0ac(0x41,0x20080e90,0x20080fda,0x20082bd8,iVar4);
-          FUN_0c00a8e8(uRam20082bd6);
+          BreamLtoData_Init(0x41,0x20080e90,0x20080fda,0x20082bd8,iVar4);
+          ReadOneBatchPacket(uRam20082bd6);
           cRam20082bdd = '\x03';
-          iRam20082be0 = func_0x0c00b4b8();
+          iRam20082be0 = FUN_0c00b4b8();
           goto LAB_0c00a97a;
         }
         uVar5 = 0x20080e69;
       }
-      func_0x0c00b0ac(0x41,uVar5,0x20080fda);
+      BreamLtoData_Init(0x41,uVar5,0x20080fda);
       cRam20082bdd = '\0';
       goto LAB_0c00a97a;
     }
     if (cVar1 != '\x02') {
       if (cVar1 != '\x03') {
-        func_0x0c00b0ac(0x12,0x20080f02,0x20080fda);
+        BreamLtoData_Init(0x12,0x20080f02,0x20080fda);
         func_0x0c00b744(0x20080f9d,0x1630,0x2007fdd5);
         return *unaff_r4;
       }
-      iVar3 = func_0x0c00b4b8();
+      iVar3 = FUN_0c00b4b8();
       if ((uint)(iVar3 - iRam20082be0) < 0x12c0) {
         uVar6 = 5;
         *param_1 = 300 - ((uint)(iVar3 - iRam20082be0) >> 4);
@@ -141,7 +141,7 @@ LAB_0c00ab1a:
       }
       goto LAB_0c00a95c;
     }
-    iVar3 = func_0x0c00b4b8();
+    iVar3 = FUN_0c00b4b8();
     if ((uint)(iVar3 - iRam20082be0) < 0x12c0) {
       uVar6 = 4;
       *param_1 = 300 - ((uint)(iVar3 - iRam20082be0) >> 4);
@@ -149,13 +149,13 @@ LAB_0c00ab1a:
     }
   }
   uVar6 = 1;
-  func_0x0c00b514();
-  func_0x0c00ae38(0x1e);
+  FUN_0c00b514();
+  BreamHandler_ProtocolParse(0x1e);
   cRam20082bdd = '\x01';
-  iRam20082be0 = func_0x0c00b4b8();
+  iRam20082be0 = FUN_0c00b4b8();
   *param_1 = 200;
 LAB_0c00a97a:
-  func_0x0c00b0ac(0x43,0x20080f22,0x20080fda,uVar6,cRam20082bdd);
+  BreamLtoData_Init(0x43,0x20080f22,0x20080fda,uVar6,cRam20082bdd);
   return uVar6;
 }
 

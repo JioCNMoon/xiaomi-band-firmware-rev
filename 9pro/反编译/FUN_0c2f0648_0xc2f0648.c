@@ -1,4 +1,4 @@
-//  @ 0xc2f0648  (thumb)
+// FUN_0c2f0648 @ 0xc2f0648  (thumb)
 
 int FUN_0c2f0648(short param_1,uint param_2,char param_3,undefined1 *param_4)
 
@@ -33,7 +33,7 @@ int FUN_0c2f0648(short param_1,uint param_2,char param_3,undefined1 *param_4)
       piVar3 = (int *)0x2c6eff24;
     }
     while (*piVar3 == 0) {
-      func_0x0c064b8a(0x2c6eddc3,0x6d);
+      FUN_0c064b8a(0x2c6eddc3,0x6d);
 LAB_0c2f0698:
       piVar3 = (int *)0x2c6eff6c;
     }

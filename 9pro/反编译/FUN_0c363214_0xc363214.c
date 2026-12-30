@@ -1,4 +1,4 @@
-//  @ 0xc363214  (thumb)
+// FUN_0c363214 @ 0xc363214  (thumb)
 
 void FUN_0c363214(int param_1)
 
@@ -25,23 +25,23 @@ void FUN_0c363214(int param_1)
     }
   }
   *(undefined4 *)(iVar2 + 0x108) = *(undefined4 *)(iVar2 + 0x104);
-  func_0x0c0961e8(*(int *)(param_1 + 4) + 0x48,0);
-  func_0x0c0961e8(*(int *)(param_1 + 4) + 0x88,0);
-  func_0x0c094f0c(*(int *)(param_1 + 4) + 200);
-  func_0x0c3a6f08();
+  FUN_0c0961e8(*(int *)(param_1 + 4) + 0x48,0);
+  FUN_0c0961e8(*(int *)(param_1 + 4) + 0x88,0);
+  FUN_0c094f0c(*(int *)(param_1 + 4) + 200);
+  lv_timer();
   iVar5 = *(int *)(param_1 + 4);
   iVar6 = *(int *)(iVar5 + 0x134);
   for (iVar2 = *(int *)(iVar5 + 0x138); iVar6 != iVar2; iVar2 = iVar2 + -0x10) {
-    func_0x0c0761d8(iVar2 + -0xc);
+    FUN_0c0761d8(iVar2 + -0xc);
   }
   *(int *)(iVar5 + 0x138) = iVar6;
   easeIn(*(int *)(param_1 + 4) + 0x110);
   iVar2 = *(int *)(*(int *)(param_1 + 4) + 0xfc);
   if ((iVar2 != 0) && (*(char *)(iVar2 + 0x29) != '\0')) {
     if (*(int *)(iVar2 + 0x2c) != 0) {
-      func_0x0c070790();
+      FUN_0c070790();
     }
-    func_0x0c070790(*(undefined4 *)(*(int *)(param_1 + 4) + 0xfc));
+    FUN_0c070790(*(undefined4 *)(*(int *)(param_1 + 4) + 0xfc));
     *(undefined4 *)(*(int *)(param_1 + 4) + 0xfc) = 0;
   }
   FUN_0c35e5e0(1,0x2c70db72,0x2c6d07be,0x182);

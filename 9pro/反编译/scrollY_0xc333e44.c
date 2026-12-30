@@ -20,7 +20,7 @@ void scrollY(void)
   *(undefined1 *)(unaff_r8 + 2) = 1;
   uVar1 = FUN_0c331160();
   *(undefined1 *)(unaff_r8 + 3) = uVar1;
-  func_0x0c31a1a8();
+  FUN_0c31a1a8();
   return;
 }
 

@@ -11,7 +11,7 @@ undefined4 alarm_msgbox_show(int param_1)
     *puVar1 = 0;
     puVar1[1] = 0;
     if (puVar1[2] != -1) {
-      func_0x0c2fdba4();
+      FUN_0c2fdba4();
     }
     puVar1[2] = 0xffffffff;
   }

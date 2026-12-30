@@ -1,4 +1,4 @@
-//  @ 0xc0f1994  (thumb)
+// FUN_0c0f1994 @ 0xc0f1994  (thumb)
 
 int FUN_0c0f1994(void)
 
@@ -23,7 +23,7 @@ int FUN_0c0f1994(void)
     bVar1 = *(byte *)(iVar6 + 0x10);
     for (iVar5 = 0; iVar5 < (int)(uint)bVar1; iVar5 = iVar5 + 1) {
       iVar4 = iVar5 * 0x44 + *(int *)(iVar6 + 0x14);
-      iVar2 = func_0x0c06674e(iVar4 + 1,iVar3,0x10,0x44,iVar3);
+      iVar2 = FUN_0c06674e(iVar4 + 1,iVar3,0x10,0x44,iVar3);
       if (iVar2 == 0) {
         return iVar4;
       }

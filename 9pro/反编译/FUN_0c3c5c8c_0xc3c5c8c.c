@@ -1,4 +1,4 @@
-//  @ 0xc3c5c8c  (thumb)
+// FUN_0c3c5c8c @ 0xc3c5c8c  (thumb)
 
 void FUN_0c3c5c8c(void)
 
@@ -23,7 +23,7 @@ void FUN_0c3c5c8c(void)
     *unaff_r6 = -0x1fff;
     while( true ) {
       unaff_r6[1] = sVar2;
-      func_0x0c1bf0b8(unaff_r7 + 0x148);
+      FUN_0c1bf0b8(unaff_r7 + 0x148);
       *(undefined4 *)(unaff_r7 + 0x17c) = 0x50000;
       uVar9 = 0;
       *(undefined4 *)(unaff_r7 + 0x14c) = 0x2c6ed188;
@@ -48,12 +48,11 @@ void FUN_0c3c5c8c(void)
         iVar8 = (int)*(short *)(unaff_r5[1] + iVar4 * 2);
         if (iVar8 != 0x7fff) {
           iVar6 = unaff_r4 + ((int)((uint)*(byte *)((int)unaff_r5 + 0x1a) << 0x1b) >> 0x1f) * -2;
-          sVar3 = func_0x0c1d8286(iVar8,(int)*(short *)(iVar6 + 0x6c),(int)*(short *)(iVar6 + 0x70))
-          ;
+          sVar3 = FUN_0c1d8286(iVar8,(int)*(short *)(iVar6 + 0x6c),(int)*(short *)(iVar6 + 0x70));
           unaff_r6[1] = sVar3 + (short)*(undefined4 *)(unaff_r7 + 0x4c);
           iVar8 = unaff_r4 + ((int)((uint)*(byte *)((int)unaff_r5 + 0x1a) << 0x1c) >> 0x1f) * -2;
-          sVar3 = func_0x0c1d8286((int)*(short *)(*unaff_r5 + iVar4 * 2),
-                                  (int)*(short *)(iVar8 + 0x74),(int)*(short *)(iVar8 + 0x78),0);
+          sVar3 = FUN_0c1d8286((int)*(short *)(*unaff_r5 + iVar4 * 2),(int)*(short *)(iVar8 + 0x74),
+                               (int)*(short *)(iVar8 + 0x78),0);
           iVar8 = *(int *)(unaff_r7 + 0x44);
           *unaff_r6 = sVar3 + (short)*(undefined4 *)(unaff_r7 + 0x54);
           if (iVar8 != 0) {
@@ -76,14 +75,14 @@ void FUN_0c3c5c8c(void)
             }
             *(short **)(unaff_r7 + 0x170) = psVar7;
             *(int *)(unaff_r7 + 0x188) = (int)*(short *)(unaff_r5[1] + *(int *)(unaff_r7 + 0x48));
-            func_0x0c1c0ad4();
+            FUN_0c1c0ad4();
             if ((((*(short *)(unaff_r5[1] + *(int *)(unaff_r7 + 0x48)) != 0x7fff) &&
                  (*(short *)(unaff_r5[1] + iVar4 * 2) != 0x7fff)) &&
-                (func_0x0c1c1904(), *(int *)(unaff_r7 + 100) != 0)) &&
+                (disconnect_all_devices(), *(int *)(unaff_r7 + 100) != 0)) &&
                (*(int *)(unaff_r7 + 0x60) != 0)) {
-              func_0x0c1c1a90();
+              inquire_list_num();
             }
-            func_0x0c1c0ad4();
+            FUN_0c1c0ad4();
           }
         }
         uVar9 = uVar9 + 1;
@@ -102,9 +101,9 @@ void FUN_0c3c5c8c(void)
         *(short *)(unaff_r7 + 0xd6) = sVar3 - *(short *)(unaff_r7 + 0x60);
         *(int *)(unaff_r7 + 0x154) = unaff_r7 + 0xd4;
         *(int *)(unaff_r7 + 0x188) = (int)*(short *)(unaff_r5[1] + *(int *)(unaff_r7 + 0x68) * 2);
-        func_0x0c1c0ad4();
-        func_0x0c1c1a90();
-        func_0x0c1c0ad4();
+        FUN_0c1c0ad4();
+        inquire_list_num();
+        FUN_0c1c0ad4();
       }
       do {
         unaff_r5 = *(int **)((int)unaff_r5 + *(int *)(unaff_r4 + 0x24));
@@ -127,12 +126,12 @@ void FUN_0c3c5c8c(void)
       iVar8 = unaff_r5[1];
       if (*(short *)(iVar8 + *(int *)(unaff_r7 + 0x6c) * 2) == 10) break;
       iVar4 = unaff_r4 + ((int)((uint)*(byte *)((int)unaff_r5 + 0x1a) << 0x1c) >> 0x1f) * -2;
-      sVar2 = func_0x0c1d8286((int)*(short *)(*unaff_r5 + *(int *)(unaff_r7 + 0x6c) * 2),
-                              (int)*(short *)(iVar4 + 0x74),(int)*(short *)(iVar4 + 0x78),0);
+      sVar2 = FUN_0c1d8286((int)*(short *)(*unaff_r5 + *(int *)(unaff_r7 + 0x6c) * 2),
+                           (int)*(short *)(iVar4 + 0x74),(int)*(short *)(iVar4 + 0x78),0);
       *unaff_r6 = sVar2 + (short)*(undefined4 *)(unaff_r7 + 0x54);
       iVar4 = unaff_r4 + ((int)((uint)*(byte *)((int)unaff_r5 + 0x1a) << 0x1b) >> 0x1f) * -2;
-      sVar2 = func_0x0c1d8286((int)*(short *)(iVar8 + *(int *)(unaff_r7 + 0x6c) * 2),
-                              (int)*(short *)(iVar4 + 0x6c),(int)*(short *)(iVar4 + 0x70));
+      sVar2 = FUN_0c1d8286((int)*(short *)(iVar8 + *(int *)(unaff_r7 + 0x6c) * 2),
+                           (int)*(short *)(iVar4 + 0x6c),(int)*(short *)(iVar4 + 0x70));
       sVar2 = sVar2 + (short)*(undefined4 *)(unaff_r7 + 0x4c);
     }
   } while( true );

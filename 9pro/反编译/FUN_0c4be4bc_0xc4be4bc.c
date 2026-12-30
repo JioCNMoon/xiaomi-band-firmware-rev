@@ -1,4 +1,4 @@
-//  @ 0xc4be4bc  (thumb)
+// FUN_0c4be4bc @ 0xc4be4bc  (thumb)
 
 undefined4
 FUN_0c4be4bc(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
@@ -9,7 +9,7 @@ FUN_0c4be4bc(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined
   undefined4 uVar3;
   undefined4 *puVar4;
   
-  iVar1 = func_0x0c4bdd68(0xb);
+  iVar1 = FUN_0c4bdd68(0xb);
   if (iVar1 == -1) {
     uVar2 = 0;
   }

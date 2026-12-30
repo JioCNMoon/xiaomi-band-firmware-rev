@@ -1,4 +1,4 @@
-//  @ 0xc27a280  (thumb)
+// FUN_0c27a280 @ 0xc27a280  (thumb)
 
 void FUN_0c27a280(int param_1)
 
@@ -24,7 +24,7 @@ void FUN_0c27a280(int param_1)
     uStack_90 = 0xf;
     uStack_88 = 0xc2fa16d;
     uStack_84 = 0xc2fa311;
-    func_0x0c3e39b4(&uStack_b0);
+    FUN_0c3e39b4(&uStack_b0);
   }
   return;
 }

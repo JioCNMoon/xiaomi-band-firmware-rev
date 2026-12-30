@@ -14,7 +14,7 @@ void parse2JsObj(undefined2 param_1,undefined4 param_2,undefined2 *param_3,int p
   iVar5 = param_4;
   uVar4 = FUN_0c327154(*(undefined1 *)(param_4 + 5));
   if ((undefined4 *)uVar4 != (undefined4 *)0x0) {
-    puVar2 = (undefined4 *)func_0x0c071170(0x14);
+    puVar2 = (undefined4 *)FUN_0c071170(0x14);
     func_0x0c4349c0(puVar2,0,0x14);
     *(undefined1 *)((int)puVar2 + 0xe) = *(undefined1 *)(param_4 + 5);
     *(undefined1 *)((int)puVar2 + 0xf) = *(undefined1 *)(param_4 + 4);
@@ -27,7 +27,7 @@ void parse2JsObj(undefined2 param_1,undefined4 param_2,undefined2 *param_3,int p
     *(undefined1 *)((int)puVar2 + 0x11) = param_9;
     if (param_8 != 0) {
       *(short *)(puVar2 + 1) = param_8;
-      uVar3 = func_0x0c071170(param_8);
+      uVar3 = FUN_0c071170(param_8);
       *puVar2 = uVar3;
       func_0x0c4349c0(uVar3,0,param_8);
       func_0x0c4349f0(*puVar2,param_10,param_8);

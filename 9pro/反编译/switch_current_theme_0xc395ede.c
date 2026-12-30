@@ -14,7 +14,7 @@ void switch_current_theme(int param_1,uint *param_2,int param_3,uint *param_4,by
         goto LAB_0c395f06;
       }
     }
-    uVar1 = func_0x0c38e5d0(param_1,100);
+    uVar1 = FUN_0c38e5d0(param_1,100);
   }
   else {
     uVar1 = *param_2;

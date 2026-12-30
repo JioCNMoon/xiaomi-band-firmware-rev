@@ -11,7 +11,7 @@ int * sport_ephemeris_expired(undefined4 param_1,undefined4 param_2,int *param_3
     *param_3 = *param_3 + 1;
   }
   else {
-    param_3 = (int *)func_0x0c14d222(param_1,0x2c661d66);
+    param_3 = (int *)FUN_0c14d222(param_1,0x2c661d66);
   }
   return param_3;
 }

@@ -1,6 +1,6 @@
-//  @ 0xc4fd1f0  (thumb)
+// FUN_0c4fd1f0 @ 0xc4fd1f0  (thumb)
 
-void thunk_FUN_0c4fd198(undefined4 *param_1)
+void FUN_0c4fd1f0(undefined4 *param_1)
 
 {
   *param_1 = 0x7380166f;

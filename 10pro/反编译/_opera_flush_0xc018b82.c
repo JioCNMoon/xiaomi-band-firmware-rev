@@ -1,4 +1,4 @@
-// _opera_flush @ 0xc018b82  (FUN_0c3a2658)
+// _opera_flush @ 0xc018b82  (thumb)
 
 undefined4 _opera_flush(int param_1,int param_2,int param_3,int param_4)
 

@@ -1,4 +1,4 @@
-//  @ 0xc4058ec  (thumb)
+// FUN_0c4058ec @ 0xc4058ec  (thumb)
 
 undefined8 FUN_0c4058ec(void)
 
@@ -19,13 +19,13 @@ undefined8 FUN_0c4058ec(void)
   undefined8 uVar10;
   
   fVar8 = in_s15 * unaff_s20 * (float)((ulonglong)unaff_d9 >> 0x20);
-  uVar9 = func_0x0c486028(*(undefined4 *)(unaff_r4 + 0x1c));
-  uVar10 = func_0x0c486028(*(undefined4 *)(unaff_r4 + 0x18));
-  func_0x0c486028(*(undefined4 *)(unaff_r4 + 0x14));
-  func_0x0c486028(*(undefined4 *)(unaff_r4 + 0x10));
-  func_0x0c401d18((int)uVar10,(int)((ulonglong)uVar10 >> 0x20),(int)uVar9,
-                  (int)((ulonglong)uVar9 >> 0x20));
-  fVar1 = (float)func_0x0c4866c8();
+  uVar9 = FUN_0c486028(*(undefined4 *)(unaff_r4 + 0x1c));
+  uVar10 = FUN_0c486028(*(undefined4 *)(unaff_r4 + 0x18));
+  FUN_0c486028(*(undefined4 *)(unaff_r4 + 0x14));
+  FUN_0c486028(*(undefined4 *)(unaff_r4 + 0x10));
+  FUN_0c401d18((int)uVar10,(int)((ulonglong)uVar10 >> 0x20),(int)uVar9,
+               (int)((ulonglong)uVar9 >> 0x20));
+  fVar1 = (float)FUN_0c4866c8();
   fVar8 = fVar8 + fVar8;
   if (-1 < (int)((uint)(fVar1 < fVar8) << 0x1f)) {
     fVar1 = fVar8;
@@ -44,14 +44,15 @@ undefined8 FUN_0c4058ec(void)
     fVar1 = 0.0;
   }
   else {
-    fVar8 = (float)func_0x0c4868f8();
+    fVar8 = (float)FUN_0c4868f8();
     fVar1 = fVar1 / fVar8;
   }
   iVar4 = 1;
   for (iVar3 = iVar5 - *(int *)(unaff_r4 + 0x38); iVar3 < iVar5; iVar3 = iVar3 + 1) {
     if (fVar1 != 0.0 && fVar1 < 0.0 == NAN(fVar1)) {
-      func_0x0c3f4594(*(float *)(unaff_r4 + 0x198) + fVar1 * (float)(longlong)iVar4,
-                      *(undefined4 *)(unaff_r4 + 0x98),iVar3);
+      media_data_array_cmp
+                (*(float *)(unaff_r4 + 0x198) + fVar1 * (float)(longlong)iVar4,
+                 *(undefined4 *)(unaff_r4 + 0x98),iVar3);
       iVar4 = iVar4 + 1;
     }
   }

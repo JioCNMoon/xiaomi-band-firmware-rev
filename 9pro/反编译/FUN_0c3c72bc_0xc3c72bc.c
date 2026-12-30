@@ -1,4 +1,4 @@
-//  @ 0xc3c72bc  (thumb)
+// FUN_0c3c72bc @ 0xc3c72bc  (thumb)
 
 undefined4 FUN_0c3c72bc(void)
 
@@ -20,7 +20,7 @@ undefined4 FUN_0c3c72bc(void)
   unaff_r7[3] = -(uint)(unaff_r4 == 0);
   unaff_r7[4] = unaff_r5;
   unaff_r7[5] = iVar1;
-  func_0x0c472020(1);
+  FUN_0c472020(1);
   return 0;
 }
 

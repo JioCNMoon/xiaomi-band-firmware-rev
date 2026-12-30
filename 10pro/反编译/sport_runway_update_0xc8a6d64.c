@@ -1,9 +1,9 @@
-// sport_runway_update @ 0xc8a6d64  (FUN_0c3a2658)
+// sport_runway_update @ 0xc8a6d64  (thumb)
 
 void sport_runway_update(int param_1,int *param_2)
 
 {
-  func_0x0c8a66c0();
+  FUN_0c8a66c0();
   if ((int)((uint)*(byte *)(param_1 + 0xd0) << 0x1f) < 0) {
     param_1 = *(int *)(param_1 + 0xd8);
   }

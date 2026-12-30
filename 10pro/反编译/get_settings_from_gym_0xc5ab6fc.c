@@ -1,11 +1,11 @@
-// get_settings_from_gym @ 0xc5ab6fc  (FUN_0c3a2658)
+// get_settings_from_gym @ 0xc5ab6fc  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
 void get_settings_from_gym(void)
 
 {
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
   halt_baddata();
 }
 

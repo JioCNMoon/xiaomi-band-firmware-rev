@@ -11,21 +11,21 @@ void create_measure(int *param_1,int param_2)
   undefined4 uVar4;
   
   if (*(char *)((int)param_1 + 0x321) == '\x01') {
-    iVar2 = create_warning_page();
+    iVar2 = FUN_0c18b524();
     param_1[0xbb] = iVar2;
   }
   else if (*(char *)((int)param_1 + 0x321) == '\x02') {
-    iVar2 = create_warning_page();
+    iVar2 = FUN_0c18b524();
     param_1[0xbc] = iVar2;
   }
   app_watchface_get_support_data_cb((int)param_1 + *(int *)(*param_1 + -0xc) + 0x48);
   FUN_0c18aaa4((int)param_1 + *(int *)(*param_1 + -0xc) + 0x48,extraout_r1,param_1[0xc6],
                param_1[199],0);
-  iVar2 = on_signal((int)param_1 + *(int *)(*param_1 + -0xc) + 0x48,(int)param_1 + 0x306,5);
+  iVar2 = FUN_0c1895bc((int)param_1 + *(int *)(*param_1 + -0xc) + 0x48,(int)param_1 + 0x306,5);
   if (iVar2 != 5) {
     uVar4 = *(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x540);
-    puVar3 = (undefined4 *)func_0x0c064120();
-    func_0x0c06b0e8(3,0x2c673245,0x2c670e35,uVar4,*puVar3);
+    puVar3 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    FUN_0c06b0e8(3,0x2c673245,0x2c670e35,uVar4,*puVar3);
   }
   *(undefined1 *)((int)param_1 + 0x307) = 0;
   *(undefined1 *)(param_1 + 0xc2) = 0;

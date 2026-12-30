@@ -1,4 +1,4 @@
-//  @ 0xc200cb8  (thumb)
+// FUN_0c200cb8 @ 0xc200cb8  (thumb)
 
 undefined4 FUN_0c200cb8(undefined4 param_1,undefined4 *param_2)
 
@@ -30,7 +30,7 @@ undefined4 FUN_0c200cb8(undefined4 param_1,undefined4 *param_2)
   }
   func_0x0c4349f0(param_1,puVar4,0x21);
   *param_2 = 0x20;
-  func_0x0c06b0e8(6,0x2c6923e1,0x2c69238a,0x2c694a0d,param_1);
+  FUN_0c06b0e8(6,0x2c6923e1,0x2c69238a,0x2c694a0d,param_1);
   return 0;
 }
 

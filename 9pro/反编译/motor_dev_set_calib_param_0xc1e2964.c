@@ -65,29 +65,29 @@ void motor_dev_set_calib_param(int *param_1)
   byte bStack_45;
   
   iVar20 = *param_1;
-  iVar8 = func_0x0c1c12d0();
+  iVar8 = sort_devices();
   uVar17 = *(undefined4 *)(iVar8 + 0xc);
-  iVar9 = func_0x0c1d7a44(auStack_188,iVar20 + 0x14,uVar17);
+  iVar9 = FUN_0c1d7a44(auStack_188,iVar20 + 0x14,uVar17);
   if (iVar9 != 0) {
     *(undefined1 **)(iVar8 + 0xc) = auStack_188;
-    sVar3 = func_0x0c1ba6ac(iVar20,0);
-    iVar9 = func_0x0c1ba18c(iVar20,0);
-    iVar10 = func_0x0c1ba19a(iVar20,0);
-    iVar11 = func_0x0c1ba2b8(iVar20,0);
-    iVar12 = func_0x0c1ba2c6(iVar20,0);
+    sVar3 = FUN_0c1ba6ac(iVar20,0);
+    iVar9 = FUN_0c1ba18c(iVar20,0);
+    iVar10 = FUN_0c1ba19a(iVar20,0);
+    iVar11 = FUN_0c1ba2b8(iVar20,0);
+    iVar12 = FUN_0c1ba2c6(iVar20,0);
     uVar1 = *(undefined2 *)(iVar20 + 0x20);
     *(uint *)(iVar20 + 0x20) = *(uint *)(iVar20 + 0x20) & 0xfffb0000 | 0x40000;
-    func_0x0c1c3e7c(auStack_78);
-    func_0x0c1ba83a(iVar20,0x50000,auStack_78);
-    func_0x0c1c3e1c(auStack_13c);
-    func_0x0c1baae4(iVar20,0x50000,auStack_13c);
+    long_label(auStack_78);
+    FUN_0c1ba83a(iVar20,0x50000,auStack_78);
+    FUN_0c1c3e1c(auStack_13c);
+    FUN_0c1baae4(iVar20,0x50000,auStack_13c);
     *(undefined2 *)(iVar20 + 0x20) = uVar1;
     *(byte *)(iVar20 + 0x22) = *(byte *)(iVar20 + 0x22) & 0xfb;
-    sStack_18a = func_0x0c1bbd02(iVar20);
+    sStack_18a = FUN_0c1bbd02(iVar20);
     sStack_18a = (*(short *)(iVar20 + 0x16) + -1 + (short)iVar9 + sVar3) - sStack_18a;
-    sVar4 = func_0x0c1bbcc8(iVar20);
-    uVar13 = func_0x0c1baf34(iVar20,0);
-    func_0x0c1bf0b8(auStack_110,iVar8);
+    sVar4 = FUN_0c1bbcc8(iVar20);
+    uVar13 = watch_stress(iVar20,0);
+    FUN_0c1bf0b8(auStack_110,iVar8);
     uVar24 = 0;
     uStack_dc = 0x50000;
     uStack_108 = 0;
@@ -144,7 +144,7 @@ void motor_dev_set_calib_param(int *param_1)
         }
         uVar24 = uVar24 + (ushort)(uVar14 + 1) & 0xffff;
         if (sStack_186 <= sStack_18a) {
-          func_0x0c1ba580(&sStack_180,&uStack_190);
+          FUN_0c1ba580(&sStack_180,&uStack_190);
           uVar15 = ((uint)bStack_45 << 0x1a) >> 0x1b;
           if (((int)((uint)bStack_45 << 0x1c) < 0) &&
              (*(short *)(iVar20 + 0x14) + iVar11 < (int)sStack_180)) {
@@ -177,27 +177,27 @@ void motor_dev_set_calib_param(int *param_1)
             else if (uVar16 == 0) goto LAB_0c1e2ce0;
             *(ushort *)(iVar20 + 0x20) = uVar16;
             *(byte *)(iVar20 + 0x22) = *(byte *)(iVar20 + 0x22) | 4;
-            func_0x0c1c3e7c(auStack_c8);
-            func_0x0c1c3e1c(auStack_168);
-            func_0x0c1ba83a(iVar20,0x50000,auStack_c8);
-            func_0x0c1baae4(iVar20,0x50000,auStack_168);
+            long_label(auStack_c8);
+            FUN_0c1c3e1c(auStack_168);
+            FUN_0c1ba83a(iVar20,0x50000,auStack_c8);
+            FUN_0c1baae4(iVar20,0x50000,auStack_168);
             *(undefined2 *)(iVar20 + 0x20) = uVar1;
             *(byte *)(iVar20 + 0x22) = *(byte *)(iVar20 + 0x22) & 0xfb;
           }
           else {
 LAB_0c1e2ce0:
-            func_0x0c1ba740(auStack_c8,auStack_78,0x50);
-            func_0x0c1ba740(auStack_168,auStack_13c,0x2c);
+            watch_breath(auStack_c8,auStack_78,0x50);
+            watch_breath(auStack_168,auStack_13c,0x2c);
           }
           iStack_d8 = (uint)*(ushort *)(iVar20 + 0x24) * (uint)uVar21 + uVar22;
           psStack_104 = &sStack_180;
-          func_0x0c1c0ad4(iVar20,0x1b,auStack_110);
-          func_0x0c1c1a90(iVar8,auStack_c8,&sStack_180);
+          FUN_0c1c0ad4(iVar20,0x1b,auStack_110);
+          inquire_list_num(iVar8,auStack_c8,&sStack_180);
           if (*(int *)(*(int *)(iVar20 + 0x28) + iVar18) != 0) {
-            sVar5 = func_0x0c1ba2b8(iVar20,0x50000);
-            sVar6 = func_0x0c1ba2c6(iVar20,0x50000);
-            sVar7 = func_0x0c1ba18c(iVar20,0x50000);
-            sStack_16a = func_0x0c1ba19a(iVar20,0x50000);
+            sVar5 = FUN_0c1ba2b8(iVar20,0x50000);
+            sVar6 = FUN_0c1ba2c6(iVar20,0x50000);
+            sVar7 = FUN_0c1ba18c(iVar20,0x50000);
+            sStack_16a = FUN_0c1ba19a(iVar20,0x50000);
             sStack_170 = sVar5 + uStack_190;
             sStack_16c = sStack_18c - sVar6;
             sStack_16e = sVar7 + sStack_18e;
@@ -213,15 +213,15 @@ LAB_0c1e2ce0:
               sStack_16e = sStack_16a - sVar5;
               sStack_16a = sStack_16a + sVar5;
             }
-            iVar25 = func_0x0c1d7a44(auStack_178,auStack_188,&uStack_190);
+            iVar25 = FUN_0c1d7a44(auStack_178,auStack_188,&uStack_190);
             if (iVar25 != 0) {
               *(undefined1 **)(iVar8 + 0xc) = auStack_178;
-              func_0x0c1c5d14(iVar8,auStack_168,&sStack_170,
-                              *(int *)(*(int *)(iVar20 + 0x28) + iVar18) + 1,0);
+              FUN_0c1c5d14(iVar8,auStack_168,&sStack_170,
+                           *(int *)(*(int *)(iVar20 + 0x28) + iVar18) + 1,0);
               *(undefined1 **)(iVar8 + 0xc) = auStack_188;
             }
           }
-          func_0x0c1c0ad4(iVar20,0x1c,auStack_110);
+          FUN_0c1c0ad4(iVar20,0x1c,auStack_110);
         }
       }
     }

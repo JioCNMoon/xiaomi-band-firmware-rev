@@ -1,6 +1,6 @@
-//  @ 0xc4b43cc  (thumb)
+// FUN_0c4b43cc @ 0xc4b43cc  (thumb)
 
-float thunk_FUN_0c4b43a0(float *param_1,float *param_2,int param_3)
+float FUN_0c4b43cc(float *param_1,float *param_2,int param_3)
 
 {
   float *pfVar1;

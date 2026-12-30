@@ -1,4 +1,4 @@
-//  @ 0xc3a9578  (thumb)
+// FUN_0c3a9578 @ 0xc3a9578  (thumb)
 
 int * FUN_0c3a9578(int *param_1)
 
@@ -9,14 +9,14 @@ int * FUN_0c3a9578(int *param_1)
   piVar2 = (int *)param_1[2];
   while (piVar2 != (int *)0x0) {
     iVar1 = *piVar2;
-    func_0x0c0761d8(piVar2 + 5);
-    func_0x0c4908d4(piVar2,0x24);
+    FUN_0c0761d8(piVar2 + 5);
+    FUN_0c4908d4(piVar2,0x24);
     piVar2 = (int *)iVar1;
   }
   iVar1 = *param_1;
   *param_1 = 0;
   if (iVar1 != 0) {
-    func_0x0c4908d4(iVar1,param_1[1] << 2);
+    FUN_0c4908d4(iVar1,param_1[1] << 2);
   }
   return param_1;
 }

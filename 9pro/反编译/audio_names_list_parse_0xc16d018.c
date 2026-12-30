@@ -36,9 +36,8 @@ code_r0x0c16d018:
         if ((int)((iVar3 - iVar1) - (uint)bVar6) < 0 ==
             (SBORROW4(iVar3,iVar1) != SBORROW4(iVar3 - iVar1,(uint)bVar6))) break;
         *(uint *)(unaff_r7 + 4) = uVar2;
-        iVar1 = heartrate_record();
-        if ((iVar1 < 0) || ((iVar1 != 0 && (iVar1 = func_0x0c441bc0(), iVar1 < 0))))
-        goto LAB_0c16d0d0;
+        iVar1 = FUN_0c155034();
+        if ((iVar1 < 0) || ((iVar1 != 0 && (iVar1 = FUN_0c441bc0(), iVar1 < 0)))) goto LAB_0c16d0d0;
         bVar6 = 0xfffffffe < uVar4;
         uVar4 = uVar4 + 1;
         *(uint *)(unaff_r7 + 0x1c) = *(int *)(unaff_r7 + 0x1c) + (uint)bVar6;
@@ -49,7 +48,7 @@ code_r0x0c16d018:
         *(int *)(unaff_r7 + 0x14) = *(int *)(unaff_r7 + 0x14) + 8;
         if (*(int *)(unaff_r7 + 0x60) <= *(int *)(unaff_r7 + 0x18)) {
           if (unaff_r10 != (int)uVar2 >> 0x1f) {
-            func_0x0c48607c(uVar2,unaff_r10);
+            FUN_0c48607c(uVar2,unaff_r10);
           }
           iVar1 = FUN_0c14ac8a();
           if (iVar1 < 0) goto LAB_0c16d0d0;
@@ -71,7 +70,7 @@ code_r0x0c16d018:
             iVar1 = FUN_0c152a68();
           }
           else {
-            iVar1 = on_language_changed();
+            iVar1 = FUN_0c152500();
           }
           if (iVar1 < 0) goto LAB_0c16d0d0;
           unaff_r11 = uVar2;
@@ -83,7 +82,7 @@ code_r0x0c16d018:
         if (0xfffffff4 < uVar4) {
           *piVar5 = *piVar5 + 1;
         }
-        iVar1 = func_0x0c441bc0();
+        iVar1 = FUN_0c441bc0();
         if (iVar1 < 0) goto LAB_0c16d0d0;
         bVar6 = 0xfffffffe < uVar2;
         uVar2 = uVar2 + 1;

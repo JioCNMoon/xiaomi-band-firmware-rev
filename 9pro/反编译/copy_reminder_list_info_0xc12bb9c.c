@@ -26,8 +26,8 @@ undefined4 copy_reminder_list_info(undefined4 param_1)
   uStack_5c = 0x1f83d9ab;
   uStack_58 = 0x5be0cd19;
   uStack_14 = 0;
-  func_0x0c0a85dc(&uStack_7c);
-  func_0x0c0a8672(&uStack_7c,param_1);
+  FUN_0c0a85dc(&uStack_7c);
+  FUN_0c0a8672(&uStack_7c,param_1);
   return 0;
 }
 

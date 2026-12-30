@@ -1,4 +1,4 @@
-//  @ 0xc3e6510  (thumb)
+// FUN_0c3e6510 @ 0xc3e6510  (thumb)
 
 void FUN_0c3e6510(undefined4 param_1,int param_2,uint param_3,int param_4)
 
@@ -31,7 +31,7 @@ LAB_0c3e6526:
   }
   *(byte *)(iVar1 + 0x1a) = *(byte *)(iVar1 + 0x1a) & 0xc0 | (char)uVar3 + 0x3fU & 0x3f;
   iVar1 = *(int *)(unaff_r6 + 8);
-  uVar2 = func_0x0c1d998c(*(undefined4 *)(iVar1 + 0xc),(*(byte *)(iVar1 + 0x1a) & 0x3f) * 0xc);
+  uVar2 = FUN_0c1d998c(*(undefined4 *)(iVar1 + 0xc),(*(byte *)(iVar1 + 0x1a) & 0x3f) * 0xc);
   *(undefined4 *)(iVar1 + 0xc) = uVar2;
   goto LAB_0c3e6554;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc303148  (thumb)
+// FUN_0c303148 @ 0xc303148  (thumb)
 
 undefined4 FUN_0c303148(int param_1,int param_2,undefined4 param_3)
 
@@ -25,19 +25,19 @@ undefined4 FUN_0c303148(int param_1,int param_2,undefined4 param_3)
   iStack_2c = 0;
   iStack_28 = 0;
   aiStack_24[0] = 0;
-  iVar1 = func_0x0c3078d0(param_2);
+  iVar1 = FUN_0c3078d0(param_2);
   if (iVar1 < 0) {
     uVar2 = 0xffffffdc;
   }
   else {
-    iVar3 = func_0x0c308ba0(param_2,&iStack_2c);
+    iVar3 = FUN_0c308ba0(param_2,&iStack_2c);
     iVar1 = iStack_2c;
     if (-1 < iVar3) {
       FUN_0c3029d4();
       if (iVar1 != 0) {
         param_2 = iVar1;
       }
-      iVar5 = func_0x0c30af20(iVar5,param_2,&uStack_30,0,&iStack_28,aiStack_24);
+      iVar5 = FUN_0c30af20(iVar5,param_2,&uStack_30,0,&iStack_28,aiStack_24);
       uVar2 = uStack_30;
       if ((iVar5 == 0) && (iStack_28 != 0)) {
         uVar2 = 0xffffffec;
@@ -60,7 +60,7 @@ LAB_0c3031d8:
           uVar2 = 0xffffffe9;
           goto LAB_0c3031d8;
         }
-        iVar4 = func_0x0c0675e6(uStack_30,5);
+        iVar4 = FUN_0c0675e6(uStack_30,5);
         if (iVar4 == 0) {
 LAB_0c30322e:
           uVar2 = 0xffffffef;
@@ -70,17 +70,17 @@ LAB_0c30322e:
           uVar2 = 0xffffffe2;
           goto LAB_0c3031d8;
         }
-        iVar4 = func_0x0c42ef2c(3,iVar5,uVar2,param_3);
+        iVar4 = alarm_data_module_ringtimes_increase(3,iVar5,uVar2,param_3);
         iVar3 = 0;
         if (iVar4 == 0) {
-          iVar5 = func_0x0c30abe4(iVar5,uStack_30);
+          iVar5 = FUN_0c30abe4(iVar5,uStack_30);
           if (iVar5 != 0) goto LAB_0c30322e;
           uVar2 = 0xffffffe4;
           goto LAB_0c3031d8;
         }
       }
       FUN_0c302580();
-      func_0x0c070790(iVar1);
+      FUN_0c070790(iVar1);
       if (iVar3 != -1) {
         return 0;
       }

@@ -1,4 +1,4 @@
-//  @ 0xc2cf77c  (thumb)
+// FUN_0c2cf77c @ 0xc2cf77c  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c2cf782) */
 /* WARNING: Removing unreachable block (ram,0x0c2cfd00) */
@@ -96,9 +96,9 @@ void FUN_0c2cf77c(void)
   sStack_a00 = (short)iVar2 + (short)iVar4;
   uStack_9f4 = 0x28;
   puStack_9fc = auStack_8c0;
-  iVar2 = func_0x0c44f53e(auStack_a10);
+  iVar2 = FUN_0c44f53e(auStack_a10);
   if (iVar2 < 0) {
-    func_0x0c06b0e8(3,0x2c6de2c9,0x2c68b3f7,0x2c6e0fd4);
+    FUN_0c06b0e8(3,0x2c6de2c9,0x2c68b3f7,0x2c6e0fd4);
   }
   return;
 }

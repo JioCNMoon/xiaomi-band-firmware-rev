@@ -17,7 +17,7 @@ void append_system_time_to_buffer(int param_1,undefined4 param_2,uint param_3,ui
   
   uStack_28 = param_3;
   uStack_24 = param_4;
-  iVar1 = func_0x0c37dfc2(param_1 + 0x4c,&uStack_28);
+  iVar1 = apply_touchpad_gesture(param_1 + 0x4c,&uStack_28);
   if (iVar1 == 0) {
     return;
   }
@@ -34,10 +34,10 @@ LAB_0c39954a:
       uVar3 = param_3 - 0x10000 | param_4;
       if (uVar3 == 0) {
         uVar4 = *(undefined4 *)(param_1 + 0x14);
-        uVar2 = func_0x0c1bbcc8(uVar4);
-        uStack_34 = func_0x0c46913a(*(undefined4 *)(param_1 + 4),uVar2);
-        uVar2 = func_0x0c1bbd02(uVar4);
-        uStack_30 = func_0x0c46913a(*(undefined4 *)(param_1 + 4),uVar2);
+        uVar2 = FUN_0c1bbcc8(uVar4);
+        uStack_34 = FUN_0c46913a(*(undefined4 *)(param_1 + 4),uVar2);
+        uVar2 = FUN_0c1bbd02(uVar4);
+        uStack_30 = FUN_0c46913a(*(undefined4 *)(param_1 + 4),uVar2);
         uStack_2c = (uint)*(byte *)(param_1 + 0x242);
         if (uStack_2c != 0) {
           uStack_2c = 2 - *(byte *)(param_1 + 0x243);

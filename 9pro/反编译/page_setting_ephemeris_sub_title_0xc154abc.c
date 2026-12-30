@@ -34,9 +34,9 @@ void page_setting_ephemeris_sub_title(void)
       uVar8 = unaff_r6 + uVar11 >> 1;
       piStack00000000 = (int *)(unaff_r7 + 0x98);
       puStack00000004 = (undefined1 *)(unaff_r7 + 0x118);
-      func_0x0c44c210();
-      func_0x0c066578(unaff_r7 + 0x18,0);
-      iVar1 = func_0x0c4865a8();
+      FUN_0c44c210();
+      FUN_0c066578(unaff_r7 + 0x18,0);
+      iVar1 = FUN_0c4865a8();
       if (iVar1 == 0) {
         uVar11 = uVar8 + 1;
       }
@@ -60,7 +60,7 @@ void page_setting_ephemeris_sub_title(void)
     piStack00000000 = piVar7;
     puStack00000004 = (undefined1 *)iVar1;
     iStack0000000c = iVar9;
-    func_0x0c44c210();
+    FUN_0c44c210();
     uVar11 = unaff_r6;
     if (*(char *)(iVar1 + unaff_r6) == '5') {
       uStack00000008 = 0x800000;
@@ -68,13 +68,13 @@ void page_setting_ephemeris_sub_title(void)
       piStack00000000 = piVar7;
       puStack00000004 = (undefined1 *)iVar1;
       iStack0000000c = iVar9;
-      func_0x0c44c210();
+      FUN_0c44c210();
       uStack00000008 = 0x400000;
       piStack00000000 = (int *)(unaff_r7 + 0x14);
       puStack00000004 = (undefined1 *)(unaff_r7 + 0x118);
       iStack0000000c = iVar9;
-      func_0x0c44c210();
-      iVar1 = func_0x0c06674e(iVar1,unaff_r7 + 0x118,*(undefined4 *)(unaff_r7 + 4));
+      FUN_0c44c210();
+      iVar1 = FUN_0c06674e(iVar1,unaff_r7 + 0x118,*(undefined4 *)(unaff_r7 + 4));
       if ((iVar1 == 0) && (*(int *)(unaff_r7 + 8) == *(int *)(unaff_r7 + 0x10))) {
         if (*piVar7 == 0) {
           uStack00000008 = 0x400000;
@@ -92,7 +92,7 @@ LAB_0c154b28:
   puVar6 = (undefined1 *)(unaff_r7 + 0x118);
   piStack00000000 = (int *)(unaff_r7 + 0x98);
   puStack00000004 = puVar6;
-  puVar2 = (undefined1 *)func_0x0c44c210();
+  puVar2 = (undefined1 *)FUN_0c44c210();
   iVar1 = *(int *)(unaff_r7 + 0x14);
   puVar5 = unaff_r4;
   if (*(int *)(unaff_r7 + 0x98) != 0) {
@@ -167,7 +167,7 @@ LAB_0c154b28:
     puVar4[1] = uVar3;
     puVar2 = puVar4 + 2;
   }
-  func_0x0c068300(puVar2,0x2c7af0ac);
+  FUN_0c068300(puVar2,0x2c7af0ac);
   return;
 }
 

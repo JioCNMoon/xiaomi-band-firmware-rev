@@ -7,7 +7,7 @@ void worldclock_data_module_insert_item
   int iVar1;
   
   if (param_2 != 0) {
-    func_0x0c06b0e8(4,0x2c67155e,0x2c671504,param_2,param_4);
+    FUN_0c06b0e8(4,0x2c67155e,0x2c671504,param_2,param_4);
   }
   (**(code **)(*param_1 + 0x58))(param_1,0x29);
   (**(code **)(*param_1 + 0x58))(param_1,0x2a);

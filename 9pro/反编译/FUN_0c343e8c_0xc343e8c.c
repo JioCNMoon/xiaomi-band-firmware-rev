@@ -1,4 +1,4 @@
-//  @ 0xc343e8c  (thumb)
+// FUN_0c343e8c @ 0xc343e8c  (thumb)
 
 int FUN_0c343e8c(void)
 
@@ -10,7 +10,7 @@ int FUN_0c343e8c(void)
   if (iVar1 == 0) {
     iVar1 = FUN_0c3413d0(3);
     if (iVar1 != 0) {
-      func_0x0c06b0e8(3,0x2c6ffb83);
+      FUN_0c06b0e8(3,0x2c6ffb83);
     }
     iVar1 = -1;
   }
@@ -19,7 +19,7 @@ int FUN_0c343e8c(void)
     iVar1 = (int)uVar2;
     if ((iVar1 != 0) && (iVar1 = FUN_0c3413d0(7,(int)((ulonglong)uVar2 >> 0x20),iVar1), iVar1 != 0))
     {
-      func_0x0c06b0e8(7,0x2c6ffbb8);
+      FUN_0c06b0e8(7,0x2c6ffbb8);
       iVar1 = 0;
     }
   }

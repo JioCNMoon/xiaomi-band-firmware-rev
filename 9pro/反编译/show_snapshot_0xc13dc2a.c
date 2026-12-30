@@ -22,16 +22,16 @@ int show_snapshot(void)
   if (iVar2 != 0) {
     if ((unaff_r6 == 0) && (iVar1 == 0)) {
       if (*unaff_r7 == 0) {
-        iVar1 = func_0x0c1433c6(0x200bd7fc,0x2c6578ef);
+        iVar1 = FUN_0c1433c6(0x200bd7fc,0x2c6578ef);
       }
       else {
-        iVar1 = func_0x0c1433c6(0x200bd80c,0x2c6578b9);
+        iVar1 = FUN_0c1433c6(0x200bd80c,0x2c6578b9);
       }
     }
     iVar2 = 0;
   }
   unaff_r7[1] = iVar1;
-  func_0x0c070790(iVar2);
+  FUN_0c070790(iVar2);
   return unaff_r7[1];
 }
 

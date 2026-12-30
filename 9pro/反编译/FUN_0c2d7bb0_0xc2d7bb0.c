@@ -1,4 +1,4 @@
-//  @ 0xc2d7bb0  (thumb)
+// FUN_0c2d7bb0 @ 0xc2d7bb0  (thumb)
 
 void FUN_0c2d7bb0(void)
 
@@ -11,7 +11,7 @@ void FUN_0c2d7bb0(void)
   *(int *)(unaff_r7 + 0x28) = in_r3 + -0xbb83c;
   uStack00000004 = 1;
   iStack00000000 = unaff_r7 + 0x18;
-  func_0x0c2dfda0();
+  FUN_0c2dfda0();
   return;
 }
 

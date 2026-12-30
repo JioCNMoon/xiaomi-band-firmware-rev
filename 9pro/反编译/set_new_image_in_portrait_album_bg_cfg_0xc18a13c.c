@@ -15,14 +15,14 @@ void set_new_image_in_portrait_album_bg_cfg(int param_1,int *param_2)
   
   if (*(char *)(param_1 + 0x52) != '\0') {
     *(undefined1 *)(param_1 + 0x50) = 1;
-    on_create();
+    FUN_0c189af0();
     uVar4 = param_2[1];
     uVar2 = param_2[2];
     iVar3 = param_1 + 8;
     if (uVar4 < uVar2) {
       if (uVar4 != 0) {
         uVar1 = func_0x0c434888(iVar3);
-        func_0x0c0781a8(uVar4,iVar3,uVar1);
+        FUN_0c0781a8(uVar4,iVar3,uVar1);
       }
       param_2[1] = uVar4 + 0xc;
     }
@@ -33,7 +33,7 @@ void set_new_image_in_portrait_album_bg_cfg(int param_1,int *param_2)
       uVar7 = CONCAT44(0x15555555,uVar4);
       if (0x15555555 < uVar4) {
         iVar6 = 0xc18a1af;
-        uVar7 = func_0x0c064b80();
+        uVar7 = FUN_0c064b80();
       }
       uVar2 = uVar2 - iVar6;
       uVar4 = (uint)((ulonglong)uVar7 >> 0x20);
@@ -43,7 +43,7 @@ void set_new_image_in_portrait_album_bg_cfg(int param_1,int *param_2)
       FUN_0c187e34(auStack_34,uVar4);
       if (iStack_2c != 0) {
         uVar1 = func_0x0c434888(iVar3);
-        func_0x0c0781a8(iStack_2c,iVar3,uVar1);
+        FUN_0c0781a8(iStack_2c,iVar3,uVar1);
       }
       iStack_2c = iStack_2c + 0xc;
       FUN_0c187908(param_2,auStack_34);

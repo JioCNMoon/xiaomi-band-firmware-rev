@@ -1,4 +1,4 @@
-//  @ 0xc3db910  (thumb)
+// FUN_0c3db910 @ 0xc3db910  (thumb)
 
 void FUN_0c3db910(int param_1)
 
@@ -15,15 +15,15 @@ void FUN_0c3db910(int param_1)
   }
   if (cRam200d6d84 == '\0') {
     cRam200d6d84 = '\x01';
-    func_0x0c1d920c(0x200d6e10);
-    func_0x0c1d9e5e(0x200d6e10,0xff);
-    func_0x0c1d9e50(0x200d6e10,0xff2e2e2e);
+    FUN_0c1d920c(0x200d6e10);
+    FUN_0c1d9e5e(0x200d6e10,0xff);
+    FUN_0c1d9e50(0x200d6e10,0xff2e2e2e);
   }
-  func_0x0c1c2d28(param_1,0x200d6e10,0);
-  func_0x0c1f0074(param_1,0);
-  func_0x0c434f50(param_1,0);
-  func_0x0c1c2faa(param_1,0);
-  func_0x0c1c309a(param_1,iVar2,0);
+  FUN_0c1c2d28(param_1,0x200d6e10,0);
+  FUN_0c1f0074(param_1,0);
+  FUN_0c434f50(param_1,0);
+  FUN_0c1c2faa(param_1,0);
+  FUN_0c1c309a(param_1,iVar2,0);
   return;
 }
 

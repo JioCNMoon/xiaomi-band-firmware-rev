@@ -1,4 +1,4 @@
-// FUN_0c19beb8 @ 0xc19beb8  (FUN_0c3a2658)
+// FUN_0c19beb8 @ 0xc19beb8  (thumb)
 
 void FUN_0c19beb8(undefined4 param_1)
 

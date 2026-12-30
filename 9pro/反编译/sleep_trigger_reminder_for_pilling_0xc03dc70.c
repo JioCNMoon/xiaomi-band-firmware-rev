@@ -18,7 +18,7 @@ int sleep_trigger_reminder_for_pilling
   
   iVar3 = FUN_0c03a618();
   if ((iVar3 == 0) || (param_3 == (int *)0x0)) {
-    puVar4 = (undefined4 *)func_0x0c064120();
+    puVar4 = (undefined4 *)nfc_app_bridge_sem_timedwait();
     *puVar4 = 0x16;
   }
   else {
@@ -26,11 +26,11 @@ int sleep_trigger_reminder_for_pilling
     if (param_4 != (undefined8 *)0x0) {
       uStack_30 = FUN_0c03adbc(iVar9);
       iVar8 = (int)uStack_30;
-      uVar10 = func_0x0c486984(iVar8,(int)((ulonglong)uStack_30 >> 0x20),10000,0);
+      uVar10 = FUN_0c486984(iVar8,(int)((ulonglong)uStack_30 >> 0x20),10000,0);
       param_4[2] = uVar10;
       *(int *)(param_4 + 3) = ((int)uVar10 * -10000 + iVar8) * 100000;
       iVar8 = *(int *)(iVar3 + 0xc);
-      uVar10 = func_0x0c486984(iVar8,iVar8 >> 0x1f,10000,0);
+      uVar10 = FUN_0c486984(iVar8,iVar8 >> 0x1f,10000,0);
       *param_4 = uVar10;
       *(int *)(param_4 + 1) = ((int)uVar10 * -10000 + iVar8) * 100000;
     }
@@ -43,7 +43,7 @@ int sleep_trigger_reminder_for_pilling
       uVar7 = 0;
     }
     else {
-      func_0x0c0648d0(param_3,&uStack_30);
+      FUN_0c0648d0(param_3,&uStack_30);
       uVar7 = (undefined4)uStack_30;
     }
     *(undefined4 *)(iVar3 + 0xc) = uVar7;
@@ -61,7 +61,7 @@ int sleep_trigger_reminder_for_pilling
       iVar8 = FUN_0c03b150(*(undefined1 *)(iVar3 + 4),param_3 + 4);
     }
     else {
-      iVar8 = func_0x0c0648d0(param_3 + 4,&uStack_30);
+      iVar8 = FUN_0c0648d0(param_3 + 4,&uStack_30);
     }
     lVar2 = uStack_30;
     if (-1 < iVar8) {
@@ -85,7 +85,7 @@ int sleep_trigger_reminder_for_pilling
       return iVar8;
     }
     uStack_30 = lVar2;
-    piVar5 = (int *)func_0x0c064120();
+    piVar5 = (int *)nfc_app_bridge_sem_timedwait();
     *piVar5 = -iVar8;
   }
   return -1;

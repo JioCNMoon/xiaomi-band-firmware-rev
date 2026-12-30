@@ -15,7 +15,7 @@ void set_osahs_overflow_status(void)
   undefined2 in_stack_00000010;
   int in_stack_00000014;
   
-  func_0x0c06b0e8();
+  FUN_0c06b0e8();
   bVar1 = *(byte *)(unaff_r4 + 0x2c);
   *(char *)(unaff_r4 + 0x2c) = (char)unaff_r5;
   if ((int)((uint)bVar1 << 0x1d) < 0) {
@@ -57,7 +57,7 @@ void set_osahs_overflow_status(void)
             bVar6 = 8 < *(byte *)((int)piVar4 + 0x10);
           }
           if (!bVar6) {
-            uVar3 = func_0x0c19c658(iVar2 + 0x13c,&stack0x00000010);
+            uVar3 = tv_nodata_create(iVar2 + 0x13c,&stack0x00000010);
             FUN_0c18779a(uVar3,&stack0x00000014);
           }
         }

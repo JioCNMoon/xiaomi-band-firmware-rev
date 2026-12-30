@@ -1,4 +1,6 @@
-//  @ 0xc153b84  (thumb)
+// FUN_0c153b84 @ 0xc153b84  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0c153b84(void)
 
@@ -64,7 +66,7 @@ undefined4 FUN_0c153b84(void)
   }
   uVar4 = *(uint *)(unaff_r7 + 0x14);
   if ((int)uVar4 < 0) {
-    func_0x0c485fe4(uVar4);
+    FUN_0c485fe4(uVar4);
   }
   FUN_0c14c0ec();
   if (unaff_r4 < uVar4) {

@@ -1,4 +1,4 @@
-// mifind_gatt_disconnect @ 0xc3140b4  (FUN_0c3a2658)
+// mifind_gatt_disconnect @ 0xc3140b4  (thumb)
 
 int mifind_gatt_disconnect(int param_1)
 
@@ -15,9 +15,9 @@ int mifind_gatt_disconnect(int param_1)
     func_0x0c4c8980(aiStack_a0,0,0x90);
     uVar2 = *(undefined4 *)(param_1 + 0x164);
     uStack_98 = 5;
-    iVar1 = func_0x0c313b54(uVar2,aiStack_a0);
+    iVar1 = FUN_0c313b54(uVar2,aiStack_a0);
     if (iVar1 < 0) {
-      func_0x0c130d20(3,0x2cb5bb98,0x2cd00bfc,0x187,uVar2);
+      FUN_0c130d20(3,0x2cb5bb98,0x2cd00bfc,0x187,uVar2);
       return iVar1;
     }
   }

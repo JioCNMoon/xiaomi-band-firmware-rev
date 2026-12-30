@@ -8,10 +8,10 @@ undefined4 hTZmahd(undefined4 param_1,undefined4 param_2,undefined4 param_3)
   undefined4 in_stack_00000010;
   
   uStack00000000 = param_3;
-  func_0x0c440228();
+  FUN_0c440228();
   in_stack_00000010._2_1_ = in_stack_00000010._3_1_;
   if (in_stack_00000010._3_1_ < 3) {
-    func_0x0c4402a4();
+    nuttx_audio_opus_decode();
     in_stack_00000010._2_1_ = 0;
     if (in_stack_00000010._3_1_ != 0) {
       in_stack_00000010._2_1_ = in_stack_00000010._3_1_;

@@ -23,7 +23,7 @@ int CURL_SSLVERSION_SSLv3(undefined1 *param_1,uint param_2,int param_3)
   }
   if (*(int *)(param_3 + 0x1c) == 0) {
     for (; uVar6 != 0; uVar6 = uVar6 - uVar2) {
-      uVar2 = func_0x0c2ff458(*(undefined4 *)(param_3 + 0x18),param_1,uVar6);
+      uVar2 = FUN_0c2ff458(*(undefined4 *)(param_3 + 0x18),param_1,uVar6);
       if ((int)uVar2 < 0) goto LAB_0c064f8c;
       if (uVar2 == 0) goto LAB_0c064f90;
       if (uVar6 < uVar2) {
@@ -53,7 +53,7 @@ int CURL_SSLVERSION_SSLv3(undefined1 *param_1,uint param_2,int param_3)
         *(int *)(param_3 + 0x24) = iVar1;
         *(int *)(param_3 + 0x28) = iVar1;
         if ((uint)(*(int *)(param_3 + 0x20) - iVar1) < uVar6) {
-          uVar2 = func_0x0c2ff458(*(undefined4 *)(param_3 + 0x18),param_1,uVar6);
+          uVar2 = FUN_0c2ff458(*(undefined4 *)(param_3 + 0x18),param_1,uVar6);
           if ((int)uVar2 < 0) goto LAB_0c064f8c;
           if (uVar2 == 0) goto LAB_0c064f90;
           if (uVar6 < uVar2) {
@@ -65,7 +65,7 @@ LAB_0c064fa4:
           uVar6 = uVar6 - uVar2;
         }
         else {
-          iVar1 = func_0x0c2ff458(*(undefined4 *)(param_3 + 0x18));
+          iVar1 = FUN_0c2ff458(*(undefined4 *)(param_3 + 0x18));
           if (iVar1 < 0) goto LAB_0c064f8c;
           if (iVar1 == 0) goto LAB_0c064f90;
           *(int *)(param_3 + 0x28) = *(int *)(param_3 + 0x28) + iVar1;

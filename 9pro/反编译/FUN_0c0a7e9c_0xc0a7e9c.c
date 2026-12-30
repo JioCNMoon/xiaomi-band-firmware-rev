@@ -1,4 +1,4 @@
-//  @ 0xc0a7e9c  (thumb)
+// FUN_0c0a7e9c @ 0xc0a7e9c  (thumb)
 
 undefined4 FUN_0c0a7e9c(int param_1,int param_2)
 
@@ -51,7 +51,7 @@ undefined4 FUN_0c0a7e9c(int param_1,int param_2)
   iVar12 = 0;
   piVar14 = &iStack_14c;
   do {
-    func_0x0c083a68(param_2 + iVar12);
+    algo_osahs_mem(param_2 + iVar12);
     iVar2 = FUN_0c09f98c();
     iVar12 = iVar12 + 4;
     piVar14 = piVar14 + 1;

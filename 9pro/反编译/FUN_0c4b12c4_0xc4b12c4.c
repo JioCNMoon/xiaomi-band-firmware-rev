@@ -1,4 +1,4 @@
-//  @ 0xc4b12c4  (thumb)
+// FUN_0c4b12c4 @ 0xc4b12c4  (thumb)
 
 void FUN_0c4b12c4(void)
 
@@ -68,10 +68,10 @@ LAB_0c4b12e4:
       uVar7 = 1 << (uVar12 & 0xff);
       uVar9 = uVar9 & ~uVar7;
       uVar7 = uVar7 & 0xffff;
-      func_0x0c4b1280(uVar7,4);
+      FUN_0c4b1280(uVar7,4);
       iVar5 = iVar6;
       if (bRam200eaf86 - 6 < 2) {
-        func_0x0c4b1280(uVar7,5);
+        FUN_0c4b1280(uVar7,5);
       }
     }
     iRam200eaf88 = iVar5;
@@ -94,13 +94,13 @@ LAB_0c4b141a:
 LAB_0c4b1452:
             if (bRam200eaf91 < 4) goto LAB_0c4b131c;
           }
-          func_0x0c4b1280(uRam200eaf84,bRam200eaf91 + 8);
+          FUN_0c4b1280(uRam200eaf84,bRam200eaf91 + 8);
           uRam200eaf84 = 0;
           bRam200eaf91 = 0;
           bRam200eaf86 = 0;
           goto LAB_0c4b131c;
         }
-        func_0x0c4b1280(uVar9,bRam200eaf91 + 8);
+        FUN_0c4b1280(uVar9,bRam200eaf91 + 8);
       }
       uRam200eaf84 = uRam200eaf82;
       bRam200eaf91 = 0;
@@ -125,7 +125,7 @@ LAB_0c4b131c:
     if (1 >> (uVar11 & 0xff) != 0) {
       uVar9 = 1 << (uVar11 & 0xff);
       uVar12 = uVar9 & 0xffff;
-      func_0x0c4b1280(uVar12,1);
+      FUN_0c4b1280(uVar12,1);
       uVar9 = ~uVar9 & 1;
       if (bRam200eaf86 == 0) {
         uVar8 = 2;
@@ -133,7 +133,7 @@ LAB_0c4b131c:
       else {
         uVar8 = 3;
       }
-      func_0x0c4b1280(uVar12,uVar8);
+      FUN_0c4b1280(uVar12,uVar8);
       iRam200eaf88 = iVar6;
       if ((bRam200eaf86 < 2) || (bRam200eaf86 == 4)) {
         uRam200eaf82 = (ushort)uVar10;
@@ -151,7 +151,7 @@ LAB_0c4b131c:
         cRam200eaf90 = cRam200eaf90 + '\x01';
         if (cRam200eaf90 == '\f') {
           cRam200eaf90 = '\0';
-          func_0x0c4b1280(uVar9,0xd);
+          FUN_0c4b1280(uVar9,0xd);
         }
         if (bRam200eaf86 == 6) {
           if (79999 < (uint)(iVar6 - iRam200eaf88)) {
@@ -168,7 +168,7 @@ LAB_0c4b131c:
       cRam200eaf90 = '\0';
       bRam200eaf86 = 6;
 LAB_0c4b1364:
-      func_0x0c4b1280(uVar9);
+      FUN_0c4b1280(uVar9);
       goto LAB_0c4b1368;
     }
   }
@@ -199,8 +199,8 @@ FUN_0c4b1290:
   }
   func_0x0c4347c8();
   if (bVar1) {
-    func_0x0c498c44(uRam200eaf74);
-    func_0x0c498c24(uRam200eaf74,0x28);
+    FUN_0c498c44(uRam200eaf74);
+    hal_i2c_mst_write(uRam200eaf74,0x28);
   }
   return;
 }

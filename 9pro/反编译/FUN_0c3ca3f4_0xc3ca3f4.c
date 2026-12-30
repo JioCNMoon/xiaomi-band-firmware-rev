@@ -1,4 +1,4 @@
-//  @ 0xc3ca3f4  (thumb)
+// FUN_0c3ca3f4 @ 0xc3ca3f4  (thumb)
 
 void FUN_0c3ca3f4(void)
 
@@ -14,11 +14,11 @@ void FUN_0c3ca3f4(void)
   iVar1 = unaff_r4[9];
   *unaff_r7 = unaff_r4[8];
   unaff_r7[1] = iVar1;
-  func_0x0c3e1a9c();
+  FUN_0c3e1a9c();
   if (cRam200cada0 != '\0') {
-    func_0x0c3e2d54(uVar2,unaff_r4[10],*unaff_r7,unaff_r7[1]);
+    FUN_0c3e2d54(uVar2,unaff_r4[10],*unaff_r7,unaff_r7[1]);
   }
-  func_0x0c1d8498();
+  FUN_0c1d8498();
   return;
 }
 

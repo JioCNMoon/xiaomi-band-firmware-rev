@@ -1,4 +1,4 @@
-//  @ 0xc03ca38  (thumb)
+// FUN_0c03ca38 @ 0xc03ca38  (thumb)
 
 int FUN_0c03ca38(int *param_1,int param_2,uint param_3,undefined4 param_4)
 
@@ -12,7 +12,7 @@ int FUN_0c03ca38(int *param_1,int param_2,uint param_3,undefined4 param_4)
   
   if (iRam200afb14 != 0) {
     param_3 = 0;
-    param_1 = (int *)func_0x0c064b8a(0x2c5d9015,0x51);
+    param_1 = (int *)FUN_0c064b8a(0x2c5d9015,0x51);
   }
   if (param_1[4] == 0) {
     iVar2 = -9;

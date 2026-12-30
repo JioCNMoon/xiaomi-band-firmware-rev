@@ -1,4 +1,4 @@
-//  @ 0xc066c18  (thumb)
+// FUN_0c066c18 @ 0xc066c18  (thumb)
 
 int FUN_0c066c18(undefined4 param_1,byte *param_2,int *param_3)
 
@@ -340,10 +340,10 @@ LAB_0c06731c:
           *puVar9 = 0;
           if (iStack_100 < 1) {
             FUN_0c065da0(auStack_b8,&puStack_f0,1);
-            uStack_120 = func_0x0c4866c8();
+            uStack_120 = FUN_0c4866c8();
           }
           else {
-            unaff_d8 = func_0x0c066578(auStack_b8,&puStack_f0);
+            unaff_d8 = FUN_0c066578(auStack_b8,&puStack_f0);
           }
           if (puStack_f0 == auStack_b8) {
             return iStack_f8;

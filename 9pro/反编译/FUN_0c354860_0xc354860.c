@@ -1,4 +1,4 @@
-//  @ 0xc354860  (thumb)
+// FUN_0c354860 @ 0xc354860  (thumb)
 
 int FUN_0c354860(uint *param_1,int param_2)
 
@@ -22,11 +22,11 @@ LAB_0c354868:
         uVar4 = uVar5;
       }
       if (param_1[3] == 0) {
-        uVar2 = func_0x0c4916d8(1);
+        uVar2 = FUN_0c4916d8(1);
         param_1[3] = uVar2;
         param_1[4] = uVar2;
       }
-      if ((uVar4 == 0xfffffff4) || (puVar3 = (uint *)func_0x0c071170(), puVar3 == (uint *)0x0))
+      if ((uVar4 == 0xfffffff4) || (puVar3 = (uint *)FUN_0c071170(), puVar3 == (uint *)0x0))
       goto LAB_0c354868;
       *puVar3 = uVar4;
       puVar3[1] = 0;

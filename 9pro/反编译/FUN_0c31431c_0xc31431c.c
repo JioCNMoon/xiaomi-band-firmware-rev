@@ -1,4 +1,4 @@
-//  @ 0xc31431c  (thumb)
+// FUN_0c31431c @ 0xc31431c  (thumb)
 
 undefined4 FUN_0c31431c(int param_1)
 
@@ -16,9 +16,9 @@ undefined4 FUN_0c31431c(int param_1)
   }
   else {
     *(uint *)(unaff_r4 + 0x8c) = uVar3 | 0x20;
-    iVar1 = func_0x0c071170(6);
+    iVar1 = FUN_0c071170(6);
     iVar4 = unaff_r4 + 100;
-    iVar2 = func_0x0c42872c(iVar4,6);
+    iVar2 = FUN_0c42872c(iVar4,6);
     if (iVar2 == 0) {
       *(byte *)(unaff_r4 + 0x69) = *(byte *)(unaff_r4 + 0x69) | 0xc0;
       iVar2 = iVar1;

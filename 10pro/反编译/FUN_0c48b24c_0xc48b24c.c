@@ -1,4 +1,4 @@
-// FUN_0c48b24c @ 0xc48b24c  (FUN_0c3a2658)
+// FUN_0c48b24c @ 0xc48b24c  (thumb)
 
 void FUN_0c48b24c(undefined4 param_1)
 
@@ -14,7 +14,7 @@ void FUN_0c48b24c(undefined4 param_1)
   }
   if (cRam20111bdd == '\0') {
     cRam20111bdd = 3;
-    func_0x0c9884ec(uVar2,0x2cba87b0);
+    FUN_0c9884ec(uVar2,0x2cba87b0);
     return;
   }
   if (cRam20111bdd == '\x03') {
@@ -25,7 +25,7 @@ void FUN_0c48b24c(undefined4 param_1)
     cRam20111bdd = 0;
     uVar3 = 0x2cba8808;
   }
-  func_0x0c9884ec(uVar2,uVar3);
+  FUN_0c9884ec(uVar2,uVar3);
   return;
 }
 

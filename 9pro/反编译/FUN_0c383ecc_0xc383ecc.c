@@ -1,4 +1,4 @@
-//  @ 0xc383ecc  (thumb)
+// FUN_0c383ecc @ 0xc383ecc  (thumb)
 
 void FUN_0c383ecc(void)
 

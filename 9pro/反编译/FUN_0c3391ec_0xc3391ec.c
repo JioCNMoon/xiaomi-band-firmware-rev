@@ -1,4 +1,4 @@
-//  @ 0xc3391ec  (thumb)
+// FUN_0c3391ec @ 0xc3391ec  (thumb)
 
 uint FUN_0c3391ec(uint param_1,uint param_2)
 
@@ -8,7 +8,7 @@ uint FUN_0c3391ec(uint param_1,uint param_2)
   uint uVar3;
   
   if (iRam200bd284 == 0) {
-    iVar1 = func_0x0c071170(0x20000);
+    iVar1 = FUN_0c071170(0x20000);
     if (iVar1 == 0) {
       iRam200bd284 = iVar1;
       return 0xffffffff;

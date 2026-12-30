@@ -26,7 +26,7 @@ void set_editing(void)
   uVar8 = *unaff_r7;
   if ((*(byte *)(unaff_r4 + 0x88) & 7) == 2) {
     unaff_r7[3] = uVar8;
-    iVar6 = func_0x0c1c96b0();
+    iVar6 = FUN_0c1c96b0();
     iVar6 = (uint)*(ushort *)(unaff_r4 + 0x84) * iVar6;
     iVar1 = iVar6 >> 8;
     sVar4 = (short)((unaff_r7[2] + iVar1) / (int)(uint)*(ushort *)(unaff_r4 + 0x82));
@@ -66,15 +66,15 @@ void set_editing(void)
     *(short *)((int)unaff_r7 + 0x1e) = *(short *)((int)unaff_r7 + 0x22) + sVar4;
     unaff_r7[0x27] = unaff_r7 + 8;
     unaff_r7[0x28] = unaff_r7 + 7;
-    uVar8 = func_0x0c1d8286(uVar9,0,unaff_r7[3],(int)*(short *)(unaff_r4 + in_r3 * 2 + 0x74));
+    uVar8 = FUN_0c1d8286(uVar9,0,unaff_r7[3],(int)*(short *)(unaff_r4 + in_r3 * 2 + 0x74));
     unaff_r7[0x2e] = uVar8;
     if ((uVar9 == uVar3) && (*(char *)((int)unaff_r5 + 9) < '\0')) {
-      func_0x0c068350(unaff_r7 + 0xf,0x10,0x2c683dc1,uVar8);
+      FUN_0c068350(unaff_r7 + 0xf,0x10,0x2c683dc1,uVar8);
       unaff_r7[0x23] = unaff_r7 + 0x13;
       unaff_r7[0x29] = unaff_r7 + 0xf;
-      func_0x0c1c0ad4();
-      func_0x0c1d9f40(unaff_r7 + 9,unaff_r7[0x29],unaff_r7[0x14],
-                      (int)*(short *)((int)unaff_r7 + 0x6a));
+      FUN_0c1c0ad4();
+      FUN_0c1d9f40(unaff_r7 + 9,unaff_r7[0x29],unaff_r7[0x14],(int)*(short *)((int)unaff_r7 + 0x6a))
+      ;
       sVar7 = (short)((uint)(((int)*(short *)(unaff_r7 + 9) -
                              ((int)*(short *)(unaff_r7 + 9) >> 0x1f)) * 0x8000) >> 0x10);
       sVar4 = *(short *)(unaff_r7 + 7) - sVar7;
@@ -107,21 +107,21 @@ void set_editing(void)
         *(short *)(unaff_r7 + 10) = (*(short *)(unaff_r7 + 10) - sVar7) + sVar2;
       }
       if ((sVar5 <= *(short *)(unaff_r7 + 0xb)) && (*(short *)(unaff_r7 + 10) <= sVar2)) {
-        func_0x0c1c5d14();
+        FUN_0c1c5d14();
       }
     }
     else {
       unaff_r7[0x23] = 0;
       unaff_r7[0x29] = 0;
-      func_0x0c1c0ad4();
+      FUN_0c1c0ad4();
     }
     if (((int)*(short *)(unaff_r4 + 0x14) <=
          (int)*(short *)(unaff_r7 + 8) + (int)*(short *)(unaff_r7 + 0xd) / 2) &&
        ((int)*(short *)(unaff_r7 + 7) - (int)*(short *)(unaff_r7 + 0xd) / 2 <=
         (int)*(short *)(unaff_r4 + 0x18))) {
-      func_0x0c1c1904();
+      disconnect_all_devices();
     }
-    func_0x0c1c0ad4();
+    FUN_0c1c0ad4();
     uVar9 = uVar9 + 1;
   } while (uVar9 <= (uint)unaff_r7[3]);
   return;

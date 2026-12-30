@@ -1,0 +1,41 @@
+// FUN_0c0d80f0 @ 0xc0d80f0  (thumb)
+
+undefined4
+FUN_0c0d80f0(int param_1,int param_2,int param_3,int param_4,int param_5,int param_6,int param_7,
+            int param_8,int param_9)
+
+{
+  undefined4 uVar1;
+  undefined4 *puVar2;
+  undefined4 *puVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  undefined8 *puVar7;
+  undefined8 uVar8;
+  
+  if (((param_5 == param_2) && (param_1 == param_7)) && (param_4 == param_8)) {
+    for (iVar4 = 0; iVar4 < param_7; iVar4 = iVar4 + 1) {
+      for (iVar5 = 0; iVar5 < param_8; iVar5 = iVar5 + 1) {
+        *(undefined8 *)(*(int *)(param_9 + iVar4 * 4) + iVar5 * 8) = 0;
+        for (iVar6 = 0; iVar6 < param_2; iVar6 = iVar6 + 1) {
+          puVar7 = (undefined8 *)(*(int *)(param_9 + iVar4 * 4) + iVar5 * 8);
+          puVar2 = (undefined4 *)(*(int *)(param_3 + iVar4 * 4) + iVar6 * 8);
+          puVar3 = (undefined4 *)(*(int *)(param_6 + iVar5 * 4) + iVar6 * 8);
+          uVar8 = _fusion_async_cb(*puVar2,puVar2[1],*puVar3,puVar3[1]);
+          uVar8 = fusion_center_subscribe_all
+                            (*(undefined4 *)puVar7,*(undefined4 *)((int)puVar7 + 4),(int)uVar8,
+                             (int)((ulonglong)uVar8 >> 0x20));
+          *puVar7 = uVar8;
+        }
+      }
+    }
+    uVar1 = 0;
+  }
+  else {
+    uVar1 = 0xfffffffd;
+  }
+  return uVar1;
+}
+
+

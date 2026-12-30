@@ -26,7 +26,7 @@ int indev_button_proc(int param_1,uint param_2,int param_3)
         if (cVar4 != '\0') {
           uVar5 = 0x2c62ae06;
         }
-        uVar1 = func_0x0c068350(param_1,uVar8,uVar5);
+        uVar1 = FUN_0c068350(param_1,uVar8,uVar5);
         if ((int)uVar1 < 0) {
           return -0x2980;
         }
@@ -38,12 +38,12 @@ int indev_button_proc(int param_1,uint param_2,int param_3)
       }
       for (piVar9 = (int *)0x2c62b228; *piVar9 != 0; piVar9 = piVar9 + 5) {
         if ((piVar9[1] == *(int *)(iVar10 + 4)) &&
-           (iVar7 = func_0x0c06674e(*piVar9,*(undefined4 *)(iVar10 + 8)), iVar7 == 0)) {
-          uVar1 = func_0x0c068350(param_1,uVar8,0x2c62ae14,piVar9[4]);
+           (iVar7 = FUN_0c06674e(*piVar9,*(undefined4 *)(iVar10 + 8)), iVar7 == 0)) {
+          uVar1 = FUN_0c068350(param_1,uVar8,0x2c62ae14,piVar9[4]);
           goto LAB_0c0a7afe;
         }
       }
-      uVar1 = func_0x0c068350(param_1,uVar8,0x2c62ae18);
+      uVar1 = FUN_0c068350(param_1,uVar8,0x2c62ae18);
 LAB_0c0a7afe:
       if (((int)uVar1 < 0) || (uVar8 <= uVar1)) {
         return -0x2980;
@@ -55,7 +55,7 @@ LAB_0c0a7afe:
         }
         cVar4 = *(char *)(*(int *)(iVar10 + 0x14) + uVar6);
         iVar3 = iVar7;
-        if ((cVar4 != '\0') && (iVar2 = func_0x0c0667a4(0x2c62ae0a), iVar2 != 0)) {
+        if ((cVar4 != '\0') && (iVar2 = FUN_0c0667a4(0x2c62ae0a), iVar2 != 0)) {
           iVar3 = iVar7 + 1;
           if (iVar7 == 0xfe) {
             return -0x2980;
@@ -70,7 +70,7 @@ LAB_0c0a7afe:
       }
       uVar8 = uVar8 - uVar1;
       acStack_128[iVar7] = '\0';
-      uVar6 = func_0x0c068350(param_1 + uVar1,uVar8,0x2c64bb12,acStack_128);
+      uVar6 = FUN_0c068350(param_1 + uVar1,uVar8,0x2c64bb12,acStack_128);
       if ((int)uVar6 < 0) {
         return -0x2980;
       }

@@ -15,14 +15,14 @@ void switch_watchface_font(int param_1)
   undefined4 uStack_18;
   undefined4 uStack_14;
   
-  iVar1 = func_0x0c064ea8(*(undefined4 *)(param_1 + 4),0x2c65c1cc);
+  iVar1 = FUN_0c064ea8(*(undefined4 *)(param_1 + 4),0x2c65c1cc);
   if (iVar1 == 0) {
     uVar2 = 4;
     uVar5 = *(undefined4 *)(param_1 + 4);
     uVar4 = 0x2c6677c9;
   }
   else {
-    while (iVar3 = eventbus_handle_watch_only_mode_cb(&cStack_21,iVar1), -1 < iVar3) {
+    while (iVar3 = FUN_0c183340(&cStack_21,iVar1), -1 < iVar3) {
       if ((cStack_21 == '\x01') &&
          (iVar3 = watchface_get_cur_theme_color_group(&uStack_18,iVar1), iVar3 == 0)) {
         puVar6 = *(undefined4 **)(param_1 + 8);
@@ -62,12 +62,12 @@ void switch_watchface_font(int param_1)
         *(char *)(*(int *)(param_1 + 8) + 0x23) = (char)uStack_1c;
       }
     }
-    func_0x0c06a1e0(iVar1);
+    FUN_0c06a1e0(iVar1);
     uVar2 = 6;
     uVar5 = *(undefined4 *)(param_1 + 4);
     uVar4 = 0x2c6677f8;
   }
-  func_0x0c06b0e8(uVar2,uVar4,0x2c667578,uVar5);
+  FUN_0c06b0e8(uVar2,uVar4,0x2c667578,uVar5);
   return;
 }
 

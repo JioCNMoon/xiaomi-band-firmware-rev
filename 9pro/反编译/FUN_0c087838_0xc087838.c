@@ -1,4 +1,4 @@
-//  @ 0xc087838  (thumb)
+// FUN_0c087838 @ 0xc087838  (thumb)
 
 undefined4 FUN_0c087838(undefined1 param_1)
 
@@ -25,7 +25,7 @@ undefined4 FUN_0c087838(undefined1 param_1)
   else {
     cRam200b8b1c = '\0';
     uRam200b8b1d = param_1;
-    iVar4 = func_0x0c0400a2(0x2c5eaef2,100,0x2000,&UNK_0c1074b9,0);
+    iVar4 = FUN_0c0400a2(0x2c5eaef2,100,0x2000,&UNK_0c1074b9,0);
     while (cRam200b8b1c == '\0') {
       iStack_20 = iStack_20 + 1;
       uVar6 = algo_manager();

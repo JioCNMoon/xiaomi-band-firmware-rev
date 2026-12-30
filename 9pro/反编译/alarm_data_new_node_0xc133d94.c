@@ -11,14 +11,14 @@ void alarm_data_new_node(undefined4 param_1,int param_2,int param_3,int param_4)
       ota_upgrade_fail_cb();
       *(undefined4 *)(param_2 + 0x44) = 0;
     }
-    func_0x0c13c810(param_2 + 0x26c);
-    func_0x0c13c810(param_2 + 0x280);
-    func_0x0c124d9c();
+    delay_start_vibration(param_2 + 0x26c);
+    delay_start_vibration(param_2 + 0x280);
+    logo_label1();
     pcVar1 = *(code **)(*(int *)(param_2 + 0x230) + 0x30);
     if (pcVar1 != (code *)0x0) {
       (*pcVar1)();
     }
-    on_create();
+    FUN_0c12d600();
     if ((*(int *)(param_2 + 0x2ac) != 0) && (*(int *)(*(int *)(param_2 + 0x2ac) + 0x1b8) != 0)) {
       *(undefined4 *)(unaff_r5 + 0x124) = 0;
       (*pcRam200a19cc)(*(undefined4 *)(*(int *)(param_2 + 0x2ac) + 0x1b8));
@@ -28,18 +28,18 @@ void alarm_data_new_node(undefined4 param_1,int param_2,int param_3,int param_4)
     (**(code **)(iRam200a1a08 + 0x40))();
     *(undefined1 *)(param_2 + 0x158) = 0;
     if (*(int *)(param_2 + 0x134) != -1) {
-      func_0x0c476050();
+      FUN_0c476050();
     }
     if (*(int *)(param_2 + 0x130) != -1) {
-      func_0x0c476050();
+      FUN_0c476050();
     }
     if (*(int *)(param_2 + 0x138) != -1) {
-      func_0x0c476050();
+      FUN_0c476050();
     }
     if (*(int *)(param_2 + 0x13c) != -1) {
-      func_0x0c476050();
+      FUN_0c476050();
     }
-    func_0x0c124d4c();
+    FUN_0c124d4c();
     miwear_pb_msg_get_installed_list(param_2);
   }
   return;

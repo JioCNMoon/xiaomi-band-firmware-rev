@@ -1,4 +1,4 @@
-//  @ 0xc2af700  (thumb)
+// FUN_0c2af700 @ 0xc2af700  (thumb)
 
 void FUN_0c2af700(void)
 

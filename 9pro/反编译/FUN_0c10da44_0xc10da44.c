@@ -1,4 +1,4 @@
-//  @ 0xc10da44  (thumb)
+// FUN_0c10da44 @ 0xc10da44  (thumb)
 
 void FUN_0c10da44(undefined4 *param_1,int param_2)
 
@@ -30,7 +30,7 @@ void FUN_0c10da44(undefined4 *param_1,int param_2)
     }
   }
   *(short *)(param_1 + 1) = (short)param_2;
-  func_0x0c480384(*param_1);
+  FUN_0c480384(*param_1);
   return;
 }
 

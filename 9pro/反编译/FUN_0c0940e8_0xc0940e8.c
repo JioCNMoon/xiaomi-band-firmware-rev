@@ -1,4 +1,4 @@
-//  @ 0xc0940e8  (thumb)
+// FUN_0c0940e8 @ 0xc0940e8  (thumb)
 
 /* WARNING: Type propagation algorithm not settling */
 
@@ -19,10 +19,10 @@ void FUN_0c0940e8(void)
   longlong lVar12;
   int aiStack_ac [33];
   
-  lVar12 = func_0x0c064b8a(0x2c623bb4,0x26,0);
+  lVar12 = FUN_0c064b8a(0x2c623bb4,0x26,0);
   piVar2 = (int *)lVar12;
   iVar11 = *piVar2;
-  if ((lVar12 < 0) || (iVar3 = func_0x0c07112c(0xf0), iVar3 == 0)) {
+  if ((lVar12 < 0) || (iVar3 = FUN_0c07112c(0xf0), iVar3 == 0)) {
     return;
   }
   iVar10 = iVar3 + 8;
@@ -35,7 +35,7 @@ void FUN_0c0940e8(void)
   if (iVar7 == *(int *)(iVar3 + 0xc)) goto LAB_0c094148;
   uVar6 = 0x252;
   do {
-    func_0x0c064b8a(0x2c62468a,uVar6);
+    FUN_0c064b8a(0x2c62468a,uVar6);
 LAB_0c094148:
     uVar9 = piVar2[0x21];
     if (uVar9 == 0xffffffff) {
@@ -67,24 +67,24 @@ LAB_0c094228:
             }
           }
         }
-        iVar4 = func_0x0c45482a(uVar9);
+        iVar4 = FUN_0c45482a(uVar9);
         if (iVar4 != 0) goto LAB_0c094174;
         aiStack_ac[1] = 1;
-        iVar7 = func_0x0c2f08d0(uVar9,1,0xb,aiStack_ac + 1,4);
+        iVar7 = FUN_0c2f08d0(uVar9,1,0xb,aiStack_ac + 1,4);
         if (iVar7 != 0) {
-          piVar8 = (int *)func_0x0c064120();
+          piVar8 = (int *)nfc_app_bridge_sem_timedwait();
           iVar4 = -*piVar8;
           if (*piVar8 != 0) goto LAB_0c094174;
         }
         *(uint *)(iVar3 + 0x6c) = uVar9;
         if ((*(char *)(iVar3 + 0x10) == '\x0f') && ((*(uint *)(iVar3 + 0x34) & 3) == 0)) {
           aiStack_ac[0] = 0x80;
-          iVar7 = func_0x0c2f0598(uVar9,aiStack_ac + 1,aiStack_ac);
+          iVar7 = FUN_0c2f0598(uVar9,aiStack_ac + 1,aiStack_ac);
           if (iVar7 == 0) {
             if (0 < aiStack_ac[0]) goto LAB_0c09420c;
           }
           else {
-            piVar8 = (int *)func_0x0c064120();
+            piVar8 = (int *)nfc_app_bridge_sem_timedwait();
             if (*piVar8 == 0) {
 LAB_0c09420c:
               *(uint *)(iVar3 + 0x34) = *(uint *)(iVar3 + 0x34) | 0x2000000;
@@ -127,7 +127,7 @@ LAB_0c094288:
       *(int *)(iVar3 + 0xe0) = iVar3 + 0xe0;
       *(int *)(iVar3 + 0xe4) = iVar3 + 0xe0;
       iVar11 = *(int *)(iVar11 + 0xa0);
-      uVar6 = func_0x0c457874(iVar10,iVar3);
+      uVar6 = FUN_0c457874(iVar10,iVar3);
       *(undefined4 *)(iVar11 + 0xc) = uVar6;
       return;
     }

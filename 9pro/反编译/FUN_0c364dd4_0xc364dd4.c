@@ -1,4 +1,4 @@
-//  @ 0xc364dd4  (thumb)
+// FUN_0c364dd4 @ 0xc364dd4  (thumb)
 
 void FUN_0c364dd4(int *param_1)
 
@@ -27,13 +27,13 @@ void FUN_0c364dd4(int *param_1)
   FUN_0c35e5e0(3,0x2c6aaf8d,0x2c7119fe,0x21b,0x2c711a5c,0x2c711a15,0x2c5e8ede,0x2c71191d);
   uVar1 = 0x21b;
   while( true ) {
-    func_0x0c064b8a(0x2c71199a,uVar1,0);
+    FUN_0c064b8a(0x2c71199a,uVar1,0);
 LAB_0c364e0a:
     if (*(int *)(iVar5 + 0x60) != 0) break;
     FUN_0c35e5e0(3,0x2c6aaf8d,0x2c7119fe,0x21c,0x2c711aa7,0x2c711a15,0x2c5e8ede,0x2c711a7a);
     uVar1 = 0x21c;
   }
-  func_0x0c094f54(iVar5 + 0x124);
+  FUN_0c094f54(iVar5 + 0x124);
   iVar7 = *(int *)(iVar5 + 0x11c);
   for (iVar6 = *(int *)(iVar5 + 0x118); iVar7 != iVar6; iVar6 = iVar6 + 0x20) {
     uStack_34 = 0;
@@ -44,7 +44,7 @@ LAB_0c364e0a:
     uStack_3c = 0;
     iStack_2c = 0;
     iStack_38 = 0;
-    func_0x0c477d7a(&uStack_34,iVar6);
+    FUN_0c477d7a(&uStack_34,iVar6);
     uVar1 = *(undefined4 *)(iVar6 + 0xc);
     iVar3 = *(int *)(iVar6 + 0x10);
     if (iVar3 != 0) {
@@ -59,8 +59,8 @@ LAB_0c364e0a:
     uStack_44 = iStack_4c;
     uStack_50 = uVar1;
     iStack_4c = iVar3;
-    func_0x0c46978e(&uStack_48);
-    func_0x0c477d7a(&uStack_40,iVar6 + 0x14);
+    FUN_0c46978e(&uStack_48);
+    FUN_0c477d7a(&uStack_40,iVar6 + 0x14);
     iVar3 = iStack_2c;
     if (-1 < uStack_34 << 0x1f) {
       iVar3 = (int)&uStack_34 + 1;
@@ -74,18 +74,18 @@ LAB_0c364e0a:
       iVar2 = (int)&uStack_40 + 1;
     }
     (**(code **)(iVar5 + 0x60))(iVar3,uVar1,iVar2,*(undefined4 *)(iVar5 + 0x6c));
-    func_0x0c0761d8(&uStack_40);
-    func_0x0c46978e(&uStack_50);
-    func_0x0c0761d8(&uStack_34);
+    FUN_0c0761d8(&uStack_40);
+    FUN_0c46978e(&uStack_50);
+    FUN_0c0761d8(&uStack_34);
   }
   iVar7 = *(int *)(iVar5 + 0x118);
   iVar6 = *(int *)(iVar5 + 0x11c);
   while (iVar7 != iVar6) {
     iVar6 = iVar6 + -0x20;
-    func_0x0c4697da(iVar6);
+    FUN_0c4697da(iVar6);
   }
   *(int *)(iVar5 + 0x11c) = iVar7;
-  func_0x0c094f70(iVar5 + 0x124);
+  FUN_0c094f70(iVar5 + 0x124);
   return;
 }
 

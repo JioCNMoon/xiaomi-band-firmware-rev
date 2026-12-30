@@ -11,7 +11,7 @@ undefined4 BreamHelper_Init(void)
     uVar2 = 0x16;
   }
   else {
-    func_0x0c06a09c(0x2c706304);
+    http_code(0x2c706304);
     uVar2 = 0;
   }
   return uVar2;

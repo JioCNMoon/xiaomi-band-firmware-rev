@@ -1,4 +1,4 @@
-//  @ 0xc4c4fd6  (thumb)
+// FUN_0c4c4fd6 @ 0xc4c4fd6  (thumb)
 
 undefined4 FUN_0c4c4fd6(float *param_1,int param_2,float *param_3,byte *param_4)
 

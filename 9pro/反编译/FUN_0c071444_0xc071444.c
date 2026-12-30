@@ -1,4 +1,4 @@
-//  @ 0xc071444  (thumb)
+// FUN_0c071444 @ 0xc071444  (thumb)
 
 undefined4 FUN_0c071444(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -19,7 +19,7 @@ undefined4 FUN_0c071444(int param_1,int param_2,undefined4 param_3,undefined4 pa
   *(uint *)(iVar1 + 4) = uVar3 & 0xffff3fff;
   switch(param_3) {
   case 0:
-    goto code_r0x0c071480;
+    goto LAB_0c071480;
   case 1:
     uVar3 = uVar3 & 0xffff07ff | 0x800;
     break;
@@ -29,16 +29,16 @@ undefined4 FUN_0c071444(int param_1,int param_2,undefined4 param_3,undefined4 pa
   case 3:
   case 4:
     *(uint *)(iVar1 + 4) = uVar3 & 0xffff3fff | 0x4000;
-    goto code_r0x0c071480;
+    goto LAB_0c071480;
   default:
     FUN_0c06b0e8(4,0x2c5e5d6f,0x2c5e6eb1);
     return 0xffffffff;
   }
   *(uint *)(iVar1 + 4) = uVar3;
-code_r0x0c071480:
+LAB_0c071480:
   *(uint *)(param_1 + (short)((ulonglong)uVar4 >> 0x20) * 0x10 + 4) =
        uVar2 | *(uint *)(iVar1 + 4) & 0xff00ff00 | 0x10000;
-  func_0x0c4784e8();
+  FUN_0c4784e8();
   return 0;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc1d9ca8  (thumb)
+// FUN_0c1d9ca8 @ 0xc1d9ca8  (thumb)
 
 void FUN_0c1d9ca8(int *param_1,uint param_2,undefined4 param_3,code *param_4)
 
@@ -25,7 +25,7 @@ LAB_0c1d9d0e:
         (*param_4)(param_2,param_3,puVar4,param_1);
         return;
       }
-      piVar2 = (int *)func_0x0c071170(0xc);
+      piVar2 = (int *)FUN_0c071170(0xc);
       if (piVar2 == (int *)0x0) {
         return;
       }

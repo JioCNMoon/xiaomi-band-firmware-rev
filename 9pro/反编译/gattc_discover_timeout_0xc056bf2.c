@@ -15,7 +15,7 @@ void gattc_discover_timeout(undefined4 param_1,uint param_2,uint param_3,int par
         add_scan_device(param_1,iVar2 + param_2 & 0xff,param_4 + iVar2,param_3 - iVar2 & 0xff);
         return;
       }
-      func_0x0c463e74(param_1,(short)((uint6)uVar3 >> 0x20));
+      FUN_0c463e74(param_1,(short)((uint6)uVar3 >> 0x20));
     }
     else {
       *(undefined1 *)(param_4 + iVar2) = *(undefined1 *)uVar3;

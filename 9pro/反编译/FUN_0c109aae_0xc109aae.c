@@ -1,4 +1,4 @@
-//  @ 0xc109aae  (thumb)
+// FUN_0c109aae @ 0xc109aae  (thumb)
 
 undefined4 FUN_0c109aae(void)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c109aae(void)
     set_holidays_info_cb();
   }
   uVar1 = FUN_0c107540();
-  control_btn_click_handler(uVar1,1,0x2c6d3f50);
+  FUN_0c1097be(uVar1,1,0x2c6d3f50);
   return 1;
 }
 

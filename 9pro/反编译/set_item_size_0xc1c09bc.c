@@ -20,7 +20,7 @@ uint set_item_size(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
       return 0;
     }
   }
-  piVar1 = (int *)func_0x0c4746e0(*(undefined4 *)(*(int *)(param_1 + 4) + 8),0);
+  piVar1 = (int *)FUN_0c4746e0(*(undefined4 *)(*(int *)(param_1 + 4) + 8),0);
   iVar4 = 0;
   while (piVar1 != (int *)0x0) {
     if (((*piVar1 != 0) && ((char)piVar1[2] < '\0')) &&
@@ -36,14 +36,14 @@ uint set_item_size(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
       }
     }
     iVar4 = iVar4 + 1;
-    piVar1 = (int *)func_0x0c4746e0(*(undefined4 *)(*(int *)(param_1 + 4) + 8),iVar4);
+    piVar1 = (int *)FUN_0c4746e0(*(undefined4 *)(*(int *)(param_1 + 4) + 8),iVar4);
   }
   uVar2 = FUN_0c1c098c(0,param_1);
   iVar4 = 0;
   if (uVar2 == 0) {
     return 0;
   }
-  while (piVar1 = (int *)func_0x0c4746e0(*(undefined4 *)(*(int *)(param_1 + 4) + 8),iVar4),
+  while (piVar1 = (int *)FUN_0c4746e0(*(undefined4 *)(*(int *)(param_1 + 4) + 8),iVar4),
         piVar1 != (int *)0x0) {
     if (uVar2 != 1) {
       return uVar2;

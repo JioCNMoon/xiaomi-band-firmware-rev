@@ -1,4 +1,4 @@
-//  @ 0xc341ae2  (thumb)
+// FUN_0c341ae2 @ 0xc341ae2  (thumb)
 
 void FUN_0c341ae2(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -12,7 +12,7 @@ void FUN_0c341ae2(undefined4 param_1,undefined4 param_2,undefined4 param_3,int p
   if (iVar1 == 0) {
     iVar1 = FUN_0c3413d0(3);
     if (iVar1 != 0) {
-      func_0x0c06b0e8(3,0x2c6fdfb2);
+      FUN_0c06b0e8(3,0x2c6fdfb2);
     }
   }
   else {

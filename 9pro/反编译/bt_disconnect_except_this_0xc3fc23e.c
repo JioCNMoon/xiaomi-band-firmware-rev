@@ -11,11 +11,12 @@ void bt_disconnect_except_this(int param_1)
   
   do {
     if (unaff_r7 == 4) {
-      uVar1 = func_0x0c485d68(*unaff_r8,unaff_r8[1],*unaff_r6,unaff_r6[1]);
+      uVar1 = hal_codec_set_adc_hbf_bypass_cnt(*unaff_r8,unaff_r8[1],*unaff_r6,unaff_r6[1]);
       *(undefined8 *)(unaff_r6 + 200) = uVar1;
     }
     else {
-      uVar1 = func_0x0c485d68(unaff_r5[-0x10e],unaff_r5[-0x10d],*unaff_r5,unaff_r5[1]);
+      uVar1 = hal_codec_set_adc_hbf_bypass_cnt
+                        (unaff_r5[-0x10e],unaff_r5[-0x10d],*unaff_r5,unaff_r5[1]);
       *(undefined8 *)(unaff_r5 + 200) = uVar1;
     }
     unaff_r6 = unaff_r6 + 8;

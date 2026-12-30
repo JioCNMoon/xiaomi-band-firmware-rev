@@ -1,4 +1,4 @@
-// inactivity_prompt @ 0xc366300  (FUN_0c3a2658)
+// inactivity_prompt @ 0xc366300  (thumb)
 
 void inactivity_prompt(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

@@ -1,4 +1,4 @@
-//  @ 0xc3e4c08  (thumb)
+// FUN_0c3e4c08 @ 0xc3e4c08  (thumb)
 
 undefined4 FUN_0c3e4c08(void)
 
@@ -6,13 +6,13 @@ undefined4 FUN_0c3e4c08(void)
   undefined4 *puVar1;
   undefined4 unaff_r5;
   
-  puVar1 = (undefined4 *)func_0x0c10a58c();
+  puVar1 = (undefined4 *)FUN_0c10a58c();
   *puVar1 = unaff_r5;
-  func_0x0c10889c();
-  func_0x0c476750();
-  func_0x0c108804();
-  func_0x0c0ffe22();
-  func_0x0c109c44();
+  FUN_0c10889c();
+  FUN_0c476750();
+  FUN_0c108804();
+  FUN_0c0ffe22();
+  update_status_bar();
   return 1;
 }
 

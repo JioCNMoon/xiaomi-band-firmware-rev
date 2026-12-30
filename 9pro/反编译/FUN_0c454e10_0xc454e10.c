@@ -1,4 +1,4 @@
-//  @ 0xc454e10  (thumb)
+// FUN_0c454e10 @ 0xc454e10  (thumb)
 
 void FUN_0c454e10(void)
 
@@ -11,14 +11,14 @@ void FUN_0c454e10(void)
   undefined4 *unaff_r7;
   int iVar5;
   
-  func_0x0c093348();
+  event_osahs_sync();
   *(undefined4 *)(unaff_r4 + 0xac) = 0;
   if (*(int *)(unaff_r4 + 0xac) == 2) {
     return;
   }
   iVar5 = *(int *)(unaff_r4 + 0x68);
   if (*(int *)(unaff_r4 + 0xac) == 0) {
-    iVar1 = func_0x0c06873c(iVar5,(undefined4 *)(unaff_r4 + 0x8c));
+    iVar1 = FUN_0c06873c(iVar5,(undefined4 *)(unaff_r4 + 0x8c));
     if (iVar1 != 0) goto LAB_0c454dec;
     while( true ) {
       iVar1 = iRam200e1264;
@@ -49,14 +49,14 @@ void FUN_0c454e10(void)
   unaff_r7[5] = uVar2;
   unaff_r7[6] = uVar3;
   unaff_r7[7] = uVar4;
-  func_0x0c06870a();
-  iVar5 = func_0x0c06874c(iVar5,1);
+  FUN_0c06870a();
+  iVar5 = FUN_0c06874c(iVar5,1);
   if (iVar5 == 0) {
     *(undefined4 *)(unaff_r4 + 0xac) = 2;
     return;
   }
 LAB_0c454dec:
-  func_0x0c064120();
+  nfc_app_bridge_sem_timedwait();
   return;
 }
 

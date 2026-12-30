@@ -1,4 +1,4 @@
-//  @ 0xc3bcf74  (thumb)
+// FUN_0c3bcf74 @ 0xc3bcf74  (thumb)
 
 void FUN_0c3bcf74(void)
 
@@ -16,7 +16,7 @@ void FUN_0c3bcf74(void)
   byte unaff_r10;
   bool bVar6;
   
-  sVar2 = func_0x0c434ef0();
+  sVar2 = FUN_0c434ef0();
   sVar2 = *(short *)(unaff_r5 + 0xb0) * (*(short *)(unaff_r4 + 4) + sVar2);
   if ((int)unaff_r6 <=
       (int)sVar2 + (int)(short)((*(short *)(unaff_r5 + 0x1a) + 1) - *(short *)(unaff_r5 + 0x16))) {

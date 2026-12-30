@@ -1,4 +1,4 @@
-//  @ 0xc4ace74  (thumb)
+// FUN_0c4ace74 @ 0xc4ace74  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c4accaa) */
 /* WARNING: Removing unreachable block (ram,0x0c4accb8) */
@@ -47,7 +47,7 @@ uint FUN_0c4ace74(undefined4 *param_1,byte *param_2)
 LAB_0c4acbac:
   do {
     while( true ) {
-      func_0x0c064b8a(0x2c7abff0,uVar5,uVar8);
+      FUN_0c064b8a(0x2c7abff0,uVar5,uVar8);
       pbVar6 = extraout_r1;
 LAB_0c4acbb2:
       uStack_38 = uVar12 & 8;
@@ -81,7 +81,7 @@ LAB_0c4acbb2:
       bStack_2a = 0;
 LAB_0c4acbf6:
       if ((*(char *)(uVar10 * 8 + 0x200eaa14 + uVar9) == '\0') ||
-         (uVar15 = func_0x0c4ac9ac(uVar10,uVar9), iVar7 = (int)((ulonglong)uVar15 >> 0x20),
+         (uVar15 = FUN_0c4ac9ac(uVar10,uVar9), iVar7 = (int)((ulonglong)uVar15 >> 0x20),
          (int)uVar15 != 0)) {
         uStack_38 = 1;
       }

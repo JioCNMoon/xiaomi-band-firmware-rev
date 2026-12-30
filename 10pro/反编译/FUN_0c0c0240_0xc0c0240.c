@@ -1,4 +1,4 @@
-// FUN_0c0c0240 @ 0xc0c0240  (FUN_0c3a2658)
+// FUN_0c0c0240 @ 0xc0c0240  (thumb)
 
 void FUN_0c0c0240(undefined4 param_1,undefined4 param_2)
 
@@ -15,9 +15,9 @@ void FUN_0c0c0240(undefined4 param_1,undefined4 param_2)
         return;
       }
 LAB_0c0c0280:
-      func_0x0c0bed34();
-      func_0x0c0bf948(iVar2,param_2);
-      func_0x0c0bf4c8(iVar2,param_2);
+      FUN_0c0bed34();
+      FUN_0c0bf948(iVar2,param_2);
+      FUN_0c0bf4c8(iVar2,param_2);
       return;
     }
     if (iVar1 == 0x1b) {

@@ -1,4 +1,4 @@
-//  @ 0xc23c3a4  (thumb)
+// FUN_0c23c3a4 @ 0xc23c3a4  (thumb)
 
 undefined4 FUN_0c23c3a4(void)
 
@@ -15,7 +15,7 @@ undefined4 FUN_0c23c3a4(void)
   uStack00000004 = *unaff_r5;
   uStack00000000 = unaff_r5[1];
   uStack0000000c = in_r3;
-  func_0x0c06b0e8();
+  FUN_0c06b0e8();
   return 0x200cbc20;
 }
 

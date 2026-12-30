@@ -1,4 +1,4 @@
-//  @ 0xc2426f8  (thumb)
+// FUN_0c2426f8 @ 0xc2426f8  (thumb)
 
 void FUN_0c2426f8(int param_1)
 
@@ -12,7 +12,7 @@ void FUN_0c2426f8(int param_1)
   
   iVar5 = *(int *)(param_1 + 0xc);
   bVar3 = *(byte *)(param_1 + 8) & 0x7f;
-  func_0x0c1b9f2c(uRam200bf388,auStack_1c);
+  FUN_0c1b9f2c(uRam200bf388,auStack_1c);
   if (bVar3 == 1) {
     uRam200cc180 = auStack_1c[0];
   }
@@ -24,7 +24,7 @@ void FUN_0c2426f8(int param_1)
     sVar1 = (short)uRam200cc154 - (short)uRam200cc180;
     iVar4 = (int)(short)(uRam200cc154._2_2_ - uRam200cc180._2_2_);
     uRam200cc154 = uVar2;
-    func_0x0c06b0e8(6,0x2c69afb8,0x2c624167,0x2c6abb8c,(int)sVar1,iVar4);
+    FUN_0c06b0e8(6,0x2c69afb8,0x2c624167,0x2c6abb8c,(int)sVar1,iVar4);
     if ((((ushort)(sVar1 + 0x19U) < 0x33) && (iVar4 < 0x1a)) &&
        (iVar4 + 0x19 < 0 == SCARRY4(iVar4,0x19))) {
       iRam200cc124 = *(int *)(iVar5 * 0x1c + 0x200a4e5c);

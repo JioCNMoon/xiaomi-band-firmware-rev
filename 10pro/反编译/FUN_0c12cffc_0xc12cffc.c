@@ -1,4 +1,4 @@
-// FUN_0c12cffc @ 0xc12cffc  (FUN_0c3a2658)
+// FUN_0c12cffc @ 0xc12cffc  (thumb)
 
 int FUN_0c12cffc(int param_1,undefined4 *param_2)
 
@@ -19,13 +19,13 @@ int FUN_0c12cffc(int param_1,undefined4 *param_2)
     goto LAB_0c12d01a;
   }
   if (*pcVar2 == '0') {
-    iVar1 = func_0x0c1305d8(pcVar2[1],8,0);
+    iVar1 = FUN_0c1305d8(pcVar2[1],8,0);
     if (iVar1 != 0) {
       param_1 = 8;
       pcVar2 = pcVar2 + 1;
       goto LAB_0c12d01a;
     }
-    if (((pcVar2[1] & 0xdfU) == 0x58) && (iVar1 = func_0x0c1305d8(pcVar2[2],0x10,0), iVar1 != 0)) {
+    if (((pcVar2[1] & 0xdfU) == 0x58) && (iVar1 = FUN_0c1305d8(pcVar2[2],0x10,0), iVar1 != 0)) {
       param_1 = 0x10;
       pcVar2 = pcVar2 + 2;
       goto LAB_0c12d01a;

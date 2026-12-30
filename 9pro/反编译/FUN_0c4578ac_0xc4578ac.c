@@ -1,4 +1,4 @@
-//  @ 0xc4578ac  (thumb)
+// FUN_0c4578ac @ 0xc4578ac  (thumb)
 
 undefined4 FUN_0c4578ac(byte *param_1,int *param_2,undefined4 *param_3,int param_4)
 
@@ -38,7 +38,7 @@ undefined4 FUN_0c4578ac(byte *param_1,int *param_2,undefined4 *param_3,int param
               uStack_2e = 0;
               bStack_30 = bVar2;
               bStack_2f = bVar1;
-              bVar3 = func_0x0c0657ec(&bStack_30,auStack_2c,0x10);
+              bVar3 = FUN_0c0657ec(&bStack_30,auStack_2c,0x10);
               param_1 = param_1 + 2;
               uVar7 = uVar8 - 3;
               goto LAB_0c45794e;

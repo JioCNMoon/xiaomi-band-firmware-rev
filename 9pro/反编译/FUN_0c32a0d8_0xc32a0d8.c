@@ -1,4 +1,4 @@
-//  @ 0xc32a0d8  (thumb)
+// FUN_0c32a0d8 @ 0xc32a0d8  (thumb)
 
 undefined4 FUN_0c32a0d8(void)
 
@@ -29,7 +29,7 @@ undefined4 FUN_0c32a0d8(void)
       }
       FUN_0c323da8();
       *(undefined4 *)(unaff_r6 + 0x1e8) = 0;
-      func_0x0c42695c();
+      FUN_0c42695c();
     }
   }
   else if ((*(int *)(unaff_r6 + 0x8c) != 0) && (iVar1 = FUN_0c323c48(), iVar1 != 0)) {

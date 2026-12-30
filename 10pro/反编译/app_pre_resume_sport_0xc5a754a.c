@@ -1,4 +1,4 @@
-// app_pre_resume_sport @ 0xc5a754a  (FUN_0c3a2658)
+// app_pre_resume_sport @ 0xc5a754a  (thumb)
 
 void app_pre_resume_sport(void)
 

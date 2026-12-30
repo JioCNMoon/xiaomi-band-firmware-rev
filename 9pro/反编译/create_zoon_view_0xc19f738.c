@@ -6,7 +6,7 @@ void create_zoon_view(int *param_1,int *param_2)
   int *piVar1;
   int iVar2;
   
-  piVar1 = (int *)func_0x0c4916d8(0xc);
+  piVar1 = (int *)FUN_0c4916d8(0xc);
   iVar2 = *param_2;
   piVar1[1] = (int)param_1;
   piVar1[2] = iVar2;

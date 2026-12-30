@@ -1,4 +1,4 @@
-//  @ 0xc09d95c  (thumb)
+// FUN_0c09d95c @ 0xc09d95c  (thumb)
 
 /* WARNING: Instruction at (ram,0x0c11da22) overlaps instruction at (ram,0x0c11da20)
     */
@@ -32,8 +32,7 @@ undefined4 * FUN_0c09d95c(int param_1,int param_2,int param_3)
   undefined8 uVar22;
   longlong lVar23;
   
-  if ((param_1 == 0) || (puVar4 = (undefined4 *)func_0x0c071170(0xa8), puVar4 == (undefined4 *)0x0))
-  {
+  if ((param_1 == 0) || (puVar4 = (undefined4 *)FUN_0c071170(0xa8), puVar4 == (undefined4 *)0x0)) {
     return (undefined4 *)0x0;
   }
   puVar4[7] = 0;
@@ -56,10 +55,10 @@ LAB_0c09d9ae:
         puVar4[0xb] = 1;
       }
       iVar6 = func_0x0c434888(param_1);
-      iVar7 = func_0x0c071170(iVar6 + 1);
+      iVar7 = FUN_0c071170(iVar6 + 1);
       puVar4[6] = iVar7;
       if (iVar7 != 0) {
-        func_0x0c068350(iVar7,iVar6 + 1,0x2c64bb12,param_1);
+        FUN_0c068350(iVar7,iVar6 + 1,0x2c64bb12,param_1);
         if (puVar4[4] == 0x1c4f) {
           uVar5 = 1;
         }
@@ -79,18 +78,18 @@ LAB_0c09d9ae:
           uVar5 = uVar5 | uVar17;
         }
         if (param_2 < 0) {
-          uVar22 = func_0x0c2fe30c(param_1,uVar5,0x1b6);
+          uVar22 = clearExcept(param_1,uVar5,0x1b6);
           uVar5 = (uint)((ulonglong)uVar22 >> 0x20);
           param_2 = (int)uVar22;
         }
         puVar4[5] = param_2;
         if (param_2 != -1) {
           if (puVar4[4] == 1) {
-            func_0x0c2fe1f4(param_2,uVar5,0,0,2);
+            FUN_0c2fe1f4(param_2,uVar5,0,0,2);
             puVar4[4] = 0x79b1;
           }
           else if (puVar4[4] == 0x1c4f) {
-            lVar23 = func_0x0c2fe1f4(param_2);
+            lVar23 = FUN_0c2fe1f4(param_2);
             if (lVar23 == -1) {
               puVar4[0xe] = 0;
               puVar4[0xf] = 0;
@@ -118,11 +117,11 @@ LAB_0c09d9ae:
           puVar4[3] = 0;
           return puVar4;
         }
-        func_0x0c070790(puVar4[6]);
+        FUN_0c070790(puVar4[6]);
       }
     }
 LAB_0c09d9be:
-    func_0x0c070790(puVar4);
+    FUN_0c070790(puVar4);
     return (undefined4 *)0x0;
   }
   uVar20 = uVar17 - 0x30 & 0xff;
@@ -165,17 +164,17 @@ LAB_0c09d9be:
   if (7 < uVar18) goto LAB_0c09d9ae;
   switch(uVar18) {
   case 0:
-    goto code_r0x0c11da48;
+    goto FUN_0c11da48;
   default:
     coprocessor_moveto(8,5,4,*(uint *)(&UNK_0c09da00 + uVar18 * 4) & 0xfffffffe,in_cr4,in_cr8);
     puVar4 = (undefined4 *)0x67;
     if (param_2 == 1) {
-      func_0x0c11c3a0(0x67);
-      puVar4 = (undefined4 *)func_0x0c11d6f8(0);
+      FUN_0c11c3a0(0x67);
+      puVar4 = (undefined4 *)notify_calendar_icon_with_num(0);
     }
     return puVar4;
   case 4:
-code_r0x0c11da20:
+FUN_0c11da20:
     uVar5 = (uint)((ulonglong)((longlong)(int)uVar20 * (longlong)(int)uVar5) >> 0x20);
     uVar15 = uVar5;
 code_r0x0c11da26:
@@ -183,10 +182,10 @@ code_r0x0c11da26:
       if (uVar5 != 0) goto code_r0x0c11da32;
       if (uVar15 == 0) {
 code_r0x0c11dd8e:
-        uVar5 = func_0x0c11c2c0(*(ushort *)((int)puVar4 + 0xa2) + uVar20 & 0xffff);
+        uVar5 = media_data_read_song_file(*(ushort *)((int)puVar4 + 0xa2) + uVar20 & 0xffff);
         if (uVar5 == 1) {
           uVar20 = uVar20 + 1 & 0xffff;
-          goto code_r0x0c11da20;
+          goto FUN_0c11da20;
         }
         switch(*(undefined1 *)((int)puVar4 + 1)) {
         case 4:
@@ -209,7 +208,7 @@ code_r0x0c11dd8e:
                 goto code_r0x0c11da26;
               }
               *(undefined1 *)((int)puVar4 + 1) = 6;
-              goto code_r0x0c11da20;
+              goto FUN_0c11da20;
             }
             if (uVar5 != 0xfd) goto code_r0x0c11daa0;
           }
@@ -286,7 +285,7 @@ code_r0x0c11db1c:
         case 8:
           goto code_r0x0c11dbba;
         default:
-          goto code_r0x0c11da20;
+          goto FUN_0c11da20;
         }
         uVar20 = uVar20 + 1 & 0xffff;
 code_r0x0c11dac2:
@@ -300,9 +299,9 @@ code_r0x0c11dac2:
     }
     goto code_r0x0c11da34;
   case 5:
-    goto code_r0x0c11da4c;
+    goto notify_set_icon;
   case 7:
-    goto code_r0x0c11da50;
+    goto media_protocol_parse_songlist_request;
   }
 code_r0x0c11dbba:
   bVar9 = *(byte *)((int)puVar4 + 0x5a);
@@ -373,7 +372,7 @@ code_r0x0c11dc76:
       }
       *(byte *)(puVar4 + 0x17) = bVar1 + 1;
 code_r0x0c11dd48:
-      func_0x0c11c1ec();
+      updata_notification_reply_sms_cb();
 code_r0x0c11ddfa:
       uVar12 = 4;
 code_r0x0c11db5a:
@@ -454,14 +453,14 @@ code_r0x0c11da34:
   uVar19 = *(short *)((int)puVar4 + 0xa2) + 0x10;
   *(ushort *)((int)puVar4 + 0xa2) = uVar19;
   if (uVar15 != 0) goto code_r0x0c11da4a;
-  if (uVar5 != 0) goto code_r0x0c11da48;
+  if (uVar5 != 0) goto FUN_0c11da48;
   if ((int)((uint)uVar19 + (uint)*(byte *)((int)puVar4 + 0x13) * -8) < 0 !=
       SBORROW4((uint)uVar19,(uint)*(byte *)((int)puVar4 + 0x13) * 8)) {
-    iVar6 = func_0x0c11d5b0((uVar19 >> 2) + 4);
+    iVar6 = FUN_0c11d5b0((uVar19 >> 2) + 4);
     if (iVar6 == 0) {
       return (undefined4 *)0x0;
     }
-    goto code_r0x0c11da48;
+    goto FUN_0c11da48;
   }
   if (uVar18 == 1) goto code_r0x0c11dd9e;
   if (uVar18 == 2) {
@@ -471,26 +470,26 @@ code_r0x0c11da34:
   if (uVar18 != 3) goto code_r0x0c11ddc4;
   uVar5 = 1;
   goto code_r0x0c11da56;
-code_r0x0c11da48:
+FUN_0c11da48:
   uVar5 = 1;
 code_r0x0c11da4a:
   bVar21 = uVar18 == 1;
-code_r0x0c11da4c:
+notify_set_icon:
   if (bVar21) {
 code_r0x0c11dd9e:
-    func_0x0c11c0cc();
+    home_to_notify_stats_event();
 code_r0x0c11dda2:
-    uVar5 = func_0x0c11d628();
+    uVar5 = media_protocol_find_songlist();
     if (uVar5 == 0xe5) {
       return (undefined4 *)0xe5;
     }
-    func_0x0c11c3a0();
+    FUN_0c11c3a0();
   }
   else {
-code_r0x0c11da50:
+media_protocol_parse_songlist_request:
     if (uVar18 == 3) {
 code_r0x0c11da56:
-      func_0x0c11c0cc();
+      home_to_notify_stats_event();
       if (uVar5 == 0) goto code_r0x0c11dda2;
     }
     else if (uVar5 == 0) goto code_r0x0c11ddb2;
@@ -498,7 +497,7 @@ code_r0x0c11ddc4:
     uVar5 = 3;
   }
 code_r0x0c11ddb2:
-  puVar4 = (undefined4 *)func_0x0c11d6f8(uVar5);
+  puVar4 = (undefined4 *)notify_calendar_icon_with_num(uVar5);
   return puVar4;
 }
 

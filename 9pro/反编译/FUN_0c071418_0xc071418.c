@@ -1,4 +1,4 @@
-//  @ 0xc071418  (thumb)
+// FUN_0c071418 @ 0xc071418  (thumb)
 
 undefined4 FUN_0c071418(void)
 
@@ -48,7 +48,7 @@ undefined4 FUN_0c071418(void)
 code_r0x0c071480:
   *(uint *)(iVar1 + (short)((ulonglong)uVar6 >> 0x20) * 0x10 + 4) =
        uVar3 | *(uint *)(iVar2 + 4) & 0xff00ff00 | 0x10000;
-  func_0x0c4784e8();
+  FUN_0c4784e8();
   return 0;
 }
 

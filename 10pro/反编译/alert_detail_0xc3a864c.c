@@ -1,6 +1,6 @@
-// alert_detail @ 0xc3a864c  (FUN_0c3a2658)
+// alert_detail @ 0xc3a864c  (thumb)
 
-/* WARNING: FUN_0c3fd070 at (ram,0x0c46873c) overlaps instruction at (ram,0x0c46873a)
+/* WARNING: Instruction at (ram,0x0c46873c) overlaps instruction at (ram,0x0c46873a)
     */
 
 void alert_detail(undefined4 *param_1)
@@ -22,7 +22,7 @@ void alert_detail(undefined4 *param_1)
   undefined1 auStack_10 [4];
   
   puVar6 = auStack_10;
-  iVar2 = func_0x0c39d68c();
+  iVar2 = FUN_0c39d68c();
   if (*(char *)(iVar2 + 7) == '\0') {
     switch(*(undefined1 *)(param_1[4] + 0xf)) {
     case 1:
@@ -44,20 +44,20 @@ void alert_detail(undefined4 *param_1)
       return;
     }
   }
-  uVar9 = func_0x0c3a8490(param_1,*(undefined1 *)(param_1[4] + 0xe));
+  uVar9 = FUN_0c3a8490(param_1,*(undefined1 *)(param_1[4] + 0xe));
   iVar2 = (int)((ulonglong)uVar9 >> 0x20);
   uVar3 = (int)uVar9 - 1;
   if (4 < uVar3) {
     iVar2 = param_1[3];
-    func_0x0c130d20(7,0x2cb79110,0x2cb78308,*(undefined2 *)(iVar2 + 0x4a),
-                    *(undefined2 *)(iVar2 + 0x48),*(undefined2 *)(iVar2 + 0x46),
-                    *(undefined2 *)(iVar2 + 0x44),*(undefined2 *)(iVar2 + 0x42));
+    FUN_0c130d20(7,0x2cb79110,0x2cb78308,*(undefined2 *)(iVar2 + 0x4a),*(undefined2 *)(iVar2 + 0x48)
+                 ,*(undefined2 *)(iVar2 + 0x46),*(undefined2 *)(iVar2 + 0x44),
+                 *(undefined2 *)(iVar2 + 0x42));
     return;
   }
   fVar7 = extraout_s14;
   switch(uVar3) {
   case 0:
-    coprocessor_load(8,in_cr6,(*(uint *)(&UNK_0c3a86c0 + uVar3 * 4) & 0xfffffffe) + 0x280);
+    coprocessor_load(8,in_cr6,(*(uint *)(uVar3 * 4 + 0xc3a86c0) & 0xfffffffe) + 0x280);
     func_0x0c4c8960(uVar3,1);
     func_0x0c4c8960(param_1[3],1);
     func_0x0c4c8960();
@@ -84,19 +84,19 @@ void alert_detail(undefined4 *param_1)
   case 1:
     puVar6 = (undefined1 *)(uint)*(byte *)((int)param_1 + 0xb);
   case 2:
-    goto code_r0x0c46874a;
+    goto FUN_0c46874a;
   case 3:
     break;
   case 4:
     unaff_r5 = iVar2;
     if (iVar2 == 0x56) {
-      func_0x0c4c91b0(&UNK_0c3a86c0,2);
+      func_0x0c4c91b0(0xc3a86c0,2);
       uVar3 = param_1[7];
     }
   }
   fVar7 = 62.0;
   unaff_s16 = 86.0 - (float)(longlong)unaff_r5;
-code_r0x0c46874a:
+FUN_0c46874a:
   fVar7 = unaff_s16 / fVar7;
   *(uint *)(puVar6 + 4) = (uint)(0.0 < fVar7 * 255.0) * (int)(fVar7 * 255.0);
   func_0x0c4c8e30(uVar3,puVar6[4],0);

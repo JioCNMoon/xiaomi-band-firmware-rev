@@ -1,4 +1,4 @@
-// wkOfSync @ 0xc1ce7dc  (FUN_0c3a2658)
+// wkOfSync @ 0xc1ce7dc  (thumb)
 
 undefined8 wkOfSync(undefined4 param_1)
 
@@ -29,7 +29,7 @@ undefined8 wkOfSync(undefined4 param_1)
         return 0x100000000;
       }
       if (*(char *)((int)puVar2 + 0x11) != '\0') {
-        FUN_0c1ca20c(param_1,0x2cb3ad20);
+        ActResBP(param_1,0x2cb3ad20);
         return 0x600000000;
       }
     }

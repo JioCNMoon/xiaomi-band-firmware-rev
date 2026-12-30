@@ -1,4 +1,4 @@
-//  @ 0xc1a4fa6  (thumb)
+// FUN_0c1a4fa6 @ 0xc1a4fa6  (thumb)
 
 void FUN_0c1a4fa6(undefined4 param_1,undefined4 param_2)
 
@@ -18,15 +18,15 @@ void FUN_0c1a4fa6(undefined4 param_1,undefined4 param_2)
   undefined8 uVar10;
   
   do {
-    func_0x0c1903b4(unaff_r7 + 2,param_2);
+    FUN_0c1903b4(unaff_r7 + 2,param_2);
     puVar7 = (uint *)unaff_r7[3];
-    func_0x0c1903b4(unaff_r7 + 4,*(int *)(unaff_r4 + 0x20) + 0x10);
+    FUN_0c1903b4(unaff_r7 + 4,*(int *)(unaff_r4 + 0x20) + 0x10);
     puVar8 = (uint *)unaff_r7[5];
     if ((*(char *)(unaff_r7 + 2) == '\0') || (*(char *)(unaff_r7 + 4) == '\0')) {
-      uVar2 = func_0x0c190382(*(undefined4 *)(unaff_r4 + 0x20));
+      uVar2 = FUN_0c190382(*(undefined4 *)(unaff_r4 + 0x20));
       unaff_r7[1] = uVar2;
-      func_0x0c190382(*(int *)(unaff_r4 + 0x20) + 0x10);
-      func_0x0c06b0e8(7);
+      FUN_0c190382(*(int *)(unaff_r4 + 0x20) + 0x10);
+      FUN_0c06b0e8(7);
     }
     else {
       uVar4 = *puVar7;
@@ -39,14 +39,14 @@ void FUN_0c1a4fa6(undefined4 param_1,undefined4 param_2)
           bVar9 = 20000 < uVar5 - uVar4;
           uVar3 = uVar6 - !bVar9;
           if (uVar6 != 0 || uVar6 < bVar9) {
-            func_0x0c1903e8(*(undefined4 *)(unaff_r4 + 0x20));
+            FUN_0c1903e8(*(undefined4 *)(unaff_r4 + 0x20));
             goto LAB_0c1a4f8c;
           }
         }
       }
       else if (uVar6 - uVar3 != (uint)(uVar4 < uVar5) ||
                (uVar6 - uVar3) - (uint)(uVar4 < uVar5) < (uint)(20000 < uVar4 - uVar5)) {
-        func_0x0c1903e8(*(int *)(unaff_r4 + 0x20) + 0x10);
+        FUN_0c1903e8(*(int *)(unaff_r4 + 0x20) + 0x10);
         goto LAB_0c1a4f8c;
       }
       *(uint *)(unaff_r5 + 2) = puVar7[2];
@@ -55,7 +55,7 @@ void FUN_0c1a4fa6(undefined4 param_1,undefined4 param_2)
       *(uint *)((int)unaff_r5 + 0x1c) = puVar8[2];
       *(uint *)(unaff_r5 + 4) = puVar8[3];
       *(uint *)((int)unaff_r5 + 0x24) = puVar8[4];
-      uVar10 = func_0x0c18b546(uVar3);
+      uVar10 = widget_day22_enable(uVar3);
       *unaff_r5 = uVar10;
       uVar4 = *puVar7;
       uVar3 = puVar7[1];
@@ -64,28 +64,28 @@ void FUN_0c1a4fa6(undefined4 param_1,undefined4 param_2)
       *(undefined4 *)(unaff_r5 + 6) = 0;
       *(undefined4 *)(unaff_r5 + 5) = 0;
       *(undefined4 *)((int)unaff_r5 + 0x2c) = 0;
-      func_0x0c447a78(*(undefined4 *)(*(int *)(unaff_r4 + 0x20) + 0x30));
-      func_0x0c1903e8(*(int *)(unaff_r4 + 0x20) + 0x10);
-      func_0x0c1903e8(*(undefined4 *)(unaff_r4 + 0x20));
-      uVar10 = func_0x0c18c7c4();
+      FUN_0c447a78(*(undefined4 *)(*(int *)(unaff_r4 + 0x20) + 0x30));
+      FUN_0c1903e8(*(int *)(unaff_r4 + 0x20) + 0x10);
+      FUN_0c1903e8(*(undefined4 *)(unaff_r4 + 0x20));
+      uVar10 = city_list_destory();
       *unaff_r7 = (int)((ulonglong)uVar10 >> 0x20);
       unaff_r7[1] = (int)uVar10;
-      func_0x0c486028(uRam200be6bc);
-      func_0x0c486028(uRam200be6b8);
-      func_0x0c486028(uRam200be6b4);
-      func_0x0c486028(uRam200be6b0);
-      func_0x0c486028(puVar8[4]);
-      func_0x0c486028(puVar8[3]);
-      func_0x0c486028(puVar8[2]);
-      func_0x0c486028(puVar7[4]);
-      func_0x0c486028(puVar7[3]);
-      func_0x0c486028(puVar7[2]);
-      func_0x0c486a24(*puVar7,puVar7[1],1000,0);
-      func_0x0c19a874();
+      FUN_0c486028(uRam200be6bc);
+      FUN_0c486028(uRam200be6b8);
+      FUN_0c486028(uRam200be6b4);
+      FUN_0c486028(uRam200be6b0);
+      FUN_0c486028(puVar8[4]);
+      FUN_0c486028(puVar8[3]);
+      FUN_0c486028(puVar8[2]);
+      FUN_0c486028(puVar7[4]);
+      FUN_0c486028(puVar7[3]);
+      FUN_0c486028(puVar7[2]);
+      FUN_0c486a24(*puVar7,puVar7[1],1000,0);
+      sleep_setting_topic_push();
     }
 LAB_0c1a4f8c:
-    iVar1 = func_0x0c1903a4(*(undefined4 *)(unaff_r4 + 0x20));
-    if ((iVar1 != 0) || (iVar1 = func_0x0c1903a4(*(int *)(unaff_r4 + 0x20) + 0x10), iVar1 != 0)) {
+    iVar1 = FUN_0c1903a4(*(undefined4 *)(unaff_r4 + 0x20));
+    if ((iVar1 != 0) || (iVar1 = FUN_0c1903a4(*(int *)(unaff_r4 + 0x20) + 0x10), iVar1 != 0)) {
       return;
     }
     param_2 = *(undefined4 *)(unaff_r4 + 0x20);

@@ -19,7 +19,7 @@ void get_selected_str(void)
   short unaff_r11;
   
   FUN_0c3bc7d4();
-  iVar3 = func_0x0c434ef0();
+  iVar3 = FUN_0c434ef0();
   iVar7 = (int)(short)(*(short *)(unaff_r4 + 0x16) + unaff_r11);
   uVar4 = unaff_r5;
   for (uVar6 = 0; (int)uVar6 < (int)(uint)*(ushort *)(unaff_r4 + 0x98); uVar6 = uVar6 + 1) {
@@ -50,7 +50,7 @@ LAB_0c3c3258:
   }
   else {
     iVar7 = iVar7 - sVar1;
-    uVar2 = func_0x0c486984(iVar7 * 0x100,iVar7 >> 0x1f,iVar3,iVar3 >> 0x1f);
+    uVar2 = FUN_0c486984(iVar7 * 0x100,iVar7 >> 0x1f,iVar3,iVar3 >> 0x1f);
   }
   uVar8 = *(undefined4 *)(unaff_r7 + 4);
   *(undefined2 *)(unaff_r4 + 0xb6) = uVar2;

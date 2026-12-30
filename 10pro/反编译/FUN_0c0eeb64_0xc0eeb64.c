@@ -1,4 +1,4 @@
-// FUN_0c0eeb64 @ 0xc0eeb64  (FUN_0c3a2658)
+// FUN_0c0eeb64 @ 0xc0eeb64  (thumb)
 
 int FUN_0c0eeb64(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -15,7 +15,7 @@ int FUN_0c0eeb64(int param_1,undefined4 param_2,undefined4 param_3,undefined4 pa
   pcVar5 = *(code **)(param_1 + 0x14);
   piVar6 = *(int **)(*(int *)(param_1 + 0x10) + 0x18);
   if ((*piVar6 == 0) || (pcVar5 == (code *)0x0)) {
-    func_0x0c124180(0x2cb25444,0x153,0,*piVar6,param_4);
+    FUN_0c124180(0x2cb25444,0x153,0,*piVar6,param_4);
 LAB_0c0eebe8:
     piVar6[4] = *(int *)pcVar5;
   }
@@ -32,7 +32,7 @@ LAB_0c0eebe8:
     }
     pcVar3 = (code *)piVar6[4];
     if (pcVar3 == (code *)0x0) {
-      iVar2 = func_0x0c124180(0x2cb25444,0x157,0,0x80,param_4);
+      iVar2 = FUN_0c124180(0x2cb25444,0x157,0,0x80,param_4);
 LAB_0c0eebf8:
       bVar1 = (bool)isCurrentModePrivileged();
       if (bVar1) {
@@ -46,7 +46,7 @@ LAB_0c0eebf8:
       pcVar3 = (code *)piVar6[4];
       if (pcVar3 != (code *)0x0) goto LAB_0c0eeb8c;
 LAB_0c0eeb9e:
-      func_0x0c124180(0x2cb25444,0x16d,0);
+      FUN_0c124180(0x2cb25444,0x16d,0);
     }
     else {
 LAB_0c0eeb8c:
@@ -63,8 +63,8 @@ LAB_0c0eeb8c:
   if (bVar1) {
     setBasePriority((uint)unaff_r6);
   }
-  func_0x0c14690c(pcVar5 + 0x10);
-  func_0x0c138ff8(pcVar5);
+  FUN_0c14690c(pcVar5 + 0x10);
+  aod_alarm_cb(pcVar5);
   return 0;
 }
 

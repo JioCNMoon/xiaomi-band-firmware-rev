@@ -1,4 +1,4 @@
-//  @ 0xc1c3150  (thumb)
+// FUN_0c1c3150 @ 0xc1c3150  (thumb)
 
 void FUN_0c1c3150(int *param_1)
 
@@ -49,7 +49,7 @@ void FUN_0c1c3150(int *param_1)
           if ((int)((uint)*(byte *)(iVar13 + 0x10) << 0x19) < 0) {
             uVar28 = *(undefined4 *)(*(int *)(iVar13 + 0xc) + 8);
             if (*(code **)(iVar13 + 0x20) == (code *)0x0) {
-              func_0x0c066740(uVar28,*(int *)(*(int *)(iVar13 + 0xc) + 0xc) << 2);
+              FUN_0c066740(uVar28,*(int *)(*(int *)(iVar13 + 0xc) + 0xc) << 2);
             }
             else {
               (**(code **)(iVar13 + 0x20))(iVar13,uVar28);
@@ -79,7 +79,7 @@ LAB_0c1c317c:
     psVar10 = (short *)*piVar9;
     uVar19 = (uint)*(byte *)(psVar10 + 8);
     if ((uVar19 & 6) == 6) {
-      func_0x0c1d97ec(3,0x2c67dbda,0x458,0x2c67dff3,0x2c67dbf4);
+      FUN_0c1d97ec(3,0x2c67dbda,0x458,0x2c67dff3,0x2c67dbf4);
       goto LAB_0c1c31dc;
     }
     if ((uVar19 & 0x30) != 0x20) {
@@ -157,7 +157,7 @@ LAB_0c1c317c:
           }
           else {
             if (iStack_30 == 0) {
-              iStack_30 = func_0x0c1d9a5c(0x2800);
+              iStack_30 = FUN_0c1d9a5c(0x2800);
             }
             bVar2 = *(byte *)(psVar10 + 8);
             iVar24 = uVar22 * uVar19 - uVar19;
@@ -212,7 +212,7 @@ LAB_0c1c317c:
           iVar20 = (int)(short)((short)uVar19 + sVar3);
         }
         if (iStack_30 != 0) {
-          func_0x0c1d99dc(iStack_30);
+          FUN_0c1d99dc(iStack_30);
         }
       }
       goto LAB_0c1c31dc;

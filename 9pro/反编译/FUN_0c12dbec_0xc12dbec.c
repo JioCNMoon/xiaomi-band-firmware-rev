@@ -1,4 +1,4 @@
-//  @ 0xc12dbec  (thumb)
+// FUN_0c12dbec @ 0xc12dbec  (thumb)
 
 uint FUN_0c12dbec(uint param_1)
 
@@ -46,31 +46,31 @@ LAB_0c12dbc6:
   case 1:
     if (puVar5 == (undefined4 *)0x0) {
       uVar3 = *(undefined4 *)(unaff_r4 + 0x30);
-code_r0x0c12db86:
+LAB_0c12db86:
       uVar1 = 2;
       break;
     }
-code_r0x0c12db94:
+LAB_0c12db94:
     uVar3 = *puVar5;
     *(undefined4 *)(unaff_r7 + 0xc) = uVar3;
     func_0x0c434888(uVar3);
-    unaff_r11 = func_0x0c126206(unaff_r4 + 0x48,unaff_r6,unaff_r5,*(undefined4 *)(unaff_r7 + 0xc));
+    unaff_r11 = FUN_0c126206(unaff_r4 + 0x48,unaff_r6,unaff_r5,*(undefined4 *)(unaff_r7 + 0xc));
     if (unaff_r11 == 0) goto code_r0x0c12dbbc;
     goto LAB_0c12dbc6;
   case 2:
     if (puVar5 != (undefined4 *)0x0) {
-      iVar4 = func_0x0c1261b8(puVar5,0x2c655648,0xc);
+      iVar4 = FUN_0c1261b8(puVar5,0x2c655648,0xc);
       if (iVar4 != 0) {
         uVar3 = puVar5[1];
-        goto code_r0x0c12db86;
+        goto LAB_0c12db86;
       }
-      goto code_r0x0c12db94;
+      goto LAB_0c12db94;
     }
     *(undefined4 *)(unaff_r4 + 0x4c) = 0;
     *(undefined1 *)(unaff_r4 + 0x48) = 3;
     goto LAB_0c12db6c;
   case 3:
-    param_1 = func_0x0c126206(unaff_r4 + 0x48,unaff_r6,unaff_r5,0x2c77f9e2);
+    param_1 = FUN_0c126206(unaff_r4 + 0x48,unaff_r6,unaff_r5,0x2c77f9e2);
     unaff_r11 = param_1;
     goto code_r0x0c12dbec;
   case 4:
@@ -123,7 +123,7 @@ code_r0x0c12dc4a:
           unaff_r11 = 0xffffffff;
           goto code_r0x0c12dc9a;
         }
-        unaff_r11 = func_0x0c12dd48();
+        unaff_r11 = FUN_0c12dd48();
         if (0x10000001 < unaff_r11) {
           if (0xfffffffd < unaff_r11) goto code_r0x0c12dd10;
 code_r0x0c12dd00:
@@ -136,7 +136,7 @@ code_r0x0c12dd00:
         uVar2 = 1;
       } while( true );
     }
-    unaff_r11 = func_0x0c12dd48();
+    unaff_r11 = FUN_0c12dd48();
 code_r0x0c12dc1c:
     if (unaff_r11 != 0) goto code_r0x0c12dd16;
     *(undefined1 *)(unaff_r4 + 0x48) = 8;
@@ -144,7 +144,7 @@ code_r0x0c12dc1c:
     *(undefined4 *)(unaff_r4 + 0x54) = 0;
     *(undefined4 *)(unaff_r4 + 0x4c) = 0;
     if ((*(char *)(unaff_r4 + 0xc) == '\x02') && (*(int *)(unaff_r4 + 0x28) != 0)) {
-      func_0x0c06a1e0();
+      FUN_0c06a1e0();
       *(undefined4 *)(unaff_r4 + 0x28) = 0;
     }
     goto code_r0x0c12dc9a;

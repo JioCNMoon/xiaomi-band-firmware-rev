@@ -1,4 +1,4 @@
-//  @ 0xc2cce7c  (thumb)
+// FUN_0c2cce7c @ 0xc2cce7c  (thumb)
 
 void FUN_0c2cce7c(undefined4 param_1,int param_2,int param_3)
 
@@ -15,13 +15,13 @@ void FUN_0c2cce7c(undefined4 param_1,int param_2,int param_3)
   else {
     uVar1 = 0x2c6dd07e;
   }
-  func_0x0c3bda96(*(undefined4 *)(param_2 + 0x30),uVar1);
+  FUN_0c3bda96(*(undefined4 *)(param_2 + 0x30),uVar1);
   FUN_0c2ccc50(param_2,param_3);
   FUN_0c2cccec(param_2);
-  func_0x0c1c11e4(param_2,&UNK_0c34ece5);
-  func_0x0c1c1158(param_2,&UNK_0c34ece5,7,param_3);
-  func_0x0c1c11e4(*(undefined4 *)(param_2 + 0x30),&UNK_0c3547ed);
-  func_0x0c1c1158(*(undefined4 *)(param_2 + 0x30),&UNK_0c3547ed,7,param_3);
+  FUN_0c1c11e4(param_2,&UNK_0c34ece5);
+  close_sync_timer(param_2,&UNK_0c34ece5,7,param_3);
+  FUN_0c1c11e4(*(undefined4 *)(param_2 + 0x30),&UNK_0c3547ed);
+  close_sync_timer(*(undefined4 *)(param_2 + 0x30),&UNK_0c3547ed,7,param_3);
   return;
 }
 

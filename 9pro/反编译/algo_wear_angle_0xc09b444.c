@@ -20,7 +20,7 @@ int algo_wear_angle(int *param_1)
   }
   else {
     if (param_1[0x38] != 0) {
-      func_0x0c476fb8();
+      FUN_0c476fb8();
     }
     iVar1 = FUN_0c09b25c(param_1,param_1[0xc],param_1[0x36] + param_1[0x12],
                          param_1[0x37] + param_1[0x13] + (uint)CARRY4(param_1[0x36],param_1[0x12]),0
@@ -110,9 +110,9 @@ int algo_wear_angle(int *param_1)
         iVar1 = -1;
       }
       if (iVar1 == 0) {
-        piVar3 = (int *)func_0x0c071170(0xd0);
+        piVar3 = (int *)FUN_0c071170(0xd0);
         if (piVar3 != (int *)0x0) {
-          iVar1 = func_0x0c071170(0x4000);
+          iVar1 = FUN_0c071170(0x4000);
           piVar3[0x14] = uStack_30 + 0x1e + uVar5;
           piVar3[0x15] = (uint)(0xffffffe1 < uStack_30) +
                          iVar4 + (uint)CARRY4(uStack_30 + 0x1e,uVar5);
@@ -162,9 +162,9 @@ int algo_wear_angle(int *param_1)
               piVar3[1] = 0;
               piVar3[2] = 0;
               piVar3[0xb] = 0;
-              iVar1 = func_0x0c4513e4(piVar3 + 1,0xfffffff1);
+              iVar1 = FUN_0c4513e4(piVar3 + 1,0xfffffff1);
               if (iVar1 != 0) {
-                func_0x0c070790(piVar3);
+                FUN_0c070790(piVar3);
                 return iVar1;
               }
               piVar3[0x12] = 8;
@@ -186,7 +186,7 @@ int algo_wear_angle(int *param_1)
             param_1[0x39] = 0;
             return 0;
           }
-          func_0x0c070790(piVar3);
+          FUN_0c070790(piVar3);
         }
         return -0x68;
       }

@@ -1,4 +1,4 @@
-//  @ 0xc356c44  (thumb)
+// FUN_0c356c44 @ 0xc356c44  (thumb)
 
 void FUN_0c356c44(void)
 
@@ -13,18 +13,18 @@ void FUN_0c356c44(void)
   int *piVar5;
   bool bVar6;
   
-  iVar2 = func_0x0c35c486();
+  iVar2 = FUN_0c35c486();
   if (((iVar2 == 0) || (*(int *)(unaff_r7 + 0x38) != *(int *)(unaff_r7 + 0xc))) ||
      (iVar2 = FUN_0c352708(), iVar2 == 0)) {
     piVar4 = *(int **)(unaff_r8 + 8);
     *(int *)(unaff_r7 + 0xc) = unaff_r8 + 0xc;
     while (piVar4 != *(int **)(unaff_r7 + 0xc)) {
       if ((piVar4[4] == *(int *)(unaff_r7 + 0x38)) ||
-         ((iVar2 = func_0x0c35c486(), iVar2 == 0 && (piVar4[4] == *(int *)(unaff_r7 + 8))))) {
+         ((iVar2 = FUN_0c35c486(), iVar2 == 0 && (piVar4[4] == *(int *)(unaff_r7 + 8))))) {
         iVar2 = piVar4[6];
         for (iVar3 = piVar4[5]; iVar3 != iVar2; iVar3 = iVar3 + 8) {
           *(int *)(unaff_r7 + 4) = iVar2;
-          func_0x0c3768a8();
+          FUN_0c3768a8();
           iVar2 = *(int *)(unaff_r7 + 4);
         }
       }
@@ -49,16 +49,16 @@ void FUN_0c356c44(void)
     piVar4 = (int *)FUN_0c354e2c();
     iVar3 = piVar4[1];
     for (iVar2 = *piVar4; iVar2 != iVar3; iVar2 = iVar2 + 8) {
-      func_0x0c3768a8();
+      FUN_0c3768a8();
     }
   }
   if (*(char *)(unaff_r5 + 0x4c) == '\0') {
-    iVar2 = func_0x0c14dac4();
+    iVar2 = FUN_0c14dac4();
     if (iVar2 == 0) {
       *(undefined1 *)(unaff_r5 + 0x4c) = 1;
     }
     else {
-      func_0x0c35e5e0(3,0x2c70aab6,0x2c70aa97,0xe5);
+      FUN_0c35e5e0(3,0x2c70aab6,0x2c70aa97,0xe5);
     }
   }
   return;

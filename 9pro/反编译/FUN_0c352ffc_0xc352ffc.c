@@ -1,4 +1,4 @@
-//  @ 0xc352ffc  (thumb)
+// FUN_0c352ffc @ 0xc352ffc  (thumb)
 
 undefined4 FUN_0c352ffc(void)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c352ffc(void)
   uint uStack_28;
   int iStack_24;
   
-  iVar1 = func_0x0c2ffc74(0x2c5e441e,auStack_40);
+  iVar1 = FUN_0c2ffc74(0x2c5e441e,auStack_40);
   if (iVar1 == 0) {
     uVar3 = uStack_38 * iStack_24 + (int)((ulonglong)uStack_28 * (ulonglong)uStack_38 >> 0x20);
     if (uVar3 == 0 && (0x3ffffff < (uint)((ulonglong)uStack_28 * (ulonglong)uStack_38)) <= uVar3) {

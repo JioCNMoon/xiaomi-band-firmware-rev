@@ -22,7 +22,7 @@ sport_record_list_data_release(undefined4 param_1,undefined4 param_2,int *param_
     case 0xfffffff9:
       uVar3 = FUN_0c14dd54(param_1,5);
       iVar2 = (int)((ulonglong)uVar3 >> 0x20);
-      on_signal(param_1,iVar2,(int)uVar3,iVar2,0x32);
+      FUN_0c156150(param_1,iVar2,(int)uVar3,iVar2,0x32);
       uVar3 = CONCAT44(extraout_r1,(int)uVar3);
       goto LAB_0c16af20;
     default:
@@ -48,7 +48,7 @@ LAB_0c16af20:
     if (0xfffffff4 < param_4) {
       *param_3 = *param_3 + 1;
     }
-    func_0x0c475190(param_1,(int)((ulonglong)uVar3 >> 0x20),(int)uVar3,iVar2,param_3,param_4);
+    FUN_0c475190(param_1,(int)((ulonglong)uVar3 >> 0x20),(int)uVar3,iVar2,param_3,param_4);
   }
   return CONCAT44(iVar2,(int)uVar3);
 }

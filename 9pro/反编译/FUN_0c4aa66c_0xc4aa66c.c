@@ -1,4 +1,4 @@
-//  @ 0xc4aa66c  (thumb)
+// FUN_0c4aa66c @ 0xc4aa66c  (thumb)
 
 undefined4 FUN_0c4aa66c(void)
 
@@ -10,7 +10,7 @@ undefined4 FUN_0c4aa66c(void)
   uRam200e9e4e = 0;
   func_0x0c434710();
   func_0x0c434638();
-  func_0x0c001ea0();
+  FUN_0c001ea0();
   FUN_0c4a9ab8(1);
   return 0;
 }

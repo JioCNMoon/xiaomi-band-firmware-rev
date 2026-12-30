@@ -1,4 +1,4 @@
-// getComputedStyle @ 0xc7892ac  (FUN_0c3a2658)
+// getComputedStyle @ 0xc7892ac  (thumb)
 
 void getComputedStyle(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -8,12 +8,12 @@ void getComputedStyle(undefined4 param_1,undefined4 param_2,undefined4 param_3,u
   
   iVar1 = iRam2013c4f0;
   if (iRam2013c4f0 == 0) {
-    iRam2013c4f0 = func_0x0c138fcc(1,0x1858,param_3,param_4,param_4);
+    iRam2013c4f0 = async_complete_screen_state_change(1,0x1858,param_3,param_4,param_4);
     if (iRam2013c4f0 == 0) {
       return;
     }
-    func_0x0c21cde0(iRam2013c4f0 + 0x1810);
-    iVar1 = func_0x0c788a30();
+    appendChild(iRam2013c4f0 + 0x1810);
+    iVar1 = FUN_0c788a30();
     if (iVar1 == 0) {
       return;
     }

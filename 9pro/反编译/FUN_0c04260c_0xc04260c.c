@@ -1,4 +1,4 @@
-//  @ 0xc04260c  (thumb)
+// FUN_0c04260c @ 0xc04260c  (thumb)
 
 void FUN_0c04260c(undefined4 *param_1)
 
@@ -30,7 +30,7 @@ void FUN_0c04260c(undefined4 *param_1)
   }
   puRam200afb4c = puVar3;
   puRam200afb50 = param_1;
-  func_0x0c064a16(0x200afb54,aiStack_14);
+  FUN_0c064a16(0x200afb54,aiStack_14);
   if (aiStack_14[0] < 0) {
     FUN_0c03caf8(0x200afb54);
   }

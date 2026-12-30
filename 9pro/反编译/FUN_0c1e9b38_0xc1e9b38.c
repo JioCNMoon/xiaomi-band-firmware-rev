@@ -1,4 +1,4 @@
-//  @ 0xc1e9b38  (thumb)
+// FUN_0c1e9b38 @ 0xc1e9b38  (thumb)
 
 undefined4 FUN_0c1e9b38(void)
 
@@ -21,8 +21,8 @@ undefined4 FUN_0c1e9b38(void)
     uVar5 = *unaff_r5;
     uVar4 = (uint)*(byte *)((int)unaff_r5 + 3);
     if (unaff_r10 < 0xfd) {
-      uVar2 = func_0x0c1c13a8();
-      uVar5 = func_0x0c4747bc(uVar5 & 0xff,(uVar5 << 0x10) >> 0x18,(uVar5 << 8) >> 0x18,uVar2);
+      uVar2 = FUN_0c1c13a8();
+      uVar5 = FUN_0c4747bc(uVar5 & 0xff,(uVar5 << 0x10) >> 0x18,(uVar5 << 8) >> 0x18,uVar2);
       uVar4 = unaff_r10;
     }
     *unaff_r11 = uVar5 & 0xffffff | uVar4 << 0x18;
@@ -33,7 +33,7 @@ undefined4 FUN_0c1e9b38(void)
     unaff_r11 = unaff_r11 + 1;
   }
   if (unaff_r9 == -1) {
-    iVar3 = func_0x0c4a03e0();
+    iVar3 = FUN_0c4a03e0();
     if (iVar3 != 0) {
       return 0;
     }

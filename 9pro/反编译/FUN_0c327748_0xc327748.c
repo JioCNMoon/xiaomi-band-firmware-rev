@@ -1,4 +1,4 @@
-//  @ 0xc327748  (thumb)
+// FUN_0c327748 @ 0xc327748  (thumb)
 
 void FUN_0c327748(undefined4 param_1,int param_2,int param_3)
 
@@ -19,7 +19,7 @@ LAB_0c32775a:
   if (pcRam200d5280 != (code *)0x0) {
     (*pcRam200d5280)(param_1,iVar1,uVar2);
   }
-  func_0x0c070790(param_1);
+  FUN_0c070790(param_1);
   return;
 }
 

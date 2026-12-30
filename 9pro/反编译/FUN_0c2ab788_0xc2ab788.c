@@ -1,4 +1,4 @@
-//  @ 0xc2ab788  (thumb)
+// FUN_0c2ab788 @ 0xc2ab788  (thumb)
 
 void FUN_0c2ab788(void)
 
@@ -21,7 +21,7 @@ void FUN_0c2ab788(void)
   uStack_160 = 0x3b;
   if ((iRam200c9194 != 0) && (uStack_158 = iRam200c9198 != 0, (bool)uStack_158)) {
     uStack_156 = (undefined2)iRam200c9194;
-    iStack_154 = func_0x0c071170(iRam200c9194 << 3);
+    iStack_154 = FUN_0c071170(iRam200c9194 << 3);
     iVar5 = 0;
     do {
       *(undefined1 *)(iStack_154 + iVar5 * 8 + 2) = 0;
@@ -33,9 +33,9 @@ void FUN_0c2ab788(void)
       *(undefined1 *)(iStack_154 + iVar1 + 1) = *(undefined1 *)(iVar4 + 1 + iVar2);
     } while (iVar5 != iVar3);
   }
-  func_0x0c44f53e(auStack_168);
+  FUN_0c44f53e(auStack_168);
   if (iStack_154 != 0) {
-    func_0x0c070790();
+    FUN_0c070790();
   }
   return;
 }

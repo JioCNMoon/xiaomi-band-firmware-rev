@@ -1,4 +1,4 @@
-//  @ 0xc3978c8  (thumb)
+// FUN_0c3978c8 @ 0xc3978c8  (thumb)
 
 undefined4 FUN_0c3978c8(void)
 
@@ -13,8 +13,8 @@ undefined4 FUN_0c3978c8(void)
   while( true ) {
     (**(code **)(*unaff_r6 + 0xbc))(unaff_r6,0);
     iVar2 = unaff_r6[5];
-    uVar1 = func_0x0c38e47c();
-    func_0x0c1c2840(iVar2,uVar1);
+    uVar1 = update_temperature_unit();
+    FUN_0c1c2840(iVar2,uVar1);
     (**(code **)(*unaff_r6 + 0x20))(unaff_r6,1);
     if (unaff_r5 == unaff_r8) break;
     unaff_r6 = (int *)*unaff_r5;

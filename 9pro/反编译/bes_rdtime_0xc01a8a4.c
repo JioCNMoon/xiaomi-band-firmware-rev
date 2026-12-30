@@ -19,11 +19,11 @@ void bes_rdtime(short *param_1,int param_2,short param_3)
     iVar3 = iVar3 + 1;
     iVar1 = 0x1f - LZCOUNT(iVar3) >> 1;
     if (0x1f - LZCOUNT(iVar3) < 0x10) {
-      sVar2 = func_0x0c01bee4(iVar3 << ((7 - iVar1) * 2 & 0xffU));
+      sVar2 = bes_io_direction(iVar3 << ((7 - iVar1) * 2 & 0xffU));
       sVar2 = (short)((uint)(((int)sVar2 * (int)param_3 + 0x4000) * 2) >> 0x10);
     }
     else {
-      sVar2 = func_0x0c01bee4(iVar3 >> ((iVar1 + -7) * 2 & 0xffU));
+      sVar2 = bes_io_direction(iVar3 >> ((iVar1 + -7) * 2 & 0xffU));
       sVar2 = (short)((uint)(((int)sVar2 * (int)param_3 + 0x4000) * 2) >> 0x10);
     }
     psVar4 = param_1;
@@ -35,7 +35,7 @@ void bes_rdtime(short *param_1,int param_2,short param_3)
     } while (psVar5 != param_1 + param_2);
     return;
   }
-  func_0x0c01bee4(0x4000);
+  bes_io_direction(0x4000);
   return;
 }
 

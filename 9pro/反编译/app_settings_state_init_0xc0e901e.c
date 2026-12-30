@@ -13,7 +13,7 @@ void app_settings_state_init
   undefined2 uStack_24;
   
   uVar1 = FUN_0c0e9008(param_1,1);
-  iVar2 = func_0x0c071170(param_4);
+  iVar2 = FUN_0c071170(param_4);
   if (iVar2 != 0) {
     func_0x0c4349f0(iVar2,param_3,param_4);
     func_0x0c4349f0(auStack_32,param_1);
@@ -21,8 +21,8 @@ void app_settings_state_init
     uStack_24 = (undefined2)param_4;
     uStack_34 = uVar1;
     iStack_28 = iVar2;
-    func_0x0c4cd6a4(0x80,&uStack_34);
-    func_0x0c070790(iVar2);
+    FUN_0c4cd6a4(0x80,&uStack_34);
+    FUN_0c070790(iVar2);
   }
   return;
 }

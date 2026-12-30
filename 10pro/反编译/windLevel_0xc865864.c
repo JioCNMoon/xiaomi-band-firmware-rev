@@ -1,4 +1,4 @@
-// windLevel @ 0xc865864  (FUN_0c3a2658)
+// windLevel @ 0xc865864  (thumb)
 
 void windLevel(int param_1)
 
@@ -19,7 +19,7 @@ void windLevel(int param_1)
     *(int **)(*piVar1 + 4) = piVar3;
     *piVar3 = *piVar1;
     *(int *)(param_1 + 0x18) = *(int *)(param_1 + 0x18) + -1;
-    func_0x0c688864(piVar1,0xc);
+    FUN_0c688864(piVar1,0xc);
     if (piVar4 == (int *)0x0) goto LAB_0c8658ce;
     (**(code **)(*piVar4 + 0x20))(piVar4,1);
   }
@@ -34,7 +34,7 @@ void windLevel(int param_1)
     *(int **)(*piVar1 + 4) = piVar3;
     *piVar3 = *piVar1;
     *(int *)(param_1 + 0x24) = *(int *)(param_1 + 0x24) + -1;
-    func_0x0c688864(piVar1,0xc);
+    FUN_0c688864(piVar1,0xc);
     if (piVar4 == (int *)0x0) break;
     (**(code **)(*piVar4 + 0x20))(piVar4,1);
 LAB_0c8658ce:

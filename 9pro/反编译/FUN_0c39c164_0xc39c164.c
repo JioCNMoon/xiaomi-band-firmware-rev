@@ -1,4 +1,4 @@
-//  @ 0xc39c164  (thumb)
+// FUN_0c39c164 @ 0xc39c164  (thumb)
 
 void FUN_0c39c164(int param_1,int param_2,int param_3)
 
@@ -14,19 +14,18 @@ void FUN_0c39c164(int param_1,int param_2,int param_3)
     param_2 = param_3;
   }
   uVar1 = func_0x0c434888(param_2);
-  func_0x0c0781a8(&bStack_28,param_2,uVar1);
-  func_0x0c07813e(auStack_1c,&bStack_28);
+  FUN_0c0781a8(&bStack_28,param_2,uVar1);
+  FUN_0c07813e(auStack_1c,&bStack_28);
   FUN_0c39c0a8(param_1,0x7e,auStack_1c);
-  func_0x0c0761d8(auStack_1c);
+  FUN_0c0761d8(auStack_1c);
   if (*(int *)(*(int *)(param_1 + 0x264) + 0x1c) != 0) {
     if (-1 < (int)((uint)bStack_28 << 0x1f)) {
       puStack_20 = auStack_27;
     }
-    fVar2 = (float)func_0x0c3b4bc8(puStack_20);
-    func_0x0c1dee00(*(undefined4 *)(*(int *)(param_1 + 0x264) + 0x1c),
-                    (int)(short)(int)(fVar2 * 10.0));
+    fVar2 = (float)text_decor(puStack_20);
+    pl_PL(*(undefined4 *)(*(int *)(param_1 + 0x264) + 0x1c),(int)(short)(int)(fVar2 * 10.0));
   }
-  func_0x0c0761d8(&bStack_28);
+  FUN_0c0761d8(&bStack_28);
   return;
 }
 

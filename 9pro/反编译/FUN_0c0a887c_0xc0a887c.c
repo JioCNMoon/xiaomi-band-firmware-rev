@@ -1,4 +1,4 @@
-//  @ 0xc0a887c  (thumb)
+// FUN_0c0a887c @ 0xc0a887c  (thumb)
 
 undefined4 FUN_0c0a887c(int param_1,int param_2)
 
@@ -32,22 +32,22 @@ undefined4 FUN_0c0a887c(int param_1,int param_2)
   uint uStack_30;
   uint uStack_2c;
   
-  iStack_78 = func_0x0c083a68(param_2);
-  iStack_74 = func_0x0c083a68(param_2 + 4);
-  iStack_70 = func_0x0c083a68(param_2 + 8);
-  iStack_6c = func_0x0c083a68(param_2 + 0xc);
-  iStack_68 = func_0x0c083a68(param_2 + 0x10);
-  iStack_64 = func_0x0c083a68(param_2 + 0x14);
-  iStack_60 = func_0x0c083a68(param_2 + 0x18);
-  iStack_5c = func_0x0c083a68(param_2 + 0x1c);
-  iStack_58 = func_0x0c083a68(param_2 + 0x20);
-  iStack_54 = func_0x0c083a68(param_2 + 0x24);
-  iStack_50 = func_0x0c083a68(param_2 + 0x28);
-  iStack_4c = func_0x0c083a68(param_2 + 0x2c);
-  iStack_48 = func_0x0c083a68(param_2 + 0x30);
-  iStack_44 = func_0x0c083a68(param_2 + 0x34);
-  iStack_40 = func_0x0c083a68(param_2 + 0x38);
-  iStack_3c = func_0x0c083a68(param_2 + 0x3c);
+  iStack_78 = algo_osahs_mem(param_2);
+  iStack_74 = algo_osahs_mem(param_2 + 4);
+  iStack_70 = algo_osahs_mem(param_2 + 8);
+  iStack_6c = algo_osahs_mem(param_2 + 0xc);
+  iStack_68 = algo_osahs_mem(param_2 + 0x10);
+  iStack_64 = algo_osahs_mem(param_2 + 0x14);
+  iStack_60 = algo_osahs_mem(param_2 + 0x18);
+  iStack_5c = algo_osahs_mem(param_2 + 0x1c);
+  iStack_58 = algo_osahs_mem(param_2 + 0x20);
+  iStack_54 = algo_osahs_mem(param_2 + 0x24);
+  iStack_50 = algo_osahs_mem(param_2 + 0x28);
+  iStack_4c = algo_osahs_mem(param_2 + 0x2c);
+  iStack_48 = algo_osahs_mem(param_2 + 0x30);
+  iStack_44 = algo_osahs_mem(param_2 + 0x34);
+  iStack_40 = algo_osahs_mem(param_2 + 0x38);
+  iStack_3c = algo_osahs_mem(param_2 + 0x3c);
   uVar7 = *(uint *)(param_1 + 0xc);
   uVar8 = *(uint *)(param_1 + 0x10);
   uVar2 = ((uVar8 ^ *(uint *)(param_1 + 0x14)) & uVar7 ^ *(uint *)(param_1 + 0x14)) +

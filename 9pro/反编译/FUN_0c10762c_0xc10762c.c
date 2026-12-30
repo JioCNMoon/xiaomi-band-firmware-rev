@@ -1,4 +1,4 @@
-//  @ 0xc10762c  (thumb)
+// FUN_0c10762c @ 0xc10762c  (thumb)
 
 undefined4 FUN_0c10762c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c10762c(undefined4 param_1,undefined4 param_2,undefined4 param_3
   iVar1 = FUN_0c0ffef0(param_1,1,param_3,param_4,param_4);
   if (iVar1 == 0) {
     uVar2 = FUN_0c100670(param_1,1);
-    uVar3 = func_0x0c48cd10(uVar2);
+    uVar3 = FUN_0c48cd10(uVar2);
     vibrator_run_delay(param_1,extraout_r1,(int)uVar3,(int)((ulonglong)uVar3 >> 0x20));
   }
   else {

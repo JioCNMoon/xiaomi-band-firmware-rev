@@ -1,4 +1,4 @@
-// bthci_receive @ 0xc36f0b4  (FUN_0c3a2658)
+// bthci_receive @ 0xc36f0b4  (thumb)
 
 void bthci_receive(void)
 

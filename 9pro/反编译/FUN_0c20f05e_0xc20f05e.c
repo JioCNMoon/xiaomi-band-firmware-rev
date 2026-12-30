@@ -1,4 +1,4 @@
-//  @ 0xc20f05e  (thumb)
+// FUN_0c20f05e @ 0xc20f05e  (thumb)
 
 void FUN_0c20f05e(int param_1,undefined4 param_2,int param_3)
 
@@ -29,18 +29,18 @@ void FUN_0c20f05e(int param_1,undefined4 param_2,int param_3)
       uVar5 = -uVar5;
     }
     sVar2 = uVar4 * (short)in_r12;
-    func_0x0c1baf42(param_1,(int)(short)((short)((unaff_r5 *
-                                                 ((int)(short)(uVar5 * (short)in_r12) - (int)sVar2))
-                                                / unaff_r8) + sVar2),
-                    (int)(short)((short)((unaff_r5 *
-                                         ((int)(short)((short)(unaff_r4 / 2) * sVar1) - (int)sVar3))
-                                        / unaff_r8) + sVar3));
+    FUN_0c1baf42(param_1,(int)(short)((short)((unaff_r5 *
+                                              ((int)(short)(uVar5 * (short)in_r12) - (int)sVar2)) /
+                                             unaff_r8) + sVar2),
+                 (int)(short)((short)((unaff_r5 *
+                                      ((int)(short)((short)(unaff_r4 / 2) * sVar1) - (int)sVar3)) /
+                                     unaff_r8) + sVar3));
     do {
       unaff_r4 = unaff_r11;
       if (*(int *)(unaff_r7 + 4) < unaff_r4) {
         return;
       }
-      param_1 = func_0x0c1c073c();
+      param_1 = FUN_0c1c073c();
       unaff_r11 = unaff_r4 + 1;
     } while (param_1 == 0);
     param_3 = unaff_r11 - (unaff_r11 >> 0x1f);

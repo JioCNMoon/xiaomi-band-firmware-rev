@@ -1,4 +1,4 @@
-// lv_timer @ 0xc8c8b8c  (FUN_0c3a2658)
+// lv_timer @ 0xc8c8b8c  (thumb)
 
 undefined4 lv_timer(int *param_1,int *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -10,7 +10,7 @@ undefined4 lv_timer(int *param_1,int *param_2,undefined4 param_3,undefined4 para
   if ((int *)param_2[0xd] == param_1) {
     return 2;
   }
-  piVar1 = (int *)func_0x0c689664(0xc);
+  piVar1 = (int *)FUN_0c689664(0xc);
   iVar2 = param_1[0xe];
   *piVar1 = iVar2;
   piVar1[1] = (int)(param_1 + 0xe);
@@ -41,7 +41,7 @@ undefined4 lv_timer(int *param_1,int *param_2,undefined4 param_3,undefined4 para
   pcVar3 = *(code **)(*param_1 + 0x140);
 joined_r0x0c8c8c10:
   if (pcVar3 == (code *)&UNK_0c9867d5) {
-    func_0x0c8f8c0c(param_1 + 0x8a,param_2 + 0x8a);
+    FUN_0c8f8c0c(param_1 + 0x8a,param_2 + 0x8a);
   }
   else {
     (*pcVar3)(param_1,param_2);

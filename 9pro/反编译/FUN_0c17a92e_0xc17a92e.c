@@ -1,4 +1,4 @@
-//  @ 0xc17a92e  (thumb)
+// FUN_0c17a92e @ 0xc17a92e  (thumb)
 
 undefined4 FUN_0c17a92e(undefined4 param_1,uint *param_2)
 
@@ -8,7 +8,7 @@ undefined4 FUN_0c17a92e(undefined4 param_1,uint *param_2)
   uint uVar3;
   uint auStack_14 [2];
   
-  iVar1 = func_0x0c16a7f6(param_1,auStack_14);
+  iVar1 = videography_bt_state(param_1,auStack_14);
   if (iVar1 == 0) {
     uVar3 = auStack_14[0] >> 1;
     if ((int)(auStack_14[0] << 0x1f) < 0) {

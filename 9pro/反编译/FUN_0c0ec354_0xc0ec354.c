@@ -1,13 +1,13 @@
-//  @ 0xc0ec354  (thumb)
+// FUN_0c0ec354 @ 0xc0ec354  (thumb)
 
 void FUN_0c0ec354(int param_1)
 
 {
   if (param_1 == 0) {
-    func_0x0c06b0e8(3,0x2c642f92,0x2c640109,0x2c645adf);
+    FUN_0c06b0e8(3,0x2c642f92,0x2c640109,0x2c645adf);
   }
   else {
-    func_0x0c06b56e();
+    FUN_0c06b56e();
   }
   return;
 }

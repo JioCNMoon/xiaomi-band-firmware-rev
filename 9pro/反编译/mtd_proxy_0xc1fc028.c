@@ -5,11 +5,11 @@ void mtd_proxy(void)
 {
   undefined4 *unaff_r5;
   
-  func_0x0c1bbaba(*unaff_r5,0x10);
-  func_0x0c1be9ee(*unaff_r5);
-  func_0x0c1c1158(*unaff_r5,&UNK_0c277c15,0x23);
-  func_0x0c438ff4(*unaff_r5);
-  func_0x0c28b3c4();
+  FUN_0c1bbaba(*unaff_r5,0x10);
+  render_categories_list_item(*unaff_r5);
+  close_sync_timer(*unaff_r5,&UNK_0c277c15,0x23);
+  FUN_0c438ff4(*unaff_r5);
+  FUN_0c28b3c4();
   return;
 }
 

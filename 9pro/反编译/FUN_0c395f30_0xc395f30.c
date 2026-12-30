@@ -1,4 +1,4 @@
-//  @ 0xc395f30  (thumb)
+// FUN_0c395f30 @ 0xc395f30  (thumb)
 
 void FUN_0c395f30(void)
 
@@ -11,7 +11,7 @@ void FUN_0c395f30(void)
   uint *unaff_r6;
   uint unaff_r8;
   
-  uVar1 = func_0x0c38e5d0();
+  uVar1 = FUN_0c38e5d0();
   if ((unaff_r8 & 0xfd) == 0) {
     uVar2 = (uint)*(byte *)(unaff_r4 + 0x24b);
     uVar3 = uVar2;

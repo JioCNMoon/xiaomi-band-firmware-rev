@@ -1,4 +1,4 @@
-//  @ 0xc3ffc70  (thumb)
+// FUN_0c3ffc70 @ 0xc3ffc70  (thumb)
 
 undefined4 FUN_0c3ffc70(void)
 
@@ -10,7 +10,7 @@ undefined4 FUN_0c3ffc70(void)
   byte bStack00000020;
   
   bStack00000020 = in_r3;
-  func_0x0c4402a4();
+  nuttx_audio_opus_decode();
   bStack00000012 = bStack00000020;
   if (bStack00000020 < unaff_r5) {
     bStack00000012 = (byte)unaff_r5;

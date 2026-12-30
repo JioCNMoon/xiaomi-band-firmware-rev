@@ -1,4 +1,4 @@
-//  @ 0xc14dcec  (thumb)
+// FUN_0c14dcec @ 0xc14dcec  (thumb)
 
 undefined4 FUN_0c14dcec(int param_1,undefined4 param_2,int param_3,int param_4,undefined4 param_5)
 
@@ -15,7 +15,7 @@ undefined4 FUN_0c14dcec(int param_1,undefined4 param_2,int param_3,int param_4,u
                     (uVar3 >> (0x20U - *(int *)(*(int *)(param_1 + 0x18) + 200) & 0xff)) * 4);
   do {
     if (piVar2 == (int *)0x0) {
-      piVar2 = (int *)func_0x0c442d5c(param_1,param_3,2,param_3,param_4);
+      piVar2 = (int *)FUN_0c442d5c(param_1,param_3,2,param_3,param_4);
       if (piVar2 == (int *)0x0) {
         uVar1 = 0;
       }

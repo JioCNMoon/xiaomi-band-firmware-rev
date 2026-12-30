@@ -1,4 +1,4 @@
-// periodic_alarm_cb @ 0xc432f54  (FUN_0c3a2658)
+// periodic_alarm_cb @ 0xc432f54  (thumb)
 
 void periodic_alarm_cb(int param_1)
 
@@ -25,7 +25,7 @@ void periodic_alarm_cb(int param_1)
     uStack_20 = 0;
     uStack_1c = 0;
     do {
-      uVar1 = func_0x0c4235d8(iVar2);
+      uVar1 = FUN_0c4235d8(iVar2);
       iVar2 = iVar2 + 1;
       puVar3 = puVar3 + 1;
       *puVar3 = uVar1;
@@ -33,7 +33,7 @@ void periodic_alarm_cb(int param_1)
     bt_start_organize_work(uVar4,auStack_34);
     return;
   }
-  func_0x0c130d20(6,0x2cb945dc,0x2cb93db8,0x2cd1e1e4);
+  FUN_0c130d20(6,0x2cb945dc,0x2cb93db8,0x2cd1e1e4);
   return;
 }
 

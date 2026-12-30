@@ -70,7 +70,7 @@ LAB_0c331dfc:
     uVar3 = FUN_0c331cb0(iVar7,param_1,uVar3,bVar9);
     *(undefined1 *)(iVar5 + 6) = uVar3;
   }
-  func_0x0c30eb8c(iVar8 + 0x1e,0x10);
+  FUN_0c30eb8c(iVar8 + 0x1e,0x10);
   func_0x0c4349f0(((int)((*(uint *)(iVar7 + 0x20) ^ 0x40) << 0x19) >> 0x1f) * -7 + 0x10 + iVar8,
                   iVar5,7);
   FUN_0c331940(iVar7,iVar5);

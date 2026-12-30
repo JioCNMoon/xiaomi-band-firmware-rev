@@ -1,4 +1,4 @@
-//  @ 0xc3ef2ac  (thumb)
+// FUN_0c3ef2ac @ 0xc3ef2ac  (thumb)
 
 uint FUN_0c3ef2ac(float param_1,float param_2)
 
@@ -16,7 +16,7 @@ uint FUN_0c3ef2ac(float param_1,float param_2)
     }
   }
   else {
-    uVar2 = func_0x0c48c2d4(param_1 - param_2);
+    uVar2 = FUN_0c48c2d4(param_1 - param_2);
     iVar1 = (uint)(extraout_s0 < 0.0001) << 0x1f;
     if (iVar1 < 0) {
       uVar2 = 1;

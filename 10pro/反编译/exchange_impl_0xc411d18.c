@@ -1,4 +1,4 @@
-// exchange_impl @ 0xc411d18  (FUN_0c3a2658)
+// exchange_impl @ 0xc411d18  (thumb)
 
 void exchange_impl(void)
 
@@ -7,11 +7,11 @@ void exchange_impl(void)
   int iVar2;
   
   if (iRam2010dcb8 != 0) {
-    func_0x0c44a770();
+    FUN_0c44a770();
     iRam2010dcb8 = 0;
   }
   if (iRam2010dccc != 0) {
-    func_0x0c98151c();
+    FUN_0c98151c();
     iRam2010dccc = 0;
   }
   if (iRam2010dcc0 != 0) {

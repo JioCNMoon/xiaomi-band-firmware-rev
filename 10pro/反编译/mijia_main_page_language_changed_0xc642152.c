@@ -1,4 +1,4 @@
-// mijia_main_page_language_changed @ 0xc642152  (FUN_0c3a2658)
+// mijia_main_page_language_changed @ 0xc642152  (thumb)
 
 undefined4 mijia_main_page_language_changed(int param_1,uint param_2)
 
@@ -23,7 +23,7 @@ undefined4 mijia_main_page_language_changed(int param_1,uint param_2)
         return 0;
       }
     }
-    uVar1 = func_0x0c12c0e0();
+    uVar1 = FUN_0c12c0e0();
     uVar3 = uVar3 + 1;
     puVar4 = puVar4 + 1;
     *puVar4 = (char)uVar1;

@@ -1,4 +1,4 @@
-//  @ 0xc3634f4  (thumb)
+// FUN_0c3634f4 @ 0xc3634f4  (thumb)
 
 void FUN_0c3634f4(int *param_1,undefined4 param_2)
 
@@ -27,7 +27,8 @@ void FUN_0c3634f4(int *param_1,undefined4 param_2)
       uVar2 = extraout_r1;
     }
     else {
-      uVar7 = func_0x0c15e46c(uVar5,iVar1,(int)uVar6,iVar1,param_1[0x4c],param_1[0x4d],0,0);
+      uVar7 = sport_set_algo_stop_args(uVar5,iVar1,(int)uVar6,iVar1,param_1[0x4c],param_1[0x4d],0,0)
+      ;
       iVar3 = (int)((ulonglong)uVar7 >> 0x20);
       iVar4 = iVar3;
       if (iVar3 == 6) {

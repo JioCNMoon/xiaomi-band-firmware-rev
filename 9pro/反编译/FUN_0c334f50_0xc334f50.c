@@ -1,4 +1,4 @@
-//  @ 0xc334f50  (thumb)
+// FUN_0c334f50 @ 0xc334f50  (thumb)
 
 void FUN_0c334f50(void)
 
@@ -19,8 +19,8 @@ void FUN_0c334f50(void)
     *(byte *)(unaff_r8 + 0x5e) = *(byte *)(unaff_r8 + 0x5e) | 0x10;
     *(byte *)(unaff_r5 + 1) = *(byte *)(unaff_r5 + 1) | 0x10;
   }
-  func_0x0c070790();
-  func_0x0c334fb4();
+  FUN_0c070790();
+  FUN_0c334fb4();
   return;
 }
 

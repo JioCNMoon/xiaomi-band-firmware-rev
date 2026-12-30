@@ -1,4 +1,4 @@
-// FUN_0c1998d0 @ 0xc1998d0  (FUN_0c3a2658)
+// FUN_0c1998d0 @ 0xc1998d0  (thumb)
 
 undefined4 FUN_0c1998d0(uint *param_1,uint *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -21,7 +21,7 @@ undefined4 FUN_0c1998d0(uint *param_1,uint *param_2,undefined4 param_3,undefined
   param_1[8] = 0;
   param_1[0xb] = 0;
   param_1[0xc] = 0;
-  func_0x0c1996f0(param_1 + 0xd,0x10,uVar1,uVar2,param_4);
+  FUN_0c1996f0(param_1 + 0xd,0x10,uVar1,uVar2,param_4);
   param_1[0x11] = 0;
   return 0;
 }

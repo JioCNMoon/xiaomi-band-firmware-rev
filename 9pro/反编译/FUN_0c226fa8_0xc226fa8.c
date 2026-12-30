@@ -1,4 +1,4 @@
-//  @ 0xc226fa8  (thumb)
+// FUN_0c226fa8 @ 0xc226fa8  (thumb)
 
 undefined4 FUN_0c226fa8(int param_1)
 

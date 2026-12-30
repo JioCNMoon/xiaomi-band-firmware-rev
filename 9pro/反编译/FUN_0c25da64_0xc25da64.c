@@ -1,4 +1,4 @@
-//  @ 0xc25da64  (thumb)
+// FUN_0c25da64 @ 0xc25da64  (thumb)
 
 void FUN_0c25da64(int param_1)
 
@@ -9,7 +9,7 @@ void FUN_0c25da64(int param_1)
   uint uVar4;
   char *pcVar5;
   
-  iVar2 = func_0x0c2606c8();
+  iVar2 = FUN_0c2606c8();
   if (iVar2 == 0) {
     pcVar5 = *(char **)(param_1 + 0x18);
     if (*pcVar5 != '\b') {
@@ -26,7 +26,7 @@ void FUN_0c25da64(int param_1)
       cVar1 = '\x01';
     }
     else if ((byte)pcVar5[0x13] < 3) {
-      func_0x0c06b0e8(6,0x2c6b2767,0x2c6bf31a,0x2c6b3c97);
+      FUN_0c06b0e8(6,0x2c6b2767,0x2c6bf31a,0x2c6b3c97);
       uVar4 = 0;
       if ((byte)pcVar5[0x13] < 3) {
         uVar4 = (uint)(byte)(pcVar5[0x13] * '\x02' + 1);

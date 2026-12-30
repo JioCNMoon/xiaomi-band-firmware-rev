@@ -1,4 +1,4 @@
-//  @ 0xc2bd908  (thumb)
+// FUN_0c2bd908 @ 0xc2bd908  (thumb)
 
 int FUN_0c2bd908(void)
 
@@ -8,10 +8,10 @@ int FUN_0c2bd908(void)
   undefined8 uVar3;
   
   if ((uint)uRam200cfe70 == 0 && uRam200cfe70._4_4_ == 0) {
-    uVar3 = func_0x0c06b470(0);
+    uVar3 = num_connects(0);
   }
   else {
-    uVar3 = func_0x0c06b470(0);
+    uVar3 = num_connects(0);
     iVar1 = (int)((ulonglong)uVar3 >> 0x20);
     uRam200cfe70._4_4_ = uRam200cfe70._4_4_ + (uint)(0xfffffffe < (uint)uRam200cfe70);
     bVar2 = (uint)uRam200cfe70 + 1 < (uint)uVar3;
@@ -21,11 +21,11 @@ int FUN_0c2bd908(void)
   }
   uRam200cfe70 = uVar3;
   if (iRam200cf8dc != 0) {
-    func_0x0c07bbb2();
+    FUN_0c07bbb2();
     iRam200cf8dc = 0;
     uRam200ab83c = 0xffffffff;
   }
-  uRam200ab83c = func_0x0c453ac0();
+  uRam200ab83c = FUN_0c453ac0();
   uVar3 = uRam200cfe70;
 LAB_0c2bd956:
   uRam200cfe70._4_4_ = (int)((ulonglong)uVar3 >> 0x20);

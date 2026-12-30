@@ -3,12 +3,12 @@
 void settings_on_backpress(int param_1)
 
 {
-  func_0x0c070790();
+  FUN_0c070790();
   if (param_1 != 0) {
-    func_0x0c454e8c();
+    FUN_0c454e8c();
   }
-  func_0x0c070790();
-  func_0x0c0f0790();
+  FUN_0c070790();
+  FUN_0c0f0790();
   return;
 }
 

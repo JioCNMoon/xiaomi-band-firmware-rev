@@ -17,7 +17,7 @@ undefined8 start_next_alarm(undefined4 param_1)
   iVar1 = FUN_0c36e330();
   piVar2 = *(int **)(iVar1 + 0x30);
   if (piVar2 != (int *)0x0) {
-    func_0x0c35ca36(param_1,auStack_2c,in_stack_00000004[2],in_stack_00000004[3],uVar3,uVar4);
+    FUN_0c35ca36(param_1,auStack_2c,in_stack_00000004[2],in_stack_00000004[3],uVar3,uVar4);
     auStack_28[0] = 5;
     puStack_24 = auStack_2c;
     iVar1 = (**(code **)(*piVar2 + 0xa0))(piVar2,0x2c73eecf,auStack_28);

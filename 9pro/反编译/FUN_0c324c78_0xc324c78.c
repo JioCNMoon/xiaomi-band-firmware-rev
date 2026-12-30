@@ -1,4 +1,4 @@
-//  @ 0xc324c78  (thumb)
+// FUN_0c324c78 @ 0xc324c78  (thumb)
 
 void FUN_0c324c78(void)
 
@@ -6,7 +6,7 @@ void FUN_0c324c78(void)
   FUN_0c3218d4();
   if ((uRam200d52d4 & 0x3000) == 0) {
     FUN_0c324b94();
-    func_0x0c3355c8(0);
+    setCharPtr(0);
   }
   return;
 }

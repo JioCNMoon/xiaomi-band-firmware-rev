@@ -1,4 +1,4 @@
-//  @ 0xc09ba60  (thumb)
+// FUN_0c09ba60 @ 0xc09ba60  (thumb)
 
 undefined4 FUN_0c09ba60(int param_1)
 
@@ -19,16 +19,16 @@ undefined4 FUN_0c09ba60(int param_1)
     if (iVar1 == 0) {
       uVar3 = *(undefined4 *)(*(int *)(param_1 + 4) + 300);
       do {
-        iVar1 = func_0x0c2ff0fc(uVar3,0x2c62996e,1);
+        iVar1 = FUN_0c2ff0fc(uVar3,0x2c62996e,1);
         if (iVar1 != -1) goto LAB_0c09bac2;
-        piVar2 = (int *)func_0x0c064120();
+        piVar2 = (int *)nfc_app_bridge_sem_timedwait();
       } while (*piVar2 == 4);
-      piVar2 = (int *)func_0x0c064120();
+      piVar2 = (int *)nfc_app_bridge_sem_timedwait();
       if (*piVar2 != 0xb) {
-        piVar2 = (int *)func_0x0c064120();
+        piVar2 = (int *)nfc_app_bridge_sem_timedwait();
         bVar4 = *piVar2 == 0xb;
         while (!bVar4) {
-          iVar1 = func_0x0c064b8a(0x2c6263a9,0x9c,0);
+          iVar1 = FUN_0c064b8a(0x2c6263a9,0x9c,0);
 LAB_0c09bac2:
           bVar4 = iVar1 == 1;
         }

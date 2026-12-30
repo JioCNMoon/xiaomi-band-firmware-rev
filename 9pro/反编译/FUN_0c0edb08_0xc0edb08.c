@@ -1,4 +1,4 @@
-//  @ 0xc0edb08  (thumb)
+// FUN_0c0edb08 @ 0xc0edb08  (thumb)
 
 void FUN_0c0edb08(void)
 
@@ -9,20 +9,20 @@ void FUN_0c0edb08(void)
   int unaff_r11;
   
   do {
-    func_0x0c070790();
+    FUN_0c070790();
     iVar2 = unaff_r11;
     do {
       unaff_r11 = iVar2 + 0xc;
       if (unaff_r11 == unaff_r5) {
-        func_0x0c070790();
-        iVar2 = on_reminder_destroy();
+        FUN_0c070790();
+        iVar2 = FUN_0c0e8792();
         if (iVar2 == 0) {
-          func_0x0c06b0e8(6,0x2c642c13,0x2c7439c5,0x2c64602c);
-          func_0x0c4d2f98();
+          FUN_0c06b0e8(6,0x2c642c13,0x2c7439c5,0x2c64602c);
+          notification_switch_load();
         }
         else {
-          func_0x0c06b0e8(6,0x2c643855,0x2c7439c5,0x2c64602c);
-          func_0x0c4c96c8();
+          FUN_0c06b0e8(6,0x2c643855,0x2c7439c5,0x2c64602c);
+          miwear_unlock_add_cancel_by_hdl();
         }
         return;
       }

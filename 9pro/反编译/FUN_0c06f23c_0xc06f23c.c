@@ -1,4 +1,4 @@
-//  @ 0xc06f23c  (thumb)
+// FUN_0c06f23c @ 0xc06f23c  (thumb)
 
 undefined4
 FUN_0c06f23c(int param_1,char *param_2,byte *param_3,byte *param_4,undefined4 *param_5,int param_6,

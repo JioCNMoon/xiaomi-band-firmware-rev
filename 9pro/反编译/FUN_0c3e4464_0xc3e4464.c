@@ -1,9 +1,9 @@
-//  @ 0xc3e4464  (thumb)
+// FUN_0c3e4464 @ 0xc3e4464  (thumb)
 
 void FUN_0c3e4464(void)
 
 {
-  func_0x0c070790();
+  FUN_0c070790();
   return;
 }
 

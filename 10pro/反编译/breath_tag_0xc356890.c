@@ -1,4 +1,4 @@
-// breath_tag @ 0xc356890  (FUN_0c3a2658)
+// breath_tag @ 0xc356890  (thumb)
 
 void breath_tag(byte *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

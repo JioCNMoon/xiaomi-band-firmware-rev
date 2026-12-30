@@ -1,4 +1,4 @@
-//  @ 0xc3bcf24  (thumb)
+// FUN_0c3bcf24 @ 0xc3bcf24  (thumb)
 
 void FUN_0c3bcf24(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -23,14 +23,14 @@ void FUN_0c3bcf24(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
   uVar1 = *(ushort *)(unaff_r5 + 0xa8);
   *(int *)(unaff_r7 + 0x14) = param_3 * param_4;
   *(uint *)(unaff_r7 + 0x10) = (uint)uVar1;
-  uVar4 = func_0x0c1ba18c();
+  uVar4 = FUN_0c1ba18c();
   *(undefined4 *)(unaff_r7 + 8) = uVar4;
-  func_0x0c1ba2b8();
+  FUN_0c1ba2b8();
   uVar8 = (uint)(short)((unaff_r6 - (short)*(undefined4 *)(unaff_r7 + 8)) -
                        (short)(unaff_r8 * unaff_r9 >> 8));
-  func_0x0c1baf42();
-  func_0x0c1baf58();
-  sVar3 = func_0x0c434ef0();
+  FUN_0c1baf42();
+  FUN_0c1baf58();
+  sVar3 = FUN_0c434ef0();
   sVar3 = *(short *)(unaff_r5 + 0xb0) * (*(short *)(unaff_r4 + 4) + sVar3);
   if ((int)uVar8 <=
       (int)sVar3 + (int)(short)((*(short *)(unaff_r5 + 0x1a) + 1) - *(short *)(unaff_r5 + 0x16))) {

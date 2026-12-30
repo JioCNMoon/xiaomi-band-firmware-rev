@@ -1,4 +1,4 @@
-// FUN_0c1085ac @ 0xc1085ac  (FUN_0c3a2658)
+// FUN_0c1085ac @ 0xc1085ac  (thumb)
 
 bool FUN_0c1085ac(int *param_1,char *param_2)
 
@@ -14,7 +14,7 @@ bool FUN_0c1085ac(int *param_1,char *param_2)
   char acStack_24 [20];
   
   if ((param_1 == (int *)0x0) || (param_2 == (char *)0x0)) {
-    func_0x0c124180(0x2cb2671c,0x55b,0);
+    FUN_0c124180(0x2cb2671c,0x55b,0);
     param_2 = extraout_r1;
 LAB_0c10864c:
     acStack_24[0] = '\0';
@@ -41,8 +41,8 @@ LAB_0c1085de:
   param_2 = param_2 + 1;
   param_1 = unaff_r5;
 LAB_0c1085e4:
-  uVar2 = func_0x0c109438(*param_1 + 0xc,0x100,0x2cb26804,acStack_24,param_2);
-  iVar1 = func_0x0c1093f8(*param_1 + 0xc,uVar2,param_1[1],param_1[5],param_1 + 2);
+  uVar2 = FUN_0c109438(*param_1 + 0xc,0x100,0x2cb26804,acStack_24,param_2);
+  iVar1 = FUN_0c1093f8(*param_1 + 0xc,uVar2,param_1[1],param_1[5],param_1 + 2);
   iVar5 = param_1[6];
   param_1[6] = iVar5 + iVar1;
   param_1[1] = param_1[1] + iVar1;

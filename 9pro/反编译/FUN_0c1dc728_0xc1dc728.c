@@ -1,4 +1,4 @@
-//  @ 0xc1dc728  (thumb)
+// FUN_0c1dc728 @ 0xc1dc728  (thumb)
 
 void FUN_0c1dc728(int param_1,uint param_2)
 
@@ -48,7 +48,7 @@ void FUN_0c1dc728(int param_1,uint param_2)
     }
   }
   else {
-    func_0x0c1bb38a();
+    FUN_0c1bb38a();
   }
   FUN_0c1dc6f8();
   *(short *)(param_1 + 0x26) = sVar4;

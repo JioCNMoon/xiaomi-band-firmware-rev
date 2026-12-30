@@ -1,4 +1,4 @@
-// audio_record_alg_apply @ 0xc9a990c  (FUN_0c3a2658)
+// audio_record_alg_apply @ 0xc9a990c  (thumb)
 
 void audio_record_alg_apply(undefined4 param_1,undefined4 *param_2,undefined4 param_3,code *param_4)
 

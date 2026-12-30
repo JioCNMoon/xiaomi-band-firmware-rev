@@ -1,4 +1,4 @@
-//  @ 0xc03bea8  (thumb)
+// FUN_0c03bea8 @ 0xc03bea8  (thumb)
 
 void FUN_0c03bea8(uint param_1)
 
@@ -22,7 +22,7 @@ void FUN_0c03bea8(uint param_1)
     }
     if (piRam200b0e70 != (int *)0x0) {
       if (*(code **)(*piRam200b0e70 + 0x1c) == (code *)0x0) {
-        func_0x0c0444b4(piRam200b0e70,&uStack_30);
+        view_outdoor_run_walk_read_datafile(piRam200b0e70,&uStack_30);
       }
       else {
         (**(code **)(*piRam200b0e70 + 0x1c))();
@@ -38,10 +38,10 @@ void FUN_0c03bea8(uint param_1)
       iVar6 = *piRam200b0e70;
       if (*(code **)(iVar6 + 0x14) == (code *)0x0) {
         if (*(int *)(iVar6 + 4) == 0) {
-          func_0x0c064b8a(0x2c5d8eb9,0x154);
+          FUN_0c064b8a(0x2c5d8eb9,0x154);
         }
         iVar4 = 10000;
-        uStack_28 = func_0x0c486a24();
+        uStack_28 = FUN_0c486a24();
         iStack_20 = iVar4 * 100000;
         (**(code **)(iVar6 + 4))(piVar1,&UNK_0c0c4501,0,&uStack_28);
       }

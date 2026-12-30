@@ -1,4 +1,4 @@
-//  @ 0xc29aacc  (thumb)
+// FUN_0c29aacc @ 0xc29aacc  (thumb)
 
 void FUN_0c29aacc(void)
 
@@ -19,16 +19,16 @@ void FUN_0c29aacc(void)
   func_0x0c4349c0(auStack_e0,0,0x50);
   uStack_e8 = 0x80000000;
   uStack_e4 = 0x10;
-  uStack_d8 = func_0x0c0645e0(0x2c6cb8d2);
-  uStack_dc = func_0x0c0645e0(0x2c6c7156);
-  func_0x0c45c938(auStack_90);
+  uStack_d8 = FUN_0c0645e0(0x2c6cb8d2);
+  uStack_dc = FUN_0c0645e0(0x2c6c7156);
+  FUN_0c45c938(auStack_90);
   uStack_cc = 0x2c6cb8e4;
   uStack_c8 = 0x2c6cb8e4;
   uStack_b0 = 0;
   puStack_a0 = &UNK_0c31ba69;
   puStack_9c = &UNK_0c31bb0d;
   puStack_d4 = auStack_90;
-  func_0x0c471f28(&uStack_e8);
+  FUN_0c471f28(&uStack_e8);
   return;
 }
 

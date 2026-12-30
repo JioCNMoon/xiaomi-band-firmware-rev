@@ -1,4 +1,4 @@
-//  @ 0xc37c4e4  (thumb)
+// FUN_0c37c4e4 @ 0xc37c4e4  (thumb)
 
 void FUN_0c37c4e4(int *param_1,int param_2)
 
@@ -12,7 +12,7 @@ void FUN_0c37c4e4(int *param_1,int param_2)
     param_1[0x96] = 0;
   }
   else {
-    func_0x0c38613c();
+    FUN_0c38613c();
   }
   return;
 }

@@ -1,4 +1,4 @@
-// render_music_control @ 0xc94c5f8  (FUN_0c3a2658)
+// render_music_control @ 0xc94c5f8  (thumb)
 
 undefined4 *
 render_music_control(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
@@ -10,7 +10,7 @@ render_music_control(undefined4 *param_1,undefined4 param_2,undefined4 param_3,u
   *param_1 = 0x2cdb6388;
   if (iVar1 != 0) {
     param_1[0x98] = iVar1;
-    func_0x0c688864(iVar1,param_1[0x99] - iVar1,param_3,0x2cdb6388,param_4);
+    FUN_0c688864(iVar1,param_1[0x99] - iVar1,param_3,0x2cdb6388,param_4);
   }
   nfc_nfcid_capability_set_callback(param_1);
   return param_1;

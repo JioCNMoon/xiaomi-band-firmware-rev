@@ -1,4 +1,4 @@
-//  @ 0xc451a10  (thumb)
+// FUN_0c451a10 @ 0xc451a10  (thumb)
 
 int * FUN_0c451a10(undefined4 param_1,undefined4 param_2,uint param_3)
 
@@ -40,7 +40,7 @@ int * FUN_0c451a10(undefined4 param_1,undefined4 param_2,uint param_3)
         iVar3 = func_0x0c434888(*piVar1);
         piVar4 = (int *)(*pcRam200a19c8)(1,iVar3 + 0x31);
         if (piVar4 == (int *)0x0) {
-          func_0x0c12d480(piVar6);
+          change_sms_default_reply(piVar6);
           break;
         }
         piVar4[6] = (int)(piVar4 + 8);

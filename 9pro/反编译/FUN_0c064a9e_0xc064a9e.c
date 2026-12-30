@@ -1,4 +1,4 @@
-//  @ 0xc064a9e  (thumb)
+// FUN_0c064a9e @ 0xc064a9e  (thumb)
 
 int FUN_0c064a9e(int param_1,int param_2)
 
@@ -23,7 +23,7 @@ LAB_0c064b22:
       if (puVar5 != *(undefined1 **)(param_1 + 0x28)) goto LAB_0c064b22;
       iVar1 = (int)*(undefined1 **)(param_1 + 0x24) - (int)puVar5;
       do {
-        iVar2 = func_0x0c2ff0fc(*(undefined4 *)(param_1 + 0x18),puVar5,iVar1);
+        iVar2 = FUN_0c2ff0fc(*(undefined4 *)(param_1 + 0x18),puVar5,iVar1);
         if (iVar2 < 0) {
           *(byte *)(param_1 + 0x6e) = *(byte *)(param_1 + 0x6e) | 2;
           piVar3 = (int *)nfc_app_bridge_sem_timedwait();

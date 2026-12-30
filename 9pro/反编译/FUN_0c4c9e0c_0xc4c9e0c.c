@@ -1,4 +1,4 @@
-//  @ 0xc4c9e0c  (thumb)
+// FUN_0c4c9e0c @ 0xc4c9e0c  (thumb)
 
 byte FUN_0c4c9e0c(void)
 

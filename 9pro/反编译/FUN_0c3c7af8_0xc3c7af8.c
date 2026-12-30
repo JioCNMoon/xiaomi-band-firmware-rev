@@ -1,4 +1,4 @@
-//  @ 0xc3c7af8  (thumb)
+// FUN_0c3c7af8 @ 0xc3c7af8  (thumb)
 
 void FUN_0c3c7af8(int param_1)
 
@@ -20,14 +20,14 @@ void FUN_0c3c7af8(int param_1)
   else {
     iVar1 = *(int *)(iVar1 + 0x18);
     if (iVar1 < 0) {
-      iVar1 = func_0x0c2e6ab8(uRam200ca36c);
+      iVar1 = appInst(uRam200ca36c);
       uVar2 = 0;
     }
     else {
       uVar2 = 0;
     }
   }
-  func_0x0c468abe(*(undefined4 *)(iVar4 + 8),0,&UNK_0c446bcb,uVar3,uVar2,iVar1,uVar5);
+  FUN_0c468abe(*(undefined4 *)(iVar4 + 8),0,&UNK_0c446bcb,uVar3,uVar2,iVar1,uVar5);
   return;
 }
 

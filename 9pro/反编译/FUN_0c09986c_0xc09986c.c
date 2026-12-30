@@ -1,4 +1,4 @@
-//  @ 0xc09986c  (thumb)
+// FUN_0c09986c @ 0xc09986c  (thumb)
 
 void FUN_0c09986c(int param_1)
 
@@ -36,10 +36,10 @@ void FUN_0c09986c(int param_1)
       *(int *)(param_1 + 200) = iVar1;
 LAB_0c0998be:
       if (*(uint *)(param_1 + 0x2c) <= *(uint *)(param_1 + 200)) break;
-      func_0x0c070790(*(undefined4 *)(iVar2 + *(uint *)(param_1 + 200) * 4));
+      FUN_0c070790(*(undefined4 *)(iVar2 + *(uint *)(param_1 + 200) * 4));
       iVar1 = *(int *)(param_1 + 200) + 1;
     }
-    func_0x0c070790(*(undefined4 *)(param_1 + 0x30));
+    FUN_0c070790(*(undefined4 *)(param_1 + 0x30));
     *(undefined4 *)(param_1 + 0x30) = 0;
   }
 LAB_0c0998d2:

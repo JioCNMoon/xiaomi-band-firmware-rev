@@ -6,11 +6,11 @@ int * apply_screen_state_change
 {
   int iVar1;
   
-  func_0x0c422c70(param_1[2]);
+  FUN_0c422c70(param_1[2]);
   iVar1 = *param_1;
   *param_1 = 0;
   if (iVar1 != 0) {
-    func_0x0c4908d4(iVar1,param_1[1] << 2,param_3,0,param_4);
+    FUN_0c4908d4(iVar1,param_1[1] << 2,param_3,0,param_4);
   }
   return param_1;
 }

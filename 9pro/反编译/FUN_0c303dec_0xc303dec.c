@@ -1,4 +1,4 @@
-//  @ 0xc303dec  (thumb)
+// FUN_0c303dec @ 0xc303dec  (thumb)
 
 int FUN_0c303dec(void)
 
@@ -9,7 +9,7 @@ int FUN_0c303dec(void)
   char in_ZR;
   
   if (in_ZR == '\0') {
-    iVar1 = func_0x0c069e40();
+    iVar1 = FUN_0c069e40();
     if (iVar1 < 0) {
       return iVar1;
     }

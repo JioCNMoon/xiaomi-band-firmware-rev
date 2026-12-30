@@ -1,4 +1,4 @@
-// wrist_lift @ 0xc5c5fd8  (FUN_0c3a2658)
+// wrist_lift @ 0xc5c5fd8  (thumb)
 
 void wrist_lift(int param_1,int *param_2)
 
@@ -13,7 +13,7 @@ void wrist_lift(int param_1,int *param_2)
   else {
     uVar2 = (**(code **)(*param_2 + 0x10))(param_2,&UNK_0c685955,uVar1);
   }
-  func_0x0c130d20(6,0x2cbf15ac,uVar1,uVar2);
+  FUN_0c130d20(6,0x2cbf15ac,uVar1,uVar2);
   if (param_2 != *(int **)(param_1 + 0x28)) {
     (**(code **)(**(int **)(param_1 + 0x28) + 0xc))();
     *(int **)(param_1 + 0x28) = param_2;

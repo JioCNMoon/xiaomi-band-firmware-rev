@@ -1,4 +1,4 @@
-// FUN_0c8ba680 @ 0xc8ba680  (FUN_0c3a2658)
+// FUN_0c8ba680 @ 0xc8ba680  (thumb)
 
 void FUN_0c8ba680(int *param_1)
 
@@ -51,11 +51,11 @@ void FUN_0c8ba680(int *param_1)
     piVar3 = (int *)*piStack_1c;
     while( true ) {
       if ((int)((uint)bVar1 << 0x1f) < 0) {
-        func_0x0c688864(piVar2[4],piVar2[2] & 0xfffffffe);
-        func_0x0c688864(piVar2,0x1c);
+        FUN_0c688864(piVar2[4],piVar2[2] & 0xfffffffe);
+        FUN_0c688864(piVar2,0x1c);
       }
       else {
-        func_0x0c688864(piVar2,0x1c);
+        FUN_0c688864(piVar2,0x1c);
       }
       if (piVar3 == (int *)0x0) break;
       bVar1 = *(byte *)(piVar3 + 2);
@@ -64,7 +64,7 @@ void FUN_0c8ba680(int *param_1)
     }
   }
   if (iVar7 != 0) {
-    func_0x0c688864(iVar7,uVar4 << 2);
+    FUN_0c688864(iVar7,uVar4 << 2);
   }
   return;
 }

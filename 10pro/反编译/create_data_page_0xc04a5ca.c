@@ -1,0 +1,26 @@
+// create_data_page @ 0xc04a5ca  (thumb)
+
+void create_data_page(undefined4 param_1,int param_2)
+
+{
+  int iVar1;
+  
+  do {
+    Pta();
+    if (param_2 == 3) {
+      iVar1 = FUN_0c04a39c(param_1);
+      if (iVar1 != 0) {
+        return;
+      }
+    }
+    else {
+      iVar1 = FUN_0c04a408(param_1,param_2);
+      if (iVar1 == 0) {
+        return;
+      }
+    }
+    func_0x0c04ce34(10);
+  } while( true );
+}
+
+

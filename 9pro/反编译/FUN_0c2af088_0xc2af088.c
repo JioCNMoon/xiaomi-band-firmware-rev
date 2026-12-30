@@ -1,4 +1,4 @@
-//  @ 0xc2af088  (thumb)
+// FUN_0c2af088 @ 0xc2af088  (thumb)
 
 void FUN_0c2af088(void)
 
@@ -12,12 +12,12 @@ void FUN_0c2af088(void)
   auStack_158[0] = 0xa3d08;
   uStack_150 = 0x3a;
   cStack_148 = cRam200c8aca == '\x01';
-  func_0x0c44f53e(auStack_158);
+  FUN_0c44f53e(auStack_158);
   uVar1 = 0x2c6d56be;
   if (cStack_148 == '\0') {
     uVar1 = 0x2c6d56df;
   }
-  func_0x0c06b0e8(6,0x2c6d3816,0x2c68ab1d,0x2c6d4b33,uVar1);
+  FUN_0c06b0e8(6,0x2c6d3816,0x2c68ab1d,0x2c6d4b33,uVar1);
   return;
 }
 

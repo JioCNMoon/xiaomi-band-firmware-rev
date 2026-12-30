@@ -6,14 +6,14 @@ void get_ble_connected_devices
 {
   if (cRam200b9718 == '\x01') {
     if (iRam200cac18 != 0) {
-      func_0x0c3cbc80(iRam200cac18,0x5265bf6,param_3,1,param_4);
-      func_0x0c3cc9fc(iRam200cac18,0);
+      FUN_0c3cbc80(iRam200cac18,0x5265bf6,param_3,1,param_4);
+      FUN_0c3cc9fc(iRam200cac18,0);
     }
   }
   else {
-    iRam200cac18 = func_0x0c3cbc10(0x2c697ebb);
+    iRam200cac18 = FUN_0c3cbc10(0x2c697ebb);
     if (iRam200cac18 == 0) {
-      func_0x0c06b0e8(3,0x2c68a9a5,0x2c697b8a,0x2c699644);
+      FUN_0c06b0e8(3,0x2c68a9a5,0x2c697b8a,0x2c699644);
     }
   }
   return;

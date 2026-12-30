@@ -1,5 +1,7 @@
 // loop_write @ 0xc00368a  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 int loop_write(int param_1,undefined4 param_2)
 
 {
@@ -25,20 +27,20 @@ int loop_write(int param_1,undefined4 param_2)
   
   iVar1 = param_1;
   if (!in_CY || in_ZR) goto LAB_0c0036a6;
-  func_0x0c00b0ac(0x10,0x2007fa28);
+  BreamLtoData_Init(0x10,0x2007fa28);
   uVar3 = 0x6c3;
   uVar6 = 0x2007fa3a;
   while( true ) {
     iVar1 = func_0x0c00b744(0x2007fb56,uVar3,uVar6);
 LAB_0c0036a6:
     if (*(char *)(iVar1 * 0x18 + 0x20081958) != '\0') break;
-    func_0x0c00b0ac(0x10,0x2007fa50);
+    BreamLtoData_Init(0x10,_FUN_0c003710);
     uVar3 = 0x6c4;
     uVar6 = 0x2007fa64;
   }
-  iVar1 = func_0x0c003bdc();
+  iVar1 = FUN_0c003bdc();
   if ((iVar1 << 7 < 0) && (*(char *)(param_1 + 0x200819a4) == '\x02')) {
-    iVar1 = func_0x0c004840(param_1,param_2);
+    iVar1 = FUN_0c004840(param_1,param_2);
     if (iVar1 != 1) {
       uVar7 = *(uint *)(param_1 * 4 + 0x2008199c);
       if (uVar7 != 0) {
@@ -74,17 +76,17 @@ LAB_0c0036a6:
             if (uVar2 != 0) {
               uVar9 = (uVar9 + uVar12) - uVar2;
             }
-            func_0x0c003d74(param_1,param_2,uVar2,param_2,param_1,uVar4,uVar7,unaff_r4,unaff_r5,
-                            unaff_r6);
+            FUN_0c003d74(param_1,param_2,uVar2,param_2,param_1,uVar4,uVar7,unaff_r4,unaff_r5,
+                         unaff_r6);
             if ((uVar10 == 0) && (uVar11 <= uVar9)) {
-              iVar1 = func_0x0c00465c(param_1,0,4,param_2);
+              iVar1 = FUN_0c00465c(param_1,0,4,param_2);
             }
             else {
               iVar1 = 0;
               uVar7 = uVar13 - 1;
               while ((uVar9 != 0 && (iVar1 == 0))) {
                 if ((uVar9 < uVar13) || ((uVar7 & uVar10) != 0)) {
-                  iVar1 = func_0x0c00465c(param_1,uVar10,1,param_2);
+                  iVar1 = FUN_0c00465c(param_1,uVar10,1,param_2);
                   if (uVar12 < uVar9) {
                     uVar9 = uVar9 - uVar12;
                   }
@@ -94,13 +96,13 @@ LAB_0c0036a6:
                   uVar10 = uVar10 + uVar12;
                 }
                 else {
-                  iVar1 = func_0x0c00465c(param_1,uVar10,2,param_2);
+                  iVar1 = FUN_0c00465c(param_1,uVar10,2,param_2);
                   uVar9 = uVar9 - uVar13;
                   uVar10 = uVar10 + uVar13;
                 }
               }
             }
-            func_0x0c003dcc(param_1,param_2);
+            show_stacks(param_1,param_2);
             bVar14 = iVar1 == 1;
             if (bVar14) {
               uVar5 = 2;

@@ -1,4 +1,4 @@
-// widget12_emoji_update @ 0xc99b520  (FUN_0c3a2658)
+// widget12_emoji_update @ 0xc99b520  (thumb)
 
 void widget12_emoji_update(int param_1,undefined4 *param_2)
 
@@ -32,7 +32,7 @@ void widget12_emoji_update(int param_1,undefined4 *param_2)
     return;
   }
   uVar3 = 0;
-  iVar1 = func_0x0c124180(0x2ccab1a8,0xe9);
+  iVar1 = FUN_0c124180(0x2ccab1a8,0xe9);
   if (iVar1 != 0) {
     *(byte *)(iVar1 + 0xb9) = *(byte *)(iVar1 + 0xb9) | 0x10;
     return;
@@ -40,7 +40,7 @@ void widget12_emoji_update(int param_1,undefined4 *param_2)
   uRam000000f8 = uVar3;
   uRam000000fc = unaff_r5;
   uRam00000100 = unaff_r4;
-  func_0x0c99b1b0();
+  FUN_0c99b1b0();
   return;
 }
 

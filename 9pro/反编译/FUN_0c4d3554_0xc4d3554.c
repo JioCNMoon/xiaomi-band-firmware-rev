@@ -1,4 +1,4 @@
-//  @ 0xc4d3554  (thumb)
+// FUN_0c4d3554 @ 0xc4d3554  (thumb)
 
 int FUN_0c4d3554(void)
 
@@ -7,7 +7,7 @@ int FUN_0c4d3554(void)
   undefined2 uStack_a;
   
   uStack_a = 0x70;
-  iVar1 = func_0x0c0e948c(0x2c7b1360,0x200ee4e0,&uStack_a);
+  iVar1 = FUN_0c0e948c(0x2c7b1360,0x200ee4e0,&uStack_a);
   if (iVar1 == 0) {
     FUN_0c4d3234();
     return 0;

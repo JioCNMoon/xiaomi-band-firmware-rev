@@ -34,7 +34,7 @@ void render_slot_create(void)
       iVar3 = ((int)puVar5 - iVar7 >> 1) + 1;
       uVar8 = CONCAT44(iVar3,*(undefined2 **)(iVar6 + 0x14));
       if (iVar3 < 0) {
-        uVar8 = func_0x0c064b80();
+        uVar8 = FUN_0c064b80();
       }
       uVar4 = (uint)((ulonglong)uVar8 >> 0x20);
       uVar2 = (int)uVar8 - iVar7;
@@ -44,13 +44,13 @@ void render_slot_create(void)
       else if (uVar4 < uVar2) {
         uVar4 = uVar2;
       }
-      func_0x0c470f12(unaff_r7 + 4,uVar4);
+      FUN_0c470f12(unaff_r7 + 4,uVar4);
       if (*(undefined2 **)(unaff_r7 + 0xc) != (undefined2 *)0x0) {
         **(undefined2 **)(unaff_r7 + 0xc) = uVar1;
       }
       *(int *)(unaff_r7 + 0xc) = *(int *)(unaff_r7 + 0xc) + 2;
-      func_0x0c187582(iVar6 + 0xc,unaff_r7 + 4);
-      func_0x0c469118(unaff_r7 + 4);
+      FUN_0c187582(iVar6 + 0xc,unaff_r7 + 4);
+      FUN_0c469118(unaff_r7 + 4);
     }
     unaff_r6 = unaff_r6 + 1;
     in_r3 = *(int *)(unaff_r8 + 4);

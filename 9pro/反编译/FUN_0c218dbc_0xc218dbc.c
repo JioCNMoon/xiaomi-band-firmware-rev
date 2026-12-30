@@ -1,4 +1,4 @@
-//  @ 0xc218dbc  (thumb)
+// FUN_0c218dbc @ 0xc218dbc  (thumb)
 
 void FUN_0c218dbc(undefined4 param_1,undefined4 param_2,int param_3,undefined4 *param_4)
 
@@ -18,11 +18,11 @@ void FUN_0c218dbc(undefined4 param_1,undefined4 param_2,int param_3,undefined4 *
     uVar1 = unaff_r11[2];
     *unaff_r7 = param_3;
     unaff_r7[1] = iVar2 + unaff_r6 * 0x20;
-    uVar1 = func_0x0c06756c(uVar1);
+    uVar1 = FUN_0c06756c(uVar1);
     iVar2 = *unaff_r7;
     *(undefined4 *)(unaff_r7[1] + 8) = uVar1;
     *(undefined4 *)(*(int *)(unaff_r4 + 0xc) + iVar2 + 0xc) = unaff_r11[3];
-    func_0x0c06b0e8(6);
+    FUN_0c06b0e8(6);
     unaff_r6 = unaff_r6 + 1;
     if ((int)(uint)*(ushort *)(unaff_r5 + 8) <= unaff_r6) break;
     param_3 = unaff_r6 * 0x20;

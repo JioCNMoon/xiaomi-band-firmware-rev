@@ -1,4 +1,4 @@
-//  @ 0xc29fe58  (thumb)
+// FUN_0c29fe58 @ 0xc29fe58  (thumb)
 
 void FUN_0c29fe58(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -13,9 +13,8 @@ void FUN_0c29fe58(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   bool bVar4;
   
   *(undefined4 *)(unaff_r4 + 0x14) = param_4;
-  iVar1 = func_0x0c486984(unaff_r6 - unaff_r7[8],
-                          (unaff_r8 - unaff_r7[9]) - (uint)(unaff_r6 < (uint)unaff_r7[8]),param_3,0)
-  ;
+  iVar1 = FUN_0c486984(unaff_r6 - unaff_r7[8],
+                       (unaff_r8 - unaff_r7[9]) - (uint)(unaff_r6 < (uint)unaff_r7[8]),param_3,0);
   iVar3 = *unaff_r7;
   bVar4 = iVar3 == unaff_r7[2];
   if (bVar4) {

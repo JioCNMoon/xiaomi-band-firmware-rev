@@ -1,4 +1,4 @@
-//  @ 0xc03be40  (thumb)
+// FUN_0c03be40 @ 0xc03be40  (thumb)
 
 undefined4 FUN_0c03be40(uint *param_1)
 
@@ -17,7 +17,7 @@ undefined4 FUN_0c03be40(uint *param_1)
   uVar1 = (uRam200b11fc & 0x3f) + *param_1;
   *param_1 = uVar1;
   if (uVar1 == 0) {
-    param_1 = (uint *)func_0x0c064b8a(0x2c5d8e9c,0xaa);
+    param_1 = (uint *)FUN_0c064b8a(0x2c5d8e9c,0xaa);
   }
   if (*(uint *)(iVar2 + 0x10) <= uVar1) {
     uVar1 = *(uint *)(iVar2 + 0x10);

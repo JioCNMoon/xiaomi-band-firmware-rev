@@ -1,4 +1,4 @@
-//  @ 0xc3a0d64  (thumb)
+// FUN_0c3a0d64 @ 0xc3a0d64  (thumb)
 
 void FUN_0c3a0d64(int *param_1,uint param_2)
 
@@ -21,15 +21,15 @@ void FUN_0c3a0d64(int *param_1,uint param_2)
   else {
     uVar6 = param_2;
     if (0x3fffffff < param_2) {
-      func_0x0c064b80();
+      FUN_0c064b80();
       uVar6 = extraout_r1;
     }
-    iVar1 = func_0x0c4916d8(uVar6 << 2);
+    iVar1 = FUN_0c4916d8(uVar6 << 2);
   }
   iVar4 = *param_1;
   *param_1 = iVar1;
   if (iVar4 != 0) {
-    func_0x0c4908d4(iVar4,param_1[1] << 2);
+    FUN_0c4908d4(iVar4,param_1[1] << 2);
   }
   param_1[1] = param_2;
   if (param_2 != 0) {

@@ -1,4 +1,4 @@
-//  @ 0xc1e02bc  (thumb)
+// FUN_0c1e02bc @ 0xc1e02bc  (thumb)
 
 void FUN_0c1e02bc(int param_1,int param_2)
 
@@ -24,15 +24,15 @@ void FUN_0c1e02bc(int param_1,int param_2)
   short sStack_2a;
   
   piVar10 = piRam200bf388;
-  iVar3 = func_0x0c1b9ed0(piRam200bf388);
+  iVar3 = watch_nfc(piRam200bf388);
   if (iVar3 != 1) {
     return;
   }
-  iVar3 = func_0x0c1b9f7a(piVar10);
+  iVar3 = FUN_0c1b9f7a(piVar10);
   if (iVar3 != 0) {
     return;
   }
-  func_0x0c1b9f2c(piVar10,&sStack_30);
+  FUN_0c1b9f2c(piVar10,&sStack_30);
   iVar3 = FUN_0c1de96a(param_1);
   if ((param_2 != 0) && (-1 < (int)((uint)*(byte *)(param_1 + 0x78) << 0x1f))) {
     if (iVar3 == 0) {
@@ -55,9 +55,9 @@ void FUN_0c1e02bc(int param_1,int param_2)
   if (*(int *)(param_1 + 0x74) == 0) {
     *(byte *)(param_1 + 0x78) = *(byte *)(param_1 + 0x78) | 1;
     if ((*(byte *)(param_1 + 0x5c) & 3) == 2) {
-      func_0x0c1b9f2c(piVar10,&sStack_2c);
+      FUN_0c1b9f2c(piVar10,&sStack_2c);
       iVar9 = FUN_0c1de96a(param_1);
-      iVar14 = func_0x0c1baf34(param_1,0);
+      iVar14 = watch_stress(param_1,0);
       if (iVar9 == 0) {
         iVar9 = (int)sStack_2a;
         iVar14 = (int)*(short *)(param_1 + 0x6a);
@@ -121,8 +121,8 @@ LAB_0c1e034e:
   iVar9 = *(int *)(param_1 + 0x2c);
   iVar14 = iVar9 - *(int *)(param_1 + 0x28);
   if (iVar3 == 0) {
-    iVar9 = func_0x0c1ba18c(param_1,0);
-    iVar5 = func_0x0c1ba19a(param_1,0);
+    iVar9 = FUN_0c1ba18c(param_1,0);
+    iVar5 = FUN_0c1ba19a(param_1,0);
     iVar9 = (((*(short *)(param_1 + 0x1a) + 1) - (uint)*(ushort *)(param_1 + 0x16)) - iVar5) - iVar9
     ;
     sVar8 = (short)iVar9;
@@ -131,12 +131,12 @@ LAB_0c1e034e:
     iVar5 = *(int *)(param_1 + 0x28);
   }
   else {
-    iVar4 = func_0x0c1ba2b8(param_1,0);
-    iVar5 = func_0x0c1ba2c6(param_1,0);
+    iVar4 = FUN_0c1ba2b8(param_1,0);
+    iVar5 = FUN_0c1ba2c6(param_1,0);
     sVar1 = *(short *)(param_1 + 0x18);
     sVar8 = *(short *)(param_1 + 0x14);
     sVar2 = (short)iVar4;
-    iVar6 = func_0x0c1baf34(param_1,0);
+    iVar6 = watch_stress(param_1,0);
     bVar15 = iVar6 == 1;
     if (bVar15) {
       iVar9 = (int)*(short *)(param_1 + 0x18);
@@ -183,9 +183,9 @@ LAB_0c1e03c8:
     else {
       uVar7 = 0x200;
     }
-    func_0x0c1bbaba(param_1,uVar7);
-    func_0x0c1bb38a(param_1);
-    func_0x0c1c0ad4(param_1,0x1d,0);
+    FUN_0c1bbaba(param_1,uVar7);
+    FUN_0c1bb38a(param_1);
+    FUN_0c1c0ad4(param_1,0x1d,0);
   }
   return;
 }

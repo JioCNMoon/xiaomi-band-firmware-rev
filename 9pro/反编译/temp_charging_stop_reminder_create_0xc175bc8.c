@@ -26,12 +26,12 @@ temp_charging_stop_reminder_create
   if (param_6 == -1) {
     uVar8 = 0;
     uVar6 = 0x90;
-    uVar4 = func_0x0c14ec14(param_1,param_2,param_5,0xffffffff,0x90);
+    uVar4 = FUN_0c14ec14(param_1,param_2,param_5,0xffffffff,0x90);
     iVar3 = (int)((ulonglong)uVar4 >> 0x20);
     if (iVar3 != 6) {
-      uVar5 = func_0x0c152312(param_1,iVar3,(int)uVar4,iVar3);
+      uVar5 = FUN_0c152312(param_1,iVar3,(int)uVar4,iVar3);
       if ((int)uVar5 == 0) {
-        func_0x0c14c0d0(param_1,(int)((ulonglong)uVar5 >> 0x20),(int)uVar4,iVar3);
+        FUN_0c14c0d0(param_1,(int)((ulonglong)uVar5 >> 0x20),(int)uVar4,iVar3);
         puVar2 = extraout_r1_01;
         uVar4 = CONCAT44(param_6,param_5);
       }
@@ -39,9 +39,9 @@ temp_charging_stop_reminder_create
         puVar2 = &param_7;
         uVar7 = 1;
         uVar6 = param_5;
-        uVar4 = func_0x0c15e496(param_1);
+        uVar4 = sports_stats_stop(param_1);
         iVar3 = (int)((ulonglong)uVar4 >> 0x20);
-        func_0x0c14c0d0(param_1,iVar3,param_5,0xffffffff,uVar6,param_6,uVar7,puVar2,uVar8);
+        FUN_0c14c0d0(param_1,iVar3,param_5,0xffffffff,uVar6,param_6,uVar7,puVar2,uVar8);
         puVar2 = extraout_r1;
         param_5 = (int)uVar4;
         if (iVar3 == 6) goto LAB_0c175cd0;
@@ -51,7 +51,7 @@ temp_charging_stop_reminder_create
     iVar3 = -1;
     puVar2 = (undefined4 *)0x6;
 LAB_0c175cd0:
-    func_0x0c14c0d0(param_1,puVar2,param_5,iVar3,uVar6);
+    FUN_0c14c0d0(param_1,puVar2,param_5,iVar3,uVar6);
     uVar4 = 0x600000000;
   }
   else {
@@ -62,10 +62,11 @@ LAB_0c175c3a:
       uStack_38 = param_7;
       uStack_34 = param_8;
       uStack_30 = uVar4;
-      uVar4 = func_0x0c15e46c(param_1,param_4,*param_2,param_2[1],param_3,param_4,2,&uStack_38);
+      uVar4 = sport_set_algo_stop_args
+                        (param_1,param_4,*param_2,param_2[1],param_3,param_4,2,&uStack_38);
       iVar3 = (int)((ulonglong)uVar4 >> 0x20);
       param_5 = (undefined4)uVar4;
-      func_0x0c14c0d0(param_1,iVar3,uVar6,(int)uVar1);
+      FUN_0c14c0d0(param_1,iVar3,uVar6,(int)uVar1);
       puVar2 = extraout_r1_00;
       uVar6 = param_3;
       if (iVar3 == 6) goto LAB_0c175cd0;
@@ -80,13 +81,13 @@ LAB_0c175c3a:
       case 6:
         break;
       case -1:
-        uVar5 = func_0x0c152312(param_1,puVar2,(int)uVar4,iVar3);
+        uVar5 = FUN_0c152312(param_1,puVar2,(int)uVar4,iVar3);
         puVar2 = (undefined4 *)((ulonglong)uVar5 >> 0x20);
         if ((int)uVar5 == 0) {
           return uVar4;
         }
       default:
-        func_0x0c14c0d0(param_1,puVar2,(int)uVar4,iVar3);
+        FUN_0c14c0d0(param_1,puVar2,(int)uVar4,iVar3);
         uVar4 = 0x300000000;
       }
     }

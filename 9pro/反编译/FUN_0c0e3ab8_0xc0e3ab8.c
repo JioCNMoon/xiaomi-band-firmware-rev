@@ -1,4 +1,4 @@
-//  @ 0xc0e3ab8  (thumb)
+// FUN_0c0e3ab8 @ 0xc0e3ab8  (thumb)
 
 void FUN_0c0e3ab8(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -75,7 +75,7 @@ void FUN_0c0e3ab8(undefined4 param_1,undefined4 param_2,int param_3)
   *(uint *)(unaff_r4 + 0x68) = uStack00000004;
   unaff_r4[0x6c] = (char)unaff_r9;
   uStack0000000c = unaff_r9;
-  func_0x0c06b0e8(6,0x2c63f46c,0x2c63f466,0x2c640f9b);
+  FUN_0c06b0e8(6,0x2c63f46c,0x2c63f466,0x2c640f9b);
   uVar6 = *(uint *)(unaff_r7 + 0x10) / *(uint *)(unaff_r7 + 0x14) & 0xff;
   if (uVar6 < 100) {
     puVar2 = unaff_r4 + uVar6;
@@ -84,7 +84,7 @@ void FUN_0c0e3ab8(undefined4 param_1,undefined4 param_2,int param_3)
     puVar2 = unaff_r4 + 99;
   }
   puVar2[1] = (char)uVar3;
-  func_0x0c476a88();
+  FUN_0c476a88();
   return;
 }
 

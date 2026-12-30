@@ -1,4 +1,4 @@
-//  @ 0xc327438  (thumb)
+// FUN_0c327438 @ 0xc327438  (thumb)
 
 void FUN_0c327438(undefined4 param_1,undefined4 param_2,undefined1 *param_3)
 
@@ -34,8 +34,8 @@ void FUN_0c327438(undefined4 param_1,undefined4 param_2,undefined1 *param_3)
     uVar5 = 0xf8;
 LAB_0c32745e:
     *(uint *)(unaff_r7 + 4) = uVar5;
-    func_0x0c30ea58(pcVar2 + 7,uVar5,param_3,0x20);
-    cVar1 = func_0x0c30ea58(pcVar2 + 7,*(undefined4 *)(unaff_r7 + 4),unaff_r4 + 7,0x40);
+    FUN_0c30ea58(pcVar2 + 7,uVar5,param_3,0x20);
+    cVar1 = FUN_0c30ea58(pcVar2 + 7,*(undefined4 *)(unaff_r7 + 4),unaff_r4 + 7,0x40);
     pcVar6 = *(code **)(unaff_r8 + 0x34);
     if (cVar1 != '\0') {
       cVar1 = cVar1 + -1;
@@ -50,7 +50,7 @@ LAB_0c3274c2:
     *param_3 = 0;
   }
   (*unaff_r9)();
-  uVar4 = func_0x0c46a190(31000,&UNK_0c3a8255);
+  uVar4 = FUN_0c46a190(31000,&UNK_0c3a8255);
   *(undefined4 *)(unaff_r5 + 4) = uVar4;
   return;
 }

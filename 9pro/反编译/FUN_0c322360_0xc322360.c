@@ -1,4 +1,4 @@
-//  @ 0xc322360  (thumb)
+// FUN_0c322360 @ 0xc322360  (thumb)
 
 void FUN_0c322360(undefined4 param_1,undefined4 param_2,char *param_3)
 
@@ -25,7 +25,7 @@ void FUN_0c322360(undefined4 param_1,undefined4 param_2,char *param_3)
           uStack_22 = uRam200d52da;
           uStack_20 = uRam200d52dc;
           uStack_1c = uRam200d52e0;
-          func_0x0c3104a0(iVar3,auStack_24);
+          FUN_0c3104a0(iVar3,auStack_24);
         }
         goto LAB_0c3223ba;
       }
@@ -38,7 +38,7 @@ void FUN_0c322360(undefined4 param_1,undefined4 param_2,char *param_3)
     }
   }
 LAB_0c3223ba:
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

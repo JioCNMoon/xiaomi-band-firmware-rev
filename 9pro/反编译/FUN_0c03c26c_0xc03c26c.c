@@ -1,4 +1,4 @@
-//  @ 0xc03c26c  (thumb)
+// FUN_0c03c26c @ 0xc03c26c  (thumb)
 
 undefined4 FUN_0c03c26c(uint param_1,int *param_2,undefined4 *param_3,undefined4 param_4)
 
@@ -20,7 +20,7 @@ undefined4 FUN_0c03c26c(uint param_1,int *param_2,undefined4 *param_3,undefined4
   iVar9 = iRam200b11d0;
   if ((iRam200b11d0 == 0) || (unaff_r5 = *(int *)(iRam200b11d0 + 8), uVar2 = param_1, unaff_r5 == 0)
      ) {
-    uVar2 = func_0x0c064b8a(0x2c5d8f66,0xca,0,0x200b11d0,param_4);
+    uVar2 = FUN_0c064b8a(0x2c5d8f66,0xca,0,0x200b11d0,param_4);
   }
   if (uVar2 < 0x20) {
     uVar11 = FUN_0c03bce4(unaff_r5,uVar2);
@@ -80,7 +80,7 @@ undefined4 FUN_0c03c26c(uint param_1,int *param_2,undefined4 *param_3,undefined4
             else {
               do {
                 if (puVar3 == (undefined4 *)*puVar10) {
-                  func_0x0c478604(puVar10,unaff_r5 + 0x38);
+                  FUN_0c478604(puVar10,unaff_r5 + 0x38);
                 }
                 puVar10 = (undefined4 *)*puVar10;
               } while (puVar10 != (undefined4 *)0x0);
@@ -101,13 +101,13 @@ undefined4 FUN_0c03c26c(uint param_1,int *param_2,undefined4 *param_3,undefined4
           if (bVar1) {
             setBasePriority(0x80);
           }
-          puVar3 = (undefined4 *)func_0x0c064898(0x200b1230,uVar2);
+          puVar3 = (undefined4 *)FUN_0c064898(0x200b1230,uVar2);
           bVar1 = (bool)isCurrentModePrivileged();
           if (bVar1) {
             setBasePriority((uint)bVar8);
           }
           while (puVar3 == (undefined4 *)0x0) {
-            uVar11 = func_0x0c0711f4(0x60);
+            uVar11 = FUN_0c0711f4(0x60);
             uVar2 = (uint)((ulonglong)uVar11 >> 0x20);
             puVar3 = (undefined4 *)uVar11;
             if (puVar3 != (undefined4 *)0x0) {
@@ -148,7 +148,7 @@ undefined4 FUN_0c03c26c(uint param_1,int *param_2,undefined4 *param_3,undefined4
             if (bVar1) {
               setBasePriority(0x80);
             }
-            puVar3 = (undefined4 *)func_0x0c064898(0x200b1230,uVar2);
+            puVar3 = (undefined4 *)FUN_0c064898(0x200b1230,uVar2);
             bVar1 = (bool)isCurrentModePrivileged();
             if (bVar1) {
               setBasePriority((uint)bVar8);
@@ -173,7 +173,7 @@ undefined4 FUN_0c03c26c(uint param_1,int *param_2,undefined4 *param_3,undefined4
     uVar4 = 0;
   }
   else {
-    puVar3 = (undefined4 *)func_0x0c064120();
+    puVar3 = (undefined4 *)nfc_app_bridge_sem_timedwait();
     *puVar3 = 0x16;
     uVar4 = 0xffffffff;
   }

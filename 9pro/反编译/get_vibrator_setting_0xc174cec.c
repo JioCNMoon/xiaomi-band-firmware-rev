@@ -20,13 +20,12 @@ int get_vibrator_setting(int param_1,int param_2,int param_3)
     }
     uVar4 = *(uint *)(param_1 + 4) & 0x7fffffff;
     do {
-      if ((((int)uVar4 < (int)(param_3 + uVar3)) ||
-          (iVar1 = on_reminder_create(param_1,uVar5), iVar1 < 0)) ||
-         ((int)uVar4 < (int)(uVar3 + iVar1))) {
+      if ((((int)uVar4 < (int)(param_3 + uVar3)) || (iVar1 = FUN_0c174ca8(param_1,uVar5), iVar1 < 0)
+          ) || ((int)uVar4 < (int)(uVar3 + iVar1))) {
         return -1;
       }
       param_3 = iVar1 + 1;
-      iVar2 = func_0x0c17078c(param_1,param_2,param_3,1,uVar3 - 1);
+      iVar2 = binary_search_sports(param_1,param_2,param_3,1,uVar3 - 1);
     } while (iVar2 != 0);
   }
   return iVar1;

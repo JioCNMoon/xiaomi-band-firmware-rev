@@ -1,4 +1,4 @@
-//  @ 0xc459868  (thumb)
+// FUN_0c459868 @ 0xc459868  (thumb)
 
 int FUN_0c459868(uint *param_1,int *param_2,byte *param_3,undefined4 param_4)
 
@@ -42,7 +42,7 @@ int FUN_0c459868(uint *param_1,int *param_2,byte *param_3,undefined4 param_4)
     }
     if (*(char *)(iVar10 + 0x88) == '\0') {
       iVar11 = *(int *)(iVar10 + 0x68);
-      uVar20 = func_0x0c3e1a5c();
+      uVar20 = FUN_0c3e1a5c();
       uVar9 = (uint)((ulonglong)uVar20 >> 0x20);
       uVar3 = (uint)uVar20;
       uVar16 = *(uint *)(iVar10 + 0x78);
@@ -68,11 +68,11 @@ int FUN_0c459868(uint *param_1,int *param_2,byte *param_3,undefined4 param_4)
       }
     }
     else if (*(char *)(iVar10 + 0x88) == '\x01') {
-      func_0x0c28b398(auStack_5c,piVar4);
-      lVar21 = func_0x0c0712f4(auStack_5c);
+      FUN_0c28b398(auStack_5c,piVar4);
+      lVar21 = FUN_0c0712f4(auStack_5c);
       iVar11 = (int)((ulonglong)lVar21 >> 0x20);
       iVar14 = *(int *)(iVar10 + 0x68);
-      lVar22 = func_0x0c0712f4(iVar14);
+      lVar22 = FUN_0c0712f4(iVar14);
       iVar5 = (int)((ulonglong)lVar22 >> 0x20);
       bVar18 = (uint)lVar21 < (uint)lVar22;
       if ((int)((iVar11 - iVar5) - (uint)bVar18) < 0 ==
@@ -96,18 +96,18 @@ int FUN_0c459868(uint *param_1,int *param_2,byte *param_3,undefined4 param_4)
       }
     }
     else {
-      func_0x0c28b398(auStack_5c,piVar4);
+      FUN_0c28b398(auStack_5c,piVar4);
       uStack_68 = 0;
       piVar4 = *(int **)(iVar10 + 0x68);
       bStack_69 = 0;
       if (*(char *)((int)piVar4 + 5) == '\0') {
-        lVar21 = func_0x0c0712f4(auStack_5c);
+        lVar21 = FUN_0c0712f4(auStack_5c);
         iVar5 = (int)((ulonglong)lVar21 >> 0x20);
         iVar11 = 0;
         for (bVar13 = 0; uVar3 = (uint)bVar13, uVar3 < *(byte *)(piVar4 + 1); bVar13 = bVar13 + 1) {
           iVar12 = uVar3 * 0x34 + *piVar4;
           iVar15 = *(int *)(iVar10 + 0x6c) + uVar3 * 0x10;
-          lVar22 = func_0x0c0712f4(iVar12);
+          lVar22 = FUN_0c0712f4(iVar12);
           iVar14 = (int)((ulonglong)lVar22 >> 0x20);
           bVar18 = (uint)lVar22 < (uint)lVar21;
           if ((int)((iVar14 - iVar5) - (uint)bVar18) < 0 ==
@@ -143,7 +143,7 @@ LAB_0c459a1e:
         }
       }
       else {
-        iVar11 = func_0x0c3b43b0(iVar10,auStack_5c,&uStack_68,&bStack_69,param_4);
+        iVar11 = pad_gap(iVar10,auStack_5c,&uStack_68,&bStack_69,param_4);
       }
       if ((uint)uStack_68 == 0 && uStack_68._4_4_ == 0) {
         *param_1 = 0;

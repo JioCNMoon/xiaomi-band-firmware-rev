@@ -1,4 +1,4 @@
-//  @ 0xc0f8c0c  (thumb)
+// FUN_0c0f8c0c @ 0xc0f8c0c  (thumb)
 
 void FUN_0c0f8c0c(undefined4 param_1,undefined4 param_2,byte param_3,int param_4)
 
@@ -21,7 +21,7 @@ void FUN_0c0f8c0c(undefined4 param_1,undefined4 param_2,byte param_3,int param_4
   bVar7 = *(byte *)(param_4 + 4) | 0x40;
   *unaff_r7 = param_4;
   *(byte *)(unaff_r7 + 2) = bVar7;
-  puVar3 = (undefined4 *)func_0x0c0fe956();
+  puVar3 = (undefined4 *)FUN_0c0fe956();
   if ((*(byte *)(puVar3 + 2) & 0xf) != 0) {
     uVar1 = *(undefined1 *)(unaff_r5 + 0x51);
     uVar2 = *(undefined1 *)(unaff_r4 + 7);

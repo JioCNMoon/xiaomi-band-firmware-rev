@@ -13,7 +13,7 @@ void scrollStartPosition(int param_1,uint param_2)
   else {
     fVar2 = (float)((uint)(param_2 == 8) * 0x3dcccccd + (uint)(param_2 != 8) * 0x3b03126f);
   }
-  pfVar1 = (float *)func_0x0c4916d8(0x10);
+  pfVar1 = (float *)FUN_0c4916d8(0x10);
   *pfVar1 = fVar2 * 0.75;
   pfVar1[3] = 16.666666;
   pfVar1[1] = fVar2 * 0.75 * 16.666666;

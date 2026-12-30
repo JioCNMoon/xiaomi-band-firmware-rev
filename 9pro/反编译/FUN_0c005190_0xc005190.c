@@ -1,4 +1,4 @@
-//  @ 0xc005190  (thumb)
+// FUN_0c005190 @ 0xc005190  (thumb)
 
 uint FUN_0c005190(uint param_1)
 
@@ -11,7 +11,7 @@ uint FUN_0c005190(uint param_1)
   if ((int)(param_1 << 0x1e) < 0) {
     uVar3 = uVar3 | 0x2000000;
   }
-  bVar2 = func_0x0c00b14c();
+  bVar2 = LD2OS_writeFile();
   uRam4008004c = uRam4008004c | uVar3;
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {

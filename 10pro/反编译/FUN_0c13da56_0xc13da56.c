@@ -1,4 +1,4 @@
-// FUN_0c13da56 @ 0xc13da56  (FUN_0c3a2658)
+// FUN_0c13da56 @ 0xc13da56  (thumb)
 
 undefined4 FUN_0c13da56(int param_1,int param_2)
 
@@ -13,7 +13,7 @@ undefined4 FUN_0c13da56(int param_1,int param_2)
       *(undefined2 *)(param_2 + 0x58) = *(undefined2 *)(iVar1 + 0x78);
     }
     else if (*(char *)(param_1 + 1) == '\x02') {
-      iVar1 = func_0x0c141518(iVar1,0);
+      iVar1 = FUN_0c141518(iVar1,0);
       if (iVar1 == 0) {
         return 0xffffffed;
       }

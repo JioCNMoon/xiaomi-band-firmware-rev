@@ -1,4 +1,4 @@
-//  @ 0xc3386cc  (thumb)
+// FUN_0c3386cc @ 0xc3386cc  (thumb)
 
 void FUN_0c3386cc(undefined4 param_1,ushort *param_2)
 
@@ -26,7 +26,7 @@ void FUN_0c3386cc(undefined4 param_1,ushort *param_2)
       param_2[0x1a] = 0x30;
       param_2[2] = 0;
     }
-    func_0x0c31a124(param_2);
+    FUN_0c31a124(param_2);
     return;
   case 2:
     iVar5 = FUN_0c338288(param_2 + 8);
@@ -110,7 +110,7 @@ code_r0x0c33879e:
     }
   }
 LAB_0c338740:
-  func_0x0c070790(param_2);
+  FUN_0c070790(param_2);
   return;
 }
 

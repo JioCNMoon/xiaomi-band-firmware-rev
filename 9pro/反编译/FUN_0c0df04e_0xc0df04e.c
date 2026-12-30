@@ -1,4 +1,4 @@
-//  @ 0xc0df04e  (thumb)
+// FUN_0c0df04e @ 0xc0df04e  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
@@ -49,7 +49,7 @@ void FUN_0c0df04e(short *param_1,int param_2,uint param_3,undefined2 *param_4)
     param_2 = param_2 + 1;
     uVar6 = unaff_r4;
     if (param_2 == 0x40) {
-LAB_0c0def20:
+LAB_0c0deeac:
       do {
         puVar5 = unaff_r11;
         iVar7 = unaff_r9;
@@ -63,10 +63,10 @@ LAB_0c0def20:
           unaff_r5 = &UNK_0c14d1f9;
           break;
         case 2:
-          unaff_r5 = &UNK_0c14d0b1;
+          unaff_r5 = puRam0c0df050;
           break;
         case 3:
-          unaff_r5 = &UNK_0c156635;
+          unaff_r5 = puRam0c0df054;
           break;
         case 4:
           unaff_r5 = &UNK_0c14ce91;
@@ -153,12 +153,12 @@ LAB_0c0deee2:
               uVar1 = *puVar8;
               uVar10 = *(undefined8 *)unaff_r7[3];
               unaff_r7[3] = (undefined8 *)unaff_r7[3] + 1;
-              uVar11 = func_0x0c485fe4(uVar1);
-              uVar11 = func_0x0c4860d8((int)uVar11,(int)((ulonglong)uVar11 >> 0x20),(int)uVar9,
-                                       (int)((ulonglong)uVar9 >> 0x20));
-              func_0x0c4860d8((int)uVar11,(int)((ulonglong)uVar11 >> 0x20),(int)uVar10,
-                              (int)((ulonglong)uVar10 >> 0x20));
-              uVar3 = func_0x0c4866c8();
+              uVar11 = FUN_0c485fe4(uVar1);
+              uVar11 = FUN_0c4860d8((int)uVar11,(int)((ulonglong)uVar11 >> 0x20),(int)uVar9,
+                                    (int)((ulonglong)uVar9 >> 0x20));
+              FUN_0c4860d8((int)uVar11,(int)((ulonglong)uVar11 >> 0x20),(int)uVar10,
+                           (int)((ulonglong)uVar10 >> 0x20));
+              uVar3 = FUN_0c4866c8();
               puVar5 = (undefined4 *)unaff_r7[4];
               *puVar5 = uVar3;
               unaff_r7[4] = puVar5 + 1;
@@ -179,7 +179,7 @@ LAB_0c0deee2:
           *(undefined4 *)(*unaff_r6 + 0x14) = 0x30;
           (**(code **)*unaff_r6)();
         }
-        goto LAB_0c0def20;
+        goto LAB_0c0deeac;
       }
       param_2 = 0;
       in_r12 = *(int *)(iVar7 + 0xa4);

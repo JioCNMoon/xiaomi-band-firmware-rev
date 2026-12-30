@@ -1,4 +1,4 @@
-//  @ 0xc308afc  (thumb)
+// FUN_0c308afc @ 0xc308afc  (thumb)
 
 undefined4 FUN_0c308afc(int param_1,int param_2,undefined1 *param_3,undefined4 *param_4)
 
@@ -22,7 +22,7 @@ undefined4 FUN_0c308afc(int param_1,int param_2,undefined1 *param_3,undefined4 *
     uVar2 = 9;
   }
   else {
-    iVar1 = func_0x0c06674e(0x200d4e60,auStack_30,0x10);
+    iVar1 = FUN_0c06674e(0x200d4e60,auStack_30,0x10);
     if (iVar1 == 0) {
       uVar2 = 3;
     }

@@ -1,4 +1,4 @@
-// bt_send_complete @ 0xc42fba0  (FUN_0c3a2658)
+// bt_send_complete @ 0xc42fba0  (thumb)
 
 void bt_send_complete(int param_1,undefined1 param_2)
 

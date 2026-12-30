@@ -1,4 +1,4 @@
-// dnd_rule_manager_rule_list_from_db @ 0xc426028  (FUN_0c3a2658)
+// dnd_rule_manager_rule_list_from_db @ 0xc426028  (thumb)
 
 void dnd_rule_manager_rule_list_from_db(void)
 

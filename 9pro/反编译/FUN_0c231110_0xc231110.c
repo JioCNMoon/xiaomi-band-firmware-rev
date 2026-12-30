@@ -1,4 +1,4 @@
-//  @ 0xc231110  (thumb)
+// FUN_0c231110 @ 0xc231110  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c23112a) */
 
@@ -35,11 +35,11 @@ void FUN_0c231110(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
 LAB_0c231188:
   *(undefined4 *)((int)register0x00000054 + -4) = in_lr;
   *(undefined4 *)((int)register0x00000054 + -8) = unaff_r7;
-  func_0x0c06b0e8(6,0x2c6a2747,0x2c6a2d1d,0x2c6a45f6);
-  func_0x0c3ddeac(0x230000);
-  iVar1 = func_0x0c2e6c48();
+  FUN_0c06b0e8(6,0x2c6a2747,0x2c6a2d1d,0x2c6a45f6);
+  FUN_0c3ddeac(0x230000);
+  iVar1 = FUN_0c2e6c48();
   if (iVar1 != 0) {
-    func_0x0c2e8150();
+    FUN_0c2e8150();
   }
   return;
 }

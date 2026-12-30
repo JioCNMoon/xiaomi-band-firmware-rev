@@ -1,4 +1,4 @@
-//  @ 0xc241fc4  (thumb)
+// FUN_0c241fc4 @ 0xc241fc4  (thumb)
 
 void FUN_0c241fc4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -7,7 +7,7 @@ void FUN_0c241fc4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   
   cVar1 = *(char *)(param_1 + 8);
   if (cVar1 == 'A') {
-    func_0x0c06b0e8(6,0x2c6a9937,0x2c6a98b9,0x2c6ab754,param_4);
+    FUN_0c06b0e8(6,0x2c6a9937,0x2c6a98b9,0x2c6ab754,param_4);
     uRam200cc11c = *(undefined4 *)(param_1 + 4);
     FUN_0c2415e0();
   }

@@ -1,4 +1,6 @@
-//  @ 0xc348588  (thumb)
+// FUN_0c348588 @ 0xc348588  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0c348588(undefined4 param_1,int param_2,undefined4 *param_3)
 
@@ -35,15 +37,15 @@ undefined4 FUN_0c348588(undefined4 param_1,int param_2,undefined4 *param_3)
     uVar3 = 0xffffffff;
   }
   else {
-    iVar1 = func_0x0c065b16(*param_3);
+    iVar1 = FUN_0c065b16(*param_3);
     iVar2 = FUN_0c3413d0(7);
     if (iVar2 != 0) {
-      func_0x0c06b0e8(7,0x2c702e73,iVar1);
+      FUN_0c06b0e8(7,0x2c702e73,iVar1);
     }
     if (cRam200d5608 == '\0') {
       func_0x0c4349c0(&uStack_48,0,0x28);
       uStack_48 = 0x2c702ee6;
-      uStack_44 = 0x2c702efa;
+      uStack_44 = _FUN_0c3486f0;
       uStack_40 = 0x2c702f1e;
       uVar4 = 3;
       uStack_3c = 0x103;
@@ -70,7 +72,7 @@ undefined4 FUN_0c348588(undefined4 param_1,int param_2,undefined4 *param_3)
       uStack_38 = CONCAT22(0x1010,(undefined2)uStack_38);
       uStack_34 = 0x2000c0d;
       uStack_2c = CONCAT22(sVar5 + 3,(undefined2)uStack_2c);
-      puStack_28 = (undefined1 *)func_0x0c071170();
+      puStack_28 = (undefined1 *)FUN_0c071170();
       *puStack_28 = 0x22;
       puStack_28[1] = (char)sVar5;
       puStack_28[2] = 0;
@@ -83,15 +85,15 @@ undefined4 FUN_0c348588(undefined4 param_1,int param_2,undefined4 *param_3)
                          uStack_30,uStack_2c,puStack_28,uStack_24,uStack_60,uStack_5c,uStack_58,
                          uStack_54,uStack_50,uStack_4c,uStack_78,uStack_74,uStack_70,uStack_6c,
                          uStack_68,uStack_64,0x200ad63c);
-      func_0x0c070790(puStack_28);
+      FUN_0c070790(puStack_28);
       if ((iVar1 != 0) && (iVar2 = FUN_0c3413d0(7), iVar2 != 0)) {
-        func_0x0c06b0e8(7,0x2c702f38,iVar1);
+        FUN_0c06b0e8(7,0x2c702f38,iVar1);
       }
     }
     else {
       iVar1 = FUN_0c3413d0(3);
       if (iVar1 != 0) {
-        func_0x0c06b0e8(3,0x2c702e9d);
+        FUN_0c06b0e8(3,0x2c702e9d);
       }
     }
     uVar3 = 0;

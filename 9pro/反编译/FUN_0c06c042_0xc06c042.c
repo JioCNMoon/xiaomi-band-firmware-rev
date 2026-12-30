@@ -1,4 +1,4 @@
-//  @ 0xc06c042  (thumb)
+// FUN_0c06c042 @ 0xc06c042  (thumb)
 
 uint FUN_0c06c042(undefined4 *param_1,int *param_2,int param_3,int *param_4)
 
@@ -47,7 +47,7 @@ uint FUN_0c06c042(undefined4 *param_1,int *param_2,int param_3,int *param_4)
 LAB_0c06c082:
   if ((int)uVar11 < param_3) {
     iVar6 = param_1[3];
-    piVar1 = (int *)func_0x0c06bf74(iVar6);
+    piVar1 = (int *)FUN_0c06bf74(iVar6);
     if ((piVar1 != (int *)0x0) && (piVar1[1] != 1)) {
       uStack_64 = *param_1;
       uVar5 = param_1[5];
@@ -61,7 +61,7 @@ LAB_0c06c082:
         if (iVar6 != iStack_48) {
           param_1[3] = iStack_48;
 LAB_0c06c0d0:
-          if (((0xf < (uint)param_1[3]) && (iVar6 = func_0x0c06bf74(), iVar6 != 0)) &&
+          if (((0xf < (uint)param_1[3]) && (iVar6 = FUN_0c06bf74(), iVar6 != 0)) &&
              (*(int *)(iVar6 + 4) != 1)) {
             iVar6 = *param_4;
             *param_4 = iVar6 + -1;
@@ -246,8 +246,7 @@ LAB_0c06c1e2:
     }
 LAB_0c06c250:
     if (((uVar11 != 2) || (iVar6 = param_1[2], param_1[3] == iVar6)) ||
-       ((iVar4 = func_0x0c06bf74(iVar6), iVar4 == 0 || (*(int *)(iVar4 + 4) == 1))))
-    goto LAB_0c06c256;
+       ((iVar4 = FUN_0c06bf74(iVar6), iVar4 == 0 || (*(int *)(iVar4 + 4) == 1)))) goto LAB_0c06c256;
     param_1[3] = iVar6;
     goto LAB_0c06c082;
   }

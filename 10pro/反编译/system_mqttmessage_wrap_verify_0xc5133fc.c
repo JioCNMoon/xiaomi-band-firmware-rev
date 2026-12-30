@@ -1,4 +1,4 @@
-// system_mqttmessage_wrap_verify @ 0xc5133fc  (FUN_0c3a2658)
+// system_mqttmessage_wrap_verify @ 0xc5133fc  (thumb)
 
 void system_mqttmessage_wrap_verify(undefined4 param_1)
 
@@ -7,9 +7,9 @@ void system_mqttmessage_wrap_verify(undefined4 param_1)
   int iVar2;
   int iVar3;
   
-  iVar1 = func_0x0c5129a0();
+  iVar1 = FUN_0c5129a0();
   iVar2 = func_0x0c4c86e0(param_1,2);
-  iVar3 = func_0x0c4ba2a4();
+  iVar3 = FUN_0c4ba2a4();
   if (iVar3 != 0) {
     func_0x0c4c7e08(1);
   }
@@ -20,7 +20,7 @@ void system_mqttmessage_wrap_verify(undefined4 param_1)
       func_0x0c4c8ef0(iVar1,iVar2,0x13,6,0);
     }
   }
-  iVar1 = func_0x0c4ba2a4();
+  iVar1 = FUN_0c4ba2a4();
   if (iVar1 == 0) {
     return;
   }

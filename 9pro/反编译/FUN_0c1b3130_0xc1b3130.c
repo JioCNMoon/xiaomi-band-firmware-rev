@@ -1,4 +1,6 @@
-//  @ 0xc1b3130  (thumb)
+// FUN_0c1b3130 @ 0xc1b3130  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c1b3130(int *param_1,char *param_2)
 
@@ -11,12 +13,12 @@ void FUN_0c1b3130(int *param_1,char *param_2)
   
   if (param_2[8] == '\x17') {
     if (cRam200be43f == '\0') {
-      func_0x0c06b0e8(7,0x2c67b1b7,0x2c67b13b);
+      FUN_0c06b0e8(7,0x2c67b1b7,_Nfc_NfcID_GET_CARD_SWITCHER_SMART);
       pcVar2 = *(code **)(*param_1 + 0xc);
     }
     else {
       if (cRam200be43f != '\x01') goto LAB_0c1b315a;
-      func_0x0c06b0e8(7,0x2c67b1cd,0x2c67b13b);
+      FUN_0c06b0e8(7,0x2c67b1cd,_Nfc_NfcID_GET_CARD_SWITCHER_SMART);
       pcVar2 = *(code **)(*param_1 + 8);
     }
     (*pcVar2)(param_1);
@@ -38,9 +40,9 @@ LAB_0c1b315a:
       }
     }
     iVar3 = param_1[4];
-    uVar5 = func_0x0c18c7c4();
+    uVar5 = city_list_destory();
     uVar1 = (undefined4)((ulonglong)uVar5 >> 0x20);
-    func_0x0c40f618(iVar3,uVar1,(int)uVar5,uVar1,uVar4);
+    FUN_0c40f618(iVar3,uVar1,(int)uVar5,uVar1,uVar4);
   }
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc3ef694  (thumb)
+// FUN_0c3ef694 @ 0xc3ef694  (thumb)
 
 float FUN_0c3ef694(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 

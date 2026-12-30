@@ -1,4 +1,4 @@
-//  @ 0xc3078fc  (thumb)
+// FUN_0c3078fc @ 0xc3078fc  (thumb)
 
 undefined4 FUN_0c3078fc(uint param_1)
 
@@ -24,9 +24,9 @@ undefined4 FUN_0c3078fc(uint param_1)
   }
   else {
     if (-1 < (int)((uint)*pbVar2 << 0x1f)) {
-      func_0x0c42efdc((int)uVar4,1);
+      setting_render_sub_page_title((int)uVar4,1);
     }
-    func_0x0c46a73c(param_1);
+    FUN_0c46a73c(param_1);
     uVar1 = 0;
   }
   FUN_0c302580();

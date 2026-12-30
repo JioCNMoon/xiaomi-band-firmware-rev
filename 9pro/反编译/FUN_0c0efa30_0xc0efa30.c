@@ -1,4 +1,4 @@
-//  @ 0xc0efa30  (thumb)
+// FUN_0c0efa30 @ 0xc0efa30  (thumb)
 
 undefined4 FUN_0c0efa30(void)
 
@@ -12,9 +12,9 @@ undefined4 FUN_0c0efa30(void)
   uStack_48 = 0;
   uStack_4c = 3;
   uStack_44 = 0xb01;
-  iVar1 = func_0x0c3b5020(0xb,0xd,&uStack_4c,0xc,auStack_40,0x20);
+  iVar1 = bg_grad(0xb,0xd,&uStack_4c,0xc,auStack_40,0x20);
   if (iVar1 != 0) {
-    func_0x0c454e8c(auStack_40,iVar1);
+    FUN_0c454e8c(auStack_40,iVar1);
   }
   return 0;
 }

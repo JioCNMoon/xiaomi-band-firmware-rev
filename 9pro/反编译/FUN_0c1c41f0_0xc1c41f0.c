@@ -1,9 +1,9 @@
-//  @ 0xc1c41f0  (thumb)
+// FUN_0c1c41f0 @ 0xc1c41f0  (thumb)
 
 void FUN_0c1c41f0(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  func_0x0c066740(param_2,0x58,param_3,param_4,param_4);
+  FUN_0c066740(param_2,0x58,param_3,param_4,param_4);
   *(undefined **)(param_2 + 0x14) = &UNK_0c245227;
   *(undefined **)(param_2 + 0x10) = &UNK_0c24d9e7;
   *(undefined **)(param_2 + 0x30) = &UNK_0c24d361;

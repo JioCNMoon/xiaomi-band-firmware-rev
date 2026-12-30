@@ -1,6 +1,6 @@
-//  @ 0xc4fbb1e  (thumb)
+// FUN_0c4fbb1e @ 0xc4fbb1e  (thumb)
 
-undefined4 thunk_FUN_0c50034c(int param_1)
+undefined4 FUN_0c4fbb1e(int param_1)
 
 {
   if (*(int *)(param_1 + 4) != 0) {

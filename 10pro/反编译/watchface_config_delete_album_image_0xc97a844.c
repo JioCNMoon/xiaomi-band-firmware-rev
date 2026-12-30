@@ -1,4 +1,4 @@
-// watchface_config_delete_album_image @ 0xc97a844  (FUN_0c3a2658)
+// watchface_config_delete_album_image @ 0xc97a844  (thumb)
 
 void watchface_config_delete_album_image(void)
 

@@ -1,4 +1,4 @@
-//  @ 0xc14add0  (thumb)
+// FUN_0c14add0 @ 0xc14add0  (thumb)
 
 void FUN_0c14add0(int param_1,int param_2,int param_3)
 
@@ -14,7 +14,7 @@ void FUN_0c14add0(int param_1,int param_2,int param_3)
     }
     if (param_2 == 0) {
 LAB_0c14adfc:
-      func_0x0c161a10(param_1,iVar1 + -8);
+      check_course_and_send_report(param_1,iVar1 + -8);
     }
     else {
       if (param_2 == 1) {

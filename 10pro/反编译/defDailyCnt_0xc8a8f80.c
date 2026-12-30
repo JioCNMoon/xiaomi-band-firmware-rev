@@ -1,4 +1,4 @@
-// defDailyCnt @ 0xc8a8f80  (FUN_0c3a2658)
+// defDailyCnt @ 0xc8a8f80  (thumb)
 
 undefined4 defDailyCnt(int param_1)
 

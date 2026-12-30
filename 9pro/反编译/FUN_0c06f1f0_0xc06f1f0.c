@@ -1,4 +1,4 @@
-//  @ 0xc06f1f0  (thumb)
+// FUN_0c06f1f0 @ 0xc06f1f0  (thumb)
 
 char * FUN_0c06f1f0(char *param_1,char *param_2,int param_3)
 

@@ -1,4 +1,4 @@
-//  @ 0xc17b9e4  (thumb)
+// FUN_0c17b9e4 @ 0xc17b9e4  (thumb)
 
 int FUN_0c17b9e4(uint *param_1,uint *param_2,undefined4 *param_3)
 
@@ -28,8 +28,9 @@ int FUN_0c17b9e4(uint *param_1,uint *param_2,undefined4 *param_3)
   *(undefined8 *)(unaff_r7 + 2) = uVar9;
   uVar9 = (*pcVar2)(uVar4,*(int *)(unaff_r5 + 0x20) * uVar7 + *(int *)(unaff_r5 + 0x1c));
   *(undefined8 *)(unaff_r7 + 4) = uVar9;
-  uVar9 = func_0x0c15e46c(uVar4,(int)((ulonglong)uVar9 >> 0x20),*(undefined4 *)(unaff_r5 + 0x10),
-                          *(undefined4 *)(unaff_r5 + 0x14));
+  uVar9 = sport_set_algo_stop_args
+                    (uVar4,(int)((ulonglong)uVar9 >> 0x20),*(undefined4 *)(unaff_r5 + 0x10),
+                     *(undefined4 *)(unaff_r5 + 0x14));
   iVar1 = (int)((ulonglong)uVar9 >> 0x20);
   iVar3 = 0;
   if (iVar1 != 6) {
@@ -41,16 +42,16 @@ int FUN_0c17b9e4(uint *param_1,uint *param_2,undefined4 *param_3)
       }
     }
     else {
-      uVar9 = func_0x0c153d88(uVar4);
+      uVar9 = FUN_0c153d88(uVar4);
       iVar1 = (int)((ulonglong)uVar9 >> 0x20);
       if ((int)uVar9 < 0) goto LAB_0c17ba3a;
       uVar5 = *unaff_r7;
       uVar6 = unaff_r7[1];
-      iVar3 = func_0x0c4865f8(uVar5,uVar6,0,0);
+      iVar3 = FUN_0c4865f8(uVar5,uVar6,0,0);
       if (iVar3 != 0) {
         iVar3 = 1;
       }
-      uVar9 = func_0x0c4865bc(uVar5,uVar6,0,0);
+      uVar9 = FUN_0c4865bc(uVar5,uVar6,0,0);
       uVar5 = (undefined4)((ulonglong)uVar9 >> 0x20);
       if ((int)uVar9 != 0) {
         iVar3 = iVar3 + -1;
@@ -66,8 +67,8 @@ int FUN_0c17b9e4(uint *param_1,uint *param_2,undefined4 *param_3)
 LAB_0c17ba3a:
   *(undefined4 *)(unaff_r5 + 4) = 1;
 LAB_0c17ba6a:
-  func_0x0c14c0d0(uVar4,iVar1,unaff_r7[2],unaff_r7[3]);
-  func_0x0c14c0d0(uVar4,extraout_r1,unaff_r7[4],unaff_r7[5]);
+  FUN_0c14c0d0(uVar4,iVar1,unaff_r7[2],unaff_r7[3]);
+  FUN_0c14c0d0(uVar4,extraout_r1,unaff_r7[4],unaff_r7[5]);
   return iVar3;
 }
 

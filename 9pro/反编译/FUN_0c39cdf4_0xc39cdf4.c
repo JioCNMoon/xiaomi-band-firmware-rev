@@ -1,4 +1,4 @@
-//  @ 0xc39cdf4  (thumb)
+// FUN_0c39cdf4 @ 0xc39cdf4  (thumb)
 
 void FUN_0c39cdf4(int param_1,undefined4 param_2,undefined4 param_3)
 
@@ -16,8 +16,8 @@ void FUN_0c39cdf4(int param_1,undefined4 param_2,undefined4 param_3)
   *(undefined4 *)(unaff_r7 + 4) = param_3;
   *(int *)(unaff_r7 + 0x14) = unaff_r7 + 4;
   *(int *)(unaff_r7 + 0x18) = iVar2;
-  func_0x0c3a09c8(iVar1 + 4,iVar2);
-  func_0x0c37de68(iVar2);
+  FUN_0c3a09c8(iVar1 + 4,iVar2);
+  stay_normal(iVar2);
   FUN_0c397558();
   return;
 }

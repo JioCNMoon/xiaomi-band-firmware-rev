@@ -9,14 +9,14 @@ int formatPrimitive(int *param_1,undefined4 param_2,undefined4 param_3,undefined
   
   bRam200cffd8 = 1;
   if (*param_1 == 0) {
-    iVar1 = func_0x0c3b73dc(0x2c652694,0x2c65268c,param_3,param_4,param_4);
+    iVar1 = weatherCurrentHumidity(0x2c652694,0x2c65268c,param_3,param_4,param_4);
     if (iVar1 == 0) {
       bRam200cffd8 = 2;
       return -2;
     }
-    iVar2 = func_0x0c07110c(iVar1 + 1,1);
+    iVar2 = FUN_0c07110c(iVar1 + 1,1);
     *param_1 = iVar2;
-    iVar2 = func_0x0c3b7514(0x2c652694,0x2c65268c,iVar2,iVar1);
+    iVar2 = weatherCurrentChanceOfRain(0x2c652694,0x2c65268c,iVar2,iVar1);
     if (iVar1 == iVar2) {
       return 0;
     }
@@ -25,7 +25,7 @@ int formatPrimitive(int *param_1,undefined4 param_2,undefined4 param_3,undefined
   else {
     uVar3 = 0x2c6dae29;
   }
-  func_0x0c06b0e8(3,uVar3,0x2c6526b4,0x2c6dcb3d);
+  FUN_0c06b0e8(3,uVar3,0x2c6526b4,0x2c6dcb3d);
   return -(uint)bRam200cffd8;
 }
 

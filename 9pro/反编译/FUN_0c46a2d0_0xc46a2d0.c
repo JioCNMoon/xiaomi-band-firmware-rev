@@ -1,4 +1,4 @@
-//  @ 0xc46a2d0  (thumb)
+// FUN_0c46a2d0 @ 0xc46a2d0  (thumb)
 
 void FUN_0c46a2d0(undefined1 param_1)
 
@@ -12,7 +12,7 @@ void FUN_0c46a2d0(undefined1 param_1)
   uStack_c = 0;
   uStack_9 = 1;
   uStack_a = param_1;
-  func_0x0c426a38(&uStack_10);
+  FUN_0c426a38(&uStack_10);
   return;
 }
 

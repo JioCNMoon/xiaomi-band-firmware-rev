@@ -1,4 +1,4 @@
-//  @ 0xc4b2a1c  (thumb)
+// FUN_0c4b2a1c @ 0xc4b2a1c  (thumb)
 
 undefined4 FUN_0c4b2a1c(int param_1,undefined2 *param_2,uint param_3,undefined4 param_4)
 
@@ -23,7 +23,7 @@ undefined4 FUN_0c4b2a1c(int param_1,undefined2 *param_2,uint param_3,undefined4 
       uVar3 = 0;
     }
     if (uVar2 - 1 < 0xc80) {
-      func_0x0c0571fc(param_1,uVar2,param_3,uVar2 - 1,param_4);
+      le_scan_failed_callback(param_1,uVar2,param_3,uVar2 - 1,param_4);
       FUN_0c4b29dc(param_1,uVar2);
     }
     else {

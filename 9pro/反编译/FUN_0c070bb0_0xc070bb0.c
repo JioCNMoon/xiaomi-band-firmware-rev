@@ -1,4 +1,4 @@
-//  @ 0xc070bb0  (thumb)
+// FUN_0c070bb0 @ 0xc070bb0  (thumb)
 
 uint FUN_0c070bb0(int param_1,uint param_2)
 
@@ -49,7 +49,7 @@ uint FUN_0c070bb0(int param_1,uint param_2)
       if (uVar10 < uVar8) {
         return 0;
       }
-      iVar2 = FUN_unresolved(param_1);
+      iVar2 = FUN_0c07053c(param_1);
       if (iVar2 < 0) {
         uVar7 = 0xa2;
         uVar4 = 0;

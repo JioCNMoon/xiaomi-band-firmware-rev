@@ -1,4 +1,4 @@
-//  @ 0xc33917e  (thumb)
+// FUN_0c33917e @ 0xc33917e  (thumb)
 
 void FUN_0c33917e(int *param_1,undefined4 param_2,undefined4 *param_3)
 
@@ -13,7 +13,7 @@ void FUN_0c33917e(int *param_1,undefined4 param_2,undefined4 *param_3)
       (*(code *)*puVar1)(param_1,*param_3,param_2);
     }
     if (iVar2 == 0) {
-      func_0x0c070790(*param_3);
+      FUN_0c070790(*param_3);
     }
   }
   return;

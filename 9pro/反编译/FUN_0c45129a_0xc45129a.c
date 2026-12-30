@@ -1,4 +1,4 @@
-//  @ 0xc45129a  (thumb)
+// FUN_0c45129a @ 0xc45129a  (thumb)
 
 int FUN_0c45129a(int param_1)
 
@@ -26,10 +26,10 @@ int FUN_0c45129a(int param_1)
     *(uint *)(unaff_r7 + 0x84) = (unaff_r11 - uVar1) - (uint)(unaff_r5 < uVar2);
     *(uint *)(unaff_r7 + 0xa0) = unaff_r5;
     *(uint *)(unaff_r7 + 0xa4) = unaff_r11;
-    iVar3 = func_0x0c071170(0xf0,(unaff_r11 - uVar1) - (uint)(uVar2 > unaff_r5));
+    iVar3 = FUN_0c071170(0xf0,(unaff_r11 - uVar1) - (uint)(uVar2 > unaff_r5));
     if (iVar3 != 0) {
       func_0x0c4349f0(iVar3,unaff_r7 + 0x38,0xf0);
-      func_0x0c477086(iVar3);
+      FUN_0c477086(iVar3);
     }
   }
   else {

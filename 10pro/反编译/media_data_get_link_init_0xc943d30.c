@@ -1,4 +1,4 @@
-// media_data_get_link_init @ 0xc943d30  (FUN_0c3a2658)
+// media_data_get_link_init @ 0xc943d30  (thumb)
 
 undefined4 * media_data_get_link_init(undefined4 *param_1)
 

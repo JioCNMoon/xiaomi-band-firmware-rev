@@ -1,4 +1,4 @@
-//  @ 0xc39f642  (thumb)
+// FUN_0c39f642 @ 0xc39f642  (thumb)
 
 void FUN_0c39f642(int param_1,undefined4 param_2)
 
@@ -16,10 +16,10 @@ void FUN_0c39f642(int param_1,undefined4 param_2)
   }
   iVar1 = func_0x0c434c78(param_2,iVar1);
   if (iVar1 != 0) {
-    func_0x0c468c9a(auStack_24,param_2,*(undefined2 *)(param_1 + 0x18),
-                    *(undefined2 *)(param_1 + 0x1a));
+    FUN_0c468c9a(auStack_24,param_2,*(undefined2 *)(param_1 + 0x18),*(undefined2 *)(param_1 + 0x1a))
+    ;
     FUN_0c39f5fe(param_1,auStack_24);
-    func_0x0c0761d8(auStack_20);
+    FUN_0c0761d8(auStack_20);
   }
   return;
 }

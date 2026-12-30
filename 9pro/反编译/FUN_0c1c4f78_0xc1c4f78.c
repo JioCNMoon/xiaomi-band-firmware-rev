@@ -1,4 +1,4 @@
-//  @ 0xc1c4f78  (thumb)
+// FUN_0c1c4f78 @ 0xc1c4f78  (thumb)
 
 void FUN_0c1c4f78(int param_1,int param_2,int param_3,int param_4)
 
@@ -25,7 +25,7 @@ void FUN_0c1c4f78(int param_1,int param_2,int param_3,int param_4)
       unaff_r9 = unaff_r9 + 1;
       in_r12 = (int)unaff_r9;
       if (param_2 <= param_4) {
-        func_0x0c1d99dc();
+        FUN_0c1d99dc();
         return;
       }
       in_lr = in_r12 << 1;

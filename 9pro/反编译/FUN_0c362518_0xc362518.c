@@ -1,4 +1,4 @@
-//  @ 0xc362518  (thumb)
+// FUN_0c362518 @ 0xc362518  (thumb)
 
 void FUN_0c362518(void)
 
@@ -16,7 +16,7 @@ void FUN_0c362518(void)
   
   (*in_r3)();
   (**(code **)(**(int **)(unaff_r4 + 0xc) + 0x48))();
-  func_0x0c3a9504();
+  FUN_0c3a9504();
   *(undefined4 *)(unaff_r4 + 0x14) = 0;
   uVar7 = (**(code **)(**(int **)(unaff_r4 + 0xc) + 0x24))();
   uVar2 = (undefined4)((ulonglong)uVar7 >> 0x20);
@@ -43,7 +43,7 @@ void FUN_0c362518(void)
   }
   centerX(unaff_r4 + 0x18);
   *(undefined4 *)(unaff_r4 + 0xc) = 0;
-  func_0x0c469f28(unaff_r4 + 0x18);
+  FUN_0c469f28(unaff_r4 + 0x18);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc3e4374  (thumb)
+// FUN_0c3e4374 @ 0xc3e4374  (thumb)
 
 undefined4 FUN_0c3e4374(int param_1,int param_2,int param_3,undefined4 param_4)
 
@@ -13,7 +13,7 @@ undefined4 FUN_0c3e4374(int param_1,int param_2,int param_3,undefined4 param_4)
     *(undefined4 *)(param_1 + 0x14) = param_4;
 LAB_0c3e4394:
     if ((param_2 != 0) && (0 < param_3)) {
-      iStack_20 = func_0x0c071170(param_3);
+      iStack_20 = FUN_0c071170(param_3);
       if (iStack_20 == 0) {
         return 0xfffffffd;
       }
@@ -26,7 +26,7 @@ LAB_0c3e4394:
 LAB_0c3e43b8:
   iStack_24 = param_1;
   iStack_1c = param_3;
-  func_0x0c46fcc8(auStack_28);
+  FUN_0c46fcc8(auStack_28);
   return 0;
 }
 

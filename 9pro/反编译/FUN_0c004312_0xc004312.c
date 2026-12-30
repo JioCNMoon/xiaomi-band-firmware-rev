@@ -1,4 +1,4 @@
-//  @ 0xc004312  (thumb)
+// FUN_0c004312 @ 0xc004312  (thumb)
 
 void FUN_0c004312(int param_1,uint param_2,undefined4 param_3,int param_4)
 
@@ -9,7 +9,7 @@ void FUN_0c004312(int param_1,uint param_2,undefined4 param_3,int param_4)
   undefined8 uVar4;
   
   *(char *)(param_4 + param_1) = (char)param_2;
-  iVar1 = func_0x0c002bac();
+  iVar1 = FUN_0c002bac();
   if (iVar1 != 0) {
     if (iVar1 == 1) {
       uVar2 = 4;
@@ -23,7 +23,7 @@ void FUN_0c004312(int param_1,uint param_2,undefined4 param_3,int param_4)
     }
     if (param_2 < uVar2) {
       FUN_0c002bc0(param_1,*(undefined1 *)(iVar3 + param_2));
-      uVar4 = func_0x0c0029fc(param_1,*(undefined1 *)(iVar3 + param_2));
+      uVar4 = FUN_0c0029fc(param_1,*(undefined1 *)(iVar3 + param_2));
       iVar1 = *(int *)((int)uVar4 * 4 + 0x2007fa20);
       *(uint *)(iVar1 + 0x204) =
            ((uint)((ulonglong)uVar4 >> 0x20) & 0xf) << 1 | *(uint *)(iVar1 + 0x204) & 0xffffffe1;

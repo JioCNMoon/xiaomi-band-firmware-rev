@@ -1,4 +1,4 @@
-//  @ 0xc191a34  (thumb)
+// FUN_0c191a34 @ 0xc191a34  (thumb)
 
 undefined4 FUN_0c191a34(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -71,15 +71,15 @@ undefined4 FUN_0c191a34(undefined4 param_1,undefined4 param_2,int param_3,int pa
   *(ushort *)(unaff_r4 + 0x40) = *(ushort *)(unaff_r5 + 0xc2);
   uStack0000001c = (uint)*(ushort *)(unaff_r5 + 0xc4);
   *(ushort *)(unaff_r4 + 0x45) = *(ushort *)(unaff_r5 + 0xc4);
-  func_0x0c06b0e8(7,0x2c6733ca,0x2c670e35);
+  FUN_0c06b0e8(7,0x2c6733ca,0x2c670e35);
   (**(code **)(*unaff_r4 + 0x10))();
-  iVar2 = on_signal((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 0x2c,unaff_r4 + 0xd,0xfe);
+  iVar2 = FUN_0c1895bc((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 0x2c,unaff_r4 + 0xd,0xfe);
   if (iVar2 != 0xfe) {
     *(undefined4 *)(unaff_r7 + 4) =
          *(undefined4 *)((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 0x540);
-    puVar1 = (uint *)func_0x0c064120();
+    puVar1 = (uint *)nfc_app_bridge_sem_timedwait();
     uStack00000000 = *puVar1;
-    func_0x0c06b0e8(3,0x2c6731e9,0x2c670e35,*(undefined4 *)(unaff_r7 + 4));
+    FUN_0c06b0e8(3,0x2c6731e9,0x2c670e35,*(undefined4 *)(unaff_r7 + 4));
   }
   *(uint *)((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 0xcc) =
        *(uint *)((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 0xcc) & 0xff000000 |
@@ -87,14 +87,14 @@ undefined4 FUN_0c191a34(undefined4 param_1,undefined4 param_2,int param_3,int pa
   *(undefined1 *)((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 0xcf) =
        *(undefined1 *)((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 0x530);
   app_watchface_get_support_data_cb((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 0x2c);
-  on_signal((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 4);
-  func_0x0c486028(*(undefined4 *)(unaff_r5 + 0xa8));
+  FUN_0c189714((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 4);
+  FUN_0c486028(*(undefined4 *)(unaff_r5 + 0xa8));
   uStack0000001c = (uint)*(ushort *)(unaff_r5 + 0xa2);
   uStack00000018 = (uint)*(byte *)(unaff_r5 + 0xa0);
-  _uStack00000010 = func_0x0c486028(*(undefined4 *)(unaff_r5 + 0x9c));
+  _uStack00000010 = FUN_0c486028(*(undefined4 *)(unaff_r5 + 0x9c));
   uStack00000008 = (uint)*(byte *)(unaff_r5 + 0x98);
-  _uStack00000000 = func_0x0c486028(*(undefined4 *)(unaff_r5 + 0x94));
-  func_0x0c06b0e8(7,0x2c673400,0x2c670e35);
+  _uStack00000000 = FUN_0c486028(*(undefined4 *)(unaff_r5 + 0x94));
+  FUN_0c06b0e8(7,0x2c673400,0x2c670e35);
   return 1;
 }
 

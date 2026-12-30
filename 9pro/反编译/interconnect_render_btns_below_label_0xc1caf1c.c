@@ -21,15 +21,15 @@ interconnect_render_btns_below_label(int param_1,undefined4 *param_2,uint param_
   else {
     piVar4 = *(int **)(param_1 + 0x10);
     if (*piVar4 != 0x5f5f4654) {
-      func_0x0c1d97ec(3,0x2c6818aa,0x182,0x2c682237,0x2c681973,*piVar4);
-      func_0x0c1d97ec(3,0x2c6818aa,0x182,0x2c682237,0x2c67dd5c,0x2c6af372,0x2c68198a);
-      func_0x0c064b8a(0x2c6818aa,0x182,0);
+      FUN_0c1d97ec(3,0x2c6818aa,0x182,0x2c682237,0x2c681973,*piVar4);
+      FUN_0c1d97ec(3,0x2c6818aa,0x182,0x2c682237,0x2c67dd5c,0x2c6af372,0x2c68198a);
+      FUN_0c064b8a(0x2c6818aa,0x182,0);
     }
     iVar5 = piVar4[0xb];
-    uVar1 = func_0x0c0b5ae2(*(undefined4 *)(*(int *)(iVar5 + 0x10) + 0x5c));
-    uStack_38 = func_0x0c0cc4c6(*(undefined4 *)(piVar4[10] + 8),piVar4[0xc],uVar1,param_3);
+    uVar1 = FUN_0c0b5ae2(*(undefined4 *)(*(int *)(iVar5 + 0x10) + 0x5c));
+    uStack_38 = FUN_0c0cc4c6(*(undefined4 *)(piVar4[10] + 8),piVar4[0xc],uVar1,param_3);
     iStack_34 = piVar4[8];
-    iVar5 = func_0x0c1dbf6a(*(undefined4 *)(iVar5 + 0x1c),&uStack_38,piVar4);
+    iVar5 = FUN_0c1dbf6a(*(undefined4 *)(iVar5 + 0x1c),&uStack_38,piVar4);
     if (iVar5 == 0) {
       return 0;
     }

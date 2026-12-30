@@ -1,4 +1,4 @@
-//  @ 0xc2b0d30  (thumb)
+// FUN_0c2b0d30 @ 0xc2b0d30  (thumb)
 
 void FUN_0c2b0d30(void)
 
@@ -21,42 +21,43 @@ void FUN_0c2b0d30(void)
   *(undefined2 *)(unaff_r7 + 0x14) = 0x50;
   iVar4 = *unaff_r4;
   *(undefined2 *)(unaff_r7 + 0x10) = unaff_r6;
-  func_0x0c3b6500(*(undefined4 *)(iVar4 + 0x28),unaff_r7 + 8);
-  func_0x0c472374(*(undefined4 *)(*unaff_r4 + 0x28));
+  healthStepKiloMeter(*(undefined4 *)(iVar4 + 0x28),unaff_r7 + 8);
+  FUN_0c472374(*(undefined4 *)(*unaff_r4 + 0x28));
   puVar5 = (undefined4 *)*unaff_r4;
-  uVar3 = func_0x0c1debbc(*puVar5);
+  uVar3 = FUN_0c1debbc(*puVar5);
   iVar4 = *unaff_r4;
   puVar5[8] = uVar3;
   uVar6 = *(undefined4 *)(iVar4 + 0x20);
-  uVar3 = func_0x0c2f3b20(0x200cd974);
-  func_0x0c1c305a(uVar6,uVar3,0);
-  func_0x0c1b913a(*(undefined4 *)(*unaff_r4 + 0x20),0x130);
-  func_0x0c1bc8b8(*(undefined4 *)(*unaff_r4 + 0x20),*(undefined4 *)(*unaff_r4 + 0x28),0xe,0);
-  func_0x0c1c308a(*(undefined4 *)(*unaff_r4 + 0x20));
+  uVar3 = FUN_0c2f3b20(0x200cd974);
+  FUN_0c1c305a(uVar6,uVar3,0);
+  FUN_0c1b913a(*(undefined4 *)(*unaff_r4 + 0x20),0x130);
+  watch_sport_swim_outdoor
+            (*(undefined4 *)(*unaff_r4 + 0x20),*(undefined4 *)(*unaff_r4 + 0x28),0xe,0);
+  FUN_0c1c308a(*(undefined4 *)(*unaff_r4 + 0x20));
   uVar6 = *(undefined4 *)(*unaff_r4 + 0x20);
-  uVar3 = func_0x0c0645e0(0x2c6d4219);
-  func_0x0c1e3e08(uVar6,uVar3);
+  uVar3 = FUN_0c0645e0(0x2c6d4219);
+  vibrate_custom_timer_cb(uVar6,uVar3);
   puVar5 = (undefined4 *)*unaff_r4;
-  uVar3 = func_0x0c3c8430(*puVar5);
+  uVar3 = FUN_0c3c8430(*puVar5);
   iVar4 = *unaff_r4;
   puVar5[7] = uVar3;
-  func_0x0c1baf58(*(undefined4 *)(iVar4 + 0x1c),0x92,10);
-  func_0x0c1baf42(*(undefined4 *)(*unaff_r4 + 0x1c),0x5e,0x167);
-  func_0x0c1dbc78(*(undefined4 *)(*unaff_r4 + 0x1c),0,100);
-  func_0x0c1dbc38(*(undefined4 *)(*unaff_r4 + 0x1c),0);
-  func_0x0c1c2f3a(*(undefined4 *)(*unaff_r4 + 0x1c),0xff146760,0);
-  func_0x0c1c2f3a(*(undefined4 *)(*unaff_r4 + 0x1c),0xff0ddbca,0x20000);
+  FUN_0c1baf58(*(undefined4 *)(iVar4 + 0x1c),0x92,10);
+  FUN_0c1baf42(*(undefined4 *)(*unaff_r4 + 0x1c),0x5e,0x167);
+  FUN_0c1dbc78(*(undefined4 *)(*unaff_r4 + 0x1c),0,100);
+  FUN_0c1dbc38(*(undefined4 *)(*unaff_r4 + 0x1c),0);
+  FUN_0c1c2f3a(*(undefined4 *)(*unaff_r4 + 0x1c),0xff146760,0);
+  FUN_0c1c2f3a(*(undefined4 *)(*unaff_r4 + 0x1c),0xff0ddbca,0x20000);
   puVar5 = (undefined4 *)*unaff_r4;
-  uVar3 = func_0x0c1debbc(*puVar5);
+  uVar3 = FUN_0c1debbc(*puVar5);
   puVar5[9] = uVar3;
-  func_0x0c2eee14(*(undefined4 *)(*unaff_r4 + 0x24),0x200ca520,0x99,0);
-  func_0x0c1b913a(*(undefined4 *)(*unaff_r4 + 0x24),0x130);
-  func_0x0c1c308a(*(undefined4 *)(*unaff_r4 + 0x24));
+  FUN_0c2eee14(*(undefined4 *)(*unaff_r4 + 0x24),0x200ca520,0x99,0);
+  FUN_0c1b913a(*(undefined4 *)(*unaff_r4 + 0x24),0x130);
+  FUN_0c1c308a(*(undefined4 *)(*unaff_r4 + 0x24));
   uVar6 = *(undefined4 *)(*unaff_r4 + 0x24);
-  uVar3 = func_0x0c0645e0(0x2c6d4111);
-  func_0x0c1e3e08(uVar6,uVar3);
-  func_0x0c1bc880(*(undefined4 *)(*unaff_r4 + 0x20));
-  func_0x0c1bc880(*(undefined4 *)(*unaff_r4 + 0x24));
+  uVar3 = FUN_0c0645e0(0x2c6d4111);
+  vibrate_custom_timer_cb(uVar6,uVar3);
+  FUN_0c1bc880(*(undefined4 *)(*unaff_r4 + 0x20));
+  FUN_0c1bc880(*(undefined4 *)(*unaff_r4 + 0x24));
   iVar4 = *unaff_r4;
   sVar1 = (*(short *)(*(int *)(iVar4 + 0x20) + 0x1a) + 1) -
           *(short *)(*(int *)(iVar4 + 0x20) + 0x16);
@@ -64,37 +65,41 @@ void FUN_0c2b0d30(void)
           *(short *)(*(int *)(iVar4 + 0x24) + 0x16);
   if (sVar1 == 0x80) {
     if (sVar2 == 0x6f) {
-      func_0x0c1bafe2(*(undefined4 *)(iVar4 + 0x28));
-      func_0x0c1bc8b8(*(undefined4 *)(*unaff_r4 + 0x20),*(undefined4 *)(*unaff_r4 + 0x28),0xe);
+      FUN_0c1bafe2(*(undefined4 *)(iVar4 + 0x28));
+      watch_sport_swim_outdoor
+                (*(undefined4 *)(*unaff_r4 + 0x20),*(undefined4 *)(*unaff_r4 + 0x28),0xe);
       uVar3 = 0x158;
       iVar4 = *unaff_r4;
     }
     else {
-      func_0x0c1bafe2(*(undefined4 *)(iVar4 + 0x28));
-      func_0x0c1bc8b8(*(undefined4 *)(*unaff_r4 + 0x20),*(undefined4 *)(*unaff_r4 + 0x28),0xe);
+      FUN_0c1bafe2(*(undefined4 *)(iVar4 + 0x28));
+      watch_sport_swim_outdoor
+                (*(undefined4 *)(*unaff_r4 + 0x20),*(undefined4 *)(*unaff_r4 + 0x28),0xe);
       uVar3 = 0x16a;
       iVar4 = *unaff_r4;
     }
   }
   else {
     if ((sVar1 != 0x40) || (sVar2 != 0x6f)) goto LAB_0c2b0eba;
-    func_0x0c1bafe2(*(undefined4 *)(iVar4 + 0x28));
-    func_0x0c1bc8b8(*(undefined4 *)(*unaff_r4 + 0x20),*(undefined4 *)(*unaff_r4 + 0x28),0xe,0);
+    FUN_0c1bafe2(*(undefined4 *)(iVar4 + 0x28));
+    watch_sport_swim_outdoor
+              (*(undefined4 *)(*unaff_r4 + 0x20),*(undefined4 *)(*unaff_r4 + 0x28),0xe,0);
     uVar3 = 0x140;
     iVar4 = *unaff_r4;
   }
-  func_0x0c1baf42(*(undefined4 *)(iVar4 + 0x1c),0x5e,uVar3);
+  FUN_0c1baf42(*(undefined4 *)(iVar4 + 0x1c),0x5e,uVar3);
 LAB_0c2b0eba:
   uVar6 = *(undefined4 *)(*unaff_r4 + 0x24);
-  uVar3 = func_0x0c0645e0(0x2c6d3171);
-  func_0x0c1e3e08(uVar6,uVar3);
-  func_0x0c1bc8b8(*(undefined4 *)(*unaff_r4 + 0x24),*(undefined4 *)(*unaff_r4 + 0x1c),0xe,0);
-  func_0x0c1d9218(unaff_r7 + 0x34);
+  uVar3 = FUN_0c0645e0(0x2c6d3171);
+  vibrate_custom_timer_cb(uVar6,uVar3);
+  watch_sport_swim_outdoor
+            (*(undefined4 *)(*unaff_r4 + 0x24),*(undefined4 *)(*unaff_r4 + 0x1c),0xe,0);
+  FUN_0c1d9218(unaff_r7 + 0x34);
   *(undefined4 *)(unaff_r7 + 0x60) = 60000;
   *(undefined4 *)(unaff_r7 + 0x34) = *(undefined4 *)(*unaff_r4 + 0x1c);
   *(undefined **)(unaff_r7 + 0x38) = &UNK_0c32b3bd;
   *(undefined **)(unaff_r7 + 0x40) = &UNK_0c330861;
-  func_0x0c1dbb58(unaff_r7 + 0x34);
+  FUN_0c1dbb58(unaff_r7 + 0x34);
   return;
 }
 

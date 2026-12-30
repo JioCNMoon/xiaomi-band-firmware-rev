@@ -13,7 +13,7 @@ void algo_stress(int *param_1,int param_2)
   iVar2 = *param_1;
   if (param_2 == 0) {
     *(undefined1 *)(iVar2 + 0xdc) = 2;
-    iVar1 = func_0x0c457874(iVar2 + 8,iVar2);
+    iVar1 = FUN_0c457874(iVar2 + 8,iVar2);
     param_1[3] = iVar1;
     iVar1 = *(int *)(iVar2 + 0xec);
     if (*(int *)(iVar1 + 4) != 0) {

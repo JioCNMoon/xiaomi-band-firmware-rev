@@ -21,7 +21,7 @@ uint miwear_rcvr_auth_data(int param_1,byte *param_2)
   uVar4 = 0x245;
   uVar5 = 0x2c7abab8;
   while( true ) {
-    iVar2 = func_0x0c064b8a(0x2c7abb65,uVar4,uVar5);
+    iVar2 = FUN_0c064b8a(0x2c7abb65,uVar4,uVar5);
 LAB_0c4ab99c:
     if (iVar2 - 0x50U < 2) {
       uVar3 = func_0x0c434bb8();
@@ -31,7 +31,7 @@ LAB_0c4ab99c:
     uVar3 = FUN_0c4ab670(param_1);
     uVar7 = *param_2 & 1;
     if ((*param_2 & 1) == 0) {
-      thunk_FUN_0c4ab560(param_1);
+      FUN_0c4ab5f4(param_1);
       iVar2 = *(int *)(iVar2 * 4 + 0x2c7abc34);
       iVar6 = 1 << (uVar3 & 0xff);
       *(int *)(iVar2 + 0x34) = iVar6;
@@ -71,15 +71,15 @@ LAB_0c4ab99c:
   *(undefined4 *)(param_1 * 4 + 0x200e9e64) = *(undefined4 *)(param_2 + 4);
   iVar6 = func_0x0c434708();
   if (iVar6 == 1) {
-    *(undefined4 *)(iRame000ed08 + 0xf0) = 0xc52b6b1;
+    *(undefined **)(iRame000ed08 + 0xf0) = &UNK_0c52b6b1;
     DataSynchronizationBarrier(0xf);
   }
   else {
-    func_0x0c498a40(0x2c,0xc518a25,0xc52b6b1);
+    FUN_0c498a40(0x2c,&UNK_0c518a25,&UNK_0c52b6b1);
   }
   uRame000e42c = 0xa0;
   uRame000e104 = 0x1000;
-  thunk_FUN_0c4ab514(param_1);
+  FUN_0c4ab5f0(param_1);
   iVar2 = *(int *)(iVar2 * 4 + 0x2c7abc34);
   *(int *)(iVar2 + 0x4c) = iVar8;
   *(int *)(iVar2 + 0x1c) = iVar8;

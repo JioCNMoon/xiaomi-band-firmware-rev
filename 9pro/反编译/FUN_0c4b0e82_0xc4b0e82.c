@@ -1,4 +1,4 @@
-//  @ 0xc4b0e82  (thumb)
+// FUN_0c4b0e82 @ 0xc4b0e82  (thumb)
 
 void FUN_0c4b0e82(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -14,7 +14,7 @@ void FUN_0c4b0e82(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   uStack_c = param_2;
   uStack_8 = param_3;
   uStack_4 = param_4;
-  uVar1 = func_0x0c06860c(auStack_90,0x78,param_1);
+  uVar1 = FUN_0c06860c(auStack_90,0x78,param_1);
   if (0x76 < (int)uVar1) {
     uVar1 = 0x77;
   }

@@ -29,7 +29,7 @@ void luaopen_vibrator(int param_1)
       }
       uStack_28 = 0x20000000;
       uStack_24 = 0;
-      iVar1 = func_0x0c37dfc2(iVar2 + 0x4c,&uStack_28);
+      iVar1 = apply_touchpad_gesture(iVar2 + 0x4c,&uStack_28);
       if (iVar1 != 0) {
         uStack_28 = 0x20000000;
         uStack_24 = 0;

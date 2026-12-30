@@ -1,4 +1,4 @@
-//  @ 0xc10970c  (thumb)
+// FUN_0c10970c @ 0xc10970c  (thumb)
 
 uint FUN_0c10970c(int param_1,undefined4 param_2,int param_3)
 

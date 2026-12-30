@@ -1,4 +1,4 @@
-//  @ 0xc2209e4  (thumb)
+// FUN_0c2209e4 @ 0xc2209e4  (thumb)
 
 void FUN_0c2209e4(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -100,9 +100,9 @@ void FUN_0c2209e4(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
           puVar8 = puVar8 + 1;
           puVar6 = puVar6 + 1;
         } while (iVar5 != 7);
-        func_0x0c1be9ee();
-        func_0x0c1bbaba();
-        func_0x0c1bbaba();
+        render_categories_list_item();
+        FUN_0c1bbaba();
+        FUN_0c1bbaba();
         return;
       }
       if (unaff_r8 != 6) break;

@@ -1,4 +1,4 @@
-// context_list_add @ 0xc8bb6c8  (FUN_0c3a2658)
+// context_list_add @ 0xc8bb6c8  (thumb)
 
 void context_list_add(int param_1,int *param_2)
 
@@ -7,9 +7,9 @@ void context_list_add(int param_1,int *param_2)
   undefined4 uStack_20;
   undefined4 uStack_1c;
   
-  func_0x0c9712d8(&uStack_24,*(undefined1 *)(param_1 + 0x280));
+  FUN_0c9712d8(&uStack_24,*(undefined1 *)(param_1 + 0x280));
   if ((int)((uint)*(byte *)(param_1 + 0xd0) << 0x1f) < 0) {
-    func_0x0c688864(*(undefined4 *)(param_1 + 0xd8),*(uint *)(param_1 + 0xd0) & 0xfffffffe);
+    FUN_0c688864(*(undefined4 *)(param_1 + 0xd8),*(uint *)(param_1 + 0xd0) & 0xfffffffe);
   }
   *(undefined4 *)(param_1 + 0xd0) = uStack_24;
   *(undefined4 *)(param_1 + 0xd4) = uStack_20;

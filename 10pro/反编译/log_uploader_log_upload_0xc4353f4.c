@@ -1,4 +1,4 @@
-// log_uploader_log_upload @ 0xc4353f4  (FUN_0c3a2658)
+// log_uploader_log_upload @ 0xc4353f4  (thumb)
 
 void log_uploader_log_upload(int param_1,int param_2)
 
@@ -22,7 +22,7 @@ void log_uploader_log_upload(int param_1,int param_2)
       func_0x0c4c8de8(iVar1);
       *(undefined4 *)(param_1 + 0x40) = 0;
     }
-    func_0x0c435484(param_1,param_2);
+    FUN_0c435484(param_1,param_2);
     return;
   }
   if (*(int *)(param_1 + 0x44) != 0) {

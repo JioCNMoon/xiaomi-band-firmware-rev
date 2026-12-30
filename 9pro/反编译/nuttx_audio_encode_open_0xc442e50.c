@@ -48,12 +48,12 @@ LAB_0c442e9a:
     for (uVar5 = 0; uVar5 < *(uint *)(param_1 + 0x484); uVar5 = uVar5 + 1) {
       iVar3 = *(int *)(param_1 + 0x858) + uVar5 * 0x5c;
       if ((*(int *)(iVar3 + 0xc) != 0) &&
-         (iVar2 = func_0x0c12c798(uVar6,*(undefined4 *)(*(int *)(param_1 + 0x858) + uVar5 * 0x5c)),
-         iVar2 != 0)) {
+         (iVar2 = free_incoming_data(uVar6,*(undefined4 *)(*(int *)(param_1 + 0x858) + uVar5 * 0x5c)
+                                    ), iVar2 != 0)) {
         bVar1 = *(byte *)(param_2 + 0x209);
         if ((int)((uint)bVar1 << 0x1e) < 0) {
           if ((*(int *)(iVar3 + 4) != 0) &&
-             (iVar2 = func_0x0c12c798(*(undefined4 *)(param_2 + 0x74)), iVar2 != 0))
+             (iVar2 = free_incoming_data(*(undefined4 *)(param_2 + 0x74)), iVar2 != 0))
           goto LAB_0c442f0a;
         }
         else if (*(int *)(iVar3 + 4) == 0) {
@@ -67,9 +67,9 @@ LAB_0c442f0a:
             bVar8 = iVar2 == -1;
           }
           if ((((bVar8) && (*(int *)(iVar3 + 0x18) == iStack_2c)) &&
-              (iVar2 = func_0x0c12c798(**(undefined4 **)(param_2 + 0x230),*(undefined4 *)(iVar3 + 8)
-                                      ), iVar2 != 0)) &&
-             (iVar2 = func_0x0c13eb82(iVar7,iVar3 + 0x20), iVar2 != 0)) {
+              (iVar2 = free_incoming_data(**(undefined4 **)(param_2 + 0x230),
+                                          *(undefined4 *)(iVar3 + 8)), iVar2 != 0)) &&
+             (iVar2 = btmsg_mass_file_qapp_cb(iVar7,iVar3 + 0x20), iVar2 != 0)) {
             iVar7 = *piVar4;
             *piVar4 = iVar7 + 1;
             *(int *)(iVar3 + 0x14) = iVar7 + 1;

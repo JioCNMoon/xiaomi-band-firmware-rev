@@ -1,4 +1,4 @@
-//  @ 0xc3788cc  (thumb)
+// FUN_0c3788cc @ 0xc3788cc  (thumb)
 
 void FUN_0c3788cc(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 *param_4)
 
@@ -25,8 +25,8 @@ void FUN_0c3788cc(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
     *(undefined4 *)(iVar1 + 4) = *(undefined4 *)(iVar2 + iVar4 + 4);
     *(undefined1 *)(iVar1 + 8) = *(undefined1 *)(iVar2 + iVar4 + 8);
   }
-  func_0x0c472672(unaff_r7 + 0x50);
-  func_0x0c4726ae(unaff_r7 + 0x20);
+  FUN_0c472672(unaff_r7 + 0x50);
+  FUN_0c4726ae(unaff_r7 + 0x20);
   return;
 }
 

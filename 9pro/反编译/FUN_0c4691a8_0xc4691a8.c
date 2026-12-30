@@ -1,4 +1,4 @@
-//  @ 0xc4691a8  (thumb)
+// FUN_0c4691a8 @ 0xc4691a8  (thumb)
 
 int * FUN_0c4691a8(int *param_1,uint param_2,undefined4 param_3,uint param_4)
 

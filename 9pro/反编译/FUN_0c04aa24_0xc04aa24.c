@@ -1,4 +1,4 @@
-//  @ 0xc04aa24  (thumb)
+// FUN_0c04aa24 @ 0xc04aa24  (thumb)
 
 void FUN_0c04aa24(int param_1,uint param_2)
 
@@ -20,7 +20,7 @@ void FUN_0c04aa24(int param_1,uint param_2)
   uVar1 = FUN_0c049e40(iVar5);
   iVar6 = param_1 * 0x18 + 0x200b39e8;
   lVar8 = FUN_0c03adbc(iVar6);
-  uVar9 = func_0x0c486984((int)(lVar8 + 5000),(int)((ulonglong)(lVar8 + 5000) >> 0x20),10000,0);
+  uVar9 = FUN_0c486984((int)(lVar8 + 5000),(int)((ulonglong)(lVar8 + 5000) >> 0x20),10000,0);
   iVar3 = (int)((ulonglong)uVar9 >> 0x20);
   iVar4 = (int)param_2 >> 0x1f;
   bVar7 = (uint)uVar9 < param_2;

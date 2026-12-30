@@ -21,10 +21,10 @@ void bounceOut(void)
       if (iVar7 == 0) {
         return;
       }
-      iVar3 = func_0x0c1c073c(iVar7,0);
-      iVar4 = func_0x0c1c073c(iVar7,1);
-      iVar5 = func_0x0c1c073c(iVar7,2);
-      iVar7 = func_0x0c1c073c(iVar7,3);
+      iVar3 = FUN_0c1c073c(iVar7,0);
+      iVar4 = FUN_0c1c073c(iVar7,1);
+      iVar5 = FUN_0c1c073c(iVar7,2);
+      iVar7 = FUN_0c1c073c(iVar7,3);
       if (iVar3 == 0) {
         return;
       }
@@ -38,7 +38,7 @@ void bounceOut(void)
         return;
       }
       if (uVar1 == 0xb) {
-        func_0x0c06b0e8(3,0x2c69cfa7,0x2c69cf80,0x2c69e4a7,0xb);
+        FUN_0c06b0e8(3,0x2c69cfa7,0x2c69cf80,0x2c69e4a7,0xb);
         return;
       }
       uRam200caecc = uRam200cb104;
@@ -51,26 +51,26 @@ void bounceOut(void)
       if (0x3c < *(uint *)(iVar6 + 4)) {
         *(undefined4 *)(iVar6 + 4) = 0x3c;
       }
-      func_0x0c1e3e08(iVar3,iVar6 + 8);
-      func_0x0c1e17d8(iVar5,0x2c69cfbf);
+      vibrate_custom_timer_cb(iVar3,iVar6 + 8);
+      ingore_call_or_msg(iVar5,0x2c69cfbf);
       uStack_68 = 0;
       func_0x0c4349c0(auStack_64,0,0x3c);
-      func_0x0c1e4450(iVar4,0x2c64bb12,&uStack_68);
-      uVar2 = func_0x0c1c13ec();
-      func_0x0c1c303a(iVar3,uVar2,0);
-      func_0x0c1c303a(iVar4,0xffaaaaaa,0);
-      func_0x0c1e17d8(iVar5,0x2c69cfbf);
-      func_0x0c1bba44(iVar7,1);
+      check_support_language(iVar4,0x2c64bb12,&uStack_68);
+      uVar2 = async_cb();
+      FUN_0c1c303a(iVar3,uVar2,0);
+      FUN_0c1c303a(iVar4,0xffaaaaaa,0);
+      ingore_call_or_msg(iVar5,0x2c69cfbf);
+      FUN_0c1bba44(iVar7,1);
       if (((uint)bRam200cb3e9 == (uVar1 & 0xff)) && (bRam200cb070 - 2 < 2)) {
-        func_0x0c1c303a(iVar3,0xff0fffa9,0);
-        func_0x0c1c303a(iVar4,0xff0fffa9,0);
-        func_0x0c1e17d8(iVar5,0x2c69cfe5);
-        func_0x0c1bbaba(iVar7,1);
+        FUN_0c1c303a(iVar3,0xff0fffa9,0);
+        FUN_0c1c303a(iVar4,0xff0fffa9,0);
+        ingore_call_or_msg(iVar5,0x2c69cfe5);
+        FUN_0c1bbaba(iVar7,1);
         if (cRam200cb4e4 == '\x02') {
-          func_0x0c472374();
+          FUN_0c472374();
         }
         else {
-          func_0x0c46e654(iVar7);
+          FUN_0c46e654(iVar7);
         }
       }
     }

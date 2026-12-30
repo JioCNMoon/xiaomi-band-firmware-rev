@@ -10,15 +10,15 @@ void wxpay_qrcode_create(int param_1,undefined4 param_2,undefined4 param_3,undef
   
   uVar4 = *(undefined4 *)(param_1 + 0x34);
   iVar1 = FUN_0c0f793c();
-  uVar4 = func_0x0c100dfc(uVar4,0x2c64a944);
-  piVar2 = (int *)on_create(param_1,uVar4);
+  uVar4 = FUN_0c100dfc(uVar4,0x2c64a944);
+  piVar2 = (int *)FUN_0c0f91b0(param_1,uVar4);
   if (iVar1 < (int)&stack0x00000108) {
     uVar4 = *(undefined4 *)(piVar2[2] + 0x34);
     if (*(int *)(*piVar2 + 0x28) == 0) goto LAB_0c0f921c;
-    uVar3 = func_0x0c100dfc(uVar4,0x2c64a95e);
+    uVar3 = FUN_0c100dfc(uVar4,0x2c64a95e);
     do {
-      uVar3 = func_0x0c100dfc(uVar4,0x2c64a972,param_4,iVar1,uVar3);
-      on_create(piVar2[2],uVar3);
+      uVar3 = FUN_0c100dfc(uVar4,0x2c64a972,param_4,iVar1,uVar3);
+      FUN_0c0f91b0(piVar2[2],uVar3);
 LAB_0c0f921c:
       uVar3 = 0x2c64a950;
     } while( true );

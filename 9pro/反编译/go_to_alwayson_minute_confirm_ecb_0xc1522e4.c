@@ -11,7 +11,7 @@ go_to_alwayson_minute_confirm_ecb(undefined4 param_1,undefined4 param_2,int *par
     uVar2 = 0;
   }
   else {
-    iVar1 = on_language_changed();
+    iVar1 = FUN_0c152278();
     if (iVar1 == 0) {
       *(byte *)(*param_3 + 3) = *(byte *)(*param_3 + 3) & 3 | (byte)((param_4 & 0x3f) << 2);
       uVar2 = 0;

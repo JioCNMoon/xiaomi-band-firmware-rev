@@ -1,4 +1,4 @@
-//  @ 0xc4405d4  (thumb)
+// FUN_0c4405d4 @ 0xc4405d4  (thumb)
 
 void FUN_0c4405d4(int param_1,undefined4 param_2,undefined4 param_3)
 
@@ -97,7 +97,7 @@ LAB_0c440776:
         goto LAB_0c4406b0;
       }
 LAB_0c4408e2:
-      iVar9 = func_0x0c3f3b54();
+      iVar9 = general_page_active();
       if (0 < iVar9) {
         *(int *)(unaff_r4 + 0x14c) = iStack0000004c + -5;
         FUN_0c4404b8(1,0,1);
@@ -191,16 +191,16 @@ code_r0x0c440b38:
               iVar9 = (int)sVar4 * (int)sVar4 + iVar9;
               psVar19 = psVar19 + 1;
             } while (unaff_r5 != '\a');
-            uVar10 = func_0x0c486028((float)(longlong)iVar18 * (float)(longlong)iVar9);
-            uVar24 = func_0x0c489214(uVar10);
+            uVar10 = FUN_0c486028((float)(longlong)iVar18 * (float)(longlong)iVar9);
+            uVar24 = FUN_0c489214(uVar10);
             if (in_stack_00000030 < 0x5f) {
               in_stack_00000030 = 0x5f;
             }
-            uVar25 = func_0x0c486004(iVar14);
-            uVar24 = func_0x0c48632c((int)uVar25,(int)((ulonglong)uVar25 >> 0x20),(int)uVar24,
-                                     (int)((ulonglong)uVar24 >> 0x20));
-            func_0x0c4860d8((int)uVar24,(int)((ulonglong)uVar24 >> 0x20),0,0x40590000);
-            cVar7 = func_0x0c486638();
+            uVar25 = FUN_0c486004(iVar14);
+            uVar24 = FUN_0c48632c((int)uVar25,(int)((ulonglong)uVar25 >> 0x20),(int)uVar24,
+                                  (int)((ulonglong)uVar24 >> 0x20));
+            FUN_0c4860d8((int)uVar24,(int)((ulonglong)uVar24 >> 0x20),0,0x40590000);
+            cVar7 = FUN_0c486638();
             if (in_stack_00000030 < cVar7) goto LAB_0c440988;
           }
         }
@@ -346,7 +346,7 @@ LAB_0c44088e:
                )) && (*(short *)(unaff_r4 + iVar12 * 2 + 0xc0) <
                       *(short *)(unaff_r4 + iVar16 * 2 + 0xc0))) {
         if ((5 < iVar18) && (5 < iVar21 - iVar18)) {
-          func_0x0c3f3afc(unaff_r4 + 0xb8);
+          FUN_0c3f3afc(unaff_r4 + 0xb8);
           cVar1 = unaff_r4[0xb8] + -1;
           sVar4 = *(short *)(unaff_r4 + iVar16 * 2 + 0xc0);
           *(short *)(unaff_r4 + cVar1 * 0x28 + 0x168) = sVar13;

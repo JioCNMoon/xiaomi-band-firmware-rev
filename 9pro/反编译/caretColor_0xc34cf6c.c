@@ -25,19 +25,19 @@ void caretColor(int *param_1,int param_2)
   if (cVar1 == '\x03') {
     return;
   }
-  uVar12 = func_0x0c486004(param_1[6]);
-  uVar13 = func_0x0c486004(param_2);
+  uVar12 = FUN_0c486004(param_1[6]);
+  uVar13 = FUN_0c486004(param_2);
   if (param_1[8] == 0) {
     uVar14 = 0x3ff0000000000000;
   }
   else {
-    uVar14 = func_0x0c486028(*(undefined4 *)(param_1[8] + 0x20));
+    uVar14 = FUN_0c486028(*(undefined4 *)(param_1[8] + 0x20));
   }
-  uVar13 = func_0x0c4860d8((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),(int)uVar14,
-                           (int)((ulonglong)uVar14 >> 0x20));
-  func_0x0c485d6c((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),(int)uVar12,
-                  (int)((ulonglong)uVar12 >> 0x20));
-  iVar2 = func_0x0c486638();
+  uVar13 = FUN_0c4860d8((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),(int)uVar14,
+                        (int)((ulonglong)uVar14 >> 0x20));
+  FUN_0c485d6c((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),(int)uVar12,
+               (int)((ulonglong)uVar12 >> 0x20));
+  iVar2 = FUN_0c486638();
   param_1[6] = iVar2;
   if (iVar2 < 0) {
     return;
@@ -67,24 +67,24 @@ LAB_0c34d044:
       iStack_3c = param_1[0x12];
       fStack_38 = (float)param_1[0x13];
       iStack_34 = param_1[0x14];
-      func_0x0c427718((float)(longlong)param_2 / 1000.0,piVar7,piVar9,&iStack_3c);
+      FUN_0c427718((float)(longlong)param_2 / 1000.0,piVar7,piVar9,&iStack_3c);
       iVar2 = 6;
       while( true ) {
         if ((char)param_1[0x12] == '\0') {
-          fVar10 = (float)func_0x0c48c2d4(fStack_38 - (float)param_1[0x13]);
+          fVar10 = (float)FUN_0c48c2d4(fStack_38 - (float)param_1[0x13]);
         }
         else {
           fVar10 = 0.0;
           if ((char)param_1[0x12] == '\x01') {
-            uVar4 = func_0x0c485fe4((int)fStack_38 - param_1[0x13]);
-            uVar12 = func_0x0c48a3a4(uVar4);
-            fVar10 = (float)func_0x0c4866c8((int)uVar12,(int)((ulonglong)uVar12 >> 0x20));
+            uVar4 = FUN_0c485fe4((int)fStack_38 - param_1[0x13]);
+            uVar12 = FUN_0c48a3a4(uVar4);
+            fVar10 = (float)FUN_0c4866c8((int)uVar12,(int)((ulonglong)uVar12 >> 0x20));
           }
         }
         fVar11 = *(float *)param_1[0x11];
         if ((fVar11 == fVar10 || fVar11 < fVar10 != (NAN(fVar11) || NAN(fVar10))) ||
            (iVar2 = iVar2 + -1, iVar2 == 0)) break;
-        func_0x0c427718(0x3c83126f,piVar7,piVar9,&iStack_3c);
+        FUN_0c427718(0x3c83126f,piVar7,piVar9,&iStack_3c);
       }
       iVar2 = param_1[0x18];
       uVar4 = (**(code **)(*param_1 + 0x34))(param_1);
@@ -118,7 +118,7 @@ LAB_0c34cfea:
           *(float *)(iVar8 + 8) = (float)*(uint *)(iVar2 + 4);
           fVar11 = (float)(uint)fVar11;
         }
-        iVar2 = func_0x0c354900(fVar11,param_1[0x11]);
+        iVar2 = xAxis(fVar11,param_1[0x11]);
         if (iVar2 == 0) goto LAB_0c34d044;
       }
     }

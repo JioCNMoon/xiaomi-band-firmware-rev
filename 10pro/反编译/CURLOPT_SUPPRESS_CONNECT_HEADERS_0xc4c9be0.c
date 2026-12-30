@@ -1,0 +1,10 @@
+// CURLOPT_SUPPRESS_CONNECT_HEADERS @ 0xc4c9be0  (thumb)
+
+void CURLOPT_SUPPRESS_CONNECT_HEADERS(void)
+
+{
+  func_0x0c4c8980(0x20114308,0,0x20);
+  return;
+}
+
+

@@ -1,4 +1,4 @@
-// Return_Link_Keys @ 0xc388c38  (FUN_0c3a2658)
+// Return_Link_Keys @ 0xc388c38  (thumb)
 
 undefined4 Return_Link_Keys(int *param_1)
 
@@ -9,8 +9,8 @@ undefined4 Return_Link_Keys(int *param_1)
   iVar1 = *(int *)(*param_1 + -0x4c);
   uVar2 = (**(code **)(*(int *)((int)param_1 + iVar1) + 0x10))((int)param_1 + iVar1);
   iVar1 = (int)param_1 + iVar1 + *(int *)(*(int *)((int)param_1 + iVar1) + -0xc);
-  func_0x0c110524(*(undefined4 *)(iVar1 + 0x34),(int)((ulonglong)uVar2 >> 0x20),
-                  *(undefined2 *)(iVar1 + 0x96),0,0);
+  FUN_0c110524(*(undefined4 *)(iVar1 + 0x34),(int)((ulonglong)uVar2 >> 0x20),
+               *(undefined2 *)(iVar1 + 0x96),0,0);
   return (int)uVar2;
 }
 

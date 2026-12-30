@@ -13,7 +13,7 @@ int lvx_snapshot_take_to_buf(int param_1,undefined4 param_2,undefined4 param_3,i
   if (in_ZR == '\0') {
     *(undefined4 *)(param_4 + 4) = param_3;
   }
-  func_0x0c1815ca();
+  trial_restore_last_wf();
   return unaff_r4 + 0x14;
 }
 

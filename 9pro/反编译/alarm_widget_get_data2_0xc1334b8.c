@@ -16,7 +16,7 @@ undefined4 * alarm_widget_get_data2(undefined4 *param_1,int param_2,int param_3)
   
   puVar6 = param_1;
   if (param_1 != (undefined4 *)0x0) {
-    uVar9 = func_0x0c06b470(0);
+    uVar9 = num_connects(0);
     iVar2 = (int)((ulonglong)uVar9 >> 0x20);
     uVar1 = func_0x0c434888(param_2);
     uVar7 = uVar1 - 1;
@@ -39,7 +39,7 @@ undefined4 * alarm_widget_get_data2(undefined4 *param_1,int param_2,int param_3)
           puVar4 = (undefined4 *)puVar4[2];
           if ((int)((iVar2 - iVar3) - (uint)bVar8) < 0 !=
               (SBORROW4(iVar2,iVar3) != SBORROW4(iVar2 - iVar3,(uint)bVar8))) break;
-          on_create(param_1,puVar6,0);
+          FUN_0c12d15a(param_1,puVar6,0);
           op_alarm_clock_cb(puVar6);
         }
         if (((param_3 != 0) && (*(char *)(puVar6 + 4) != '\0')) &&

@@ -1,4 +1,4 @@
-//  @ 0xc220878  (thumb)
+// FUN_0c220878 @ 0xc220878  (thumb)
 
 void FUN_0c220878(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -273,9 +273,9 @@ void FUN_0c220878(undefined4 param_1,undefined4 param_2,int param_3)
             puVar9 = puVar9 + 1;
             puVar7 = puVar7 + 1;
           } while (iVar5 != 7);
-          func_0x0c1be9ee();
-          func_0x0c1bbaba();
-          func_0x0c1bbaba();
+          render_categories_list_item();
+          FUN_0c1bbaba();
+          FUN_0c1bbaba();
           return;
         }
         unaff_r8 = unaff_r6 * 0x18 + unaff_r4;

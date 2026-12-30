@@ -1,4 +1,4 @@
-//  @ 0xc260328  (thumb)
+// FUN_0c260328 @ 0xc260328  (thumb)
 
 void FUN_0c260328(int param_1)
 
@@ -6,7 +6,7 @@ void FUN_0c260328(int param_1)
   int *piVar1;
   int iVar2;
   
-  piVar1 = (int *)func_0x0c071170(param_1 * 0x12 + 5);
+  piVar1 = (int *)FUN_0c071170(param_1 * 0x12 + 5);
   if (piVar1 != (int *)0x0) {
     *piVar1 = param_1;
     *(undefined1 *)(piVar1 + 1) = 0;

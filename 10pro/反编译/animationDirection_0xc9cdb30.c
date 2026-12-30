@@ -1,4 +1,4 @@
-// animationDirection @ 0xc9cdb30  (FUN_0c3a2658)
+// animationDirection @ 0xc9cdb30  (thumb)
 
 undefined4
 animationDirection(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
@@ -27,18 +27,17 @@ animationDirection(undefined4 param_1,undefined4 param_2,undefined4 param_3,unde
   uStack_30._4_4_ = 0;
   uStack_70._0_4_ = (undefined4)in_d0;
   uStack_70._4_4_ = (undefined4)((ulonglong)in_d0 >> 0x20);
-  iVar1 = func_0x0c67e37c((undefined4)uStack_70,uStack_70._4_4_,(undefined4)uStack_70,
-                          uStack_70._4_4_);
+  iVar1 = FUN_0c67e37c((undefined4)uStack_70,uStack_70._4_4_,(undefined4)uStack_70,uStack_70._4_4_);
   if (iVar1 == 0) {
-    uVar2 = FUN_0c9cd732(param_1,param_2,param_3,param_4,0x2cdbdfdc,3,param_6,param_7);
+    uVar2 = deviceid(param_1,param_2,param_3,param_4,0x2cdbdfdc,3,param_6,param_7);
     return uVar2;
   }
-  iVar1 = func_0x0c67e390((undefined4)uStack_70,uStack_70._4_4_,0xffffffff,0xffefffff);
+  iVar1 = FUN_0c67e390((undefined4)uStack_70,uStack_70._4_4_,0xffffffff,0xffefffff);
   if (iVar1 != 0) {
-    uVar2 = FUN_0c9cd732(param_1,param_2,param_3,param_4,0x2cdbdfe0,4,param_6,param_7);
+    uVar2 = deviceid(param_1,param_2,param_3,param_4,0x2cdbdfe0,4,param_6,param_7);
     return uVar2;
   }
-  iVar1 = func_0x0c67e3cc((undefined4)uStack_70,uStack_70._4_4_,0xffffffff,0x7fefffff);
+  iVar1 = FUN_0c67e3cc((undefined4)uStack_70,uStack_70._4_4_,0xffffffff,0x7fefffff);
   if (iVar1 != 0) {
     if ((param_7 & 4) == 0) {
       uVar2 = 0x2cdbdff0;
@@ -52,22 +51,22 @@ animationDirection(undefined4 param_1,undefined4 param_2,undefined4 param_3,unde
     else {
       uVar4 = 4;
     }
-    uVar2 = FUN_0c9cd732(param_1,param_2,param_3,param_4,uVar2,uVar4,param_6,param_7);
+    uVar2 = deviceid(param_1,param_2,param_3,param_4,uVar2,uVar4,param_6,param_7);
     return uVar2;
   }
-  iVar1 = func_0x0c67e3cc((undefined4)uStack_70,uStack_70._4_4_,0,0x41cdcd65);
+  iVar1 = FUN_0c67e3cc((undefined4)uStack_70,uStack_70._4_4_,0,0x41cdcd65);
   if ((iVar1 != 0) ||
-     (iVar1 = func_0x0c67e390((undefined4)uStack_70,uStack_70._4_4_,0,0xc1cdcd65), iVar1 != 0)) {
-    uVar2 = func_0x0c9cdfe0((undefined4)uStack_70,param_1,param_2,param_3,param_4,param_5,param_6,
-                            param_7);
+     (iVar1 = FUN_0c67e390((undefined4)uStack_70,uStack_70._4_4_,0,0xc1cdcd65), iVar1 != 0)) {
+    uVar2 = FUN_0c9cdfe0((undefined4)uStack_70,param_1,param_2,param_3,param_4,param_5,param_6,
+                         param_7);
     return uVar2;
   }
   cStack_15 = '\0';
-  iVar1 = func_0x0c67e390((undefined4)uStack_70,uStack_70._4_4_,0,0);
+  iVar1 = FUN_0c67e390((undefined4)uStack_70,uStack_70._4_4_,0,0);
   uVar6 = in_d0;
   if (iVar1 != 0) {
     cStack_15 = '\x01';
-    uStack_70 = func_0x0c67db3c(0,0,(undefined4)uStack_70,uStack_70._4_4_);
+    uStack_70 = FUN_0c67db3c(0,0,(undefined4)uStack_70,uStack_70._4_4_);
     uVar6 = uStack_70;
   }
   uStack_70 = uVar6;
@@ -78,43 +77,43 @@ animationDirection(undefined4 param_1,undefined4 param_2,undefined4 param_3,unde
     acStack_58[uStack_14] = '0';
     uStack_14 = uStack_14 + 1;
   }
-  uStack_1c = func_0x0c67e40c((undefined4)uStack_70,uStack_70._4_4_);
-  uVar6 = func_0x0c67ddd8(uStack_1c);
-  uVar6 = func_0x0c67db3c((undefined4)uStack_70,uStack_70._4_4_,(int)uVar6,
-                          (int)((ulonglong)uVar6 >> 0x20));
-  uStack_38 = func_0x0c67deac((int)uVar6,(int)((ulonglong)uVar6 >> 0x20),
-                              *(undefined4 *)(param_5 * 8 + 0x2cdbdff8),
-                              *(undefined4 *)(param_5 * 8 + 0x2cdbdffc));
-  uStack_20 = func_0x0c67e45c((int)uStack_38,(int)((ulonglong)uStack_38 >> 0x20));
-  uVar6 = func_0x0c67ddb8(uStack_20);
-  uStack_30 = func_0x0c67db3c((undefined4)uStack_38,uStack_38._4_4_,(int)uVar6,
-                              (int)((ulonglong)uVar6 >> 0x20));
-  iVar1 = func_0x0c67e3cc((int)uStack_30,(int)((ulonglong)uStack_30 >> 0x20),0,0x3fe00000);
+  uStack_1c = FUN_0c67e40c((undefined4)uStack_70,uStack_70._4_4_);
+  uVar6 = FUN_0c67ddd8(uStack_1c);
+  uVar6 = FUN_0c67db3c((undefined4)uStack_70,uStack_70._4_4_,(int)uVar6,
+                       (int)((ulonglong)uVar6 >> 0x20));
+  uStack_38 = _fusion_async_cb((int)uVar6,(int)((ulonglong)uVar6 >> 0x20),
+                               *(undefined4 *)(param_5 * 8 + 0x2cdbdff8),
+                               *(undefined4 *)(param_5 * 8 + 0x2cdbdffc));
+  uStack_20 = FUN_0c67e45c((int)uStack_38,(int)((ulonglong)uStack_38 >> 0x20));
+  uVar6 = FUN_0c67ddb8(uStack_20);
+  uStack_30 = FUN_0c67db3c((undefined4)uStack_38,uStack_38._4_4_,(int)uVar6,
+                           (int)((ulonglong)uVar6 >> 0x20));
+  iVar1 = FUN_0c67e3cc((int)uStack_30,(int)((ulonglong)uStack_30 >> 0x20),0,0x3fe00000);
   if (iVar1 == 0) {
-    iVar1 = func_0x0c67e390((undefined4)uStack_30,uStack_30._4_4_,0,0x3fe00000);
+    iVar1 = FUN_0c67e390((undefined4)uStack_30,uStack_30._4_4_,0,0x3fe00000);
     if ((iVar1 == 0) && ((uStack_20 == 0 || ((uStack_20 & 1) != 0)))) {
       uStack_20 = uStack_20 + 1;
     }
   }
   else {
     uStack_20 = uStack_20 + 1;
-    uVar6 = func_0x0c67ddb8(uStack_20);
-    iVar1 = func_0x0c67e3b8((int)uVar6,(int)((ulonglong)uVar6 >> 0x20),
-                            *(undefined4 *)(param_5 * 8 + 0x2cdbdff8),
-                            *(undefined4 *)(param_5 * 8 + 0x2cdbdffc));
+    uVar6 = FUN_0c67ddb8(uStack_20);
+    iVar1 = FUN_0c67e3b8((int)uVar6,(int)((ulonglong)uVar6 >> 0x20),
+                         *(undefined4 *)(param_5 * 8 + 0x2cdbdff8),
+                         *(undefined4 *)(param_5 * 8 + 0x2cdbdffc));
     if (iVar1 != 0) {
       uStack_20 = 0;
       uStack_1c = uStack_1c + 1;
     }
   }
   if (param_5 == 0) {
-    uVar6 = func_0x0c67ddd8(uStack_1c);
-    uVar6 = func_0x0c67db3c((undefined4)uStack_70,uStack_70._4_4_,(int)uVar6,
-                            (int)((ulonglong)uVar6 >> 0x20));
+    uVar6 = FUN_0c67ddd8(uStack_1c);
+    uVar6 = FUN_0c67db3c((undefined4)uStack_70,uStack_70._4_4_,(int)uVar6,
+                         (int)((ulonglong)uVar6 >> 0x20));
     uStack_30 = uVar6;
-    iVar1 = func_0x0c67e390((int)uVar6,(int)((ulonglong)uVar6 >> 0x20),0,0x3fe00000);
+    iVar1 = FUN_0c67e390((int)uVar6,(int)((ulonglong)uVar6 >> 0x20),0,0x3fe00000);
     if (iVar1 != 0) {
-      iVar1 = func_0x0c67e3cc((undefined4)uStack_30,uStack_30._4_4_,0,0x3fe00000);
+      iVar1 = FUN_0c67e3cc((undefined4)uStack_30,uStack_30._4_4_,0,0x3fe00000);
       if (iVar1 == 0) goto LAB_0c9cdef8;
     }
     if ((uStack_1c & 1) != 0) {
@@ -176,7 +175,7 @@ LAB_0c9cdef8:
       uStack_14 = uStack_14 + 1;
     }
   }
-  uVar2 = FUN_0c9cd732(param_1,param_2,param_3,param_4,acStack_58,uStack_14,param_6,param_7);
+  uVar2 = deviceid(param_1,param_2,param_3,param_4,acStack_58,uStack_14,param_6,param_7);
   return uVar2;
 }
 

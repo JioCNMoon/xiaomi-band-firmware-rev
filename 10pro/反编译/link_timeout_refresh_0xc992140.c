@@ -1,4 +1,4 @@
-// link_timeout_refresh @ 0xc992140  (FUN_0c3a2658)
+// link_timeout_refresh @ 0xc992140  (thumb)
 
 void link_timeout_refresh(int param_1)
 

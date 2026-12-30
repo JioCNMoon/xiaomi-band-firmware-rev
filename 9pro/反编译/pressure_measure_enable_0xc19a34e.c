@@ -8,11 +8,11 @@ void pressure_measure_enable(int param_1,undefined4 param_2,undefined4 param_3,u
   
   FUN_0c18795c(param_1,0x2c673044,param_4,param_4,param_4);
   iRam200be624 = param_1;
-  iVar1 = func_0x0c441070(0x2c673004);
+  iVar1 = get_audbits_by_samplebits(0x2c673004);
   *(int *)(param_1 + 0x10) = iVar1;
   if (iVar1 < 0) {
-    puVar2 = (undefined4 *)func_0x0c064120();
-    func_0x0c06b0e8(6,0x2c6751f7,0x2c674d3f,*puVar2);
+    puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    FUN_0c06b0e8(6,0x2c6751f7,0x2c674d3f,*puVar2);
   }
   return;
 }

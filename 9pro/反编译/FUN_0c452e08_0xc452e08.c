@@ -1,4 +1,4 @@
-//  @ 0xc452e08  (thumb)
+// FUN_0c452e08 @ 0xc452e08  (thumb)
 
 undefined4 FUN_0c452e08(int param_1)
 
@@ -26,7 +26,7 @@ undefined4 FUN_0c452e08(int param_1)
     }
     *(char *)(unaff_r7 + 5) = unaff_r8 + (char)unaff_r4;
     *(undefined1 *)(unaff_r7 + 4) = unaff_r10;
-    iVar1 = func_0x0c110260(unaff_r7 + 4,2,0x10,unaff_r7 + 8);
+    iVar1 = FUN_0c110260(unaff_r7 + 4,2,0x10,unaff_r7 + 8);
     if (iVar1 != 0) {
       return 0xffffffff;
     }

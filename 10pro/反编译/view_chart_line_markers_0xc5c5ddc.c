@@ -1,4 +1,4 @@
-// view_chart_line_markers @ 0xc5c5ddc  (FUN_0c3a2658)
+// view_chart_line_markers @ 0xc5c5ddc  (thumb)
 
 void view_chart_line_markers(int param_1)
 

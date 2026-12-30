@@ -1,4 +1,4 @@
-// trans_view_type_first @ 0xc68bb00  (FUN_0c3a2658)
+// trans_view_type_first @ 0xc68bb00  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c689a20) */
 /* WARNING: Removing unreachable block (ram,0x0c6899f6) */
@@ -38,7 +38,7 @@ byte * trans_view_type_first(int param_1,int param_2)
   byte *pbVar6;
   int iVar7;
   
-  pbVar2 = (byte *)func_0x0c68b844(param_1,0);
+  pbVar2 = (byte *)FUN_0c68b844(param_1,0);
   if (pbVar2 == (byte *)0x0) {
     return (byte *)0x0;
   }
@@ -110,7 +110,7 @@ byte * trans_view_type_first(int param_1,int param_2)
 LAB_0c68bb7e:
   iVar4 = 0;
 LAB_0c68bb80:
-  pcVar3 = (char *)func_0x0c68ab54(param_1,iVar4);
+  pcVar3 = (char *)FUN_0c68ab54(param_1,iVar4);
   if (pcVar3 == (char *)0x0) {
     return (byte *)0x0;
   }

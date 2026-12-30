@@ -1,4 +1,4 @@
-// measure_start @ 0xc83a840  (FUN_0c3a2658)
+// measure_start @ 0xc83a840  (thumb)
 
 void measure_start(undefined4 param_1,undefined4 *param_2)
 
@@ -14,7 +14,7 @@ void measure_start(undefined4 param_1,undefined4 *param_2)
   (**(code **)(*piVar1 + 0x2c))();
   if ((piVar3 != (int *)0x0) && (iVar2 = piVar3[1], piVar3[1] = iVar2 + -1, iVar2 == 0)) {
     (**(code **)(*piVar3 + 8))(piVar3);
-    func_0x0c15ca60(piVar3);
+    FUN_0c15ca60(piVar3);
     return;
   }
   return;

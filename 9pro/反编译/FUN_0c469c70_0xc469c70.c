@@ -1,4 +1,4 @@
-//  @ 0xc469c70  (thumb)
+// FUN_0c469c70 @ 0xc469c70  (thumb)
 
 void FUN_0c469c70(int param_1)
 
@@ -14,15 +14,15 @@ void FUN_0c469c70(int param_1)
         break;
       }
       iVar1 = *(int *)(iVar1 + 8);
-      func_0x0c070790();
+      FUN_0c070790();
       *piVar2 = iVar1;
     }
     if (piVar2[4] != 0) {
-      func_0x0c4908d4(piVar2[4],1);
+      FUN_0c4908d4(piVar2[4],1);
     }
-    func_0x0c4908d4(piVar2,0x14);
+    FUN_0c4908d4(piVar2,0x14);
   }
-  func_0x0c34d6fa(param_1 + 0x18);
+  FUN_0c34d6fa(param_1 + 0x18);
   return;
 }
 

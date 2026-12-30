@@ -1,11 +1,11 @@
-//  @ 0xc2d730c  (thumb)
+// FUN_0c2d730c @ 0xc2d730c  (thumb)
 
 void FUN_0c2d730c(undefined4 *param_1)
 
 {
   code *pcVar1;
   
-  func_0x0c06b0e8(6,0x2c6e27ef,*(undefined2 *)*param_1);
+  FUN_0c06b0e8(6,0x2c6e27ef,*(undefined2 *)*param_1);
   switch(*(undefined2 *)*param_1) {
   case 0x101:
     pcVar1 = *(code **)(iRam200d05d4 + 0x68);
@@ -30,7 +30,7 @@ void FUN_0c2d730c(undefined4 *param_1)
     (**(code **)(iRam200d05d4 + 0x20))(param_1,1);
     return;
   default:
-    goto LAB_0c2d736c;
+    goto FUN_0c2d736c;
   case 0x10a:
   case 0x10e:
     pcVar1 = *(code **)(iRam200d05d4 + 0x38);
@@ -72,7 +72,7 @@ void FUN_0c2d730c(undefined4 *param_1)
     pcVar1 = *(code **)(iRam200d05d4 + 0x4c);
   }
   (*pcVar1)(param_1);
-LAB_0c2d736c:
+FUN_0c2d736c:
   return;
 }
 

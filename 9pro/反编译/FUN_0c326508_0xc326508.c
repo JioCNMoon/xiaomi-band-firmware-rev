@@ -1,4 +1,4 @@
-//  @ 0xc326508  (thumb)
+// FUN_0c326508 @ 0xc326508  (thumb)
 
 void FUN_0c326508(void)
 
@@ -46,8 +46,8 @@ LAB_0c3266e6:
   unaff_r7[5] = puVar8;
   if (*(undefined4 **)(unaff_r7[6] + 4) <= unaff_r9) {
     *(ushort *)(unaff_r7[7] + 0xe) = *(ushort *)(unaff_r7[7] + 0xe) | 0x40;
-    func_0x0c426814(unaff_r7[1]);
-    func_0x0c070790(unaff_r7[6]);
+    trial_stop(unaff_r7[1]);
+    FUN_0c070790(unaff_r7[6]);
     return;
   }
   bVar1 = *(byte *)(puVar16 + 0xd);
@@ -73,10 +73,10 @@ LAB_0c3266e6:
     bVar15 = 1;
   }
   *unaff_r7 = puVar16 + 9;
-  iVar6 = func_0x0c06674e(puVar16 + 9,0x2c6f7ffc,0xc);
+  iVar6 = FUN_0c06674e(puVar16 + 9,0x2c6f7ffc,0xc);
   uVar9 = *unaff_r7;
   if (iVar6 == 0) {
-    iVar6 = func_0x0c06674e((int)puVar16 + 0x32,0x2c6f800a,2);
+    iVar6 = FUN_0c06674e((int)puVar16 + 0x32,0x2c6f800a,2);
     uVar9 = *unaff_r7;
     uVar13 = 0;
     if (iVar6 == 0) {
@@ -112,7 +112,7 @@ LAB_0c3266e6:
       uVar11 = (uint)((ulonglong)uVar18 >> 0x20);
       uVar9 = *unaff_r7;
       if ((uint)uVar18 < 0x80) {
-        iVar6 = func_0x0c30e954(0x14);
+        iVar6 = FUN_0c30e954(0x14);
         *(char *)(iVar6 + 0x10) = (char)uVar18;
         FUN_0c321220();
         uVar9 = *unaff_r7;
@@ -193,13 +193,13 @@ LAB_0c3266e6:
     puVar14 = *(undefined4 **)(unaff_r7[6] + 4);
     for (unaff_r10 = puVar16 + 0x10; (unaff_r10 < puVar14 && (*(char *)(unaff_r10 + 5) == '\x04'));
         unaff_r10 = unaff_r10 + 8) {
-      iVar6 = func_0x0c06674e(unaff_r10 + 1,0x2c6f7ffc,0xc);
+      iVar6 = FUN_0c06674e(unaff_r10 + 1,0x2c6f7ffc,0xc);
       if ((iVar6 == 0) &&
-         ((iVar6 = func_0x0c06674e((int)unaff_r10 + 0x12,0x2c6f800a,2), iVar6 == 0 &&
-          (*(short *)(unaff_r10 + 4) == 0x2902)))) goto code_r0x0c326646;
+         ((iVar6 = FUN_0c06674e((int)unaff_r10 + 0x12,0x2c6f800a,2), iVar6 == 0 &&
+          (*(short *)(unaff_r10 + 4) == 0x2902)))) goto LAB_0c326646;
     }
     unaff_r10 = (undefined4 *)0x0;
-code_r0x0c326646:
+LAB_0c326646:
     in_r3 = uVar11 + 2 & 0xff;
     if (unaff_r10 != (undefined4 *)0x0) {
       unaff_r7[3] = in_r3;

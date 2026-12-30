@@ -1,4 +1,4 @@
-//  @ 0xc28acc4  (thumb)
+// FUN_0c28acc4 @ 0xc28acc4  (thumb)
 
 void FUN_0c28acc4(int param_1)
 
@@ -20,8 +20,8 @@ void FUN_0c28acc4(int param_1)
   if (*(int *)(iVar2 + 0x34) != 0) {
     *(int *)(iRam200ce858 + 8) = iVar2;
     uVar1 = *(undefined4 *)(iVar2 + 0x34);
-    func_0x0c44f140(uVar1,0xff0d84ff);
-    func_0x0c44f130(uVar1,0xff);
+    FUN_0c44f140(uVar1,0xff0d84ff);
+    FUN_0c44f130(uVar1,0xff);
   }
   uStack_4c = 0x200cea30;
   uStack_48 = *puRam200cea38;
@@ -33,7 +33,7 @@ void FUN_0c28acc4(int param_1)
   puStack_30 = &uStack_4c;
   puStack_28 = &UNK_0c30a825;
   puStack_1c = &UNK_0c4364bd;
-  func_0x0c3ca7b4(auStack_3c);
+  FUN_0c3ca7b4(auStack_3c);
   return;
 }
 

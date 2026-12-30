@@ -28,7 +28,7 @@ undefined1 sort_apps(int param_1,int param_2)
        (*(char *)(param_1 + 0x22) == *(char *)(param_1 + 0x21))) {
       uRam200bc748 = uRam200bc748 & 0xfffe;
       FUN_0c1174d2(0x200bc840);
-      func_0x0c4761d8(uRam200bc850);
+      FUN_0c4761d8(uRam200bc850);
     }
     uVar5 = 3;
   }
@@ -62,7 +62,7 @@ undefined1 sort_apps(int param_1,int param_2)
         bVar8 = bVar3;
       }
       else {
-        puVar6 = (undefined2 *)fetch_scene_list(param_1 + 4);
+        puVar6 = (undefined2 *)FUN_0c10e6cc(param_1 + 4);
         iVar11 = 0;
         bVar4 = false;
         puVar7 = puVar10;

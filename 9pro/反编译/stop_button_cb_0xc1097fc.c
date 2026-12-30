@@ -1,5 +1,7 @@
 // stop_button_cb @ 0xc1097fc  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 void stop_button_cb(undefined4 param_1,undefined4 *param_2)
 
 {
@@ -12,10 +14,10 @@ void stop_button_cb(undefined4 param_1,undefined4 *param_2)
   FUN_0c1097dc(param_1,0x2c684922,param_2[1],0);
   FUN_0c1097dc(param_1,0x2c64c0dc,*param_2,0);
   FUN_0c1097dc(param_1,0x2c64c0e0,param_2[7],1);
-  FUN_0c1097dc(param_1,0x2c64c0e5,param_2[6],1);
+  FUN_0c1097dc(param_1,_FUN_0c109898,param_2[6],1);
   if (-1 < (int)param_2[8]) {
-    uVar1 = on_signal(param_1);
-    control_btn_click_handler(uVar1,0xfffffffe,0x2c64c0ea);
+    uVar1 = FUN_0c108770(param_1);
+    FUN_0c1097be(uVar1,0xfffffffe,0x2c64c0ea);
   }
   return;
 }

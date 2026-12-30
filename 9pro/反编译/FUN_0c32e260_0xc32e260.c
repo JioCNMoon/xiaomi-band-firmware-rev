@@ -1,4 +1,4 @@
-//  @ 0xc32e260  (thumb)
+// FUN_0c32e260 @ 0xc32e260  (thumb)
 
 ushort FUN_0c32e260(ushort *param_1)
 
@@ -9,9 +9,9 @@ ushort FUN_0c32e260(ushort *param_1)
   uint uVar4;
   
   if ((int)((uint)*param_1 << 0x11) < 0) {
-    iVar2 = func_0x0c06674e(param_1 + 3,0x2c6f7ffc,0xc);
+    iVar2 = FUN_0c06674e(param_1 + 3,0x2c6f7ffc,0xc);
     if (iVar2 == 0) {
-      iVar2 = func_0x0c06674e(param_1 + 10,0x2c6f800a,2);
+      iVar2 = FUN_0c06674e(param_1 + 10,0x2c6f800a,2);
       uVar4 = 0;
       if (iVar2 == 0) {
         uVar4 = (uint)param_1[9];
@@ -34,9 +34,9 @@ ushort FUN_0c32e260(ushort *param_1)
       return 0;
     }
     if ((int)((uint)*param_1 << 0x11) < 0) {
-      iVar2 = func_0x0c06674e(param_1 + 3,0x2c6f7ffc,0xc);
+      iVar2 = FUN_0c06674e(param_1 + 3,0x2c6f7ffc,0xc);
       if (iVar2 == 0) {
-        iVar2 = func_0x0c06674e(param_1 + 10,0x2c6f800a,2);
+        iVar2 = FUN_0c06674e(param_1 + 10,0x2c6f800a,2);
         if (iVar2 == 0) {
           uVar1 = (uint)param_1[9];
         }

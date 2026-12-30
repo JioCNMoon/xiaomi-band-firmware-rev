@@ -1,4 +1,4 @@
-//  @ 0xc0477f8  (thumb)
+// FUN_0c0477f8 @ 0xc0477f8  (thumb)
 
 int FUN_0c0477f8(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,7 +11,7 @@ int FUN_0c0477f8(int param_1,undefined4 param_2,undefined4 param_3,undefined4 pa
   undefined4 uVar6;
   
   pcVar4 = *(char **)(*(int *)(param_1 + 0x10) + 0x1c);
-  iVar3 = func_0x0c069dfc(pcVar4 + 0x2c);
+  iVar3 = ftp_entry_path(pcVar4 + 0x2c);
   if (iVar3 < 0) {
     return iVar3;
   }
@@ -60,7 +60,7 @@ LAB_0c04788a:
     *pcVar4 = cVar1 + '\x01';
   }
 LAB_0c047842:
-  func_0x0c069e8c(pcVar4 + 0x2c);
+  FUN_0c069e8c(pcVar4 + 0x2c);
   return iVar3;
 }
 

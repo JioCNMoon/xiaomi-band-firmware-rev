@@ -1,4 +1,4 @@
-//  @ 0xc260dbc  (thumb)
+// FUN_0c260dbc @ 0xc260dbc  (thumb)
 
 void FUN_0c260dbc(void)
 
@@ -10,7 +10,7 @@ void FUN_0c260dbc(void)
   do {
     uVar1 = uVar2 & 0xff;
     uVar2 = uVar2 + 1;
-    FUN_unresolved(uVar1,0);
+    FUN_0c260d58(uVar1,0);
   } while (uVar2 != 5);
   return;
 }

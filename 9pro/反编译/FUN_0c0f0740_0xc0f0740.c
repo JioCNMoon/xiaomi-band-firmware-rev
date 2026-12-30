@@ -1,4 +1,4 @@
-//  @ 0xc0f0740  (thumb)
+// FUN_0c0f0740 @ 0xc0f0740  (thumb)
 
 undefined4 FUN_0c0f0740(void)
 
@@ -8,8 +8,8 @@ undefined4 FUN_0c0f0740(void)
   
   iVar1 = FUN_0c0ef8f4();
   if (iVar1 == 0) {
-    uVar2 = func_0x0c3451e0(10);
-    func_0x0c06b0e8(6,0x2c6423dd,0x2c7439c5,0x2c6496e4,uVar2);
+    uVar2 = FUN_0c3451e0(10);
+    FUN_0c06b0e8(6,0x2c6423dd,0x2c7439c5,0x2c6496e4,uVar2);
     uVar2 = 0xffffffff;
   }
   else {

@@ -12,7 +12,7 @@ undefined8 sport_multi_audio_play(undefined4 param_1)
   
   piVar3 = (int *)*in_stack_00000004;
   if (in_stack_00000004[1] == -1) {
-    uVar4 = on_language_changed(param_1,0,in_stack_00000004[2],in_stack_00000004[3]);
+    uVar4 = FUN_0c154e5c(param_1,0,in_stack_00000004[2],in_stack_00000004[3]);
     iVar1 = (int)uVar4;
     if (iVar1 != 0) {
       iVar2 = render_value_label(param_1,(int)((ulonglong)uVar4 >> 0x20),piVar3,0xffffffff,iVar1);

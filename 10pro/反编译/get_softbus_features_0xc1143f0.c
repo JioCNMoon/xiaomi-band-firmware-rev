@@ -1,9 +1,9 @@
-// get_softbus_features @ 0xc1143f0  (FUN_0c3a2658)
+// get_softbus_features @ 0xc1143f0  (thumb)
 
 void get_softbus_features(void)
 
 {
-  func_0x0c13903c();
+  report_screen_on_count_power_event();
   return;
 }
 

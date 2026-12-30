@@ -5,9 +5,9 @@ int algo_ack(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_
 {
   int iVar1;
   
-  iVar1 = func_0x0c08ace4(param_1 + 4,0x58,param_3,param_4,param_4);
+  iVar1 = FUN_0c08ace4(param_1 + 4,0x58,param_3,param_4,param_4);
   if (iVar1 != 0) {
-    func_0x0c08a8ca(iVar1,0x58);
+    FUN_0c08a8ca(iVar1,0x58);
     *(undefined4 *)(iVar1 + 0x38) = 0;
     *(undefined4 *)(iVar1 + 0x3c) = 0;
     *(undefined4 *)(iVar1 + 0x40) = 0;

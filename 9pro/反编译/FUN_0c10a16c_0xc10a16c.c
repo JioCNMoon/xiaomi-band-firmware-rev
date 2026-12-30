@@ -1,4 +1,4 @@
-//  @ 0xc10a16c  (thumb)
+// FUN_0c10a16c @ 0xc10a16c  (thumb)
 
 bool FUN_0c10a16c(void)
 
@@ -9,9 +9,9 @@ bool FUN_0c10a16c(void)
   undefined1 unaff_r8;
   bool bVar1;
   
-  func_0x0c0f7fc0();
+  FUN_0c0f7fc0();
   if (0 < *(int *)(*(int *)(unaff_r6 + 0x10) + 0xc)) {
-    func_0x0c0f9e4e();
+    FUN_0c0f9e4e();
   }
   *(undefined1 *)(unaff_r5 + 0x51) = unaff_r8;
   if (unaff_r4 < 1) {

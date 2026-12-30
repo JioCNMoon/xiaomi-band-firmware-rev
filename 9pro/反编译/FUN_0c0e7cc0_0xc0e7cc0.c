@@ -1,4 +1,4 @@
-//  @ 0xc0e7cc0  (thumb)
+// FUN_0c0e7cc0 @ 0xc0e7cc0  (thumb)
 
 undefined1 FUN_0c0e7cc0(int param_1,int param_2,int param_3)
 
@@ -40,7 +40,7 @@ undefined1 FUN_0c0e7cc0(int param_1,int param_2,int param_3)
                           ((int)(short)((short)param_3 * 0x20 - (short)iVar5) & 0xffU);
       iVar2 = unsubscribe_eventbus(param_1,param_3);
       if (iVar2 == 0) {
-        iVar2 = func_0x0c44ecc4(auStack_50,param_2,param_1);
+        iVar2 = FUN_0c44ecc4(auStack_50,param_2,param_1);
         iVar3 = unsubscribe_eventbus(auStack_50,param_3);
         if (iVar2 != 0) {
           iVar2 = 1;

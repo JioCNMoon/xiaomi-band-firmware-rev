@@ -8,7 +8,7 @@ void topic_manager_send_system_event
     FUN_0c37d7bc(param_1,9);
   }
   else {
-    func_0x0c477e16(param_4);
+    FUN_0c477e16(param_4);
   }
   return;
 }

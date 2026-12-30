@@ -1,4 +1,4 @@
-// FUN_0c174bf0 @ 0xc174bf0  (FUN_0c3a2658)
+// FUN_0c174bf0 @ 0xc174bf0  (thumb)
 
 int FUN_0c174bf0(int *param_1,int param_2,undefined4 param_3,undefined4 param_4)
 

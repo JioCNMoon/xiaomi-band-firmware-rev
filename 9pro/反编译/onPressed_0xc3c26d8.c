@@ -21,12 +21,12 @@ void onPressed(void)
       *(short *)(unaff_r7 + 0x14) = sVar1 + -1;
       if ((int)((0x12U >> (*(byte *)(unaff_r5 + 0x88) & 7)) << 0x1f) < 0) {
         *(undefined2 *)(unaff_r4 + 0x10) = 1;
-        uVar2 = func_0x0c1d998c(*(undefined4 *)(unaff_r4 + 0x14),0x14);
+        uVar2 = FUN_0c1d998c(*(undefined4 *)(unaff_r4 + 0x14),0x14);
         *(undefined4 *)(unaff_r4 + 0x14) = uVar2;
-        func_0x0c1ba740(uVar2,unaff_r7 + 4,0x14);
+        watch_breath(uVar2,unaff_r7 + 4,0x14);
       }
       else {
-        func_0x0c1d97ec(2,0x2c6bde47,0xc13);
+        FUN_0c1d97ec(2,0x2c6bde47,0xc13);
       }
     }
   }

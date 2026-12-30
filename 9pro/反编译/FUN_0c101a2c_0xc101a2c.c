@@ -1,4 +1,4 @@
-//  @ 0xc101a2c  (thumb)
+// FUN_0c101a2c @ 0xc101a2c  (thumb)
 
 void FUN_0c101a2c(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -29,7 +29,7 @@ void FUN_0c101a2c(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
       puVar1 = (undefined4 *)(*(int *)(iVar3 + 0xc) + (uVar5 + 0xfffffff) * 0x10);
     }
     else {
-      puVar1 = (undefined4 *)func_0x0c0f7ba8(iVar3,uVar2 - !bVar6,uVar5);
+      puVar1 = (undefined4 *)FUN_0c0f7ba8(iVar3,uVar2 - !bVar6,uVar5);
     }
     if ((*(byte *)(puVar1 + 2) & 0xf) != 0) {
       uVar4 = puVar1[1];

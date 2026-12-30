@@ -11,7 +11,7 @@ void get_worldclock_info_by_id(int param_1)
   
   iVar1 = detail_get_time(0x2c672526);
   if (iVar1 == 0) {
-    puVar2 = (undefined4 *)func_0x0c064120();
+    puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
     uVar3 = 3;
     uVar5 = 0x2c672540;
     uVar4 = *puVar2;
@@ -26,7 +26,7 @@ void get_worldclock_info_by_id(int param_1)
     uVar5 = 0x2c672551;
     uVar4 = uRam200be260;
   }
-  func_0x0c06b0e8(uVar3,uVar5,0x2c67cc51,uVar4);
+  FUN_0c06b0e8(uVar3,uVar5,0x2c67cc51,uVar4);
   return;
 }
 

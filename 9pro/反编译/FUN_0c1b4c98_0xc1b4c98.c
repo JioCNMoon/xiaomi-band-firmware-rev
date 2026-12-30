@@ -1,4 +1,4 @@
-//  @ 0xc1b4c98  (thumb)
+// FUN_0c1b4c98 @ 0xc1b4c98  (thumb)
 
 void FUN_0c1b4c98(int param_1,int *param_2)
 
@@ -22,7 +22,7 @@ void FUN_0c1b4c98(int param_1,int *param_2)
         create_zoon_view(param_1 + 0x3b8,apiStack_2c);
         (**(code **)(*apiStack_2c[0] + 0x10))();
         auStack_24[0] = 0;
-        func_0x0c187aaa(0x2c67c700,*(undefined4 *)(param_1 + 0x3c4),auStack_24);
+        FUN_0c187aaa(0x2c67c700,*(undefined4 *)(param_1 + 0x3c4),auStack_24);
         return;
       }
       piVar4 = (int *)piVar2[1];

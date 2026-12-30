@@ -1,4 +1,4 @@
-//  @ 0xc4e725e  (thumb)
+// FUN_0c4e725e @ 0xc4e725e  (thumb)
 
 char FUN_0c4e725e(byte param_1)
 

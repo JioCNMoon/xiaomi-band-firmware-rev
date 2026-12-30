@@ -1,4 +1,4 @@
-//  @ 0xc39c2d0  (thumb)
+// FUN_0c39c2d0 @ 0xc39c2d0  (thumb)
 
 void FUN_0c39c2d0(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -12,9 +12,9 @@ void FUN_0c39c2d0(undefined4 param_1,undefined4 param_2,undefined4 param_3,int p
   else {
     iVar1 = unaff_r7 + 0x15;
   }
-  func_0x0c3869c6(param_1,iVar1);
-  func_0x0c0761d8(unaff_r7 + 0x14);
-  func_0x0c0761d8(unaff_r7 + 8);
+  FUN_0c3869c6(param_1,iVar1);
+  FUN_0c0761d8(unaff_r7 + 0x14);
+  FUN_0c0761d8(unaff_r7 + 8);
   return;
 }
 

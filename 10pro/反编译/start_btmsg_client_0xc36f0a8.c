@@ -1,4 +1,4 @@
-// start_btmsg_client @ 0xc36f0a8  (FUN_0c3a2658)
+// start_btmsg_client @ 0xc36f0a8  (thumb)
 
 void start_btmsg_client(void)
 

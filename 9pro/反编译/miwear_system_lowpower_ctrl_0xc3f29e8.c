@@ -323,7 +323,7 @@ LAB_0c3f339c:
                     bVar2 = false;
                     bVar4 = false;
                     if (iVar26 < 0) goto LAB_0c3f33a6;
-LAB_0c3f30fc:
+FUN_0c3f30fc:
                     bVar2 = bVar4;
                     if (iVar26 < param_11) {
                       bVar4 = true;
@@ -344,7 +344,7 @@ LAB_0c3f30e8:
                     bVar1 = bVar2;
                     bVar2 = iVar6 < param_11;
                     bVar4 = bVar2;
-                    if (-1 < iVar26) goto LAB_0c3f30fc;
+                    if (-1 < iVar26) goto FUN_0c3f30fc;
 LAB_0c3f33a6:
                     bVar4 = false;
                   }

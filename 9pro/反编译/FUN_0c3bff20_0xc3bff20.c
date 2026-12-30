@@ -1,4 +1,4 @@
-//  @ 0xc3bff20  (thumb)
+// FUN_0c3bff20 @ 0xc3bff20  (thumb)
 
 void FUN_0c3bff20(int param_1,int param_2,int param_3)
 
@@ -9,7 +9,7 @@ void FUN_0c3bff20(int param_1,int param_2,int param_3)
   int iVar4;
   
   if (-1 < (int)((uint)*(byte *)(param_1 + 0x69) << 0x1f)) {
-    func_0x0c1d97ec(2,0x2c6c54a5,0x382,0x2c74e59d,0x2c74e0f1);
+    FUN_0c1d97ec(2,0x2c6c54a5,0x382,0x2c74e59d,0x2c74e0f1);
     return;
   }
   if (param_2 < 0) {

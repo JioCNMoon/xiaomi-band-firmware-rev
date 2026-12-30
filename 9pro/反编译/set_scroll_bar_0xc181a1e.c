@@ -10,10 +10,10 @@ int set_scroll_bar(undefined4 param_1,undefined4 *param_2)
   undefined4 uStack_1c;
   
   puVar2 = param_2;
-  piVar1 = (int *)func_0x0c1875bc(param_1,&uStack_1c);
+  piVar1 = (int *)FUN_0c1875bc(param_1,&uStack_1c);
   iVar3 = *piVar1;
   if (iVar3 == 0) {
-    iVar3 = func_0x0c4916d8(0x18);
+    iVar3 = FUN_0c4916d8(0x18);
     bVar4 = iVar3 != -0x10;
     if (bVar4) {
       puVar2 = (undefined4 *)*param_2;

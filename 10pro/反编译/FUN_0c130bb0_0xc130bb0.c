@@ -1,0 +1,20 @@
+// FUN_0c130bb0 @ 0xc130bb0  (thumb)
+
+byte * FUN_0c130bb0(byte *param_1,uint param_2)
+
+{
+  byte bVar1;
+  
+  bVar1 = *param_1;
+  while( true ) {
+    if (param_2 == bVar1) {
+      return param_1;
+    }
+    if (bVar1 == 0) break;
+    param_1 = param_1 + 1;
+    bVar1 = *param_1;
+  }
+  return (byte *)0x0;
+}
+
+

@@ -1,11 +1,11 @@
-//  @ 0xc402ce4  (thumb)
+// FUN_0c402ce4 @ 0xc402ce4  (thumb)
 
 undefined2 * FUN_0c402ce4(void)
 
 {
   undefined2 *puVar1;
   
-  puVar1 = (undefined2 *)func_0x0c18b3d0(0xac);
+  puVar1 = (undefined2 *)app_watchface_mass_data_handle(0xac);
   if (puVar1 != (undefined2 *)0x0) {
     *puVar1 = 0x1e01;
     *(undefined4 *)(puVar1 + 2) = 0x432f0000;

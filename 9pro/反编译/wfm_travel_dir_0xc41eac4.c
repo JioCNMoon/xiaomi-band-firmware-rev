@@ -13,33 +13,33 @@ void wfm_travel_dir(int param_1)
   
   while( true ) {
     if (param_1 != 0) {
-      iVar3 = func_0x0c064198();
+      iVar3 = FUN_0c064198();
       while (iVar3 != 0) {
         iVar4 = func_0x0c434c78(iVar3 + 1,0x2c62b00f);
         if ((iVar4 != 0) && (iVar3 = func_0x0c434c78(iVar3 + 1,0x2c6f6a08), iVar3 != 0)) {
-          func_0x0c068350(unaff_r7 + 0x68,0x100,0x2c70ab86);
+          FUN_0c068350(unaff_r7 + 0x68,0x100,0x2c70ab86);
           FUN_0c41ea74(unaff_r7 + 0x68);
         }
-        iVar3 = func_0x0c064198(unaff_r6);
+        iVar3 = FUN_0c064198(unaff_r6);
       }
-      func_0x0c064170(unaff_r6);
+      tms_cityConfig_update_data(unaff_r6);
       return;
     }
-    puVar1 = (undefined4 *)func_0x0c064120();
+    puVar1 = (undefined4 *)nfc_app_bridge_sem_timedwait();
     *(undefined4 *)(unaff_r7 + 4) = *puVar1;
-    puVar1 = (undefined4 *)func_0x0c064120();
-    uVar2 = func_0x0c068494(*puVar1);
-    func_0x0c06a09c(0x2c76a95e,0x2c76a93a,*(undefined4 *)(unaff_r7 + 4),uVar2);
-    func_0x0c06a344(1);
+    puVar1 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    uVar2 = CURL_SSLVERSION_TLSv1_3(*puVar1);
+    http_code(0x2c76a95e,0x2c76a93a,*(undefined4 *)(unaff_r7 + 4),uVar2);
+    FUN_0c06a344(1);
     uVar5 = *(uint *)(unaff_r7 + 0x10) & 0xf000;
     if (uVar5 != 0x4000) break;
-    param_1 = func_0x0c064138();
+    param_1 = FUN_0c064138();
     unaff_r6 = param_1;
   }
   if (uVar5 != 0x8000) {
     return;
   }
-  func_0x0c3b3218();
+  FUN_0c3b3218();
   return;
 }
 

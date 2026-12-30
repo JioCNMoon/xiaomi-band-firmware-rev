@@ -1,4 +1,4 @@
-// FUN_0c5c26f8 @ 0xc5c26f8  (FUN_0c3a2658)
+// FUN_0c5c26f8 @ 0xc5c26f8  (thumb)
 
 void FUN_0c5c26f8(void)
 
@@ -9,13 +9,13 @@ void FUN_0c5c26f8(void)
   undefined4 uStack_28;
   
   if (iRam2012031c == 0) {
-    func_0x0c130d20(6,0x2cbf0c00,0x2cb92d88,0x2cd4077c);
+    FUN_0c130d20(6,0x2cbf0c00,0x2cb92d88,0x2cd4077c);
     return;
   }
-  iVar1 = func_0x0c5c07ac(uRam20120320);
+  iVar1 = FUN_0c5c07ac(uRam20120320);
   if (iVar1 != 0) {
     if (iRam20120324 != 0) {
-      func_0x0c99bcc8();
+      FUN_0c99bcc8();
     }
     return;
   }

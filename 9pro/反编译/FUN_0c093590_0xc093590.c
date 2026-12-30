@@ -1,4 +1,4 @@
-//  @ 0xc093590  (thumb)
+// FUN_0c093590 @ 0xc093590  (thumb)
 
 void FUN_0c093590(int param_1)
 
@@ -46,7 +46,7 @@ LAB_0c0935ae:
   uVar4 = 0x382;
 LAB_0c0935d2:
   while( true ) {
-    func_0x0c064b8a(0x2c62468a,uVar4,0);
+    FUN_0c064b8a(0x2c62468a,uVar4,0);
 LAB_0c0935d8:
     puVar7 = (undefined4 *)(*(int *)(unaff_r5 + 0xc) + *(int *)(unaff_r5 + 8) * 8);
     iVar9 = *(int *)(unaff_r5 + 0x10) - *(int *)(unaff_r5 + 8);
@@ -82,9 +82,9 @@ LAB_0c09361c:
       uStack_6c = unaff_r9;
       iStack_5c = iVar6;
       do {
-        uVar2 = func_0x0c45f2d2(*(undefined4 *)(param_1 + 0x68),&uStack_84);
+        uVar2 = FUN_0c45f2d2(*(undefined4 *)(param_1 + 0x68),&uStack_84);
         if (uVar2 != 0xffffffff) goto LAB_0c0936c0;
-        piVar3 = (int *)func_0x0c064120();
+        piVar3 = (int *)nfc_app_bridge_sem_timedwait();
       } while (*piVar3 == 4);
       goto LAB_0c093678;
     }
@@ -92,22 +92,22 @@ LAB_0c09361c:
   }
   do {
     if (iVar9 == 1) {
-      uVar2 = func_0x0c2ff0fc(*(undefined4 *)(param_1 + 0x68),*puVar7,puVar7[1]);
+      uVar2 = FUN_0c2ff0fc(*(undefined4 *)(param_1 + 0x68),*puVar7,puVar7[1]);
     }
     else {
-      uVar2 = func_0x0c06e754(*(undefined4 *)(param_1 + 0x68),puVar7,iVar9);
+      uVar2 = FUN_0c06e754(*(undefined4 *)(param_1 + 0x68),puVar7,iVar9);
     }
     if (uVar2 != 0xffffffff) goto LAB_0c0936c0;
-    piVar3 = (int *)func_0x0c064120();
+    piVar3 = (int *)nfc_app_bridge_sem_timedwait();
   } while (*piVar3 == 4);
   goto LAB_0c093678;
 LAB_0c0936c0:
   if ((int)uVar2 < 0) {
 LAB_0c093678:
-    piVar3 = (int *)func_0x0c064120();
-    if (((*piVar3 == 0xb) || (piVar3 = (int *)func_0x0c064120(), *piVar3 == 0xb)) ||
-       (piVar3 = (int *)func_0x0c064120(), *piVar3 == 0x69)) goto LAB_0c093682;
-    piVar3 = (int *)func_0x0c064120();
+    piVar3 = (int *)nfc_app_bridge_sem_timedwait();
+    if (((*piVar3 == 0xb) || (piVar3 = (int *)nfc_app_bridge_sem_timedwait(), *piVar3 == 0xb)) ||
+       (piVar3 = (int *)nfc_app_bridge_sem_timedwait(), *piVar3 == 0x69)) goto LAB_0c093682;
+    piVar3 = (int *)nfc_app_bridge_sem_timedwait();
     iVar6 = *piVar3;
     uVar2 = -iVar6;
     if (0 < iVar6) {

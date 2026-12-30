@@ -1,4 +1,4 @@
-//  @ 0xc4b2024  (thumb)
+// FUN_0c4b2024 @ 0xc4b2024  (thumb)
 
 uint FUN_0c4b2024(byte *param_1)
 
@@ -60,7 +60,7 @@ LAB_0c4b2110:
     }
 LAB_0c4b207a:
     while( true ) {
-      func_0x0c064b8a(0x2c7ad759,uVar4,uVar6);
+      FUN_0c064b8a(0x2c7ad759,uVar4,uVar6);
 LAB_0c4b2080:
       func_0x0c4348b0();
       pbVar10 = *(byte **)(pbRam200eb180 + 4);

@@ -1,4 +1,4 @@
-//  @ 0xc03eb0a  (thumb)
+// FUN_0c03eb0a @ 0xc03eb0a  (thumb)
 
 int FUN_0c03eb0a(void)
 
@@ -8,7 +8,7 @@ int FUN_0c03eb0a(void)
   
   iVar1 = (*in_r3)();
   if (iVar1 != 0) {
-    func_0x0c06b0e8(3,0x2c5d970e,0x2c5da2d6,iVar1);
+    FUN_0c06b0e8(3,0x2c5d970e,0x2c5da2d6,iVar1);
   }
   return iVar1;
 }

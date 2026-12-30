@@ -22,7 +22,7 @@ void algo_off_body(void)
   uVar1 = 0x2c5da17e;
 LAB_0c042584:
   iVar4 = 0;
-  iVar2 = func_0x0c064b8a(uVar1,uVar3);
+  iVar2 = FUN_0c064b8a(uVar1,uVar3);
   do {
     unaff_r4 = unaff_r4 + 1;
     if (unaff_r4 != iVar2) goto LAB_0c0425a0;
@@ -39,8 +39,8 @@ LAB_0c0425a0:
       if (uVar5 != 2) {
         if (pcVar6 != (code *)0x0) {
           if (iRam200b2c40 != 0) goto LAB_0c0425dc;
-          puVar7 = (undefined4 *)0xc59643c;
-          unaff_r10 = (undefined4 *)0xc596448;
+          puVar7 = (undefined4 *)&UNK_0c59643c;
+          unaff_r10 = (undefined4 *)&UNK_0c596448;
           do {
             do {
               unaff_r8 = puVar7;
@@ -48,7 +48,7 @@ LAB_0c0425a0:
                 iRam200b2c40 = 1;
 LAB_0c0425dc:
                 (*pcVar6)(unaff_r4,unaff_r6);
-                func_0x0c06a344();
+                FUN_0c06a344();
               }
               puVar7 = unaff_r8 + 1;
             } while ((code *)*unaff_r8 == (code *)0x0);

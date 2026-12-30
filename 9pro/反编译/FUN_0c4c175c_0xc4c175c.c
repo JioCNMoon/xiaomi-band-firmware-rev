@@ -1,4 +1,4 @@
-//  @ 0xc4c175c  (thumb)
+// FUN_0c4c175c @ 0xc4c175c  (thumb)
 
 char FUN_0c4c175c(char *param_1,char *param_2)
 

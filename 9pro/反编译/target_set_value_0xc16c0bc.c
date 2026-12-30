@@ -16,8 +16,7 @@ undefined8 target_set_value(undefined4 param_1)
   uVar6 = sport_record_list_data_release();
   iVar2 = (int)((ulonglong)uVar6 >> 0x20);
   if ((iVar2 == 6) ||
-     (iVar3 = on_language_changed(param_1,iVar2,*in_stack_00000004,in_stack_00000004[1]), iVar3 == 0
-     )) {
+     (iVar3 = FUN_0c154e5c(param_1,iVar2,*in_stack_00000004,in_stack_00000004[1]), iVar3 == 0)) {
     iVar3 = 0;
   }
   else {
@@ -30,7 +29,7 @@ undefined8 target_set_value(undefined4 param_1)
       else {
         uVar4 = (uint)(aiStack_40[0] << 0x1d < 0);
         uVar5 = 1;
-        on_language_changed(param_1,aiStack_40);
+        FUN_0c1521ee(param_1,aiStack_40);
       }
       goto LAB_0c16c11c;
     }

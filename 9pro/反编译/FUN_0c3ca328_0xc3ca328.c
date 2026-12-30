@@ -1,4 +1,6 @@
-//  @ 0xc3ca328  (thumb)
+// FUN_0c3ca328 @ 0xc3ca328  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c3ca328(void)
 
@@ -37,7 +39,7 @@ void FUN_0c3ca328(void)
     in_OV = '\0';
     in_ZR = in_r3 == 0;
   }
-  func_0x0c06b0e8(6,0x2c74edfa,0x2c74ea2c,0x2c750b7a);
+  FUN_0c06b0e8(6,0x2c74edfa,_FUN_0c3ca390,0x2c750b7a);
   return;
 }
 

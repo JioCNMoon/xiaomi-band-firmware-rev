@@ -1,4 +1,4 @@
-//  @ 0xc31f738  (thumb)
+// FUN_0c31f738 @ 0xc31f738  (thumb)
 
 void FUN_0c31f738(void)
 
@@ -17,7 +17,7 @@ void FUN_0c31f738(void)
     uVar2 = 2;
     uVar3 = 1;
   }
-  func_0x0c310c34(uVar3,uVar3,uVar2);
+  FUN_0c310c34(uVar3,uVar3,uVar2);
   return;
 }
 

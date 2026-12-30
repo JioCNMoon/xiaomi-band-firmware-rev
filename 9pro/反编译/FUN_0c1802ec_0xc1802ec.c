@@ -1,4 +1,4 @@
-//  @ 0xc1802ec  (thumb)
+// FUN_0c1802ec @ 0xc1802ec  (thumb)
 
 undefined4 FUN_0c1802ec(undefined1 param_1,int param_2,int param_3,int param_4)
 
@@ -24,7 +24,7 @@ undefined4 FUN_0c1802ec(undefined1 param_1,int param_2,int param_3,int param_4)
       param_2 = param_2 + 1;
       if (param_2 == 0xc) {
         *(undefined1 *)(unaff_r7 + 0xf9) = 4;
-        iVar2 = func_0x0c4b8e2c(unaff_r7 + 0xf4,unaff_r7 + 0xc0);
+        iVar2 = FUN_0c4b8e2c(unaff_r7 + 0xf4,unaff_r7 + 0xc0);
         if ((iVar2 == 0) || ((iVar2 - 3U & 0xff) < 2)) {
           if (*(int *)(unaff_r7 + 0xf0) == 1) {
             **(undefined1 **)(unaff_r4 + 0x3c) = 1;

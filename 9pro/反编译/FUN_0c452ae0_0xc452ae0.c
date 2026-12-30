@@ -1,4 +1,4 @@
-//  @ 0xc452ae0  (thumb)
+// FUN_0c452ae0 @ 0xc452ae0  (thumb)
 
 uint FUN_0c452ae0(int param_1,uint param_2)
 

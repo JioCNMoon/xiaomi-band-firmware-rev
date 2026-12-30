@@ -13,7 +13,7 @@ sports_send_report_to_tv
   undefined8 uVar5;
   undefined8 uVar6;
   
-  uVar5 = main_reflush();
+  uVar5 = FUN_0c150a38();
   uVar1 = (undefined4)((ulonglong)uVar5 >> 0x20);
   if ((int)uVar5 != 0) {
     return 0x600000000;

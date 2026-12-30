@@ -1,4 +1,4 @@
-//  @ 0xc07d21c  (thumb)
+// FUN_0c07d21c @ 0xc07d21c  (thumb)
 
 undefined4 FUN_0c07d21c(int param_1,undefined4 param_2,char *param_3,uint param_4)
 
@@ -29,8 +29,8 @@ LAB_0c07d370:
     }
     (**(code **)(param_1 + 0x18))(param_1,0x2c6584fa);
     if (*param_3 == '\n') {
-      uVar1 = setInt32(param_1,param_2);
-      iVar2 = func_0x0c2fff50(uVar1,param_1 + 0x2c,0x400);
+      uVar1 = FUN_0c07bd0c(param_1,param_2);
+      iVar2 = FUN_0c2fff50(uVar1,param_1 + 0x2c,0x400);
       FUN_0c070790(uVar1);
       if (iVar2 < 0) {
         pcVar7 = *(code **)(param_1 + 0x14);
@@ -53,11 +53,11 @@ LAB_0c07d370:
   else {
     func_0x0c4349c0(auStack_80,0,0x60);
     if (param_3 == (char *)0x0) {
-      iVar2 = func_0x0c2ffc38(param_2,auStack_80);
+      iVar2 = maxSize(param_2,auStack_80);
     }
     else {
-      uVar1 = setInt32(param_1,param_2,param_3 + 1);
-      iVar2 = func_0x0c2ffc38(uVar1,auStack_80);
+      uVar1 = FUN_0c07bd0c(param_1,param_2,param_3 + 1);
+      iVar2 = maxSize(uVar1,auStack_80);
       FUN_0c070790(uVar1);
     }
     if (iVar2 == 0) {
@@ -167,17 +167,17 @@ LAB_0c07d2fa:
         else {
           if (iStack_64 < (int)(uint)(uStack_68 < 0x40000000)) {
             if (iStack_64 < (int)(uint)(uStack_68 < 0x100000)) {
-              uVar9 = func_0x0c486028((float)(longlong)(int)uStack_68 * 0.0009765625);
+              uVar9 = FUN_0c486028((float)(longlong)(int)uStack_68 * 0.0009765625);
               uVar1 = 0x2c5e7fc7;
             }
             else {
-              uVar9 = func_0x0c486028((float)(longlong)(int)uStack_68 * 9.536743e-07);
+              uVar9 = FUN_0c486028((float)(longlong)(int)uStack_68 * 9.536743e-07);
               uVar1 = 0x2c5e7fbf;
             }
           }
           else {
-            fVar4 = (float)func_0x0c486908(uStack_68);
-            uVar9 = func_0x0c486028(fVar4 * 9.313226e-10);
+            fVar4 = (float)FUN_0c486908(uStack_68);
+            uVar9 = FUN_0c486028(fVar4 * 9.313226e-10);
             uVar1 = 0x2c5e7fb7;
           }
           (*pcVar7)(param_1,uVar1,(int)uVar9,(int)((ulonglong)uVar9 >> 0x20));

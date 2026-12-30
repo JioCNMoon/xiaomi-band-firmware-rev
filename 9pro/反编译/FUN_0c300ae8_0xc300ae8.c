@@ -1,4 +1,4 @@
-//  @ 0xc300ae8  (thumb)
+// FUN_0c300ae8 @ 0xc300ae8  (thumb)
 
 undefined4 FUN_0c300ae8(int param_1,uint param_2,int *param_3,uint param_4)
 
@@ -17,7 +17,7 @@ undefined4 FUN_0c300ae8(int param_1,uint param_2,int *param_3,uint param_4)
      (uVar4 = (uint)*(ushort *)(param_1 + 0x1a), param_2 < uVar4)) goto LAB_0c300b04;
   uVar2 = 0x421;
   while( true ) {
-    uVar7 = func_0x0c064b8a(0x2c6f0d92,uVar2,0,uVar4,param_4);
+    uVar7 = FUN_0c064b8a(0x2c6f0d92,uVar2,0,uVar4,param_4);
 LAB_0c300b04:
     iVar1 = (int)((ulonglong)uVar7 >> 0x20);
     uVar4 = *(uint *)((int)uVar7 + 0x1c);

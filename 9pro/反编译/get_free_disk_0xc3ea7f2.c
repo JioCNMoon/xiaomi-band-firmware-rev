@@ -8,29 +8,29 @@ void get_free_disk(void)
   int unaff_r9;
   
   while( true ) {
-    func_0x0c1097be();
-    func_0x0c109cd2();
+    FUN_0c1097be();
+    FUN_0c109cd2();
     if (unaff_r9 <= unaff_r6) break;
-    func_0x0c109120();
-    func_0x0c48606c(*unaff_r5,unaff_r5[1]);
-    func_0x0c107232();
-    func_0x0c1097be();
-    func_0x0c486028(unaff_r5[2]);
-    func_0x0c107232();
-    func_0x0c1097be();
-    func_0x0c486028(unaff_r5[3]);
-    func_0x0c107232();
-    func_0x0c1097be();
-    func_0x0c486028(unaff_r5[4]);
-    func_0x0c107232();
-    func_0x0c1097be();
-    func_0x0c486028(unaff_r5[5]);
-    func_0x0c107232();
+    FUN_0c109120();
+    FUN_0c48606c(*unaff_r5,unaff_r5[1]);
+    FUN_0c107232();
+    FUN_0c1097be();
+    FUN_0c486028(unaff_r5[2]);
+    FUN_0c107232();
+    FUN_0c1097be();
+    FUN_0c486028(unaff_r5[3]);
+    FUN_0c107232();
+    FUN_0c1097be();
+    FUN_0c486028(unaff_r5[4]);
+    FUN_0c107232();
+    FUN_0c1097be();
+    FUN_0c486028(unaff_r5[5]);
+    FUN_0c107232();
     unaff_r5 = unaff_r5 + 6;
     unaff_r6 = unaff_r6 + 1;
   }
-  func_0x0c0fa1a0();
-  func_0x0c0ffd16();
+  FUN_0c0fa1a0();
+  FUN_0c0ffd16();
   return;
 }
 

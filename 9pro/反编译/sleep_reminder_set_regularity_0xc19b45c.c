@@ -54,7 +54,7 @@ void sleep_reminder_set_regularity(int param_1,int param_2,int param_3)
   *(char *)(param_2 + param_3) = (char)param_2;
   uVar5 = (uint)*(byte *)(param_2 + 0xc);
   iVar9 = *(int *)(param_1 + 0x14);
-  func_0x0c06b0e8(6,0x2c6754a9,0x2c674d55,*(undefined4 *)(param_2 + 8),uVar5);
+  FUN_0c06b0e8(6,0x2c6754a9,0x2c674d55,*(undefined4 *)(param_2 + 8),uVar5);
   *(undefined4 *)(iVar9 + 0x24) = *(undefined4 *)(param_2 + 8);
   bVar1 = *(byte *)(param_2 + 0xc);
   *(uint *)(iVar9 + 8) = (uint)bVar1;
@@ -132,7 +132,7 @@ void sleep_reminder_set_regularity(int param_1,int param_2,int param_3)
   if (uVar7 == 0) {
     uVar7 = 0xb4;
   }
-  uVar6 = func_0x0c0e0b08((uint)bVar1,uVar7 & 0xff);
+  uVar6 = FUN_0c0e0b08((uint)bVar1,uVar7 & 0xff);
   fVar10 = (float)uVar7 * 0.5 + 0.99999;
   *(undefined4 *)(iVar9 + 0xc) = uVar6;
   *(uint *)(iVar9 + 0x10) = uVar7;
@@ -149,7 +149,7 @@ void sleep_reminder_set_regularity(int param_1,int param_2,int param_3)
     iStack_d8 = *(int *)(param_2 + 0x4c);
     uStack_cc = uVar7;
     FUN_0c187aaa(0x2c676450,*(undefined4 *)(param_1 + 0x24),auStack_dc);
-    func_0x0c06b0e8(6,0x2c6754c3,0x2c674d55,auStack_dc[0],uVar5);
+    FUN_0c06b0e8(6,0x2c6754c3,0x2c674d55,auStack_dc[0],uVar5);
   }
   if ((*(char *)(param_2 + 0x58) != '\0') && (uVar7 = *(uint *)(param_2 + 0x5c), uVar7 != 0)) {
     fStack_c8 = 3600.0 / (float)uVar7;
@@ -164,7 +164,7 @@ void sleep_reminder_set_regularity(int param_1,int param_2,int param_3)
     uStack_c2 = 0;
     uStack_cc = uVar7;
     FUN_0c187aaa(0x2c676450,*(undefined4 *)(param_1 + 0x24),auStack_dc);
-    func_0x0c06b0e8(6,0x2c6754c3,0x2c674d55,auStack_dc[0]);
+    FUN_0c06b0e8(6,0x2c6754c3,0x2c674d55,auStack_dc[0]);
   }
   if ((*(char *)(param_2 + 0x60) != '\0') && (*(char *)(param_2 + 0x61) != '\0')) {
     uStack_c2 = 1;
@@ -172,7 +172,7 @@ void sleep_reminder_set_regularity(int param_1,int param_2,int param_3)
     cStack_c4 = *(char *)(param_2 + 0x61);
     FUN_0c187aaa(0x2c676450,*(undefined4 *)(param_1 + 0x24),auStack_dc);
     uVar5 = (uint)*(byte *)(param_2 + 0x60);
-    func_0x0c06b0e8(6,0x2c6754d4,0x2c674d55,auStack_dc[0],uVar5,*(undefined1 *)(param_2 + 0x61));
+    FUN_0c06b0e8(6,0x2c6754d4,0x2c674d55,auStack_dc[0],uVar5,*(undefined1 *)(param_2 + 0x61));
   }
   if (*(char *)(param_2 + 0x74) != '\0') {
     uVar7 = (uint)*(byte *)(param_2 + 0x75);
@@ -190,11 +190,11 @@ void sleep_reminder_set_regularity(int param_1,int param_2,int param_3)
       cStack_c4 = *(char *)(param_2 + 0x61);
       bStack_c3 = *(byte *)(param_2 + 0x75);
       FUN_0c187aaa(0x2c676450,*(undefined4 *)(param_1 + 0x24),auStack_dc);
-      func_0x0c06b0e8(6,0x2c6754c3,0x2c674d55,auStack_dc[0],uVar5);
+      FUN_0c06b0e8(6,0x2c6754c3,0x2c674d55,auStack_dc[0],uVar5);
     }
   }
-  func_0x0c06b0e8(6,0x2c675517,0x2c674d55,*(undefined1 *)(param_2 + 0x75),
-                  *(undefined1 *)(param_2 + 0x74));
+  FUN_0c06b0e8(6,0x2c675517,0x2c674d55,*(undefined1 *)(param_2 + 0x75),
+               *(undefined1 *)(param_2 + 0x74));
   if (*(char *)(*(int *)(param_1 + 4) + 0x4ae) != '\0') {
     func_0x0c4349c0(&uStack_b8,0,0xa0);
     uStack_b8 = FUN_0c19a4f4();

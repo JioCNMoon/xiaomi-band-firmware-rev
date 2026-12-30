@@ -1,4 +1,4 @@
-//  @ 0xc2923a8  (thumb)
+// FUN_0c2923a8 @ 0xc2923a8  (thumb)
 
 void FUN_0c2923a8(void)
 
@@ -12,7 +12,7 @@ void FUN_0c2923a8(void)
   piVar1 = piRam200ceaf0;
   if (piRam200ceaf0 != (int *)0x0) {
     if (*piRam200ceaf0 != 0) {
-      func_0x0c070790();
+      FUN_0c070790();
       *piVar1 = 0;
     }
     piVar2 = piVar1;
@@ -20,20 +20,20 @@ void FUN_0c2923a8(void)
       if (piVar2[5] != 0) {
         for (uVar3 = 0; uVar3 < (uint)piVar2[4]; uVar3 = uVar3 + 1) {
           if (*(int *)(piVar2[5] + uVar3 * 4) != 0) {
-            func_0x0c070790();
+            FUN_0c070790();
             *(undefined4 *)(piVar2[5] + uVar3 * 4) = 0;
           }
         }
       }
       if (piVar2[5] != 0) {
-        func_0x0c070790();
+        FUN_0c070790();
         piVar2[5] = 0;
       }
       piVar2 = piVar2 + 4;
     }
   }
   if (piRam200ceaf0 != (int *)0x0) {
-    func_0x0c070790();
+    FUN_0c070790();
     piRam200ceaf0 = (int *)0x0;
   }
   return;

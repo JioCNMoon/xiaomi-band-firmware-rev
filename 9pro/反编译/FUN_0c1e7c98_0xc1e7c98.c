@@ -1,4 +1,4 @@
-//  @ 0xc1e7c98  (thumb)
+// FUN_0c1e7c98 @ 0xc1e7c98  (thumb)
 
 int FUN_0c1e7c98(int param_1,int param_2)
 
@@ -16,13 +16,13 @@ int FUN_0c1e7c98(int param_1,int param_2)
     }
     for (; (int)((uint)(fVar6 < -0.01) << 0x1f) < 0; fVar6 = fVar6 + 360.0) {
     }
-    uVar1 = func_0x0c486028(fVar6);
-    uVar5 = func_0x0c48a3a4(uVar1);
+    uVar1 = FUN_0c486028(fVar6);
+    uVar5 = FUN_0c48a3a4(uVar1);
     iVar4 = 1;
     for (; fVar6 != 89.99 && fVar6 < 89.99 == NAN(fVar6); fVar6 = fVar6 - 90.0) {
       iVar4 = iVar4 + 1;
     }
-    iVar2 = func_0x0c4865bc((int)uVar5,(int)((ulonglong)uVar5 >> 0x20),0x40000000,0x3f847ae1);
+    iVar2 = FUN_0c4865bc((int)uVar5,(int)((ulonglong)uVar5 >> 0x20),0x40000000,0x3f847ae1);
     if (iVar2 == 0) {
       uVar3 = (*(byte *)(param_2 + 0x11) & 4) * 4 +
               ((int)((uint)*(byte *)(param_2 + 0x11) << 0x1d) >> 0x1f) * -6 + 0xb + iVar4 * 0xe &

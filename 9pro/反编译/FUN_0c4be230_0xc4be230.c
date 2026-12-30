@@ -1,4 +1,4 @@
-//  @ 0xc4be230  (thumb)
+// FUN_0c4be230 @ 0xc4be230  (thumb)
 
 int FUN_0c4be230(int *param_1,int param_2,int param_3,undefined4 param_4,uint *param_5)
 
@@ -18,7 +18,7 @@ int FUN_0c4be230(int *param_1,int param_2,int param_3,undefined4 param_4,uint *p
   }
   iStack_30 = *param_1;
   if (iStack_30 == 0) {
-    func_0x0c4bdd9c(param_3,param_1[1],&iStack_30);
+    FUN_0c4bdd9c(param_3,param_1[1],&iStack_30);
   }
   iVar1 = FUN_0c4bddd0(param_1,param_3);
   uVar3 = 0;

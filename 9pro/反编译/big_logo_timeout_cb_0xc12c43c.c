@@ -31,7 +31,7 @@ undefined4 big_logo_timeout_cb(undefined4 param_1,int param_2,int param_3,int pa
 LAB_0c12c4b2:
       uVar3 = 0x1b;
 LAB_0c12c4b4:
-      uVar3 = on_reminder_destroy(param_1,param_2 + 0x10,param_2 + 8,uVar3);
+      uVar3 = FUN_0c12ba38(param_1,param_2 + 0x10,param_2 + 8,uVar3);
       return uVar3;
     }
     func_0x0c4349f0(iVar4 + (*(int *)(param_2 + 0x14) - param_4),param_3,param_4);
@@ -42,7 +42,7 @@ LAB_0c12c4b4:
         return 0;
       }
 LAB_0c12c47c:
-      uVar3 = func_0x0c475bd8(param_1,*(undefined4 *)(param_2 + 0x28));
+      uVar3 = FUN_0c475bd8(param_1,*(undefined4 *)(param_2 + 0x28));
       goto LAB_0c12c4b4;
     }
     (*pcRam200a19cc)(uVar3);

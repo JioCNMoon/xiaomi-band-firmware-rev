@@ -1,4 +1,4 @@
-//  @ 0xc32f528  (thumb)
+// FUN_0c32f528 @ 0xc32f528  (thumb)
 
 void FUN_0c32f528(int param_1,undefined4 param_2,int param_3,undefined4 param_4)
 
@@ -35,7 +35,7 @@ void FUN_0c32f528(int param_1,undefined4 param_2,int param_3,undefined4 param_4)
       FUN_0c32ac3c();
     }
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

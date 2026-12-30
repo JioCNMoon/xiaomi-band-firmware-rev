@@ -1,4 +1,4 @@
-//  @ 0xc2e01bc  (thumb)
+// FUN_0c2e01bc @ 0xc2e01bc  (thumb)
 
 void FUN_0c2e01bc(undefined4 param_1,int param_2)
 
@@ -19,8 +19,8 @@ void FUN_0c2e01bc(undefined4 param_1,int param_2)
   int iStack_24;
   
   auStack_58[0] = (uint)*(byte *)(param_2 + 0xc);
-  func_0x0c06b0e8(6,0x2c6e5d0a,0x2c68b4ac,0x2c6e811a);
-  uVar2 = func_0x0c428dcc(param_1,param_2);
+  FUN_0c06b0e8(6,0x2c6e5d0a,0x2c68b4ac,0x2c6e811a);
+  uVar2 = resource_manager_free_resource(param_1,param_2);
   func_0x0c4349c0(auStack_3c,0);
   puStack_40 = &UNK_0c35d785;
   bVar1 = *(byte *)(param_2 + 0xc);
@@ -40,18 +40,18 @@ void FUN_0c2e01bc(undefined4 param_1,int param_2)
   }
   iStack_38 = param_2;
   iStack_24 = param_2;
-  uStack_48 = func_0x0c0645e0(uVar3);
+  uStack_48 = FUN_0c0645e0(uVar3);
   iVar4 = func_0x0c434888();
   iStack_44 = param_2 + 0x18;
   iVar5 = func_0x0c434888(iStack_44);
   uVar6 = iVar4 + iVar5 + 1U & 0xff;
   iVar4 = -(uVar6 + 7 & 0x1f8);
-  func_0x0c068350((int)&uStack_48 + iVar4,uVar6,uStack_48,iStack_44);
-  uVar2 = func_0x0c1f1d6c(uVar2,0);
+  FUN_0c068350((int)&uStack_48 + iVar4,uVar6,uStack_48,iStack_44);
+  uVar2 = FUN_0c1f1d6c(uVar2,0);
   *(undefined4 *)((int)auStack_58 + iVar4 + 8) = 2;
   *(undefined ***)((int)auStack_58 + iVar4 + 4) = &puStack_40;
   *(undefined4 *)((int)auStack_58 + iVar4) = 0;
-  func_0x0c1f4f60(uVar2,5,0,(int)&uStack_48 + iVar4);
+  wrist_wear_status_init(uVar2,5,0,(int)&uStack_48 + iVar4);
   return;
 }
 

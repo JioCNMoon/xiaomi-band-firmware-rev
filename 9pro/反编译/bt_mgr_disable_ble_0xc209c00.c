@@ -28,14 +28,14 @@ int bt_mgr_disable_ble(int param_1)
   int iStack_3c;
   int iStack_38;
   
-  func_0x0c03b094(0,&uStack_b8);
+  FUN_0c03b094(0,&uStack_b8);
   uVar1 = param_1 * 0x15180;
   iVar2 = 0;
   uVar5 = uVar1 + uStack_b8;
   iVar4 = iStack_b4 + ((int)uVar1 >> 0x1f) + (uint)CARRY4(uVar1,uStack_b8);
   uStack_78 = uVar5;
   iStack_74 = iVar4;
-  func_0x0c0712d4(&uStack_78,auStack_4c);
+  FUN_0c0712d4(&uStack_78,auStack_4c);
   iVar3 = iRam200a1ea0;
   do {
     if (iVar3 == 0) {
@@ -43,10 +43,10 @@ int bt_mgr_disable_ble(int param_1)
     }
     uStack_c0 = *(undefined4 *)(iVar3 + 0xc);
     uStack_bc = 0;
-    func_0x0c0712d4(&uStack_c0,&uStack_78);
+    FUN_0c0712d4(&uStack_c0,&uStack_78);
     uStack_c0 = *(undefined4 *)(iVar3 + 0x10);
     uStack_bc = 0;
-    func_0x0c0712d4(&uStack_c0,&iStack_a4);
+    FUN_0c0712d4(&uStack_c0,&iStack_a4);
     if (((((iStack_6c == iStack_40) && (iStack_68 == iStack_3c)) && (iStack_64 == iStack_38)) ||
         (-iVar4 < (int)(uint)(*(uint *)(iVar3 + 0xc) < uVar5))) &&
        ((((iStack_40 == iStack_98 && (iStack_94 == iStack_3c)) && (iStack_90 == iStack_38)) ||

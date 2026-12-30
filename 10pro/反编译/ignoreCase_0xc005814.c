@@ -1,4 +1,4 @@
-// ignoreCase @ 0xc005814  (FUN_0c3a2658)
+// ignoreCase @ 0xc005814  (thumb)
 
 void ignoreCase(undefined4 param_1)
 
@@ -7,13 +7,13 @@ void ignoreCase(undefined4 param_1)
   uint uVar2;
   undefined8 uVar3;
   
-  iVar1 = func_0x0c004750();
+  iVar1 = FUN_0c004750();
   if (iVar1 == 0) {
-    app_watchface_resume(param_1,1);
+    FUN_0c004728(param_1,1);
   }
-  image_coord_x(param_1,0xb9,0);
+  Gxf(param_1,0xb9,0);
   if (iVar1 == 0) {
-    uVar3 = func_0x0c004250(param_1,0);
+    uVar3 = FUN_0c004250(param_1,0);
     iVar1 = *(int *)((int)uVar3 * 4 + 0x2009d8f0);
     uVar2 = *(uint *)(iVar1 + 0x204);
     if ((int)((ulonglong)uVar3 >> 0x20) == 0) {

@@ -1,4 +1,4 @@
-//  @ 0xc4c0024  (thumb)
+// FUN_0c4c0024 @ 0xc4c0024  (thumb)
 
 bool FUN_0c4c0024(uint param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -7,7 +7,7 @@ bool FUN_0c4c0024(uint param_1,undefined4 *param_2,undefined4 param_3,undefined4
   uint uVar2;
   
   if (param_2 != (undefined4 *)0x0) {
-    uVar1 = func_0x0c4bfa68(param_1,1,0,param_4,param_4);
+    uVar1 = FUN_0c4bfa68(param_1,1,0,param_4,param_4);
     *param_2 = uVar1;
   }
   uVar2 = param_1 & 0x1f;

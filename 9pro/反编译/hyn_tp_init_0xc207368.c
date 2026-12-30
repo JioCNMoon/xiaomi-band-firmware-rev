@@ -13,18 +13,18 @@ void hyn_tp_init(void)
   
   aiStack_34[1] = 0;
   func_0x0c4349c0(auStack_2c,0,0x14);
-  iVar1 = func_0x0c3b7514(0x2c68a6b4,0x2c6950d8,aiStack_34);
+  iVar1 = weatherCurrentChanceOfRain(0x2c68a6b4,0x2c6950d8,aiStack_34);
   iVar3 = 0;
   iVar2 = 0;
   if (iVar1 == 4) {
     iVar2 = aiStack_34[0];
   }
   for (; iVar3 != iVar2; iVar3 = iVar3 + 1) {
-    func_0x0c068350(aiStack_34 + 1,0x18,0x2c6950eb,iVar3);
-    func_0x0c3b75b8(0x2c68a6b4,aiStack_34 + 1);
+    FUN_0c068350(aiStack_34 + 1,0x18,0x2c6950eb,iVar3);
+    weatherCurrentDressIndex(0x2c68a6b4,aiStack_34 + 1);
   }
-  func_0x0c3b75b8(0x2c68a6b4,0x2c6950d8);
-  func_0x0c3b75b8(0x2c68a6b4,0x2c68a6ad);
+  weatherCurrentDressIndex(0x2c68a6b4,0x2c6950d8);
+  weatherCurrentDressIndex(0x2c68a6b4,0x2c68a6ad);
   return;
 }
 

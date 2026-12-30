@@ -1,4 +1,4 @@
-// FUN_0c14e3ac @ 0xc14e3ac  (FUN_0c3a2658)
+// FUN_0c14e3ac @ 0xc14e3ac  (thumb)
 
 void FUN_0c14e3ac(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -10,7 +10,7 @@ void FUN_0c14e3ac(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   undefined4 *puVar4;
   int unaff_r5;
   
-  piVar2 = (int *)func_0x0c151908(param_2,0x200f716c,param_3,param_2,param_4);
+  piVar2 = (int *)FUN_0c151908(param_2,0x200f716c,param_3,param_2,param_4);
   *(int **)(param_1 + 0x24) = piVar2;
   uVar3 = (**(code **)(*piVar2 + 0x18))();
   *(undefined4 *)(param_1 + 0x2c) = uVar3;
@@ -20,11 +20,11 @@ void FUN_0c14e3ac(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   if ((int)puVar4 < 9) {
     return;
   }
-  func_0x0c151f2c(0x2cb2cb8c);
+  chromaticities(0x2cb2cb8c);
   *(char *)(unaff_r5 + 5) = (char)param_1;
   (**(code **)(iRam0000000f + 0x18))
             (0xf,extraout_r1,*puVar4,*(code **)(iRam0000000f + 0x18),param_1);
-  piRam00000033 = (int *)func_0x0c151908(extraout_r1,0x200f716c);
+  piRam00000033 = (int *)FUN_0c151908(extraout_r1,0x200f716c);
   uRam0000003b = (**(code **)(*piRam00000033 + 0x1c))();
   return;
 }

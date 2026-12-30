@@ -21,7 +21,7 @@ void outdoor_skating(int param_1,undefined4 param_2,int param_3,int *param_4)
       puVar4[1] = uVar1;
       puVar2 = puVar2 + 1;
     }
-    func_0x0c0cea54(iVar6,iVar5,iVar6,iVar5 + 1,1,*(undefined4 *)(param_1 + 0x70));
+    FUN_0c0cea54(iVar6,iVar5,iVar6,iVar5 + 1,1,*(undefined4 *)(param_1 + 0x70));
   }
   return;
 }

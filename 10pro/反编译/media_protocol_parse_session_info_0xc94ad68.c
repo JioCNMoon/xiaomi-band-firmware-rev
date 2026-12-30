@@ -1,4 +1,4 @@
-// media_protocol_parse_session_info @ 0xc94ad68  (FUN_0c3a2658)
+// media_protocol_parse_session_info @ 0xc94ad68  (thumb)
 
 undefined4
 media_protocol_parse_session_info
@@ -59,7 +59,7 @@ LAB_0c94adbc:
     }
   }
 LAB_0c94adfa:
-  uVar1 = func_0x0c8c83e8(param_1,param_2,param_3,piVar3,param_4);
+  uVar1 = FUN_0c8c83e8(param_1,param_2,param_3,piVar3,param_4);
   return uVar1;
 }
 

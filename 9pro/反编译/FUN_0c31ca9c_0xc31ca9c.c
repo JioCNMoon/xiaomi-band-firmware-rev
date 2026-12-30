@@ -1,4 +1,4 @@
-//  @ 0xc31ca9c  (thumb)
+// FUN_0c31ca9c @ 0xc31ca9c  (thumb)
 
 void FUN_0c31ca9c(undefined4 param_1,int param_2,int *param_3)
 
@@ -9,7 +9,7 @@ void FUN_0c31ca9c(undefined4 param_1,int param_2,int *param_3)
   
   cVar1 = *(char *)((int)param_3 + 0x17);
   if (cVar1 == '\0') {
-    iVar2 = func_0x0c318000((int)param_3 + 0xe,param_2 == 0x66);
+    iVar2 = FUN_0c318000((int)param_3 + 0xe,param_2 == 0x66);
     *(int *)(iVar2 + 8) = *param_3;
   }
   else {
@@ -23,8 +23,8 @@ void FUN_0c31ca9c(undefined4 param_1,int param_2,int *param_3)
         }
         else if (cVar1 == '\x03') {
           *(byte *)(iVar2 + 0x2b) = *(byte *)(iVar2 + 0x2b) | 4;
-          func_0x0c319798(iVar2,0);
-          func_0x0c316e68(iVar2,&UNK_0c399a05,0);
+          FUN_0c319798(iVar2,0);
+          FUN_0c316e68(iVar2,&UNK_0c399a05,0);
         }
         else if (cVar1 == '\x01') {
           uVar3 = (uint)*(byte *)(param_3 + 6);
@@ -37,7 +37,7 @@ void FUN_0c31ca9c(undefined4 param_1,int param_2,int *param_3)
       }
     }
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

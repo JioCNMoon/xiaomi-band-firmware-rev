@@ -1,4 +1,4 @@
-// const_object_test @ 0xc2fdcc0  (FUN_0c3a2658)
+// const_object_test @ 0xc2fdcc0  (thumb)
 
 undefined4 const_object_test(undefined4 param_1)
 

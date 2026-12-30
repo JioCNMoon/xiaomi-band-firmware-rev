@@ -1,4 +1,4 @@
-//  @ 0xc39c02a  (thumb)
+// FUN_0c39c02a @ 0xc39c02a  (thumb)
 
 void FUN_0c39c02a(void)
 
@@ -6,7 +6,7 @@ void FUN_0c39c02a(void)
   int iVar1;
   int unaff_r4;
   
-  iVar1 = func_0x0c3a07b2(*(undefined4 *)(unaff_r4 + 0x264));
+  iVar1 = FUN_0c3a07b2(*(undefined4 *)(unaff_r4 + 0x264));
   FUN_0c3990b4();
   if (iVar1 == 0) {
     iVar1 = FUN_0c3972a8();
@@ -16,8 +16,8 @@ void FUN_0c39c02a(void)
       if (iVar1 == 0) {
         return;
       }
-      func_0x0c1d8710(iVar1,&UNK_0c416917);
-      func_0x0c1dee00(iVar1,0);
+      FUN_0c1d8710(iVar1,&UNK_0c416917);
+      pl_PL(iVar1,0);
       return;
     }
   }

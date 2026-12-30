@@ -1,4 +1,4 @@
-// qpGpGpG @ 0xc10cca0  (FUN_0c3a2658)
+// qpGpGpG @ 0xc10cca0  (thumb)
 
 undefined4 qpGpGpG(int param_1)
 
@@ -10,7 +10,7 @@ undefined4 qpGpGpG(int param_1)
   
   iVar3 = *(int *)(*(int *)(param_1 + 0x10) + 0x18);
   if ((iVar3 == 0) || (pbVar1 = *(byte **)(param_1 + 0x14), pbVar1 == (byte *)0x0)) {
-    func_0x0c124180(0x2cb26e6c,0x541,0);
+    FUN_0c124180(0x2cb26e6c,0x541,0);
   }
   else {
     if (1 < *pbVar1) goto LAB_0c10cce4;
@@ -24,9 +24,9 @@ undefined4 qpGpGpG(int param_1)
       return uVar2;
     }
   }
-  func_0x0c124180(0x2cb26e6c,0x547,0);
+  FUN_0c124180(0x2cb26e6c,0x547,0);
 LAB_0c10cce4:
-  func_0x0c124180(0x2cb26e6c,0x544,0);
+  FUN_0c124180(0x2cb26e6c,0x544,0);
   return 0xffffffff;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc3a9090  (thumb)
+// FUN_0c3a9090 @ 0xc3a9090  (thumb)
 
 void FUN_0c3a9090(uint param_1,uint param_2,int *param_3,uint param_4)
 
@@ -58,7 +58,7 @@ LAB_0c3a9044:
       }
     }
 LAB_0c3a9092:
-    piVar1 = (int *)func_0x0c4916d8(0x10);
+    piVar1 = (int *)FUN_0c4916d8(0x10);
     if ((uint *)(piVar1 + 2) != (uint *)0x0) {
       uVar2 = unaff_r10[1];
       piVar1[2] = *unaff_r10;
@@ -71,8 +71,8 @@ LAB_0c3a9092:
     piVar1[1] = unaff_r9;
     if ((fVar7 != fVar9 && fVar7 < fVar9 == (NAN(fVar7) || NAN(fVar9))) || (unaff_r5 == 0)) {
       *unaff_r7 = piVar1;
-      func_0x0c488238(fVar7 / fVar8);
-      func_0x0c37ee90();
+      FUN_0c488238(fVar7 / fVar8);
+      FUN_0c37ee90();
       unaff_r5 = unaff_r4[1];
       piVar1 = (int *)*unaff_r7;
       if ((unaff_r5 & unaff_r5 - 1) == 0) {

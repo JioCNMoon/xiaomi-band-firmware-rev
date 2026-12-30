@@ -1,4 +1,4 @@
-//  @ 0xc049ce4  (thumb)
+// FUN_0c049ce4 @ 0xc049ce4  (thumb)
 
 void FUN_0c049ce4(int param_1,int param_2)
 
@@ -10,8 +10,8 @@ void FUN_0c049ce4(int param_1,int param_2)
   
   if (param_2 == 0) {
     FUN_0c03a98c(auStack_20);
-    func_0x0c064950(auStack_20,param_1 + 0x58,auStack_20);
-    func_0x0c064914(auStack_20,param_1 + 0x68);
+    FUN_0c064950(auStack_20,param_1 + 0x58,auStack_20);
+    FUN_0c064914(auStack_20,param_1 + 0x68);
   }
   else {
     if ((*(int *)(param_1 + 0x50) == 0) && (*(int *)(param_1 + 0x54) == 0)) {

@@ -1,4 +1,4 @@
-// after_work_cb @ 0xc6b710c  (FUN_0c3a2658)
+// after_work_cb @ 0xc6b710c  (thumb)
 
 float after_work_cb(int param_1,int param_2,uint param_3)
 
@@ -14,7 +14,7 @@ float after_work_cb(int param_1,int param_2,uint param_3)
   else {
     fVar3 = (float)(longlong)(int)(param_2 - 1U) * ((float)(longlong)(int)param_3 / 100.0);
     uVar2 = (uint)(0.0 < fVar3) * (int)fVar3 & 0xffff;
-    func_0x0c6b6fa8(param_1,0,param_2 - 1U & 0xffff,param_2);
+    FUN_0c6b6fa8(param_1,0,param_2 - 1U & 0xffff,param_2);
     uVar1 = (uint)*(ushort *)(param_1 + uVar2 * 2);
     if ((int)(uVar2 + 1) < param_2) {
       fVar3 = (float)(longlong)(int)uVar1 +

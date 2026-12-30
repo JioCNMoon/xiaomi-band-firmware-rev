@@ -1,4 +1,4 @@
-//  @ 0xc3bf2f0  (thumb)
+// FUN_0c3bf2f0 @ 0xc3bf2f0  (thumb)
 
 /* WARNING: Type propagation algorithm not settling */
 
@@ -32,7 +32,7 @@ void FUN_0c3bf2f0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
         }
       }
       if (*(char *)(param_1 + 0x92) == '\0') {
-        iVar2 = func_0x0c1bbd02(param_1);
+        iVar2 = FUN_0c1bbd02(param_1);
       }
       else {
         cVar4 = '\0';

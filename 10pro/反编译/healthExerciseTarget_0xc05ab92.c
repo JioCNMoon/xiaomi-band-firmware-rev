@@ -1,4 +1,4 @@
-// healthExerciseTarget @ 0xc05ab92  (FUN_0c3a2658)
+// healthExerciseTarget @ 0xc05ab92  (thumb)
 
 int healthExerciseTarget(undefined4 param_1,undefined4 param_2,short param_3,short param_4)
 

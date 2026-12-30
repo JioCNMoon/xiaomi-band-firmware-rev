@@ -1,4 +1,4 @@
-// jse_set_array_idx @ 0xc522188  (FUN_0c3a2658)
+// jse_set_array_idx @ 0xc522188  (thumb)
 
 byte jse_set_array_idx(int param_1)
 
@@ -25,7 +25,7 @@ byte jse_set_array_idx(int param_1)
       }
       return 0;
     }
-    func_0x0c9b6df8();
+    FUN_0c9b6df8();
   }
   return 1;
 }

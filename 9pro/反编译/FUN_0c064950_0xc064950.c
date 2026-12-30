@@ -1,4 +1,4 @@
-//  @ 0xc064950  (thumb)
+// FUN_0c064950 @ 0xc064950  (thumb)
 
 void FUN_0c064950(uint *param_1,uint *param_2,int *param_3)
 

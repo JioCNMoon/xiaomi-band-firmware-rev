@@ -1,4 +1,4 @@
-//  @ 0xc12d8ec  (thumb)
+// FUN_0c12d8ec @ 0xc12d8ec  (thumb)
 
 uint FUN_0c12d8ec(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -72,22 +72,22 @@ LAB_0c12d982:
       }
       uVar6 = bVar1 | 2;
       *(char *)(param_2 + 0x20a) = (char)uVar6;
-      on_create(param_1,0x2c655713,iVar3,uVar6,param_4);
+      FUN_0c12d600(param_1,0x2c655713,iVar3,uVar6,param_4);
       return bVar1 & 1;
     }
     if ((int)((uint)*(byte *)(param_2 + 0x208) << 0x19) < 0) {
       return 0;
     }
-    on_create(param_1,0x2c65572c,uVar4 - uVar6,iVar3,param_4);
+    FUN_0c12d600(param_1,0x2c65572c,uVar4 - uVar6,iVar3,param_4);
   }
-  func_0x0c1244dc(param_2,2);
+  FUN_0c1244dc(param_2,2);
   *(undefined4 *)(param_1 + 0x78) = 0;
   *(undefined4 *)(param_1 + 0x7c) = 0;
 LAB_0c12d932:
   if (uVar6 == 0 && iVar5 == 0) {
     return 0;
   }
-  uVar6 = func_0x0c125f28(param_1);
+  uVar6 = detail_label1(param_1);
   return uVar6;
 }
 

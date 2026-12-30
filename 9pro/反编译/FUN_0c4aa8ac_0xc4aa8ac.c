@@ -1,4 +1,4 @@
-//  @ 0xc4aa8ac  (thumb)
+// FUN_0c4aa8ac @ 0xc4aa8ac  (thumb)
 
 /* WARNING: Restarted to delay deadcode elimination for space: ram */
 

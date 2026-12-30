@@ -15,7 +15,7 @@ void apply_keepon_settings
   uStack_18 = param_4;
   uStack_14 = param_4;
   uStack_10 = param_4;
-  func_0x0c426190(&uStack_1c,param_1);
+  FUN_0c426190(&uStack_1c,param_1);
   apply_screen_state_change(&uStack_1c);
   return;
 }

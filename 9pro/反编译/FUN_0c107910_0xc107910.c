@@ -1,4 +1,4 @@
-//  @ 0xc107910  (thumb)
+// FUN_0c107910 @ 0xc107910  (thumb)
 
 void FUN_0c107910(undefined4 param_1)
 
@@ -12,7 +12,7 @@ void FUN_0c107910(undefined4 param_1)
   undefined4 in_stack_00000014;
   
   uStack00000004 = in_stack_00000014;
-  uVar2 = func_0x0c06b470(0,in_stack_0000000c,in_stack_00000010);
+  uVar2 = num_connects(0,in_stack_0000000c,in_stack_00000010);
   *(undefined4 *)(in_stack_0000000c + 1) = 0xff;
   *(undefined4 *)((int)in_stack_0000000c + 0xc) = 0;
   *(undefined4 *)((int)in_stack_0000000c + 0x14) = 0;

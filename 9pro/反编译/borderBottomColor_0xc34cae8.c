@@ -3,7 +3,7 @@
 void borderBottomColor(void)
 
 {
-  func_0x0c35baf8();
+  FUN_0c35baf8();
   return;
 }
 

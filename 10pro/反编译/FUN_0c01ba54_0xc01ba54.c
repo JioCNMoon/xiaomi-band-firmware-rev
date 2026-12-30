@@ -1,4 +1,4 @@
-// FUN_0c01ba54 @ 0xc01ba54  (FUN_0c3a2658)
+// FUN_0c01ba54 @ 0xc01ba54  (thumb)
 
 void FUN_0c01ba54(int param_1,undefined4 param_2)
 
@@ -16,7 +16,7 @@ void FUN_0c01ba54(int param_1,undefined4 param_2)
     *(undefined2 *)(*(int *)(param_1 + 4) + 0x638) = 0x202;
     func_0x0c0295c4(4,0x200a1abd,0x200a1b46,(int)cRam2cd5489c,0x200a1abd,param_2);
     (**(code **)(param_1 + 0x50))(2);
-    __pairs(*(undefined4 *)(param_1 + 4));
+    FUN_0c01b5fc(*(undefined4 *)(param_1 + 4));
   }
   if (*(char *)(param_1 + 0x14) != '\0') {
     if (*(char *)(param_1 + 0x14) == '\x02') {
@@ -30,11 +30,11 @@ void FUN_0c01ba54(int param_1,undefined4 param_2)
     puVar1 = *(undefined4 **)(param_1 + 4);
     *(undefined1 *)(param_1 + 0x14) = 0;
     uVar4 = 0;
-    func_0x0c020aec(puVar1[0x185]);
+    FUN_0c020aec(puVar1[0x185]);
     func_0x0c029464(puVar1[0x186]);
     func_0x0c029404(puVar1[0x187]);
     func_0x0c029404(puVar1[0x188]);
-    func_0x0c020a1a(puVar1[0x184]);
+    FUN_0c020a1a(puVar1[0x184]);
     func_0x0c02940c(puVar1 + 0xd,0,0x18);
     func_0x0c02940c(puVar1 + 7,0,0x18);
     *(undefined1 *)(puVar1 + 0x170) = 0;
@@ -63,10 +63,10 @@ void FUN_0c01ba54(int param_1,undefined4 param_2)
     *(undefined1 *)(puVar1 + 4) = 0;
     *(undefined2 *)(puVar1 + 0x17a) = 0;
     *(undefined1 *)((int)puVar1 + 0x5c1) = 0;
-    func_0x0c020a1a(puVar1[0x182],extraout_r1,puVar2,uVar4,puVar1,extraout_r1,puVar2,unaff_r4,
-                    unaff_r5,in_lr);
-    func_0x0c020a1a(puVar1[0x181]);
-    func_0x0c020a1a(puVar1[0x183]);
+    FUN_0c020a1a(puVar1[0x182],extraout_r1,puVar2,uVar4,puVar1,extraout_r1,puVar2,unaff_r4,unaff_r5,
+                 in_lr);
+    FUN_0c020a1a(puVar1[0x181]);
+    FUN_0c020a1a(puVar1[0x183]);
     func_0x0c02940c(puVar1 + 0x13,0,0x168);
     *(undefined2 *)((int)puVar1 + 0x5e6) = 0;
     func_0x0c02940c(puVar1 + 0xb2,0,4);

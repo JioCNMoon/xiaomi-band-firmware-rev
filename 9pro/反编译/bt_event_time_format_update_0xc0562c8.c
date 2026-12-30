@@ -68,22 +68,22 @@ void bt_event_time_format_update(uint *param_1)
         if (0xb < uVar11) {
           uVar11 = 0xc;
         }
-        uVar12 = func_0x0c485fe4((uVar8 << 0x10) >> 0x18);
-        uVar12 = func_0x0c4860d8((int)uVar12,(int)((ulonglong)uVar12 >> 0x20),0,0x40690000);
-        uVar12 = func_0x0c48632c((int)uVar12,(int)((ulonglong)uVar12 >> 0x20),0,0x406fe000);
-        uVar13 = func_0x0c485fe4((uVar8 << 8) >> 0x18);
-        uVar13 = func_0x0c4860d8((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),0,0x40690000);
-        uVar13 = func_0x0c48632c((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),0,0x406fe000);
-        func_0x0c485d6c((int)uVar12,(int)((ulonglong)uVar12 >> 0x20),(int)uVar13,
-                        (int)((ulonglong)uVar13 >> 0x20));
-        fVar3 = (float)func_0x0c4866c8();
+        uVar12 = FUN_0c485fe4((uVar8 << 0x10) >> 0x18);
+        uVar12 = FUN_0c4860d8((int)uVar12,(int)((ulonglong)uVar12 >> 0x20),0,0x40690000);
+        uVar12 = FUN_0c48632c((int)uVar12,(int)((ulonglong)uVar12 >> 0x20),0,0x406fe000);
+        uVar13 = FUN_0c485fe4((uVar8 << 8) >> 0x18);
+        uVar13 = FUN_0c4860d8((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),0,0x40690000);
+        uVar13 = FUN_0c48632c((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),0,0x406fe000);
+        FUN_0c485d6c((int)uVar12,(int)((ulonglong)uVar12 >> 0x20),(int)uVar13,
+                     (int)((ulonglong)uVar13 >> 0x20));
+        fVar3 = (float)FUN_0c4866c8();
         if (iVar9 == 3) {
           uVar8 = (uint)(0.0 < fVar3) * (int)fVar3;
         }
         else {
-          uVar12 = func_0x0c486028();
-          func_0x0c485d6c((int)uVar12,(int)((ulonglong)uVar12 >> 0x20),0,0x3fe00000);
-          uVar8 = func_0x0c486688();
+          uVar12 = FUN_0c486028();
+          FUN_0c485d6c((int)uVar12,(int)((ulonglong)uVar12 >> 0x20),0,0x3fe00000);
+          uVar8 = FUN_0c486688();
         }
         puStack_38 = puStack_38 + 1;
         *puStack_38 = *(undefined2 *)(uVar11 * 2 + 0x2c5dea78);

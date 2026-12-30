@@ -1,4 +1,4 @@
-// gattc_rediscover_timeout @ 0xc312a24  (FUN_0c3a2658)
+// gattc_rediscover_timeout @ 0xc312a24  (thumb)
 
 uint gattc_rediscover_timeout(int param_1)
 
@@ -8,7 +8,7 @@ uint gattc_rediscover_timeout(int param_1)
   int *piVar3;
   uint uVar4;
   
-  iVar1 = func_0x0c311e88();
+  iVar1 = FUN_0c311e88();
   piVar3 = *(int **)(iVar1 + 4);
   if (piVar3 != (int *)0x0) {
     uVar4 = 0;

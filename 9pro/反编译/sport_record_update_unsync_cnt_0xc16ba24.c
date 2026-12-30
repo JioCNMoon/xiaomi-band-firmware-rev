@@ -21,10 +21,10 @@ longlong sport_record_update_unsync_cnt(undefined4 param_1)
   iVar3 = (int)((ulonglong)uVar7 >> 0x20);
   uVar1 = (undefined4)uVar7;
   if (iVar3 != 6) {
-    uVar7 = on_create(param_1,iVar3,uVar6,uVar5);
+    uVar7 = FUN_0c16aa6c(param_1,iVar3,uVar6,uVar5);
     uVar5 = (undefined4)((ulonglong)uVar7 >> 0x20);
     if (((int)uVar7 == 0) &&
-       (uVar8 = on_language_changed(param_1,uVar5,(int)uVar8,(int)((ulonglong)uVar8 >> 0x20)),
+       (uVar8 = FUN_0c154e5c(param_1,uVar5,(int)uVar8,(int)((ulonglong)uVar8 >> 0x20)),
        uVar5 = (undefined4)((ulonglong)uVar8 >> 0x20), iVar2 = (int)uVar8, iVar2 != 0)) {
       if (in_stack_00000008 == 0) {
         uVar5 = 0x4d05;
@@ -32,7 +32,7 @@ longlong sport_record_update_unsync_cnt(undefined4 param_1)
       else {
         uVar5 = 0x5505;
       }
-      uVar8 = on_create(param_1,uVar5,uVar1,iVar3,iVar2);
+      uVar8 = FUN_0c15540c(param_1,uVar5,uVar1,iVar3,iVar2);
       FUN_0c14c0d0(param_1,(int)((ulonglong)uVar8 >> 0x20),uVar1,iVar3);
       FUN_0c14ae90(param_1,iVar2);
       if (-1 < (int)uVar8) {

@@ -1,4 +1,4 @@
-//  @ 0xc237042  (thumb)
+// FUN_0c237042 @ 0xc237042  (thumb)
 
 void FUN_0c237042(void)
 
@@ -19,19 +19,19 @@ code_r0x0c237042:
   sVar2 = unaff_r6;
   do {
     while( true ) {
-      func_0x0c1c2f7a(uVar1);
-      func_0x0c1c2e8a(puVar3[-1],0x2b,0);
-      func_0x0c1c2e8a(puVar3[-1],0x2b,0x66,0x20);
+      FUN_0c1c2f7a(uVar1);
+      ru_RU(puVar3[-1],0x2b,0);
+      ru_RU(puVar3[-1],0x2b,0x66,0x20);
       unaff_r5 = uVar4 + 1;
-      func_0x0c1c1158(puVar3[-1],&UNK_0c2be2c3,7,uVar4);
+      close_sync_timer(puVar3[-1],&UNK_0c2be2c3,7,uVar4);
       unaff_r6 = sVar2 + 0x8c;
       if (unaff_r5 == 6) {
         return;
       }
-      uVar1 = func_0x0c1bf09c();
+      uVar1 = FUN_0c1bf09c();
       unaff_r4 = puVar3 + 1;
       *puVar3 = uVar1;
-      func_0x0c1baf58(uVar1,0x78);
+      FUN_0c1baf58(uVar1,0x78);
       if (unaff_r5 < 2) {
         uVar1 = *puVar3;
         sVar2 = unaff_r6;
@@ -45,14 +45,14 @@ code_r0x0c237042:
         }
         uVar1 = *puVar3;
       }
-      func_0x0c1bafe2(uVar1,1,(int)sVar2);
-      func_0x0c1c309a(*puVar3,0x7fff,0);
-      func_0x0c1f0074(*puVar3,0);
-      func_0x0c1bbaba(*puVar3,0x10);
-      func_0x0c1bbaba(*puVar3,0x2000);
-      func_0x0c1c2f4a(*puVar3,0x19,0);
-      func_0x0c1c2f3a(*puVar3,0xffffffff,0);
-      func_0x0c1c2faa(*puVar3,0);
+      FUN_0c1bafe2(uVar1,1,(int)sVar2);
+      FUN_0c1c309a(*puVar3,0x7fff,0);
+      FUN_0c1f0074(*puVar3,0);
+      FUN_0c1bbaba(*puVar3,0x10);
+      FUN_0c1bbaba(*puVar3,0x2000);
+      FUN_0c1c2f4a(*puVar3,0x19,0);
+      FUN_0c1c2f3a(*puVar3,0xffffffff,0);
+      FUN_0c1c2faa(*puVar3,0);
       puVar3 = unaff_r4;
       uVar4 = unaff_r5;
       sVar2 = unaff_r6;

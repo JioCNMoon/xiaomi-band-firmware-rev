@@ -1,4 +1,4 @@
-// media_data_get_song_memory @ 0xc9436ec  (FUN_0c3a2658)
+// media_data_get_song_memory @ 0xc9436ec  (thumb)
 
 undefined4 media_data_get_song_memory(int param_1,uint param_2)
 
@@ -54,7 +54,7 @@ LAB_0c943740:
     }
   }
 LAB_0c943776:
-  uVar1 = func_0x0c8b16ac();
+  uVar1 = FUN_0c8b16ac();
   return uVar1;
 LAB_0c94374a:
   if ((int)((uint)*(byte *)(piVar4 + 7) << 0x1f) < 0) {

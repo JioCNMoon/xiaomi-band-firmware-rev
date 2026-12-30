@@ -1,4 +1,4 @@
-//  @ 0xc0b4a6c  (thumb)
+// FUN_0c0b4a6c @ 0xc0b4a6c  (thumb)
 
 int FUN_0c0b4a6c(int *param_1)
 
@@ -16,13 +16,13 @@ int FUN_0c0b4a6c(int *param_1)
     if (*pcVar3 == '\x14') {
       iVar1 = FUN_0c0a0980(param_1);
       if (param_1[0x2a] != iVar1 + 0xc) {
-        func_0x0c0aa374(param_1,2,0x32);
+        FUN_0c0aa374(param_1,2,0x32);
         iVar1 = -0x7300;
         goto LAB_0c0b4aa4;
       }
       iVar1 = FUN_0c09f120(pcVar3 + iVar1,auStack_1c,0xc);
       if (iVar1 != 0) {
-        func_0x0c0aa374(param_1,2,0x33);
+        FUN_0c0aa374(param_1,2,0x33);
         iVar1 = -0x6e00;
         goto LAB_0c0b4aa4;
       }
@@ -50,7 +50,7 @@ LAB_0c0b4b20:
       goto LAB_0c0b4aa4;
     }
   }
-  func_0x0c0aa374(param_1,2,10);
+  FUN_0c0aa374(param_1,2,10);
   iVar1 = -0x7700;
 LAB_0c0b4aa4:
   FUN_0c0a64b0(auStack_1c,0xc);

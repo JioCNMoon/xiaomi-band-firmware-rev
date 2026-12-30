@@ -1,4 +1,4 @@
-// sport_listen_screen_off_start @ 0xc89f0e0  (FUN_0c3a2658)
+// sport_listen_screen_off_start @ 0xc89f0e0  (thumb)
 
 void sport_listen_screen_off_start(int param_1,undefined4 *param_2)
 

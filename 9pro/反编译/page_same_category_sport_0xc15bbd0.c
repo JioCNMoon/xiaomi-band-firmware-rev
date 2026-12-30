@@ -22,7 +22,7 @@ undefined8 page_same_category_sport(void)
   
   iVar4 = FUN_0c15322c();
   if (iVar4 != 0) {
-    piVar3 = (int *)reset_setting();
+    piVar3 = (int *)FUN_0c1533a0();
     if (piVar3 != (int *)0x0) {
       *piVar3 = iVar4;
       uVar10 = FUN_0c14eb9c();

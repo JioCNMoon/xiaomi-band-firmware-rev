@@ -10,7 +10,7 @@ int sports_control_pause_device(int param_1,int param_2,uint *param_3,undefined4
   int iVar5;
   int iVar6;
   
-  bt_status_handler(param_1,param_2,0xffffffff);
+  FUN_0c15f1c4(param_1,param_2,0xffffffff);
   iVar3 = 10;
   iVar5 = 0x14;
   iVar6 = 0x2c662e55;
@@ -18,7 +18,7 @@ LAB_0c166338:
   if ((param_2 < 0) || (*(int *)(param_1 + 300) <= param_2)) {
     iVar3 = 0;
     iVar6 = 0xc166351;
-    func_0x0c064b8a(0x2c65dea0,0x7c62);
+    FUN_0c064b8a(0x2c65dea0,0x7c62);
   }
   iVar4 = *(int *)(iVar5 * param_2 + *(int *)(param_1 + 0x124) + 8);
   do {
@@ -51,7 +51,7 @@ LAB_0c1663a2:
   }
 LAB_0c166370:
   *param_3 = uVar2;
-  bt_status_handler(param_1,param_2,1);
+  FUN_0c15f1c4(param_1,param_2,1);
   return param_2;
 }
 

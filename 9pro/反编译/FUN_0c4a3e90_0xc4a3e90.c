@@ -1,4 +1,4 @@
-//  @ 0xc4a3e90  (thumb)
+// FUN_0c4a3e90 @ 0xc4a3e90  (thumb)
 
 int FUN_0c4a3e90(void)
 
@@ -8,7 +8,7 @@ int FUN_0c4a3e90(void)
   
   func_0x0c4349d0();
   func_0x0c4347c8();
-  iVar1 = func_0x0c044bfc(0x200ae3c0,auStack_24);
+  iVar1 = FUN_0c044bfc(0x200ae3c0,auStack_24);
   if (iVar1 == 0) {
     iVar1 = 1;
   }

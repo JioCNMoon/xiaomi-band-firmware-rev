@@ -1,4 +1,6 @@
-// subscribeEvent @ 0xc3c0b04  (FUN_0c3a2658)
+// subscribeEvent @ 0xc3c0b04  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void subscribeEvent(int param_1)
 
@@ -40,7 +42,7 @@ LAB_0c3c0b72:
     *(uint *)(iVar8 + 0x1c8) = (uVar10 + 1) - uVar3;
     if (uVar3 == 0) {
 LAB_0c3c0bfa:
-      piVar5 = (int *)func_0x0c39d68c();
+      piVar5 = (int *)FUN_0c39d68c();
       if (*piVar5 == 2) {
         iVar4 = *(int *)(param_1 + 0x58);
         iVar8 = *(int *)(iVar4 + 0x1c8);
@@ -86,15 +88,15 @@ LAB_0c3c0b82:
   uVar2 = uStack_24._2_2_;
   uStack_2c = uVar7;
   uStack_24 = puVar11[3];
-  func_0x0c130d20(3,0x2cb7b568,0x2cb794c0,uVar2,uVar7);
-  func_0x0c130d20(3,0x2cb7b57c,0x2cb794c0,*(undefined4 *)(*(int *)(param_1 + 0x58) + 0xd0));
+  FUN_0c130d20(3,_filePath,0x2cb794c0,uVar2,uVar7);
+  FUN_0c130d20(3,_UploadTask,0x2cb794c0,*(undefined4 *)(*(int *)(param_1 + 0x58) + 0xd0));
   iVar8 = *(int *)(*(int *)(param_1 + 0x58) + 0xd0);
   if (iVar8 < 1) {
-    func_0x0c130d20(3,0x2cb7b598,0x2cb794c0,iVar8,uVar7);
+    FUN_0c130d20(3,_onProgressUpdate,0x2cb794c0,iVar8,uVar7);
     return;
   }
-  freeListener(param_1,&uStack_30);
-  func_0x0c3c05bc(param_1,&uStack_30);
+  FUN_0c3c09c8(param_1,&uStack_30);
+  FUN_0c3c05bc(param_1,&uStack_30);
   iVar9 = *(int *)(param_1 + 0x58);
   iVar4 = *(int *)(iVar9 + 0x1c0);
   uVar3 = *(uint *)(iVar9 + 0x1c4);

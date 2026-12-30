@@ -1,4 +1,4 @@
-//  @ 0xc44a074  (thumb)
+// FUN_0c44a074 @ 0xc44a074  (thumb)
 
 undefined4 FUN_0c44a074(int param_1,int param_2)
 
@@ -28,14 +28,14 @@ undefined4 FUN_0c44a074(int param_1,int param_2)
       uVar1 = 7;
       iVar4 = iVar6;
     }
-    fVar7 = (float)func_0x0c3f0db0(iVar4,uVar1);
+    fVar7 = (float)FUN_0c3f0db0(iVar4,uVar1);
     *pfVar5 = fVar7;
     pfVar5 = pfVar5 + 1;
     iVar6 = iVar6 + 4;
     uVar3 = uVar2;
   } while (uVar2 != 200);
   iVar4 = 0;
-  fVar7 = (float)func_0x0c3f0db0(afStack_350,200);
+  fVar7 = (float)FUN_0c3f0db0(afStack_350,200);
   iVar6 = 0;
   uVar3 = 0;
   pfVar5 = afStack_350;
@@ -46,7 +46,7 @@ undefined4 FUN_0c44a074(int param_1,int param_2)
       fVar8 = *pfVar5;
       if ((fVar9 != fVar8 && fVar9 < fVar8 == (NAN(fVar9) || NAN(fVar8))) &&
          (fVar8 = pfVar5[2], fVar9 != fVar8 && fVar9 < fVar8 == (NAN(fVar9) || NAN(fVar8)))) {
-        fVar8 = (float)func_0x0c3f0dec(afStack_350,iVar4);
+        fVar8 = (float)FUN_0c3f0dec(afStack_350,iVar4);
         fVar8 = fVar7 + fVar8 * 0.5;
         if ((fVar9 != fVar8 && fVar9 < fVar8 == (NAN(fVar9) || NAN(fVar8))) &&
            (((iVar6 == 0 && (8 < iVar4)) || (7 < iVar4 - iVar6)))) {
@@ -65,10 +65,10 @@ undefined4 FUN_0c44a074(int param_1,int param_2)
   else {
 LAB_0c44a0d0:
     FUN_0c43ef8c(afStack_440,auStack_3c8,uVar3 & 0xffff);
-    fVar7 = (float)func_0x0c3f0dec(auStack_3c4);
+    fVar7 = (float)FUN_0c3f0dec(auStack_3c4);
     *(float *)(param_1 + 0xc) = fVar7;
     if ((int)((uint)(fVar7 < 3.0) << 0x1f) < 0) {
-      fVar7 = (float)func_0x0c3f0db0(auStack_3c4,uVar3 - 1);
+      fVar7 = (float)FUN_0c3f0db0(auStack_3c4,uVar3 - 1);
       *(float *)(param_1 + 4) = 1500.0 / fVar7;
       return 1;
     }

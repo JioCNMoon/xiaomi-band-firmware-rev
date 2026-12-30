@@ -1,4 +1,4 @@
-//  @ 0xc0cacba  (thumb)
+// FUN_0c0cacba @ 0xc0cacba  (thumb)
 
 int FUN_0c0cacba(int param_1,uint param_2,ushort *param_3)
 

@@ -14,9 +14,9 @@ int gattc_slave_device_alloc(int param_1,undefined1 param_2,undefined4 param_3)
   uStack_14 = (ushort)*(byte *)(iVar1 + 4);
   uStack_12 = 7;
   uStack_19 = param_2;
-  iVar1 = func_0x0c45ea90(*(undefined4 *)(iVar1 + 0xc),&uStack_18,&uStack_19,param_3,1);
+  iVar1 = FUN_0c45ea90(*(undefined4 *)(iVar1 + 0xc),&uStack_18,&uStack_19,param_3,1);
   if (iVar1 < 0) {
-    func_0x0c06b0e8(3,0x2c5dbed9,iVar1);
+    FUN_0c06b0e8(3,0x2c5dbed9,iVar1);
   }
   return iVar1;
 }

@@ -18,8 +18,8 @@ void get_same_rules_item(int param_1,int param_2)
     else {
       uVar1 = *(undefined4 *)(param_2 + 0x60);
     }
-    on_create(param_1,0x2c65691a,uVar1,param_2 + 0xbc,*(undefined4 *)(param_2 + 0x2cc),
-              *(undefined4 *)(param_2 + 0x40));
+    FUN_0c12d600(param_1,0x2c65691a,uVar1,param_2 + 0xbc,*(undefined4 *)(param_2 + 0x2cc),
+                 *(undefined4 *)(param_2 + 0x40));
   }
   return;
 }

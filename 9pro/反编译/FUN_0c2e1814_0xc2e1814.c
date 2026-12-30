@@ -1,4 +1,4 @@
-//  @ 0xc2e1814  (thumb)
+// FUN_0c2e1814 @ 0xc2e1814  (thumb)
 
 void FUN_0c2e1814(void)
 
@@ -10,7 +10,7 @@ void FUN_0c2e1814(void)
     *(byte *)(iRam200d0d7c + 0x14) = *(byte *)(iRam200d0d7c + 0x14) | 1;
     FUN_0c2dd6f0(0x15);
     FUN_0c2dd6ca(5);
-    func_0x0c06b0e8(6,0x2c6e63f7,0x2c6e6851,0x2c6e83bf);
+    FUN_0c06b0e8(6,0x2c6e63f7,0x2c6e6851,0x2c6e83bf);
   }
   return;
 }

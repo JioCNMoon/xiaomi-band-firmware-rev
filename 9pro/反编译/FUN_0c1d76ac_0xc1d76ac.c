@@ -1,4 +1,4 @@
-//  @ 0xc1d76ac  (thumb)
+// FUN_0c1d76ac @ 0xc1d76ac  (thumb)
 
 void FUN_0c1d76ac(uint *param_1,uint param_2,int param_3,undefined4 param_4,byte param_5)
 

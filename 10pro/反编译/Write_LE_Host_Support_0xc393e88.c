@@ -1,4 +1,4 @@
-// Write_LE_Host_Support @ 0xc393e88  (FUN_0c3a2658)
+// Write_LE_Host_Support @ 0xc393e88  (thumb)
 
 undefined4 *
 Write_LE_Host_Support(undefined4 *param_1,undefined4 param_2,undefined4 *param_3,undefined1 param_4)
@@ -50,7 +50,7 @@ Write_LE_Host_Support(undefined4 *param_1,undefined4 param_2,undefined4 *param_3
   *(undefined2 *)(param_1 + 0x34) = 0;
   param_1[0x35] = 0;
   auStack_1c[0] = 0;
-  uVar1 = func_0x0c22965c(0x2cd464dc,0,auStack_1c,1,0);
+  uVar1 = FUN_0c22965c(0x2cd464dc,0,auStack_1c,1,0);
   param_1[0x32] = uVar1;
   return param_1;
 }

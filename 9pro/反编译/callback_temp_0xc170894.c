@@ -15,8 +15,9 @@ undefined8 callback_temp(int param_1,uint param_2,uint param_3,uint param_4)
   *(uint *)(param_1 + 0xdc) = param_3;
   uVar3 = param_3 * 0x4f6cdd1d + param_4 * 0x2545f491 +
           (int)((ulonglong)param_4 * 0x4f6cdd1d >> 0x20);
-  uVar5 = func_0x0c485d68((uint)((ulonglong)param_4 * 0x4f6cdd1d) >> 0xc | uVar3 * 0x100000,
-                          uVar3 >> 0xc | 0x3ff00000,0,0x3ff00000);
+  uVar5 = hal_codec_set_adc_hbf_bypass_cnt
+                    ((uint)((ulonglong)param_4 * 0x4f6cdd1d) >> 0xc | uVar3 * 0x100000,
+                     uVar3 >> 0xc | 0x3ff00000,0,0x3ff00000);
   uVar3 = (uint)((ulonglong)uVar5 >> 0x20);
   iVar1 = (int)uVar5;
   uVar4 = uVar3 & 0x7fffffff;

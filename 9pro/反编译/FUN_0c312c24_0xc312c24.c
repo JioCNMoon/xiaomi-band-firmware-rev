@@ -1,4 +1,4 @@
-//  @ 0xc312c24  (thumb)
+// FUN_0c312c24 @ 0xc312c24  (thumb)
 
 void FUN_0c312c24(int param_1,undefined4 param_2,int param_3)
 
@@ -24,7 +24,7 @@ void FUN_0c312c24(int param_1,undefined4 param_2,int param_3)
         if (unaff_r6 == 1) {
           uVar4 = unaff_r4[1];
           uVar6 = (uint)uVar4;
-          iVar2 = unsubscribeAccelerometer(piVar7[8]);
+          iVar2 = FUN_0c30dfe8(piVar7[8]);
           if (iVar2 != 0) {
             uVar4 = *(ushort *)(iVar2 + 2) | uVar4;
           }
@@ -62,7 +62,7 @@ void FUN_0c312c24(int param_1,undefined4 param_2,int param_3)
           return;
         }
         iVar2 = *(int *)(iVar5 + 0x1c);
-        iVar8 = unsubscribeAccelerometer(iVar2);
+        iVar8 = FUN_0c30dfe8(iVar2);
         if (iVar8 != 0) {
           if (iVar2 == iVar8) {
             FUN_0c30e8ce();
@@ -74,9 +74,9 @@ void FUN_0c312c24(int param_1,undefined4 param_2,int param_3)
             FUN_0c312b18(iVar1);
           }
           else {
-            func_0x0c46a6f2(iVar5 + 0x1c,iVar8);
+            FUN_0c46a6f2(iVar5 + 0x1c,iVar8);
           }
-          func_0x0c070790(iVar8 + -8);
+          FUN_0c070790(iVar8 + -8);
         }
         unaff_r4[4] = 0;
         unaff_r4[5] = 0;
@@ -89,7 +89,7 @@ void FUN_0c312c24(int param_1,undefined4 param_2,int param_3)
   }
 LAB_0c312d38:
   if (*(code **)(unaff_r4 + 4) == (code *)0x0) {
-    func_0x0c070790(unaff_r4 + -4);
+    FUN_0c070790(unaff_r4 + -4);
   }
   else {
     (**(code **)(unaff_r4 + 4))();

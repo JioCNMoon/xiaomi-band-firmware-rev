@@ -1,4 +1,4 @@
-// eventGet @ 0xc55ce34  (FUN_0c3a2658)
+// eventGet @ 0xc55ce34  (thumb)
 
 void eventGet(void)
 

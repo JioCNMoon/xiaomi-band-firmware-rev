@@ -3,7 +3,7 @@
 void setCharPtr(undefined4 param_1)
 
 {
-  func_0x0c316b88(uRam200d5140,&UNK_0c3b58f1,&UNK_0c3b58f1,param_1,1);
+  pluginsInstalled(uRam200d5140,&UNK_0c3b58f1,&UNK_0c3b58f1,param_1,1);
   return;
 }
 

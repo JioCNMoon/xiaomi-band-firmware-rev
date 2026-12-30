@@ -1,4 +1,4 @@
-//  @ 0xc427334  (thumb)
+// FUN_0c427334 @ 0xc427334  (thumb)
 
 void FUN_0c427334(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -7,7 +7,7 @@ void FUN_0c427334(undefined4 param_1,undefined4 param_2,int param_3)
   
   iVar1 = FUN_0c42719c();
   if (param_3 != iVar1) {
-    func_0x0c064b80();
+    FUN_0c064b80();
   }
   return;
 }

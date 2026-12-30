@@ -1,4 +1,4 @@
-//  @ 0xc1bb84c  (thumb)
+// FUN_0c1bb84c @ 0xc1bb84c  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c1bb842) */
 /* WARNING: Removing unreachable block (ram,0x0c1bb8ba) */
@@ -26,7 +26,7 @@ undefined4 FUN_0c1bb84c(int *param_1)
             }
             if (piVar3 != (int *)0x0) {
               uVar1 = FUN_0c1b9edc();
-              iVar2 = func_0x0c1c0ad4(*piVar3,0xf,uVar1);
+              iVar2 = FUN_0c1c0ad4(*piVar3,0xf,uVar1);
               if (iVar2 != 1) {
                 return 0;
               }
@@ -34,7 +34,7 @@ undefined4 FUN_0c1bb84c(int *param_1)
             }
             *(int **)(unaff_r5 + 0xc) = unaff_r4;
             uVar1 = FUN_0c1b9edc();
-            iVar2 = func_0x0c1c0ad4(*unaff_r4,0xe,uVar1);
+            iVar2 = FUN_0c1c0ad4(*unaff_r4,0xe,uVar1);
             if (iVar2 != 1) {
               return 0;
             }

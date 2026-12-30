@@ -1,4 +1,4 @@
-//  @ 0xc095bd4  (thumb)
+// FUN_0c095bd4 @ 0xc095bd4  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
@@ -14,7 +14,7 @@ undefined1 * FUN_0c095bd4(void)
   
   puVar2 = puRam20098244;
   if (((int)puRam20098244 < 0) &&
-     (puVar2 = (undefined1 *)func_0x0c069dfc(0x20098234), -1 < (int)puVar2)) {
+     (puVar2 = (undefined1 *)ftp_entry_path(0x20098234), -1 < (int)puVar2)) {
     uVar4 = (uint)bRam200b1ae4;
     puVar2 = (undefined1 *)(uVar4 & 1);
     if ((bRam200b1ae4 & 1) == 0) {
@@ -41,19 +41,19 @@ LAB_0c095c04:
       }
       puVar2 = (undefined1 *)0xffffffa9;
     }
-    func_0x0c069e8c(0x20098234);
+    FUN_0c069e8c(0x20098234);
   }
   puRam20098244 = puVar2;
   puVar2 = puRam20098244;
   if ((int)puRam20098244 < 0) {
 LAB_0c095c78:
-    iVar3 = func_0x0c064b8a(0x2c624ef9,0x124,0);
+    iVar3 = FUN_0c064b8a(0x2c624ef9,0x124,0);
     *(short *)(iVar3 + 0x12) = (short)puVar2;
     *(short *)(unaff_r6 + 0x10) = (short)puVar2;
                     /* WARNING: Bad instruction - Truncating control flow here */
     halt_baddata();
   }
-  iVar3 = func_0x0c06f4ac();
+  iVar3 = FUN_0c06f4ac();
   if ((3 < (int)puVar2) ||
      (puVar2 = *(undefined1 **)(iVar3 + (int)puVar2 * 4 + 0x14), puVar2 == (undefined1 *)0x0)) {
     puVar2 = (undefined1 *)(*pcRam2009ff3c)(1,0x260);
@@ -63,7 +63,7 @@ LAB_0c095c78:
     puVar1 = puRam20098244;
     *(undefined4 *)(puVar2 + 0x254) = 0xffffffff;
     *(undefined4 *)(puVar2 + 600) = 0xffffffff;
-    iVar3 = func_0x0c06f4ac();
+    iVar3 = FUN_0c06f4ac();
     if (puVar1 < (undefined1 *)0x4) {
       *(undefined1 **)(iVar3 + (int)puVar1 * 4 + 0x14) = puVar2;
     }

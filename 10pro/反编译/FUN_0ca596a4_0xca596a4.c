@@ -1,0 +1,122 @@
+// FUN_0ca596a4 @ 0xca596a4  (thumb)
+
+void FUN_0ca596a4(int param_1,short *param_2,int param_3)
+
+{
+  byte bVar1;
+  sbyte sVar2;
+  short sVar3;
+  short sVar4;
+  short sVar5;
+  int iVar6;
+  ushort uVar7;
+  uint uVar8;
+  int unaff_r5;
+  int unaff_r6;
+  int unaff_r7;
+  code *UNRECOVERED_JUMPTABLE;
+  
+  sVar3 = (short)unaff_r7;
+  *(short *)(param_3 + 4) = sVar3;
+  *(short *)(param_3 + 4) = sVar3;
+  param_2[0x10] = (short)(param_1 >> 10);
+  *(short *)(param_3 + 4) = sVar3;
+  param_2[0x10] = (short)*(undefined4 *)((uint)*(byte *)((unaff_r7 >> 0xd) + 0x1f) + (int)param_2);
+  *(short *)(param_3 + 4) = sVar3;
+  param_2[0x10] = (short)*(undefined4 *)((uint)*(byte *)(unaff_r7 + 0x1f) + (int)param_2);
+  *(short *)(param_3 + 4) = sVar3;
+  *param_2 = 0;
+  *(short *)(param_3 + 4) = sVar3;
+  param_2[0x10] = 0;
+  *(short *)(param_3 + 4) = sVar3;
+  sVar4 = (short)*(undefined4 *)(param_3 + (int)param_2);
+  *param_2 = sVar4;
+  *(short *)(param_3 + 4) = sVar3;
+  param_2[0x10] = sVar4;
+  *(short *)(param_3 + 4) = sVar3;
+  sVar5 = (short)((uint)unaff_r5 >> 0x10);
+  sVar4 = sVar5 >> 9;
+  *param_2 = sVar4;
+  *(short *)(param_3 + 4) = sVar3;
+  param_2[0x10] = sVar4;
+  *(short *)(param_3 + 4) = sVar3;
+  *param_2 = (short)((int)param_2 >> 0x1b);
+  *(short *)(param_3 + 4) = sVar3;
+  param_2[0x10] = sVar5 >> 0xb;
+  *(short *)(param_3 + 4) = sVar3;
+  sVar4 = (short)((int)*(undefined4 *)(unaff_r6 + (unaff_r5 >> 0x1b)) >> 0x1c);
+  *param_2 = sVar4;
+  *(short *)(param_3 + 4) = sVar3;
+  param_2[0x10] = sVar4;
+  *(short *)(param_3 + 4) = sVar3;
+  param_2[0x10] = (ushort)*(byte *)(((int)param_2 >> 0x1d) + 0x1f);
+  *(short *)(param_3 + 4) = sVar3;
+  sVar4 = (short)((uint)unaff_r6 >> 0x10);
+  *param_2 = sVar4 >> 0xd;
+  *(short *)(param_3 + 4) = sVar3;
+  param_2[0x10] = 0;
+  *(short *)(param_3 + 4) = sVar3;
+  param_2[0x10] = (ushort)*(byte *)(((int)param_2 >> 0x1d) + 0x1f);
+  *(short *)(param_3 + 4) = sVar3;
+  sVar4 = sVar4 >> 0xe;
+  *param_2 = sVar4;
+  *(short *)(param_3 + 4) = sVar3;
+  param_2[0x10] = sVar4;
+  *(short *)(param_3 + 4) = sVar3;
+  iVar6 = (unaff_r6 >> 0x1e) * 2;
+  param_2[0x10] = (ushort)*(byte *)((int)param_2 + iVar6 + 0x1f);
+  *(short *)(param_3 + 4) = sVar3;
+  bVar1 = *(byte *)((int)param_2 + iVar6 + 0x1f);
+  *param_2 = (short)unaff_r6 + (short)iVar6;
+  *(short *)(param_3 + 4) = sVar3;
+  sVar5 = (short)param_2;
+  param_2[0x10] = (ushort)bVar1 + sVar5;
+  *(short *)(param_3 + 4) = sVar3;
+  param_2[0x10] = (ushort)*(byte *)((int)param_2 + unaff_r5 + 0x1f);
+  *(short *)(param_3 + 4) = sVar3;
+  *param_2 = (short)param_3 * 2;
+  *(short *)(param_3 + 4) = sVar3;
+  param_2[0x10] = sVar3 + (short)param_3;
+  *(short *)(param_3 + 4) = sVar3;
+  sVar4 = sVar5 + (ushort)*(byte *)(unaff_r7 + param_3 + 0x1f);
+  param_2[0x10] = (ushort)*(byte *)(*(byte *)(unaff_r7 + 0x1f) + 0x1f);
+  *(short *)(param_3 + 4) = sVar3;
+  *param_2 = sVar4;
+  *(short *)(param_3 + 4) = sVar3;
+  param_2[0x10] = sVar4;
+  *(short *)(param_3 + 4) = sVar3;
+  param_2[0x10] = (ushort)*(byte *)((uint)*(byte *)(unaff_r7 + 0x1f) * 2 + 0x1f);
+  *(short *)(param_3 + 4) = sVar3;
+  *param_2 = sVar5 + (short)unaff_r5;
+  *(short *)(param_3 + 4) = sVar3;
+  param_2[0x10] = (short)unaff_r6 + (short)unaff_r5;
+  *(short *)(param_3 + 4) = sVar3;
+  *(short *)(param_3 + 4) = sVar3;
+  *(undefined2 *)(param_3 + 4) = 0;
+  *(undefined2 *)(param_3 + 4) = 0;
+  *(undefined2 *)(param_3 + 4) = 0;
+  uVar8 = (uint)bRam0000001f;
+  *(undefined2 *)(param_3 + 0x398) = 0;
+  *(undefined2 *)(param_3 + 0x398) = 0xf4;
+  *(undefined2 *)(param_3 + 0x318) = 0xf4;
+  *(undefined2 *)(param_3 + 0x318) = 0;
+  *(undefined2 *)(param_3 + 0x318) = 0;
+  uVar7 = (ushort)((unaff_r5 * 0x4000000 + 0x50U >> 0x1a) - 0x1c >> 0x10);
+  *(ushort *)(param_3 + 0x318) = uVar7 >> 10;
+  sVar2 = *(sbyte *)(uVar8 + 0x1f);
+  *(short *)(param_3 + 0x318) = (short)uVar7 >> 2;
+  sVar3 = (short)uVar7 >> 10;
+  *(short *)(param_3 + 0x318) = sVar3;
+  uRam00000474 = (undefined2)*(undefined4 *)(param_3 + 0x808);
+  *(short *)(param_3 + 0x318) = sVar3;
+  uRam00000494 = (ushort)*(byte *)(((int)uVar8 >> sVar2) + 0x1f);
+  *(short *)(param_3 + 0x318) = sVar3;
+  *(short *)(param_3 + 0x318) = sVar3;
+  *(short *)(param_3 + 0x318) = sVar3;
+                    /* WARNING: Could not recover jumptable at 0x0ca59ac4. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*UNRECOVERED_JUMPTABLE)();
+  return;
+}
+
+

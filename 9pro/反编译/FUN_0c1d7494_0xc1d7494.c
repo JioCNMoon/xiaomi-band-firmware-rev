@@ -1,4 +1,4 @@
-//  @ 0xc1d7494  (thumb)
+// FUN_0c1d7494 @ 0xc1d7494  (thumb)
 
 void FUN_0c1d7494(undefined4 param_1,int param_2,int param_3,int param_4,short param_5,uint param_6,
                  byte param_7)
@@ -28,16 +28,16 @@ void FUN_0c1d7494(undefined4 param_1,int param_2,int param_3,int param_4,short p
           uRam200bfc0c = (undefined1)(uVar2 >> 8);
           uRam200bfbc0 = uVar4;
           bRam200bfbc4 = bVar1;
-          uVar2 = func_0x0c4747bc(param_6 & 0xff,(param_6 << 0x10) >> 0x18,(param_6 << 8) >> 0x18,
-                                  uVar4 & 0xff,(uVar4 << 0x10) >> 0x18,(uVar4 << 8) >> 0x18,
-                                  (uVar5 * 0xff) / ((uVar2 << 0x10) >> 0x18) & 0xff);
+          uVar2 = FUN_0c4747bc(param_6 & 0xff,(param_6 << 0x10) >> 0x18,(param_6 << 8) >> 0x18,
+                               uVar4 & 0xff,(uVar4 << 0x10) >> 0x18,(uVar4 << 8) >> 0x18,
+                               (uVar5 * 0xff) / ((uVar2 << 0x10) >> 0x18) & 0xff);
           uVar3 = uRam200bfc0c;
           uRam200bfc08 = uVar2;
         }
       }
       else {
-        uVar2 = func_0x0c4747bc(param_6 & 0xff,(param_6 << 0x10) >> 0x18,(param_6 << 8) >> 0x18,
-                                uVar4 & 0xff,(uVar4 << 0x10) >> 0x18,(uVar4 << 8) >> 0x18,uVar5);
+        uVar2 = FUN_0c4747bc(param_6 & 0xff,(param_6 << 0x10) >> 0x18,(param_6 << 8) >> 0x18,
+                             uVar4 & 0xff,(uVar4 << 0x10) >> 0x18,(uVar4 << 8) >> 0x18,uVar5);
         uVar3 = 0xff;
       }
       *(undefined1 *)(iVar6 + 3) = uVar3;

@@ -1,4 +1,4 @@
-//  @ 0xc03b590  (thumb)
+// FUN_0c03b590 @ 0xc03b590  (thumb)
 
 int FUN_0c03b590(int *param_1)
 
@@ -19,7 +19,7 @@ int FUN_0c03b590(int *param_1)
   }
   else {
     if ((*(short *)(iVar1 + 0x20) != 0) || (param_1[3] < 1)) {
-      iVar2 = func_0x0c064b8a(0x2c5d8d7d,0x62,0);
+      iVar2 = FUN_0c064b8a(0x2c5d8d7d,0x62,0);
     }
     *(undefined1 *)(param_1 + 7) = 3;
     *(undefined1 *)(*param_1 + 0x1c) = 2;

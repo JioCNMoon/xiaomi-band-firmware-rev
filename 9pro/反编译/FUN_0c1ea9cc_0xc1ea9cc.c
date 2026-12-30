@@ -1,4 +1,4 @@
-//  @ 0xc1ea9cc  (thumb)
+// FUN_0c1ea9cc @ 0xc1ea9cc  (thumb)
 
 void FUN_0c1ea9cc(undefined4 *param_1,int param_2,byte *param_3,int param_4,int *param_5,
                  uint param_6,int param_7)
@@ -40,7 +40,7 @@ void FUN_0c1ea9cc(undefined4 *param_1,int param_2,byte *param_3,int param_4,int 
       puVar4 = puVar4 + 1;
       pbVar3 = pbVar3 + 4;
     }
-    func_0x0c066740((int)param_1 + param_4,param_2 - param_4);
+    FUN_0c066740((int)param_1 + param_4,param_2 - param_4);
     param_1 = (undefined4 *)((int)param_1 + param_2);
     pbStack_2c = pbStack_2c + param_4;
   }

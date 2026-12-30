@@ -1,4 +1,4 @@
-// dotAll @ 0xc005888  (FUN_0c3a2658)
+// dotAll @ 0xc005888  (thumb)
 
 undefined4 dotAll(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

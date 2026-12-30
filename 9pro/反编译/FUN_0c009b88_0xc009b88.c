@@ -1,4 +1,4 @@
-//  @ 0xc009b88  (thumb)
+// FUN_0c009b88 @ 0xc009b88  (thumb)
 
 undefined4 FUN_0c009b88(uint param_1,int param_2)
 
@@ -34,7 +34,7 @@ LAB_0c009c2a:
 LAB_0c009baa:
   uVar8 = param_1;
   iVar2 = param_2;
-  uVar1 = func_0x0c00b14c();
+  uVar1 = LD2OS_writeFile();
   uVar6 = 0;
   piVar4 = (int *)0x20082bb8;
   do {
@@ -62,20 +62,20 @@ LAB_0c009baa:
     }
   }
   else if (uVar6 == 6) {
-    iVar2 = func_0x0c00b164();
+    iVar2 = FUN_0c00b164();
     if (iVar2 == 1) {
       *(undefined4 *)(iRame000ed08 + 0xe8) = 0x27cb05;
       DataSynchronizationBarrier(0xf);
     }
     else {
-      func_0x0c00b7c4(0x2a,0xc518a25,0x27cb05);
+      func_0x0c00b7c4(0x2a,&UNK_0c518a25,0x27cb05);
     }
     uRame000e42a = 0xa0;
     uRame000e284 = 0x400;
     uRame000e104 = 0x400;
   }
 LAB_0c009c6a:
-  func_0x0c00b15a(uVar1);
+  BreamHelper_EnableBlindGalSearch(uVar1);
   return 0;
 }
 

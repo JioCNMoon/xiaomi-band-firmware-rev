@@ -1,4 +1,4 @@
-//  @ 0xc236514  (thumb)
+// FUN_0c236514 @ 0xc236514  (thumb)
 
 void FUN_0c236514(int param_1)
 
@@ -15,11 +15,11 @@ void FUN_0c236514(int param_1)
   do {
     *(undefined4 *)(iVar3 + 0x18) = 6;
     if (uVar4 == 6) {
-      uVar1 = func_0x0c0645e0(0x2c693fed);
+      uVar1 = FUN_0c0645e0(0x2c693fed);
       *(undefined4 *)(param_1 + 0xb0) = uVar1;
     }
     else {
-      uVar1 = func_0x0c0645e0(*(undefined4 *)(iVar5 + 4));
+      uVar1 = FUN_0c0645e0(*(undefined4 *)(iVar5 + 4));
       *(undefined4 *)(iVar3 + 8) = uVar1;
     }
     *(undefined **)(iVar3 + 0x20) = &UNK_0c2b6639;

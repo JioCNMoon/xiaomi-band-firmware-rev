@@ -1,4 +1,4 @@
-//  @ 0xc1d18cc  (thumb)
+// FUN_0c1d18cc @ 0xc1d18cc  (thumb)
 
 short * FUN_0c1d18cc(short *param_1,int param_2)
 

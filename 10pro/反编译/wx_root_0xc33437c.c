@@ -1,4 +1,4 @@
-// wx_root @ 0xc33437c  (FUN_0c3a2658)
+// wx_root @ 0xc33437c  (thumb)
 
 bool wx_root(undefined4 param_1)
 

@@ -1,4 +1,4 @@
-//  @ 0xc322ba0  (thumb)
+// FUN_0c322ba0 @ 0xc322ba0  (thumb)
 
 void FUN_0c322ba0(void)
 
@@ -8,7 +8,7 @@ void FUN_0c322ba0(void)
   int unaff_r5;
   int unaff_r6;
   
-  while (iVar1 = func_0x0c31690c(), iVar1 == 0) {
+  while (iVar1 = FUN_0c31690c(), iVar1 == 0) {
     do {
       unaff_r4 = (uint *)unaff_r4[-2];
       if (unaff_r4 == (uint *)0x0) goto LAB_0c322bbc;
@@ -20,7 +20,7 @@ void FUN_0c322ba0(void)
   }
 LAB_0c322bbc:
   if (unaff_r5 != 0) {
-    func_0x0c070790(unaff_r5 + -8);
+    FUN_0c070790(unaff_r5 + -8);
   }
   return;
 }

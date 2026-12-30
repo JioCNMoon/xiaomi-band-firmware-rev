@@ -1,4 +1,4 @@
-//  @ 0xc3ca198  (thumb)
+// FUN_0c3ca198 @ 0xc3ca198  (thumb)
 
 void FUN_0c3ca198(int param_1,int *param_2,int param_3,int *param_4)
 
@@ -30,7 +30,7 @@ void FUN_0c3ca198(int param_1,int *param_2,int param_3,int *param_4)
   bVar4 = iVar1 == 2;
   if (param_1 == 0) {
     if (param_3 != 0) goto LAB_0c3ca1de;
-LAB_0c3ca2e4:
+FUN_0c3ca2e4:
     if (!bVar4) {
       return;
     }
@@ -74,7 +74,7 @@ LAB_0c3ca1de:
       }
       *(byte *)(param_3 + 0x18) = *(byte *)(param_3 + 0x18) | 0x40;
       FUN_0c3ca140(param_3);
-      if (param_1 == 0) goto LAB_0c3ca2e4;
+      if (param_1 == 0) goto FUN_0c3ca2e4;
     }
     uVar3 = *(undefined4 *)(param_1 + 0x2c);
     FUN_0c3c9fd0(param_1,uVar3,1);

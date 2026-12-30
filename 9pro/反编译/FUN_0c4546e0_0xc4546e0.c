@@ -1,4 +1,4 @@
-//  @ 0xc4546e0  (thumb)
+// FUN_0c4546e0 @ 0xc4546e0  (thumb)
 
 int FUN_0c4546e0(undefined4 param_1,uint param_2,uint *param_3,uint *param_4)
 
@@ -10,7 +10,7 @@ int FUN_0c4546e0(undefined4 param_1,uint param_2,uint *param_3,uint *param_4)
   code *pcVar5;
   int iStack_24;
   
-  iVar2 = func_0x0c2feef0(param_1,&iStack_24);
+  iVar2 = FUN_0c2feef0(param_1,&iStack_24);
   if (iVar2 == 0) {
     if ((iStack_24 == 0) || (*(int *)(iStack_24 + 4) == 0)) {
       iVar2 = -9;
@@ -80,7 +80,7 @@ LAB_0c45473a:
     return iVar2;
   }
 LAB_0c45475e:
-  piVar3 = (int *)func_0x0c064120();
+  piVar3 = (int *)nfc_app_bridge_sem_timedwait();
   *piVar3 = -iVar2;
   return -1;
 }

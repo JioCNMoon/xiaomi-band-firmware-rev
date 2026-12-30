@@ -1,0 +1,47 @@
+// FUN_0c074f20 @ 0xc074f20  (thumb)
+
+void FUN_0c074f20(int param_1,int param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  int *piVar3;
+  
+  if (param_1 == 0) {
+    return;
+  }
+  FUN_0c074e44(param_2);
+  piVar1 = (int *)FUN_0c0a9e18(param_1);
+  while (piVar1 != (int *)0x0) {
+    if (*piVar1 == param_2) {
+      return;
+    }
+    piVar1 = (int *)FUN_0c0a9e38(param_1);
+  }
+  iVar2 = FUN_0c07622c(param_2);
+  if (iVar2 != 0) {
+    iVar2 = *(int *)(param_2 + 8);
+    if ((*(int *)(iVar2 + 4) == 0) || (param_2 != **(int **)(*(int *)(iVar2 + 4) + 0xc)))
+    goto LAB_0c074f64;
+    FUN_0c074aa0();
+  }
+  iVar2 = *(int *)(param_2 + 8);
+  if (iVar2 == 0) {
+    FUN_0c076240(param_2);
+    iVar2 = *(int *)(param_2 + 8);
+  }
+LAB_0c074f64:
+  *(int *)(iVar2 + 4) = param_1;
+  piVar1 = (int *)FUN_0c0a9cb4(param_1);
+  if (piVar1 != (int *)0x0) {
+    *piVar1 = param_2;
+    piVar3 = (int *)FUN_0c0a9e18(param_1);
+    if (piVar1 == piVar3) {
+      FUN_0c074aa0(param_1);
+      return;
+    }
+  }
+  return;
+}
+
+

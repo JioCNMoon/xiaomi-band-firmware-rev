@@ -1,38 +1,43 @@
-//  @ 0xc467ac0  (thumb)
-
-/* WARNING: Possible PIC construction at 0x0c467ac6: Changing call to branch */
-/* WARNING: Possible PIC construction at 0x0c467adc: Changing call to branch */
-/* WARNING: Possible PIC construction at 0x0c467aec: Changing call to branch */
-/* WARNING: Possible PIC construction at 0x0c467b06: Changing call to branch */
-/* WARNING: Possible PIC construction at 0x0c467b1c: Changing call to branch */
-/* WARNING: Possible PIC construction at 0x0c467b2c: Changing call to branch */
-/* WARNING: Possible PIC construction at 0x0c467b46: Changing call to branch */
-/* WARNING: Possible PIC construction at 0x0c467b5c: Changing call to branch */
-/* WARNING: Removing unreachable block (ram,0x0c467b4a) */
-/* WARNING: Removing unreachable block (ram,0x0c467b30) */
-/* WARNING: Removing unreachable block (ram,0x0c467b20) */
-/* WARNING: Removing unreachable block (ram,0x0c467b0a) */
-/* WARNING: Removing unreachable block (ram,0x0c467af0) */
-/* WARNING: Removing unreachable block (ram,0x0c467ae0) */
-/* WARNING: Removing unreachable block (ram,0x0c467aca) */
-/* WARNING: Removing unreachable block (ram,0x0c467af4) */
-/* WARNING: Removing unreachable block (ram,0x0c467b14) */
-/* WARNING: Removing unreachable block (ram,0x0c467b34) */
-/* WARNING: Removing unreachable block (ram,0x0c467b54) */
-/* WARNING: Removing unreachable block (ram,0x0c467b58) */
-/* WARNING: Removing unreachable block (ram,0x0c467b38) */
-/* WARNING: Removing unreachable block (ram,0x0c467b18) */
-/* WARNING: Removing unreachable block (ram,0x0c467af8) */
-/* WARNING: Removing unreachable block (ram,0x0c467ad8) */
-/* WARNING: Removing unreachable block (ram,0x0c467b60) */
-/* WARNING: Removing unreachable block (ram,0x0c467b6a) */
+// FUN_0c467ac0 @ 0xc467ac0  (thumb)
 
 void FUN_0c467ac0(void)
 
 {
   int unaff_r4;
   
-  (*pcRam200a08f4)(*(undefined4 *)(*(int *)(unaff_r4 + 0x24) + 0x1a));
+  FUN_0c17fdac(*(undefined4 *)(*(int *)(unaff_r4 + 0x24) + 0x1a));
+  FUN_0c17fdac(*(undefined4 *)(unaff_r4 + 0x24));
+  *(undefined4 *)(unaff_r4 + 0x24) = 0;
+  if (*(int *)(unaff_r4 + 0x28) != 0) {
+    FUN_0c17fdac(*(undefined4 *)(*(int *)(unaff_r4 + 0x28) + 0x16));
+    FUN_0c17fdac(*(undefined4 *)(*(int *)(unaff_r4 + 0x28) + 0x1a));
+    FUN_0c17fdac(*(undefined4 *)(unaff_r4 + 0x28));
+    *(undefined4 *)(unaff_r4 + 0x28) = 0;
+  }
+  if (*(int *)(unaff_r4 + 0x2c) != 0) {
+    FUN_0c17fdac(*(undefined4 *)(*(int *)(unaff_r4 + 0x2c) + 0x16));
+    FUN_0c17fdac(*(undefined4 *)(*(int *)(unaff_r4 + 0x2c) + 0x1a));
+    FUN_0c17fdac(*(undefined4 *)(unaff_r4 + 0x2c));
+    *(undefined4 *)(unaff_r4 + 0x2c) = 0;
+  }
+  if (*(int *)(unaff_r4 + 0x30) != 0) {
+    FUN_0c17fdac(*(undefined4 *)(*(int *)(unaff_r4 + 0x30) + 0x16));
+    FUN_0c17fdac(*(undefined4 *)(*(int *)(unaff_r4 + 0x30) + 0x1a));
+    FUN_0c17fdac(*(undefined4 *)(unaff_r4 + 0x30));
+    *(undefined4 *)(unaff_r4 + 0x30) = 0;
+  }
+  if (*(int *)(unaff_r4 + 0x34) != 0) {
+    FUN_0c17fdac(*(undefined4 *)(*(int *)(unaff_r4 + 0x34) + 0x16));
+    FUN_0c17fdac(*(undefined4 *)(*(int *)(unaff_r4 + 0x34) + 0x1a));
+    FUN_0c17fdac(*(undefined4 *)(unaff_r4 + 0x34));
+    *(undefined4 *)(unaff_r4 + 0x34) = 0;
+  }
+  if (*(int *)(unaff_r4 + 0x38) != 0) {
+    FUN_0c17fdac(*(undefined4 *)(*(int *)(unaff_r4 + 0x38) + 0x16));
+    FUN_0c17fdac(*(undefined4 *)(unaff_r4 + 0x38));
+    *(undefined4 *)(unaff_r4 + 0x38) = 0;
+  }
+  (*pcRam200a08f4)();
   return;
 }
 

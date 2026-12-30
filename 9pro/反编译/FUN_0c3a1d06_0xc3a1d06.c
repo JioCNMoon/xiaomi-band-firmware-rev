@@ -1,4 +1,4 @@
-//  @ 0xc3a1d06  (thumb)
+// FUN_0c3a1d06 @ 0xc3a1d06  (thumb)
 
 void FUN_0c3a1d06(int param_1,undefined4 param_2,int param_3,uint param_4)
 
@@ -13,12 +13,12 @@ void FUN_0c3a1d06(int param_1,undefined4 param_2,int param_3,uint param_4)
   if (param_4 < (uint)(*(int *)(param_1 + 0x250) - *(int *)(param_1 + 0x24c) >> 2)) {
     uVar3 = *(undefined4 *)(*(int *)(*(int *)(param_1 + 0x24c) + param_4 * 4) + 0x14);
     if (*(char *)(param_1 + 0x2ac) == '\0') {
-      sVar2 = func_0x0c1c427c(uVar3,0,7);
-      iVar4 = func_0x0c1bbcc8(*(undefined4 *)(param_1 + 0x240));
+      sVar2 = FUN_0c1c427c(uVar3,0,7);
+      iVar4 = FUN_0c1bbcc8(*(undefined4 *)(param_1 + 0x240));
     }
     else {
-      sVar2 = func_0x0c1c427c(uVar3,0,8);
-      iVar4 = func_0x0c1bbd02(*(undefined4 *)(param_1 + 0x240));
+      sVar2 = FUN_0c1c427c(uVar3,0,8);
+      iVar4 = FUN_0c1bbd02(*(undefined4 *)(param_1 + 0x240));
     }
     iVar4 = ((int)sVar2 - *(int *)(param_1 + 0x2cc)) - iVar4;
     iVar5 = FUN_0c398a1e(param_1);
@@ -39,9 +39,9 @@ void FUN_0c3a1d06(int param_1,undefined4 param_2,int param_3,uint param_4)
     }
     else {
       uVar3 = *(undefined4 *)(param_1 + 0x240);
-      iVar5 = func_0x0c1bbcc8(uVar3);
+      iVar5 = FUN_0c1bbcc8(uVar3);
       *(int *)(param_1 + 0x264) = iVar5;
-      iVar6 = func_0x0c1bbd02(uVar3);
+      iVar6 = FUN_0c1bbd02(uVar3);
       *(int *)(param_1 + 0x268) = iVar6;
       if (param_3 != 0) {
         if (cVar1 == '\0') {

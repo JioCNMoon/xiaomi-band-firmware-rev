@@ -10,11 +10,11 @@ void load_weather_data_alarm_cb(undefined4 param_1,int param_2,int param_3)
   if (piVar1 != (int *)0x0) {
     if (((piVar1[1] == -1) && (-1 < (int)((uint)*(byte *)(*piVar1 + 5) << 0x1e))) &&
        (param_2 = piVar1[3], param_2 != 0)) {
-      bt_status_handler();
+      FUN_0c1772b4();
       param_2 = extraout_r1;
     }
-    func_0x0c14c1a0(param_1,param_2,*piVar1,piVar1[1]);
-    func_0x0c14ad54(param_1,piVar1);
+    FUN_0c14c1a0(param_1,param_2,*piVar1,piVar1[1]);
+    FUN_0c14ad54(param_1,piVar1);
   }
   return;
 }

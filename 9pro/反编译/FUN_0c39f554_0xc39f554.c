@@ -1,4 +1,6 @@
-//  @ 0xc39f554  (thumb)
+// FUN_0c39f554 @ 0xc39f554  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c39f554(void)
 
@@ -9,7 +11,7 @@ void FUN_0c39f554(void)
   
   if (((in_ZR != '\0') || (iVar1 = func_0x0c434c78(), iVar1 == 0)) ||
      (iVar1 = func_0x0c434c78(), iVar1 == 0)) {
-    func_0x0c0783be(unaff_r5 + 0x274);
+    FUN_0c0783be(unaff_r5 + 0x274);
   }
   return;
 }

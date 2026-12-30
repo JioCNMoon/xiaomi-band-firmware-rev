@@ -1,4 +1,4 @@
-//  @ 0xc4fc7f0  (thumb)
+// FUN_0c4fc7f0 @ 0xc4fc7f0  (thumb)
 
 undefined4 FUN_0c4fc7f0(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4)
 
@@ -13,9 +13,9 @@ undefined4 FUN_0c4fc7f0(undefined4 param_1,undefined4 param_2,int param_3,undefi
   
   alipay_in_hex2bin(auStack_78);
   alipay_in_hex2bin(auStack_48);
-  thunk_FUN_0c500304(auStack_48,param_3);
-  thunk_FUN_0c500304(auStack_38,param_3 + 0x10);
-  thunk_FUN_0c5014cc(auStack_28,0x2c74e79d,10);
+  FUN_0c4fbb22(auStack_48,param_3);
+  FUN_0c4fbb22(auStack_38,param_3 + 0x10);
+  FUN_0c4fbaf4(auStack_28,0x2c74e79d,10);
   puStack_80 = auStack_48;
   uStack_7c = param_4;
   uVar1 = FUN_0c4fc410(param_1,auStack_78,&puStack_80,&uStack_7c);

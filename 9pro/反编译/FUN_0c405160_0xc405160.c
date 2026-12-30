@@ -1,4 +1,4 @@
-//  @ 0xc405160  (thumb)
+// FUN_0c405160 @ 0xc405160  (thumb)
 
 void FUN_0c405160(int param_1)
 
@@ -8,15 +8,15 @@ void FUN_0c405160(int param_1)
   undefined4 unaff_s18;
   
   if (param_1 != 0) {
-    func_0x0c486028();
-    func_0x0c486028();
-    func_0x0c486028();
-    func_0x0c18b3e0(2,0x2c75e359,0x2c75e336,0x49);
+    FUN_0c486028();
+    FUN_0c486028();
+    FUN_0c486028();
+    city_list_create(2,0x2c75e359,0x2c75e336,0x49);
   }
   if (6 < *(short *)(unaff_r4 + 0x1a4)) {
     *(undefined4 *)(unaff_r4 + 0x184) = unaff_s18;
   }
-  iVar1 = func_0x0c3fc3c0(*(undefined4 *)(unaff_r4 + 0x184),0);
+  iVar1 = FUN_0c3fc3c0(*(undefined4 *)(unaff_r4 + 0x184),0);
   if (iVar1 == 0) {
     if ((int)((uint)(*(float *)(unaff_r4 + 0x54) < 4.0) << 0x1f) < 0) {
       *(float *)(unaff_r4 + 0x180) = *(float *)(unaff_r4 + 0x54);

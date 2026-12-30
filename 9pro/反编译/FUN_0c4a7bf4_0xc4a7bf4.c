@@ -1,4 +1,4 @@
-//  @ 0xc4a7bf4  (thumb)
+// FUN_0c4a7bf4 @ 0xc4a7bf4  (thumb)
 
 /* WARNING: Possible PIC construction at 0x0c4a7c20: Changing call to branch */
 /* WARNING: Removing unreachable block (ram,0x0c4a7c24) */
@@ -22,10 +22,10 @@ void FUN_0c4a7bf4(void)
     *unaff_r7 = in_r3;
     FUN_0c4a7224();
     func_0x0c434630(0x11,0x2c7aa9ab);
-    func_0x0c064b8a(0x2c7aaac3,0xb31,0x2c6797c4);
+    FUN_0c064b8a(0x2c7aaac3,0xb31,0x2c6797c4);
     do {
       do {
-        iVar1 = func_0x0c4afb64();
+        iVar1 = FUN_0c4afb64();
         if ((iVar1 == 0) || (*unaff_r7 != '\0')) {
           func_0x0c4349d0();
           *unaff_r4 = *unaff_r4 + 1;
@@ -36,7 +36,7 @@ void FUN_0c4a7bf4(void)
         iVar1 = func_0x0c434bf8();
       } while ((uint)(iVar1 - unaff_r5) < 0x31);
       func_0x0c434630(0x42);
-      func_0x0c4afb54();
+      FUN_0c4afb54();
       unaff_r5 = func_0x0c434bf8();
       unaff_r6 = unaff_r6 + 1;
     } while (unaff_r6 < 10);

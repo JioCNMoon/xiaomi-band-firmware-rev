@@ -1,4 +1,4 @@
-// scroll_by_raw @ 0xc3fe660  (FUN_0c3a2658)
+// scroll_by_raw @ 0xc3fe660  (thumb)
 
 undefined4 scroll_by_raw(undefined1 param_1)
 
@@ -11,7 +11,7 @@ undefined4 scroll_by_raw(undefined1 param_1)
     iVar1 = 0;
     break;
   default:
-    func_0x0c130d20(3,0x2cb87a50,0x2cb877e8,0x2cd197d0,param_1);
+    FUN_0c130d20(3,0x2cb87a50,0x2cb877e8,0x2cd197d0,param_1);
     return 0xffffffff;
   case 0x10:
   case 0x15:

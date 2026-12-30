@@ -1,4 +1,4 @@
-// FUN_0c0416d4 @ 0xc0416d4  (FUN_0c3a2658)
+// FUN_0c0416d4 @ 0xc0416d4  (thumb)
 
 undefined4 FUN_0c0416d4(float param_1,float param_2,int param_3,undefined1 param_4)
 
@@ -32,7 +32,7 @@ undefined4 FUN_0c0416d4(float param_1,float param_2,int param_3,undefined1 param
   if (pfVar6 == (float *)0x0) {
     pfVar6 = (float *)func_0x0c04cd94(0x20);
     if (pfVar6 != (float *)0x0) {
-      func_0x0c0005d8((int)pfVar6 + 9,0,0x17);
+      FUN_0c0005d8((int)pfVar6 + 9,0,0x17);
       *pfVar6 = param_1;
       pfVar6[1] = param_2;
       *(undefined1 *)(pfVar6 + 2) = param_4;
@@ -60,13 +60,13 @@ undefined4 FUN_0c0416d4(float param_1,float param_2,int param_3,undefined1 param
     fVar15 = -fVar10;
     if (fVar9 != 0.0) goto LAB_0c041750;
 LAB_0c041810:
-    if (-1 < (int)((uint)(fVar15 < 0.001) << 0x1f)) goto Nz;
+    if (-1 < (int)((uint)(fVar15 < 0.001) << 0x1f)) goto FUN_0c041514;
     fVar12 = 0.0;
 LAB_0c04178e:
     if ((param_2 != 0.0) && (fVar15 = fVar15 / param_2, (int)((uint)(fVar15 < 0.0) << 0x1f) < 0)) {
       fVar15 = -fVar15;
     }
-    if (-1 < (int)((uint)(fVar12 < 1e-06) << 0x1f)) goto Nz;
+    if (-1 < (int)((uint)(fVar12 < 1e-06) << 0x1f)) goto FUN_0c041514;
     cVar7 = (char)(((uint)(fVar15 < 1e-06) << 0x1f) >> 0x18);
   }
   else {
@@ -76,7 +76,7 @@ LAB_0c04178e:
     }
 LAB_0c041750:
     if ((-1 < (int)((uint)(fVar12 < 0.001) << 0x1f)) || (-1 < (int)((uint)(fVar15 < 0.001) << 0x1f))
-       ) goto Nz;
+       ) goto FUN_0c041514;
     if ((param_1 != 0.0) && (fVar12 = fVar12 / param_1, (int)((uint)(fVar12 < 0.0) << 0x1f) < 0)) {
       fVar12 = -fVar12;
     }
@@ -86,14 +86,14 @@ LAB_0c041750:
   if (cVar7 < '\0') {
     return 0;
   }
-Nz:
+FUN_0c041514:
   if (param_3 != 0) {
     fVar15 = *(float *)(param_3 + 0x30);
     pfVar6 = (float *)func_0x0c04cd94(0x20);
     if (pfVar6 == (float *)0x0) {
       return 5;
     }
-    func_0x0c0005d8((int)pfVar6 + 9,0,0x17);
+    FUN_0c0005d8((int)pfVar6 + 9,0,0x17);
     *pfVar6 = param_1;
     pfVar6[1] = param_2;
     *(undefined1 *)(pfVar6 + 2) = param_4;
@@ -140,14 +140,14 @@ Nz:
           fVar8 = -fVar10;
         }
         if (fVar12 < fVar8 == (NAN(fVar12) || NAN(fVar8))) {
-          fVar8 = (float)func_0x0c0412d4((fVar8 / fVar12) * (fVar8 / fVar12));
+          fVar8 = (float)FUN_0c0412d4((fVar8 / fVar12) * (fVar8 / fVar12));
           fVar11 = extraout_s9 / fVar8;
           fVar8 = extraout_s10 * fVar8;
           fVar13 = extraout_s12 * fVar11;
           fVar12 = extraout_s9;
         }
         else {
-          fVar8 = (float)func_0x0c0412d4((fVar12 / fVar8) * (fVar12 / fVar8));
+          fVar8 = (float)FUN_0c0412d4((fVar12 / fVar8) * (fVar12 / fVar8));
           fVar13 = extraout_s9_00 / fVar8;
           fVar8 = extraout_s11 * fVar8;
           fVar11 = extraout_s12_00 * fVar13;

@@ -1,4 +1,4 @@
-// event_test_wrap_invoke_event @ 0xc3bd160  (FUN_0c3a2658)
+// event_test_wrap_invoke_event @ 0xc3bd160  (thumb)
 
 void event_test_wrap_invoke_event(int param_1)
 
@@ -44,7 +44,7 @@ void event_test_wrap_invoke_event(int param_1)
        (ushort)(0.0 < *(float *)(param_1 + 0x138)) * (short)(int)*(float *)(param_1 + 0x138);
   *(undefined2 *)(param_1 + 0x1a) = uVar4;
   *(undefined2 *)(param_1 + 0x28) = uVar5;
-  iVar2 = func_0x0c39d68c();
+  iVar2 = FUN_0c39d68c();
   uVar1 = *(undefined1 *)(iVar2 + 4);
   *(undefined1 *)(param_1 + 0x1d) = uVar1;
   func_0x0c4c8980(auStack_40,0,0x28);
@@ -64,12 +64,12 @@ void event_test_wrap_invoke_event(int param_1)
   uVar6 = (uint)uStack_36;
   uStack_3c = (uint)*(ushort *)(param_1 + 0x14);
   uStack_44 = uVar8;
-  func_0x0c130d20(7,0x2cb7ae04,0x2cb79628,uStack_3c,uVar6,uVar8,uVar9);
+  FUN_0c130d20(7,0x2cb7ae04,0x2cb79628,uStack_3c,uVar6,uVar8,uVar9);
   uVar7 = (uint)uRam2cd46488;
-  uVar10 = func_0x0c2297a0(*(undefined4 *)(param_1 + 0xa8),&uStack_44,uVar7);
+  uVar10 = FUN_0c2297a0(*(undefined4 *)(param_1 + 0xa8),&uStack_44,uVar7);
   if (uVar10 != uVar7) {
-    puVar3 = (undefined4 *)func_0x0c1245bc();
-    func_0x0c130d20(3,0x2cb7ae40,0x2cb79628,*puVar3,uVar6,uVar8,uVar9);
+    puVar3 = (undefined4 *)FUN_0c1245bc();
+    FUN_0c130d20(3,0x2cb7ae40,0x2cb79628,*puVar3,uVar6,uVar8,uVar9);
   }
   return;
 }

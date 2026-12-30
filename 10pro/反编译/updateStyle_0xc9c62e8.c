@@ -1,4 +1,4 @@
-// updateStyle @ 0xc9c62e8  (FUN_0c3a2658)
+// updateStyle @ 0xc9c62e8  (thumb)
 
 void updateStyle(uint param_1,int param_2)
 
@@ -19,7 +19,7 @@ void updateStyle(uint param_1,int param_2)
     uStack_24 = 0;
     fStack_20 = 0.0;
     uStack_1c = (uint)bRam20140048 << 0x10;
-    uVar1 = func_0x0c9c4eb8(*(undefined2 *)(param_2 + 0x18));
+    uVar1 = FUN_0c9c4eb8(*(undefined2 *)(param_2 + 0x18));
     iVar2 = uStack_1c;
     uStack_1c._0_2_ = CONCAT11(uVar1,(undefined1)uStack_1c);
     if (bRam20140048 == 0) {
@@ -34,7 +34,7 @@ void updateStyle(uint param_1,int param_2)
       else {
         fStack_20 = 0.0;
       }
-      func_0x0c9c5a94(param_2,&uStack_24,1);
+      FUN_0c9c5a94(param_2,&uStack_24,1);
       return;
     }
     in_r12 = param_1 & 0xfff8;
@@ -170,7 +170,7 @@ void updateStyle(uint param_1,int param_2)
     }
   }
   else {
-    func_0x0c124180(0x2ccb1ed4,0x199,0);
+    FUN_0c124180(0x2ccb1ed4,0x199,0);
 LAB_0c9c64b6:
     param_2 = unaff_r5;
     if (in_r12 == 0x3268) {
@@ -180,7 +180,7 @@ LAB_0c9c64b6:
       if (in_r12 != 0x3270) {
         if (in_r12 != 0x3258) {
 LAB_0c9c64f4:
-          func_0x0c130d20(3,0x2ccb1f38,0x2cb8991c,0x2cdbd228,in_r12);
+          FUN_0c130d20(3,0x2ccb1f38,0x2cb8991c,0x2cdbd228,in_r12);
           return;
         }
         fStack_20 = (float)(longlong)(int)*(short *)(unaff_r6 + 0x80);
@@ -200,7 +200,7 @@ LAB_0c9c650a:
   }
 LAB_0c9c64dc:
   uStack_1c = uStack_1c & 0xffffff00;
-  func_0x0c9c5a94(param_2,&uStack_24,1);
+  FUN_0c9c5a94(param_2,&uStack_24,1);
   return;
 }
 

@@ -1,9 +1,9 @@
-//  @ 0xc271448  (thumb)
+// FUN_0c271448 @ 0xc271448  (thumb)
 
 void FUN_0c271448(void)
 
 {
-  func_0x0c3b5ca0(uRam200cdaac);
+  dateMonthLow(uRam200cdaac);
   uRam200cdaac = 0;
   uRam200cda9c = 0;
   uRam200cdad0 = 0;

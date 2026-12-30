@@ -1,4 +1,4 @@
-// collision_check_edge_inner @ 0xc5c6530  (FUN_0c3a2658)
+// collision_check_edge_inner @ 0xc5c6530  (thumb)
 
 void collision_check_edge_inner(int param_1,undefined4 param_2)
 
@@ -17,7 +17,7 @@ void collision_check_edge_inner(int param_1,undefined4 param_2)
     (**(code **)(*piVar1 + 0x24))(piVar1,param_2);
     return;
   }
-  func_0x0c130d20(6,0x2cbf1860);
+  FUN_0c130d20(6,0x2cbf1860);
   return;
 }
 

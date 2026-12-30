@@ -10,7 +10,7 @@ int get_battery_endurance_day
   undefined8 uVar2;
   undefined8 uVar3;
   
-  uVar2 = func_0x0c16ae94(param_1,unaff_r4 >> 0x19,param_3,param_4,param_4);
+  uVar2 = sport_record_list_data_release(param_1,unaff_r4 >> 0x19,param_3,param_4,param_4);
   iVar1 = (int)((ulonglong)uVar2 >> 0x20);
   if (iVar1 != 6) {
     uVar3 = FUN_0c1537d0(param_1,(int)uVar2,param_5);

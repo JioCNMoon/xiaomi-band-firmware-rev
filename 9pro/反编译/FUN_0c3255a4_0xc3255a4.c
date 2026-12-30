@@ -1,4 +1,4 @@
-//  @ 0xc3255a4  (thumb)
+// FUN_0c3255a4 @ 0xc3255a4  (thumb)
 
 byte FUN_0c3255a4(void)
 
@@ -25,13 +25,13 @@ byte FUN_0c3255a4(void)
   *(undefined1 *)(unaff_r4 + 0xd) = *(undefined1 *)(unaff_r9 + 2);
   *(undefined1 *)(unaff_r4 + 0xe) = *(undefined1 *)(unaff_r9 + 0x19);
   *unaff_r8 = unaff_r11;
-  func_0x0c426cec();
-  uVar2 = func_0x0c071170(0x10);
+  FUN_0c426cec();
+  uVar2 = FUN_0c071170(0x10);
   *(undefined4 *)(unaff_r7 + 4) = uVar2;
   func_0x0c4349f0();
-  func_0x0c30ef08(*unaff_r10,&UNK_0c396a6d,&UNK_0c396a6d,*(undefined4 *)(unaff_r7 + 4));
-  func_0x0c426cec(1,2);
-  func_0x0c070790();
+  FUN_0c30ef08(*unaff_r10,&UNK_0c396a6d,&UNK_0c396a6d,*(undefined4 *)(unaff_r7 + 4));
+  FUN_0c426cec(1,2);
+  FUN_0c070790();
   bVar1 = *(byte *)(unaff_r5 + 2);
   bVar3 = bVar1 & 2;
   if ((bVar1 & 2) == 0) {

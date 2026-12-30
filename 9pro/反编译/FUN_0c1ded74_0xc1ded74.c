@@ -1,4 +1,4 @@
-//  @ 0xc1ded74  (thumb)
+// FUN_0c1ded74 @ 0xc1ded74  (thumb)
 
 void FUN_0c1ded74(int *param_1)
 
@@ -12,15 +12,15 @@ void FUN_0c1ded74(int *param_1)
       if (param_1[1] <= iVar2) break;
       iVar1 = iVar2 * 0x28 + *param_1;
       if (*(int *)(iVar1 + 0x20) != 0) {
-        func_0x0c1d8498();
+        FUN_0c1d8498();
         *(undefined4 *)(iVar1 + 0x20) = 0;
       }
       iVar2 = iVar2 + 1;
     }
-    func_0x0c1d8498();
+    FUN_0c1d8498();
     *param_1 = 0;
   }
-  func_0x0c1d8498(param_1);
+  FUN_0c1d8498(param_1);
   return;
 }
 

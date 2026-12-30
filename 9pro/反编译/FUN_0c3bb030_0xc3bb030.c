@@ -1,4 +1,4 @@
-//  @ 0xc3bb030  (thumb)
+// FUN_0c3bb030 @ 0xc3bb030  (thumb)
 
 void FUN_0c3bb030(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
                  undefined4 param_5,ushort param_6,ushort param_7,undefined4 param_8,
@@ -7,8 +7,7 @@ void FUN_0c3bb030(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
 {
   undefined4 *puVar1;
   undefined4 uVar2;
-  int iStack_c0;
-  undefined *puStack_bc;
+  int aiStack_c0 [3];
   undefined4 uStack_b4;
   undefined *puStack_b0;
   undefined4 *puStack_a8;
@@ -29,12 +28,12 @@ void FUN_0c3bb030(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   uint uStack_48;
   int iStack_44;
   
-  puVar1 = (undefined4 *)func_0x0c071170(0xc);
+  puVar1 = (undefined4 *)FUN_0c071170(0xc);
   if (puVar1 == (undefined4 *)0x0) {
-    func_0x0c06b0e8(3,0x2c6a911d,0x2c6d86f8,0x2c74c686);
+    FUN_0c06b0e8(3,0x2c6a911d,0x2c6d86f8,0x2c74c686);
   }
   else {
-    func_0x0c066740(puVar1,0xc);
+    FUN_0c066740(puVar1,0xc);
     if (param_1 == 0) {
       uVar2 = 0;
     }
@@ -42,10 +41,10 @@ void FUN_0c3bb030(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
       uVar2 = *(undefined4 *)(param_1 + 4);
     }
     FUN_0c3baf4c(uVar2,param_1,puVar1,param_9);
-    func_0x0c1bba44(param_1,1);
+    FUN_0c1bba44(param_1,1);
     *puVar1 = param_8;
     puVar1[2] = 2;
-    func_0x0c1d9218(aiStack_74);
+    FUN_0c1d9218(aiStack_74);
     uStack_4c = param_5;
     puStack_58 = &UNK_0c258359;
     puStack_64 = &UNK_0c436425;
@@ -58,12 +57,12 @@ void FUN_0c3bb030(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
     uStack_48 = (uint)param_6;
     iStack_44 = -(uint)param_7;
     healthStepCountDigit2();
-    func_0x0c1d9218(&iStack_c0);
-    puStack_bc = &UNK_0c433649;
+    FUN_0c1d9218(aiStack_c0);
+    aiStack_c0[1] = 0xc433649;
     puStack_a4 = &UNK_0c258359;
     puStack_b0 = &UNK_0c436425;
     uStack_b4 = 0;
-    iStack_c0 = param_1;
+    aiStack_c0[0] = param_1;
     puStack_a8 = puVar1;
     uStack_a0 = param_2;
     uStack_9c = param_2;
@@ -72,12 +71,12 @@ void FUN_0c3bb030(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
     iStack_90 = -(uint)param_7;
     healthStepCountDigit2();
     if (param_10 == 0) {
-      func_0x0c1dbb58(&iStack_c0);
-      func_0x0c1dbb58(aiStack_74);
+      FUN_0c1dbb58(aiStack_c0);
+      FUN_0c1dbb58(aiStack_74);
     }
     else {
-      func_0x0c46e680(param_10,&iStack_c0);
-      func_0x0c46e680(param_10,aiStack_74);
+      FUN_0c46e680(param_10,aiStack_c0);
+      FUN_0c46e680(param_10,aiStack_74);
     }
   }
   return;

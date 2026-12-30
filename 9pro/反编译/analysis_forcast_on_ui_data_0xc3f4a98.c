@@ -22,9 +22,9 @@ void analysis_forcast_on_ui_data
   float fVar15;
   float fVar16;
   
-  fVar3 = (float)func_0x0c487eb0(param_5 * param_5 + param_4 * param_4 + param_6 * param_6);
+  fVar3 = (float)FUN_0c487eb0(param_5 * param_5 + param_4 * param_4 + param_6 * param_6);
   if ((int)((uint)(fVar3 < 0.001) << 0x1f) < 0) {
-    func_0x0c18b3e0(3,0x2c75c510,0x2c75c500,0x57,0x2c75c510);
+    city_list_create(3,0x2c75c510,0x2c75c500,0x57,0x2c75c510);
     return;
   }
   uVar1 = param_7[2];
@@ -34,7 +34,7 @@ void analysis_forcast_on_ui_data
   }
   else {
     if (uVar2 <= param_10 && (uint)(param_9 <= uVar1) <= uVar2 - param_10) {
-      fVar12 = (float)func_0x0c4868f8(param_9 - uVar1,(param_10 - uVar2) - (uint)(param_9 < uVar1));
+      fVar12 = (float)FUN_0c4868f8(param_9 - uVar1,(param_10 - uVar2) - (uint)(param_9 < uVar1));
       fVar12 = fVar12 / 1e+09;
       if (-1 < (int)((uint)(fVar12 < 0.001) << 0x1f)) goto LAB_0c3f4af6;
     }
@@ -61,8 +61,8 @@ LAB_0c3f4af6:
   fVar13 = fVar14 * fVar13 + fVar8 * fVar16;
   param_7[2] = param_9;
   param_7[3] = param_10;
-  fVar3 = (float)func_0x0c487eb0(fVar15 * fVar15 + fVar10 * fVar10 + fVar11 * fVar11 +
-                                 fVar13 * fVar13);
+  fVar3 = (float)FUN_0c487eb0(fVar15 * fVar15 + fVar10 * fVar10 + fVar11 * fVar11 + fVar13 * fVar13)
+  ;
   fVar4 = (float)param_7[6];
   fVar8 = (float)param_7[0xc] +
           fVar12 * (fVar7 * param_3 + fVar6 * param_1 + -fVar9 * param_2 + -(fVar15 / fVar3) * fVar4
@@ -80,7 +80,7 @@ LAB_0c3f4af6:
   param_7[0xc] = (int)fVar8;
   param_7[0xd] = (int)fVar9;
   param_7[0xe] = (int)fVar3;
-  fVar3 = (float)func_0x0c487eb0(fVar8 * fVar8 + fVar10 * fVar10 + fVar9 * fVar9 + fVar3 * fVar3);
+  fVar3 = (float)FUN_0c487eb0(fVar8 * fVar8 + fVar10 * fVar10 + fVar9 * fVar9 + fVar3 * fVar3);
   fVar4 = (float)param_7[0xb];
   fVar5 = (float)param_7[0xc];
   fVar6 = (float)param_7[0xd];

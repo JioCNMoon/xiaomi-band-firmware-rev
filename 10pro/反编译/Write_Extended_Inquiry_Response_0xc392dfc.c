@@ -1,4 +1,4 @@
-// Write_Extended_Inquiry_Response @ 0xc392dfc  (FUN_0c3a2658)
+// Write_Extended_Inquiry_Response @ 0xc392dfc  (thumb)
 
 void Write_Extended_Inquiry_Response(int *param_1)
 
@@ -12,7 +12,7 @@ void Write_Extended_Inquiry_Response(int *param_1)
     Write_Automatic_Flush_Timeout();
     return;
   }
-  LE_Accept_CIS_Request((int)param_1 + *(int *)(*(int *)((int)param_1 + iVar2) + -0xc) + iVar2);
+  FUN_0c38ef94((int)param_1 + *(int *)(*(int *)((int)param_1 + iVar2) + -0xc) + iVar2);
   return;
 }
 

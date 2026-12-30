@@ -1,4 +1,4 @@
-//  @ 0xc03e004  (thumb)
+// FUN_0c03e004 @ 0xc03e004  (thumb)
 
 undefined4 FUN_0c03e004(int param_1)
 
@@ -10,7 +10,7 @@ undefined4 FUN_0c03e004(int param_1)
   if ((param_1 != 0) && (iVar2 = *(int *)(param_1 + 0x1c), iVar2 != 0)) goto LAB_0c03e018;
   uVar3 = 0xc3;
   while( true ) {
-    iVar2 = func_0x0c064b8a(0x2c5d91ab,uVar3,0);
+    iVar2 = FUN_0c064b8a(0x2c5d91ab,uVar3,0);
 LAB_0c03e018:
     cVar1 = *(char *)(iVar2 + 6);
     if (cVar1 != '\0') break;

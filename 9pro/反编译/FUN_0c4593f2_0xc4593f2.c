@@ -1,4 +1,4 @@
-//  @ 0xc4593f2  (thumb)
+// FUN_0c4593f2 @ 0xc4593f2  (thumb)
 
 uint * FUN_0c4593f2(uint *param_1,byte *param_2)
 
@@ -21,7 +21,7 @@ uint * FUN_0c4593f2(uint *param_1,byte *param_2)
     iVar3 = (*param_1 & 0xfffffffe) - 1;
   }
   if (iVar3 - uVar4 < uVar2) {
-    func_0x0c078200(param_1,iVar3,(uVar2 + uVar4) - iVar3,uVar4,0,0,uVar2,param_2);
+    FUN_0c078200(param_1,iVar3,(uVar2 + uVar4) - iVar3,uVar4,0,0,uVar2,param_2);
   }
   else if (uVar2 != 0) {
     if ((bVar1 & 1) == 0) {
@@ -34,9 +34,9 @@ uint * FUN_0c4593f2(uint *param_1,byte *param_2)
       if ((pbVar5 <= param_2) && (param_2 < pbVar5 + uVar4)) {
         param_2 = param_2 + uVar2;
       }
-      func_0x0c477e3c(pbVar5 + uVar2,pbVar5,uVar4);
+      FUN_0c477e3c(pbVar5 + uVar2,pbVar5,uVar4);
     }
-    func_0x0c477e3c(pbVar5,param_2,uVar2);
+    FUN_0c477e3c(pbVar5,param_2,uVar2);
     uVar4 = uVar4 + uVar2;
     bVar6 = -1 < (int)((uint)(byte)*param_1 << 0x1f);
     if (bVar6) {

@@ -1,4 +1,4 @@
-// FUN_0c042040 @ 0xc042040  (FUN_0c3a2658)
+// FUN_0c042040 @ 0xc042040  (thumb)
 
 int FUN_0c042040(undefined4 param_1,undefined4 param_2,int *param_3,undefined4 param_4,undefined4 param_5,
       undefined4 *param_6,undefined4 *param_7)
@@ -11,7 +11,7 @@ int FUN_0c042040(undefined4 param_1,undefined4 param_2,int *param_3,undefined4 p
     iVar1 = 1;
   }
   else {
-    iVar1 = func_0x0c041a7c(param_1,param_2,*param_6,param_6[1],*param_7,param_7[1]);
+    iVar1 = FUN_0c041a7c(param_1,param_2,*param_6,param_6[1],*param_7,param_7[1]);
     if (iVar1 == 0) {
       if ((*param_3 == 0x18001702) && (param_3[4] != 0)) {
         *(undefined4 *)param_3[0xe] = *param_7;

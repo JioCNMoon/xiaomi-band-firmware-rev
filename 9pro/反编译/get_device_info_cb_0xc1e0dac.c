@@ -12,7 +12,7 @@ void get_device_info_cb(int param_1,undefined4 param_2,undefined4 param_3,undefi
   
   piVar5 = *(int **)(param_1 + 0xc);
   if (piVar5 == (int *)0x0) {
-    func_0x0c06b0e8(4,0x2c684359,0x2c684346,0x2c684342,param_4);
+    FUN_0c06b0e8(4,0x2c684359,0x2c684346,0x2c684342,param_4);
   }
   else {
     iVar2 = (**(code **)(*piVar5 + 0x50))(piVar5);
@@ -22,7 +22,7 @@ void get_device_info_cb(int param_1,undefined4 param_2,undefined4 param_3,undefi
         if (piVar5 != (int *)0x0) {
           (**(code **)(*piVar5 + 4))(piVar5);
         }
-        func_0x0c34d32c(iVar2 + 0x20,piVar3);
+        centerY(iVar2 + 0x20,piVar3);
         return;
       }
       piVar1 = (int *)piVar3[1];

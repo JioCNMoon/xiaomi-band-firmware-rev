@@ -1,4 +1,4 @@
-//  @ 0xc3c0a6c  (thumb)
+// FUN_0c3c0a6c @ 0xc3c0a6c  (thumb)
 
 void FUN_0c3c0a6c(undefined4 param_1,int *param_2)
 
@@ -37,29 +37,29 @@ void FUN_0c3c0a6c(undefined4 param_1,int *param_2)
   undefined1 auStack_38 [2];
   undefined2 uStack_36;
   
-  iVar1 = func_0x0c1c098c(0x2c74e630);
+  iVar1 = FUN_0c1c098c(0x2c74e630);
   if ((iVar1 == 1) && ((*(byte *)(param_2 + 2) & 0x7f) == 0x16)) {
     iVar7 = *param_2;
-    puVar2 = (undefined1 *)func_0x0c1c12d0(param_2);
-    iVar1 = func_0x0c1ba780(iVar7,0);
+    puVar2 = (undefined1 *)sort_devices(param_2);
+    iVar1 = FUN_0c1ba780(iVar7,0);
     if (iVar1 != 0) {
-      iVar3 = func_0x0c1ba78e(iVar7,0);
+      iVar3 = FUN_0c1ba78e(iVar7,0);
       iVar8 = iVar7 + 0x14;
-      iVar4 = func_0x0c1d7a44(auStack_94,iVar8,*(undefined4 *)(puVar2 + 0xc));
+      iVar4 = FUN_0c1d7a44(auStack_94,iVar8,*(undefined4 *)(puVar2 + 0xc));
       if (iVar4 != 0) {
-        func_0x0c066740(auStack_84,0xc);
+        FUN_0c066740(auStack_84,0xc);
         uStack_80 = (undefined2)iVar1;
         if (iVar3 != 0) {
           bStack_79 = bStack_79 & 0xf3 | 0xc;
         }
-        uVar5 = func_0x0c1e7c98(0,auStack_84);
-        uVar6 = func_0x0c1d9b80();
-        func_0x0c066740(uVar6,uVar5);
+        uVar5 = FUN_0c1e7c98(0,auStack_84);
+        uVar6 = FUN_0c1d9b80();
+        FUN_0c066740(uVar6,uVar5);
         sStack_8c = *(short *)(iVar7 + 0x5a) + *(short *)(iVar7 + 0x14);
         sStack_8a = *(short *)(iVar7 + 0x5c) + *(short *)(iVar7 + 0x16);
         sStack_88 = *(short *)(iVar7 + 0x14) + *(short *)(iVar7 + 0x5e);
         sStack_86 = *(short *)(iVar7 + 0x16) + *(short *)(iVar7 + 0x60);
-        iVar1 = func_0x0c1ea444(uVar6,0,&sStack_8c,auStack_84);
+        iVar1 = FUN_0c1ea444(uVar6,0,&sStack_8c,auStack_84);
         func_0x0c4349c0(&uStack_60,0,0x14);
         uStack_60 = *(undefined4 *)(puVar2 + 4);
         uStack_5c = *(undefined4 *)(puVar2 + 8);
@@ -75,7 +75,7 @@ void FUN_0c3c0a6c(undefined4 param_1,int *param_2)
         uStack_36 = 0x100;
         iStack_74 = iVar8;
         if ((*(int *)(iVar7 + 0x24) == 0) ||
-           (iVar7 = func_0x0c1c1c78(*(int *)(iVar7 + 0x24),0), iVar7 == 0)) {
+           (iVar7 = FUN_0c1c1c78(*(int *)(iVar7 + 0x24),0), iVar7 == 0)) {
           uStack_4c = 0;
         }
         else {
@@ -85,8 +85,8 @@ void FUN_0c3c0a6c(undefined4 param_1,int *param_2)
           ppuStack_40 = &puStack_78;
           puStack_78 = auStack_6c;
         }
-        func_0x0c1ebecc(uVar6,(int)(short)(iVar1 << 2),&uStack_4c,&uStack_60);
-        func_0x0c1d99dc(uVar6);
+        FUN_0c1ebecc(uVar6,(int)(short)(iVar1 << 2),&uStack_4c,&uStack_60);
+        FUN_0c1d99dc(uVar6);
       }
     }
   }

@@ -1,4 +1,4 @@
-//  @ 0xc375cb0  (thumb)
+// FUN_0c375cb0 @ 0xc375cb0  (thumb)
 
 byte * FUN_0c375cb0(int param_1,byte *param_2,byte *param_3)
 
@@ -19,7 +19,7 @@ byte * FUN_0c375cb0(int param_1,byte *param_2,byte *param_3)
   iVar8 = *(int *)(param_1 + 0x10);
   if (param_2 == param_3) {
 LAB_0c375de4:
-    pbVar7 = (byte *)func_0x0c37fd6c(param_1,param_2,param_3);
+    pbVar7 = (byte *)FUN_0c37fd6c(param_1,param_2,param_3);
   }
   else {
     pbVar7 = param_2 + 1;
@@ -27,13 +27,13 @@ LAB_0c375de4:
     if (uVar3 < 0x2f) {
       if (uVar3 < 0x24) {
 LAB_0c375d58:
-        func_0x0c37d7bc(param_1);
+        FUN_0c37d7bc(param_1);
       }
       else {
         if ((1 << (uVar3 - 0x24 & 0xff) & 0x4d1U) != 0) goto LAB_0c375d12;
         if (uVar3 != 0x29) goto LAB_0c375d58;
         if (*(int *)(param_1 + 0x18) != 0) goto LAB_0c375d12;
-        func_0x0c37d7bc();
+        FUN_0c37d7bc();
       }
       if (param_2 != pbVar7) goto LAB_0c375db4;
     }
@@ -56,11 +56,11 @@ LAB_0c375d12:
         goto LAB_0c375d80;
 LAB_0c375d98:
         if ((*(ushort *)(param_1 + 0xc) & 0x1f0) != 0x40) {
-          iVar1 = func_0x0c37e8e8(param_1);
+          iVar1 = FUN_0c37e8e8(param_1);
           if (iVar1 == 0) goto LAB_0c375d18;
           goto LAB_0c375d86;
         }
-        pbVar7 = (byte *)func_0x0c37eb68(param_1,pbVar7,param_3,0);
+        pbVar7 = (byte *)FUN_0c37eb68(param_1,pbVar7,param_3,0);
       }
       else {
         if (uVar3 != 0x5e) {
@@ -75,7 +75,7 @@ LAB_0c375d98:
           if (bVar11 && !bVar10) goto LAB_0c375d98;
         }
 LAB_0c375d80:
-        func_0x0c37d7bc(param_1);
+        FUN_0c37d7bc(param_1);
 LAB_0c375d86:
         pbVar7 = param_2 + 2;
       }
@@ -96,9 +96,9 @@ LAB_0c375d18:
     FUN_0c3749f4(param_1);
     *(int *)(param_1 + 0x18) = *(int *)(param_1 + 0x18) + 1;
     uVar4 = *(undefined4 *)(param_1 + 0x10);
-    pbVar7 = (byte *)func_0x0c375e9c(param_1,param_2 + 1,param_3);
+    pbVar7 = (byte *)FUN_0c375e9c(param_1,param_2 + 1,param_3);
     if ((param_3 == pbVar7) || (*pbVar7 != 0x29)) {
-      func_0x0c064b80();
+      FUN_0c064b80();
     }
     FUN_0c374a28(param_1,uVar4);
     *(int *)(param_1 + 0x18) = *(int *)(param_1 + 0x18) + -1;
@@ -114,7 +114,7 @@ LAB_0c375e28:
       else {
         bVar6 = 0;
       }
-      puVar2 = (undefined4 *)func_0x0c4916d8(0xc);
+      puVar2 = (undefined4 *)FUN_0c4916d8(0xc);
       *(byte *)(puVar2 + 2) = bVar6;
       puVar2[1] = uVar4;
       *puVar2 = 0x2c7426cc;

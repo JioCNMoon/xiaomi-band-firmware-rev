@@ -1,4 +1,4 @@
-//  @ 0xc30068c  (thumb)
+// FUN_0c30068c @ 0xc30068c  (thumb)
 
 void FUN_0c30068c(int param_1,undefined4 param_2,undefined4 param_3)
 
@@ -26,7 +26,7 @@ void FUN_0c30068c(int param_1,undefined4 param_2,undefined4 param_3)
   uVar2 = 0x1d2;
   uVar3 = 0;
   while( true ) {
-    func_0x0c064b8a(0x2c6f0c82,uVar2,uVar3);
+    FUN_0c064b8a(0x2c6f0c82,uVar2,uVar3);
     uVar2 = param_3;
 LAB_0c3006aa:
     func_0x0c4349c0(&iStack_48,0,0x28);
@@ -45,7 +45,7 @@ LAB_0c3006aa:
   }
   uStack_50 = *(undefined4 *)((uint)*(byte *)(iVar5 + 4) * 4 + 0x2c6f1c70);
   piStack_4c = &iStack_48;
-  puVar1 = (undefined4 *)func_0x0c0711f4(0x108);
+  puVar1 = (undefined4 *)FUN_0c0711f4(0x108);
   if (puVar1 != (undefined4 *)0x0) {
     *(undefined1 *)(puVar1 + 2) = 0;
     *puVar1 = &UNK_0c3803d1;
@@ -55,7 +55,7 @@ LAB_0c3006aa:
       FUN_0c2f82f4(*(undefined4 *)(iRam200b11dc + 8),puVar1);
       FUN_0c2f9cf0();
     }
-    func_0x0c0707a4(puVar1);
+    FUN_0c0707a4(puVar1);
   }
   if (0 < (int)uStack_34) {
     uVar4 = *(uint *)(param_1 + 8);

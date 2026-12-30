@@ -1,4 +1,4 @@
-//  @ 0xc41e5cc  (thumb)
+// FUN_0c41e5cc @ 0xc41e5cc  (thumb)
 
 float FUN_0c41e5cc(int param_1)
 
@@ -20,12 +20,12 @@ float FUN_0c41e5cc(int param_1)
     iVar6 = 0;
     iVar7 = 0;
     while ((iVar4 - iVar3 >> 2 != iVar6 &&
-           (iVar1 = func_0x0c3f407a(param_1,iVar6), *(int *)(iVar1 + 500) == 0))) {
+           (iVar1 = app_launcher_hidden(param_1,iVar6), *(int *)(iVar1 + 500) == 0))) {
       aiStack_30[0] = iVar1 + 0x18;
       aiStack_30[1] = 0x10;
-      iVar2 = func_0x0c3efdc0(aiStack_30);
+      iVar2 = FUN_0c3efdc0(aiStack_30);
       if (iVar2 != 2) {
-        iVar2 = func_0x0c3f010c(param_1,iVar1);
+        iVar2 = FUN_0c3f010c(param_1,iVar1);
         if ((iVar2 == 5) || ((int)((uint)*(byte *)(iVar1 + 4) << 0x1e) < 0)) goto LAB_0c41e646;
         if (iVar7 == 0) {
           iVar7 = iVar1;
@@ -51,7 +51,7 @@ LAB_0c41e646:
       fVar8 = (float)(*pcVar5)(*(undefined4 *)(param_1 + 0x1d8),*(undefined4 *)(param_1 + 0x1dc));
     }
     if (NAN(fVar8)) {
-      func_0x0c3f4040(param_1,0x2c76a848);
+      womenhealth_check_remider(param_1,0x2c76a848);
     }
   }
   return fVar8;

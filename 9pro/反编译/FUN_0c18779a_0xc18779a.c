@@ -1,4 +1,4 @@
-//  @ 0xc18779a  (thumb)
+// FUN_0c18779a @ 0xc18779a  (thumb)
 
 undefined4 FUN_0c18779a(undefined4 *param_1,uint *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -49,7 +49,7 @@ undefined4 FUN_0c18779a(undefined4 *param_1,uint *param_2,undefined4 param_3,und
     iVar4 = param_1[2];
     param_1[2] = iVar4 + -1;
     FUN_0c18761a((undefined4 *)*puVar1,puVar7,param_1,iVar4 + -1,param_4);
-    func_0x0c4908d4(puVar7,0x14);
+    FUN_0c4908d4(puVar7,0x14);
     uVar3 = 1;
   }
   return uVar3;

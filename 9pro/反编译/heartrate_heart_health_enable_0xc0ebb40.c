@@ -14,10 +14,10 @@ void heartrate_heart_health_enable
   uVar1 = param_1;
   if (unaff_r5 == 0) {
     register0x00000054 = (BADSPACEBASE *)auStack_20;
-    auStack_20[0] = func_0x0c3451e0();
-    func_0x0c06b0e8(6,0x2c642c33,0x2c7439c5,0x2c646321);
-    unaff_r5 = func_0x0c0ef91c(param_1);
-    unaff_r4 = func_0x0c0ef8f4(param_1);
+    auStack_20[0] = FUN_0c3451e0();
+    FUN_0c06b0e8(6,0x2c642c33,0x2c7439c5,0x2c646321);
+    unaff_r5 = goto_qrcode_handler(param_1);
+    unaff_r4 = FUN_0c0ef8f4(param_1);
     if (unaff_r4 != 0) {
       unaff_r4 = (uint)*(byte *)(*(int *)(unaff_r4 + 0x2c) + 0x3e);
     }
@@ -31,10 +31,10 @@ void heartrate_heart_health_enable
     unaff_r6 = param_1;
   }
   *(uint *)register0x00000054 = unaff_r4;
-  func_0x0c06b0e8(uVar1,param_2,param_3,param_4);
-  func_0x0c0ef8d8();
-  func_0x0c0ef964(unaff_r6,0);
-  func_0x0c0efc2c(unaff_r6,4,unaff_r4,0);
+  FUN_0c06b0e8(uVar1,param_2,param_3,param_4);
+  barcode_pay_create_refresh();
+  FUN_0c0ef964(unaff_r6,0);
+  set_current_alipay_settings_page_state(unaff_r6,4,unaff_r4,0);
   if (*(char *)(unaff_r5 + 0x3a) == '\0') {
     FUN_0c0eb950(*(undefined4 *)(unaff_r5 + 0x10),*(undefined4 *)(unaff_r5 + 0x14),
                  *(undefined1 *)(unaff_r5 + 0x40));
@@ -46,7 +46,7 @@ void heartrate_heart_health_enable
     else {
       uVar1 = 3;
     }
-    func_0x0c455378(*(undefined1 *)(unaff_r5 + 0x40),uVar1,unaff_r4);
+    FUN_0c455378(*(undefined1 *)(unaff_r5 + 0x40),uVar1,unaff_r4);
   }
   FUN_0c0e8f5c(unaff_r5);
   return;

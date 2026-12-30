@@ -3,8 +3,8 @@
 void gatt_notify_cb(void)
 
 {
-  func_0x0c498a8e(0x1404d);
-  func_0x0c498a8e(0x14034);
+  FUN_0c498a8e(0x1404d);
+  FUN_0c498a8e(0x14034);
   return;
 }
 

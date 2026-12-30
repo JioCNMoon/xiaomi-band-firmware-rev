@@ -1,4 +1,4 @@
-//  @ 0xc1244dc  (thumb)
+// FUN_0c1244dc @ 0xc1244dc  (thumb)
 
 void FUN_0c1244dc(int param_1,int param_2)
 

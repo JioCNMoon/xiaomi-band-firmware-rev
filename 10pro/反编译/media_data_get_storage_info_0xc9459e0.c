@@ -1,4 +1,4 @@
-// media_data_get_storage_info @ 0xc9459e0  (FUN_0c3a2658)
+// media_data_get_storage_info @ 0xc9459e0  (thumb)
 
 void media_data_get_storage_info(void)
 

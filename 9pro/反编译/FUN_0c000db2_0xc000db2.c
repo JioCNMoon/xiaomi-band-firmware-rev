@@ -1,4 +1,4 @@
-//  @ 0xc000db2  (thumb)
+// FUN_0c000db2 @ 0xc000db2  (thumb)
 
 void FUN_0c000db2(uint param_1,undefined2 param_2,undefined4 param_3,ushort param_4)
 
@@ -17,7 +17,7 @@ void FUN_0c000db2(uint param_1,undefined2 param_2,undefined4 param_3,ushort para
   uStack_18 = param_3;
   uStack_1c._0_2_ = param_2;
   uStack_1c._2_2_ = param_4;
-  uVar4 = func_0x0c002064();
+  uVar4 = FUN_0c002064();
   if ((uVar4 & 1) == 0) {
     if ((int)(uVar4 << 0x1e) < 0) {
       sRam20082c8a = 4;

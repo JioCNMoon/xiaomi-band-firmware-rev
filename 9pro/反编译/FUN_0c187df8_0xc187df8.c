@@ -1,4 +1,4 @@
-//  @ 0xc187df8  (thumb)
+// FUN_0c187df8 @ 0xc187df8  (thumb)
 
 int * FUN_0c187df8(int *param_1,uint param_2,int param_3,int param_4)
 
@@ -13,9 +13,9 @@ int * FUN_0c187df8(int *param_1,uint param_2,int param_3,int param_4)
   }
   else {
     if (0x3fffffff < param_2) {
-      func_0x0c064b80();
+      FUN_0c064b80();
     }
-    iVar1 = func_0x0c4916d8(param_2 * 4);
+    iVar1 = FUN_0c4916d8(param_2 * 4);
   }
   iVar2 = iVar1 + param_3 * 4;
   *param_1 = iVar1;

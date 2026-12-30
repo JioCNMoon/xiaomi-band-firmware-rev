@@ -1,4 +1,4 @@
-//  @ 0xc2ab818  (thumb)
+// FUN_0c2ab818 @ 0xc2ab818  (thumb)
 
 void FUN_0c2ab818(undefined4 param_1,int param_2)
 
@@ -14,38 +14,38 @@ void FUN_0c2ab818(undefined4 param_1,int param_2)
   
   if (param_2 < 10) {
     if (-1 < *(int *)(iRam200cf2d4 + 0x1c) << 0x1f) {
-      func_0x0c1bba44(iRam200cf2d4,1);
+      FUN_0c1bba44(iRam200cf2d4,1);
     }
-    uVar7 = func_0x0c486004(param_2);
+    uVar7 = FUN_0c486004(param_2);
     uVar5 = (undefined4)((ulonglong)uVar7 >> 0x20);
-    uVar8 = func_0x0c4860d8((int)uVar7,uVar5,0x66666666,0x403e6666);
-    func_0x0c485d6c((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),0,0x3fe00000);
-    fVar1 = (float)func_0x0c4866c8();
-    func_0x0c1bafe2(uRam200cf2d8,2,0,(int)(short)(0x1e0 - (ushort)(0.0 < fVar1) * (short)(int)fVar1)
-                   );
+    uVar8 = FUN_0c4860d8((int)uVar7,uVar5,0x66666666,0x403e6666);
+    FUN_0c485d6c((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),0,0x3fe00000);
+    fVar1 = (float)FUN_0c4866c8();
+    FUN_0c1bafe2(uRam200cf2d8,2,0,(int)(short)(0x1e0 - (ushort)(0.0 < fVar1) * (short)(int)fVar1));
     fVar1 = (float)(longlong)(10 - param_2) * 25.5 + 0.5;
-    uVar2 = func_0x0c1c073c(param_1,0);
-    uVar3 = func_0x0c1c073c(param_1,1);
-    uVar4 = func_0x0c1c073c(param_1,2);
+    uVar2 = FUN_0c1c073c(param_1,0);
+    uVar3 = FUN_0c1c073c(param_1,1);
+    uVar4 = FUN_0c1c073c(param_1,2);
     uVar6 = (uint)(0.0 < fVar1) * (int)fVar1 & 0xff;
-    func_0x0c1c2f4a(param_1,uVar6,0);
-    func_0x0c1c304a(uVar2,uVar6,0);
-    func_0x0c1c304a(uVar3,uVar6,0);
-    uVar7 = func_0x0c4860d8((int)uVar7,uVar5,0x66666666,0x40246666);
-    func_0x0c485d6c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x3fe00000);
-    fVar1 = (float)func_0x0c4866c8();
-    func_0x0c1bafe2(uVar4,2,0,(int)(short)(0x6e - (ushort)(0.0 < fVar1) * (short)(int)fVar1));
-    uVar7 = func_0x0c486028((float)(longlong)param_2 / 10.0);
-    uVar7 = func_0x0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x3fe00000);
-    uVar7 = func_0x0c485d68(0,0x3ff00000,(int)uVar7,(int)((ulonglong)uVar7 >> 0x20));
-    uVar7 = func_0x0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40700000);
-    func_0x0c485d6c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x3fe00000);
-    fVar1 = (float)func_0x0c4866c8();
-    func_0x0c1def2c(uVar4,(uint)(0.0 < fVar1) * (int)fVar1 & 0xffff);
+    FUN_0c1c2f4a(param_1,uVar6,0);
+    FUN_0c1c304a(uVar2,uVar6,0);
+    FUN_0c1c304a(uVar3,uVar6,0);
+    uVar7 = FUN_0c4860d8((int)uVar7,uVar5,0x66666666,0x40246666);
+    FUN_0c485d6c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x3fe00000);
+    fVar1 = (float)FUN_0c4866c8();
+    FUN_0c1bafe2(uVar4,2,0,(int)(short)(0x6e - (ushort)(0.0 < fVar1) * (short)(int)fVar1));
+    uVar7 = FUN_0c486028((float)(longlong)param_2 / 10.0);
+    uVar7 = FUN_0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x3fe00000);
+    uVar7 = hal_codec_set_adc_hbf_bypass_cnt
+                      (0,0x3ff00000,(int)uVar7,(int)((ulonglong)uVar7 >> 0x20));
+    uVar7 = FUN_0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40700000);
+    FUN_0c485d6c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x3fe00000);
+    fVar1 = (float)FUN_0c4866c8();
+    FUN_0c1def2c(uVar4,(uint)(0.0 < fVar1) * (int)fVar1 & 0xffff);
   }
   else {
-    func_0x0c1bbaba(iRam200cf2d4,1);
-    func_0x0c1bafe2(uRam200cf2d8,2,0);
+    FUN_0c1bbaba(iRam200cf2d4,1);
+    FUN_0c1bafe2(uRam200cf2d8,2,0);
   }
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc2a3034  (thumb)
+// FUN_0c2a3034 @ 0xc2a3034  (thumb)
 
 int FUN_0c2a3034(int param_1)
 

@@ -17,7 +17,7 @@ undefined4 at_set_weather(int param_1,undefined4 param_2,undefined4 param_3,unde
   uVar3 = 0x16f;
   do {
     while( true ) {
-      func_0x0c064b8a(0x2c5d9172,uVar3,0);
+      FUN_0c064b8a(0x2c5d9172,uVar3,0);
       puVar2 = extraout_r1;
 LAB_0c03ec7a:
       iVar4 = param_4[7];
@@ -50,7 +50,7 @@ LAB_0c03ec7a:
           setBasePriority((uint)bVar6);
         }
         FUN_0c03ac38(puVar5 + 8);
-        func_0x0c0707a4(puVar5);
+        FUN_0c0707a4(puVar5);
         return 0;
       }
       param_4 = puVar5;

@@ -1,4 +1,4 @@
-//  @ 0xc4b98d0  (thumb)
+// FUN_0c4b98d0 @ 0xc4b98d0  (thumb)
 
 void FUN_0c4b98d0(int param_1,uint param_2,uint *param_3,int param_4)
 
@@ -56,8 +56,8 @@ void FUN_0c4b98d0(int param_1,uint param_2,uint *param_3,int param_4)
       if (iVar3 < 0) {
         fVar6 = fVar7;
       }
-      uVar9 = func_0x0c486028(fVar6);
-      iVar3 = func_0x0c4865f8((int)uVar9,(int)((ulonglong)uVar9 >> 0x20),0x9abcaf48,0x3e7ad7f2);
+      uVar9 = FUN_0c486028(fVar6);
+      iVar3 = FUN_0c4865f8((int)uVar9,(int)((ulonglong)uVar9 >> 0x20),0x9abcaf48,0x3e7ad7f2);
       if ((iVar3 == 0) || (fVar8 = fVar8 / fVar5, (int)((uint)(fVar8 < 0.2) << 0x1f) < 0)) {
         iVar3 = 0;
       }

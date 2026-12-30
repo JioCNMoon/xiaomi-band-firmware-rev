@@ -1,4 +1,4 @@
-// crown_scroll @ 0xc5c6104  (FUN_0c3a2658)
+// crown_scroll @ 0xc5c6104  (thumb)
 
 void crown_scroll(int *param_1)
 
@@ -13,13 +13,13 @@ void crown_scroll(int *param_1)
     return;
   }
   uVar1 = (**(code **)(*(int *)param_1[10] + 0x10))();
-  if (*(code **)(*piVar3 + 0x10) == (code *)0xc685905) {
+  if (*(code **)(*piVar3 + 0x10) == (code *)&UNK_0c685905) {
     uVar2 = 0x2cbf1570;
   }
   else {
-    uVar2 = (**(code **)(*piVar3 + 0x10))(piVar3,0xc685905,uVar1);
+    uVar2 = (**(code **)(*piVar3 + 0x10))(piVar3,&UNK_0c685905,uVar1);
   }
-  func_0x0c130d20(6,0x2cbf15ac,uVar1,uVar2);
+  FUN_0c130d20(6,0x2cbf15ac,uVar1,uVar2);
   if (piVar3 != (int *)param_1[10]) {
     (**(code **)(*(int *)param_1[10] + 0xc))();
     param_1[10] = (int)piVar3;

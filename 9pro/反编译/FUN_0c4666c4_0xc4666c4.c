@@ -1,4 +1,6 @@
-//  @ 0xc4666c4  (thumb)
+// FUN_0c4666c4 @ 0xc4666c4  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c4666c4(int param_1,ushort param_2,int param_3,int param_4)
 
@@ -130,7 +132,7 @@ LAB_0c4667ce:
                 fVar11 != in_s15 && fVar11 < in_s15 == (NAN(fVar11) || NAN(in_s15))))
         goto LAB_0c4666f0;
         if ((uVar6 <= (uint)(iVar4 * 0x12) / 10) ||
-           ((-1 < (int)((uint)(in_s15 < 1000.0) << 0x1f) &&
+           ((-1 < (int)((uint)(in_s15 < _FUN_0c466980) << 0x1f) &&
             (fVar11 = *(float *)(param_1 + 0x870) * 3.0 * in_s10,
             fVar11 == in_s15 || fVar11 < in_s15 != (NAN(fVar11) || NAN(in_s15))))))
         goto LAB_0c4667ce;

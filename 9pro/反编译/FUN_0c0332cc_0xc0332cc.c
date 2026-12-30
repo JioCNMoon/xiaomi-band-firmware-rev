@@ -1,4 +1,4 @@
-//  @ 0xc0332cc  (thumb)
+// FUN_0c0332cc @ 0xc0332cc  (thumb)
 
 void FUN_0c0332cc(int param_1,int param_2,int param_3,int param_4,int param_5,int param_6,
                  int param_7,int param_8,undefined4 param_9,uint param_10)

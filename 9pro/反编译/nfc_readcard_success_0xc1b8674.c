@@ -51,11 +51,11 @@ undefined4 nfc_readcard_success(undefined4 param_1,int param_2)
          (iVar2 = func_0x0c434888(param_2), *(char *)(iVar2 + param_2 + -1) != '/')) {
         param_2 = param_2 + uVar3 + 1;
         uVar5 = func_0x0c434888(param_2);
-        func_0x0c0781a8(&bStack_48,param_2,uVar5);
-        func_0x0c0781a8(&pbStack_54,0x2c62b0ac,1);
-        func_0x0c187e78(&pbStack_60,&bStack_48,&pbStack_54);
-        func_0x0c0761d8(&pbStack_54);
-        func_0x0c0761d8(&bStack_48);
+        FUN_0c0781a8(&bStack_48,param_2,uVar5);
+        FUN_0c0781a8(&pbStack_54,0x2c62b0ac,1);
+        FUN_0c187e78(&pbStack_60,&bStack_48,&pbStack_54);
+        FUN_0c0761d8(&pbStack_54);
+        FUN_0c0761d8(&bStack_48);
         if ((uint)(iStack_5c - (int)pbStack_60) < 0xd) {
           iVar2 = -1;
         }
@@ -66,14 +66,14 @@ undefined4 nfc_readcard_success(undefined4 param_1,int param_2)
           else {
             pbVar6 = pbStack_60 + 1;
           }
-          uVar5 = func_0x0c065a9c(pbVar6,0,10);
+          uVar5 = FUN_0c065a9c(pbVar6,0,10);
           if ((uStack_3c._2_1_ & 0xf) != 3) {
             uStack_38 = uVar5;
           }
           pbVar6 = pbStack_60 + 0xc;
-          func_0x0c0781a8(&bStack_48,0x2c65f041,1);
-          func_0x0c187e78(&pbStack_54,pbVar6,&bStack_48);
-          func_0x0c0761d8(&bStack_48);
+          FUN_0c0781a8(&bStack_48,0x2c65f041,1);
+          FUN_0c187e78(&pbStack_54,pbVar6,&bStack_48);
+          FUN_0c0761d8(&bStack_48);
           if ((uint)(iStack_50 - (int)pbStack_54) < 0xd) {
             iVar2 = -1;
           }
@@ -88,15 +88,15 @@ undefined4 nfc_readcard_success(undefined4 param_1,int param_2)
               else {
                 uVar4 = (uint)(*pbStack_54 >> 1);
               }
-              if ((uVar3 == uVar4) && (iVar7 = func_0x0c4593c0(pbStack_54,iVar11), iVar7 == 0)) {
+              if ((uVar3 == uVar4) && (iVar7 = FUN_0c4593c0(pbStack_54,iVar11), iVar7 == 0)) {
                 uStack_3c._0_3_ =
                      CONCAT12(uStack_3c._2_1_ & 0xf0 | (byte)iVar2 & 0xf,(undefined2)uStack_3c);
               }
               iVar2 = iVar2 + 1;
               iVar11 = iVar11 + 10;
             } while (iVar2 != 4);
-            uVar5 = func_0x0c076f7e(pbStack_54 + 0xc,0x2e,0);
-            func_0x0c45e832(&bStack_48,pbStack_54 + 0xc,0,uVar5);
+            uVar5 = FUN_0c076f7e(pbStack_54 + 0xc,0x2e,0);
+            FUN_0c45e832(&bStack_48,pbStack_54 + 0xc,0,uVar5);
             iVar2 = 0;
             do {
               puVar9 = puStack_40;
@@ -125,7 +125,7 @@ LAB_0c1b881e:
                 else {
                   pbStack_60 = pbStack_60 + 0x19;
                 }
-                uVar1 = func_0x0c065a9c(pbStack_60,0,10);
+                uVar1 = FUN_0c065a9c(pbStack_60,0,10);
                 if ((uStack_3c._2_1_ & 0xf) == 1) {
                   uStack_34._0_3_ = CONCAT21(uVar1,(byte)uStack_34);
                 }
@@ -135,11 +135,11 @@ LAB_0c1b881e:
             else {
               iVar2 = 7;
             }
-            func_0x0c0761d8(&bStack_48);
+            FUN_0c0761d8(&bStack_48);
           }
-          func_0x0c1812d2(&pbStack_54);
+          recover_dnd_mode(&pbStack_54);
         }
-        func_0x0c1812d2(&pbStack_60);
+        recover_dnd_mode(&pbStack_60);
         if (iVar2 != -1) {
           uStack_3c = CONCAT22(uStack_3c._2_2_,(short)iVar2);
         }
@@ -150,8 +150,8 @@ LAB_0c1b881e:
     if ((uVar3 & 0xf) != 3) {
       uStack_34 = uStack_34 & 0xffffff00;
     }
-    uVar5 = func_0x0c17fd9c(0x100);
-    iVar2 = func_0x0c3b5020(4,6,&uStack_68,8,uVar5,0x100);
+    uVar5 = FUN_0c17fd9c(0x100);
+    iVar2 = bg_grad(4,6,&uStack_68,8,uVar5,0x100);
     if (iVar2 - 1U < 0xff) {
       uVar5 = nfc_readcard_fail(param_1,uVar5,iVar2);
       return uVar5;

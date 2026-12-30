@@ -1,4 +1,4 @@
-//  @ 0xc394dd4  (thumb)
+// FUN_0c394dd4 @ 0xc394dd4  (thumb)
 
 void FUN_0c394dd4(void)
 
@@ -9,7 +9,7 @@ void FUN_0c394dd4(void)
   
   while( true ) {
     unaff_r8 = unaff_r8 + 0x10;
-    iVar1 = func_0x0c34f534(*(undefined4 *)(unaff_r7 + 0x44));
+    iVar1 = totalAngle(*(undefined4 *)(unaff_r7 + 0x44));
     if (unaff_r8 == iVar1) break;
     FUN_0c394a30();
   }

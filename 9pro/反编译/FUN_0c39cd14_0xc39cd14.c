@@ -1,4 +1,4 @@
-//  @ 0xc39cd14  (thumb)
+// FUN_0c39cd14 @ 0xc39cd14  (thumb)
 
 undefined4 FUN_0c39cd14(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4)
 
@@ -11,13 +11,13 @@ undefined4 FUN_0c39cd14(undefined4 param_1,undefined4 param_2,int param_3,undefi
   uVar2 = *(undefined4 *)(param_3 + 0x240);
   iVar1 = *(int *)(param_3 + 4);
   puStack_28 = (undefined4 *)0x0;
-  puStack_28 = (undefined4 *)func_0x0c4916d8(0x18);
+  puStack_28 = (undefined4 *)FUN_0c4916d8(0x18);
   *puStack_28 = 0x2c746138;
   *(ulonglong *)(puStack_28 + 4) = CONCAT44(param_2,param_1);
   puStack_28[2] = uVar2;
   puStack_28[3] = param_4;
-  func_0x0c3a09c8(iVar1 + 4,auStack_38);
-  func_0x0c37de68(auStack_38);
+  FUN_0c3a09c8(iVar1 + 4,auStack_38);
+  stay_normal(auStack_38);
   return 0;
 }
 

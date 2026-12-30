@@ -1,4 +1,4 @@
-//  @ 0xc3a82a8  (thumb)
+// FUN_0c3a82a8 @ 0xc3a82a8  (thumb)
 
 void FUN_0c3a82a8(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -28,7 +28,7 @@ void FUN_0c3a82a8(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
   else {
     sVar2 = -(short)param_2;
   }
-  func_0x0c1b90c2(param_1,(int)sVar2,iVar4,iVar5,param_4);
+  nfccard_add_more_byd_key_success(param_1,(int)sVar2,iVar4,iVar5,param_4);
   return;
 }
 

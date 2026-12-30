@@ -17,7 +17,7 @@ void copy_ReminderInfo_Data(undefined4 *param_1,int param_2)
      (param_2 == iVar1)) {
     if (iVar1 != 0) {
       param_1[9] = 0;
-      func_0x0c1c0ad4(iVar1,0x12,param_1);
+      FUN_0c1c0ad4(iVar1,0x12,param_1);
     }
     if (param_2 != 0) goto LAB_0c1b901e;
 LAB_0c1b9024:
@@ -35,7 +35,7 @@ LAB_0c1b9030:
   iVar1 = param_1[0xb];
   if (iVar1 != 0) {
     param_1[0xb] = 0;
-    func_0x0c1c0ad4(iVar1,0x12,param_1);
+    FUN_0c1c0ad4(iVar1,0x12,param_1);
   }
   return;
 }

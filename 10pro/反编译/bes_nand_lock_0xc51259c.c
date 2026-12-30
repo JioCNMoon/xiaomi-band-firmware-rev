@@ -1,4 +1,4 @@
-// bes_nand_lock @ 0xc51259c  (FUN_0c3a2658)
+// bes_nand_lock @ 0xc51259c  (thumb)
 
 undefined4
 bes_nand_lock(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)

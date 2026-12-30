@@ -1,4 +1,4 @@
-//  @ 0xc04a194  (thumb)
+// FUN_0c04a194 @ 0xc04a194  (thumb)
 
 void FUN_0c04a194(int param_1)
 
@@ -14,7 +14,7 @@ void FUN_0c04a194(int param_1)
   if (param_1 != 0) goto LAB_0c04a1aa;
   uVar3 = 0x18b;
   while( true ) {
-    iVar2 = func_0x0c064b8a(0x2c5d9d99,uVar3,0);
+    iVar2 = FUN_0c064b8a(0x2c5d9d99,uVar3,0);
 LAB_0c04a1aa:
     iVar6 = *(int *)(iVar2 + 0x20);
     iVar5 = iVar6 * 0x100 + 0x20096784;

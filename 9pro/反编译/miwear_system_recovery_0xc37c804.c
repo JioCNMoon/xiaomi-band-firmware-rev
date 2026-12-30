@@ -3,7 +3,7 @@
 void miwear_system_recovery(int param_1)
 
 {
-  func_0x0c0783be(param_1 + 0x240);
+  FUN_0c0783be(param_1 + 0x240);
   return;
 }
 

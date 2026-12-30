@@ -1,4 +1,4 @@
-// heartrate_event_track_single_measure_stop @ 0xc793070  (FUN_0c3a2658)
+// heartrate_event_track_single_measure_stop @ 0xc793070  (thumb)
 
 void heartrate_event_track_single_measure_stop
                (int param_1,undefined4 param_2,uint param_3,int param_4,undefined4 param_5,
@@ -37,7 +37,7 @@ void heartrate_event_track_single_measure_stop
       return;
     }
   }
-  func_0x0c130d20(3,0x2cc86edc,0x2cc8713c,0x2cc9fa84,param_3,param_4);
+  FUN_0c130d20(3,0x2cc86edc,0x2cc8713c,0x2cc9fa84,param_3,param_4);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc465558  (thumb)
+// FUN_0c465558 @ 0xc465558  (thumb)
 
 void FUN_0c465558(uint param_1)
 
@@ -89,7 +89,7 @@ LAB_0c46551c:
       }
       else {
         *(int **)(unaff_r7 + 4) = piVar11;
-        iVar4 = func_0x0c06ee02();
+        iVar4 = FUN_0c06ee02();
         piVar11 = *(int **)(unaff_r7 + 4);
         if (iVar4 == 0) break;
       }
@@ -107,10 +107,10 @@ LAB_0c4655bc:
     unaff_r4 = unaff_r5[1];
     if (unaff_r4 != 0) break;
 LAB_0c4655d4:
-    piVar11 = (int *)func_0x0c4916d8(0x18);
+    piVar11 = (int *)FUN_0c4916d8(0x18);
     if (piVar11 + 2 != (int *)0x0) {
       *(int **)(unaff_r7 + 0x14) = piVar11;
-      func_0x0c47256a(piVar11 + 2,unaff_r9);
+      FUN_0c47256a(piVar11 + 2,unaff_r9);
       piVar11 = *(int **)(unaff_r7 + 0x14);
     }
     fVar14 = (float)unaff_r5[4];
@@ -120,8 +120,8 @@ LAB_0c4655d4:
     piVar11[1] = param_1;
     if ((fVar13 != fVar15 && fVar13 < fVar15 == (NAN(fVar13) || NAN(fVar15))) || (unaff_r4 == 0)) {
       *(int **)(unaff_r7 + 0x14) = piVar11;
-      func_0x0c488238(fVar13 / fVar14);
-      func_0x0c34ff16();
+      FUN_0c488238(fVar13 / fVar14);
+      FUN_0c34ff16();
       unaff_r4 = unaff_r5[1];
       piVar11 = *(int **)(unaff_r7 + 0x14);
       if ((unaff_r4 & unaff_r4 - 1) == 0) {

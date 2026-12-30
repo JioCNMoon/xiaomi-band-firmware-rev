@@ -1,4 +1,4 @@
-//  @ 0xc2610a4  (thumb)
+// FUN_0c2610a4 @ 0xc2610a4  (thumb)
 
 void FUN_0c2610a4(void)
 
@@ -20,7 +20,7 @@ void FUN_0c2610a4(void)
   }
   else {
     if (bVar3 != 2) {
-      func_0x0c06b0e8(6,0x2c6b4e3d,0x2c6bf31a,0x2c6b6a5e);
+      FUN_0c06b0e8(6,0x2c6b4e3d,0x2c6bf31a,0x2c6b6a5e);
       FUN_0c260dd4(uVar1,uVar4,2,0,0);
       if ((byte)(cVar2 - 1U) < 10) {
         FUN_0c25b13c();
@@ -31,7 +31,7 @@ void FUN_0c2610a4(void)
     uVar4 = 6;
     uVar5 = 0x2c6b4e1b;
   }
-  func_0x0c06b0e8(uVar4,uVar5,0x2c6bf31a,0x2c6b6a5e);
+  FUN_0c06b0e8(uVar4,uVar5,0x2c6bf31a,0x2c6b6a5e);
   return;
 }
 

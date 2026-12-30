@@ -1,4 +1,4 @@
-//  @ 0xc2e96c0  (thumb)
+// FUN_0c2e96c0 @ 0xc2e96c0  (thumb)
 
 void FUN_0c2e96c0(char *param_1)
 
@@ -21,7 +21,7 @@ void FUN_0c2e96c0(char *param_1)
     if (*pcVar3 == '\x02') goto LAB_0c2e96f2;
     uVar1 = 0xce;
     while( true ) {
-      func_0x0c064b8a(0x2c6e9eb6,uVar1,uVar2);
+      FUN_0c064b8a(0x2c6e9eb6,uVar1,uVar2);
       uVar2 = extraout_r1;
 LAB_0c2e96f2:
       if (pcVar3[1] == '\x02') break;
@@ -35,11 +35,11 @@ LAB_0c2e96f2:
     uStack_150 = 0x200ca670;
     uStack_14c = 0x200ca6d0;
     uStack_144 = uRam200ca754;
-    func_0x0c44f53e(&cStack_160);
-    func_0x0c06b0e8(6,0x2c6e9f45,0x2c6e919f,0x2c6eb9e1);
+    FUN_0c44f53e(&cStack_160);
+    FUN_0c06b0e8(6,0x2c6e9f45,0x2c6e919f,0x2c6eb9e1);
   }
   else {
-    func_0x0c06b0e8(3,0x2c69264e,0x2c6e919f,0x2c6eb9e1,*param_1);
+    FUN_0c06b0e8(3,0x2c69264e,0x2c6e919f,0x2c6eb9e1,*param_1);
   }
   return;
 }

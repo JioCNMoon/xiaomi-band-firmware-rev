@@ -1,4 +1,4 @@
-//  @ 0xc0fe38a  (thumb)
+// FUN_0c0fe38a @ 0xc0fe38a  (thumb)
 
 void FUN_0c0fe38a(int param_1,undefined4 *param_2,undefined4 *param_3,undefined4 *param_4,
                  int param_5)
@@ -27,10 +27,10 @@ void FUN_0c0fe38a(int param_1,undefined4 *param_2,undefined4 *param_3,undefined4
   *(int *)(param_1 + 0xc) = *(int *)(param_1 + 0xc) + 0x30;
   uVar1 = *(ushort *)(*(int *)(param_1 + 0x14) + 0x22);
   if ((uVar1 & 6) == 0) {
-    func_0x0c0fa028();
+    nfc_tap_pay_fail();
   }
   else {
-    func_0x0c0fa1a0(param_1,puVar3,1,uVar1 & 6,param_4);
+    FUN_0c0fa1a0(param_1,puVar3,1,uVar1 & 6,param_4);
   }
   iVar4 = *(int *)(param_1 + 0xc);
   *(int *)(param_1 + 0xc) = iVar4 + -0x10;

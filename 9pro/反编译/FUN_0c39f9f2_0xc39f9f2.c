@@ -1,4 +1,4 @@
-//  @ 0xc39f9f2  (thumb)
+// FUN_0c39f9f2 @ 0xc39f9f2  (thumb)
 
 undefined4 FUN_0c39f9f2(int param_1,int *param_2)
 
@@ -23,13 +23,13 @@ undefined4 FUN_0c39f9f2(int param_1,int *param_2)
   *(int *)(param_1 + 0x250) = (int)piVar3 + iVar4;
   (**(code **)(*param_2 + 0xbc))(param_2,0);
   iVar4 = param_2[5];
-  uVar1 = func_0x0c38e47c(param_1);
-  func_0x0c1c2840(iVar4,uVar1);
+  uVar1 = update_temperature_unit(param_1);
+  FUN_0c1c2840(iVar4,uVar1);
   uVar1 = *(undefined4 *)(param_1 + 0x2b0);
-  iVar4 = func_0x0c1c075e(uVar1);
+  iVar4 = interconnect_state_clear(uVar1);
   if (iVar4 != 0) {
-    func_0x0c1c073c(uVar1,iVar4 + -1);
-    func_0x0c1c2784();
+    FUN_0c1c073c(uVar1,iVar4 + -1);
+    FUN_0c1c2784();
   }
   FUN_0c39f970(param_1);
   return 0;

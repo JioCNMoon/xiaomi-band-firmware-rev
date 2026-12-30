@@ -1,10 +1,10 @@
-//  @ 0xc0fbcfc  (thumb)
+// FUN_0c0fbcfc @ 0xc0fbcfc  (thumb)
 
 void FUN_0c0fbcfc(void)
 
 {
-  func_0x0c100dfc();
-  on_create();
+  FUN_0c100dfc();
+  FUN_0c0f91b0();
   return;
 }
 

@@ -29,7 +29,7 @@ LAB_0c3c3258:
       }
       else {
         param_4 = param_4 - sVar1;
-        uVar2 = func_0x0c486984(param_4 * 0x100,param_4 >> 0x1f,iVar4,iVar4 >> 0x1f);
+        uVar2 = FUN_0c486984(param_4 * 0x100,param_4 >> 0x1f,iVar4,iVar4 >> 0x1f);
       }
       uVar5 = *(undefined4 *)(unaff_r7 + 4);
       *(undefined2 *)(unaff_r4 + 0xb6) = uVar2;

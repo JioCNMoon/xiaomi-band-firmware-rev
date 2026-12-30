@@ -1,4 +1,4 @@
-//  @ 0xc34d624  (thumb)
+// FUN_0c34d624 @ 0xc34d624  (thumb)
 
 void FUN_0c34d624(int param_1)
 
@@ -23,7 +23,7 @@ void FUN_0c34d624(int param_1)
   piVar1 = (int *)flexBasis();
   iVar3 = *piVar1;
   if (iVar3 == 0) {
-    iVar3 = func_0x0c4916d8(0x18);
+    iVar3 = FUN_0c4916d8(0x18);
     bVar4 = iVar3 != -0x10;
     if (bVar4) {
       puVar2 = (undefined4 *)*unaff_r7;
@@ -34,7 +34,7 @@ void FUN_0c34d624(int param_1)
     if (bVar4) {
       *(undefined4 *)(iVar3 + 0x14) = unaff_r5;
     }
-    func_0x0c1815ca();
+    trial_restore_last_wf();
   }
   *(int **)(iVar3 + 0x14) = unaff_r4;
   return;

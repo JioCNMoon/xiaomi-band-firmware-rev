@@ -1,4 +1,4 @@
-//  @ 0xc01eb74  (thumb)
+// FUN_0c01eb74 @ 0xc01eb74  (thumb)
 
 uint FUN_0c01eb74(void)
 
@@ -46,7 +46,7 @@ uint FUN_0c01eb74(void)
   uStack00000014 = 0;
   uStack0000000c = 0;
   uStack00000004 = 0;
-  uVar5 = disk_info();
+  uVar5 = FUN_0c01e174();
   if (*(int *)(unaff_r7 + 4) != 0) {
     iVar6 = 0;
     iVar7 = iVar6;

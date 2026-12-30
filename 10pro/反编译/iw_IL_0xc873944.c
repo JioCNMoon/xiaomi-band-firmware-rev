@@ -1,4 +1,4 @@
-// iw_IL @ 0xc873944  (FUN_0c3a2658)
+// iw_IL @ 0xc873944  (thumb)
 
 void iw_IL(undefined4 *param_1)
 
@@ -9,16 +9,16 @@ void iw_IL(undefined4 *param_1)
   int iStack_14;
   
   uVar2 = *param_1;
-  func_0x0c971584(&uStack_1c);
+  FUN_0c971584(&uStack_1c);
   iVar1 = iStack_14;
   if (-1 < (int)(uStack_1c << 0x1f)) {
     iVar1 = (int)&uStack_1c + 1;
   }
-  func_0x0c8d048c(uVar2,iVar1);
+  FUN_0c8d048c(uVar2,iVar1);
   if (-1 < (int)(uStack_1c << 0x1f)) {
     return;
   }
-  func_0x0c688864(iStack_14,uStack_1c & 0xfffffffe);
+  FUN_0c688864(iStack_14,uStack_1c & 0xfffffffe);
   return;
 }
 

@@ -1,4 +1,4 @@
-// FUN_0c7f2940 @ 0xc7f2940  (FUN_0c3a2658)
+// FUN_0c7f2940 @ 0xc7f2940  (thumb)
 
 void FUN_0c7f2940(int param_1,int *param_2)
 
@@ -30,7 +30,7 @@ void FUN_0c7f2940(int param_1,int *param_2)
       piVar3[1] = iVar4 + -1;
       if (iVar4 == 0) {
         (**(code **)(*piVar3 + 8))(piVar3);
-        func_0x0c15ca60(piVar3);
+        FUN_0c15ca60(piVar3);
       }
       piVar2 = *(int **)(param_1 + 100);
     }

@@ -1,4 +1,4 @@
-//  @ 0xc260510  (thumb)
+// FUN_0c260510 @ 0xc260510  (thumb)
 
 void FUN_0c260510(int *param_1)
 
@@ -20,12 +20,12 @@ void FUN_0c260510(int *param_1)
   iStack_74 = param_1[5];
   iStack_88 = iVar2;
   if ((iRam200cd7fc != 0) &&
-     (((iVar2 == 1 || (iVar2 == 6)) && (iVar1 = func_0x0c1d1eb0(), *(char *)(iVar1 + 0x24) == '\0'))
-     )) {
-    func_0x0c42e904(0x1c,0,1,auStack_148);
+     (((iVar2 == 1 || (iVar2 == 6)) && (iVar1 = FUN_0c1d1eb0(), *(char *)(iVar1 + 0x24) == '\0'))))
+  {
+    bt_event_setupwizard_status_update(0x1c,0,1,auStack_148);
     return;
   }
-  func_0x0c42d42c(iVar2,param_1[5],param_1[2],param_1[3],param_1[4],param_1[5]);
+  FUN_0c42d42c(iVar2,param_1[5],param_1[2],param_1[3],param_1[4],param_1[5]);
   return;
 }
 

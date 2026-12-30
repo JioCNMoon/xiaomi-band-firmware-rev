@@ -13,7 +13,7 @@ void page_edit(int param_1,char *param_2,undefined4 param_3,undefined4 param_4)
   switch(*(undefined1 *)(param_1 + 0x13)) {
   case 0:
     if (*(int *)(param_1 + 0x23c) == 0xffff) {
-      iVar1 = func_0x0c454550();
+      iVar1 = FUN_0c454550();
       if (iVar1 == 0xffff) {
         *(undefined2 *)(param_1 + 0x230) = 0xc;
         return;
@@ -27,7 +27,8 @@ void page_edit(int param_1,char *param_2,undefined4 param_3,undefined4 param_4)
     iVar1 = FUN_0c10db68(param_1);
     if (iVar1 == 0) {
       *(undefined1 *)(param_1 + 0x13) = 2;
-      iVar1 = func_0x0c11e5d0(param_1 + 0x2e,*(undefined2 *)(param_1 + 0x2c),&UNK_0c192211,param_1);
+      iVar1 = media_protocol_subscribe_protobuf
+                        (param_1 + 0x2e,*(undefined2 *)(param_1 + 0x2c),&UNK_0c192211,param_1);
     }
     break;
   case 2:
@@ -45,7 +46,7 @@ void page_edit(int param_1,char *param_2,undefined4 param_3,undefined4 param_4)
       uVar3 = 4;
     }
     *(undefined1 *)(param_1 + 0x13) = uVar3;
-    iVar1 = func_0x0c11e62c(param_1 + 0x2e,0x100,&UNK_0c192211,param_1);
+    iVar1 = FUN_0c11e62c(param_1 + 0x2e,0x100,&UNK_0c192211,param_1);
     break;
   case 3:
 code_r0x0c1122bc:
@@ -63,9 +64,9 @@ code_r0x0c1122bc:
       *(undefined2 *)(param_1 + 0x242) = 0;
     }
     else {
-      uVar2 = func_0x0c10d2f8(param_1,param_2);
+      uVar2 = FUN_0c10d2f8(param_1,param_2);
     }
-    func_0x0c11e66c();
+    draw_media_main_page();
     *(undefined1 *)(param_1 + 0x11) = 0;
     *(undefined2 *)(param_1 + 0x12) = 0;
     FUN_0c1121a4(*(undefined4 *)(param_1 + 0x23c));

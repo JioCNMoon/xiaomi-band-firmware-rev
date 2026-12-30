@@ -35,13 +35,13 @@ uint mm_malloc(int param_1,uint param_2,int param_3,int param_4,uint param_5,und
     goto LAB_0c01a4c0;
   }
   iVar16 = *(int *)((param_4 + -1) * 4 + 0x3c029f38) * param_3 + param_2;
-  iVar7 = func_0x0c01c0dc(iVar16);
+  iVar7 = up_progmem_write(iVar16);
   lVar2 = (longlong)((short)param_2 * 0x7fff) * (longlong)iVar7;
   uVar1 = (ushort)((ulonglong)lVar2 >> 0x10) >> 0xf | (ushort)((int)((ulonglong)lVar2 >> 0x20) << 1)
   ;
   iVar7 = (int)(short)uVar1 * (int)(short)uVar1 >> 0x10;
-  uVar3 = func_0x0c01bfd8(iVar7);
-  uVar4 = func_0x0c01bfd8(0x7fff - iVar7);
+  uVar3 = FUN_0c01bfd8(iVar7);
+  uVar4 = FUN_0c01bfd8(0x7fff - iVar7);
   if ((int)(param_2 + param_5 * -8) < 0 == SBORROW4(param_2,param_5 * 8)) {
     iVar7 = 1;
     do {
@@ -95,13 +95,13 @@ LAB_0c01a55a:
   log_service(param_10,param_2,param_3,param_6);
   if (param_8 == 0) goto LAB_0c01a4c0;
   charger_manage(param_10,param_1,param_2,uVar3,(int)param_7);
-  iVar11 = func_0x0c01c0dc(iVar16);
+  iVar11 = up_progmem_write(iVar16);
   lVar2 = (longlong)((short)param_2 * 0x7fff) * (longlong)iVar11;
   uVar1 = (ushort)((ulonglong)lVar2 >> 0x10) >> 0xf | (ushort)((int)((ulonglong)lVar2 >> 0x20) << 1)
   ;
   iVar11 = (int)(short)uVar1 * (int)(short)uVar1 >> 0x10;
-  uVar3 = func_0x0c01bfd8(iVar11);
-  func_0x0c01bfd8(0x7fff - iVar11);
+  uVar3 = FUN_0c01bfd8(iVar11);
+  FUN_0c01bfd8(0x7fff - iVar11);
   if ((int)param_2 < (int)(param_5 << 3)) {
     if (param_5 < 0x101) {
       iVar11 = 0;

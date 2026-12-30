@@ -1,4 +1,4 @@
-//  @ 0xc4cf430  (thumb)
+// FUN_0c4cf430 @ 0xc4cf430  (thumb)
 
 undefined4 FUN_0c4cf430(uint *param_1,int param_2)
 
@@ -9,7 +9,7 @@ undefined4 FUN_0c4cf430(uint *param_1,int param_2)
   uint *puVar4;
   uint uVar5;
   
-  func_0x0c0ec354(param_1[0x41]);
+  FUN_0c0ec354(param_1[0x41]);
   if (param_2 == 0) {
     uVar3 = *param_1;
     if ((int)(uVar3 << 0x1f) < 0) {
@@ -99,11 +99,11 @@ undefined4 FUN_0c4cf430(uint *param_1,int param_2)
       uVar5 = 1 << (uVar3 & 0xff);
       if ((uVar5 & *param_1) != 0) {
         uVar1 = func_0x0c434888(puVar4);
-        iVar2 = func_0x0c066608(puVar4,param_2,uVar1);
+        iVar2 = FUN_0c066608(puVar4,param_2,uVar1);
         if (iVar2 == 0) {
           *param_1 = *param_1 & ~uVar5;
           *(undefined1 *)puVar4 = 0;
-          func_0x0c0ec37c(param_1[0x41]);
+          activity_widget_create(param_1[0x41]);
           return 1;
         }
       }
@@ -111,7 +111,7 @@ undefined4 FUN_0c4cf430(uint *param_1,int param_2)
       puVar4 = puVar4 + 4;
     } while (uVar3 != 0x10);
   }
-  func_0x0c0ec37c(param_1[0x41]);
+  activity_widget_create(param_1[0x41]);
   return 0;
 }
 

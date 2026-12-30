@@ -1,4 +1,4 @@
-//  @ 0xc370304  (thumb)
+// FUN_0c370304 @ 0xc370304  (thumb)
 
 void FUN_0c370304(void)
 
@@ -22,22 +22,22 @@ void FUN_0c370304(void)
   *(undefined4 *)(unaff_r4 + 0x4c) = *(undefined4 *)(unaff_r7 + 4);
   *(int **)(unaff_r4 + 0x48) = unaff_r11;
   *(byte *)(unaff_r4 + 0x1c) = *(byte *)(unaff_r4 + 0x1c) | 1;
-  func_0x0c0781a8(unaff_r7 + 0xc,0x2c75d42c,6);
+  FUN_0c0781a8(unaff_r7 + 0xc,0x2c75d42c,6);
   iVar1 = FUN_0c36de42();
-  func_0x0c0761d8(unaff_r7 + 0xc);
-  if ((iVar1 == 0) && (iVar1 = func_0x0c364588(), iVar1 == 0)) {
-    func_0x0c0781a8(unaff_r7 + 0xc,0x2c64c684,9);
+  FUN_0c0761d8(unaff_r7 + 0xc);
+  if ((iVar1 == 0) && (iVar1 = FUN_0c364588(), iVar1 == 0)) {
+    FUN_0c0781a8(unaff_r7 + 0xc,0x2c64c684,9);
     uVar2 = FUN_0c36de42();
-    func_0x0c0761d8(unaff_r7 + 0xc);
-    func_0x0c0781a8(unaff_r7 + 0xc,0x2c73f825,5);
+    FUN_0c0761d8(unaff_r7 + 0xc);
+    FUN_0c0781a8(unaff_r7 + 0xc,0x2c73f825,5);
     iVar1 = FUN_0c36b924(uVar2,unaff_r7 + 0xc);
-    func_0x0c0761d8(unaff_r7 + 0xc);
+    FUN_0c0761d8(unaff_r7 + 0xc);
     if (iVar1 == 0) {
-      func_0x0c377fd0();
+      FUN_0c377fd0();
       goto LAB_0c370378;
     }
   }
-  func_0x0c3752f4();
+  FUN_0c3752f4();
   miwear_start_alarm();
   lockscreen_manager_delete_pin();
   *(undefined4 *)(unaff_r4 + 0x50) = 0;

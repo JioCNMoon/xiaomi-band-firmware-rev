@@ -1,4 +1,4 @@
-// FUN_0c027796 @ 0xc027796  (FUN_0c3a2658)
+// FUN_0c027796 @ 0xc027796  (thumb)
 
 void FUN_0c027796(int param_1,int param_2)
 
@@ -19,20 +19,20 @@ void FUN_0c027796(int param_1,int param_2)
       uVar4 = (uint)(param_2 == 1);
     }
     uStack_14 = param_2;
-    uVar2 = func_0x0c028ce8();
+    uVar2 = FUN_0c028ce8();
     uVar1 = (ushort)(uVar4 << 8);
     if (param_1 == 0x50) {
-      func_0x0c023edc(0x302b,(int)&uStack_14 + 2);
+      FUN_0c023edc(0x302b,(int)&uStack_14 + 2);
       uVar3 = 0x302b;
       uStack_14 = CONCAT22(uVar1 | uStack_14._2_2_ & 0xfcff,(undefined2)uStack_14);
     }
     else {
-      func_0x0c023edc(0x303e,(int)&uStack_14 + 2);
+      FUN_0c023edc(0x303e,(int)&uStack_14 + 2);
       uVar3 = 0x303e;
       uStack_14 = CONCAT22(uVar1 | uStack_14._2_2_ & 0xfcff,(undefined2)uStack_14);
     }
-    func_0x0c023f8c(uVar3);
-    func_0x0c028cf6(uVar2);
+    FUN_0c023f8c(uVar3);
+    FUN_0c028cf6(uVar2);
   }
   return;
 }

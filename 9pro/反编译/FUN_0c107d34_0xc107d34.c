@@ -1,4 +1,4 @@
-//  @ 0xc107d34  (thumb)
+// FUN_0c107d34 @ 0xc107d34  (thumb)
 
 int FUN_0c107d34(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -33,7 +33,7 @@ int FUN_0c107d34(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefi
     }
   }
   if ((int)((ulonglong)lVar6 >> 0x20) < (int)(uint)((int)lVar6 == 0)) {
-    on_destroy(param_1,1,0x2c64bd46,iVar2,param_4);
+    FUN_0c105334(param_1,1,0x2c64bd46,iVar2,param_4);
   }
   return uVar1 - (int)lVar6;
 }

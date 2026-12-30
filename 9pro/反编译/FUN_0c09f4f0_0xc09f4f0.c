@@ -1,4 +1,4 @@
-//  @ 0xc09f4f0  (thumb)
+// FUN_0c09f4f0 @ 0xc09f4f0  (thumb)
 
 int FUN_0c09f4f0(int *param_1,int *param_2,uint param_3,undefined4 param_4)
 
@@ -11,11 +11,11 @@ int FUN_0c09f4f0(int *param_1,int *param_2,uint param_3,undefined4 param_4)
   uint *puVar6;
   
   if (param_1 != param_2) {
-    iVar1 = func_0x0c48468a(param_1,param_2[1],param_3,param_4,param_4);
+    iVar1 = FUN_0c48468a(param_1,param_2[1],param_3,param_4,param_4);
     if (iVar1 != 0) {
       return iVar1;
     }
-    iVar1 = func_0x0c48468a(param_2,param_1[1]);
+    iVar1 = FUN_0c48468a(param_2,param_1[1]);
     if (iVar1 != 0) {
       return iVar1;
     }

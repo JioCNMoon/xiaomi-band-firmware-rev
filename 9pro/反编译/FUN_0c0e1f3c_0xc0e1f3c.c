@@ -1,4 +1,4 @@
-//  @ 0xc0e1f3c  (thumb)
+// FUN_0c0e1f3c @ 0xc0e1f3c  (thumb)
 
 void FUN_0c0e1f3c(void)
 
@@ -100,9 +100,9 @@ LAB_0c0e1fd8:
     else if (uVar8 != 0) goto LAB_0c0e1fd8;
     if ((unaff_r7[0xf] != 0) || (unaff_r8 == unaff_r10 * (unaff_r8 / unaff_r10))) {
       if (0x708 < unaff_r7[0xd]) {
-        func_0x0c486028(in_s15);
-        func_0x0c486028((int)unaff_d8);
-        func_0x0c06b0e8(6,0x2c63f585,0x2c63f466,0x2c64137a);
+        FUN_0c486028(in_s15);
+        FUN_0c486028((int)unaff_d8);
+        FUN_0c06b0e8(6,0x2c63f585,0x2c63f466,0x2c64137a);
         *(undefined2 *)(unaff_r7[0x1c] + 0x19a) = 0;
       }
       uVar9 = unaff_r7[0x1b];
@@ -152,7 +152,7 @@ LAB_0c0e1fd8:
         unaff_r4[0x540] = uVar3;
         unaff_r4[0x610] = uVar3;
         unaff_r4[0x6e0] = uVar3;
-        func_0x0c06b0e8(6,0x2c63f46c,0x2c63f466,0x2c64137a);
+        FUN_0c06b0e8(6,0x2c63f46c,0x2c63f466,0x2c64137a);
         uVar8 = (uint)unaff_r7[8] / unaff_r10 & 0xff;
         if (uVar8 < 100) {
           puVar5 = unaff_r4 + uVar8;
@@ -213,14 +213,14 @@ LAB_0c0e1fd8:
           uVar8 = 99;
         }
         *(short *)(unaff_r4 + uVar8 * 2 + 0x6e2) = (short)unaff_r7[0x1a];
-        func_0x0c476a88(iVar7);
+        FUN_0c476a88(iVar7);
         return;
       }
       *unaff_r7 = unaff_r7[0x18] + iVar7;
       fRam200ba4fc = *(float *)(unaff_r7[0x18] + iVar7);
-      func_0x0c45c9c4();
-      func_0x0c45c9ac();
-      func_0x0c45c994();
+      FUN_0c45c9c4();
+      FUN_0c45c9ac();
+      FUN_0c45c994();
       unaff_r9 = (unaff_r9 - iVar6) + 0x1b + unaff_r7[0x19];
       unaff_r7[0x17] = 0;
     }
@@ -258,9 +258,9 @@ LAB_0c0e1fd8:
       in_s15 = 0.0;
     }
     else {
-      uVar14 = func_0x0c486004();
-      func_0x0c48632c(0,0x40ac2000,(int)uVar14,(int)((ulonglong)uVar14 >> 0x20));
-      in_s15 = (float)func_0x0c4866c8();
+      uVar14 = FUN_0c486004();
+      FUN_0c48632c(0,0x40ac2000,(int)uVar14,(int)((ulonglong)uVar14 >> 0x20));
+      in_s15 = (float)FUN_0c4866c8();
     }
     fVar13 = (float)unaff_d9;
     in_NG = in_s15 < fVar12;

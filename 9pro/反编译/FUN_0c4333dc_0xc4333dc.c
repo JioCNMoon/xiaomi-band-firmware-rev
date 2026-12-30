@@ -1,4 +1,4 @@
-//  @ 0xc4333dc  (thumb)
+// FUN_0c4333dc @ 0xc4333dc  (thumb)
 
 void FUN_0c4333dc(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -51,8 +51,8 @@ void FUN_0c4333dc(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
     param_3 = 0;
     uVar1 = param_1;
   }
-  func_0x0c1c2f3a(uVar1,param_2,param_3);
-  func_0x0c1c2f4a(param_1,0xff,0);
+  FUN_0c1c2f3a(uVar1,param_2,param_3);
+  FUN_0c1c2f4a(param_1,0xff,0);
   return;
 }
 

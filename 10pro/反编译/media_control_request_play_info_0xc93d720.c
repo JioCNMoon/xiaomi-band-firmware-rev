@@ -1,4 +1,4 @@
-// media_control_request_play_info @ 0xc93d720  (FUN_0c3a2658)
+// media_control_request_play_info @ 0xc93d720  (thumb)
 
 void media_control_request_play_info(int param_1,undefined4 param_2)
 
@@ -7,7 +7,7 @@ void media_control_request_play_info(int param_1,undefined4 param_2)
   undefined4 uVar2;
   undefined4 uVar3;
   
-  iVar1 = func_0x0c96fdd0(param_2);
+  iVar1 = FUN_0c96fdd0(param_2);
   if (iVar1 == 0) {
     uVar2 = 0xc;
     uVar3 = 0;

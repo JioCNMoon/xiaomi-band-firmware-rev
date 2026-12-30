@@ -48,7 +48,7 @@ LAB_0c16e332:
             if (0xfffffff4 < uVar2) {
               *piVar6 = *piVar6 + 1;
             }
-            iVar3 = on_language_changed();
+            iVar3 = FUN_0c155398();
             bVar12 = 0xfffffffe < uVar10;
             uVar10 = uVar10 + 1;
             iVar4 = *unaff_r7;
@@ -58,7 +58,7 @@ LAB_0c16e332:
         else if (unaff_r7[0xe] < 1) {
 LAB_0c16e2e0:
           if (param_4 != (int)uVar9 >> 0x1f) {
-            func_0x0c48607c(uVar9,param_4);
+            FUN_0c48607c(uVar9,param_4);
           }
           iVar4 = FUN_0c14ac8a();
           if (-1 < iVar4) goto LAB_0c16e272;
@@ -85,7 +85,7 @@ LAB_0c16e2e0:
     bVar12 = *(uint *)(param_1 + 0x28) < uVar9;
     if (((int)((unaff_r10 - param_4) - (uint)bVar12) < 0 ==
          (SBORROW4(unaff_r10,param_4) != SBORROW4(unaff_r10 - param_4,(uint)bVar12))) ||
-       (iVar4 = on_language_changed(), iVar4 == 0)) {
+       (iVar4 = FUN_0c152138(), iVar4 == 0)) {
       if (unaff_r7[0x10] == 0) {
 LAB_0c16e200:
         unaff_r7[1] = unaff_r7[1] * 8 - unaff_r7[0xf];
@@ -124,7 +124,7 @@ LAB_0c16e272:
         iVar4 = 0;
       }
       else {
-        uVar13 = func_0x0c48607c(uVar9,param_4);
+        uVar13 = FUN_0c48607c(uVar9,param_4);
         uVar5 = (uint)((ulonglong)uVar13 >> 0x20);
         uVar9 = 0;
         uVar10 = uVar5 & 0x7fffffff;

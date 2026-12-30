@@ -1,4 +1,4 @@
-//  @ 0xc3284b8  (thumb)
+// FUN_0c3284b8 @ 0xc3284b8  (thumb)
 
 void FUN_0c3284b8(undefined4 param_1,int param_2)
 
@@ -7,7 +7,7 @@ void FUN_0c3284b8(undefined4 param_1,int param_2)
   
   if (iRam200d513c == 0) {
 LAB_0c328538:
-    func_0x0c070790(param_2);
+    FUN_0c070790(param_2);
   }
   else {
     switch(param_1) {
@@ -43,7 +43,7 @@ LAB_0c328538:
     case 0xe:
       puVar1 = &UNK_0c3af57f;
     }
-    func_0x0c30ef08(iRam200d513c,puVar1,puVar1,param_2,1);
+    FUN_0c30ef08(iRam200d513c,puVar1,puVar1,param_2,1);
   }
   return;
 }

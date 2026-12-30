@@ -1,4 +1,4 @@
-// save_preview_from_watchface_file @ 0xc97db7c  (FUN_0c3a2658)
+// save_preview_from_watchface_file @ 0xc97db7c  (thumb)
 
 void save_preview_from_watchface_file(void)
 

@@ -1,4 +1,4 @@
-// FUN_0c02284a @ 0xc02284a  (FUN_0c3a2658)
+// FUN_0c02284a @ 0xc02284a  (thumb)
 
 undefined4 FUN_0c02284a(undefined4 param_1)
 
@@ -46,10 +46,10 @@ undefined4 FUN_0c02284a(undefined4 param_1)
       }
       else {
         uVar4 = uVar4 & 0xffffefdf | 0x1000;
-        func_0x0c028ce8();
+        FUN_0c028ce8();
         uRam400000a8 = uRam400000a8 & 0xfffffffc | uVar3 - 2 & 3;
         uVar2 = uVar2 & 0xffffefdf | 0x20;
-        func_0x0c028cf6();
+        FUN_0c028cf6();
       }
     }
     uRam40000064 = uVar4;

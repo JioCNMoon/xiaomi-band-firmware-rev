@@ -1,4 +1,4 @@
-// media_protocol_parse_add_list @ 0xc946494  (FUN_0c3a2658)
+// media_protocol_parse_add_list @ 0xc946494  (thumb)
 
 void media_protocol_parse_add_list(undefined4 param_1)
 

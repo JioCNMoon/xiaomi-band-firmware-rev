@@ -1,4 +1,4 @@
-// FUN_0c2bea58 @ 0xc2bea58  (FUN_0c3a2658)
+// FUN_0c2bea58 @ 0xc2bea58  (thumb)
 
 int FUN_0c2bea58(int param_1,int param_2)
 
@@ -19,7 +19,7 @@ int FUN_0c2bea58(int param_1,int param_2)
       return iVar1;
     }
   }
-  func_0x0c2be274(param_1,0x2cb38174);
+  FUN_0c2be274(param_1,0x2cb38174);
   return 0;
 }
 

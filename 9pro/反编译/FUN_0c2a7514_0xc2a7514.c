@@ -1,4 +1,4 @@
-//  @ 0xc2a7514  (thumb)
+// FUN_0c2a7514 @ 0xc2a7514  (thumb)
 
 void FUN_0c2a7514(undefined4 *param_1,undefined4 param_2,undefined1 param_3)
 
@@ -22,7 +22,7 @@ void FUN_0c2a7514(undefined4 *param_1,undefined4 param_2,undefined1 param_3)
   *(undefined1 *)(param_1 + 3) = 0x90;
   *(undefined1 *)((int)param_1 + 0x16) = 0x1e;
   *param_1 = 0x42700000;
-  func_0x0c06b0e8(6,0x2c6d0826,0x2c685446,0x2c6d203a);
+  FUN_0c06b0e8(6,0x2c6d0826,0x2c685446,0x2c6d203a);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc3650a8  (thumb)
+// FUN_0c3650a8 @ 0xc3650a8  (thumb)
 
 undefined4 FUN_0c3650a8(int param_1,code *param_2,undefined4 param_3,int param_4)
 
@@ -42,19 +42,19 @@ undefined4 FUN_0c3650a8(int param_1,code *param_2,undefined4 param_3,int param_4
   uVar6 = 0x7c4;
   uVar4 = 0x2c626395;
   while( true ) {
-    func_0x0c064b8a(uVar4,uVar6,0);
+    FUN_0c064b8a(uVar4,uVar6,0);
     iVar5 = extraout_r1;
 LAB_0c36510c:
     piStack_124 = (int *)iVar5;
-    func_0x0c09cea0(auStack_68);
+    FUN_0c09cea0(auStack_68);
     piVar3 = piStack_128;
     piVar2 = piStack_12c;
     if (piStack_12c != (int *)0x0) {
-      func_0x0c090b8c(piStack_12c);
+      FUN_0c090b8c(piStack_12c);
       FUN_0c35e5e0(3,0x2c711c90,0x2c711c7f,0x40a);
       return 0;
     }
-    func_0x0c09986c(auStack_158);
+    FUN_0c09986c(auStack_158);
     if (piVar3 != (int *)0x0) break;
     FUN_0c35e5e0(3,0x2c6aaf8d,0x2c711c7f,0x40f);
     uVar6 = 0x40f;
@@ -75,7 +75,7 @@ LAB_0c36510c:
     piStack_12c = piVar2;
     if ((piVar3[6] == 0) || (*piVar3 == 0)) break;
     piStack_128 = piVar3;
-    func_0x0c09cea0(auStack_68);
+    FUN_0c09cea0(auStack_68);
     piVar7 = piStack_12c;
     if ((int)piStack_12c < 0) goto LAB_0c3651ca;
     for (piVar8 = (int *)0x0; piVar8 != piVar7; piVar8 = (int *)((int)piVar8 + 1)) {
@@ -86,7 +86,7 @@ LAB_0c36510c:
         break;
       }
     }
-    func_0x0c09986c(auStack_158);
+    FUN_0c09986c(auStack_158);
     if (piVar7 == (int *)0x0) {
       uStack_154 = 6;
       uStack_138 = 0x21;
@@ -97,16 +97,16 @@ LAB_0c36510c:
       piStack_130 = piVar7;
       piStack_12c = piVar7;
       piStack_128 = piVar3;
-      func_0x0c09cea0(auStack_68);
-      func_0x0c09986c(auStack_158);
+      FUN_0c09cea0(auStack_68);
+      FUN_0c09986c(auStack_158);
       return uStack_184;
     }
   }
   piVar7 = (int *)0xffffffea;
 LAB_0c3651ca:
-  func_0x0c068494(piVar7);
+  CURL_SSLVERSION_TLSv1_3(piVar7);
   FUN_0c35e5e0(3,0x2c711d57,0x2c711c7f,0x419);
-  func_0x0c09986c(auStack_158);
+  FUN_0c09986c(auStack_158);
   uStack_154 = 6;
   uStack_138 = 0x21;
   piStack_12c = (int *)0x0;
@@ -116,8 +116,8 @@ LAB_0c3651ca:
   piStack_8c = (int *)0x0;
   piStack_130 = (int *)0x0;
   piStack_128 = piVar3;
-  func_0x0c09cea0(auStack_68);
-  func_0x0c09986c(auStack_158);
+  FUN_0c09cea0(auStack_68);
+  FUN_0c09986c(auStack_158);
   return 0;
 }
 

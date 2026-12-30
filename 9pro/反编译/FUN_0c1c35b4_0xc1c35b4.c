@@ -1,4 +1,4 @@
-//  @ 0xc1c35b4  (thumb)
+// FUN_0c1c35b4 @ 0xc1c35b4  (thumb)
 
 void FUN_0c1c35b4(undefined4 *param_1,int param_2,int param_3,int param_4,short param_5,byte param_6
                  )
@@ -12,7 +12,7 @@ void FUN_0c1c35b4(undefined4 *param_1,int param_2,int param_3,int param_4,short 
   uint uVar6;
   
   iVar5 = (int)param_5;
-  func_0x0c066740(param_1,0x2c);
+  FUN_0c066740(param_1,0x2c);
   iVar3 = param_2;
   if (param_3 == iVar5) {
     iVar4 = param_3;

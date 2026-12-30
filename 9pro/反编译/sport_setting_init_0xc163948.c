@@ -32,7 +32,7 @@ undefined4 sport_setting_init(int param_1)
         FUN_0c14d1d6(*unaff_r4,0x2c662a0a);
       }
       else {
-        iVar1 = on_create();
+        iVar1 = FUN_0c157794();
         if ((iVar1 == 0) && (iVar1 = join_course_cb(), iVar1 == 0)) {
           FUN_0c1584be();
           return 0;

@@ -25,7 +25,7 @@ LAB_0c152922:
         FUN_0c14c0d0();
         return 0xffffffff;
       }
-      uVar3 = on_create(param_1,(int)((ulonglong)uVar3 >> 0x20),param_3,param_4);
+      uVar3 = FUN_0c1525ea(param_1,(int)((ulonglong)uVar3 >> 0x20),param_3,param_4);
       iVar2 = (int)((ulonglong)uVar3 >> 0x20);
       if (iVar2 == 6) {
         return 0xffffffff;
@@ -38,7 +38,7 @@ LAB_0c152922:
       if (aiStack_24[0] != iStack_28) goto LAB_0c152922;
     }
     else {
-      uVar3 = on_create();
+      uVar3 = FUN_0c1525ea();
       iVar2 = (int)((ulonglong)uVar3 >> 0x20);
       if (iVar2 == 6) {
         return 0xffffffff;
@@ -51,10 +51,9 @@ LAB_0c152922:
     }
   }
   else {
-    iStack_28 = func_0x0c486688(param_3,param_4 + 0x7ff8000c);
-    uVar3 = func_0x0c485fe4();
-    iVar1 = func_0x0c4865a8((int)uVar3,(int)((ulonglong)uVar3 >> 0x20),param_3,param_4 + 0x7ff8000c)
-    ;
+    iStack_28 = FUN_0c486688(param_3,param_4 + 0x7ff8000c);
+    uVar3 = FUN_0c485fe4();
+    iVar1 = FUN_0c4865a8((int)uVar3,(int)((ulonglong)uVar3 >> 0x20),param_3,param_4 + 0x7ff8000c);
     iVar2 = iStack_28;
     if (iVar1 == 0) goto LAB_0c152922;
   }

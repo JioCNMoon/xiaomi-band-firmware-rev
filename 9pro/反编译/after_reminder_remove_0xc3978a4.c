@@ -21,8 +21,8 @@ undefined4 after_reminder_remove(int *param_1,int param_2,undefined4 param_3,und
       piVar3 = (int *)*puVar2;
       (**(code **)(*piVar3 + 0xbc))(piVar3,0,param_3,*(code **)(*piVar3 + 0xbc),param_4);
       iVar5 = piVar3[5];
-      uVar1 = func_0x0c38e47c(param_1);
-      func_0x0c1c2840(iVar5,uVar1);
+      uVar1 = update_temperature_unit(param_1);
+      FUN_0c1c2840(iVar5,uVar1);
       (**(code **)(*piVar3 + 0x20))(piVar3,1);
     }
     param_1[0x91] = param_1[0x90];

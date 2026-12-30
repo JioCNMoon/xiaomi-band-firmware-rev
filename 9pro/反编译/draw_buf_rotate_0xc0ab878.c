@@ -26,9 +26,9 @@ LAB_0c0ab8e8:
     uStack_68 = 0xefcdab89;
     uStack_64 = 0x98badcfe;
     uStack_60 = 0x10325476;
-    iVar1 = func_0x0c0a8ffc(&uStack_74,param_2,param_3);
+    iVar1 = FUN_0c0a8ffc(&uStack_74,param_2,param_3);
     if (iVar1 == 0) {
-      iVar1 = func_0x0c0a910c(&uStack_74,param_4);
+      iVar1 = FUN_0c0a910c(&uStack_74,param_4);
     }
     uVar2 = 0x58;
     break;
@@ -41,7 +41,7 @@ LAB_0c0ab8e8:
     uStack_64 = 0x98badcfe;
     uStack_60 = 0x10325476;
     uStack_5c = 0xc3d2e1f0;
-    if ((param_3 == 0) || (iVar1 = FUN_0c0a4dc0(&uStack_74,param_2,param_3), iVar1 == 0)) {
+    if ((param_3 == 0) || (iVar1 = AlgoSportCounter(&uStack_74,param_2,param_3), iVar1 == 0)) {
       iVar1 = FUN_0c0a4cec(&uStack_74,param_4);
     }
     uVar2 = 0x5c;
@@ -60,7 +60,7 @@ code_r0x0c0ab946:
   case 8:
     uVar2 = 0;
 code_r0x0c0ab95a:
-    iVar1 = func_0x0c0af1e8(param_2,param_3,param_4,uVar2);
+    iVar1 = children_repos(param_2,param_3,param_4,uVar2);
     return iVar1;
   default:
     goto LAB_0c0ab8e8;

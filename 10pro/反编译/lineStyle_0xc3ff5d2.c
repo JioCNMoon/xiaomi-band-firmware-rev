@@ -1,4 +1,4 @@
-// lineStyle @ 0xc3ff5d2  (FUN_0c3a2658)
+// lineStyle @ 0xc3ff5d2  (thumb)
 
 void lineStyle(undefined4 param_1,undefined4 param_2,undefined1 param_3)
 

@@ -1,4 +1,4 @@
-//  @ 0xc451b68  (thumb)
+// FUN_0c451b68 @ 0xc451b68  (thumb)
 
 int FUN_0c451b68(undefined4 param_1,int param_2)
 
@@ -26,7 +26,7 @@ int FUN_0c451b68(undefined4 param_1,int param_2)
       iVar1 = (**(code **)(iRam200a1a08 + 0x34))();
       if (iVar1 == 0) {
         if ((*unaff_r9 != '\0') && (unaff_r8 == 0)) {
-          func_0x0c13bbdc();
+          run_next_cb();
         }
       }
       else {
@@ -34,7 +34,7 @@ int FUN_0c451b68(undefined4 param_1,int param_2)
       }
     }
     else {
-      func_0x0c12f298();
+      FUN_0c12f298();
       iVar1 = 0x23;
     }
   }

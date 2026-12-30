@@ -1,4 +1,6 @@
-//  @ 0xc4e0a98  (thumb)
+// FUN_0c4e0a98 @ 0xc4e0a98  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0c4e0a98(void)
 
@@ -15,7 +17,7 @@ undefined4 FUN_0c4e0a98(void)
   code *UNRECOVERED_JUMPTABLE_00;
   undefined8 uVar6;
   
-  uVar6 = func_0x0c4e4a50();
+  uVar6 = FUN_0c4e4a50();
   cVar2 = (char)uVar6;
   uVar5 = (uint)uVar6 & 0xff;
   bVar1 = (byte)unaff_r5;
@@ -40,7 +42,7 @@ undefined4 FUN_0c4e0a98(void)
   case 2:
     *(short *)((uint)*(byte *)(uVar5 + 0x30 + unaff_r5) + (int)((ulonglong)uVar6 >> 0x20)) =
          (short)unaff_r5;
-    unaff_r7 = (undefined1)uRam0c560c50;
+    unaff_r7 = 0x65;
     *(char **)(unaff_r5 + 0x54) = unaff_r4;
     cVar2 = 'd';
   case 3:
@@ -70,7 +72,7 @@ undefined4 FUN_0c4e0a98(void)
                        uVar5 * uVar5);
     return uVar3;
   default:
-    func_0x0c4e4dc0(0x2c7bb558,0x2c7bb550,0x2c7bb49d,0x2c7bc354,0x3e);
+    FUN_0c4e4dc0(_FUN_0c4e0b90,_FUN_0c4e0b8c,0x2c7bb49d,0x2c7bc354,0x3e);
     return 0x13;
   }
 }

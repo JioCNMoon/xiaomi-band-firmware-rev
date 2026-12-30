@@ -1,4 +1,4 @@
-//  @ 0xc3d393c  (thumb)
+// FUN_0c3d393c @ 0xc3d393c  (thumb)
 
 int FUN_0c3d393c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -8,7 +8,7 @@ int FUN_0c3d393c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 pa
   int iVar3;
   
   if (param_1 == 0) {
-    func_0x0c06b0e8(3,0x2c6c7e1a,0x2c69dc67,0x2c754199,param_4);
+    FUN_0c06b0e8(3,0x2c6c7e1a,0x2c69dc67,0x2c754199,param_4);
   }
   else {
     iVar3 = iRam200cacd0 + 0x70;

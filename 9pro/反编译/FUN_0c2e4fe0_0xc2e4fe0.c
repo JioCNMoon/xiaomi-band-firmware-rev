@@ -1,4 +1,4 @@
-//  @ 0xc2e4fe0  (thumb)
+// FUN_0c2e4fe0 @ 0xc2e4fe0  (thumb)
 
 void FUN_0c2e4fe0(void)
 
@@ -10,7 +10,7 @@ void FUN_0c2e4fe0(void)
     *(byte *)(iRam200d0d2c + 0x14) = *(byte *)(iRam200d0d2c + 0x14) | 1;
     FUN_0c2dd6f0(0x16,1);
     FUN_0c2dd6ca(9);
-    func_0x0c06b0e8(6,0x2c6e688f,0x2c6e6851,0x2c6e8b84);
+    FUN_0c06b0e8(6,0x2c6e688f,0x2c6e6851,0x2c6e8b84);
   }
   if ((uint)uRam200d0d30 == uRam200d0d6c + 5) {
     FUN_0c2e4d2c();
@@ -28,7 +28,7 @@ void FUN_0c2e4fe0(void)
     FUN_0c2dd6ca(9);
     uVar1 = 0x2c6e688f;
   }
-  func_0x0c06b0e8(6,uVar1,0x2c6e6851,0x2c6e8b84);
+  FUN_0c06b0e8(6,uVar1,0x2c6e6851,0x2c6e8b84);
   return;
 }
 

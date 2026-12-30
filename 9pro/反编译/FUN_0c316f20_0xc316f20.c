@@ -1,4 +1,4 @@
-//  @ 0xc316f20  (thumb)
+// FUN_0c316f20 @ 0xc316f20  (thumb)
 
 uint FUN_0c316f20(int *param_1,ushort *param_2,int param_3)
 

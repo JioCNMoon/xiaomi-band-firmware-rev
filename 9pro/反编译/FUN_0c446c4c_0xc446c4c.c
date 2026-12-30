@@ -1,4 +1,4 @@
-//  @ 0xc446c4c  (thumb)
+// FUN_0c446c4c @ 0xc446c4c  (thumb)
 
 void FUN_0c446c4c(float param_1)
 
@@ -42,10 +42,10 @@ void FUN_0c446c4c(float param_1)
   in_stack_00000058 = 0xbf800000;
   in_stack_0000005c = 0xbf800000;
   in_stack_00000060 = 0xbf800000;
-  in_stack_00000064 = func_0x0c4868f8(unaff_r5[4],unaff_r5[5]);
+  in_stack_00000064 = FUN_0c4868f8(unaff_r5[4],unaff_r5[5]);
   in_stack_00000070 = param_1 / 100.0;
   in_stack_0000006c = 1;
-  uVar3 = func_0x0c4052e0(*(undefined4 *)(unaff_r4 + 0x100),&stack0x00000050);
+  uVar3 = FUN_0c4052e0(*(undefined4 *)(unaff_r4 + 0x100),&stack0x00000050);
   fVar2 = (float)uVar3;
   in_stack_00000078 = *unaff_r5;
   in_stack_0000007c = unaff_r5[1];
@@ -70,16 +70,16 @@ void FUN_0c446c4c(float param_1)
     in_stack_00000094 = 0.0;
   }
   in_stack_000000b4 = in_stack_000000a0;
-  func_0x0c18788a(unaff_r4 + 0x18);
-  func_0x0c486028(*(undefined4 *)(unaff_r4 + 0x1f8));
-  func_0x0c486028(in_stack_00000090);
-  func_0x0c486028(in_stack_00000094);
-  func_0x0c486028((int)((ulonglong)uVar3 >> 0x20));
-  func_0x0c486028(in_stack_0000009c);
-  func_0x0c486028(in_stack_00000098);
-  func_0x0c486028(in_stack_000000a0);
-  func_0x0c18b3e0(1,0x2c6786fb,0x2c7709fc,*unaff_r5);
-  func_0x0c18788a(unaff_r4 + 0x1e0,&stack0x00000078,0x40);
+  FUN_0c18788a(unaff_r4 + 0x18);
+  FUN_0c486028(*(undefined4 *)(unaff_r4 + 0x1f8));
+  FUN_0c486028(in_stack_00000090);
+  FUN_0c486028(in_stack_00000094);
+  FUN_0c486028((int)((ulonglong)uVar3 >> 0x20));
+  FUN_0c486028(in_stack_0000009c);
+  FUN_0c486028(in_stack_00000098);
+  FUN_0c486028(in_stack_000000a0);
+  city_list_create(1,0x2c6786fb,0x2c7709fc,*unaff_r5);
+  FUN_0c18788a(unaff_r4 + 0x1e0,&stack0x00000078,0x40);
   *unaff_r7 = in_stack_00000078;
   unaff_r7[1] = in_stack_0000007c;
   unaff_r7[2] = in_stack_00000080;

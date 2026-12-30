@@ -1,4 +1,4 @@
-//  @ 0xc079a34  (thumb)
+// FUN_0c079a34 @ 0xc079a34  (thumb)
 
 void FUN_0c079a34(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
                  undefined4 param_5,undefined4 param_6)
@@ -21,7 +21,7 @@ void FUN_0c079a34(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   uStack_24 = uRam2c5e74bc;
   uStack_20 = uRam2c5e74c0;
   uStack_1c = uRam2c5e74c4;
-  setUTCMonth(param_1,param_2,param_3,param_4,param_5,param_6,&uStack_38,&stack0xffffffe8);
+  FUN_0c079844(param_1,param_2,param_3,param_4,param_5,param_6,&uStack_38,&stack0xffffffe8);
   return;
 }
 

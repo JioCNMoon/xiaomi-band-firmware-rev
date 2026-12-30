@@ -1,4 +1,4 @@
-//  @ 0xc301040  (thumb)
+// FUN_0c301040 @ 0xc301040  (thumb)
 
 int FUN_0c301040(int param_1,undefined4 *param_2)
 
@@ -17,13 +17,13 @@ int FUN_0c301040(int param_1,undefined4 *param_2)
   if ((param_1 != 0) && (param_2 != (undefined4 *)0x0)) goto LAB_0c30105a;
   uVar2 = 0x85f;
   while( true ) {
-    param_1 = func_0x0c064b8a(0x2c6f0d92,uVar2,0);
+    param_1 = FUN_0c064b8a(0x2c6f0d92,uVar2,0);
 LAB_0c30105a:
     piVar4 = *(int **)(param_1 + 0x1c);
     if ((piVar4 != (int *)0x0) && (*piVar4 != 0)) break;
     uVar2 = 0x864;
   }
-  iVar1 = func_0x0c069e40(piVar4 + 2);
+  iVar1 = FUN_0c069e40(piVar4 + 2);
   if (-1 < iVar1) {
     iVar1 = *piVar4;
     uStack_34 = *(int *)(iVar1 + 0x14) + (uint)*(ushort *)(iVar1 + 0x1a) * -8;
@@ -51,7 +51,7 @@ LAB_0c30105a:
       param_2[2] = 0x200;
       param_2[0xc] = uStack_28;
       param_2[0xd] = uStack_24;
-      func_0x0c069ed4(piVar4 + 2);
+      FUN_0c069ed4(piVar4 + 2);
       iVar1 = 0;
     }
   }

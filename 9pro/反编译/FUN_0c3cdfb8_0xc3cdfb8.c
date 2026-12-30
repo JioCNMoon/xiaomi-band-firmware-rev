@@ -1,4 +1,4 @@
-//  @ 0xc3cdfb8  (thumb)
+// FUN_0c3cdfb8 @ 0xc3cdfb8  (thumb)
 
 undefined4 FUN_0c3cdfb8(int param_1)
 
@@ -14,10 +14,10 @@ undefined4 FUN_0c3cdfb8(int param_1)
   if (param_1 != 0) {
     bVar1 = func_0x0c434888();
     iVar3 = -(bVar1 + 8 & 0x1f8);
-    func_0x0c0669b4((int)auStack_1c + iVar3 + -4,param_1);
+    FUN_0c0669b4((int)auStack_1c + iVar3 + -4,param_1);
     auStack_1c[0] = 0;
-    uVar2 = func_0x0c066952((int)auStack_1c + iVar3 + -4,0x2c65f041,auStack_1c);
-    iVar3 = func_0x0c066952(0,0x2c742470,auStack_1c);
+    uVar2 = FUN_0c066952((int)auStack_1c + iVar3 + -4,0x2c65f041,auStack_1c);
+    iVar3 = FUN_0c066952(0,0x2c742470,auStack_1c);
     iVar4 = FUN_0c3c7674(uVar2);
     if (iVar4 != 0) {
       psVar5 = *(short **)(iVar4 + 0x2c);

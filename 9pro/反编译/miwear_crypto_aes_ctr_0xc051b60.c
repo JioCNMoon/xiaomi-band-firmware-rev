@@ -11,7 +11,7 @@ void miwear_crypto_aes_ctr(undefined4 param_1,int param_2,undefined4 param_3)
   
   iVar1 = FUN_0c04b8a4(param_2 + 9);
   if (iVar1 == 0) {
-    func_0x0c460ac4(1,1,0x2c5dbb99,0x2c5dcd57,0xa4);
+    FUN_0c460ac4(1,1,0x2c5dbb99,0x2c5dcd57,0xa4);
   }
   else {
     *(undefined1 *)(iVar1 + 1) = 0xb5;
@@ -33,7 +33,7 @@ void miwear_crypto_aes_ctr(undefined4 param_1,int param_2,undefined4 param_3)
     *(char *)(iVar1 + param_2 + 7) = cVar2;
     *(char *)(iVar1 + param_2 + 8U) = cVar4;
     if (param_2 == 0xfff8) {
-      func_0x0c460ac4(1,1,0x2c5dbb99,0x2c5dcfe6,0x96);
+      FUN_0c460ac4(1,1,0x2c5dbb99,0x2c5dcfe6,0x96);
     }
     else {
       gap_smp_request_callback(iVar1,param_2 + 8U & 0xffff);

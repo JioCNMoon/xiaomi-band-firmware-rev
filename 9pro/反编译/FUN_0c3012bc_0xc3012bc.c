@@ -1,4 +1,4 @@
-//  @ 0xc3012bc  (thumb)
+// FUN_0c3012bc @ 0xc3012bc  (thumb)
 
 undefined4 FUN_0c3012bc(int param_1,int param_2)
 
@@ -7,7 +7,7 @@ undefined4 FUN_0c3012bc(int param_1,int param_2)
   ushort uVar1;
   
   if ((param_1 == 0) || (param_2 == 0)) {
-    func_0x0c064b8a(0x2c6f0da3,0x3b1,0);
+    FUN_0c064b8a(0x2c6f0da3,0x3b1,0);
     param_2 = extraout_r1;
   }
   uVar1 = (ushort)*(byte *)(param_2 + 8);

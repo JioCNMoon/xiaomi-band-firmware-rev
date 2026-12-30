@@ -1,4 +1,4 @@
-//  @ 0xc3238a0  (thumb)
+// FUN_0c3238a0 @ 0xc3238a0  (thumb)
 
 undefined4 FUN_0c3238a0(int *param_1)
 
@@ -31,7 +31,7 @@ undefined4 FUN_0c3238a0(int *param_1)
     }
   }
   else {
-    iVar2 = func_0x0c310bd4(0xc);
+    iVar2 = FUN_0c310bd4(0xc);
     if (iVar2 != 0) {
       iVar2 = (uint)*pbVar3 + (uint)*(ushort *)(param_1 + 2) * 0x10000;
       if ((pbVar3[1] & 2) == 0) {

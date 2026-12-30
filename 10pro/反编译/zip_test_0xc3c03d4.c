@@ -1,4 +1,4 @@
-// zip_test @ 0xc3c03d4  (FUN_0c3a2658)
+// zip_test @ 0xc3c03d4  (thumb)
 
 undefined4 * zip_test(undefined4 *param_1)
 
@@ -26,7 +26,7 @@ undefined4 * zip_test(undefined4 *param_1)
       while( true ) {
         if (uVar2 <= uVar1) {
           param_1[4] = uVar5;
-          func_0x0c688860(param_1[1]);
+          FUN_0c688860(param_1[1]);
           return param_1;
         }
         bVar6 = uVar1 + 1 == uVar2;
@@ -42,7 +42,7 @@ undefined4 * zip_test(undefined4 *param_1)
       }
     }
   }
-  func_0x0c688860(param_1[1]);
+  FUN_0c688860(param_1[1]);
   return param_1;
 }
 

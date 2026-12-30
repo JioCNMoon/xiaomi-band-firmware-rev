@@ -1,4 +1,4 @@
-//  @ 0xc432d00  (thumb)
+// FUN_0c432d00 @ 0xc432d00  (thumb)
 
 void FUN_0c432d00(void)
 
@@ -10,17 +10,16 @@ void FUN_0c432d00(void)
   int unaff_r4;
   undefined4 *unaff_r8;
   
-  func_0x0c1e4450();
-  uVar1 = func_0x0c1debbc();
-  func_0x0c2eee14(uVar1,0x200c9c9c,0xff,0);
-  uVar2 = func_0x0c29b746(*unaff_r8);
-  func_0x0c1e4450(uVar1,0x2c6ce08f,uVar2,0x200cec94);
-  iVar3 = func_0x0c1bb09c();
-  iVar4 = func_0x0c1bb09c(uVar1);
-  func_0x0c1bafe2(*(undefined4 *)(unaff_r4 + 0x18),2,(int)(short)-(short)((iVar3 + iVar4) / 2),0x12d
-                 );
-  func_0x0c1bc8b8();
-  func_0x0c1bc8b8(uVar1);
+  check_support_language();
+  uVar1 = FUN_0c1debbc();
+  FUN_0c2eee14(uVar1,0x200c9c9c,0xff,0);
+  uVar2 = FUN_0c29b746(*unaff_r8);
+  check_support_language(uVar1,0x2c6ce08f,uVar2,0x200cec94);
+  iVar3 = FUN_0c1bb09c();
+  iVar4 = FUN_0c1bb09c(uVar1);
+  FUN_0c1bafe2(*(undefined4 *)(unaff_r4 + 0x18),2,(int)(short)-(short)((iVar3 + iVar4) / 2),0x12d);
+  watch_sport_swim_outdoor();
+  watch_sport_swim_outdoor(uVar1);
   return;
 }
 

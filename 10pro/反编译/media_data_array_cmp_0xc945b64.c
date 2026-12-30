@@ -1,4 +1,4 @@
-// media_data_array_cmp @ 0xc945b64  (FUN_0c3a2658)
+// media_data_array_cmp @ 0xc945b64  (thumb)
 
 undefined4 media_data_array_cmp(int *param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 
@@ -53,7 +53,7 @@ LAB_0c945bbe:
     }
   }
 LAB_0c945c2e:
-  uVar2 = func_0x0c8c7a9c(param_1);
+  uVar2 = FUN_0c8c7a9c(param_1);
   return uVar2;
 LAB_0c945bc8:
   if ((int)((uint)*(byte *)(piVar4 + 5) << 0x1f) < 0) {

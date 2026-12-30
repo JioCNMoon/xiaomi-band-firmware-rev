@@ -1,4 +1,4 @@
-// FUN_0c7f4a70 @ 0xc7f4a70  (FUN_0c3a2658)
+// FUN_0c7f4a70 @ 0xc7f4a70  (thumb)
 
 void FUN_0c7f4a70(int param_1)
 
@@ -10,7 +10,7 @@ void FUN_0c7f4a70(int param_1)
   uStack_c = *(undefined1 *)(param_1 + 8);
   piVar1 = *(int **)(*(int *)(param_1 + 4) + 0x28);
   if (piVar1 == (int *)0x0) {
-    func_0x0c85475c(2,0x2cc99180,0x2cb81714,0xeb);
+    FUN_0c85475c(2,0x2cc99180,0x2cb81714,0xeb);
   }
   else {
     auStack_10[0] = 2;

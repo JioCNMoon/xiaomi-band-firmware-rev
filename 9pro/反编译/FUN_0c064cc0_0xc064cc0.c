@@ -1,4 +1,4 @@
-//  @ 0xc064cc0  (thumb)
+// FUN_0c064cc0 @ 0xc064cc0  (thumb)
 
 /* WARNING: Type propagation algorithm not settling */
 
@@ -20,7 +20,7 @@ undefined4 FUN_0c064cc0(uint param_1,int param_2)
     aiStack_20[1] = 0;
     aiStack_20[2] = 0;
     if (((aiStack_20[0] == 0) || (iVar1 = FUN_0c064a32(aiStack_20 + 1,(int)uVar3), -1 < iVar1)) &&
-       (iVar1 = func_0x0c03c26c(param_1,aiStack_20,auStack_30), iVar1 == 0)) {
+       (iVar1 = FUN_0c03c26c(param_1,aiStack_20,auStack_30), iVar1 == 0)) {
       return auStack_30[0];
     }
   }

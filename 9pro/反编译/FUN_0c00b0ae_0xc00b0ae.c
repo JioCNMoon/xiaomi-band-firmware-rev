@@ -1,4 +1,4 @@
-//  @ 0xc00b0ae  (thumb)
+// FUN_0c00b0ae @ 0xc00b0ae  (thumb)
 
 int FUN_0c00b0ae(uint param_1)
 
@@ -10,7 +10,7 @@ int FUN_0c00b0ae(uint param_1)
   undefined1 auStack_114 [254];
   undefined2 uStack_16;
   
-  iVar1 = func_0x0c00b164();
+  iVar1 = FUN_0c00b164();
   if (iVar1 == 0) {
     if (bRam200b0e6c < 4) {
       iVar1 = 0;

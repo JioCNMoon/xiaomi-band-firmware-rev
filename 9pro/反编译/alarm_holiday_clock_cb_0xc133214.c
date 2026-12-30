@@ -10,11 +10,11 @@ int alarm_holiday_clock_cb(int param_1,undefined1 *param_2)
   undefined4 uStack_1c;
   
   puVar3 = *(undefined4 **)(param_1 + 0x124);
-  iVar1 = func_0x0c4578ac(*(undefined4 *)(param_1 + 0xbf4),&uStack_1c,&uStack_20);
+  iVar1 = FUN_0c4578ac(*(undefined4 *)(param_1 + 0xbf4),&uStack_1c,&uStack_20);
   if (iVar1 == 0) {
     iVar2 = func_0x0c434920(uStack_1c,0,uStack_20);
     if (iVar2 == 0) {
-      iVar2 = func_0x0c2fe30c(uStack_1c,1);
+      iVar2 = clearExcept(uStack_1c,1);
       puVar3[2] = iVar2;
       *puVar3 = uStack_1c;
       puVar3[1] = uStack_1c;

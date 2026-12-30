@@ -1,4 +1,4 @@
-//  @ 0xc300838  (thumb)
+// FUN_0c300838 @ 0xc300838  (thumb)
 
 uint FUN_0c300838(int *param_1,undefined4 param_2,int param_3,uint param_4)
 
@@ -10,7 +10,7 @@ uint FUN_0c300838(int *param_1,undefined4 param_2,int param_3,uint param_4)
   if (param_1[0xc] == 0) {
     iVar2 = *param_1;
     if (iVar2 == 0) {
-      func_0x0c064b8a(0x2c6f0d7d,0x21d,0);
+      FUN_0c064b8a(0x2c6f0d7d,0x21d,0);
     }
     iVar3 = *(int *)(iVar2 + 0x10);
     if ((*(ushort *)(iVar2 + 0xe) & 0xf) == 7) {

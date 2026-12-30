@@ -1,4 +1,4 @@
-//  @ 0xc0ffd16  (thumb)
+// FUN_0c0ffd16 @ 0xc0ffd16  (thumb)
 
 void FUN_0c0ffd16(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -22,7 +22,7 @@ void FUN_0c0ffd16(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
   }
   if ((iVar2 != 0) &&
      (iVar4 = (int)(short)piVar3[8], iVar1 = iVar4 + 1, iVar1 < 0 != SCARRY4(iVar4,1))) {
-    func_0x0c10ab7c(param_1,*(int *)(param_1 + 0xc) + iVar2 * 0x10,0,iVar1,param_4);
+    app_widget_on_pause(param_1,*(int *)(param_1 + 0xc) + iVar2 * 0x10,0,iVar1,param_4);
   }
   *(int *)(param_1 + 0xc) = *(int *)(param_1 + 0xc) + iVar2 * 0x10;
   return;

@@ -1,4 +1,6 @@
-//  @ 0xc1077b4  (thumb)
+// FUN_0c1077b4 @ 0xc1077b4  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0c1077b4(undefined4 param_1)
 
@@ -38,10 +40,10 @@ undefined4 FUN_0c1077b4(undefined4 param_1)
   else {
     if (iVar4 != 2) {
       if (iVar4 == 0) {
-        uVar16 = func_0x0c48606c((int)(uVar15 >> 0xb),(int)((uVar15 >> 0xb) >> 0x20));
-        uVar16 = func_0x0c4860d8((int)uVar16,(int)((ulonglong)uVar16 >> 0x20),0,0x3ca00000);
+        uVar16 = FUN_0c48606c((int)(uVar15 >> 0xb),(int)((uVar15 >> 0xb) >> 0x20));
+        uVar16 = FUN_0c4860d8((int)uVar16,(int)((ulonglong)uVar16 >> 0x20),0,0x3ca00000);
         uVar3 = (undefined4)((ulonglong)uVar16 >> 0x20);
-        calendar_destroy(param_1,uVar3,(int)uVar16,uVar3);
+        FUN_0c107232(param_1,uVar3,(int)uVar16,uVar3);
         return 1;
       }
       uVar3 = FUN_0c100968(param_1,0x2c64bc7e);
@@ -56,7 +58,7 @@ undefined4 FUN_0c1077b4(undefined4 param_1)
   bVar14 = (uint)lVar18 < uStack_34;
   if ((int)((iVar4 - iVar13) - (uint)bVar14) < 0 !=
       (SBORROW4(iVar4,iVar13) != SBORROW4(iVar4 - iVar13,(uint)bVar14))) {
-    on_destroy(param_1,1,0x2c64bc98);
+    FUN_0c105334(param_1,1,_FUN_0c107910);
   }
   uVar1 = lVar18 - lVar17;
   uVar9 = (uint)uVar1;

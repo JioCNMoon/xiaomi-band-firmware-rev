@@ -1,4 +1,4 @@
-//  @ 0xc304f3c  (thumb)
+// FUN_0c304f3c @ 0xc304f3c  (thumb)
 
 undefined4 FUN_0c304f3c(int param_1,undefined4 *param_2,char *param_3)
 
@@ -23,7 +23,7 @@ LAB_0c304f54:
 LAB_0c304fa2:
         param_3 = pcVar4 + 1;
       }
-      pcVar2 = (char *)func_0x0c0667a4(param_3,0x2f);
+      pcVar2 = (char *)FUN_0c0667a4(param_3,0x2f);
       if (pcVar2 == (char *)0x0) {
         iStack_24 = func_0x0c434888(param_3);
       }
@@ -41,7 +41,7 @@ LAB_0c304fa2:
         if (pcVar4 == (char *)0x0) {
           return 0xfffffffe;
         }
-        func_0x0c064b8a(0x2c6f164f,0x74,0);
+        FUN_0c064b8a(0x2c6f164f,0x74,0);
         goto LAB_0c304fa2;
       }
       while( true ) {

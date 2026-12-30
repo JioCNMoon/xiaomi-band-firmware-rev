@@ -1,4 +1,4 @@
-//  @ 0xc4a238c  (thumb)
+// FUN_0c4a238c @ 0xc4a238c  (thumb)
 
 int FUN_0c4a238c(undefined4 param_1,int *param_2)
 
@@ -46,7 +46,7 @@ int FUN_0c4a238c(undefined4 param_1,int *param_2)
     }
     param_2[4] = 0;
     if (*param_2 == 0) {
-LAB_0c4a2470:
+code_r0x0c4a2470:
       iVar5 = hal_uart_dma_send(puVar9[0x17],puVar9 + 0x14,puVar9 + 0x15,puVar9 + 0x16,puVar9 + 0x13
                                );
       if (iVar5 == 0) {
@@ -78,7 +78,7 @@ LAB_0c4a2470:
           param_2[0xb] = iVar5 - uVar10;
           param_2[0xd] = uVar2 | uVar7 << 0x10;
         }
-        func_0x0c4a1f2c(0);
+        FUN_0c4a1f2c(0);
         FUN_0c4a2168(0x14,0xffffffff);
         return 0;
       }
@@ -94,7 +94,7 @@ LAB_0c4a2470:
         if (iVar5 == 0) {
           param_2[6] = puVar9[3];
           param_2[8] = puVar9[7];
-          goto LAB_0c4a2470;
+          goto code_r0x0c4a2470;
         }
       }
       FUN_0c4a2344(puVar9);
@@ -115,10 +115,10 @@ LAB_0c4a2470:
   case 4:
     iVar5 = *param_2;
     iVar8 = *(int *)(iVar5 + (param_2[3] + 6) * 4);
-    thunk_FUN_0c4a29e8();
+    FUN_0c4a1f4c();
     iVar4 = *(int *)(iVar5 + (param_2[3] + 2) * 4);
     iVar5 = param_2[1];
-    func_0x0c4a1f2c(1);
+    FUN_0c4a1f2c(1);
     FUN_0c4a2168(0x500,iVar8 + (iVar5 - iVar4));
     FUN_0c4a2168(0x504,param_2[2] + 7U >> 3);
     break;
@@ -127,15 +127,15 @@ LAB_0c4a2470:
     if (iVar5 == 0) {
       return 4;
     }
-    func_0x0c4a1f2c(0);
+    FUN_0c4a1f2c(0);
     break;
   case 6:
     if (param_2 == (int *)0x0) {
       return 3;
     }
-    thunk_FUN_0c4a28e0();
+    FUN_0c4a2002();
     FUN_0c4a21ea(1);
-    func_0x0c4a1f2c(0);
+    FUN_0c4a1f2c(0);
     FUN_0c4a2168(0x14,0xffffffff);
     uVar2 = param_2[0x18];
     iVar5 = param_2[0x14];
@@ -152,20 +152,20 @@ LAB_0c4a2470:
     iVar5 = param_2[0x16];
     uStack_30 = 0;
     uStack_2c = 0;
-    thunk_FUN_0c4a29e8();
-    func_0x0c4a1f2c(1);
+    FUN_0c4a1f4c();
+    FUN_0c4a1f2c(1);
     FUN_0c4a2168(0x500,iVar5);
     FUN_0c4a2168(0x504,iVar4 * 4 + 0x23U >> 3);
     iVar5 = FUN_0c4a21ac(1000,0xffffffff,&uStack_30);
     if (iVar5 == 0) {
       return 4;
     }
-    func_0x0c4a1f2c(0);
+    FUN_0c4a1f2c(0);
     return 0;
   case 7:
     break;
   case 8:
-    iVar5 = func_0x0c4a21d8(param_2[1],param_2[2],param_2[3],param_2 + 6);
+    iVar5 = FUN_0c4a21d8(param_2[1],param_2[2],param_2[3],param_2 + 6);
     param_2[5] = iVar5;
     if (iVar5 == 0) {
       return 5;

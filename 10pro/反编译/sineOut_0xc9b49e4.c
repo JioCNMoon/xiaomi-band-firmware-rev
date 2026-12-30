@@ -1,4 +1,4 @@
-// sineOut @ 0xc9b49e4  (FUN_0c3a2658)
+// sineOut @ 0xc9b49e4  (thumb)
 
 void sineOut(int param_1)
 
@@ -6,7 +6,7 @@ void sineOut(int param_1)
   undefined4 uVar1;
   undefined4 uVar2;
   int iVar3;
-  undefined4 uStack_38;
+  undefined *puStack_38;
   undefined4 uStack_34;
   undefined4 uStack_30;
   undefined4 uStack_2c;
@@ -20,14 +20,14 @@ void sineOut(int param_1)
   uVar1 = *(undefined4 *)(param_1 + 0x14);
   circlularInOut(0x2ccae270,0x19);
   uStack_34 = *(undefined4 *)(iVar3 + 8);
-  uStack_38 = 0xca745d5;
+  puStack_38 = &UNK_0ca745d5;
   uStack_30 = 0;
   uStack_28 = 0;
   uStack_24 = 0;
   uStack_1c = 4;
   uStack_2c = uVar2;
   uStack_20 = uVar1;
-  alipay_query_binding_result(&uStack_38);
+  alipay_query_binding_result(&puStack_38);
   return;
 }
 

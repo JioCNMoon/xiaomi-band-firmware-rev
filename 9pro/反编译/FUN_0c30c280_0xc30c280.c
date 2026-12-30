@@ -1,4 +1,4 @@
-//  @ 0xc30c280  (thumb)
+// FUN_0c30c280 @ 0xc30c280  (thumb)
 
 int FUN_0c30c280(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -31,7 +31,7 @@ LAB_0c30c2ea:
       goto LAB_0c30c2ee;
     }
     if (iVar2 != 0) {
-      iVar4 = func_0x0c066608(auStack_24[0],0x2c62b00f,2);
+      iVar4 = FUN_0c066608(auStack_24[0],0x2c62b00f,2);
       if (iVar4 == 0) {
         uVar3 = 0xffffffea;
         goto LAB_0c30c2ee;

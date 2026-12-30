@@ -1,4 +1,4 @@
-//  @ 0xc106cac  (thumb)
+// FUN_0c106cac @ 0xc106cac  (thumb)
 
 void FUN_0c106cac(undefined4 param_1)
 

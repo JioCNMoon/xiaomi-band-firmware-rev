@@ -5,7 +5,7 @@ int ftl_mtd_bread(void)
 {
   int iVar1;
   
-  iVar1 = func_0x0c003b8c();
+  iVar1 = btn_write();
   if (iVar1 != 0) {
     iVar1 = 1;
   }

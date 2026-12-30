@@ -1,11 +1,11 @@
-// FUN_0c7d63b8 @ 0xc7d63b8  (FUN_0c3a2658)
+// FUN_0c7d63b8 @ 0xc7d63b8  (thumb)
 
 int FUN_0c7d63b8(void)
 
 {
   int iVar1;
   
-  iVar1 = func_0x0c1bda88();
+  iVar1 = FUN_0c1bda88();
   if (iVar1 != 0) {
     iVar1 = 1;
   }

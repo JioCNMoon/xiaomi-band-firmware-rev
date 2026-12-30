@@ -26,18 +26,18 @@ void uorb_data_update_cb(void)
     while( true ) {
       do {
         iVar14 = unaff_r4 + 0x2c8;
-        iVar2 = tv_weather_create(iVar14);
+        iVar2 = FUN_0c1903a4(iVar14);
         if (iVar2 != 0) {
           return;
         }
         iVar11 = unaff_r4 + 0x2d8;
-        iVar2 = tv_weather_create(iVar11);
+        iVar2 = FUN_0c1903a4(iVar11);
         if (iVar2 != 0) {
           return;
         }
-        widget_update();
+        FUN_0c1903b4();
         puVar13 = *(uint **)(unaff_r7 + 4);
-        widget_update(unaff_r7 + 0xe0,iVar11);
+        FUN_0c1903b4(unaff_r7 + 0xe0,iVar11);
         puVar3 = *(uint **)(unaff_r7 + 0xe4);
       } while ((*unaff_r7 == '\0') || (unaff_r7[0xe0] == '\0'));
       uVar4 = *puVar13;
@@ -64,8 +64,8 @@ LAB_0c195b20:
         *(uint *)(iVar2 + 0x1d8) = puVar3[4];
         *(short *)(unaff_r4 + 0xcc) = sVar1;
         *(int *)(unaff_r4 + 0xd0) = unaff_r4 + 0x1c8;
-        widget_update(iVar14);
-        widget_update(iVar11);
+        FUN_0c1903e8(iVar14);
+        FUN_0c1903e8(iVar11);
         if (8 < iVar12) {
           func_0x0c4349c0(unaff_r7 + 0x1c8,0,0x150);
           unaff_r7[0x1c8] = '\b';
@@ -93,16 +93,16 @@ LAB_0c195b20:
         *unaff_r5 = iVar2;
       }
       else {
-        func_0x0c06b0e8(7,0x2c673b58,0x2c670e35,0x2c6730f8);
-        widget_update(iVar11);
+        FUN_0c06b0e8(7,0x2c673b58,0x2c670e35,0x2c6730f8);
+        FUN_0c1903e8(iVar11);
       }
     }
     if (uVar9 < uVar15 || uVar15 - uVar9 < (uint)(uVar6 <= uVar4)) goto LAB_0c195b20;
     uVar7 = uVar6 - uVar4;
     uVar6 = (uVar9 - uVar15) - (uint)(uVar6 < uVar4);
     if (uVar6 == 0 && (99 < uVar7) <= uVar6) goto LAB_0c195b20;
-    widget_update(iVar14,uVar4,uVar7,uVar6 - (99 >= uVar7));
-    func_0x0c06b0e8(7,0x2c673b6f,0x2c670e35,0x2c6730f8);
+    FUN_0c1903e8(iVar14,uVar4,uVar7,uVar6 - (99 >= uVar7));
+    FUN_0c06b0e8(7,0x2c673b6f,0x2c670e35,0x2c6730f8);
   } while( true );
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc14355c  (thumb)
+// FUN_0c14355c @ 0xc14355c  (thumb)
 
 uint FUN_0c14355c(undefined4 param_1,undefined4 param_2,uint param_3,int param_4)
 
@@ -30,14 +30,14 @@ uint FUN_0c14355c(undefined4 param_1,undefined4 param_2,uint param_3,int param_4
   }
 LAB_0c14358c:
   if (*(int *)(param_4 + 0xc) == 0) {
-    iVar5 = func_0x0c06f4ac();
-    uVar7 = func_0x0c069f18(param_1,1,uVar7,iVar5 + 0xc4);
-    iVar5 = func_0x0c06f4ac();
+    iVar5 = FUN_0c06f4ac();
+    uVar7 = FUN_0c069f18(param_1,1,uVar7,iVar5 + 0xc4);
+    iVar5 = FUN_0c06f4ac();
     if ((int)((uint)*(byte *)(iVar5 + 0x132) << 0x1e) < 0) {
       iVar5 = *(int *)(param_4 + 0x40);
       if (iVar5 != 0) {
-        puVar2 = (undefined4 *)func_0x0c064120();
-        uVar3 = func_0x0c068494(*puVar2);
+        puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+        uVar3 = CURL_SSLVERSION_TLSv1_3(*puVar2);
         battery_aod_mode(iVar5,0x2c6594f8,uVar3);
         *(undefined4 *)(param_4 + 0x40) = 0;
       }

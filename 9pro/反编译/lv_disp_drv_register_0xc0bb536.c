@@ -23,7 +23,7 @@ undefined4 lv_disp_drv_register(void)
     *(undefined4 *)(*(int *)(unaff_r7 + 0xc) + 0x150) = 0;
   }
   if (*(int *)(unaff_r7 + 8) != unaff_r5) {
-    func_0x0c070790();
+    FUN_0c070790();
   }
   return unaff_r4;
 }

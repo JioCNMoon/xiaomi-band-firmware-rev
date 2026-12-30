@@ -1,4 +1,4 @@
-//  @ 0xc2e6884  (thumb)
+// FUN_0c2e6884 @ 0xc2e6884  (thumb)
 
 uint FUN_0c2e6884(int param_1)
 
@@ -15,9 +15,9 @@ uint FUN_0c2e6884(int param_1)
   uVar7 = *(uint *)(param_1 + 0x20);
   uVar4 = *(undefined4 *)(param_1 + 0x2c);
   uVar6 = *(undefined4 *)(param_1 + 0x30);
-  uVar2 = func_0x0c1d8286(uVar6,0,uVar4,(uVar7 << 8) >> 0x18,(uVar5 << 8) >> 0x18);
-  uVar3 = func_0x0c1d8286(uVar6,0,uVar4,(uVar7 << 0x10) >> 0x18,(uVar5 << 0x10) >> 0x18);
-  bVar1 = func_0x0c1d8286(uVar6,0,uVar4,uVar7 & 0xff,uVar5 & 0xff);
+  uVar2 = FUN_0c1d8286(uVar6,0,uVar4,(uVar7 << 8) >> 0x18,(uVar5 << 8) >> 0x18);
+  uVar3 = FUN_0c1d8286(uVar6,0,uVar4,(uVar7 << 0x10) >> 0x18,(uVar5 << 0x10) >> 0x18);
+  bVar1 = FUN_0c1d8286(uVar6,0,uVar4,uVar7 & 0xff,uVar5 & 0xff);
   return (uint)bVar1 | (uVar2 & 0xff) << 0x10 | (uVar3 & 0xff) << 8;
 }
 

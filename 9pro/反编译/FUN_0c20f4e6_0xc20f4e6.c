@@ -1,4 +1,4 @@
-//  @ 0xc20f4e6  (thumb)
+// FUN_0c20f4e6 @ 0xc20f4e6  (thumb)
 
 void FUN_0c20f4e6(void)
 
@@ -22,13 +22,13 @@ void FUN_0c20f4e6(void)
   *(short *)((int)unaff_r7 + 0x2a) = (short)unaff_r6;
   *(undefined1 *)(unaff_r7 + 0xb) = 3;
   unaff_r7[0xf] = unaff_r9;
-  func_0x0c3ca7b4(unaff_r7 + 9);
+  FUN_0c3ca7b4(unaff_r7 + 9);
   *(undefined2 *)unaff_r7 = unaff_r5;
   iVar1 = iRam200a1d40;
   *(undefined2 *)((int)unaff_r7 + 2) = unaff_r4;
   (**(code **)(iVar1 + 0x2c))(0x100000,*unaff_r7);
   if ((unaff_r6 != 0x16) || ((unaff_r8 != 0x20 && (unaff_r8 != 0x2c)))) {
-    func_0x0c219344();
+    FUN_0c219344();
   }
   return;
 }

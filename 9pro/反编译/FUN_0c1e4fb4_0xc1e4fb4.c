@@ -1,4 +1,4 @@
-//  @ 0xc1e4fb4  (thumb)
+// FUN_0c1e4fb4 @ 0xc1e4fb4  (thumb)
 
 void FUN_0c1e4fb4(int param_1)
 
@@ -20,13 +20,14 @@ void FUN_0c1e4fb4(int param_1)
     *(short *)(param_1 + 0x26) = sVar1;
     *(ushort *)(param_1 + 0x28) = (sVar1 - (short)uVar6 * (short)((uVar7 & 0xffff) / uVar6)) + uVar2
     ;
-    iVar4 = func_0x0c1ba7f6(param_1,0);
-    sVar3 = func_0x0c1ba810(param_1,0);
+    iVar4 = FUN_0c1ba7f6(param_1,0);
+    sVar3 = FUN_0c1ba810(param_1,0);
     sVar1 = *(short *)(iVar4 + 8);
-    iVar4 = func_0x0c1bb024(param_1);
-    uVar5 = func_0x0c1d1eb0(param_1);
-    func_0x0c1b90fe(uVar5,(int)(short)(((short)(iVar4 / 2) - sVar1 / 2) -
-                                      *(short *)(param_1 + 0x26) * (sVar1 + sVar3)));
+    iVar4 = FUN_0c1bb024(param_1);
+    uVar5 = FUN_0c1d1eb0(param_1);
+    nfc_nfcid_crack_sector_callback
+              (uVar5,(int)(short)(((short)(iVar4 / 2) - sVar1 / 2) -
+                                 *(short *)(param_1 + 0x26) * (sVar1 + sVar3)));
   }
   return;
 }

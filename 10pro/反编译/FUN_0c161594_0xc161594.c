@@ -1,4 +1,4 @@
-// FUN_0c161594 @ 0xc161594  (FUN_0c3a2658)
+// FUN_0c161594 @ 0xc161594  (thumb)
 
 undefined4 FUN_0c161594(int param_1,undefined4 param_2)
 
@@ -11,8 +11,8 @@ undefined4 FUN_0c161594(int param_1,undefined4 param_2)
   
   func_0x0c4c9228(param_1,0x13,param_2);
   func_0x0c4c8788(param_1);
-  F8f(param_1);
-  iVar2 = func_0x0c1614cc(param_1);
+  FUN_0c1614f0(param_1);
+  iVar2 = FUN_0c1614cc(param_1);
   uVar3 = iVar2 >> 4;
   iVar2 = *(int *)((uint)*(byte *)(param_1 + 0x200f76c2) * 4 + 0x2ccd4134);
   cVar1 = *(char *)(iVar2 + 5);

@@ -1,9 +1,9 @@
-// circlularIn @ 0xc9b31ec  (FUN_0c3a2658)
+// circlularIn @ 0xc9b31ec  (thumb)
 
 void circlularIn(void)
 
 {
-  func_0x0c9af7c4();
+  FUN_0c9af7c4();
   return;
 }
 

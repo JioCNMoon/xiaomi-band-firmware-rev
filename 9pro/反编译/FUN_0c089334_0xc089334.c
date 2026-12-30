@@ -1,4 +1,4 @@
-//  @ 0xc089334  (thumb)
+// FUN_0c089334 @ 0xc089334  (thumb)
 
 void FUN_0c089334(int param_1)
 
@@ -10,12 +10,12 @@ void FUN_0c089334(int param_1)
       *(undefined1 *)(param_1 + 0x238) = 1;
       uVar1 = FUN_0c064cc0(3,0);
       FUN_0c0647a0(*(undefined4 *)(param_1 + 0x23c),3);
-      func_0x0c0400e0(*(undefined4 *)(param_1 + 0x23c),0);
+      inject_libuv_memfunc(*(undefined4 *)(param_1 + 0x23c),0);
       *(undefined4 *)(param_1 + 0x23c) = 0;
       FUN_0c064cc0(3,uVar1);
     }
     if (*(int *)(param_1 + 4) != 0) {
-      func_0x0c2fdba4();
+      FUN_0c2fdba4();
     }
     FUN_0c070790(param_1);
   }

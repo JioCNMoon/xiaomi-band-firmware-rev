@@ -6,7 +6,7 @@ gh3x2x_calcu_first_enable_fifowtm
 
 {
   if (((param_1 & 0x2c000000) != 0x2c000000) && ((param_1 & 0x28000000) != 0x28000000)) {
-    func_0x0c009598(0x11,0x20084492,param_1,param_1 & 0x28000000,param_4);
+    FUN_0c009598(0x11,0x20084492,param_1,param_1 & 0x28000000,param_4);
     func_0x0c00e620(0x200844b1,0xa86,0x200843e4);
   }
   return 0;

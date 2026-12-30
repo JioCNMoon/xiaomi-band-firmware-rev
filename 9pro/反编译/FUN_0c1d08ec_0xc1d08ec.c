@@ -1,4 +1,4 @@
-//  @ 0xc1d08ec  (thumb)
+// FUN_0c1d08ec @ 0xc1d08ec  (thumb)
 
 void FUN_0c1d08ec(int *param_1)
 
@@ -12,9 +12,9 @@ void FUN_0c1d08ec(int *param_1)
   if (iVar3 != 0) {
     iVar4 = *(int *)(iVar3 + 4);
     uVar2 = FUN_0c1c073c(iVar3,0);
-    func_0x0c1d7422(uVar2,0x7e7 - *(short *)(iVar4 + 0x2c));
+    FUN_0c1d7422(uVar2,0x7e7 - *(short *)(iVar4 + 0x2c));
     uVar2 = FUN_0c1c073c(iVar3,1);
-    func_0x0c1d7422(uVar2,*(char *)(iVar4 + 0x2e) + -1);
+    FUN_0c1d7422(uVar2,*(char *)(iVar4 + 0x2e) + -1);
     return;
   }
                     /* WARNING: Does not return */

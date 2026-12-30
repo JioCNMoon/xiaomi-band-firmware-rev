@@ -39,7 +39,7 @@ undefined8 end_reminder_timer_cb(undefined4 param_1)
         iVar4 = (int)((ulonglong)uVar10 >> 0x20);
         if ((int)uVar10 != 0) goto LAB_0c16db02;
       }
-      uVar10 = func_0x0c442bbe(uVar1,uVar3,&iStack_44,&uStack_48);
+      uVar10 = nuttx_audio_open(uVar1,uVar3,&iStack_44,&uStack_48);
       iVar4 = (int)((ulonglong)uVar10 >> 0x20);
       if ((int)uVar10 != 0) {
         while (iVar9 = iStack_3c, uVar7 = uStack_40, iStack_3c < (int)(uint)(uStack_40 < uStack_48))
@@ -54,7 +54,7 @@ undefined8 end_reminder_timer_cb(undefined4 param_1)
           if (0xfffffff4 < uVar8) {
             *piVar2 = *piVar2 + 1;
           }
-          uVar10 = reset_setting(param_1,uVar8,piVar5,uVar6,piVar2,uVar8,0);
+          uVar10 = FUN_0c152b88(param_1,uVar8,piVar5,uVar6,piVar2,uVar8,0);
           iVar4 = (int)((ulonglong)uVar10 >> 0x20);
           if ((int)uVar10 != 0) goto LAB_0c16da64;
           uStack_40 = uVar7 + 1;
@@ -66,14 +66,14 @@ undefined8 end_reminder_timer_cb(undefined4 param_1)
             (int)((iStack_3c - iStack_34) - (uint)(uStack_40 < uStack_38)) < 0 !=
             (SBORROW4(iStack_3c,iStack_34) !=
             SBORROW4(iStack_3c - iStack_34,(uint)(uStack_40 < uStack_38)))) {
-        uVar10 = heartrate_record(param_1,iVar4,uVar1,uVar3,uStack_40,iStack_3c,auStack_30);
+        uVar10 = FUN_0c155034(param_1,iVar4,uVar1,uVar3,uStack_40,iStack_3c,auStack_30);
         iVar4 = (int)((ulonglong)uVar10 >> 0x20);
         if ((int)uVar10 < 0) goto LAB_0c16db02;
         if ((int)uVar10 != 0) {
           if (0xfffffff4 < (uint)in_stack_00000004[1]) {
             *(int *)*in_stack_00000004 = *(int *)*in_stack_00000004 + 1;
           }
-          uVar10 = reset_setting(param_1);
+          uVar10 = FUN_0c152b88(param_1);
           iVar4 = (int)((ulonglong)uVar10 >> 0x20);
           if ((int)uVar10 != 0) goto LAB_0c16da64;
         }
@@ -90,7 +90,7 @@ LAB_0c16da64:
       iVar4 = 0;
     }
     else {
-      uVar10 = func_0x0c48607c(uVar7,iVar9);
+      uVar10 = FUN_0c48607c(uVar7,iVar9);
       uVar6 = (uint)((ulonglong)uVar10 >> 0x20);
       uVar7 = 0;
       uVar8 = uVar6 & 0x7fffffff;

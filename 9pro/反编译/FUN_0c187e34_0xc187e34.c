@@ -1,4 +1,4 @@
-//  @ 0xc187e34  (thumb)
+// FUN_0c187e34 @ 0xc187e34  (thumb)
 
 int * FUN_0c187e34(int *param_1,uint param_2,int param_3,int param_4)
 
@@ -16,10 +16,10 @@ int * FUN_0c187e34(int *param_1,uint param_2,int param_3,int param_4)
   else {
     uVar2 = param_2;
     if (0x15555555 < param_2) {
-      func_0x0c064b80();
+      FUN_0c064b80();
       uVar2 = extraout_r1;
     }
-    iVar1 = func_0x0c4916d8(uVar2 * 0xc);
+    iVar1 = FUN_0c4916d8(uVar2 * 0xc);
   }
   iVar3 = param_3 * 0xc + iVar1;
   *param_1 = iVar1;

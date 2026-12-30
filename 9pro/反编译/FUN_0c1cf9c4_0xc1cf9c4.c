@@ -1,4 +1,4 @@
-//  @ 0xc1cf9c4  (thumb)
+// FUN_0c1cf9c4 @ 0xc1cf9c4  (thumb)
 
 uint FUN_0c1cf9c4(int param_1,uint param_2)
 
@@ -20,11 +20,11 @@ uint FUN_0c1cf9c4(int param_1,uint param_2)
       }
       return 1;
     }
-LAB_0c1cfa1e:
+code_r0x0c1cfa1e:
     param_2 = 3;
     break;
   case 5:
-    if (*(int *)(param_1 + 0x30) != 0) goto LAB_0c1cfa1e;
+    if (*(int *)(param_1 + 0x30) != 0) goto code_r0x0c1cfa1e;
   case 3:
     if (*(int *)(param_1 + 0x24) != 0) {
       param_2 = 0;

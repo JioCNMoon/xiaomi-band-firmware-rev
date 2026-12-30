@@ -267,7 +267,7 @@ LAB_0c0c12a6:
           }
           uVar19 = lv_uv_start(puVar5,0xc);
           unaff_r7[0xd] = uVar19;
-          func_0x0c065434(unaff_r7[0x21],(short)unaff_r7[0x39],4,&UNK_0c13e76b);
+          FUN_0c065434(unaff_r7[0x21],(short)unaff_r7[0x39],4,&UNK_0c13e76b);
           piVar8 = (int *)unaff_r7[0x21];
           for (iVar10 = 1; iVar10 < (int)(uint)(ushort)unaff_r7[0x39]; iVar10 = iVar10 + 1) {
             iVar22 = *piVar8;

@@ -51,7 +51,7 @@ undefined4 _deleteTimeoutHandler(undefined4 param_1,undefined4 param_2)
   
   iVar2 = 0;
   uStack0000000c = param_2;
-  func_0x0c46a920();
+  FUN_0c46a920();
   for (piVar1 = (int *)iRam200b39d8; piVar1 != (int *)0x0; piVar1 = (int *)*piVar1) {
     iVar2 = iVar2 + 1;
   }

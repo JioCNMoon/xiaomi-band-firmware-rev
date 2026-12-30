@@ -1,4 +1,4 @@
-//  @ 0xc4b7b4c  (thumb)
+// FUN_0c4b7b4c @ 0xc4b7b4c  (thumb)
 
 undefined4 FUN_0c4b7b4c(undefined4 *param_1,undefined4 param_2)
 
@@ -94,7 +94,7 @@ undefined4 FUN_0c4b7b4c(undefined4 *param_1,undefined4 param_2)
   FUN_0c4b63f0(&uStack_68,0,2,2,0,0);
   param_1[0x39] = uStack_68;
   param_1[0x3a] = uStack_64;
-  uVar1 = func_0x0c4b6284();
+  uVar1 = FUN_0c4b6284();
   param_1[0x3b] = uVar1;
   miwear_app_disconnect_handler(0,&uStack_60,1,1,0,0,0x10,1,1,1,1,auStack_34);
   param_1[0x42] = uStack_60;

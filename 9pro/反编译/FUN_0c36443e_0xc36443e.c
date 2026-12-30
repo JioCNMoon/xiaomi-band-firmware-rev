@@ -1,4 +1,4 @@
-//  @ 0xc36443e  (thumb)
+// FUN_0c36443e @ 0xc36443e  (thumb)
 
 int * FUN_0c36443e(int *param_1,int param_2,undefined4 param_3,undefined4 *param_4)
 
@@ -8,7 +8,7 @@ int * FUN_0c36443e(int *param_1,int param_2,undefined4 param_3,undefined4 *param
   bool bVar3;
   
   uVar2 = param_3;
-  iVar1 = func_0x0c4916d8(0x10);
+  iVar1 = FUN_0c4916d8(0x10);
   *param_1 = iVar1;
   *(undefined1 *)(param_1 + 2) = 0;
   param_1[1] = param_2 + 8;

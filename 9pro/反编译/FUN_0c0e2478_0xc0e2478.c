@@ -1,4 +1,4 @@
-//  @ 0xc0e2478  (thumb)
+// FUN_0c0e2478 @ 0xc0e2478  (thumb)
 
 void FUN_0c0e2478(int param_1,undefined1 *param_2,int param_3)
 
@@ -30,7 +30,7 @@ void FUN_0c0e2478(int param_1,undefined1 *param_2,int param_3)
   FUN_0c0e0f60(param_1 + 8,auStack_328);
   if (param_3 != 0) {
     uStack_32c = 0;
-    iVar4 = func_0x0c456478(auStack_228,&uStack_32c);
+    iVar4 = FUN_0c456478(auStack_228,&uStack_32c);
     if (-1 < iVar4) {
       *(undefined4 *)(param_3 + 2) = *(undefined4 *)(uStack_32c + 5);
       *(undefined4 *)(param_3 + 6) = *(undefined4 *)(uStack_32c + 9);
@@ -63,13 +63,13 @@ void FUN_0c0e2478(int param_1,undefined1 *param_2,int param_3)
       *(undefined2 *)(param_3 + 0x99) = *(undefined2 *)(uStack_32c + 0x4f);
       *(uint *)(param_3 + 0x9f) = (uint)*(byte *)(uStack_32c + 0x52);
       *(undefined1 *)(param_3 + 0xa3) = *(undefined1 *)(uStack_32c + 0x53);
-      func_0x0c476a88();
+      FUN_0c476a88();
     }
   }
   if (param_2 != (undefined1 *)0x0) {
     iVar11 = 0;
     iStack_330 = 0;
-    iVar5 = func_0x0c456478(auStack_328,&iStack_330);
+    iVar5 = FUN_0c456478(auStack_328,&iStack_330);
     iVar4 = iStack_330;
     if (-1 < iVar5) {
       piVar9 = (int *)(iStack_330 + 3);
@@ -80,7 +80,7 @@ void FUN_0c0e2478(int param_1,undefined1 *param_2,int param_3)
         iVar6 = iVar6 + *piVar7;
         iVar11 = *piVar7 * 3 + 9 + iVar11;
         if ((iVar11 < 0) || (iVar5 < iVar11)) {
-          func_0x0c06b0e8(3,0x2c63f44c,0x2c6bb27d,0x2c6410d8,iVar11);
+          FUN_0c06b0e8(3,0x2c63f44c,0x2c6bb27d,0x2c6410d8,iVar11);
           return;
         }
         piVar7 = (int *)((int)piVar9 + iVar11);
@@ -88,7 +88,7 @@ void FUN_0c0e2478(int param_1,undefined1 *param_2,int param_3)
       uVar13 = 0;
       bStack_331 = 0;
       uStack_32c = 0;
-      func_0x0c453bdc(iVar6,&bStack_331,&uStack_32c);
+      FUN_0c453bdc(iVar6,&bStack_331,&uStack_32c);
       uVar10 = uStack_32c;
       bVar16 = 0xff;
       bVar2 = false;
@@ -99,7 +99,7 @@ void FUN_0c0e2478(int param_1,undefined1 *param_2,int param_3)
       bVar3 = 0;
       uVar15 = 0;
       while ((iVar11 < iVar5 && (uVar12 < uVar14))) {
-        func_0x0c45c9c4();
+        FUN_0c45c9c4();
         iVar6 = iVar4 + iVar11;
         uStack_33c = 0;
         while( true ) {
@@ -135,7 +135,7 @@ void FUN_0c0e2478(int param_1,undefined1 *param_2,int param_3)
       *param_2 = (char)uVar12;
       *(uint *)(param_2 + 0x13c) = uVar15;
       param_2[0x6c] = bVar16;
-      func_0x0c06b0e8(6,0x2c63f46c,0x2c63f466,0x2c640f42,uVar12,uVar15,uVar13,bVar16);
+      FUN_0c06b0e8(6,0x2c63f46c,0x2c63f466,0x2c640f42,uVar12,uVar15,uVar13,bVar16);
       uVar10 = uStack_350 / uVar10 & 0xff;
       if (uVar10 < 100) {
         param_2 = param_2 + uVar10;
@@ -144,7 +144,7 @@ void FUN_0c0e2478(int param_1,undefined1 *param_2,int param_3)
         param_2 = param_2 + 99;
       }
       param_2[1] = bVar3;
-      func_0x0c476a88(iVar4);
+      FUN_0c476a88(iVar4);
     }
   }
   return;

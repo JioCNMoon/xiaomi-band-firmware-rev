@@ -80,13 +80,13 @@ LAB_0c16c998:
               goto LAB_0c16c8dc;
             }
             uVar16 = 0;
-            uVar11 = reset_setting(param_1,iVar5,uVar15,iVar4,0,uVar11,0x4007);
+            uVar11 = FUN_0c156630(param_1,iVar5,uVar15,iVar4,0,uVar11,0x4007);
             iVar5 = (int)((ulonglong)uVar11 >> 0x20);
             if ((int)uVar11 < 0) goto LAB_0c16c998;
             uVar11 = FUN_0c14ec14(param_1,iVar5,uVar1,iVar2,uVar6,uVar16,uVar8,0);
             iVar5 = (int)((ulonglong)uVar11 >> 0x20);
             if (iVar5 == 6) goto LAB_0c16c998;
-            uVar12 = reset_setting(param_1,iVar5,uVar15,iVar4,1,uVar11,0x4007);
+            uVar12 = FUN_0c156630(param_1,iVar5,uVar15,iVar4,1,uVar11,0x4007);
             iVar5 = (int)((ulonglong)uVar12 >> 0x20);
             uVar11 = CONCAT44(iVar5,uVar15);
             if ((int)uVar12 < 0) goto LAB_0c16c998;
@@ -103,7 +103,7 @@ LAB_0c16c998:
           uVar9 = CONCAT44((int)((ulonglong)uVar11 >> 0x20),uVar14);
           if ((int)uVar11 < 0) goto LAB_0c16c8dc;
           if ((int)uVar11 != 0) {
-            on_language_changed(param_1,aiStack_58);
+            FUN_0c1521ee(param_1,aiStack_58);
             uVar15 = (undefined4)(uVar13 >> 0x20);
             uVar3 = extraout_r1_00;
             if (aiStack_58[0] << 0x1d < 0) goto LAB_0c16c8c2;

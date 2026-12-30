@@ -1,4 +1,4 @@
-//  @ 0xc3bc3fc  (thumb)
+// FUN_0c3bc3fc @ 0xc3bc3fc  (thumb)
 
 void FUN_0c3bc3fc(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -17,7 +17,7 @@ void FUN_0c3bc3fc(undefined4 param_1,undefined4 param_2,int param_3)
     *(undefined2 *)(unaff_r8 + param_3 * 2) =
          *(undefined2 *)(*unaff_r6 + (uVar1 - unaff_r5 * (uVar1 / unaff_r5)) * 2);
   }
-  func_0x0c1d8498(*unaff_r6);
+  FUN_0c1d8498(*unaff_r6);
   *unaff_r6 = unaff_r8;
   return;
 }

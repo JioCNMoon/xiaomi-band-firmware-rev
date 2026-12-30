@@ -17,9 +17,9 @@ void __page_id__(undefined4 param_1,undefined4 param_2,int param_3)
     uStack_14 = *(undefined2 *)(iVar1 + 0xe);
     uStack_12 = (undefined1)*(undefined4 *)(iVar2 + 4);
     uStack_11 = 1;
-    func_0x0c4266a0(&puStack_18,*(undefined2 *)(param_3 + 6));
+    FUN_0c4266a0(&puStack_18,*(undefined2 *)(param_3 + 6));
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

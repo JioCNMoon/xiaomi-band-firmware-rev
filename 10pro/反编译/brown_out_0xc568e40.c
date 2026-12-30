@@ -1,4 +1,4 @@
-// brown_out @ 0xc568e40  (FUN_0c3a2658)
+// brown_out @ 0xc568e40  (thumb)
 
 void brown_out(void)
 

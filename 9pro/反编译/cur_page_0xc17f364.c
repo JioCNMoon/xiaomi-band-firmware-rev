@@ -56,7 +56,7 @@ LAB_0c17fa62:
 LAB_0c17fa30:
     uVar13 = uVar12;
     if (0x7f < uVar12) {
-      uVar13 = func_0x0c180e78(pbStack_d4,6,&pbStack_d4);
+      uVar13 = switch_watchface_position(pbStack_d4,6,&pbStack_d4);
       if ((0xffff < uVar13) && (*(int *)(param_1 + 0x28) == 0)) {
         uVar6 = 0x2c66598e;
         goto LAB_0c17f47e;
@@ -119,8 +119,8 @@ LAB_0c17f3f2:
     pbStack_d4 = pbVar2;
     do {
       if (puVar14 == puVar15) {
-        if ((-1 < (int)(uVar12 << 0x1f)) || (iVar3 = func_0x0c1808a4(param_2), iVar3 == 0))
-        goto LAB_0c17f41c;
+        if ((-1 < (int)(uVar12 << 0x1f)) || (iVar3 = app_widget_on_click_event(param_2), iVar3 == 0)
+           ) goto LAB_0c17f41c;
         break;
       }
       puVar14 = puVar14 + 1;
@@ -139,7 +139,7 @@ LAB_0c17f3c4:
       uVar13 = FUN_0c17d984(&pbStack_d4,iVar3 << 1);
       if (-1 < (int)uVar13) goto LAB_0c17f494;
       if ((((uVar13 != 0xfffffffe) || (*pbStack_d4 == 0)) ||
-          (iVar5 = func_0x0c0667a4(0x2c66596f), iVar5 == 0)) && (pbVar2 = pbStack_d4, iVar3 != 0))
+          (iVar5 = FUN_0c0667a4(0x2c66596f), iVar5 == 0)) && (pbVar2 = pbStack_d4, iVar3 != 0))
       goto LAB_0c17f47c;
       goto LAB_0c17fa30;
     }
@@ -204,9 +204,9 @@ LAB_0c17f53e:
     param_2[2] = 0;
     param_2[3] = uVar6;
     param_2[4] = &UNK_0c1f0727;
-    iVar3 = func_0x0c182a2c(0x2c666218,abStack_68);
+    iVar3 = load_dial_slot_from_file(0x2c666218,abStack_68);
     if (iVar3 < 0) {
-      func_0x0c180764(param_2);
+      sleep_mode_reminder_lvx_event_cb(param_2);
       uVar6 = 0x2c665926;
       goto LAB_0c17f3b6;
     }
@@ -246,7 +246,8 @@ LAB_0c17f53e:
         pbVar2 = pbVar11 + 1;
         uVar4 = (uint)*pbVar11;
       }
-      if ((uVar13 == uVar4) && (iVar5 = func_0x0c1807aa(puVar16), iVar5 != 0)) goto LAB_0c17f6fa;
+      if ((uVar13 == uVar4) && (iVar5 = set_first_edit_flag(puVar16), iVar5 != 0))
+      goto LAB_0c17f6fa;
     } while (pbVar2 < (byte *)0x2c66752e);
     if (bVar17) {
       pbVar2 = (byte *)0x2c665ef9;
@@ -271,30 +272,30 @@ LAB_0c17f53e:
             pbVar11 = pbVar11 + 1;
           } while (uVar13 != *pbVar11);
 LAB_0c17f5fe:
-          iVar5 = func_0x0c1807aa(&uStack_bc);
+          iVar5 = set_first_edit_flag(&uStack_bc);
           if (iVar5 != 0) goto LAB_0c17f6fa;
         }
 LAB_0c17f738:
         pbVar2 = pbVar2 + uVar4 + 1;
       } while (pbVar2 < (byte *)0x2c666218);
       if (iVar3 == 0x18 || uVar13 == 0x37) {
-        iVar3 = func_0x0c1808a4(&uStack_bc);
+        iVar3 = app_widget_on_click_event(&uStack_bc);
         if (iVar3 != 0) goto LAB_0c17f6fa;
         uVar6 = 1;
       }
       else {
         uVar6 = 0;
       }
-      iVar3 = func_0x0c181cfc(param_2,puVar16[2],*puVar16,uStack_b4,uStack_bc,uVar6);
+      iVar3 = FUN_0c181cfc(param_2,puVar16[2],*puVar16,uStack_b4,uStack_bc,uVar6);
       if (iVar3 != 0) {
 LAB_0c17f6fa:
         do {
-          func_0x0c180764(puVar16);
-          func_0x0c180764(&uStack_bc);
+          sleep_mode_reminder_lvx_event_cb(puVar16);
+          sleep_mode_reminder_lvx_event_cb(&uStack_bc);
         } while( true );
       }
-      func_0x0c180764(puVar16);
-      func_0x0c180764(&uStack_bc);
+      sleep_mode_reminder_lvx_event_cb(puVar16);
+      sleep_mode_reminder_lvx_event_cb(&uStack_bc);
     }
     goto LAB_0c17f77e;
   }
@@ -311,9 +312,9 @@ LAB_0c17f6fa:
     param_2[2] = 0;
     param_2[3] = uVar6;
     param_2[4] = &UNK_0c1f0727;
-    iVar3 = func_0x0c182a88(param_2,abStack_68);
+    iVar3 = switch_theme_common_slot_info(param_2,abStack_68);
     if (iVar3 == 0) goto LAB_0c17f77e;
-    func_0x0c180764(param_2);
+    sleep_mode_reminder_lvx_event_cb(param_2);
     if (iVar3 == -2) {
       uVar6 = 0x2c66594e;
       goto LAB_0c17f3b6;
@@ -327,13 +328,13 @@ LAB_0c17f6fa:
   param_2[2] = 0;
   param_2[3] = uVar6;
   param_2[4] = &UNK_0c1f0727;
-  iVar3 = func_0x0c182a88(param_2,abStack_a8);
+  iVar3 = switch_theme_common_slot_info(param_2,abStack_a8);
   if (iVar3 == -1) {
-    func_0x0c180764(param_2);
+    sleep_mode_reminder_lvx_event_cb(param_2);
     goto LAB_0c17f7e0;
   }
   if (-1 < iVar3) goto LAB_0c17f77e;
-  iVar3 = func_0x0c182a2c(0x2c665ae7,abStack_a8);
+  iVar3 = load_dial_slot_from_file(0x2c665ae7,abStack_a8);
   if (iVar3 < 0) {
 LAB_0c17f9f2:
     iVar3 = -2;
@@ -344,22 +345,22 @@ LAB_0c17f9f2:
     uVar6 = 0x80;
     goto code_r0x0c17f81c;
   case 0x23:
-    iVar3 = func_0x0c1827a0(param_2,0,0x43e,1,4,3,1,3,3,1,2,3,7);
+    iVar3 = FUN_0c1827a0(param_2,0,0x43e,1,4,3,1,3,3,1,2,3,7);
     break;
   case 0x24:
     uVar6 = 0x110000;
 code_r0x0c17f81c:
-    iVar3 = func_0x0c1807aa(param_2,0,uVar6);
+    iVar3 = set_first_edit_flag(param_2,0,uVar6);
     if (iVar3 != 0) {
       iVar3 = -1;
       goto LAB_0c17f82c;
     }
     goto LAB_0c17f77e;
   case 0x25:
-    iVar3 = func_0x0c1827a0(param_2,0,1,6,7);
+    iVar3 = FUN_0c1827a0(param_2,0,1,6,7);
     break;
   case 0x26:
-    iVar3 = func_0x0c1827a0(param_2,0,0xe,1,4,3,1,3,3,7);
+    iVar3 = FUN_0c1827a0(param_2,0,0xe,1,4,3,1,3,3,7);
     break;
   case 0x27:
     uVar19 = 0xe;
@@ -385,10 +386,10 @@ code_r0x0c17f9b0:
   case 0x2c:
     uVar6 = 1;
 code_r0x0c17f990:
-    iVar3 = func_0x0c180a78(param_2,uVar6);
+    iVar3 = delete_btn_event_cb(param_2,uVar6);
     break;
   case 0x2d:
-    iVar3 = func_0x0c1827a0(param_2,0,0x3f000141,1,5,3,6,7);
+    iVar3 = FUN_0c1827a0(param_2,0,0x3f000141,1,5,3,6,7);
     break;
   case 0x2e:
     uVar6 = 0x140;
@@ -415,30 +416,30 @@ code_r0x0c17f868:
     uVar20 = 3;
     uVar8 = 0;
 code_r0x0c17f86a:
-    iVar3 = func_0x0c1827a0(param_2,uVar8,uVar6,1,uVar19,uVar20,7);
+    iVar3 = FUN_0c1827a0(param_2,uVar8,uVar6,1,uVar19,uVar20,7);
     break;
   case 0x33:
-    iVar3 = func_0x0c1827a0(param_2,0,0x106fe,1,7,3,1,8,3,1,0x1d,1,0x1e,3,1,0xc,3,6,4,7);
+    iVar3 = FUN_0c1827a0(param_2,0,0x106fe,1,7,3,1,8,3,1,0x1d,1,0x1e,3,1,0xc,3,6,4,7);
     break;
   case 0x34:
-    iVar3 = func_0x0c1827a0(param_2,0,0x43e,1,7,3,1,0x1d,1,0x1e,3,1,0xb,3,6,4,7);
+    iVar3 = FUN_0c1827a0(param_2,0,0x43e,1,7,3,1,0x1d,1,0x1e,3,1,0xb,3,6,4,7);
     break;
   default:
     if (0x31 < iVar3 + 0x10) goto LAB_0c17f9f2;
-    iVar3 = func_0x0c1809bc(param_2);
+    iVar3 = edit_request_take_snapshot(param_2);
   }
   if (iVar3 == 0) {
 LAB_0c17f77e:
-    if ((uVar12 == 0x50) && (iVar3 = func_0x0c1808a4(param_2), iVar3 != 0)) {
+    if ((uVar12 == 0x50) && (iVar3 = app_widget_on_click_event(param_2), iVar3 != 0)) {
 LAB_0c17f444:
-      func_0x0c180764(param_2);
+      sleep_mode_reminder_lvx_event_cb(param_2);
       return 0xffffffff;
     }
     pbStack_d4 = pbVar10 + 1;
   }
   else {
 LAB_0c17f82c:
-    func_0x0c180764(param_2);
+    sleep_mode_reminder_lvx_event_cb(param_2);
     if (iVar3 == -2) {
 LAB_0c17f4fc:
       uVar6 = 0x2c6658be;

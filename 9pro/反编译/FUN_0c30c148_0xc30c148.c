@@ -1,4 +1,4 @@
-//  @ 0xc30c148  (thumb)
+// FUN_0c30c148 @ 0xc30c148  (thumb)
 
 int FUN_0c30c148(byte *param_1)
 
@@ -88,7 +88,7 @@ LAB_0c30c154:
         goto LAB_0c30c154;
       }
       pbVar2 = pbVar6 + -0x14;
-      func_0x0c471810(pbVar2,auStack_118,0x100);
+      FUN_0c471810(pbVar2,auStack_118,0x100);
       uVar7 = *(undefined4 *)(pbVar6 + 8);
       FUN_0c3073e2(pbVar6);
       FUN_0c3085bc(*(undefined4 *)(*(int *)(param_1 + 8) + 0xdc4),pbVar2);

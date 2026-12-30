@@ -1,4 +1,4 @@
-//  @ 0xc4401c2  (thumb)
+// FUN_0c4401c2 @ 0xc4401c2  (thumb)
 
 bool FUN_0c4401c2(uint param_1,uint param_2)
 

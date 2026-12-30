@@ -1,4 +1,4 @@
-//  @ 0xc1c7ca4  (thumb)
+// FUN_0c1c7ca4 @ 0xc1c7ca4  (thumb)
 
 void FUN_0c1c7ca4(undefined4 param_1,short *param_2,int param_3,int param_4,short param_5,
                  short param_6,short *param_7,byte param_8,uint *param_9,undefined1 *param_10)
@@ -62,10 +62,10 @@ void FUN_0c1c7ca4(undefined4 param_1,short *param_2,int param_3,int param_4,shor
   sVar2 = (short)(iStack_38 / 10);
   iVar25 = (iStack_38 / 10) * -10 - (int)*param_7;
   uStack_2c = uVar13;
-  iVar4 = func_0x0c1d8000((int)sVar2);
-  iVar5 = func_0x0c1d8000((int)(short)(sVar2 + 1));
-  iVar6 = func_0x0c1d8000((int)(short)(sVar2 + 0x5a));
-  iVar7 = func_0x0c1d8000((int)(short)(sVar2 + 0x5b));
+  iVar4 = FUN_0c1d8000((int)sVar2);
+  iVar5 = FUN_0c1d8000((int)(short)(sVar2 + 1));
+  iVar6 = FUN_0c1d8000((int)(short)(sVar2 + 0x5a));
+  iVar7 = FUN_0c1d8000((int)(short)(sVar2 + 0x5b));
   iStack_34 = (int)(short)uVar13 << 8;
   iStack_30 = (int)(short)((uint)uVar13 >> 0x10) << 8;
   sVar3 = (param_2[2] + 1) - *param_2;
@@ -261,13 +261,13 @@ LAB_0c1c7f9a:
             if ((uVar24 != uVar8) || (uVar24 != uVar14)) {
               uVar21 = (uVar8 << 0x10) >> 0x18;
               uVar26 = (uVar8 << 8) >> 0x18;
-              uVar24 = func_0x0c4747bc(uVar24 & 0xff,(uVar24 << 0x10) >> 0x18,(uVar24 << 8) >> 0x18,
-                                       uVar8 & 0xff,uVar21,uVar26,iVar15 * 2 & 0xff);
-              uVar8 = func_0x0c4747bc(uVar14 & 0xff,(uVar14 << 0x10) >> 0x18,(uVar14 << 8) >> 0x18,
-                                      uVar8 & 0xff,uVar21,uVar26,iVar23 * 2 & 0xff);
-              uVar24 = func_0x0c4747bc(uVar8 & 0xff,(uVar8 << 0x10) >> 0x18,(uVar8 << 8) >> 0x18,
-                                       uVar24 & 0xff,(uVar24 << 0x10) >> 0x18,(uVar24 << 8) >> 0x18,
-                                       0x7f);
+              uVar24 = FUN_0c4747bc(uVar24 & 0xff,(uVar24 << 0x10) >> 0x18,(uVar24 << 8) >> 0x18,
+                                    uVar8 & 0xff,uVar21,uVar26,iVar15 * 2 & 0xff);
+              uVar8 = FUN_0c4747bc(uVar14 & 0xff,(uVar14 << 0x10) >> 0x18,(uVar14 << 8) >> 0x18,
+                                   uVar8 & 0xff,uVar21,uVar26,iVar23 * 2 & 0xff);
+              uVar24 = FUN_0c4747bc(uVar8 & 0xff,(uVar8 << 0x10) >> 0x18,(uVar8 << 8) >> 0x18,
+                                    uVar24 & 0xff,(uVar24 << 0x10) >> 0x18,(uVar24 << 8) >> 0x18,
+                                    0x7f);
             }
             *puStack_84 = uVar24;
           }

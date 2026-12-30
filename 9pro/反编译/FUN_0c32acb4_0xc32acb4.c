@@ -1,4 +1,4 @@
-//  @ 0xc32acb4  (thumb)
+// FUN_0c32acb4 @ 0xc32acb4  (thumb)
 
 void FUN_0c32acb4(int param_1)
 
@@ -13,12 +13,12 @@ void FUN_0c32acb4(int param_1)
     if (((int)((uint)*(byte *)(param_1 + 8) << 0x1d) < 0) || (*(short *)(param_1 + 0xe) == -1)) {
       if (*(char *)(param_1 + 0xc) != '\0') {
         *(undefined1 *)(param_1 + 0xc) = 0;
-        func_0x0c310524(*(undefined4 *)(param_1 + 0x10));
+        FUN_0c310524(*(undefined4 *)(param_1 + 0x10));
         goto LAB_0c32ace8;
       }
     }
     else {
-      func_0x0c3104f0();
+      FUN_0c3104f0();
 LAB_0c32ace8:
       if (*(char *)(param_1 + 9) == '\0') goto LAB_0c32ad1c;
     }
@@ -26,10 +26,10 @@ LAB_0c32ace8:
   }
   else {
     if (*(short *)(param_1 + 0xc) != 0) {
-      puVar1 = (undefined2 *)func_0x0c071170(4);
+      puVar1 = (undefined2 *)FUN_0c071170(4);
       func_0x0c4349c0(puVar1,0,4);
       *puVar1 = *(undefined2 *)(param_1 + 0xc);
-      func_0x0c31a180(puVar1);
+      FUN_0c31a180(puVar1);
       goto LAB_0c32ace8;
     }
     *(undefined1 *)(param_1 + 9) = 0;

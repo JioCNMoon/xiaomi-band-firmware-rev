@@ -1,4 +1,4 @@
-// media_refresh_page_cb @ 0xc94fe40  (FUN_0c3a2658)
+// media_refresh_page_cb @ 0xc94fe40  (thumb)
 
 void media_refresh_page_cb(void)
 

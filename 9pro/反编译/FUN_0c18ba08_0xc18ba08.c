@@ -1,4 +1,4 @@
-//  @ 0xc18ba08  (thumb)
+// FUN_0c18ba08 @ 0xc18ba08  (thumb)
 
 void FUN_0c18ba08(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -13,7 +13,7 @@ void FUN_0c18ba08(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   *(undefined4 *)(unaff_r5 + 0x24) = param_4;
   uStack00000000 = param_3;
   uStack00000004 = param_4;
-  func_0x0c06b0e8(6,0x2c671e96,0x2c6710ab);
+  FUN_0c06b0e8(6,0x2c671e96,0x2c6710ab);
   return;
 }
 

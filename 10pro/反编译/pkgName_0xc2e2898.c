@@ -1,4 +1,4 @@
-// pkgName @ 0xc2e2898  (FUN_0c3a2658)
+// pkgName @ 0xc2e2898  (thumb)
 
 void pkgName(float param_1,int param_2)
 
@@ -30,11 +30,11 @@ LAB_0c2e28d8:
     iVar2 = (int)param_1 + -0x20000000;
   }
 LAB_0c2e28f6:
-  iVar1 = func_0x0c2df3ac(param_2 + 0x18);
+  iVar1 = FUN_0c2df3ac(param_2 + 0x18);
   if (iVar2 != *(int *)(iVar1 + 0xb4)) {
-    iVar1 = func_0x0c2df3ac(param_2 + 0x18);
+    iVar1 = FUN_0c2df3ac(param_2 + 0x18);
     *(int *)(iVar1 + 0xb4) = iVar2;
-    func_0x0c2de3e4(param_2);
+    FUN_0c2de3e4(param_2);
     return;
   }
   return;

@@ -1,4 +1,4 @@
-//  @ 0xc426040  (thumb)
+// FUN_0c426040 @ 0xc426040  (thumb)
 
 undefined8 FUN_0c426040(int param_1)
 
@@ -9,7 +9,7 @@ undefined8 FUN_0c426040(int param_1)
   undefined8 uVar4;
   
   if (param_1 < 0) {
-    uVar4 = func_0x0c485fe4();
+    uVar4 = FUN_0c485fe4();
     uVar2 = (uint)((ulonglong)uVar4 >> 0x20);
     param_1 = (int)uVar4;
     uVar3 = uVar2 & 0x7fffffff;

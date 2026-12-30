@@ -1,9 +1,9 @@
-// media_data_register_remount @ 0xc943c28  (FUN_0c3a2658)
+// media_data_register_remount @ 0xc943c28  (thumb)
 
 void media_data_register_remount(void)
 
 {
-  func_0x0c8d17f8();
+  FUN_0c8d17f8();
   return;
 }
 

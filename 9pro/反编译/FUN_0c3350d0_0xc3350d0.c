@@ -1,4 +1,4 @@
-//  @ 0xc3350d0  (thumb)
+// FUN_0c3350d0 @ 0xc3350d0  (thumb)
 
 int FUN_0c3350d0(undefined4 param_1,int param_2)
 
@@ -6,7 +6,7 @@ int FUN_0c3350d0(undefined4 param_1,int param_2)
   int iVar1;
   int iVar2;
   
-  iVar1 = func_0x0c315f84();
+  iVar1 = FUN_0c315f84();
   if (iVar1 == 0) {
     iVar2 = 0;
   }

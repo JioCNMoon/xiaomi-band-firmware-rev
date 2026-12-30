@@ -1,4 +1,4 @@
-//  @ 0xc07ac10  (thumb)
+// FUN_0c07ac10 @ 0xc07ac10  (thumb)
 
 undefined4
 FUN_0c07ac10(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,int param_5
@@ -118,7 +118,7 @@ LAB_0c07ad46:
       }
       FUN_0c076980(&uStack_3e0);
       FUN_0c076980(&uStack_3d4);
-      encodeURI(&uStack_3c8);
+      FUN_0c0761d8(&uStack_3c8);
       FUN_0c06f082(&uStack_3e8);
       if (puVar10 != (undefined1 *)0x0) {
         FUN_0c070790(puVar10);

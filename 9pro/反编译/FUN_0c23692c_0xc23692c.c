@@ -1,4 +1,4 @@
-//  @ 0xc23692c  (thumb)
+// FUN_0c23692c @ 0xc23692c  (thumb)
 
 void FUN_0c23692c(undefined4 param_1,int param_2)
 
@@ -13,7 +13,7 @@ void FUN_0c23692c(undefined4 param_1,int param_2)
   
   uStack_1c = param_1;
   if (param_2 == 0) {
-    uVar2 = func_0x0c06b470(0);
+    uVar2 = num_connects(0);
     uVar4 = 1;
     puVar1 = &uStack_1c;
     puVar3 = puVar1;
@@ -21,12 +21,12 @@ void FUN_0c23692c(undefined4 param_1,int param_2)
   else {
     uStack_18 = param_1;
     iStack_14 = param_2;
-    uVar2 = func_0x0c06b470(0);
+    uVar2 = num_connects(0);
     uVar4 = 2;
     puVar3 = &uStack_18;
     puVar1 = (undefined4 *)0x0;
   }
-  func_0x0c3e23c4(0xb,puVar1,(int)uVar2,(int)((ulonglong)uVar2 >> 0x20),0,puVar3,uVar4);
+  loadBinaryValue(0xb,puVar1,(int)uVar2,(int)((ulonglong)uVar2 >> 0x20),0,puVar3,uVar4);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc4fb610  (thumb)
+// FUN_0c4fb610 @ 0xc4fb610  (thumb)
 
 int FUN_0c4fb610(undefined4 param_1,undefined4 *param_2,uint param_3,undefined4 param_4,
                 undefined4 param_5,undefined4 param_6,undefined4 param_7,char param_8)
@@ -16,9 +16,9 @@ int FUN_0c4fb610(undefined4 param_1,undefined4 *param_2,uint param_3,undefined4 
   iVar1 = func_0x0c434888(param_4);
   if (iVar1 == 0x40) {
     if (0x60 < param_3) {
-      uVar2 = func_0x0c4fbc28(param_1,auStack_24,0x40);
-      func_0x0c4ff3e0(param_4,uVar2);
-      puVar3 = (undefined4 *)func_0x0c4fc928(param_3 + 4);
+      uVar2 = FUN_0c4fbc28(param_1,auStack_24,0x40);
+      FUN_0c4ff3e0(param_4,uVar2);
+      puVar3 = (undefined4 *)FUN_0c4fc928(param_3 + 4);
       if (param_8 == '\x01') {
         func_0x0c4349f0(puVar3,param_2,0x60);
         puVar3[0x18] = param_3 - 0x60;
@@ -45,12 +45,12 @@ int FUN_0c4fb610(undefined4 param_1,undefined4 *param_2,uint param_3,undefined4 
           puVar6 = puVar5;
         } while (puVar5 != param_2 + 8);
       }
-      iVar1 = func_0x0c4fcd1c(param_1,puVar3,uVar2,param_6,param_7);
+      iVar1 = FUN_0c4fcd1c(param_1,puVar3,uVar2,param_6,param_7);
       if (iVar1 < 0) {
         (*pcRam200f0188)(0x2c7c2ded,iVar1);
       }
-      func_0x0c4fbc5c(param_1,auStack_24[0]);
-      func_0x0c4fc934(puVar3);
+      FUN_0c4fbc5c(param_1,auStack_24[0]);
+      FUN_0c4fc934(puVar3);
       return iVar1;
     }
     (*pcRam200f0188)(0x2c7c2dc6);

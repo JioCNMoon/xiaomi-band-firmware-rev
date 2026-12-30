@@ -1,4 +1,4 @@
-//  @ 0xc4546fc  (thumb)
+// FUN_0c4546fc @ 0xc4546fc  (thumb)
 
 int FUN_0c4546fc(void)
 
@@ -81,7 +81,7 @@ LAB_0c45473a:
     iVar4 = -0x5c;
   }
 LAB_0c45475e:
-  piVar2 = (int *)func_0x0c064120();
+  piVar2 = (int *)nfc_app_bridge_sem_timedwait();
   *piVar2 = -iVar4;
   return -1;
 }

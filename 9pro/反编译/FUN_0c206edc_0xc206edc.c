@@ -1,4 +1,4 @@
-//  @ 0xc206edc  (thumb)
+// FUN_0c206edc @ 0xc206edc  (thumb)
 
 void FUN_0c206edc(void)
 

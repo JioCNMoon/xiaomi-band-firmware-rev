@@ -39,7 +39,7 @@ LAB_0c0099de:
       uVar1 = uVar1 | 4;
     }
     FUN_0c006504(0x3067,uVar1);
-    func_0x0c00b4e4(1000);
+    w11xx_check_dataready(1000);
     FUN_0c006504(0x3067,in_stack_00000004._2_2_);
   }
   return;

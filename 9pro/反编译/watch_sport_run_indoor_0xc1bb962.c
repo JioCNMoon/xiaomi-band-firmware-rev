@@ -10,7 +10,7 @@ void watch_sport_run_indoor(int param_1)
   int *piVar5;
   bool bVar6;
   
-  piVar1 = (int *)func_0x0c47485a(*(undefined4 *)(param_1 + 8));
+  piVar1 = (int *)FUN_0c47485a(*(undefined4 *)(param_1 + 8));
   if (piVar1 != (int *)0x0) {
     piVar5 = (int *)piVar1[3];
     if ((piVar5 != (int *)0x0) && (*piVar5 == param_1)) {
@@ -24,7 +24,7 @@ void watch_sport_run_indoor(int param_1)
       }
       if ((piVar5 == (int *)piVar1[1]) && (piVar5 == (int *)piVar1[2])) {
         uVar2 = FUN_0c1b9edc();
-        func_0x0c1c0ad4(*piVar5,0xf,uVar2);
+        FUN_0c1c0ad4(*piVar5,0xf,uVar2);
       }
       else {
         FUN_0c1bb938();
@@ -43,8 +43,8 @@ void watch_sport_run_indoor(int param_1)
     for (piVar5 = (int *)piVar1[1]; piVar5 != (int *)0x0;
         piVar5 = *(int **)((int)piVar5 + *piVar1 + 4)) {
       if (*piVar5 == param_1) {
-        func_0x0c1d7ece(piVar1,piVar5);
-        func_0x0c1d8498(piVar5);
+        FUN_0c1d7ece(piVar1,piVar5);
+        FUN_0c1d8498(piVar5);
         if (*(int *)(param_1 + 8) == 0) {
           return;
         }

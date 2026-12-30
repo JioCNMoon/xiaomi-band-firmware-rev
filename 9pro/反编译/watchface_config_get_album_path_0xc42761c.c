@@ -13,7 +13,7 @@ void watchface_config_get_album_path
   else {
     *unaff_r4 = param_3;
   }
-  func_0x0c0761d8(unaff_r7 + 4);
+  FUN_0c0761d8(unaff_r7 + 4);
   return;
 }
 

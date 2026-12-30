@@ -1,4 +1,4 @@
-// id_list @ 0xc33b014  (FUN_0c3a2658)
+// id_list @ 0xc33b014  (thumb)
 
 void id_list(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -26,7 +26,7 @@ void id_list(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_
     return;
   }
   uRam20106e3a = uVar1;
-  func_0x0c130d20(3,0x2cb66900,0x2cd0643c,iVar2,param_4);
+  FUN_0c130d20(3,0x2cb66900,0x2cd0643c,iVar2,param_4);
   return;
 }
 

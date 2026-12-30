@@ -13,7 +13,7 @@ void fontWeight(int param_1)
   
   iVar1 = FUN_0c3413d0(7);
   if (iVar1 != 0) {
-    func_0x0c06b0e8(7,0x2c70635a,0x2c70954d,param_1);
+    FUN_0c06b0e8(7,0x2c70635a,0x2c70954d,param_1);
   }
   if (param_1 == 3) {
     if (cRam200d5750 != '\0') {
@@ -35,7 +35,7 @@ void fontWeight(int param_1)
     if (cRam200ad498 == '\0') {
       iVar1 = FUN_0c3413d0(7);
       if (iVar1 != 0) {
-        func_0x0c06b0e8(7,0x2c706379,0x2c70954d,0);
+        FUN_0c06b0e8(7,0x2c706379,0x2c70954d,0);
       }
     }
     else {

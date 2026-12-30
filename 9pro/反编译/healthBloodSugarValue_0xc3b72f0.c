@@ -6,8 +6,8 @@ void healthBloodSugarValue(void)
   int iVar1;
   int *piVar2;
   
-  iVar1 = func_0x0c09093a();
-  piVar2 = (int *)func_0x0c07112c((iVar1 + 1) * 4);
+  iVar1 = algo_sport_counter();
+  piVar2 = (int *)FUN_0c07112c((iVar1 + 1) * 4);
   if (piVar2 != (int *)0x0) {
     *piVar2 = iVar1;
   }

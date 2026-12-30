@@ -1,4 +1,4 @@
-//  @ 0xc2d4984  (thumb)
+// FUN_0c2d4984 @ 0xc2d4984  (thumb)
 
 void FUN_0c2d4984(void)
 
@@ -18,10 +18,10 @@ void FUN_0c2d4984(void)
   while( true ) {
     iVar3 = *(int *)(*unaff_r5 + 0x2c);
     if (in_r3 + -1 <= unaff_r6) break;
-    func_0x0c1ba740(iVar3 + unaff_r9 * unaff_r6,unaff_r9 * unaff_r6 + 0xc + iVar3,0xc);
+    watch_breath(iVar3 + unaff_r9 * unaff_r6,unaff_r9 * unaff_r6 + 0xc + iVar3,0xc);
     unaff_r6 = unaff_r6 + 1;
   }
-  func_0x0c1ba740(iVar3 + unaff_r8 + -0xc,unaff_r7 + 0x14,0xc);
+  watch_breath(iVar3 + unaff_r8 + -0xc,unaff_r7 + 0x14,0xc);
   uVar2 = uRam200d01b8;
   uVar1 = uRam200d01ac;
   iVar3 = *unaff_r5;

@@ -1,4 +1,4 @@
-// list_item_on_click @ 0xc990b10  (FUN_0c3a2658)
+// list_item_on_click @ 0xc990b10  (thumb)
 
 void list_item_on_click(int param_1)
 

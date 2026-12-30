@@ -45,7 +45,7 @@ undefined8 widget_update_report(undefined4 param_1)
     uVar11 = 0;
 LAB_0c16e070:
     if (iVar9 != iVar8 >> 0x1f) {
-      uVar12 = func_0x0c48607c(iVar8,iVar9);
+      uVar12 = FUN_0c48607c(iVar8,iVar9);
       uVar5 = (uint)((ulonglong)uVar12 >> 0x20);
       iVar8 = (int)uVar12;
       uVar3 = uVar5 & 0x7fffffff;
@@ -70,7 +70,7 @@ LAB_0c16e070:
   else {
     iVar8 = iStack_38 + -1;
     iVar9 = iStack_34 + -1 + (uint)(iStack_38 != 0);
-    uVar12 = func_0x0c442bbe(iVar2,uVar4,&puStack_3c,&iStack_40);
+    uVar12 = nuttx_audio_open(iVar2,uVar4,&puStack_3c,&iStack_40);
     uVar6 = (uint)((ulonglong)uVar12 >> 0x20);
     if (((int)uVar12 != 0) && (iStack_34 == 0 && iStack_38 == iStack_40)) {
       if (in_stack_00000008 == 0) {
@@ -87,21 +87,21 @@ LAB_0c16e070:
       goto LAB_0c16e070;
     }
     if (in_stack_00000008 == 0) {
-      lVar13 = on_language_changed(param_1,uVar6,iVar2,uVar4,iVar8,iVar9);
+      lVar13 = FUN_0c1550e8(param_1,uVar6,iVar2,uVar4,iVar8,iVar9);
       iVar10 = (int)((ulonglong)lVar13 >> 0x20);
       lVar1 = lVar13;
       if (iVar10 != 6) {
 LAB_0c16e150:
         uVar11 = (undefined4)lVar1;
         iVar15 = iVar9;
-        uVar12 = func_0x0c441c2c(param_1,(int)((ulonglong)lVar1 >> 0x20),iVar2,uVar4,iVar8,iVar9);
+        uVar12 = FUN_0c441c2c(param_1,(int)((ulonglong)lVar1 >> 0x20),iVar2,uVar4,iVar8,iVar9);
         uVar6 = (uint)((ulonglong)uVar12 >> 0x20);
         lVar13 = CONCAT44(uVar6,uVar11);
         if (-1 < (int)uVar12) goto LAB_0c16e070;
       }
     }
     else {
-      lVar13 = refresh_ui(param_1,uVar6,iVar2,uVar4,0);
+      lVar13 = FUN_0c154eb4(param_1,uVar6,iVar2,uVar4,0);
       iVar10 = (int)((ulonglong)lVar13 >> 0x20);
       uVar11 = (undefined4)lVar13;
       if (iVar10 != 6) {

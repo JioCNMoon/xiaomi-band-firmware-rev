@@ -1,4 +1,4 @@
-//  @ 0xc091b30  (thumb)
+// FUN_0c091b30 @ 0xc091b30  (thumb)
 
 undefined4 FUN_0c091b30(int param_1,int param_2)
 
@@ -10,8 +10,8 @@ undefined4 FUN_0c091b30(int param_1,int param_2)
   }
   else {
     func_0x0c4349c0(param_1,0,0x58);
-    func_0x0c06b0e8(6,0x2c6244bc,0x1df,param_1,param_2);
-    uVar1 = func_0x0c134514();
+    FUN_0c06b0e8(6,0x2c6244bc,0x1df,param_1,param_2);
+    uVar1 = share_device_start_searching();
     *(undefined4 *)(param_1 + 0x18) = uVar1;
     uVar1 = 0;
     *(int *)(param_1 + 0xc) = param_2;

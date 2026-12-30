@@ -1,4 +1,4 @@
-//  @ 0xc2fc328  (thumb)
+// FUN_0c2fc328 @ 0xc2fc328  (thumb)
 
 uint FUN_0c2fc328(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -13,7 +13,7 @@ uint FUN_0c2fc328(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   else {
     uVar2 = (uint)*(byte *)(iVar1 + 0x20);
     if (uVar2 != 0) {
-      uVar2 = func_0x0c064b8a(0x2c6f021f,0x8c,0,iVar1,param_4);
+      uVar2 = FUN_0c064b8a(0x2c6f021f,0x8c,0,iVar1,param_4);
     }
     *(undefined1 *)(iVar1 + 0x20) = 1;
     *(int *)(param_1 + 4) = iVar1;

@@ -1,4 +1,4 @@
-// lvx_event_cb_updata_info @ 0xc75e90c  (FUN_0c3a2658)
+// lvx_event_cb_updata_info @ 0xc75e90c  (thumb)
 
 void lvx_event_cb_updata_info(int param_1,undefined4 param_2,int param_3)
 
@@ -28,13 +28,13 @@ void lvx_event_cb_updata_info(int param_1,undefined4 param_2,int param_3)
     }
   }
 LAB_0c75e93a:
-  func_0x0c780c60(param_3);
+  status_init(param_3);
   return;
 LAB_0c75e962:
   if (*(short *)(param_3 + 0x72) != 0) {
     *(undefined2 *)(iVar1 + 0xc) = 0;
-    func_0x0c75e678();
-    func_0x0c780c60(param_3);
+    FUN_0c75e678();
+    status_init(param_3);
     return;
   }
   uVar2 = *(ushort *)(param_3 + 0x1c);
@@ -49,8 +49,8 @@ LAB_0c75e962:
     *(byte *)(iVar1 + 8) = *(byte *)(iVar1 + 8) | 4;
   }
   if (*(char *)(iVar1 + 9) == '\x01') {
-    func_0x0c75e4c8();
-    func_0x0c780c60(param_3);
+    FUN_0c75e4c8();
+    status_init(param_3);
     return;
   }
   goto LAB_0c75e93a;

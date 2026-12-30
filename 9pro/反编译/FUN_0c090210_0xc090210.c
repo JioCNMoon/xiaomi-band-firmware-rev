@@ -1,4 +1,4 @@
-//  @ 0xc090210  (thumb)
+// FUN_0c090210 @ 0xc090210  (thumb)
 
 void FUN_0c090210(int *param_1)
 
@@ -25,7 +25,7 @@ void FUN_0c090210(int *param_1)
     if ((code *)piVar2[2] != (code *)0x0) {
       (*(code *)piVar2[2])(piVar2[9],0xffffff83,piVar2 + 4,piVar2[3]);
     }
-    func_0x0c070790(piVar2 + -0x19);
+    FUN_0c070790(piVar2 + -0x19);
     piVar3 = (int *)piVar1[1];
     piVar2 = piVar1;
   }
@@ -45,7 +45,7 @@ void FUN_0c090210(int *param_1)
     piStack_38 = param_1 + 0x27;
     (**(code **)(iVar4 + 4))(iVar4,0,auStack_34);
   }
-  func_0x0c070790(param_1);
+  FUN_0c070790(param_1);
   return;
 }
 

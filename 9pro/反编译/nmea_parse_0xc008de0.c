@@ -13,7 +13,7 @@ undefined4 nmea_parse(undefined2 *param_1,uint param_2,undefined4 param_3)
   puVar4 = param_1;
   uStack_14 = param_2;
   uStack_10 = param_3;
-  uVar1 = func_0x0c00b14c();
+  uVar1 = LD2OS_writeFile();
   FUN_0c006454(0x3116,(int)&uStack_14 + 2);
   uVar2 = ((uStack_14 >> 0x10) << 0x18) >> 0x1c;
   iVar3 = (uStack_14 >> 0x10 & 0xf) + 2000 + uVar2 * 10;
@@ -33,7 +33,7 @@ undefined4 nmea_parse(undefined2 *param_1,uint param_2,undefined4 param_3)
   *(byte *)(param_1 + 3) = (byte)((uVar2 << 0x14) >> 0x1c) + (byte)((uVar2 << 0x11) >> 0x1d) * '\n';
   *(byte *)((int)param_1 + 7) =
        ((byte)(uStack_14 >> 0x10) & 0xf) + (byte)((uVar2 << 0x19) >> 0x1d) * '\n';
-  func_0x0c00b15a(uVar1);
+  BreamHelper_EnableBlindGalSearch(uVar1);
   return 0;
 }
 

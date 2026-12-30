@@ -3,7 +3,7 @@
 undefined4 lua_module_miwear_close(void)
 
 {
-  func_0x0c316b88();
+  pluginsInstalled();
   return 0;
 }
 

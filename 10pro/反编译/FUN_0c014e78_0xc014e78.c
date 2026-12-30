@@ -1,4 +1,4 @@
-// FUN_0c014e78 @ 0xc014e78  (FUN_0c3a2658)
+// FUN_0c014e78 @ 0xc014e78  (thumb)
 
 int FUN_0c014e78(float param_1,float param_2,int param_3,float *param_4,int param_5)
 

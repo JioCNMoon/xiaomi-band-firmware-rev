@@ -1,4 +1,4 @@
-//  @ 0xc322424  (thumb)
+// FUN_0c322424 @ 0xc322424  (thumb)
 
 void FUN_0c322424(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4)
 
@@ -7,12 +7,12 @@ void FUN_0c322424(undefined4 param_1,undefined4 param_2,int param_3,undefined4 p
   char cVar2;
   char cVar3;
   
-  iVar1 = func_0x0c312630(0x200d5150,0,6,param_3,param_4);
+  iVar1 = FUN_0c312630(0x200d5150,0,6,param_3,param_4);
   if (iVar1 != 0) {
     *(uint *)(iVar1 + 0x108) = *(uint *)(iVar1 + 0x108) | 8;
   }
   if (pcRam200d51cc == (code *)0x0) {
-    func_0x0c316cc8(param_3,0);
+    FUN_0c316cc8(param_3,0);
   }
   else {
     cVar3 = *(char *)(param_3 + 7);
@@ -25,7 +25,7 @@ void FUN_0c322424(undefined4 param_1,undefined4 param_2,int param_3,undefined4 p
     }
     (*pcRam200d51cc)(param_3,cVar2,cVar3);
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

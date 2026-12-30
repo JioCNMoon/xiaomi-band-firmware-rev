@@ -1,4 +1,4 @@
-//  @ 0xc2ee828  (thumb)
+// FUN_0c2ee828 @ 0xc2ee828  (thumb)
 
 undefined4 FUN_0c2ee828(int param_1,int param_2,int param_3,undefined4 param_4,uint param_5)
 
@@ -10,7 +10,7 @@ undefined4 FUN_0c2ee828(int param_1,int param_2,int param_3,undefined4 param_4,u
   }
   else if (param_2 == 1) {
     if (*(char *)(param_1 + 1) == '\x03') {
-      func_0x0c46a920();
+      FUN_0c46a920();
       if (param_3 == 1) {
         if (3 < param_5) {
           param_5 = 4;
@@ -21,7 +21,7 @@ undefined4 FUN_0c2ee828(int param_1,int param_2,int param_3,undefined4 param_4,u
       else {
         uVar1 = 0xffffffa4;
       }
-      func_0x0c2f76e4();
+      FUN_0c2f76e4();
     }
     else {
       uVar1 = 0x5c;

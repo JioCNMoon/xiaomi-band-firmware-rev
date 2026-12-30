@@ -21,7 +21,7 @@ void app_wxpay_register(uint *param_1,undefined4 param_2,int *param_3,int param_
       iVar4 = *(int *)param_1[0xe];
       *(int *)param_1[0xe] = iVar4 + -1;
       if (iVar4 == 0) {
-        uVar1 = func_0x0c10aa68(param_1[0xe]);
+        uVar1 = FUN_0c10aa68(param_1[0xe]);
       }
       else {
         pbVar3 = *(byte **)(param_1[0xe] + 4);
@@ -35,7 +35,7 @@ void app_wxpay_register(uint *param_1,undefined4 param_2,int *param_3,int param_
     if (uVar1 + 1 != 0x7fffffff) break;
     puVar2 = (uint *)FUN_0c0f9154(param_1,0x2c64a992,0);
 LAB_0c0f928c:
-    uVar1 = func_0x0c10aa68(puVar2[0xe]);
+    uVar1 = FUN_0c10aa68(puVar2[0xe]);
   }
   return;
 }

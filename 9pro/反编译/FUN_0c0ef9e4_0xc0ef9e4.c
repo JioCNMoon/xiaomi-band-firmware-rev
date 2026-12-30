@@ -1,4 +1,4 @@
-//  @ 0xc0ef9e4  (thumb)
+// FUN_0c0ef9e4 @ 0xc0ef9e4  (thumb)
 
 undefined1 FUN_0c0ef9e4(void)
 
@@ -13,7 +13,7 @@ undefined1 FUN_0c0ef9e4(void)
       return 0;
     }
     iVar2 = *(int *)(unaff_r4 + 0x2c);
-    iVar1 = func_0x0c3451cc(iVar2);
+    iVar1 = FUN_0c3451cc(iVar2);
     if (iVar1 != 0) break;
     unaff_r4 = *(int *)(unaff_r4 + 4);
   }

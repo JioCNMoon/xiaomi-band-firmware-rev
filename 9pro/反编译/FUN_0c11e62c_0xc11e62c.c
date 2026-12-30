@@ -1,4 +1,4 @@
-//  @ 0xc11e62c  (thumb)
+// FUN_0c11e62c @ 0xc11e62c  (thumb)
 
 undefined4 FUN_0c11e62c(undefined4 param_1,undefined2 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -20,7 +20,7 @@ undefined4 FUN_0c11e62c(undefined4 param_1,undefined2 param_2,undefined4 param_3
     *(undefined1 *)(iVar1 + 0x11) = 1;
     *(undefined2 *)(iVar1 + 0x20) = param_2;
     *(undefined1 *)(iVar1 + 0x10) = 1;
-    func_0x0c480384(*(undefined4 *)(iVar1 + 0x44));
+    FUN_0c480384(*(undefined4 *)(iVar1 + 0x44));
     uVar2 = 0xd;
   }
   else {

@@ -1,4 +1,4 @@
-//  @ 0xc18f570  (thumb)
+// FUN_0c18f570 @ 0xc18f570  (thumb)
 
 void FUN_0c18f570(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -27,18 +27,18 @@ void FUN_0c18f570(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   *(undefined4 *)(param_1 + 0x2d2) = 0;
   *(undefined4 *)(param_1 + 0x2d6) = 0;
   iVar3 = *(int *)(*piVar1 + -0xc) + (int)piVar1;
-  func_0x0c474d6a(*(undefined4 *)(iVar3 + 0xb0),0xb,0,iVar3,param_4);
-  func_0x0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),10);
-  func_0x0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0x15);
-  func_0x0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0x17);
-  func_0x0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0x19);
-  func_0x0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0x29);
-  func_0x0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0x25);
+  FUN_0c474d6a(*(undefined4 *)(iVar3 + 0xb0),0xb,0,iVar3,param_4);
+  FUN_0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),10);
+  FUN_0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0x15);
+  FUN_0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0x17);
+  FUN_0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0x19);
+  FUN_0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0x29);
+  FUN_0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0x25);
   iVar3 = *(int *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0x544);
   if ((iVar3 - 4U < 2) || (iVar3 == 0xf)) {
-    func_0x0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),2);
-    func_0x0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0xd);
-    func_0x0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0x1d);
+    FUN_0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),2);
+    FUN_0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0xd);
+    FUN_0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0x1d);
     pillar_refresh(*(int *)(*piVar1 + -0xc) + (int)piVar1,0xf);
     pillar_refresh(*(int *)(*piVar1 + -0xc) + (int)piVar1,0x10);
   }
@@ -50,10 +50,10 @@ void FUN_0c18f570(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   if (*(int *)(iVar3 + 0x544) != 1) {
     pillar_refresh(iVar3,0x1f);
     pillar_refresh(*(int *)(*piVar1 + -0xc) + (int)piVar1,0x20);
-    func_0x0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0x16);
-    func_0x0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0x19);
-    func_0x0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0x2d);
-    func_0x0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0x31);
+    FUN_0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0x16);
+    FUN_0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0x19);
+    FUN_0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0x2d);
+    FUN_0c474d6a(*(undefined4 *)((int)piVar1 + *(int *)(*piVar1 + -0xc) + 0xb0),0x31);
     pillar_refresh(*(int *)(*piVar1 + -0xc) + (int)piVar1,0x4d);
     pillar_refresh(*(int *)(*piVar1 + -0xc) + (int)piVar1,0x4e);
     pillar_refresh(*(int *)(*piVar1 + -0xc) + (int)piVar1,0x59);

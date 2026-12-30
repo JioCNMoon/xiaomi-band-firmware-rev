@@ -1,4 +1,4 @@
-//  @ 0xc198648  (thumb)
+// FUN_0c198648 @ 0xc198648  (thumb)
 
 undefined4 * FUN_0c198648(undefined4 param_1)
 
@@ -7,7 +7,7 @@ undefined4 * FUN_0c198648(undefined4 param_1)
   
   puVar1 = (undefined4 *)FUN_0c17fd9c(0x40);
   if (puVar1 != (undefined4 *)0x0) {
-    func_0x0c474abc(puVar1,param_1);
+    FUN_0c474abc(puVar1,param_1);
     *puVar1 = 0x2c6760e8;
     puVar1[9] = 0;
     puVar1[10] = 0;

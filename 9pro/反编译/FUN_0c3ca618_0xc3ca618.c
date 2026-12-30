@@ -1,4 +1,4 @@
-//  @ 0xc3ca618  (thumb)
+// FUN_0c3ca618 @ 0xc3ca618  (thumb)
 
 void FUN_0c3ca618(uint param_1,int param_2,int *param_3,int *param_4)
 
@@ -16,7 +16,7 @@ void FUN_0c3ca618(uint param_1,int param_2,int *param_3,int *param_4)
           piVar1 = *(int **)((int)piVar1 + param_3[3] + 4)) {
       }
 LAB_0c3ca638:
-      func_0x0c41e274();
+      lcd_recover_error_pin_init();
       return;
     }
     param_3 = *(int **)((int)param_3 + param_2);

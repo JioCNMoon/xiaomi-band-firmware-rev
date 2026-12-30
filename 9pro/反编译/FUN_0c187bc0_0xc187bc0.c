@@ -1,4 +1,4 @@
-//  @ 0xc187bc0  (thumb)
+// FUN_0c187bc0 @ 0xc187bc0  (thumb)
 
 undefined8 FUN_0c187bc0(void)
 
@@ -17,16 +17,16 @@ undefined8 FUN_0c187bc0(void)
   
   iVar2 = iRam200be260;
   uVar7 = iRam200be260 * 900;
-  uVar9 = func_0x0c06b470(0);
+  uVar9 = num_connects(0);
   iStack_20 = (uint)uVar9 + uVar7;
   iVar1 = (int)uVar7 >> 0x1f;
   iStack_1c = (int)((ulonglong)uVar9 >> 0x20) + iVar1 + (uint)CARRY4((uint)uVar9,uVar7);
-  puVar3 = (undefined4 *)func_0x0c06e718(&iStack_20);
+  puVar3 = (undefined4 *)FUN_0c06e718(&iStack_20);
   iVar8 = 0;
   *puVar3 = 0;
   puVar3[1] = 0;
   puVar3[2] = 0;
-  uVar9 = func_0x0c06e73c();
+  uVar9 = FUN_0c06e73c();
   iVar5 = (int)((ulonglong)uVar9 >> 0x20);
   uVar4 = (uint)uVar9;
   iVar6 = iVar8;

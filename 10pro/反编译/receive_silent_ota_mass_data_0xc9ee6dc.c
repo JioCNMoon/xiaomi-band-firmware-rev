@@ -1,4 +1,4 @@
-// receive_silent_ota_mass_data @ 0xc9ee6dc  (FUN_0c3a2658)
+// receive_silent_ota_mass_data @ 0xc9ee6dc  (thumb)
 
 void receive_silent_ota_mass_data(undefined4 param_1)
 

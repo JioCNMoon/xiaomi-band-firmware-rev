@@ -1,4 +1,4 @@
-//  @ 0xc3867e8  (thumb)
+// FUN_0c3867e8 @ 0xc3867e8  (thumb)
 
 void FUN_0c3867e8(int param_1,undefined4 param_2,uint param_3,uint param_4)
 
@@ -33,8 +33,8 @@ LAB_0c386852:
       uVar2 = param_3 - 0x10000 | param_4;
       if (uVar2 == 0) {
         uVar3 = *(undefined4 *)(param_1 + 0x14);
-        uStack_34 = func_0x0c1bbcc8(uVar3);
-        uStack_30 = func_0x0c1bbd02(uVar3);
+        uStack_34 = FUN_0c1bbcc8(uVar3);
+        uStack_30 = FUN_0c1bbd02(uVar3);
         uStack_2c = (uint)*(byte *)(param_1 + 0x265);
         if (uStack_2c != 0) {
           uStack_2c = 2 - *(byte *)(param_1 + 0x266);
@@ -45,7 +45,7 @@ LAB_0c386852:
     }
     else if ((param_3 == 0x40000 && param_4 == 0) ||
             (uVar2 = param_3 - 0x80000 | param_4, uVar2 == 0)) goto LAB_0c386852;
-    func_0x0c398e48(2,0x2c7433ad,0x2c743397,uVar2,param_3,param_4);
+    FUN_0c398e48(2,0x2c7433ad,0x2c743397,uVar2,param_3,param_4);
   }
   return;
 }

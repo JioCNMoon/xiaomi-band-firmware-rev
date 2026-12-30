@@ -1,4 +1,4 @@
-//  @ 0xc4214cc  (thumb)
+// FUN_0c4214cc @ 0xc4214cc  (thumb)
 
 uint FUN_0c4214cc(void)
 
@@ -56,7 +56,7 @@ LAB_0c42136e:
         *(undefined4 *)(unaff_r4 + 0xe8) = *(undefined4 *)(unaff_r4 + 0x1d8);
         *(undefined4 *)(unaff_r4 + 0xec) = *(undefined4 *)(unaff_r4 + 0x1dc);
         *(byte *)(unaff_r4 + 4) = *(byte *)(unaff_r4 + 4) | 1;
-        func_0x0c3ef6c4();
+        FUN_0c3ef6c4();
       }
 LAB_0c42152c:
       *(undefined4 *)(unaff_r4 + 300) = unaff_r7[0x17];
@@ -65,10 +65,9 @@ LAB_0c42152c:
       }
       return unaff_r9;
     }
-    iVar1 = func_0x0c3ef2ac(*(undefined4 *)(unaff_r8 + 0x138));
-    if ((((iVar1 != 0) && (iVar1 = func_0x0c3ef2ac(*(undefined4 *)(unaff_r8 + 0x13c)), iVar1 != 0))
-        && (*(byte *)(unaff_r8 + 0x140) == unaff_r5)) && (*(byte *)(unaff_r8 + 0x141) == unaff_r6))
-    {
+    iVar1 = FUN_0c3ef2ac(*(undefined4 *)(unaff_r8 + 0x138));
+    if ((((iVar1 != 0) && (iVar1 = FUN_0c3ef2ac(*(undefined4 *)(unaff_r8 + 0x13c)), iVar1 != 0)) &&
+        (*(byte *)(unaff_r8 + 0x140) == unaff_r5)) && (*(byte *)(unaff_r8 + 0x141) == unaff_r6)) {
       iVar1 = unaff_r11 * 0x14 + unaff_r4 + 0x138;
       if (unaff_r9 != 0) goto LAB_0c421414;
       *(undefined4 *)(unaff_r4 + 0x1d8) = *(undefined4 *)(iVar1 + 0xc);

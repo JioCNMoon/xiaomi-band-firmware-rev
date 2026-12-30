@@ -1,4 +1,4 @@
-//  @ 0xc29a81c  (thumb)
+// FUN_0c29a81c @ 0xc29a81c  (thumb)
 
 void FUN_0c29a81c(int param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -50,7 +50,7 @@ void FUN_0c29a81c(int param_1,undefined4 param_2,int param_3,int param_4)
     default:
       goto LAB_0c29a836;
     }
-    func_0x0c1e17d8(param_1,uVar1,param_3,param_4,param_4);
+    ingore_call_or_msg(param_1,uVar1,param_3,param_4,param_4);
   }
 LAB_0c29a836:
   return;

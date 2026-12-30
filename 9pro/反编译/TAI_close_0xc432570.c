@@ -11,12 +11,12 @@ void TAI_close(void)
                     /* WARNING: Bad instruction - Truncating control flow here */
     halt_baddata();
   }
-  func_0x0c3bdb78();
-  func_0x0c1c309a();
-  func_0x0c1c13ec();
-  func_0x0c3bdb30();
-  func_0x0c1bba44();
-  func_0x0c1c1158();
+  FUN_0c3bdb78();
+  FUN_0c1c309a();
+  async_cb();
+  FUN_0c3bdb30();
+  FUN_0c1bba44();
+  close_sync_timer();
   return;
 }
 

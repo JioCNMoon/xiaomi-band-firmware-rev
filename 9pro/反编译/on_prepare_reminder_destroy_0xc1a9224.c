@@ -12,7 +12,7 @@ void on_prepare_reminder_destroy
   
   uVar3 = *(int *)(param_1 + 0xa8) - *(int *)(param_1 + 0xa4);
   uVar2 = uVar3 / 0x3c;
-  func_0x0c06b0e8(6,0x2c678ec2,0x2c676d30,uVar2,param_4);
+  FUN_0c06b0e8(6,0x2c678ec2,0x2c676d30,uVar2,param_4);
   uVar3 = uVar3 / 0x78;
   iVar1 = *(int *)(param_1 + 0x28);
   if (iVar1 != 0) {

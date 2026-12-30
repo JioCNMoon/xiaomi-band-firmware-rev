@@ -1,4 +1,4 @@
-//  @ 0xc4b9322  (thumb)
+// FUN_0c4b9322 @ 0xc4b9322  (thumb)
 
 int FUN_0c4b9322(int param_1,int param_2,int param_3,int param_4)
 
@@ -30,7 +30,7 @@ int FUN_0c4b9322(int param_1,int param_2,int param_3,int param_4)
   iStack_28 = 0;
   iStack_24 = 0;
   FUN_0c4b75c0(iVar2,iVar7,&iStack_24,&iStack_28,iVar8);
-  func_0x0c4b796c(iVar2);
+  FUN_0c4b796c(iVar2);
   return iStack_28 + param_4;
 }
 

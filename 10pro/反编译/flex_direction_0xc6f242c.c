@@ -1,4 +1,4 @@
-// flex_direction @ 0xc6f242c  (FUN_0c3a2658)
+// flex_direction @ 0xc6f242c  (thumb)
 
 void flex_direction(undefined4 param_1,undefined4 param_2,undefined1 param_3,undefined1 param_4)
 

@@ -3,8 +3,8 @@
 void zh_hans(undefined4 param_1,undefined4 param_2)
 
 {
-  func_0x0c1d9e18();
-  func_0x0c1d9e26(param_1,param_2);
+  FUN_0c1d9e18();
+  FUN_0c1d9e26(param_1,param_2);
   return;
 }
 

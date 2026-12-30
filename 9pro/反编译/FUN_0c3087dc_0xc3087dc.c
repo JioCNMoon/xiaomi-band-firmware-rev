@@ -1,4 +1,4 @@
-//  @ 0xc3087dc  (thumb)
+// FUN_0c3087dc @ 0xc3087dc  (thumb)
 
 void FUN_0c3087dc(void)
 
@@ -34,7 +34,7 @@ void FUN_0c3087dc(void)
   *(undefined4 *)(iVar1 + 4) = unaff_r8;
   *(int *)(iVar4 + 0x174) = *(int *)(iVar4 + 0x174) + 1;
   *(int *)(unaff_r4 + 0x58) = unaff_r10;
-  uVar6 = func_0x0c06b470(0);
+  uVar6 = num_connects(0);
   *(undefined8 *)(unaff_r4 + 0x40) = uVar6;
   *(undefined8 *)(unaff_r4 + 0x38) = uVar6;
   *(undefined8 *)(unaff_r4 + 0x48) = uVar6;

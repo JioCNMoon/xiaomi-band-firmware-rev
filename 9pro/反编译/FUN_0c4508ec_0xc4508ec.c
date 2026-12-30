@@ -1,4 +1,4 @@
-//  @ 0xc4508ec  (thumb)
+// FUN_0c4508ec @ 0xc4508ec  (thumb)
 
 int FUN_0c4508ec(undefined4 param_1,int param_2,uint param_3,int param_4,int param_5,int *param_6)
 
@@ -46,7 +46,7 @@ int FUN_0c4508ec(undefined4 param_1,int param_2,uint param_3,int param_4,int par
       } while (uVar5 != 0xfffffff8);
       func_0x0c4349f0(auStack_40,param_4,8);
       func_0x0c4349f0(auStack_38,iVar9,8);
-      iVar10 = func_0x0c0b08dc(param_1,auStack_40,0x10,auStack_50,auStack_54);
+      iVar10 = lv_freetype_drop_face_id(param_1,auStack_40,0x10,auStack_50,auStack_54);
       if (iVar10 != 0) {
         func_0x0c4349c0(param_5,0,iVar7);
         goto LAB_0c45094a;
@@ -63,8 +63,8 @@ int FUN_0c4508ec(undefined4 param_1,int param_2,uint param_3,int param_4,int par
     iVar10 = 0;
     *param_6 = iVar7;
 LAB_0c45094a:
-    func_0x0c0a64b0(auStack_40,0x10);
-    func_0x0c0a64b0(auStack_50);
+    FUN_0c0a64b0(auStack_40,0x10);
+    FUN_0c0a64b0(auStack_50);
   }
   return iVar10;
 }

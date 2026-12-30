@@ -1,4 +1,4 @@
-//  @ 0xc38c640  (thumb)
+// FUN_0c38c640 @ 0xc38c640  (thumb)
 
 undefined4 * FUN_0c38c640(int param_1)
 
@@ -8,7 +8,7 @@ undefined4 * FUN_0c38c640(int param_1)
   undefined4 uVar3;
   undefined4 uVar4;
   
-  puVar1 = (undefined4 *)func_0x0c4916d8(0x28);
+  puVar1 = (undefined4 *)FUN_0c4916d8(0x28);
   *puVar1 = 0x2c744960;
   uVar2 = *(undefined4 *)(param_1 + 8);
   uVar3 = *(undefined4 *)(param_1 + 0xc);

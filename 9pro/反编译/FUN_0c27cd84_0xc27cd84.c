@@ -1,4 +1,4 @@
-//  @ 0xc27cd84  (thumb)
+// FUN_0c27cd84 @ 0xc27cd84  (thumb)
 
 void FUN_0c27cd84(int param_1,undefined1 *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -41,10 +41,10 @@ void FUN_0c27cd84(int param_1,undefined1 *param_2,undefined4 param_3,undefined4 
       return;
     }
     if (*(short *)(param_2 + 0x16) == 1) goto LAB_0c27cedc;
-    param_1 = func_0x0c1bef90(0x2c6b96b4,unaff_s16);
-    func_0x0c1be908();
+    param_1 = FUN_0c1bef90(0x2c6b96b4,unaff_s16);
+    pag_main_anim_state_changed_cb();
     *(uint *)(param_1 + 0x10) = (uint)*(ushort *)(param_2 + 0x16);
-    func_0x0c1baf58(param_1,0x128,0x70);
+    FUN_0c1baf58(param_1,0x128,0x70);
     bVar2 = *unaff_r11;
     unaff_r4 = param_1;
     if ((((bVar2 < 2) || (bVar2 == 0x1d)) || (bVar2 == 0x24)) &&
@@ -52,15 +52,14 @@ void FUN_0c27cd84(int param_1,undefined1 *param_2,undefined4 param_3,undefined4 
         (*(short *)(param_2 + 0x16) == 0x12)))) {
 LAB_0c27ce0e:
       uVar3 = FUN_0c268f30(param_1);
-      func_0x0c1e44d8(uVar3,0);
-      func_0x0c1bafe2(uVar3,1,0,0x46);
-      func_0x0c1b916c(unaff_r4,0x27d1);
+      get_connect_state(uVar3,0);
+      FUN_0c1bafe2(uVar3,1,0,0x46);
+      FUN_0c1b916c(unaff_r4,0x27d1);
       param_2 = unaff_r6;
     }
-    func_0x0c1bafe2(unaff_r4,2,0,(int)(short)(((short)unaff_r5 + (short)(unaff_r5 << 5)) * 4 + 0x6e)
-                   );
+    FUN_0c1bafe2(unaff_r4,2,0,(int)(short)(((short)unaff_r5 + (short)(unaff_r5 << 5)) * 4 + 0x6e));
     uVar3 = FUN_0c268f10(unaff_r4);
-    func_0x0c2eee14(uVar3,0x200ba284,0xff,0);
+    FUN_0c2eee14(uVar3,0x200ba284,0xff,0);
     bVar2 = *unaff_r11;
     func_0x0c4349c0(unaff_r7 + 8,0,0x20);
     FUN_0c27201c(*(undefined2 *)(param_2 + 0x16),*(int *)(unaff_r7 + 4) + 0x4c,unaff_r7 + 8);
@@ -71,7 +70,7 @@ LAB_0c27ce0e:
     puVar5[2] = uVar4;
     puVar5[1] = (uint)(unaff_r7 + 8);
     *puVar5 = (uint)*(ushort *)(param_2 + 0x16);
-    func_0x0c06b0e8(6,0x2c6bdd53,0x2c6bf31a,0x2c6bfe69);
+    FUN_0c06b0e8(6,0x2c6bdd53,0x2c6bf31a,0x2c6bfe69);
     uVar1 = *(ushort *)(param_2 + 0x16);
     if (uVar1 == 0x18) {
       uVar3 = 0x2c6bdd7d;
@@ -98,7 +97,7 @@ LAB_0c27cef4:
         uVar3 = 0x2c6bddfb;
       }
 LAB_0c27ceaa:
-      uVar3 = func_0x0c0645e0(uVar3);
+      uVar3 = FUN_0c0645e0(uVar3);
       FUN_0c269252(unaff_r4,uVar3);
     }
     else {

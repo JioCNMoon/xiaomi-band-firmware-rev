@@ -1,4 +1,4 @@
-//  @ 0xc346690  (thumb)
+// FUN_0c346690 @ 0xc346690  (thumb)
 
 undefined4 FUN_0c346690(void)
 
@@ -7,7 +7,7 @@ undefined4 FUN_0c346690(void)
   
   iVar1 = FUN_0c3413d0(3);
   if (iVar1 != 0) {
-    func_0x0c06b0e8(3,0x2c701986);
+    FUN_0c06b0e8(3,0x2c701986);
   }
   return 0;
 }

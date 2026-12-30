@@ -1,4 +1,4 @@
-//  @ 0xc4519d6  (thumb)
+// FUN_0c4519d6 @ 0xc4519d6  (thumb)
 
 void FUN_0c4519d6(int param_1)
 
@@ -17,8 +17,8 @@ void FUN_0c4519d6(int param_1)
   else {
     uStack00000000 = *(undefined4 *)(param_1 + 0xa4);
   }
-  func_0x0c13665c();
-  func_0x0c12c9c0();
+  FUN_0c13665c();
+  message_loading();
   return;
 }
 

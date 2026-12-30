@@ -54,7 +54,7 @@ void check_tp_test_result
   
   iVar8 = FUN_0c1c1a40(param_2);
   if ((iVar8 == 0) && (param_4 == 0 && param_5 == 0)) {
-    func_0x0c066740(apsStack_4c,0x1c);
+    FUN_0c066740(apsStack_4c,0x1c);
     apsStack_4c[0] = &sStack_64;
     sVar1 = param_3[1];
     uStack_44 = param_6;
@@ -108,14 +108,14 @@ void check_tp_test_result
     FUN_0c1c1d38(param_1,apsStack_4c);
     return;
   }
-  uStack_a0 = func_0x0c1d7a44(&sStack_84,param_2,*(undefined4 *)(param_1 + 0xc));
+  uStack_a0 = FUN_0c1d7a44(&sStack_84,param_2,*(undefined4 *)(param_1 + 0xc));
   if (uStack_a0 == 0) {
     return;
   }
   iVar11 = (int)sStack_84;
   iVar23 = (int)(short)((sStack_80 + 1) - sStack_84);
-  func_0x0c066740(apsStack_4c,0x1c);
-  uStack_40 = func_0x0c1d9b80(iVar23);
+  FUN_0c066740(apsStack_4c,0x1c);
+  uStack_40 = FUN_0c1d9b80(iVar23);
   if (param_4 < 1) {
     iStack_c4 = -1;
   }
@@ -319,7 +319,7 @@ LAB_0c1cd7a8:
   render_sport_list_item(&sStack_64);
   render_devices_list(iStack_c4);
 LAB_0c1cd60c:
-  func_0x0c1d99dc(uStack_40);
+  FUN_0c1d99dc(uStack_40);
   return;
 }
 

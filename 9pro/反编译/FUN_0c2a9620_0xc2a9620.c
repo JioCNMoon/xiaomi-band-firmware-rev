@@ -1,4 +1,4 @@
-//  @ 0xc2a9620  (thumb)
+// FUN_0c2a9620 @ 0xc2a9620  (thumb)
 
 void FUN_0c2a9620(void)
 
@@ -10,12 +10,12 @@ void FUN_0c2a9620(void)
   byte bStack_1c;
   
   if ((*(int *)(iRam200cf19c + 0x14) != 0) &&
-     (iVar1 = func_0x0c3bba44(*(undefined4 *)(iRam200cf19c + 0xc)), iVar1 != 0)) {
+     (iVar1 = FUN_0c3bba44(*(undefined4 *)(iRam200cf19c + 0xc)), iVar1 != 0)) {
     FUN_0c2a30ec(auStack_20,uRam200cf140);
-    iVar1 = func_0x0c065b16(iVar1);
+    iVar1 = FUN_0c065b16(iVar1);
     uVar3 = *(undefined4 *)(iRam200cf19c + 0x14);
-    uVar2 = func_0x0c0645fa(0x2c6d003c,0x2c6d0028);
-    func_0x0c1e4450(uVar3,uVar2,iVar1 * (uint)bStack_1c);
+    uVar2 = FUN_0c0645fa(0x2c6d003c,0x2c6d0028);
+    check_support_language(uVar3,uVar2,iVar1 * (uint)bStack_1c);
   }
   return;
 }

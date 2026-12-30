@@ -1,4 +1,4 @@
-//  @ 0xc4a4414  (thumb)
+// FUN_0c4a4414 @ 0xc4a4414  (thumb)
 
 void FUN_0c4a4414(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
@@ -45,7 +45,7 @@ void FUN_0c4a4414(undefined4 param_1,undefined4 param_2,undefined4 param_3)
             }
           }
           uVar10 = uVar10 + 4;
-          func_0x0c4a710c(0x2c7a47d0,uVar5,uVar6,uVar8,uVar4,param_2,param_3);
+          FUN_0c4a710c(0x2c7a47d0,uVar5,uVar6,uVar8,uVar4,param_2,param_3);
           puVar9 = puVar9 + 4;
         } while (uVar10 != uVar7 + 0x801);
         return;
@@ -61,7 +61,7 @@ void FUN_0c4a4414(undefined4 param_1,undefined4 param_2,undefined4 param_3)
     puVar2 = puVar9 + 2;
     puVar3 = puVar9 + 3;
     puVar9 = puVar9 + 4;
-    func_0x0c4a710c(0x2c7a47d0,uVar4,*puVar1,*puVar2,*puVar3,param_2,param_3);
+    FUN_0c4a710c(0x2c7a47d0,uVar4,*puVar1,*puVar2,*puVar3,param_2,param_3);
   } while ((uVar7 + 0x341c0001) * 4 - (int)puVar9 != 0);
   return;
 }

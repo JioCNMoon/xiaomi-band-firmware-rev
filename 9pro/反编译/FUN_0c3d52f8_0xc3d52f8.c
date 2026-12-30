@@ -1,4 +1,4 @@
-//  @ 0xc3d52f8  (thumb)
+// FUN_0c3d52f8 @ 0xc3d52f8  (thumb)
 
 void FUN_0c3d52f8(int param_1,undefined1 param_2,undefined4 param_3)
 
@@ -7,7 +7,7 @@ void FUN_0c3d52f8(int param_1,undefined1 param_2,undefined4 param_3)
   undefined4 uStack_c;
   
   if (param_1 == 0) {
-    func_0x0c06b0e8(3,0x2c6c56db,0x2c69dc67,0x2c753d5a);
+    FUN_0c06b0e8(3,0x2c6c56db,0x2c69dc67,0x2c753d5a);
   }
   else {
     auStack_10[0] = param_2;

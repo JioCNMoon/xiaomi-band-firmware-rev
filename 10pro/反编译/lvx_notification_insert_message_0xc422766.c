@@ -1,4 +1,4 @@
-// lvx_notification_insert_message @ 0xc422766  (FUN_0c3a2658)
+// lvx_notification_insert_message @ 0xc422766  (thumb)
 
 undefined4
 lvx_notification_insert_message
@@ -11,7 +11,7 @@ lvx_notification_insert_message
   *param_2 = param_4;
   puVar2 = (undefined1 *)(param_1 + -1);
   do {
-    uVar1 = func_0x0c12c0e0();
+    uVar1 = FUN_0c12c0e0();
     puVar2 = puVar2 + 1;
     *puVar2 = uVar1;
   } while (puVar2 != (undefined1 *)(param_1 + 0xf));

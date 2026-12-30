@@ -1,4 +1,4 @@
-//  @ 0xc0f8cc4  (thumb)
+// FUN_0c0f8cc4 @ 0xc0f8cc4  (thumb)
 
 void FUN_0c0f8cc4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -9,7 +9,7 @@ void FUN_0c0f8cc4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   int iVar4;
   
   puVar3 = *(undefined4 **)(param_1 + 0x10);
-  func_0x0c10ab7c(param_1,*(undefined4 *)(param_1 + 0x20),0xfffffffe,param_4,param_4);
+  app_widget_on_pause(param_1,*(undefined4 *)(param_1 + 0x20),0xfffffffe,param_4,param_4);
   iVar2 = *(int *)(param_1 + 0x10);
   if (*(char *)(iVar2 + 0x4e) != '\0') {
     FUN_0c0f8182(iVar2);

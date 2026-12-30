@@ -1,4 +1,4 @@
-// FUN_0c3f0580 @ 0xc3f0580  (FUN_0c3a2658)
+// FUN_0c3f0580 @ 0xc3f0580  (thumb)
 
 int * FUN_0c3f0580(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,7 +11,7 @@ int * FUN_0c3f0580(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
   if (*(char *)(param_1 + 1) == '\n') {
     switch(*(undefined1 *)(param_1 + 0xc)) {
     case 1:
-      piVar1 = (int *)func_0x0c689664(0x14);
+      piVar1 = (int *)FUN_0c689664(0x14);
       if (piVar1 != (int *)0x0) {
         iVar2 = 0x2cd18374;
         pcVar4 = (code *)&UNK_0c4b0a45;
@@ -26,7 +26,7 @@ LAB_0c3f05ac:
       }
       break;
     case 2:
-      piVar1 = (int *)func_0x0c689664(0x14);
+      piVar1 = (int *)FUN_0c689664(0x14);
       if (piVar1 != (int *)0x0) {
         iVar2 = 0x2cd18398;
         pcVar4 = (code *)&UNK_0c4b0b55;
@@ -34,7 +34,7 @@ LAB_0c3f05ac:
       }
       break;
     case 3:
-      piVar1 = (int *)func_0x0c689664(0x14);
+      piVar1 = (int *)FUN_0c689664(0x14);
       if (piVar1 != (int *)0x0) {
         iVar2 = 0x2cd183bc;
         pcVar4 = (code *)&UNK_0c4b0c81;
@@ -42,7 +42,7 @@ LAB_0c3f05ac:
       }
       break;
     case 4:
-      piVar1 = (int *)func_0x0c689664(0x18);
+      piVar1 = (int *)FUN_0c689664(0x18);
       if (piVar1 != (int *)0x0) {
         iVar3 = 0;
         piVar1[2] = 0;
@@ -56,7 +56,7 @@ LAB_0c3f05ac:
       }
       break;
     default:
-      piVar1 = (int *)func_0x0c689664(0x14);
+      piVar1 = (int *)FUN_0c689664(0x14);
       if (piVar1 != (int *)0x0) {
         iVar2 = 0x2cd18254;
         pcVar4 = (code *)&UNK_0c4b00d5;
@@ -68,7 +68,7 @@ LAB_0c3f05ac:
     if (*(char *)(param_1 + 1) != '\v') {
       return (int *)0x0;
     }
-    piVar1 = (int *)func_0x0c689664(0x14);
+    piVar1 = (int *)FUN_0c689664(0x14);
     if (piVar1 != (int *)0x0) {
       iVar2 = 0x2cd1829c;
       pcVar4 = (code *)&UNK_0c4b0279;

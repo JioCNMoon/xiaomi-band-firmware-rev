@@ -43,14 +43,14 @@ undefined4 chron_list_item_fill(undefined4 param_1)
        (iVar8 = (iVar10 + -0x80000000) - (uint)(uVar9 < 2), bVar11 = uVar9 - 2 < uVar3,
        (int)((iVar8 - iVar6) - (uint)bVar11) < 0 !=
        (SBORROW4(iVar8,iVar6) != SBORROW4(iVar8 - iVar6,(uint)bVar11)))) {
-      on_destroy(param_1,3,0x2c64c097);
+      FUN_0c105334(param_1,3,0x2c64c097);
     }
     lVar13 = lVar13 - lVar12;
     uVar1 = -(int)(lVar13 + 1);
     iVar8 = (0x7fffffff - (int)((ulonglong)(lVar13 + 1) >> 0x20)) + (uint)(0xfffffffe < uVar1 - 1);
     if ((int)((iVar8 - iVar7) - (uint)(uVar1 < uVar4)) < 0 !=
         (SBORROW4(iVar8,iVar7) != SBORROW4(iVar8 - iVar7,(uint)(uVar1 < uVar4)))) {
-      on_destroy(param_1,4,0x2c64c0b1);
+      FUN_0c105334(param_1,4,0x2c64c0b1);
     }
     if ((((int)((iVar6 - iVar7) - (uint)(uVar3 < uVar4)) < 0 ==
           (SBORROW4(iVar6,iVar7) != SBORROW4(iVar6 - iVar7,(uint)(uVar3 < uVar4)))) &&

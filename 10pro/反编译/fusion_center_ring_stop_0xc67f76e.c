@@ -1,4 +1,4 @@
-// fusion_center_ring_stop @ 0xc67f76e  (FUN_0c3a2658)
+// fusion_center_ring_stop @ 0xc67f76e  (thumb)
 
 void fusion_center_ring_stop
                (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)

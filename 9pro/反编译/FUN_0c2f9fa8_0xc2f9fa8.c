@@ -1,4 +1,4 @@
-//  @ 0xc2f9fa8  (thumb)
+// FUN_0c2f9fa8 @ 0xc2f9fa8  (thumb)
 
 int FUN_0c2f9fa8(int param_1,undefined4 param_2,int param_3,undefined4 param_4)
 
@@ -14,7 +14,7 @@ int FUN_0c2f9fa8(int param_1,undefined4 param_2,int param_3,undefined4 param_4)
     if (in_ZR == '\0') {
       param_3 = param_1;
     }
-    iVar2 = func_0x0c0685e8(unaff_r5,param_2,param_3,param_4);
+    iVar2 = FUN_0c0685e8(unaff_r5,param_2,param_3,param_4);
     if (iVar2 < 0) {
       return -0xc;
     }
@@ -35,9 +35,9 @@ int FUN_0c2f9fa8(int param_1,undefined4 param_2,int param_3,undefined4 param_4)
         iVar2 = _suspendTimers(pcVar3);
         return iVar2;
       }
-      puVar1 = (undefined4 *)func_0x0c064b8a(0x2c6f0474,0x1f9);
+      puVar1 = (undefined4 *)FUN_0c064b8a(0x2c6f0474,0x1f9);
     } while (*pcVar3 == '/');
-    param_1 = func_0x0c03e244(0x2c5e8018);
+    param_1 = lc_at_alarm_test(0x2c5e8018);
     unaff_r5 = puVar1 + 5;
     param_4 = *puVar1;
     param_3 = 0x2c65f041;

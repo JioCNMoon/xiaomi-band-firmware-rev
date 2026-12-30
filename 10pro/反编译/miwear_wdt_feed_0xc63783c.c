@@ -1,4 +1,4 @@
-// miwear_wdt_feed @ 0xc63783c  (FUN_0c3a2658)
+// miwear_wdt_feed @ 0xc63783c  (thumb)
 
 undefined4 miwear_wdt_feed(int param_1,undefined1 *param_2)
 
@@ -8,16 +8,16 @@ undefined4 miwear_wdt_feed(int param_1,undefined1 *param_2)
   undefined1 auStack_11 [5];
   
   if (param_2 == (undefined1 *)0x0) {
-    func_0x0c130d20(3,0x2cc0c2a4,0x2cd48da4);
+    FUN_0c130d20(3,0x2cc0c2a4,0x2cd48da4);
   }
   else {
-    iVar1 = func_0x0c1101a4(*(undefined4 *)(param_1 + 0x370),0xe03,auStack_11);
+    iVar1 = FUN_0c1101a4(*(undefined4 *)(param_1 + 0x370),0xe03,auStack_11);
     if (-1 < iVar1) {
       *param_2 = auStack_11[0];
       return 0;
     }
-    puVar2 = (undefined4 *)func_0x0c1245bc();
-    func_0x0c130d20(3,0x2cc0c2d8,0x2cd48da4,*puVar2);
+    puVar2 = (undefined4 *)FUN_0c1245bc();
+    FUN_0c130d20(3,0x2cc0c2d8,0x2cd48da4,*puVar2);
   }
   return 0xffffffff;
 }

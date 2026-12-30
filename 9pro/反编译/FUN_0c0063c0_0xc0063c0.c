@@ -1,4 +1,4 @@
-//  @ 0xc0063c0  (thumb)
+// FUN_0c0063c0 @ 0xc0063c0  (thumb)
 
 void FUN_0c0063c0(void)
 
@@ -22,9 +22,9 @@ void FUN_0c0063c0(void)
   } while (puVar5 != (undefined4 *)0x200801b1);
   FUN_0c0060a8(auStack_28,6);
   func_0x0c00b78c(0x29,1);
-  uVar1 = func_0x0c00b14c();
+  uVar1 = LD2OS_writeFile();
   do {
-    iVar2 = func_0x0c00b6dc(0);
+    iVar2 = w11xx_set_calibvalue(0);
   } while (iVar2 == 0);
   iVar2 = 0;
   uRam400860ac = uRam400860ac | 0x200;
@@ -33,8 +33,8 @@ void FUN_0c0063c0(void)
     iVar2 = iVar2 + 1;
     FUN_0c005d6c(*(undefined1 *)puVar4,0);
   } while (iVar2 != 6);
-  func_0x0c00b6f0(0);
-  func_0x0c00b15a(uVar1);
+  FUN_0c00b6f0(0);
+  BreamHelper_EnableBlindGalSearch(uVar1);
   return;
 }
 

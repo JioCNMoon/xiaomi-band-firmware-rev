@@ -1,4 +1,4 @@
-//  @ 0xc0e7dd2  (thumb)
+// FUN_0c0e7dd2 @ 0xc0e7dd2  (thumb)
 
 void FUN_0c0e7dd2(uint *param_1,undefined4 param_2,int param_3,undefined4 param_4)
 
@@ -7,7 +7,7 @@ void FUN_0c0e7dd2(uint *param_1,undefined4 param_2,int param_3,undefined4 param_
   
   uVar1 = *param_1 & 1;
   if (uVar1 != 0) {
-    uVar1 = func_0x0c44ed14(param_1,param_1,param_2,*param_1,param_4);
+    uVar1 = FUN_0c44ed14(param_1,param_1,param_2,*param_1,param_4);
   }
   add_event_to_page(param_1,param_3);
   if (uVar1 != 0) {

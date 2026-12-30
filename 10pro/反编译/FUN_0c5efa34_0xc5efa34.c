@@ -1,4 +1,4 @@
-// FUN_0c5efa34 @ 0xc5efa34  (FUN_0c3a2658)
+// FUN_0c5efa34 @ 0xc5efa34  (thumb)
 
 void FUN_0c5efa34(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -31,8 +31,8 @@ void FUN_0c5efa34(undefined4 param_1,undefined4 param_2,int param_3)
       *pbVar2 = bVar3;
     }
     if (bVar3 == 3) {
-      func_0x0c2239dc(uRam20124578);
-      func_0x0c21e6b4(uRam2012457c);
+      FUN_0c2239dc(uRam20124578);
+      FUN_0c21e6b4(uRam2012457c);
     }
   }
   return;

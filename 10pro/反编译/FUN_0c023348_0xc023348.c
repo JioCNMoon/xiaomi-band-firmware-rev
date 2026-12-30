@@ -1,4 +1,4 @@
-// FUN_0c023348 @ 0xc023348  (FUN_0c3a2658)
+// FUN_0c023348 @ 0xc023348  (thumb)
 
 undefined4 FUN_0c023348(uint param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -30,9 +30,9 @@ undefined4 FUN_0c023348(uint param_1,undefined4 param_2,undefined4 param_3,int p
           uRam40000104 = 0x3e000;
           return 0xffffffff;
         }
-        func_0x0c028ce8();
+        FUN_0c028ce8();
         uRam40000180 = uRam40000180 & 0xe1ffffff | uVar4 * 0x2000000;
-        func_0x0c028cf6();
+        FUN_0c028cf6();
         uRam40000104 = uVar2 & 0xfffedfff | 0x2c000;
         uVar3 = uVar3 | 0x12000;
       }
@@ -52,7 +52,7 @@ LAB_0c023366:
   if (bVar1) {
     func_0x0c029554(0,9);
   }
-  uRam200b1078 = func_0x0c023300();
+  uRam200b1078 = FUN_0c023300();
   return 0;
 }
 

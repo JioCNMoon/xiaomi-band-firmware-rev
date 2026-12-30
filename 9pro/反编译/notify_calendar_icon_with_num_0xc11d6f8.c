@@ -40,7 +40,7 @@ void notify_calendar_icon_with_num(int param_1)
       bVar8 = bVar8 | 1;
     }
     uStack_30 = (char)param_1;
-    iVar3 = func_0x0c44e05c(uRam200bcef5);
+    iVar3 = FUN_0c44e05c(uRam200bcef5);
     uStack_28 = (uint)uRam200bcf98;
     if ((iVar3 != 0) && (*(char *)(iVar3 + 10) != '\0')) {
       if (uStack_28 == 0) {

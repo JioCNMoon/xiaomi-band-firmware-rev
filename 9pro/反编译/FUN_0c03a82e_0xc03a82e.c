@@ -1,4 +1,4 @@
-//  @ 0xc03a82e  (thumb)
+// FUN_0c03a82e @ 0xc03a82e  (thumb)
 
 void FUN_0c03a82e(int *param_1,int param_2,undefined1 param_3)
 
@@ -6,7 +6,7 @@ void FUN_0c03a82e(int *param_1,int param_2,undefined1 param_3)
   undefined4 *puVar1;
   int iVar2;
   
-  puVar1 = (undefined4 *)func_0x0c0711f4(param_2 * 0x24);
+  puVar1 = (undefined4 *)FUN_0c0711f4(param_2 * 0x24);
   if (puVar1 != (undefined4 *)0x0) {
     iVar2 = 0;
     do {

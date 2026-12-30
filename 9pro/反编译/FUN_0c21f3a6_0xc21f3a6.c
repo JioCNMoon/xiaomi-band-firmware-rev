@@ -1,4 +1,4 @@
-//  @ 0xc21f3a6  (thumb)
+// FUN_0c21f3a6 @ 0xc21f3a6  (thumb)
 
 void FUN_0c21f3a6(void)
 
@@ -8,8 +8,8 @@ void FUN_0c21f3a6(void)
   int unaff_r6;
   int unaff_r8;
   
-  func_0x0c1c0ad4();
-  func_0x0c1c0ad4();
+  FUN_0c1c0ad4();
+  FUN_0c1c0ad4();
   *(int *)(**(int **)(unaff_r6 + 8) + unaff_r8 * 4) = unaff_r4;
   *(int *)(unaff_r4 + 4) = unaff_r6;
                     /* WARNING: Does not return */

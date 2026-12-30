@@ -1,0 +1,30 @@
+// FUN_0c528c48 @ 0xc528c48  (thumb)
+
+void FUN_0c528c48(int param_1,undefined4 param_2)
+
+{
+  uint uVar1;
+  undefined8 uVar2;
+  int iStack_28;
+  int iStack_24;
+  undefined4 uStack_20;
+  undefined *puStack_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  puStack_1c = &UNK_0c5e9869;
+  uStack_18 = 0;
+  uStack_14 = 0;
+  iStack_24 = param_1 >> 0x1f;
+  iStack_28 = param_1;
+  uStack_20 = param_2;
+  uVar2 = FUN_0c980370(&iStack_28);
+  uVar1 = (uint)((ulonglong)uVar2 >> 0x20);
+  if (uVar1 != 0 || uVar1 < (5 < (uint)uVar2)) {
+    return;
+  }
+  FUN_0c130d20(3,0x2cbc8aa8,0x2cbc8aa0,0x2cd2e394,uVar2);
+  return;
+}
+
+

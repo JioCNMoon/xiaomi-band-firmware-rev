@@ -1,4 +1,4 @@
-//  @ 0xc443014  (thumb)
+// FUN_0c443014 @ 0xc443014  (thumb)
 
 undefined4 FUN_0c443014(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -26,7 +26,7 @@ undefined4 FUN_0c443014(undefined4 param_1,undefined4 param_2,undefined4 param_3
       *(int *)(unaff_r7 + 4) = param_4;
       uVar2 = *(undefined4 *)(unaff_r5 + 0xc);
       *(undefined4 *)(unaff_r7 + 8) = param_2;
-      iVar3 = func_0x0c12c798(uVar2);
+      iVar3 = free_incoming_data(uVar2);
       param_4 = *(int *)(unaff_r7 + 4);
       param_2 = *(undefined4 *)(unaff_r7 + 8);
     } while ((iVar3 == 0) || (-1 < (int)((uint)*(byte *)(unaff_r5 + 0x18) << 0x1f)));

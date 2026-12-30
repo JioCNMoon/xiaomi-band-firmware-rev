@@ -1,4 +1,4 @@
-// Read_Synchronous_Flow_Control_Enable @ 0xc391410  (FUN_0c3a2658)
+// Read_Synchronous_Flow_Control_Enable @ 0xc391410  (thumb)
 
 undefined4
 Read_Synchronous_Flow_Control_Enable

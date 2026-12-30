@@ -1,4 +1,4 @@
-// pos_table_count @ 0xc41ed38  (FUN_0c3a2658)
+// pos_table_count @ 0xc41ed38  (thumb)
 
 void pos_table_count(int param_1)
 
@@ -11,7 +11,7 @@ void pos_table_count(int param_1)
     }
     return;
   }
-  func_0x0c130d20(3,0x2cb88760,0x2cb8629c,0x2cd1d364,0x2cb9e4b4);
+  FUN_0c130d20(3,0x2cb88760,0x2cb8629c,0x2cd1d364,0x2cb9e4b4);
   return;
 }
 

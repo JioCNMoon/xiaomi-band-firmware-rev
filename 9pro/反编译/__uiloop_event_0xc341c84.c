@@ -11,7 +11,7 @@ void __uiloop_event(int param_1)
        (pcVar2 = *(code **)(*(int *)(param_1 + 8) + 0x20), pcVar2 == (code *)0x0)) {
       iVar1 = FUN_0c3413d0(3);
       if (iVar1 != 0) {
-        func_0x0c06b0e8(3,0x2c6fe0dd,0x2c705364);
+        FUN_0c06b0e8(3,0x2c6fe0dd,0x2c705364);
       }
     }
     else {

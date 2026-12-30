@@ -1,4 +1,4 @@
-//  @ 0xc30b21c  (thumb)
+// FUN_0c30b21c @ 0xc30b21c  (thumb)
 
 int FUN_0c30b21c(int param_1,undefined4 param_2)
 
@@ -12,7 +12,7 @@ int FUN_0c30b21c(int param_1,undefined4 param_2)
   else {
     *(undefined4 *)(pbVar2 + 0x34) = param_2;
     *pbVar2 = *pbVar2 | 0x40;
-    iVar1 = func_0x0c42efdc(pbVar2,0);
+    iVar1 = setting_render_sub_page_title(pbVar2,0);
     iVar1 = iVar1 + -1;
     if (iVar1 != 0) {
       iVar1 = -1;

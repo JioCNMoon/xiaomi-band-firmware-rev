@@ -1,4 +1,4 @@
-//  @ 0xc341ff8  (thumb)
+// FUN_0c341ff8 @ 0xc341ff8  (thumb)
 
 undefined4 FUN_0c341ff8(int param_1)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c341ff8(int param_1)
     if (iVar1 != 0) {
       uVar2 = 0x2c6fe31a;
 LAB_0c342010:
-      func_0x0c06b0e8(3,uVar2);
+      FUN_0c06b0e8(3,uVar2);
       return 0;
     }
   }

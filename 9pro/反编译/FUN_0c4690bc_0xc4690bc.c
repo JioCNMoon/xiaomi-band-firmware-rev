@@ -1,4 +1,4 @@
-//  @ 0xc4690bc  (thumb)
+// FUN_0c4690bc @ 0xc4690bc  (thumb)
 
 void FUN_0c4690bc(undefined4 param_1,int param_2)
 
@@ -14,7 +14,7 @@ void FUN_0c4690bc(undefined4 param_1,int param_2)
   else {
     fVar1 = NAN;
   }
-  func_0x0c421568(param_1,fVar1,param_2,*(uint *)(param_2 + 0x18) & 3);
+  FUN_0c421568(param_1,fVar1,param_2,*(uint *)(param_2 + 0x18) & 3);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc0ba8d4  (thumb)
+// FUN_0c0ba8d4 @ 0xc0ba8d4  (thumb)
 
 undefined4 FUN_0c0ba8d4(void)
 
@@ -38,7 +38,7 @@ LAB_0c0ba8e8:
       if (*(int *)(unaff_r7 + 0x14) != 2) goto LAB_0c0ba80a;
       FUN_0c0b66ba();
       *(undefined4 *)(unaff_r4 + 0x2c0) = 0;
-      uVar2 = func_0x0c0bfee0();
+      uVar2 = FUN_0c0bfee0();
     }
     *(undefined4 *)(unaff_r7 + 0x18) = uVar2;
   }

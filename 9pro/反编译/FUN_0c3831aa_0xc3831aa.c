@@ -1,4 +1,4 @@
-//  @ 0xc3831aa  (thumb)
+// FUN_0c3831aa @ 0xc3831aa  (thumb)
 
 undefined4 FUN_0c3831aa(int *param_1,int *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -27,8 +27,8 @@ undefined4 FUN_0c3831aa(int *param_1,int *param_2,undefined4 param_3,undefined4 
     param_1[0x91] = (int)puVar5 + iVar1;
     (**(code **)(*piVar6 + 0xbc))(piVar6,0);
     iVar1 = piVar6[5];
-    uVar2 = func_0x0c38e47c(param_1);
-    func_0x0c1c2840(iVar1,uVar2);
+    uVar2 = update_temperature_unit(param_1);
+    FUN_0c1c2840(iVar1,uVar2);
     (**(code **)(*piVar6 + 0x20))(piVar6,param_3);
     (**(code **)(*param_1 + 200))(param_1,0x10);
 LAB_0c38321e:

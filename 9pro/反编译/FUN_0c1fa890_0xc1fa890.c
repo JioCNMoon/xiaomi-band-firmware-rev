@@ -1,4 +1,4 @@
-//  @ 0xc1fa890  (thumb)
+// FUN_0c1fa890 @ 0xc1fa890  (thumb)
 
 byte FUN_0c1fa890(undefined4 param_1,int param_2,int param_3,uint param_4)
 
@@ -52,23 +52,23 @@ byte FUN_0c1fa890(undefined4 param_1,int param_2,int param_3,uint param_4)
   puVar3[2] = param_4;
   puVar3[1] = (uint)*in_stack_00000250;
   *puVar3 = (uint)bRam200c9a58;
-  func_0x0c06b0e8(4,0x2c68ee23,0x2c68a8b2,0x2c69141a);
+  FUN_0c06b0e8(4,0x2c68ee23,0x2c68a8b2,0x2c69141a);
   bVar2 = bRam200c9a58;
   if (bRam200c9a58 == 0) {
     bVar2 = *in_stack_00000250;
     if (bVar2 == 0) {
       return 0;
     }
-    func_0x0c43c170(uRam200c9d2c);
+    FUN_0c43c170(uRam200c9d2c);
     return bVar2;
   }
   *puVar3 = (uint)*unaff_r5;
-  func_0x0c06b0e8(4,0x2c68ee76,0x2c68a8b2,0x2c69141a);
+  FUN_0c06b0e8(4,0x2c68ee76,0x2c68a8b2,0x2c69141a);
   bVar1 = *unaff_r5;
   if (bVar1 != 0) {
     func_0x0c4349c0(unaff_r7 + 4,0,0x2c);
     *(undefined2 *)(unaff_r7 + 10) = 0x1e;
-    func_0x0c3cd6a8(unaff_r7 + 4);
+    FUN_0c3cd6a8(unaff_r7 + 4);
     *unaff_r5 = 0;
     return bVar1;
   }

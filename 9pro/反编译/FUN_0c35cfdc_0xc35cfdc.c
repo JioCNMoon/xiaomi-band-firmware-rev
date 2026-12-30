@@ -1,4 +1,4 @@
-//  @ 0xc35cfdc  (thumb)
+// FUN_0c35cfdc @ 0xc35cfdc  (thumb)
 
 int FUN_0c35cfdc(undefined4 param_1)
 

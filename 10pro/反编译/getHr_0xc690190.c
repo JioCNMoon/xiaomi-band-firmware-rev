@@ -1,4 +1,4 @@
-// getHr @ 0xc690190  (FUN_0c3a2658)
+// getHr @ 0xc690190  (thumb)
 
 int getHr(int param_1)
 
@@ -11,11 +11,11 @@ int getHr(int param_1)
   int *piVar5;
   int iVar6;
   
-  iVar1 = func_0x0c690240(param_1 + 0x50);
-  if ((((iVar1 != 0) || (iVar1 = func_0x0c692794(param_1 + 0x9a8), iVar1 != 0)) ||
-      (iVar1 = func_0x0c690274(param_1 + 0x70), iVar1 != 0)) ||
-     ((iVar1 = func_0x0c6929c8(param_1 + 0xac), iVar1 != 0 ||
-      (iVar1 = func_0x0c691826(param_1 + 0x1000), iVar1 != 0)))) {
+  iVar1 = FUN_0c690240(param_1 + 0x50);
+  if ((((iVar1 != 0) || (iVar1 = FUN_0c692794(param_1 + 0x9a8), iVar1 != 0)) ||
+      (iVar1 = subscribeSample(param_1 + 0x70), iVar1 != 0)) ||
+     ((iVar1 = FUN_0c6929c8(param_1 + 0xac), iVar1 != 0 ||
+      (iVar1 = cross_view_force_show_watchface(param_1 + 0x1000), iVar1 != 0)))) {
     return iVar1;
   }
   iVar1 = param_1 + 0x56f4;
@@ -37,8 +37,8 @@ int getHr(int param_1)
       *(undefined4 *)(iVar4 + 0x2c) = 0;
       *(undefined4 *)(iVar4 + 0x24) = 0;
       *(undefined4 *)(iVar4 + 0x30) = 0;
-      func_0x0c6945a8(piVar5[2],piVar5[3],iVar2 * 0x30 + 0x1c + iVar1,(char)piVar5[5],iVar3,
-                      piVar5[1],unaff_r4);
+      create_row_to_list(piVar5[2],piVar5[3],iVar2 * 0x30 + 0x1c + iVar1,(char)piVar5[5],iVar3,
+                         piVar5[1],unaff_r4);
       piVar5 = piVar5 + 6;
     } while (iVar6 != 0xa8);
     *(undefined4 *)(param_1 + 0x5700) = 16000;

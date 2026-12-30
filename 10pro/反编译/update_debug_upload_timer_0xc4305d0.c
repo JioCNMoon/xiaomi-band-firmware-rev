@@ -1,4 +1,4 @@
-// update_debug_upload_timer @ 0xc4305d0  (FUN_0c3a2658)
+// update_debug_upload_timer @ 0xc4305d0  (thumb)
 
 uint update_debug_upload_timer(int param_1,uint param_2,int param_3)
 

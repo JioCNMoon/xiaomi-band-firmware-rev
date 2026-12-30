@@ -1,4 +1,4 @@
-//  @ 0xc177e08  (thumb)
+// FUN_0c177e08 @ 0xc177e08  (thumb)
 
 undefined4 FUN_0c177e08(int param_1,int *param_2,uint *param_3)
 
@@ -21,7 +21,7 @@ undefined4 FUN_0c177e08(int param_1,int *param_2,uint *param_3)
     uVar4 = 0;
     iVar9 = iVar5;
     do {
-      uVar2 = func_0x0c14b04c(param_1,iVar9);
+      uVar2 = FUN_0c14b04c(param_1,iVar9);
       if (9 < uVar2 - 0x30) {
         if (iVar5 == iVar9) goto LAB_0c177e48;
         break;

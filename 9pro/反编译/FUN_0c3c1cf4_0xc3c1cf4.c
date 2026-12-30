@@ -1,4 +1,4 @@
-//  @ 0xc3c1cf4  (thumb)
+// FUN_0c3c1cf4 @ 0xc3c1cf4  (thumb)
 
 void FUN_0c3c1cf4(uint param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -20,13 +20,13 @@ void FUN_0c3c1cf4(uint param_1,undefined4 param_2,undefined4 param_3,int param_4
   while( true ) {
     if (param_4 != unaff_r10) {
       *(short *)(unaff_r4 + 0x80) = *(short *)(unaff_r4 + 0x80) + 1;
-      iVar1 = func_0x0c1d78e8(unaff_r9 * (param_1 - 1));
+      iVar1 = FUN_0c1d78e8(unaff_r9 * (param_1 - 1));
       *(int *)(unaff_r7 + 4) = iVar1;
       if (iVar1 != 0) {
-        func_0x0c1ba740(iVar1,*(int *)(unaff_r4 + 0x94) + 0x14,
-                        unaff_r9 * (*(ushort *)(unaff_r4 + 0x98) - 1));
+        watch_breath(iVar1,*(int *)(unaff_r4 + 0x94) + 0x14,
+                     unaff_r9 * (*(ushort *)(unaff_r4 + 0x98) - 1));
         FUN_0c3bde8c();
-        func_0x0c1d8498(*(undefined4 *)(unaff_r4 + 0x94));
+        FUN_0c1d8498(*(undefined4 *)(unaff_r4 + 0x94));
         *(undefined4 *)(unaff_r4 + 0x94) = *(undefined4 *)(unaff_r7 + 4);
         if (*(char *)(unaff_r4 + 0xb5) < '\x01') {
           cVar3 = '\0';
@@ -52,7 +52,7 @@ void FUN_0c3c1cf4(uint param_1,undefined4 param_2,undefined4 param_3,int param_4
     do {
       if ((int)*(short *)(unaff_r4 + 0x82) < unaff_r8 + -1) {
         *(short *)(unaff_r4 + 0x82) = *(short *)(unaff_r4 + 0x82) + 1;
-        func_0x0c4721a8();
+        FUN_0c4721a8();
       }
       unaff_r5 = (int)(short)((short)unaff_r5 + 1);
     } while (unaff_r5 < *(short *)(unaff_r4 + 0xb0));
@@ -63,8 +63,8 @@ void FUN_0c3c1cf4(uint param_1,undefined4 param_2,undefined4 param_3,int param_4
         return;
       }
       FUN_0c3bde8c();
-      iVar2 = func_0x0c1d998c(*(undefined4 *)(unaff_r4 + 0x94),
-                              (*(ushort *)(unaff_r4 + 0x98) - 1) * 0x14);
+      iVar2 = FUN_0c1d998c(*(undefined4 *)(unaff_r4 + 0x94),
+                           (*(ushort *)(unaff_r4 + 0x98) - 1) * 0x14);
       if (iVar2 != 0) {
         uVar5 = (uint)*(ushort *)(unaff_r4 + 0x98);
         *(int *)(unaff_r4 + 0x94) = iVar2;

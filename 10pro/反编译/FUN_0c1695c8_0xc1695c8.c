@@ -1,4 +1,4 @@
-// FUN_0c1695c8 @ 0xc1695c8  (FUN_0c3a2658)
+// FUN_0c1695c8 @ 0xc1695c8  (thumb)
 
 void FUN_0c1695c8(void)
 
@@ -26,7 +26,7 @@ void FUN_0c1695c8(void)
     func_0x0c4c8878(*puVar4 & 0xfff | 0x2000,puVar4[1]);
     puVar4 = puVar4 + 2;
   } while (iVar2 != 9);
-  func_0x0c16904c();
+  FUN_0c16904c();
   iVar2 = 0;
   puVar3 = auStack_2c;
   do {

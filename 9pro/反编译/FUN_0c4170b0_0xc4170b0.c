@@ -1,4 +1,4 @@
-//  @ 0xc4170b0  (thumb)
+// FUN_0c4170b0 @ 0xc4170b0  (thumb)
 
 void FUN_0c4170b0(void)
 
@@ -26,8 +26,8 @@ void FUN_0c4170b0(void)
   unaff_r5[2] = uVar5;
   unaff_r5[3] = uVar8;
   unaff_r4[0x59] = unaff_r6;
-  fVar2 = (float)func_0x0c4868f8(*(undefined4 *)(unaff_r4 + 4),*(undefined4 *)(unaff_r4 + 6));
-  uVar10 = func_0x0c486ad4(fVar2 - 120.0);
+  fVar2 = (float)FUN_0c4868f8(*(undefined4 *)(unaff_r4 + 4),*(undefined4 *)(unaff_r4 + 6));
+  uVar10 = FUN_0c486ad4(fVar2 - 120.0);
   uVar4 = (uint)((ulonglong)uVar10 >> 0x20);
   uVar9 = *(uint *)(unaff_r4 + 0x5c) + 0x9c4;
   uVar6 = *(int *)(unaff_r4 + 0x5e) + (uint)(0xfffff63b < *(uint *)(unaff_r4 + 0x5c));

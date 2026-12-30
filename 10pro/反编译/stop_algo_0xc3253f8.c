@@ -1,4 +1,4 @@
-// stop_algo @ 0xc3253f8  (FUN_0c3a2658)
+// stop_algo @ 0xc3253f8  (thumb)
 
 int stop_algo(void)
 
@@ -8,7 +8,7 @@ int stop_algo(void)
   if (iRam201056d8 != 0) {
     return iRam201056d8 + 0x1208;
   }
-  func_0x0c130d20(3,0x2cb608fc,0x2cb7af00,0x201056d8,in_r3);
+  FUN_0c130d20(3,0x2cb608fc,0x2cb7af00,0x201056d8,in_r3);
   return 0;
 }
 

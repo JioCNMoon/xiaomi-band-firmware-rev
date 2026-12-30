@@ -1,4 +1,4 @@
-//  @ 0xc2af2c4  (thumb)
+// FUN_0c2af2c4 @ 0xc2af2c4  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c2af31a) */
 
@@ -61,8 +61,8 @@ void FUN_0c2af2c4(void)
   uStack_34 = uStack_80;
   uStack_30 = uStack_7c;
   uStack_70 = 0x10;
-  func_0x0c06b0e8(6,0x2c6d3a0c,0x2c68ab5f,0x2c6d50bd);
-  func_0x0c2f40fc(auStack_78);
+  FUN_0c06b0e8(6,0x2c6d3a0c,0x2c68ab5f,0x2c6d50bd);
+  FUN_0c2f40fc(auStack_78);
   return;
 }
 

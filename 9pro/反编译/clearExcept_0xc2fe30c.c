@@ -8,7 +8,7 @@ int clearExcept(undefined4 param_1,undefined4 param_2)
   
   iVar1 = FUN_0c2fcd4c(uRam200b11d0,param_1,param_2);
   if (iVar1 < 0) {
-    piVar2 = (int *)func_0x0c064120();
+    piVar2 = (int *)nfc_app_bridge_sem_timedwait();
     *piVar2 = -iVar1;
     iVar1 = -1;
   }

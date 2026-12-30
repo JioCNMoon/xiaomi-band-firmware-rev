@@ -1,4 +1,4 @@
-//  @ 0xc12fa24  (thumb)
+// FUN_0c12fa24 @ 0xc12fa24  (thumb)
 
 undefined4 FUN_0c12fa24(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c12fa24(int param_1,int param_2,undefined4 param_3,undefined4 pa
     uVar2 = 0x1b;
   }
   else {
-    func_0x0c12bf00(iVar1 + 0x18,param_1);
+    check_wrist_uid_remove(iVar1 + 0x18,param_1);
     *(int *)(param_1 + 0x124) = iVar1;
     if (*(char *)(param_1 + 0xbac) == '\x1e') {
       if (-1 < *(int *)(*(int *)(param_2 + 0x230) + 0x4c) << 0x1f) {

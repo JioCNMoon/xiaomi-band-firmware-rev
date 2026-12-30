@@ -11,13 +11,13 @@ lineHeight(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
   code *pcVar4;
   
   if (param_1 == 0) {
-    func_0x0c06b0e8(3,0x2c684359,0x2c70695c,0x2c6c9605);
+    FUN_0c06b0e8(3,0x2c684359,0x2c70695c,0x2c6c9605);
     uVar1 = 0x16;
   }
   else {
     piVar2 = (int *)borderLeftColor();
     if (piVar2 == (int *)0x0) {
-      func_0x0c06b0e8(3,0x2c706971,0x2c706967,0x2c6de84c,param_3,param_4);
+      FUN_0c06b0e8(3,0x2c706971,0x2c706967,0x2c6de84c,param_3,param_4);
       uVar1 = 0x7e;
     }
     else {

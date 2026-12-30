@@ -26,7 +26,7 @@ undefined4 fade_out(int param_1)
       aiStack_2c[2] = param_1;
       piStack_18 = piVar1;
       FUN_0c3a09c8(param_1 + 4,piVar1);
-      func_0x0c37de68(piVar1);
+      stay_normal(piVar1);
       FUN_0c3a1ea6(param_1);
     }
     FUN_0c398e48(1,0x2c7464ad,0x2c6849b1);

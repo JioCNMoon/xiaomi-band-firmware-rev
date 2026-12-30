@@ -1,4 +1,4 @@
-// rand_dev @ 0xc4aae5e  (FUN_0c3a2658)
+// rand_dev @ 0xc4aae5e  (thumb)
 
 void rand_dev(undefined4 param_1)
 
@@ -21,7 +21,7 @@ void rand_dev(undefined4 param_1)
   undefined2 uStack_38;
   
   if (iRam20113260 == 0) {
-    func_0x0c130d20(3,0x2cbade94,0x2cbae0e8,0x2cd25a7c);
+    FUN_0c130d20(3,0x2cbade94,0x2cbae0e8,0x2cd25a7c);
   }
   else {
     func_0x0c4c91b0(iRam20113260,0x10);
@@ -39,15 +39,15 @@ void rand_dev(undefined4 param_1)
     uStack_3c = 0x210021;
     uStack_44 = 0x2cbae104;
     if (iRam20113254 != 0) {
-      func_0x0c9908dc();
+      FUN_0c9908dc();
       iRam20113254 = 0;
     }
-    iRam20113254 = func_0x0c9904d4(param_1);
-    func_0x0c99050c(iRam20113254,&uStack_9c,3);
-    func_0x0c9907b8(iRam20113254,0xffff);
+    iRam20113254 = FUN_0c9904d4(param_1);
+    FUN_0c99050c(iRam20113254,&uStack_9c,3);
+    FUN_0c9907b8(iRam20113254,0xffff);
     func_0x0c4c8628(iRam20113254,0x70);
     func_0x0c4c9188(iRam20113254,1,0x132,0xf6);
-    func_0x0c9907e4(iRam20113254);
+    FUN_0c9907e4(iRam20113254);
     uRam201131cd = 0;
     uRam20113160 = func_0x0c4c8d58(param_1,0);
     func_0x0c4c9188(uRam20113160,2,0,0xf5);
@@ -60,12 +60,12 @@ void rand_dev(undefined4 param_1)
       iRam20113204 = 0;
     }
     iRam20113204 = func_0x0c4c8f30(param_1);
-    func_0x0c3ff898(iRam20113204,0x2010d03c,0xff,0);
+    FUN_0c3ff898(iRam20113204,0x2010d03c,0xff,0);
     func_0x0c4c8628(iRam20113204,0x164,0x5c);
     func_0x0c4c9188(iRam20113204,2,0,0x178);
     func_0x0c4c8830(iRam20113204,2,0);
     iVar1 = iRam20113204;
-    uVar2 = func_0x0c125c38(0x2cbadc50);
+    uVar2 = FUN_0c125c38(0x2cbadc50);
     func_0x0c4c9490(iVar1,uVar2);
     func_0x0c4c8bf8(iRam20113204,3);
     if (iRam201131fc != 0) {
@@ -74,7 +74,7 @@ void rand_dev(undefined4 param_1)
     }
     iRam201131fc = func_0x0c4c8f30(param_1);
     func_0x0c4c9490(iRam201131fc,0x2cbae130);
-    func_0x0c3ff898(iRam201131fc,0x2010d03c,0xff,0);
+    FUN_0c3ff898(iRam201131fc,0x2010d03c,0xff,0);
     uStack_a0 = CONCAT13(uStack_a0._3_1_,0x880000);
     uStack_a0 = CONCAT22(uStack_a0._2_2_,0x8888);
     func_0x0c4c8a70(iRam201131fc,uStack_a0,0);

@@ -34,7 +34,7 @@ void back_main_page_cb(int param_1,char *param_2,int param_3,int param_4)
       bVar3 = false;
     }
     else if (cVar1 == '\x02') {
-      func_0x0c06b0e8(6,0x2c6755e6,0x2c675111,param_2[9]);
+      FUN_0c06b0e8(6,0x2c6755e6,0x2c675111,param_2[9]);
       if (param_2[9] != '\0') {
         if (param_2[9] != '\x01') {
           return;
@@ -57,7 +57,7 @@ void back_main_page_cb(int param_1,char *param_2,int param_3,int param_4)
         iStack_2c = iVar5;
         uStack_28 = uVar6;
         FUN_0c187aaa(0x2c63c578,*(undefined4 *)(param_1 + 0xac),&iStack_2c);
-        func_0x0c19fb2c(param_1,uVar6 & 0xff,iVar5);
+        FUN_0c19fb2c(param_1,uVar6 & 0xff,iVar5);
         return;
       }
       iVar5 = param_1 + 0xb8;

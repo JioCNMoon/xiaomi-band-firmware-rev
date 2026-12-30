@@ -1,4 +1,4 @@
-// FUN_0c001e64 @ 0xc001e64  (FUN_0c3a2658)
+// FUN_0c001e64 @ 0xc001e64  (thumb)
 
 undefined4 FUN_0c001e64(int param_1,uint param_2)
 

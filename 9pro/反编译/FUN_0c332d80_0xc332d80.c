@@ -1,4 +1,4 @@
-//  @ 0xc332d80  (thumb)
+// FUN_0c332d80 @ 0xc332d80  (thumb)
 
 void FUN_0c332d80(void)
 

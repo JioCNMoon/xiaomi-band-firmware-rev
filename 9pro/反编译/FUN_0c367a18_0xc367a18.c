@@ -1,4 +1,6 @@
-//  @ 0xc367a18  (thumb)
+// FUN_0c367a18 @ 0xc367a18  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c367a18(int param_1,undefined4 param_2,undefined4 param_3,undefined1 *param_4)
 
@@ -42,7 +44,7 @@ void FUN_0c367a18(int param_1,undefined4 param_2,undefined4 param_3,undefined1 *
         FUN_0c3642a0(param_1,unaff_r7 + 0x18);
       }
       while( true ) {
-        func_0x0c36de14(unaff_r7 + 0x18);
+        FUN_0c36de14(unaff_r7 + 0x18);
         piVar1 = (int *)unaff_r5[1];
         piVar7 = unaff_r5;
         if ((int *)unaff_r5[1] == (int *)0x0) {
@@ -61,7 +63,7 @@ void FUN_0c367a18(int param_1,undefined4 param_2,undefined4 param_3,undefined1 *
         if (unaff_r6 == unaff_r5) {
           return;
         }
-        *(undefined4 *)(unaff_r7 + 0x18) = 0x2c70f5d0;
+        *(undefined4 *)(unaff_r7 + 0x18) = _FUN_0c367a94;
         unaff_r4 = (byte *)(unaff_r5 + 4);
         *(undefined4 *)(unaff_r7 + 0x20) = 0xffffffff;
         *(undefined4 *)(unaff_r7 + 0x24) = 0;
@@ -69,15 +71,15 @@ void FUN_0c367a18(int param_1,undefined4 param_2,undefined4 param_3,undefined1 *
         *(undefined4 *)(unaff_r7 + 0x2c) = 0;
         *(undefined1 *)(unaff_r7 + 0x1c) = 0;
         if (unaff_r9 == 0) {
-          func_0x0c370000(unaff_r7 + 0x18,unaff_r5 + 8);
+          FUN_0c370000(unaff_r7 + 0x18,unaff_r5 + 8);
         }
         else {
           FUN_0c367780(unaff_r7 + 0xc);
           iVar2 = FUN_0c363fe8(unaff_r7 + 0xc,unaff_r4);
           if (iVar2 != unaff_r7 + 0x10) {
-            func_0x0c370000(unaff_r7 + 0x18,iVar2 + 0x20);
+            FUN_0c370000(unaff_r7 + 0x18,iVar2 + 0x20);
           }
-          func_0x0c469844(unaff_r7 + 0xc);
+          FUN_0c469844(unaff_r7 + 0xc);
         }
         if (*(char *)(unaff_r7 + 0x1c) != '\0') break;
         uVar5 = 0x2c713401;
@@ -90,7 +92,7 @@ LAB_0c3679d2:
       else {
         iVar2 = unaff_r5[6];
       }
-      puVar3 = (undefined1 *)func_0x0c0667a4(iVar2,0x3a);
+      puVar3 = (undefined1 *)FUN_0c0667a4(iVar2,0x3a);
       if (puVar3 != (undefined1 *)0x0) {
         *puVar3 = 0;
       }

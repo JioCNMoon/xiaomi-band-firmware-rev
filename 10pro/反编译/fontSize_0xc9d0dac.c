@@ -1,4 +1,4 @@
-// fontSize @ 0xc9d0dac  (FUN_0c3a2658)
+// fontSize @ 0xc9d0dac  (thumb)
 
 undefined4 fontSize(undefined4 param_1,undefined4 param_2,uint *param_3,uint *param_4)
 
@@ -6,7 +6,7 @@ undefined4 fontSize(undefined4 param_1,undefined4 param_2,uint *param_3,uint *pa
   uint uVar1;
   uint uVar2;
   
-  uVar1 = func_0x0c9d5f6c();
+  uVar1 = FUN_0c9d5f6c();
   uVar2 = *param_3;
   if (uVar2 != 0) {
     uVar2 = uVar2 | (uVar1 & 0xf) << 0x13;

@@ -1,4 +1,4 @@
-//  @ 0xc3ec940  (thumb)
+// FUN_0c3ec940 @ 0xc3ec940  (thumb)
 
 bool FUN_0c3ec940(float *param_1,float param_2,float param_3,short param_4,float param_5,
                  float param_6)

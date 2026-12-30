@@ -1,4 +1,4 @@
-//  @ 0xc17807c  (thumb)
+// FUN_0c17807c @ 0xc17807c  (thumb)
 
 undefined8 FUN_0c17807c(undefined4 param_1,undefined4 *param_2)
 
@@ -9,7 +9,7 @@ undefined8 FUN_0c17807c(undefined4 param_1,undefined4 *param_2)
   uint uVar4;
   undefined8 uVar5;
   
-  uVar5 = func_0x0c486028(*param_2);
+  uVar5 = FUN_0c486028(*param_2);
   uVar2 = (uint)((ulonglong)uVar5 >> 0x20);
   iVar1 = (int)uVar5;
   uVar4 = uVar2 & 0x7fffffff;

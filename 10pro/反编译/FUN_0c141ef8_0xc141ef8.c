@@ -1,4 +1,4 @@
-// FUN_0c141ef8 @ 0xc141ef8  (FUN_0c3a2658)
+// FUN_0c141ef8 @ 0xc141ef8  (thumb)
 
 uint FUN_0c141ef8(uint param_1,uint *param_2)
 
@@ -18,7 +18,7 @@ uint FUN_0c141ef8(uint param_1,uint *param_2)
   
   if ((param_1 != 1) && (param_1 != 4)) {
     if (param_1 == 0) {
-      func_0x0c142194(&uStack_28);
+      FUN_0c142194(&uStack_28);
       bVar2 = 0;
       bVar9 = (bool)isCurrentModePrivileged();
       if (bVar9) {
@@ -49,7 +49,7 @@ uint FUN_0c141ef8(uint param_1,uint *param_2)
     }
     uVar3 = uRam200b24d4;
     if ((int)param_1 >> 3 != 0) {
-      uVar3 = func_0x0c145910();
+      uVar3 = FUN_0c145910();
     }
     if (uVar3 != 0) {
       if ((param_1 & 7) == 2) {
@@ -83,16 +83,15 @@ uint FUN_0c141ef8(uint param_1,uint *param_2)
         if (bVar9) {
           setBasePriority((uint)bVar2);
         }
-        uVar3 = func_0x0c0ee54c(uVar3,iVar4,param_2,(uint)bVar2);
+        uVar3 = FUN_0c0ee54c(uVar3,iVar4,param_2,(uint)bVar2);
       }
       else if ((param_1 & 7) == 3) {
-        uVar3 = func_0x0c0ee54c(*(undefined4 *)(uVar3 + 0xb0),*(undefined4 *)(uVar3 + 0xb4),param_2)
-        ;
+        uVar3 = FUN_0c0ee54c(*(undefined4 *)(uVar3 + 0xb0),*(undefined4 *)(uVar3 + 0xb4),param_2);
       }
     }
     return uVar3;
   }
-  uVar3 = func_0x0c142194(param_2);
+  uVar3 = FUN_0c142194(param_2);
   return uVar3;
 }
 

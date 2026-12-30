@@ -1,4 +1,4 @@
-//  @ 0xc0883ac  (thumb)
+// FUN_0c0883ac @ 0xc0883ac  (thumb)
 
 int FUN_0c0883ac(int param_1,undefined4 *param_2)
 
@@ -40,8 +40,8 @@ LAB_0c0883e0:
         iVar1 = FUN_0c06f508();
         for (iVar1 = *(int *)(iVar1 + 8); iVar6 = iStack_380, iVar2 = iStack_388, iVar1 < param_1;
             iVar1 = iVar1 + 1) {
-          func_0x0c478536(auStack_340,param_2[iVar1],0x100);
-          func_0x0c478536(auStack_340,0x2c6ba5dc,0x100);
+          FUN_0c478536(auStack_340,param_2[iVar1],0x100);
+          FUN_0c478536(auStack_340,0x2c6ba5dc,0x100);
         }
         uVar7 = (uint)uStack_378;
         puStack_384 = auStack_340;
@@ -65,13 +65,12 @@ LAB_0c0883e0:
               *puVar3 = 0xc;
             }
             else {
-              iVar1 = func_0x0c2ff13c(*(undefined4 *)(iStack_38c + 4),
-                                      *(undefined4 *)(iStack_38c + 8),
-                                      *(undefined4 *)(iStack_38c + 0xc));
+              iVar1 = FUN_0c2ff13c(*(undefined4 *)(iStack_38c + 4),*(undefined4 *)(iStack_38c + 8),
+                                   *(undefined4 *)(iStack_38c + 0xc));
               if (-1 < iVar1) {
-                iVar5 = func_0x0c2f04f0(iVar1,*(undefined4 *)(iStack_38c + 0x14),
-                                        *(undefined4 *)(iStack_38c + 0x10));
-                if ((-1 < iVar5) && (iVar5 = func_0x0c2ff0fc(iVar1,0x2c62996e,1), -1 < iVar5)) {
+                iVar5 = FUN_0c2f04f0(iVar1,*(undefined4 *)(iStack_38c + 0x14),
+                                     *(undefined4 *)(iStack_38c + 0x10));
+                if ((-1 < iVar5) && (iVar5 = FUN_0c2ff0fc(iVar1,0x2c62996e,1), -1 < iVar5)) {
                   if (iVar6 == 0) {
                     iVar6 = 0x2c62996e;
                   }
@@ -79,7 +78,7 @@ LAB_0c0883e0:
                     iVar8 = func_0x0c434888(iVar6);
                     iVar8 = iVar8 + 1;
                   }
-                  iVar6 = func_0x0c2ff0fc(iVar1,iVar6,iVar8);
+                  iVar6 = FUN_0c2ff0fc(iVar1,iVar6,iVar8);
                   if (-1 < iVar6) {
                     if (iVar2 == 0) {
                       iVar6 = 1;
@@ -89,10 +88,10 @@ LAB_0c0883e0:
                       iVar6 = func_0x0c434888(iVar2);
                       iVar6 = iVar6 + 1;
                     }
-                    iVar2 = func_0x0c2ff0fc(iVar1,iVar2,iVar6);
+                    iVar2 = FUN_0c2ff0fc(iVar1,iVar2,iVar6);
                     if (-1 < iVar2) {
                       iVar2 = func_0x0c434888(auStack_340);
-                      iVar2 = func_0x0c2ff0fc(iVar1,auStack_340,iVar2 + 1);
+                      iVar2 = FUN_0c2ff0fc(iVar1,auStack_340,iVar2 + 1);
                       if (-1 < iVar2) {
                         FUN_0c064b98(iStack_38c);
                         func_0x0c4349c0(aiStack_370,0,0x30);
@@ -102,23 +101,23 @@ LAB_0c0883e0:
                         aiStack_370[0] = iVar1;
                         do {
                           do {
-                            iVar2 = func_0x0c2fe34c(aiStack_370,2,0xffffffff);
+                            iVar2 = FUN_0c2fe34c(aiStack_370,2,0xffffffff);
                           } while (iVar2 < 1);
                         } while ((((-1 < aiStack_370[2] << 0x1f) ||
-                                  ((iVar2 = func_0x0c2ff458(iVar1,&uStack_240,0x200), 0 < iVar2 &&
-                                   (iVar2 = func_0x0c2ff0fc(1,&uStack_240,iVar2), -1 < iVar2)))) &&
+                                  ((iVar2 = FUN_0c2ff458(iVar1,&uStack_240,0x200), 0 < iVar2 &&
+                                   (iVar2 = FUN_0c2ff0fc(1,&uStack_240,iVar2), -1 < iVar2)))) &&
                                  ((-1 < (int)(uStack_350 << 0x1f) ||
-                                  ((iVar2 = func_0x0c2ff458(0,&uStack_240,0x200), 0 < iVar2 &&
-                                   (iVar2 = func_0x0c2ff0fc(iVar1,&uStack_240,iVar2), -1 < iVar2))))
-                                 )) && (((aiStack_370[2] | uStack_350) & 0x11) != 0x10));
+                                  ((iVar2 = FUN_0c2ff458(0,&uStack_240,0x200), 0 < iVar2 &&
+                                   (iVar2 = FUN_0c2ff0fc(iVar1,&uStack_240,iVar2), -1 < iVar2))))))
+                                && (((aiStack_370[2] | uStack_350) & 0x11) != 0x10));
                         FUN_0c070790(iStack_37c);
-                        func_0x0c2fdba4(iVar1);
+                        FUN_0c2fdba4(iVar1);
                         return iVar2;
                       }
                     }
                   }
                 }
-                func_0x0c2fdba4(iVar1);
+                FUN_0c2fdba4(iVar1);
               }
               FUN_0c070790(iStack_37c);
             }

@@ -1,4 +1,4 @@
-//  @ 0xc3633b4  (thumb)
+// FUN_0c3633b4 @ 0xc3633b4  (thumb)
 
 void FUN_0c3633b4(int *param_1,int param_2)
 
@@ -18,7 +18,7 @@ void FUN_0c3633b4(int *param_1,int param_2)
     }
     iVar1 = (**(code **)(*param_1 + 0x28))();
     if (iVar1 != 0) {
-      func_0x0c36e0ac(iVar1,0x2c7110ac);
+      FUN_0c36e0ac(iVar1,0x2c7110ac);
       return;
     }
     uVar3 = 0x8a;

@@ -1,4 +1,4 @@
-//  @ 0xc3dd1dc  (thumb)
+// FUN_0c3dd1dc @ 0xc3dd1dc  (thumb)
 
 void FUN_0c3dd1dc(int param_1)
 
@@ -10,7 +10,7 @@ void FUN_0c3dd1dc(int param_1)
   if (iVar1 != 0) {
     piVar2 = piRam200d165c;
     if (param_1 == 0) {
-      func_0x0c06b0e8(3,0x2c75546d,0x2c6eb22e,0x2c758f63);
+      FUN_0c06b0e8(3,0x2c75546d,0x2c6eb22e,0x2c758f63);
     }
     else {
       for (; piVar2 != (int *)0x0; piVar2 = *(int **)((int)piVar2 + iRam200d1658 + 4)) {
@@ -21,7 +21,7 @@ void FUN_0c3dd1dc(int param_1)
           return;
         }
       }
-      func_0x0c06b0e8(4,0x2c755493,0x2c6eb22e,0x2c758f63,param_1);
+      FUN_0c06b0e8(4,0x2c755493,0x2c6eb22e,0x2c758f63,param_1);
     }
   }
   return;

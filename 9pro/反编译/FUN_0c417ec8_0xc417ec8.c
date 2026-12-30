@@ -1,4 +1,4 @@
-//  @ 0xc417ec8  (thumb)
+// FUN_0c417ec8 @ 0xc417ec8  (thumb)
 
 undefined4 FUN_0c417ec8(undefined4 param_1,undefined1 param_2)
 
@@ -17,7 +17,7 @@ undefined4 FUN_0c417ec8(undefined4 param_1,undefined1 param_2)
   
   func_0x0c4349c0(auStack_cc,0,200);
   iVar1 = func_0x0c434888(param_1);
-  psVar2 = (short *)func_0x0c07110c(1,iVar1 + 3);
+  psVar2 = (short *)FUN_0c07110c(1,iVar1 + 3);
   if (psVar2 == (short *)0x0) {
     uVar3 = 0xffffffff;
   }
@@ -33,8 +33,8 @@ undefined4 FUN_0c417ec8(undefined4 param_1,undefined1 param_2)
     uStack_d4 = 4;
     psStack_dc = psVar2;
     uStack_d0 = param_1;
-    func_0x0c433d4c(auStack_cc,0);
-    func_0x0c070790(psVar2);
+    FUN_0c433d4c(auStack_cc,0);
+    FUN_0c070790(psVar2);
     uVar3 = 0;
   }
   return uVar3;

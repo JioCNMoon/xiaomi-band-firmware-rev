@@ -33,7 +33,7 @@ void notifications_set_icon(int param_1,undefined4 param_2,undefined4 param_3,in
       *(int *)(unaff_r7 + 0x1c) = unaff_r4;
       (*pcVar5)(0x62,unaff_r7 + 0x18);
       if ((-1 < (int)((uint)*(byte *)(unaff_r5 + 0x9f) << 0x1f)) &&
-         (unaff_r8 = func_0x0c44e0d0(), unaff_r8 == 0)) {
+         (unaff_r8 = FUN_0c44e0d0(), unaff_r8 == 0)) {
         return;
       }
       goto LAB_0c11eba4;

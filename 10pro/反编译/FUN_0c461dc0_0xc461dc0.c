@@ -1,4 +1,4 @@
-// FUN_0c461dc0 @ 0xc461dc0  (FUN_0c3a2658)
+// FUN_0c461dc0 @ 0xc461dc0  (thumb)
 
 void FUN_0c461dc0(int param_1)
 
@@ -7,7 +7,7 @@ void FUN_0c461dc0(int param_1)
   int *piVar2;
   
   if (param_1 == 0) {
-    func_0x0c130d20(3,0x2cb9c264,0x2cb9d7e0,0x2cd21480,0x2cb47da8);
+    FUN_0c130d20(3,0x2cb9c264,0x2cb9d7e0,0x2cd21480,0x2cb47da8);
     return;
   }
   if (*(char *)(param_1 + 0xd) == '\x02') {

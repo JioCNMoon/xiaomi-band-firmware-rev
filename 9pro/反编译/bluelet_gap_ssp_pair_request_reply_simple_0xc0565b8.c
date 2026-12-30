@@ -14,13 +14,13 @@ void bluelet_gap_ssp_pair_request_reply_simple
     uVar1 = sdk_write_handler(uVar1,uVar1);
     uVar1 = sdk_write_handler(uVar1,uVar1);
     sdk_write_handler(0x2c5de788,uVar1);
-    func_0x0c478626(0x200b5564,0,0x18);
+    FUN_0c478626(0x200b5564,0,0x18);
     uRam200b48a5 = 0;
-    func_0x0c478626(0x200b49d4,0,0x60);
-    func_0x0c478626(0x200b4b24,0,0x21);
-    func_0x0c478626(0x200b4a34,0,0xf0);
-    func_0x0c478626(0x200b49c4,0,0x10);
-    func_0x0c478626(0x200b4b45,0,0x2e0);
+    FUN_0c478626(0x200b49d4,0,0x60);
+    FUN_0c478626(0x200b4b24,0,0x21);
+    FUN_0c478626(0x200b4a34,0,0xf0);
+    FUN_0c478626(0x200b49c4,0,0x10);
+    FUN_0c478626(0x200b4b45,0,0x2e0);
     uRam200b56c0 = 0;
   }
   return;

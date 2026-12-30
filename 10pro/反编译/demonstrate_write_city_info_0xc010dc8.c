@@ -1,4 +1,4 @@
-// demonstrate_write_city_info @ 0xc010dc8  (FUN_0c3a2658)
+// demonstrate_write_city_info @ 0xc010dc8  (thumb)
 
 void demonstrate_write_city_info
                (int param_1,uint param_2,undefined1 param_3,int param_4,ushort param_5)

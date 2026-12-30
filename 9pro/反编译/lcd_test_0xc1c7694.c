@@ -17,7 +17,7 @@ uint lcd_test(uint param_1,uint param_2,uint param_3)
                 (uVar1 & ~((int)uVar1 >> 0x1f) & 0xff) << 0x10;
     }
     else {
-      param_2 = func_0x0c4747bc(uVar3);
+      param_2 = FUN_0c4747bc(uVar3);
     }
   }
   return param_2;

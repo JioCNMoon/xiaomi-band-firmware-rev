@@ -1,4 +1,4 @@
-//  @ 0xc0aeb70  (thumb)
+// FUN_0c0aeb70 @ 0xc0aeb70  (thumb)
 
 /* WARNING: Instruction at (ram,0x0c0ae674) overlaps instruction at (ram,0x0c0ae672)
     */
@@ -25,9 +25,9 @@ undefined4 FUN_0c0aeb70(int param_1,undefined4 param_2,uint param_3)
       *(undefined4 *)(uVar3 + 0x20) = 0xc;
       *(undefined4 *)(uVar3 + 0x4c) = 0xc;
       *(undefined4 *)(uVar3 + 0x44) = 0xc;
-      uVar1 = func_0x0c4848d8(uVar3 + 4,param_2,param_3 >> 0x10);
+      uVar1 = codec_int_stream_start(uVar3 + 4,param_2,param_3 >> 0x10);
       *(undefined4 *)(uVar3 + 0x58) = uVar1;
-      uVar1 = func_0x0c4848d8(uVar3 + 0x4c);
+      uVar1 = codec_int_stream_start(uVar3 + 0x4c);
       uVar2 = 0x2c631cf8;
       *(undefined4 *)(uVar3 + 0x5c) = uVar1;
       *(undefined4 *)(uVar3 + 0x60) = 0xc;

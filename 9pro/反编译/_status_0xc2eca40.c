@@ -3,8 +3,8 @@
 void _status(void)
 
 {
-  func_0x0c1d9f06();
-  func_0x0c1c2d28();
+  FUN_0c1d9f06();
+  FUN_0c1c2d28();
   return;
 }
 

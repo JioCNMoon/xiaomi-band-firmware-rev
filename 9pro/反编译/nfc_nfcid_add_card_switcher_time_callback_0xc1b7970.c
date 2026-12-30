@@ -36,11 +36,11 @@ void nfc_nfcid_add_card_switcher_time_callback
     *(float *)(param_1 + 0x20) = fVar3;
     if ((int)((uint)(fVar3 < 8.5) << 0x1f) < 0) {
       fVar4 = (float)param_4[2];
-      fVar3 = (float)func_0x0c487eb0((float)param_4[3] * (float)param_4[3] + fVar4 * fVar4);
-      fVar3 = (float)func_0x0c48bfcc(fVar4 / fVar3);
-      uVar5 = func_0x0c486028(fVar3 * 180.0);
-      func_0x0c48632c((int)uVar5,(int)((ulonglong)uVar5 >> 0x20),0x4d12d84a,0x400921fb);
-      fVar3 = (float)func_0x0c4866c8();
+      fVar3 = (float)FUN_0c487eb0((float)param_4[3] * (float)param_4[3] + fVar4 * fVar4);
+      fVar3 = (float)hal_gpio_pin_get_val(fVar4 / fVar3);
+      uVar5 = FUN_0c486028(fVar3 * 180.0);
+      FUN_0c48632c((int)uVar5,(int)((ulonglong)uVar5 >> 0x20),0x4d12d84a,0x400921fb);
+      fVar3 = (float)FUN_0c4866c8();
       fVar4 = (float)param_4[3];
       if (fVar4 == 0.0 || fVar4 < 0.0 != NAN(fVar4)) {
         fVar4 = (float)param_4[2];
@@ -56,8 +56,8 @@ void nfc_nfcid_add_card_switcher_time_callback
       }
       *(float *)(param_1 + 0x30) = fVar3;
     }
-    uVar2 = func_0x0c487eb0((float)param_4[3] * (float)param_4[3] +
-                            (float)param_4[2] * (float)param_4[2]);
+    uVar2 = FUN_0c487eb0((float)param_4[3] * (float)param_4[3] +
+                         (float)param_4[2] * (float)param_4[2]);
     *(undefined4 *)(param_1 + 0x34) = uVar2;
   }
   else if (param_2 == 0x2c5ebaec) {
@@ -101,8 +101,8 @@ void nfc_nfcid_add_card_switcher_time_callback
     uStack_3c = uStack_6c;
     uStack_38 = *(undefined4 *)(param_1 + 0x30);
     uStack_34 = *(undefined4 *)(param_1 + 0x34);
-    uStack_48 = func_0x0c18c804();
-    func_0x0c187aaa(0x2c67c710,*(undefined4 *)(param_1 + 0x14),&uStack_48);
+    uStack_48 = create_worldclock_list();
+    FUN_0c187aaa(0x2c67c710,*(undefined4 *)(param_1 + 0x14),&uStack_48);
   }
   return;
 }

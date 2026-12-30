@@ -22,7 +22,7 @@ void set_calendar_info_cb(int *param_1,char *param_2,uint param_3)
     }
 LAB_0c104d0e:
     FUN_0c0ff7a4(param_1,1);
-    tileview_event_cb(param_1,param_2,*(byte *)(param_1 + 0xd) - 1);
+    FUN_0c1047de(param_1,param_2,*(byte *)(param_1 + 0xd) - 1);
   }
   else if (*param_2 != '\b') goto LAB_0c104d0e;
   FUN_0c0ff7bc(param_1,param_2);

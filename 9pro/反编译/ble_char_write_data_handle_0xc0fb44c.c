@@ -8,7 +8,7 @@ void ble_char_write_data_handle(void)
   undefined4 *unaff_r5;
   
   FUN_0c0f9154();
-  uVar1 = func_0x0c10aa68(unaff_r4[0xe]);
+  uVar1 = FUN_0c10aa68(unaff_r4[0xe]);
   *unaff_r4 = uVar1;
   if (unaff_r5 != (undefined4 *)0x0) {
     uVar1 = ble_notify_data_handle();

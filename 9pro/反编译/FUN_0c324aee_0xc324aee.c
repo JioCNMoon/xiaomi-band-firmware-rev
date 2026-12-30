@@ -1,4 +1,4 @@
-//  @ 0xc324aee  (thumb)
+// FUN_0c324aee @ 0xc324aee  (thumb)
 
 undefined4 FUN_0c324aee(int param_1)
 
@@ -12,7 +12,7 @@ undefined4 FUN_0c324aee(int param_1)
       if (*(byte *)(param_1 + 4) < 3) {
         for (; iVar1 != 0; iVar1 = *(int *)(iVar1 + -8)) {
           if (unaff_r4 == *(int *)(iVar1 + 0xc)) {
-            func_0x0c329df0();
+            FUN_0c329df0();
             break;
           }
         }

@@ -11,7 +11,7 @@ void accel_test(uint param_1,uint param_2,int param_3,uint *param_4)
   uVar4 = CONCAT44(param_2,param_1);
   if ((0x10 < param_2) || (param_1 >> (param_2 & 0xff) != 0)) {
     param_3 = 0;
-    uVar4 = func_0x0c064b8a(0x2c68194c,0xb9,0,param_4,param_4);
+    uVar4 = FUN_0c064b8a(0x2c68194c,0xb9,0,param_4,param_4);
   }
   while( true ) {
     uVar1 = (uint)uVar4;

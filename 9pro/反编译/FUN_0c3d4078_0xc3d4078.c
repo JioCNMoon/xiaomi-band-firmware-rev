@@ -1,4 +1,4 @@
-//  @ 0xc3d4078  (thumb)
+// FUN_0c3d4078 @ 0xc3d4078  (thumb)
 
 void FUN_0c3d4078(void)
 
@@ -8,10 +8,10 @@ void FUN_0c3d4078(void)
   undefined4 uStack00000004;
   
   uStack00000004 = in_r3;
-  func_0x0c068350();
-  iVar1 = func_0x0c3b6c90();
+  FUN_0c068350();
+  iVar1 = healthPressureIndex();
   if (iVar1 == 0) {
-    func_0x0c06b0e8(3,0x2c6c81bd,0x2c69dc67,0x2c75444f);
+    FUN_0c06b0e8(3,0x2c6c81bd,0x2c69dc67,0x2c75444f);
   }
   return;
 }

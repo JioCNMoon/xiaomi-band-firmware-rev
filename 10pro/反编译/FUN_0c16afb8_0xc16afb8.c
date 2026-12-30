@@ -1,4 +1,4 @@
-// FUN_0c16afb8 @ 0xc16afb8  (FUN_0c3a2658)
+// FUN_0c16afb8 @ 0xc16afb8  (thumb)
 
 /* WARNING: Possible PIC construction at 0x0c16a6da: Changing call to branch */
 /* WARNING: Possible PIC construction at 0x0c16a754: Changing call to branch */
@@ -17,11 +17,11 @@
 void FUN_0c16afb8(void)
 
 {
-  func_0x0c16a7a4();
-  func_0x0c16a88c();
-  func_0x0c16a974();
-  func_0x0c16aa5c();
-  func_0x0c16a3d8();
+  FUN_0c16a7a4();
+  FUN_0c16a88c();
+  FUN_0c16a974();
+  FUN_0c16aa5c();
+  FUN_0c16a3d8();
   func_0x0c4c8818(1);
   (*(code *)0x29cf13)();
   return;

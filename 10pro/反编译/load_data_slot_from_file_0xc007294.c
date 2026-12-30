@@ -1,4 +1,4 @@
-// load_data_slot_from_file @ 0xc007294  (FUN_0c3a2658)
+// load_data_slot_from_file @ 0xc007294  (thumb)
 
 void load_data_slot_from_file(int param_1)
 

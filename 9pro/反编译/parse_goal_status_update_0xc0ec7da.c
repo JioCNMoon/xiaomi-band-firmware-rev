@@ -12,13 +12,13 @@ void parse_goal_status_update(void)
   *unaff_r7 = in_r3;
   uStack00000004 = 0x200;
   unaff_r7[1] = unaff_r6;
-  iVar1 = func_0x0c3b5020(7,9);
-  func_0x0c070790();
+  iVar1 = bg_grad(7,9);
+  FUN_0c070790();
   if (iVar1 != 0) {
-    func_0x0c454e8c();
+    FUN_0c454e8c();
   }
-  func_0x0c070790();
-  func_0x0c0f0790();
+  FUN_0c070790();
+  FUN_0c0f0790();
   return;
 }
 

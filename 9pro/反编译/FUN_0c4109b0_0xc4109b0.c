@@ -1,4 +1,4 @@
-//  @ 0xc4109b0  (thumb)
+// FUN_0c4109b0 @ 0xc4109b0  (thumb)
 
 void FUN_0c4109b0(byte *param_1,uint param_2,uint param_3,uint param_4,char param_5,int param_6)
 
@@ -25,7 +25,7 @@ void FUN_0c4109b0(byte *param_1,uint param_2,uint param_3,uint param_4,char para
   }
   iVar3 = param_6;
   if (iVar12 <= param_6) {
-    iVar3 = func_0x0c0653c0();
+    iVar3 = FUN_0c0653c0();
     iVar3 = (iVar3 % 6) * 0x3c + iVar12;
   }
   cVar6 = '\v';
@@ -114,7 +114,7 @@ LAB_0c410abe:
   }
   iVar3 = param_6;
   if (iVar12 <= param_6) {
-    iVar3 = func_0x0c0653c0();
+    iVar3 = FUN_0c0653c0();
     iVar3 = (iVar3 % 6) * 0x3c + iVar12;
   }
   goto LAB_0c410a0e;

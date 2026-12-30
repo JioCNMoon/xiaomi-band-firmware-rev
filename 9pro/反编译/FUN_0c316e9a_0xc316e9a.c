@@ -1,4 +1,4 @@
-//  @ 0xc316e9a  (thumb)
+// FUN_0c316e9a @ 0xc316e9a  (thumb)
 
 void FUN_0c316e9a(undefined4 param_1,undefined4 param_2,undefined4 param_3,uint param_4)
 
@@ -18,10 +18,10 @@ void FUN_0c316e9a(undefined4 param_1,undefined4 param_2,undefined4 param_3,uint 
     switch(param_2) {
     case 0:
       bVar3 = *(char *)(iVar1 + 6) == '\x04';
-      goto LAB_0c316ec4;
+      goto code_r0x0c316ec4;
     case 1:
       bVar3 = *(char *)(iVar1 + 6) == '\x05';
-LAB_0c316ec4:
+code_r0x0c316ec4:
       if (bVar3) {
         return;
       }

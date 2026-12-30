@@ -35,7 +35,7 @@ void w11xx_agc_enable(undefined4 param_1,undefined4 param_2)
   iRam200e4914 = func_0x0c00e640(0x20084570);
   uVar7 = 0;
   if (iRam200e4914 != 0) goto LAB_0c00d0d8;
-  func_0x0c009598(0x11,0x200843fc);
+  FUN_0c009598(0x11,0x200843fc);
   uVar2 = 0x161;
   uVar4 = 0x2008441d;
   uVar1 = 0x20084433;
@@ -51,7 +51,7 @@ LAB_0c00d0d8:
     param_1 = 0x200e4574;
     iVar5 = FUN_0c001a10(0,0x200e4584,0x200e457c,0x200e458c);
     if (iVar5 == 0) break;
-    func_0x0c009598(0x12,0x2008445e,0x2008444c,iVar5);
+    FUN_0c009598(0x12,0x2008445e,0x2008444c,iVar5);
     uVar2 = 0x9f7;
     uVar4 = 0x2008447b;
     uVar1 = 0x2008444c;

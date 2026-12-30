@@ -1,4 +1,4 @@
-//  @ 0xc070144  (thumb)
+// FUN_0c070144 @ 0xc070144  (thumb)
 
 undefined4 FUN_0c070144(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -24,9 +24,9 @@ undefined4 FUN_0c070144(int param_1,undefined4 param_2,undefined4 param_3,undefi
   }
   uVar3 = *(undefined4 *)((int)uVar4 + 8);
   *(int *)((int)uVar4 + 8) = (int)((ulonglong)uVar4 >> 0x20);
-  func_0x0c4b17f8(0);
-  func_0x0c4b1870(0,*(undefined1 *)(param_1 + 4));
-  func_0x0c4b17bc(0);
+  FUN_0c4b17f8(0);
+  FUN_0c4b1870(0,*(undefined1 *)(param_1 + 4));
+  FUN_0c4b17bc(0);
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {
     setBasePriority((uint)bVar2);

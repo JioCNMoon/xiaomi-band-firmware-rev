@@ -1,4 +1,4 @@
-//  @ 0xc0ff148  (thumb)
+// FUN_0c0ff148 @ 0xc0ff148  (thumb)
 
 void FUN_0c0ff148(undefined4 param_1,undefined4 param_2,int *param_3,int *param_4,int *param_5)
 
@@ -50,7 +50,7 @@ void FUN_0c0ff148(undefined4 param_1,undefined4 param_2,int *param_3,int *param_
       unaff_r4 = (int *)FUN_0c0fe956();
       if ((*(byte *)(unaff_r4 + 2) & 0xf) != 0) goto LAB_0c0ff104;
       param_3 = (int *)0x2c66164f;
-      func_0x0c0faaa4();
+      nfc_tap_pay_success();
     }
     iVar1 = *(int *)(*unaff_r4 + 0x18);
     if (((iVar1 == 0) || ((*(byte *)(iVar1 + 6) & 1) != 0)) ||
@@ -69,7 +69,7 @@ LAB_0c0ff104:
       return;
     }
     if (param_4 == (int *)0x45) {
-      param_3 = (int *)func_0x0c0f890c(*unaff_r4);
+      param_3 = (int *)wxpay_bind_token(*unaff_r4);
       param_4 = (int *)((uint)*(byte *)(param_3 + 2) << 0x1c);
       if (param_4 != (int *)0x0) {
         iVar1 = param_3[1];
@@ -85,7 +85,7 @@ LAB_0c0ff104:
     unaff_r9 = unaff_r9 + -1;
     in_ZR = unaff_r9 == 0;
   }
-  uVar18 = func_0x0c0fa220();
+  uVar18 = FUN_0c0fa220();
   piVar15 = (int *)uVar18;
   iVar1 = (int)unaff_r4 + -0x66;
   if (unaff_r6 == (int *)0x0) {
@@ -93,7 +93,7 @@ LAB_0c0ff1ae:
     if (((iVar1 < 0) && ((int)((uint)*(byte *)(unaff_r11 + 5) << 0x1a) < 0)) &&
        (piVar15 = unaff_r4, (*(byte *)(*unaff_r8 + 5) & 0x18) != 0)) {
 LAB_0c0ff1c6:
-      func_0x0c0f8158(piVar15,unaff_r11);
+      wxpay_key_time(piVar15,unaff_r11);
     }
     return;
   }
@@ -106,7 +106,7 @@ LAB_0c0ff1c6:
     if (param_5 == (int *)0x0) {
       piVar2 = (int *)FUN_0c0fe956(piVar15,piVar13,1);
       if ((*(byte *)(piVar2 + 2) & 0xf) == 0) {
-        func_0x0c0faaa4(piVar15,piVar13,0x2c66164f);
+        nfc_tap_pay_success(piVar15,piVar13,0x2c66164f);
         piVar3 = extraout_r1;
         goto LAB_0c0ff26a;
       }
@@ -118,7 +118,7 @@ LAB_0c0ff1c6:
          (piVar2 = (int *)FUN_0c0fe930(iVar1,1,*(undefined4 *)(piVar15[4] + 0xac)),
          piVar2 == (int *)0x0)) {
         if ((char)param_5[2] == ' ') {
-          param_5 = (int *)func_0x0c0fa26c(piVar15,unaff_r11,param_3);
+          param_5 = (int *)FUN_0c0fa26c(piVar15,unaff_r11,param_3);
         }
         iVar1 = param_4[1];
         *param_5 = *param_4;
@@ -151,15 +151,15 @@ LAB_0c0ff1c6:
       *(char *)(piVar3 + 0xe) = (char)param_4[2];
       piVar15[3] = (int)(piVar3 + 0x10);
       if ((*(ushort *)(piVar15[5] + 0x22) & 6) == 0) {
-        func_0x0c0fa028(piVar15);
+        nfc_tap_pay_fail(piVar15);
         return;
       }
 LAB_0c0ff26a:
-      func_0x0c0fa1a0(piVar15,piVar3,0);
+      FUN_0c0fa1a0(piVar15,piVar3,0);
       return;
     }
     if (*(byte *)(piVar2 + 2) == 0x45) {
-      param_5 = (int *)func_0x0c0f890c(*piVar2,param_3);
+      param_5 = (int *)wxpay_bind_token(*piVar2,param_3);
       if ((*(byte *)(param_5 + 2) & 0xf) != 0) {
         iVar1 = param_4[1];
         *param_5 = *param_4;
@@ -186,7 +186,7 @@ LAB_0c0ff26a:
     iStack_2c = iStack_2c + -1;
   } while (iStack_2c != 0);
   uVar17 = 0xc0ff2c3;
-  uVar19 = func_0x0c0fa220(piVar15,0x2c64b376);
+  uVar19 = FUN_0c0fa220(piVar15,0x2c64b376);
   puVar10 = (undefined1 *)((longlong)uVar19 >> 0x39);
   puVar11 = puVar10;
   piVar3 = piVar13;
@@ -253,16 +253,16 @@ LAB_0c0ff384:
           uVar7 = *(uint *)(iVar8 + 0xc);
         }
         if (~uVar14 <= uVar7) {
-          func_0x0c0fa220(iVar12,0x2c64b3ad);
+          FUN_0c0fa220(iVar12,0x2c64b3ad);
         }
         uVar14 = uVar14 + uVar7;
       }
       if (uVar14 < 0x29) {
         FUN_0c0fe452(iVar1,iVar9,puVar11);
-        iVar12 = func_0x0c0fb308(iVar12,puVar11,uVar14);
+        iVar12 = start_nfc_reminder(iVar12,puVar11,uVar14);
       }
       else {
-        iVar12 = func_0x0c0f9e2c(iVar12,uVar14);
+        iVar12 = FUN_0c0f9e2c(iVar12,uVar14);
         FUN_0c0fe452(iVar1,iVar9,iVar12 + 0x10);
       }
       piVar15 = (int *)(iVar1 + iVar9 * -0x10);
@@ -280,7 +280,7 @@ LAB_0c0ff32e:
         if ((*(byte *)(iVar1 + -0x18) & 0xf) - 3 < 2) {
           uVar14 = iVar1 - 0x10U;
         }
-        func_0x0c0faaa4(iVar12,uVar14);
+        nfc_tap_pay_success(iVar12,uVar14);
         goto LAB_0c0ff384;
       }
 LAB_0c0ff348:

@@ -6,7 +6,7 @@ void app_mijia_create_warning_page(undefined4 *param_1,int param_2)
   int iVar1;
   
   if (param_2 == 0) {
-    iVar1 = func_0x0c11ee84(0x8002);
+    iVar1 = FUN_0c11ee84(0x8002);
     if (iVar1 == 0) {
       uRam200bbcef = 1;
       param_2 = 0;
@@ -18,7 +18,7 @@ void app_mijia_create_warning_page(undefined4 *param_1,int param_2)
   }
   uRam200bbceb = 0;
   *(short *)(param_1 + 1) = (short)param_2;
-  func_0x0c480384(*param_1);
+  FUN_0c480384(*param_1);
   return;
 }
 

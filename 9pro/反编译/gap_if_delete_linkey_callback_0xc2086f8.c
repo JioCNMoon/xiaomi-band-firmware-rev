@@ -13,13 +13,13 @@ void gap_if_delete_linkey_callback(int param_1)
       if ((*(byte *)(param_1 + 8) & 0x7f) != 7) {
         return;
       }
-      func_0x0c3bfd68(*(int *)(iRam200ca968 + 8),0);
-      func_0x0c1bc880(*(undefined4 *)(iRam200ca968 + 8));
+      FUN_0c3bfd68(*(int *)(iRam200ca968 + 8),0);
+      FUN_0c1bc880(*(undefined4 *)(iRam200ca968 + 8));
       return;
     }
     uVar1 = 0x2c695464;
   }
-  func_0x0c06b0e8(3,0x2c63b1de,0x2c695608,0x2c696819,uVar1);
+  FUN_0c06b0e8(3,0x2c63b1de,0x2c695608,0x2c696819,uVar1);
   return;
 }
 

@@ -1,4 +1,4 @@
-// circle_main @ 0xc314b8e  (FUN_0c3a2658)
+// circle_main @ 0xc314b8e  (thumb)
 
 undefined4 circle_main(int param_1)
 

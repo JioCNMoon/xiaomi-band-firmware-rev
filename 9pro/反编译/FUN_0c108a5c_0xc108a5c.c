@@ -1,4 +1,4 @@
-//  @ 0xc108a5c  (thumb)
+// FUN_0c108a5c @ 0xc108a5c  (thumb)
 
 undefined4 FUN_0c108a5c(undefined4 param_1)
 
@@ -9,7 +9,7 @@ undefined4 FUN_0c108a5c(undefined4 param_1)
   
   uVar1 = FUN_0c0fff94(param_1,1,0);
   uVar2 = FUN_0c0fff94(param_1,2,0);
-  iVar3 = on_destroy(param_1,uVar1,uVar2);
+  iVar3 = FUN_0c1089f0(param_1,uVar1,uVar2);
   if (iVar3 == 0) {
     uVar1 = 1;
   }

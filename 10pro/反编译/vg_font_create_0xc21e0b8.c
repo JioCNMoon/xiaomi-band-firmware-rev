@@ -1,4 +1,4 @@
-// vg_font_create @ 0xc21e0b8  (FUN_0c3a2658)
+// vg_font_create @ 0xc21e0b8  (thumb)
 
 undefined4 vg_font_create(undefined4 param_1)
 

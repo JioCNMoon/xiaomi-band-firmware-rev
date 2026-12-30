@@ -1,4 +1,4 @@
-//  @ 0xc09ff0c  (thumb)
+// FUN_0c09ff0c @ 0xc09ff0c  (thumb)
 
 int FUN_0c09ff0c(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -7,12 +7,12 @@ int FUN_0c09ff0c(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
   int iVar2;
   undefined1 auStack_24 [12];
   
-  func_0x0c484654(auStack_24);
-  iVar1 = func_0x0c4859e8(auStack_24,2,param_1 + 4,param_3,param_4);
+  FUN_0c484654(auStack_24);
+  iVar1 = FUN_0c4859e8(auStack_24,2,param_1 + 4,param_3,param_4);
   if ((iVar1 == 0) && (iVar1 = FUN_0c09fa98(param_1,param_2,param_2,auStack_24), iVar1 == 0)) {
     iVar1 = FUN_0c09fa98(param_1,param_2 + 0x18,param_2 + 0x18,auStack_24);
   }
-  func_0x0c484664(auStack_24);
+  FUN_0c484664(auStack_24);
   iVar2 = -0x4d00;
   if (iVar1 != -0xe) {
     iVar2 = iVar1;

@@ -1,4 +1,4 @@
-//  @ 0xc30bcdc  (thumb)
+// FUN_0c30bcdc @ 0xc30bcdc  (thumb)
 
 void FUN_0c30bcdc(byte *param_1)
 
@@ -13,7 +13,7 @@ void FUN_0c30bcdc(byte *param_1)
       FUN_0c30bbf4(param_1);
     }
     else {
-      func_0x0c473010(param_1,*(undefined4 *)(param_1 + 0x9c),*(undefined4 *)(param_1 + 0x98));
+      FUN_0c473010(param_1,*(undefined4 *)(param_1 + 0x9c),*(undefined4 *)(param_1 + 0x98));
       *param_1 = *param_1 | 2;
     }
   }

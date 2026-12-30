@@ -1,4 +1,4 @@
-//  @ 0xc2df524  (thumb)
+// FUN_0c2df524 @ 0xc2df524  (thumb)
 
 void FUN_0c2df524(undefined2 param_1,undefined4 param_2)
 
@@ -12,7 +12,7 @@ void FUN_0c2df524(undefined2 param_1,undefined4 param_2)
   uStack_36 = 0x3a;
   uStack_38 = param_1;
   uStack_30 = param_2;
-  func_0x0c3ca7b4(auStack_3c);
+  FUN_0c3ca7b4(auStack_3c);
   return;
 }
 

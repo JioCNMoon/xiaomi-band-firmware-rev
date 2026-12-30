@@ -1,4 +1,4 @@
-// check_is_low_battery @ 0xc9ee854  (FUN_0c3a2658)
+// check_is_low_battery @ 0xc9ee854  (thumb)
 
 undefined4 check_is_low_battery(void)
 

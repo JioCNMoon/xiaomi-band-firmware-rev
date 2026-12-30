@@ -10,7 +10,7 @@ void obj_y(undefined4 param_1,uint param_2)
   undefined4 *unaff_r5;
   int *unaff_r6;
   
-  func_0x0c4908d4(param_1,param_2 & 0xfffffffe);
+  FUN_0c4908d4(param_1,param_2 & 0xfffffffe);
   uVar1 = unaff_r5[1];
   uVar2 = unaff_r5[2];
   *(undefined4 *)(unaff_r4 + 0xd8) = *unaff_r5;

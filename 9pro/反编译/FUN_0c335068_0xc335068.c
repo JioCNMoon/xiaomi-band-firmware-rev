@@ -1,4 +1,4 @@
-//  @ 0xc335068  (thumb)
+// FUN_0c335068 @ 0xc335068  (thumb)
 
 void FUN_0c335068(int param_1,undefined4 param_2,undefined4 param_3,uint param_4)
 
@@ -13,7 +13,7 @@ void FUN_0c335068(int param_1,undefined4 param_2,undefined4 param_3,uint param_4
   *(uint *)(param_1 + 0x20) = param_4 | 1;
   piVar2 = (int *)*unaff_r8;
   *(undefined4 *)(*piVar2 + 0x24) = unaff_r6;
-  func_0x0c30ebf8(*(undefined4 *)(*piVar2 + 0x10));
+  FUN_0c30ebf8(*(undefined4 *)(*piVar2 + 0x10));
   *(undefined4 *)(*(int *)*unaff_r8 + 0x10) = unaff_r6;
   if (((*(uint *)(unaff_r4 + 0x20) & 0x80) == 0) && (*(char *)(unaff_r4 + 0x26) == -0x11)) {
     *(undefined1 *)(unaff_r4 + 0x26) = 0;
@@ -32,7 +32,7 @@ void FUN_0c335068(int param_1,undefined4 param_2,undefined4 param_3,uint param_4
       FUN_0c332748();
     }
   }
-  func_0x0c070790();
+  FUN_0c070790();
   return;
 }
 

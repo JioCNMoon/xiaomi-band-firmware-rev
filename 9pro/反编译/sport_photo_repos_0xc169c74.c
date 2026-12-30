@@ -34,9 +34,9 @@ undefined8 sport_photo_repos(undefined4 param_1)
   else {
     iVar3 = 10;
 LAB_0c169cca:
-    uVar4 = reset_setting(param_1,&uStack_a0,(int)uVar4,iVar1);
+    uVar4 = FUN_0c153d88(param_1,&uStack_a0,(int)uVar4,iVar1);
     if ((int)uVar4 == 0) {
-      on_pause(aiStack_98,(int)((ulonglong)uVar4 >> 0x20),uStack_a0,uStack_9c,iVar3,0,0);
+      FUN_0c1548fc(aiStack_98,(int)((ulonglong)uVar4 >> 0x20),uStack_a0,uStack_9c,iVar3,0,0);
       uVar4 = FUN_0c14ea7a(param_1,aiStack_98);
       return uVar4;
     }

@@ -1,11 +1,11 @@
-// squeeze_token @ 0xc91e174  (FUN_0c3a2658)
+// squeeze_token @ 0xc91e174  (thumb)
 
 void squeeze_token(int param_1,undefined4 param_2)
 
 {
   int iVar1;
   
-  iVar1 = func_0x0c96fbec(param_2);
+  iVar1 = FUN_0c96fbec(param_2);
   if (iVar1 < -0x168) {
     iVar1 = -0x168;
   }

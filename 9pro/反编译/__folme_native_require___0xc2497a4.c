@@ -8,27 +8,27 @@ void __folme_native_require__(int param_1,int param_2)
   
   if (param_2 == 0) {
     uVar2 = *(undefined4 *)(param_1 + 0x44);
-    uVar1 = func_0x0c1bf09c();
-    func_0x0c1ba638();
-    func_0x0c1bbaba(uVar1,2);
-    func_0x0c1baf58(uVar1,0x11c,0x27d1);
-    func_0x0c1c309a(uVar1,0x24,0);
-    func_0x0c1c2f4a(uVar1,0xe5,0);
-    func_0x0c1c2f3a(uVar1,0xff333333,0);
-    func_0x0c1c2faa(uVar1,1,0);
-    func_0x0c1c2f9a(uVar1,0xff444444,0);
-    func_0x0c1bafe2(uVar1,2,0,0x2c);
-    func_0x0c1c2e8a(uVar1,0x44,0xff000000,0);
-    func_0x0c1c2e8a(uVar1,0x45,0x19,0);
-    func_0x0c1c2e8a(uVar1,0x41,0,0);
-    func_0x0c1c2e8a(uVar1,0x42,0x32,0);
-    func_0x0c1c2e8a(uVar1,0x43,0,0);
-    uVar1 = func_0x0c1debbc(uVar1);
-    func_0x0c1baf58(uVar1,0xfc,0x27d1);
-    func_0x0c2eee14(uVar1,0x200c9c9c,0xff,0);
-    func_0x0c1c308a(uVar1,2,0);
-    func_0x0c1efff6(uVar1);
-    func_0x0c1e3e08(uVar1,uVar2);
+    uVar1 = FUN_0c1bf09c();
+    FUN_0c1ba638();
+    FUN_0c1bbaba(uVar1,2);
+    FUN_0c1baf58(uVar1,0x11c,0x27d1);
+    FUN_0c1c309a(uVar1,0x24,0);
+    FUN_0c1c2f4a(uVar1,0xe5,0);
+    FUN_0c1c2f3a(uVar1,0xff333333,0);
+    FUN_0c1c2faa(uVar1,1,0);
+    FUN_0c1c2f9a(uVar1,0xff444444,0);
+    FUN_0c1bafe2(uVar1,2,0,0x2c);
+    ru_RU(uVar1,0x44,0xff000000,0);
+    ru_RU(uVar1,0x45,0x19,0);
+    ru_RU(uVar1,0x41,0,0);
+    ru_RU(uVar1,0x42,0x32,0);
+    ru_RU(uVar1,0x43,0,0);
+    uVar1 = FUN_0c1debbc(uVar1);
+    FUN_0c1baf58(uVar1,0xfc,0x27d1);
+    FUN_0c2eee14(uVar1,0x200c9c9c,0xff,0);
+    FUN_0c1c308a(uVar1,2,0);
+    FUN_0c1efff6(uVar1);
+    vibrate_custom_timer_cb(uVar1,uVar2);
   }
   return;
 }

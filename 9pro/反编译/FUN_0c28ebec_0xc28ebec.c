@@ -1,4 +1,4 @@
-//  @ 0xc28ebec  (thumb)
+// FUN_0c28ebec @ 0xc28ebec  (thumb)
 
 void FUN_0c28ebec(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -22,9 +22,9 @@ void FUN_0c28ebec(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
   iVar2 = FUN_0c28b180();
   *(int *)(unaff_r4 + 4) = iVar2;
   *(undefined1 *)(iVar2 + 0x44) = 1;
-  func_0x0c1baf42(*(undefined4 *)(unaff_r4 + 4),0);
+  FUN_0c1baf42(*(undefined4 *)(unaff_r4 + 4),0);
   FUN_0c28b284(*(undefined4 *)(unaff_r4 + 4),uVar4,unaff_r7[1]);
-  fromCharCode(*(undefined4 *)(unaff_r4 + 4),*unaff_r7);
+  FUN_0c28aed6(*(undefined4 *)(unaff_r4 + 4),*unaff_r7);
   if (*(int *)(unaff_r4 + 4) != 0) {
     *(undefined2 *)(*(int *)(unaff_r4 + 4) + 0x2a) = 0xf0;
   }

@@ -1,9 +1,9 @@
-// get_widget_uid @ 0xc97a5f8  (FUN_0c3a2658)
+// get_widget_uid @ 0xc97a5f8  (thumb)
 
 void get_widget_uid(undefined4 param_1)
 
 {
-  func_0x0c7a2898(param_1,0x2cdb726c);
+  APP_ATTR_CMD_ID(param_1,0x2cdb726c);
   return;
 }
 

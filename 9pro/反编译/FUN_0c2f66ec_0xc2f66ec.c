@@ -1,4 +1,4 @@
-//  @ 0xc2f66ec  (thumb)
+// FUN_0c2f66ec @ 0xc2f66ec  (thumb)
 
 void FUN_0c2f66ec(int param_1,undefined4 param_2)
 
@@ -8,7 +8,7 @@ void FUN_0c2f66ec(int param_1,undefined4 param_2)
   int iVar3;
   int iVar4;
   
-  iVar1 = func_0x0c45b694();
+  iVar1 = FUN_0c45b694();
   if (iVar1 == 0) {
     iVar4 = *(int *)(param_1 + 0x30);
     iVar3 = *(byte *)(iVar4 + 5) + 0xc;
@@ -28,7 +28,7 @@ void FUN_0c2f66ec(int param_1,undefined4 param_2)
     *(undefined2 *)(iVar1 + 4) = 0x406;
     *(undefined2 *)(iVar2 + 0xc) = 0x608;
     *(undefined2 *)(param_1 + 0x3c) = 0x2a;
-    func_0x0c0721d0(*(undefined4 *)(param_1 + 0x30),0x1c);
+    compareExchange(*(undefined4 *)(param_1 + 0x30),0x1c);
   }
   return;
 }

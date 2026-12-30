@@ -1,4 +1,4 @@
-//  @ 0xc4052e0  (thumb)
+// FUN_0c4052e0 @ 0xc4052e0  (thumb)
 
 undefined8 FUN_0c4052e0(int *param_1,uint *param_2)
 
@@ -66,7 +66,7 @@ undefined8 FUN_0c4052e0(int *param_1,uint *param_2)
   }
   uVar20 = *param_2;
   uVar22 = param_2[1];
-  lVar37 = func_0x0c486ad4(param_2[5]);
+  lVar37 = FUN_0c486ad4(param_2[5]);
   uVar18 = (uint)((ulonglong)lVar37 >> 0x20);
   uVar17 = (uint)lVar37;
   cVar14 = (char)param_2[7];
@@ -76,26 +76,26 @@ undefined8 FUN_0c4052e0(int *param_1,uint *param_2)
      ((lVar37 == 0 && (cVar14 == '\x01')))) {
     uVar11 = 0x2c75e360;
 LAB_0c405352:
-    func_0x0c18b3e0(2,0x2c75e359,uVar11,0x49,0x2c75e359);
+    city_list_create(2,0x2c75e359,uVar11,0x49,0x2c75e359);
   }
   else {
     iVar23 = *param_1;
     iVar12 = param_1[1];
     uVar27 = param_2[3];
     if ((((iVar23 == 0 && iVar12 == 0) && (cVar14 == '\0')) &&
-        (iVar5 = func_0x0c3fc3c0(param_1[4],0), uVar27 = extraout_s14, iVar5 != 0)) &&
-       (iVar5 = func_0x0c3fc3c0(param_1[5]), uVar27 = extraout_s14_00, iVar5 != 0)) {
+        (iVar5 = FUN_0c3fc3c0(param_1[4],0), uVar27 = extraout_s14, iVar5 != 0)) &&
+       (iVar5 = FUN_0c3fc3c0(param_1[5]), uVar27 = extraout_s14_00, iVar5 != 0)) {
       uVar6 = param_2[4];
       param_1[6] = extraout_s14_00;
       param_1[4] = extraout_s14_00;
       param_1[7] = uVar6;
       param_1[5] = uVar6;
     }
-    uVar38 = func_0x0c3fc3c0(param_1[6],uVar27);
+    uVar38 = FUN_0c3fc3c0(param_1[6],uVar27);
     uVar27 = (uint)((ulonglong)uVar38 >> 0x20);
     iVar5 = extraout_s14_01;
     if ((int)uVar38 != 0) {
-      uVar38 = func_0x0c3fc3c0(param_1[7],param_2[4]);
+      uVar38 = FUN_0c3fc3c0(param_1[7],param_2[4]);
       uVar27 = (uint)((ulonglong)uVar38 >> 0x20);
       iVar5 = extraout_s14_02;
       if (((int)uVar38 != 0) && (cVar14 == '\0')) {
@@ -130,7 +130,7 @@ LAB_0c405352:
         }
         else {
           bVar9 = true;
-          func_0x0c18b3e0(2,0x2c75e359,0x2c75e3b6,0x49,0x2c75e359,1);
+          city_list_create(2,0x2c75e359,0x2c75e3b6,0x49,0x2c75e359,1);
           *(undefined1 *)(param_1 + 0x68) = 0;
           uVar27 = extraout_r1;
         }
@@ -138,9 +138,9 @@ LAB_0c405352:
           cVar14 = '\0';
           goto LAB_0c405496;
         }
-        fVar30 = (float)func_0x0c4868f8(uVar20 - param_1[0x1c],
-                                        (uVar22 - param_1[0x1d]) -
-                                        (uint)(uVar20 < (uint)param_1[0x1c]));
+        fVar30 = (float)FUN_0c4868f8(uVar20 - param_1[0x1c],
+                                     (uVar22 - param_1[0x1d]) - (uint)(uVar20 < (uint)param_1[0x1c])
+                                    );
         fVar31 = (float)param_1[0x19];
         fVar30 = fVar30 / 1000.0;
         fVar34 = (float)param_1[0x1a];
@@ -150,13 +150,13 @@ LAB_0c405352:
           param_1[6] = iVar12;
           param_1[7] = iVar23;
         }
-        uVar38 = func_0x0c486028(param_1[7]);
-        uVar39 = func_0x0c486028(param_1[6]);
-        uVar40 = func_0x0c486028(iVar23);
-        uVar41 = func_0x0c486028(iVar12);
-        func_0x0c401d18((int)uVar39,(int)((ulonglong)uVar39 >> 0x20),(int)uVar38,
-                        (int)((ulonglong)uVar38 >> 0x20),uVar41,uVar40);
-        fVar7 = (float)func_0x0c4866c8();
+        uVar38 = FUN_0c486028(param_1[7]);
+        uVar39 = FUN_0c486028(param_1[6]);
+        uVar40 = FUN_0c486028(iVar23);
+        uVar41 = FUN_0c486028(iVar12);
+        FUN_0c401d18((int)uVar39,(int)((ulonglong)uVar39 >> 0x20),(int)uVar38,
+                     (int)((ulonglong)uVar38 >> 0x20),uVar41,uVar40);
+        fVar7 = (float)FUN_0c4866c8();
         sVar1 = (short)param_1[0x77];
         if (((ushort)(sVar1 - 1U) < 5) || (sVar1 == 0xf)) {
           fVar26 = 12.5;
@@ -239,9 +239,9 @@ LAB_0c4057fa:
             fVar34 = (float)param_1[0x14];
             fVar30 = (float)param_1[0x15];
             if ((char)param_1[3] != '\x01') {
-              fVar31 = (float)func_0x0c4868f8(uVar20 - param_1[0x1e],
-                                              (uVar22 - param_1[0x1f]) -
-                                              (uint)(uVar20 < (uint)param_1[0x1e]));
+              fVar31 = (float)FUN_0c4868f8(uVar20 - param_1[0x1e],
+                                           (uVar22 - param_1[0x1f]) -
+                                           (uint)(uVar20 < (uint)param_1[0x1e]));
               if (((ushort)(sVar1 - 1U) < 5) || (sVar1 == 0xf)) {
                 fVar7 = 12.5;
               }
@@ -252,28 +252,28 @@ LAB_0c4057fa:
                 fVar7 = (float)((uint)(sVar1 == 0x2c6) * 0x41f00000 +
                                (uint)(sVar1 != 0x2c6) * 0x41480000);
               }
-              uVar38 = func_0x0c486028(param_1[7]);
-              uVar39 = func_0x0c486028(param_1[6]);
-              uVar40 = func_0x0c486028(param_1[5]);
-              uVar41 = func_0x0c486028(param_1[4]);
-              func_0x0c401d18((int)uVar39,(int)((ulonglong)uVar39 >> 0x20),(int)uVar38,
-                              (int)((ulonglong)uVar38 >> 0x20),uVar41,uVar40);
-              fVar26 = (float)func_0x0c4866c8();
+              uVar38 = FUN_0c486028(param_1[7]);
+              uVar39 = FUN_0c486028(param_1[6]);
+              uVar40 = FUN_0c486028(param_1[5]);
+              uVar41 = FUN_0c486028(param_1[4]);
+              FUN_0c401d18((int)uVar39,(int)((ulonglong)uVar39 >> 0x20),(int)uVar38,
+                           (int)((ulonglong)uVar38 >> 0x20),uVar41,uVar40);
+              fVar26 = (float)FUN_0c4866c8();
               fVar7 = (fVar31 / 1000.0) * fVar7;
               bVar9 = fVar26 < fVar7 == (NAN(fVar26) || NAN(fVar7));
               fVar7 = (float)((uint)(fVar26 != fVar7 && bVar9) * (int)fVar7 +
                              (uint)(fVar26 == fVar7 || !bVar9) * (int)fVar26);
-              uVar38 = func_0x0c486028(param_1[7]);
-              uVar39 = func_0x0c486028(param_1[6]);
-              uVar40 = func_0x0c486028(param_1[5]);
-              uVar41 = func_0x0c486028(param_1[4]);
-              func_0x0c401d18((int)uVar39,(int)((ulonglong)uVar39 >> 0x20),(int)uVar38,
-                              (int)((ulonglong)uVar38 >> 0x20),uVar41,uVar40);
-              func_0x0c4866c8();
-              uVar38 = func_0x0c3fc3c0(param_1[99],0);
+              uVar38 = FUN_0c486028(param_1[7]);
+              uVar39 = FUN_0c486028(param_1[6]);
+              uVar40 = FUN_0c486028(param_1[5]);
+              uVar41 = FUN_0c486028(param_1[4]);
+              FUN_0c401d18((int)uVar39,(int)((ulonglong)uVar39 >> 0x20),(int)uVar38,
+                           (int)((ulonglong)uVar38 >> 0x20),uVar41,uVar40);
+              FUN_0c4866c8();
+              uVar38 = FUN_0c3fc3c0(param_1[99],0);
               uVar27 = (uint)((ulonglong)uVar38 >> 0x20);
               if ((int)uVar38 == 0) {
-                uVar38 = func_0x0c3fc3c0(extraout_s14_03);
+                uVar38 = FUN_0c3fc3c0(extraout_s14_03);
                 uVar27 = (uint)((ulonglong)uVar38 >> 0x20);
                 if (((int)uVar38 == 0) &&
                    (fVar26 = extraout_s13 + 50.0,
@@ -303,18 +303,18 @@ LAB_0c405bd8:
                 fVar31 = 1.0;
               }
               else {
-                fVar31 = (float)func_0x0c4868f8(uVar18 - uVar16,
-                                                (uVar17 - uVar27) - (uint)(uVar18 < uVar16));
+                fVar31 = (float)FUN_0c4868f8(uVar18 - uVar16,
+                                             (uVar17 - uVar27) - (uint)(uVar18 < uVar16));
                 fVar31 = fVar31 / 1000.0;
               }
               fVar30 = fVar31 * fVar34 * fVar30;
-              uVar38 = func_0x0c486028(param_1[7]);
-              uVar39 = func_0x0c486028(param_1[6]);
-              uVar40 = func_0x0c486028(param_1[5]);
-              uVar41 = func_0x0c486028(param_1[4]);
-              func_0x0c401d18((int)uVar39,(int)((ulonglong)uVar39 >> 0x20),(int)uVar38,
-                              (int)((ulonglong)uVar38 >> 0x20),uVar41,uVar40);
-              fVar34 = (float)func_0x0c4866c8();
+              uVar38 = FUN_0c486028(param_1[7]);
+              uVar39 = FUN_0c486028(param_1[6]);
+              uVar40 = FUN_0c486028(param_1[5]);
+              uVar41 = FUN_0c486028(param_1[4]);
+              FUN_0c401d18((int)uVar39,(int)((ulonglong)uVar39 >> 0x20),(int)uVar38,
+                           (int)((ulonglong)uVar38 >> 0x20),uVar41,uVar40);
+              fVar34 = (float)FUN_0c4866c8();
               fVar30 = fVar30 + fVar30;
               uVar27 = param_1[0xd];
               if (-1 < (int)((uint)(fVar34 < fVar30) << 0x1f)) {
@@ -333,42 +333,43 @@ LAB_0c405bd8:
                 fVar34 = 0.0;
               }
               else {
-                uVar38 = func_0x0c4868f8();
+                uVar38 = FUN_0c4868f8();
                 uVar27 = (uint)((ulonglong)uVar38 >> 0x20);
                 fVar34 = fVar34 / (float)uVar38;
               }
               iVar5 = 1;
               for (iVar23 = iVar12 - param_1[0xe]; iVar23 < iVar12; iVar23 = iVar23 + 1) {
                 if (fVar34 != 0.0 && fVar34 < 0.0 == NAN(fVar34)) {
-                  func_0x0c3f4594((float)param_1[0x66] + fVar34 * (float)(longlong)iVar5,
-                                  param_1[0x26],iVar23);
+                  media_data_array_cmp
+                            ((float)param_1[0x66] + fVar34 * (float)(longlong)iVar5,param_1[0x26],
+                             iVar23);
                   iVar5 = iVar5 + 1;
                   uVar27 = extraout_r1_00;
                 }
               }
             }
             else {
-              fVar7 = (float)func_0x0c4868f8(uVar18 - param_1[0x1c],
-                                             (uVar17 - param_1[0x1d]) -
-                                             (uint)(uVar18 < (uint)param_1[0x1c]));
-              uVar38 = func_0x0c486028(param_1[7]);
-              uVar39 = func_0x0c486028(param_1[6]);
-              uVar40 = func_0x0c486028(param_1[5]);
-              uVar41 = func_0x0c486028(param_1[4]);
-              func_0x0c401d18((int)uVar39,(int)((ulonglong)uVar39 >> 0x20),(int)uVar38,
-                              (int)((ulonglong)uVar38 >> 0x20),uVar41,uVar40);
-              fVar31 = (float)func_0x0c4866c8();
+              fVar7 = (float)FUN_0c4868f8(uVar18 - param_1[0x1c],
+                                          (uVar17 - param_1[0x1d]) -
+                                          (uint)(uVar18 < (uint)param_1[0x1c]));
+              uVar38 = FUN_0c486028(param_1[7]);
+              uVar39 = FUN_0c486028(param_1[6]);
+              uVar40 = FUN_0c486028(param_1[5]);
+              uVar41 = FUN_0c486028(param_1[4]);
+              FUN_0c401d18((int)uVar39,(int)((ulonglong)uVar39 >> 0x20),(int)uVar38,
+                           (int)((ulonglong)uVar38 >> 0x20),uVar41,uVar40);
+              fVar31 = (float)FUN_0c4866c8();
               fVar30 = (fVar7 / 1000.0) * fVar34 * fVar30;
               if (-1 < (int)((uint)(fVar31 < fVar30) << 0x1f)) {
                 fVar31 = fVar30;
               }
-              uVar38 = func_0x0c486028(param_1[7]);
-              uVar39 = func_0x0c486028(param_1[6]);
-              uVar40 = func_0x0c486028(param_1[5]);
-              uVar41 = func_0x0c486028(param_1[4]);
-              func_0x0c401d18((int)uVar39,(int)((ulonglong)uVar39 >> 0x20),(int)uVar38,
-                              (int)((ulonglong)uVar38 >> 0x20),uVar41,uVar40);
-              uVar38 = func_0x0c4866c8();
+              uVar38 = FUN_0c486028(param_1[7]);
+              uVar39 = FUN_0c486028(param_1[6]);
+              uVar40 = FUN_0c486028(param_1[5]);
+              uVar41 = FUN_0c486028(param_1[4]);
+              FUN_0c401d18((int)uVar39,(int)((ulonglong)uVar39 >> 0x20),(int)uVar38,
+                           (int)((ulonglong)uVar38 >> 0x20),uVar41,uVar40);
+              uVar38 = FUN_0c4866c8();
               uVar27 = (uint)((ulonglong)uVar38 >> 0x20);
               fVar34 = (float)param_1[0x5d];
               fVar30 = (float)uVar38 + (float)param_1[0x66];
@@ -479,7 +480,7 @@ LAB_0c4056ec:
           param_1[0x6a] = (int)fVar34;
           param_1[0x14] = (int)fVar31;
           param_1[0x19] = (int)fVar31;
-          uVar38 = func_0x0c4868f8(uVar17,uVar18);
+          uVar38 = FUN_0c4868f8(uVar17,uVar18);
           fVar34 = (float)param_1[0x5d];
           fVar31 = (float)uVar38 * fVar31;
           if (fVar31 != fVar34 && fVar31 < fVar34 == (NAN(fVar31) || NAN(fVar34))) {
@@ -505,7 +506,7 @@ LAB_0c4056ec:
              (*(char *)((int)param_1 + 0x1df) != '\0')) {
             fVar30 = (fVar31 * (float)param_2[8] * 60.0) / 130.0;
           }
-          uVar38 = func_0x0c4868f8(uVar25,uVar24);
+          uVar38 = FUN_0c4868f8(uVar25,uVar24);
           uVar27 = (uint)((ulonglong)uVar38 >> 0x20);
           fVar31 = (float)uVar38 * fVar30;
           if ((char)param_1[3] == '\x01') {
@@ -534,8 +535,7 @@ LAB_0c4056ec:
           }
         }
         else if ((char)param_1[0x24] == '\0') {
-          fVar30 = (float)func_0x0c4868f8(uVar20 - uVar16,
-                                          (uVar22 - uVar27) - (uint)(uVar20 < uVar16));
+          fVar30 = (float)FUN_0c4868f8(uVar20 - uVar16,(uVar22 - uVar27) - (uint)(uVar20 < uVar16));
           fVar30 = fVar30 / 1000.0;
           fVar26 = (float)param_1[0x15];
           fVar7 = (float)param_1[0x65];
@@ -549,12 +549,12 @@ LAB_0c4056ec:
           }
           uVar16 = uVar20 - uVar6;
           iVar12 = (uVar22 - iVar12) - (uint)(uVar20 < uVar6);
-          uVar38 = func_0x0c4868f8(uVar16,iVar12);
+          uVar38 = FUN_0c4868f8(uVar16,iVar12);
           uVar27 = (uint)((ulonglong)uVar38 >> 0x20);
           fVar32 = (float)uVar38 / 1000.0;
           fVar29 = (float)param_1[0x5d];
           if (-1 < (int)((uint)(fVar32 < 0.9) << 0x1f)) {
-            uVar38 = func_0x0c4868f8(uVar25,uVar24);
+            uVar38 = FUN_0c4868f8(uVar25,uVar24);
             uVar27 = (uint)((ulonglong)uVar38 >> 0x20);
             fVar32 = (float)uVar38 / fVar32;
             if (fVar32 == 4.9 || fVar32 < 4.9 != NAN(fVar32)) {
@@ -597,7 +597,7 @@ LAB_0c4056ec:
                 }
               }
               else {
-                lVar42 = func_0x0c486984(uVar16,iVar12,1000,0);
+                lVar42 = FUN_0c486984(uVar16,iVar12,1000,0);
                 iVar19 = (int)((ulonglong)lVar42 >> 0x20);
                 uVar6 = (uint)lVar42;
                 uVar13 = param_1[0x72];
@@ -624,7 +624,7 @@ LAB_0c4056ec:
                     bVar9 = true;
                   }
                 }
-                lVar42 = func_0x0c3fc3c0(fVar36,0,iVar5,bVar9);
+                lVar42 = FUN_0c3fc3c0(fVar36,0,iVar5,bVar9);
                 uVar27 = (uint)((ulonglong)lVar42 >> 0x20);
                 if (iVar21 < (int)(uint)(uVar13 < 3)) {
                   if (iVar12 < (int)(uint)(uVar16 < 2000)) {
@@ -710,9 +710,9 @@ LAB_0c406354:
           }
         }
         else {
-          fVar30 = (float)func_0x0c4868f8(uVar6,uVar16);
+          fVar30 = (float)FUN_0c4868f8(uVar6,uVar16);
           fVar30 = fVar30 / 1000.0;
-          uVar38 = func_0x0c4868f8(uVar25,uVar24);
+          uVar38 = FUN_0c4868f8(uVar25,uVar24);
           uVar27 = (uint)((ulonglong)uVar38 >> 0x20);
           fVar31 = (float)uVar38 / fVar30;
           if ((fVar31 == 2.5 || fVar31 < 2.5 != NAN(fVar31)) ||
@@ -725,7 +725,7 @@ LAB_0c405df4:
           if (9 < param_1[0xe]) {
             *(undefined1 *)(param_1 + 3) = 1;
             *(undefined1 *)(param_1 + 0x12) = 0xf;
-            uVar38 = func_0x0c4868f8(param_1[0x10],param_1[0x11]);
+            uVar38 = FUN_0c4868f8(param_1[0x10],param_1[0x11]);
             uVar27 = (uint)((ulonglong)uVar38 >> 0x20);
             param_1[0x5d] = (int)((float)param_1[0x5d] + fVar34 * (float)uVar38);
           }
@@ -735,12 +735,12 @@ LAB_0c405df4:
           uVar27 = uVar17;
           if (lVar37 != CONCAT44(param_1[0xb],param_1[10])) {
             if ((int)(uVar17 - param_1[10]) < 1) {
-              fVar34 = (float)func_0x0c3f44bc(iVar23,0);
-              fVar30 = (float)func_0x0c3f46dc(param_1[0x29]);
-              uVar38 = func_0x0c3fc3c0(fVar30,0);
+              fVar34 = (float)FUN_0c3f44bc(iVar23,0);
+              fVar30 = (float)FUN_0c3f46dc(param_1[0x29]);
+              uVar38 = FUN_0c3fc3c0(fVar30,0);
               uVar27 = (uint)((ulonglong)uVar38 >> 0x20);
               if ((int)uVar38 == 0) {
-                uVar38 = func_0x0c4868f8(uVar17,uVar18);
+                uVar38 = FUN_0c4868f8(uVar17,uVar18);
                 uVar27 = (uint)((ulonglong)uVar38 >> 0x20);
                 fVar30 = ((float)uVar38 - fVar34) / fVar30;
 LAB_0c405f7e:
@@ -752,23 +752,23 @@ LAB_0c405f7e:
             else {
               *(undefined1 *)((int)param_1 + 0xd) = 1;
               fVar7 = (float)param_1[0x5d];
-              fVar34 = (float)func_0x0c3f44bc(param_1[0x26],0);
-              fVar31 = (float)func_0x0c3f44bc(param_1[0x25],0);
-              fVar30 = (float)func_0x0c4868f8(uVar17,uVar18);
+              fVar34 = (float)FUN_0c3f44bc(param_1[0x26],0);
+              fVar31 = (float)FUN_0c3f44bc(param_1[0x25],0);
+              fVar30 = (float)FUN_0c4868f8(uVar17,uVar18);
               fVar30 = fVar30 - fVar31;
               if ('\n' < (char)param_1[0x6b]) {
                 uVar17 = param_1[8];
                 uVar18 = param_1[9];
                 if (uVar18 != 0 || uVar18 < (200 < uVar17)) {
-                  fVar31 = (float)func_0x0c4868f8(uVar20 - param_1[0x70],
-                                                  (uVar22 - param_1[0x71]) -
-                                                  (uint)(uVar20 < (uint)param_1[0x70]),uVar17,
-                                                  uVar18 - (200 >= uVar17));
+                  fVar31 = (float)FUN_0c4868f8(uVar20 - param_1[0x70],
+                                               (uVar22 - param_1[0x71]) -
+                                               (uint)(uVar20 < (uint)param_1[0x70]),uVar17,
+                                               uVar18 - (200 >= uVar17));
                   fVar31 = fVar31 / 1000.0;
                   if ((fVar31 != 120.0 && fVar31 < 120.0 == NAN(fVar31)) &&
-                     (iVar12 = func_0x0c3fc3c0(fVar30,0), iVar12 == 0)) {
+                     (iVar12 = FUN_0c3fc3c0(fVar30,0), iVar12 == 0)) {
                     fVar7 = fVar7 - fVar34;
-                    iVar12 = func_0x0c3fc3c0(fVar7);
+                    iVar12 = FUN_0c3fc3c0(fVar7);
                     if ((iVar12 == 0) &&
                        (fVar7 != extraout_s1_00 &&
                         fVar7 < extraout_s1_00 == (NAN(fVar7) || NAN(extraout_s1_00)))) {
@@ -792,14 +792,14 @@ LAB_0c405f7e:
                   }
                 }
               }
-              fVar31 = (float)func_0x0c3f46dc(param_1[0x29]);
-              fVar34 = (float)func_0x0c4868f8(uVar20 - param_1[0x20],
-                                              (uVar22 - param_1[0x21]) -
-                                              (uint)(uVar20 < (uint)param_1[0x20]));
-              uVar38 = func_0x0c3fc3c0(fVar34 / 1000.0 + fVar31,0);
+              fVar31 = (float)FUN_0c3f46dc(param_1[0x29]);
+              fVar34 = (float)FUN_0c4868f8(uVar20 - param_1[0x20],
+                                           (uVar22 - param_1[0x21]) -
+                                           (uint)(uVar20 < (uint)param_1[0x20]));
+              uVar38 = FUN_0c3fc3c0(fVar34 / 1000.0 + fVar31,0);
               uVar27 = (uint)((ulonglong)uVar38 >> 0x20);
               if ((int)uVar38 == 0) {
-                uVar38 = func_0x0c3fc3c0(fVar30);
+                uVar38 = FUN_0c3fc3c0(fVar30);
                 uVar27 = (uint)((ulonglong)uVar38 >> 0x20);
                 if ((int)uVar38 == 0) {
                   fVar30 = fVar30 / extraout_s14_04;

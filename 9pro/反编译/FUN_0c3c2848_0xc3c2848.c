@@ -1,4 +1,4 @@
-//  @ 0xc3c2848  (thumb)
+// FUN_0c3c2848 @ 0xc3c2848  (thumb)
 
 void FUN_0c3c2848(void)
 
@@ -12,14 +12,14 @@ void FUN_0c3c2848(void)
   *(undefined4 *)(unaff_r4 + 0x28) = *(undefined4 *)(unaff_r4 + 0x44);
   while( true ) {
     uVar3 = *(undefined4 *)(unaff_r4 + 0x38);
-    uVar1 = func_0x0c1c075e(uVar3);
+    uVar1 = interconnect_state_clear(uVar3);
     if (uVar1 <= uVar2) break;
-    func_0x0c1c073c(uVar3,uVar2);
-    func_0x0c1baf98();
+    FUN_0c1c073c(uVar3,uVar2);
+    FUN_0c1baf98();
     uVar2 = uVar2 + 1;
   }
-  func_0x0c1bb0da();
-  func_0x0c1bb38a();
+  FUN_0c1bb0da();
+  FUN_0c1bb38a();
   return;
 }
 

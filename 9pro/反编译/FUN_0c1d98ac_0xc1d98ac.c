@@ -1,4 +1,4 @@
-//  @ 0xc1d98ac  (thumb)
+// FUN_0c1d98ac @ 0xc1d98ac  (thumb)
 
 short FUN_0c1d98ac(int *param_1,undefined1 *param_2,undefined4 param_3)
 
@@ -36,9 +36,9 @@ short FUN_0c1d98ac(int *param_1,undefined1 *param_2,undefined4 param_3)
           param_1[1] = iVar2;
           sVar1 = *(short *)(iVar2 + 2);
           if (sVar1 != 0) {
-            iVar2 = func_0x0c071170(0x10);
+            iVar2 = FUN_0c071170(0x10);
             param_1[2] = iVar2;
-            func_0x0c066740(iVar2,0x10);
+            FUN_0c066740(iVar2,0x10);
             sVar1 = 0;
             *(undefined4 *)param_1[2] = 0xffffffff;
             *(undefined4 *)(param_1[2] + 4) = 0xfffffffe;

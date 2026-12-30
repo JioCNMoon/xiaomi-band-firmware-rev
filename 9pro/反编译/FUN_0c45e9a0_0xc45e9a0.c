@@ -1,4 +1,4 @@
-//  @ 0xc45e9a0  (thumb)
+// FUN_0c45e9a0 @ 0xc45e9a0  (thumb)
 
 int FUN_0c45e9a0(uint param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -18,7 +18,7 @@ int FUN_0c45e9a0(uint param_1,int param_2,undefined4 param_3,undefined4 param_4)
   else {
     iVar1 = iVar7 + 0x6c;
   }
-  iVar1 = func_0x0c069e40(iVar1 + 8);
+  iVar1 = FUN_0c069e40(iVar1 + 8);
   if (iVar1 == 0) {
     do {
       piVar5 = *(int **)(iRam200b11d0 + 8);
@@ -26,7 +26,7 @@ int FUN_0c45e9a0(uint param_1,int param_2,undefined4 param_3,undefined4 param_4)
         piVar5 = piVar5 + 0x1b;
       }
       piVar6 = piVar5 + 2;
-      iVar1 = func_0x0c069e40(piVar6);
+      iVar1 = FUN_0c069e40(piVar6);
       if (iVar1 != 0) {
 LAB_0c45e9e4:
         iVar1 = 0;
@@ -39,7 +39,7 @@ LAB_0c45e9e4:
         uVar4 = piVar5[1];
       } while ((((param_1 < uVar4) || (piVar5[2] + uVar4 <= param_1)) || (param_1 + param_2 < uVar4)
                ) || (piVar5[2] + uVar4 < param_1 + param_2));
-      func_0x0c069ed4(piVar6);
+      FUN_0c069ed4(piVar6);
       if (piVar5 == (int *)0x0) goto LAB_0c45e9e4;
       if ((code *)piVar5[9] == (code *)0x0) {
         uVar3 = 0x40;
@@ -53,12 +53,12 @@ LAB_0c45e9e4:
     if (iVar7 != 0) {
       iVar7 = iVar7 + 0x6c;
     }
-    iVar7 = func_0x0c069ed4(iVar7 + 8);
+    iVar7 = FUN_0c069ed4(iVar7 + 8);
     if (iVar7 < 0) {
       uVar3 = 0x50;
       uVar2 = 0x2c77ec20;
 LAB_0c45ea4a:
-      func_0x0c064b8a(uVar2,uVar3,0);
+      FUN_0c064b8a(uVar2,uVar3,0);
     }
     if (piVar5 != (int *)0x0) {
       return iVar1;

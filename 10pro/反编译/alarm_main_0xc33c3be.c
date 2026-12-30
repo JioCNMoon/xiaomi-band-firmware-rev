@@ -1,4 +1,4 @@
-// alarm_main @ 0xc33c3be  (FUN_0c3a2658)
+// alarm_main @ 0xc33c3be  (thumb)
 
 void alarm_main(int param_1,int param_2,byte param_3)
 
@@ -34,13 +34,13 @@ void alarm_main(int param_1,int param_2,byte param_3)
   else {
     bStack_11 = param_3;
     if (param_2 != 0) {
-      func_0x0c130d20(3,0x2cb67104,0x2cd0654c,param_2);
+      FUN_0c130d20(3,0x2cb67104,0x2cd0654c,param_2);
       return;
     }
     uVar1 = 0;
   }
-  func_0x0c130d20(6,0x2cb67124,0x2cd0654c,param_2,uVar1);
-  func_0x0c33d31c(param_1,0x79,1,&bStack_11);
+  FUN_0c130d20(6,0x2cb67124,0x2cd0654c,param_2,uVar1);
+  FUN_0c33d31c(param_1,0x79,1,&bStack_11);
   return;
 }
 

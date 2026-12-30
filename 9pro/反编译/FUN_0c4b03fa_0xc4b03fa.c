@@ -1,4 +1,4 @@
-//  @ 0xc4b03fa  (thumb)
+// FUN_0c4b03fa @ 0xc4b03fa  (thumb)
 
 void FUN_0c4b03fa(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -16,7 +16,7 @@ void FUN_0c4b03fa(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   iVar4 = param_1;
   if (in_CY && !in_ZR) {
     func_0x0c434630(0x11,0x2c7acffa,param_1,param_4,param_4);
-    iVar4 = func_0x0c064b8a(0x2c7ad2ee,0x1fa,0x2c7ad00e);
+    iVar4 = FUN_0c064b8a(0x2c7ad2ee,0x1fa,0x2c7ad00e);
   }
   bVar3 = *(byte *)(iVar4 * 0xc + 0x2c7ad3c4);
   uVar6 = (uint)(char)bVar3;

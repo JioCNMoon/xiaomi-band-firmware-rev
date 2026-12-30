@@ -1,4 +1,4 @@
-//  @ 0xc25867c  (thumb)
+// FUN_0c25867c @ 0xc25867c  (thumb)
 
 undefined4 FUN_0c25867c(uint param_1)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c25867c(uint param_1)
   do {
     iVar2 = iVar3 * 0xc;
     if (*(byte *)(iVar2 + 0x200a6488) == param_1) {
-      uVar1 = func_0x0c0645e0(*(undefined4 *)(iVar2 + 0x200a648c));
+      uVar1 = FUN_0c0645e0(*(undefined4 *)(iVar2 + 0x200a648c));
       *(undefined4 *)(iVar2 + 0x200a6490) = uVar1;
       return uVar1;
     }

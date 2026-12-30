@@ -17,7 +17,7 @@ undefined4 alipay_notify_ble_write(uint *param_1,undefined4 *param_2)
   iVar2 = *(int *)param_1[0xe];
   *(int *)param_1[0xe] = iVar2 + -1;
   if (iVar2 == 0) {
-    uVar1 = func_0x0c10aa68(param_1[0xe]);
+    uVar1 = FUN_0c10aa68(param_1[0xe]);
   }
   else {
     pbVar3 = *(byte **)(param_1[0xe] + 4);
@@ -41,7 +41,7 @@ undefined4 alipay_notify_ble_write(uint *param_1,undefined4 *param_2)
     iVar2 = *(int *)param_1[0xe];
     *(int *)param_1[0xe] = iVar2 + -1;
     if (iVar2 == 0) {
-      uVar4 = func_0x0c10aa68(param_1[0xe]);
+      uVar4 = FUN_0c10aa68(param_1[0xe]);
     }
     else {
       pbVar3 = *(byte **)(param_1[0xe] + 4);
@@ -62,11 +62,11 @@ undefined4 alipay_notify_ble_write(uint *param_1,undefined4 *param_2)
     *param_1 = uVar4;
 LAB_0c0f93a2:
     alipay_log_ext(param_1,0);
-    iVar2 = func_0x0c100420(*(undefined4 *)param_1[0xf],&uStack_30);
+    iVar2 = FUN_0c100420(*(undefined4 *)param_1[0xf],&uStack_30);
     if (iVar2 != 0) break;
     FUN_0c0f9154(param_1,0x2c64a9b7,0x122);
 LAB_0c0f93c2:
-    uVar4 = func_0x0c10aa68(param_1[0xe]);
+    uVar4 = FUN_0c10aa68(param_1[0xe]);
   }
   if (cStack_28 == '\x03') {
     uVar5 = 0x123;

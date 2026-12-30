@@ -1,4 +1,4 @@
-//  @ 0xc32afac  (thumb)
+// FUN_0c32afac @ 0xc32afac  (thumb)
 
 void FUN_0c32afac(int param_1,int param_2)
 

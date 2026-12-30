@@ -1,4 +1,4 @@
-//  @ 0xc154618  (thumb)
+// FUN_0c154618 @ 0xc154618  (thumb)
 
 /* WARNING: Heritage AFTER dead removal. Example location: s1 : 0x0c1547e2 */
 /* WARNING: Restarted to delay deadcode elimination for space: register */
@@ -42,13 +42,13 @@ undefined8 FUN_0c154618(undefined4 param_1,undefined4 param_2,uint param_3)
 LAB_0c154554:
     pbVar17 = unaff_r8;
     do {
-      uVar22 = on_language_changed(*pbVar17);
+      uVar22 = FUN_0c151f40(*pbVar17);
       uVar9 = (uint)((ulonglong)uVar22 >> 0x20);
       if ((int)uVar16 <= (int)uVar22) {
         if ((uVar9 != param_3) ||
            (((uVar16 == 10 && (pbVar17 == unaff_r8 + 1)) && (pbVar17[-1] == 0x30))))
         goto LAB_0c154588;
-        uVar22 = on_language_changed(pbVar17[1]);
+        uVar22 = FUN_0c151f40(pbVar17[1]);
         uVar9 = (uint)((ulonglong)uVar22 >> 0x20);
         if ((int)uVar16 <= (int)uVar22) goto LAB_0c154588;
       }
@@ -57,7 +57,7 @@ LAB_0c154554:
   }
   uVar16 = 2;
   pbVar17 = unaff_r8 + 2;
-  iVar5 = on_language_changed(*pbVar17);
+  iVar5 = FUN_0c151f40(*pbVar17);
   unaff_r8 = pbVar17;
   if (iVar5 < 2) goto LAB_0c154554;
 LAB_0c154712:
@@ -69,7 +69,7 @@ LAB_0c154588:
     if (uVar9 == 0x2e) {
       uVar9 = (uint)pbVar17[1];
       if (pbVar17 <= unaff_r8) {
-        uVar22 = on_language_changed(uVar9);
+        uVar22 = FUN_0c151f40(uVar9);
         uVar9 = (uint)((ulonglong)uVar22 >> 0x20);
         if ((int)uVar16 <= (int)uVar22) goto LAB_0c15470e;
       }
@@ -80,11 +80,11 @@ LAB_0c154588:
         do {
           pbVar17 = pbVar13;
           bVar1 = *pbVar17;
-          uVar22 = on_language_changed((uint)bVar1,pbVar17 + 1);
+          uVar22 = FUN_0c151f40((uint)bVar1,pbVar17 + 1);
           pbVar13 = (byte *)((ulonglong)uVar22 >> 0x20);
         } while ((int)uVar22 < (int)uVar16);
         if (bVar1 != param_3) break;
-        uVar22 = on_language_changed(*pbVar13);
+        uVar22 = FUN_0c151f40(*pbVar13);
         pbVar13 = (byte *)((ulonglong)uVar22 >> 0x20);
       } while ((int)uVar22 < (int)uVar16);
       bVar20 = true;
@@ -152,7 +152,7 @@ LAB_0c15470e:
   *pbVar13 = 0;
   if (bVar20) {
     if (uVar16 == 10) {
-      lVar21 = func_0x0c066578(pcVar7);
+      lVar21 = FUN_0c066578(pcVar7);
       goto LAB_0c154800;
     }
 LAB_0c154744:
@@ -180,7 +180,7 @@ LAB_0c154744:
       uVar22 = 0x1999999999999998;
     }
     else {
-      uVar22 = func_0x0c486a24(-uVar16,(int)-uVar16 >> 0x1f,uVar16,0);
+      uVar22 = FUN_0c486a24(-uVar16,(int)-uVar16 >> 0x1f,uVar16,0);
     }
     uVar15 = (uint)((ulonglong)uVar22 >> 0x20);
     uVar11 = 0;
@@ -193,7 +193,7 @@ LAB_0c154744:
       cVar2 = *pcVar19;
       if (cVar2 == '\0') break;
       *(uint *)(unaff_r7 + 4) = uVar15;
-      uVar24 = on_language_changed(cVar2,uVar9);
+      uVar24 = FUN_0c151f40(cVar2,uVar9);
       uVar9 = (uint)((ulonglong)uVar24 >> 0x20);
       uVar8 = (uint)uVar24;
       if ((int)uVar16 <= (int)uVar8) break;
@@ -210,14 +210,14 @@ LAB_0c154744:
         iVar5 = iVar5 + 1;
       }
     }
-    lVar21 = func_0x0c48606c(uVar11);
+    lVar21 = FUN_0c48606c(uVar11);
     if (iVar5 != 0) {
-      uVar22 = func_0x0c486004(iVar5);
-      uVar6 = func_0x0c486004(uVar16);
-      uVar22 = func_0x0c48f2f8(uVar6,(int)((ulonglong)in_d0 >> 0x20),(int)uVar22,
-                               (int)((ulonglong)uVar22 >> 0x20));
-      lVar21 = func_0x0c4860d8((int)lVar21,(int)((ulonglong)lVar21 >> 0x20),(int)uVar22,
-                               (int)((ulonglong)uVar22 >> 0x20));
+      uVar22 = FUN_0c486004(iVar5);
+      uVar6 = FUN_0c486004(uVar16);
+      uVar22 = FUN_0c48f2f8(uVar6,(int)((ulonglong)in_d0 >> 0x20),(int)uVar22,
+                            (int)((ulonglong)uVar22 >> 0x20));
+      lVar21 = FUN_0c4860d8((int)lVar21,(int)((ulonglong)lVar21 >> 0x20),(int)uVar22,
+                            (int)((ulonglong)uVar22 >> 0x20));
     }
     if (*(int *)(unaff_r7 + 0x10) != 0) {
       lVar21 = CONCAT44((int)((ulonglong)lVar21 >> 0x20) + -0x80000000,(int)lVar21);
@@ -225,8 +225,8 @@ LAB_0c154744:
 LAB_0c154800:
     uVar16 = (uint)((ulonglong)lVar21 >> 0x20);
     iVar18 = (int)lVar21;
-    iVar10 = func_0x0c486638(iVar18,uVar16);
-    lVar23 = func_0x0c486004();
+    iVar10 = FUN_0c486638(iVar18,uVar16);
+    lVar23 = FUN_0c486004();
     iVar5 = 0;
     if (lVar21 != lVar23) {
       if (0x7fefffff < (uVar16 & 0x7fffffff) &&

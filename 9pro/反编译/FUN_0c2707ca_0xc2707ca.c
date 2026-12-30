@@ -1,4 +1,4 @@
-//  @ 0xc2707ca  (thumb)
+// FUN_0c2707ca @ 0xc2707ca  (thumb)
 
 void FUN_0c2707ca(int param_1,undefined4 param_2,undefined2 param_3,undefined2 param_4)
 

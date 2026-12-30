@@ -1,4 +1,4 @@
-//  @ 0xc41a548  (thumb)
+// FUN_0c41a548 @ 0xc41a548  (thumb)
 
 void FUN_0c41a548(void)
 
@@ -17,7 +17,7 @@ void FUN_0c41a548(void)
   uint uVar10;
   undefined8 unaff_d8;
   
-  fVar9 = (float)func_0x0c3f47a8();
+  fVar9 = (float)draw_focusv2_navigation_detail_page();
   uVar10 = (uint)(0.0 < 60.0 / fVar9) * (int)(60.0 / fVar9);
   *(uint *)(unaff_r4 + 0x78) = uVar10;
   if (*(uint *)(unaff_r4 + 0x70) != 0) {
@@ -27,7 +27,7 @@ void FUN_0c41a548(void)
   }
   iVar7 = *(int *)(unaff_r4 + 0xd4);
   *(undefined4 *)(unaff_r4 + 0x70) = *(undefined4 *)(unaff_r4 + 0x78);
-  fVar9 = (float)func_0x0c3f46dc(iVar7);
+  fVar9 = (float)FUN_0c3f46dc(iVar7);
   iVar7 = (int)((fVar9 / (float)(longlong)*(int *)(iVar7 + 4)) * 2.0 + 60.0);
   if (0x95 < iVar7) {
     iVar7 = 0x96;

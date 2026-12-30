@@ -1,4 +1,4 @@
-// FUN_0c041430 @ 0xc041430  (FUN_0c3a2658)
+// FUN_0c041430 @ 0xc041430  (thumb)
 
 float FUN_0c041430(float param_1,float param_2,float param_3)
 
@@ -18,7 +18,7 @@ float FUN_0c041430(float param_1,float param_2,float param_3)
     fVar1 = 1.5707964;
     if ((in_s15 != 0.0 && in_s15 < 0.0 == NAN(in_s15)) &&
        ((int)((uint)(param_1 < param_3) << 0x1f) < 0)) {
-      uVar2 = func_0x0c041328(in_s15 / param_3);
+      uVar2 = FUN_0c041328(in_s15 / param_3);
       param_2 = (float)((ulonglong)uVar2 >> 0x20);
       fVar1 = extraout_s12 - (float)uVar2;
       in_s11 = extraout_s11_00;
@@ -29,7 +29,7 @@ float FUN_0c041430(float param_1,float param_2,float param_3)
     fVar1 = 0.0;
   }
   else {
-    uVar2 = func_0x0c041328(param_1 / param_3);
+    uVar2 = FUN_0c041328(param_1 / param_3);
     param_2 = (float)((ulonglong)uVar2 >> 0x20);
     fVar1 = (float)uVar2;
     in_s11 = extraout_s11;

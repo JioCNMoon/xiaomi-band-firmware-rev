@@ -1,4 +1,4 @@
-//  @ 0xc0961e8  (thumb)
+// FUN_0c0961e8 @ 0xc0961e8  (thumb)
 
 void FUN_0c0961e8(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -42,7 +42,7 @@ LAB_0c0961f8:
       uVar4 = 0x29;
       uVar2 = 0x2c624f28;
 LAB_0c096308:
-      func_0x0c064b8a(uVar2,uVar4,0);
+      FUN_0c064b8a(uVar2,uVar4,0);
     } while( true );
   case 4:
     piVar6 = *(int **)(param_1 + 0x30);
@@ -84,7 +84,7 @@ code_r0x0c096326:
     goto LAB_0c0961f8;
   case 7:
     if (*(int *)(param_1 + 0x90) != 0) {
-      func_0x0c2ffe00();
+      FUN_0c2ffe00();
       FUN_0c091e2c(*(undefined4 *)(param_1 + 0x90));
       *(undefined4 *)(param_1 + 0x90) = 0;
     }
@@ -120,7 +120,7 @@ code_r0x0c096326:
     }
     goto code_r0x0c09636c;
   case 0xd:
-    func_0x0c09996e(param_1);
+    FUN_0c09996e(param_1);
     break;
   case 0xf:
     FUN_0c093008(*(undefined4 *)(param_1 + 4),param_1 + 0x40,param_3,*(byte *)(param_1 + 8) - 1,

@@ -1,4 +1,4 @@
-//  @ 0xc17c9ac  (thumb)
+// FUN_0c17c9ac @ 0xc17c9ac  (thumb)
 
 undefined8 FUN_0c17c9ac(undefined4 param_1)
 
@@ -20,9 +20,9 @@ undefined8 FUN_0c17c9ac(undefined4 param_1)
       if (0xfffffff4 < (uint)puVar4[3]) {
         *piVar1 = *piVar1 + 1;
       }
-      iVar2 = func_0x0c155330(param_1);
+      iVar2 = FUN_0c155330(param_1);
       if (iVar2 < 0) {
-        func_0x0c14c0d0(param_1);
+        FUN_0c14c0d0(param_1);
         return 0x600000000;
       }
       puVar4 = puVar4 + 2;

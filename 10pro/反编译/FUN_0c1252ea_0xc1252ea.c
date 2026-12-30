@@ -1,4 +1,4 @@
-// FUN_0c1252ea @ 0xc1252ea  (FUN_0c3a2658)
+// FUN_0c1252ea @ 0xc1252ea  (thumb)
 
 char * FUN_0c1252ea(char *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -28,7 +28,7 @@ char * FUN_0c1252ea(char *param_1,undefined4 param_2,undefined4 param_3,undefine
   }
   else {
 LAB_0c125326:
-    iVar2 = func_0x0c130c74(param_1,0x2f,pcVar3,pcVar4,param_4);
+    iVar2 = FUN_0c130c74(param_1,0x2f,pcVar3,pcVar4,param_4);
     if (iVar2 != 0) {
       return (char *)(iVar2 + 1);
     }

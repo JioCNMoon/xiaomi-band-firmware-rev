@@ -21,7 +21,7 @@ undefined4 sort_list_change(int param_1,undefined4 param_2,int param_3)
     if ((int)((uint)*(byte *)(*(int *)(param_1 + 0xc) + -8) << 0x19) < 0) {
       if (((int)((uint)*(byte *)(*piVar1 + 5) << 0x1a) < 0) &&
          ((*(byte *)(*(int *)(*(int *)(param_1 + 0xc) + -0x10) + 5) & 0x18) != 0)) {
-        func_0x0c0f8158(param_1);
+        wxpay_key_time(param_1);
       }
     }
     uVar5 = 1;

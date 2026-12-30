@@ -1,4 +1,4 @@
-//  @ 0xc46a73c  (thumb)
+// FUN_0c46a73c @ 0xc46a73c  (thumb)
 
 void FUN_0c46a73c(uint param_1)
 
@@ -38,7 +38,7 @@ void FUN_0c46a73c(uint param_1)
             iVar5 = (*(int *)(iVar7 + 0x200d4350) << 0xe) >> 0x14;
             if (-1 < iVar5) {
               if (iVar5 < 100) {
-                func_0x0c307a14();
+                FUN_0c307a14();
               }
               *(uint *)(iVar7 + 0x200d4350) = *(uint *)(iVar7 + 0x200d4350) & 0xfffc003f | 0x3ffc0;
             }

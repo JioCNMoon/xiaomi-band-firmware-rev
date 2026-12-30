@@ -1,4 +1,4 @@
-//  @ 0xc4d75a0  (thumb)
+// FUN_0c4d75a0 @ 0xc4d75a0  (thumb)
 
 undefined4 FUN_0c4d75a0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -6,7 +6,7 @@ undefined4 FUN_0c4d75a0(int param_1,undefined4 param_2,undefined4 param_3,undefi
   undefined4 *puVar1;
   undefined4 uVar2;
   
-  puVar1 = (undefined4 *)func_0x0c0e0a8c(0x14);
+  puVar1 = (undefined4 *)hula_hoop(0x14);
   if (puVar1 == (undefined4 *)0x0) {
     uVar2 = 0xffffffff;
   }
@@ -14,12 +14,12 @@ undefined4 FUN_0c4d75a0(int param_1,undefined4 param_2,undefined4 param_3,undefi
     puVar1[2] = param_2;
     puVar1[3] = param_3;
     puVar1[4] = param_4;
-    func_0x0c0ec354(*(undefined4 *)(param_1 + 0x4c));
+    FUN_0c0ec354(*(undefined4 *)(param_1 + 0x4c));
     *puVar1 = *(undefined4 *)(param_1 + 0x50);
     puVar1[1] = (undefined4 *)(param_1 + 0x50);
     *(undefined4 **)(*(int *)(param_1 + 0x50) + 4) = puVar1;
     *(undefined4 **)(param_1 + 0x50) = puVar1;
-    func_0x0c0ec37c(*(undefined4 *)(param_1 + 0x4c));
+    activity_widget_create(*(undefined4 *)(param_1 + 0x4c));
     uVar2 = 0;
   }
   return uVar2;

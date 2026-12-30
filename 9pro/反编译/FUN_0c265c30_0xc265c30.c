@@ -1,4 +1,4 @@
-//  @ 0xc265c30  (thumb)
+// FUN_0c265c30 @ 0xc265c30  (thumb)
 
 void FUN_0c265c30(int param_1)
 
@@ -16,8 +16,8 @@ void FUN_0c265c30(int param_1)
       }
     }
     FUN_0c265bf8(*(undefined4 *)(piVar3[4] + 4));
-    func_0x0c23673c(param_1);
-    func_0x0c3c1ff2(piVar3[1]);
+    FUN_0c23673c(param_1);
+    is_group_def(piVar3[1]);
     return;
   }
                     /* WARNING: Does not return */

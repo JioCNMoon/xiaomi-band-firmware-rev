@@ -1,4 +1,4 @@
-// system_device_onDestroy @ 0xc89b300  (FUN_0c3a2658)
+// system_device_onDestroy @ 0xc89b300  (thumb)
 
 undefined4 system_device_onDestroy(int param_1)
 
@@ -10,7 +10,7 @@ undefined4 system_device_onDestroy(int param_1)
   piStack_18 = &iStack_28;
   iStack_28 = 0x2cdb2740;
   uStack_24 = *(undefined4 *)(param_1 + 0x10);
-  func_0x0c88e374(*(int *)(param_1 + 8) + 0x4c,&iStack_28);
+  FUN_0c88e374(*(int *)(param_1 + 8) + 0x4c,&iStack_28);
   if (piStack_18 != &iStack_28) {
     if (piStack_18 != (int *)0x0) {
       (**(code **)(*piStack_18 + 0x14))();

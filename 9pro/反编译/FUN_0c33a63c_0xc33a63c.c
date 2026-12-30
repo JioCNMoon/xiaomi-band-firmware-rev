@@ -1,4 +1,4 @@
-//  @ 0xc33a63c  (thumb)
+// FUN_0c33a63c @ 0xc33a63c  (thumb)
 
 void FUN_0c33a63c(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -10,12 +10,12 @@ void FUN_0c33a63c(undefined4 param_1,undefined4 param_2,int param_3)
   if (iVar1 != 0) {
     func_0x0c4349f0(iVar1 + 0xc,param_1,6);
     *(short *)(iVar1 + 0x20) = (short)param_3;
-    iVar2 = func_0x0c071170(param_3 * 0x18);
+    iVar2 = FUN_0c071170(param_3 * 0x18);
     *(int *)(iVar1 + 0x1c) = iVar2;
     if (iVar2 == 0) {
-      iVar1 = func_0x0c3413d0(3);
+      iVar1 = FUN_0c3413d0(3);
       if (iVar1 != 0) {
-        func_0x0c06b0e8(3,0x2c6f8b35);
+        FUN_0c06b0e8(3,0x2c6f8b35);
       }
     }
     else {

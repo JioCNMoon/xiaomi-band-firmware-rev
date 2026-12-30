@@ -25,8 +25,8 @@ void message_mechanism(int param_1,char *param_2)
     *(undefined1 *)(param_1 + 0x10) = 0;
     *(undefined4 *)(param_1 + 8) = 0;
     *(undefined4 *)(param_1 + 0xc) = 0xffffffff;
-    on_create();
-    func_0x0c06b0e8(6,0x2c6765ca,0x2c6764e7,cRam200be422,*(undefined1 *)(param_1 + 0x43));
+    FUN_0c19fdc0();
+    FUN_0c06b0e8(6,0x2c6765ca,0x2c6764e7,cRam200be422,*(undefined1 *)(param_1 + 0x43));
     if ((cRam200be422 == '\0') && (*(char *)(param_1 + 0x43) != '\0')) {
       heartrate_health_reminder(*(undefined4 *)(param_1 + 4),0x2c646fbc,3);
       *(undefined1 *)(param_1 + 0x43) = 0;
@@ -44,7 +44,7 @@ void message_mechanism(int param_1,char *param_2)
       *(undefined1 *)(param_1 + 0x10) = 0;
       *(undefined4 *)(param_1 + 8) = 0;
       *(undefined4 *)(param_1 + 0xc) = 0xffffffff;
-      on_create();
+      FUN_0c19fdc0();
       return;
     }
     if (uVar2 == 5) {

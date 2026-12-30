@@ -1,4 +1,4 @@
-//  @ 0xc1bac18  (thumb)
+// FUN_0c1bac18 @ 0xc1bac18  (thumb)
 
 void FUN_0c1bac18(undefined4 param_1,int param_2,undefined4 *param_3,undefined1 param_4)
 
@@ -31,13 +31,13 @@ void FUN_0c1bac18(undefined4 param_1,int param_2,undefined4 *param_3,undefined1 
     iVar5 = FUN_0c1ba780(param_1,param_2);
     *(short *)(param_3 + 1) = (short)iVar5;
     if (iVar5 != 0) {
-      uVar6 = func_0x0c1c427c(param_1,param_2,0x4d);
-      uVar6 = func_0x0c1c43ce(param_1,param_2,uVar6);
+      uVar6 = FUN_0c1c427c(param_1,param_2,0x4d);
+      uVar6 = FUN_0c1c43ce(param_1,param_2,uVar6);
       *param_3 = uVar6;
-      sVar2 = func_0x0c1c427c(param_1,param_2,0x4a);
+      sVar2 = FUN_0c1c427c(param_1,param_2,0x4a);
       *(short *)((int)param_3 + 6) = sVar2;
       if (sVar2 != 0) {
-        uVar3 = func_0x0c1c427c(param_1,param_2,0x4b);
+        uVar3 = FUN_0c1c427c(param_1,param_2,0x4b);
         *(undefined2 *)(param_3 + 2) = uVar3;
       }
       uVar4 = FUN_0c1ba78e(param_1,param_2);

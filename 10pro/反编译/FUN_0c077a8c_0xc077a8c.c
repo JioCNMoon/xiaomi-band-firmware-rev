@@ -1,4 +1,4 @@
-// FUN_0c077a8c @ 0xc077a8c  (FUN_0c3a2658)
+// FUN_0c077a8c @ 0xc077a8c  (thumb)
 
 int FUN_0c077a8c(int param_1)
 
@@ -10,11 +10,11 @@ int FUN_0c077a8c(int param_1)
   int iVar5;
   int iVar6;
   
-  iVar1 = func_0x0c07c538();
+  iVar1 = FUN_0c07c538();
   if (iVar1 != 0) {
     iVar5 = *(int *)(iVar1 + 0x20);
     iVar6 = *(int *)(param_1 + 0x20);
-    iVar2 = func_0x0c07a13c();
+    iVar2 = FUN_0c07a13c();
     iVar3 = func_0x0c0c7f18(iVar1,0,0x10);
     iVar4 = func_0x0c0c7f18(iVar1,0,0x30);
     iVar1 = func_0x0c0c7f18(iVar1,0,0x34);

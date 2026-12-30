@@ -1,53 +1,35 @@
-//  @ 0xc4fa2d8  (thumb)
+// FUN_0c4fa2d8 @ 0xc4fa2d8  (thumb)
 
-/* WARNING: Control flow encountered bad instruction data */
-
-void FUN_0c4fa2d8(void)
+uint FUN_0c4fa2d8(uint param_1)
 
 {
   int iVar1;
-  int unaff_r7;
-  int unaff_r8;
-  uint in_r12;
-  undefined4 in_pc;
-  char in_NG;
-  undefined1 in_CY;
-  char in_OV;
-  undefined8 uVar2;
-  undefined8 in_d19;
-  undefined8 in_d25;
+  undefined4 uStack_120;
+  undefined1 auStack_11c [256];
   
   if (iRam200efd7c == 0) {
-LAB_0c201738:
-    if (in_NG == in_OV) {
-      software_interrupt(0x2b0c4);
+    iVar1 = 0x2c7c25e4;
+FUN_0c201738:
+    if (iVar1 != 0) {
+      uStack_120 = 0;
+      func_0x0c4349c0(auStack_11c,0,0xfc);
+      FUN_0c068350(&uStack_120,0x100,iVar1);
+      FUN_0c06b0e8(6,0x2c692833,0x2c63be27,0x2c6944c1,&uStack_120);
     }
-    if ((bool)in_CY && in_r12 + !(bool)in_CY != 0x3f) {
-      uVar2 = VectorAdd(in_d19,in_d25,8,0);
-      SatQ(uVar2,8,0);
-                    /* WARNING: Bad instruction - Truncating control flow here */
-      halt_baddata();
-    }
-    *(undefined4 *)(unaff_r8 + -0x107) = in_pc;
-                    /* WARNING: Could not recover jumptable at 0x0c20174e. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-    (*(code *)(in_r12 & unaff_r7 << 2))();
-    return;
+    return (uint)(iVar1 != 0);
   }
   if ((iRam200efbec == 0) || (iRam200efc70 == 0)) {
     iRam200efbec = 0x7f;
     iRam200efc70 = 0x7f;
-    in_CY = 0;
-    in_OV = '\0';
-    in_NG = '\0';
-    iVar1 = func_0x0c201f54(0x200efbf0,0x200efc70,0x200efb6c);
-    if (iVar1 == 0) {
+    param_1 = gh3x2x_register(0x200efbf0,0x200efc70);
+    if (param_1 == 0) {
+      iVar1 = 0x2c7c2615;
       iRam200efbec = 0;
       iRam200efc70 = 0;
-      goto LAB_0c201738;
+      goto FUN_0c201738;
     }
   }
-  return;
+  return param_1;
 }
 
 

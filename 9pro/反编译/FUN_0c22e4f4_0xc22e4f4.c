@@ -1,4 +1,4 @@
-//  @ 0xc22e4f4  (thumb)
+// FUN_0c22e4f4 @ 0xc22e4f4  (thumb)
 
 void FUN_0c22e4f4(void)
 
@@ -28,7 +28,7 @@ void FUN_0c22e4f4(void)
   else {
     FUN_0c217e40(0);
   }
-  func_0x0c1ba14c(0);
+  FUN_0c1ba14c(0);
   return;
 }
 

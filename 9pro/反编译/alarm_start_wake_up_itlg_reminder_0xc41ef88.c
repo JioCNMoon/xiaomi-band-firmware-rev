@@ -24,7 +24,7 @@ void alarm_start_wake_up_itlg_reminder(int *param_1,uint param_2)
       uVar6 = param_2 + iVar1;
       if (0xfffffff < uVar6) {
         iVar7 = 0xc41efdd;
-        iVar2 = func_0x0c064b80(iVar2,param_2,iVar1,param_1 + 2);
+        iVar2 = FUN_0c064b80(iVar2,param_2,iVar1,param_1 + 2);
       }
       if ((uint)(iVar2 - iVar7) < 0x7fffffe1) {
         uVar3 = (iVar2 - iVar7 >> 4) << 1;
@@ -35,7 +35,7 @@ void alarm_start_wake_up_itlg_reminder(int *param_1,uint param_2)
       else {
         uVar3 = 0xfffffff;
       }
-      func_0x0c470fee(&iStack_2c,uVar3);
+      FUN_0c470fee(&iStack_2c,uVar3);
       puVar4 = puStack_24 + param_2 * 4;
       for (; puStack_24 != puVar4; puStack_24 = puStack_24 + 4) {
         if (puStack_24 != (undefined4 *)0x0) {
@@ -45,11 +45,11 @@ void alarm_start_wake_up_itlg_reminder(int *param_1,uint param_2)
           puStack_24[3] = 0;
         }
       }
-      func_0x0c187582(param_1,&iStack_2c);
+      FUN_0c187582(param_1,&iStack_2c);
       for (; puStack_28 != puStack_24; puStack_24 = puStack_24 + -4) {
       }
       if (iStack_2c != 0) {
-        func_0x0c4908d4(iStack_2c,iStack_20 - iStack_2c);
+        FUN_0c4908d4(iStack_2c,iStack_20 - iStack_2c);
       }
     }
     else {

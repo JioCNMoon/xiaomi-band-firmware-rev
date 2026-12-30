@@ -54,7 +54,7 @@ undefined4 clock_gettime(undefined4 param_1,undefined4 param_2,int param_3)
     *(int *)(unaff_r7 + 0x20) = *(int *)(unaff_r7 + 0x20) - param_3;
     sVar5 = -1;
   }
-  uVar2 = disk_info();
+  uVar2 = FUN_0c01e174();
   *psVar3 = psVar6[1] * sVar5;
   psVar3[1] = *psVar6 * sVar4;
   if (*(int *)(unaff_r7 + 4) != 0) {

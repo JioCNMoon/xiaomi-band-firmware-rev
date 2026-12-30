@@ -1,4 +1,4 @@
-// FUN_0c1ca79c @ 0xc1ca79c  (FUN_0c3a2658)
+// FUN_0c1ca79c @ 0xc1ca79c  (thumb)
 
 undefined8 FUN_0c1ca79c(undefined4 param_1)
 
@@ -28,7 +28,7 @@ undefined8 FUN_0c1ca79c(undefined4 param_1)
       return 0x300000000;
     }
   }
-  uVar3 = FUN_0c1ca20c(param_1,0x2cb3af6c);
+  uVar3 = ActResBP(param_1,0x2cb3af6c);
   return uVar3;
 }
 

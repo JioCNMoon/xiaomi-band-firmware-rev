@@ -1,4 +1,4 @@
-//  @ 0xc1c9468  (thumb)
+// FUN_0c1c9468 @ 0xc1c9468  (thumb)
 
 int FUN_0c1c9468(int param_1,int param_2,int param_3,int param_4,short param_5,short *param_6)
 
@@ -98,13 +98,13 @@ LAB_0c1c94d4:
         param_6[2] = param_6[2] + param_5;
         *(int *)(param_6 + 8) = iVar6 + 1;
         if ((int)((uint)*(byte *)(param_6 + 10) << 0x1f) < 0) {
-          iVar6 = func_0x0c1d9b80((iVar6 + 1) * 0x14);
+          iVar6 = FUN_0c1d9b80((iVar6 + 1) * 0x14);
           if (iVar6 == 0) {
             return iVar5;
           }
           if (*(int *)(param_6 + 6) != 0) {
             watch_breath(iVar6,*(int *)(param_6 + 6),*(int *)(param_6 + 8) * 0x14 + -0x14);
-            func_0x0c1d99dc(*(undefined4 *)(param_6 + 6));
+            FUN_0c1d99dc(*(undefined4 *)(param_6 + 6));
           }
           *(int *)(*(int *)(param_6 + 8) * 0x14 + iVar6 + -0x14) = iVar4;
           bVar7 = *(byte *)(param_2 + 3) & 1;

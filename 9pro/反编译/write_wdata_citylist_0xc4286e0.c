@@ -15,8 +15,8 @@ int write_wdata_citylist(undefined4 param_1,undefined4 param_2)
     if (iVar2 == 0) {
       return 0;
     }
-    iVar1 = func_0x0c3155b8(iVar2 + 0x38,auStack_18);
-    if ((iVar1 != 0) && (iVar1 = func_0x0c310aa0(param_1,iVar2,1), iVar1 != 0)) break;
+    iVar1 = FUN_0c3155b8(iVar2 + 0x38,auStack_18);
+    if ((iVar1 != 0) && (iVar1 = FUN_0c310aa0(param_1,iVar2,1), iVar1 != 0)) break;
     iVar2 = *(int *)(iVar2 + -8);
   }
   return iVar1;

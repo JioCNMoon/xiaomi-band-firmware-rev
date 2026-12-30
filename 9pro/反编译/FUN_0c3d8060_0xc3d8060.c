@@ -1,4 +1,4 @@
-//  @ 0xc3d8060  (thumb)
+// FUN_0c3d8060 @ 0xc3d8060  (thumb)
 
 undefined4 FUN_0c3d8060(uint param_1)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c3d8060(uint param_1)
   
   uVar5 = CONCAT44(param_1,param_1);
   if (param_1 >> 0xc != 1) {
-    uVar5 = func_0x0c064b8a(0x2c752bb5,0x86,0);
+    uVar5 = FUN_0c064b8a(0x2c752bb5,0x86,0);
   }
   uVar4 = (uint)uVar5;
   switch((uVar4 << 0x14) >> 0x1c) {

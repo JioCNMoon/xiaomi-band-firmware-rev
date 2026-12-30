@@ -1,4 +1,4 @@
-//  @ 0xc273bc8  (thumb)
+// FUN_0c273bc8 @ 0xc273bc8  (thumb)
 
 void FUN_0c273bc8(int param_1)
 
@@ -12,18 +12,18 @@ void FUN_0c273bc8(int param_1)
   
   iVar4 = *(int *)(param_1 + 0xc);
   piVar3 = &iStack_38;
-  iVar1 = func_0x0c260afc(iVar4);
+  iVar1 = FUN_0c260afc(iVar4);
   if (iVar1 != 0xffff) {
-    iVar2 = func_0x0c0e2724(0xa00000,1);
+    iVar2 = FUN_0c0e2724(0xa00000,1);
     if (iVar2 == 0) {
-      func_0x0c42e904(0x1e,0,0);
+      bt_event_setupwizard_status_update(0x1e,0,0);
     }
     else {
       func_0x0c4349c0(auStack_34,0,0x1c,iVar2);
       iStack_38 = iVar4;
-      func_0x0c06b0e8(6,0x2c6ba224,0x2c6ba217,0x2c6bcc8a,iVar4);
+      FUN_0c06b0e8(6,0x2c6ba224,0x2c6ba217,0x2c6bcc8a,iVar4);
       if ((iVar1 == 3) && (iVar4 == 9)) {
-        func_0x0c261960(1);
+        FUN_0c261960(1);
         iVar1 = 8;
         piVar3 = (int *)0x9;
       }

@@ -1,4 +1,6 @@
-//  @ 0xc24fcc4  (thumb)
+// FUN_0c24fcc4 @ 0xc24fcc4  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c24fcc4(int param_1)
 
@@ -15,7 +17,7 @@ void FUN_0c24fcc4(int param_1)
   }
   if (iVar3 == 0) {
     uVar1 = 5000;
-    goto code_r0x0c24fce8;
+    goto LAB_0c24fce8;
   }
   switch(iVar3) {
   case 1:
@@ -34,7 +36,7 @@ void FUN_0c24fcc4(int param_1)
     uVar1 = 300000;
 code_r0x0c24fd18:
     uRam200cd178 = uVar1;
-    if (iRam200b5ca4 < 60000) {
+    if (*(int *)(_FUN_0c24fd50 + 0xd4) < 60000) {
       FUN_0c24fc44();
       goto LAB_0c24fd2e;
     }
@@ -42,11 +44,11 @@ code_r0x0c24fd18:
   default:
     goto LAB_0c24fd2e;
   }
-code_r0x0c24fce8:
-  func_0x0c3cbbe4(uVar1);
+LAB_0c24fce8:
+  FUN_0c3cbbe4(uVar1);
 LAB_0c24fd2e:
-  func_0x0c3b466c(0x16000e,0,1);
-  func_0x0c3b466c(0x16000b,0,1);
+  bg_img_opa(0x16000e,0,1);
+  bg_img_opa(0x16000b,0,1);
   return;
 }
 

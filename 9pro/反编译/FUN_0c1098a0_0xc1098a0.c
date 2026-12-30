@@ -1,4 +1,6 @@
-//  @ 0xc1098a0  (thumb)
+// FUN_0c1098a0 @ 0xc1098a0  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0c1098a0(undefined4 param_1)
 
@@ -17,7 +19,7 @@ undefined4 FUN_0c1098a0(undefined4 param_1)
   
   iVar1 = FUN_0c0ffea4(param_1,1);
   if (iVar1 < 1) {
-    uVar3 = func_0x0c06b470(0);
+    uVar3 = num_connects(0);
     iVar1 = (int)((ulonglong)uVar3 >> 0x20);
   }
   else {
@@ -26,10 +28,10 @@ undefined4 FUN_0c1098a0(undefined4 param_1)
     uStack_30 = FUN_0c108958(param_1,0x2c64c0d7,0xffffffff,0x76c);
     uStack_34 = FUN_0c108958(param_1,0x2c79cfdf,0xffffffff,1);
     uStack_38 = FUN_0c108958(param_1,0x2c6af31f,0xffffffff,0);
-    uStack_3c = FUN_0c108958(param_1,0x2c6a2e48,0xc,0);
+    uStack_3c = FUN_0c108958(param_1,_FUN_0c1099a4,0xc,0);
     uStack_40 = FUN_0c108958(param_1,0x2c684922,0);
     uStack_44 = FUN_0c108958(param_1,0x2c64c0dc,0);
-    iVar1 = FUN_0c10889c(param_1,0xffffffff,0x2c64c0ea);
+    iVar1 = FUN_0c10889c(param_1,0xffffffff,_pause_button_cb);
     if (iVar1 == 0) {
       uStack_24 = 0xffffffff;
     }
@@ -37,7 +39,7 @@ undefined4 FUN_0c1098a0(undefined4 param_1)
       uStack_24 = FUN_0c0fff1c(param_1,0xffffffff);
     }
     FUN_0c0ffd16(param_1,0xfffffffe);
-    uVar3 = func_0x0c0712f4(&uStack_44);
+    uVar3 = FUN_0c0712f4(&uStack_44);
     iVar1 = (int)((ulonglong)uVar3 >> 0x20);
     stop_button_cb(param_1,&uStack_44);
     uVar3 = CONCAT44(extraout_r1,(int)uVar3);

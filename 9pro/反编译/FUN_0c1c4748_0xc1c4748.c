@@ -1,4 +1,4 @@
-//  @ 0xc1c4748  (thumb)
+// FUN_0c1c4748 @ 0xc1c4748  (thumb)
 
 void FUN_0c1c4748(undefined4 param_1,undefined4 param_2,byte param_3,int *param_4)
 
@@ -28,7 +28,7 @@ void FUN_0c1c4748(undefined4 param_1,undefined4 param_2,byte param_3,int *param_
   while (*(short *)((int)unaff_r8 + 10) <= *(short *)(unaff_r7 + 0x16)) {
     if (*(int *)(unaff_r7 + 0xc) != 0) {
       if (unaff_r6 != 2) {
-        iVar1 = func_0x0c1d7bd4(unaff_r8 + 2);
+        iVar1 = FUN_0c1d7bd4(unaff_r8 + 2);
         if (iVar1 != 0) {
           *(undefined1 *)(unaff_r7 + 0x28) = 0;
           *(undefined4 **)(unaff_r7 + 0x2c) = unaff_r8 + 2;
@@ -46,7 +46,7 @@ LAB_0c1c47f8:
         (**(code **)(unaff_r4 + 0x40))();
       }
     }
-    func_0x0c1c48f0();
+    FUN_0c1c48f0();
     psVar2 = *(short **)(unaff_r4 + 8);
     *(short *)(unaff_r7 + 0x34) =
          (*(short *)(unaff_r5 + 0x14) + (short)*(undefined4 *)(unaff_r7 + 4)) - *psVar2;
@@ -71,7 +71,7 @@ LAB_0c1c47f8:
   if (*(code **)(unaff_r4 + 0x48) != (code *)0x0) {
     (**(code **)(unaff_r4 + 0x48))();
   }
-  func_0x0c1d8498();
+  FUN_0c1d8498();
   return;
 }
 

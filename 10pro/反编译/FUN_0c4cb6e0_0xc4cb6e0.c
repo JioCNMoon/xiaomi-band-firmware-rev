@@ -1,4 +1,4 @@
-// FUN_0c4cb6e0 @ 0xc4cb6e0  (FUN_0c3a2658)
+// FUN_0c4cb6e0 @ 0xc4cb6e0  (thumb)
 
 void FUN_0c4cb6e0(void)
 
@@ -7,10 +7,10 @@ void FUN_0c4cb6e0(void)
   int iVar2;
   int iVar3;
   
-  uRam201144a0 = func_0x0c125c38(0x2cbb483c);
+  uRam201144a0 = FUN_0c125c38(0x2cbb483c);
   iVar2 = 0x200d4a38;
   do {
-    uVar1 = func_0x0c125c38(*(undefined4 *)(iVar2 + 8));
+    uVar1 = FUN_0c125c38(*(undefined4 *)(iVar2 + 8));
     iVar3 = iVar2 + 0x14;
     *(undefined4 *)(iVar2 + 0xc) = uVar1;
     iVar2 = iVar3;

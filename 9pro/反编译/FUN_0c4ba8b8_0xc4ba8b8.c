@@ -1,4 +1,4 @@
-//  @ 0xc4ba8b8  (thumb)
+// FUN_0c4ba8b8 @ 0xc4ba8b8  (thumb)
 
 undefined4 FUN_0c4ba8b8(int *param_1,uint *param_2,int param_3,float *param_4,int *param_5)
 
@@ -49,8 +49,8 @@ undefined4 FUN_0c4ba8b8(int *param_1,uint *param_2,int param_3,float *param_4,in
     }
     *param_4 = fVar5;
     param_4 = param_4 + 1;
-    func_0x0c4b796c(uStack_38);
-    func_0x0c4b796c(uStack_34);
+    FUN_0c4b796c(uStack_38);
+    FUN_0c4b796c(uStack_34);
     uVar3 = uVar3 + 1;
   }
   return 5;

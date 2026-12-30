@@ -1,4 +1,4 @@
-//  @ 0xc3a19d8  (thumb)
+// FUN_0c3a19d8 @ 0xc3a19d8  (thumb)
 
 void FUN_0c3a19d8(int param_1)
 
@@ -17,12 +17,12 @@ void FUN_0c3a19d8(int param_1)
     *(undefined4 *)(unaff_r4 + 0x2f4) = 0;
     *(undefined4 *)(unaff_r4 + 0x2fc) = 0;
     *(undefined4 *)(unaff_r4 + 0x300) = 0;
-    func_0x0c418078();
+    FUN_0c418078();
   }
   else {
     FUN_0c39ec74(*(undefined4 *)(unaff_r4 + 0x240),(int)(short)(int)*(float *)(unaff_r4 + 0x2fc),
                  (int)(short)(int)*(float *)(unaff_r4 + 0x300));
-    func_0x0c1c0ad4(*(undefined4 *)(unaff_r4 + 0x240),0xb);
+    FUN_0c1c0ad4(*(undefined4 *)(unaff_r4 + 0x240),0xb);
   }
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc2fcff4  (thumb)
+// FUN_0c2fcff4 @ 0xc2fcff4  (thumb)
 
 int FUN_0c2fcff4(int param_1,int *param_2)
 
@@ -21,7 +21,7 @@ int FUN_0c2fcff4(int param_1,int *param_2)
   piVar3 = (int *)0x0;
   uVar2 = 0x1cf;
   while( true ) {
-    uVar6 = func_0x0c064b8a(0x2c6f07fc,uVar2);
+    uVar6 = FUN_0c064b8a(0x2c6f07fc,uVar2);
     iVar1 = (int)((ulonglong)uVar6 >> 0x20);
     param_1 = (int)uVar6;
     piVar4 = param_2;
@@ -46,7 +46,7 @@ LAB_0c2fd018:
   if (*(int *)(unaff_r6 + 0x38) == 0) {
     return -0x6b;
   }
-  iVar1 = func_0x0c46aa30(unaff_r6,iVar1,&iStack_1c,1);
+  iVar1 = FUN_0c46aa30(unaff_r6,iVar1,&iStack_1c,1);
   if (iVar1 < 0) {
     return iVar1;
   }

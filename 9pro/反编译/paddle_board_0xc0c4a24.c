@@ -1,5 +1,7 @@
 // paddle_board @ 0xc0c4a24  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 int paddle_board(void)
 
 {
@@ -175,14 +177,14 @@ LAB_0c0c4946:
   case 9:
     goto code_r0x0c0c4b98;
   case 10:
-    func_0x0c476c90((int)*(short *)(uRam00000018 + (int)piRam0000001c * 4),(int)(short)piVar18[1],
-                    0x12a);
+    FUN_0c476c90((int)*(short *)(uRam00000018 + (int)piRam0000001c * 4),(int)(short)piVar18[1],0x12a
+                );
     uRam00000126 = uRam0000012a;
     FUN_0c0bde2c(0);
     goto LAB_0c0c4b2a;
   case 0xb:
-    func_0x0c476c90((int)*(short *)(uRam00000018 + (int)piRam0000001c * 4),(int)(short)piVar18[1],
-                    0x12e);
+    FUN_0c476c90((int)*(short *)(uRam00000018 + (int)piRam0000001c * 4),(int)(short)piVar18[1],0x12e
+                );
     FUN_0c0bde2c(0);
     goto LAB_0c0c4b2a;
   case 0xc:
@@ -322,8 +324,8 @@ LAB_0c0c4946:
     }
     goto LAB_0c0c4b2a;
   case 0x18:
+    pcRam0000023c = _FUN_0c0c5084;
     uRam0000013c = 1;
-    pcRam0000023c = (code *)&UNK_0c13dbc3;
     goto LAB_0c0c4b2a;
   case 0x19:
     uRam0000013c = 0;
@@ -1376,7 +1378,7 @@ code_r0x0c0c5c3e:
         iVar5 = iVar8 - iVar24;
         iVar6 = iVar13;
       }
-      func_0x0c476c90(iVar5,iVar6,0x126);
+      FUN_0c476c90(iVar5,iVar6,0x126);
       iVar8 = *(int *)(uVar27 * 8 + uRam0000007c + 4);
       iVar24 = *(int *)(uVar21 * 8 + uRam00000058 + 4);
       iVar13 = *(int *)(uRam00000058 + uVar21 * 8) - *(int *)(uRam0000007c + uVar27 * 8);
@@ -1390,7 +1392,7 @@ code_r0x0c0c5c3e:
         iVar5 = iVar8 - iVar24;
         iVar6 = iVar13;
       }
-      func_0x0c476c90(iVar5,iVar6,0x12a);
+      FUN_0c476c90(iVar5,iVar6,0x12a);
       FUN_0c0bde2c(0);
       goto LAB_0c0c4b2a;
     }

@@ -1,4 +1,6 @@
-//  @ 0xc0f1584  (thumb)
+// FUN_0c0f1584 @ 0xc0f1584  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c0f1584(undefined2 param_1,undefined1 *param_2)
 
@@ -24,11 +26,11 @@ void FUN_0c0f1584(undefined2 param_1,undefined1 *param_2)
   uRam200a1802 = param_1;
   switch(*param_2) {
   case 0:
-    func_0x0c06b0e8(6,0x2c647928,0x2c7439c5,0x2c64a331,uVar3);
+    FUN_0c06b0e8(6,0x2c647928,0x2c7439c5,0x2c64a331,uVar3);
     uStack_60 = uStack_60 & 0xffffff00;
-    iVar1 = func_0x0c3b5020(0x11,0x13,&uStack_60,1,auStack_40,0x20);
+    iVar1 = bg_grad(0x11,0x13,&uStack_60,1,auStack_40,0x20);
     if (iVar1 != 0) {
-      func_0x0c454e8c(auStack_40,iVar1);
+      FUN_0c454e8c(auStack_40,iVar1);
     }
     break;
   case 1:
@@ -38,16 +40,16 @@ void FUN_0c0f1584(undefined2 param_1,undefined1 *param_2)
     uVar2 = 0x2c647969;
     goto code_r0x0c0f1664;
   case 3:
-    func_0x0c06b0e8(6,0x2c647989,0x2c7439c5,0x2c64a331,uVar3);
+    FUN_0c06b0e8(6,0x2c647989,0x2c7439c5,0x2c64a331,uVar3);
     break;
   case 4:
-    func_0x0c06b0e8(6,0x2c6478de,0x2c7439c5,0x2c64a331,uVar3);
-    func_0x0c47cfdc();
-    func_0x0c06b0e8(6,0x2c6478fb,0x2c640109,0x2c64a0f7);
+    FUN_0c06b0e8(6,0x2c6478de,0x2c7439c5,0x2c64a331,uVar3);
+    FUN_0c47cfdc();
+    FUN_0c06b0e8(6,0x2c6478fb,0x2c640109,0x2c64a0f7);
     uStack_60 = 0x80102;
     func_0x0c4349c0(auStack_5c,0,0x1b);
     sStack_62 = 0x1c;
-    func_0x0c4c9bf8((int)&uStack_60 + 3,&sStack_62,1,3);
+    FUN_0c4c9bf8((int)&uStack_60 + 3,&sStack_62,1,3);
     func_0x0c4349c0(auStack_40,0,0x30);
     uStack_3c = 5;
     uStack_2e = 0;
@@ -57,17 +59,17 @@ void FUN_0c0f1584(undefined2 param_1,undefined1 *param_2)
     sStack_24 = sStack_62 + 3;
     FUN_0c0f110c(auStack_40);
     uRam200a1800 = auStack_40[0];
-    if (cRam200bb516 == '\0') {
-      cRam200bb516 = '\x01';
-      func_0x0c09993c(uRam200ba4d8,0x200bb650);
+    if (*_FUN_0c0f16f8 == '\0') {
+      *_FUN_0c0f16f8 = '\x01';
+      capture_notify(uRam200ba4d8,_FUN_0c0f1700);
     }
-    func_0x0c099a74(0x200bb650,&UNK_0c171561,60000,0,0,0);
+    FUN_0c099a74(_FUN_0c0f1700,&UNK_0c171561,60000,0,0,0);
     break;
   case 5:
     uVar2 = 0x2c64790a;
 code_r0x0c0f1664:
-    func_0x0c06b0e8(6,uVar2,0x2c7439c5,0x2c64a331,uVar3);
-    func_0x0c47cfdc();
+    FUN_0c06b0e8(6,uVar2,0x2c7439c5,0x2c64a331,uVar3);
+    FUN_0c47cfdc();
   }
   return;
 }

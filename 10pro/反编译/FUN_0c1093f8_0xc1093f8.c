@@ -1,4 +1,4 @@
-// FUN_0c1093f8 @ 0xc1093f8  (FUN_0c3a2658)
+// FUN_0c1093f8 @ 0xc1093f8  (thumb)
 
 uint FUN_0c1093f8(int param_1,uint param_2,undefined4 param_3,uint param_4,uint *param_5)
 

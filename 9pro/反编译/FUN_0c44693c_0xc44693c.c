@@ -1,4 +1,4 @@
-//  @ 0xc44693c  (thumb)
+// FUN_0c44693c @ 0xc44693c  (thumb)
 
 void FUN_0c44693c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -38,7 +38,7 @@ void FUN_0c44693c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   uStack00000078 = param_3;
   uStack0000007c = param_4;
   uStack000000a0 = in_s13;
-  func_0x0c18788a(unaff_r4 + 0x1e0,&stack0x00000078,0x40);
+  FUN_0c18788a(unaff_r4 + 0x1e0,&stack0x00000078,0x40);
   *unaff_r7 = uStack00000078;
   unaff_r7[1] = uStack0000007c;
   unaff_r7[2] = in_stack_00000080;

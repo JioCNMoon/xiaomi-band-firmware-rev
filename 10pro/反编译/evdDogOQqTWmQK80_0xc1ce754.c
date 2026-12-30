@@ -1,4 +1,4 @@
-// evdDogOQqTWmQK80 @ 0xc1ce754  (FUN_0c3a2658)
+// evdDogOQqTWmQK80 @ 0xc1ce754  (thumb)
 
 ulonglong evdDogOQqTWmQK80(int param_1,undefined4 param_2,int param_3,int param_4,int param_5)
 
@@ -15,7 +15,7 @@ ulonglong evdDogOQqTWmQK80(int param_1,undefined4 param_2,int param_3,int param_
      (*(int *)(param_3 + 0x20) != 0)) {
     uVar1 = *(uint *)(*(int *)(param_3 + 0x20) + 0xc);
     if ((int)uVar1 < 0) {
-      uVar6 = func_0x0c67ddb8();
+      uVar6 = FUN_0c67ddb8();
       uVar1 = (uint)((ulonglong)uVar6 >> 0x20);
       iVar2 = (int)uVar6;
       uVar4 = uVar1 & 0x7fffffff;
@@ -30,11 +30,10 @@ ulonglong evdDogOQqTWmQK80(int param_1,undefined4 param_2,int param_3,int param_
     }
     return (ulonglong)uVar1;
   }
-  uVar3 = func_0x0c1b4970(*(int *)(param_1 + 0x10),auStack_50,
-                          *(undefined4 *)
-                           (*(int *)(*(int *)(param_1 + 0x10) + 0x44) + (param_5 + 0x1fU) * 0x18 + 4
-                           ));
-  FUN_0c1ca20c(param_1,0x2cb3b074,uVar3);
+  uVar3 = FUN_0c1b4970(*(int *)(param_1 + 0x10),auStack_50,
+                       *(undefined4 *)
+                        (*(int *)(*(int *)(param_1 + 0x10) + 0x44) + (param_5 + 0x1fU) * 0x18 + 4));
+  ActResBP(param_1,0x2cb3b074,uVar3);
   return 0x600000000;
 }
 

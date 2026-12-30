@@ -1,4 +1,4 @@
-// miwear_power_event_history_set_event_kv @ 0xc42da50  (FUN_0c3a2658)
+// miwear_power_event_history_set_event_kv @ 0xc42da50  (thumb)
 
 void miwear_power_event_history_set_event_kv
                (int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)

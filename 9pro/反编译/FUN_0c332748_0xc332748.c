@@ -1,4 +1,4 @@
-//  @ 0xc332748  (thumb)
+// FUN_0c332748 @ 0xc332748  (thumb)
 
 void FUN_0c332748(int param_1)
 
@@ -14,8 +14,8 @@ void FUN_0c332748(int param_1)
     if ((((int)((ulonglong)uVar4 >> 0x20) - 5U < 2) &&
         (iVar3 = *(int *)(*(int *)(param_1 + 0xc) + 0x14), iVar3 != 0)) &&
        ((*(byte *)(iVar3 + 1) & 0xc) != 0)) {
-      uVar2 = func_0x0c071170(8);
-      func_0x0c30f108(*(undefined4 *)(param_1 + 0xc),uVar2);
+      uVar2 = FUN_0c071170(8);
+      FUN_0c30f108(*(undefined4 *)(param_1 + 0xc),uVar2);
       FUN_0c330e1e(*(undefined4 *)(*piRam200d5350 + 0x18),5,uVar2);
     }
     iVar3 = *(int *)(param_1 + 0x20);

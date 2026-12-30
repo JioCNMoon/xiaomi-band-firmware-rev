@@ -97,7 +97,7 @@ LAB_0c015b12:
     if (param_3 != 0) {
       if (iVar8 != 1) {
         func_0x0c034bec(iVar11,iVar20,iVar24 * 2);
-        func_0x0c01e10c(iVar11,iVar24 >> (param_8 & 0xff),1 << (param_8 & 0xff));
+        FUN_0c01e10c(iVar11,iVar24 >> (param_8 & 0xff),1 << (param_8 & 0xff));
         if (iVar24 < 1) {
           iVar6 = 0;
           iVar2 = iVar6;
@@ -143,7 +143,7 @@ LAB_0c015b76:
         if (bVar28) goto LAB_0c015bf4;
       }
       while( true ) {
-        func_0x0c01e10c(iVar20,iVar24 >> (uVar9 & 0xff),1 << (uVar9 & 0xff));
+        FUN_0c01e10c(iVar20,iVar24 >> (uVar9 & 0xff),1 << (uVar9 & 0xff));
         if (iVar24 < 1) {
           iVar6 = 0;
           iVar2 = iVar6;

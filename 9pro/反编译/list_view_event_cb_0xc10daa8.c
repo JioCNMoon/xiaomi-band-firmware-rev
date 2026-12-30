@@ -21,7 +21,7 @@ void list_view_event_cb(undefined4 *param_1,int param_2,undefined4 *param_3)
   uVar1 = 0xff;
 LAB_0c10dadc:
   *(undefined2 *)(param_1 + 1) = uVar1;
-  func_0x0c480384(*param_1);
+  FUN_0c480384(*param_1);
   return;
 }
 

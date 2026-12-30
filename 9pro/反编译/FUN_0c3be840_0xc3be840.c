@@ -1,4 +1,4 @@
-//  @ 0xc3be840  (thumb)
+// FUN_0c3be840 @ 0xc3be840  (thumb)
 
 void FUN_0c3be840(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -40,7 +40,7 @@ LAB_0c3be866:
   }
 LAB_0c3be874:
   if (*(ushort *)(param_1 + 0x30) != uVar1) {
-    func_0x0c1dee00(param_1,(int)(short)uVar1,uVar2,(uint)*(ushort *)(param_1 + 0x30),param_4);
+    pl_PL(param_1,(int)(short)uVar1,uVar2,(uint)*(ushort *)(param_1 + 0x30),param_4);
   }
   return;
 }

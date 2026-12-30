@@ -1,4 +1,4 @@
-// sports_page_montion_recording @ 0xc2dc7ac  (FUN_0c3a2658)
+// sports_page_montion_recording @ 0xc2dc7ac  (thumb)
 
 void sports_page_montion_recording
                (int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,

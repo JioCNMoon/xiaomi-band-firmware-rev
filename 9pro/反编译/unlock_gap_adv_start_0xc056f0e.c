@@ -76,7 +76,7 @@ unlock_gap_adv_start(int *param_1,undefined4 param_2,undefined4 param_3,undefine
                       puVar12 = puVar12 + 4;
                     } while (iVar5 != 7);
                     if (uVar3 == 0x1000) {
-                      func_0x0c478626(0x200b555c,0,8);
+                      FUN_0c478626(0x200b555c,0,8);
                       if (pcRam200b48ac != (code *)0x0) {
                         (*pcRam200b48ac)();
                       }

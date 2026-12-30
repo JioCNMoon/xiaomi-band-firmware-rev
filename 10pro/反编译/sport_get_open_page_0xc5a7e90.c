@@ -1,10 +1,10 @@
-// sport_get_open_page @ 0xc5a7e90  (FUN_0c3a2658)
+// sport_get_open_page @ 0xc5a7e90  (thumb)
 
 void sport_get_open_page(void)
 
 {
   if (iRam2011f9a4 != 0) {
-    func_0x0c98151c();
+    FUN_0c98151c();
     iRam2011f9a4 = 0;
   }
   if (iRam2011f9ac != 0) {

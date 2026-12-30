@@ -1,4 +1,4 @@
-//  @ 0xc17be48  (thumb)
+// FUN_0c17be48 @ 0xc17be48  (thumb)
 
 undefined8
 FUN_0c17be48(undefined4 param_1,undefined4 param_2,int *param_3,uint param_4,int param_5,
@@ -15,8 +15,10 @@ FUN_0c17be48(undefined4 param_1,undefined4 param_2,int *param_3,uint param_4,int
   
   iVar2 = FUN_0c17be18();
   if (((iVar2 < 0) ||
-      (iVar3 = func_0x0c441d04(param_1,aiStack_24,*param_6,param_6[1],iVar2,iVar2), iVar3 != 0)) ||
-     (iVar3 = func_0x0c441d04(param_1,&iStack_28,param_6[2],param_6[3],iVar2,iVar2), iVar3 != 0)) {
+      (iVar3 = nuttx_audio_encode_close(param_1,aiStack_24,*param_6,param_6[1],iVar2,iVar2),
+      iVar3 != 0)) ||
+     (iVar3 = nuttx_audio_encode_close(param_1,&iStack_28,param_6[2],param_6[3],iVar2,iVar2),
+     iVar3 != 0)) {
 LAB_0c17be62:
     uVar4 = 0x600000000;
   }
@@ -24,8 +26,8 @@ LAB_0c17be62:
     iStack_2c = iVar2;
     if (2 < param_5) {
       if ((param_6[5] != 3) &&
-         (iVar3 = func_0x0c441d04(param_1,&iStack_2c,param_6[4],param_6[5],iVar2,iVar2), iVar3 != 0)
-         ) goto LAB_0c17be62;
+         (iVar3 = nuttx_audio_encode_close(param_1,&iStack_2c,param_6[4],param_6[5],iVar2,iVar2),
+         iVar3 != 0)) goto LAB_0c17be62;
     }
     iVar3 = iVar2 - aiStack_24[0];
     if (iStack_2c - iStack_28 <= iVar2 - aiStack_24[0]) {

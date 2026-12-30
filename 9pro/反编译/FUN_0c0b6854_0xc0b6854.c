@@ -1,4 +1,4 @@
-//  @ 0xc0b6854  (thumb)
+// FUN_0c0b6854 @ 0xc0b6854  (thumb)
 
 int FUN_0c0b6854(int param_1)
 
@@ -95,7 +95,7 @@ int FUN_0c0b6854(int param_1)
     }
     iVar5 = *(int *)(param_1 + 0x9c);
     auStack_2c[0] = *(uint *)(iVar5 + 0x188);
-    iVar5 = func_0x0c0bfbf4(*(undefined4 *)(iVar5 + 8),auStack_2c,1,iVar5 + 0x18c,uVar19);
+    iVar5 = FUN_0c0bfbf4(*(undefined4 *)(iVar5 + 8),auStack_2c,1,iVar5 + 0x18c,uVar19);
     *(uint *)(*(int *)(param_1 + 0x9c) + 0x188) = auStack_2c[0] & 0xffff;
     if (iVar5 != 0) {
       return iVar5;

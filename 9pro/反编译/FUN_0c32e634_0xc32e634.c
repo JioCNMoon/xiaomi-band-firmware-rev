@@ -1,4 +1,4 @@
-//  @ 0xc32e634  (thumb)
+// FUN_0c32e634 @ 0xc32e634  (thumb)
 
 undefined4 FUN_0c32e634(int param_1)
 
@@ -9,7 +9,7 @@ undefined4 FUN_0c32e634(int param_1)
   int unaff_r7;
   undefined4 unaff_r10;
   
-  iVar2 = func_0x0c335350(param_1 + 0x20);
+  iVar2 = FUN_0c335350(param_1 + 0x20);
   if (iVar2 << 0x1e < 0) {
     if (iVar2 << 0x18 < 0) {
 LAB_0c32e65a:

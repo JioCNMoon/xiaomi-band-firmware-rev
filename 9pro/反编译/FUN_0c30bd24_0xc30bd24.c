@@ -1,4 +1,4 @@
-//  @ 0xc30bd24  (thumb)
+// FUN_0c30bd24 @ 0xc30bd24  (thumb)
 
 int FUN_0c30bd24(int param_1,int param_2,undefined4 param_3,int param_4,undefined4 param_5)
 
@@ -18,7 +18,7 @@ int FUN_0c30bd24(int param_1,int param_2,undefined4 param_3,int param_4,undefine
   int iStack_54;
   
   iVar6 = *(int *)(param_1 + 8);
-  func_0x0c464e94(iVar6);
+  FUN_0c464e94(iVar6);
   iVar2 = setKeepScreenOn(param_1,param_2,auStack_70);
   if ((0 < iVar2) || (iVar3 = FUN_0c30bb0c(param_1,param_2,0), iVar3 != 0)) {
     func_0x0c4349c0(auStack_b8,0,0x48);
@@ -32,7 +32,7 @@ int FUN_0c30bd24(int param_1,int param_2,undefined4 param_3,int param_4,undefine
     iStack_b0 = param_2;
     iStack_ac = param_4;
     if ((param_4 < 1) || (*(int *)(iVar6 + 0xc0) < param_4)) {
-      func_0x0c06b0e8(6,0x2c6f39b6,param_4);
+      FUN_0c06b0e8(6,0x2c6f39b6,param_4);
       FUN_0c30241c(0x2c6f156c,0xb29);
     }
     if (0 < param_2) {

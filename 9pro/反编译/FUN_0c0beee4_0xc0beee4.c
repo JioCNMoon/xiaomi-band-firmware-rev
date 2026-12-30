@@ -1,4 +1,4 @@
-//  @ 0xc0beee4  (thumb)
+// FUN_0c0beee4 @ 0xc0beee4  (thumb)
 
 undefined4 FUN_0c0beee4(int param_1,int param_2,undefined4 param_3,int param_4)
 
@@ -17,7 +17,7 @@ undefined4 FUN_0c0beee4(int param_1,int param_2,undefined4 param_3,int param_4)
     iVar1 = unaff_r5 - unaff_r4;
     param_2 = param_1;
   }
-  func_0x0c476c90(iVar1,param_2);
+  FUN_0c476c90(iVar1,param_2);
   return 0;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc2f8800  (thumb)
+// FUN_0c2f8800 @ 0xc2f8800  (thumb)
 
 undefined4 FUN_0c2f8800(undefined4 *param_1,undefined4 *param_2)
 
@@ -7,9 +7,9 @@ undefined4 FUN_0c2f8800(undefined4 *param_1,undefined4 *param_2)
   undefined4 uVar2;
   
   if ((param_1 == (undefined4 *)0x0) || (param_2 == (undefined4 *)0x0)) {
-    func_0x0c064b8a(0x2c6f0273,0x2cb,0);
+    FUN_0c064b8a(0x2c6f0273,0x2cb,0);
   }
-  iVar1 = func_0x0c071140(0x38);
+  iVar1 = FUN_0c071140(0x38);
   if (iVar1 == 0) {
     uVar2 = 0xfffffff4;
   }

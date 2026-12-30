@@ -1,4 +1,4 @@
-// sports_stats_reminder @ 0xc5ad68c  (FUN_0c3a2658)
+// sports_stats_reminder @ 0xc5ad68c  (thumb)
 
 void sports_stats_reminder(int param_1)
 

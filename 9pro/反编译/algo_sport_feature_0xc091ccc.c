@@ -19,7 +19,7 @@ void algo_sport_feature(int param_1,int param_2,uint param_3,undefined4 param_4)
       if (puVar4 == (undefined1 *)0x0) {
         puVar4 = (undefined1 *)((int)&uStack_18 - (*(int *)(param_1 + 0x60) + 7U & 0xfffffff8));
       }
-      iVar1 = func_0x0c2ff458(*(undefined4 *)(param_1 + 0x58),puVar4);
+      iVar1 = FUN_0c2ff458(*(undefined4 *)(param_1 + 0x58),puVar4);
       if (0 < iVar1) {
         (**(code **)(param_1 + 0x5c))(param_1,0,puVar4);
         return;
@@ -28,7 +28,7 @@ void algo_sport_feature(int param_1,int param_2,uint param_3,undefined4 param_4)
         return;
       }
       pcVar3 = *(code **)(param_1 + 0x5c);
-      piVar2 = (int *)func_0x0c064120();
+      piVar2 = (int *)nfc_app_bridge_sem_timedwait();
       (*pcVar3)(param_1,-*piVar2,0);
       return;
     }

@@ -36,7 +36,7 @@ void sensor_gyro_uncal(int param_1,char *param_2,char *param_3,int param_4,int p
         iVar5 = 0xf7f;
       }
       *param_3 = (char)uVar2;
-      uVar2 = func_0x0c02bb78(iVar5);
+      uVar2 = brainpoolP256r1(iVar5);
       iVar3 = iVar3 + 1;
       puVar4 = puVar4 + 1;
       *puVar4 = uVar2;

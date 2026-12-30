@@ -1,4 +1,4 @@
-//  @ 0xc0ff59c  (thumb)
+// FUN_0c0ff59c @ 0xc0ff59c  (thumb)
 
 void FUN_0c0ff59c(undefined4 *param_1,int param_2,undefined4 param_3,undefined4 param_4,
                  undefined4 param_5)
@@ -10,8 +10,8 @@ void FUN_0c0ff59c(undefined4 *param_1,int param_2,undefined4 param_3,undefined4 
   
   while (param_2 != -1) {
     uVar3 = *param_1;
-    iVar1 = func_0x0c476880(uVar3);
-    iVar2 = func_0x0c476834(uVar3,param_2,param_4);
+    iVar1 = FUN_0c476880(uVar3);
+    iVar2 = FUN_0c476834(uVar3,param_2,param_4);
     uVar3 = param_5;
     if (iVar2 != 0) {
       uVar3 = param_3;

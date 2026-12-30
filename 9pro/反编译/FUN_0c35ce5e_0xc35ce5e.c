@@ -1,9 +1,9 @@
-//  @ 0xc35ce5e  (thumb)
+// FUN_0c35ce5e @ 0xc35ce5e  (thumb)
 
 void FUN_0c35ce5e(void)
 
 {
-  func_0x0c175ce0();
+  temp_charging_stop_reminder();
   return;
 }
 

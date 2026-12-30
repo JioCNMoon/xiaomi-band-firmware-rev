@@ -1,4 +1,4 @@
-//  @ 0xc230b64  (thumb)
+// FUN_0c230b64 @ 0xc230b64  (thumb)
 
 char FUN_0c230b64(void)
 
@@ -12,7 +12,7 @@ char FUN_0c230b64(void)
   else {
     uVar1 = 0x2c6a22c9;
   }
-  func_0x0c06b0e8(6,uVar1,0x2c6b6236,0x2c6a488a);
+  FUN_0c06b0e8(6,uVar1,0x2c6b6236,0x2c6a488a);
   return *unaff_r4;
 }
 

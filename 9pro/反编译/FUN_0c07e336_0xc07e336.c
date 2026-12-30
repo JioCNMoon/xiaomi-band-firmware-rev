@@ -1,4 +1,4 @@
-//  @ 0xc07e336  (thumb)
+// FUN_0c07e336 @ 0xc07e336  (thumb)
 
 uint FUN_0c07e336(void)
 
@@ -52,12 +52,12 @@ uint FUN_0c07e336(void)
   do {
     while( true ) {
       while( true ) {
-        iVar4 = func_0x0c45eba4((int)uVar10,puVar7,0x2c5e8424,&uStack_1fc,0,1);
+        iVar4 = FUN_0c45eba4((int)uVar10,puVar7,0x2c5e8424,&uStack_1fc,0,1);
         if (iVar4 == -1) {
           if ((uStack_164 == 0) || (uStack_14c <= uStack_164)) {
             pcStack_150 = (code *)&UNK_0c0fd015;
             if (iVar9 == 0) goto LAB_0c07e422;
-            iStack_154 = func_0x0c2fe30c(iVar9,3);
+            iStack_154 = clearExcept(iVar9,3);
             iStack_158 = iStack_154;
             if (iStack_154 < 0) {
               iVar4 = FUN_0c06f4ac();
@@ -84,7 +84,7 @@ uint FUN_0c07e336(void)
     uStack_14c = iVar4 * 0x400;
   } while (uStack_14c != 0);
 LAB_0c07e41c:
-  FUN_0c07e1e0(*puVar7);
+  TrackMemory(*puVar7);
 LAB_0c07e422:
   iStack_154 = 1;
   iStack_158 = iVar9;
@@ -93,13 +93,13 @@ LAB_0c07e428:
   iVar9 = FUN_0c06f508();
   puStack_1a8 = puVar7 + *(int *)(iVar9 + 8);
   if (uStack_164 != 0) {
-    uVar8 = func_0x0c45ea68(auStack_1a0);
+    uVar8 = FUN_0c45ea68(auStack_1a0);
     if ((int)uVar8 < 0) {
       iVar9 = FUN_0c06f4ac();
       FUN_0c06a0ec(iVar9 + 0x1ac,0x2c5e8442);
       goto LAB_0c07e468;
     }
-    iVar9 = func_0x0c03ab40(auStack_18c,0);
+    iVar9 = FUN_0c03ab40(auStack_18c,0);
     if (iVar9 < 1) {
       iVar9 = FUN_0c0649d2(auStack_174,0);
       if (iVar9 < 1) {
@@ -111,7 +111,7 @@ LAB_0c07e428:
         iVar4 = FUN_0c06f4ac();
         FUN_0c06a0ec(iVar4 + 0x1ac,0x2c5e847e);
       }
-      func_0x0c03cd1c(auStack_18c);
+      FUN_0c03cd1c(auStack_18c);
     }
     else {
       iVar4 = FUN_0c06f4ac();
@@ -242,19 +242,19 @@ LAB_0c07e5fe:
   if (uStack_164 != 0) {
     FUN_0c06b56e(auStack_18c);
     uStack_15c = 1;
-    func_0x0c03cb94(auStack_174);
-    func_0x0c03cc28(auStack_18c);
-    func_0x0c0400e0(uStack_160,0);
+    FUN_0c03cb94(auStack_174);
+    FUN_0c03cc28(auStack_18c);
+    inject_libuv_memfunc(uStack_160,0);
     FUN_0c069db8(auStack_174);
-    func_0x0c03cd1c(auStack_18c);
+    FUN_0c03cd1c(auStack_18c);
     FUN_0c0707d8(auStack_1a0);
   }
 LAB_0c07e468:
   if (0 < iStack_1ac) {
-    func_0x0c2fdba4();
+    FUN_0c2fdba4();
   }
   if (0 < iStack_158) {
-    func_0x0c2fdba4();
+    FUN_0c2fdba4();
   }
   return uVar8;
 }

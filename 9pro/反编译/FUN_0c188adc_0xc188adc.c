@@ -1,4 +1,4 @@
-//  @ 0xc188adc  (thumb)
+// FUN_0c188adc @ 0xc188adc  (thumb)
 
 undefined4 FUN_0c188adc(int param_1,undefined4 *param_2)
 
@@ -13,7 +13,7 @@ undefined4 FUN_0c188adc(int param_1,undefined4 *param_2)
     }
   }
   else if ((*(byte *)(param_2 + 2) & 0xfd) != 1) {
-    func_0x0c06b0e8(7,0x2c6711ce,0x2c6710f8);
+    FUN_0c06b0e8(7,0x2c6711ce,0x2c6710f8);
     return 0;
   }
   *(byte *)(param_1 + 0x71) = *(byte *)(param_1 + 0x71) & 0xf | 0x10;

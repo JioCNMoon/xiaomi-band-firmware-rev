@@ -5,7 +5,7 @@ void wrist_enable(undefined4 *param_1,undefined4 param_2,undefined4 param_3,unde
 {
   undefined4 *puVar1;
   
-  puVar1 = (undefined4 *)func_0x0c07110c(1,0x58,param_3,param_4,param_4);
+  puVar1 = (undefined4 *)FUN_0c07110c(1,0x58,param_3,param_4,param_4);
   if (puVar1 != (undefined4 *)0x0) {
     *puVar1 = 0x67452301;
     puVar1[1] = 0xefcdab89;

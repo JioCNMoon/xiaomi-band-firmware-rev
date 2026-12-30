@@ -1,4 +1,4 @@
-//  @ 0xc4adb64  (thumb)
+// FUN_0c4adb64 @ 0xc4adb64  (thumb)
 
 void FUN_0c4adb64(undefined4 param_1,uint param_2,int param_3,int param_4,ushort param_5,
                  ushort param_6,undefined2 *param_7,undefined2 *param_8)
@@ -38,7 +38,7 @@ void FUN_0c4adb64(undefined4 param_1,uint param_2,int param_3,int param_4,ushort
     uVar2 = (uVar2 - uVar7) - 6;
     if ((uVar6 < 0x10000) && (uVar2 < 0x10000)) break;
     func_0x0c434630(0x14,0x2c7ac3e8,0x2c7accac,param_1,uVar6,uVar2);
-    func_0x0c064b8a(0x2c7accac,0x19f,0x2c7ac40b);
+    FUN_0c064b8a(0x2c7accac,0x19f,0x2c7ac40b);
     param_2 = extraout_r1;
 LAB_0c4adbf8:
     uVar1 = param_2 + 1 >> 1;

@@ -1,4 +1,4 @@
-//  @ 0xc1ba59e  (thumb)
+// FUN_0c1ba59e @ 0xc1ba59e  (thumb)
 
 uint FUN_0c1ba59e(int *param_1,uint param_2,int *param_3)
 
@@ -18,7 +18,7 @@ uint FUN_0c1ba59e(int *param_1,uint param_2,int *param_3)
         }
         if ((int)(uVar5 << 0x11) < 0) {
 LAB_0c1ba5cc:
-          iVar1 = func_0x0c1d85f0();
+          iVar1 = FUN_0c1d85f0();
           *param_3 = iVar1;
         }
         else {
@@ -42,7 +42,7 @@ LAB_0c1ba5d8:
             *param_3 = *param_1;
             return 1;
           }
-          iVar1 = func_0x0c1d85f0();
+          iVar1 = FUN_0c1d85f0();
           *param_3 = iVar1;
           return 1;
         }

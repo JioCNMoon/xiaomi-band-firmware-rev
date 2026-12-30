@@ -1,4 +1,4 @@
-//  @ 0xc4ad11c  (thumb)
+// FUN_0c4ad11c @ 0xc4ad11c  (thumb)
 
 void FUN_0c4ad11c(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -16,7 +16,7 @@ void FUN_0c4ad11c(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 
   uVar2 = 0x2c7abded;
   while( true ) {
     while( true ) {
-      param_1 = func_0x0c064b8a(0x2c7ac087,uVar1);
+      param_1 = FUN_0c064b8a(0x2c7ac087,uVar1);
 LAB_0c4ad13e:
       if ((param_1 & 8) == 0) break;
       func_0x0c434630(0x12,0x2c7abe05);

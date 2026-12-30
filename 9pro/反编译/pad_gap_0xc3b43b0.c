@@ -20,7 +20,7 @@ int pad_gap(int param_1,undefined4 param_2,uint *param_3,byte *param_4,char para
   undefined8 uStack_38;
   
   piVar11 = *(int **)(param_1 + 0x68);
-  lVar13 = func_0x0c0712f4(param_2);
+  lVar13 = FUN_0c0712f4(param_2);
   iVar3 = (int)((ulonglong)lVar13 >> 0x20);
   uVar1 = (uint)lVar13;
   bVar10 = 0;
@@ -36,7 +36,7 @@ int pad_gap(int param_1,undefined4 param_2,uint *param_3,byte *param_4,char para
     puVar5 = (undefined8 *)(iVar6 + uVar9 * 0x10);
     if (param_5 == '\0') {
 LAB_0c3b4488:
-      iVar2 = func_0x0c44f250(piVar11,iVar4,puVar5,param_2,&uStack_38);
+      iVar2 = FUN_0c44f250(piVar11,iVar4,puVar5,param_2,&uStack_38);
       if (iVar2 < 0) {
         if ((*(char *)(puVar5 + 1) == '\0') && (*(char *)((int)puVar5 + 9) == '\0')) {
 LAB_0c3b446c:

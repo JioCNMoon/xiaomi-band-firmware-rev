@@ -1,4 +1,4 @@
-// hdl_channel_init @ 0xc17f5c0  (FUN_0c3a2658)
+// hdl_channel_init @ 0xc17f5c0  (thumb)
 
 void hdl_channel_init(int param_1,int *param_2)
 
@@ -9,10 +9,10 @@ void hdl_channel_init(int param_1,int *param_2)
   bool bVar4;
   
   if (param_2[1] != 0) {
-    ssh();
+    aod_alarm_cb();
   }
   if (param_2[2] != 0) {
-    ssh();
+    aod_alarm_cb();
   }
   param_2[1] = 0;
   param_2[2] = 0;

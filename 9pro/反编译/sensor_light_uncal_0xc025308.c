@@ -183,8 +183,8 @@ LAB_0c025800:
     } while (param_4 < (int)uVar11);
     iVar15 = *(int *)(param_1 + 0x1038);
     if (param_4 < 1) {
-      func_0x0c02f968(&sStack_48,param_1 + 0xfd4,*(undefined4 *)(param_1 + 0x924),
-                      *(undefined4 *)(param_1 + 0x1048));
+      FUN_0c02f968(&sStack_48,param_1 + 0xfd4,*(undefined4 *)(param_1 + 0x924),
+                   *(undefined4 *)(param_1 + 0x1048));
       piVar12 = (int *)(param_1 + 0xff4);
       piVar14 = piVar8;
       do {
@@ -214,8 +214,8 @@ LAB_0c025800:
     *piVar14 = *(int *)(param_1 + 0xad4 + (uVar11 & iVar15 >> 0x18) * 4);
   } while (param_4 != iVar7);
   *(int *)(param_1 + 0x1038) = iVar15;
-  func_0x0c02f968(&sStack_48,param_1 + 0xfd4,*(undefined4 *)(param_1 + 0x924),
-                  *(undefined4 *)(param_1 + 0x1048));
+  FUN_0c02f968(&sStack_48,param_1 + 0xfd4,*(undefined4 *)(param_1 + 0x924),
+               *(undefined4 *)(param_1 + 0x1048));
   piVar12 = (int *)(param_1 + 0xff4);
   piVar14 = piVar8;
   do {

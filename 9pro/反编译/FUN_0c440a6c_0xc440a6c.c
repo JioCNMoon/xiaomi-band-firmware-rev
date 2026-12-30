@@ -1,4 +1,4 @@
-//  @ 0xc440a6c  (thumb)
+// FUN_0c440a6c @ 0xc440a6c  (thumb)
 
 void FUN_0c440a6c(int param_1,undefined4 param_2,int param_3)
 
@@ -69,10 +69,10 @@ void FUN_0c440a6c(int param_1,undefined4 param_2,int param_3)
       break;
     case '\x03':
       iVar13 = (int)*(short *)(unaff_r7 + 0x166);
-      goto code_r0x0c440b38;
+      goto LAB_0c440b38;
     case '\x04':
       iVar13 = *(int *)(unaff_r7 + 0x174) - *(int *)(unaff_r6 + 0x178);
-code_r0x0c440b38:
+LAB_0c440b38:
       sVar14 = (short)(int)((float)(longlong)iVar13 * in_s14);
       break;
     case '\x05':
@@ -105,16 +105,16 @@ code_r0x0c440b38:
     iVar16 = (int)sVar14 * (int)sVar14 + iVar16;
     in_r12 = in_r12 + 1;
   } while (unaff_r5 != '\a');
-  uVar9 = func_0x0c486028((float)(longlong)iVar13 * (float)(longlong)iVar16);
-  uVar25 = func_0x0c489214(uVar9);
+  uVar9 = FUN_0c486028((float)(longlong)iVar13 * (float)(longlong)iVar16);
+  uVar25 = FUN_0c489214(uVar9);
   if (in_stack_00000030 < 0x5f) {
     in_stack_00000030 = 0x5f;
   }
-  uVar26 = func_0x0c486004(iVar20);
-  uVar25 = func_0x0c48632c((int)uVar26,(int)((ulonglong)uVar26 >> 0x20),(int)uVar25,
-                           (int)((ulonglong)uVar25 >> 0x20));
-  func_0x0c4860d8((int)uVar25,(int)((ulonglong)uVar25 >> 0x20),0,0x40590000);
-  cVar6 = func_0x0c486638();
+  uVar26 = FUN_0c486004(iVar20);
+  uVar25 = FUN_0c48632c((int)uVar26,(int)((ulonglong)uVar26 >> 0x20),(int)uVar25,
+                        (int)((ulonglong)uVar25 >> 0x20));
+  FUN_0c4860d8((int)uVar25,(int)((ulonglong)uVar25 >> 0x20),0,0x40590000);
+  cVar6 = FUN_0c486638();
   if (in_stack_00000030 < cVar6) {
 LAB_0c440988:
     iVar13 = -1;
@@ -213,7 +213,7 @@ LAB_0c44088e:
         if ((*(short *)(unaff_r4 + iVar11 * 2 + 0xc0) <= sVar3) &&
            (*(short *)(unaff_r4 + iVar12 * 2 + 0xc0) < sVar3)) {
           if ((5 < iVar13) && (5 < iVar22 - iVar13)) {
-            func_0x0c3f3afc(unaff_r4 + 0xb8);
+            FUN_0c3f3afc(unaff_r4 + 0xb8);
             iVar13 = (char)(*(char *)(unaff_r4 + 0xb8) + -1) * 0x28 + unaff_r4;
             sVar14 = *(short *)(iVar18 + 0xc0);
             *(short *)(iVar13 + 0x168) = sVar5;

@@ -1,4 +1,4 @@
-//  @ 0xc39f442  (thumb)
+// FUN_0c39f442 @ 0xc39f442  (thumb)
 
 void FUN_0c39f442(void)
 
@@ -12,7 +12,7 @@ void FUN_0c39f442(void)
   int *unaff_r6;
   
   if (in_r3 << 0x1f < 0) {
-    func_0x0c4908d4(*(undefined4 *)(unaff_r4 + 0xe0),*(uint *)(unaff_r4 + 0xd8) & 0xfffffffe);
+    FUN_0c4908d4(*(undefined4 *)(unaff_r4 + 0xe0),*(uint *)(unaff_r4 + 0xd8) & 0xfffffffe);
   }
   uVar1 = unaff_r5[1];
   uVar2 = unaff_r5[2];

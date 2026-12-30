@@ -1,4 +1,4 @@
-//  @ 0xc416e6c  (thumb)
+// FUN_0c416e6c @ 0xc416e6c  (thumb)
 
 undefined4 FUN_0c416e6c(float param_1,int param_2,int *param_3,int param_4)
 
@@ -12,7 +12,7 @@ undefined4 FUN_0c416e6c(float param_1,int param_2,int *param_3,int param_4)
     *param_3 = *param_3 + 1;
   }
   else {
-    iVar2 = func_0x0c3f0c80(param_2,iVar2);
+    iVar2 = FUN_0c3f0c80(param_2,iVar2);
     pfVar1 = (float *)(param_2 + iVar2 * 4);
     if (*pfVar1 <= param_1) {
       return 0;

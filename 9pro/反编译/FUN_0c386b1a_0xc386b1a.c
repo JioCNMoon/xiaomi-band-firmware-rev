@@ -1,4 +1,4 @@
-//  @ 0xc386b1a  (thumb)
+// FUN_0c386b1a @ 0xc386b1a  (thumb)
 
 void FUN_0c386b1a(int param_1,undefined4 param_2,undefined4 param_3,byte *param_4)
 
@@ -29,9 +29,9 @@ void FUN_0c386b1a(int param_1,undefined4 param_2,undefined4 param_3,byte *param_
   pbStack_2c = param_4;
   pbStack_28 = param_4;
   uVar1 = func_0x0c434888(param_2);
-  func_0x0c0781a8(&ppbStack_24,param_2,uVar1);
-  func_0x0c394774(&ppbStack_24,&pbStack_30);
-  func_0x0c0761d8(&ppbStack_24);
+  FUN_0c0781a8(&ppbStack_24,param_2,uVar1);
+  FUN_0c394774(&ppbStack_24,&pbStack_30);
+  FUN_0c0761d8(&ppbStack_24);
   ppbStack_24 = &pbStack_38;
   ppbStack_20 = &pbStack_3c;
   piStack_1c = aiStack_44;
@@ -43,7 +43,7 @@ void FUN_0c386b1a(int param_1,undefined4 param_2,undefined4 param_3,byte *param_
     else {
       pbVar5 = pbStack_30 + 1;
     }
-    iVar4 = func_0x0c38ed24(pbVar5);
+    iVar4 = watchface_config_on_watchface_visible_changed(pbVar5);
     if (iVar4 == 0) {
       iVar3 = func_0x0c434888(pbVar5);
       if ((iVar3 == 4) &&
@@ -64,7 +64,7 @@ void FUN_0c386b1a(int param_1,undefined4 param_2,undefined4 param_3,byte *param_
       pbStack_38 = (byte *)0x0;
     }
     else {
-      uVar2 = func_0x0c065b16();
+      uVar2 = FUN_0c065b16();
     }
 LAB_0c386b8a:
     uVar1 = 1;
@@ -84,15 +84,15 @@ LAB_0c386b8a:
     else {
       pbVar6 = pbStack_30 + 0xd;
     }
-    iVar4 = func_0x0c38ed24(pbVar5);
+    iVar4 = watchface_config_on_watchface_visible_changed(pbVar5);
     if (iVar4 == 0) goto LAB_0c386c66;
-    uVar2 = func_0x0c065b16(pbVar5);
-    iVar4 = func_0x0c38ed24(pbVar6);
+    uVar2 = FUN_0c065b16(pbVar5);
+    iVar4 = watchface_config_on_watchface_visible_changed(pbVar6);
     if (iVar4 == 0) {
       FUN_0c386aac(&ppbStack_24,pbVar6);
       goto LAB_0c386b8a;
     }
-    uVar1 = func_0x0c065b16(pbVar6);
+    uVar1 = FUN_0c065b16(pbVar6);
   }
   else if (iVar4 == 0x24) {
     if ((int)((uint)*pbStack_30 << 0x1f) < 0) {
@@ -113,10 +113,11 @@ LAB_0c386b8a:
     else {
       pbVar7 = pbStack_30 + 0x19;
     }
-    iVar4 = func_0x0c38ed24(pbVar5);
-    if ((iVar4 == 0) || (iVar4 = func_0x0c38ed24(pbVar6), iVar4 == 0)) goto LAB_0c386c66;
-    uVar2 = func_0x0c065b16(pbVar5);
-    uVar1 = func_0x0c065b16(pbVar6);
+    iVar4 = watchface_config_on_watchface_visible_changed(pbVar5);
+    if ((iVar4 == 0) || (iVar4 = watchface_config_on_watchface_visible_changed(pbVar6), iVar4 == 0))
+    goto LAB_0c386c66;
+    uVar2 = FUN_0c065b16(pbVar5);
+    uVar1 = FUN_0c065b16(pbVar6);
     FUN_0c386aac(&ppbStack_24,pbVar7);
   }
   else {
@@ -125,14 +126,14 @@ LAB_0c386bd4:
     uVar2 = uVar1;
   }
 LAB_0c386c12:
-  func_0x0c469070(aiStack_44[0] + 0x224,0x39,uVar2,0);
-  func_0x0c38e5a6(aiStack_44[0],0x39,uVar2,0);
-  func_0x0c469070(aiStack_44[0] + 0x224,0x3a,uVar1,0);
-  func_0x0c38e5a6(aiStack_44[0],0x3a,uVar1,0);
-  func_0x0c469070(aiStack_44[0] + 0x224,0x36,pbStack_38,pbStack_3c);
-  func_0x0c38e5a6(aiStack_44[0],0x36,pbStack_38,(uint)pbStack_3c & 0xff);
+  FUN_0c469070(aiStack_44[0] + 0x224,0x39,uVar2,0);
+  renderer_set_widget(aiStack_44[0],0x39,uVar2,0);
+  FUN_0c469070(aiStack_44[0] + 0x224,0x3a,uVar1,0);
+  renderer_set_widget(aiStack_44[0],0x3a,uVar1,0);
+  FUN_0c469070(aiStack_44[0] + 0x224,0x36,pbStack_38,pbStack_3c);
+  renderer_set_widget(aiStack_44[0],0x36,pbStack_38,(uint)pbStack_3c & 0xff);
 LAB_0c386c66:
-  func_0x0c1812d2(&pbStack_30);
+  recover_dnd_mode(&pbStack_30);
   return;
 }
 

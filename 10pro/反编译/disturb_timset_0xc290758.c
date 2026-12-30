@@ -1,4 +1,4 @@
-// disturb_timset @ 0xc290758  (FUN_0c3a2658)
+// disturb_timset @ 0xc290758  (thumb)
 
 void disturb_timset(int *param_1)
 

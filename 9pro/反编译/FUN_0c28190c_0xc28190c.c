@@ -1,4 +1,4 @@
-//  @ 0xc28190c  (thumb)
+// FUN_0c28190c @ 0xc28190c  (thumb)
 
 void FUN_0c28190c(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
@@ -13,9 +13,9 @@ void FUN_0c28190c(undefined4 param_1,undefined4 param_2,undefined4 param_3)
   if (uVar2 == 0) {
     bRam200cdd00 = 1;
     uRam200cdecc = uVar2;
-    func_0x0c066740(0x200cde1c,0x14,param_3,0x200cdecc,param_3);
-    func_0x0c3c903c();
-    func_0x0c258612(0x2c6bf749);
+    FUN_0c066740(0x200cde1c,0x14,param_3,0x200cdecc,param_3);
+    FUN_0c3c903c();
+    FUN_0c258612(0x2c6bf749);
   }
   bRam200cdd00 = bVar1;
   return;

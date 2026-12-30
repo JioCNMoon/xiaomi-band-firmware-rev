@@ -1,4 +1,4 @@
-//  @ 0xc1f7f9a  (thumb)
+// FUN_0c1f7f9a @ 0xc1f7f9a  (thumb)
 
 void FUN_0c1f7f9a(uint param_1,uint param_2,int param_3,int param_4)
 
@@ -39,8 +39,8 @@ void FUN_0c1f7f9a(uint param_1,uint param_2,int param_3,int param_4)
   if (uVar4 < uVar1) {
     *(uint *)(unaff_r7 + 0x60) = uVar4;
   }
-  func_0x0c433fae();
-  func_0x0c433fc4();
+  FUN_0c433fae();
+  FUN_0c433fc4();
   FUN_0c1f0008();
   return;
 }

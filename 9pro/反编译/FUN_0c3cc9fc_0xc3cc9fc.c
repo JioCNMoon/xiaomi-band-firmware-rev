@@ -1,4 +1,4 @@
-//  @ 0xc3cc9fc  (thumb)
+// FUN_0c3cc9fc @ 0xc3cc9fc  (thumb)
 
 void FUN_0c3cc9fc(int *param_1,int param_2)
 
@@ -9,7 +9,7 @@ void FUN_0c3cc9fc(int *param_1,int param_2)
   if (param_2 == 0) {
     uVar1 = 0x2c6af372;
   }
-  func_0x0c06b0e8(6,0x2c74fab6,0x2c6eee02,0x2c750d6a,param_1[2],param_1,uVar1);
+  FUN_0c06b0e8(6,0x2c74fab6,0x2c6eee02,0x2c750d6a,param_1[2],param_1,uVar1);
   *(char *)(param_1 + 7) = (char)param_2;
   if (*(char *)((int)param_1 + 0x1d) == '\0') {
     *(int *)param_1[1] = *param_1;

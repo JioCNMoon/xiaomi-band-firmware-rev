@@ -1,4 +1,4 @@
-// lc_at_alarm_window @ 0xc51b268  (FUN_0c3a2658)
+// lc_at_alarm_window @ 0xc51b268  (thumb)
 
 void lc_at_alarm_window(void)
 

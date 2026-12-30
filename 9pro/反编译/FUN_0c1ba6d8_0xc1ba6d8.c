@@ -1,4 +1,4 @@
-//  @ 0xc1ba6d8  (thumb)
+// FUN_0c1ba6d8 @ 0xc1ba6d8  (thumb)
 
 int FUN_0c1ba6d8(int param_1)
 
@@ -19,12 +19,12 @@ int FUN_0c1ba6d8(int param_1)
       if (iVar2 == param_1) {
         return 1;
       }
-      iVar2 = func_0x0c4748d8(*(undefined4 *)(iVar2 + 8),param_1);
+      iVar2 = FUN_0c4748d8(*(undefined4 *)(iVar2 + 8),param_1);
       if (iVar2 != 0) {
         return iVar2;
       }
     }
-    iVar1 = func_0x0c1d7964(iVar1);
+    iVar1 = FUN_0c1d7964(iVar1);
   } while( true );
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc3185b4  (thumb)
+// FUN_0c3185b4 @ 0xc3185b4  (thumb)
 
 void FUN_0c3185b4(int param_1,undefined2 param_2,uint *param_3)
 
@@ -20,7 +20,7 @@ void FUN_0c3185b4(int param_1,undefined2 param_2,uint *param_3)
       }
       else {
         sStack_16 = 1;
-        piStack_14 = (int *)func_0x0c071170(8);
+        piStack_14 = (int *)FUN_0c071170(8);
         if (*param_3 < param_3[1]) {
           iVar1 = param_3[1] - *param_3;
         }
@@ -32,7 +32,7 @@ void FUN_0c3185b4(int param_1,undefined2 param_2,uint *param_3)
       }
       FUN_0c318454(&uStack_18);
     }
-    func_0x0c070790(param_3);
+    FUN_0c070790(param_3);
   }
   return;
 }

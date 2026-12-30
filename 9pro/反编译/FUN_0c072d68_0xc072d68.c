@@ -1,4 +1,4 @@
-//  @ 0xc072d68  (thumb)
+// FUN_0c072d68 @ 0xc072d68  (thumb)
 
 void FUN_0c072d68(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4,
                  undefined4 param_5)
@@ -35,16 +35,16 @@ void FUN_0c072d68(undefined4 param_1,undefined4 param_2,int param_3,undefined4 p
   uStack_44 = FUN_0c06f1f0(puVar1,puVar1 + iVar4,param_3);
   uStack_34 = *(undefined4 *)(param_3 + 0x1c);
   iVar5 = -(iVar5 * 2 + 4U & 0x38);
-  func_0x0c076d6a();
+  FUN_0c076d6a();
   *(undefined4 **)((int)aiStack_58 + iVar5 + iVar2 + 4) = &uStack_3c;
   uVar3 = uStack_44;
   *(undefined4 **)((int)aiStack_58 + iVar5 + iVar2) = &uStack_38;
   *(undefined4 **)((int)aiStack_58 + iVar5 + iVar2 + 8) = &uStack_34;
-  func_0x0c0761f4(puVar1,uVar3,puVar1 + iVar4,auStack_48 + iVar5 + iVar2);
+  FUN_0c0761f4(puVar1,uVar3,puVar1 + iVar4,auStack_48 + iVar5 + iVar2);
   FUN_0c06f082(&uStack_34);
   *(int *)((int)aiStack_58 + iVar5 + iVar2) = param_3;
   *(undefined4 *)((int)aiStack_58 + iVar5 + iVar2 + 4) = param_4;
-  func_0x0c0772c2(param_2,auStack_48 + iVar5 + iVar2,uStack_38,uStack_3c);
+  getOwnPropertyNames(param_2,auStack_48 + iVar5 + iVar2,uStack_38,uStack_3c);
   return;
 }
 

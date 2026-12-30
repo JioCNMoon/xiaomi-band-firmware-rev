@@ -7,7 +7,7 @@ undefined4 spotrs_training_main(void)
   undefined4 uVar2;
   int unaff_r5;
   
-  iVar1 = on_destroy();
+  iVar1 = FUN_0c158bc8();
   if (iVar1 == 0) {
     uVar2 = 0xffffffff;
   }

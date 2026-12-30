@@ -1,4 +1,6 @@
-// FUN_0c7f48f0 @ 0xc7f48f0  (FUN_0c3a2658)
+// FUN_0c7f48f0 @ 0xc7f48f0  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 * FUN_0c7f48f0(int param_1)
 
@@ -7,9 +9,9 @@ undefined4 * FUN_0c7f48f0(int param_1)
   undefined4 uVar2;
   undefined4 uVar3;
   
-  puVar1 = (undefined4 *)func_0x0c689664(0x10);
+  puVar1 = (undefined4 *)FUN_0c689664(0x10);
   if (puVar1 != (undefined4 *)0x0) {
-    *puVar1 = 0x2cda6f7c;
+    *puVar1 = _FUN_0c7f4918;
     uVar2 = *(undefined4 *)(param_1 + 8);
     uVar3 = *(undefined4 *)(param_1 + 0xc);
     puVar1[1] = *(undefined4 *)(param_1 + 4);

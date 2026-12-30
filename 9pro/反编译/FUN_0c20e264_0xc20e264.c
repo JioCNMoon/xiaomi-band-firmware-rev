@@ -1,4 +1,4 @@
-//  @ 0xc20e264  (thumb)
+// FUN_0c20e264 @ 0xc20e264  (thumb)
 
 void FUN_0c20e264(undefined4 param_1,int param_2)
 

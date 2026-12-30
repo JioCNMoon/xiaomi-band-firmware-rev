@@ -1,4 +1,4 @@
-//  @ 0xc292930  (thumb)
+// FUN_0c292930 @ 0xc292930  (thumb)
 
 void FUN_0c292930(int param_1)
 
@@ -18,7 +18,7 @@ void FUN_0c292930(int param_1)
       uStack_158 = 1;
     }
   }
-  func_0x0c44f53e(auStack_168);
+  FUN_0c44f53e(auStack_168);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc0f9390  (thumb)
+// FUN_0c0f9390 @ 0xc0f9390  (thumb)
 
 undefined4 FUN_0c0f9390(undefined4 param_1,undefined4 param_2,int *param_3,int param_4)
 
@@ -20,11 +20,11 @@ undefined4 FUN_0c0f9390(undefined4 param_1,undefined4 param_2,int *param_3,int p
   while( true ) {
     *unaff_r4 = uVar1;
     alipay_log_ext();
-    iVar2 = func_0x0c100420(*(undefined4 *)unaff_r4[0xf]);
+    iVar2 = FUN_0c100420(*(undefined4 *)unaff_r4[0xf]);
     if (iVar2 != 0) break;
     FUN_0c0f9154();
 LAB_0c0f93c2:
-    uVar1 = func_0x0c10aa68(unaff_r4[0xe]);
+    uVar1 = FUN_0c10aa68(unaff_r4[0xe]);
   }
   if (*(char *)(unaff_r7 + 2) == '\x03') {
     uVar5 = unaff_r7[1];

@@ -6,7 +6,7 @@ int * scrollElastic(int param_1)
   int *piVar1;
   int *piVar2;
   
-  piVar1 = (int *)func_0x0c4916d8(0x28);
+  piVar1 = (int *)FUN_0c4916d8(0x28);
   piVar1[2] = 0;
   piVar1[3] = 0;
   piVar1[4] = 0;

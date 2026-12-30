@@ -1,4 +1,4 @@
-//  @ 0xc14e91c  (thumb)
+// FUN_0c14e91c @ 0xc14e91c  (thumb)
 
 undefined4 FUN_0c14e91c(undefined4 param_1,byte *param_2,int param_3)
 
@@ -22,7 +22,7 @@ undefined4 FUN_0c14e91c(undefined4 param_1,byte *param_2,int param_3)
   } while (-1 < (char)*pbVar6);
   if ((uint)((int)pbVar6 - (int)param_2) < 0x40000000) {
     if (pbVar6 == pbVar7) {
-      uVar2 = func_0x0c14ebb4(param_1,param_2);
+      uVar2 = FUN_0c14ebb4(param_1,param_2);
     }
     else {
       iVar3 = FUN_0c14e910(param_1,auStack_30);
@@ -31,7 +31,7 @@ undefined4 FUN_0c14e91c(undefined4 param_1,byte *param_2,int param_3)
 LAB_0c14e982:
         for (; pbVar6 < pbVar7; pbVar6 = pbVar6 + 1) {
           if ((char)*pbVar6 < '\0') {
-            uVar4 = func_0x0c180e78(pbVar6,(int)pbVar7 - (int)pbVar6,&pbStack_34);
+            uVar4 = switch_watchface_position(pbVar6,(int)pbVar7 - (int)pbVar6,&pbStack_34);
             pbVar5 = pbStack_34;
             if (0xffff < uVar4) {
               if (uVar4 < 0x110000) {
@@ -51,7 +51,7 @@ LAB_0c14e982:
           }
           FUN_0c14e63a(auStack_30,*pbVar6);
         }
-        uVar2 = func_0x0c14efb0(auStack_30);
+        uVar2 = FUN_0c14efb0(auStack_30);
       }
       else {
         FUN_0c14b038(auStack_30);

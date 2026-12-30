@@ -1,4 +1,4 @@
-//  @ 0xc219bec  (thumb)
+// FUN_0c219bec @ 0xc219bec  (thumb)
 
 void FUN_0c219bec(int param_1,int param_2,byte param_3)
 
@@ -6,7 +6,7 @@ void FUN_0c219bec(int param_1,int param_2,byte param_3)
   uint uVar1;
   
   if ((param_1 == 0) || (param_2 == 0)) {
-    func_0x0c06b0e8(3,0x2c69a72d,0x2c6ea7f5,0x2c69ba69);
+    FUN_0c06b0e8(3,0x2c69a72d,0x2c6ea7f5,0x2c69ba69);
   }
   else {
     uVar1 = (uint)param_3;

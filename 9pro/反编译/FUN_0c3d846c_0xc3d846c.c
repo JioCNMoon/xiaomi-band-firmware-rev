@@ -1,4 +1,4 @@
-//  @ 0xc3d846c  (thumb)
+// FUN_0c3d846c @ 0xc3d846c  (thumb)
 
 void FUN_0c3d846c(int param_1)
 
@@ -25,19 +25,19 @@ void FUN_0c3d846c(int param_1)
       if ((sRam200adbf4 != *psVar7) ||
          ((fRam200adc18 != *(float *)(psVar7 + 0x12) ||
           (iVar4 = func_0x0c434c78(0x200adbf6,psVar7 + 1), iVar4 != 0)))) {
-        func_0x0c0669c8(0x200adbf6,psVar7 + 1,0x20);
+        FUN_0c0669c8(0x200adbf6,psVar7 + 1,0x20);
         fRam200adc18 = *(float *)(psVar7 + 0x12);
         sRam200adbf4 = *psVar7;
       }
       sRam200d6d30 = sRam200adbf4 << 8;
       uStack_20 = 0;
       iStack_1c = 0;
-      func_0x0c06b470(&uStack_20);
+      num_connects(&uStack_20);
       uVar9 = (uint)(fRam200adc18 * 3600.0);
       bVar8 = CARRY4(uStack_20,uVar9);
       uStack_20 = uStack_20 + uVar9;
       iStack_1c = iStack_1c + ((int)uVar9 >> 0x1f) + (uint)bVar8;
-      piVar2 = (int *)func_0x0c06e718(&uStack_20);
+      piVar2 = (int *)FUN_0c06e718(&uStack_20);
       iRam200d6d58 = (*piVar2 % 0x3c) * 0x100;
       iRam200d6d54 = ((*piVar2 << 8) / 0x3c & 0xffU) + piVar2[1] * 0x100;
       iVar5 = piVar2[2];
@@ -55,7 +55,7 @@ void FUN_0c3d846c(int param_1)
     }
     uVar3 = 0x2c752183;
   }
-  func_0x0c06b0e8(3,uVar3,0x2c69dc67,0x2c753c73);
+  FUN_0c06b0e8(3,uVar3,0x2c69dc67,0x2c753c73);
   return;
 }
 

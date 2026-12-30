@@ -10,7 +10,7 @@ void update_info(int param_1,int param_2,int param_3)
   uint uVar5;
   uint uVar6;
   
-  iVar1 = func_0x0c1d1eb0();
+  iVar1 = FUN_0c1d1eb0();
   iVar1 = *(int *)(iVar1 + 0x24);
   uVar2 = func_0x0c434888(iVar1);
   sVar3 = 0;
@@ -28,7 +28,7 @@ void update_info(int param_1,int param_2,int param_3)
   goto LAB_0c1e4f80;
   while( true ) {
     if (param_3 - 1U <= uVar5) {
-      func_0x0c1d97ec(2,0x2c684625,0xfa,0x2c684c87,0x2c683c60);
+      FUN_0c1d97ec(2,0x2c684625,0xfa,0x2c684c87,0x2c683c60);
       break;
     }
     *(char *)(param_2 + uVar5) = *pcVar4;

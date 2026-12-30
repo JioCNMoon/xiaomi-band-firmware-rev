@@ -20,7 +20,7 @@ void set_holidays_info_cb(int param_1,undefined4 param_2,int param_3,int param_4
       puVar3 = (undefined4 *)(*(int *)(iVar2 + 0xc) + (param_3 + 0xfffffff) * 0x10);
     }
     else {
-      puVar3 = (undefined4 *)func_0x0c0f7ba8(iVar2,param_3 - 1U,param_3,param_4);
+      puVar3 = (undefined4 *)FUN_0c0f7ba8(iVar2,param_3 - 1U,param_3,param_4);
     }
     iVar2 = *(int *)(param_1 + 0xc);
     if ((*(byte *)(puVar3 + 2) & 0xf) != 0) {
@@ -31,7 +31,7 @@ void set_holidays_info_cb(int param_1,undefined4 param_2,int param_3,int param_4
       if ((int)((uint)*(byte *)(*(int *)(param_1 + 0xc) + -8) << 0x19) < 0) {
         if (((int)((uint)*(byte *)(*piVar1 + 5) << 0x1a) < 0) &&
            ((*(byte *)(*(int *)(*(int *)(param_1 + 0xc) + -0x10) + 5) & 0x18) != 0)) {
-          func_0x0c0f8158(param_1);
+          wxpay_key_time(param_1);
         }
       }
       goto LAB_0c105b8c;

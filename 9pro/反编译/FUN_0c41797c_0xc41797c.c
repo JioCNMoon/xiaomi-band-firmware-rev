@@ -1,4 +1,4 @@
-//  @ 0xc41797c  (thumb)
+// FUN_0c41797c @ 0xc41797c  (thumb)
 
 void FUN_0c41797c(float param_1,float param_2,float *param_3,float *param_4,float *param_5,
                  int param_6,undefined4 param_7,undefined4 param_8,float *param_9,float *param_10,

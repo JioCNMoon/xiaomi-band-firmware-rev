@@ -1,4 +1,4 @@
-//  @ 0xc2a32c4  (thumb)
+// FUN_0c2a32c4 @ 0xc2a32c4  (thumb)
 
 void FUN_0c2a32c4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -34,7 +34,7 @@ LAB_0c2a3308:
     iVar3 = 0;
     uVar1 = 0x2c6cfc6c;
 LAB_0c2a330c:
-    func_0x0c068350(*(undefined4 *)(iVar4 + 0x2c),0x10,uVar1,iVar3,param_4);
+    FUN_0c068350(*(undefined4 *)(iVar4 + 0x2c),0x10,uVar1,iVar3,param_4);
   }
   else {
     iVar3 = *(int *)(iVar4 + 0x40) + 1;

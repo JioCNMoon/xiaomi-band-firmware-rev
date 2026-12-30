@@ -1,4 +1,4 @@
-//  @ 0xc339614  (thumb)
+// FUN_0c339614 @ 0xc339614  (thumb)
 
 undefined4 FUN_0c339614(undefined4 param_1,int param_2,undefined1 param_3)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c339614(undefined4 param_1,int param_2,undefined1 param_3)
     uVar2 = 0xffffffff;
   }
   else {
-    func_0x0c316cc8(param_2,param_3);
+    FUN_0c316cc8(param_2,param_3);
     uVar2 = 0;
   }
   return uVar2;

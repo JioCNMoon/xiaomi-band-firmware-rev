@@ -1,4 +1,4 @@
-//  @ 0xc3bbc1c  (thumb)
+// FUN_0c3bbc1c @ 0xc3bbc1c  (thumb)
 
 ulonglong FUN_0c3bbc1c(int param_1,uint param_2,int param_3,uint param_4,short param_5)
 
@@ -37,19 +37,19 @@ ulonglong FUN_0c3bbc1c(int param_1,uint param_2,int param_3,uint param_4,short p
     lVar16 = (uVar2 & 0xffffffff) * (uVar2 & 0xffffffff);
     uVar15 = (uint)lVar16;
     lVar3 = (uVar5 & 0xffffffff) * (uVar5 & 0xffffffff);
-    iVar6 = func_0x0c486984(uVar15 << 0x10,
-                            ((int)((ulonglong)lVar16 >> 0x20) + uVar14 * iVar11 * 2) * 0x10000 |
-                            uVar15 >> 0x10,(int)lVar3,
-                            (int)((ulonglong)lVar3 >> 0x20) + iVar8 * iVar12 * 2);
-    lVar16 = func_0x0c486984(uVar14 << 8,iVar11 * 0x100 | uVar14 >> 0x18,iVar8,iVar12);
+    iVar6 = FUN_0c486984(uVar15 << 0x10,
+                         ((int)((ulonglong)lVar16 >> 0x20) + uVar14 * iVar11 * 2) * 0x10000 |
+                         uVar15 >> 0x10,(int)lVar3,
+                         (int)((ulonglong)lVar3 >> 0x20) + iVar8 * iVar12 * 2);
+    lVar16 = FUN_0c486984(uVar14 << 8,iVar11 * 0x100 | uVar14 >> 0x18,iVar8,iVar12);
     iVar11 = (int)((ulonglong)lVar16 >> 0x20);
     uVar14 = (uint)lVar16;
     uVar15 = (uint)((ulonglong)uVar9 * (ulonglong)uVar9);
     uVar10 = uVar15 - (uint)lVar1;
-    iVar12 = func_0x0c486984(uVar10 * 0x10000,
-                             ((((int)((ulonglong)uVar9 * (ulonglong)uVar9 >> 0x20) +
-                               uVar9 * iVar13 * 2) - (int)((ulonglong)lVar1 >> 0x20)) -
-                             (uint)(uVar15 < (uint)lVar1)) * 0x10000 | uVar10 >> 0x10,iVar8,iVar12);
+    iVar12 = FUN_0c486984(uVar10 * 0x10000,
+                          ((((int)((ulonglong)uVar9 * (ulonglong)uVar9 >> 0x20) + uVar9 * iVar13 * 2
+                            ) - (int)((ulonglong)lVar1 >> 0x20)) - (uint)(uVar15 < (uint)lVar1)) *
+                          0x10000 | uVar10 >> 0x10,iVar8,iVar12);
     iVar13 = 0x10;
     uVar9 = 0x8000;
     iVar8 = 0;

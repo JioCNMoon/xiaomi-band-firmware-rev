@@ -1,4 +1,4 @@
-//  @ 0xc111e28  (thumb)
+// FUN_0c111e28 @ 0xc111e28  (thumb)
 
 undefined4 FUN_0c111e28(int *param_1,undefined4 param_2,ushort *param_3)
 
@@ -9,19 +9,19 @@ undefined4 FUN_0c111e28(int *param_1,undefined4 param_2,ushort *param_3)
   undefined1 auStack_24 [8];
   uint uStack_1c;
   
-  puVar2 = (undefined4 *)func_0x0c071170(0xc);
+  puVar2 = (undefined4 *)FUN_0c071170(0xc);
   if (puVar2 != (undefined4 *)0x0) {
     puVar2[1] = param_2;
     puVar2[2] = *(undefined4 *)(param_3 + 0xc);
     uVar1 = param_3[0xe];
-    func_0x0c064744(auStack_24);
+    FUN_0c064744(auStack_24);
     if (0xff < *param_3) {
       uStack_1c = (uint)*param_3;
     }
     auStack_24[0] = (undefined1)uVar1;
-    iVar3 = func_0x0c066a00(puVar2,auStack_24,&UNK_0c18db2d,puVar2);
+    iVar3 = FUN_0c066a00(puVar2,auStack_24,&UNK_0c18db2d,puVar2);
     if (iVar3 == 0) {
-      func_0x0c064814(*puVar2,param_3 + 1);
+      CURL_SSLVERSION_TLSv1(*puVar2,param_3 + 1);
       *param_1 = (int)puVar2;
       return 0;
     }

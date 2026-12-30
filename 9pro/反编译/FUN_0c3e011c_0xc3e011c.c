@@ -1,4 +1,4 @@
-//  @ 0xc3e011c  (thumb)
+// FUN_0c3e011c @ 0xc3e011c  (thumb)
 
 undefined4 FUN_0c3e011c(void)
 
@@ -8,12 +8,12 @@ undefined4 FUN_0c3e011c(void)
   int unaff_r7;
   
   do {
-    func_0x0c1e8abc();
+    FUN_0c1e8abc();
     do {
       unaff_r4 = unaff_r4 + 1;
       if ((int)(uint)*(byte *)(*(int *)(unaff_r7 + 0x10) + 1) <= unaff_r4) {
-        func_0x0c070790();
-        func_0x0c070790(0);
+        FUN_0c070790();
+        FUN_0c070790(0);
         FUN_0c3dab78(*(undefined4 *)(unaff_r7 + 0x10));
         return 0;
       }

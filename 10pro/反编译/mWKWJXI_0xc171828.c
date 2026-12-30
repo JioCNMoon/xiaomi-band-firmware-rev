@@ -1,4 +1,4 @@
-// mWKWJXI @ 0xc171828  (FUN_0c3a2658)
+// mWKWJXI @ 0xc171828  (thumb)
 
 void mWKWJXI(void)
 

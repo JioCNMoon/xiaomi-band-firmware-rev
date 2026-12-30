@@ -14,7 +14,7 @@ startPullDownRefresh(int param_1,undefined4 param_2,undefined4 param_3,undefined
     iVar4 = *(int *)(iVar2 + 8);
     if (*(char *)(param_1 + 8) == '\0') {
       FUN_0c323da8(*(undefined4 *)(iVar4 + 4));
-      uVar3 = func_0x0c46a190(3000,&UNK_0c3a7c1f,iVar1);
+      uVar3 = FUN_0c46a190(3000,&UNK_0c3a7c1f,iVar1);
       *(undefined4 *)(iVar4 + 4) = uVar3;
     }
     else {

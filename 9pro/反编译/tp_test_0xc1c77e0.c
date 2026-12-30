@@ -28,7 +28,7 @@ void tp_test(int param_1,undefined4 param_2,short *param_3,uint param_4)
   undefined4 uStack_34;
   
   if (((2 < param_4) && (param_3 != (short *)0x0)) &&
-     (puVar6 = (undefined4 *)func_0x0c1d9b80(param_4 * 4), puVar6 != (undefined4 *)0x0)) {
+     (puVar6 = (undefined4 *)FUN_0c1d9b80(param_4 * 4), puVar6 != (undefined4 *)0x0)) {
     uVar17 = 0;
     uVar11 = 0;
     *puVar6 = *(undefined4 *)param_3;
@@ -73,7 +73,7 @@ void tp_test(int param_1,undefined4 param_2,short *param_3,uint param_4)
         puVar12 = puVar12 + 1;
       } while ((uVar11 & 0xffff) < uVar17);
       uVar15 = *(undefined4 *)(param_1 + 0xc);
-      iVar7 = func_0x0c1d7a44(auStack_40,&uStack_38,uVar15);
+      iVar7 = FUN_0c1d7a44(auStack_40,&uStack_38,uVar15);
       if (iVar7 != 0) {
         *(undefined1 **)(param_1 + 0xc) = auStack_40;
         uVar11 = 1;
@@ -89,7 +89,7 @@ void tp_test(int param_1,undefined4 param_2,short *param_3,uint param_4)
             sVar9 = sVar10;
           }
         } while ((uVar11 & 0xffff) < uVar17);
-        iVar7 = func_0x0c1d9b80(uVar17 * 0x2c);
+        iVar7 = FUN_0c1d9b80(uVar17 * 0x2c);
         iVar13 = iStack_48 + -1;
         iVar16 = iStack_48 + 1;
         if (iVar13 < 0) {
@@ -160,14 +160,14 @@ void tp_test(int param_1,undefined4 param_2,short *param_3,uint param_4)
           }
         } while (uVar11 < uVar17);
         inquire_list_num(param_1,param_2,&uStack_38);
-        handle_sport_item_cb(iVar7);
-        func_0x0c1d99dc(iVar7);
-        func_0x0c1d99dc(puVar6);
+        FUN_0c1c19d8(iVar7);
+        FUN_0c1d99dc(iVar7);
+        FUN_0c1d99dc(puVar6);
         *(undefined4 *)(param_1 + 0xc) = uVar15;
         return;
       }
     }
-    func_0x0c1d99dc(puVar6);
+    FUN_0c1d99dc(puVar6);
   }
   return;
 }

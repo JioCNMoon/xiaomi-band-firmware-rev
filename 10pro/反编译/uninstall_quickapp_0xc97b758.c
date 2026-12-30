@@ -1,4 +1,4 @@
-// uninstall_quickapp @ 0xc97b758  (FUN_0c3a2658)
+// uninstall_quickapp @ 0xc97b758  (thumb)
 
 int uninstall_quickapp(int param_1,int param_2,int param_3,int param_4)
 
@@ -8,7 +8,7 @@ int uninstall_quickapp(int param_1,int param_2,int param_3,int param_4)
   
   if (((param_1 == 0) || (*(int *)(param_1 + 8) < 1)) ||
      (iVar1 = *(int *)(param_1 + 0xc), iVar1 == 0)) {
-    func_0x0c130d20(3,0x2cca8990,0x2cdb9180);
+    FUN_0c130d20(3,0x2cca8990,0x2cdb9180);
   }
   else {
     iVar2 = 0;

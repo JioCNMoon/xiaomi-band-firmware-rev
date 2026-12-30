@@ -1,4 +1,4 @@
-//  @ 0xc3d925c  (thumb)
+// FUN_0c3d925c @ 0xc3d925c  (thumb)
 
 void FUN_0c3d925c(int param_1,int param_2)
 
@@ -30,16 +30,16 @@ void FUN_0c3d925c(int param_1,int param_2)
     uVar6 = iVar3 - 1U & 0xff;
     aiStack_38[0] = iVar7 + 2;
     do {
-      uVar2 = func_0x0c3d17d0(fVar8,(int)aiStack_38 + -uVar4,uVar6);
+      uVar2 = FUN_0c3d17d0(fVar8,(int)aiStack_38 + -uVar4,uVar6);
       *(undefined2 *)(iVar7 + iVar5 * 4) = uVar2;
-      uVar2 = func_0x0c3d17d0(fVar8,(int)aiStack_38 + uVar4 * -2,uVar6);
+      uVar2 = FUN_0c3d17d0(fVar8,(int)aiStack_38 + uVar4 * -2,uVar6);
       *(undefined2 *)(aiStack_38[0] + iVar5 * 4) = uVar2;
       iVar5 = iVar5 + 1;
       fVar8 = fVar8 + 1.0 / (float)lVar1;
     } while ((short)iVar5 < aiStack_38[1]);
   }
   FUN_0c3d90e8(param_1);
-  func_0x0c1c1c88(param_1 + 0x3c);
+  FUN_0c1c1c88(param_1 + 0x3c);
   return;
 }
 

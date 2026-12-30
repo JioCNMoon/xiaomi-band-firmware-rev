@@ -1,4 +1,4 @@
-//  @ 0xc1f7fb6  (thumb)
+// FUN_0c1f7fb6 @ 0xc1f7fb6  (thumb)
 
 void FUN_0c1f7fb6(undefined4 param_1,uint param_2,uint param_3,uint param_4)
 
@@ -23,8 +23,8 @@ void FUN_0c1f7fb6(undefined4 param_1,uint param_2,uint param_3,uint param_4)
   if (param_3 < param_4) {
     *(uint *)(unaff_r7 + 0x60) = param_3;
   }
-  func_0x0c433fae();
-  func_0x0c433fc4();
+  FUN_0c433fae();
+  FUN_0c433fc4();
   FUN_0c1f0008();
   return;
 }

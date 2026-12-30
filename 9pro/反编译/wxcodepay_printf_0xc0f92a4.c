@@ -16,7 +16,7 @@ undefined4 wxcodepay_printf(uint *param_1,byte *param_2,undefined4 param_3,undef
     iVar4 = *(int *)param_1[0xe];
     *(int *)param_1[0xe] = iVar4 + -1;
     if (iVar4 == 0) {
-      uVar2 = func_0x0c10aa68(param_1[0xe]);
+      uVar2 = FUN_0c10aa68(param_1[0xe]);
     }
     else {
       pbVar5 = *(byte **)(param_1[0xe] + 4);

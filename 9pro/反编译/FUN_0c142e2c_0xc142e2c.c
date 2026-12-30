@@ -1,4 +1,4 @@
-//  @ 0xc142e2c  (thumb)
+// FUN_0c142e2c @ 0xc142e2c  (thumb)
 
 undefined1
 FUN_0c142e2c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5
@@ -22,7 +22,7 @@ FUN_0c142e2c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_
     }
     else {
       *(undefined1 *)(*(int *)(param_1 + 8) + 0x1b2) = 0;
-      func_0x0c45cb84(*(undefined4 *)(param_1 + 0xc));
+      FUN_0c45cb84(*(undefined4 *)(param_1 + 0xc));
       uVar1 = 0;
     }
   }

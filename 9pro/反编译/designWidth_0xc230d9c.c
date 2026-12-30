@@ -4,9 +4,9 @@ void designWidth(undefined4 param_1)
 
 {
   uRam200cb980 = 1;
-  func_0x0c06b0e8(6,0x2c6a24d5,0x2c6b6236,0x2c6a4460,param_1);
+  FUN_0c06b0e8(6,0x2c6a24d5,0x2c6b6236,0x2c6a4460,param_1);
   FUN_0c230c10();
-  func_0x0c06b0e8(6,0x2c6a2507,0x2c6b6236,0x2c6a4460);
+  FUN_0c06b0e8(6,0x2c6a2507,0x2c6b6236,0x2c6a4460);
   uRam200cb980 = 0;
   return;
 }

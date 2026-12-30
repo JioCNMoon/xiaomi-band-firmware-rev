@@ -1,4 +1,4 @@
-// mibeacon_mi_service_data_get_internal @ 0xc073fb6  (FUN_0c3a2658)
+// mibeacon_mi_service_data_get_internal @ 0xc073fb6  (thumb)
 
 undefined4 mibeacon_mi_service_data_get_internal(int param_1,undefined4 param_2,undefined4 param_3)
 

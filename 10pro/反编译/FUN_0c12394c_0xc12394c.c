@@ -1,4 +1,4 @@
-// FUN_0c12394c @ 0xc12394c  (FUN_0c3a2658)
+// FUN_0c12394c @ 0xc12394c  (thumb)
 
 undefined4 FUN_0c12394c(int param_1,char *param_2)
 
@@ -18,7 +18,7 @@ undefined4 FUN_0c12394c(int param_1,char *param_2)
       param_1 = *(int *)(param_1 + 0xda4);
     }
   }
-  iVar1 = func_0x0c114408(param_2,0);
+  iVar1 = FUN_0c114408(param_2,0);
   if (iVar1 < 0) {
     decode_update_device_info_frame(0xfffffff2);
   }
@@ -26,13 +26,13 @@ undefined4 FUN_0c12394c(int param_1,char *param_2)
     cVar4 = *param_2;
     if (cVar4 == '\0') {
 LAB_0c1239b6:
-      iVar1 = func_0x0c121740(param_2,apcStack_1c);
+      iVar1 = FUN_0c121740(param_2,apcStack_1c);
       if (-1 < iVar1) {
         pcVar3 = apcStack_1c[0];
         if (apcStack_1c[0] == (char *)0x0) {
           pcVar3 = param_2;
         }
-        uVar2 = func_0x0c1221d4(param_1,pcVar3,1);
+        uVar2 = FUN_0c1221d4(param_1,pcVar3,1);
         mock_device_basic_info(apcStack_1c[0]);
         return uVar2;
       }

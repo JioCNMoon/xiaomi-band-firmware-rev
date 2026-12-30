@@ -1,4 +1,4 @@
-//  @ 0xc317fa0  (thumb)
+// FUN_0c317fa0 @ 0xc317fa0  (thumb)
 
 void FUN_0c317fa0(undefined2 param_1)
 

@@ -1,4 +1,4 @@
-// system_request_wrap_onDownloadComplete @ 0xc50d790  (FUN_0c3a2658)
+// system_request_wrap_onDownloadComplete @ 0xc50d790  (thumb)
 
 void system_request_wrap_onDownloadComplete(undefined4 param_1)
 
@@ -10,7 +10,7 @@ void system_request_wrap_onDownloadComplete(undefined4 param_1)
   uVar1 = func_0x0c4c9578();
   uVar2 = func_0x0c4c8310(param_1);
   func_0x0c4c91b0(uVar1,2);
-  func_0x0c50d4dc(uVar2);
+  FUN_0c50d4dc(uVar2);
   return;
 }
 

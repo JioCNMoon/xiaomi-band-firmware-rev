@@ -1,4 +1,4 @@
-//  @ 0xc03e3c4  (thumb)
+// FUN_0c03e3c4 @ 0xc03e3c4  (thumb)
 
 void FUN_0c03e3c4(void)
 
@@ -22,8 +22,8 @@ void FUN_0c03e3c4(void)
   if (bVar9) {
     setBasePriority(0x80);
   }
-  func_0x0c06b0e8(3,0x2c5d91db,0x2c5da1e4);
-  for (puVar1 = (undefined4 *)func_0x0c064b8a(0x2c5d91ee,0x36,0x2c5d8d27);
+  FUN_0c06b0e8(3,0x2c5d91db,0x2c5da1e4);
+  for (puVar1 = (undefined4 *)FUN_0c064b8a(0x2c5d91ee,0x36,0x2c5d8d27);
       puVar1 < (undefined4 *)0xc03e77d; puVar1 = puVar1 + 8) {
     if (puVar1 < (undefined4 *)0xc03e77c) {
       uVar5 = *puVar1;
@@ -77,8 +77,7 @@ void FUN_0c03e3c4(void)
     else {
       uVar7 = 0;
     }
-    func_0x0c06b0e8(0,0x2c5d9206,0x2c5da375,puVar1,uVar5,uVar2,uVar6,in_r12,puVar4,puVar3,uVar8,
-                    uVar7);
+    FUN_0c06b0e8(0,0x2c5d9206,0x2c5da375,puVar1,uVar5,uVar2,uVar6,in_r12,puVar4,puVar3,uVar8,uVar7);
   }
   return;
 }

@@ -1,4 +1,4 @@
-// activity_service_boot_ready @ 0xc1ca350  (FUN_0c3a2658)
+// activity_service_boot_ready @ 0xc1ca350  (thumb)
 
 undefined4 activity_service_boot_ready(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -25,7 +25,7 @@ undefined4 activity_service_boot_ready(undefined4 param_1,undefined4 param_2,int
       return param_1;
     }
     if (*(char *)((int)puVar2 + 0x11) != '\0') {
-      FUN_0c1ca20c(param_1,0x2cb3ad20);
+      ActResBP(param_1,0x2cb3ad20);
       return 0;
     }
   }

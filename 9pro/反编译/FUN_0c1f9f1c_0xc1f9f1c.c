@@ -1,4 +1,4 @@
-//  @ 0xc1f9f1c  (thumb)
+// FUN_0c1f9f1c @ 0xc1f9f1c  (thumb)
 
 void FUN_0c1f9f1c(short param_1,short param_2,int param_3,int param_4)
 
@@ -29,8 +29,8 @@ void FUN_0c1f9f1c(short param_1,short param_2,int param_3,int param_4)
   *(uint *)(param_4 + 4) = (uint)(0.0 < fVar4) * (int)fVar4;
   *(short *)(param_4 + iVar3 * 2) = (sVar1 - param_1) + sVar2;
   *(uint *)(param_4 + 0xdc) = (uint)*(ushort *)(unaff_r4 + 0x16);
-  uRam200c9920 = func_0x0c06b470(0);
-  func_0x0c3b466c(0x130001,2,1);
+  uRam200c9920 = num_connects(0);
+  bg_img_opa(0x130001,2,1);
   FUN_0c1f9d90();
   FUN_0c1f7638();
   return;

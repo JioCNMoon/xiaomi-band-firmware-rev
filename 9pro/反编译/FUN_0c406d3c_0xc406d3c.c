@@ -1,4 +1,4 @@
-//  @ 0xc406d3c  (thumb)
+// FUN_0c406d3c @ 0xc406d3c  (thumb)
 
 void FUN_0c406d3c(void)
 
@@ -15,7 +15,7 @@ void FUN_0c406d3c(void)
     iStack00000008 = unaff_r5 * 0x3c;
     iStack00000004 = unaff_r6 * 0x3c;
     uStack00000000 = 0x2c75e582;
-    func_0x0c18b3e0(2,0x2c75e582,0x2c75e5e4,0x49);
+    city_list_create(2,0x2c75e582,0x2c75e5e4,0x49);
                     /* WARNING: Could not recover jumptable at 0x0c406d2a. Too many branches */
                     /* WARNING: Treating indirect jump as call */
     (**(code **)(unaff_r4 + 0x20))(2);

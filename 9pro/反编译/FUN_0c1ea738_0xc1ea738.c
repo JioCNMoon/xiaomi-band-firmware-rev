@@ -1,4 +1,4 @@
-//  @ 0xc1ea738  (thumb)
+// FUN_0c1ea738 @ 0xc1ea738  (thumb)
 
 char FUN_0c1ea738(int param_1,short *param_2)
 
@@ -27,23 +27,23 @@ char FUN_0c1ea738(int param_1,short *param_2)
     if (iVar8 != 0) {
       if (*(char *)(iVar8 + 4) == '\x02') {
         if (cVar9 != '\0') {
-          func_0x0c1d99dc(*(undefined4 *)(param_1 + 0x2c));
+          FUN_0c1d99dc(*(undefined4 *)(param_1 + 0x2c));
           *(undefined4 *)(param_1 + 0x2c) = 0;
           return '\x02';
         }
         sVar1 = *(short *)(iVar8 + 0x10);
         if (((-1 < (int)((uint)*(byte *)(iVar8 + 0x12) << 0x1f)) ||
-            (iVar5 = func_0x0c1d7c66(param_2), iVar5 != 0)) &&
-           (iVar5 = func_0x0c1d7bd4(param_2,iVar8 + 8,(int)sVar1), iVar5 != 0)) goto LAB_0c1ea860;
+            (iVar5 = FUN_0c1d7c66(param_2), iVar5 != 0)) &&
+           (iVar5 = FUN_0c1d7bd4(param_2,iVar8 + 8,(int)sVar1), iVar5 != 0)) goto LAB_0c1ea860;
         sVar1 = *(short *)(iVar8 + 8);
         sVar2 = *(short *)(iVar8 + 10);
         sVar3 = *(short *)(iVar8 + 0xc);
         sVar4 = *(short *)(iVar8 + 0xe);
-        iVar5 = func_0x0c1d9b80(((*(byte *)(iVar8 + 0x12) & 1) * 0xd + 0x2a) * 4);
+        iVar5 = FUN_0c1d9b80(((*(byte *)(iVar8 + 0x12) & 1) * 0xd + 0x2a) * 4);
         if (iVar5 == 0) {
           uVar6 = 0x441;
 LAB_0c1ea7e0:
-          func_0x0c1d97ec(3,0x2c684ff4,uVar6,0x2c6893b5,0x2c67df9c);
+          FUN_0c1d97ec(3,0x2c684ff4,uVar6,0x2c6893b5,0x2c67df9c);
           return '\x03';
         }
         iVar7 = (int)(short)((sVar4 + 1) - sVar2);
@@ -69,7 +69,7 @@ LAB_0c1ea7e0:
       }
       else if (*(char *)(iVar8 + 4) == '\x01') {
         if (cVar9 != '\0') {
-          func_0x0c1d99dc(*(undefined4 *)(param_1 + 0x2c));
+          FUN_0c1d99dc(*(undefined4 *)(param_1 + 0x2c));
           *(undefined4 *)(param_1 + 0x2c) = 0;
           return '\x02';
         }
@@ -86,13 +86,13 @@ LAB_0c1ea7e0:
         }
         for (; iVar5 < iVar7; iVar5 = (int)(short)((short)iVar5 + 0x168)) {
         }
-        func_0x0c1c3dd8(auStack_48);
+        FUN_0c1c3dd8(auStack_48);
         fStack_30 = (float)(longlong)iVar7;
         fStack_2c = (float)(longlong)iVar5;
         fStack_34 = (float)(longlong)(int)(short)((param_2[2] + 1) - *param_2);
         uStack_44 = (undefined2)(int)(fStack_34 - 1.0);
         uVar6 = FUN_0c1e7c98(2,auStack_48);
-        iVar5 = func_0x0c1d9b80();
+        iVar5 = FUN_0c1d9b80();
         if (iVar5 == 0) {
           uVar6 = 0x482;
           goto LAB_0c1ea7e0;

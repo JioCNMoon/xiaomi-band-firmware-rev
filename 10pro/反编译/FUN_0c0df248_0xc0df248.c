@@ -1,4 +1,4 @@
-// FUN_0c0df248 @ 0xc0df248  (FUN_0c3a2658)
+// FUN_0c0df248 @ 0xc0df248  (thumb)
 
 undefined4 FUN_0c0df248(void)
 
@@ -10,8 +10,8 @@ undefined4 FUN_0c0df248(void)
   
   iVar1 = 0;
   uVar2 = 0xc0df257;
-  func_0x0c124180(0x2cb23abc,0xbe,0);
-  func_0x0c173938(0,extraout_r1,iVar1 + -0xbc,in_r3,&stack0xfffffff8,uVar2);
+  FUN_0c124180(0x2cb23abc,0xbe,0);
+  exchange_mtu(0,extraout_r1,iVar1 + -0xbc,in_r3,&stack0xfffffff8,uVar2);
   return 0;
 }
 

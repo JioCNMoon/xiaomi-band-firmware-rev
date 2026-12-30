@@ -1,4 +1,4 @@
-//  @ 0xc2499ac  (thumb)
+// FUN_0c2499ac @ 0xc2499ac  (thumb)
 
 void FUN_0c2499ac(void)
 
@@ -22,7 +22,7 @@ void FUN_0c2499ac(void)
   
   uStack_70 = 0;
   uVar3 = 0x2c6e954c;
-  func_0x0c2ea340(acStack_94,3);
+  FUN_0c2ea340(acStack_94,3);
   uStack_80 = 0x2c6e0cb5;
   if (acStack_94[0] != '\x02') {
     uStack_80 = 0x2c6e954c;
@@ -30,7 +30,7 @@ void FUN_0c2499ac(void)
   puStack_88 = auStack_3c;
   puStack_84 = auStack_68;
   uStack_7c = 0x2c6797c4;
-  func_0x0c3dbbd0(acStack_8c);
+  FUN_0c3dbbd0(acStack_8c);
   if (acStack_8c[0] == '\x01') {
     uVar3 = 0x2c6aa221;
   }
@@ -41,8 +41,8 @@ void FUN_0c2499ac(void)
     uVar3 = 0x2c6797c4;
   }
   uStack_78 = uVar3;
-  iVar1 = func_0x0c3ddad8();
-  iVar2 = func_0x0c41d874(0x2c63a3d5,0);
+  iVar1 = FUN_0c3ddad8();
+  iVar2 = FUN_0c41d874(0x2c63a3d5,0);
   uStack_74 = 0x2c6e954c;
   if ((iVar1 == 0) && (iVar2 != 0)) {
     uStack_74 = 0x2c6e0cb5;
@@ -54,8 +54,8 @@ void FUN_0c2499ac(void)
     uStack_70 = 0x2c692e9a;
   }
   uStack_6c = 0x2c6797c4;
-  uVar4 = func_0x0c06b470(0);
-  func_0x0c3e2870(3,0x19,(int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0,&uStack_80,6);
+  uVar4 = num_connects(0);
+  FUN_0c3e2870(3,0x19,(int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0,&uStack_80,6);
   return;
 }
 

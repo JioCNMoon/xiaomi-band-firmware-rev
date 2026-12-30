@@ -1,4 +1,4 @@
-// sensor_algo_service_boot_ready @ 0xc2231b2  (FUN_0c3a2658)
+// sensor_algo_service_boot_ready @ 0xc2231b2  (thumb)
 
 undefined4 sensor_algo_service_boot_ready(int param_1,int param_2,int param_3,int param_4)
 
@@ -19,11 +19,11 @@ undefined4 sensor_algo_service_boot_ready(int param_1,int param_2,int param_3,in
   else {
     *(int *)(param_2 + 0x30) = param_3;
     if (param_4 == 0) {
-      func_0x0c2221ac(param_2 + 0xf0);
+      FUN_0c2221ac(param_2 + 0xf0);
       return *(undefined4 *)(param_2 + 0x2c);
     }
     *(int *)(param_1 + 0x10) = *(int *)(param_1 + 0x10) + 1;
-    func_0x0c221150(param_1,param_2 + 0xf0,1,&UNK_0c2e21ad,&UNK_0c2e1cd5);
+    FUN_0c221150(param_1,param_2 + 0xf0,1,&UNK_0c2e21ad,&UNK_0c2e1cd5);
     uVar1 = 0;
   }
   return uVar1;

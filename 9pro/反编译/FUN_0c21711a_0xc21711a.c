@@ -1,4 +1,4 @@
-//  @ 0xc21711a  (thumb)
+// FUN_0c21711a @ 0xc21711a  (thumb)
 
 uint FUN_0c21711a(int param_1)
 
@@ -9,8 +9,8 @@ uint FUN_0c21711a(int param_1)
   uint uVar4;
   
   sVar1 = *(short *)(param_1 + 0x80);
-  sVar2 = func_0x0c434ef0();
-  sVar3 = func_0x0c1bbd02(param_1);
+  sVar2 = FUN_0c434ef0();
+  sVar3 = FUN_0c1bbd02(param_1);
   uVar4 = (uint)(short)(sVar1 * (sVar2 + 0x50) + sVar3);
   return uVar4 & ~((int)uVar4 >> 0x1f);
 }

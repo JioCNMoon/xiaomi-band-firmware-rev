@@ -1,4 +1,4 @@
-// FUN_0c000bf0 @ 0xc000bf0  (FUN_0c3a2658)
+// FUN_0c000bf0 @ 0xc000bf0  (thumb)
 
 uint FUN_0c000bf0(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -6,7 +6,7 @@ uint FUN_0c000bf0(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   uint uVar1;
   
   func_0x0c0021f0(0x3000,&stack0xfffffff6,param_3,param_4,param_1,param_2);
-  uVar1 = func_0x0c001f14();
+  uVar1 = FUN_0c001f14();
   uVar1 = uVar1 & 0xf;
   switch(uVar1) {
   case 4:

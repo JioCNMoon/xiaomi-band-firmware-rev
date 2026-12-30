@@ -1,4 +1,4 @@
-//  @ 0xc27b488  (thumb)
+// FUN_0c27b488 @ 0xc27b488  (thumb)
 
 short FUN_0c27b488(code *param_1,undefined4 param_2)
 

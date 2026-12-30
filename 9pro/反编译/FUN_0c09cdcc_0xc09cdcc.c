@@ -1,4 +1,4 @@
-//  @ 0xc09cdcc  (thumb)
+// FUN_0c09cdcc @ 0xc09cdcc  (thumb)
 
 int FUN_0c09cdcc(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -12,17 +12,17 @@ int FUN_0c09cdcc(int param_1,undefined4 param_2,undefined4 param_3,undefined4 pa
   if (*(int *)(param_1 + 0x10) == 0x1c4f) {
     if (*(int *)(param_1 + 0x1c) != 0) {
       FUN_0c09b22c(param_1 + 0x6c);
-      func_0x0c070790(*(undefined4 *)(param_1 + 0x28));
-      func_0x0c070790(*(undefined4 *)(param_1 + 0x24));
+      FUN_0c070790(*(undefined4 *)(param_1 + 0x28));
+      FUN_0c070790(*(undefined4 *)(param_1 + 0x24));
     }
     iVar2 = *(int *)(param_1 + 100);
     if (iVar2 != -5) {
       iVar2 = 0;
     }
     FUN_0c099744(param_1,0);
-    func_0x0c070790(*(undefined4 *)(param_1 + 0x18));
-    iVar1 = func_0x0c2fdba4(*(undefined4 *)(param_1 + 0x14));
-    func_0x0c070790(param_1);
+    FUN_0c070790(*(undefined4 *)(param_1 + 0x18));
+    iVar1 = FUN_0c2fdba4(*(undefined4 *)(param_1 + 0x14));
+    FUN_0c070790(param_1);
     if (iVar1 != 0) {
       return -1;
     }
@@ -48,18 +48,18 @@ LAB_0c09ce36:
   }
   if (*(int *)(param_1 + 0x1c) != 0) {
     if (*(int *)(param_1 + 0x2c) == 0) {
-      func_0x0c4770c0(param_1 + 0x6c);
-      func_0x0c070790(*(undefined4 *)(param_1 + 0x28));
+      FUN_0c4770c0(param_1 + 0x6c);
+      FUN_0c070790(*(undefined4 *)(param_1 + 0x28));
     }
-    func_0x0c070790(*(undefined4 *)(param_1 + 0x24));
+    FUN_0c070790(*(undefined4 *)(param_1 + 0x24));
   }
   FUN_0c099744(param_1,0);
-  func_0x0c070790(*(undefined4 *)(param_1 + 0x18));
-  iVar1 = func_0x0c2fdba4(*(undefined4 *)(param_1 + 0x14));
+  FUN_0c070790(*(undefined4 *)(param_1 + 0x18));
+  iVar1 = FUN_0c2fdba4(*(undefined4 *)(param_1 + 0x14));
   if (iVar1 == -1) {
     iVar2 = -1;
   }
-  func_0x0c070790(param_1);
+  FUN_0c070790(param_1);
   return iVar2;
 }
 

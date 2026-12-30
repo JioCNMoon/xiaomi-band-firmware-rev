@@ -1,4 +1,4 @@
-// FUN_0c0bb642 @ 0xc0bb642  (FUN_0c3a2658)
+// FUN_0c0bb642 @ 0xc0bb642  (thumb)
 
 void FUN_0c0bb642(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -30,7 +30,7 @@ void FUN_0c0bb642(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
   }
   *puVar2 = *unaff_r6;
   if (((int)((uint)*(byte *)(param_1 + 0x6c) << 0x19) < 0) && (*(int *)(param_1 + 0x38) != 0)) {
-    func_0x0c0adae4();
+    FUN_0c0adae4();
   }
   *(undefined4 *)(param_1 + 0x38) = 0;
   *(undefined4 *)(param_1 + 0x3c) = 0xffffffff;

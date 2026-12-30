@@ -1,4 +1,4 @@
-// Open_Punctuation @ 0xc597b40  (FUN_0c3a2658)
+// Open_Punctuation @ 0xc597b40  (thumb)
 
 void Open_Punctuation(void)
 

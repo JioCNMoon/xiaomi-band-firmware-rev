@@ -1,4 +1,4 @@
-//  @ 0xc28eba0  (thumb)
+// FUN_0c28eba0 @ 0xc28eba0  (thumb)
 
 void FUN_0c28eba0(undefined4 param_1,int param_2)
 
@@ -17,15 +17,15 @@ void FUN_0c28eba0(undefined4 param_1,int param_2)
       uStack_20 = 0;
       uStack_1c = 0;
       if (*(char *)(param_2 + 0x14) == '\0') {
-        iVar1 = func_0x0c42d1a4(&uStack_1c,&uStack_20);
+        iVar1 = AlgoFalldown(&uStack_1c,&uStack_20);
         iVar2 = FUN_0c28b180(param_1);
         *(int *)(param_2 + 4) = iVar2;
         *(undefined1 *)(iVar2 + 0x44) = 0;
-        func_0x0c1baf42(*(undefined4 *)(param_2 + 4),0,0);
+        FUN_0c1baf42(*(undefined4 *)(param_2 + 4),0,0);
         FUN_0c28b284(*(undefined4 *)(param_2 + 4),iVar1,uStack_1c);
-        fromCharCode(*(undefined4 *)(param_2 + 4),uStack_20);
+        FUN_0c28aed6(*(undefined4 *)(param_2 + 4),uStack_20);
         if (iVar1 != 0) {
-          func_0x0c070790(iVar1);
+          FUN_0c070790(iVar1);
         }
       }
       else {
@@ -38,9 +38,9 @@ void FUN_0c28eba0(undefined4 param_1,int param_2)
         iVar1 = FUN_0c28b180(param_1);
         *(int *)(param_2 + 4) = iVar1;
         *(undefined1 *)(iVar1 + 0x44) = 1;
-        func_0x0c1baf42(*(undefined4 *)(param_2 + 4),0);
+        FUN_0c1baf42(*(undefined4 *)(param_2 + 4),0);
         FUN_0c28b284(*(undefined4 *)(param_2 + 4),uVar3,uStack_1c);
-        fromCharCode(*(undefined4 *)(param_2 + 4),uStack_20);
+        FUN_0c28aed6(*(undefined4 *)(param_2 + 4),uStack_20);
       }
       if (*(int *)(param_2 + 4) != 0) {
         *(undefined2 *)(*(int *)(param_2 + 4) + 0x2a) = 0xf0;

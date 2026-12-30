@@ -1,4 +1,4 @@
-// lv_vg_lite_path_drop @ 0xc04c144  (FUN_0c3a2658)
+// lv_vg_lite_path_drop @ 0xc04c144  (thumb)
 
 int * lv_vg_lite_path_drop(int param_1)
 
@@ -60,7 +60,7 @@ int * lv_vg_lite_path_drop(int param_1)
         }
       }
     }
-    func_0x0c04c0f8(piVar1);
+    FUN_0c04c0f8(piVar1);
   }
   return (int *)0x0;
 }

@@ -27,7 +27,7 @@ LAB_0c168ff6:
             uVar2 = 0x4300;
           }
           *(undefined4 *)(unaff_r7 + 4) = uVar2;
-          on_language_changed();
+          FUN_0c1521ee();
         }
         goto LAB_0c169048;
       }
@@ -38,7 +38,7 @@ LAB_0c1690a4:
       goto LAB_0c168ff6;
     }
 LAB_0c169048:
-    iVar1 = on_create();
+    iVar1 = FUN_0c15540c();
     if (iVar1 < 0) goto LAB_0c1690a4;
     param_1 = param_1 + 1;
   } while( true );

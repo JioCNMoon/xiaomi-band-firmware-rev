@@ -1,4 +1,4 @@
-//  @ 0xc033134  (thumb)
+// FUN_0c033134 @ 0xc033134  (thumb)
 
 void FUN_0c033134(int param_1,undefined4 param_2,int param_3,undefined4 param_4,uint param_5)
 
@@ -45,8 +45,8 @@ void FUN_0c033134(int param_1,undefined4 param_2,int param_3,undefined4 param_4,
     iVar5 = (param_5 & 1) + param_5;
     do {
       sensor_noise(auStack_c8,param_1 + 0x1190,param_2,iVar6,*(undefined4 *)(param_1 + 0x121c));
-      func_0x0c02f968(auStack_e8,auStack_c8,*(undefined4 *)(param_1 + 0x121c),
-                      *(undefined4 *)(param_1 + 0x13e0));
+      FUN_0c02f968(auStack_e8,auStack_c8,*(undefined4 *)(param_1 + 0x121c),
+                   *(undefined4 *)(param_1 + 0x13e0));
       sensor_prox(iVar5,param_3,auStack_e8,iVar4 * 2,*(undefined4 *)(param_1 + 0x121c),
                   *(undefined4 *)(param_1 + 0x13e0));
       FUN_0c02fe90(&iStack_108,&iStack_100,iVar5 + *(int *)(param_1 + 0x121c) * 2,

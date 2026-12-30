@@ -1,4 +1,4 @@
-// LE_Read_Periodic_Advertiser_List_Size @ 0xc3a13cc  (FUN_0c3a2658)
+// LE_Read_Periodic_Advertiser_List_Size @ 0xc3a13cc  (thumb)
 
 int * LE_Read_Periodic_Advertiser_List_Size(int *param_1)
 

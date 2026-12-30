@@ -1,4 +1,4 @@
-//  @ 0xc4b1f7c  (thumb)
+// FUN_0c4b1f7c @ 0xc4b1f7c  (thumb)
 
 byte * FUN_0c4b1f7c(undefined4 param_1,undefined4 param_2)
 
@@ -17,7 +17,7 @@ byte * FUN_0c4b1f7c(undefined4 param_1,undefined4 param_2)
     if (uVar2 != 0) {
       func_0x0c434630(0x11,0x2c7ad600);
       uVar2 = 0x2c7ad621;
-      func_0x0c064b8a(0x2c7ad77a,0x122);
+      FUN_0c064b8a(0x2c7ad77a,0x122);
     }
     *(undefined4 *)(pbVar1 + 0xc) = param_1;
     *(undefined4 *)(pbVar1 + 0x10) = param_2;

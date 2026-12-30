@@ -1,4 +1,4 @@
-//  @ 0xc338bac  (thumb)
+// FUN_0c338bac @ 0xc338bac  (thumb)
 
 void FUN_0c338bac(byte *param_1,int param_2,uint param_3)
 

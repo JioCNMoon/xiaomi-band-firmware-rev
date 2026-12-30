@@ -8,7 +8,7 @@ bool bat_gauge_ioctl(int param_1,undefined4 param_2,int param_3,uint param_4)
   bool bVar1;
   bool bVar2;
   
-  func_0x0c00b14c();
+  LD2OS_writeFile();
   if (param_1 == 0) {
     uRam40000180 = uRam40000180 & 0xffffffe3;
     bVar1 = false;
@@ -24,7 +24,7 @@ bool bat_gauge_ioctl(int param_1,undefined4 param_2,int param_3,uint param_4)
       *(uint *)(param_3 + 0x180) = param_4;
     }
   }
-  func_0x0c00b15a();
+  BreamHelper_EnableBlindGalSearch();
   return bVar1;
 }
 

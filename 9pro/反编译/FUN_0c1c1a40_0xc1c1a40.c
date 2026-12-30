@@ -1,4 +1,4 @@
-//  @ 0xc1c1a40  (thumb)
+// FUN_0c1c1a40 @ 0xc1c1a40  (thumb)
 
 int FUN_0c1c1a40(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -23,10 +23,10 @@ int FUN_0c1c1a40(int param_1,undefined4 param_2,undefined4 param_3,undefined4 pa
         }
         iVar3 = (uint)*(byte *)(iVar2 + 0x12) << 0x1f;
         if (iVar3 < 0) {
-          iVar2 = func_0x0c1d7c66();
+          iVar2 = FUN_0c1d7c66();
         }
         else {
-          iVar2 = func_0x0c1d7bd4(param_1,iVar2 + 8,(int)*(short *)(iVar2 + 0x10),iVar3,param_4);
+          iVar2 = FUN_0c1d7bd4(param_1,iVar2 + 8,(int)*(short *)(iVar2 + 0x10),iVar3,param_4);
         }
         if (iVar2 == 0) {
           return 1;

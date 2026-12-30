@@ -1,4 +1,4 @@
-//  @ 0xc317de8  (thumb)
+// FUN_0c317de8 @ 0xc317de8  (thumb)
 
 void FUN_0c317de8(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
                  undefined1 param_5)
@@ -6,7 +6,7 @@ void FUN_0c317de8(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
 {
   int iVar1;
   
-  iVar1 = func_0x0c071170(0x14);
+  iVar1 = FUN_0c071170(0x14);
   func_0x0c4349c0(iVar1,0,0x14);
   func_0x0c4349f0(iVar1,param_1,6);
   *(undefined1 *)(iVar1 + 6) = param_5;

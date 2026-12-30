@@ -1,4 +1,4 @@
-// update_slot_config @ 0xc97da98  (FUN_0c3a2658)
+// update_slot_config @ 0xc97da98  (thumb)
 
 void update_slot_config(undefined4 param_1)
 

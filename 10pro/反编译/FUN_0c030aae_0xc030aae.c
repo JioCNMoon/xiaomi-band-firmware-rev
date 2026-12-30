@@ -1,4 +1,4 @@
-// FUN_0c030aae @ 0xc030aae  (FUN_0c3a2658)
+// FUN_0c030aae @ 0xc030aae  (thumb)
 
 ulonglong FUN_0c030aae(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5
             )

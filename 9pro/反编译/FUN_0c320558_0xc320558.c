@@ -1,4 +1,4 @@
-//  @ 0xc320558  (thumb)
+// FUN_0c320558 @ 0xc320558  (thumb)
 
 void FUN_0c320558(uint param_1,uint param_2,int param_3)
 
@@ -25,7 +25,7 @@ void FUN_0c320558(uint param_1,uint param_2,int param_3)
   if (param_2 == 0) {
     param_2 = (uint)**(byte **)(param_3 + 8);
   }
-  iVar2 = func_0x0c312630(*piRam200d4eac + 0x58,0,1,&uStack_19);
+  iVar2 = FUN_0c312630(*piRam200d4eac + 0x58,0,1,&uStack_19);
   if (iVar2 == 0) {
     param_2 = 0x42;
   }

@@ -1,11 +1,11 @@
-//  @ 0xc2d9b02  (thumb)
+// FUN_0c2d9b02 @ 0xc2d9b02  (thumb)
 
 void FUN_0c2d9b02(undefined4 param_1)
 
 {
   undefined4 uVar1;
   
-  func_0x0c06b0e8(6,0x2c6e35e8,param_1);
+  FUN_0c06b0e8(6,0x2c6e35e8,param_1);
   switch(param_1) {
   case 1:
     uVar1 = 0xb;

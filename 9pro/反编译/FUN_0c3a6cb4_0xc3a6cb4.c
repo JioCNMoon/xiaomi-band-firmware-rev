@@ -1,4 +1,4 @@
-//  @ 0xc3a6cb4  (thumb)
+// FUN_0c3a6cb4 @ 0xc3a6cb4  (thumb)
 
 void FUN_0c3a6cb4(int *param_1,int param_2,undefined4 param_3)
 
@@ -19,7 +19,7 @@ void FUN_0c3a6cb4(int *param_1,int param_2,undefined4 param_3)
   int iStack_1c;
   
   piStack_38 = param_1 + 3;
-  func_0x0c06b56e();
+  FUN_0c06b56e();
   piVar2 = (int *)param_1[1];
   do {
     if (piVar2 == param_1) {
@@ -35,7 +35,7 @@ void FUN_0c3a6cb4(int *param_1,int param_2,undefined4 param_3)
           ppppuVar5 = (undefined4 ****)ppppuVar5[1]) {
         FUN_0c3a09c8(&pppiStack_24,ppppuVar5 + 2);
       }
-      piVar2 = (int *)func_0x0c4916d8(0x18);
+      piVar2 = (int *)FUN_0c4916d8(0x18);
       pppiVar1 = pppiStack_24;
       pppiVar4 = (int ***)(piVar2 + 3);
       piVar2[2] = iStack_28;

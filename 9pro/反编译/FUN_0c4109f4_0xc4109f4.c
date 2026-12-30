@@ -1,4 +1,4 @@
-//  @ 0xc4109f4  (thumb)
+// FUN_0c4109f4 @ 0xc4109f4  (thumb)
 
 void FUN_0c4109f4(undefined4 param_1,undefined4 param_2,uint param_3,int param_4,undefined4 param_5,
                  int param_6,uint param_7,uint param_8)
@@ -113,7 +113,7 @@ LAB_0c410abe:
   }
   unaff_r4 = iStack0000003c;
   if (unaff_r8 <= iStack0000003c) {
-    iVar8 = func_0x0c0653c0();
+    iVar8 = FUN_0c0653c0();
     unaff_r4 = (iVar8 % 6) * 0x3c + unaff_r8;
   }
   goto LAB_0c410a0e;

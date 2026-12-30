@@ -1,4 +1,4 @@
-//  @ 0xc2e37bc  (thumb)
+// FUN_0c2e37bc @ 0xc2e37bc  (thumb)
 
 int FUN_0c2e37bc(int param_1,int param_2)
 
@@ -10,18 +10,18 @@ int FUN_0c2e37bc(int param_1,int param_2)
     uVar2 = 0x2c75d22a;
   }
   else {
-    iVar1 = func_0x0c3bda64();
+    iVar1 = lv_led();
     if (iVar1 != 0) {
-      func_0x0c1baf58(iVar1,0xa0,0x50);
+      FUN_0c1baf58(iVar1,0xa0,0x50);
       if (param_2 == 0) {
         return iVar1;
       }
-      func_0x0c3bda96(iVar1,param_2);
+      FUN_0c3bda96(iVar1,param_2);
       return iVar1;
     }
     uVar2 = 0x2c6b770e;
   }
-  func_0x0c06b0e8(3,0x2c63b1de,0x2c6e6c59,0x2c6e8c8c,uVar2);
+  FUN_0c06b0e8(3,0x2c63b1de,0x2c6e6c59,0x2c6e8c8c,uVar2);
   return 0;
 }
 

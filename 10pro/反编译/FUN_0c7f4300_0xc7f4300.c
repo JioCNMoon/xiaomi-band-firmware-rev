@@ -1,4 +1,4 @@
-// FUN_0c7f4300 @ 0xc7f4300  (FUN_0c3a2658)
+// FUN_0c7f4300 @ 0xc7f4300  (thumb)
 
 void FUN_0c7f4300(int param_1)
 
@@ -10,7 +10,7 @@ void FUN_0c7f4300(int param_1)
     (**(code **)(*piVar1 + 0xa8))(piVar1,0x2cc991d0);
     return;
   }
-  func_0x0c85475c(2,0x2cc99180,0x2cb81714,0x2ea);
+  FUN_0c85475c(2,0x2cc99180,0x2cb81714,0x2ea);
   return;
 }
 

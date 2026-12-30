@@ -1,4 +1,4 @@
-//  @ 0xc3f0f68  (thumb)
+// FUN_0c3f0f68 @ 0xc3f0f68  (thumb)
 
 void FUN_0c3f0f68(void)
 
@@ -29,8 +29,8 @@ void FUN_0c3f0f68(void)
   while( true ) {
     uVar4 = unaff_r8 & 0xffff;
     fVar14 = (float)unaff_d8 / (float)uVar4;
-    fVar8 = (float)func_0x0c48c24c(fVar14);
-    fVar14 = (float)func_0x0c48c478(fVar14);
+    fVar8 = (float)FUN_0c48c24c(fVar14);
+    fVar14 = (float)FUN_0c48c478(fVar14);
     if (uVar4 != 0) {
       uVar2 = 0;
       fVar10 = (float)((ulonglong)unaff_d8 >> 0x20);

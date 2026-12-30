@@ -1,4 +1,4 @@
-// hal_gpio_bank_offset_to_pin @ 0xc51116c  (FUN_0c3a2658)
+// hal_gpio_bank_offset_to_pin @ 0xc51116c  (thumb)
 
 void hal_gpio_bank_offset_to_pin(void)
 
@@ -35,15 +35,15 @@ void hal_gpio_bank_offset_to_pin(void)
       puStack_6c = &UNK_0c5d0b19;
     }
     uRam201177e4 = !bVar2;
-    func_0x0c12a8bc(auStack_58,0x40,0x2cbc31b4,0x2cbc3190,
-                    *(undefined1 *)(iRam201178f4 + (uint)bRam201177f8 * 0x14 + 0xc),0x2cb47aa8);
+    FUN_0c12a8bc(auStack_58,0x40,0x2cbc31b4,0x2cbc3190,
+       *(undefined1 *)(iRam201178f4 + (uint)bRam201177f8 * 0x14 + 0xc),0x2cb47aa8);
     puStack_84 = auStack_58;
     if (iRam201178f4 != 0) {
       if (*(int *)(iRam201178f4 + (uint)bRam201177f8 * 0x14 + 0x18) != 0) {
         if (iRam201178f0 != 0) {
-          func_0x0c9908dc();
-          func_0x0c9906a0(iRam201178f0,&puStack_84,0);
-          func_0x0c9907e4(iRam201178f0);
+          FUN_0c9908dc();
+          FUN_0c9906a0(iRam201178f0,&puStack_84,0);
+          FUN_0c9907e4(iRam201178f0);
         }
         if (iRam20117824 != 0) {
           func_0x0c4c8c08();

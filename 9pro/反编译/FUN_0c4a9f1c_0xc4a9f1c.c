@@ -1,4 +1,4 @@
-//  @ 0xc4a9f1c  (thumb)
+// FUN_0c4a9f1c @ 0xc4a9f1c  (thumb)
 
 uint FUN_0c4a9f1c(void)
 
@@ -11,11 +11,11 @@ uint FUN_0c4a9f1c(void)
   uint uVar6;
   bool bVar7;
   
-  bVar1 = func_0x0c49d8b4();
+  bVar1 = FUN_0c49d8b4();
   uVar6 = (uint)bVar1;
   uVar4 = 1 << uVar6;
   if ((uVar4 & uRam200e9e48) != 0) {
-    bVar2 = func_0x0c49d8b4(0x100);
+    bVar2 = FUN_0c49d8b4(0x100);
     bVar7 = bVar2 <= uVar6;
     if (bVar7) {
       uVar6 = (uint)(byte)(bVar1 - bVar2);

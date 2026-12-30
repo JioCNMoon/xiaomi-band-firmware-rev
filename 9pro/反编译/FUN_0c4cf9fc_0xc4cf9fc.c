@@ -1,4 +1,4 @@
-//  @ 0xc4cf9fc  (thumb)
+// FUN_0c4cf9fc @ 0xc4cf9fc  (thumb)
 
 void FUN_0c4cf9fc(int param_1)
 
@@ -13,7 +13,7 @@ void FUN_0c4cf9fc(int param_1)
   uVar1 = FUN_0c4c73a8(iVar4);
   uVar2 = FUN_0c4ca1c8(0x2c7b351c);
   if (1 < uVar2) {
-    func_0x0c0ec318(0x2c7b352c,0x2c7b4154);
+    draw_alipay_select_list(0x2c7b352c,0x2c7b4154);
   }
   iVar3 = FUN_0c4c7288(iVar4);
   if (iVar3 == 7) {
@@ -29,7 +29,7 @@ void FUN_0c4cf9fc(int param_1)
   FUN_0c4c72bc(iVar4);
   FUN_0c4c7188(iVar4,0);
   if (*(int *)(param_1 + 0xb8) != 0) {
-    func_0x0c0e0aa0();
+    FUN_0c0e0aa0();
     *(undefined4 *)(param_1 + 0xb8) = 0;
   }
   return;

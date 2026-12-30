@@ -1,4 +1,4 @@
-//  @ 0xc315454  (thumb)
+// FUN_0c315454 @ 0xc315454  (thumb)
 
 void FUN_0c315454(undefined4 param_1)
 
@@ -10,12 +10,12 @@ void FUN_0c315454(undefined4 param_1)
   
   iVar4 = *(int *)*puRam200d4e84;
   if (iVar4 != 0) {
-    iVar1 = func_0x0c46a490(*(undefined4 *)(iVar4 + 0x50),param_1,2);
+    iVar1 = FUN_0c46a490(*(undefined4 *)(iVar4 + 0x50),param_1,2);
     if (iVar1 == 0) {
-      func_0x0c42857c(0x2028,param_1,2);
+      FUN_0c42857c(0x2028,param_1,2);
     }
     else {
-      puVar2 = (undefined1 *)func_0x0c071170(1);
+      puVar2 = (undefined1 *)FUN_0c071170(1);
       *puVar2 = 0;
       uVar3 = FUN_0c310e10(puVar2,0,0x887a02d);
       FUN_0c312aa4(iVar4,uVar3);

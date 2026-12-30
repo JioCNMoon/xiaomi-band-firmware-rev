@@ -14,7 +14,7 @@ void subscribe_wrist_tilt_gesture(undefined4 param_1,byte *param_2)
     pbVar2 = param_2 + 1;
     uVar1 = (uint)(*param_2 >> 1);
   }
-  func_0x0c07b320(param_1,pbVar2,uVar1);
+  FUN_0c07b320(param_1,pbVar2,uVar1);
   return;
 }
 

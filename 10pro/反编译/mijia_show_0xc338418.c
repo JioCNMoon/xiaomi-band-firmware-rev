@@ -1,4 +1,4 @@
-// mijia_show @ 0xc338418  (FUN_0c3a2658)
+// mijia_show @ 0xc338418  (thumb)
 
 void mijia_show(undefined4 param_1,int param_2,undefined4 param_3)
 
@@ -22,8 +22,8 @@ void mijia_show(undefined4 param_1,int param_2,undefined4 param_3)
   if (bVar1) {
     setBasePriority(0x80);
   }
-  func_0x0c0de130(0x1004c,0,param_3,0x80);
-  func_0x0c0de0c4();
+  FUN_0c0de130(0x1004c,0,param_3,0x80);
+  FUN_0c0de0c4();
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {
     setBasePriority((uint)bVar2);

@@ -1,4 +1,4 @@
-//  @ 0xc2f01ec  (thumb)
+// FUN_0c2f01ec @ 0xc2f01ec  (thumb)
 
 undefined4 FUN_0c2f01ec(int param_1,undefined4 param_2)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c2f01ec(int param_1,undefined4 param_2)
   iVar1 = iRam200cbb88;
   iVar3 = param_1;
   if (iRam200cbb88 == 0) {
-    iVar3 = func_0x0c064b8a(0x2c6a6091,0xad,0);
+    iVar3 = FUN_0c064b8a(0x2c6a6091,0xad,0);
   }
   if (iVar3 != 0) {
     piVar2 = *(int **)(iVar1 + 0x5c);

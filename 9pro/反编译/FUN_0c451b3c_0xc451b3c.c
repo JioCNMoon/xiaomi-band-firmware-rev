@@ -1,4 +1,4 @@
-//  @ 0xc451b3c  (thumb)
+// FUN_0c451b3c @ 0xc451b3c  (thumb)
 
 int FUN_0c451b3c(int param_1,int param_2,int param_3,char *param_4)
 
@@ -36,7 +36,7 @@ int FUN_0c451b3c(int param_1,int param_2,int param_3,char *param_4)
       if (param_3 != 0) {
         return 0;
       }
-      func_0x0c13bbdc(auStack_38,param_1,5);
+      run_next_cb(auStack_38,param_1,5);
       return 0;
     }
     uVar3 = 0x2c77c980;
@@ -44,7 +44,7 @@ int FUN_0c451b3c(int param_1,int param_2,int param_3,char *param_4)
   else {
     uVar3 = 0x2c77c945;
   }
-  func_0x0c12f298(param_1,uVar3);
+  FUN_0c12f298(param_1,uVar3);
   return 0x23;
 }
 

@@ -1,4 +1,4 @@
-// media_control_view_register_cb @ 0xc93d754  (FUN_0c3a2658)
+// media_control_view_register_cb @ 0xc93d754  (thumb)
 
 void media_control_view_register_cb
                (int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
@@ -8,7 +8,7 @@ void media_control_view_register_cb
   undefined4 uVar2;
   undefined4 uVar3;
   
-  iVar1 = func_0x0c96fdd0(param_2);
+  iVar1 = FUN_0c96fdd0(param_2);
   if (*(char *)(param_1 + 0x26c) == '\0') {
     uVar2 = 0xc;
     uVar3 = 0;

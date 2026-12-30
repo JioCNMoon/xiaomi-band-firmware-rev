@@ -23,7 +23,7 @@ undefined4 sep_callback_DeviceManager(undefined4 param_1,undefined4 param_2,unde
     if (sVar1 == 0) {
       return 0;
     }
-    func_0x0c049d4c(200);
+    wzpgUPdkovAeDCtl(200);
     if (iVar2 == 1) break;
     iVar2 = 1;
   }

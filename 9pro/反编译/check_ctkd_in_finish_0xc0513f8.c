@@ -27,7 +27,7 @@ void check_ctkd_in_finish(int param_1)
     uVar9 = (uint)(ushort)((short)((int)(iVar4 - uVar5) / (int)uVar5) * (ushort)bVar2);
     if (uVar9 != uVar5 * 0x28 && (int)(uVar9 + uVar5 * -0x28) < 0 == SBORROW4(uVar9,uVar5 * 0x28)) {
       uVar9 = (uint)bVar2 * 0x28;
-      func_0x0c06b0e8(0,0x2c5dc068);
+      FUN_0c06b0e8(0,0x2c5dc068);
     }
     if (cRam200b488c == '\x01') {
       sjZpw62pSzpFQTYT(0x22,auStack_40,3);

@@ -28,7 +28,7 @@ void appContainerHelper(int param_1,undefined4 *param_2)
         param_2[(short)uVar3 * 2] = (uint)bVar1;
         uVar2 = *(ushort *)(pcVar4 + uVar6 * 8 + 9);
         param_2[(short)uVar3 * 2 + 1] = (uint)uVar2;
-        func_0x0c06b0e8(6,0x2c6e93e7,0x2c6e92a0,0x2c6ebcb1,(uint)bVar1,(uint)uVar2);
+        FUN_0c06b0e8(6,0x2c6e93e7,0x2c6e92a0,0x2c6ebcb1,(uint)bVar1,(uint)uVar2);
       }
       bVar5 = bVar5 + 1;
     }

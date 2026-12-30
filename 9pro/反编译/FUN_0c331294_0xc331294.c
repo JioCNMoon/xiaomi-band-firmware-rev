@@ -1,4 +1,4 @@
-//  @ 0xc331294  (thumb)
+// FUN_0c331294 @ 0xc331294  (thumb)
 
 void FUN_0c331294(undefined4 param_1,undefined4 param_2,undefined4 param_3,short *param_4)
 
@@ -29,7 +29,7 @@ LAB_0c3312e2:
     (**(code **)*puVar2)(*(undefined4 *)(iVar3 + 8),6,auStack_20);
   }
 LAB_0c3312c6:
-  func_0x0c070790(param_4);
+  FUN_0c070790(param_4);
   return;
 }
 

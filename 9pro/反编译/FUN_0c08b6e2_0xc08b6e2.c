@@ -1,4 +1,4 @@
-//  @ 0xc08b6e2  (thumb)
+// FUN_0c08b6e2 @ 0xc08b6e2  (thumb)
 
 int FUN_0c08b6e2(int param_1,code *param_2,undefined4 param_3)
 
@@ -64,7 +64,7 @@ LAB_0c08b778:
         iVar6 = iVar6 - (uint)bVar8;
       }
       piVar1 = piStack_34;
-      func_0x0c08b62c(*piStack_34,&iStack_30);
+      FUN_0c08b62c(*piStack_34,&iStack_30);
       (**(code **)(*piVar5 + 0x28))(piVar1);
       bVar8 = true;
     }

@@ -23,7 +23,7 @@ LAB_0c0eaa80:
       uStack_58 = 3;
       auStack_9c[0] = (undefined1)uVar3;
       func_0x0c4349f0(auStack_54,auStack_9c,0x44);
-      func_0x0c463f98(&uStack_58);
+      FUN_0c463f98(&uStack_58);
       return;
     }
     if (*(int *)(iVar1 + 0x60) != -1) {
@@ -32,7 +32,7 @@ LAB_0c0eaa80:
       uVar3 = uVar2 + 1 & 0xff;
       auStack_94[uVar2 * 4] = *(undefined2 *)(iVar1 + 0x56);
       if (7 < uVar3) {
-        func_0x0c06b0e8(4,0x2c64256a,0x2c7439c5,0x2c64629d,8);
+        FUN_0c06b0e8(4,0x2c64256a,0x2c7439c5,0x2c64629d,8);
         goto LAB_0c0eaa80;
       }
     }

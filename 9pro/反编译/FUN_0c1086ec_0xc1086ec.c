@@ -1,4 +1,4 @@
-//  @ 0xc1086ec  (thumb)
+// FUN_0c1086ec @ 0xc1086ec  (thumb)
 
 void FUN_0c1086ec(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

@@ -1,4 +1,4 @@
-//  @ 0xc4a2008  (thumb)
+// FUN_0c4a2008 @ 0xc4a2008  (thumb)
 
 undefined4
 FUN_0c4a2008(int param_1,undefined4 param_2,int *param_3,int *param_4,int *param_5,int *param_6)
@@ -15,7 +15,7 @@ FUN_0c4a2008(int param_1,undefined4 param_2,int *param_3,int *param_4,int *param
     for (iVar4 = *(int *)(iRam200e53b4 + 0x24); iVar4 != iRam200e53b4 + 0x20;
         iVar4 = *(int *)(iVar4 + 4)) {
       if ((*(int *)(iVar4 + 0x10) == 0) && (uVar5 <= *(uint *)(iVar4 + 0xc))) {
-        piVar1 = (int *)func_0x0c4a27ec(0x18);
+        piVar1 = (int *)FUN_0c4a27ec(0x18);
         if (piVar1 != (int *)0x0) {
           piVar1[2] = *(int *)(iVar4 + 8) + uVar5;
           iVar3 = *(int *)(iVar4 + 0xc);

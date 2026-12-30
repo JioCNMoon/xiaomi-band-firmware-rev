@@ -21,14 +21,14 @@ void pageAnimationName(int *param_1,undefined2 param_2,int param_3)
     *(int *)(iVar3 + iVar5 + 8) = param_1[7];
     puVar1 = (undefined4 *)(**(code **)(*param_1 + 0x50))(param_1);
     if (param_3 == 0) {
-      func_0x0c06b0e8(4,0x2c706a2e,0x2c706a5b,0x2c76a936);
+      FUN_0c06b0e8(4,0x2c706a2e,0x2c706a5b,0x2c76a936);
     }
     else {
       if (*(ushort *)(iVar3 + iVar5) < 0x7f) {
         pcVar4 = (code *)*puVar1;
       }
       else {
-        iVar2 = func_0x0c469f5c(puVar1 + 0x1d);
+        iVar2 = FUN_0c469f5c(puVar1 + 0x1d);
         if (iVar2 == 0) goto LAB_0c34e440;
         pcVar4 = *(code **)(iVar2 + 0xc);
       }

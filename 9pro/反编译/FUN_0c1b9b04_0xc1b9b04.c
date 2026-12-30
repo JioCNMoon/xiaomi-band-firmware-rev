@@ -1,4 +1,4 @@
-//  @ 0xc1b9b04  (thumb)
+// FUN_0c1b9b04 @ 0xc1b9b04  (thumb)
 
 void FUN_0c1b9b04(int *param_1,int *param_2,int param_3)
 
@@ -25,11 +25,11 @@ void FUN_0c1b9b04(int *param_1,int *param_2,int param_3)
       func_0x0c4349c0(auStack_70,0,0x60);
       auStack_70[0] = 5;
       uStack_68 = 0x18;
-      func_0x0c187aaa(0x2c672ffc,*(undefined4 *)(param_1[5] + 0x164),auStack_70);
+      FUN_0c187aaa(0x2c672ffc,*(undefined4 *)(param_1[5] + 0x164),auStack_70);
     }
     return;
   }
-  func_0x0c1d97ec(param_1,0x2c67c90d);
+  FUN_0c1d97ec(param_1,0x2c67c90d);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc25e9a2  (thumb)
+// FUN_0c25e9a2 @ 0xc25e9a2  (thumb)
 
 void FUN_0c25e9a2(void)
 
@@ -8,12 +8,12 @@ void FUN_0c25e9a2(void)
   int unaff_r7;
   undefined8 uVar2;
   
-  uVar1 = func_0x0c2606ac(2);
+  uVar1 = FUN_0c2606ac(2);
   *(undefined1 *)(unaff_r7 + 0x58) = uVar1;
-  uVar2 = func_0x0c2606ac(3);
+  uVar2 = FUN_0c2606ac(3);
   *(undefined8 *)(unaff_r7 + 0x60) = uVar2;
-  func_0x0c2606ac(1);
-  func_0x0c266104(5);
+  FUN_0c2606ac(1);
+  FUN_0c266104(5);
   *unaff_r6 = 1;
   func_0x0c4349c0();
   *(undefined1 *)(unaff_r7 + 0x60) = 1;

@@ -1,4 +1,4 @@
-//  @ 0xc3ed730  (thumb)
+// FUN_0c3ed730 @ 0xc3ed730  (thumb)
 
 uint FUN_0c3ed730(ushort *param_1)
 

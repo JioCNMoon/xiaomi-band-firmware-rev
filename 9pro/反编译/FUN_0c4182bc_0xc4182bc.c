@@ -1,4 +1,4 @@
-//  @ 0xc4182bc  (thumb)
+// FUN_0c4182bc @ 0xc4182bc  (thumb)
 
 void FUN_0c4182bc(int param_1,code *param_2,uint param_3,int param_4,int param_5)
 
@@ -21,7 +21,7 @@ void FUN_0c4182bc(int param_1,code *param_2,uint param_3,int param_4,int param_5
     }
     iVar2 = (*param_2)(iVar4 + iVar2);
     *(int *)(iVar2 + param_4 * 4 + 0xb4) = param_5;
-    func_0x0c3ef840(param_1);
+    FUN_0c3ef840(param_1);
   }
   return;
 }

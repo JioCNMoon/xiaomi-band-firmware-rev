@@ -1,4 +1,4 @@
-//  @ 0xc257ecc  (thumb)
+// FUN_0c257ecc @ 0xc257ecc  (thumb)
 
 void FUN_0c257ecc(undefined1 param_1,undefined2 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -18,7 +18,7 @@ void FUN_0c257ecc(undefined1 param_1,undefined2 param_2,undefined4 param_3,undef
   uStack_16e = 10;
   uStack_16f = param_1;
   func_0x0c4349f0(auStack_168,auStack_258,0xe8);
-  func_0x0c44f53e(&uStack_170);
+  FUN_0c44f53e(&uStack_170);
   return;
 }
 

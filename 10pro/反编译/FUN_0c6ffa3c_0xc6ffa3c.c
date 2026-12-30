@@ -1,0 +1,14 @@
+// FUN_0c6ffa3c @ 0xc6ffa3c  (thumb)
+
+void FUN_0c6ffa3c(undefined4 *param_1)
+
+{
+  param_1[1] = 0;
+  param_1[2] = 0;
+  param_1[3] = 0;
+  param_1[4] = 0;
+  *param_1 = 0;
+  return;
+}
+
+

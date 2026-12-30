@@ -1,4 +1,4 @@
-// check_open_user_debug @ 0xc8bd5ee  (FUN_0c3a2658)
+// check_open_user_debug @ 0xc8bd5ee  (thumb)
 
 void check_open_user_debug(int param_1,uint param_2)
 

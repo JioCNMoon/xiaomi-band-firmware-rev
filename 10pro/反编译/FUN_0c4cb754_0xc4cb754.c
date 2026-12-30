@@ -1,4 +1,4 @@
-// FUN_0c4cb754 @ 0xc4cb754  (FUN_0c3a2658)
+// FUN_0c4cb754 @ 0xc4cb754  (thumb)
 
 bool FUN_0c4cb754(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -21,11 +21,11 @@ bool FUN_0c4cb754(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   uStack_70 = param_1;
   uStack_6c = param_2;
   func_0x0c4c8980(auStack_68,0,0x2c);
-  func_0x0c1349ac(&uStack_70,auStack_68);
+  FUN_0c1349ac(&uStack_70,auStack_68);
   func_0x0c4c8980(auStack_3c,0,0x2c);
-  func_0x0c1349ac(&uStack_78,auStack_3c);
-  func_0x0c130d20(3,0x2cbb496c,0x2cb7aa24,0x2cd28010,iStack_28,iStack_54,iStack_2c,iStack_58,
-                  iStack_20,iStack_4c);
+  FUN_0c1349ac(&uStack_78,auStack_3c);
+  FUN_0c130d20(3,0x2cbb496c,0x2cb7aa24,0x2cd28010,iStack_28,iStack_54,iStack_2c,iStack_58,iStack_20,
+               iStack_4c);
   if ((iStack_28 == iStack_54) && (iStack_2c == iStack_58)) {
     return iStack_20 == iStack_4c;
   }

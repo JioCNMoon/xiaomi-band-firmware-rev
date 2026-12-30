@@ -1,18 +1,18 @@
-//  @ 0xc281534  (thumb)
+// FUN_0c281534 @ 0xc281534  (thumb)
 
 void FUN_0c281534(void)
 
 {
   undefined4 uVar1;
   
-  uRam200cdf54 = func_0x0c44f5cc(0x2c67d89c);
-  func_0x0c06b0e8(6,0x2c6bf669,0x2c624167,0x2c6bfeb1,uRam200cdf54);
-  func_0x0c06e7ec(5);
+  uRam200cdf54 = FUN_0c44f5cc(0x2c67d89c);
+  FUN_0c06b0e8(6,0x2c6bf669,0x2c624167,0x2c6bfeb1,uRam200cdf54);
+  FUN_0c06e7ec(5);
   do {
     fRam200cdcfc = (float)FUN_0c281214();
     uRam200cdc80 = 0x200cdcfc;
-    func_0x0c09ba60(0x200cdc80);
-    func_0x0c06b0e8(6,0x2c643305,0x2c6bf68f,0x2c6bfeb1,(int)fRam200cdcfc);
+    FUN_0c09ba60(0x200cdc80);
+    FUN_0c06b0e8(6,0x2c643305,0x2c6bf68f,0x2c6bfeb1,(int)fRam200cdcfc);
     if (cRam200cdea2 == '\0') {
       if ((20.0 < fRam200cdcfc) ||
          (fRam200cdcfc == -5.0 || fRam200cdcfc < -5.0 != NAN(fRam200cdcfc))) {
@@ -58,7 +58,7 @@ LAB_0c281626:
     else {
       uVar1 = 0x1e;
     }
-    func_0x0c06e7ec(uVar1);
+    FUN_0c06e7ec(uVar1);
   } while( true );
 }
 

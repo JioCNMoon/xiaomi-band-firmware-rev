@@ -1,4 +1,4 @@
-//  @ 0xc1df474  (thumb)
+// FUN_0c1df474 @ 0xc1df474  (thumb)
 
 undefined4 FUN_0c1df474(undefined2 *param_1,char *param_2)
 
@@ -45,7 +45,7 @@ undefined4 FUN_0c1df474(undefined2 *param_1,char *param_2)
       FUN_0c1def2c(iVar1,uVar2 & 0xffff);
       return 0;
     }
-    func_0x0c434f68();
+    FUN_0c434f68();
     return 0;
   case 8:
     iVar4 = (int)*(float *)(param_2 + 4);
@@ -60,10 +60,10 @@ undefined4 FUN_0c1df474(undefined2 *param_1,char *param_2)
     uVar2 = (uint)(0.0 < *(float *)(param_2 + 4) * 255.0) * (int)(*(float *)(param_2 + 4) * 255.0) &
             0xff;
     if (*(char *)(param_1 + 1) == '\x01') {
-      func_0x0c1c2fca(iVar1,uVar2,0);
+      FUN_0c1c2fca(iVar1,uVar2,0);
       return 0;
     }
-    func_0x0c435086(iVar1,uVar2);
+    FUN_0c435086(iVar1,uVar2);
     return 0;
   default:
     goto LAB_0c1df4ba;
@@ -74,10 +74,10 @@ undefined4 FUN_0c1df474(undefined2 *param_1,char *param_2)
     else {
       uVar3 = *(undefined4 *)(param_2 + 4);
     }
-    func_0x0c1c2f3a(iVar1,uVar3,0);
+    FUN_0c1c2f3a(iVar1,uVar3,0);
     goto LAB_0c1df4ba;
   }
-  func_0x0c1c2e8a(iVar1,uVar3,iVar4,0);
+  ru_RU(iVar1,uVar3,iVar4,0);
 LAB_0c1df4ba:
   return 0;
 }

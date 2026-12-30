@@ -1,4 +1,4 @@
-//  @ 0xc3d17d0  (thumb)
+// FUN_0c3d17d0 @ 0xc3d17d0  (thumb)
 
 /* WARNING: Heritage AFTER dead removal. Example location: s1 : 0x0c3d184c */
 /* WARNING: Restarted to delay deadcode elimination for space: register */
@@ -33,7 +33,7 @@ void FUN_0c3d17d0(float param_1,undefined4 param_2,int param_3,uint param_4)
       iVar1 = uVar4 * iVar1;
       uVar4 = uVar4 + 1;
     }
-    uVar8 = func_0x0c485fe4(iVar1);
+    uVar8 = FUN_0c485fe4(iVar1);
     uVar4 = 1;
     iVar1 = 1;
     while( true ) {
@@ -48,27 +48,27 @@ void FUN_0c3d17d0(float param_1,undefined4 param_2,int param_3,uint param_4)
       iVar3 = uVar4 * iVar3;
       uVar4 = uVar4 + 1;
     }
-    uVar9 = func_0x0c485fe4(iVar3 * iVar1);
-    uVar9 = func_0x0c48632c((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),(int)uVar9,
-                            (int)((ulonglong)uVar9 >> 0x20));
-    uVar8 = func_0x0c485fe4(uVar7);
-    uVar2 = func_0x0c486028();
-    uVar8 = func_0x0c48f2f8(uVar2,param_2,(int)uVar8,(int)((ulonglong)uVar8 >> 0x20));
+    uVar9 = FUN_0c485fe4(iVar3 * iVar1);
+    uVar9 = FUN_0c48632c((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),(int)uVar9,
+                         (int)((ulonglong)uVar9 >> 0x20));
+    uVar8 = FUN_0c485fe4(uVar7);
+    uVar2 = FUN_0c486028();
+    uVar8 = FUN_0c48f2f8(uVar2,param_2,(int)uVar8,(int)((ulonglong)uVar8 >> 0x20));
     uVar5 = (undefined4)((ulonglong)uVar8 >> 0x20);
-    uVar8 = func_0x0c4860d8((int)uVar9,(int)((ulonglong)uVar9 >> 0x20),(int)uVar8,uVar5);
-    uVar9 = func_0x0c486004(param_4 - uVar7);
-    uVar2 = func_0x0c486028(1.0 - param_1);
-    func_0x0c48f2f8(uVar2,uVar5,(int)uVar9,(int)((ulonglong)uVar9 >> 0x20));
-    uVar9 = func_0x0c486004(*(undefined4 *)(param_3 + uVar7 * 4));
-    uVar8 = func_0x0c4860d8((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),extraout_s0,extraout_s1);
-    uVar8 = func_0x0c4860d8((int)uVar9,(int)((ulonglong)uVar9 >> 0x20),(int)uVar8,
-                            (int)((ulonglong)uVar8 >> 0x20));
-    uVar8 = func_0x0c485d6c(uStack_40,uStack_3c,(int)uVar8,(int)((ulonglong)uVar8 >> 0x20));
+    uVar8 = FUN_0c4860d8((int)uVar9,(int)((ulonglong)uVar9 >> 0x20),(int)uVar8,uVar5);
+    uVar9 = FUN_0c486004(param_4 - uVar7);
+    uVar2 = FUN_0c486028(1.0 - param_1);
+    FUN_0c48f2f8(uVar2,uVar5,(int)uVar9,(int)((ulonglong)uVar9 >> 0x20));
+    uVar9 = FUN_0c486004(*(undefined4 *)(param_3 + uVar7 * 4));
+    uVar8 = FUN_0c4860d8((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),extraout_s0,extraout_s1);
+    uVar8 = FUN_0c4860d8((int)uVar9,(int)((ulonglong)uVar9 >> 0x20),(int)uVar8,
+                         (int)((ulonglong)uVar8 >> 0x20));
+    uVar8 = FUN_0c485d6c(uStack_40,uStack_3c,(int)uVar8,(int)((ulonglong)uVar8 >> 0x20));
     uVar6 = uVar6 + 1;
     param_2 = extraout_s1;
   } while ((uVar6 & 0xff) <= param_4);
-  func_0x0c485d6c((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),0,0x3fe00000);
-  func_0x0c486638();
+  FUN_0c485d6c((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),0,0x3fe00000);
+  FUN_0c486638();
   return;
 }
 

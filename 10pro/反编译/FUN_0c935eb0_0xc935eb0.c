@@ -1,7 +1,6 @@
-// FUN_0c935eb0 @ 0xc935eb0  (FUN_0c3a2658)
+// FUN_0c935eb0 @ 0xc935eb0  (thumb)
 
-undefined4
-FUN_0c935eb0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+undefined4 FUN_0c935eb0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
   int *piVar1;
@@ -16,7 +15,7 @@ FUN_0c935eb0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_
     (**(code **)(*piVar1 + 0x20))(piVar1,1);
     *(undefined4 *)(param_1 + 0x270) = 0;
   }
-  func_0x0c8c903c(param_1);
+  FUN_0c8c903c(param_1);
   return 0;
 }
 

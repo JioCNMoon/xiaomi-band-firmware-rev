@@ -1,4 +1,4 @@
-//  @ 0xc4c0572  (thumb)
+// FUN_0c4c0572 @ 0xc4c0572  (thumb)
 
 undefined4
 FUN_0c4c0572(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
@@ -18,9 +18,9 @@ FUN_0c4c0572(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined
     puVar1[0xf] = param_1[8];
   }
   if (puVar1[4] == 0) {
-    puVar1[4] = 0xc53fba5;
+    puVar1[4] = &UNK_0c53fba5;
   }
-  puVar1[2] = 0xc53fe19;
+  puVar1[2] = &UNK_0c53fe19;
   FUN_0c4bf3b4(0x200edde0,1000,0x10);
   FUN_0c4bdad6(0x2c7af298);
   FUN_0c4bdad6(0x2c7af2a6);

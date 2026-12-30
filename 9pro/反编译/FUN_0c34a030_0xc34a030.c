@@ -1,4 +1,4 @@
-//  @ 0xc34a030  (thumb)
+// FUN_0c34a030 @ 0xc34a030  (thumb)
 
 void FUN_0c34a030(int param_1)
 
@@ -14,7 +14,7 @@ void FUN_0c34a030(int param_1)
   uint uStack_38;
   int iStack_34;
   
-  func_0x0c03b094(4,&uStack_38);
+  FUN_0c03b094(4,&uStack_38);
   if ((cRam200d5611 == '\0') ||
      (iVar4 = *(int *)(param_1 + 0x2c) +
               (uint)CARRY4(*(uint *)(param_1 + 0x38),*(uint *)(param_1 + 0x28)),
@@ -24,13 +24,13 @@ void FUN_0c34a030(int param_1)
 LAB_0c34a0c2:
     iVar4 = FUN_0c3413d0(7);
     if (iVar4 != 0) {
-      func_0x0c06b0e8(7,0x2c703c55,*(undefined4 *)(param_1 + 0x44),*(undefined4 *)(param_1 + 0x3c),
-                      uStack_38 - *(uint *)(param_1 + 0x28),
-                      (iStack_34 - *(int *)(param_1 + 0x2c)) -
-                      (uint)(uStack_38 < *(uint *)(param_1 + 0x28)));
+      FUN_0c06b0e8(7,0x2c703c55,*(undefined4 *)(param_1 + 0x44),*(undefined4 *)(param_1 + 0x3c),
+                   uStack_38 - *(uint *)(param_1 + 0x28),
+                   (iStack_34 - *(int *)(param_1 + 0x2c)) -
+                   (uint)(uStack_38 < *(uint *)(param_1 + 0x28)));
     }
-    func_0x0c070790(param_1);
-    func_0x0c3398b8(iRam200d5618);
+    FUN_0c070790(param_1);
+    FUN_0c3398b8(iRam200d5618);
     iRam200d5618 = 0;
     cRam200d5611 = '\0';
   }
@@ -47,7 +47,7 @@ LAB_0c34a0c2:
           iVar4 = 0x2c704f76;
           uVar3 = 0x2c703bb2;
 LAB_0c34a0be:
-          func_0x0c06b0e8(uVar1,uVar3,iVar4);
+          FUN_0c06b0e8(uVar1,uVar3,iVar4);
         }
         goto LAB_0c34a0c2;
       }
@@ -64,7 +64,7 @@ LAB_0c34a0be:
       uRam200ad7d2 = uRam200ad7d2 + 1;
       iVar2 = FUN_0c3413d0(7);
       if (iVar2 != 0) {
-        func_0x0c06b0e8(7,0x2c703bdf,*(undefined4 *)(param_1 + 0x3c),uRam200ad7d2);
+        FUN_0c06b0e8(7,0x2c703bdf,*(undefined4 *)(param_1 + 0x3c),uRam200ad7d2);
       }
       if (iVar4 != 0) {
         iVar2 = FUN_0c3413d0(3);
@@ -81,8 +81,8 @@ LAB_0c34a0be:
     *(undefined4 *)(param_1 + 0x40) = 0;
 LAB_0c34a074:
     if (iRam200d5618 == 0) {
-      iVar4 = func_0x0c0653c0();
-      iRam200d5618 = func_0x0c339864(iVar4 % 5 + 10,1,&UNK_0c3ca031,param_1);
+      iVar4 = FUN_0c0653c0();
+      iRam200d5618 = FUN_0c339864(iVar4 % 5 + 10,1,&UNK_0c3ca031,param_1);
     }
   }
   return;

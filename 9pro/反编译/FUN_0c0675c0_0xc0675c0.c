@@ -1,4 +1,4 @@
-//  @ 0xc0675c0  (thumb)
+// FUN_0c0675c0 @ 0xc0675c0  (thumb)
 
 void FUN_0c0675c0(char *param_1,int param_2,int param_3)
 

@@ -40,10 +40,10 @@ void AlgoGoodixSpO2(uint *param_1,int param_2,int param_3,int param_4)
   uVar14 = uVar11 + (uVar11 >> 2);
   iStack_2c = param_3;
   do {
-    uVar4 = func_0x0c083a68(iStack_2c);
-    uVar5 = func_0x0c083a68(iStack_2c + 4);
-    uVar6 = func_0x0c083a68(iStack_2c + 8);
-    uVar7 = func_0x0c083a68(iStack_2c + 0xc);
+    uVar4 = algo_osahs_mem(iStack_2c);
+    uVar5 = algo_osahs_mem(iStack_2c + 4);
+    uVar6 = algo_osahs_mem(iStack_2c + 8);
+    uVar7 = algo_osahs_mem(iStack_2c + 0xc);
     uVar21 = uVar15 + uVar4;
     uVar20 = (uint)CARRY4(uVar15,uVar4) + uVar19 + uVar5;
     uVar15 = (uint)CARRY4(uVar19,uVar5) + (uint)CARRY4((uint)CARRY4(uVar15,uVar4),uVar19 + uVar5);

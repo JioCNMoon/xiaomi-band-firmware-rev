@@ -1,4 +1,4 @@
-//  @ 0xc3cdd14  (thumb)
+// FUN_0c3cdd14 @ 0xc3cdd14  (thumb)
 
 void FUN_0c3cdd14(undefined4 param_1,undefined4 param_2)
 
@@ -47,7 +47,7 @@ void FUN_0c3cdd14(undefined4 param_1,undefined4 param_2)
         piVar4 = *(int **)(unaff_r7 + 8);
       }
     } while (iVar5 == 0);
-    func_0x0c1d7f1e(0x200d1210,0x200d1104,unaff_r5,0);
+    FUN_0c1d7f1e(0x200d1210,0x200d1104,unaff_r5,0);
     sVar1 = *(short *)(unaff_r5 + 1);
     *(short *)(unaff_r8 + 2) = *(short *)(unaff_r8 + 2) - sVar1;
     unaff_r5[2] = 0x200d1100;

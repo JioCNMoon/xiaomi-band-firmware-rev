@@ -1,4 +1,4 @@
-// FUN_0c0cd9c4 @ 0xc0cd9c4  (FUN_0c3a2658)
+// FUN_0c0cd9c4 @ 0xc0cd9c4  (thumb)
 
 undefined4
 FUN_0c0cd9c4(undefined4 param_1,undefined4 param_2,float *param_3,float *param_4,float *param_5,int *param_6)
@@ -41,7 +41,7 @@ FUN_0c0cd9c4(undefined4 param_1,undefined4 param_2,float *param_3,float *param_4
     }
     uVar2 = 0x20;
   }
-  func_0x0c0d8594(1,0xffffffff,uVar2,param_4,param_4);
+  connected(1,0xffffffff,uVar2,param_4,param_4);
   return 0xffffffff;
 }
 

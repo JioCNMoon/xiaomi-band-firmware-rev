@@ -1,4 +1,4 @@
-//  @ 0xc2fdbc0  (thumb)
+// FUN_0c2fdbc0 @ 0xc2fdbc0  (thumb)
 
 /* WARNING: Restarted to delay deadcode elimination for space: stack */
 
@@ -15,7 +15,7 @@ uint FUN_0c2fdbc0(undefined4 param_1,undefined4 param_2,uint param_3)
   uVar1 = FUN_0c2fc0d0(param_1,&puStack_28);
   if ((int)uVar1 < 0) goto LAB_0c2fdc38;
   if (puStack_28 == (uint *)0x0) {
-    func_0x0c064b8a(0x2c6f08f5,0x13e,0);
+    FUN_0c064b8a(0x2c6f08f5,0x13e,0);
   }
   if (puStack_28[4] == 0) {
 LAB_0c2fdc90:
@@ -66,7 +66,7 @@ code_r0x0c2fdc9c:
     }
   }
 LAB_0c2fdc38:
-  piVar2 = (int *)func_0x0c064120();
+  piVar2 = (int *)nfc_app_bridge_sem_timedwait();
   *piVar2 = -uVar1;
   return 0xffffffff;
 }

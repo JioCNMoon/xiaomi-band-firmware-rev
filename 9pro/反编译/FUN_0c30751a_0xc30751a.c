@@ -1,4 +1,4 @@
-//  @ 0xc30751a  (thumb)
+// FUN_0c30751a @ 0xc30751a  (thumb)
 
 void FUN_0c30751a(int param_1,int param_2,uint param_3,uint param_4)
 

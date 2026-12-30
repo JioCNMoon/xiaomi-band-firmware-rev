@@ -1,4 +1,4 @@
-//  @ 0xc37bbb2  (thumb)
+// FUN_0c37bbb2 @ 0xc37bbb2  (thumb)
 
 char * FUN_0c37bbb2(void)
 
@@ -8,7 +8,7 @@ char * FUN_0c37bbb2(void)
   char *pcVar1;
   
   do {
-    func_0x0c064b80();
+    FUN_0c064b80();
     do {
       FUN_0c3754e0();
       if ((unaff_r4 == unaff_r6) || (*unaff_r4 != '|')) {

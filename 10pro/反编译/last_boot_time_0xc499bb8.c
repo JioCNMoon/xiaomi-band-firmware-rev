@@ -1,4 +1,4 @@
-// last_boot_time @ 0xc499bb8  (FUN_0c3a2658)
+// last_boot_time @ 0xc499bb8  (thumb)
 
 int last_boot_time(int param_1,int param_2)
 
@@ -16,7 +16,7 @@ int last_boot_time(int param_1,int param_2)
   else {
     uVar1 = 0x2cbaaf90;
   }
-  iVar2 = func_0x0c31b204(uVar1,acStack_30,0x20);
+  iVar2 = FUN_0c31b204(uVar1,acStack_30,0x20);
   if (iVar2 == 0) {
     iVar2 = 0;
     iVar3 = 0;
@@ -27,13 +27,13 @@ int last_boot_time(int param_1,int param_2)
       *(undefined4 *)(param_1 + 8) = 0;
       return param_1;
     }
-    iVar3 = func_0x0c13097c(acStack_30,0x2cb343d8);
+    iVar3 = FUN_0c13097c(acStack_30,0x2cb343d8);
     if (iVar3 != 0) {
-      iVar3 = func_0x0c12bcd8();
+      iVar3 = FUN_0c12bcd8();
     }
-    iVar2 = func_0x0c13097c(0,0x2cc2b850);
+    iVar2 = FUN_0c13097c(0,0x2cc2b850);
     if (iVar2 != 0) {
-      iVar2 = func_0x0c12bcd8();
+      iVar2 = FUN_0c12bcd8();
     }
   }
   *(int *)(param_1 + 4) = iVar2;

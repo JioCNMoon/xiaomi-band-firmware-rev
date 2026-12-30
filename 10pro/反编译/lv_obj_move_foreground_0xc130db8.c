@@ -1,4 +1,4 @@
-// lv_obj_move_foreground @ 0xc130db8  (FUN_0c3a2658)
+// lv_obj_move_foreground @ 0xc130db8  (thumb)
 
 uint * lv_obj_move_foreground
                  (uint *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
@@ -21,10 +21,10 @@ uint * lv_obj_move_foreground
   }
   uVar3 = 0xc130df7;
   uStack_10 = param_4;
-  uVar1 = func_0x0c124180(0x2cb2a3e4,0x32,0);
+  uVar1 = FUN_0c124180(0x2cb2a3e4,0x32,0);
   puStack_18 = &uStack_10;
   uStack_14 = uVar3;
-  uVar2 = func_0x0c130e34(uVar1,auStack_38);
+  uVar2 = all_proxy(uVar1,auStack_38);
   return (uint *)(~uVar2 >> 0x1f);
 }
 

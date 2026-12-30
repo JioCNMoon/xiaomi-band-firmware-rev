@@ -17,7 +17,7 @@ void lvx_tileview_refresh(int *param_1,uint param_2,undefined4 *param_3)
     FUN_0c375498();
     uVar1 = 0x15555555;
     if (0x15555555 < param_2) {
-      func_0x0c064b80();
+      FUN_0c064b80();
       uVar1 = extraout_r1;
     }
     if ((uint)(param_1[2] - *param_1) < 0x7fffffed) {
@@ -26,7 +26,7 @@ void lvx_tileview_refresh(int *param_1,uint param_2,undefined4 *param_3)
         uVar1 = param_2;
       }
     }
-    func_0x0c19a3c0(param_1,uVar1);
+    FUN_0c19a3c0(param_1,uVar1);
     puVar7 = (undefined4 *)param_1[1];
     for (puVar3 = puVar7; puVar3 != puVar7 + param_2 * 3; puVar3 = puVar3 + 3) {
       if (puVar3 != (undefined4 *)0x0) {

@@ -34,7 +34,7 @@ code_r0x0c157112:
         return param_1;
       }
       if (*(char *)((int)puVar3 + 0x11) != '\0') {
-        func_0x0c4751e4();
+        FUN_0c4751e4();
         return 0;
       }
       uVar2 = *puVar3;

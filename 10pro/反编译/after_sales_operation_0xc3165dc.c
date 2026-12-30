@@ -1,4 +1,4 @@
-// after_sales_operation @ 0xc3165dc  (FUN_0c3a2658)
+// after_sales_operation @ 0xc3165dc  (thumb)
 
 undefined4 after_sales_operation(int param_1)
 
@@ -8,9 +8,9 @@ undefined4 after_sales_operation(int param_1)
   undefined4 uVar3;
   undefined4 uVar4;
   
-  iVar1 = gattc_connect_fail(param_1 + 0xd);
+  iVar1 = FUN_0c312af0(param_1 + 0xd);
   if ((iVar1 != 0) && (iVar1 = *(int *)(iVar1 + 0x1c), iVar1 != 0)) {
-    func_0x0c129b1c(iVar1);
+    FUN_0c129b1c(iVar1);
     if (*(int *)(param_1 + 0x2d) != 0) {
       *(int *)(iVar1 + 0xe10) = *(int *)(param_1 + 0x2d);
     }
@@ -33,7 +33,7 @@ undefined4 after_sales_operation(int param_1)
     *(undefined4 *)(iVar1 + 0xe44) = uVar2;
     *(undefined4 *)(iVar1 + 0xe48) = uVar3;
     *(undefined4 *)(iVar1 + 0xe4c) = uVar4;
-    func_0x0c144f08(iVar1);
+    FUN_0c144f08(iVar1);
     return 0;
   }
   return 0xfffffffe;

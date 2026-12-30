@@ -1,4 +1,4 @@
-// app_alipay_data_init @ 0xc9fc2a8  (FUN_0c3a2658)
+// app_alipay_data_init @ 0xc9fc2a8  (thumb)
 
 undefined4
 app_alipay_data_init
@@ -8,13 +8,13 @@ app_alipay_data_init
   int iVar1;
   undefined4 uVar2;
   
-  iVar1 = func_0x0c9fac7c(*(undefined4 *)(param_1 + 0x44));
+  iVar1 = FUN_0c9fac7c(*(undefined4 *)(param_1 + 0x44));
   if (iVar1 == 0) {
     uVar2 = 0xffffffff;
   }
   else {
     uVar2 = (**(code **)(param_1 + 0x48))(param_1,iVar1,param_3,*(code **)(param_1 + 0x48),param_5);
-    func_0x0c138ff8(iVar1);
+    aod_alarm_cb(iVar1);
   }
   return uVar2;
 }

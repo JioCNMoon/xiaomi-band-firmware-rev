@@ -1,4 +1,4 @@
-// collide_with_screen @ 0xc5c6574  (FUN_0c3a2658)
+// collide_with_screen @ 0xc5c6574  (thumb)
 
 void collide_with_screen(int param_1,int *param_2)
 

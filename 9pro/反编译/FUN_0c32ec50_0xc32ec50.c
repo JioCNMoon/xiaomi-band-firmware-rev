@@ -1,4 +1,4 @@
-//  @ 0xc32ec50  (thumb)
+// FUN_0c32ec50 @ 0xc32ec50  (thumb)
 
 undefined2 FUN_0c32ec50(int param_1)
 
@@ -21,9 +21,9 @@ undefined2 FUN_0c32ec50(int param_1)
     break;
   case 4:
     if ((int)((uint)*(ushort *)(param_1 + 2) << 0x1c) < 0) {
-      iVar2 = func_0x0c06674e(param_1 + 4,0x2c6f7ffc,0xc);
+      iVar2 = FUN_0c06674e(param_1 + 4,0x2c6f7ffc,0xc);
       if (iVar2 == 0) {
-        iVar2 = func_0x0c06674e(param_1 + 0x12,0x2c6f800a,2);
+        iVar2 = FUN_0c06674e(param_1 + 0x12,0x2c6f800a,2);
         if (iVar2 == 0) {
           uVar1 = *(undefined2 *)(param_1 + 0x10);
         }

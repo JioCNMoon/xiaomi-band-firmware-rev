@@ -1,4 +1,4 @@
-//  @ 0xc4bbe08  (thumb)
+// FUN_0c4bbe08 @ 0xc4bbe08  (thumb)
 
 undefined1 FUN_0c4bbe08(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
@@ -79,11 +79,11 @@ undefined1 FUN_0c4bbe08(undefined4 param_1,undefined4 param_2,undefined4 param_3
     *(int *)(iVar2 + 0x1670) = iVar6;
     *(int *)(iVar2 + 0x166c) = *(int *)(iVar2 + 0x1668);
     *(int *)(iVar2 + 0x1668) = iVar6;
-    uVar7 = func_0x0c486004((int)(short)iVar6 * (int)(short)iVar6 +
-                            (int)(short)iVar8 * (int)(short)iVar8 +
-                            (int)(short)iVar4 * (int)(short)iVar4);
-    uVar10 = func_0x0c489214(uVar7);
-    sVar3 = func_0x0c486638((int)uVar10,(int)((ulonglong)uVar10 >> 0x20));
+    uVar7 = FUN_0c486004((int)(short)iVar6 * (int)(short)iVar6 +
+                         (int)(short)iVar8 * (int)(short)iVar8 +
+                         (int)(short)iVar4 * (int)(short)iVar4);
+    uVar10 = FUN_0c489214(uVar7);
+    sVar3 = FUN_0c486638((int)uVar10,(int)((ulonglong)uVar10 >> 0x20));
     for (uVar5 = 4; iVar2 = iRam200f0ad8, uVar5 != 0; uVar5 = uVar5 - 1 & 0xffff) {
       *(undefined2 *)(iRam200f0ad8 + (uVar5 + 0xaf0) * 2) =
            *(undefined2 *)(iRam200f0ad8 + (uVar5 + 0xaef) * 2);

@@ -1,4 +1,4 @@
-// __ce__ @ 0xc023c94  (FUN_0c3a2658)
+// __ce__ @ 0xc023c94  (thumb)
 
 void __ce__(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

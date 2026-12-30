@@ -1,4 +1,4 @@
-// watchface_config_peek_watchface_base_info @ 0xc97d54c  (FUN_0c3a2658)
+// watchface_config_peek_watchface_base_info @ 0xc97d54c  (thumb)
 
 undefined4
 watchface_config_peek_watchface_base_info
@@ -8,7 +8,7 @@ watchface_config_peek_watchface_base_info
   undefined4 uVar1;
   
   if (iRam2013dbbc == 0) {
-    func_0x0c130d20(3,0x2cca91ec);
+    FUN_0c130d20(3,0x2cca91ec);
     uVar1 = 0xffffffff;
   }
   else {

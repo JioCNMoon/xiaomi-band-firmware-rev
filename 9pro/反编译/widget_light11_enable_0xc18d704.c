@@ -57,13 +57,14 @@ void widget_light11_enable(undefined4 *param_1,int *param_2,int *param_3,undefin
           while (puVar6 = puVar9, uVar2 < (uint)puVar6[4]) {
             puVar3 = puVar6;
             puVar9 = (undefined4 *)*puVar6;
-            if ((undefined4 *)*puVar6 == (undefined4 *)0x0) goto LAB_0c18d768;
+            if ((undefined4 *)*puVar6 == (undefined4 *)0x0)
+            goto watchface_config_delete_album_image;
           }
           puVar9 = (undefined4 *)puVar6[1];
         } while ((undefined4 *)puVar6[1] != (undefined4 *)0x0);
         puVar3 = puVar6 + 1;
       }
-LAB_0c18d768:
+watchface_config_delete_album_image:
       trial_restore_last_wf(param_1,puVar6,puVar3,piVar8,param_4);
       piVar5 = piVar4;
       if ((piVar4 != (int *)0x0) && (piVar5 = (int *)piVar4[2], piVar5 != (int *)0x0)) {
@@ -103,20 +104,20 @@ LAB_0c18d768:
       piVar8 = piVar4;
       piVar4 = piVar5;
     } while (bVar11);
-    func_0x0c475008(piVar8);
+    FUN_0c475008(piVar8);
     if (piVar4 != (int *)0x0) {
       do {
         piVar8 = piVar4;
         piVar4 = (int *)piVar8[2];
       } while (piVar4 != (int *)0x0);
-      func_0x0c475008(piVar8);
+      FUN_0c475008(piVar8);
     }
   }
   do {
     if (param_2 == param_3) {
       return;
     }
-    iVar1 = func_0x0c4916d8(0x14);
+    iVar1 = FUN_0c4916d8(0x14);
     puVar7 = (undefined4 *)param_1[1];
     uVar2 = param_2[4];
     *(uint *)(iVar1 + 0x10) = uVar2;

@@ -33,8 +33,8 @@ int lv_event_get_draw_ctx
         if (iVar2 != 1) {
           iVar1 = 0;
         }
-        iVar1 = func_0x0c0a9370(iVar1,param_4,param_6,param_5,*param_2,*(undefined4 *)(param_2 + 4),
-                                param_7);
+        iVar1 = FUN_0c0a9370(iVar1,param_4,param_6,param_5,*param_2,*(undefined4 *)(param_2 + 4),
+                             param_7);
         if (iVar1 != 0) {
           return iVar1;
         }
@@ -46,7 +46,7 @@ int lv_event_get_draw_ctx
       }
     }
     else if (param_2 == (undefined1 *)0x0) {
-      iVar1 = func_0x0c452114(param_3,param_4,param_5,param_6,param_7,param_8);
+      iVar1 = FUN_0c452114(param_3,param_4,param_5,param_6,param_7,param_8);
       return iVar1;
     }
   }

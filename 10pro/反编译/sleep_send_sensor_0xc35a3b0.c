@@ -1,4 +1,4 @@
-// sleep_send_sensor @ 0xc35a3b0  (FUN_0c3a2658)
+// sleep_send_sensor @ 0xc35a3b0  (thumb)
 
 float sleep_send_sensor(float param_1)
 
@@ -19,16 +19,16 @@ float sleep_send_sensor(float param_1)
     if (fVar2 < in_s14 != (NAN(fVar2) || NAN(in_s14))) {
       fVar2 = in_s14 - fVar2;
     }
-    uVar4 = func_0x0c67ddfc(fVar2);
-    iVar1 = func_0x0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,0x3f50624d);
+    uVar4 = FUN_0c67ddfc(fVar2);
+    iVar1 = FUN_0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,0x3f50624d);
     if (iVar1 != 0) {
       fVar2 = (param_1 / fVar3 + fVar3) * 0.5;
       fVar3 = fVar2 - fVar3;
       if (fVar3 < 0.0 != NAN(fVar3)) {
         fVar3 = 0.0 - fVar3;
       }
-      uVar4 = func_0x0c67ddfc(fVar3);
-      iVar1 = func_0x0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,0x3f50624d);
+      uVar4 = FUN_0c67ddfc(fVar3);
+      iVar1 = FUN_0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,0x3f50624d);
       if (iVar1 == 0) {
         return fVar2;
       }
@@ -37,16 +37,16 @@ float sleep_send_sensor(float param_1)
       if (fVar2 < 0.0 != NAN(fVar2)) {
         fVar2 = 0.0 - fVar2;
       }
-      uVar4 = func_0x0c67ddfc(fVar2);
-      iVar1 = func_0x0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,0x3f50624d);
+      uVar4 = FUN_0c67ddfc(fVar2);
+      iVar1 = FUN_0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,0x3f50624d);
       if (iVar1 != 0) {
         fVar2 = (param_1 / fVar3 + fVar3) * 0.5;
         fVar3 = fVar2 - fVar3;
         if (fVar3 < 0.0 != NAN(fVar3)) {
           fVar3 = 0.0 - fVar3;
         }
-        uVar4 = func_0x0c67ddfc(fVar3);
-        iVar1 = func_0x0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,0x3f50624d);
+        uVar4 = FUN_0c67ddfc(fVar3);
+        iVar1 = FUN_0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,0x3f50624d);
         if (iVar1 == 0) {
           return fVar2;
         }
@@ -55,16 +55,16 @@ float sleep_send_sensor(float param_1)
         if (fVar2 < 0.0 != NAN(fVar2)) {
           fVar2 = 0.0 - fVar2;
         }
-        uVar4 = func_0x0c67ddfc(fVar2);
-        iVar1 = func_0x0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,0x3f50624d);
+        uVar4 = FUN_0c67ddfc(fVar2);
+        iVar1 = FUN_0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,0x3f50624d);
         if (iVar1 != 0) {
           fVar2 = (param_1 / fVar3 + fVar3) * 0.5;
           fVar3 = fVar2 - fVar3;
           if (fVar3 < 0.0 != NAN(fVar3)) {
             fVar3 = 0.0 - fVar3;
           }
-          uVar4 = func_0x0c67ddfc(fVar3);
-          iVar1 = func_0x0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,0x3f50624d);
+          uVar4 = FUN_0c67ddfc(fVar3);
+          iVar1 = FUN_0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,0x3f50624d);
           if (iVar1 == 0) {
             return fVar2;
           }
@@ -73,17 +73,16 @@ float sleep_send_sensor(float param_1)
           if (fVar2 < 0.0 != NAN(fVar2)) {
             fVar2 = 0.0 - fVar2;
           }
-          uVar4 = func_0x0c67ddfc(fVar2);
-          iVar1 = func_0x0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,0x3f50624d);
+          uVar4 = FUN_0c67ddfc(fVar2);
+          iVar1 = FUN_0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,0x3f50624d);
           if (iVar1 != 0) {
             fVar2 = (param_1 / fVar3 + fVar3) * 0.5;
             fVar3 = fVar2 - fVar3;
             if (fVar3 < 0.0 != NAN(fVar3)) {
               fVar3 = 0.0 - fVar3;
             }
-            uVar4 = func_0x0c67ddfc(fVar3);
-            iVar1 = func_0x0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,0x3f50624d
-                                   );
+            uVar4 = FUN_0c67ddfc(fVar3);
+            iVar1 = FUN_0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,0x3f50624d);
             if (iVar1 == 0) {
               return fVar2;
             }
@@ -92,18 +91,17 @@ float sleep_send_sensor(float param_1)
             if (fVar2 < 0.0 != NAN(fVar2)) {
               fVar2 = 0.0 - fVar2;
             }
-            uVar4 = func_0x0c67ddfc(fVar2);
-            iVar1 = func_0x0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,0x3f50624d
-                                   );
+            uVar4 = FUN_0c67ddfc(fVar2);
+            iVar1 = FUN_0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,0x3f50624d);
             if (iVar1 != 0) {
               fVar2 = (param_1 / fVar3 + fVar3) * 0.5;
               fVar3 = fVar2 - fVar3;
               if (fVar3 < 0.0 != NAN(fVar3)) {
                 fVar3 = 0.0 - fVar3;
               }
-              uVar4 = func_0x0c67ddfc(fVar3);
-              iVar1 = func_0x0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,
-                                      0x3f50624d);
+              uVar4 = FUN_0c67ddfc(fVar3);
+              iVar1 = FUN_0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,0x3f50624d)
+              ;
               if (iVar1 == 0) {
                 return fVar2;
               }
@@ -112,18 +110,18 @@ float sleep_send_sensor(float param_1)
               if (fVar2 < 0.0 != NAN(fVar2)) {
                 fVar2 = 0.0 - fVar2;
               }
-              uVar4 = func_0x0c67ddfc(fVar2);
-              iVar1 = func_0x0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,
-                                      0x3f50624d);
+              uVar4 = FUN_0c67ddfc(fVar2);
+              iVar1 = FUN_0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,0x3f50624d)
+              ;
               if (iVar1 != 0) {
                 fVar2 = (param_1 / fVar3 + fVar3) * 0.5;
                 fVar3 = fVar2 - fVar3;
                 if (fVar3 < 0.0 != NAN(fVar3)) {
                   fVar3 = 0.0 - fVar3;
                 }
-                uVar4 = func_0x0c67ddfc(fVar3);
-                iVar1 = func_0x0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,
-                                        0x3f50624d);
+                uVar4 = FUN_0c67ddfc(fVar3);
+                iVar1 = FUN_0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,
+                                     0x3f50624d);
                 if (iVar1 == 0) {
                   return fVar2;
                 }
@@ -132,18 +130,18 @@ float sleep_send_sensor(float param_1)
                 if (fVar2 < 0.0 != NAN(fVar2)) {
                   fVar2 = 0.0 - fVar2;
                 }
-                uVar4 = func_0x0c67ddfc(fVar2);
-                iVar1 = func_0x0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,
-                                        0x3f50624d);
+                uVar4 = FUN_0c67ddfc(fVar2);
+                iVar1 = FUN_0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,
+                                     0x3f50624d);
                 if (iVar1 != 0) {
                   fVar2 = (param_1 / fVar3 + fVar3) * 0.5;
                   fVar3 = fVar2 - fVar3;
                   if (fVar3 < 0.0 != NAN(fVar3)) {
                     fVar3 = 0.0 - fVar3;
                   }
-                  uVar4 = func_0x0c67ddfc(fVar3);
-                  iVar1 = func_0x0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,
-                                          0x3f50624d);
+                  uVar4 = FUN_0c67ddfc(fVar3);
+                  iVar1 = FUN_0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,
+                                       0x3f50624d);
                   if (iVar1 == 0) {
                     return fVar2;
                   }
@@ -152,9 +150,9 @@ float sleep_send_sensor(float param_1)
                   if (fVar2 < 0.0 != NAN(fVar2)) {
                     fVar2 = 0.0 - fVar2;
                   }
-                  uVar4 = func_0x0c67ddfc(fVar2);
-                  iVar1 = func_0x0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,
-                                          0x3f50624d);
+                  uVar4 = FUN_0c67ddfc(fVar2);
+                  iVar1 = FUN_0c67e3cc((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0xd2f1a9fc,
+                                       0x3f50624d);
                   if (iVar1 != 0) {
                     fVar3 = (param_1 / fVar3 + fVar3) * 0.5;
                   }

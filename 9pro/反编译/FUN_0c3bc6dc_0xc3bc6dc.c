@@ -1,4 +1,4 @@
-//  @ 0xc3bc6dc  (thumb)
+// FUN_0c3bc6dc @ 0xc3bc6dc  (thumb)
 
 int FUN_0c3bc6dc(short param_1)
 
@@ -12,8 +12,8 @@ int FUN_0c3bc6dc(short param_1)
     iVar1 = 0;
   }
   else {
-    func_0x0c1baf42();
-    func_0x0c1baf58();
+    FUN_0c1baf42();
+    FUN_0c1baf58();
   }
   return iVar1;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc4ae896  (thumb)
+// FUN_0c4ae896 @ 0xc4ae896  (thumb)
 
 void FUN_0c4ae896(uint param_1,undefined4 param_2,int param_3,uint param_4)
 
@@ -161,7 +161,7 @@ LAB_0c4ae7ac:
           } while (iVar8 != 2);
           if (-1 < (int)((uint)*(byte *)(unaff_r5 * 0x78 + 0x200eaa99) << 0x1e)) {
             if (*(char *)(iVar12 + 0xeb) != '\0') {
-              iVar8 = func_0x0c4b2024(*(undefined4 *)(iVar12 + 0xec));
+              iVar8 = FUN_0c4b2024(*(undefined4 *)(iVar12 + 0xec));
               if (iVar8 != 0) {
                 func_0x0c434630(0x42,0x2c7aca8e,unaff_r5,iVar8);
               }
@@ -218,7 +218,7 @@ LAB_0c4ae9a2:
             }
             if ((uVar10 == 0) && ((uVar13 & 0x10) != 0)) {
               unaff_r4[0xc] = unaff_r4[0xc] & 0xffffffef;
-              iVar8 = func_0x0c4b2010(*(undefined4 *)(iVar12 + 0xec),0xa0);
+              iVar8 = FUN_0c4b2010(*(undefined4 *)(iVar12 + 0xec),0xa0);
               if (iVar8 != 0) {
                 func_0x0c434630(0x42,0x2c7acaeb,unaff_r5,iVar8);
               }

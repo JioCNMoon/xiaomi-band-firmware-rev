@@ -1,4 +1,4 @@
-// FUN_0c224a18 @ 0xc224a18  (FUN_0c3a2658)
+// FUN_0c224a18 @ 0xc224a18  (thumb)
 
 void FUN_0c224a18(int *param_1,int param_2)
 
@@ -12,7 +12,7 @@ void FUN_0c224a18(int *param_1,int param_2)
   (**(code **)(iVar1 + 0x40))
             (param_2,*(undefined4 *)(iVar1 + 0x4c),*(undefined4 *)(iVar1 + 0x50),
              *(undefined4 *)(iVar1 + 0x44));
-  ssh(iVar1);
+  aod_alarm_cb(iVar1);
   return;
 }
 

@@ -19,9 +19,9 @@ void appID(int param_1,int param_2,int param_3)
   }
   uStack_30 = 0x2c745d00;
   uStack_28 = *(undefined4 *)(param_2 + 0x240);
-  func_0x0c3a09c8(*(int *)(param_1 + 4) + 4,&uStack_30);
-  func_0x0c37de68(&uStack_30);
-  func_0x0c383038(param_1,param_2,param_3);
+  FUN_0c3a09c8(*(int *)(param_1 + 4) + 4,&uStack_30);
+  stay_normal(&uStack_30);
+  FUN_0c383038(param_1,param_2,param_3);
   return;
 }
 

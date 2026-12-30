@@ -12,8 +12,8 @@ undefined4 tms_cityConfig_update_data(undefined4 *param_1)
     *puVar1 = 9;
   }
   else {
-    uVar2 = func_0x0c2fdba4(*param_1);
-    func_0x0c070790(param_1);
+    uVar2 = FUN_0c2fdba4(*param_1);
+    FUN_0c070790(param_1);
   }
   return uVar2;
 }

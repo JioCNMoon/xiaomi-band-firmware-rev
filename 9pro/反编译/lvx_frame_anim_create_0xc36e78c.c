@@ -19,12 +19,12 @@ undefined8 lvx_frame_anim_create(undefined4 param_1)
   iVar1 = FUN_0c36e330();
   piVar2 = *(int **)(iVar1 + 0x30);
   if (piVar2 != (int *)0x0) {
-    func_0x0c35ca36(param_1,auStack_28,in_stack_00000004[2],in_stack_00000004[3],uVar3,uVar4);
-    uStack_24 = func_0x0c35c2f8(param_1,extraout_r1,in_stack_00000004[4],in_stack_00000004[5]);
+    FUN_0c35ca36(param_1,auStack_28,in_stack_00000004[2],in_stack_00000004[3],uVar3,uVar4);
+    uStack_24 = FUN_0c35c2f8(param_1,extraout_r1,in_stack_00000004[4],in_stack_00000004[5]);
     auStack_30[0] = 3;
     puStack_2c = auStack_28;
     iVar1 = (**(code **)(*piVar2 + 0xa0))(piVar2,0x2c73eed7,auStack_30);
-    func_0x0c14c12c(param_1,uStack_24);
+    FUN_0c14c12c(param_1,uStack_24);
     if (iVar1 == 0) {
       uVar3 = 1;
       goto LAB_0c36e7e8;

@@ -1,4 +1,4 @@
-//  @ 0xc08b364  (thumb)
+// FUN_0c08b364 @ 0xc08b364  (thumb)
 
 void FUN_0c08b364(byte *param_1,int *param_2)
 

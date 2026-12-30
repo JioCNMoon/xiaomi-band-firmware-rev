@@ -1,4 +1,4 @@
-//  @ 0xc23899c  (thumb)
+// FUN_0c23899c @ 0xc23899c  (thumb)
 
 void FUN_0c23899c(void)
 
@@ -11,7 +11,7 @@ void FUN_0c23899c(void)
   if (in_NG != in_OV) {
     *(undefined1 *)(unaff_r7 + 8) = in_r3;
   }
-  func_0x0c44f53e();
+  FUN_0c44f53e();
   return;
 }
 

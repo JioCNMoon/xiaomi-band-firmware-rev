@@ -1,4 +1,4 @@
-// tms_cityConfig_update @ 0xc97197c  (FUN_0c3a2658)
+// tms_cityConfig_update @ 0xc97197c  (thumb)
 
 bool tms_cityConfig_update(undefined4 param_1)
 

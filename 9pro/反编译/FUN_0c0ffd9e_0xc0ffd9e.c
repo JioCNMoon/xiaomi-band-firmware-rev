@@ -1,4 +1,4 @@
-//  @ 0xc0ffd9e  (thumb)
+// FUN_0c0ffd9e @ 0xc0ffd9e  (thumb)
 
 void FUN_0c0ffd9e(int param_1,int param_2,int param_3,undefined4 param_4)
 
@@ -17,9 +17,9 @@ void FUN_0c0ffd9e(int param_1,int param_2,int param_3,undefined4 param_4)
   if (param_3 + 1 != 0) {
     iVar2 = iVar3 + param_3 * -0x10;
   }
-  func_0x0c44eae8(iVar1,iVar2,param_3,param_3 + 1,param_4);
-  func_0x0c44eae8(iVar2 + 0x10,iVar3);
-  func_0x0c44eae8(iVar1,iVar3);
+  FUN_0c44eae8(iVar1,iVar2,param_3,param_3 + 1,param_4);
+  FUN_0c44eae8(iVar2 + 0x10,iVar3);
+  FUN_0c44eae8(iVar1,iVar3);
   return;
 }
 

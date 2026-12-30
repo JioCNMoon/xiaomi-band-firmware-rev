@@ -1,4 +1,4 @@
-//  @ 0xc37ea40  (thumb)
+// FUN_0c37ea40 @ 0xc37ea40  (thumb)
 
 char * FUN_0c37ea40(undefined4 param_1,char *param_2,char *param_3,int param_4)
 
@@ -71,19 +71,19 @@ code_r0x0c37eb00:
         FUN_0c37d7bc(param_1,iVar3 + iVar2 * 0x10 & 0xff);
       }
       else {
-        func_0x0c477e16(param_4);
+        FUN_0c477e16(param_4);
       }
       return pcVar6 + 3;
     }
 LAB_0c37eab6:
-    func_0x0c064b80();
+    FUN_0c064b80();
     uVar4 = extraout_r1;
 code_r0x0c37eaba:
     if (param_4 == 0) {
       FUN_0c37d7bc(param_1,uVar4 & 0x1f);
     }
     else {
-      func_0x0c477e16(param_4);
+      FUN_0c477e16(param_4);
     }
     return param_2 + 2;
   }
@@ -94,7 +94,7 @@ LAB_0c37ea8a:
   }
   else {
 LAB_0c37eb4a:
-    func_0x0c477e16(param_4,uVar5);
+    FUN_0c477e16(param_4,uVar5);
   }
   return pcVar6;
 }

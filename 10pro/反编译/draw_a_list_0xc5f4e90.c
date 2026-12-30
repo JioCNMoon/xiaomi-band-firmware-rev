@@ -1,4 +1,4 @@
-// draw_a_list @ 0xc5f4e90  (FUN_0c3a2658)
+// draw_a_list @ 0xc5f4e90  (thumb)
 
 undefined4 draw_a_list(int param_1)
 
@@ -8,14 +8,14 @@ undefined4 draw_a_list(int param_1)
   uint uVar3;
   
   if (param_1 == 0) {
-    func_0x0c5ed29c(0x2cbfea28);
+    FUN_0c5ed29c(0x2cbfea28);
     return 0;
   }
-  iVar1 = func_0x0c12bcd8();
-  func_0x0c5ed29c(0x2cbfea54,iVar1);
+  iVar1 = FUN_0c12bcd8();
+  FUN_0c5ed29c(0x2cbfea54,iVar1);
   if (0x105 < iVar1) {
 LAB_0c5f5000:
-    func_0x0c5ed29c(0x2cbfea80,0);
+    FUN_0c5ed29c(0x2cbfea80,0);
     uVar2 = 0;
     goto LAB_0c5f4fda;
   }
@@ -355,8 +355,8 @@ LAB_0c5f4ff0:
     uVar2 = 0x11;
   }
 LAB_0c5f4fda:
-  func_0x0c31b948(uVar2,2,0);
-  func_0x0c5ed29c(0x2cbfeab4);
+  FUN_0c31b948(uVar2,2,0);
+  FUN_0c5ed29c(0x2cbfeab4);
   return 1;
 }
 

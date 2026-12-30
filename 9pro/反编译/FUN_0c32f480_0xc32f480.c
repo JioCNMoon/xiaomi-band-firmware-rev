@@ -1,4 +1,4 @@
-//  @ 0xc32f480  (thumb)
+// FUN_0c32f480 @ 0xc32f480  (thumb)
 
 void FUN_0c32f480(ushort *param_1)
 
@@ -23,7 +23,7 @@ void FUN_0c32f480(ushort *param_1)
     *(byte *)(param_1 + 4) = (byte)param_1[4] | 8;
   }
   else {
-    iVar2 = func_0x0c335350(iVar1 + 0x20,2,0);
+    iVar2 = FUN_0c335350(iVar1 + 0x20,2,0);
     bVar3 = (byte)iVar4;
     bVar5 = -1 < iVar2 << 0x1e;
     if (bVar5) {
@@ -40,7 +40,7 @@ void FUN_0c32f480(ushort *param_1)
         uStack_18 = 0;
         uStack_12 = 0x101;
         uStack_14 = *param_1;
-        func_0x0c4266a0(&uStack_18,0x1f2);
+        FUN_0c4266a0(&uStack_18,0x1f2);
       }
       goto LAB_0c32f4f0;
     }

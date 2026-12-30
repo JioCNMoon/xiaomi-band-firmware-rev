@@ -1,9 +1,9 @@
-//  @ 0xc2518a4  (thumb)
+// FUN_0c2518a4 @ 0xc2518a4  (thumb)
 
 void FUN_0c2518a4(void)
 
 {
-  func_0x0c06b0e8(6,0x2c6425db,0x2c6923b3,0x2c6afb2a);
+  FUN_0c06b0e8(6,0x2c6425db,0x2c6923b3,0x2c6afb2a);
   FUN_0c24eda0();
   uRam200cd160 = 0;
   uRam200cd164 = 0;
@@ -13,16 +13,16 @@ void FUN_0c2518a4(void)
   uRam200cd170 = 0;
   uRam200cd15f = 0;
   if (iRam200cd214 != 0) {
-    func_0x0c1e0c1c();
+    FUN_0c1e0c1c();
   }
   iRam200cd214 = 0;
   if (iRam200ccc48 != 0) {
-    func_0x0c1e0c1c();
+    FUN_0c1e0c1c();
   }
   iRam200ccc48 = 0;
-  func_0x0c24f460();
+  FUN_0c24f460();
   if (iRam200cd370 != 0) {
-    func_0x0c3b5ca0();
+    dateMonthLow();
   }
   iRam200cd370 = 0;
   uRam200ccfd4 = 0;

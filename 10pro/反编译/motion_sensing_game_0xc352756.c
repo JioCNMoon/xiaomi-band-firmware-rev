@@ -1,4 +1,4 @@
-// motion_sensing_game @ 0xc352756  (FUN_0c3a2658)
+// motion_sensing_game @ 0xc352756  (thumb)
 
 void motion_sensing_game(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4)
 

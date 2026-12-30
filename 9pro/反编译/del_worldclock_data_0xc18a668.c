@@ -10,16 +10,16 @@ int del_worldclock_data(void)
   undefined4 uStack00000000;
   
   uStack00000000 = in_r3;
-  iVar1 = on_destroy();
+  iVar1 = FUN_0c18a2d0();
   if (iVar1 < 0) {
-    puVar2 = (undefined4 *)func_0x0c064120();
-    func_0x0c06b0e8(3,0x2c67188f,0x2c671623,*puVar2);
+    puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    FUN_0c06b0e8(3,0x2c67188f,0x2c671623,*puVar2);
     unaff_r8 = iVar1;
   }
   else {
-    func_0x0c2ffe20();
+    FUN_0c2ffe20();
   }
-  func_0x0c2fdba4();
+  FUN_0c2fdba4();
   return unaff_r8;
 }
 

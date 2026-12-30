@@ -1,4 +1,4 @@
-// cli_parse_options @ 0xc5660b0  (FUN_0c3a2658)
+// cli_parse_options @ 0xc5660b0  (thumb)
 
 void cli_parse_options(undefined4 param_1,undefined4 param_2)
 
@@ -9,13 +9,13 @@ void cli_parse_options(undefined4 param_1,undefined4 param_2)
   func_0x0c4c8628(param_2,0x10e,0x8c);
   func_0x0c4c8ef0(param_2,param_1,1,10,0x10);
   func_0x0c4c83f8(param_2,0);
-  func_0x0c98a9fc(param_2,5);
-  func_0x0c98ad0c(param_2,0,5);
-  func_0x0c98abcc(param_2,2,0,0x17);
-  func_0x0c98abcc(param_2,1,0x1e,0x3c);
-  func_0x0c98ae7c(param_2,2,0,0,3,3,1,100);
-  func_0x0c98ae7c(param_2,1,0,0,2,2,1,0x40);
-  uVar1 = func_0x0c3ff87c(0x2010ce38);
+  FUN_0c98a9fc(param_2,5);
+  FUN_0c98ad0c(param_2,0,5);
+  FUN_0c98abcc(param_2,2,0,0x17);
+  FUN_0c98abcc(param_2,1,0x1e,0x3c);
+  FUN_0c98ae7c(param_2,2,0,0,3,3,1,100);
+  FUN_0c98ae7c(param_2,1,0,0,2,2,1,0x40);
+  uVar1 = Keyboard(0x2010ce38);
   func_0x0c4c8e78(param_2,uVar1,0x70000);
   uStack_1c = CONCAT13(uStack_1c._3_1_,0x990000);
   uStack_1c = CONCAT22(uStack_1c._2_2_,0x9999);

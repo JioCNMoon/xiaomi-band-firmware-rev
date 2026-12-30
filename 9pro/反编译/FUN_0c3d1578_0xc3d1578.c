@@ -1,4 +1,4 @@
-//  @ 0xc3d1578  (thumb)
+// FUN_0c3d1578 @ 0xc3d1578  (thumb)
 
 uint FUN_0c3d1578(uint param_1,undefined4 param_2,undefined4 param_3,uint param_4)
 

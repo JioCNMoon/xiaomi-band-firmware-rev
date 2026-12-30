@@ -1,10 +1,10 @@
-//  @ 0xc3d426c  (thumb)
+// FUN_0c3d426c @ 0xc3d426c  (thumb)
 
 void FUN_0c3d426c(int param_1,uint param_2)
 
 {
   if (param_1 == 0) {
-    func_0x0c06b0e8(3,0x2c75213b,0x2c69dc67,0x2c7544db);
+    FUN_0c06b0e8(3,0x2c75213b,0x2c69dc67,0x2c7544db);
   }
   else {
     if (param_2 == 0) {

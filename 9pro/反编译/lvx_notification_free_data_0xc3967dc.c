@@ -17,7 +17,7 @@ void lvx_notification_free_data(undefined4 param_1,short param_2,short param_3)
     sVar1 = param_3;
     param_3 = param_2;
   }
-  func_0x0c1dc944(param_1,sVar1,param_3);
+  de_DE(param_1,sVar1,param_3);
   *(undefined1 *)(unaff_r4 + 0x25a) = 0;
   return;
 }

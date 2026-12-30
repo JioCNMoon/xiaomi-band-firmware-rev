@@ -1,4 +1,4 @@
-//  @ 0xc07904c  (thumb)
+// FUN_0c07904c @ 0xc07904c  (thumb)
 
 int FUN_0c07904c(int *param_1,int param_2,int param_3,int param_4,uint *param_5,undefined4 param_6,
                 byte *param_7,byte *param_8)
@@ -78,7 +78,7 @@ LAB_0c07913a:
         if ((((param_3 == 0) == (param_2 == 0)) ||
             (uVar5 = FUN_0c0769d6(param_2), (int)(uVar5 << 0x18) < 0)) ||
            (-1 < *(int *)(piVar2[2] + (uVar5 & 0xff) * 4) << 0x1f)) break;
-        copyWithin(param_2);
+        FUN_0c0769ba(param_2);
       }
       goto LAB_0c0790fa;
     }
@@ -86,7 +86,7 @@ LAB_0c07913a:
     iVar4 = (**(code **)(*piVar2 + 0xc))(piVar2,uVar1);
     iVar6 = (**(code **)(*piVar2 + 0xc))(piVar2,*param_7);
     if (iVar6 == iVar4) {
-      copyWithin(param_2);
+      FUN_0c0769ba(param_2);
       param_7 = param_7 + 1;
       goto LAB_0c0790fa;
     }

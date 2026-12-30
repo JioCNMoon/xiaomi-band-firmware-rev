@@ -1,4 +1,4 @@
-// luaopen_dataman @ 0xc01b2bc  (FUN_0c3a2658)
+// luaopen_dataman @ 0xc01b2bc  (thumb)
 
 undefined4 luaopen_dataman(void)
 

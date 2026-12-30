@@ -1,4 +1,4 @@
-// FUN_0c2afde6 @ 0xc2afde6  (FUN_0c3a2658)
+// FUN_0c2afde6 @ 0xc2afde6  (thumb)
 
 undefined4 FUN_0c2afde6(int *param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -17,7 +17,7 @@ undefined4 FUN_0c2afde6(int *param_1,int param_2,undefined4 param_3,undefined4 p
       *(int *)(*param_1 + 0x18) = iVar1;
       *(undefined4 *)(*param_1 + 0x1c) = 2;
       (**(code **)(*param_1 + 4))(param_1,4);
-      iVar1 = func_0x0c2aec10(param_1);
+      iVar1 = FUN_0c2aec10(param_1);
       if (iVar1 == 0) {
         return 0;
       }

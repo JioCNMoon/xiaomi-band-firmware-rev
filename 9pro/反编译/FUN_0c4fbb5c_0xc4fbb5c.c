@@ -1,6 +1,6 @@
-//  @ 0xc4fbb5c  (thumb)
+// FUN_0c4fbb5c @ 0xc4fbb5c  (thumb)
 
-void thunk_FUN_0c500c50(int param_1,int param_2,int param_3)
+void FUN_0c4fbb5c(int param_1,int param_2,int param_3)
 
 {
   undefined4 uVar1;
@@ -32,7 +32,7 @@ void thunk_FUN_0c500c50(int param_1,int param_2,int param_3)
     else {
       uVar1 = *(undefined4 *)(param_2 + 8);
     }
-    func_0x0c4ffdfe(iStack_2c,uVar1);
+    FUN_0c4ffdfe(iStack_2c,uVar1);
     uVar3 = (uint)(*(int *)(iStack_2c + (iVar5 + 0x3fffffff) * 4) == 0);
     if ((int)uVar4 < 0) {
       iStack_30 = uVar3 - iVar5;

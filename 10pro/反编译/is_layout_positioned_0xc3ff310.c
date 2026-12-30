@@ -1,4 +1,4 @@
-// is_layout_positioned @ 0xc3ff310  (FUN_0c3a2658)
+// is_layout_positioned @ 0xc3ff310  (thumb)
 
 int is_layout_positioned(int param_1,int param_2,char param_3)
 
@@ -16,13 +16,13 @@ int is_layout_positioned(int param_1,int param_2,char param_3)
     uVar1 = 0x2cb88088;
   }
   if (param_2 != 0) {
-    iVar2 = func_0x0c31ae44(uVar1,(int)param_3);
+    iVar2 = FUN_0c31ae44(uVar1,(int)param_3);
     if (iVar2 != 0) {
       iVar2 = 1;
     }
     return iVar2;
   }
-  iVar2 = func_0x0c31ae94(uVar1);
+  iVar2 = FUN_0c31ae94(uVar1);
   if (iVar2 != 0) {
     iVar2 = 1;
   }

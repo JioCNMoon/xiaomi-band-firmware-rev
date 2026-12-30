@@ -60,12 +60,12 @@ undefined8 page_countdown(int *param_1,undefined4 *param_2,undefined4 *param_3,u
   }
   uStack00000010 = 3;
   uStack00000000 = 200;
-  on_signal();
+  FUN_0c156150();
   uStack00000010 = *(undefined4 *)(unaff_r11 + 0xb8);
   piStack00000008 = (int *)0x0;
   uStack0000000c = 3;
   uStack00000000 = 0x50;
-  uVar10 = on_create();
+  uVar10 = FUN_0c15540c();
   *unaff_r4 = unaff_r5;
   unaff_r4[1] = unaff_r6;
   if (unaff_r6 == 6) {

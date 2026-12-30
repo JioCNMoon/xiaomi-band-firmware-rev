@@ -1,4 +1,4 @@
-//  @ 0xc03d67c  (thumb)
+// FUN_0c03d67c @ 0xc03d67c  (thumb)
 
 int FUN_0c03d67c(int *param_1,int param_2)
 
@@ -12,7 +12,7 @@ int FUN_0c03d67c(int *param_1,int param_2)
   if (param_1 != (int *)0x0) goto LAB_0c03d692;
   uVar3 = 0x94;
   do {
-    func_0x0c064b8a(0x2c5d905b,uVar3,0);
+    FUN_0c064b8a(0x2c5d905b,uVar3,0);
 LAB_0c03d692:
     FUN_0c03bacc();
     if ((int)((uint)*(byte *)(param_1 + 5) << 0x1e) < 0) {

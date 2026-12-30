@@ -1,4 +1,4 @@
-//  @ 0xc3d503c  (thumb)
+// FUN_0c3d503c @ 0xc3d503c  (thumb)
 
 void FUN_0c3d503c(int param_1)
 
@@ -26,7 +26,7 @@ void FUN_0c3d503c(int param_1)
   else {
     if (uVar1 != 0x2910) {
 LAB_0c3d505e:
-      func_0x0c06b0e8(3,0x2c752198,0x2c69dc67,0x2c75464b,uVar1);
+      FUN_0c06b0e8(3,0x2c752198,0x2c69dc67,0x2c75464b,uVar1);
       return;
     }
     uVar3 = (uint)uRam200d6bfc;
@@ -38,7 +38,7 @@ LAB_0c3d505e:
       uVar2 = 100;
     }
     FUN_0c3d4528(param_1,uVar2,0);
-    func_0x0c3d2d40();
+    FUN_0c3d2d40();
   }
   return;
 }

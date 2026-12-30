@@ -1,4 +1,4 @@
-//  @ 0xc4e5258  (thumb)
+// FUN_0c4e5258 @ 0xc4e5258  (thumb)
 
 void FUN_0c4e5258(undefined4 param_1,int param_2,uint param_3,undefined1 param_4)
 
@@ -42,7 +42,7 @@ void FUN_0c4e5258(undefined4 param_1,int param_2,uint param_3,undefined1 param_4
     func_0x0c4349f0((int)&uStack_10c + 3,iStack_118,uStack_10);
     iStack_118 = uStack_10 + iStack_118;
     uStack_11c = uStack_11c - uStack_10;
-    func_0x0c200c38(&uStack_10c,(uStack_10 & 0xffff) + 4 & 0xffff);
+    FUN_0c200c38(&uStack_10c,(uStack_10 & 0xffff) + 4 & 0xffff);
     iStack_c = iStack_c + 1;
   }
   return;

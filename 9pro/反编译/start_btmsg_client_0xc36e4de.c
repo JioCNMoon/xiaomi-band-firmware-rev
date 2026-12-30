@@ -1,5 +1,7 @@
 // start_btmsg_client @ 0xc36e4de  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 void start_btmsg_client(void)
 
 {
@@ -9,23 +11,23 @@ void start_btmsg_client(void)
   
   uStack00000008 = *(undefined4 *)(*(int *)(unaff_r4 + 4) + 0xc);
   uStack00000000 = 0x2c74640e;
-  func_0x0c469a90();
+  FUN_0c469a90();
   uStack00000008 = **(undefined4 **)(unaff_r4 + 4);
   uStack00000000 = 0x2c7463e7;
-  func_0x0c469a90();
+  FUN_0c469a90();
   uStack00000008 = *(undefined4 *)(*(int *)(unaff_r4 + 4) + 4);
-  uStack00000000 = 0x2c799881;
-  func_0x0c469a90();
+  uStack00000000 = _FUN_0c36e588;
+  FUN_0c469a90();
   uStack00000008 = *(undefined4 *)(*(int *)(unaff_r4 + 4) + 0x10);
   uStack00000000 = 0x2c6d368b;
-  func_0x0c469a90();
+  FUN_0c469a90();
   uStack00000008 = *(undefined4 *)(*(int *)(unaff_r4 + 4) + 0x14);
   uStack00000000 = 0x2c683bdd;
-  func_0x0c469a90();
+  FUN_0c469a90();
   if (*(int *)(unaff_r4 + 4) != 0) {
-    func_0x0c4908d4(*(int *)(unaff_r4 + 4),0x18);
+    FUN_0c4908d4(*(int *)(unaff_r4 + 4),0x18);
   }
-  func_0x0c4908d4();
+  FUN_0c4908d4();
   return;
 }
 

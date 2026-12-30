@@ -12,14 +12,14 @@ undefined4 healthExerciseTarget(int param_1,int param_2,undefined4 *param_3)
   if (param_1 != 0) goto LAB_0c3b71a4;
   uVar2 = 0xbf;
   while( true ) {
-    func_0x0c064b8a(0x2c74b4c9,uVar2,0);
+    FUN_0c064b8a(0x2c74b4c9,uVar2,0);
     iVar1 = extraout_r1;
 LAB_0c3b71a4:
     if (iVar1 != 0) break;
     uVar2 = 0xc0;
   }
-  uVar2 = func_0x0c27abf8(param_2,auStack_1c);
-  iVar1 = func_0x0c3b2fb6(param_1,param_2,auStack_1c[0],uVar2);
+  uVar2 = FUN_0c27abf8(param_2,auStack_1c);
+  iVar1 = FUN_0c3b2fb6(param_1,param_2,auStack_1c[0],uVar2);
   if (iVar1 == 0) {
     uVar2 = 0xfffffffe;
   }

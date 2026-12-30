@@ -1,4 +1,4 @@
-//  @ 0xc220ef8  (thumb)
+// FUN_0c220ef8 @ 0xc220ef8  (thumb)
 
 void FUN_0c220ef8(int *param_1,int param_2,int param_3)
 

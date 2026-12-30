@@ -1,4 +1,4 @@
-//  @ 0xc0702ac  (thumb)
+// FUN_0c0702ac @ 0xc0702ac  (thumb)
 
 uint FUN_0c0702ac(uint *param_1,byte *param_2,int param_3,uint *param_4)
 

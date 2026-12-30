@@ -1,9 +1,9 @@
-// media_data_read_song_file @ 0xc93de08  (FUN_0c3a2658)
+// media_data_read_song_file @ 0xc93de08  (thumb)
 
 undefined4 * media_data_read_song_file(undefined4 *param_1)
 
 {
-  FUN_unresolved();
+  FUN_0c8ad25c();
   param_1[0x9c] = 0xffffffff;
   param_1[0x9d] = 0xffffffff;
   param_1[0x9e] = 0xffffffff;

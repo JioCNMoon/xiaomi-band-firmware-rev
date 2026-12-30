@@ -1,4 +1,4 @@
-//  @ 0xc005674  (thumb)
+// FUN_0c005674 @ 0xc005674  (thumb)
 
 void FUN_0c005674(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -31,7 +31,7 @@ void FUN_0c005674(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 
   if ((uRam40000158 & 0x80) != 0) {
     return;
   }
-  (*(code *)&UNK_0c081c61)(0,3,param_3,param_4);
+  FUN_0c081c60(0,3,param_3,param_4);
   return;
 }
 

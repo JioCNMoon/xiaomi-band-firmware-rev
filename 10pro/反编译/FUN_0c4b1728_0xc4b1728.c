@@ -1,4 +1,4 @@
-// FUN_0c4b1728 @ 0xc4b1728  (FUN_0c3a2658)
+// FUN_0c4b1728 @ 0xc4b1728  (thumb)
 
 void FUN_0c4b1728(void)
 
@@ -12,12 +12,12 @@ void FUN_0c4b1728(void)
   if (iVar1 != 7) {
     return;
   }
-  func_0x0c9b2494(0);
-  func_0x0c31af80(0x2cbaa880,0);
-  func_0x0c9e0bf4(2);
-  func_0x0c31ae44(0x2cbaa954,0);
-  func_0x0c31af80(0x2cbaefd4,3);
-  func_0x0c4b1638();
+  FUN_0c9b2494(0);
+  FUN_0c31af80(0x2cbaa880,0);
+  FUN_0c9e0bf4(2);
+  FUN_0c31ae44(0x2cbaa954,0);
+  FUN_0c31af80(0x2cbaefd4,3);
+  FUN_0c4b1638();
   func_0x0c4c8980(auStack_34,0,0x2c);
   uStack_28 = (uint)bRam201134f4;
   uStack_30 = 0x160024;

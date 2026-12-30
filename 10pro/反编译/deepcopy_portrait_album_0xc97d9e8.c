@@ -1,4 +1,4 @@
-// deepcopy_portrait_album @ 0xc97d9e8  (FUN_0c3a2658)
+// deepcopy_portrait_album @ 0xc97d9e8  (thumb)
 
 void deepcopy_portrait_album(undefined4 param_1)
 

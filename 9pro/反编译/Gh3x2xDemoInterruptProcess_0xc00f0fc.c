@@ -21,7 +21,7 @@ uint Gh3x2xDemoInterruptProcess(int param_1,int param_2,int param_3)
       func_0x0c034bdc(iVar3,param_1,param_2);
       auStack_14c[0] = *(undefined1 *)(param_1 + (param_3 - param_2));
       iStack_24 = FUN_0c00e8ac(iVar3,8000);
-      iVar1 = func_0x0c013670(iVar3,param_2);
+      iVar1 = enter_sleep(iVar3,param_2);
       if ((0 < iVar1) && (iStack_24 * (iVar1 + iStack_148) < 0x3c1)) {
         uVar2 = gh3x2x_selftest(iVar3,param_2,0,&uStack_14d,auStack_14c + (iStack_148 + 2) * 4,
                                 auStack_14c + (iStack_148 + 100) * 2,0,0);

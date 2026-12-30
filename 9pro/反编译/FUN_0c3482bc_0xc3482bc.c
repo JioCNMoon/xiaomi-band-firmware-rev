@@ -1,4 +1,4 @@
-//  @ 0xc3482bc  (thumb)
+// FUN_0c3482bc @ 0xc3482bc  (thumb)
 
 undefined4 FUN_0c3482bc(int param_1)
 
@@ -15,7 +15,7 @@ undefined4 FUN_0c3482bc(int param_1)
   if (param_1 == 0) {
     iVar1 = FUN_0c3413d0(7);
     if (iVar1 != 0) {
-      func_0x0c06b0e8(7,0x2c702c71);
+      FUN_0c06b0e8(7,0x2c702c71);
     }
   }
   else {
@@ -28,7 +28,7 @@ undefined4 FUN_0c3482bc(int param_1)
     uVar4 = (*pcVar3)(uVar2,unaff_r7 + 8,0);
     if (((int)uVar4 != 0) &&
        (iVar1 = FUN_0c3413d0(7,(int)((ulonglong)uVar4 >> 0x20),(int)uVar4), iVar1 != 0)) {
-      func_0x0c06b0e8(7,0x2c702c98);
+      FUN_0c06b0e8(7,0x2c702c98);
     }
   }
   return 0;

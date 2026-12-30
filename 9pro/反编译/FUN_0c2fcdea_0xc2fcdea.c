@@ -1,4 +1,4 @@
-//  @ 0xc2fcdea  (thumb)
+// FUN_0c2fcdea @ 0xc2fcdea  (thumb)
 
 int FUN_0c2fcdea(int param_1,undefined4 param_2,int param_3)
 

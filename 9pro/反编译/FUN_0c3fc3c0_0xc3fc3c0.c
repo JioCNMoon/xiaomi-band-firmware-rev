@@ -1,4 +1,4 @@
-//  @ 0xc3fc3c0  (thumb)
+// FUN_0c3fc3c0 @ 0xc3fc3c0  (thumb)
 
 bool FUN_0c3fc3c0(float param_1,float param_2)
 

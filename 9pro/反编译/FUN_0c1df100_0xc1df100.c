@@ -1,4 +1,4 @@
-//  @ 0xc1df100  (thumb)
+// FUN_0c1df100 @ 0xc1df100  (thumb)
 
 void FUN_0c1df100(int param_1)
 
@@ -13,13 +13,13 @@ void FUN_0c1df100(int param_1)
   int iStack_24;
   undefined2 uStack_1c;
   
-  iStack_30 = func_0x0c1c427c(param_1,0x70000,100);
+  iStack_30 = FUN_0c1c427c(param_1,0x70000,100);
   if (iStack_30 == 0) {
-    func_0x0c1d8710(param_1,&UNK_0c263275);
+    FUN_0c1d8710(param_1,&UNK_0c263275);
     *(byte *)(param_1 + 0x54) = *(byte *)(param_1 + 0x54) | 1;
   }
   else {
-    func_0x0c1d9218(&iStack_5c);
+    FUN_0c1d9218(&iStack_5c);
     puStack_58 = &UNK_0c263275;
     uStack_3c = 1;
     uStack_38 = 1;

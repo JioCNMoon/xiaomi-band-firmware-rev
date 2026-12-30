@@ -1,4 +1,4 @@
-//  @ 0xc35babe  (thumb)
+// FUN_0c35babe @ 0xc35babe  (thumb)
 
 int * FUN_0c35babe(int param_1,int *param_2,uint *param_3)
 

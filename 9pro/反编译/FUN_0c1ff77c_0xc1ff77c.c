@@ -1,4 +1,4 @@
-//  @ 0xc1ff77c  (thumb)
+// FUN_0c1ff77c @ 0xc1ff77c  (thumb)
 
 void FUN_0c1ff77c(undefined4 param_1)
 
@@ -14,8 +14,8 @@ void FUN_0c1ff77c(undefined4 param_1)
   uStack_50 = 0;
   func_0x0c4349c0(auStack_4c,0,0x3c);
   if (cRam200c9008 == '\0') {
-    func_0x0c207c40(aiStack_60);
-    func_0x0c207c40(auStack_58);
+    FUN_0c207c40(aiStack_60);
+    FUN_0c207c40(auStack_58);
     if (aiStack_60[0] == 0) {
       iVar2 = 0x2c694fd0;
     }
@@ -26,8 +26,8 @@ void FUN_0c1ff77c(undefined4 param_1)
       if (aiStack_60[0] != 2) goto LAB_0c1ff7c6;
       iVar2 = 0x2c695040;
     }
-    uVar1 = func_0x0c0645e0(*(undefined4 *)(iVar2 + (iStack_54 + -1) * 4));
-    func_0x0c068350(&uStack_50,0x40,0x2c64bb12,uVar1);
+    uVar1 = FUN_0c0645e0(*(undefined4 *)(iVar2 + (iStack_54 + -1) * 4));
+    FUN_0c068350(&uStack_50,0x40,0x2c64bb12,uVar1);
   }
 LAB_0c1ff7c6:
   vibrate_custom_timer_cb(param_1,&uStack_50);

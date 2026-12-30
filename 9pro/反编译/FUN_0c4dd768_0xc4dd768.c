@@ -1,4 +1,4 @@
-//  @ 0xc4dd768  (thumb)
+// FUN_0c4dd768 @ 0xc4dd768  (thumb)
 
 int FUN_0c4dd768(undefined4 param_1,undefined4 param_2,undefined4 *param_3)
 
@@ -22,7 +22,7 @@ int FUN_0c4dd768(undefined4 param_1,undefined4 param_2,undefined4 *param_3)
   uStack_14 = param_3[1];
   uStack_10 = param_3[2];
   uStack_1c = param_2;
-  if ((iStack_30 != 0) && (iVar1 = func_0x0c4dda58(param_1,&iStack_30), iVar1 != 0)) {
+  if ((iStack_30 != 0) && (iVar1 = evt_recv(param_1,&iStack_30), iVar1 != 0)) {
     FUN_0c4dcb16(&iStack_30);
     if (param_3[2] == 0) {
       iStack_c = (*(code *)*param_3)(iStack_28 + 1);

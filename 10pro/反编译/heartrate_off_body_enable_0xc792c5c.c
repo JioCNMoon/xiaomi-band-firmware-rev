@@ -1,4 +1,4 @@
-// heartrate_off_body_enable @ 0xc792c5c  (FUN_0c3a2658)
+// heartrate_off_body_enable @ 0xc792c5c  (thumb)
 
 void heartrate_off_body_enable(int param_1,ushort *param_2,int param_3)
 
@@ -11,7 +11,7 @@ void heartrate_off_body_enable(int param_1,ushort *param_2,int param_3)
   uint uVar6;
   
   if ((param_2 == (ushort *)0x0) || (param_3 == 0)) {
-    func_0x0c130d20(4,0x2cc870e4,0x2cc870d8,0x2cc870d4);
+    FUN_0c130d20(4,0x2cc870e4,0x2cc870d8,0x2cc870d4);
     return;
   }
   uVar1 = (uint)*param_2;

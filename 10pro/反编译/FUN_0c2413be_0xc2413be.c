@@ -1,0 +1,23 @@
+// FUN_0c2413be @ 0xc2413be  (thumb)
+
+void FUN_0c2413be(undefined4 param_1,undefined4 param_2,int param_3)
+
+{
+  bool bVar1;
+  
+  while( true ) {
+    do {
+      bVar1 = (bool)hasExclusiveAccess(0x201033e0);
+    } while (!bVar1);
+    if (iRam201033e0 == 0) break;
+    do {
+    } while (param_3 != 0);
+    iRam201033e0 = 0;
+  }
+  iRam201033e0 = param_3;
+  FUN_0c23f934();
+  iRam201033e0 = 0;
+  return;
+}
+
+

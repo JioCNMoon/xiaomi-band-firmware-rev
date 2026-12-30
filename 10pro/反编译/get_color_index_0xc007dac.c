@@ -1,4 +1,4 @@
-// get_color_index @ 0xc007dac  (FUN_0c3a2658)
+// get_color_index @ 0xc007dac  (thumb)
 
 void get_color_index(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -27,10 +27,10 @@ void get_color_index(int param_1,undefined4 param_2,undefined4 param_3,undefined
     if (iVar3 != 0) {
       *(undefined4 *)(iVar3 + 0x68) = *(undefined4 *)(iVar3 + 0x60);
       *(undefined4 *)(iVar3 + 0x6c) = *(undefined4 *)(iVar3 + 100);
-      func_0x0c0116b0(*(undefined4 *)(param_1 + 0xe40));
+      APPTHREAD(*(undefined4 *)(param_1 + 0xe40));
       func_0x0c0295c4(4,0x2009ef00,0x2009f48b,iVar4,0x2009ef00,uVar2);
       iVar3 = *(int *)(param_1 + 0xe40);
-      func_0x0c01575c(*(undefined4 *)(iVar3 + 0x17d0),iVar3 + 0xd70,iVar3 + 0xe34);
+      FUN_0c01575c(*(undefined4 *)(iVar3 + 0x17d0),iVar3 + 0xd70,iVar3 + 0xe34);
       *(undefined1 *)(*(int *)(param_1 + 0xe44) + 0x138) = 2;
     }
     func_0x0c0295c4(4,0x2009ef00,0x2009f4ac,iVar4,0x2009ef00,uVar2,

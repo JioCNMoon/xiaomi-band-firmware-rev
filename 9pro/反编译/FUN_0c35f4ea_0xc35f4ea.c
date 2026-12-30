@@ -1,4 +1,4 @@
-//  @ 0xc35f4ea  (thumb)
+// FUN_0c35f4ea @ 0xc35f4ea  (thumb)
 
 void FUN_0c35f4ea(int param_1,int param_2)
 
@@ -22,7 +22,7 @@ void FUN_0c35f4ea(int param_1,int param_2)
       if (0xfffffff4 < uVar6) {
         *piVar4 = *piVar4 + 1;
       }
-      uVar7 = func_0x0c15e46c(uVar5,param_2,piVar4,uVar6,0,3,0,0);
+      uVar7 = sport_set_algo_stop_args(uVar5,param_2,piVar4,uVar6,0,3,0,0);
       iVar1 = (int)((ulonglong)uVar7 >> 0x20);
       FUN_0c35baf8(uVar5,iVar1,piVar4,uVar6);
       uVar2 = extraout_r1;

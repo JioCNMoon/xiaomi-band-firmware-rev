@@ -1,4 +1,4 @@
-// widget_watchface12_enable @ 0xc7fd3aa  (FUN_0c3a2658)
+// widget_watchface12_enable @ 0xc7fd3aa  (thumb)
 
 undefined4 * widget_watchface12_enable(undefined4 *param_1,undefined4 param_2,undefined1 param_3)
 
@@ -37,7 +37,7 @@ undefined4 * widget_watchface12_enable(undefined4 *param_1,undefined4 param_2,un
   param_1[0x1f] = 0;
   param_1[0x20] = 0;
   param_1[0x21] = 0;
-  func_0x0c7fd1b8();
+  FUN_0c7fd1b8();
   return param_1;
 }
 

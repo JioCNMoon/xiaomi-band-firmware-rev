@@ -1,4 +1,4 @@
-//  @ 0xc05e760  (thumb)
+// FUN_0c05e760 @ 0xc05e760  (thumb)
 
 int FUN_0c05e760(undefined4 param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 
@@ -10,13 +10,13 @@ int FUN_0c05e760(undefined4 param_1,uint param_2,undefined4 param_3,undefined4 p
     if (-1 < iVar1) {
       return iVar1;
     }
-    func_0x0c06b0e8(3,0x2c5e0ff2,iVar1);
+    FUN_0c06b0e8(3,0x2c5e0ff2,iVar1);
   }
   else {
-    func_0x0c06b0e8(3,0x2c5e1034,param_2);
+    FUN_0c06b0e8(3,0x2c5e1034,param_2);
     iVar1 = -0x16;
   }
-  func_0x0c06b0e8(3,0x2c5e106d,iVar1);
+  FUN_0c06b0e8(3,0x2c5e106d,iVar1);
   return iVar1;
 }
 

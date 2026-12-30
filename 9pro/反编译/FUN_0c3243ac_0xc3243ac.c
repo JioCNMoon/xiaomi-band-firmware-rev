@@ -1,4 +1,4 @@
-//  @ 0xc3243ac  (thumb)
+// FUN_0c3243ac @ 0xc3243ac  (thumb)
 
 char * FUN_0c3243ac(char *param_1,char *param_2,char *param_3,int *param_4)
 
@@ -33,7 +33,7 @@ LAB_0c3243d6:
       }
       return pcVar5;
     }
-    iVar1 = func_0x0c42872c(pcVar5,0x10,pcVar2,piVar4,piVar7);
+    iVar1 = FUN_0c42872c(pcVar5,0x10,pcVar2,piVar4,piVar7);
     if (iVar1 != 0) {
       func_0x0c4349f0(pcVar5,param_3,0x10);
       if (param_4 == (int *)0x0) goto LAB_0c3243d6;

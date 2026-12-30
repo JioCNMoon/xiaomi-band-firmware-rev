@@ -1,4 +1,4 @@
-//  @ 0xc4e4e60  (thumb)
+// FUN_0c4e4e60 @ 0xc4e4e60  (thumb)
 
 undefined4 FUN_0c4e4e60(void)
 
@@ -9,7 +9,7 @@ undefined4 FUN_0c4e4e60(void)
   
   auStack_c[0] = 0xff;
   uStack_10 = 4;
-  iVar1 = func_0x0c4f8d8c(5,auStack_c,&uStack_10);
+  iVar1 = FUN_0c4f8d8c(5,auStack_c,&uStack_10);
   if (iVar1 != 0) {
     auStack_c[0] = 0xff;
   }

@@ -1,4 +1,4 @@
-//  @ 0xc2fc0d0  (thumb)
+// FUN_0c2fc0d0 @ 0xc2fc0d0  (thumb)
 
 int FUN_0c2fc0d0(uint param_1,int *param_2)
 
@@ -18,7 +18,7 @@ int FUN_0c2fc0d0(uint param_1,int *param_2)
     iVar1 = -9;
   }
   else {
-    iVar1 = func_0x0c069dfc(iVar3 + 0x54);
+    iVar1 = ftp_entry_path(iVar3 + 0x54);
     if (-1 < iVar1) {
       iVar2 = (param_1 & 7) * 0x18 + *(int *)(*(int *)(iVar3 + 0x68) + ((int)param_1 >> 3) * 4);
       *param_2 = iVar2;
@@ -27,7 +27,7 @@ int FUN_0c2fc0d0(uint param_1,int *param_2)
         iVar2 = 0;
       }
       *param_2 = iVar2;
-      func_0x0c069e8c(iVar3 + 0x54);
+      FUN_0c069e8c(iVar3 + 0x54);
     }
   }
   return iVar1;

@@ -1,4 +1,4 @@
-//  @ 0xc28a868  (thumb)
+// FUN_0c28a868 @ 0xc28a868  (thumb)
 
 void FUN_0c28a868(undefined4 param_1,uint *param_2,int param_3,undefined4 param_4)
 
@@ -15,7 +15,7 @@ void FUN_0c28a868(undefined4 param_1,uint *param_2,int param_3,undefined4 param_
     *(byte *)param_2 = (byte)*param_2 & 0xe0 | *(byte *)(param_3 + 8) & 0x1f;
     param_2[2] = *(uint *)(param_3 + 0x14);
     param_2[1] = *(uint *)(param_3 + 0x10);
-    func_0x0c1e17d8(param_1,param_2);
+    ingore_call_or_msg(param_1,param_2);
   }
   return;
 }

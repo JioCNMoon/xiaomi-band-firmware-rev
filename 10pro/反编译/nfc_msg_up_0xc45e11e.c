@@ -1,11 +1,11 @@
-// nfc_msg_up @ 0xc45e11e  (FUN_0c3a2658)
+// nfc_msg_up @ 0xc45e11e  (thumb)
 
 void nfc_msg_up(undefined4 param_1,undefined4 param_2)
 
 {
   int iVar1;
   
-  iVar1 = func_0x0c45b168();
+  iVar1 = FUN_0c45b168();
   if (iVar1 == 0) {
     return;
   }

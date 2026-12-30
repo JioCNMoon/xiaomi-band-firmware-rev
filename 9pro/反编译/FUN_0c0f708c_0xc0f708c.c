@@ -1,4 +1,4 @@
-//  @ 0xc0f708c  (thumb)
+// FUN_0c0f708c @ 0xc0f708c  (thumb)
 
 int * FUN_0c0f708c(int *param_1)
 
@@ -7,7 +7,7 @@ int * FUN_0c0f708c(int *param_1)
   int *piVar2;
   
   if (param_1 != (int *)0x0) {
-    iVar1 = func_0x0c083420();
+    iVar1 = FUN_0c083420();
     if (iVar1 == 0) {
       param_1 = (int *)0x0;
     }

@@ -1,4 +1,6 @@
-//  @ 0xc355020  (thumb)
+// FUN_0c355020 @ 0xc355020  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 uint FUN_0c355020(int param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -24,7 +26,7 @@ uint FUN_0c355020(int param_1,undefined4 *param_2,undefined4 param_3,undefined4 
       if (5 < uVar2 - 0x61) {
         bVar1 = *(byte *)(param_1 + 0x18);
         if (bVar1 != 0) {
-          func_0x0c064b8a(0x2c709f27,0x300,0,uVar2 - 0x61,param_4);
+          FUN_0c064b8a(_FUN_0c355088,0x300,0,uVar2 - 0x61,param_4);
         }
         *(undefined4 *)(param_1 + 0x1c) = param_3;
         *(undefined1 *)(param_1 + 0x18) = 8;
@@ -32,7 +34,7 @@ uint FUN_0c355020(int param_1,undefined4 *param_2,undefined4 param_3,undefined4 
       }
       uVar3 = iVar4 - 0x57;
     }
-    func_0x0c469c48(param_2);
+    FUN_0c469c48(param_2);
     iVar5 = iVar5 + -1;
   } while (iVar5 != 0);
   return uVar3;

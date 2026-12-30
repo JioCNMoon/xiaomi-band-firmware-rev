@@ -12,7 +12,7 @@ undefined4 systemStatusBattery(undefined4 param_1)
   puVar4 = (undefined4 *)0x2c6ed09c;
   while( true ) {
     uVar2 = *puVar4;
-    iVar1 = func_0x0c06683a(param_1,uVar2);
+    iVar1 = FUN_0c06683a(param_1,uVar2);
     if (iVar1 != 0) {
       return 0;
     }

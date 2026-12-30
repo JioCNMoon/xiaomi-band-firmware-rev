@@ -1,4 +1,4 @@
-//  @ 0xc41c160  (thumb)
+// FUN_0c41c160 @ 0xc41c160  (thumb)
 
 void FUN_0c41c160(void)
 
@@ -71,7 +71,7 @@ void FUN_0c41c160(void)
         fVar13 = 0.0;
         iVar7 = iVar8 + -5;
         while (iVar8 != iVar7 + 1) {
-          fVar10 = (float)func_0x0c3f44bc(*piVar6,iVar7);
+          fVar10 = (float)FUN_0c3f44bc(*piVar6,iVar7);
           fVar13 = fVar13 + fVar10;
           iVar7 = iVar7 + 1;
         }
@@ -84,10 +84,10 @@ void FUN_0c41c160(void)
       pfVar4[2] = fVar12;
       *(float *)(piVar6[1] + 0xc) = (1.0 - fVar10) * fVar11;
     }
-    uVar3 = func_0x0c486028(fVar12);
-    uVar9 = func_0x0c48d444(uVar3);
-    uVar2 = func_0x0c486688((int)uVar9,(int)((ulonglong)uVar9 >> 0x20));
-    func_0x0c3f4368(*piVar6);
+    uVar3 = FUN_0c486028(fVar12);
+    uVar9 = FUN_0c48d444(uVar3);
+    uVar2 = FUN_0c486688((int)uVar9,(int)((ulonglong)uVar9 >> 0x20));
+    analysis_forcast_off_ui_data(*piVar6);
   }
   *(undefined1 *)(unaff_r4 + 0x11) = uVar2;
   *(undefined1 *)(in_stack_00000030 + 1) = 1;
@@ -96,10 +96,10 @@ void FUN_0c41c160(void)
   *(float *)(unaff_r4 + 0xcf8) = (float)bVar1;
   *(int *)(unaff_r4 + 0xd00) = (int)unaff_d9;
   *(float *)(unaff_r4 + 0xcfc) = fVar14;
-  func_0x0c486028();
-  func_0x0c486028(unaff_s16);
-  func_0x0c486028();
-  func_0x0c18b3e0(2,0x2c7648fe,0x2c76a6c3,0x49);
+  FUN_0c486028();
+  FUN_0c486028(unaff_s16);
+  FUN_0c486028();
+  city_list_create(2,0x2c7648fe,0x2c76a6c3,0x49);
   return;
 }
 

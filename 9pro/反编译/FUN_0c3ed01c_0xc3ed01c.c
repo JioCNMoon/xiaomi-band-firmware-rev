@@ -1,4 +1,4 @@
-//  @ 0xc3ed01c  (thumb)
+// FUN_0c3ed01c @ 0xc3ed01c  (thumb)
 
 /* WARNING: Type propagation algorithm not settling */
 
@@ -53,7 +53,7 @@ LAB_0c3ed08a:
   if ((*param_1 != '\0') && (fVar2 == 1.3 || fVar2 < 1.3 != NAN(fVar2))) {
     return 0;
   }
-  iVar3 = FUN_0c3eccac(param_1);
+  iVar3 = tRNS(param_1);
   return (uint)(iVar3 == 0) << 2;
 }
 

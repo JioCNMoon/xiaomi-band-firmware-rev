@@ -1,7 +1,8 @@
-//  @ 0xc2e846c  (thumb)
+// FUN_0c2e846c @ 0xc2e846c  (thumb)
 
 /* WARNING: Instruction at (ram,0x0c2e8502) overlaps instruction at (ram,0x0c2e8500)
     */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c2e846c(void)
 
@@ -77,7 +78,7 @@ LAB_0c2e84b6:
     if (-1 < (int)(in_stack_0000000c - 0x6e)) {
       if ((char)*in_stack_00000018 == '\x01') {
         in_stack_0000001c = (uint)bRam200c9ab5;
-        func_0x0c06b0e8(6,0x2c6e970d,0x2c6e96f7,0x2c6ebf6f);
+        FUN_0c06b0e8(6,0x2c6e970d,_FUN_0c2e85b0,0x2c6ebf6f);
         if (bRam200c9ab5 == 0) {
           FUN_0c2e82cc(0x200d14c1);
           func_0x0c4349c0(0x200d14c1,0,0xff);
@@ -95,7 +96,7 @@ LAB_0c2e84b6:
       goto LAB_0c2e84a0;
     }
 code_r0x0c2e84fe:
-    uVar1 = func_0x0c3b4534(0x2201,&UNK_0c3681e5,puVar3);
+    uVar1 = bg_grad_stop(0x2201,&UNK_0c3681e5,puVar3);
     *in_stack_00000010 = uVar1;
     in_stack_00000000 = in_stack_0000000c;
     puVar5 = puVar4;
@@ -108,7 +109,7 @@ LAB_0c2e84dc:
       *(undefined2 *)(unaff_r7 + 10) = 0x1e;
       *(undefined **)(unaff_r7 + 0x18) = &UNK_0c43b139;
       *(undefined **)(unaff_r7 + 0x24) = &UNK_0c43b1dd;
-      func_0x0c3ca850(unaff_r7 + 4,in_stack_00000004,in_stack_00000008);
+      FUN_0c3ca850(unaff_r7 + 4,in_stack_00000004,in_stack_00000008);
       return;
     }
 LAB_0c2e84e2:
@@ -118,17 +119,17 @@ LAB_0c2e84e2:
     puVar5[-4] = unaff_r5;
     puVar5[-5] = in_stack_0000000c;
     puVar4 = puVar5 + -8;
-    func_0x0c417d44(0x2c6e8d1e,(int)(char)in_stack_00000000,in_stack_00000008,puVar3);
+    FUN_0c417d44(0x2c6e8d1e,(int)(char)in_stack_00000000,in_stack_00000008,puVar3);
     in_stack_00000010 = (undefined4 *)0x200d1638;
     unaff_r5 = (int *)0x200d1778;
     if (in_stack_00000000 == 0) {
       if (puRam200d1638 != (uint *)0x0) {
-        func_0x0c3b5ca0();
+        dateMonthLow();
         puRam200d1638 = (uint *)0x0;
       }
       puVar3 = puVar5 + -8;
       if (iRam200d1778 != 0) {
-        func_0x0c3b5ca0();
+        dateMonthLow();
         iRam200d1778 = 0;
         puVar3 = puVar5 + -8;
       }
@@ -141,12 +142,12 @@ LAB_0c2e84e2:
   }
   puVar3 = puVar5;
   if (*unaff_r5 == 0) {
-    iVar2 = func_0x0c3b4534(0x11,&UNK_0c36856d,0);
+    iVar2 = bg_grad_stop(0x11,&UNK_0c36856d,0);
     *unaff_r5 = iVar2;
   }
 LAB_0c2e851c:
   *puVar3 = in_stack_00000000;
-  func_0x0c06b0e8(6,0x2c6e96e3,0x2c6e96de,0x2c6ec0aa);
+  FUN_0c06b0e8(6,0x2c6e96e3,0x2c6e96de,0x2c6ec0aa);
   return;
 }
 

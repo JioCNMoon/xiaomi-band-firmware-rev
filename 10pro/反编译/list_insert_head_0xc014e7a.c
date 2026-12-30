@@ -1,4 +1,4 @@
-// list_insert_head @ 0xc014e7a  (FUN_0c3a2658)
+// list_insert_head @ 0xc014e7a  (thumb)
 
 int list_insert_head(float param_1,float param_2,int param_3,float *param_4,int param_5,int param_6)
 

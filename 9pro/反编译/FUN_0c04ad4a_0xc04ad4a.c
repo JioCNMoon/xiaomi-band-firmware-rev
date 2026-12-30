@@ -1,4 +1,4 @@
-//  @ 0xc04ad4a  (thumb)
+// FUN_0c04ad4a @ 0xc04ad4a  (thumb)
 
 undefined4 FUN_0c04ad4a(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -10,12 +10,12 @@ undefined4 FUN_0c04ad4a(int *param_1,undefined4 param_2,undefined4 param_3,undef
   undefined4 uVar4;
   
   pbVar2 = *(byte **)(param_1[4] + 0x1c);
-  func_0x0c069dfc(pbVar2 + 0x2c);
+  ftp_entry_path(pbVar2 + 0x2c);
   if (*pbVar2 < 2) {
     *pbVar2 = 0;
     (**(code **)(*(int *)(pbVar2 + 0xac) + 0x18))(pbVar2);
     if (-1 < *param_1 << 0x19) {
-      func_0x0c460a08(pbVar2,extraout_r1,40000,0,param_4);
+      FUN_0c460a08(pbVar2,extraout_r1,40000,0,param_4);
     }
     bVar3 = 0;
     bVar1 = (bool)isCurrentModePrivileged();
@@ -41,7 +41,7 @@ undefined4 FUN_0c04ad4a(int *param_1,undefined4 param_2,undefined4 param_3,undef
   else {
     *pbVar2 = *pbVar2 - 1;
   }
-  func_0x0c069e8c(pbVar2 + 0x2c);
+  FUN_0c069e8c(pbVar2 + 0x2c);
   return 0;
 }
 

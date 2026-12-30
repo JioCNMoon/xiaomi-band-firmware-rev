@@ -1,4 +1,4 @@
-// find_phone_screen_hold @ 0xc4170e0  (FUN_0c3a2658)
+// find_phone_screen_hold @ 0xc4170e0  (thumb)
 
 void find_phone_screen_hold(undefined4 param_1)
 
@@ -8,7 +8,7 @@ void find_phone_screen_hold(undefined4 param_1)
   undefined2 uStack_36;
   
   uRam2010e388 = 0;
-  uorb_data_update_cb(0);
+  FUN_0c416adc(0);
   iVar1 = func_0x0c4c8210(param_1);
   if (iVar1 != 7) {
     return;

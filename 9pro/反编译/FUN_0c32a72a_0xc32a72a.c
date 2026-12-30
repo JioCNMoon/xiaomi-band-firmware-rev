@@ -1,4 +1,4 @@
-//  @ 0xc32a72a  (thumb)
+// FUN_0c32a72a @ 0xc32a72a  (thumb)
 
 void FUN_0c32a72a(undefined4 param_1,undefined4 param_2,int param_3,undefined4 *param_4)
 
@@ -15,8 +15,8 @@ void FUN_0c32a72a(undefined4 param_1,undefined4 param_2,int param_3,undefined4 *
   else if (*(char *)((int)param_4 + 0xf) == '\x06') {
     iVar2 = FUN_0c3272b0(param_1);
     if ((iVar2 == 0) ||
-       (pbVar4 = (byte *)func_0x0c46a0d8(*(undefined4 *)(iVar2 + 0x10),0,
-                                         *(undefined2 *)(param_4 + 3)), pbVar4 == (byte *)0x0)) {
+       (pbVar4 = (byte *)FUN_0c46a0d8(*(undefined4 *)(iVar2 + 0x10),0,*(undefined2 *)(param_4 + 3)),
+       pbVar4 == (byte *)0x0)) {
       bVar5 = 0;
     }
     else {
@@ -24,7 +24,7 @@ void FUN_0c32a72a(undefined4 param_1,undefined4 param_2,int param_3,undefined4 *
     }
     if (param_3 == 0xf1) {
       *(undefined2 *)(param_4 + 1) = 1;
-      uVar3 = func_0x0c071170(1);
+      uVar3 = FUN_0c071170(1);
       *param_4 = uVar3;
       func_0x0c4349c0(uVar3,0,1);
       *(byte *)*param_4 = bVar5;

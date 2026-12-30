@@ -13,9 +13,9 @@ void gattc_update_mtu(undefined4 param_1)
   undefined4 unaff_r11;
   
   unaff_r7[3] = param_1;
-  uVar1 = func_0x0c0645e0();
+  uVar1 = FUN_0c0645e0();
   unaff_r7[2] = uVar1;
-  uRam200caa50 = func_0x0c0645e0();
+  uRam200caa50 = FUN_0c0645e0();
   uRam200caa10 = unaff_r7[1];
   uRam200caa14 = 0x2a8;
   uRam200caa1c = 0x46a;

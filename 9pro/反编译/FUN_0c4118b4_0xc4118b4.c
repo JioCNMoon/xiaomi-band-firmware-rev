@@ -1,4 +1,4 @@
-//  @ 0xc4118b4  (thumb)
+// FUN_0c4118b4 @ 0xc4118b4  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c412636) */
 /* WARNING: Removing unreachable block (ram,0x0c41180e) */
@@ -33,11 +33,11 @@ undefined4 FUN_0c4118b4(undefined4 param_1,undefined4 param_2)
   
   uStack00000028 = param_1;
   uStack0000002c = param_2;
-  func_0x0c486028();
-  func_0x0c486028();
-  func_0x0c486028();
-  func_0x0c486028();
-  func_0x0c18b3e0(2,0x2c764538,0x2c764a28,0x49);
+  FUN_0c486028();
+  FUN_0c486028();
+  FUN_0c486028();
+  FUN_0c486028();
+  city_list_create(2,0x2c764538,0x2c764a28,0x49);
   *(undefined4 *)(unaff_r4 + 0x6c) = 0x3f800000;
   *(undefined4 *)(unaff_r4 + 0x70) = 0;
   *(undefined4 *)(unaff_r4 + 0x74) = 0;

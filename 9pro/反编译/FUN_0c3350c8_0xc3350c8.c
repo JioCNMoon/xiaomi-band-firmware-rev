@@ -1,4 +1,4 @@
-//  @ 0xc3350c8  (thumb)
+// FUN_0c3350c8 @ 0xc3350c8  (thumb)
 
 int FUN_0c3350c8(int param_1,int param_2)
 
@@ -7,7 +7,7 @@ int FUN_0c3350c8(int param_1,int param_2)
   int iVar2;
   
   *(char *)(param_1 + 7) = (char)param_2 + '\x01';
-  iVar1 = func_0x0c315f84();
+  iVar1 = FUN_0c315f84();
   if (iVar1 == 0) {
     iVar2 = 0;
   }

@@ -1,4 +1,4 @@
-// dbc_factory_stage @ 0xc49a628  (FUN_0c3a2658)
+// dbc_factory_stage @ 0xc49a628  (thumb)
 
 void dbc_factory_stage(void)
 
@@ -7,11 +7,11 @@ void dbc_factory_stage(void)
   undefined1 auStack_3c [4];
   undefined4 uStack_38;
   
-  func_0x0c31ae44(0x2cba8da4,0);
-  func_0x0c9e02d8(0);
-  func_0x0c49a52c();
+  FUN_0c31ae44(0x2cba8da4,0);
+  FUN_0c9e02d8(0);
+  FUN_0c49a52c();
   uRam200d2cf0 = 0;
-  iVar1 = func_0x0c9dcf28();
+  iVar1 = FUN_0c9dcf28();
   if (iVar1 != 0) {
     uRam200d2cf0 = 1;
   }

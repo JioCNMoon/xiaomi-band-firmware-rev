@@ -1,4 +1,4 @@
-//  @ 0xc3a1aae  (thumb)
+// FUN_0c3a1aae @ 0xc3a1aae  (thumb)
 
 /* WARNING: Type propagation algorithm not settling */
 
@@ -16,7 +16,7 @@ void FUN_0c3a1aae(int param_1)
   if (*(int *)(param_1 + 0x270) != iVar1) {
     aiStack_2c[1] = 0x2000000;
     aiStack_2c[2] = 0;
-    iVar2 = func_0x0c37dfc2(param_1 + 0x4c,aiStack_2c + 1);
+    iVar2 = apply_touchpad_gesture(param_1 + 0x4c,aiStack_2c + 1);
     if (iVar2 != 0) {
       aiStack_2c[1] = 0x2000000;
       aiStack_2c[2] = 0;

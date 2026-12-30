@@ -37,7 +37,7 @@ undefined4 list_update_property_check(int param_1,int param_2)
     iVar2 = -1;
     iVar6 = 0x7fffffff;
   }
-  uVar8 = func_0x0c486984(iVar2,iVar6,1000,0);
+  uVar8 = FUN_0c486984(iVar2,iVar6,1000,0);
   iVar6 = (int)((ulonglong)uVar8 >> 0x20);
   uVar5 = *(uint *)(param_2 + 0x1e4);
   iVar2 = (int)uVar5 >> 0x1f;
@@ -68,7 +68,7 @@ undefined4 list_update_property_check(int param_1,int param_2)
     }
     uVar5 = *(uint *)(param_2 + 0x1e8);
     if (uVar5 != 0) {
-      uVar8 = func_0x0c486984(iVar2,iVar6,1000,0);
+      uVar8 = FUN_0c486984(iVar2,iVar6,1000,0);
       iVar2 = (int)((ulonglong)uVar8 >> 0x20);
       bVar7 = uVar5 < (uint)uVar8;
       iVar6 = (int)uVar5 >> 0x1f;
@@ -79,15 +79,15 @@ undefined4 list_update_property_check(int param_1,int param_2)
       }
     }
     if (*(int *)(*(int *)(param_1 + 0x230) + 0x38) == 0) {
-      iVar6 = func_0x0c451e08(*(undefined4 *)(param_1 + 0x130),0xffffffff,0,0);
+      iVar6 = FUN_0c451e08(*(undefined4 *)(param_1 + 0x130),0xffffffff,0,0);
       if (iVar6 == 0) {
         return 0;
       }
     }
     else {
-      func_0x0c124d9c(param_2,param_1);
+      logo_label1(param_2,param_1);
       iVar6 = (**(code **)(*(int *)(param_1 + 0x230) + 0x38))(param_2,param_1,1);
-      func_0x0c124d4c(param_2);
+      FUN_0c124d4c(param_2);
       if (-1 < iVar6 << 0x1f) {
         return 0;
       }
@@ -96,9 +96,9 @@ undefined4 list_update_property_check(int param_1,int param_2)
   else {
     uVar3 = 0x2c6569b8;
 LAB_0c134912:
-    on_create(param_2,uVar3);
+    FUN_0c12d600(param_2,uVar3);
   }
-  on_create(param_2,0x2c656a2c,*(undefined4 *)(param_1 + 0x40));
+  FUN_0c12d600(param_2,0x2c656a2c,*(undefined4 *)(param_1 + 0x40));
   alarm_list_data_refresh(param_2,param_1,0);
   return 1;
 }

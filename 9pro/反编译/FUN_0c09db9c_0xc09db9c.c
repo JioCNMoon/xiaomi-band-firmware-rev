@@ -1,4 +1,4 @@
-//  @ 0xc09db9c  (thumb)
+// FUN_0c09db9c @ 0xc09db9c  (thumb)
 
 int FUN_0c09db9c(undefined4 param_1,int param_2,uint param_3)
 
@@ -18,7 +18,7 @@ int FUN_0c09db9c(undefined4 param_1,int param_2,uint param_3)
     uVar1 = 0x2c65c164;
   }
   if (param_2 != 0) {
-    param_2 = func_0x0c064ea8(param_2,uVar1);
+    param_2 = FUN_0c064ea8(param_2,uVar1);
   }
   return param_2;
 }

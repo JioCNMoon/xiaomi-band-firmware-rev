@@ -1,4 +1,4 @@
-// FUN_0c0ed170 @ 0xc0ed170  (FUN_0c3a2658)
+// FUN_0c0ed170 @ 0xc0ed170  (thumb)
 
 undefined4 FUN_0c0ed170(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
@@ -18,14 +18,14 @@ undefined4 FUN_0c0ed170(undefined4 param_1,undefined4 param_2,undefined4 param_3
     if (bVar1) {
       setBasePriority(0x80);
     }
-    func_0x0c0e0020(param_2,param_3,param_3,0x80);
+    FUN_0c0e0020(param_2,param_3,param_3,0x80);
     bVar1 = (bool)isCurrentModePrivileged();
     if (bVar1) {
       setBasePriority((uint)bVar2);
     }
     return param_3;
   }
-  func_0x0c0e0020(param_2,param_3);
+  FUN_0c0e0020(param_2,param_3);
   return param_3;
 }
 

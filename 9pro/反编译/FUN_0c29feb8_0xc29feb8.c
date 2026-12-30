@@ -1,4 +1,4 @@
-//  @ 0xc29feb8  (thumb)
+// FUN_0c29feb8 @ 0xc29feb8  (thumb)
 
 void FUN_0c29feb8(int param_1,int param_2,int param_3,int param_4)
 
@@ -27,9 +27,9 @@ void FUN_0c29feb8(int param_1,int param_2,int param_3,int param_4)
       if (param_4 == 0) {
         iStack_28 = param_4;
         iStack_24 = param_4;
-        uVar2 = func_0x0c0645e0(0x2c6cd695);
-        func_0x0c068350(&iStack_28,8,uVar2,*puVar3,puVar3[1]);
-        func_0x0c1e3e08(param_1,&iStack_28);
+        uVar2 = FUN_0c0645e0(0x2c6cd695);
+        FUN_0c068350(&iStack_28,8,uVar2,*puVar3,puVar3[1]);
+        vibrate_custom_timer_cb(param_1,&iStack_28);
         switch(*(undefined1 *)(iVar1 + param_2 * 2 + 0xab)) {
         case 0:
           uVar2 = 0xffffffff;
@@ -46,22 +46,22 @@ void FUN_0c29feb8(int param_1,int param_2,int param_3,int param_4)
         default:
           goto LAB_0c29ff0a;
         }
-        func_0x0c1c303a(param_1,uVar2,0);
+        FUN_0c1c303a(param_1,uVar2,0);
       }
       else if (puVar3[2] == 0) {
-        func_0x0c1bba44();
+        FUN_0c1bba44();
       }
       else {
-        func_0x0c1bbaba(param_1,1);
+        FUN_0c1bbaba(param_1,1);
         iStack_28 = 0;
         iStack_24 = 0;
         uStack_30 = 0;
         uStack_2c = 0;
-        uVar2 = func_0x0c0645e0(0x2c6cd695);
-        func_0x0c068350(&iStack_28,8,uVar2,puVar3[2],puVar3[4]);
-        uVar2 = func_0x0c0645e0(0x2c6cd695);
-        func_0x0c068350(&uStack_30,8,uVar2,puVar3[3],puVar3[5]);
-        func_0x0c1e4450(param_1,0x2c695611);
+        uVar2 = FUN_0c0645e0(0x2c6cd695);
+        FUN_0c068350(&iStack_28,8,uVar2,puVar3[2],puVar3[4]);
+        uVar2 = FUN_0c0645e0(0x2c6cd695);
+        FUN_0c068350(&uStack_30,8,uVar2,puVar3[3],puVar3[5]);
+        check_support_language(param_1,0x2c695611);
       }
     }
   }

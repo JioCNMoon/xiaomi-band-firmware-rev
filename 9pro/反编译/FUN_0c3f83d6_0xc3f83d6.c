@@ -1,4 +1,4 @@
-//  @ 0xc3f83d6  (thumb)
+// FUN_0c3f83d6 @ 0xc3f83d6  (thumb)
 
 void FUN_0c3f83d6(void)
 
@@ -28,7 +28,7 @@ void FUN_0c3f83d6(void)
   *(char *)(unaff_r4 + 0x19) = (char)uStack00000008;
   *(char *)(unaff_r4 + 0x1b) = (char)uStack00000010;
   *(char *)(unaff_r4 + 0x1a) = (char)uStack0000000c;
-  func_0x0c18b3e0(2,0x2c75c820,0x2c75c9b8,0x49);
+  city_list_create(2,0x2c75c820,0x2c75c9b8,0x49);
   return;
 }
 

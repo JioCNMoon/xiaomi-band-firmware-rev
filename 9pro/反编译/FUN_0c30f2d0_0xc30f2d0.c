@@ -1,4 +1,4 @@
-//  @ 0xc30f2d0  (thumb)
+// FUN_0c30f2d0 @ 0xc30f2d0  (thumb)
 
 undefined2 * FUN_0c30f2d0(int param_1,undefined2 *param_2,undefined2 param_3,undefined4 param_4)
 
@@ -21,7 +21,7 @@ undefined2 * FUN_0c30f2d0(int param_1,undefined2 *param_2,undefined2 param_3,und
       uVar4 = (uint)bVar2;
     }
   }
-  puVar3 = (undefined2 *)func_0x0c071170(uVar4 + 4);
+  puVar3 = (undefined2 *)FUN_0c071170(uVar4 + 4);
   *puVar3 = param_3;
   puVar3[1] = uVar1;
   if (iVar5 != 0) {

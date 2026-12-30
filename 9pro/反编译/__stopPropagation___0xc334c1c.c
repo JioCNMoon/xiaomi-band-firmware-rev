@@ -4,7 +4,7 @@ void __stopPropagation__(void)
 
 {
   FUN_0c3346cc();
-  func_0x0c070790();
+  FUN_0c070790();
   return;
 }
 

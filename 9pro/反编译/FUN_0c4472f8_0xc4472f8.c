@@ -1,4 +1,6 @@
-//  @ 0xc4472f8  (thumb)
+// FUN_0c4472f8 @ 0xc4472f8  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c4472f8(void)
 
@@ -30,13 +32,13 @@ void FUN_0c4472f8(void)
   undefined8 unaff_d8;
   
   *(float *)(unaff_r8 + 0x208) = (float)unaff_d8;
-  func_0x0c486004((uint)*(byte *)(unaff_r4 + 0x31) - (uint)*(byte *)(unaff_r4 + 0x30));
-  fVar5 = (float)func_0x0c4866c8();
+  FUN_0c486004((uint)*(byte *)(unaff_r4 + 0x31) - (uint)*(byte *)(unaff_r4 + 0x30));
+  fVar5 = (float)FUN_0c4866c8();
   *(float *)(unaff_r8 + 0x20c) = ABS(fVar5);
   *(float *)(unaff_r8 + 0x210) = (float)unaff_d8 / ABS(fVar5);
   *(undefined4 *)(unaff_r8 + 0x214) = *(undefined4 *)(unaff_r8 + 0x1dc);
   FUN_0c43e864(*(undefined4 *)(unaff_r8 + 0x30c));
-  uVar6 = func_0x0c4866c8();
+  uVar6 = FUN_0c4866c8();
   iVar10 = 0x3b;
   *(undefined4 *)(unaff_r8 + 0x218) = uVar6;
   iVar7 = *(int *)(unaff_r8 + 0xec);
@@ -122,7 +124,7 @@ void FUN_0c4472f8(void)
       fRam200e124c = fRam200e124c * 0.75;
     }
     else if (fVar5 != 0.0 && fVar5 < 0.0 == NAN(fVar5)) {
-      func_0x0c402198(2);
+      FUN_0c402198(2);
       if ((int)((uint)(fRam200d7370 - 1.0 < 0.0) << 0x1f) < 0) {
         fRam200d7370 = 1.0;
       }
@@ -148,7 +150,7 @@ void FUN_0c4472f8(void)
         }
       }
       else {
-        fRam200e1250 = fRam200e1250 * 0.8;
+        fRam200e1250 = fRam200e1250 * _FUN_0c4474c4;
         fVar5 = 0.75;
       }
     }
@@ -175,7 +177,7 @@ void FUN_0c4472f8(void)
       fRam200e124c = fRam200e124c * 0.895;
       goto LAB_0c4473a0;
     }
-    fRam200e1250 = fRam200e1250 * 0.714;
+    fRam200e1250 = fRam200e1250 * _FUN_0c4474ec;
     fVar5 = 0.607;
     break;
   case '\n':

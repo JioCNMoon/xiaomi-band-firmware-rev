@@ -1,4 +1,4 @@
-//  @ 0xc03ba80  (thumb)
+// FUN_0c03ba80 @ 0xc03ba80  (thumb)
 
 void FUN_0c03ba80(void)
 
@@ -15,7 +15,7 @@ void FUN_0c03ba80(void)
   uVar4 = 0;
   uVar3 = 0x80;
   do {
-    func_0x0c064b8a(0x2c5d8e31,uVar3,uVar4);
+    FUN_0c064b8a(0x2c5d8e31,uVar3,uVar4);
 LAB_0c03baa4:
     if ((*(code **)(iVar1 + 0xb0) == (code *)0x0) || (*(int *)(iVar1 + 0x18) == 0)) {
       uVar4 = 0;

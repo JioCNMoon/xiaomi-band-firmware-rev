@@ -1,4 +1,4 @@
-//  @ 0xc2e0ebe  (thumb)
+// FUN_0c2e0ebe @ 0xc2e0ebe  (thumb)
 
 void FUN_0c2e0ebe(void)
 
@@ -11,7 +11,7 @@ void FUN_0c2e0ebe(void)
   *(undefined2 *)(unaff_r5 + 10) = in_r3;
   FUN_0c2dd6f0(0x10,1);
   FUN_0c2dd6ca(0xb);
-  func_0x0c06b0e8(6,0x2c6e60c6,0x2c6e6851,0x2c6e835c);
+  FUN_0c06b0e8(6,0x2c6e60c6,0x2c6e6851,0x2c6e835c);
   return;
 }
 

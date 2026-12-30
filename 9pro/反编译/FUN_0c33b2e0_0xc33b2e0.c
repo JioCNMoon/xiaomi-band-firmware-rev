@@ -1,4 +1,4 @@
-//  @ 0xc33b2e0  (thumb)
+// FUN_0c33b2e0 @ 0xc33b2e0  (thumb)
 
 undefined4 FUN_0c33b2e0(void)
 
@@ -12,9 +12,9 @@ undefined4 FUN_0c33b2e0(void)
     uVar1 = 0x200d5508;
   }
   else {
-    iVar3 = func_0x0c3413d0(3);
+    iVar3 = FUN_0c3413d0(3);
     if (iVar3 != 0) {
-      func_0x0c06b0e8(3,0x2c6f91b5,0x2c6fcf22,iVar2);
+      FUN_0c06b0e8(3,0x2c6f91b5,0x2c6fcf22,iVar2);
     }
     uVar1 = 0;
   }

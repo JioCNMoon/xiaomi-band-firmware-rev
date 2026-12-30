@@ -1,10 +1,12 @@
-//  @ 0xc269504  (thumb)
+// FUN_0c269504 @ 0xc269504  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c269504(void)
 
 {
   FUN_0c268314();
-  func_0x0c3c89b0(&UNK_0c2eed0d);
+  ZOWkX(_FUN_0c269514);
   return;
 }
 

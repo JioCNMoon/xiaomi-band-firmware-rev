@@ -12,7 +12,7 @@ undefined4 draw_detail_calendar(void)
   iVar2 = *(int *)unaff_r4[0xe];
   *(int *)unaff_r4[0xe] = iVar2 + -1;
   if (iVar2 == 0) {
-    uVar1 = func_0x0c10aa68(unaff_r4[0xe]);
+    uVar1 = FUN_0c10aa68(unaff_r4[0xe]);
   }
   else {
     pbVar3 = *(byte **)(unaff_r4[0xe] + 4);

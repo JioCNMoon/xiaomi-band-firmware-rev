@@ -8,7 +8,7 @@ int subcribe_vibrator_protobuf
   
   iVar1 = step_widget_create(&UNK_0c167a2f,0,param_3,param_4,param_4);
   if (iVar1 != 0) {
-    func_0x0c3413a6(param_1,iVar1 + 8);
+    FUN_0c3413a6(param_1,iVar1 + 8);
     iVar1 = 1;
   }
   return iVar1;

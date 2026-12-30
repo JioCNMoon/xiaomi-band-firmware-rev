@@ -1,4 +1,4 @@
-//  @ 0xc1801a0  (thumb)
+// FUN_0c1801a0 @ 0xc1801a0  (thumb)
 
 undefined4 FUN_0c1801a0(int param_1)
 
@@ -114,7 +114,7 @@ undefined4 FUN_0c1801a0(int param_1)
   puStack_44 = auStack_f0;
   puStack_40 = auStack_120;
   puStack_3c = abStack_150;
-  iVar2 = func_0x0c4b8e2c(&uStack_5c,&iStack_90);
+  iVar2 = FUN_0c4b8e2c(&uStack_5c,&iStack_90);
   if ((iVar2 != 0) && (1 < (iVar2 - 3U & 0xff))) {
     return 0xfffffffb;
   }

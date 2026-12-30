@@ -1,4 +1,4 @@
-// system_internal_messagecenter_wrap_subscribe @ 0xc3a6c78  (FUN_0c3a2658)
+// system_internal_messagecenter_wrap_subscribe @ 0xc3a6c78  (thumb)
 
 void system_internal_messagecenter_wrap_subscribe
                (int param_1,int param_2,undefined4 param_3,undefined4 param_4)
@@ -12,14 +12,14 @@ void system_internal_messagecenter_wrap_subscribe
   uint uVar6;
   undefined8 uVar7;
   
-  uVar7 = func_0x0c67ddb8(*(undefined4 *)(param_2 + 8));
-  func_0x0c67e100((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40240000,param_4);
-  uVar1 = func_0x0c67e49c();
+  uVar7 = FUN_0c67ddb8(*(undefined4 *)(param_2 + 8));
+  _fusion_center_update_image((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40240000,param_4);
+  uVar1 = FUN_0c67e49c();
   *(undefined4 *)(*(int *)(param_1 + 0x10) + 0x80) = uVar1;
   *(short *)(*(int *)(param_1 + 0x10) + 0x84) = (short)*(undefined4 *)(param_2 + 0xc);
-  uVar7 = func_0x0c67ddb8(*(undefined4 *)(param_2 + 0x10));
-  func_0x0c67e100((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40240000);
-  uVar1 = func_0x0c67e49c();
+  uVar7 = FUN_0c67ddb8(*(undefined4 *)(param_2 + 0x10));
+  _fusion_center_update_image((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40240000);
+  uVar1 = FUN_0c67e49c();
   *(undefined4 *)(*(int *)(param_1 + 0x10) + 0x88) = uVar1;
   *(short *)(*(int *)(param_1 + 8) + 0x2a) = (short)*(undefined4 *)(param_2 + 8);
   *(short *)(*(int *)(param_1 + 8) + 0x2c) = (short)*(undefined4 *)(param_2 + 0xc);

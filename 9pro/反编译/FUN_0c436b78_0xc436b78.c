@@ -1,4 +1,4 @@
-//  @ 0xc436b78  (thumb)
+// FUN_0c436b78 @ 0xc436b78  (thumb)
 
 undefined4 FUN_0c436b78(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -8,7 +8,7 @@ undefined4 FUN_0c436b78(int param_1,int param_2,undefined4 param_3,undefined4 pa
   char *pcVar3;
   
   if ((param_1 == 0) || (param_2 == 0)) {
-    func_0x0c06b0e8(3,0x2c69edd0,0x2c69cf80,0x2c76fe5e,param_4);
+    FUN_0c06b0e8(3,0x2c69edd0,0x2c69cf80,0x2c76fe5e,param_4);
 LAB_0c436b8c:
     uVar1 = 0;
   }

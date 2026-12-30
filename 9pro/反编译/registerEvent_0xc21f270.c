@@ -3,7 +3,7 @@
 void registerEvent(undefined4 param_1,short param_2)
 
 {
-  func_0x0c44f200(param_1,(int)param_2);
+  FUN_0c44f200(param_1,(int)param_2);
   return;
 }
 

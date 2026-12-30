@@ -27,17 +27,17 @@ undefined4 app_control_page_destroy(undefined4 param_1)
   pbVar1 = (byte *)FUN_0c0fffb8(param_1,1,0x2c688777,&iStack_248);
   iVar2 = FUN_0c0ffea4(param_1,2);
   if (iVar2 < 1) {
-    uStack_240 = func_0x0c06b470(0);
+    uStack_240 = num_connects(0);
   }
   else {
     uStack_240 = calculate_whether_have_fes(param_1,2);
   }
   if (*pbVar1 == 0x21) {
-    iVar2 = func_0x0c06e718();
+    iVar2 = FUN_0c06e718();
     pbVar9 = pbVar1 + 1;
   }
   else {
-    iVar2 = func_0x0c0712b4(&uStack_240);
+    iVar2 = FUN_0c0712b4(&uStack_240);
     pbVar9 = pbVar1;
   }
   if (iVar2 == 0) {
@@ -66,7 +66,7 @@ undefined4 app_control_page_destroy(undefined4 param_1)
               iVar10 = iVar10 + 1;
             }
             else {
-              iVar6 = func_0x0c06674e(pbVar8,pcVar7,iVar10);
+              iVar6 = FUN_0c06674e(pbVar8,pcVar7,iVar10);
               if (iVar6 == 0) {
                 func_0x0c4349f0(auStack_243,pbVar8,iVar10);
                 auStack_243[iVar10] = 0;
@@ -76,10 +76,10 @@ undefined4 app_control_page_destroy(undefined4 param_1)
             }
             pcVar7 = pcVar7 + iVar10;
           }
-          uVar5 = tail_add_content(param_1,0x2c64c3e3,pbVar8);
-          on_destroy(param_1,1,uVar5);
+          uVar5 = FUN_0c108702(param_1,0x2c64c3e3,pbVar8);
+          FUN_0c105334(param_1,1,uVar5);
 LAB_0c10bc32:
-          uVar11 = func_0x0c068780(uVar3,0xfa,&uStack_244,iVar2);
+          uVar11 = FUN_0c068780(uVar3,0xfa,&uStack_244,iVar2);
           uVar4 = (uint)((ulonglong)uVar11 >> 0x20);
           uStack_230 = (int)uVar11 + uStack_230;
           pbVar9 = pbVar8;

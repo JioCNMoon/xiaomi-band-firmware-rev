@@ -1,4 +1,4 @@
-// support_share @ 0xc51c1d0  (FUN_0c3a2658)
+// support_share @ 0xc51c1d0  (thumb)
 
 void support_share(void)
 
@@ -8,11 +8,11 @@ void support_share(void)
   int iVar3;
   
   func_0x0c4c9520(0x2011826c,0,400);
-  uVar1 = func_0x0c9fe6fc(0x2cbc53b0,0x2cbc53ec);
+  uVar1 = FUN_0c9fe6fc(0x2cbc53b0,0x2cbc53ec);
   if (uVar1 < 400) {
     return;
   }
-  func_0x0c9fe910(0x2cbc53b0,0x2cbc53ec,0x2011826c,400);
+  FUN_0c9fe910(0x2cbc53b0,0x2cbc53ec,0x2011826c,400);
   iVar3 = 0;
   piVar2 = (int *)0x2011826c;
   do {

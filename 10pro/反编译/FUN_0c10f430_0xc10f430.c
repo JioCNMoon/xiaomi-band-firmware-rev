@@ -1,4 +1,4 @@
-// FUN_0c10f430 @ 0xc10f430  (FUN_0c3a2658)
+// FUN_0c10f430 @ 0xc10f430  (thumb)
 
 void FUN_0c10f430(int param_1)
 
@@ -15,12 +15,12 @@ void FUN_0c10f430(int param_1)
   if (*(int *)(param_1 + 8) == 0) {
     return;
   }
-  func_0x0c12a2e8(*(int *)(iVar3 + 0x30) + 0x18,&iStack_14);
+  FUN_0c12a2e8(*(int *)(iVar3 + 0x30) + 0x18,&iStack_14);
   if (iStack_14 < 1) {
-    func_0x0c1470d0(*(int *)(iVar3 + 0x30) + 0x18);
+    FUN_0c1470d0(*(int *)(iVar3 + 0x30) + 0x18);
   }
   iVar3 = *(int *)(iVar3 + 0x30);
-  func_0x0c145eb4();
+  FUN_0c145eb4();
   bVar2 = 0;
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {
@@ -31,12 +31,12 @@ void FUN_0c10f430(int param_1)
   if (bVar1) {
     setBasePriority(0x80);
   }
-  func_0x0c110b44(iVar3 + 0x50,2,1,0x80);
+  FUN_0c110b44(iVar3 + 0x50,2,1,0x80);
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {
     setBasePriority((uint)bVar2);
   }
-  func_0x0c145ee8();
+  FUN_0c145ee8();
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc3cd3b8  (thumb)
+// FUN_0c3cd3b8 @ 0xc3cd3b8  (thumb)
 
 void FUN_0c3cd3b8(int *param_1)
 
@@ -8,7 +8,7 @@ void FUN_0c3cd3b8(int *param_1)
     *param_1 = 1;
   }
   else {
-    func_0x0c09996e();
+    FUN_0c09996e();
     FUN_0c3cd388();
   }
   return;

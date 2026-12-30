@@ -1,4 +1,4 @@
-//  @ 0xc0c0d0c  (thumb)
+// FUN_0c0c0d0c @ 0xc0c0d0c  (thumb)
 
 void FUN_0c0c0d0c(uint param_1,uint param_2,byte *param_3,uint param_4)
 
@@ -35,10 +35,10 @@ void FUN_0c0c0d0c(uint param_1,uint param_2,byte *param_3,uint param_4)
           (param_4 ^ in_r12 ^ (uVar6 * 0x239b961b >> 0x11 | uVar6 * -0x34f28000) * -0x54f16877) +
           uVar5 + uVar4;
   iVar7 = uVar5 + iVar1;
-  iVar2 = func_0x0c0be6b0(iVar1,(param_4 ^ unaff_r9) + iVar1,iVar7);
-  iVar7 = func_0x0c0be6b0(iVar7);
-  uVar12 = func_0x0c0be6b0(uVar4 + iVar1);
-  iVar1 = func_0x0c0be6b0((int)((ulonglong)uVar12 >> 0x20));
+  iVar2 = FUN_0c0be6b0(iVar1,(param_4 ^ unaff_r9) + iVar1,iVar7);
+  iVar7 = FUN_0c0be6b0(iVar7);
+  uVar12 = FUN_0c0be6b0(uVar4 + iVar1);
+  iVar1 = FUN_0c0be6b0((int)((ulonglong)uVar12 >> 0x20));
   iVar2 = iVar2 + iVar7 + (int)uVar12 + iVar1;
   *(int *)(unaff_r7 + 0x2c) = iVar7 + iVar2;
   *(int *)(unaff_r7 + 0x28) = iVar2;

@@ -1,4 +1,4 @@
-//  @ 0xc02d65c  (thumb)
+// FUN_0c02d65c @ 0xc02d65c  (thumb)
 
 void FUN_0c02d65c(int param_1,char *param_2,int param_3)
 
@@ -84,7 +84,7 @@ void FUN_0c02d65c(int param_1,char *param_2,int param_3)
     } while ((int)pbVar9 - (int)pbVar15 < iVar13);
   }
 LAB_0c02d730:
-  func_0x0c02ff5c(param_1,*(undefined4 *)(param_3 + 0x24),iVar13);
+  FUN_0c02ff5c(param_1,*(undefined4 *)(param_3 + 0x24),iVar13);
   return;
 }
 

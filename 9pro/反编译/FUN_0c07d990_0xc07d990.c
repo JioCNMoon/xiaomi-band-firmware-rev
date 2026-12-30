@@ -1,4 +1,4 @@
-//  @ 0xc07d990  (thumb)
+// FUN_0c07d990 @ 0xc07d990  (thumb)
 
 int FUN_0c07d990(int param_1,undefined4 param_2,undefined4 *param_3)
 
@@ -14,7 +14,7 @@ int FUN_0c07d990(int param_1,undefined4 param_2,undefined4 *param_3)
     iVar2 = -1;
   }
   else {
-    iVar2 = func_0x0c47dbbc();
+    iVar2 = FUN_0c47dbbc();
     if (iVar2 < 0) {
       uVar4 = *param_3;
       pcVar5 = *(code **)(param_1 + 0x14);

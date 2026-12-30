@@ -1,4 +1,4 @@
-//  @ 0xc1f6c06  (thumb)
+// FUN_0c1f6c06 @ 0xc1f6c06  (thumb)
 
 void FUN_0c1f6c06(int param_1,int param_2,undefined4 param_3)
 
@@ -11,7 +11,7 @@ void FUN_0c1f6c06(int param_1,int param_2,undefined4 param_3)
   }
   vibrate_custom_timer_cb(*puVar1,param_3);
   FUN_0c1f6b2c(param_1);
-  func_0x0c1bb38a(param_1);
+  FUN_0c1bb38a(param_1);
   return;
 }
 

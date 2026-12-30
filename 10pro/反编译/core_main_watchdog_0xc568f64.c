@@ -1,4 +1,4 @@
-// core_main_watchdog @ 0xc568f64  (FUN_0c3a2658)
+// core_main_watchdog @ 0xc568f64  (thumb)
 
 void core_main_watchdog(void)
 

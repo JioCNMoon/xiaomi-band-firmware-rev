@@ -1,4 +1,4 @@
-//  @ 0xc4c51b0  (thumb)
+// FUN_0c4c51b0 @ 0xc4c51b0  (thumb)
 
 /* WARNING: Heritage AFTER dead removal. Example location: s1 : 0x0c4c5460 */
 /* WARNING: Restarted to delay deadcode elimination for space: register */
@@ -207,42 +207,42 @@ LAB_0c4c53da:
   fRam2006e370 = fVar28;
   fRam2006e374 = fVar30;
   fRam2006e378 = fVar31;
-  uVar12 = func_0x0c486028(fRam2006e334 * fRam2006e348);
-  uVar13 = func_0x0c486028((float)bVar2 / 255.0);
-  uVar27 = func_0x0c48f2f8(uVar13,(int)((ulonglong)in_d0 >> 0x20),uVar12);
+  uVar12 = FUN_0c486028(fRam2006e334 * fRam2006e348);
+  uVar13 = FUN_0c486028((float)bVar2 / 255.0);
+  uVar27 = FUN_0c48f2f8(uVar13,(int)((ulonglong)in_d0 >> 0x20),uVar12);
   uVar18 = (undefined4)((ulonglong)uVar27 >> 0x20);
-  fVar14 = (float)func_0x0c4866c8((int)uVar27,uVar18);
+  fVar14 = (float)FUN_0c4866c8((int)uVar27,uVar18);
   bVar1 = param_2[1];
   fRam2006e380 = fVar14;
-  uVar12 = func_0x0c486028(fRam2006e338 * fRam2006e34c);
-  uVar13 = func_0x0c486028((float)bVar1 / 255.0);
-  uVar27 = func_0x0c48f2f8(uVar13,uVar18,uVar12);
+  uVar12 = FUN_0c486028(fRam2006e338 * fRam2006e34c);
+  uVar13 = FUN_0c486028((float)bVar1 / 255.0);
+  uVar27 = FUN_0c48f2f8(uVar13,uVar18,uVar12);
   uVar18 = (undefined4)((ulonglong)uVar27 >> 0x20);
-  fVar15 = (float)func_0x0c4866c8((int)uVar27,uVar18);
+  fVar15 = (float)FUN_0c4866c8((int)uVar27,uVar18);
   bVar3 = param_2[2];
   fRam2006e384 = fVar15;
-  uVar12 = func_0x0c486028(fRam2006e33c * fRam2006e350);
-  uVar13 = func_0x0c486028((float)bVar3 / 255.0);
-  uVar27 = func_0x0c48f2f8(uVar13,uVar18,uVar12);
+  uVar12 = FUN_0c486028(fRam2006e33c * fRam2006e350);
+  uVar13 = FUN_0c486028((float)bVar3 / 255.0);
+  uVar27 = FUN_0c48f2f8(uVar13,uVar18,uVar12);
   uVar18 = (undefined4)((ulonglong)uVar27 >> 0x20);
-  fVar16 = (float)func_0x0c4866c8((int)uVar27,uVar18);
+  fVar16 = (float)FUN_0c4866c8((int)uVar27,uVar18);
   uVar4 = *(ushort *)(param_2 + 4);
   uVar24 = (uint)uVar4;
   fRam2006e388 = fVar16;
-  uVar12 = func_0x0c486028((float)uVar24 / (float)*(ushort *)(iVar7 + 0x420));
-  uVar13 = func_0x0c486028(fVar28 * fVar29);
-  uVar27 = func_0x0c48f2f8(uVar12,uVar18,uVar13);
+  uVar12 = FUN_0c486028((float)uVar24 / (float)*(ushort *)(iVar7 + 0x420));
+  uVar13 = FUN_0c486028(fVar28 * fVar29);
+  uVar27 = FUN_0c48f2f8(uVar12,uVar18,uVar13);
   uVar18 = (undefined4)((ulonglong)uVar27 >> 0x20);
-  fVar29 = (float)func_0x0c4866c8((int)uVar27,uVar18);
+  fVar29 = (float)FUN_0c4866c8((int)uVar27,uVar18);
   fRam2006e390 = fVar29;
-  uVar13 = func_0x0c486028(fVar30 * fVar32);
-  uVar27 = func_0x0c48f2f8(uVar12,uVar18,uVar13);
+  uVar13 = FUN_0c486028(fVar30 * fVar32);
+  uVar27 = FUN_0c48f2f8(uVar12,uVar18,uVar13);
   uVar18 = (undefined4)((ulonglong)uVar27 >> 0x20);
-  fVar32 = (float)func_0x0c4866c8((int)uVar27,uVar18);
+  fVar32 = (float)FUN_0c4866c8((int)uVar27,uVar18);
   fRam2006e394 = fVar32;
-  uVar13 = func_0x0c486028(fVar31 * fVar33);
-  uVar27 = func_0x0c48f2f8(uVar12,uVar18,uVar13);
-  fVar33 = (float)func_0x0c4866c8((int)uVar27,(int)((ulonglong)uVar27 >> 0x20));
+  uVar13 = FUN_0c486028(fVar31 * fVar33);
+  uVar27 = FUN_0c48f2f8(uVar12,uVar18,uVar13);
+  fVar33 = (float)FUN_0c4866c8((int)uVar27,(int)((ulonglong)uVar27 >> 0x20));
   fRam2006e398 = fVar33;
   uRam2006e3a0 = uVar4;
   if (bVar2 == 0) {

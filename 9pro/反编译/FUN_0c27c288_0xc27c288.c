@@ -1,4 +1,4 @@
-//  @ 0xc27c288  (thumb)
+// FUN_0c27c288 @ 0xc27c288  (thumb)
 
 uint FUN_0c27c288(int param_1,int param_2)
 
@@ -33,7 +33,7 @@ uint FUN_0c27c288(int param_1,int param_2)
       uVar1 = (uint)*(float *)(iVar2 + param_2);
       break;
     default:
-      func_0x0c06b0e8(3,0x2c6babe5,0x2c6bf31a,0x2c6bfdd5,*(undefined1 *)(param_1 + 2));
+      FUN_0c06b0e8(3,0x2c6babe5,0x2c6bf31a,0x2c6bfdd5,*(undefined1 *)(param_1 + 2));
       uVar1 = 0;
     }
   }

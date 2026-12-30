@@ -6,7 +6,7 @@ void pair_continue_timer_delete
 {
   int iVar1;
   
-  iVar1 = switch_event(param_3,param_4,0x32,param_4,param_4);
+  iVar1 = FUN_0c152346(param_3,param_4,0x32,param_4,param_4);
   if (iVar1 != 0) {
     _handle_sport_algo_data(param_1,iVar1);
   }

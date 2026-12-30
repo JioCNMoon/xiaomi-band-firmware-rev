@@ -1,4 +1,4 @@
-// remove_all_notification @ 0xc05a7e8  (FUN_0c3a2658)
+// remove_all_notification @ 0xc05a7e8  (thumb)
 
 uint remove_all_notification(uint param_1,undefined4 param_2,uint param_3,int param_4)
 

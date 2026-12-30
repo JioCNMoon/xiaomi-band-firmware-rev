@@ -23,7 +23,7 @@ int removeElement(int param_1,int param_2,int param_3,int param_4)
       if (iVar1 == 0) {
         return iVar2;
       }
-      func_0x0c06b0e8(3,0x2c6ffea9,iVar2);
+      FUN_0c06b0e8(3,0x2c6ffea9,iVar2);
       return iVar2;
     }
     FUN_0c3440f8();

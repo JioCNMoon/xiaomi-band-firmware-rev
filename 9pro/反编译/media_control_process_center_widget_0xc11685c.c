@@ -23,7 +23,7 @@ undefined4 media_control_process_center_widget(int param_1)
       }
       else {
         uRam200bbe96 = uRam200bbe96 | 4;
-        on_destroy(6,auStack_21);
+        FUN_0c1161e8(6,auStack_21);
         if ((uRam200bbe96 & 0x60) == 0) {
           uRam200bbe96 = uRam200bbe96 & 0xfffb;
         }

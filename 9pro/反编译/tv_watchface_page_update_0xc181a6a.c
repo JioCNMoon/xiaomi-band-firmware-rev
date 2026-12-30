@@ -27,7 +27,7 @@ byte * tv_watchface_page_update
     else {
       uVar4 = *(uint *)(pbVar8 + 4);
     }
-    if ((uVar4 == uVar2) && (iVar3 = func_0x0c4593c0(pbVar8), iVar3 == 0)) {
+    if ((uVar4 == uVar2) && (iVar3 = FUN_0c4593c0(pbVar8), iVar3 == 0)) {
       pbVar5 = pbVar8;
     }
     piVar1 = (int *)piVar6[1];

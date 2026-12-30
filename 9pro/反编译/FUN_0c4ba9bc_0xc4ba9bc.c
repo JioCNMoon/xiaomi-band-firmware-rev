@@ -1,4 +1,4 @@
-//  @ 0xc4ba9bc  (thumb)
+// FUN_0c4ba9bc @ 0xc4ba9bc  (thumb)
 
 void FUN_0c4ba9bc(int *param_1,float *param_2,float *param_3)
 
@@ -21,14 +21,14 @@ void FUN_0c4ba9bc(int *param_1,float *param_2,float *param_3)
     fVar7 = *param_2;
     uVar3 = ((uint)(0.0 < fVar6 * 10000.0) * (int)(fVar6 * 10000.0)) % 100;
     if (fVar7 == 0.0 || fVar7 < 0.0 != NAN(fVar7)) {
-      uVar1 = func_0x0c486028(fVar7 - 0.5);
-      uVar5 = func_0x0c48cbb8(uVar1);
+      uVar1 = FUN_0c486028(fVar7 - 0.5);
+      uVar5 = FUN_0c48cbb8(uVar1);
     }
     else {
-      uVar1 = func_0x0c486028(fVar7 + 0.5);
-      uVar5 = func_0x0c48cd10(uVar1);
+      uVar1 = FUN_0c486028(fVar7 + 0.5);
+      uVar5 = FUN_0c48cd10(uVar1);
     }
-    iVar2 = func_0x0c486638((int)uVar5,(int)((ulonglong)uVar5 >> 0x20));
+    iVar2 = FUN_0c486638((int)uVar5,(int)((ulonglong)uVar5 >> 0x20));
     if (iVar2 == 0x60) {
       if (0x31 < uVar3) {
         if (uVar3 < 0x5a) {

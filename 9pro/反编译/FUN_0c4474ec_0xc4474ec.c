@@ -1,4 +1,4 @@
-//  @ 0xc4474ec  (thumb)
+// FUN_0c4474ec @ 0xc4474ec  (thumb)
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
@@ -35,7 +35,7 @@ undefined4 FUN_0c4474ec(undefined4 *param_1,undefined4 param_2,undefined4 param_
     if ((cVar9 == '\0') || (fVar10 == 26.0 || fVar10 < 26.0 != NAN(fVar10))) {
       if (((int)((uint)(fVar10 < 26.0) << 0x1f) < 0) &&
          (fVar10 != 19.5 && fVar10 < 19.5 == NAN(fVar10))) {
-        *unaff_r8 = fVar12 * 0.83;
+        *unaff_r8 = fVar12 * fRam0c4474c8;
         fVar10 = 0.782;
       }
       else {

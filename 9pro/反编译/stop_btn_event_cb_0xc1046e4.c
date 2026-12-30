@@ -1,5 +1,7 @@
 // stop_btn_event_cb @ 0xc1046e4  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 int stop_btn_event_cb(int *param_1,undefined4 param_2,int *param_3)
 
 {
@@ -13,7 +15,7 @@ int stop_btn_event_cb(int *param_1,undefined4 param_2,int *param_3)
   
   iVar5 = *param_1;
   uVar6 = *(undefined4 *)(param_1[2] + 0x34);
-  piVar2 = (int *)func_0x0c0fa524(uVar6,*(undefined4 *)(param_1[2] + 0x40),param_2);
+  piVar2 = (int *)widget_get_data(uVar6,*(undefined4 *)(param_1[2] + 0x40),param_2);
   if (((char)piVar2[2] == '\x03') && (iVar7 = *piVar2, iVar7 < param_1[7])) {
     iVar4 = *(int *)(iVar5 + 0x30) + iVar7 * 0x10;
     bVar1 = *(byte *)(iVar4 + 8) ^ *(byte *)(param_3 + 2);
@@ -26,8 +28,9 @@ int stop_btn_event_cb(int *param_1,undefined4 param_2,int *param_3)
   *piVar2 = iVar4;
   piVar2[1] = iVar4 >> 0x1f;
   *(undefined1 *)(piVar2 + 2) = 3;
-  uVar3 = func_0x0c0fabb0(uVar6,*(undefined4 *)(iVar5 + 0x30),iVar4,(int *)(iVar5 + 0x10),0x10,
-                          0x1ffffff,0x2c64b5c1);
+  uVar3 = confirm_btn_click_handler
+                    (uVar6,*(undefined4 *)(iVar5 + 0x30),iVar4,(int *)(iVar5 + 0x10),0x10,0x1ffffff,
+                     _draw_list);
   *(undefined4 *)(iVar5 + 0x30) = uVar3;
   for (; iVar7 < *(int *)(iVar5 + 0x10); iVar7 = iVar7 + 1) {
     *(undefined1 *)(*(int *)(iVar5 + 0x30) + iVar7 * 0x10 + 8) = 0;
@@ -40,7 +43,7 @@ int stop_btn_event_cb(int *param_1,undefined4 param_2,int *param_3)
   param_1[7] = param_1[7] + 1;
   if ((((int)((uint)*(byte *)(param_3 + 2) << 0x19) < 0) &&
       ((int)((uint)*(byte *)(iVar5 + 5) << 0x1a) < 0)) && ((*(byte *)(*param_3 + 5) & 0x18) != 0)) {
-    func_0x0c0f80b4(uVar6,iVar5);
+    FUN_0c0f80b4(uVar6,iVar5);
   }
   return iVar4;
 }

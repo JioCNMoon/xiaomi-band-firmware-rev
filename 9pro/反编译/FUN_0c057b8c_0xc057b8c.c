@@ -1,4 +1,4 @@
-//  @ 0xc057b8c  (thumb)
+// FUN_0c057b8c @ 0xc057b8c  (thumb)
 
 int FUN_0c057b8c(int *param_1,undefined4 param_2,undefined4 param_3,byte *param_4)
 
@@ -12,7 +12,7 @@ int FUN_0c057b8c(int *param_1,undefined4 param_2,undefined4 param_3,byte *param_
   
   piVar1 = param_1;
   if (param_1 == (int *)0x0) {
-    piVar1 = (int *)func_0x0c064b8a(0x2c5dd0e4,0x1143,0);
+    piVar1 = (int *)FUN_0c064b8a(0x2c5dd0e4,0x1143,0);
   }
   iVar5 = *piVar1;
   if (iVar5 != 1) {
@@ -26,10 +26,10 @@ int FUN_0c057b8c(int *param_1,undefined4 param_2,undefined4 param_3,byte *param_
       param_1 = piVar1 + -0x34;
     }
   }
-  func_0x0c06b0e8(6,0x2c5dd2af,param_3,param_4);
+  FUN_0c06b0e8(6,0x2c5dd2af,param_3,param_4);
   switch(param_3) {
   case 0xa69:
-    func_0x0c056742(param_1,0,abStack_19,1);
+    add_valid_device_with_rssi(param_1,0,abStack_19,1);
     uVar4 = (uint)abStack_19[0];
     uVar2 = 0x2c5dd316;
     *param_4 = abStack_19[0];
@@ -42,7 +42,7 @@ int FUN_0c057b8c(int *param_1,undefined4 param_2,undefined4 param_3,byte *param_
     uVar4 = param_1[0x12];
     uVar3 = uVar3 & 0xfc;
 code_r0x0c057c8c:
-    func_0x0c06b0e8(6,uVar2,uVar4,uVar3);
+    FUN_0c06b0e8(6,uVar2,uVar4,uVar3);
     iVar5 = 0;
     break;
   case 0xa6b:
@@ -51,17 +51,17 @@ code_r0x0c057c8c:
     if (iVar5 != 0) {
       iVar5 = 1;
     }
-    iVar5 = func_0x0c056960(param_1,iVar5);
+    iVar5 = bt_scan_reigger_timeout(param_1,iVar5);
     if (iVar5 < 0) {
-      func_0x0c06b0e8(3,0x2c5dd2d8,iVar5);
+      FUN_0c06b0e8(3,0x2c5dd2d8,iVar5);
     }
     break;
   case 0xa6c:
     iVar5 = *(int *)(param_4 + 4);
-    func_0x0c478dc6(param_1,0);
-    func_0x0c06e82c(0x1c2);
-    func_0x0c056a58(param_1,0);
-    func_0x0c06e82c(80000);
+    FUN_0c478dc6(param_1,0);
+    FUN_0c06e82c(0x1c2);
+    wear_state_subscribe(param_1,0);
+    FUN_0c06e82c(80000);
     if (iVar5 == 8) {
       uVar2 = 2;
 code_r0x0c057c66:
@@ -85,12 +85,12 @@ code_r0x0c057c66:
 code_r0x0c057c30:
       iVar5 = -0x16;
     }
-    func_0x0c056a58(param_1,1);
+    wear_state_subscribe(param_1,1);
     if (iVar5 < 0) {
-      func_0x0c06b0e8(3,0x2c5dd2f6,iVar5);
+      FUN_0c06b0e8(3,0x2c5dd2f6,iVar5);
     }
-    func_0x0c478dc6(param_1,1);
-    func_0x0c06e82c(0x1c2);
+    FUN_0c478dc6(param_1,1);
+    FUN_0c06e82c(0x1c2);
     break;
   default:
     iVar5 = -0x19;

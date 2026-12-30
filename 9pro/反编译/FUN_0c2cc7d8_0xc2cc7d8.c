@@ -1,4 +1,4 @@
-//  @ 0xc2cc7d8  (thumb)
+// FUN_0c2cc7d8 @ 0xc2cc7d8  (thumb)
 
 void FUN_0c2cc7d8(int param_1)
 
@@ -15,9 +15,9 @@ void FUN_0c2cc7d8(int param_1)
     func_0x0c4349c0(auStack_3c,0,0x2c);
     uStack_30 = 0x200d02dc;
     uStack_36 = 0x2b;
-    func_0x0c3ca850(auStack_3c);
+    FUN_0c3ca850(auStack_3c);
     if (iRam200d02a8 != 0) {
-      func_0x0c1d8698();
+      FUN_0c1d8698();
       iRam200d02a8 = 0;
     }
   }

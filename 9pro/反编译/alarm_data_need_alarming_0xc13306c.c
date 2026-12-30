@@ -11,7 +11,7 @@ int alarm_data_need_alarming(undefined4 param_1)
   int aiStack_1c [2];
   
   aiStack_1c[0] = 0;
-  iVar2 = func_0x0c4578ac(param_1,aiStack_1c,&iStack_20,2);
+  iVar2 = FUN_0c4578ac(param_1,aiStack_1c,&iStack_20,2);
   iVar3 = aiStack_1c[0];
   if (aiStack_1c[0] != 0) {
     if (iVar2 == 0) {

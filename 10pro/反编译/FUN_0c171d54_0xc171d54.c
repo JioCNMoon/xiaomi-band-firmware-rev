@@ -1,0 +1,26 @@
+// FUN_0c171d54 @ 0xc171d54  (thumb)
+
+void FUN_0c171d54(void)
+
+{
+  uRam200feacc = 0;
+  uRam200feac4 = 0;
+  uRame000e288 = 0x2000;
+  uRame000e188 = 0x2000;
+  DataSynchronizationBarrier(0xf);
+  InstructionSynchronizationBarrier(0xf);
+  uRam401f000c = uRam401f000c & 0xfffffffe;
+  uRam401f0008 = uRam401f0008 & 0xfffffffe;
+  uRam401f1000 = uRam401f1000 & 0xfffffffe;
+  if (-1 < (int)uRam200c968c) {
+    FUN_0c16e658(uRam200c968c & 0xff);
+    uRam200c968c = 0xffffffff;
+  }
+  if (-1 < (int)uRam200c9688) {
+    FUN_0c16e658(uRam200c9688 & 0xff);
+    uRam200c9688 = 0xffffffff;
+  }
+  return;
+}
+
+

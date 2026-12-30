@@ -1,4 +1,4 @@
-//  @ 0xc4518a0  (thumb)
+// FUN_0c4518a0 @ 0xc4518a0  (thumb)
 
 void FUN_0c4518a0(int param_1,int param_2,byte param_3,int param_4)
 
@@ -57,13 +57,13 @@ void FUN_0c4518a0(int param_1,int param_2,byte param_3,int param_4)
         if (((*(uint *)(*(int *)(iVar1 + 0x230) + 0x44) & 3) != 0) &&
            (*(char *)(iVar5 + 0x1a0) == '\x02')) {
           *(undefined1 *)(param_1 + 0x100) = 1;
-          func_0x0c1309d0(&uStack_30);
+          FUN_0c1309d0(&uStack_30);
           *(undefined4 *)(param_1 + 0xf0) = uStack_30;
           *(undefined4 *)(param_1 + 0xf4) = uStack_2c;
           *(undefined4 *)(param_1 + 0xf8) = uStack_28;
           *(undefined4 *)(param_1 + 0xfc) = uStack_24;
-          func_0x0c125168(param_1,uStack_2c,*(int *)(param_1 + 0x644),
-                          *(int *)(param_1 + 0x644) >> 0x1f,0);
+          FUN_0c125168(param_1,uStack_2c,*(int *)(param_1 + 0x644),*(int *)(param_1 + 0x644) >> 0x1f
+                       ,0);
           return;
         }
         *(undefined1 *)(param_1 + 0x100) = 2;

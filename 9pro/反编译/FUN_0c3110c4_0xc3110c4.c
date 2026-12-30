@@ -1,4 +1,4 @@
-//  @ 0xc3110c4  (thumb)
+// FUN_0c3110c4 @ 0xc3110c4  (thumb)
 
 void FUN_0c3110c4(int param_1,int param_2)
 
@@ -16,10 +16,10 @@ void FUN_0c3110c4(int param_1,int param_2)
     if (iVar2 == 0) {
       if (*(byte *)(param_1 + 0x121) - 3 < 2) {
 LAB_0c3110e6:
-        puVar1 = (undefined1 *)func_0x0c071170(1);
+        puVar1 = (undefined1 *)FUN_0c071170(1);
         *puVar1 = 0;
         FUN_0c310fb4(param_1,4,puVar1,param_2,0x887a00a,param_2);
-        puVar1 = (undefined1 *)func_0x0c071170(1);
+        puVar1 = (undefined1 *)FUN_0c071170(1);
         *puVar1 = 1;
         FUN_0c310fb4(param_1,4,puVar1,param_2,0x887a00a,0);
       }

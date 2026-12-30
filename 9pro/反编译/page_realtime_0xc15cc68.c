@@ -20,10 +20,10 @@ undefined8 page_realtime(void)
   ulonglong uVar10;
   undefined8 uVar11;
   
-  func_0x0c064b8a(0x2c65dea0,0x4013);
+  FUN_0c064b8a(0x2c65dea0,0x4013);
   FUN_0c14dcec();
   if (extraout_r1 == 6) goto LAB_0c15cb70;
-  uVar10 = system_state_bt_cb();
+  uVar10 = FUN_0c1532b0();
   iVar3 = (int)(uVar10 >> 0x20);
   piVar2 = (int *)uVar10;
   if (iVar3 == 6) {
@@ -39,25 +39,25 @@ undefined8 page_realtime(void)
     if (iVar3 == -1) {
       *(byte *)((int)piVar2 + 5) = bVar4;
     }
-    on_signal();
+    FUN_0c156150();
     if (unaff_r7[0x12] == 0) {
-      iVar3 = func_0x0c442010();
+      iVar3 = FUN_0c442010();
       if (-1 < iVar3) goto LAB_0c15cd0a;
       uVar6 = unaff_r7[0x12];
     }
     else {
-      iVar3 = func_0x0c44205a();
+      iVar3 = FUN_0c44205a();
       if (-1 < iVar3) {
 LAB_0c15cd0a:
         if (0xfffffff4ffffffff < uVar10) {
           *piVar2 = *piVar2 + 1;
         }
-        iVar3 = on_signal();
+        iVar3 = FUN_0c156150();
         if (-1 < iVar3) {
           if (0xfffffff4 < (uint)unaff_r7[0x1d]) {
             *(int *)unaff_r7[0x1e] = *(int *)unaff_r7[0x1e] + 1;
           }
-          iVar3 = on_signal();
+          iVar3 = FUN_0c156150();
           if (-1 < iVar3) {
             FUN_0c14c0d0();
             uVar11 = FUN_0c14c0d0();

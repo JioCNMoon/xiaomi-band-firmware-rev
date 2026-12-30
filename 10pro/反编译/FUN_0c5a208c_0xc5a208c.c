@@ -1,0 +1,41 @@
+// FUN_0c5a208c @ 0xc5a208c  (thumb)
+
+void FUN_0c5a208c(void)
+
+{
+  undefined4 uVar1;
+  undefined2 unaff_r4;
+  int unaff_r5;
+  int unaff_r6;
+  int unaff_r7;
+  undefined4 uVar2;
+  
+  func_0x0c4c93c0();
+  func_0x0c4c93c0();
+  func_0x0c4c9188(*(undefined4 *)(unaff_r5 + 0x48));
+  func_0x0c4c91b0(*(undefined4 *)(unaff_r5 + 0x48),0x10);
+  FUN_0c566f4c(*(undefined4 *)(unaff_r5 + 0x48));
+  func_0x0c4c9188(*(undefined4 *)(unaff_r5 + 0x4c));
+  func_0x0c4c91b0(*(undefined4 *)(unaff_r5 + 0x4c),0x10);
+  func_0x0c4c8420(*(undefined4 *)(unaff_r5 + 0x54),0x130);
+  func_0x0c4c8ef0(*(undefined4 *)(unaff_r5 + 0x54),*(undefined4 *)(unaff_r5 + 0x4c),0xe);
+  uVar2 = *(undefined4 *)(unaff_r5 + 0x54);
+  uVar1 = Keyboard(0x2010cf10);
+  func_0x0c4c8e78(uVar2,uVar1);
+  FUN_0c9884ec(*(undefined4 *)(unaff_r5 + 0x68),0x2cbd9210);
+  func_0x0c4c8628(*(undefined4 *)(unaff_r5 + 0x68),0x38);
+  *(undefined2 *)(unaff_r7 + 4) = unaff_r4;
+  *(char *)(unaff_r7 + 6) = (char)unaff_r4;
+  func_0x0c4c8cb8(*(undefined4 *)(unaff_r5 + 0x68),*(undefined4 *)(unaff_r7 + 4));
+  func_0x0c4c8628(*(undefined4 *)(unaff_r5 + 0x6c),0x144,0x50);
+  func_0x0c4c8500(*(undefined4 *)(unaff_r5 + 0x6c),0x28);
+  func_0x0c4c8ef0(*(undefined4 *)(unaff_r5 + 0x68),*(undefined4 *)(unaff_r5 + 0x54),0xe);
+  func_0x0c4c8ef0(*(undefined4 *)(unaff_r5 + 0x6c),*(undefined4 *)(unaff_r5 + 0x68),0xe);
+  *(int *)(unaff_r6 + 0x28) = unaff_r5;
+  FUN_0c98831c();
+  LOG10E(0x11);
+  FUN_0c130d20(6,0x2cbe5a88,0x2cb8d474,0x2cd3dcac);
+  return;
+}
+
+

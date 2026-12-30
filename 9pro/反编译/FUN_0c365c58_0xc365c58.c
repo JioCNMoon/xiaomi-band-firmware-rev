@@ -1,4 +1,4 @@
-//  @ 0xc365c58  (thumb)
+// FUN_0c365c58 @ 0xc365c58  (thumb)
 
 void FUN_0c365c58(int *param_1)
 
@@ -12,7 +12,7 @@ void FUN_0c365c58(int *param_1)
   FUN_0c35e5e0(3,0x2c6aaf8d,0x2c6ba000,0x1e6,0x2c712517,0x2c7124f0,0x2c5e8ede,0x2c7124dc);
   uVar2 = 0x1e6;
   while( true ) {
-    piVar1 = (int *)func_0x0c064b8a(0x2c71240e,uVar2,0);
+    piVar1 = (int *)FUN_0c064b8a(0x2c71240e,uVar2,0);
 LAB_0c365c90:
     if ((int)((uint)*(byte *)(piVar1 + 3) << 0x1f) < 0) {
       iVar3 = piVar1[5];

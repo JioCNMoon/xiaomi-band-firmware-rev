@@ -1,4 +1,4 @@
-// FUN_0c226428 @ 0xc226428  (FUN_0c3a2658)
+// FUN_0c226428 @ 0xc226428  (thumb)
 
 void FUN_0c226428(int param_1,int param_2,uint param_3)
 
@@ -23,11 +23,11 @@ void FUN_0c226428(int param_1,int param_2,uint param_3)
     if (puVar3 == (undefined1 *)0x0) {
       puVar3 = &stack0xfffffff0 + -(*(int *)(param_1 + 0x90) + 7U & 0xfffffff8);
     }
-    iVar1 = func_0x0c2297c4(*(undefined4 *)(param_1 + 0x98),puVar3);
+    iVar1 = FUN_0c2297c4(*(undefined4 *)(param_1 + 0x98),puVar3);
     if (iVar1 < 1) {
       if (iVar1 != 0) {
         pcVar4 = *(code **)(param_1 + 0x8c);
-        piVar2 = (int *)func_0x0c1245bc();
+        piVar2 = (int *)FUN_0c1245bc();
         (*pcVar4)(param_1,-*piVar2,0);
       }
     }

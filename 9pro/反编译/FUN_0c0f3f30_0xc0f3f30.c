@@ -1,4 +1,4 @@
-//  @ 0xc0f3f30  (thumb)
+// FUN_0c0f3f30 @ 0xc0f3f30  (thumb)
 
 void FUN_0c0f3f30(int param_1)
 
@@ -20,7 +20,7 @@ void FUN_0c0f3f30(int param_1)
   *(short *)(unaff_r7 + 0x154) = (short)unaff_r5;
   FUN_0c0f110c(unaff_r7 + 0x130);
   *unaff_r6 = *(undefined1 *)(unaff_r7 + 0x130);
-  func_0x0c06b0e8(6,0x2c648194,0x2c7439c5,0x2c64a071);
+  FUN_0c06b0e8(6,0x2c648194,0x2c7439c5,0x2c64a071);
   func_0x0c5128a4(0x2c644dbd,0x200bb308);
   return;
 }

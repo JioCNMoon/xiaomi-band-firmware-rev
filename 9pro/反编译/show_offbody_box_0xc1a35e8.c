@@ -10,7 +10,7 @@ undefined4 show_offbody_box(undefined4 param_1,undefined4 param_2,uint param_3,u
   if (param_3 < param_4) {
     return 0;
   }
-  func_0x0c06b0e8(6,0x2c6775ff,0x2c6764e7);
+  FUN_0c06b0e8(6,0x2c6775ff,0x2c6764e7);
   if (*(char *)(unaff_r4 + 0x40) == '\x01') {
     topic_screen_off_handler();
   }
@@ -22,7 +22,7 @@ undefined4 show_offbody_box(undefined4 param_1,undefined4 param_2,uint param_3,u
 LAB_0c1a3630:
   tv_setting_create();
   if (*(int *)(unaff_r4 + 0x4c) == 0) {
-    uVar1 = func_0x0c187a54(*(undefined4 *)(unaff_r4 + 4));
+    uVar1 = FUN_0c187a54(*(undefined4 *)(unaff_r4 + 4));
     *(undefined4 *)(unaff_r4 + 0x4c) = uVar1;
   }
   return 0;

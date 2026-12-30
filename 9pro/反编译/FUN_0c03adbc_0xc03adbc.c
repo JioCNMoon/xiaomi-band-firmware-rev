@@ -1,4 +1,4 @@
-//  @ 0xc03adbc  (thumb)
+// FUN_0c03adbc @ 0xc03adbc  (thumb)
 
 undefined8 FUN_0c03adbc(int param_1)
 

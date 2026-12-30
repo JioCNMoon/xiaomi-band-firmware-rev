@@ -1,4 +1,4 @@
-//  @ 0xc0de8f0  (thumb)
+// FUN_0c0de8f0 @ 0xc0de8f0  (thumb)
 
 void FUN_0c0de8f0(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -31,7 +31,7 @@ void FUN_0c0de8f0(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 
     *(undefined **)(iVar8 + 4) = puVar4;
     *(undefined4 *)(iVar8 + 0x30) = 0;
     if (*(int *)(iVar8 + 0x1c) == 0) {
-      func_0x0c0de7f4();
+      FUN_0c0de7f4();
     }
     if (*(int *)(iVar8 + 0x34) == 0) {
       iVar3 = param_1[0x73];
@@ -87,7 +87,7 @@ LAB_0c0de9c8:
     puVar9 = (undefined4 *)(iVar8 + 0x40);
     for (iVar8 = 0; iVar8 < param_1[0x1e]; iVar8 = iVar8 + 1) {
       puVar9 = puVar9 + 1;
-      func_0x0c066740(*puVar9,(iVar3 + 2) * 2);
+      FUN_0c066740(*puVar9,(iVar3 + 2) * 2);
     }
   }
   else if (cVar1 == '\0') {

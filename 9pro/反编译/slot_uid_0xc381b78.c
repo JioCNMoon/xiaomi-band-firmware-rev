@@ -64,7 +64,7 @@ LAB_0c381b7e:
       }
     }
     else {
-      iVar2 = func_0x0c06ee02();
+      iVar2 = FUN_0c06ee02();
       if (iVar2 == 0) goto LAB_0c381bc4;
     }
   }
@@ -83,9 +83,9 @@ LAB_0c381b7e:
     }
     do {
       do {
-        piVar4 = (int *)func_0x0c4916d8(0x1c);
+        piVar4 = (int *)FUN_0c4916d8(0x1c);
         if (piVar4 + 2 != (int *)0x0) {
-          func_0x0c47257c(piVar4 + 2,pbVar11);
+          FUN_0c47257c(piVar4 + 2,pbVar11);
         }
         *piVar4 = 0;
         fVar15 = (float)unaff_r8[4];
@@ -94,8 +94,8 @@ LAB_0c381b7e:
         piVar4[1] = unaff_r6;
         if ((fVar14 != fVar16 && fVar14 < fVar16 == (NAN(fVar14) || NAN(fVar16))) || (unaff_r5 == 0)
            ) {
-          func_0x0c488238(fVar14 / fVar15);
-          func_0x0c34ff16();
+          FUN_0c488238(fVar14 / fVar15);
+          FUN_0c34ff16();
           unaff_r5 = unaff_r8[1];
           if ((unaff_r5 & unaff_r5 - 1) == 0) {
             uVar6 = unaff_r5 - 1 & unaff_r6;
@@ -139,20 +139,20 @@ LAB_0c381bc4:
         if (pbVar11 == (byte *)(unaff_r7 + 0x68)) {
           do {
             pbVar11 = pbVar11 + -0x14;
-            func_0x0c0761d8(pbVar11);
+            FUN_0c0761d8(pbVar11);
           } while (pbVar11 != (byte *)(unaff_r7 + 0x18));
-          func_0x0c07813e(pbVar11,0x200d5ad0);
+          FUN_0c07813e(pbVar11,0x200d5ad0);
           FUN_0c380c06(pbVar11,0x200d5b18,0x200d5980);
-          func_0x0c0761d8(pbVar11);
-          func_0x0c07813e(pbVar11,0x200d5ad0);
+          FUN_0c0761d8(pbVar11);
+          FUN_0c07813e(pbVar11,0x200d5ad0);
           FUN_0c380c06(pbVar11,0x200d5ba0,0x200d5980);
-          func_0x0c0761d8(pbVar11);
-          func_0x0c07813e(pbVar11,0x200d5ad0);
+          FUN_0c0761d8(pbVar11);
+          FUN_0c07813e(pbVar11,0x200d5ad0);
           FUN_0c380ec0(pbVar11,0x200d5bdc,0x200d59a0);
-          func_0x0c0761d8(pbVar11);
+          FUN_0c0761d8(pbVar11);
           return;
         }
-        unaff_r6 = func_0x0c434d3e(pbVar11);
+        unaff_r6 = FUN_0c434d3e(pbVar11);
         unaff_r5 = unaff_r8[1];
       } while (unaff_r5 == 0);
       unaff_r10 = unaff_r5 - 1;

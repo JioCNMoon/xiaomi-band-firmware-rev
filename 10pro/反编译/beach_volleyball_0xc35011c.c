@@ -1,4 +1,6 @@
-// beach_volleyball @ 0xc35011c  (FUN_0c3a2658)
+// beach_volleyball @ 0xc35011c  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 beach_volleyball(uint *param_1)
 
@@ -32,12 +34,12 @@ undefined4 beach_volleyball(uint *param_1)
     *(undefined2 *)(param_1[0x10] + 2) = 0;
   }
   if (uRam201070f4 == 0) {
-    if (1 < bRam2010715e - 1) {
+    if (1 < *_FUN_0c3501b0 - 1) {
       return 0xfffffffa;
     }
-    bRam2010715e = 1;
-    uVar2 = FUN_0c34ebb0(0);
-    func_0x0c34eb64(0,uVar2 & 0xfffe);
+    *_FUN_0c3501b0 = 1;
+    uVar2 = basketball(0);
+    FUN_0c34eb64(0,uVar2 & 0xfffe);
     if (pcRam20107150 != (code *)0x0) {
       (*pcRam20107150)();
     }

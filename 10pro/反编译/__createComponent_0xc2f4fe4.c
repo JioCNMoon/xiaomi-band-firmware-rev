@@ -1,4 +1,4 @@
-// __createComponent @ 0xc2f4fe4  (FUN_0c3a2658)
+// __createComponent @ 0xc2f4fe4  (thumb)
 
 void __createComponent(undefined4 *param_1,undefined1 param_2)
 
@@ -8,18 +8,18 @@ void __createComponent(undefined4 *param_1,undefined1 param_2)
   undefined1 *puVar3;
   undefined4 uVar4;
   
-  iVar2 = func_0x0c3042a4(7);
+  iVar2 = FUN_0c3042a4(7);
   if (iVar2 != 0) {
-    func_0x0c130d20(7,0x2cb53fac,0x2ccfeb84);
+    FUN_0c130d20(7,0x2cb53fac,0x2ccfeb84);
   }
-  puVar3 = (undefined1 *)func_0x0c13903c(0x2c);
+  puVar3 = (undefined1 *)report_screen_on_count_power_event(0x2c);
   uVar4 = *param_1;
   uVar1 = *(undefined2 *)(param_1 + 1);
   *puVar3 = 0x10;
   *(undefined4 *)(puVar3 + 4) = uVar4;
   *(undefined2 *)(puVar3 + 8) = uVar1;
   puVar3[10] = param_2;
-  func_0x0c2f2a00(&UNK_0c3b43d9,puVar3);
+  FUN_0c2f2a00(&UNK_0c3b43d9,puVar3);
   return;
 }
 

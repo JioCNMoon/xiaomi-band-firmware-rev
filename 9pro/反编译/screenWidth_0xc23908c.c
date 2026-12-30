@@ -3,8 +3,8 @@
 void screenWidth(void)
 
 {
-  func_0x0c3ddeac();
-  func_0x0c3e39a8(0x280000);
+  FUN_0c3ddeac();
+  FUN_0c3e39a8(0x280000);
   return;
 }
 

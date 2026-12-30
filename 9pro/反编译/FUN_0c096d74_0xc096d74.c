@@ -1,4 +1,4 @@
-//  @ 0xc096d74  (thumb)
+// FUN_0c096d74 @ 0xc096d74  (thumb)
 
 void FUN_0c096d74(void)
 
@@ -23,9 +23,9 @@ LAB_0c096e00:
     *(int *)(iVar2 + 0x2c) = *(int *)(iVar2 + 0x2c) + 1;
     piVar5 = (int *)FUN_0c095bd4();
     iVar2 = FUN_0c095bd4();
-    iVar2 = func_0x0c03d79c(piVar5 + 1,iVar2 + 0x14);
+    iVar2 = FUN_0c03d79c(piVar5 + 1,iVar2 + 0x14);
     if (iVar2 != 0) {
-      func_0x0c064b8a(0x2c623bcb,0x316,0);
+      FUN_0c064b8a(0x2c623bcb,0x316,0);
       goto LAB_0c096e2e;
     }
     iVar2 = FUN_0c095bd4();
@@ -125,7 +125,7 @@ LAB_0c096e2e:
   piVar5[1] = (int)puVar4;
   *puVar4 = piVar5;
   *(int **)(piVar5[-1] + 0x44) = piVar5;
-  func_0x0c09ba60(piVar5[-1] + 0x60);
+  FUN_0c09ba60(piVar5[-1] + 0x60);
   FUN_0c094f70(piVar5[-1] + 0x48);
   iVar2 = FUN_0c095bd4();
   FUN_0c094f54(iVar2 + 0x14);

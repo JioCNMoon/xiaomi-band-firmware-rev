@@ -1,4 +1,4 @@
-//  @ 0xc329ff8  (thumb)
+// FUN_0c329ff8 @ 0xc329ff8  (thumb)
 
 undefined4 FUN_0c329ff8(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -25,7 +25,7 @@ undefined4 FUN_0c329ff8(undefined4 param_1,undefined4 param_2,int param_3,int pa
       }
       FUN_0c323da8();
       *(undefined4 *)(unaff_r6 + 0x1e8) = 0;
-      func_0x0c42695c();
+      FUN_0c42695c();
     }
   }
   else if ((*(int *)(unaff_r6 + 0x8c) != 0) && (iVar1 = FUN_0c323c48(), iVar1 != 0)) {

@@ -1,4 +1,4 @@
-//  @ 0xc2f8678  (thumb)
+// FUN_0c2f8678 @ 0xc2f8678  (thumb)
 
 undefined4 FUN_0c2f8678(int param_1,undefined2 *param_2,uint *param_3)
 
@@ -17,7 +17,7 @@ undefined4 FUN_0c2f8678(int param_1,undefined2 *param_2,uint *param_3)
       (param_2 == (undefined2 *)0x0)) ||
      (puVar3 = param_2, puVar4 = param_3, param_3 == (uint *)0x0)) {
     puVar4 = (uint *)0x0;
-    func_0x0c064b8a(0x2c6f021f,0x173);
+    FUN_0c064b8a(0x2c6f021f,0x173);
     puVar3 = extraout_r1;
   }
   if (*puVar4 < 2) {
@@ -48,7 +48,7 @@ undefined4 FUN_0c2f8678(int param_1,undefined2 *param_2,uint *param_3)
       else {
         param_2 = param_2 + 1;
       }
-      func_0x0c0669c8(param_2,unaff_r4 + 0x58,uVar5);
+      FUN_0c0669c8(param_2,unaff_r4 + 0x58,uVar5);
       *param_3 = uVar7 + 2;
       return 0;
     }

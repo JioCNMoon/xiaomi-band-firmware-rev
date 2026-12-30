@@ -1,4 +1,4 @@
-//  @ 0xc340588  (thumb)
+// FUN_0c340588 @ 0xc340588  (thumb)
 
 void FUN_0c340588(void)
 
@@ -12,8 +12,8 @@ void FUN_0c340588(void)
       (pcVar1 = *(code **)(*(int *)(unaff_r6 + 0x34) + 4), pcVar1 != (code *)0x0)))) {
     (*pcVar1)();
   }
-  func_0x0c03cc28(0x200d54c4);
-  func_0x0c070790();
+  FUN_0c03cc28(0x200d54c4);
+  FUN_0c070790();
   return;
 }
 

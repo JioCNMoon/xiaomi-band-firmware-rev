@@ -1,4 +1,4 @@
-//  @ 0xc07daf0  (thumb)
+// FUN_0c07daf0 @ 0xc07daf0  (thumb)
 
 int FUN_0c07daf0(int param_1,int param_2,undefined4 *param_3)
 
@@ -30,7 +30,7 @@ int FUN_0c07daf0(int param_1,int param_2,undefined4 *param_3)
     iVar1 = FUN_0c07c7c4(auStack_120);
   }
   else {
-    iVar1 = func_0x0c2ffe00();
+    iVar1 = FUN_0c2ffe00();
   }
   if (iVar1 < 0) {
     uVar4 = *param_3;

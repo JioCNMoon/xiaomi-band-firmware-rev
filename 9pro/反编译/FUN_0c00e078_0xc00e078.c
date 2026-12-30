@@ -1,4 +1,4 @@
-//  @ 0xc00e078  (thumb)
+// FUN_0c00e078 @ 0xc00e078  (thumb)
 
 bool FUN_0c00e078(int param_1,undefined4 param_2,undefined4 param_3)
 
@@ -29,22 +29,22 @@ bool FUN_0c00e078(int param_1,undefined4 param_2,undefined4 param_3)
     } while (iVar3 != 4);
     if (((iRam20082bec == 0) && (iVar3 = FUN_0c0057c0(), iVar3 == 0)) &&
        (iVar3 = func_0x0c00e628(), iVar3 == 0)) {
-      iVar3 = pm_prepare();
+      iVar3 = FUN_0c006668();
       if (iVar3 != 0) {
         iVar3 = 0;
         if (cRam20082c60 != '\0') {
-          iVar3 = func_0x0c0099a4();
+          iVar3 = FUN_0c0099a4();
         }
         do {
-          iVar4 = func_0x0c00dfec();
+          iVar4 = FUN_0c00dfec();
           if (iVar4 != 0) break;
-          iVar4 = func_0x0c006668();
+          iVar4 = FUN_0c006668();
         } while (iVar4 != 0);
         if (cRam20082c60 != '\0') {
-          iVar4 = func_0x0c0099a4();
+          iVar4 = FUN_0c0099a4();
           uRam20082bf4 = (uRam20082bf4 - iVar3) + iVar4;
         }
-        iVar3 = func_0x0c00dfec();
+        iVar3 = FUN_0c00dfec();
         if (iVar3 != 0) goto LAB_0c00e086;
       }
       if (param_1 != 0) {
@@ -59,7 +59,7 @@ bool FUN_0c00e078(int param_1,undefined4 param_2,undefined4 param_3)
         iVar3 = iVar3 + 1;
         puVar7 = puVar7 + 1;
       } while (iVar3 != 5);
-      iVar3 = func_0x0c006668();
+      iVar3 = FUN_0c006668();
       if (iVar3 == 0) {
         if (bRam200811b1 == 0) {
           uVar10 = (uint)(iRam20082c68 == 0);
@@ -94,34 +94,34 @@ bool FUN_0c00e078(int param_1,undefined4 param_2,undefined4 param_3)
         func_0x0c00e610(4);
         FUN_0c0030f8(0x1d);
         FUN_0c0030f8(0x69);
-        func_0x0c0099d0(5);
-        func_0x0c003194(0x1d);
-        func_0x0c003194(0x69);
-        func_0x0c0099d0(5);
+        FUN_0c0099d0(5);
+        FUN_0c003194(0x1d);
+        FUN_0c003194(0x69);
+        FUN_0c0099d0(5);
         FUN_0c006014(uVar10);
         FUN_0c001cdc(0,uVar10);
-        func_0x0c00e4e8(uVar10);
-        iVar3 = func_0x0c00dfec();
+        FUN_0c00e4e8(uVar10);
+        iVar3 = FUN_0c00dfec();
         bVar11 = iVar3 != 0;
         if (!bVar11) {
           FUN_0c00d550(uVar10);
         }
-        func_0x0c005698(5,4);
+        FUN_0c005698(5,4);
         board_late_initialize(0,uVar10);
-        iVar3 = func_0x0c0099b0();
-        uVar8 = func_0x0c00998c();
+        iVar3 = BreamHandler_PayloadSend();
+        uVar8 = FUN_0c00998c();
         uRam20082c10 = ((uVar8 / 400000) * 0x28) / 10;
-        func_0x0c00e538(uVar10);
+        FUN_0c00e538(uVar10);
         FUN_0c00dee0(4);
-        iVar4 = func_0x0c0099b0();
+        iVar4 = BreamHandler_PayloadSend();
         bVar12 = uRam20082c10 <= (uint)(iVar4 - iVar3);
         while (!bVar12) {
-          iVar5 = func_0x0c0099b0();
+          iVar5 = BreamHandler_PayloadSend();
           bVar12 = (uRam20082c10 + iVar3) - iVar4 <= (uint)(iVar5 - iVar4);
         }
-        func_0x0c001d40(0,uVar10);
+        FUN_0c001d40(0,uVar10);
         FUN_0c006060(uVar10);
-        func_0x0c00e48c(uVar10);
+        FUN_0c00e48c(uVar10);
         func_0x0c00e650(uVar10);
         if (iRam20082c68 == 0) {
           FUN_0c007d04();
@@ -143,20 +143,20 @@ bool FUN_0c00e078(int param_1,undefined4 param_2,undefined4 param_3)
             puVar7 = puVar7 + 1;
           }
         }
-        func_0x0c005698(5,0);
+        FUN_0c005698(5,0);
         goto LAB_0c00e088;
       }
     }
     else {
       iVar3 = 0;
       if (cRam20082c60 != '\0') {
-        iVar3 = func_0x0c0099a4();
+        iVar3 = FUN_0c0099a4();
       }
       uRame000ed10 = 0;
       DataSynchronizationBarrier(0xf);
       FUN_0c00e038();
       if (cRam20082c60 != '\0') {
-        iVar4 = func_0x0c0099a4();
+        iVar4 = FUN_0c0099a4();
         uRam20082bf4 = (uRam20082bf4 - iVar3) + iVar4;
       }
     }
@@ -165,7 +165,7 @@ LAB_0c00e086:
   bVar11 = true;
 LAB_0c00e088:
   if (cRam20082c60 != '\0') {
-    iVar3 = func_0x0c0099a4();
+    iVar3 = FUN_0c0099a4();
     uVar10 = iVar3 - iRam20082c5c;
     if (uRam20082c58 <= uVar10) {
       if (uRam20082bf4 < 0x28f5c29) {
@@ -199,7 +199,7 @@ LAB_0c00e088:
       uRam20082bf4 = 0;
       uRam20082c64 = 0;
       uRam20082be8 = 0;
-      func_0x0c009584(uVar1,uVar2);
+      FUN_0c009584(uVar1,uVar2);
     }
   }
   return bVar11;

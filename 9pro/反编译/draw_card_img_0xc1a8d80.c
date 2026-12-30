@@ -57,7 +57,7 @@ void draw_card_img(int param_1)
     uVar18 = uStack_64._2_1_;
   }
   else {
-    fVar19 = (float)func_0x0c401fe8(*(undefined4 *)(iVar15 + 0xe0));
+    fVar19 = (float)FUN_0c401fe8(*(undefined4 *)(iVar15 + 0xe0));
     fVar19 = fVar19 - *(float *)(iVar15 + 0xf8);
     bVar1 = fVar19 < 80.0 == NAN(fVar19);
     fVar19 = (float)((uint)(fVar19 != 80.0 && bVar1) * 0x42a00000 +
@@ -133,17 +133,17 @@ void draw_card_img(int param_1)
       fStack_6c = fVar21;
     }
     if ((int)((uint)(fStack_6c < 30.0) << 0x1f) < 0) {
-      fVar19 = (float)func_0x0c402050(30.0 - fStack_6c);
+      fVar19 = (float)FUN_0c402050(30.0 - fStack_6c);
       uVar18 = 1;
       uVar17 = (undefined2)(int)(fVar19 + 0.5);
     }
     else if ((int)((uint)(fStack_6c < 60.0) << 0x1f) < 0) {
-      fVar19 = (float)func_0x0c402050(60.0 - fStack_6c);
+      fVar19 = (float)FUN_0c402050(60.0 - fStack_6c);
       uVar18 = 2;
       uVar17 = (undefined2)(int)(fVar19 + 0.5);
     }
     else if ((int)((uint)(fStack_6c < 100.0) << 0x1f) < 0) {
-      fVar19 = (float)func_0x0c402050(100.0 - fStack_6c);
+      fVar19 = (float)FUN_0c402050(100.0 - fStack_6c);
       uVar18 = 3;
       uVar17 = (undefined2)(int)(fVar19 + 0.5);
     }
@@ -201,22 +201,22 @@ void draw_card_img(int param_1)
   uStack_58 = fVar22;
   uStack_54 = uVar3;
   uStack_50 = uVar4;
-  uVar27 = func_0x0c486028(*(undefined4 *)(param_1 + 0x298));
-  iVar15 = func_0x0c4865bc((int)uVar27,(int)((ulonglong)uVar27 >> 0x20),0x47ae147b,0x3f747ae1);
+  uVar27 = FUN_0c486028(*(undefined4 *)(param_1 + 0x298));
+  iVar15 = FUN_0c4865bc((int)uVar27,(int)((ulonglong)uVar27 >> 0x20),0x47ae147b,0x3f747ae1);
   if (iVar15 != 0) {
     *(float *)(param_1 + 0x298) = fVar26;
   }
   *(float *)(param_1 + 0x29c) = fVar26;
-  func_0x0c187aaa(0x2c63c568,*(undefined4 *)(param_1 + 0x1d4),&fStack_78);
-  func_0x0c486028(uStack_50);
-  func_0x0c486028(uStack_54);
-  func_0x0c486028(uStack_58);
-  func_0x0c486028(fStack_60);
-  uVar27 = func_0x0c486028(uStack_64);
-  uVar28 = func_0x0c486028(fStack_68);
-  uVar29 = func_0x0c486028(fStack_6c);
-  uVar30 = func_0x0c486028(fStack_70);
-  func_0x0c06b0e8(6,0x2c678e93,0x2c676d30);
+  FUN_0c187aaa(0x2c63c568,*(undefined4 *)(param_1 + 0x1d4),&fStack_78);
+  FUN_0c486028(uStack_50);
+  FUN_0c486028(uStack_54);
+  FUN_0c486028(uStack_58);
+  FUN_0c486028(fStack_60);
+  uVar27 = FUN_0c486028(uStack_64);
+  uVar28 = FUN_0c486028(fStack_68);
+  uVar29 = FUN_0c486028(fStack_6c);
+  uVar30 = FUN_0c486028(fStack_70);
+  FUN_0c06b0e8(6,0x2c678e93,0x2c676d30);
   uStack_88 = CONCAT31((int3)((uint)uVar5 >> 8),uVar16);
   *(float *)(param_1 + 0x17c) = fVar19;
   *(float *)(param_1 + 0x180) = fVar21;
@@ -233,8 +233,8 @@ void draw_card_img(int param_1)
   *(undefined4 *)(param_1 + 0x1a4) = uVar6;
   *(undefined4 *)(param_1 + 0x1a8) = uVar7;
   *(undefined4 *)(param_1 + 0x1ac) = uVar9;
-  func_0x0c466126(*(undefined4 *)(param_1 + 0x28),param_1 + 0xb0,uVar6,uVar9,uVar30,uVar29,uVar28,
-                  uVar27);
+  FUN_0c466126(*(undefined4 *)(param_1 + 0x28),param_1 + 0xb0,uVar6,uVar9,uVar30,uVar29,uVar28,
+               uVar27);
   *(undefined4 *)(param_1 + 0x98) = 0;
   *(undefined4 *)(param_1 + 0x9c) = 0;
   return;

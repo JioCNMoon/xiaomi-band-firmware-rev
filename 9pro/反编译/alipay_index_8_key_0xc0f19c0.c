@@ -22,7 +22,7 @@ int alipay_index_8_key(int param_1,int param_2)
     bVar1 = *(byte *)(iVar6 + 0x10);
     for (iVar5 = 0; iVar5 < (int)(uint)bVar1; iVar5 = iVar5 + 1) {
       iVar4 = iVar5 * 0x44 + *(int *)(iVar6 + 0x14);
-      iVar3 = func_0x0c06674e(iVar4 + 1,param_2,0x10,0x44,param_2);
+      iVar3 = FUN_0c06674e(iVar4 + 1,param_2,0x10,0x44,param_2);
       if (iVar3 == 0) {
         return iVar4;
       }

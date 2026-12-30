@@ -1,4 +1,4 @@
-//  @ 0xc1f15e4  (thumb)
+// FUN_0c1f15e4 @ 0xc1f15e4  (thumb)
 
 int FUN_0c1f15e4(undefined4 *param_1,undefined4 *param_2,int param_3,int param_4)
 
@@ -22,7 +22,7 @@ int FUN_0c1f15e4(undefined4 *param_1,undefined4 *param_2,int param_3,int param_4
   undefined4 auStack_40 [7];
   
   if (param_1 == (undefined4 *)0x0) {
-    func_0x0c06b0e8(3,0x2c689fba,0x2c6cd178,0x2c68ccb6);
+    FUN_0c06b0e8(3,0x2c689fba,0x2c6cd178,0x2c68ccb6);
     iVar2 = 0;
   }
   else {
@@ -33,7 +33,7 @@ int FUN_0c1f15e4(undefined4 *param_1,undefined4 *param_2,int param_3,int param_4
       if (iVar3 != 0) {
         iVar10 = iVar3;
       }
-      func_0x0c06b0e8(4,0x2c68a031,0x2c6cd178,0x2c68ccb6,iVar10,*param_1);
+      FUN_0c06b0e8(4,0x2c68a031,0x2c6cd178,0x2c68ccb6,iVar10,*param_1);
     }
     else {
       uVar4 = (uint)((ulonglong)(uint)param_1[10] * 1000);
@@ -55,8 +55,8 @@ int FUN_0c1f15e4(undefined4 *param_1,undefined4 *param_2,int param_3,int param_4
       uVar6 = param_1[3];
       uVar4 = uVar14;
       iVar3 = iVar15;
-      func_0x0c06b0e8(6,0x2c68a061,0x2c6cd178,0x2c68ccb6,iVar10,*param_1,param_1[2],uVar6,uVar14,
-                      iVar15);
+      FUN_0c06b0e8(6,0x2c68a061,0x2c6cd178,0x2c68ccb6,iVar10,*param_1,param_1[2],uVar6,uVar14,iVar15
+                  );
       if ((param_4 == 0) || ((int)(uint)(uVar14 < (uint)(param_4 * 1000)) <= iVar15)) {
         func_0x0c4349c0(auStack_40,0,0x18);
         if ((param_2 != (undefined4 *)0x0) && (param_3 != 0)) {
@@ -67,13 +67,13 @@ int FUN_0c1f15e4(undefined4 *param_1,undefined4 *param_2,int param_3,int param_4
             puVar8 = puVar8 + 1;
           }
         }
-        uVar16 = func_0x0c486984(uVar14,iVar15,1000,0,iVar10,auStack_40,0x18);
-        func_0x0c3e23c4(*param_1,(int)((ulonglong)uVar16 >> 0x20),param_1[2],param_1[3],(int)uVar16)
+        uVar16 = FUN_0c486984(uVar14,iVar15,1000,0,iVar10,auStack_40,0x18);
+        loadBinaryValue(*param_1,(int)((ulonglong)uVar16 >> 0x20),param_1[2],param_1[3],(int)uVar16)
         ;
       }
       else {
-        func_0x0c06b0e8(6,0x2c68a0a5,0x2c6cd178,0x2c68ccb6,uVar14,iVar15,param_4 * 1000,uVar6,uVar4,
-                        iVar3);
+        FUN_0c06b0e8(6,0x2c68a0a5,0x2c6cd178,0x2c68ccb6,uVar14,iVar15,param_4 * 1000,uVar6,uVar4,
+                     iVar3);
       }
     }
   }

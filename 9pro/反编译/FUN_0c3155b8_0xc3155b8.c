@@ -1,4 +1,4 @@
-//  @ 0xc3155b8  (thumb)
+// FUN_0c3155b8 @ 0xc3155b8  (thumb)
 
 bool FUN_0c3155b8(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -8,9 +8,9 @@ bool FUN_0c3155b8(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
   uint uVar3;
   bool bVar4;
   
-  iVar1 = func_0x0c42872c(param_2,8,param_3,param_4,param_4);
+  iVar1 = FUN_0c42872c(param_2,8,param_3,param_4,param_4);
   if (iVar1 == 0) {
-    iVar1 = func_0x0c06674e(param_1,param_2,6);
+    iVar1 = FUN_0c06674e(param_1,param_2,6);
     bVar4 = false;
     if (iVar1 == 0) {
       uVar3 = (uint)*(byte *)(param_1 + 6);

@@ -12,7 +12,7 @@ void media_protocol_parse_session_info(void)
   undefined1 unaff_r6;
   undefined1 *unaff_r7;
   
-  iVar3 = parsing_protobuf(*(undefined2 *)(in_r3 + 2));
+  iVar3 = FUN_0c11e4e0(*(undefined2 *)(in_r3 + 2));
   if (iVar3 != 0) {
     iVar4 = unaff_r4[6];
     func_0x0c4349f0(iVar3,iVar4,(uint)*(ushort *)(iVar4 + 4) + (uint)*(ushort *)(iVar4 + 2) + 8);

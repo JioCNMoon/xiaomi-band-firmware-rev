@@ -1,4 +1,4 @@
-// draw_avg_line @ 0xc5c5a80  (FUN_0c3a2658)
+// draw_avg_line @ 0xc5c5a80  (thumb)
 
 void draw_avg_line(undefined4 param_1,undefined4 param_2)
 

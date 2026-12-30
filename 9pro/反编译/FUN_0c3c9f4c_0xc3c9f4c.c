@@ -1,4 +1,4 @@
-//  @ 0xc3c9f4c  (thumb)
+// FUN_0c3c9f4c @ 0xc3c9f4c  (thumb)
 
 void FUN_0c3c9f4c(int *param_1)
 
@@ -26,7 +26,7 @@ void FUN_0c3c9f4c(int *param_1)
       } while (piVar1 != (int *)0x0);
       break;
     default:
-      func_0x0c06b0e8(3,0x2c74ece9,0x2c74ea2c,0x2c7511b9);
+      FUN_0c06b0e8(3,0x2c74ece9,0x2c74ea2c,0x2c7511b9);
       break;
     case 5:
       FUN_0c3c7040();

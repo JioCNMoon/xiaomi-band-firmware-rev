@@ -14,7 +14,7 @@ void bts_ble_set_address(int param_1,int param_2)
     }
     uVar1 = 0x2c6d12c4;
   }
-  func_0x0c06b0e8(3,0x2c63b1de,0x2c695608,0x2c696d2d,uVar1);
+  FUN_0c06b0e8(3,0x2c63b1de,0x2c695608,0x2c696d2d,uVar1);
   return;
 }
 

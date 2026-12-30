@@ -20,8 +20,8 @@ uint pakZmsj(void)
   if (in_r3 == 0) {
     iVar3 = unaff_r4;
     for (uVar4 = 0; uVar4 < *(uint *)(unaff_r4 + 0x134); uVar4 = uVar4 + 1) {
-      iVar1 = func_0x0c3ef2ac(*(undefined4 *)(iVar3 + 0x138));
-      if (((iVar1 != 0) && (iVar1 = func_0x0c3ef2ac(*(undefined4 *)(iVar3 + 0x13c)), iVar1 != 0)) &&
+      iVar1 = FUN_0c3ef2ac(*(undefined4 *)(iVar3 + 0x138));
+      if (((iVar1 != 0) && (iVar1 = FUN_0c3ef2ac(*(undefined4 *)(iVar3 + 0x13c)), iVar1 != 0)) &&
          ((*(byte *)(iVar3 + 0x140) == unaff_r5 && (*(byte *)(iVar3 + 0x141) == unaff_r6)))) {
         iVar3 = uVar4 * 0x14 + unaff_r4 + 0x138;
         goto LAB_0c421346;
@@ -63,9 +63,9 @@ LAB_0c421414:
     if (unaff_r7[1] == 0) goto LAB_0c42152c;
   }
   else {
-    iVar3 = func_0x0c3ef2ac(*(undefined4 *)(unaff_r4 + 0x1e0));
-    if ((((iVar3 == 0) || (iVar3 = func_0x0c3ef2ac(*(undefined4 *)(unaff_r4 + 0x1e4)), iVar3 == 0))
-        || (*(byte *)(unaff_r4 + 0x1e8) != unaff_r5)) || (*(byte *)(unaff_r4 + 0x1e9) != unaff_r6))
+    iVar3 = FUN_0c3ef2ac(*(undefined4 *)(unaff_r4 + 0x1e0));
+    if ((((iVar3 == 0) || (iVar3 = FUN_0c3ef2ac(*(undefined4 *)(unaff_r4 + 0x1e4)), iVar3 == 0)) ||
+        (*(byte *)(unaff_r4 + 0x1e8) != unaff_r5)) || (*(byte *)(unaff_r4 + 0x1e9) != unaff_r6))
     goto LAB_0c421410;
     iVar3 = unaff_r4 + 0x1e0;
 LAB_0c421346:
@@ -81,7 +81,7 @@ LAB_0c421346:
   *(undefined4 *)(unaff_r4 + 0xe8) = *(undefined4 *)(unaff_r4 + 0x1d8);
   *(undefined4 *)(unaff_r4 + 0xec) = *(undefined4 *)(unaff_r4 + 0x1dc);
   *(byte *)(unaff_r4 + 4) = *(byte *)(unaff_r4 + 4) | 1;
-  func_0x0c3ef6c4();
+  FUN_0c3ef6c4();
 LAB_0c42152c:
   *(undefined4 *)(unaff_r4 + 300) = unaff_r7[0x17];
   if (unaff_r9 == 0) {

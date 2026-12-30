@@ -1,4 +1,4 @@
-//  @ 0xc14302c  (thumb)
+// FUN_0c14302c @ 0xc14302c  (thumb)
 
 undefined4 * FUN_0c14302c(undefined4 param_1,byte *param_2,undefined4 param_3)
 
@@ -19,7 +19,7 @@ undefined4 * FUN_0c14302c(undefined4 param_1,byte *param_2,undefined4 param_3)
   else {
     puVar1 = (undefined4 *)FUN_0c14302c(param_1,*(undefined4 *)(param_2 + 8));
     if (puVar1 == (undefined4 *)0x0) {
-      uVar9 = func_0x0c12bfc4(param_3);
+      uVar9 = phone_reminder_end(param_3);
       uVar4 = (undefined4)((ulonglong)uVar9 >> 0x20);
       puVar2 = (undefined4 *)uVar9;
       if (puVar2 == (undefined4 *)0x0) {
@@ -31,14 +31,14 @@ undefined4 * FUN_0c14302c(undefined4 param_1,byte *param_2,undefined4 param_3)
         puVar1 = puVar2;
         switch(*param_2 - 1) {
         case 0:
-          puVar1 = (undefined4 *)func_0x0c1c2e8a(puVar2,0x57,uVar4);
+          puVar1 = (undefined4 *)ru_RU(puVar2,0x57,uVar4);
           return puVar1;
         case 1:
-          puVar1 = (undefined4 *)func_0x0c1c2e8a(puVar2,0x5b);
+          puVar1 = (undefined4 *)ru_RU(puVar2,0x5b);
           return puVar1;
         case 2:
         case 3:
-          puVar1 = (undefined4 *)func_0x0c1c2e8a(puVar2,0x16,uVar4);
+          puVar1 = (undefined4 *)ru_RU(puVar2,0x16,uVar4);
           return puVar1;
         case 4:
           puVar5 = (undefined *)0x2e;
@@ -47,29 +47,29 @@ undefined4 * FUN_0c14302c(undefined4 param_1,byte *param_2,undefined4 param_3)
             puVar5 = puVar5 + -1;
             bVar8 = puVar5 == (undefined *)0x0;
             puVar1 = puRam0000000c;
-code_r0x0c1c3110:
+FUN_0c1c3110:
             if (bVar8) break;
             puVar1 = puVar1 + (int)puVar5 * 2;
             *puVar1 = puVar1[-2];
             puVar1[1] = puVar1[-1];
           }
-          func_0x0c066740(puVar1,8);
+          FUN_0c066740(puVar1,8);
           puVar1 = puRam0000000c;
-          uVar4 = func_0x0c071170(8);
+          uVar4 = FUN_0c071170(8);
           *puVar1 = uVar4;
-          func_0x0c1d920c(*puRam0000000c);
+          FUN_0c1d920c(*puRam0000000c);
           *(byte *)((int)puRam0000000c + 7) = *(byte *)((int)puRam0000000c + 7) | 2;
           puRam0000000c[1] = puRam0000000c[1] & 0xff000000 | (uint)puVar2 & 0xffffff;
           return puRam0000000c;
         case 5:
-          goto code_r0x0c1c3110;
+          goto FUN_0c1c3110;
         }
         if ((((*(int *)(param_2 + 0x14) == 0) ||
-             (puVar1 = (undefined4 *)func_0x0c12c038(puVar2,*(int *)(param_2 + 0x14)),
+             (puVar1 = (undefined4 *)alarm_smart_toggle_cb(puVar2,*(int *)(param_2 + 0x14)),
              puVar1 == (undefined4 *)0x0)) &&
-            (puVar1 = (undefined4 *)func_0x0c12c1c8(puVar2,*(undefined4 *)(param_2 + 0x18)),
+            (puVar1 = (undefined4 *)close_lockscreen_view(puVar2,*(undefined4 *)(param_2 + 0x18)),
             puVar1 == (undefined4 *)0x0)) &&
-           (puVar1 = (undefined4 *)func_0x0c443414(puVar2,*(undefined4 *)(param_2 + 0x20)),
+           (puVar1 = (undefined4 *)FUN_0c443414(puVar2,*(undefined4 *)(param_2 + 0x20)),
            puVar1 == (undefined4 *)0x0)) {
           iVar7 = *(int *)(param_2 + 0x1c);
           puVar2[0x16] = 0;
@@ -86,7 +86,7 @@ code_r0x0c1c3110:
               return puVar1;
             }
           }
-          puVar1 = (undefined4 *)func_0x0c12bffc(puVar2,*(undefined4 *)(param_2 + 0x10));
+          puVar1 = (undefined4 *)destroy_message_result(puVar2,*(undefined4 *)(param_2 + 0x10));
         }
       }
     }

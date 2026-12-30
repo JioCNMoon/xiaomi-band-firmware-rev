@@ -34,8 +34,7 @@ LAB_0c16bfc2:
         if (iVar4 == 6) goto LAB_0c16bfc2;
         iVar3 = iVar4;
         if (iVar4 == -1) {
-          uVar8 = func_0x0c17d5dc(param_1,0xffffffff,(int)uVar6,iVar2,uVar1,0xffffffff,0x300000000,1
-                                 );
+          uVar8 = FUN_0c17d5dc(param_1,0xffffffff,(int)uVar6,iVar2,uVar1,0xffffffff,0x300000000,1);
           iVar3 = (int)((ulonglong)uVar8 >> 0x20);
           uVar7 = CONCAT44(iVar3,uVar1);
           if ((int)uVar8 != 0) goto LAB_0c16bfc2;

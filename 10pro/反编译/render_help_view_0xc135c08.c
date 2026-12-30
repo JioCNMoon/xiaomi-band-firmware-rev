@@ -1,4 +1,4 @@
-// render_help_view @ 0xc135c08  (FUN_0c3a2658)
+// render_help_view @ 0xc135c08  (thumb)
 
 int render_help_view(void)
 

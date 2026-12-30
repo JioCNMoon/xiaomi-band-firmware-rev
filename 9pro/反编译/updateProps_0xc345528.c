@@ -13,7 +13,7 @@ void updateProps(undefined4 param_1,undefined4 param_2)
   iVar3 = iRam200ad5f8;
   if (iVar1 != 0) {
     uVar2 = FUN_0c3451e0(param_1);
-    func_0x0c06b0e8(7,0x2c700b47,param_2,uVar2);
+    FUN_0c06b0e8(7,0x2c700b47,param_2,uVar2);
     iVar3 = iRam200ad5f8;
   }
   while( true ) {
@@ -32,7 +32,7 @@ void updateProps(undefined4 param_1,undefined4 param_2)
   if (iVar3 == 0) {
     return;
   }
-  func_0x0c06b0e8(3,0x2c700b9f);
+  FUN_0c06b0e8(3,0x2c700b9f);
   return;
 }
 

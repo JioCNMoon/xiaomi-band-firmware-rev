@@ -1,0 +1,34 @@
+// FUN_0c46b5d8 @ 0xc46b5d8  (thumb)
+
+void FUN_0c46b5d8(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  
+  switch(param_1) {
+  case 1:
+    FUN_0c06860c(0x200be268,0x100,param_3);
+    uVar1 = 7;
+    break;
+  case 2:
+    FUN_0c06860c(0x200be268,0x100,param_3);
+    uVar1 = 6;
+    break;
+  case 3:
+    FUN_0c06860c(0x200be268,0x100,param_3);
+    uVar1 = 4;
+    break;
+  case 4:
+  case 5:
+    FUN_0c06860c(0x200be268,0x100,param_3);
+    uVar1 = 3;
+    break;
+  default:
+    goto LAB_0c18b41c;
+  }
+  FUN_0c06b0e8(uVar1,0x2c671d0c,0x2c671d05,0x2c75e40b,0x200be268);
+LAB_0c18b41c:
+  return;
+}
+
+

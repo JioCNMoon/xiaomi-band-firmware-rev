@@ -1,4 +1,4 @@
-//  @ 0xc22e5ac  (thumb)
+// FUN_0c22e5ac @ 0xc22e5ac  (thumb)
 
 undefined4 FUN_0c22e5ac(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,18 +11,18 @@ undefined4 FUN_0c22e5ac(undefined4 param_1,int param_2,undefined4 param_3,undefi
   
   uVar2 = uRam200cb6bc;
   uVar5 = uRam200cb6b8;
-  iVar4 = func_0x0c3db6e4(uRam200cb6b8,uRam200cb6bc,param_3,0x200cb6b8,param_4);
+  iVar4 = FUN_0c3db6e4(uRam200cb6b8,uRam200cb6bc,param_3,0x200cb6b8,param_4);
   if (param_2 == iVar4) {
     uVar5 = 1;
   }
   else {
-    iVar4 = func_0x0c3db764(uVar5,uVar2,param_2);
+    iVar4 = FUN_0c3db764(uVar5,uVar2,param_2);
     if (*(short *)(iVar4 + 0x30) == 0) {
-      uVar3 = func_0x0c43376c(*(undefined4 *)(iVar4 + 0x14));
+      uVar3 = FUN_0c43376c(*(undefined4 *)(iVar4 + 0x14));
       *(undefined2 *)(iVar4 + 0x30) = uVar3;
     }
     sVar1 = *(short *)(iVar4 + 0x30);
-    iVar4 = func_0x0c2f3b20(0x200cb7b4);
+    iVar4 = FUN_0c2f3b20(0x200cb7b4);
     if (*(short *)(iVar4 + 8) < sVar1) {
       uVar5 = 2;
     }

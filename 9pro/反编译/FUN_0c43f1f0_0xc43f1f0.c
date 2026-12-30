@@ -1,4 +1,4 @@
-//  @ 0xc43f1f0  (thumb)
+// FUN_0c43f1f0 @ 0xc43f1f0  (thumb)
 
 void FUN_0c43f1f0(float *param_1,float *param_2,float *param_3,float *param_4)
 
@@ -21,7 +21,7 @@ void FUN_0c43f1f0(float *param_1,float *param_2,float *param_3,float *param_4)
     *pfVar2 = *pfVar2 + fVar4;
     pfVar2 = pfVar2 + 1;
   } while (pfVar2 != pfVar3);
-  fVar4 = (float)func_0x0c40b148(param_1,0x20);
+  fVar4 = (float)FUN_0c40b148(param_1,0x20);
   fVar5 = 0.0;
   pfVar1 = param_1;
   do {
@@ -30,7 +30,7 @@ void FUN_0c43f1f0(float *param_1,float *param_2,float *param_3,float *param_4)
     fVar7 = fVar7 - fVar4 * 0.03125;
     fVar5 = fVar5 + fVar7 * fVar7;
   } while (pfVar1 != pfVar3);
-  fVar5 = (float)func_0x0c487eb0(fVar5 / 31.0);
+  fVar5 = (float)FUN_0c487eb0(fVar5 / 31.0);
   do {
     fVar6 = *param_1;
     param_1 = param_1 + 1;

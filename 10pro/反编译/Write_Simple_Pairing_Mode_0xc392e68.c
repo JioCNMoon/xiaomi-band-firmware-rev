@@ -1,4 +1,4 @@
-// Write_Simple_Pairing_Mode @ 0xc392e68  (FUN_0c3a2658)
+// Write_Simple_Pairing_Mode @ 0xc392e68  (thumb)
 
 void Write_Simple_Pairing_Mode(int *param_1)
 
@@ -14,7 +14,7 @@ void Write_Simple_Pairing_Mode(int *param_1)
   }
   if (cVar1 != '\x02') {
     if (cVar1 == '\0') {
-      func_0x0c38e6a4((int)param_1 + *(int *)(*(int *)((int)param_1 + iVar2) + -0xc) + iVar2);
+      FUN_0c38e6a4((int)param_1 + *(int *)(*(int *)((int)param_1 + iVar2) + -0xc) + iVar2);
     }
     return;
   }

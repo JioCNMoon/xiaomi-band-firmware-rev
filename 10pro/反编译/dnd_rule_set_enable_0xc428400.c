@@ -1,4 +1,4 @@
-// dnd_rule_set_enable @ 0xc428400  (FUN_0c3a2658)
+// dnd_rule_set_enable @ 0xc428400  (thumb)
 
 void dnd_rule_set_enable(int param_1,int param_2)
 
@@ -28,7 +28,7 @@ void dnd_rule_set_enable(int param_1,int param_2)
   }
   uVar2 = func_0x0c4c8f30(param_1);
   *(undefined4 *)(param_1 + 0x4c) = uVar2;
-  func_0x0c3ff898(uVar2,0x2010ce5c,0x66,0);
+  FUN_0c3ff898(uVar2,0x2010ce5c,0x66,0);
   func_0x0c4c8bf8(*(undefined4 *)(param_1 + 0x4c),1);
   func_0x0c4c8628(*(undefined4 *)(param_1 + 0x4c),0x105,0x25);
   func_0x0c4c9448(uRam2010ed48,0,0x27);

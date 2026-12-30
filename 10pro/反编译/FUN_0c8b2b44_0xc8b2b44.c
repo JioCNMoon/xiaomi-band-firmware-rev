@@ -1,9 +1,9 @@
-// FUN_0c8b2b44 @ 0xc8b2b44  (FUN_0c3a2658)
+// FUN_0c8b2b44 @ 0xc8b2b44  (thumb)
 
 undefined4 * FUN_0c8b2b44(undefined4 *param_1)
 
 {
-  func_0x0c8cb924();
+  FUN_0c8cb924();
   param_1[0x97] = 0;
   param_1[0x98] = 0;
   param_1[0x99] = 0;

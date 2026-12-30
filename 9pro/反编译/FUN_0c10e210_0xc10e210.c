@@ -1,4 +1,4 @@
-//  @ 0xc10e210  (thumb)
+// FUN_0c10e210 @ 0xc10e210  (thumb)
 
 int FUN_0c10e210(void)
 
@@ -8,7 +8,7 @@ int FUN_0c10e210(void)
   int unaff_r4;
   short sVar3;
   
-  iVar1 = func_0x0c11e66c();
+  iVar1 = draw_media_main_page();
   if (iVar1 == 0) {
     sVar3 = 0;
     do {

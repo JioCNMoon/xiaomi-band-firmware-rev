@@ -1,4 +1,4 @@
-//  @ 0xc09ed50  (thumb)
+// FUN_0c09ed50 @ 0xc09ed50  (thumb)
 
 void FUN_0c09ed50(void)
 
@@ -35,16 +35,16 @@ void FUN_0c09ed50(void)
     puVar3 = puVar3 + 2;
   } while (puVar4 != (undefined4 *)0x2c628b58);
   func_0x0c4349c0(auStack_5c,0,0x10);
-  uVar5 = func_0x0c41d95c(auStack_4c,0);
+  uVar5 = FUN_0c41d95c(auStack_4c,0);
   uStack_58 = (undefined4)uVar5;
-  uStack_54 = func_0x0c41d90c(auStack_4c + 5,(int)((ulonglong)uVar5 >> 0x20),0,0);
-  func_0x0c0bc790();
-  func_0x0c0b4f3c();
+  uStack_54 = FUN_0c41d90c(auStack_4c + 5,(int)((ulonglong)uVar5 >> 0x20),0,0);
+  FUN_0c0bc790();
+  FUN_0c0b4f3c();
   func_0x0c4349f0(0x200b8d94,auStack_5c,0x10);
   uRam200b8d94 = 0xa5;
-  uRam200b8da2 = func_0x0c0b4ed2(0x200b8d94,0xe);
-  func_0x0c45f93c(0x2807e000,0x200b8d5c);
-  func_0x0c0bc7b4();
+  uRam200b8da2 = FUN_0c0b4ed2(0x200b8d94,0xe);
+  FUN_0c45f93c(0x2807e000,0x200b8d5c);
+  FUN_0c0bc7b4();
   return;
 }
 

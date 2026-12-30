@@ -1,4 +1,4 @@
-//  @ 0xc072194  (thumb)
+// FUN_0c072194 @ 0xc072194  (thumb)
 
 void FUN_0c072194(int *param_1)
 
@@ -15,7 +15,7 @@ void FUN_0c072194(int *param_1)
       FUN_0c064b8a(0x2c5e6492,0x45);
     }
     iVar3 = *piVar2;
-    func_0x0c481b20(piVar2);
+    FUN_0c481b20(piVar2);
     FUN_0c072184(iVar1);
     piVar2 = (int *)iVar3;
   }

@@ -13,9 +13,9 @@ void fake_time(void)
   int unaff_r7;
   undefined4 unaff_r11;
   
-  uVar1 = func_0x0c1d9b80();
-  func_0x0c066740(uVar1,*(undefined4 *)(unaff_r7 + 4));
-  iVar2 = func_0x0c1ea444(uVar1,2,unaff_r7 + 0x14,unaff_r7 + 0x78);
+  uVar1 = FUN_0c1d9b80();
+  FUN_0c066740(uVar1,*(undefined4 *)(unaff_r7 + 4));
+  iVar2 = FUN_0c1ea444(uVar1,2,unaff_r7 + 0x14,unaff_r7 + 0x78);
   func_0x0c4349c0(unaff_r7 + 0x4c,0,0x14);
   *(undefined1 *)(unaff_r7 + 0x54) = 0xff;
   *(undefined1 *)(unaff_r7 + 0x4c) = 1;
@@ -34,7 +34,7 @@ void fake_time(void)
   *(undefined4 *)(unaff_r7 + 0x30) = *(undefined4 *)(unaff_r7 + 8);
   *(undefined4 *)(unaff_r7 + 0x34) = uVar3;
   if ((*(int *)(unaff_r4 + 0x24) == 0) ||
-     (iVar4 = func_0x0c1c1c78(*(int *)(unaff_r4 + 0x24),0), iVar4 == 0)) {
+     (iVar4 = FUN_0c1c1c78(*(int *)(unaff_r4 + 0x24),0), iVar4 == 0)) {
     *(undefined1 *)(unaff_r7 + 0x4c) = 0;
   }
   else {
@@ -45,8 +45,8 @@ void fake_time(void)
     *(int *)(unaff_r7 + 0x58) = unaff_r7 + 0x2c;
     *(int *)(unaff_r7 + 0x2c) = unaff_r7 + 0x20;
   }
-  func_0x0c1ebecc(uVar1,(int)(short)(iVar2 << 2),unaff_r7 + 0x4c,unaff_r7 + 0x38);
-  func_0x0c1d99dc(uVar1);
+  FUN_0c1ebecc(uVar1,(int)(short)(iVar2 << 2),unaff_r7 + 0x4c,unaff_r7 + 0x38);
+  FUN_0c1d99dc(uVar1);
   return;
 }
 

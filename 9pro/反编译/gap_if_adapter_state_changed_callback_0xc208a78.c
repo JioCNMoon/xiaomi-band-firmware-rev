@@ -18,7 +18,7 @@ void gap_if_adapter_state_changed_callback
   if (*(int *)(param_1 + 0x34) == 0) {
     uVar2 = 0x2c6954c6;
 LAB_0c208aae:
-    func_0x0c06b0e8(3,0x2c63b1de,0x2c695608,0x2c696bc4,uVar2);
+    FUN_0c06b0e8(3,0x2c63b1de,0x2c695608,0x2c696bc4,uVar2);
     return;
   }
   if (*(int *)(param_1 + 0x2c) == 0) {
@@ -34,8 +34,8 @@ LAB_0c208aae:
   if (iVar3 == 0) {
     iVar1 = *(int *)(param_1 + 0x2c);
   }
-  func_0x0c1bc8b8(*(int *)(param_1 + 0x34),iVar1,0xd,0,4);
-  func_0x0c1bbaba(*(undefined4 *)(param_1 + 0x34),1);
+  watch_sport_swim_outdoor(*(int *)(param_1 + 0x34),iVar1,0xd,0,4);
+  FUN_0c1bbaba(*(undefined4 *)(param_1 + 0x34),1);
   if (param_5 == 0) {
     if (param_2 == 0) {
       if (param_3 != 0) {
@@ -51,7 +51,7 @@ LAB_0c208b7a:
 LAB_0c208b32:
       if (param_6 != 0) {
         vibrate_custom_timer_cb(*(undefined4 *)(param_1 + 0x34),0x2c6efffd);
-        func_0x0c1bba44(*(undefined4 *)(param_1 + 0x34),1);
+        FUN_0c1bba44(*(undefined4 *)(param_1 + 0x34),1);
         goto LAB_0c208b52;
       }
       uVar2 = *(undefined4 *)((param_2 + -1) * 4 + 0x2c694fd0);
@@ -69,8 +69,8 @@ LAB_0c208b64:
   else {
     uVar2 = *(undefined4 *)((param_5 + -1) * 4 + 0x2c696de0);
   }
-  uVar2 = func_0x0c0645e0(uVar2);
-  func_0x0c068350(&uStack_68,0x40,0x2c64bb12,uVar2);
+  uVar2 = FUN_0c0645e0(uVar2);
+  FUN_0c068350(&uStack_68,0x40,0x2c64bb12,uVar2);
 LAB_0c208b52:
   vibrate_custom_timer_cb(*(undefined4 *)(param_1 + 0x34),&uStack_68);
   return;

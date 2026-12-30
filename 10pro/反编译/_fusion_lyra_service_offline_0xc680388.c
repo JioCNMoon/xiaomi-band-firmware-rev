@@ -1,4 +1,4 @@
-// _fusion_lyra_service_offline @ 0xc680388  (FUN_0c3a2658)
+// _fusion_lyra_service_offline @ 0xc680388  (thumb)
 
 ulonglong _fusion_lyra_service_offline(ulonglong *param_1)
 
@@ -35,7 +35,7 @@ LAB_0c6803e2:
   else {
     if (0x33 < (int)uVar3) {
       *param_1 = in_d0;
-      iVar1 = func_0x0c6852c0();
+      iVar1 = FUN_0c6852c0();
       if (iVar1 == 0) {
         uVar6 = fusion_center_subscribe_all();
         *param_1 = uVar6;
@@ -50,7 +50,7 @@ LAB_0c6803e2:
   }
   *(uint *)param_1 = uVar4;
   *(uint *)((int)param_1 + 4) = uVar5;
-  uVar6 = func_0x0c67db3c();
+  uVar6 = FUN_0c67db3c();
   return uVar6;
 }
 

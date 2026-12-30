@@ -1,4 +1,4 @@
-// miwear_dfx_file_manager_append_line @ 0xc42d1e0  (FUN_0c3a2658)
+// miwear_dfx_file_manager_append_line @ 0xc42d1e0  (thumb)
 
 undefined4 miwear_dfx_file_manager_append_line(int param_1,int param_2,int param_3,int param_4)
 

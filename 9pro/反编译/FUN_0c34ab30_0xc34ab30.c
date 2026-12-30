@@ -1,4 +1,4 @@
-//  @ 0xc34ab30  (thumb)
+// FUN_0c34ab30 @ 0xc34ab30  (thumb)
 
 undefined8 FUN_0c34ab30(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -16,8 +16,8 @@ undefined8 FUN_0c34ab30(undefined4 param_1,undefined4 param_2,undefined4 param_3
     goto LAB_0c34ab5a;
   }
   if (*(char *)(iVar1 + 0x80) == '\0') {
-    uVar2 = func_0x0c360960(param_1);
-    uVar3 = func_0x0c093208(uVar2,iVar1 + 8,0x2c646fbc,&UNK_0c3cee8d,param_4);
+    uVar2 = FUN_0c360960(param_1);
+    uVar3 = FUN_0c093208(uVar2,iVar1 + 8,0x2c646fbc,&UNK_0c3cee8d,param_4);
     if (uVar3 == 0) {
       *(undefined4 *)(iVar1 + 0x78) = 0;
       *(undefined4 *)(iVar1 + 0x7c) = 3;

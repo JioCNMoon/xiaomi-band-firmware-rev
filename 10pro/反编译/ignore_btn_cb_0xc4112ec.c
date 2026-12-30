@@ -1,4 +1,4 @@
-// ignore_btn_cb @ 0xc4112ec  (FUN_0c3a2658)
+// ignore_btn_cb @ 0xc4112ec  (thumb)
 
 uint ignore_btn_cb(int param_1)
 

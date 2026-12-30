@@ -1,4 +1,4 @@
-// alipay_nfc_recv_data_handle_with_context @ 0xc91e404  (FUN_0c3a2658)
+// alipay_nfc_recv_data_handle_with_context @ 0xc91e404  (thumb)
 
 void alipay_nfc_recv_data_handle_with_context(int param_1,int *param_2)
 
@@ -20,9 +20,9 @@ void alipay_nfc_recv_data_handle_with_context(int param_1,int *param_2)
   else {
     uVar1 = monitor_start(param_1,(int)*(short *)(param_1 + 0x260),0);
   }
-  func_0x0c9717e0(&iStack_24,uVar1);
+  FUN_0c9717e0(&iStack_24,uVar1);
   if ((int)((uint)*(byte *)(param_1 + 0xd0) << 0x1f) < 0) {
-    func_0x0c688864(*(undefined4 *)(param_1 + 0xd8),*(uint *)(param_1 + 0xd0) & 0xfffffffe);
+    FUN_0c688864(*(undefined4 *)(param_1 + 0xd8),*(uint *)(param_1 + 0xd0) & 0xfffffffe);
   }
   *(int *)(param_1 + 0xd0) = iStack_24;
   *(undefined4 *)(param_1 + 0xd4) = uStack_20;

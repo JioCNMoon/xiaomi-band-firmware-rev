@@ -1,4 +1,4 @@
-// FUN_0c7a3234 @ 0xc7a3234  (FUN_0c3a2658)
+// FUN_0c7a3234 @ 0xc7a3234  (thumb)
 
 undefined4 * FUN_0c7a3234(undefined4 *param_1)
 
@@ -17,7 +17,7 @@ undefined4 * FUN_0c7a3234(undefined4 *param_1)
     param_1[2] = 0;
     param_1[3] = 0;
   }
-  func_0x0c7ae1b8(param_1);
+  FUN_0c7ae1b8(param_1);
   return param_1;
 }
 

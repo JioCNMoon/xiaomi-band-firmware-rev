@@ -1,4 +1,4 @@
-//  @ 0xc3a1a90  (thumb)
+// FUN_0c3a1a90 @ 0xc3a1a90  (thumb)
 
 int FUN_0c3a1a90(void)
 
@@ -13,7 +13,7 @@ int FUN_0c3a1a90(void)
   char in_OV;
   
   if (!in_ZR && in_NG == in_OV) {
-    iVar1 = func_0x0c1bbcc8();
+    iVar1 = FUN_0c1bbcc8();
     iVar1 = (iVar1 + *(int *)(unaff_r4 + 0x2c4) / 2) / unaff_r8;
     if (iVar1 < 0) {
       do {

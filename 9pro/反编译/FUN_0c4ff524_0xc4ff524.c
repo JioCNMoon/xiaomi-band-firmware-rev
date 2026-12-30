@@ -1,4 +1,4 @@
-//  @ 0xc4ff524  (thumb)
+// FUN_0c4ff524 @ 0xc4ff524  (thumb)
 
 /* WARNING: Type propagation algorithm not settling */
 

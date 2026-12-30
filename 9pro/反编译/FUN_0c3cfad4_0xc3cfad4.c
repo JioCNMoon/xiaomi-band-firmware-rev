@@ -1,4 +1,4 @@
-//  @ 0xc3cfad4  (thumb)
+// FUN_0c3cfad4 @ 0xc3cfad4  (thumb)
 
 undefined1 FUN_0c3cfad4(byte param_1)
 

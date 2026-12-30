@@ -1,4 +1,4 @@
-//  @ 0xc08038c  (thumb)
+// FUN_0c08038c @ 0xc08038c  (thumb)
 
 int FUN_0c08038c(int param_1,int param_2,int param_3)
 
@@ -33,7 +33,7 @@ int FUN_0c08038c(int param_1,int param_2,int param_3)
         if (puVar5 != (undefined1 *)0x0) {
           *puVar5 = 0;
         }
-        iVar2 = func_0x0c2fe248(puVar4,0x1ff);
+        iVar2 = FUN_0c2fe248(puVar4,0x1ff);
         if ((iVar2 < 0) &&
            ((piVar6 = (int *)nfc_app_bridge_sem_timedwait(), *piVar6 != 0x11 || (!bVar1)))) break;
         if (puVar5 == (undefined1 *)0x0) goto LAB_0c080426;

@@ -1,4 +1,4 @@
-//  @ 0xc0feb7c  (thumb)
+// FUN_0c0feb7c @ 0xc0feb7c  (thumb)
 
 uint FUN_0c0feb7c(undefined4 param_1,undefined4 *param_2,undefined4 *param_3,undefined4 param_4)
 

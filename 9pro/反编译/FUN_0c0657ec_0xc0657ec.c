@@ -1,4 +1,4 @@
-//  @ 0xc0657ec  (thumb)
+// FUN_0c0657ec @ 0xc0657ec  (thumb)
 
 uint FUN_0c0657ec(char *param_1,undefined4 *param_2,undefined4 param_3)
 
@@ -43,8 +43,8 @@ LAB_0c065830:
   else {
     uVar7 = 0xffffffff / uVar2;
     uVar5 = 0;
-    while (pcVar1 = apcStack_34[0],
-          iVar4 = SeApi_Set_DefaulCard_lower_layer(*apcStack_34[0],uVar2,aiStack_2c), iVar4 != 0) {
+    while (pcVar1 = apcStack_34[0], iVar4 = FUN_0c063ac0(*apcStack_34[0],uVar2,aiStack_2c),
+          iVar4 != 0) {
       if ((uVar7 < uVar5) || ((uVar5 == uVar7 && ((int)~(uVar2 * uVar7) < aiStack_2c[0])))) {
         puVar3 = (undefined4 *)nfc_app_bridge_sem_timedwait();
         uVar5 = 0xffffffff;

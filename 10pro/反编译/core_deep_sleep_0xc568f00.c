@@ -1,4 +1,4 @@
-// core_deep_sleep @ 0xc568f00  (FUN_0c3a2658)
+// core_deep_sleep @ 0xc568f00  (thumb)
 
 void core_deep_sleep(void)
 

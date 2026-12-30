@@ -1,4 +1,4 @@
-//  @ 0xc447660  (thumb)
+// FUN_0c447660 @ 0xc447660  (thumb)
 
 void FUN_0c447660(int *param_1)
 
@@ -20,7 +20,7 @@ void FUN_0c447660(int *param_1)
     }
     return;
   }
-  func_0x0c18b3e0(4,0x2c75e40b,0x2c75c3fc,0x45,0x2c75e40b,0x2c75c448,0x51,0x2c75c424);
+  city_list_create(4,0x2c75e40b,0x2c75c3fc,0x45,0x2c75e40b,0x2c75c448,0x51,0x2c75c424);
   return;
 }
 

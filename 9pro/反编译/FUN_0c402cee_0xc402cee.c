@@ -1,4 +1,4 @@
-//  @ 0xc402cee  (thumb)
+// FUN_0c402cee @ 0xc402cee  (thumb)
 
 void FUN_0c402cee(undefined2 *param_1)
 

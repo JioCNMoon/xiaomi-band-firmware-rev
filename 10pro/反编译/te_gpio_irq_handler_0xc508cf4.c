@@ -1,4 +1,4 @@
-// te_gpio_irq_handler @ 0xc508cf4  (FUN_0c3a2658)
+// te_gpio_irq_handler @ 0xc508cf4  (thumb)
 
 undefined4 te_gpio_irq_handler(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 

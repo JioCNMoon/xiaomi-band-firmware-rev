@@ -1,4 +1,4 @@
-//  @ 0xc331cb0  (thumb)
+// FUN_0c331cb0 @ 0xc331cb0  (thumb)
 
 uint FUN_0c331cb0(int param_1,int param_2,uint param_3,int param_4)
 
@@ -30,7 +30,7 @@ uint FUN_0c331cb0(int param_1,int param_2,uint param_3,int param_4)
             (*(int *)(param_1 + 0x20) << 0x19 < 0)) {
       func_0x0c4349f0(auStack_28,*(int *)(param_1 + 0xc) + 0x38,8);
       uStack_21 = 2;
-      iVar2 = func_0x0c315838(auStack_28);
+      iVar2 = FUN_0c315838(auStack_28);
       if (((iVar2 != 0) &&
           (((int)((uint)*(ushort *)(iVar2 + 0x24) << 0x15) < 0 && (*(byte *)(iVar2 + 0x36) - 7 < 2))
           )) && (((int)((uint)*(ushort *)(iVar2 + 0x24) << 0x1c) < 0 || ((bVar1 & 4) == 0)))) {

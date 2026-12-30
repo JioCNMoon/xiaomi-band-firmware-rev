@@ -1,4 +1,4 @@
-//  @ 0xc256dac  (thumb)
+// FUN_0c256dac @ 0xc256dac  (thumb)
 
 void FUN_0c256dac(void)
 

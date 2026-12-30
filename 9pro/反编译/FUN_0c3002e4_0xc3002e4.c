@@ -1,4 +1,4 @@
-//  @ 0xc3002e4  (thumb)
+// FUN_0c3002e4 @ 0xc3002e4  (thumb)
 
 int FUN_0c3002e4(void)
 
@@ -9,8 +9,9 @@ int FUN_0c3002e4(void)
   
   iVar1 = dataMap(unaff_r7 + 0x10);
   if (-1 < iVar1) {
-    iVar1 = func_0x0c4719f0(*(undefined4 *)(iRam200b11d0 + 8),*(undefined4 *)(unaff_r7 + 0x20),
-                            *(undefined4 *)(unaff_r7 + 0x10));
+    iVar1 = bt_e_scocurrentrxptr_pack
+                      (*(undefined4 *)(iRam200b11d0 + 8),*(undefined4 *)(unaff_r7 + 0x20),
+                       *(undefined4 *)(unaff_r7 + 0x10));
     if (-1 < iVar1) {
       return iVar1;
     }
@@ -22,7 +23,7 @@ int FUN_0c3002e4(void)
       return iVar1;
     }
   }
-  piVar2 = (int *)func_0x0c064120();
+  piVar2 = (int *)nfc_app_bridge_sem_timedwait();
   *piVar2 = -iVar1;
   return -1;
 }

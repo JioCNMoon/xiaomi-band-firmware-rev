@@ -1,4 +1,4 @@
-//  @ 0xc4c3980  (thumb)
+// FUN_0c4c3980 @ 0xc4c3980  (thumb)
 
 undefined4 FUN_0c4c3980(int param_1,float *param_2,int *param_3,int param_4)
 
@@ -757,11 +757,11 @@ LAB_0c4c45b8:
   if ((*(int *)(param_1 + 0x38) < 0x8dd88) &&
      (iVar24 = *(int *)(param_1 + 0x38) + 0x28, *(int *)(param_1 + 0x38) = iVar24, 0x756e7 < iVar24)
      ) {
-    func_0x0c486028(*(undefined4 *)(param_1 + 0xa0));
-    func_0x0c486028(*(undefined4 *)(param_1 + 0xbc));
-    func_0x0c486028(*(undefined4 *)(param_1 + 0xc4));
-    func_0x0c486028(*(undefined4 *)(param_1 + 0xb8));
-    func_0x0c486028(*(undefined4 *)(param_1 + 0xac));
+    FUN_0c486028(*(undefined4 *)(param_1 + 0xa0));
+    FUN_0c486028(*(undefined4 *)(param_1 + 0xbc));
+    FUN_0c486028(*(undefined4 *)(param_1 + 0xc4));
+    FUN_0c486028(*(undefined4 *)(param_1 + 0xb8));
+    FUN_0c486028(*(undefined4 *)(param_1 + 0xac));
     FUN_0c4be830(0x36,0x2c7af534,0x36,*(undefined4 *)(param_1 + 8),*(undefined4 *)(param_1 + 0xc));
     *(undefined4 *)(param_1 + 0x38) = 1000;
   }

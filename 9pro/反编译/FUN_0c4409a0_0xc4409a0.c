@@ -1,4 +1,4 @@
-//  @ 0xc4409a0  (thumb)
+// FUN_0c4409a0 @ 0xc4409a0  (thumb)
 
 void FUN_0c4409a0(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -112,7 +112,7 @@ LAB_0c44088e:
         if ((*(short *)(unaff_r4 + iVar12 * 2 + 0xc0) <= sVar5) &&
            (*(short *)(unaff_r4 + iVar13 * 2 + 0xc0) < sVar5)) {
           if ((5 < iVar14) && (5 < iVar22 - iVar14)) {
-            func_0x0c3f3afc(unaff_r4 + 0xb8);
+            FUN_0c3f3afc(unaff_r4 + 0xb8);
             iVar14 = (char)(*(char *)(unaff_r4 + 0xb8) + -1) * 0x28 + unaff_r4;
             sVar1 = *(short *)(iVar18 + 0xc0);
             *(short *)(iVar14 + 0x168) = sVar6;

@@ -1,4 +1,4 @@
-// jZFqF @ 0xc0961ac  (FUN_0c3a2658)
+// jZFqF @ 0xc0961ac  (thumb)
 
 byte * jZFqF(byte *param_1,byte *param_2,int param_3,undefined4 param_4)
 
@@ -32,24 +32,24 @@ byte * jZFqF(byte *param_1,byte *param_2,int param_3,undefined4 param_4)
     iVar2 = 4;
     break;
   case 10:
-    pbVar1 = (byte *)func_0x0c0ada18();
+    pbVar1 = (byte *)FUN_0c0ada18();
     return pbVar1;
   default:
     iVar2 = 0x86;
-    func_0x0c0a9fa0(3,0x2cb35b44,0x86,0x2cce0cac,0x2cb35b88,0x2cb96a90,param_4);
+    FUN_0c0a9fa0(3,0x2cb35b44,0x86,0x2cce0cac,0x2cb35b88,0x2cb96a90,param_4);
     uVar6 = 0xc096237;
-    func_0x0c0a8480();
+    FUN_0c0a8480();
     uVar3 = (uint)*(ushort *)(*(ushort *)(extraout_r1 + 0x2cb96a90) + 0x2cb35b88);
     uVar7 = 0x2cb35b88;
-    pbVar1 = (byte *)func_0x0c0a26a8();
+    pbVar1 = (byte *)FUN_0c0a26a8();
     if (pbVar1 == (byte *)0x1) {
       if (*(byte *)(iVar2 + 1) - 7 < 3) {
         if (-1 < (int)((uint)*(ushort *)(iVar2 + 2) << 0x1c)) {
           *(undefined1 *)(iVar2 + 1) = 10;
           return (byte *)0x1;
         }
-        func_0x0c0a9fa0(2,0x2cb35b44,0xa4,0x2cce0c88,0x2cb35bc0,(uint)*(byte *)(iVar2 + 1),uVar3,
-                        uVar7,puVar8,uVar6);
+        FUN_0c0a9fa0(2,0x2cb35b44,0xa4,0x2cce0c88,0x2cb35bc0,(uint)*(byte *)(iVar2 + 1),uVar3,uVar7,
+                     puVar8,uVar6);
       }
       pbVar1 = (byte *)0x0;
     }

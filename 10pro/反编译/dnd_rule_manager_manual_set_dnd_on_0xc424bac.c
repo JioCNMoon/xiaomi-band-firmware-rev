@@ -1,4 +1,4 @@
-// dnd_rule_manager_manual_set_dnd_on @ 0xc424bac  (FUN_0c3a2658)
+// dnd_rule_manager_manual_set_dnd_on @ 0xc424bac  (thumb)
 
 undefined4 dnd_rule_manager_manual_set_dnd_on(int param_1,int param_2,int param_3)
 

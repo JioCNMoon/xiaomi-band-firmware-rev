@@ -487,7 +487,7 @@ LAB_0c02ef34:
     if (iVar17 < (int)in_stack_000000d8) {
       in_stack_0000009c = puVar12;
       in_stack_000000b8 = puVar6;
-      if (in_stack_000000a0 == 2) goto LAB_0c02f102;
+      if (in_stack_000000a0 == 2) goto FUN_0c02f102;
 LAB_0c02eb7a:
       in_stack_0000002c = 0;
       param_2 = piStack000000a8;
@@ -1416,7 +1416,7 @@ LAB_0c02e950:
       in_stack_00000018 = in_stack_0000010c + iVar17;
       in_stack_000000ec = psVar30;
       if (in_stack_000000a0 != 2) goto LAB_0c02eb7a;
-LAB_0c02f102:
+FUN_0c02f102:
       in_stack_0000002c =
            (int)((uint6)((int6)in_stack_000000d4[-4] * (int6)in_stack_000000ec[4] +
                         (int6)(int)((uint6)((int6)in_stack_000000d4[-3] * (int6)in_stack_000000ec[3]

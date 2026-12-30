@@ -1,4 +1,4 @@
-//  @ 0xc16a95c  (thumb)
+// FUN_0c16a95c @ 0xc16a95c  (thumb)
 
 undefined8 FUN_0c16a95c(undefined4 *param_1)
 
@@ -17,7 +17,7 @@ undefined8 FUN_0c16a95c(undefined4 *param_1)
       media_main_sport_on_create(param_1);
     }
     else {
-      uVar4 = func_0x0c17af94(uVar3,param_1[2],auStack_24[0]);
+      uVar4 = FUN_0c17af94(uVar3,param_1[2],auStack_24[0]);
       iVar2 = (int)((ulonglong)uVar4 >> 0x20);
       iVar1 = iVar2;
       if (iVar2 != 6) {

@@ -4,7 +4,7 @@ void screen_lock_state_monitor_callback(undefined4 param_1,undefined4 param_2,un
 
 {
   uRam200b3f48 = param_3;
-  dots_sample(0,0x200b39a8,&UNK_0c0c3a91,0,1000,0);
+  FUN_0c0426ac(0,0x200b39a8,&UNK_0c0c3a91,0,1000,0);
   return;
 }
 

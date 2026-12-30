@@ -1,4 +1,4 @@
-// system_router_onDestroy @ 0xc3b4fc4  (FUN_0c3a2658)
+// system_router_onDestroy @ 0xc3b4fc4  (thumb)
 
 void system_router_onDestroy(int param_1)
 
@@ -9,25 +9,25 @@ void system_router_onDestroy(int param_1)
   undefined4 uVar4;
   undefined4 uVar5;
   
-  func_0x0c130d20(6,0x2cb79e3c,0x2cb79bdc);
-  func_0x0c3b23cc(*(undefined4 *)(param_1 + 4),0x2ccdb8c0,2);
+  FUN_0c130d20(6,0x2cb79e3c,0x2cb79bdc);
+  FUN_0c3b23cc(*(undefined4 *)(param_1 + 4),0x2ccdb8c0,2);
   uVar2 = 25000;
   uVar3 = 0;
   uVar4 = 0x13;
   uVar5 = 1;
-  uVar1 = modifyAnim(*(undefined4 *)(param_1 + 4));
+  uVar1 = FUN_0c3b239c(*(undefined4 *)(param_1 + 4));
   *(undefined4 *)(param_1 + 0x18) = uVar1;
   *(undefined1 *)(param_1 + 0x42) = 1;
   if ((*(char *)(param_1 + 0x11) != '\0') && ((cRam2010a15b == '\x01' || (cRam2010a15c == '\x01'))))
   {
-    func_0x0c130d20(6,0x2cb79e50,0x2cb79bdc,0x2010a138,uVar2,uVar3,uVar4,uVar5);
+    FUN_0c130d20(6,0x2cb79e50,0x2cb79bdc,0x2010a138,uVar2,uVar3,uVar4,uVar5);
     return;
   }
   if (cRam2010a151 != 0) {
-    func_0x0c130d20(6,0x2cb79e78,0x2cb79bdc,(int)cRam2010a151,uVar2,uVar3,uVar4,uVar5);
+    FUN_0c130d20(6,0x2cb79e78,0x2cb79bdc,(int)cRam2010a151,uVar2,uVar3,uVar4,uVar5);
     return;
   }
-  func_0x0c130d20(6,0x2cb79e64,0x2cb79bdc,0,uVar2,uVar3,uVar4,uVar5);
+  FUN_0c130d20(6,0x2cb79e64,0x2cb79bdc,0,uVar2,uVar3,uVar4,uVar5);
   return;
 }
 

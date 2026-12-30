@@ -1,4 +1,4 @@
-//  @ 0xc200868  (thumb)
+// FUN_0c200868 @ 0xc200868  (thumb)
 
 void FUN_0c200868(void)
 
@@ -10,7 +10,7 @@ void FUN_0c200868(void)
   undefined4 uStack_18;
   undefined4 uStack_14;
   
-  func_0x0c06b0e8(4,0x2c69207d,0x2c68a8b2,0x2c6945d4);
+  FUN_0c06b0e8(4,0x2c69207d,0x2c68a8b2,0x2c6945d4);
   uStack_24 = uRam2c6943a4;
   uStack_20 = uRam2c6943a8;
   uStack_1c = uRam2c6943ac;

@@ -1,4 +1,6 @@
-//  @ 0xc0f17b0  (thumb)
+// FUN_0c0f17b0 @ 0xc0f17b0  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c0f17b0(undefined4 param_1,int param_2)
 
@@ -20,9 +22,9 @@ void FUN_0c0f17b0(undefined4 param_1,int param_2)
   undefined1 auStack_68 [68];
   
   piVar6 = piRam200a1808;
-  if (iRam200bb538 != 0) {
+  if (*_FUN_0c0f1994 != 0) {
     for (; piVar6 != (int *)0x200a1804; piVar6 = (int *)piVar6[1]) {
-      iVar3 = func_0x0c06674e(piVar6 + 2,param_2,6);
+      iVar3 = FUN_0c06674e(piVar6 + 2,param_2,6);
       if (iVar3 == 0) {
         if (piVar6 != (int *)0x0) {
           return;
@@ -32,7 +34,7 @@ void FUN_0c0f17b0(undefined4 param_1,int param_2)
     }
     func_0x0c4349c0(auStack_9c,0,0x34);
     for (iVar3 = iRam200a17ac; iVar3 != 0x200a17a8; iVar3 = *(int *)(iVar3 + 4)) {
-      iVar5 = func_0x0c06674e(iVar3 + 8,param_2,6);
+      iVar5 = FUN_0c06674e(iVar3 + 8,param_2,6);
       if (iVar5 == 0) {
         if (iVar3 != 0) {
           if (*(char *)(iVar3 + 0x11) != '\0') {
@@ -44,9 +46,9 @@ void FUN_0c0f17b0(undefined4 param_1,int param_2)
           func_0x0c4349f0(auStack_68,iVar3 + 0x13,*(undefined1 *)(iVar3 + 0x12));
           func_0x0c4349f0(auStack_68 + *(byte *)(iVar3 + 0x12),param_2 + 0xb,
                           *(undefined1 *)(param_2 + 10));
-          iVar5 = func_0x0c4c9c28(iVar3 + 8,auStack_68,
-                                  (uint)*(byte *)(param_2 + 10) + (uint)*(byte *)(iVar3 + 0x12),
-                                  auStack_9c);
+          iVar5 = FUN_0c4c9c28(iVar3 + 8,auStack_68,
+                               (uint)*(byte *)(param_2 + 10) + (uint)*(byte *)(iVar3 + 0x12),
+                               auStack_9c);
           if (-1 < iVar5 << 0x1e) {
             return;
           }
@@ -56,9 +58,9 @@ void FUN_0c0f17b0(undefined4 param_1,int param_2)
           *(undefined1 *)(iVar3 + 0x11) = 1;
           cVar2 = *(char *)(param_2 + 7);
           *(char *)(iVar3 + 0x10) = cVar2;
-          piVar6 = (int *)func_0x0c071170(0x3c);
+          piVar6 = (int *)FUN_0c071170(0x3c);
           if (piVar6 == (int *)0x0) {
-            func_0x0c06b0e8(3,0x2c647a01,0x2c7439c5,0x2c649e12);
+            FUN_0c06b0e8(3,0x2c647a01,0x2c7439c5,0x2c649e12);
           }
           else {
             func_0x0c4349c0(piVar6,0,0x3c);
@@ -66,8 +68,8 @@ void FUN_0c0f17b0(undefined4 param_1,int param_2)
             *(char *)((int)piVar6 + 0x37) = (char)uStack_70;
             *(undefined1 *)((int)piVar6 + 0x3a) = 0;
             *(undefined2 *)(piVar6 + 0xe) = uStack_6c;
-            func_0x0c3413a6(piVar6 + 2,auStack_9c);
-            func_0x0c3413a6(piVar6 + 4,auStack_96);
+            FUN_0c3413a6(piVar6 + 2,auStack_9c);
+            FUN_0c3413a6(piVar6 + 4,auStack_96);
             func_0x0c4349f0((int)piVar6 + 0x17,auStack_8f,0x1f);
             piVar8 = piRam200a1808;
             *(char *)((int)piVar6 + 0x16) = cVar2;
@@ -79,19 +81,19 @@ void FUN_0c0f17b0(undefined4 param_1,int param_2)
             *(int **)(*piVar8 + 4) = piVar6;
             *piVar8 = (int)piVar6;
           }
-          uRam200bb544 = 1;
-          uVar7 = func_0x0c3451e0(auStack_9c);
-          func_0x0c06b0e8(6,0x2c647a25,0x2c7439c5,0x2c64a03d,auStack_8f,uVar7,uStack_70,uStack_6c);
+          *_FUN_0c0f19b0 = 1;
+          uVar7 = FUN_0c3451e0(auStack_9c);
+          FUN_0c06b0e8(6,0x2c647a25,0x2c7439c5,0x2c64a03d,auStack_8f,uVar7,uStack_70,uStack_6c);
           return;
         }
         break;
       }
     }
-    iVar3 = func_0x0c4c9c28(param_2,param_2 + 0xb,*(undefined1 *)(param_2 + 10),auStack_9c);
+    iVar3 = FUN_0c4c9c28(param_2,param_2 + 0xb,*(undefined1 *)(param_2 + 10),auStack_9c);
     if ((iVar3 << 0x1f < 0) && ((uStack_70 & 0xff) - 0x10 < 3)) {
-      puVar4 = (undefined4 *)func_0x0c071170(0x54);
+      puVar4 = (undefined4 *)FUN_0c071170(0x54);
       if (puVar4 == (undefined4 *)0x0) {
-        func_0x0c06b0e8(3,0x2c6479dc,0x2c7439c5,0x2c649f57);
+        FUN_0c06b0e8(3,0x2c6479dc,0x2c7439c5,0x2c649f57);
       }
       else {
         func_0x0c4349c0(puVar4,0,0x54);

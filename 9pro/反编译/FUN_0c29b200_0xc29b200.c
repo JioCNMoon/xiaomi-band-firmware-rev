@@ -1,4 +1,4 @@
-//  @ 0xc29b200  (thumb)
+// FUN_0c29b200 @ 0xc29b200  (thumb)
 
 undefined4 FUN_0c29b200(uint param_1)
 
@@ -28,7 +28,7 @@ LAB_0c29b2d6:
       uVar3 = 0x2c6cbb12;
     }
     uVar2 = 0x2c6cbbad;
-    goto LAB_0c29b2a0;
+    goto code_r0x0c29b2a0;
   case 1:
     uVar3 = 0x2c6cbb38;
     if ((uRam200a9fb0 & 8) == 0) {
@@ -38,7 +38,7 @@ LAB_0c29b2d6:
       uVar3 = 0x2c6cbb86;
     }
     uVar2 = 0x2c6cbbd3;
-LAB_0c29b2a0:
+code_r0x0c29b2a0:
     if ((uRam200a9fb0 & 4) != 0) {
       return uVar2;
     }

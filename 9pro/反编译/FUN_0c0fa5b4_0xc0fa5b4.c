@@ -1,4 +1,4 @@
-//  @ 0xc0fa5b4  (thumb)
+// FUN_0c0fa5b4 @ 0xc0fa5b4  (thumb)
 
 void FUN_0c0fa5b4(undefined4 param_1,int param_2,undefined4 param_3,undefined1 param_4)
 
@@ -40,7 +40,7 @@ void FUN_0c0fa5b4(undefined4 param_1,int param_2,undefined4 param_3,undefined1 p
         uVar6 = uVar7;
         if ((*(byte *)(*(int *)(unaff_r4 + 0xc) + uVar7 * 0x10 + -8) & 0xf) != 0) {
           *unaff_r7 = uVar7;
-          calendar_destroy();
+          FUN_0c0fa54e();
           uVar6 = *unaff_r7;
         }
         uVar7 = uVar6 + 1;
@@ -61,11 +61,11 @@ void FUN_0c0fa5b4(undefined4 param_1,int param_2,undefined4 param_3,undefined1 p
     FUN_0c0f81ec();
     FUN_0c0f896c();
 LAB_0c0fa654:
-    unaff_r5 = func_0x0c0fec2c(unaff_r5);
+    unaff_r5 = FUN_0c0fec2c(unaff_r5);
     if ((0x1e < (int)unaff_r5) || (uVar7 = unaff_r5, 0xaaaaaaa < (uint)(1 << (unaff_r5 & 0xff)))) {
       uVar7 = FUN_0c0fa220();
     }
-    uVar6 = all_list_get_len();
+    uVar6 = FUN_0c0f9d40();
     unaff_r7[10] = uVar6;
     uVar7 = uVar6 + (0x18 << (uVar7 & 0xff));
     do {

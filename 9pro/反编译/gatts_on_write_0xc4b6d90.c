@@ -15,7 +15,7 @@ void gatts_on_write(int param_1,int *param_2,int param_3,int param_4,undefined1 
   *param_7 = iVar1 + (param_4 + param_4 * param_3) * 4;
   *param_2 = param_4;
   param_2[4] = iVar1 + param_4 * param_3 * 4;
-  param_2[5] = 0xc536c8d;
+  param_2[5] = (int)&UNK_0c536c8d;
   return;
 }
 

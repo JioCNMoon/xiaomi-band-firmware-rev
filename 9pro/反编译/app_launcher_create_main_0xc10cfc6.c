@@ -12,7 +12,7 @@ app_launcher_create_main(int param_1,undefined4 param_2,undefined4 param_3,undef
   
   uVar1 = calculate_whether_have_fes(param_1,1,param_3,param_4,param_4);
   iVar5 = *(int *)(param_1 + 0x10);
-  func_0x0c0f8202(param_1);
+  FUN_0c0f8202(param_1);
   if (((uVar1 < 40000) && (param_1 == *(int *)(iVar5 + 0xa0))) &&
      (uVar4 = *(uint *)(param_1 + 0x60) & 0xffff, 0x50 < uVar4)) {
     iVar3 = *(int *)(iVar5 + 0x2e0);
@@ -27,7 +27,7 @@ app_launcher_create_main(int param_1,undefined4 param_2,undefined4 param_3,undef
       }
     }
   }
-  on_signal(param_1,0);
+  FUN_0c108770(param_1,0);
   return 1;
 }
 

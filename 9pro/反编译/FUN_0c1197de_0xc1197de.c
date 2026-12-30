@@ -1,4 +1,4 @@
-//  @ 0xc1197de  (thumb)
+// FUN_0c1197de @ 0xc1197de  (thumb)
 
 void FUN_0c1197de(void)
 

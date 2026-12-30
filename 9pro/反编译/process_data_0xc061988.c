@@ -16,11 +16,11 @@ int process_data(undefined4 param_1)
         return iVar2;
       }
       if (-1 < acStack_19[0]) {
-        func_0x0c06b0e8(6,0x2c5e1f9c,acStack_19[0]);
+        FUN_0c06b0e8(6,0x2c5e1f9c,acStack_19[0]);
         return 0;
       }
-      func_0x0c06b0e8(6,0x2c5e1fc7,acStack_19[0]);
-      func_0x0c06e82c(2000);
+      FUN_0c06b0e8(6,0x2c5e1fc7,acStack_19[0]);
+      FUN_0c06e82c(2000);
       iVar1 = iVar1 + -1;
     } while (iVar1 != 0);
     iVar1 = 0;

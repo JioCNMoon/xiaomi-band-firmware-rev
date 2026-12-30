@@ -1,4 +1,4 @@
-// __magic @ 0xc53c818  (FUN_0c3a2658)
+// __magic @ 0xc53c818  (thumb)
 
 void __magic(void)
 
@@ -10,12 +10,12 @@ void __magic(void)
   }
   else {
     if (iRam20119b48 != 0) {
-      func_0x0c9d5c24(iRam20119b48 + 8);
+      FUN_0c9d5c24(iRam20119b48 + 8);
       return;
     }
     uVar1 = 0x2cbccb80;
   }
-  func_0x0c130d20(3,0x2cb88760,0x2cb988f8,0x2cd2f7a8,uVar1);
+  FUN_0c130d20(3,0x2cb88760,0x2cb988f8,0x2cd2f7a8,uVar1);
   return;
 }
 

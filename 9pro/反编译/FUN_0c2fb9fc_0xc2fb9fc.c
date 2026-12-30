@@ -1,4 +1,4 @@
-//  @ 0xc2fb9fc  (thumb)
+// FUN_0c2fb9fc @ 0xc2fb9fc  (thumb)
 
 undefined4 FUN_0c2fb9fc(void)
 
@@ -25,13 +25,13 @@ undefined4 FUN_0c2fb9fc(void)
     iVar2 = unaff_r4 + 0x28;
     *(undefined1 *)(unaff_r4 + 0x34) = 4;
     func_0x0c4349f0(iVar2,unaff_r8 + 4);
-    uVar1 = func_0x0c1e828c(iVar2);
+    uVar1 = FUN_0c1e828c(iVar2);
     *(undefined4 *)(unaff_r4 + 100) = uVar1;
     FUN_0c2f92dc();
     FUN_0c2f9314();
     FUN_0c2f638c(iVar2,1);
     *(undefined4 *)(unaff_r4 + 0x88) = 0;
-    uVar1 = func_0x0c1e828c(unaff_r8 + 8);
+    uVar1 = FUN_0c1e828c(unaff_r8 + 8);
     *(undefined4 *)(unaff_r4 + 0xb0) = uVar1;
     _timeoutHandlers(unaff_r4 + 0x2c,uVar1);
     *(undefined4 *)(unaff_r5 + 0x3c) = 0;

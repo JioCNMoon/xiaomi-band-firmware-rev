@@ -1,4 +1,4 @@
-// fetch_create @ 0xc079d6a  (FUN_0c3a2658)
+// fetch_create @ 0xc079d6a  (thumb)
 
 void fetch_create(undefined4 *param_1)
 

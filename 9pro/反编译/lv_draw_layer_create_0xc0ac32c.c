@@ -30,7 +30,7 @@ void lv_draw_layer_create(int *param_1,byte *param_2,byte *param_3,int param_4)
   }
   else {
     piVar5 = (int *)FUN_0c0a094c(param_1);
-    iVar4 = func_0x0c0ae6fc(iVar4 + 0xcc);
+    iVar4 = FUN_0c0ae6fc(iVar4 + 0xcc);
     pbVar10 = param_2 + 2;
     uVar11 = iVar4 + 7U >> 3;
     if ((((param_3 < pbVar10) || ((uint)*param_2 != (iVar4 + 7U) * 0x2000 >> 0x18)) ||
@@ -38,7 +38,7 @@ void lv_draw_layer_create(int *param_1,byte *param_2,byte *param_3,int param_4)
       uVar11 = 0xffff8d00;
     }
     else {
-      iVar4 = func_0x0c0ae6e4(piVar5,1);
+      iVar4 = FUN_0c0ae6e4(piVar5,1);
       if (iVar4 == 0) {
         uVar11 = 0xffff8a00;
       }

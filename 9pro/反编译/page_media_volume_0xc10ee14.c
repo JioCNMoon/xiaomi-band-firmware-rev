@@ -8,7 +8,7 @@ page_media_volume(undefined4 param_1,undefined4 param_2,undefined1 param_3,undef
   undefined4 uVar2;
   undefined1 *puVar3;
   
-  iVar1 = root_pos_change_cb(param_2);
+  iVar1 = FUN_0c10ed80(param_2);
   if ((iVar1 == 0) ||
      (puVar3 = (undefined1 *)slide_cont_scroll_cb(param_1), puVar3 == (undefined1 *)0x0)) {
     uVar2 = 4;

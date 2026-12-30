@@ -9,7 +9,7 @@ undefined4 bluelet_advertising_stop(int param_1,undefined4 param_2,undefined4 pa
   
   uVar3 = CONCAT44(param_3,param_1);
   if (param_1 == 0) {
-    uVar3 = func_0x0c064b8a(0x2c5dd0e4,0x1200,0);
+    uVar3 = FUN_0c064b8a(0x2c5dd0e4,0x1200,0);
   }
   iVar2 = *(int *)uVar3;
   if ((iVar2 == 1) || (iVar2 == 3)) {

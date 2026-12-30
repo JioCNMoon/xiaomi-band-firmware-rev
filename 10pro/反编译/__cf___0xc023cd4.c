@@ -1,4 +1,4 @@
-// __cf__ @ 0xc023cd4  (FUN_0c3a2658)
+// __cf__ @ 0xc023cd4  (thumb)
 
 void __cf__(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

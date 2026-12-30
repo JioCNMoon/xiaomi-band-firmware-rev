@@ -1,4 +1,4 @@
-//  @ 0xc06b3dc  (thumb)
+// FUN_0c06b3dc @ 0xc06b3dc  (thumb)
 
 void FUN_0c06b3dc(int param_1)
 
@@ -17,12 +17,12 @@ void FUN_0c06b3dc(int param_1)
       iVar1 = 0;
     }
     else {
-      iVar1 = func_0x0c03ab74(param_1);
+      iVar1 = FUN_0c03ab74(param_1);
       if (iVar1 == 0) {
         return;
       }
     }
-    iVar1 = func_0x0c06d9bc(iVar1,auStack_c4,0x10,iVar5);
+    iVar1 = FUN_0c06d9bc(iVar1,auStack_c4,0x10,iVar5);
     if (iVar1 < 1) break;
     iVar3 = 0;
     iVar4 = 0;

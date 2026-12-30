@@ -1,9 +1,9 @@
-// render_window @ 0xc75ff3e  (FUN_0c3a2658)
+// render_window @ 0xc75ff3e  (thumb)
 
 void render_window(void)
 
 {
-  func_0x0c75f6d4();
+  FUN_0c75f6d4();
   return;
 }
 

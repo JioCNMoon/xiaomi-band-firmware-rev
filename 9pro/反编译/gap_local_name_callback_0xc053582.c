@@ -10,7 +10,7 @@ void gap_local_name_callback(void)
   
   pcVar1 = pcRam20097ba0;
   if (pcRam20097ba0 != (code *)0x0) {
-    iVar2 = func_0x0c06860c(auStack_110,0xff,in_stack_00000000);
+    iVar2 = FUN_0c06860c(auStack_110,0xff,in_stack_00000000);
     if (0 < iVar2) {
       (*pcVar1)(auStack_110);
     }

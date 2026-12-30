@@ -1,4 +1,4 @@
-//  @ 0xc405930  (thumb)
+// FUN_0c405930 @ 0xc405930  (thumb)
 
 undefined8 FUN_0c405930(float param_1)
 
@@ -32,14 +32,15 @@ undefined8 FUN_0c405930(float param_1)
     param_1 = 0.0;
   }
   else {
-    fVar6 = (float)func_0x0c4868f8();
+    fVar6 = (float)FUN_0c4868f8();
     param_1 = param_1 / fVar6;
   }
   iVar3 = 1;
   for (iVar2 = iVar4 - *(int *)(unaff_r4 + 0x38); iVar2 < iVar4; iVar2 = iVar2 + 1) {
     if (param_1 != 0.0 && param_1 < 0.0 == NAN(param_1)) {
-      func_0x0c3f4594(*(float *)(unaff_r4 + 0x198) + param_1 * (float)(longlong)iVar3,
-                      *(undefined4 *)(unaff_r4 + 0x98),iVar2);
+      media_data_array_cmp
+                (*(float *)(unaff_r4 + 0x198) + param_1 * (float)(longlong)iVar3,
+                 *(undefined4 *)(unaff_r4 + 0x98),iVar2);
       iVar3 = iVar3 + 1;
     }
   }

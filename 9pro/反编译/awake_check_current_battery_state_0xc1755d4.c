@@ -3,11 +3,11 @@
 undefined8 awake_check_current_battery_state(void)
 
 {
-  func_0x0c14c0d0();
-  func_0x0c14c0d0();
-  func_0x0c14c0d0();
-  func_0x0c14c0d0();
-  func_0x0c14c0d0();
+  FUN_0c14c0d0();
+  FUN_0c14c0d0();
+  FUN_0c14c0d0();
+  FUN_0c14c0d0();
+  FUN_0c14c0d0();
   return 0x600000000;
 }
 

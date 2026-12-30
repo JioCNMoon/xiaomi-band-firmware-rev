@@ -1,4 +1,4 @@
-// outdoor_run_walk_set_point_addr @ 0xc005596  (FUN_0c3a2658)
+// outdoor_run_walk_set_point_addr @ 0xc005596  (thumb)
 
 undefined4 outdoor_run_walk_set_point_addr(int param_1,char *param_2,int param_3,undefined1 param_4)
 

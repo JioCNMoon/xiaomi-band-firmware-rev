@@ -12,7 +12,7 @@ void estimate_content_label
   uStack_c = param_2;
   uStack_8 = param_3;
   uStack_4 = param_4;
-  iVar1 = func_0x0c06f4ac();
+  iVar1 = FUN_0c06f4ac();
   alarm_add_new_alarm(iVar1 + 0x138,&UNK_0c0eb829,param_1,&uStack_c);
   return;
 }

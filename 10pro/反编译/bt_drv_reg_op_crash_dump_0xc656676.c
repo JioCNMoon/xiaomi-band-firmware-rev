@@ -1,4 +1,4 @@
-// bt_drv_reg_op_crash_dump @ 0xc656676  (FUN_0c3a2658)
+// bt_drv_reg_op_crash_dump @ 0xc656676  (thumb)
 
 undefined4 bt_drv_reg_op_crash_dump(void)
 
@@ -16,7 +16,7 @@ undefined4 bt_drv_reg_op_crash_dump(void)
   uStack_10 = 0;
   uStack_20 = 0;
   *(undefined1 *)(in_r12 + 0x14) = 2;
-  iVar1 = func_0x0c149c28(*(undefined4 *)(in_r12 + 8),0,&uStack_28);
+  iVar1 = FUN_0c149c28(*(undefined4 *)(in_r12 + 8),0,&uStack_28);
   if (iVar1 == 0) {
     uVar2 = 0;
   }

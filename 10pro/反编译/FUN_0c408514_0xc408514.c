@@ -1,4 +1,4 @@
-// FUN_0c408514 @ 0xc408514  (FUN_0c3a2658)
+// FUN_0c408514 @ 0xc408514  (thumb)
 
 undefined4 FUN_0c408514(undefined4 param_1)
 
@@ -12,7 +12,7 @@ undefined4 FUN_0c408514(undefined4 param_1)
   if (cVar1 != '\x01') {
     return uVar2;
   }
-  func_0x0c409628(uVar2);
+  __proto__(uVar2);
   func_0x0c4c8830(uVar2,3,0);
   return uVar2;
 }

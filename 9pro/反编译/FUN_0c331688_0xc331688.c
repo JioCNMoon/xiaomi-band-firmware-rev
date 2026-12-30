@@ -1,4 +1,4 @@
-//  @ 0xc331688  (thumb)
+// FUN_0c331688 @ 0xc331688  (thumb)
 
 undefined4 FUN_0c331688(undefined4 param_1,undefined4 param_2,short param_3,int *param_4)
 
@@ -21,7 +21,7 @@ LAB_0c3316ba:
     uVar2 = *(ushort *)(pcVar4 + 1);
     *(ushort *)(param_4 + 1) = uVar2;
     if (*pcVar4 == '\"') {
-      iVar3 = func_0x0c071170();
+      iVar3 = FUN_0c071170();
       *param_4 = iVar3;
       func_0x0c4349f0(iVar3,pcVar4 + 3,(short)param_4[1]);
       goto LAB_0c3316ba;

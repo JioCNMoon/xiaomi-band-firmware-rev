@@ -21,10 +21,10 @@ undefined8 sport_montion_cb(void)
         uVar2 = 0x4300;
       }
       *(undefined4 *)(unaff_r7 + 4) = uVar2;
-      on_language_changed();
+      FUN_0c1521ee();
     }
     do {
-      iVar1 = on_create();
+      iVar1 = FUN_0c15540c();
       if (iVar1 < 0) goto LAB_0c1690a4;
       unaff_r9 = unaff_r9 + 1;
       if (*(uint *)(unaff_r7 + 8) <= unaff_r9) {

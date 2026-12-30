@@ -1,4 +1,4 @@
-//  @ 0xc4babe4  (thumb)
+// FUN_0c4babe4 @ 0xc4babe4  (thumb)
 
 void FUN_0c4babe4(uint *param_1,int *param_2,uint param_3,int param_4,int param_5)
 
@@ -24,13 +24,13 @@ void FUN_0c4babe4(uint *param_1,int *param_2,uint param_3,int param_4,int param_
       return;
     }
     iVar9 = uVar8 * 0x44 + *param_2;
-    uVar13 = func_0x0c486028(*(undefined4 *)
-                              (*(int *)(iVar9 + 4) + (*(ushort *)(iVar9 + 8) + 0x3fffffff) * 4));
-    func_0x0c485d6c((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),0,0x3fe00000);
-    uVar3 = func_0x0c486638();
-    uVar13 = func_0x0c486028(*(float *)(iVar9 + 0x40) * 10000.0);
-    func_0x0c485d6c((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),0,0x3fe00000);
-    iVar4 = func_0x0c486638();
+    uVar13 = FUN_0c486028(*(undefined4 *)
+                           (*(int *)(iVar9 + 4) + (*(ushort *)(iVar9 + 8) + 0x3fffffff) * 4));
+    FUN_0c485d6c((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),0,0x3fe00000);
+    uVar3 = FUN_0c486638();
+    uVar13 = FUN_0c486028(*(float *)(iVar9 + 0x40) * 10000.0);
+    FUN_0c485d6c((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),0,0x3fe00000);
+    iVar4 = FUN_0c486638();
     fVar12 = *(float *)(iVar9 + 0x18);
     bVar7 = *(byte *)(iVar9 + 0x17);
     if (-1 < iVar4 << 0x1f) {

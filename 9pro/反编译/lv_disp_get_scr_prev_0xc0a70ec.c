@@ -44,9 +44,8 @@ undefined4 lv_disp_get_scr_prev(int *param_1,undefined4 param_2,int *param_3)
         }
 LAB_0c0a7164:
         uStack_24 = 0;
-        iVar4 = func_0x0c0ae6e4(*piVar6 + 0xcc,iVar3);
-        if ((iVar4 != 0) && (iVar4 = func_0x0c0b0588(*piVar6,iVar2,1,&uStack_24), iVar4 == 0))
-        break;
+        iVar4 = FUN_0c0ae6e4(*piVar6 + 0xcc,iVar3);
+        if ((iVar4 != 0) && (iVar4 = FUN_0c0b0588(*piVar6,iVar2,1,&uStack_24), iVar4 == 0)) break;
         piVar6 = (int *)piVar6[2];
       }
       *(int **)(param_1[0x10] + 0x220) = piVar6;
@@ -59,8 +58,8 @@ LAB_0c0a7164:
     bVar1 = 1;
   }
   else if (bVar1 != 4) goto LAB_0c0a71b2;
-  uVar5 = func_0x0c0b0024(bVar1);
-  iVar3 = func_0x0c0b4b44(param_1,uVar5);
+  uVar5 = code128_append_code(bVar1);
+  iVar3 = FUN_0c0b4b44(param_1,uVar5);
   if (iVar3 == 0) {
     return 0;
   }

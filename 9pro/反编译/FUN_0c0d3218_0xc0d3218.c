@@ -1,4 +1,6 @@
-//  @ 0xc0d3218  (thumb)
+// FUN_0c0d3218 @ 0xc0d3218  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0c0d3218(int param_1)
 
@@ -14,25 +16,25 @@ undefined4 FUN_0c0d3218(int param_1)
   undefined1 auStack_60 [44];
   
   if (param_1 == 0) {
-    FUN_0c0d2228(0x2c63b575);
+    FUN_0c0d2228(_physical_training);
   }
   else {
-    iVar1 = func_0x0c0674b4(param_1,0x2c683dc1,&uStack_98);
+    iVar1 = CURL_SSLVERSION_TLSv1_2(param_1,0x2c683dc1,&uStack_98);
     if (iVar1 == 1) {
       uStack_8c = uStack_98;
       uStack_88 = 0;
       uStack_84 = 0;
-      func_0x0c45f188(&uStack_8c);
-      uStack_94 = func_0x0c06b470(0);
-      func_0x0c0712d4(&uStack_94,auStack_60);
-      uVar2 = func_0x0c068e20(auStack_60,auStack_7c);
+      FUN_0c45f188(&uStack_8c);
+      uStack_94 = num_connects(0);
+      FUN_0c0712d4(&uStack_94,auStack_60);
+      uVar2 = content_type(auStack_60,auStack_7c);
       FUN_0c0d2228(0x2c63aa3c,uStack_98,uVar2);
-      FUN_0c0d2228(0x2c63b587);
+      FUN_0c0d2228(_FUN_0c0d32c0);
       return 1;
     }
-    func_0x0c06b0e8(3,0x2c63b0c8,0x2c74f275,param_1);
+    FUN_0c06b0e8(3,0x2c63b0c8,0x2c74f275,param_1);
   }
-  FUN_0c0d2228(0x2c63b599);
+  FUN_0c0d2228(_FUN_0c0d32ac);
   return 0;
 }
 

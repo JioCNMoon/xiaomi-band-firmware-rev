@@ -15,7 +15,7 @@ void on_item_scroll_end(int param_1,uint param_2,undefined4 param_3,undefined4 p
   pcVar4 = (char *)((int)&uStack_20 - (param_2 * 3 + 8 & 0xfffffff8));
   uStack_20 = param_4;
   if (param_1 == 0) {
-    func_0x0c06b0e8(4,0x2c6507d5,0x2c653780);
+    FUN_0c06b0e8(4,0x2c6507d5,0x2c653780);
   }
   else {
     pcVar5 = pcVar4;
@@ -40,7 +40,7 @@ void on_item_scroll_end(int param_1,uint param_2,undefined4 param_3,undefined4 p
       pcVar5 = pcVar5 + 3;
     }
     pcVar4[param_2 * 3] = '\0';
-    func_0x0c06b0e8(4,0x2c650802,0x2c653780);
+    FUN_0c06b0e8(4,0x2c650802,0x2c653780);
   }
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc4020cc  (thumb)
+// FUN_0c4020cc @ 0xc4020cc  (thumb)
 
 undefined4 * FUN_0c4020cc(void)
 
@@ -7,7 +7,7 @@ undefined4 * FUN_0c4020cc(void)
   int iVar2;
   int iVar3;
   
-  puVar1 = (undefined4 *)func_0x0c18b3d0(0x90);
+  puVar1 = (undefined4 *)app_watchface_mass_data_handle(0x90);
   if (puVar1 != (undefined4 *)0x0) {
     puVar1[2] = 0;
     puVar1[3] = 0;
@@ -39,7 +39,7 @@ undefined4 * FUN_0c4020cc(void)
     puVar1[0x1f] = 0;
     puVar1[0x20] = 0;
     puVar1[0x21] = 0;
-    iVar2 = func_0x0c18b3d0(0x58);
+    iVar2 = app_watchface_mass_data_handle(0x58);
     if (iVar2 != 0) {
       *(undefined4 *)(iVar2 + 0x48) = 0;
       *(undefined4 *)(iVar2 + 0x50) = 0xb5;

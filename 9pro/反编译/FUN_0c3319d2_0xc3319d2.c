@@ -1,4 +1,4 @@
-//  @ 0xc3319d2  (thumb)
+// FUN_0c3319d2 @ 0xc3319d2  (thumb)
 
 undefined2 FUN_0c3319d2(int param_1,int param_2,ushort *param_3)
 
@@ -61,7 +61,7 @@ LAB_0c331a20:
   *(undefined1 *)((int)param_3 + *param_3 + 4) = uVar4;
   param_3[1] = param_3[1] - ((short)iVar8 - (short)(puVar6 + -1));
   *param_3 = *param_3 + 1;
-  func_0x0c31a1a8(param_3,*(undefined2 *)(param_1 + 0x10));
+  FUN_0c31a1a8(param_3,*(undefined2 *)(param_1 + 0x10));
   return 1;
 }
 

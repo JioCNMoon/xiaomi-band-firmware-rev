@@ -12,7 +12,7 @@ undefined8 refresh_page_view(void)
   int iStack_1c;
   uint uStack_18;
   
-  func_0x0c46169c(&uStack_20);
+  FUN_0c46169c(&uStack_20);
   uVar1 = (uint)((ulonglong)uStack_20 * 1000000);
   iVar2 = uVar1 + uStack_18;
   if (iStack_1c * 1000000 + (int)((ulonglong)uStack_20 * 1000000 >> 0x20) +
@@ -20,7 +20,7 @@ undefined8 refresh_page_view(void)
     iVar3 = 0;
   }
   else {
-    uVar5 = func_0x0c48607c();
+    uVar5 = FUN_0c48607c();
     uVar4 = (uint)((ulonglong)uVar5 >> 0x20);
     iVar2 = (int)uVar5;
     uVar1 = uVar4 & 0x7fffffff;

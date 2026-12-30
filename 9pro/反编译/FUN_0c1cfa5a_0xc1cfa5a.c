@@ -1,4 +1,4 @@
-//  @ 0xc1cfa5a  (thumb)
+// FUN_0c1cfa5a @ 0xc1cfa5a  (thumb)
 
 int FUN_0c1cfa5a(ushort *param_1,ushort *param_2)
 

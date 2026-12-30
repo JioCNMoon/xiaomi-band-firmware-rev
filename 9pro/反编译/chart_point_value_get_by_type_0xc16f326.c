@@ -20,7 +20,7 @@ ulonglong chart_point_value_get_by_type(undefined4 param_1,undefined4 param_2)
   ulonglong uStack_30;
   
   piVar1 = (int *)FUN_0c15235c();
-  if (piVar1 == (int *)0x0) goto LAB_0c16f35e;
+  if (piVar1 == (int *)0x0) goto gps_convert_to_lvgl;
   iVar6 = *piVar1;
   if (piVar1[1] == 3) {
 LAB_0c16f390:
@@ -39,7 +39,7 @@ LAB_0c16f374:
           piVar1[3] = uVar7 + 1;
           *in_stack_00000008 = 0;
           if ((char)piVar1[2] != '\0') {
-            uStack_30 = on_language_changed(param_1,uVar3,*piVar1,piVar1[1],uVar7);
+            uStack_30 = FUN_0c154fe0(param_1,uVar3,*piVar1,piVar1[1],uVar7);
             iVar4 = (int)(uStack_30 >> 0x20);
             uVar2 = (undefined4)uStack_30;
             if (iVar4 == 6) {
@@ -49,7 +49,7 @@ LAB_0c16f374:
               return uStack_30;
             }
             if ((int)uVar7 < 0) {
-              uVar8 = func_0x0c485fe4(uVar7);
+              uVar8 = FUN_0c485fe4(uVar7);
               uVar3 = (uint)((ulonglong)uVar8 >> 0x20);
               uVar7 = (uint)uVar8;
               uVar5 = uVar3 & 0x7fffffff;
@@ -71,7 +71,7 @@ LAB_0c16f374:
           if (-1 < (int)uVar7) {
             return (ulonglong)uVar7;
           }
-          uVar8 = func_0x0c485fe4(uVar7);
+          uVar8 = FUN_0c485fe4(uVar7);
           uVar3 = (uint)((ulonglong)uVar8 >> 0x20);
           uVar7 = uVar3 & 0x7fffffff;
           if (uVar7 < 0x7ff00000 || 0x7ff00000 - uVar7 < (uint)((int)uVar8 == 0)) {
@@ -84,14 +84,14 @@ LAB_0c16f374:
         piVar1[1] = 3;
         goto LAB_0c16f390;
       }
-      func_0x0c17afc4(param_1);
+      FUN_0c17afc4(param_1);
     }
     else {
       uVar8 = handle_ctl_result(param_1,&uStack_3c,iVar6,piVar1[1],param_2);
       uVar3 = (uint)((ulonglong)uVar8 >> 0x20);
       if ((int)uVar8 == 0) goto LAB_0c16f374;
     }
-LAB_0c16f35e:
+gps_convert_to_lvgl:
     *in_stack_00000008 = 0;
     uVar9 = 0x600000000;
   }

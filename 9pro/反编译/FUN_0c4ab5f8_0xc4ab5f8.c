@@ -1,6 +1,6 @@
-//  @ 0xc4ab5f8  (thumb)
+// FUN_0c4ab5f8 @ 0xc4ab5f8  (thumb)
 
-uint thunk_FUN_0c4ab5b0(int param_1,uint param_2)
+uint FUN_0c4ab5f8(int param_1,uint param_2)
 
 {
   uint uVar1;

@@ -1,4 +1,4 @@
-// FUN_0c2412d6 @ 0xc2412d6  (FUN_0c3a2658)
+// FUN_0c2412d6 @ 0xc2412d6  (thumb)
 
 undefined4 FUN_0c2412d6(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -21,13 +21,13 @@ undefined4 FUN_0c2412d6(undefined4 param_1,undefined4 param_2,int param_3)
   if (bVar1) {
     puRam200c9aec = &UNK_0c1f8ff9;
     puRam200c9af0 = &UNK_0c1f903d;
-    uRam200c9ae4 = 0xc1f06b5;
+    puRam200c9ae4 = &UNK_0c1f06b5;
     puRam200c9ae8 = &UNK_0c1f9091;
     puRam200c9ae0 = &UNK_0c1f8fcd;
     iRam201033e0 = param_3;
-    iVar2 = func_0x0c23f9ec();
-    if (((iVar2 != 0) || (iVar2 = func_0x0c26c568(), iVar2 == 0)) ||
-       (iVar2 = func_0x0c234620(), iVar2 != 0)) {
+    iVar2 = FUN_0c23f9ec();
+    if (((iVar2 != 0) || (iVar2 = FUN_0c26c568(), iVar2 == 0)) ||
+       (iVar2 = FUN_0c234620(), iVar2 != 0)) {
       iRam201033e4 = iRam201033e4 + -1;
       iRam201033e0 = 0;
       return 2;

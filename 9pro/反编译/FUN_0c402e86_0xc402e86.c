@@ -1,4 +1,4 @@
-//  @ 0xc402e86  (thumb)
+// FUN_0c402e86 @ 0xc402e86  (thumb)
 
 undefined4 FUN_0c402e86(void)
 
@@ -8,7 +8,7 @@ undefined4 FUN_0c402e86(void)
   short *in_stack_00000038;
   
   *in_stack_00000038 = unaff_r7 + 1;
-  uVar1 = func_0x0c4866c8();
+  uVar1 = FUN_0c4866c8();
   return uVar1;
 }
 

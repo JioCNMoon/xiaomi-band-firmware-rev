@@ -13,7 +13,7 @@ void miwear_fb_draw(int param_1)
     *(undefined1 *)(param_1 + 0x78) = 0;
   }
   else {
-    dots_sample(1,0x200b3ea8,&UNK_0c0c316d,param_1,100000,0);
+    FUN_0c0426ac(1,0x200b3ea8,&UNK_0c0c316d,param_1,100000,0);
   }
   return;
 }

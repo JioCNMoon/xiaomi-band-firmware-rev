@@ -1,4 +1,4 @@
-// FUN_0c16dc28 @ 0xc16dc28  (FUN_0c3a2658)
+// FUN_0c16dc28 @ 0xc16dc28  (thumb)
 
 undefined4 FUN_0c16dc28(int param_1,int param_2)
 
@@ -6,7 +6,7 @@ undefined4 FUN_0c16dc28(int param_1,int param_2)
   uint *puVar1;
   int iVar2;
   
-  puVar1 = (uint *)func_0x0c16dbfc();
+  puVar1 = (uint *)FUN_0c16dbfc();
   if ((*(char *)(param_1 * 2 + 0x200fe488) == '\0') && (*(char *)(param_1 * 2 + 0x200fe489) == '\0')
      ) {
     func_0x0c4c84d8(1);

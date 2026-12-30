@@ -1,4 +1,4 @@
-//  @ 0xc2fa430  (thumb)
+// FUN_0c2fa430 @ 0xc2fa430  (thumb)
 
 int FUN_0c2fa430(uint *param_1,uint *param_2)
 
@@ -40,7 +40,7 @@ LAB_0c2fa490:
             func_0x0c4349f0(param_2,apcStack_30,0x18);
             return 0;
           }
-          func_0x0c064b8a(0x2c6f04e5,0x94,0);
+          FUN_0c064b8a(0x2c6f04e5,0x94,0);
 LAB_0c2fa4a4:
           uStack_1c = param_1[5];
           apcStack_30[0] = (code *)((uint)pcVar2 | 0x40);

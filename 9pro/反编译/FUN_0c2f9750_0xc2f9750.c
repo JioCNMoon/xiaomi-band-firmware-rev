@@ -1,4 +1,4 @@
-//  @ 0xc2f9750  (thumb)
+// FUN_0c2f9750 @ 0xc2f9750  (thumb)
 
 uint FUN_0c2f9750(int param_1,int param_2,uint param_3,undefined4 param_4)
 

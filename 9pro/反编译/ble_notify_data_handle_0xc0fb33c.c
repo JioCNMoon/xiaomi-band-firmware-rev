@@ -19,7 +19,7 @@ int ble_notify_data_handle(int param_1,undefined4 param_2,undefined4 param_3,und
   if ((*(byte *)(iVar2 + 8) & 0xf) == 0) {
     *(undefined1 *)(iVar2 + 8) = 0x11;
     if (0 < *(int *)(*(int *)(iVar4 + 0x10) + 0xc)) {
-      widget_enable(iVar4);
+      FUN_0c0f9e4e(iVar4);
     }
   }
   else {

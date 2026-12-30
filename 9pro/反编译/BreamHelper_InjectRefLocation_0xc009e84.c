@@ -12,7 +12,7 @@ void BreamHelper_InjectRefLocation(int param_1,int param_2)
   
   if (!in_CY || in_ZR) {
     uStack_14 = param_2;
-    uVar1 = func_0x0c00b14c();
+    uVar1 = LD2OS_writeFile();
     if (param_1 == 0x50) {
       FUN_0c006454(0x302f,(int)&uStack_14 + 2);
       if (param_2 == 0) {
@@ -36,7 +36,7 @@ void BreamHelper_InjectRefLocation(int param_1,int param_2)
       uStack_14 = CONCAT22(uVar3,(undefined2)uStack_14);
     }
     FUN_0c006504(uVar2);
-    func_0x0c00b15a(uVar1);
+    BreamHelper_EnableBlindGalSearch(uVar1);
   }
   return;
 }

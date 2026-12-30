@@ -1,4 +1,4 @@
-//  @ 0xc3dd4d0  (thumb)
+// FUN_0c3dd4d0 @ 0xc3dd4d0  (thumb)
 
 void FUN_0c3dd4d0(undefined4 param_1,int param_2,int param_3)
 
@@ -8,9 +8,9 @@ void FUN_0c3dd4d0(undefined4 param_1,int param_2,int param_3)
   undefined4 uVar3;
   
   if (param_2 == 1) {
-    func_0x0c06b0e8(6,0x2c755656,0x2c7554bc,0x2c75836b,param_1,param_3,uRam200d27f8);
+    FUN_0c06b0e8(6,0x2c755656,0x2c7554bc,0x2c75836b,param_1,param_3,uRam200d27f8);
     if (uRam200adc54 != 0 || uRam200adc54 < (5 < uRam200adc50)) {
-      func_0x0c3b5b28();
+      dateYearDigit2();
       uRam200adc50 = 5;
       uRam200adc54 = 0;
     }
@@ -30,9 +30,9 @@ void FUN_0c3dd4d0(undefined4 param_1,int param_2,int param_3)
   }
   else {
     uVar2 = FUN_0c3dba90();
-    func_0x0c06b0e8(6,0x2c755684,0x2c6c1c1d,0x2c75836b,param_1,param_3,uVar2);
+    FUN_0c06b0e8(6,0x2c755684,0x2c6c1c1d,0x2c75836b,param_1,param_3,uVar2);
     if (uRam200adc7c != 0 || uRam200adc7c < (5 < uRam200adc78)) {
-      func_0x0c3b5b28();
+      dateYearDigit2();
       uRam200adc78 = 5;
       uRam200adc7c = 0;
     }

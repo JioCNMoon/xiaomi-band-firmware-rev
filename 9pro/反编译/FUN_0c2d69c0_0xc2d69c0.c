@@ -1,4 +1,4 @@
-//  @ 0xc2d69c0  (thumb)
+// FUN_0c2d69c0 @ 0xc2d69c0  (thumb)
 
 void FUN_0c2d69c0(int param_1)
 
@@ -14,9 +14,9 @@ void FUN_0c2d69c0(int param_1)
   undefined4 uStack_50;
   undefined4 uStack_48;
   
-  func_0x0c06b0e8(7,0x2c6e23d0);
+  FUN_0c06b0e8(7,0x2c6e23d0);
   if (iRam200d0644 != 0) {
-    func_0x0c1d8698();
+    FUN_0c1d8698();
     iRam200d0644 = 0;
   }
   bVar1 = *(byte *)(param_1 + 0xc);
@@ -42,10 +42,10 @@ void FUN_0c2d69c0(int param_1)
   case 7:
     uVar2 = 0;
 code_r0x0c2d6a26:
-    func_0x0c3cb868(uVar2);
+    FUN_0c3cb868(uVar2);
     goto LAB_0c2d6a2a;
   case 8:
-    func_0x0c435c48();
+    FUN_0c435c48();
     uStack_50 = 0x20001;
     uStack_48 = 0;
     goto LAB_0c2d6a46;
@@ -84,7 +84,7 @@ code_r0x0c2d6a26:
     do {
       if (*(byte *)(iVar4 + 0xe4) == bVar1) {
         uStack_68 = uStack_68 & 0xffffff00;
-        func_0x0c266d44(*(undefined2 *)(iVar4 + 0xec),0,uStack_68,uStack_64,0,0,0);
+        FUN_0c266d44(*(undefined2 *)(iVar4 + 0xec),0,uStack_68,uStack_64,0,0,0);
       }
       iVar5 = iVar5 + 1;
       iVar4 = iVar4 + 0xc;

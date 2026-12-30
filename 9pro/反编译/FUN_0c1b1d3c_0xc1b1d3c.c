@@ -1,4 +1,4 @@
-//  @ 0xc1b1d3c  (thumb)
+// FUN_0c1b1d3c @ 0xc1b1d3c  (thumb)
 
 undefined4 FUN_0c1b1d3c(int param_1)
 
@@ -32,47 +32,47 @@ LAB_0c1b1d90:
     if (cStack_15f == '\n') {
       switch(auStack_154[0]) {
       case 1:
-        piVar3 = (int *)func_0x0c17fd9c(0x14);
+        piVar3 = (int *)FUN_0c17fd9c(0x14);
         if (piVar3 != (int *)0x0) {
           func_0x0c4349c0(piVar3,0,0x14);
-          func_0x0c474948(piVar3);
+          FUN_0c474948(piVar3);
           iVar1 = 0x2c67c598;
 LAB_0c1b1db6:
           *piVar3 = iVar1;
         }
         break;
       case 2:
-        piVar3 = (int *)func_0x0c17fd9c(0x14);
+        piVar3 = (int *)FUN_0c17fd9c(0x14);
         if (piVar3 != (int *)0x0) {
           func_0x0c4349c0(piVar3,0,0x14);
-          func_0x0c474948(piVar3);
+          FUN_0c474948(piVar3);
           iVar1 = 0x2c67c52c;
           goto LAB_0c1b1db6;
         }
         break;
       case 3:
-        piVar3 = (int *)func_0x0c17fd9c(0x14);
+        piVar3 = (int *)FUN_0c17fd9c(0x14);
         if (piVar3 != (int *)0x0) {
           func_0x0c4349c0(piVar3,0,0x14);
-          func_0x0c474948(piVar3);
+          FUN_0c474948(piVar3);
           iVar1 = 0x2c67c550;
           goto LAB_0c1b1db6;
         }
         break;
       case 4:
-        piVar3 = (int *)func_0x0c17fd9c(0x18);
+        piVar3 = (int *)FUN_0c17fd9c(0x18);
         if (piVar3 != (int *)0x0) {
           func_0x0c4349c0(piVar3,0,0x18);
-          func_0x0c474948(piVar3);
+          FUN_0c474948(piVar3);
           *piVar3 = 0x2c67c4c0;
           piVar3[5] = -1;
         }
         break;
       default:
-        piVar3 = (int *)func_0x0c17fd9c(0x14);
+        piVar3 = (int *)FUN_0c17fd9c(0x14);
         if (piVar3 != (int *)0x0) {
           func_0x0c4349c0(piVar3,0,0x14);
-          func_0x0c474948(piVar3);
+          FUN_0c474948(piVar3);
           iVar1 = 0x2c67c574;
           goto LAB_0c1b1db6;
         }
@@ -80,10 +80,10 @@ LAB_0c1b1db6:
     }
     else {
       if (cStack_15f != '\v') goto LAB_0c1b1d96;
-      piVar3 = (int *)func_0x0c17fd9c(0x14);
+      piVar3 = (int *)FUN_0c17fd9c(0x14);
       if (piVar3 != (int *)0x0) {
         func_0x0c4349c0(piVar3,0,0x14);
-        func_0x0c474948(piVar3);
+        FUN_0c474948(piVar3);
         iVar1 = 0x2c67c5bc;
         goto LAB_0c1b1db6;
       }

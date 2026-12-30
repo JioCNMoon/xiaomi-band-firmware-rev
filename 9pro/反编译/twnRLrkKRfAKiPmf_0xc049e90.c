@@ -15,7 +15,7 @@ int twnRLrkKRfAKiPmf(uint param_1,int param_2)
   
   uVar2 = param_1;
   if (1 < param_1) {
-    uVar2 = func_0x0c064b8a(0x2c5db41b,0xed,0);
+    uVar2 = FUN_0c064b8a(0x2c5db41b,0xed,0);
   }
   iVar7 = uVar2 * 0x100;
   uVar3 = FUN_0c049e40(iVar7 + 0x20096784);
@@ -31,7 +31,7 @@ int twnRLrkKRfAKiPmf(uint param_1,int param_2)
   }
   bVar1 = *(byte *)(iVar7 + 0x20096698);
   FUN_0c03a98c(auStack_40);
-  func_0x0c064950(auStack_40,iVar7 + 0x200966c8);
+  FUN_0c064950(auStack_40,iVar7 + 0x200966c8);
   iVar5 = (uint)bVar1 + param_1 * 0x10;
   if (param_2 == -1) {
     iVar5 = iVar5 + 10;
@@ -39,7 +39,7 @@ int twnRLrkKRfAKiPmf(uint param_1,int param_2)
   else {
     iVar5 = iVar5 + 6;
   }
-  func_0x0c064914(auStack_40,iVar5 * 0x10 + 0x20096678);
+  FUN_0c064914(auStack_40,iVar5 * 0x10 + 0x20096678);
   FUN_0c03a98c(iVar7 + 0x200966c8);
   iVar5 = iRam20096690;
   piVar8 = piRam2009668c;

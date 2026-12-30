@@ -1,4 +1,4 @@
-//  @ 0xc38aa70  (thumb)
+// FUN_0c38aa70 @ 0xc38aa70  (thumb)
 
 void FUN_0c38aa70(int param_1)
 
@@ -23,7 +23,7 @@ void FUN_0c38aa70(int param_1)
         iVar3 = (int)uVar2 >> 2;
         uVar4 = iVar3 + 1;
         if (0x3fffffff < uVar4) {
-          uVar2 = func_0x0c064b80();
+          uVar2 = FUN_0c064b80();
         }
         if (uVar2 < 0x7ffffff9) {
           uVar2 = iVar3 << 1;
@@ -34,13 +34,13 @@ void FUN_0c38aa70(int param_1)
         else {
           uVar2 = 0x3fffffff;
         }
-        func_0x0c187df8(auStack_34,uVar2);
+        FUN_0c187df8(auStack_34,uVar2);
         if (piStack_2c != (int *)0x0) {
           *piStack_2c = iVar6;
         }
         piStack_2c = piStack_2c + 1;
-        func_0x0c187582(param_1 + 0x24c,auStack_34);
-        func_0x0c18755e(auStack_34);
+        FUN_0c187582(param_1 + 0x24c,auStack_34);
+        FUN_0c18755e(auStack_34);
       }
       else {
         if (piVar1 != (int *)0x0) {

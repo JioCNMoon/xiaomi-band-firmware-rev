@@ -1,4 +1,4 @@
-//  @ 0xc01f00a  (thumb)
+// FUN_0c01f00a @ 0xc01f00a  (thumb)
 
 void FUN_0c01f00a(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -130,10 +130,10 @@ void FUN_0c01f00a(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
       else {
         if (in_stack_00000738 != unaff_r7) {
           if (in_stack_0000002c == unaff_r7) {
-            uVar3 = disk_info(&stack0x00000138,iVar7,param_4);
+            uVar3 = FUN_0c01e174(&stack0x00000138,iVar7,param_4);
           }
           else {
-            uVar3 = disk_info(&stack0x00000138,iVar7,param_4);
+            uVar3 = FUN_0c01e174(&stack0x00000138,iVar7,param_4);
           }
           goto LAB_0c01f112;
         }
@@ -164,7 +164,7 @@ LAB_0c01f4a0:
         if (uVar10 != 0xffffffff) goto LAB_0c01f9ee;
       }
 code_r0x0c01fc02:
-      uVar3 = disk_info(&stack0x00000138,iVar7,param_4,iStack00000044);
+      uVar3 = FUN_0c01e174(&stack0x00000138,iVar7,param_4,iStack00000044);
       in_stack_00000734 = 0;
       uVar4 = uVar3;
     }
@@ -205,13 +205,13 @@ LAB_0c01f9ee:
       }
       if (in_stack_00000738 == unaff_r7) goto joined_r0x0c01f9dc;
       if (in_stack_0000002c == unaff_r7) {
-        uVar3 = disk_info(&stack0x00000138,iVar7,param_4);
+        uVar3 = FUN_0c01e174(&stack0x00000138,iVar7,param_4);
       }
       else {
-        uVar3 = disk_info(&stack0x00000138,iVar7,param_4);
+        uVar3 = FUN_0c01e174(&stack0x00000138,iVar7,param_4);
       }
 LAB_0c01f112:
-      uVar4 = disk_info(&stack0x00000138,iStack00000034,param_4,iStack00000044 >> 1);
+      uVar4 = FUN_0c01e174(&stack0x00000138,iStack00000034,param_4,iStack00000044 >> 1);
     }
 LAB_0c01f136:
     in_stack_00000170 = 0;

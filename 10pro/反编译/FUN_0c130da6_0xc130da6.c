@@ -1,4 +1,4 @@
-// FUN_0c130da6 @ 0xc130da6  (FUN_0c3a2658)
+// FUN_0c130da6 @ 0xc130da6  (thumb)
 
 uint * FUN_0c130da6(undefined4 param_1)
 
@@ -12,7 +12,7 @@ uint * FUN_0c130da6(undefined4 param_1)
   undefined4 uStack_1c;
   undefined *puStack_18;
   
-  puVar1 = (uint *)func_0x0c124180(0x2cb2a3b8,0xce,param_1);
+  puVar1 = (uint *)FUN_0c124180(0x2cb2a3b8,0xce,param_1);
   ppuStack_20 = &puStack_18;
   puStack_18 = &UNK_0c131098;
   if (puVar1 != (uint *)0x0) {
@@ -23,9 +23,9 @@ uint * FUN_0c130da6(undefined4 param_1)
     return puVar1;
   }
   uVar4 = 0xc130df7;
-  uVar2 = func_0x0c124180(0x2cb2a3e4,0x32,0);
+  uVar2 = FUN_0c124180(0x2cb2a3e4,0x32,0);
   uStack_1c = uVar4;
-  uVar3 = func_0x0c130e34(uVar2,auStack_40);
+  uVar3 = all_proxy(uVar2,auStack_40);
   return (uint *)(~uVar3 >> 0x1f);
 }
 

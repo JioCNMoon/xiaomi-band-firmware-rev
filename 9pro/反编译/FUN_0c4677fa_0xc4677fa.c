@@ -1,4 +1,4 @@
-//  @ 0xc4677fa  (thumb)
+// FUN_0c4677fa @ 0xc4677fa  (thumb)
 
 void FUN_0c4677fa(undefined4 param_1,undefined4 param_2,int param_3,undefined1 param_4,
                  undefined1 param_5)
@@ -17,7 +17,7 @@ void FUN_0c4677fa(undefined4 param_1,undefined4 param_2,int param_3,undefined1 p
     *(undefined4 *)(param_3 + 0x48) = param_1;
     *(undefined4 *)(param_3 + 0x4c) = param_2;
     *(undefined1 *)(param_3 + 0x54) = param_5;
-    uVar3 = func_0x0c3ffa6c(param_3 + 0x44,0x82);
+    uVar3 = FUN_0c3ffa6c(param_3 + 0x44,0x82);
     *(undefined4 *)(param_3 + 0x50) = uVar3;
     if (*(char *)(param_3 + 0x1c) == '\0') {
       uVar1 = unaff_r5 - 1;

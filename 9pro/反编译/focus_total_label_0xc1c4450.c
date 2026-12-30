@@ -48,10 +48,10 @@ void focus_total_label(int *param_1,uint param_2)
 LAB_0c1c44d4:
           if ((int)param_2 < 1) goto LAB_0c1c44ec;
           if ((int)param_2 < 0xff) {
-            iVar2 = func_0x0c4747bc((char)param_1[4],*(undefined1 *)((int)param_1 + 0x11),
-                                    *(undefined1 *)((int)param_1 + 0x12),(char)param_1[3],
-                                    *(undefined1 *)((int)param_1 + 0xd),
-                                    *(undefined1 *)((int)param_1 + 0xe),param_2 & 0xff);
+            iVar2 = FUN_0c4747bc((char)param_1[4],*(undefined1 *)((int)param_1 + 0x11),
+                                 *(undefined1 *)((int)param_1 + 0x12),(char)param_1[3],
+                                 *(undefined1 *)((int)param_1 + 0xd),
+                                 *(undefined1 *)((int)param_1 + 0xe),param_2 & 0xff);
             goto LAB_0c1c4500;
           }
           goto LAB_0c1c44dc;
@@ -95,7 +95,7 @@ LAB_0c1c4500:
       iVar1 = 1;
     }
   }
-  func_0x0c1d9dd0(*(undefined4 *)(*(int *)(iVar7 + 0xc) + uVar3 * 8),(short)param_1[1],iVar2);
+  FUN_0c1d9dd0(*(undefined4 *)(*(int *)(iVar7 + 0xc) + uVar3 * 8),(short)param_1[1],iVar2);
   if (iVar1 == 0) {
     return;
   }

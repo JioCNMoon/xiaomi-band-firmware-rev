@@ -1,4 +1,4 @@
-//  @ 0xc2c89c8  (thumb)
+// FUN_0c2c89c8 @ 0xc2c89c8  (thumb)
 
 int FUN_0c2c89c8(void)
 
@@ -46,7 +46,7 @@ LAB_0c2c8a2e:
           if (unaff_r4 == 0) {
             return 0;
           }
-          func_0x0c070790();
+          FUN_0c070790();
           return 0;
         }
         cVar2 = -0x37;

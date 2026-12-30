@@ -1,4 +1,4 @@
-//  @ 0xc367a94  (thumb)
+// FUN_0c367a94 @ 0xc367a94  (thumb)
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
@@ -31,7 +31,7 @@ int * FUN_0c367a94(int *param_1,undefined4 param_2,undefined4 param_3,int param_
     piVar3 = (int *)FUN_0c364220(param_2,auStack_24);
     iVar10 = *piVar3;
     if (iVar10 == 0) {
-      iVar10 = func_0x0c4916d8(0x28);
+      iVar10 = FUN_0c4916d8(0x28);
       if ((undefined4 *)(iVar10 + 0x10) != (undefined4 *)0x0) {
         uVar5 = *(undefined4 *)(param_4 + 0xfa);
         uVar6 = *(undefined4 *)(param_4 + 0xfe);
@@ -50,7 +50,7 @@ int * FUN_0c367a94(int *param_1,undefined4 param_2,undefined4 param_3,int param_
         *(undefined4 *)(param_4 + 0x106) = 0;
         *(undefined4 *)(param_4 + 0x10a) = 0;
       }
-      func_0x0c1815ca(param_2,auStack_24[0],piVar3,iVar10);
+      trial_restore_last_wf(param_2,auStack_24[0],piVar3,iVar10);
       uVar7 = 1;
     }
     else {
@@ -65,7 +65,7 @@ LAB_0c3679d2:
     FUN_0c35e5e0(3,uVar5);
     while( true ) {
       while( true ) {
-        piVar2 = (int *)func_0x0c36de14(unaff_r7 + 0x18);
+        piVar2 = (int *)FUN_0c36de14(unaff_r7 + 0x18);
         piVar3 = (int *)unaff_r5[1];
         piVar9 = unaff_r5;
         if ((int *)unaff_r5[1] == (int *)0x0) {
@@ -92,15 +92,15 @@ LAB_0c3679d2:
         *(undefined4 *)(unaff_r7 + 0x2c) = 0;
         *(undefined1 *)(unaff_r7 + 0x1c) = 0;
         if (unaff_r9 == 0) {
-          func_0x0c370000(unaff_r7 + 0x18,unaff_r5 + 8);
+          FUN_0c370000(unaff_r7 + 0x18,unaff_r5 + 8);
         }
         else {
           FUN_0c367780(unaff_r7 + 0xc);
           iVar10 = FUN_0c363fe8(unaff_r7 + 0xc,pbVar8);
           if (iVar10 != unaff_r7 + 0x10) {
-            func_0x0c370000(unaff_r7 + 0x18,iVar10 + 0x20);
+            FUN_0c370000(unaff_r7 + 0x18,iVar10 + 0x20);
           }
-          func_0x0c469844(unaff_r7 + 0xc);
+          FUN_0c469844(unaff_r7 + 0xc);
         }
         uVar5 = uRam0c367a98;
         if (*(char *)(unaff_r7 + 0x1c) == '\0') goto LAB_0c3679d2;
@@ -110,7 +110,7 @@ LAB_0c3679d2:
         else {
           iVar10 = unaff_r5[6];
         }
-        puVar1 = (undefined1 *)func_0x0c0667a4(iVar10,0x3a);
+        puVar1 = (undefined1 *)FUN_0c0667a4(iVar10,0x3a);
         if (puVar1 != (undefined1 *)0x0) {
           *puVar1 = 0;
         }

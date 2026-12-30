@@ -21,14 +21,14 @@ get_setting_switch_from_kv
   do {
     if (0x11 < (int)param_4 + 0xbU) {
       param_4 = param_4 + 0x1ffe0003;
-      iVar2 = func_0x0c48660c(param_3,param_4,param_3,param_4);
+      iVar2 = hal_codec_set_dac_hbf_bypass_cnt(param_3,param_4,param_3,param_4);
       uVar3 = 0;
       if (iVar2 == 0) {
-        iVar2 = func_0x0c4865bc(param_3,param_4,0,0xc1e00000);
+        iVar2 = FUN_0c4865bc(param_3,param_4,0,0xc1e00000);
         if (iVar2 == 0) {
-          iVar2 = func_0x0c4865f8(param_3,param_4,0xffc00000,0x41dfffff);
+          iVar2 = FUN_0c4865f8(param_3,param_4,0xffc00000,0x41dfffff);
           if (iVar2 == 0) {
-            uVar3 = func_0x0c486638(param_3,param_4);
+            uVar3 = FUN_0c486638(param_3,param_4);
           }
           else {
             uVar3 = 0x7fffffff;
@@ -47,7 +47,7 @@ LAB_0c1526ba:
       if (-1 < (int)param_4) goto LAB_0c1526ba;
     }
     else if (param_4 == (undefined4 *)0x6) break;
-    uVar4 = on_create(~unaff_r4);
+    uVar4 = FUN_0c1525ea(~unaff_r4);
     param_4 = (undefined4 *)((ulonglong)uVar4 >> 0x20);
     param_3 = (undefined4)uVar4;
   } while (param_4 != (undefined4 *)0x6);

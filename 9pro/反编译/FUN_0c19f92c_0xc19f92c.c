@@ -1,4 +1,4 @@
-//  @ 0xc19f92c  (thumb)
+// FUN_0c19f92c @ 0xc19f92c  (thumb)
 
 void FUN_0c19f92c(undefined4 *param_1,undefined4 param_2)
 
@@ -31,7 +31,7 @@ void FUN_0c19f92c(undefined4 *param_1,undefined4 param_2)
   *(undefined1 *)(param_1 + 0x11) = 0;
   *(undefined4 **)(unaff_r7 + 4) = param_1;
   create_zoon_view();
-  puVar1 = (undefined4 *)func_0x0c17fd9c(0x4c);
+  puVar1 = (undefined4 *)FUN_0c17fd9c(0x4c);
   if (puVar1 != (undefined4 *)0x0) {
     puVar1[1] = unaff_r5;
     *puVar1 = 0x2c678384;
@@ -56,7 +56,7 @@ void FUN_0c19f92c(undefined4 *param_1,undefined4 param_2)
   }
   *(undefined4 **)(unaff_r7 + 4) = puVar1;
   create_zoon_view();
-  puVar1 = (undefined4 *)func_0x0c17fd9c(0x24);
+  puVar1 = (undefined4 *)FUN_0c17fd9c(0x24);
   if (puVar1 != (undefined4 *)0x0) {
     puVar1[5] = 0xffffffff;
     puVar1[6] = 0xffffffff;
@@ -70,7 +70,7 @@ void FUN_0c19f92c(undefined4 *param_1,undefined4 param_2)
   }
   *(undefined4 **)(unaff_r7 + 4) = puVar1;
   create_zoon_view();
-  puVar1 = (undefined4 *)func_0x0c17fd9c(0x38);
+  puVar1 = (undefined4 *)FUN_0c17fd9c(0x38);
   if (puVar1 != (undefined4 *)0x0) {
     puVar1[1] = unaff_r5;
     *puVar1 = 0x2c678414;

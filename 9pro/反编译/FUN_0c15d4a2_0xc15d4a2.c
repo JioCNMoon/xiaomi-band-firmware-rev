@@ -1,4 +1,4 @@
-//  @ 0xc15d4a2  (thumb)
+// FUN_0c15d4a2 @ 0xc15d4a2  (thumb)
 
 undefined8 FUN_0c15d4a2(void)
 
@@ -18,7 +18,7 @@ undefined8 FUN_0c15d4a2(void)
   byte *pbVar8;
   undefined8 uVar9;
   
-  iVar3 = on_destroy();
+  iVar3 = FUN_0c153e90();
   if (iVar3 == 0) {
     uVar9 = FUN_0c14c0ec();
     pbVar4 = (byte *)(uint)*(byte *)(unaff_r10 + 1);

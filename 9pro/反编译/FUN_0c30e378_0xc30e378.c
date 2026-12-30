@@ -1,4 +1,4 @@
-//  @ 0xc30e378  (thumb)
+// FUN_0c30e378 @ 0xc30e378  (thumb)
 
 void FUN_0c30e378(int param_1,int param_2,undefined4 param_3)
 
@@ -18,7 +18,7 @@ void FUN_0c30e378(int param_1,int param_2,undefined4 param_3)
       *(uint *)(iVar2 + 0x8c) = uVar1;
     }
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

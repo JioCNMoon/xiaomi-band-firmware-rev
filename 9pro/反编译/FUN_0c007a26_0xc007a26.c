@@ -1,10 +1,10 @@
-//  @ 0xc007a26  (thumb)
+// FUN_0c007a26 @ 0xc007a26  (thumb)
 
 void FUN_0c007a26(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
 {
   uRam40160004 = param_3;
-  func_0x0c0077c4();
+  FUN_0c0077c4();
   if (cRam20082ac4 == '\0') {
     iRam401600a4 = (uRam20080998 / 1000000) * 10000;
     uRam40168040 = uRam40168040 & 0xfffffff7;

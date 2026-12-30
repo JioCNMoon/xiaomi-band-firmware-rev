@@ -1,4 +1,4 @@
-//  @ 0xc281d80  (thumb)
+// FUN_0c281d80 @ 0xc281d80  (thumb)
 
 void FUN_0c281d80(void)
 
@@ -8,10 +8,10 @@ void FUN_0c281d80(void)
   int in_r3;
   
   if (in_r3 == 0) {
-    func_0x0c1bbaba(uRam200ce6a0,1);
+    FUN_0c1bbaba(uRam200ce6a0,1);
     uVar1 = uRam200ce6a0;
-    uVar2 = func_0x0c0645e0(0x2c6c0a05);
-    func_0x0c1e3e08(uVar1,uVar2);
+    uVar2 = FUN_0c0645e0(0x2c6c0a05);
+    vibrate_custom_timer_cb(uVar1,uVar2);
   }
   return;
 }

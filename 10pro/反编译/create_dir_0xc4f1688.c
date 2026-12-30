@@ -1,9 +1,9 @@
-// create_dir @ 0xc4f1688  (FUN_0c3a2658)
+// create_dir @ 0xc4f1688  (thumb)
 
 void create_dir(void)
 
 {
-  func_0x0c9d9860(0xfffff);
+  FUN_0c9d9860(0xfffff);
   return;
 }
 

@@ -1,4 +1,4 @@
-// bizInformationStr @ 0xc25200a  (FUN_0c3a2658)
+// bizInformationStr @ 0xc25200a  (thumb)
 
 undefined4 bizInformationStr(int param_1,int param_2)
 

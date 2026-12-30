@@ -1,4 +1,4 @@
-//  @ 0xc265342  (thumb)
+// FUN_0c265342 @ 0xc265342  (thumb)
 
 void FUN_0c265342(void)
 
@@ -8,8 +8,8 @@ void FUN_0c265342(void)
   uint uVar3;
   int unaff_r5;
   
-  func_0x0c25f838();
-  iVar1 = func_0x0c25f838();
+  FUN_0c25f838();
+  iVar1 = FUN_0c25f838();
   iVar2 = unaff_r5 + iVar1 * 0x12;
   *(undefined1 *)(unaff_r5 + iVar1 * 0x12) = 0x23;
   *(undefined1 *)(iVar2 + 1) = 0;

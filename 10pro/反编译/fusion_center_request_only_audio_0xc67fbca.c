@@ -1,4 +1,4 @@
-// fusion_center_request_only_audio @ 0xc67fbca  (FUN_0c3a2658)
+// fusion_center_request_only_audio @ 0xc67fbca  (thumb)
 
 undefined4 * fusion_center_request_only_audio(void)
 
@@ -7,14 +7,14 @@ undefined4 * fusion_center_request_only_audio(void)
   float fVar2;
   
   fVar2 = (float)fusion_center_subscribe();
-  puVar1 = (undefined4 *)func_0x0c687e98();
+  puVar1 = (undefined4 *)FUN_0c687e98();
   if (fVar2 == 0.0 || fVar2 < 0.0 != NAN(fVar2)) {
     if (fVar2 != 0.0) {
-      puVar1 = (undefined4 *)func_0x0c1245bc();
+      puVar1 = (undefined4 *)FUN_0c1245bc();
       *puVar1 = 0x21;
       return (undefined4 *)0x2cb31d9c;
     }
-    puVar1 = (undefined4 *)func_0x0c1245bc();
+    puVar1 = (undefined4 *)FUN_0c1245bc();
     *puVar1 = 0x22;
   }
   return puVar1;

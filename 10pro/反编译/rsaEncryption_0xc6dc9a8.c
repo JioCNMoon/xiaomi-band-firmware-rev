@@ -1,4 +1,4 @@
-// rsaEncryption @ 0xc6dc9a8  (FUN_0c3a2658)
+// rsaEncryption @ 0xc6dc9a8  (thumb)
 
 void rsaEncryption(short *param_1,int param_2,undefined2 *param_3)
 

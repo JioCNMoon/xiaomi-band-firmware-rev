@@ -1,4 +1,4 @@
-// FUN_0c0e811c @ 0xc0e811c  (FUN_0c3a2658)
+// FUN_0c0e811c @ 0xc0e811c  (thumb)
 
 void FUN_0c0e811c(uint param_1,int *param_2)
 
@@ -43,9 +43,9 @@ void FUN_0c0e811c(uint param_1,int *param_2)
     }
     return;
   }
-  uVar6 = func_0x0c124180(0x2cb24cc8,0x40,0);
-  func_0x0c0e7f04(*(undefined4 *)((int)uVar6 + -0x34),(int)((ulonglong)uVar6 >> 0x20),
-                  *(undefined4 *)((int)uVar6 + -0x38));
+  uVar6 = FUN_0c124180(0x2cb24cc8,0x40,0);
+  FUN_0c0e7f04(*(undefined4 *)((int)uVar6 + -0x34),(int)((ulonglong)uVar6 >> 0x20),
+               *(undefined4 *)((int)uVar6 + -0x38));
   return;
 }
 

@@ -16,7 +16,7 @@ render_settings_motion_reminder_info
   uVar4 = FUN_0c14ec14();
   iVar2 = (int)((ulonglong)uVar4 >> 0x20);
   if (iVar2 != 6) {
-    uVar4 = on_language_changed(param_1,iVar2,(int)uVar4,iVar2);
+    uVar4 = FUN_0c152500(param_1,iVar2,(int)uVar4,iVar2);
     uVar3 = (undefined4)uVar4;
     uStack00000000 = 0x42;
     uVar4 = FUN_0c14ec14(param_1,(int)((ulonglong)uVar4 >> 0x20),param_3,param_4);

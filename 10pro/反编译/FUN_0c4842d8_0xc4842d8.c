@@ -1,0 +1,45 @@
+// FUN_0c4842d8 @ 0xc4842d8  (thumb)
+
+void FUN_0c4842d8(undefined4 param_1,undefined4 param_2,char *param_3,undefined4 *param_4)
+
+{
+  undefined4 uVar1;
+  int unaff_r4;
+  int iVar2;
+  int iVar3;
+  undefined4 *unaff_r7;
+  undefined8 uVar4;
+  
+  if (*param_3 == '\x01') {
+    FUN_0c9dcf50(*(undefined4 *)(param_3 + 4),*(undefined4 *)(param_3 + 8));
+    FUN_0c130d20(6,0x2cba6174,0x2cba4d94,0x2cd23950);
+    param_4 = *(undefined4 **)(unaff_r4 + 8);
+  }
+  if (param_4[6] != 0) {
+    FUN_0c141fe0(0);
+    uVar4 = FUN_0c1316b4(*unaff_r7,unaff_r7[1],*(undefined4 *)(*(int *)(unaff_r4 + 8) + 8),
+                         *(undefined4 *)(*(int *)(unaff_r4 + 8) + 0xc));
+    uVar4 = _fusion_center_update_image((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0,0x404e0000);
+    uVar1 = (undefined4)((ulonglong)uVar4 >> 0x20);
+    iVar2 = FUN_0c67e3cc((int)uVar4,uVar1,0,0);
+    if (iVar2 != 0) {
+      iVar2 = FUN_0c67e45c((int)uVar4,uVar1);
+      iVar3 = *(int *)(*(int *)(unaff_r4 + 8) + 0x18);
+      FUN_0c130d20(6,0x2cba61a8,0x2cba4d94,0x2cd23950);
+      FUN_0c9dcfbc(iVar3 - iVar2);
+      FUN_0c130d20(6,0x2cba61d0,0x2cba4d94,0x2cd23950);
+    }
+    param_4 = *(undefined4 **)(unaff_r4 + 8);
+  }
+  FUN_0c9dcf60(*param_4);
+  iVar2 = *(int *)(unaff_r4 + 8);
+  uVar1 = FUN_0c9dcfb0();
+  *(undefined4 *)(iVar2 + 0x18) = uVar1;
+  FUN_0c130d20(6,0x2cba6110,0x2cba4d94,0x2cd23950);
+  LOG10E(0x14);
+  FUN_0c4835e4(5,0);
+  FUN_0c4835b8(3);
+  return;
+}
+
+

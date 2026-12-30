@@ -1,4 +1,4 @@
-//  @ 0xc44d684  (thumb)
+// FUN_0c44d684 @ 0xc44d684  (thumb)
 
 void FUN_0c44d684(undefined4 param_1,undefined4 param_2,int *param_3,int *param_4)
 
@@ -15,7 +15,7 @@ void FUN_0c44d684(undefined4 param_1,undefined4 param_2,int *param_3,int *param_
     if (bVar2) {
       while( true ) {
         if (unaff_r4 == unaff_r6) {
-          func_0x0c1814d0(unaff_r7 + 0xc);
+          page_out_timer_cb(unaff_r7 + 0xc);
           return;
         }
         (**(code **)(*(int *)unaff_r4[4] + 0x2c))((int *)unaff_r4[4],unaff_r7 + 0x18);

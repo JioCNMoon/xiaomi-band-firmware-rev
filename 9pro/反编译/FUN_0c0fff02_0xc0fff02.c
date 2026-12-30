@@ -1,4 +1,4 @@
-//  @ 0xc0fff02  (thumb)
+// FUN_0c0fff02 @ 0xc0fff02  (thumb)
 
 bool FUN_0c0fff02(void)
 

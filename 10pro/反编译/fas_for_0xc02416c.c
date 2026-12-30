@@ -1,4 +1,4 @@
-// fas_for @ 0xc02416c  (FUN_0c3a2658)
+// fas_for @ 0xc02416c  (thumb)
 
 void fas_for(int param_1)
 
@@ -9,13 +9,13 @@ void fas_for(int param_1)
   int iVar4;
   int iVar5;
   
-  func_0x0c028ce8();
+  FUN_0c028ce8();
   cVar2 = *(char *)(param_1 + 0x200b27cc);
   *(undefined1 *)(param_1 + 0x200b27cc) = 0xff;
   cVar3 = *(char *)(param_1 + 0x200b27d0);
   *(undefined1 *)(param_1 + 0x200b27d0) = 0xff;
   iVar5 = *(int *)(param_1 * 4 + 0x200b27d4);
-  func_0x0c028cf6();
+  FUN_0c028cf6();
   if (cVar2 == -1) {
     if (cVar3 == -1) {
       return;
@@ -38,7 +38,7 @@ LAB_0c024194:
     iVar4 = 0x200b24f8;
     bVar1 = bRam200b24f4;
   }
-  FUN_unresolved(param_1,(uint)bVar1 * 0x14 + iVar4,0);
+  FUN_0c024038(param_1,(uint)bVar1 * 0x14 + iVar4,0);
 LAB_0c0241b8:
   if (iVar5 == 0) {
     return;

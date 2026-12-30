@@ -1,6 +1,6 @@
-//  @ 0xc4ab5f4  (thumb)
+// FUN_0c4ab5f4 @ 0xc4ab5f4  (thumb)
 
-void thunk_FUN_0c4ab560(uint param_1)
+void FUN_0c4ab5f4(uint param_1)
 
 {
   if (param_1 < 0x20) {

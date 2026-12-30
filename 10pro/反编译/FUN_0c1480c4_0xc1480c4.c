@@ -1,4 +1,4 @@
-// FUN_0c1480c4 @ 0xc1480c4  (FUN_0c3a2658)
+// FUN_0c1480c4 @ 0xc1480c4  (thumb)
 
 int * FUN_0c1480c4(int param_1,uint param_2,undefined4 param_3,int *param_4)
 
@@ -16,7 +16,7 @@ int * FUN_0c1480c4(int param_1,uint param_2,undefined4 param_3,int *param_4)
   
   iVar5 = *(int *)(param_1 + 8);
   if (iVar5 == 0) {
-    func_0x0c124180(0x2cb2c374,0x3e);
+    FUN_0c124180(0x2cb2c374,0x3e);
 LAB_0c148138:
     *(undefined4 *)(iVar5 + 0x2b8) = unaff_r4;
 LAB_0c148128:

@@ -13,7 +13,7 @@ on_low_battery_reminder_destroy(int param_1,undefined4 param_2,uint param_3,int 
   }
   else {
     auStack_14[0] = param_3;
-    func_0x0c14b064(param_1,auStack_14);
+    FUN_0c14b064(param_1,auStack_14);
     param_4 = (int)auStack_14[0] >> 0x1f;
   }
   return CONCAT44(param_4,auStack_14[0]);

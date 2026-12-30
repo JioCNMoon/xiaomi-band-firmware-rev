@@ -1,4 +1,4 @@
-//  @ 0xc2c02b0  (thumb)
+// FUN_0c2c02b0 @ 0xc2c02b0  (thumb)
 
 void FUN_0c2c02b0(int param_1)
 
@@ -18,30 +18,30 @@ void FUN_0c2c02b0(int param_1)
   puVar5 = puRam200cfe24;
   if (puRam200cfe24[1] == 0) {
     *puRam200cfe24 = 5;
-    uVar1 = func_0x0c071170(0xdc);
+    uVar1 = FUN_0c071170(0xdc);
     puVar4 = puRam200cfe24;
     puVar5[1] = uVar1;
     if (puVar4[1] == 0) {
-      func_0x0c06b0e8(3,0x2c69cc2c,0x2c6d8405,0x2c6d972b);
-      func_0x0c1d8498(puRam200cfe24);
+      FUN_0c06b0e8(3,0x2c69cc2c,0x2c6d8405,0x2c6d972b);
+      FUN_0c1d8498(puRam200cfe24);
       puRam200cfe24 = (undefined4 *)0x0;
       return;
     }
-    func_0x0c066740(puVar4[1],0xdc);
+    FUN_0c066740(puVar4[1],0xdc);
   }
-  iVar2 = func_0x0c2c536c();
+  iVar2 = FUN_0c2c536c();
   uStack_30 = 0;
   uStack_2c = 0;
   func_0x0c4349c0(aiStack_60,0,0x1c);
-  auStack_44[0] = func_0x0c0645e0(0x2c6d841c);
-  auStack_44[1] = func_0x0c0645e0(0x2c6d842c);
-  auStack_44[2] = func_0x0c0645e0(0x2c6d843b);
-  auStack_44[3] = func_0x0c0645e0(0x2c6d8445);
-  auStack_44[4] = func_0x0c0645e0(0x2c6d844f);
+  auStack_44[0] = FUN_0c0645e0(0x2c6d841c);
+  auStack_44[1] = FUN_0c0645e0(0x2c6d842c);
+  auStack_44[2] = FUN_0c0645e0(0x2c6d843b);
+  auStack_44[3] = FUN_0c0645e0(0x2c6d8445);
+  auStack_44[4] = FUN_0c0645e0(0x2c6d844f);
   puVar5 = puRam200cfe24;
   *(undefined4 *)(puRam200cfe24[1] + 0xc) = auStack_44[iVar2];
   puVar4 = (undefined4 *)puVar5[1];
-  uVar1 = func_0x0c0645e0(0x2c6d845c);
+  uVar1 = FUN_0c0645e0(0x2c6d845c);
   puVar5 = puRam200cfe24;
   *puVar4 = uVar1;
   *(undefined4 *)(puVar5[1] + 0x24) = 0;
@@ -49,18 +49,18 @@ void FUN_0c2c02b0(int param_1)
   *(undefined4 *)(puVar5[1] + 0x20) = 8;
   *(undefined1 *)(puVar5[1] + 0x15) = 0;
   iVar2 = puVar5[1];
-  uVar1 = func_0x0c0645e0(0x2c6d8467);
+  uVar1 = FUN_0c0645e0(0x2c6d8467);
   *(undefined4 *)(iVar2 + 0x2c) = uVar1;
   if (cRam200c931e == '\x01') {
     iVar2 = puRam200cfe24[1];
-    uVar1 = func_0x0c0645e0(0x2c6d8479);
+    uVar1 = FUN_0c0645e0(0x2c6d8479);
     puVar5 = puRam200cfe24;
     *(undefined4 *)(iVar2 + 0x38) = uVar1;
     *(undefined1 *)(puVar5[1] + 0x54) = 1;
   }
   else {
     iVar2 = puRam200cfe24[1];
-    uVar1 = func_0x0c0645e0(0x2c6d841c);
+    uVar1 = FUN_0c0645e0(0x2c6d841c);
     *(undefined4 *)(iVar2 + 0x38) = uVar1;
   }
   puVar5 = puRam200cfe24;
@@ -69,7 +69,7 @@ void FUN_0c2c02b0(int param_1)
   *(undefined4 *)(puVar5[1] + 0x4c) = 9;
   *(undefined1 *)(puVar5[1] + 0x41) = 0;
   if ((cRam200c9319 == '\x01') && (bRam200c931a - 1 < 3)) {
-    auStack_44[0] = func_0x0c0645e0(0x2c6d841c);
+    auStack_44[0] = FUN_0c0645e0(0x2c6d841c);
     piVar3 = aiStack_60;
     puVar4 = auStack_44;
     iVar2 = 100;
@@ -78,14 +78,14 @@ void FUN_0c2c02b0(int param_1)
     do {
       piVar6 = piVar6 + 1;
       *piVar6 = iVar2;
-      uVar1 = func_0x0c0645fa(0x2c6b63d1,0x2c6b63e6);
+      uVar1 = FUN_0c0645fa(0x2c6b63d1,0x2c6b63e6);
       iVar2 = iVar2 + 10;
       puVar5 = puVar5 + 1;
       *puVar5 = uVar1;
     } while (iVar2 != 0xa0);
-    iVar2 = func_0x0c2c538c();
+    iVar2 = FUN_0c2c538c();
     iVar7 = puRam200cfe24[1];
-    uVar1 = func_0x0c0645e0(0x2c6d8488);
+    uVar1 = FUN_0c0645e0(0x2c6d8488);
     puVar5 = puRam200cfe24;
     *(undefined4 *)(iVar7 + 0x58) = uVar1;
     iVar7 = 0x28;
@@ -96,18 +96,18 @@ void FUN_0c2c02b0(int param_1)
     *(undefined **)(puVar5[1] + 0x70) = &UNK_0c3448ed;
     *(undefined4 *)(puVar5[1] + 0x78) = 10;
     *(undefined1 *)(puVar5[1] + 0x6d) = 0;
-    auStack_44[0] = func_0x0c0645e0(0x2c6d841c);
+    auStack_44[0] = FUN_0c0645e0(0x2c6d841c);
     do {
       piVar3 = piVar3 + 1;
       *piVar3 = iVar7;
-      uVar1 = func_0x0c0645fa(0x2c6b63d1,0x2c6b63e6,iVar7);
+      uVar1 = FUN_0c0645fa(0x2c6b63d1,0x2c6b63e6,iVar7);
       iVar7 = iVar7 + 5;
       puVar4 = puVar4 + 1;
       *puVar4 = uVar1;
     } while (iVar7 != 0x37);
-    iVar2 = func_0x0c2c53b0();
+    iVar2 = FUN_0c2c53b0();
     iVar7 = puRam200cfe24[1];
-    uVar1 = func_0x0c0645e0(0x2c6d8498);
+    uVar1 = FUN_0c0645e0(0x2c6d8498);
     puVar5 = puRam200cfe24;
     *(undefined4 *)(iVar7 + 0x84) = uVar1;
     uVar1 = auStack_44[iVar2];

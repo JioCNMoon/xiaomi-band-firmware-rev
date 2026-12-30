@@ -1,4 +1,4 @@
-//  @ 0xc21ad00  (thumb)
+// FUN_0c21ad00 @ 0xc21ad00  (thumb)
 
 char FUN_0c21ad00(void)
 
@@ -22,7 +22,7 @@ char FUN_0c21ad00(void)
   piVar1 = piRam200cadd8;
   cVar4 = (char)piRam200cadd8[0xb];
   if (cVar4 != '\x01') {
-    iVar5 = func_0x0c1d7f7a(0x200a35e0);
+    iVar5 = FUN_0c1d7f7a(0x200a35e0);
     iVar3 = iRam200cadec;
     iVar2 = iRam200cade8;
     if (iVar5 == iRam200cade8) {
@@ -35,7 +35,7 @@ char FUN_0c21ad00(void)
         else {
           iVar6 = 0;
         }
-        iVar6 = func_0x0c06674e(iVar5,iVar6,8);
+        iVar6 = FUN_0c06674e(iVar5,iVar6,8);
         if (iVar6 != 0) goto LAB_0c21ad9e;
         iVar7 = iVar7 + 1;
       }
@@ -47,11 +47,11 @@ char FUN_0c21ad00(void)
         uStack_74 = 0x160032;
         puStack_64 = &UNK_0c43b139;
         puStack_58 = &UNK_0c43b1dd;
-        func_0x0c3ca7b4(auStack_78);
+        FUN_0c3ca7b4(auStack_78);
         func_0x0c4349c0(auStack_4c,0);
         uStack_48 = 0x100002;
         uStack_44 = 8;
-        func_0x0c3cd6a8(auStack_4c);
+        FUN_0c3cd6a8(auStack_4c);
         iRam200cae64 = 0;
       }
     }

@@ -1,4 +1,4 @@
-//  @ 0xc05f27e  (thumb)
+// FUN_0c05f27e @ 0xc05f27e  (thumb)
 
 undefined4 FUN_0c05f27e(undefined4 param_1,undefined4 *param_2,undefined4 param_3,char param_4)
 
@@ -12,7 +12,7 @@ undefined4 FUN_0c05f27e(undefined4 param_1,undefined4 *param_2,undefined4 param_
   do {
     iVar1 = FUN_0c05eae4(0,&cStack_11);
     if (iVar1 < 0) {
-      func_0x0c06b0e8(3,0x2c5e198e);
+      FUN_0c06b0e8(3,0x2c5e198e);
       break;
     }
     if (cStack_11 == -0x20) {
@@ -21,7 +21,7 @@ undefined4 FUN_0c05f27e(undefined4 param_1,undefined4 *param_2,undefined4 param_
     }
     cVar2 = cVar2 + -1;
   } while (cVar2 != '\0');
-  func_0x0c06b0e8(3,0x2c5e19cd,0xffffffea);
+  FUN_0c06b0e8(3,0x2c5e19cd,0xffffffea);
   return 0xffffffea;
 }
 

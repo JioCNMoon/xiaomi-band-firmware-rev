@@ -1,5 +1,7 @@
 // nfc_pay_timeout_timer_cb @ 0xc0fb464  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 void nfc_pay_timeout_timer_cb(void)
 
 {
@@ -12,7 +14,7 @@ void nfc_pay_timeout_timer_cb(void)
   int unaff_r6;
   
   do {
-    on_create();
+    FUN_0c0f9234();
     if (unaff_r5 == (undefined4 *)0x0) {
       *(undefined4 *)(unaff_r4[0xf] + 4) = 0;
     }
@@ -23,7 +25,7 @@ void nfc_pay_timeout_timer_cb(void)
           if (unaff_r5 != (undefined4 *)0x0) {
             uVar2 = 0x2c6618f6;
           }
-          func_0x0c100dfc(unaff_r4[0xd],0x2c64ab46,uVar2);
+          FUN_0c100dfc(unaff_r4[0xd],_alipay_reboot_deactive_cb,uVar2);
           FUN_0c0f9154();
           goto LAB_0c0fb454;
         }
@@ -35,7 +37,7 @@ LAB_0c0fb3d8:
         iVar3 = *(int *)unaff_r4[0xe];
         *(int *)unaff_r4[0xe] = iVar3 + -1;
         if (iVar3 == 0) {
-          uVar1 = func_0x0c10aa68(unaff_r4[0xe]);
+          uVar1 = FUN_0c10aa68(unaff_r4[0xe]);
         }
         else {
           pbVar4 = *(byte **)(unaff_r4[0xe] + 4);
@@ -53,7 +55,7 @@ LAB_0c0fb3d8:
           *(int *)unaff_r4[0xe] = iVar3 + -1;
           if (iVar3 == 0) {
 LAB_0c0fb454:
-            uVar1 = func_0x0c10aa68(unaff_r4[0xe]);
+            uVar1 = FUN_0c10aa68(unaff_r4[0xe]);
           }
           else {
             pbVar4 = *(byte **)(unaff_r4[0xe] + 4);

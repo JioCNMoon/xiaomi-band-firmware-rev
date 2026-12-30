@@ -25,18 +25,18 @@ void fill_event_latest_data(int *param_1,undefined4 param_2,undefined1 param_3,u
   param_1[0x54] = 0;
   param_1[0x55] = 0;
   iVar2 = *(int *)(*param_1 + -0xc) + (int)param_1;
-  func_0x0c474d6a(*(undefined4 *)(iVar2 + 0xb0),0xb,0,iVar2,param_4);
-  func_0x0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),10);
-  func_0x0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0x15);
-  func_0x0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0x17);
-  func_0x0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0x19);
-  func_0x0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0x29);
-  func_0x0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0x25);
+  FUN_0c474d6a(*(undefined4 *)(iVar2 + 0xb0),0xb,0,iVar2,param_4);
+  FUN_0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),10);
+  FUN_0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0x15);
+  FUN_0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0x17);
+  FUN_0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0x19);
+  FUN_0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0x29);
+  FUN_0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0x25);
   iVar2 = *(int *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x544);
   if ((iVar2 - 4U < 2) || (iVar2 == 0xf)) {
-    func_0x0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),2);
-    func_0x0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0xd);
-    func_0x0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0x1d);
+    FUN_0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),2);
+    FUN_0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0xd);
+    FUN_0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0x1d);
     pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0xf);
     pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x10);
   }
@@ -48,10 +48,10 @@ void fill_event_latest_data(int *param_1,undefined4 param_2,undefined1 param_3,u
   if (*(int *)(iVar2 + 0x544) != 1) {
     pillar_refresh(iVar2,0x1f);
     pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x20);
-    func_0x0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0x16);
-    func_0x0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0x19);
-    func_0x0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0x2d);
-    func_0x0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0x31);
+    FUN_0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0x16);
+    FUN_0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0x19);
+    FUN_0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0x2d);
+    FUN_0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0x31);
     pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x4d);
     pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x4e);
     pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x59);

@@ -1,4 +1,4 @@
-//  @ 0xc001902  (thumb)
+// FUN_0c001902 @ 0xc001902  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c001e44) */
 /* WARNING: Removing unreachable block (ram,0x0c001e56) */
@@ -41,7 +41,7 @@ void FUN_0c001902(undefined4 param_1,uint param_2)
   uRam4000001c = uRam4000001c & 0xffffffe0;
   uRam400800d0 = uRam400800d0 & 0xfff8fff8;
   func_0x0c0022f0(uRame000ed08);
-  func_0x0c000b00(0x2842e9);
+  FUN_0c000b00(0x2842e9);
   uRam40080068 = uRam40080068 & 0xfffffff0 | 1;
   uRam40085080 = 0;
   uRam40085084 = 0;
@@ -60,7 +60,7 @@ void FUN_0c001902(undefined4 param_1,uint param_2)
   uRam400850f8 = uRam400850f8 & 0xfffffaff | 0xcafe0000;
   uRam400850ec = 0xff;
   func_0x0c0022a8(0,1);
-  func_0x0c001efc();
+  FUN_0c001efc();
   func_0x0c0021d0();
   uRam40085028 = 0xcafe03ff;
   (*(code *)0x27f367)();

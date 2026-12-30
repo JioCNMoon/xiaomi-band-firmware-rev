@@ -1,0 +1,17 @@
+// FUN_0c49aa3e @ 0xc49aa3e  (thumb)
+
+void FUN_0c49aa3e(undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined1 uStack_c;
+  undefined1 auStack_b [3];
+  undefined4 uStack_8;
+  
+  auStack_b._1_2_ = (undefined2)((uint)param_2 >> 0x10);
+  _uStack_c = CONCAT31(CONCAT21(auStack_b._1_2_,(char)param_2),0xb0);
+  uStack_8 = param_3;
+  FUN_0c49aa06(param_1,&uStack_c,param_3,0xb0,param_1);
+  return;
+}
+
+

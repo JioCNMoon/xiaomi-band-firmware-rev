@@ -1,6 +1,6 @@
-// FUN_0c143e54 @ 0xc143e54  (FUN_0c3a2658)
+// FUN_0c143e54 @ 0xc143e54  (thumb)
 
-/* WARNING: FUN_0c3fd070 at (ram,0x0c143efc) overlaps instruction at (ram,0x0c143efa)
+/* WARNING: Instruction at (ram,0x0c143efc) overlaps instruction at (ram,0x0c143efa)
     */
 
 int FUN_0c143e54(int param_1)
@@ -40,7 +40,7 @@ int FUN_0c143e54(int param_1)
         return param_1;
       }
     }
-    func_0x0c124180(0x2cb2bb74,0x4c,0);
+    FUN_0c124180(0x2cb2bb74,0x4c,0);
   }
   else {
     if (uVar11 != 8) {
@@ -55,7 +55,7 @@ int FUN_0c143e54(int param_1)
     }
   }
   uVar6 = 0;
-  uVar14 = func_0x0c124180(0x2cb2bb74,0x56);
+  uVar14 = FUN_0c124180(0x2cb2bb74,0x56);
   iVar5 = (int)((ulonglong)uVar14 >> 0x20);
   piVar4 = (int *)uVar14;
   if (unaff_r4 == 0) {
@@ -201,9 +201,9 @@ LAB_0c144018:
       *(short *)(unaff_r6 + 0x22) = sVar1 + 1;
     }
     if (sVar1 == 0) {
-      func_0x0c110b44(unaff_r6 + 0x70,4,1);
+      FUN_0c110b44(unaff_r6 + 0x70,4,1);
     }
-    func_0x0c1443f8(unaff_r6);
+    FUN_0c1443f8(unaff_r6);
     bVar2 = (bool)isCurrentModePrivileged();
     if (bVar2) {
       setBasePriority(uVar11 & 0xff);
@@ -217,8 +217,8 @@ LAB_0c144018:
     uVar6 = uVar6 & 0x1f;
   }
   if ((uVar6 == 0) && (-1 < *unaff_r9 << 0x19)) {
-    iVar5 = func_0x0c1442bc(unaff_r6,unaff_r10,*(undefined4 *)(puVar12 + 0x30),
-                            *(undefined4 *)(puVar12 + 0x34));
+    iVar5 = FUN_0c1442bc(unaff_r6,unaff_r10,*(undefined4 *)(puVar12 + 0x30),
+                         *(undefined4 *)(puVar12 + 0x34));
     if (-1 < iVar5) goto LAB_0c143f56;
     bVar2 = (bool)isCurrentModePrivileged();
     if (bVar2) {
@@ -232,7 +232,7 @@ LAB_0c144018:
     }
     iVar5 = -0xb;
   }
-  func_0x0c144908(piVar4);
+  FUN_0c144908(piVar4);
   return iVar5;
 }
 

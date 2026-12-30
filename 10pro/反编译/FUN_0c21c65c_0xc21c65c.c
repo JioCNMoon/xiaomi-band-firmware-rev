@@ -1,4 +1,4 @@
-// FUN_0c21c65c @ 0xc21c65c  (FUN_0c3a2658)
+// FUN_0c21c65c @ 0xc21c65c  (thumb)
 
 int FUN_0c21c65c(uint param_1)
 
@@ -20,24 +20,24 @@ int FUN_0c21c65c(uint param_1)
   auStack_20[0] = param_1 / 1000;
   auStack_20[2] = (param_1 % 1000) * 1000000;
   do {
-    iVar2 = func_0x0c131690(auStack_20,auStack_20);
+    iVar2 = FUN_0c131690(auStack_20,auStack_20);
     if (iVar2 != -1) {
       if (iVar2 == 0) {
         return 0;
       }
       break;
     }
-    piVar1 = (int *)func_0x0c1245bc();
+    piVar1 = (int *)FUN_0c1245bc();
   } while (*piVar1 == 4);
   uVar6 = 0xc21c6ad;
-  lVar7 = func_0x0c124180(0x2cb3dcc4,0x69c,0);
+  lVar7 = FUN_0c124180(0x2cb3dcc4,0x69c,0);
   iVar5 = (int)((ulonglong)lVar7 >> 0x20);
   iVar2 = -(int)lVar7;
   if (lVar7 < 0x100000000) {
     uVar9 = 0x344f104;
     iVar4 = iVar5;
-    uVar3 = func_0x0c1496e0(iVar2,iVar5,(int)puVar8 >> 1);
-    iVar4 = func_0x0c1468c4(uVar3,iVar2,iVar5,0,puVar8,uVar9,iVar4,uVar6);
+    uVar3 = FUN_0c1496e0(iVar2,iVar5,(int)puVar8 >> 1);
+    iVar4 = FUN_0c1468c4(uVar3,iVar2,iVar5,0,puVar8,uVar9,iVar4,uVar6);
     if (iVar4 < iVar5) {
       *(undefined4 *)(iVar2 + iVar4 * 4) = 0;
     }
@@ -48,7 +48,7 @@ int FUN_0c21c65c(uint param_1)
     *(undefined4 *)(iVar5 + 4) = *puVar8;
     iVar2 = (*(code *)0x344f104)(iVar2,iVar5,iVar5 + 4);
     if (iVar2 != 0) {
-      piVar1 = (int *)func_0x0c1245bc();
+      piVar1 = (int *)FUN_0c1245bc();
       return -*piVar1;
     }
     *puVar8 = *(undefined4 *)(iVar5 + 4);

@@ -17,7 +17,7 @@ int osVersionName(int param_1,int param_2)
     iVar3 = *(int *)(param_2 + 0xc);
     if (iVar3 < 0) break;
     if (((iVar3 == *(int *)(iVar2 + -0x30)) &&
-        (func_0x0c06b0e8(6,0x2c6a54ba,0x2c6a5183,0x2c6a85d7,iVar3),
+        (FUN_0c06b0e8(6,0x2c6a54ba,0x2c6a5183,0x2c6a85d7,iVar3),
         *(int *)(param_2 + 0x14) == *(int *)(iVar2 + -0x28))) &&
        (*(char *)(param_2 + 0x28) == *(char *)(iVar2 + -0x14))) {
       return iVar2 + -0x3c;
@@ -25,7 +25,7 @@ int osVersionName(int param_1,int param_2)
     iVar3 = *(int *)(iVar1 + 4);
     iVar2 = iVar1;
   }
-  func_0x0c06b0e8(6,0x2c6a54a1,0x2c6a5183,0x2c6a85d7,iVar3);
+  FUN_0c06b0e8(6,0x2c6a54a1,0x2c6a5183,0x2c6a85d7,iVar3);
   return 0;
 }
 

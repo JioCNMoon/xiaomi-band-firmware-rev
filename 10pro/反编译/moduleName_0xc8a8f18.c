@@ -1,4 +1,4 @@
-// moduleName @ 0xc8a8f18  (FUN_0c3a2658)
+// moduleName @ 0xc8a8f18  (thumb)
 
 undefined4 * moduleName(int param_1)
 
@@ -6,7 +6,7 @@ undefined4 * moduleName(int param_1)
   undefined4 *puVar1;
   undefined4 uVar2;
   
-  puVar1 = (undefined4 *)func_0x0c689664(0xc);
+  puVar1 = (undefined4 *)FUN_0c689664(0xc);
   if (puVar1 != (undefined4 *)0x0) {
     *puVar1 = 0x2cdb2b44;
     uVar2 = *(undefined4 *)(param_1 + 8);

@@ -1,4 +1,4 @@
-//  @ 0xc12533c  (thumb)
+// FUN_0c12533c @ 0xc12533c  (thumb)
 
 int FUN_0c12533c(int *param_1,int *param_2)
 
@@ -61,7 +61,7 @@ int FUN_0c12533c(int *param_1,int *param_2)
         param_1[3] = param_1[3] + 1;
         param_1[4] = param_1[4] + 1;
         if (param_2[0x1d] != 0) {
-          func_0x0c45c87c(param_2,5);
+          FUN_0c45c87c(param_2,5);
         }
         *(int *)(*(int *)(param_2[0x202] + 0x30) + 0x1d4) = param_2[0x75];
         *(int *)(*(int *)(param_2[0x202] + 0x30) + 0x1e0) = param_2[0x78];
@@ -69,7 +69,7 @@ int FUN_0c12533c(int *param_1,int *param_2)
              *(byte *)(*(int *)(param_2[0x202] + 0x30) + 0x66d) & 0xfd |
              (byte)((((uint)*(byte *)((int)param_2 + 0x66d) << 0x1e) >> 0x1f) << 1);
         if (param_2[0x1d] != 0) {
-          func_0x0c13471a(param_2,5);
+          page_clicked_cb(param_2,5);
         }
       }
     }

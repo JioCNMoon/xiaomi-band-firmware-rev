@@ -1,7 +1,7 @@
-// FUN_0c356e28 @ 0xc356e28  (FUN_0c3a2658)
+// FUN_0c356e28 @ 0xc356e28  (thumb)
 
 void FUN_0c356e28(int param_1,undefined1 *param_2,undefined4 param_3,int param_4,undefined4 param_5,
-            int param_6,int param_7,int param_8)
+                 int param_6,int param_7,int param_8)
 
 {
   ushort uVar1;

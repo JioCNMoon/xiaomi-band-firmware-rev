@@ -1,4 +1,4 @@
-//  @ 0xc24e95c  (thumb)
+// FUN_0c24e95c @ 0xc24e95c  (thumb)
 
 void FUN_0c24e95c(undefined4 param_1,int param_2)
 
@@ -21,7 +21,7 @@ void FUN_0c24e95c(undefined4 param_1,int param_2)
     }
     else {
       FUN_0c24e6c4();
-      func_0x0c2477b8(iRam200cc8e4);
+      FUN_0c2477b8(iRam200cc8e4);
       FUN_0c24a93c();
     }
   }

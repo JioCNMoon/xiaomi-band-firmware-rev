@@ -1,4 +1,4 @@
-// map_code @ 0xc637e58  (FUN_0c3a2658)
+// map_code @ 0xc637e58  (thumb)
 
 undefined4 map_code(int param_1,undefined4 *param_2)
 
@@ -16,7 +16,7 @@ undefined4 map_code(int param_1,undefined4 *param_2)
   auStack_1c[0] = 4;
   wdt_cb(*(undefined4 *)(param_1 + 4),param_2[4],auStack_1c);
   hook_on_keyevent(*(undefined4 *)(param_1 + 4),auStack_1c[0]);
-  iVar1 = func_0x0c130b48(param_1 + 0xc,param_2,0x1c);
+  iVar1 = FUN_0c130b48(param_1 + 0xc,param_2,0x1c);
   if (iVar1 == 0) {
 LAB_0c637e88:
     uVar2 = 0;
@@ -28,16 +28,16 @@ LAB_0c637e88:
     uVar4 = param_2[2];
     uVar8 = param_2[3];
     uVar6 = param_2[1];
-    func_0x0c130d20(6,0x2cc0c5dc,0x2cd48eac,*param_2,uVar6,uVar4,uVar8,uVar5,uVar7,uVar3);
-    uVar2 = func_0x0c6356a0(param_2[5]);
+    FUN_0c130d20(6,0x2cc0c5dc,0x2cd48eac,*param_2,uVar6,uVar4,uVar8,uVar5,uVar7,uVar3);
+    uVar2 = FUN_0c6356a0(param_2[5]);
     iVar1 = miwear_init_finish(*(undefined4 *)(param_1 + 4),param_2[4],uVar2);
     if (iVar1 < 0) {
-      func_0x0c130d20(3,0x2cc0c644,0x2cd48eac,*(undefined4 *)(param_1 + 8),uVar6,uVar4,uVar8,uVar5,
-                      uVar7,uVar3);
+      FUN_0c130d20(3,0x2cc0c644,0x2cd48eac,*(undefined4 *)(param_1 + 8),uVar6,uVar4,uVar8,uVar5,
+                   uVar7,uVar3);
     }
     else {
-      if ((((int)param_2[6] < 1) || (iVar1 = func_0x0c635684(), iVar1 == 0)) ||
-         (iVar1 = func_0x0c6372d0(*(undefined4 *)(param_1 + 4),param_2[6]), -1 < iVar1)) {
+      if ((((int)param_2[6] < 1) || (iVar1 = FUN_0c635684(), iVar1 == 0)) ||
+         (iVar1 = FUN_0c6372d0(*(undefined4 *)(param_1 + 4),param_2[6]), -1 < iVar1)) {
         uVar3 = param_2[1];
         uVar4 = param_2[2];
         uVar2 = param_2[3];
@@ -52,7 +52,7 @@ LAB_0c637e88:
         *(undefined4 *)(param_1 + 0x24) = uVar3;
         goto LAB_0c637e88;
       }
-      func_0x0c130d20(3,0x2cc0c4f4,0x2cd48eac,param_2[6]);
+      FUN_0c130d20(3,0x2cc0c4f4,0x2cd48eac,param_2[6]);
     }
     uVar2 = 0xffffffff;
   }

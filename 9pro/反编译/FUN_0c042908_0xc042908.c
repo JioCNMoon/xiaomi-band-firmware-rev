@@ -1,4 +1,4 @@
-//  @ 0xc042908  (thumb)
+// FUN_0c042908 @ 0xc042908  (thumb)
 
 int FUN_0c042908(int *param_1,int param_2,uint param_3,uint param_4)
 
@@ -36,10 +36,10 @@ int FUN_0c042908(int *param_1,int param_2,uint param_3,uint param_4)
         do {
           iVar2 = FUN_0c03ab08();
           if (iVar2 != 0) {
-            iVar2 = dots_sample(iVar3,iVar2,param_2,param_3,param_4);
+            iVar2 = FUN_0c042808(iVar3,iVar2,param_2,param_3,param_4);
             break;
           }
-          param_1 = (int *)func_0x0c064b8a(0x2c5da1a5,0x78,0);
+          param_1 = (int *)FUN_0c064b8a(0x2c5da1a5,0x78,0);
 LAB_0c04295c:
         } while ((*(short *)(iVar3 + 0x22) < *(short *)(iVar3 + 0x20)) ||
                 (iVar2 = FUN_0c03b7d4(iVar3,*param_1), iVar2 == 0));

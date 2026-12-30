@@ -1,4 +1,4 @@
-//  @ 0xc0b5a92  (thumb)
+// FUN_0c0b5a92 @ 0xc0b5a92  (thumb)
 
 undefined4 FUN_0c0b5a92(int param_1,int param_2,int param_3,int param_4,int param_5)
 
@@ -35,7 +35,7 @@ undefined4 FUN_0c0b5a92(int param_1,int param_2,int param_3,int param_4,int para
   else {
     iStack_1c = param_3;
     iStack_14 = param_5;
-    uVar1 = func_0x0c44f936(param_1,auStack_24);
+    uVar1 = FUN_0c44f936(param_1,auStack_24);
   }
   return uVar1;
 }

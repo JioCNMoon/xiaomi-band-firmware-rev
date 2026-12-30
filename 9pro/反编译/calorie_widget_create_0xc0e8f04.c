@@ -3,8 +3,8 @@
 void calorie_widget_create(void)
 
 {
-  func_0x0c0f1088(0x200ba4b0);
-  on_details_destroy();
+  FUN_0c0f1088(0x200ba4b0);
+  FUN_0c0e7c10();
   return;
 }
 

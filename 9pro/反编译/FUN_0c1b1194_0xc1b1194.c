@@ -1,4 +1,4 @@
-//  @ 0xc1b1194  (thumb)
+// FUN_0c1b1194 @ 0xc1b1194  (thumb)
 
 undefined4 * FUN_0c1b1194(undefined4 param_1)
 
@@ -8,11 +8,11 @@ undefined4 * FUN_0c1b1194(undefined4 param_1)
   
   switch(param_1) {
   case 0:
-    puVar1 = (undefined4 *)func_0x0c17fd9c(0xa4);
+    puVar1 = (undefined4 *)FUN_0c17fd9c(0xa4);
     if (puVar1 == (undefined4 *)0x0) {
       return (undefined4 *)0x0;
     }
-    func_0x0c474a04(puVar1,0);
+    FUN_0c474a04(puVar1,0);
     *puVar1 = 0x2c67c304;
     puVar1[0x28] = 0;
     return puVar1;
@@ -55,11 +55,11 @@ undefined4 * FUN_0c1b1194(undefined4 param_1)
     uVar2 = 0x15;
     break;
   case 0x16:
-    puVar1 = (undefined4 *)func_0x0c17fd9c(0xa0);
+    puVar1 = (undefined4 *)FUN_0c17fd9c(0xa0);
     if (puVar1 == (undefined4 *)0x0) {
       return (undefined4 *)0x0;
     }
-    func_0x0c474a04(puVar1,0x16);
+    FUN_0c474a04(puVar1,0x16);
     uVar2 = 0x2c67c2a8;
     goto code_r0x0c1b1268;
   case 0x17:
@@ -81,11 +81,11 @@ undefined4 * FUN_0c1b1194(undefined4 param_1)
     uVar2 = 0x1c;
     break;
   case 0x1d:
-    puVar1 = (undefined4 *)func_0x0c17fd9c(0xa0);
+    puVar1 = (undefined4 *)FUN_0c17fd9c(0xa0);
     if (puVar1 == (undefined4 *)0x0) {
       return (undefined4 *)0x0;
     }
-    func_0x0c474a04(puVar1,0x1d);
+    FUN_0c474a04(puVar1,0x1d);
     uVar2 = 0x2c67c360;
 code_r0x0c1b1268:
     *puVar1 = uVar2;
@@ -153,10 +153,10 @@ code_r0x0c1b1268:
   case 0x7d:
     uVar2 = 0x7d;
 code_r0x0c1b12c4:
-    puVar1 = (undefined4 *)func_0x0c474a30(uVar2);
+    puVar1 = (undefined4 *)FUN_0c474a30(uVar2);
     return puVar1;
   }
-  puVar1 = (undefined4 *)func_0x0c474a58(uVar2);
+  puVar1 = (undefined4 *)FUN_0c474a58(uVar2);
   return puVar1;
 }
 

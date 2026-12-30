@@ -1,4 +1,4 @@
-//  @ 0xc292710  (thumb)
+// FUN_0c292710 @ 0xc292710  (thumb)
 
 void FUN_0c292710(int param_1,int *param_2)
 
@@ -21,11 +21,11 @@ void FUN_0c292710(int param_1,int *param_2)
   
   bVar1 = *(byte *)(param_2 + 2);
   iVar4 = (int)*(short *)(*param_2 + 0x16);
-  piVar2 = (int *)func_0x0c1c073c(*param_2,0);
+  piVar2 = (int *)FUN_0c1c073c(*param_2,0);
   if ((piVar2 != (int *)0x0) && (*piVar2 == 0x2c68da38)) {
     iVar4 = 0;
   }
-  func_0x0c1b9f2c(uRam200bf388,auStack_6c);
+  FUN_0c1b9f2c(uRam200bf388,auStack_6c);
   if ((bVar1 & 0x7f) == 4) {
     iVar3 = *(int *)(param_1 + 4);
     if (iVar3 == 0x2841) {
@@ -55,7 +55,7 @@ void FUN_0c292710(int param_1,int *param_2)
     else {
       iVar3 = 0;
     }
-    func_0x0c3ba874(auStack_64);
+    FUN_0c3ba874(auStack_64);
     uStack_60 = 0x33;
     func_0x0c4349c0(auStack_44,0);
     uStack_3e = 0x21;
@@ -63,7 +63,7 @@ void FUN_0c292710(int param_1,int *param_2)
     puStack_24 = &UNK_0c43b1dd;
     iStack_38 = iVar3;
     puStack_2c = auStack_64;
-    func_0x0c3ca7b4(auStack_44);
+    FUN_0c3ca7b4(auStack_44);
     uStack_68 = CONCAT22((short)iVar4 + 0x32,0xa3);
     (**(code **)(iRam200a1d40 + 0x2c))(0x100000,uStack_68);
   }

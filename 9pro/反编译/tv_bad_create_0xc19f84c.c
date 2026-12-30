@@ -12,7 +12,7 @@ void tv_bad_create(void)
   int unaff_r7;
   undefined4 unaff_r8;
   
-  puVar2 = (undefined4 *)func_0x0c17fd9c(0x120);
+  puVar2 = (undefined4 *)FUN_0c17fd9c(0x120);
   if (puVar2 != (undefined4 *)0x0) {
     puVar2[1] = unaff_r5;
     *puVar2 = 0x2c675eec;
@@ -40,7 +40,7 @@ void tv_bad_create(void)
   iVar3 = unaff_r5 + 0x10;
   *(undefined4 **)(unaff_r7 + 4) = puVar2;
   create_zoon_view(iVar3,unaff_r7 + 4);
-  puVar2 = (undefined4 *)func_0x0c17fd9c(0x38);
+  puVar2 = (undefined4 *)FUN_0c17fd9c(0x38);
   if (puVar2 != (undefined4 *)0x0) {
     puVar2[1] = unaff_r5;
     *puVar2 = 0x2c6783a8;
@@ -50,7 +50,7 @@ void tv_bad_create(void)
   }
   *(undefined4 **)(unaff_r7 + 4) = puVar2;
   create_zoon_view(iVar3,unaff_r7 + 4);
-  puVar2 = (undefined4 *)func_0x0c17fd9c(0x20);
+  puVar2 = (undefined4 *)FUN_0c17fd9c(0x20);
   if (puVar2 != (undefined4 *)0x0) {
     puVar2[1] = unaff_r5;
     *puVar2 = 0x2c678360;
@@ -63,7 +63,7 @@ void tv_bad_create(void)
   }
   *(undefined4 **)(unaff_r7 + 4) = puVar2;
   create_zoon_view(iVar3,unaff_r7 + 4);
-  puVar2 = (undefined4 *)func_0x0c17fd9c(0x58);
+  puVar2 = (undefined4 *)FUN_0c17fd9c(0x58);
   if (puVar2 != (undefined4 *)0x0) {
     puVar2[7] = 0xffffffff;
     puVar2[8] = 0xffffffff;
@@ -90,7 +90,7 @@ void tv_bad_create(void)
   }
   *(undefined4 **)(unaff_r7 + 4) = puVar2;
   create_zoon_view(iVar3,unaff_r7 + 4);
-  puVar2 = (undefined4 *)func_0x0c17fd9c(0x4c);
+  puVar2 = (undefined4 *)FUN_0c17fd9c(0x4c);
   if (puVar2 != (undefined4 *)0x0) {
     puVar2[1] = unaff_r5;
     *puVar2 = 0x2c678384;
@@ -115,7 +115,7 @@ void tv_bad_create(void)
   }
   *(undefined4 **)(unaff_r7 + 4) = puVar2;
   create_zoon_view(iVar3,unaff_r7 + 4);
-  puVar2 = (undefined4 *)func_0x0c17fd9c(0x24);
+  puVar2 = (undefined4 *)FUN_0c17fd9c(0x24);
   if (puVar2 != (undefined4 *)0x0) {
     puVar2[5] = 0xffffffff;
     puVar2[6] = 0xffffffff;
@@ -129,7 +129,7 @@ void tv_bad_create(void)
   }
   *(undefined4 **)(unaff_r7 + 4) = puVar2;
   create_zoon_view(iVar3,unaff_r7 + 4);
-  puVar2 = (undefined4 *)func_0x0c17fd9c(0x38);
+  puVar2 = (undefined4 *)FUN_0c17fd9c(0x38);
   if (puVar2 != (undefined4 *)0x0) {
     puVar2[1] = unaff_r5;
     *puVar2 = 0x2c678414;

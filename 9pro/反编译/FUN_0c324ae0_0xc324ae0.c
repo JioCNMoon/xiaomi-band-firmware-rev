@@ -1,4 +1,4 @@
-//  @ 0xc324ae0  (thumb)
+// FUN_0c324ae0 @ 0xc324ae0  (thumb)
 
 undefined4 FUN_0c324ae0(undefined4 param_1,int param_2)
 
@@ -14,7 +14,7 @@ undefined4 FUN_0c324ae0(undefined4 param_1,int param_2)
     if (bRam00000011 < 3) {
       for (; iVar1 != 0; iVar1 = *(int *)(iVar1 + -8)) {
         if (*(int *)(iVar1 + 0xc) == 0xd) {
-          func_0x0c329df0();
+          FUN_0c329df0();
           break;
         }
       }

@@ -1,56 +1,60 @@
-//  @ 0xc42b2f0  (thumb)
+// FUN_0c42b2f0 @ 0xc42b2f0  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c42b2f0(void)
 
 {
   undefined4 *puVar1;
-  undefined4 uVar2;
+  undefined4 *puVar2;
   undefined4 uVar3;
-  int iVar4;
+  undefined4 uVar4;
   int iVar5;
-  undefined4 *puVar6;
-  bool bVar7;
-  undefined4 uVar8;
+  int iVar6;
+  undefined4 *puVar7;
+  bool bVar8;
+  undefined4 uVar9;
   
-  uVar3 = uRam00000010;
-  uVar2 = uRam0000000c;
+  uVar4 = uRam00000010;
+  uVar3 = uRam0000000c;
   *(undefined4 *)uRam00000014 = uRam00000014;
-  func_0x0c3be6bc(uRam200ccad8,1,uVar2,uVar3);
-  func_0x0c1c2efa(uRam200ccad8,0x20,0);
-  puVar6 = puRam200cc14c;
-  uVar2 = func_0x0c4340b0(uRam200ccad8,uRam200cc28c,1,0);
-  *puVar6 = uVar2;
-  iVar4 = 1;
-  puVar6 = (undefined4 *)0x200cc250;
+  puVar1 = _FUN_0c42b3f4;
+  FUN_0c3be6bc(*_FUN_0c42b3f4,1,uVar3,uVar4);
+  FUN_0c1c2efa(*puVar1,0x20,0);
+  puVar7 = puRam200cc14c;
+  uVar3 = FUN_0c4340b0(*puVar1,uRam200cc28c,1,0);
+  *puVar7 = uVar3;
+  iVar5 = 1;
+  puVar7 = (undefined4 *)0x200cc250;
   do {
-    puVar1 = puRam200cc14c;
-    uVar2 = func_0x0c1f02b4(uRam200ccad8);
-    iVar5 = iVar4 + 2;
-    puVar1[iVar5] = uVar2;
-    puVar6 = puVar6 + 1;
-    func_0x0c1f5ad4(puRam200cc14c[iVar5],0,*puVar6,0,0,0,2);
-    uVar2 = *(undefined4 *)(puRam200cc14c[iVar5] + 0x60);
-    func_0x0c1c1158(uVar2,&UNK_0c2ca029,7,iVar4);
-    func_0x0c1bbaba(uVar2,4);
-    bVar7 = iVar4 == 1;
-    iVar4 = iVar4 + 1;
-    if (bVar7) {
-      uVar8 = 10;
-      uVar3 = *puRam200cc14c;
-      uVar2 = puRam200cc14c[3];
+    puVar2 = puRam200cc14c;
+    uVar3 = FUN_0c1f02b4(*puVar1);
+    iVar6 = iVar5 + 2;
+    puVar2[iVar6] = uVar3;
+    puVar7 = puVar7 + 1;
+    system_network_init(puRam200cc14c[iVar6],0,*puVar7,0,0,0,2);
+    uVar3 = *(undefined4 *)(puRam200cc14c[iVar6] + 0x60);
+    close_sync_timer(uVar3,&UNK_0c2ca029,7,iVar5);
+    FUN_0c1bbaba(uVar3,4);
+    bVar8 = iVar5 == 1;
+    iVar5 = iVar5 + 1;
+    if (bVar8) {
+      uVar9 = 10;
+      uVar4 = *puRam200cc14c;
+      uVar3 = puRam200cc14c[3];
     }
     else {
-      uVar8 = 8;
-      uVar3 = puRam200cc14c[iVar4];
-      uVar2 = puRam200cc14c[iVar5];
+      uVar9 = 8;
+      uVar4 = puRam200cc14c[iVar5];
+      uVar3 = puRam200cc14c[iVar6];
     }
-    func_0x0c1bc8b8(uVar2,uVar3,0xe,0,uVar8);
-  } while (iVar4 != 8);
-  uVar2 = func_0x0c1deba0(uRam200ccad8);
-  func_0x0c1e17d8(uVar2,0x2c76bcdb);
-  func_0x0c1bc8b8(uVar2,puRam200cc14c[9],0xe,0,0x14);
-  func_0x0c1bba44(uVar2,2);
-  func_0x0c1c1158(uVar2,&UNK_0c2bfc5d,7,0);
+    watch_sport_swim_outdoor(uVar3,uVar4,0xe,0,uVar9);
+  } while (iVar5 != 8);
+  uVar3 = FUN_0c1deba0(*puVar1);
+  ingore_call_or_msg(uVar3,0x2c76bcdb);
+  watch_sport_swim_outdoor(uVar3,puRam200cc14c[9],0xe,0,0x14);
+  FUN_0c1bba44(uVar3,2);
+  close_sync_timer(uVar3,&UNK_0c2bfc5d,7,0);
   return;
 }
 

@@ -18,7 +18,7 @@ hr_reserve_calculate
   int iVar10;
   undefined8 uVar11;
   
-  pbVar4 = (byte *)switch_event(param_3,param_4,0x28,param_4,param_4);
+  pbVar4 = (byte *)FUN_0c152346(param_3,param_4,0x28,param_4,param_4);
   *param_7 = 1;
   if (pbVar4 == (byte *)0x0) {
     uVar5 = 0x2c661ec6;

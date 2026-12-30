@@ -1,4 +1,4 @@
-//  @ 0xc141014  (thumb)
+// FUN_0c141014 @ 0xc141014  (thumb)
 
 uint FUN_0c141014(undefined4 param_1,int param_2,int param_3,int param_4)
 
@@ -21,7 +21,7 @@ uint FUN_0c141014(undefined4 param_1,int param_2,int param_3,int param_4)
        ((((int)(uint)(*(uint *)(param_4 + 0x98) < 2000) <= *(int *)(param_4 + 0x9c) ||
          (*(char *)(iVar6 + 0x1b8) != '\0')) ||
         (iVar3 = func_0x0c434920(param_1,0,iVar4), iVar3 == 0)))) {
-      uVar2 = func_0x0c06b7aa(param_1,param_2,param_3,*(undefined4 *)(param_4 + 0x90));
+      uVar2 = num_redirects(param_1,param_2,param_3,*(undefined4 *)(param_4 + 0x90));
       if (iVar4 - uVar2 == 0) {
         uVar5 = *(uint *)(param_4 + 0x98);
         *(uint *)(param_4 + 0x98) = uVar5 + uVar2;
@@ -29,11 +29,11 @@ uint FUN_0c141014(undefined4 param_1,int param_2,int param_3,int param_4)
       }
       if (*(char *)(iVar6 + 0x1b2) != '\0') {
         *(undefined1 *)(iVar6 + 0x1b2) = 0;
-        func_0x0c45cb84(*(undefined4 *)(param_4 + 0xc));
+        FUN_0c45cb84(*(undefined4 *)(param_4 + 0xc));
       }
       uVar5 = uVar2;
       if ((*(char *)(iVar6 + 0x1b1) != '\0') &&
-         (iVar4 = func_0x0c06a2d0(*(undefined4 *)(param_4 + 0x90)), uVar5 = uVar7, iVar4 == 0)) {
+         (iVar4 = FUN_0c06a2d0(*(undefined4 *)(param_4 + 0x90)), uVar5 = uVar7, iVar4 == 0)) {
         uVar5 = uVar2;
       }
     }

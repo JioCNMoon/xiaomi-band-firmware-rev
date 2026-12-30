@@ -21,9 +21,9 @@ void init_data_holidays(int param_1,int param_2,int param_3)
   }
   set_clicked_day(param_1,*(undefined4 *)(param_2 + 0x28));
   set_clicked_day(param_1,*(undefined4 *)(param_2 + 0x2c));
-  logo_to_detail_anim_cb(param_1,*(undefined1 *)(param_2 + 6));
-  logo_to_detail_anim_cb(param_1,*(undefined1 *)(param_2 + 7));
-  logo_to_detail_anim_cb(param_1,*(undefined1 *)(param_2 + 8));
+  FUN_0c10565c(param_1,*(undefined1 *)(param_2 + 6));
+  FUN_0c10565c(param_1,*(undefined1 *)(param_2 + 7));
+  FUN_0c10565c(param_1,*(undefined1 *)(param_2 + 8));
   set_clicked_day(param_1,*(undefined4 *)(param_2 + 0x14));
   reminder_register_delay(param_1,*(undefined4 *)(param_2 + 0x34),*(int *)(param_2 + 0x14) << 2);
   iVar6 = *(int *)(param_2 + 0x10);
@@ -34,9 +34,9 @@ void init_data_holidays(int param_1,int param_2,int param_3)
       iVar6 = *(int *)(param_2 + 0xc);
       set_clicked_day(param_1,iVar6);
       for (iVar3 = 0; iVar3 < iVar6; iVar3 = iVar3 + 1) {
-        logo_to_detail_anim_cb(param_1,*(undefined1 *)(*(int *)(param_2 + 0x3c) + iVar3 * 8 + 4));
-        logo_to_detail_anim_cb(param_1,*(undefined1 *)(*(int *)(param_2 + 0x3c) + iVar3 * 8 + 5));
-        logo_to_detail_anim_cb(param_1,*(undefined1 *)(*(int *)(param_2 + 0x3c) + iVar3 * 8 + 6));
+        FUN_0c10565c(param_1,*(undefined1 *)(*(int *)(param_2 + 0x3c) + iVar3 * 8 + 4));
+        FUN_0c10565c(param_1,*(undefined1 *)(*(int *)(param_2 + 0x3c) + iVar3 * 8 + 5));
+        FUN_0c10565c(param_1,*(undefined1 *)(*(int *)(param_2 + 0x3c) + iVar3 * 8 + 6));
       }
       iVar6 = *(int *)(param_2 + 0x1c);
       set_clicked_day(param_1,iVar6);
@@ -91,7 +91,7 @@ void init_data_holidays(int param_1,int param_2,int param_3)
     iVar5 = *(int *)(param_2 + 0x30);
     puVar4 = (undefined4 *)(iVar5 + iVar3 * 0x10);
     bVar2 = *(byte *)(puVar4 + 2) & 0x3f;
-    logo_to_detail_anim_cb(param_1,bVar2);
+    FUN_0c10565c(param_1,bVar2);
     if (bVar2 == 0x13) {
       uStack_30 = *puVar4;
       uStack_2c = puVar4[1];

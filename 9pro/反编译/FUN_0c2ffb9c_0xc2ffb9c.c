@@ -1,4 +1,4 @@
-//  @ 0xc2ffb9c  (thumb)
+// FUN_0c2ffb9c @ 0xc2ffb9c  (thumb)
 
 int FUN_0c2ffb9c(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
@@ -28,7 +28,7 @@ int FUN_0c2ffb9c(undefined4 param_1,undefined4 param_2,undefined4 param_3)
   if (-1 < iVar2) {
     uVar4 = param_2;
     if (iStack_28 == 0) {
-      func_0x0c064b8a(0x2c6f0b98,0x68,0);
+      FUN_0c064b8a(0x2c6f0b98,0x68,0);
       param_2 = extraout_r1;
     }
     if ((*(ushort *)(iVar1 + 0xe) & 0xf) == 3) {
@@ -46,7 +46,7 @@ int FUN_0c2ffb9c(undefined4 param_1,undefined4 param_2,undefined4 param_3)
     FUN_0c2f9d84(iVar1);
   }
   if (iStack_18 != 0) {
-    func_0x0c0707a4();
+    FUN_0c0707a4();
   }
   return iVar2;
 }

@@ -11,7 +11,7 @@ uint gps_log_file_push_back(undefined4 param_1,ushort param_2)
   
   uStack0000000e = param_2 | 3;
   FUN_0c006504();
-  func_0x0c00b4e4(100);
+  w11xx_check_dataready(100);
   BreamHandler_Uninit(0,1,0);
   BreamHandler_Uninit(1,1,0);
   FUN_0c00882c(0);

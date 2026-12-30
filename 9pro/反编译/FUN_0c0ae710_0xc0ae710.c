@@ -1,4 +1,4 @@
-//  @ 0xc0ae710  (thumb)
+// FUN_0c0ae710 @ 0xc0ae710  (thumb)
 
 byte * FUN_0c0ae710(undefined4 *param_1)
 

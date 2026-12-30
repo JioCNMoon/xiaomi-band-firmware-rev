@@ -1,4 +1,4 @@
-//  @ 0xc190198  (thumb)
+// FUN_0c190198 @ 0xc190198  (thumb)
 
 void FUN_0c190198(int *param_1,int param_2)
 
@@ -37,12 +37,12 @@ void FUN_0c190198(int *param_1,int param_2)
   }
   else if (cVar3 == '\x02') {
     *(undefined1 *)((int)param_1 + 0x2ff) = uVar2;
-    iVar1 = create_warning_page();
+    iVar1 = FUN_0c18b524();
     param_1[0xbb] = iVar1 - param_1[0xbb];
   }
   else if (cVar3 == '\x03') {
     *(undefined1 *)(param_1 + 0xc0) = uVar2;
-    iVar1 = create_warning_page();
+    iVar1 = FUN_0c18b524();
     param_1[0xbc] = iVar1 - param_1[0xbc];
   }
   FUN_0c18f09c((int)param_1 + *(int *)(*param_1 + -0xc) + 0x90);
@@ -51,18 +51,18 @@ void FUN_0c190198(int *param_1,int param_2)
   cVar3 = (char)param_1[200];
   *(char *)((int)param_1 + 0x306) = cVar3;
   if (cVar3 == '\x01') {
-    on_delete_event(param_1 + 0x37);
+    FUN_0c18f9f0(param_1 + 0x37);
   }
   else if (cVar3 == '\x02') {
     renew_forecast_daily(param_1 + 0x62);
   }
   else if (cVar3 == '\0') {
-    widget_disable(param_1,10);
+    FUN_0c18ee98(param_1,10);
   }
   else {
-    widget_disable(param_1);
+    FUN_0c18ef82(param_1);
   }
-  on_destroy(*(int *)(*param_1 + -0xc) + (int)param_1,param_2);
+  FUN_0c18ff80(*(int *)(*param_1 + -0xc) + (int)param_1,param_2);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc14ec14  (thumb)
+// FUN_0c14ec14 @ 0xc14ec14  (thumb)
 
 int * FUN_0c14ec14(int param_1,undefined4 param_2,int *param_3,uint param_4,uint param_5,
                   undefined4 param_6,undefined8 param_7,int param_8)
@@ -116,7 +116,7 @@ LAB_0c14ecbc:
       if ((int)((uint)*(byte *)((int)param_3 + 5) << 0x1c) < 0) {
         if ((int)param_5 < 0) {
           if ((param_5 & 0x7fffffff) < (uint)param_3[0xc]) {
-            piVar1 = (int *)func_0x0c154fe0(param_1,iVar5,param_3,0xffffffff,param_5 & 0x7fffffff);
+            piVar1 = (int *)FUN_0c154fe0(param_1,iVar5,param_3,0xffffffff,param_5 & 0x7fffffff);
             return piVar1;
           }
           if ((ushort)(*(short *)((int)param_3 + 6) - 0x15U) < 9) {
@@ -158,7 +158,7 @@ LAB_0c14ecbc:
               FUN_0c14c0d0(param_1,extraout_r1,uStack_38,uStack_34);
               iVar3 = extraout_r1_00;
 LAB_0c14ed34:
-              piVar1 = (int *)func_0x0c15e496(param_1,iVar3,piStack_40,uStack_3c,param_7,0);
+              piVar1 = (int *)sports_stats_stop(param_1,iVar3,piStack_40,uStack_3c,param_7,0);
               return piVar1;
             }
           }

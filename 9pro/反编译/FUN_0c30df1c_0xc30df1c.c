@@ -1,4 +1,4 @@
-//  @ 0xc30df1c  (thumb)
+// FUN_0c30df1c @ 0xc30df1c  (thumb)
 
 void FUN_0c30df1c(ushort param_1)
 

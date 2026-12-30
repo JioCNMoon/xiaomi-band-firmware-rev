@@ -1,4 +1,4 @@
-//  @ 0xc06d77c  (thumb)
+// FUN_0c06d77c @ 0xc06d77c  (thumb)
 
 int FUN_0c06d77c(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -9,7 +9,7 @@ int FUN_0c06d77c(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
   *(undefined4 *)(iVar1 + 0x10) = param_4;
   *(undefined4 *)(iVar1 + 8) = param_3;
   *(undefined1 *)(iVar1 + 0xd) = 1;
-  func_0x0c498ab6(param_2,1,*(undefined4 *)(iVar1 + 4),&UNK_0c0ebe7d,param_4);
+  FUN_0c498ab6(param_2,1,*(undefined4 *)(iVar1 + 4),&UNK_0c0ebe7d,param_4);
   return param_2 * 0x10 + 4 + param_1;
 }
 

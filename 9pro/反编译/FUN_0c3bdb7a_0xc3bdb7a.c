@@ -1,4 +1,4 @@
-//  @ 0xc3bdb7a  (thumb)
+// FUN_0c3bdb7a @ 0xc3bdb7a  (thumb)
 
 void FUN_0c3bdb7a(int param_1)
 
@@ -11,9 +11,9 @@ void FUN_0c3bdb7a(int param_1)
     *(undefined4 *)(param_1 + 0x24) = uVar1;
   }
   if (in_stack_00000000 != 0) {
-    uVar1 = func_0x0c1d915e(in_stack_00000000);
-    func_0x0c1e3e08(*(undefined4 *)(param_1 + 0x24),uVar1);
-    func_0x0c1d8498(uVar1);
+    uVar1 = FUN_0c1d915e(in_stack_00000000);
+    vibrate_custom_timer_cb(*(undefined4 *)(param_1 + 0x24),uVar1);
+    FUN_0c1d8498(uVar1);
   }
   return;
 }

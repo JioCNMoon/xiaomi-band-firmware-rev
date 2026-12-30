@@ -1,4 +1,4 @@
-//  @ 0xc070898  (thumb)
+// FUN_0c070898 @ 0xc070898  (thumb)
 
 void FUN_0c070898(int param_1,code *param_2,undefined4 param_3)
 
@@ -10,7 +10,7 @@ void FUN_0c070898(int param_1,code *param_2,undefined4 param_3)
   uint unaff_r9;
   uint *puVar5;
   
-  iVar2 = FUN_unresolved();
+  iVar2 = FUN_0c07053c();
   if (iVar2 < 0) {
     return;
   }

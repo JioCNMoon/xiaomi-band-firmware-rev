@@ -1,4 +1,4 @@
-//  @ 0xc3163fc  (thumb)
+// FUN_0c3163fc @ 0xc3163fc  (thumb)
 
 void FUN_0c3163fc(undefined4 param_1,int param_2)
 
@@ -28,7 +28,7 @@ void FUN_0c3163fc(undefined4 param_1,int param_2)
       if (iVar4 != 0) {
         return;
       }
-      iVar4 = func_0x0c071170(7);
+      iVar4 = FUN_0c071170(7);
       *(undefined1 *)(iVar4 + 6) = 0xd;
       func_0x0c4349f0(iVar4,param_2,6);
       uVar2 = FUN_0c310e10(iVar4,0,0x9197042a);

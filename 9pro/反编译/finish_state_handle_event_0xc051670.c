@@ -31,9 +31,9 @@ void finish_state_handle_event(int param_1)
     if ((uVar11 != 0) && (*(char *)(iVar9 + 0x35) != '\0')) {
       uVar12 = *(uint *)(param_1 + 0xf0);
       iVar6 = *(int *)(param_1 + 0xf4);
-      iVar1 = func_0x0c486a24(uVar12 - *(uint *)(param_1 + 0xf8),
-                              (iVar6 - *(int *)(param_1 + 0xfc)) -
-                              (uint)(uVar12 < *(uint *)(param_1 + 0xf8)),uVar11,0);
+      iVar1 = FUN_0c486a24(uVar12 - *(uint *)(param_1 + 0xf8),
+                           (iVar6 - *(int *)(param_1 + 0xfc)) -
+                           (uint)(uVar12 < *(uint *)(param_1 + 0xf8)),uVar11,0);
       bVar2 = 0;
       uStack_30 = iVar1 * (uVar11 - 1);
       iVar4 = iVar8;
@@ -48,7 +48,7 @@ void finish_state_handle_event(int param_1)
       for (uVar11 = 0; uVar11 < *pbVar10; uVar11 = uVar11 + 1) {
         if ((char)(*pcStack_2c + '\x01') == '2') {
           *pcStack_2c = '\0';
-          func_0x0c06b0e8(1,0x2c5dc07f,iVar7,*(undefined4 *)(iVar4 + 0x158));
+          FUN_0c06b0e8(1,0x2c5dc07f,iVar7,*(undefined4 *)(iVar4 + 0x158));
         }
         else {
           *pcStack_2c = *pcStack_2c + '\x01';

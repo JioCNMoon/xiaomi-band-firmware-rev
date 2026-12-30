@@ -30,7 +30,7 @@ LAB_0c18c9aa:
   iVar6 = unaff_r5;
   do {
     uStack00000000 = *(undefined4 *)(unaff_r8 + 4);
-    func_0x0c06b0e8(6,0x2c67243b);
+    FUN_0c06b0e8(6,0x2c67243b);
     if ((*(char *)(unaff_r11 + unaff_r7[5]) != '\x04') &&
        (iVar6 < (int)(uint)*(ushort *)(unaff_r8 + 10))) {
       *(int *)(unaff_r8 + 4) =
@@ -121,22 +121,22 @@ LAB_0c18c9aa:
       uStack00000000 = *(uint *)(iVar13 + 4);
       uVar9 = 0x2c67246c;
     }
-    func_0x0c06b0e8(uVar8,uVar9);
+    FUN_0c06b0e8(uVar8,uVar9);
     while( true ) {
       unaff_r7[4] = unaff_r7[4] + 1;
       if ((int)(uint)*(ushort *)(unaff_r7[2] + 0x18) <= unaff_r7[4]) {
-        uVar8 = func_0x0c06b470(0);
+        uVar8 = num_connects(0);
         *(undefined4 *)(*(int *)(unaff_r6 + 0x40) + 8) = uVar8;
         uVar8 = *(undefined4 *)(unaff_r6 + 0x2c);
         unaff_r7[5] = unaff_r6 + 0x20;
-        func_0x0c47db20(unaff_r6 + 0x20,uVar8,0x194);
+        FUN_0c47db20(unaff_r6 + 0x20,uVar8,0x194);
         FUN_0c18a204(unaff_r7[5]);
         uVar8 = *(undefined4 *)(unaff_r6 + 0x10);
         *(undefined1 *)(unaff_r7 + 0x14) = 0xb;
         iVar6 = FUN_0c187aaa(0x2c67301c,uVar8,unaff_r7 + 0x14);
         if (iVar6 < 0) {
-          puVar7 = (undefined4 *)func_0x0c064120();
-          func_0x0c06b0e8(3,0x2c67179c,0x2c6711dc,*puVar7);
+          puVar7 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+          FUN_0c06b0e8(3,0x2c67179c,0x2c6711dc,*puVar7);
         }
         update_tz_label();
         return;
@@ -164,7 +164,7 @@ LAB_0c18c9aa:
         goto LAB_0c18c9aa;
       }
       if (cVar3 == '\x04') break;
-      func_0x0c06b0e8(3,0x2c672427);
+      FUN_0c06b0e8(3,0x2c672427);
     }
     iVar6 = unaff_r7[3];
     uVar11 = (uint)*(byte *)(*(int *)(unaff_r6 + 0x44) + 0x1a);

@@ -1,4 +1,4 @@
-//  @ 0xc299000  (thumb)
+// FUN_0c299000 @ 0xc299000  (thumb)
 
 void FUN_0c299000(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 *param_4)
 
@@ -18,12 +18,12 @@ void FUN_0c299000(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   *(undefined4 *)(unaff_r7 + 0x30) = unaff_r4;
   *(undefined1 *)(unaff_r7 + 0x28) = unaff_r8;
   func_0x0c4349f0(unaff_r7 + 0x1a0,unaff_r7 + 0x20,0x78);
-  func_0x0c44f53e(unaff_r7 + 0x198);
+  FUN_0c44f53e(unaff_r7 + 0x198);
   if (*(uint *)(unaff_r5 + 0x44) != 0) {
     uVar1 = *(int *)(unaff_r5 + 0x40) + 1;
     *(uint *)(unaff_r5 + 0x40) = uVar1;
     if (*(uint *)(unaff_r5 + 0x44) <= uVar1) {
-      func_0x0c4297e4();
+      FUN_0c4297e4();
     }
   }
   return;

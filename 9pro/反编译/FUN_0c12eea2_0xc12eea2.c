@@ -1,4 +1,4 @@
-//  @ 0xc12eea2  (thumb)
+// FUN_0c12eea2 @ 0xc12eea2  (thumb)
 
 int FUN_0c12eea2(int param_1,undefined4 param_2,int param_3,undefined4 param_4,uint param_5)
 
@@ -18,9 +18,9 @@ int FUN_0c12eea2(int param_1,undefined4 param_2,int param_3,undefined4 param_4,u
       if (uVar5 == 0) break;
       pbVar1 = pbVar4 + 1;
     } while ((uVar5 == 0x20) || (uVar5 - 9 < 5));
-    iVar2 = func_0x0c0667a4(pbVar4,0xd);
-    if ((iVar2 == 0) && (iVar2 = func_0x0c0667a4(pbVar4,10), iVar2 == 0)) {
-      iVar2 = func_0x0c0667a4(pbVar4,0);
+    iVar2 = FUN_0c0667a4(pbVar4,0xd);
+    if ((iVar2 == 0) && (iVar2 = FUN_0c0667a4(pbVar4,10), iVar2 == 0)) {
+      iVar2 = FUN_0c0667a4(pbVar4,0);
     }
     for (uVar5 = iVar2 - (int)pbVar4; param_5 <= uVar5; uVar5 = uVar5 - 1) {
       iVar3 = alarm_del_cb(pbVar4 + ((iVar2 - (int)pbVar4) - uVar5),param_4,param_5);

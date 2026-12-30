@@ -1,4 +1,4 @@
-//  @ 0xc00397e  (thumb)
+// FUN_0c00397e @ 0xc00397e  (thumb)
 
 undefined4 FUN_0c00397e(undefined4 param_1,int param_2,uint param_3,undefined2 param_4)
 
@@ -22,7 +22,7 @@ undefined4 FUN_0c00397e(undefined4 param_1,int param_2,uint param_3,undefined2 p
   }
   iVar9 = param_2;
   uVar10 = param_3;
-  uVar2 = func_0x0c003bdc();
+  uVar2 = FUN_0c003bdc();
   if (param_2 == 0) {
     if ((uVar2 & 0x30) == 0) {
       uVar6 = 1;
@@ -34,10 +34,10 @@ undefined4 FUN_0c00397e(undefined4 param_1,int param_2,uint param_3,undefined2 p
     uVar11 = CONCAT22((ushort)param_3,param_4);
     goto LAB_0c0039ac;
   }
-  uVar1 = func_0x0c003e7c(param_1);
+  uVar1 = FUN_0c003e7c(param_1);
   uVar8 = param_2 - 3U & 0xff;
   if (uVar8 < 2) {
-    uVar3 = func_0x0c003c0c(param_1);
+    uVar3 = FUN_0c003c0c(param_1);
     uVar1 = ((uVar1 ^ (ushort)param_3) & (ushort)uVar3 ^ uVar1) & 0xff;
   }
   else {
@@ -48,7 +48,7 @@ undefined4 FUN_0c00397e(undefined4 param_1,int param_2,uint param_3,undefined2 p
     uVar6 = 1;
   }
   else {
-    uVar2 = func_0x0c003e94(param_1);
+    uVar2 = btn_poll(param_1);
     bVar7 = (byte)uVar2;
     if (param_2 == 1) {
       if (param_3 == 0) {
@@ -64,7 +64,7 @@ LAB_0c0039fe:
       uVar2 = (uVar2 ^ (uVar2 ^ param_3 >> 8) & uVar3 >> 8) & 0xff;
     }
     else {
-      iVar4 = func_0x0c003bf4(param_1);
+      iVar4 = FUN_0c003bf4(param_1);
       if (-1 < iVar4 << 0x1f) {
         return 2;
       }
@@ -106,7 +106,7 @@ LAB_0c0039fe:
   }
   bVar5 = 1 < param_2 - 2U;
 LAB_0c0039ac:
-  func_0x0c00424c(param_1,bVar5,1,&stack0xffffffde,uVar6,iVar9,uVar10,uVar11);
+  FUN_0c00424c(param_1,bVar5,1,&stack0xffffffde,uVar6,iVar9,uVar10,uVar11);
   return 0;
 }
 

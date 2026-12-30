@@ -1,4 +1,4 @@
-// flex_wrap @ 0xc6f247c  (FUN_0c3a2658)
+// flex_wrap @ 0xc6f247c  (thumb)
 
 void flex_wrap(undefined4 param_1,undefined4 param_2,undefined1 param_3,undefined1 param_4)
 

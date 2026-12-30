@@ -1,4 +1,4 @@
-//  @ 0xc240d08  (thumb)
+// FUN_0c240d08 @ 0xc240d08  (thumb)
 
 void FUN_0c240d08(int param_1,int *param_2)
 
@@ -18,8 +18,8 @@ void FUN_0c240d08(int param_1,int *param_2)
         *(int *)(iVar4 + 4) = param_2[1];
         *param_2 = 0;
         param_2[1] = 0;
-        func_0x0c070790(param_2);
-        func_0x0c06b0e8(6,0x2c6a9160,0x2c6a600e,0x2c6ab88e,param_2);
+        FUN_0c070790(param_2);
+        FUN_0c06b0e8(6,0x2c6a9160,0x2c6a600e,0x2c6ab88e,param_2);
         return;
       }
       piVar1 = (int *)piVar2[1];

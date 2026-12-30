@@ -1,9 +1,9 @@
-// FUN_0c225ccc @ 0xc225ccc  (FUN_0c3a2658)
+// FUN_0c225ccc @ 0xc225ccc  (thumb)
 
 void FUN_0c225ccc(void)
 
 {
-  ssh();
+  aod_alarm_cb();
   return;
 }
 

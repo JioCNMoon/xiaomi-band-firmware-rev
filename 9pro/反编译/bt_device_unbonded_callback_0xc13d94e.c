@@ -30,7 +30,7 @@ byte * bt_device_unbonded_callback(int param_1,undefined4 param_2,uint param_3,i
   if ((int)(uint)bVar8 <= param_4) {
     param_4 = 0;
   }
-  pbVar1 = (byte *)func_0x0c071170(iVar7 + 1 + param_3 * 4);
+  pbVar1 = (byte *)FUN_0c071170(iVar7 + 1 + param_3 * 4);
   if (pbVar1 != (byte *)0x0) {
     pbVar6 = (byte *)(param_1 + -1);
     pbVar5 = pbVar1;
@@ -40,7 +40,7 @@ byte * bt_device_unbonded_callback(int param_1,undefined4 param_2,uint param_3,i
       if (uVar3 == 10) {
         uVar2 = 0x2c6577d6;
 LAB_0c13d9bc:
-        func_0x0c0669b4(pbVar5,uVar2);
+        FUN_0c0669b4(pbVar5,uVar2);
         pbVar4 = pbVar5 + 2;
       }
       else {

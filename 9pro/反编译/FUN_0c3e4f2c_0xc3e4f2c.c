@@ -1,4 +1,4 @@
-//  @ 0xc3e4f2c  (thumb)
+// FUN_0c3e4f2c @ 0xc3e4f2c  (thumb)
 
 undefined4 FUN_0c3e4f2c(void)
 
@@ -15,9 +15,9 @@ undefined4 FUN_0c3e4f2c(void)
     in_s15 = in_s13 / in_s14;
   }
   if ((unaff_r5 == 0) ||
-     (iVar2 = func_0x0c083410(*(undefined4 *)(unaff_r5 + 0x58),(uint)(0.0 < in_s15) * (int)in_s15),
+     (iVar2 = topic_data_hr(*(undefined4 *)(unaff_r5 + 0x58),(uint)(0.0 < in_s15) * (int)in_s15),
      iVar2 < 0)) {
-    uVar1 = func_0x0c100968();
+    uVar1 = FUN_0c100968();
   }
   else {
     uVar1 = 1;

@@ -1,4 +1,4 @@
-//  @ 0xc2f0a64  (thumb)
+// FUN_0c2f0a64 @ 0xc2f0a64  (thumb)
 
 void FUN_0c2f0a64(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -11,7 +11,7 @@ void FUN_0c2f0a64(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
   uVar2 = 0x178;
   do {
     while( true ) {
-      param_1 = func_0x0c064b8a(0x2c6ede0b,uVar2,0);
+      param_1 = FUN_0c064b8a(0x2c6ede0b,uVar2,0);
 LAB_0c2f0a7a:
       cVar1 = *(char *)(param_1 + 1);
       if (cVar1 != '\x01') break;

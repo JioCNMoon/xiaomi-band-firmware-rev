@@ -1,4 +1,4 @@
-//  @ 0xc25ca94  (thumb)
+// FUN_0c25ca94 @ 0xc25ca94  (thumb)
 
 void FUN_0c25ca94(char *param_1)
 
@@ -55,12 +55,12 @@ LAB_0c25cb66:
           func_0x0c4349f0(*(undefined4 *)(puVar2 + 8),*(undefined4 *)(unaff_r5 + 0x18),uVar7);
           if (sVar9 == 0x60) {
             iVar6 = *(int *)(unaff_r5 + 0x18);
-            uVar7 = func_0x0c2606ac(5);
+            uVar7 = FUN_0c2606ac(5);
             if ((uVar7 & 0xfffd) != 0x81) {
               FUN_0c25777c(*(undefined4 *)(iVar6 + 0x58));
             }
             uVar10 = *(undefined4 *)(iVar6 + 0x34);
-            uVar1 = func_0x0c2606ac(5);
+            uVar1 = FUN_0c2606ac(5);
             uVar3 = uRam200cd79c;
             uVar4 = uRam200cd7a0;
             if (((0x7f < uVar1) && (uVar3 = uVar10, uVar1 != 0x82)) &&
@@ -75,7 +75,7 @@ LAB_0c25cb66:
           if (sVar9 != 0x65) goto LAB_0c25cb7c;
           pcVar5 = *(char **)(unaff_r5 + 0x18);
           if (*pcVar5 == '\x03') {
-            func_0x0c3e23c4(*(undefined4 *)(pcVar5 + 8),pcVar5,*(undefined4 *)(pcVar5 + 0x10),
+            loadBinaryValue(*(undefined4 *)(pcVar5 + 8),pcVar5,*(undefined4 *)(pcVar5 + 0x10),
                             *(undefined4 *)(pcVar5 + 0x14));
             uVar3 = uRam200cd79c;
             uVar4 = uRam200cd7a0;
@@ -87,13 +87,13 @@ LAB_0c25cb66:
         else {
           uVar3 = *(undefined4 *)(puVar2 + 8);
           *(uint *)(unaff_r7 + 4) = uVar7;
-          iVar6 = func_0x0c06674e(uVar3,iVar6);
+          iVar6 = FUN_0c06674e(uVar3,iVar6);
           uVar7 = *(uint *)(unaff_r7 + 4);
           if (iVar6 != 0) goto LAB_0c25cb66;
           uVar3 = 4;
           uVar4 = 0x2c6b2071;
         }
-        func_0x0c06b0e8(uVar3,uVar4,0x2c6bf31a,0x2c6b3b10);
+        FUN_0c06b0e8(uVar3,uVar4,0x2c6bf31a,0x2c6b3b10);
         uVar3 = uRam200cd79c;
         uVar4 = uRam200cd7a0;
         goto LAB_0c25cb7c;
@@ -107,7 +107,7 @@ LAB_0c25cb66:
           uRam200cd6fd = 3;
         }
       }
-      func_0x0c06b0e8(6,0x2c6b2052,0x2c6bf31a,0x2c6b3b5e);
+      FUN_0c06b0e8(6,0x2c6b2052,0x2c6bf31a,0x2c6b3b5e);
       uVar7 = (uint)*(byte *)(iVar6 + 0x3c);
     }
   }

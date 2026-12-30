@@ -6,7 +6,7 @@ int translateX(undefined4 param_1,int param_2,undefined4 param_3,undefined4 para
   int iVar1;
   uint uVar2;
   
-  iVar1 = func_0x0c312630(0x200d5150,0,6,param_1,param_4);
+  iVar1 = FUN_0c312630(0x200d5150,0,6,param_1,param_4);
   if ((iVar1 == 0) || ((*(uint *)(iVar1 + 0x108) & 0x15) == 0)) {
     uVar2 = FUN_0c32448c(0x15);
     if (0xe < uVar2) {

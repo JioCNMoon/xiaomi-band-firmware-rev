@@ -19,15 +19,15 @@ undefined4 lua_Integer(int *param_1,undefined4 param_2,uint *param_3)
   
   if ((param_1 == (int *)0x0) || (puVar2 = param_3, param_3 == (uint *)0x0)) {
     puVar2 = (uint *)0x0;
-    func_0x0c064b8a(0x2c5dd0e4,0xfdb);
+    FUN_0c064b8a(0x2c5dd0e4,0xfdb);
   }
   fVar8 = 1e+06 / (float)*puVar2;
-  uVar12 = func_0x0c486028(fVar8);
-  func_0x0c06b0e8(6,0x2c5dd16c,*param_1);
+  uVar12 = FUN_0c486028(fVar8);
+  FUN_0c06b0e8(6,0x2c5dd16c,*param_1);
   iVar3 = *param_1;
   if (iVar3 == 1) {
-    func_0x0c478dc6(param_1,0);
-    func_0x0c06e82c(0x1c2);
+    FUN_0c478dc6(param_1,0);
+    FUN_0c06e82c(0x1c2);
     iVar3 = 0x2c5de644;
     iVar4 = 0;
     uVar9 = (ulonglong)(uint)fVar8;
@@ -46,9 +46,9 @@ undefined4 lua_Integer(int *param_1,undefined4 param_2,uint *param_3)
     iVar4 = 7;
 LAB_0c0576b4:
     bVar1 = *(byte *)(iVar4 * 8 + 0x2c5de644);
-    func_0x0c056742(param_1,0x40,abStack_2c,1,uVar12);
+    add_valid_device_with_rssi(param_1,0x40,abStack_2c,1,uVar12);
     abStack_2c[0] = abStack_2c[0] & 0xf0 | bVar1 & 0xf;
-    func_0x0c05683c(param_1,0x40,abStack_2c);
+    bluelet_register_hid_device(param_1,0x40,abStack_2c);
     fVar8 = 1e+06 / (float)(uVar9 >> 0x20);
     uVar7 = (uint)(0.0 < fVar8) * (int)fVar8;
     *param_3 = uVar7;
@@ -57,8 +57,8 @@ LAB_0c0576b4:
   }
   else if (iVar3 == 3) {
     piVar5 = param_1 + -0x1a;
-    func_0x0c478dc6(piVar5,0);
-    func_0x0c06e82c(0x1c2);
+    FUN_0c478dc6(piVar5,0);
+    FUN_0c06e82c(0x1c2);
     iVar3 = 0x2c5de60c;
     iVar4 = 0;
     uVar9 = (ulonglong)(uint)fVar8;
@@ -77,9 +77,9 @@ LAB_0c0576b4:
     iVar4 = 6;
 LAB_0c057760:
     bVar1 = *(byte *)(iVar4 * 8 + 0x2c5de60c);
-    func_0x0c056742(piVar5,0x42,abStack_2c,1,uVar12);
+    add_valid_device_with_rssi(piVar5,0x42,abStack_2c,1,uVar12);
     abStack_2c[0] = abStack_2c[0] & 0xf0 | bVar1 & 0xf;
-    func_0x0c05683c(piVar5,0x42,abStack_2c);
+    bluelet_register_hid_device(piVar5,0x42,abStack_2c);
     fVar8 = 1e+06 / (float)(uVar9 >> 0x20);
     uVar7 = (uint)(0.0 < fVar8) * (int)fVar8;
     *param_3 = uVar7;
@@ -90,11 +90,11 @@ LAB_0c057760:
       return 0xffffffea;
     }
     piVar5 = param_1 + -0x34;
-    func_0x0c478dc6(piVar5,0);
-    func_0x0c06e82c(0x1c2);
+    FUN_0c478dc6(piVar5,0);
+    FUN_0c06e82c(0x1c2);
   }
-  func_0x0c478dc6(piVar5,1);
-  func_0x0c06e82c(0x1c2);
+  FUN_0c478dc6(piVar5,1);
+  FUN_0c06e82c(0x1c2);
   return 0;
 }
 

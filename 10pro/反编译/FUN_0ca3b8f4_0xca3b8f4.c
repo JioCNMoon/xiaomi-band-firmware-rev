@@ -1,0 +1,324 @@
+// FUN_0ca3b8f4 @ 0xca3b8f4  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Removing unreachable block (ram,0x0ca3b9ea) */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+int * FUN_0ca3b8f4(int param_1,undefined4 param_2,int param_3)
+
+{
+  byte bVar1;
+  byte bVar2;
+  char cVar3;
+  undefined1 uVar4;
+  undefined2 uVar5;
+  undefined2 uVar6;
+  short sVar7;
+  int *piVar8;
+  int *piVar9;
+  undefined2 *puVar10;
+  int iVar11;
+  int *piVar12;
+  int *piVar13;
+  uint uVar14;
+  int *piVar15;
+  uint uVar16;
+  undefined2 unaff_r7;
+  int iVar17;
+  int iVar18;
+  int unaff_r8;
+  undefined2 *puVar19;
+  undefined4 in_cr7;
+  undefined4 in_cr11;
+  undefined4 in_cr12;
+  byte in_stack_0000036f;
+  
+  *(undefined2 *)(param_3 + 4) = unaff_r7;
+  *(undefined2 *)(param_3 + 4) = unaff_r7;
+  *(undefined2 *)(param_3 + 4) = 0;
+  *(undefined2 *)(param_3 + 4) = 0;
+  *(undefined2 *)(param_3 + 4) = 0;
+  *(undefined2 *)(param_3 + 4) = 0;
+  *(undefined2 *)(param_3 + 4) = 0;
+  *(undefined2 *)(param_3 + 4) = 0;
+  *(short *)(param_3 + 4) = (short)&stack0x00000150;
+  uVar5 = SUB42(&stack0x00000350,0);
+  *(undefined2 *)(param_3 + 4) = uVar5;
+  *(undefined2 *)(param_3 + 4) = uVar5;
+  if (param_1 != 0) {
+    *(undefined2 *)(param_3 + 4) = uVar5;
+    if (param_1 == 0) {
+      *(undefined2 *)(param_3 + 4) = uVar5;
+      piVar9 = (int *)(((uint)&stack0x000002f0 >> 0x10) << 0x18 |
+                       ((uint)&stack0x000002f0 >> 0x18) << 0x10 |
+                       ((uint)&stack0x000002f0 & 0xff) << 8 | (uint)&stack0x000002f0 >> 8 & 0xff);
+      uVar16 = (uint)in_stack_0000036f;
+      software_hlt(0x1c);
+LAB_0ca3b9d0:
+      *(short *)(param_3 + 4) = (short)(uVar16 << 10);
+      return piVar9;
+    }
+    *(undefined2 *)(param_3 + 4) = uVar5;
+  }
+  *(undefined2 *)(param_3 + 4) = uVar5;
+  piVar8 = (int *)(uint)in_stack_0000036f;
+  *(undefined2 *)(param_3 + 4) = uVar5;
+  if ((short)param_1 == 0) {
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c220) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c288) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c290) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c2a8) is written */
+    return piVar8;
+  }
+  *(undefined2 *)(param_3 + 4) = uVar5;
+  puVar10 = (undefined2 *)&stack0x00000210;
+  if (piVar8 != (int *)0x0) {
+    *(undefined2 *)(param_3 + 4) = uVar5;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+    halt_baddata();
+  }
+  do {
+    iVar11 = *piVar8;
+    iVar17 = piVar8[5];
+    piVar9 = piVar8 + 6;
+    bVar1 = *(byte *)(piVar8[1] + 0x1e);
+    uVar5 = SUB42(piVar9,0);
+    puVar10[0x10] = uVar5;
+    uVar6 = (undefined2)iVar17;
+    *(undefined2 *)(iVar11 + 4) = uVar6;
+    puVar10[0x12] = (ushort)*(byte *)(bVar1 + 0x1e);
+    *(undefined2 *)(iVar11 + 4) = uVar6;
+    puVar10[0x20] = (ushort)*(byte *)(*(int *)(puVar10 + 10) + 0x1e);
+    *(undefined2 *)(*(int *)(puVar10 + 8) + 4) = uVar6;
+    piVar15 = *(int **)(puVar10 + 0x1c);
+    puVar10[0x30] = uVar5;
+    *(short *)(*(int *)(puVar10 + 0x16) + 4) = (short)*(undefined4 *)(puVar10 + 0x1e);
+    piVar12 = *(int **)(puVar10 + 0x20);
+    iVar11 = *(int *)(puVar10 + 0x26);
+    puVar19 = puVar10 + 0x28;
+    bVar1 = *(byte *)(*(int *)(puVar10 + 0x22) + 0x1e);
+    puVar10[0x38] = (ushort)bVar1;
+    uVar6 = (undefined2)iVar11;
+    *(undefined2 *)(piVar12 + 1) = uVar6;
+    piVar12 = (int *)*piVar12;
+    *(ushort *)(iVar11 + 0x20) = (ushort)*(byte *)(bVar1 + 0x1e);
+    *(undefined2 *)(piVar12 + 1) = uVar6;
+    iVar11 = piVar12[2];
+    bVar1 = *(byte *)(*piVar12 + 0x1e);
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c220) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c288) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c290) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c2a8) is written */
+    puVar10[0x38] = (ushort)bVar1;
+    uVar6 = (undefined2)iVar11;
+    *(undefined2 *)(piVar12 + 4) = uVar6;
+    piVar13 = (int *)(uint)*(byte *)(bVar1 + 0x26);
+    puVar10[0x38] = uVar5;
+    *(undefined2 *)(piVar12 + 4) = uVar6;
+    iVar17 = piVar13[2];
+    *(undefined2 *)(*piVar13 + 4) = uVar6;
+    iVar11 = *piVar15;
+    iVar18 = piVar15[3];
+    puVar10[0x38] = uVar5;
+    uVar6 = (undefined2)iVar18;
+    *(undefined2 *)(iVar11 + 4) = uVar6;
+    *puVar19 = uVar5;
+    *(undefined2 *)(iVar11 + 4) = uVar6;
+    param_3 = *(int *)(iVar17 + 0x10);
+    iVar11 = *(int *)(iVar17 + 0x18);
+    uVar16 = *(uint *)(iVar17 + 0x1c);
+    uVar14 = uVar16 >> 0x12;
+    *(undefined2 *)(param_3 + 4) = uVar6;
+    if (uVar14 == 0) {
+      *(undefined2 *)(param_3 + 4) = uVar6;
+      coprocessor_load(0xf,in_cr7,iVar11 + 0x26c);
+LAB_0ca3bb20:
+      *puVar19 = uVar5;
+      *(undefined2 *)(param_3 + 4) = uVar6;
+      coprocessor_load(0xf,in_cr7,unaff_r8 + 0x26c);
+      *(undefined2 *)(param_3 + 4) = uVar6;
+      coprocessor_loadlong(0xf,in_cr7,unaff_r8 + 0x26c);
+      coprocessor_movefromRt(0xf,2,4,in_cr12,in_cr11);
+      iVar11 = coprocessor_movefromRt(0xf,7,4,in_cr12,in_cr11);
+      uVar5 = (undefined2)iVar11;
+      *(undefined2 *)(param_3 + 4) = uVar5;
+      puVar10[0x38] = (ushort)*(byte *)(iVar11 + 0x1f) << 0xf;
+      *(undefined2 *)(param_3 + 4) = uVar5;
+      sVar7 = (ushort)*(byte *)(iVar11 + 0x1f) * 4;
+      *(undefined2 *)(param_3 + 4) = uVar5;
+      puVar10[0x38] = sVar7;
+      *(undefined2 *)(param_3 + 4) = uVar5;
+      *(undefined2 *)(param_3 + 4) = uVar5;
+      puVar10[0x38] = sVar7;
+      *(undefined2 *)(param_3 + 4) = uVar5;
+      puVar10[0x38] = 0;
+      *(undefined2 *)(param_3 + 4) = uVar5;
+      puVar10[0x38] = sVar7;
+      *(undefined2 *)(param_3 + 4) = 0xfc;
+      puVar10[0x38] = sVar7;
+      *(undefined2 *)(param_3 + 4) = 0xf8;
+      puVar10[0x38] = sVar7;
+      *(undefined2 *)(param_3 + 4) = 0xf4;
+      puVar10[0x38] = sVar7;
+      *(undefined2 *)(param_3 + 4) = 0xf0;
+      puVar10[0x38] = 0;
+      *(undefined2 *)(param_3 + 4) = 0xf0;
+      sVar7 = (ushort)bRam00000103 * 4;
+      *(undefined2 *)(param_3 + 4) = 0xe4;
+      puVar10[0x38] = (short)((int)puVar19 >> 10);
+      *(undefined2 *)(param_3 + 4) = 0xe4;
+      puVar10[0x38] = sVar7;
+      *(undefined2 *)(param_3 + 4) = 0xe4;
+      puVar10[0x38] = sVar7;
+      *(undefined2 *)(param_3 + 4) = 0xd4;
+      bVar1 = bRam000000ef;
+      puVar10[0x38] = sVar7;
+      *(undefined2 *)(param_3 + 4) = 0xd0;
+      *(undefined2 *)(param_3 + 4) = 0xd0;
+      *(ushort *)(param_3 + 4) = (ushort)bVar1 << 2;
+      *(undefined2 *)(param_3 + 4) = 0xbc;
+      bVar2 = bRam00000053;
+      uRam00000010 = 0xbc;
+      uRam00000038 = 0x14;
+      uRam00000018 = 0xe4;
+      iVar17 = (uint)bRam00000073 * 0x400;
+      uRam000000fc = 0x54;
+      iVar11 = (int)*(short *)((uint)bRam00000053 + iVar17 + -0x48);
+      uRam00000020 = (uint)*(byte *)(iVar17 + -0x2a);
+      uVar16 = (uint)bRam00000053;
+      *(uint *)(iVar17 + -0xc) = (uint)*(byte *)(iVar17 + -0x2a);
+      *(int *)(uVar16 + 0x48) = iVar11;
+      bVar1 = uRam00000046._1_1_;
+      uVar14 = (uint)uRam00000046._1_1_;
+      *(int *)(uVar14 + 0x4c) = iVar11;
+      uRam00000080 = (uint)*(byte *)((bVar2 >> 2) + 0x1e);
+      uVar16 = (uint)(bVar1 >> 2);
+      *(int *)(uVar14 + 0x70) = iVar11;
+      iVar11 = iRam0000020c;
+      uVar4 = (undefined1)iRam0000020c;
+      uRam00000199 = uVar4;
+      *(undefined1 *)(iRam0000020c + 0x12) = *(undefined1 *)(uVar16 + 0x1e);
+      *(byte *)(*(byte *)(uVar16 + 0x1e) + 0x14) = *(byte *)(uVar16 + 0x1e);
+      uVar14 = (uint)uRam00000046._1_1_;
+      uRam000001a8 = uVar4;
+      uRamffffff39 = uVar4;
+      *(undefined1 *)(iVar11 + 0x1b) = uVar4;
+      *(undefined1 *)(uVar14 + 0x1b) = uVar4;
+      *(undefined1 *)(uVar16 + 0x1c) = *(undefined1 *)(uVar16 + 0x1e);
+      uRam00000044 = uVar4;
+      *(undefined1 *)(uRam00000046._1_1_ + 0x1d) = *(undefined1 *)(uVar16 + 0x1e);
+      uRamffffff43 = *(undefined1 *)(uVar16 + 0x1e);
+      uVar14 = (uint)uRam00000046._1_1_;
+      *(undefined1 *)(*(byte *)(uVar16 + 0x1e) + 0x1f) = uVar4;
+      iVar11 = uVar14 * 0x400;
+      bVar2 = uRam00000046._1_1_;
+      uVar16 = (uint)uRam00000046._1_1_;
+      bVar1 = *(byte *)(uVar16 + 0x1f);
+      *(ushort *)(*(byte *)(iVar11 + 0x1e) + 2) = (ushort)bVar1;
+      uRam0000009e = (ushort)bVar1;
+      *(ushort *)(iVar11 + 8) = uRam0000009e;
+      *(ushort *)(uVar16 + 0xc) = (ushort)*(byte *)(iVar11 + 0x1e);
+      *(ushort *)(bVar1 + 0x20) = uRam0000009e;
+      uRam00000048 = (ushort)*(byte *)(uVar16 * 0x400 + 0x1e);
+      uRamffffff5c = (ushort)*(byte *)(uVar16 * 0x400 + 0x1e);
+      uRamffffffec = uRam00000018;
+      uRam0000000c = uRam00000018;
+                    /* WARNING: Read-only address (ram,0x0ca3c220) is written */
+      _UNK_0ca3c220 = uRam00000018;
+                    /* WARNING: Read-only address (ram,0x0ca3c290) is written */
+      _UNK_0ca3c290 = uRam00000018;
+      sRamffffff28 = (bVar2 >> 2) - 0xac;
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c2a8) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c2a8) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c288) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c2a8) is written */
+      _UNK_0ca3c2a8 = 0xc300;
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c288) is written */
+      _UNK_0ca3c288 = uRam00000018;
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+      piVar9 = (int *)&stack0x00000410;
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+      iVar11 = (uint)*(byte *)((*(byte *)((uint)*(byte *)((bVar2 >> 2) - 0x8d) * 0x10 + 0x1f) >> 2)
+                              + 0x1f) * 4;
+      cVar3 = *(char *)(iVar11 + 0x1e);
+      sRam0ca3c134 = (short)&stack0x000002b0 + -0xe0;
+      if (piVar9 != (int *)0x0) {
+        cVar3 = *(char *)(iVar11 + 0x1e);
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+        sRam0ca3c134 = (short)&stack0x00000340;
+      }
+      if (cVar3 != '\0') {
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+        piVar9 = (int *)(int)(short)(ushort)*(byte *)(iVar11 + 0x1e);
+        sRam0ca3c134 = (short)&stack0x00000340;
+      }
+      if (*(char *)(iVar11 + 0x1e) != '\0') {
+                    /* WARNING: Bad instruction - Truncating control flow here */
+        halt_baddata();
+      }
+      return piVar9;
+    }
+    bVar1 = *(byte *)(uVar14 + 0x1e);
+    puVar10[0x38] = uVar5;
+    *(undefined2 *)(param_3 + 4) = uVar6;
+    if (uVar14 == 0) goto LAB_0ca3b9d0;
+    bVar2 = *(byte *)(iVar18 + 0x1f);
+    if (piVar9 != (int *)0x60) {
+LAB_0ca3bad0:
+      *(short *)(param_3 + 4) = (short)iVar18;
+                    /* WARNING: Bad instruction - Truncating control flow here */
+      halt_baddata();
+    }
+    uVar16 = (uint)*(byte *)(*(byte *)(bVar1 + 0x1e) + 0x1e);
+    *(undefined2 *)(param_3 + 4) = uVar6;
+    if (((int)(uint)bVar2 >> 1 & 1U) != 0) {
+      *(undefined2 *)(param_3 + 4) = uVar6;
+      if (-1 < (int)(piVar8 + -0x11)) {
+        *(undefined2 *)(param_3 + 4) = uVar6;
+        iVar18 = coprocessor_movefromRt(0xf,9,in_cr11);
+        coprocessor_movefromRt2(0xf,9,in_cr11);
+        *(short *)(param_3 + 4) = (short)iVar18;
+        goto LAB_0ca3bad0;
+      }
+      goto LAB_0ca3bb20;
+    }
+                    /* WARNING: Read-only address (ram,0x0ca3c134) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c220) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c288) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c290) is written */
+                    /* WARNING: Read-only address (ram,0x0ca3c2a8) is written */
+    bVar1 = *(byte *)(iVar18 + 0x1f);
+    *(uint *)(iVar17 + 0x20) = uVar16;
+    *(int *)(iVar17 + 0x24) = iVar11;
+    *(uint *)(iVar17 + 0x28) = (uint)bVar1;
+    *(int *)(iVar17 + 0x2c) = iVar18;
+    bVar2 = *(byte *)(uVar16 + 0x1e);
+    *puVar19 = uVar5;
+    *(undefined2 *)(param_3 + 4) = uVar6;
+    *(uint *)(iVar17 + 0x30) = (uint)bVar2;
+    *(uint **)(iVar17 + 0x34) = (uint *)(iVar17 + 0x30);
+    *(int *)(iVar17 + 0x38) = iVar18;
+    *(ushort *)(param_3 + 4) = (ushort)bVar1 << 2;
+    piVar8 = (int *)0x60;
+    puVar10 = puVar19;
+  } while( true );
+}
+
+

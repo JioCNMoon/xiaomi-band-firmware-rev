@@ -1,4 +1,4 @@
-//  @ 0xc201470  (thumb)
+// FUN_0c201470 @ 0xc201470  (thumb)
 
 void FUN_0c201470(int param_1)
 
@@ -16,13 +16,13 @@ void FUN_0c201470(int param_1)
       uStack_28 = 0x200a0204;
       uStack_20 = 0xc436481;
       uStack_14 = 0xc4364bd;
-      func_0x0c3ca7b4(auStack_34);
+      FUN_0c3ca7b4(auStack_34);
       uStack_30 = 0x250000;
-      func_0x0c3cd6a8(auStack_34);
+      FUN_0c3cd6a8(auStack_34);
     }
     else {
       uRam200ca77c = 1;
-      func_0x0c435a0c();
+      get_streamid_by_devicetype();
       FUN_0c201398();
     }
   }

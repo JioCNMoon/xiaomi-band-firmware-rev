@@ -1,4 +1,4 @@
-// animationDelay @ 0xc9cda56  (FUN_0c3a2658)
+// animationDelay @ 0xc9cda56  (thumb)
 
 undefined4
 animationDelay(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
@@ -25,7 +25,7 @@ animationDelay(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefine
       param_6 = (int)((ulonglong)lVar4 >> 0x20);
       param_5 = (int)lVar4;
       uVar2 = param_9;
-      func_0x0c67e7f8(param_5,param_6,param_9,param_10);
+      FUN_0c67e7f8(param_5,param_6,param_9,param_10);
       bStack_d = (byte)uVar2;
       if (bStack_d < 10) {
         cVar3 = bStack_d + 0x30;
@@ -42,7 +42,7 @@ animationDelay(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefine
       pcVar1 = acStack_30 + uStack_c;
       uStack_c = uStack_c + 1;
       *pcVar1 = cVar3;
-      lVar4 = func_0x0c67e7f8(param_5,param_6,param_9,param_10);
+      lVar4 = FUN_0c67e7f8(param_5,param_6,param_9,param_10);
     } while ((lVar4 != 0) && (uStack_c < 0x20));
   }
   uVar2 = alignItems(param_1,param_2,param_3,param_4,acStack_30,uStack_c,param_7,param_9,param_11,

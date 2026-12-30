@@ -1,4 +1,4 @@
-//  @ 0xc187244  (thumb)
+// FUN_0c187244 @ 0xc187244  (thumb)
 
 void FUN_0c187244(int param_1,undefined4 *param_2)
 
@@ -12,7 +12,7 @@ void FUN_0c187244(int param_1,undefined4 *param_2)
   
   if (param_2[0x19] == 0x2c672ffc) {
     func_0x0c4349c0(auStack_80,0,0x60);
-    func_0x0c2ff458(*param_2,auStack_80,0x60);
+    FUN_0c2ff458(*param_2,auStack_80,0x60);
     piVar2 = *(int **)(param_1 + 0x10);
     while ((int *)(param_1 + 0x14) != piVar2) {
       piVar4 = (int *)piVar2[4];

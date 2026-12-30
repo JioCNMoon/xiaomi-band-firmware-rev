@@ -1,4 +1,4 @@
-//  @ 0xc4662de  (thumb)
+// FUN_0c4662de @ 0xc4662de  (thumb)
 
 void FUN_0c4662de(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -136,7 +136,7 @@ void FUN_0c4662de(undefined4 *param_1,undefined4 param_2,undefined4 param_3,unde
     param_1[0x3a] = fVar15;
     param_1[0x39] = fVar16;
     param_1[0x3d] = fVar17;
-    uVar7 = func_0x0c401fe8(fVar10);
+    uVar7 = FUN_0c401fe8(fVar10);
     param_1[0x3e] = uVar7;
   }
   return;

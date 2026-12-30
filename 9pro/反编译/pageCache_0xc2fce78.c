@@ -19,7 +19,7 @@ uint pageCache(int param_1,undefined4 param_2,uint param_3,int param_4,int param
   uVar2 = 0x122;
   while( true ) {
     while( true ) {
-      func_0x0c064b8a(0x2c6f07fc,uVar2,0);
+      FUN_0c064b8a(0x2c6f07fc,uVar2,0);
 LAB_0c2fce9c:
       if (*(char *)(iVar3 + 0x23) != '\x01') {
         return 0xffffff96;
@@ -56,7 +56,7 @@ LAB_0c2fce9c:
     if (param_3 < uVar4) {
       uStack_a0 = param_3;
     }
-    uVar1 = func_0x0c46aa30(*(undefined4 *)(param_1 + 4),param_2,&uStack_a0,0);
+    uVar1 = FUN_0c46aa30(*(undefined4 *)(param_1 + 4),param_2,&uStack_a0,0);
     if ((int)uVar1 < 0) break;
     if (uStack_a0 <= uVar4) {
       if (uStack_a0 > uVar4 || uVar4 == uStack_a0) {
@@ -78,7 +78,7 @@ LAB_0c2fcfaa:
         if (0x1f < uVar4) {
           auStack_9c[0] = 0x20;
         }
-        uVar1 = func_0x0c46aa30(*(undefined4 *)(param_1 + 4),auStack_9c + 1,auStack_9c,0);
+        uVar1 = FUN_0c46aa30(*(undefined4 *)(param_1 + 4),auStack_9c + 1,auStack_9c,0);
         if ((int)uVar1 < 0) goto LAB_0c2fcfd6;
         if (uVar4 < auStack_9c[0]) break;
         uStack_a0 = uStack_a0 + auStack_9c[0];

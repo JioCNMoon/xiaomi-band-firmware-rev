@@ -1,4 +1,4 @@
-//  @ 0xc1e8960  (thumb)
+// FUN_0c1e8960 @ 0xc1e8960  (thumb)
 
 undefined4 FUN_0c1e8960(void)
 
@@ -141,7 +141,7 @@ LAB_0c1e8626:
   in_r3 = iVar7 + 2;
   goto LAB_0c1e895a;
 code_r0x0c1e870a:
-  if (puVar8 != (undefined1 *)0x0) goto code_r0x0c1e87ba;
+  if (puVar8 != (undefined1 *)0x0) goto LAB_0c1e87ba;
   for (uVar9 = 0; unaff_r6 != uVar9; uVar9 = uVar9 + 1) {
     unaff_r5[uVar9] = *(char *)(unaff_r9 + uVar9);
   }
@@ -151,7 +151,7 @@ code_r0x0c1e870a:
     unaff_r5[uVar9] = *(char *)(unaff_r9 + uVar9) + *pcVar5;
   }
   goto LAB_0c1e8626;
-code_r0x0c1e87ba:
+LAB_0c1e87ba:
   iVar7 = 0;
   while (*(int *)(unaff_r7 + 0x34) = iVar7, unaff_r6 != *(uint *)(unaff_r7 + 0x34)) {
     iVar7 = *(int *)(unaff_r7 + 0x34);

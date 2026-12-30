@@ -1,4 +1,4 @@
-//  @ 0xc1cfcf6  (thumb)
+// FUN_0c1cfcf6 @ 0xc1cfcf6  (thumb)
 
 int FUN_0c1cfcf6(int param_1,int param_2,uint param_3)
 
@@ -13,8 +13,8 @@ int FUN_0c1cfcf6(int param_1,int param_2,uint param_3)
     *(int *)(param_1 + 0x14) = iStack_14;
   }
   else {
-    func_0x0c1d7cfe(param_1,param_2,param_3 & 0xff);
-    func_0x0c1d7d80(param_1,&iStack_14);
+    min_picker(param_1,param_2,param_3 & 0xff);
+    FUN_0c1d7d80(param_1,&iStack_14);
   }
   return iStack_14;
 }

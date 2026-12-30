@@ -1,4 +1,4 @@
-//  @ 0xc0b76dc  (thumb)
+// FUN_0c0b76dc @ 0xc0b76dc  (thumb)
 
 int FUN_0c0b76dc(int param_1,int *param_2)
 
@@ -180,7 +180,7 @@ int FUN_0c0b76dc(int param_1,int *param_2)
       iVar5 = 0xffff;
     }
     piVar14[2] = iVar5;
-    func_0x0c476cc6(*(undefined4 *)(param_1 + 0x2e0),uVar23,*piVar14,iVar16);
+    FUN_0c476cc6(*(undefined4 *)(param_1 + 0x2e0),uVar23,*piVar14,iVar16);
     iVar16 = iVar16 + iVar6;
     uVar12 = uVar12 + 1;
     FUN_0c0b6dca(iVar15);

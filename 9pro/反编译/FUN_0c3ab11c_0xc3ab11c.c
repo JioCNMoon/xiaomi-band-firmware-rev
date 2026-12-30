@@ -1,4 +1,4 @@
-//  @ 0xc3ab11c  (thumb)
+// FUN_0c3ab11c @ 0xc3ab11c  (thumb)
 
 void FUN_0c3ab11c(int param_1,undefined4 param_2)
 
@@ -10,7 +10,7 @@ void FUN_0c3ab11c(int param_1,undefined4 param_2)
     *(undefined4 *)(param_1 + 0x260) = 0xffffffff;
   }
   else {
-    iVar1 = func_0x0c065b16(param_2);
+    iVar1 = FUN_0c065b16(param_2);
     if (iVar1 < 1) {
       FUN_0c398e48(2,0x2c748c18,0x2c748c0a,param_2);
     }

@@ -1,4 +1,4 @@
-//  @ 0xc3e7d8c  (thumb)
+// FUN_0c3e7d8c @ 0xc3e7d8c  (thumb)
 
 undefined4 FUN_0c3e7d8c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -13,7 +13,7 @@ undefined4 FUN_0c3e7d8c(undefined4 param_1,undefined4 param_2,undefined4 param_3
   else {
     uVar2 = *(undefined4 *)(*(int *)(iVar1 + 0x24) + 0x24);
   }
-  func_0x0c107ff0(param_1,uVar2);
+  update_bar_color(param_1,uVar2);
   return 1;
 }
 

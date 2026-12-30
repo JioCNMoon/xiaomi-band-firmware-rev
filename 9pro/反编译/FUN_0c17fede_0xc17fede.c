@@ -1,4 +1,4 @@
-//  @ 0xc17fede  (thumb)
+// FUN_0c17fede @ 0xc17fede  (thumb)
 
 int FUN_0c17fede(undefined4 *param_1,int *param_2)
 

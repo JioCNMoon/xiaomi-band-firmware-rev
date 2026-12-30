@@ -1,4 +1,4 @@
-// keepScreenOn @ 0xc6904ac  (FUN_0c3a2658)
+// keepScreenOn @ 0xc6904ac  (thumb)
 
 void keepScreenOn(int param_1,int param_2,int param_3,int param_4)
 

@@ -1,4 +1,4 @@
-//  @ 0xc289bb8  (thumb)
+// FUN_0c289bb8 @ 0xc289bb8  (thumb)
 
 void FUN_0c289bb8(void)
 
@@ -20,7 +20,7 @@ void FUN_0c289bb8(void)
   int iStack_15c;
   
   func_0x0c4349c0(auStack_178,0,0x150);
-  func_0x0c066740(auStack_178,0x150);
+  FUN_0c066740(auStack_178,0x150);
   auStack_178[0] = 0x42e02;
   uStack_170 = 0x26;
   uStack_160 = 0x32;
@@ -39,9 +39,9 @@ void FUN_0c289bb8(void)
     } while (iVar5 != 8);
     FUN_0c283f44(0x200c9828);
   }
-  iStack_164 = func_0x0c071170(0x40);
+  iStack_164 = FUN_0c071170(0x40);
   if (iStack_164 != 0) {
-    func_0x0c066740(iStack_164,0x40);
+    FUN_0c066740(iStack_164,0x40);
     iVar5 = 0x200c9670;
     iVar3 = 0;
     do {
@@ -52,14 +52,14 @@ void FUN_0c289bb8(void)
       iVar3 = iVar3 + 8;
       sStack_168 = sStack_168 + 1;
     } while (iVar3 != 0x40);
-    iStack_15c = func_0x0c1d78e8(uRam200c9694 * 0x14);
+    iStack_15c = FUN_0c1d78e8(uRam200c9694 * 0x14);
     if (iStack_15c != 0) {
-      func_0x0c066740(iStack_15c,uRam200c9694 * 0x14);
+      FUN_0c066740(iStack_15c,uRam200c9694 * 0x14);
       if (uRam200c9694 != 0) {
         iVar5 = 0x200c9670;
         for (uVar8 = 0; uVar8 < uRam200c9694; uVar8 = uVar8 + 1) {
           FUN_0c281fe0(*(undefined1 *)(iVar5 + 0x28),0x2c6c2d94);
-          iVar3 = func_0x0c3b73dc(0x2c6c1844,0x200c9671);
+          iVar3 = weatherCurrentHumidity(0x2c6c1844,0x200c9671);
           if (iVar3 == 0) {
             uVar6 = 0x2c6c385e;
             uVar2 = 0x2c6c2f36;
@@ -67,7 +67,7 @@ void FUN_0c289bb8(void)
           }
           iVar7 = uVar8 * 0x14;
           iVar4 = iStack_15c + iVar7;
-          uVar2 = func_0x0c1d78e8(iVar3 + 1);
+          uVar2 = FUN_0c1d78e8(iVar3 + 1);
           *(undefined4 *)(iVar4 + 4) = uVar2;
           iVar4 = *(int *)(iStack_15c + iVar7 + 4);
           if (iVar4 == 0) {
@@ -75,12 +75,12 @@ void FUN_0c289bb8(void)
             uVar2 = 0x2c6c2f5a;
             goto LAB_0c289c2c;
           }
-          func_0x0c066740(iVar4,iVar3 + 1);
+          FUN_0c066740(iVar4,iVar3 + 1);
           uVar2 = *(undefined4 *)(iStack_15c + iVar7 + 4);
           FUN_0c281fe0(*(undefined1 *)(iVar5 + 0x28),0x2c6c2d94);
-          iVar4 = func_0x0c3b7514(0x2c6c1844,0x200c9671,uVar2,iVar3);
+          iVar4 = weatherCurrentChanceOfRain(0x2c6c1844,0x200c9671,uVar2,iVar3);
           if (iVar3 != iVar4) {
-            func_0x0c06b0e8(3,0x2c6c2f81,0x2c68b293,0x2c6c3840);
+            FUN_0c06b0e8(3,0x2c6c2f81,0x2c68b293,0x2c6c3840);
             uVar6 = 0x2c6c385e;
             uVar2 = 0x2c6c2faa;
             goto LAB_0c289c2c;
@@ -100,22 +100,22 @@ void FUN_0c289bb8(void)
   uVar6 = 0x2c6c3998;
   uVar2 = 0x2c6c2e4b;
 LAB_0c289c2c:
-  func_0x0c06b0e8(3,uVar2,0x2c68b293,uVar6);
+  FUN_0c06b0e8(3,uVar2,0x2c68b293,uVar6);
 LAB_0c289c7e:
-  func_0x0c44f53e(auStack_178);
+  FUN_0c44f53e(auStack_178);
   if (iStack_164 != 0) {
-    func_0x0c1d8498();
+    FUN_0c1d8498();
   }
   iVar5 = 0;
   while( true ) {
     if ((int)(uint)uStack_15e <= iVar5) break;
     if (*(int *)(iVar5 * 0x14 + iStack_15c + 4) != 0) {
-      func_0x0c1d8498();
+      FUN_0c1d8498();
     }
     iVar5 = iVar5 + 1;
   }
   if (iStack_15c != 0) {
-    func_0x0c1d8498();
+    FUN_0c1d8498();
   }
   return;
 }

@@ -1,4 +1,4 @@
-// analyze_phone_send_message @ 0xc9508a8  (FUN_0c3a2658)
+// analyze_phone_send_message @ 0xc9508a8  (thumb)
 
 void analyze_phone_send_message(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 

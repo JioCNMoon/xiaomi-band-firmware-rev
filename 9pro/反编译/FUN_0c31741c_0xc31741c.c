@@ -1,4 +1,4 @@
-//  @ 0xc31741c  (thumb)
+// FUN_0c31741c @ 0xc31741c  (thumb)
 
 byte FUN_0c31741c(uint *param_1,uint *param_2)
 

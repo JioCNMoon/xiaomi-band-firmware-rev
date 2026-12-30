@@ -23,31 +23,31 @@ layoutApplyToWidget(undefined4 *param_1,undefined4 param_2,undefined4 param_3,un
   param_1[10] = param_4;
   param_1[3] = param_4;
   *param_1 = unaff_r4;
-  uVar3 = func_0x0c152346();
+  uVar3 = FUN_0c152346();
   *(undefined4 *)(unaff_r5 + 4) = uVar3;
   if (((*(int *)(unaff_r10 + 4) == -7) && (*(int *)(unaff_r10 + 0xc) == -7)) &&
      (*(int *)(unaff_r10 + 0x14) == -7)) {
-    iVar4 = func_0x0c35c2f8();
+    iVar4 = FUN_0c35c2f8();
     cVar2 = *unaff_r6;
     *(int *)(unaff_r5 + 0x2c) = iVar4;
     if (cVar2 == '\0') {
       if (iVar4 != 0) {
-        iVar4 = func_0x0c35c2f8();
+        iVar4 = FUN_0c35c2f8();
         if (*unaff_r6 != '\0') goto LAB_0c35448e;
         if (iVar4 != 0) {
-          func_0x0c35e5e0(1,0x2c709e6b,0x2c709e5a,0x99);
+          FUN_0c35e5e0(1,0x2c709e6b,0x2c709e5a,0x99);
           if (*unaff_r6 != '\0') goto LAB_0c35448e;
-          iVar5 = func_0x0c07110c(1,0x58);
+          iVar5 = FUN_0c07110c(1,0x58);
           *(int *)(unaff_r5 + 8) = iVar5;
           if (iVar5 != 0) {
             if (*unaff_r6 != '\0') goto LAB_0c35448e;
-            iVar4 = func_0x0c091b30(iVar5,iVar4);
+            iVar4 = FUN_0c091b30(iVar5,iVar4);
             if (iVar4 == 0) {
-              func_0x0c14c12c();
-              iVar4 = func_0x0c35c2f8();
+              FUN_0c14c12c();
+              iVar4 = FUN_0c35c2f8();
               if (*unaff_r6 != '\0') goto LAB_0c35448e;
               if ((iVar4 != 0) && (iVar5 = *(int *)(unaff_r5 + 8), iVar5 != 0)) {
-                iVar6 = func_0x0c0665d8(0x2c70b7e8,iVar4,4);
+                iVar6 = FUN_0c0665d8(0x2c70b7e8,iVar4,4);
                 if (iVar6 == 0) {
                   iVar4 = 1;
                   uVar3 = 0x2c;
@@ -55,8 +55,8 @@ layoutApplyToWidget(undefined4 *param_1,undefined4 param_2,undefined4 param_3,un
                 else {
                   uVar3 = 0x2734;
                 }
-                func_0x0c138714(*(undefined4 *)(iVar5 + 0x18),uVar3,iVar4);
-                func_0x0c14c12c();
+                FUN_0c138714(*(undefined4 *)(iVar5 + 0x18),uVar3,iVar4);
+                FUN_0c14c12c();
                 *(int *)(unaff_r5 + 0x48) = unaff_r5 + 0x48;
                 *(int *)(unaff_r5 + 0x4c) = unaff_r5 + 0x48;
                 iVar4 = unaff_r5 + 0x40;
@@ -88,13 +88,13 @@ layoutApplyToWidget(undefined4 *param_1,undefined4 param_2,undefined4 param_3,un
   }
   else {
 LAB_0c3543de:
-    func_0x0c14da0e();
-    func_0x0c35f0d4();
+    FUN_0c14da0e();
+    FUN_0c35f0d4();
     *unaff_r6 = '\x01';
   }
 LAB_0c35448e:
-  func_0x0c070790();
-  func_0x0c35baf8();
+  FUN_0c070790();
+  FUN_0c35baf8();
   uVar3 = 0;
   uVar7 = 6;
 LAB_0c354544:

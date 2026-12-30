@@ -21,7 +21,7 @@ uint anim_time(byte *param_1)
     }
     param_1 = pbVar8 + 1;
   } while (9 < *pbVar8 - 0x30);
-  uVar3 = func_0x0c065b16(pbVar8);
+  uVar3 = FUN_0c065b16(pbVar8);
   uVar3 = (uVar3 & 0xff) << 0x10;
   do {
     bVar1 = *pbVar8;
@@ -35,7 +35,7 @@ uint anim_time(byte *param_1)
     }
     pbVar2 = pbVar8 + 1;
   } while (9 < *pbVar8 - 0x30);
-  uVar4 = func_0x0c065b16(pbVar8);
+  uVar4 = FUN_0c065b16(pbVar8);
   uVar4 = (uVar4 & 0xff) << 8;
   uVar9 = uVar3 | 0xff000000 | uVar4;
   do {
@@ -50,7 +50,7 @@ uint anim_time(byte *param_1)
     }
     pbVar2 = pbVar8 + 1;
   } while (9 < *pbVar8 - 0x30);
-  uVar5 = func_0x0c065b16(pbVar8);
+  uVar5 = FUN_0c065b16(pbVar8);
   do {
     bVar1 = *pbVar8;
     pbVar2 = pbVar8;
@@ -63,9 +63,9 @@ uint anim_time(byte *param_1)
     }
     pbVar2 = pbVar8 + 1;
   } while (9 < *pbVar8 - 0x30);
-  uVar10 = func_0x0c066578(pbVar8,0);
-  uVar6 = func_0x0c4860d8((int)uVar10,(int)((ulonglong)uVar10 >> 0x20),0,0x406fe000);
-  iVar7 = func_0x0c48d3a4(uVar6);
+  uVar10 = FUN_0c066578(pbVar8,0);
+  uVar6 = FUN_0c4860d8((int)uVar10,(int)((ulonglong)uVar10 >> 0x20),0,0x406fe000);
+  iVar7 = FUN_0c48d3a4(uVar6);
   return uVar3 | uVar4 | uVar5 & 0xff | iVar7 << 0x18;
 }
 

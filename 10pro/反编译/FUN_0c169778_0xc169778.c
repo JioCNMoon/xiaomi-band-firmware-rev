@@ -1,4 +1,4 @@
-// FUN_0c169778 @ 0xc169778  (FUN_0c3a2658)
+// FUN_0c169778 @ 0xc169778  (thumb)
 
 void FUN_0c169778(undefined4 param_1,int param_2,undefined4 param_3)
 
@@ -16,7 +16,7 @@ void FUN_0c169778(undefined4 param_1,int param_2,undefined4 param_3)
   if (param_2 != 0) {
     func_0x0c4c8db0(auStack_104,param_3,param_2);
   }
-  func_0x0c16938c(&uStack_108,param_2 + 4U & 0xff);
+  FUN_0c16938c(&uStack_108,param_2 + 4U & 0xff);
   return;
 }
 

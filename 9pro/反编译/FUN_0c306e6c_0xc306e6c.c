@@ -1,4 +1,4 @@
-//  @ 0xc306e6c  (thumb)
+// FUN_0c306e6c @ 0xc306e6c  (thumb)
 
 short FUN_0c306e6c(int param_1)
 

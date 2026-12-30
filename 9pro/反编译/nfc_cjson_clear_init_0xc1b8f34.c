@@ -13,9 +13,9 @@ void nfc_cjson_clear_init
     }
     else {
       param_1[3] = 0;
-      iVar1 = func_0x0c064a56(param_1[2]);
+      iVar1 = FUN_0c064a56(param_1[2]);
       if (iVar1 != -1) {
-        func_0x0c2ffe20();
+        FUN_0c2ffe20();
       }
     }
   }

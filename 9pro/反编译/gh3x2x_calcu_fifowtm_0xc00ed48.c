@@ -17,7 +17,7 @@ int gh3x2x_calcu_fifowtm(byte *param_1,byte *param_2,int param_3)
     else if (((*param_1 ^ *param_2) & 0xfc) != 0) {
       return -4;
     }
-    iVar1 = func_0x0c013670(param_2,param_3);
+    iVar1 = enter_sleep(param_2,param_3);
     if ((0 < iVar1) &&
        (iVar3 = *(int *)(param_1 + 4), *(int *)(param_1 + 0x128) * (iVar1 + iVar3) < 0x3c1)) {
       iVar3 = gh3x2x_selftest(param_2,param_3,0,auStack_19,param_1 + (iVar3 + 2) * 4,

@@ -1,4 +1,4 @@
-//  @ 0xc0441f8  (thumb)
+// FUN_0c0441f8 @ 0xc0441f8  (thumb)
 
 undefined4 FUN_0c0441f8(int param_1,int param_2,int param_3,undefined4 param_4)
 
@@ -23,7 +23,7 @@ LAB_0c04420a:
       uVar4 = (uint)*pbVar2;
       if (uVar4 == 0x1f) {
         pbVar3 = (byte *)0x2c5d8d27;
-        uVar5 = func_0x0c064b8a(0x2c5da963,0x7d9,0x2c5d8d27,0x1f,param_4);
+        uVar5 = FUN_0c064b8a(0x2c5da963,0x7d9,0x2c5d8d27,0x1f,param_4);
       }
     } while ((*(int *)((int)uVar5 + 4) < 1) || (uVar4 != 3));
     uVar1 = 2;

@@ -13,7 +13,7 @@ void screen1_create(void)
   int unaff_r10;
   uint unaff_r11;
   
-  while (uVar1 = func_0x0c2ff458(), 0 < (int)uVar1) {
+  while (uVar1 = FUN_0c2ff458(), 0 < (int)uVar1) {
     *(uint *)(unaff_r7 + 0xc) = uVar1 / unaff_r11;
     *(uint *)(unaff_r7 + 8) = unaff_r11 * (uVar1 / unaff_r11) + unaff_r6;
     iVar2 = unaff_r7 + 0x18;
@@ -32,12 +32,12 @@ void screen1_create(void)
     unaff_r10 = unaff_r10 + uVar1;
   }
   FUN_0c17fdac();
-  func_0x0c2fdba4();
+  FUN_0c2fdba4();
   if (*(int *)(unaff_r7 + 0x10) * 0x50 - unaff_r10 != 0) {
-    func_0x0c06b0e8(4,0x2c67380c,0x2c670e35);
+    FUN_0c06b0e8(4,0x2c67380c,0x2c670e35);
   }
   if (*(int *)(unaff_r7 + 0x10) != unaff_r4) {
-    func_0x0c06b0e8(4,0x2c67381e,0x2c670e35);
+    FUN_0c06b0e8(4,0x2c67381e,0x2c670e35);
   }
   return;
 }

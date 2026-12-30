@@ -1,4 +1,4 @@
-// gui_release_context_resource @ 0xc03f854  (FUN_0c3a2658)
+// gui_release_context_resource @ 0xc03f854  (thumb)
 
 int gui_release_context_resource(int param_1)
 
@@ -16,15 +16,15 @@ int gui_release_context_resource(int param_1)
   if (param_1 + 0xb4 != 0) {
     iVar1 = func_0x0c04cee4(uRam200f98b0,param_1 + 0xb4,0xb0);
     if (iVar1 == 0) {
-      iVar1 = NF(0x200f917c);
-      if ((iVar1 == 0) && (iVar1 = func_0x0c03d0bc(0x200f917c), iVar1 != 0)) {
+      iVar1 = FUN_0c03d0fc(0x200f917c);
+      if ((iVar1 == 0) && (iVar1 = FUN_0c03d0bc(0x200f917c), iVar1 != 0)) {
         return iVar1;
       }
-      func_0x0c0005d8(uRam200f98b0,0,0xb0);
+      FUN_0c0005d8(uRam200f98b0,0,0xb0);
     }
     if (*(int *)(param_1 + 0xd4) != 0) {
       uStack_18 = *(undefined4 *)(param_1 + 0xfc);
-      iVar1 = func_0x0c04424c(3,&uStack_18);
+      iVar1 = FUN_0c04424c(3,&uStack_18);
       if (iVar1 != 0) {
         return iVar1;
       }
@@ -33,7 +33,7 @@ int gui_release_context_resource(int param_1)
     }
     if (*(int *)(param_1 + 0xd8) != 0) {
       auStack_14[0] = *(undefined4 *)(param_1 + 0x100);
-      iVar1 = func_0x0c04424c(3,auStack_14);
+      iVar1 = FUN_0c04424c(3,auStack_14);
       if (iVar1 != 0) {
         return iVar1;
       }
@@ -42,7 +42,7 @@ int gui_release_context_resource(int param_1)
     }
     iStack_1c = *(int *)(param_1 + 0xc4);
     if (iStack_1c != 0) {
-      iVar1 = func_0x0c04424c(3,&iStack_1c);
+      iVar1 = FUN_0c04424c(3,&iStack_1c);
       if (iVar1 != 0) {
         return iVar1;
       }

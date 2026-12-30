@@ -1,4 +1,4 @@
-// tNxb3h @ 0xc140698  (FUN_0c3a2658)
+// tNxb3h @ 0xc140698  (thumb)
 
 uint tNxb3h(undefined4 param_1,int param_2)
 
@@ -11,9 +11,9 @@ uint tNxb3h(undefined4 param_1,int param_2)
     uVar1 = 0;
   }
   else {
-    uVar1 = func_0x0c136520();
+    uVar1 = FUN_0c136520();
   }
-  iVar2 = func_0x0c136504(1);
+  iVar2 = FUN_0c136504(1);
   if (0 < iVar2) {
     uVar1 = iVar2 * 0xc4 + uVar1;
   }

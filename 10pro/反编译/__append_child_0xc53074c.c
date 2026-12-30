@@ -1,4 +1,4 @@
-// __append_child @ 0xc53074c  (FUN_0c3a2658)
+// __append_child @ 0xc53074c  (thumb)
 
 void __append_child(void)
 
@@ -49,7 +49,7 @@ void __append_child(void)
   uStack_483 = uVar6;
   uStack_47f = uVar7;
   uStack_47b = uVar8;
-  func_0x0c9a8fc8(auStack_4b0);
+  FUN_0c9a8fc8(auStack_4b0);
   return;
 }
 

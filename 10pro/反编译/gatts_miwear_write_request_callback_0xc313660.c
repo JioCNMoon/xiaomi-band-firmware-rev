@@ -1,4 +1,4 @@
-// gatts_miwear_write_request_callback @ 0xc313660  (FUN_0c3a2658)
+// gatts_miwear_write_request_callback @ 0xc313660  (thumb)
 
 undefined8 gatts_miwear_write_request_callback(void)
 
@@ -8,7 +8,7 @@ undefined8 gatts_miwear_write_request_callback(void)
   int iStack_1c;
   int iStack_18;
   
-  func_0x0c1315c8(&uStack_20,0);
+  FUN_0c1315c8(&uStack_20,0);
   uVar1 = iStack_18 / 1000;
   return CONCAT44(((iStack_1c +
                    ((((iStack_1c << 5 | uStack_20 >> 0x1b) - iStack_1c) -

@@ -4,7 +4,7 @@ void timer_show_main_page(undefined4 param_1,undefined4 param_2,undefined4 param
 
 {
   update_bar_color(param_1,param_3);
-  control_btn_click_handler(param_1,0xfffffffe,param_2);
+  FUN_0c1097be(param_1,0xfffffffe,param_2);
   return;
 }
 

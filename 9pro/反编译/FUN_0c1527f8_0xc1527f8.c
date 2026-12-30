@@ -1,4 +1,4 @@
-//  @ 0xc1527f8  (thumb)
+// FUN_0c1527f8 @ 0xc1527f8  (thumb)
 
 undefined4 FUN_0c1527f8(undefined4 param_1,undefined4 param_2,uint param_3)
 
@@ -25,7 +25,7 @@ undefined4 FUN_0c1527f8(undefined4 param_1,undefined4 param_2,uint param_3)
     }
   }
   else {
-    uVar1 = func_0x0c486638(param_3,uVar2);
+    uVar1 = FUN_0c486638(param_3,uVar2);
   }
   *unaff_r4 = uVar1;
   return 0;

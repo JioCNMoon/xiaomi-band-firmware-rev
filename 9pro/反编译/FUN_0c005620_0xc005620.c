@@ -1,4 +1,4 @@
-//  @ 0xc005620  (thumb)
+// FUN_0c005620 @ 0xc005620  (thumb)
 
 void FUN_0c005620(undefined4 param_1,uint param_2)
 
@@ -17,7 +17,7 @@ void FUN_0c005620(undefined4 param_1,uint param_2)
       uRam40080008 = 0x200;
     }
     if (param_2 == 0) {
-      func_0x0c009738(1);
+      FUN_0c009738(1);
       iVar1 = extraout_r1;
       if (bRam20082c97 == 4) {
         unaff_r4 = 0x20000;

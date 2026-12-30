@@ -1,4 +1,4 @@
-//  @ 0xc3d4f44  (thumb)
+// FUN_0c3d4f44 @ 0xc3d4f44  (thumb)
 
 void FUN_0c3d4f44(int param_1,int param_2)
 
@@ -19,7 +19,7 @@ void FUN_0c3d4f44(int param_1,int param_2)
     uVar2 = 99999;
 LAB_0c3d4fb8:
     FUN_0c3d4528(param_1,uVar2,uVar4);
-    func_0x0c3d2d40();
+    FUN_0c3d2d40();
   }
   else {
     if (uVar1 < 0x2309) {
@@ -58,7 +58,7 @@ LAB_0c3d4fb6:
         goto LAB_0c3d4f94;
       }
     }
-    func_0x0c06b0e8(6,0x2c75220a,0x2c69dc67,0x2c753d93,uVar1);
+    FUN_0c06b0e8(6,0x2c75220a,0x2c69dc67,0x2c753d93,uVar1);
   }
   return;
 }

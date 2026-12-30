@@ -1,4 +1,4 @@
-// small_work_cb @ 0xc9527bc  (FUN_0c3a2658)
+// small_work_cb @ 0xc9527bc  (thumb)
 
 void small_work_cb(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 

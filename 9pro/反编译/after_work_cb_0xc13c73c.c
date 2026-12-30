@@ -8,7 +8,7 @@ undefined4 after_work_cb(void)
   int unaff_r6;
   int unaff_r8;
   
-  on_create();
+  FUN_0c12d600();
   *(int *)(unaff_r8 + 0x2ac) = unaff_r4;
   *(uint *)(unaff_r4 + 0x1bc) = unaff_r5;
   *(uint *)(unaff_r4 + 0x1c0) = unaff_r5;

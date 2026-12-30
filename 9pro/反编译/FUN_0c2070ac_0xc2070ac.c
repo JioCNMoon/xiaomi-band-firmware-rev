@@ -1,4 +1,4 @@
-//  @ 0xc2070ac  (thumb)
+// FUN_0c2070ac @ 0xc2070ac  (thumb)
 
 int FUN_0c2070ac(int param_1)
 

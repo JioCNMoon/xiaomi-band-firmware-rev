@@ -1,4 +1,4 @@
-//  @ 0xc0deaf2  (thumb)
+// FUN_0c0deaf2 @ 0xc0deaf2  (thumb)
 
 void FUN_0c0deaf2(int *param_1,int param_2)
 

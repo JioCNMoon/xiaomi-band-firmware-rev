@@ -1,4 +1,4 @@
-//  @ 0xc1c196c  (thumb)
+// FUN_0c1c196c @ 0xc1c196c  (thumb)
 
 char FUN_0c1c196c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

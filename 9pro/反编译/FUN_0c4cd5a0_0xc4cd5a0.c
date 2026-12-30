@@ -1,4 +1,4 @@
-//  @ 0xc4cd5a0  (thumb)
+// FUN_0c4cd5a0 @ 0xc4cd5a0  (thumb)
 
 uint FUN_0c4cd5a0(void)
 
@@ -17,10 +17,10 @@ uint FUN_0c4cd5a0(void)
   uVar4 = 0xffff;
   iVar3 = iRam200aef68;
   do {
-    iVar1 = func_0x0c4ca3c4();
+    iVar1 = FUN_0c4ca3c4();
     uVar5 = uVar4;
     if (iVar1 == 1) {
-      uVar4 = func_0x0c4ca3d0();
+      uVar4 = FUN_0c4ca3d0();
     }
     do {
       iVar6 = iVar3 + 0x330;

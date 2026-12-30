@@ -1,4 +1,4 @@
-// intFai @ 0xc1ca824  (FUN_0c3a2658)
+// intFai @ 0xc1ca824  (thumb)
 
 int * intFai(undefined4 param_1,undefined4 param_2,int *param_3,int param_4)
 
@@ -19,7 +19,7 @@ int * intFai(undefined4 param_1,undefined4 param_2,int *param_3,int param_4)
       return piVar1;
     }
   }
-  piVar1 = (int *)FUN_0c1ca20c(param_1,0x2cc04920,param_3,uVar2,param_4);
+  piVar1 = (int *)ActResBP(param_1,0x2cc04920,param_3,uVar2,param_4);
   return piVar1;
 }
 

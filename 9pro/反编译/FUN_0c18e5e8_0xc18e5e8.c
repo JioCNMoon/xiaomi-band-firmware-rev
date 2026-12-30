@@ -1,4 +1,4 @@
-//  @ 0xc18e5e8  (thumb)
+// FUN_0c18e5e8 @ 0xc18e5e8  (thumb)
 
 void FUN_0c18e5e8(void)
 
@@ -8,10 +8,10 @@ void FUN_0c18e5e8(void)
   uint uStack00000000;
   
   uStack00000000 = in_r3;
-  func_0x0c45ccd0();
+  FUN_0c45ccd0();
   FUN_0c187d40();
   uStack00000000 = (uint)*(byte *)(unaff_r7 + 0x1c);
-  func_0x0c06b0e8(7,0x2c6728e1,0x2c6710f8,*(undefined4 *)(unaff_r7 + 0xc));
+  FUN_0c06b0e8(7,0x2c6728e1,0x2c6710f8,*(undefined4 *)(unaff_r7 + 0xc));
   return;
 }
 

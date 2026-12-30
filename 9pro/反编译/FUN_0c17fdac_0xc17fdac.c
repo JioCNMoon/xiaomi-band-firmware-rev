@@ -1,4 +1,4 @@
-//  @ 0xc17fdac  (thumb)
+// FUN_0c17fdac @ 0xc17fdac  (thumb)
 
 void FUN_0c17fdac(void)
 

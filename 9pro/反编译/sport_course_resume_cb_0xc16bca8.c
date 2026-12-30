@@ -52,8 +52,8 @@ undefined8 sport_course_resume_cb(undefined4 param_1,undefined4 param_2)
           FUN_0c14c0d0(param_1,iVar5,(int)uVar10,iVar3);
           if (iVar5 == 6) break;
           if (iVar5 != 3) {
-            iVar3 = on_signal(param_1,iVar5,(int)uVar9,iVar2,*(undefined4 *)(iVar6 + 4),puVar12,
-                              uVar11,0x4007);
+            iVar3 = FUN_0c156150(param_1,iVar5,(int)uVar9,iVar2,*(undefined4 *)(iVar6 + 4),puVar12,
+                                 uVar11,0x4007);
             if (iVar3 < 0) break;
           }
           uVar7 = uVar7 + 1;

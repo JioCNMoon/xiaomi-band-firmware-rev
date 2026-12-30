@@ -48,20 +48,20 @@ void power_consumption(undefined4 *param_1,int param_2,byte *param_3,int param_4
           puVar3 = puVar3 + 1;
           pbVar12 = pbVar12 + 4;
         }
-        func_0x0c066740((int)param_1 + param_4,param_2 - param_4);
+        FUN_0c066740((int)param_1 + param_4,param_2 - param_4);
         param_3 = param_3 + param_4;
         param_1 = (undefined4 *)((int)param_1 + param_2);
       }
     }
     else if (param_4 == param_2) {
-      func_0x0c1ba740(param_1,param_3,
-                      param_4 * (((uint)*(ushort *)((int)param_5 + 2) << 0x10) >> 0x15));
+      watch_breath(param_1,param_3,param_4 * (((uint)*(ushort *)((int)param_5 + 2) << 0x10) >> 0x15)
+                  );
     }
     else {
       for (iVar11 = 0; iVar11 < (int)(uint)(*(ushort *)((int)param_5 + 2) >> 5); iVar11 = iVar11 + 1
           ) {
-        func_0x0c1ba740(param_1,param_3,((uint)(*param_5 << 0xb) >> 0x15) << 2);
-        func_0x0c066740((int)param_1 + param_4,param_2 - param_4);
+        watch_breath(param_1,param_3,((uint)(*param_5 << 0xb) >> 0x15) << 2);
+        FUN_0c066740((int)param_1 + param_4,param_2 - param_4);
         param_3 = param_3 + param_4;
         param_1 = (undefined4 *)((int)param_1 + param_2);
       }
@@ -100,7 +100,7 @@ void power_consumption(undefined4 *param_1,int param_2,byte *param_3,int param_4
           puVar3 = puVar3 + 1;
           pbVar12 = pbVar12 + 4;
         }
-        func_0x0c066740((int)param_1 + param_4,param_2 - param_4);
+        FUN_0c066740((int)param_1 + param_4,param_2 - param_4);
         param_3 = param_3 + param_4;
         param_1 = (undefined4 *)((int)param_1 + param_2);
       }
@@ -135,7 +135,7 @@ void power_consumption(undefined4 *param_1,int param_2,byte *param_3,int param_4
           puVar3 = puVar3 + 1;
           pbVar12 = pbVar12 + 4;
         }
-        func_0x0c066740((int)param_1 + param_4,param_2 - param_4);
+        FUN_0c066740((int)param_1 + param_4,param_2 - param_4);
         param_3 = param_3 + param_4;
         param_1 = (undefined4 *)((int)param_1 + param_2);
       }

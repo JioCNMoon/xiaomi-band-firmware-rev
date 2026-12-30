@@ -1,4 +1,4 @@
-//  @ 0xc36e688  (thumb)
+// FUN_0c36e688 @ 0xc36e688  (thumb)
 
 void FUN_0c36e688(undefined4 param_1)
 
@@ -18,10 +18,10 @@ void FUN_0c36e688(undefined4 param_1)
      (iVar1 = (**(code **)(*piVar2 + 0x84))
                         (piVar2,0x2714,auStack_1c,*(code **)(*piVar2 + 0x84),uVar3,uVar4),
      iVar1 != 0)) {
-    func_0x0c14dd80(param_1);
+    FUN_0c14dd80(param_1);
   }
   else {
-    func_0x0c14ea7a(param_1,auStack_1c[0]);
+    FUN_0c14ea7a(param_1,auStack_1c[0]);
   }
   return;
 }

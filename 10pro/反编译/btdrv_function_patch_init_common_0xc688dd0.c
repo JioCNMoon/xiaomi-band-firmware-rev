@@ -1,4 +1,4 @@
-// btdrv_function_patch_init_common @ 0xc688dd0  (FUN_0c3a2658)
+// btdrv_function_patch_init_common @ 0xc688dd0  (thumb)
 
 void btdrv_function_patch_init_common(void)
 
@@ -8,7 +8,7 @@ void btdrv_function_patch_init_common(void)
   int iVar3;
   int iVar4;
   
-  piVar1 = (int *)func_0x0c688e80();
+  piVar1 = (int *)FUN_0c688e80();
   iVar2 = *piVar1;
   if (iVar2 != 0) {
     if (((((*(char *)(iVar2 + 0x20) != 'G') || (*(char *)(iVar2 + 0x21) != 'N')) ||
@@ -40,7 +40,7 @@ LAB_0c67efbc:
         goto LAB_0c67efbc;
       }
       if (iVar3 == 0) {
-        func_0x0c689458();
+        FUN_0c689458();
         return;
       }
     }

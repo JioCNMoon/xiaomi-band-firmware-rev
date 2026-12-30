@@ -1,4 +1,4 @@
-// rest_total_label @ 0xc2d47fc  (FUN_0c3a2658)
+// rest_total_label @ 0xc2d47fc  (thumb)
 
 undefined4 rest_total_label(int *param_1,int *param_2)
 

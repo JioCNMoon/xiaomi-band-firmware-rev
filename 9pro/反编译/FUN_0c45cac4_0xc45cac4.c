@@ -1,4 +1,4 @@
-//  @ 0xc45cac4  (thumb)
+// FUN_0c45cac4 @ 0xc45cac4  (thumb)
 
 void FUN_0c45cac4(byte *param_1,ushort *param_2)
 

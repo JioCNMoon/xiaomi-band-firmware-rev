@@ -1,4 +1,4 @@
-//  @ 0xc3642a0  (thumb)
+// FUN_0c3642a0 @ 0xc3642a0  (thumb)
 
 void FUN_0c3642a0(int param_1,int param_2,undefined1 param_3)
 
@@ -8,7 +8,7 @@ void FUN_0c3642a0(int param_1,int param_2,undefined1 param_3)
   
   *(undefined1 *)(param_1 + 0x20) = param_3;
   if ((*(int *)(param_1 + 0x10) == 8) && (*(int *)(param_1 + 0x18) != 0)) {
-    func_0x0c070790();
+    FUN_0c070790();
     *(undefined4 *)(param_1 + 0x18) = 0;
   }
   cVar1 = *(char *)(param_2 + 4);

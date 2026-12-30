@@ -1,8 +1,9 @@
-// FUN_0c022462 @ 0xc022462  (FUN_0c3a2658)
+// FUN_0c022462 @ 0xc022462  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c02246c) */
 
-undefined4 FUN_0c022462(undefined4 param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
+undefined4
+FUN_0c022462(undefined4 param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
 
 {
   undefined4 unaff_r4;

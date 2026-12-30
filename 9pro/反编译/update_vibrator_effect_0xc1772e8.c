@@ -25,7 +25,7 @@ update_vibrator_effect
   undefined4 uStack_34;
   
   uVar9 = (ulonglong)(param_7 + 0x1f);
-  uVar8 = func_0x0c15235c();
+  uVar8 = FUN_0c15235c();
   iVar1 = (int)uVar8;
   if (iVar1 != 0) {
     uVar5 = *param_6;
@@ -36,7 +36,7 @@ update_vibrator_effect
     else {
       uVar7 = *(undefined8 *)(param_6 + 2);
     }
-    iVar2 = func_0x0c16aa6c(param_1,(int)((ulonglong)uVar8 >> 0x20),uVar5,uVar6,uVar9);
+    iVar2 = FUN_0c16aa6c(param_1,(int)((ulonglong)uVar8 >> 0x20),uVar5,uVar6,uVar9);
     if (iVar2 == 0) {
       iVar2 = *(int *)(iVar1 + 8);
       while( true ) {
@@ -66,16 +66,16 @@ update_vibrator_effect
         }
         uStack_38 = param_3;
         uStack_34 = param_4;
-        uVar8 = func_0x0c15e46c(param_1,iVar3,uVar5,uVar6,uVar7,3,&piStack_48);
+        uVar8 = sport_set_algo_stop_args(param_1,iVar3,uVar5,uVar6,uVar7,3,&piStack_48);
         iVar3 = (int)((ulonglong)uVar8 >> 0x20);
-        func_0x0c14c0d0(param_1,iVar3,piStack_48,uStack_44);
+        FUN_0c14c0d0(param_1,iVar3,piStack_48,uStack_44);
         if (param_7 == 0) {
-          func_0x0c14c0d0(param_1,extraout_r1,piStack_40,uStack_3c);
+          FUN_0c14c0d0(param_1,extraout_r1,piStack_40,uStack_3c);
         }
         iVar4 = *(int *)(iVar2 + 4);
-        bt_status_handler(*(undefined4 *)(param_1 + 0x18),iVar2 + -0x10);
+        FUN_0c1772b4(*(undefined4 *)(param_1 + 0x18),iVar2 + -0x10);
         if (iVar3 == 6) break;
-        func_0x0c14c0d0(param_1,extraout_r1_00,(int)uVar8,iVar3);
+        FUN_0c14c0d0(param_1,extraout_r1_00,(int)uVar8,iVar3);
         iVar2 = iVar4;
       }
       return uVar8;

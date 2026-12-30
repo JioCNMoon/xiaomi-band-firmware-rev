@@ -1,4 +1,4 @@
-//  @ 0xc21ebac  (thumb)
+// FUN_0c21ebac @ 0xc21ebac  (thumb)
 
 void FUN_0c21ebac(void)
 
@@ -8,7 +8,7 @@ void FUN_0c21ebac(void)
   
   func_0x0c4349c0(auStack_34,0,0x2c);
   uStack_30 = 0x10001;
-  func_0x0c3ca7b4(auStack_34);
+  FUN_0c3ca7b4(auStack_34);
   return;
 }
 

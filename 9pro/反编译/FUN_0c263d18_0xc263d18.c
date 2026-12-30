@@ -1,4 +1,4 @@
-//  @ 0xc263d18  (thumb)
+// FUN_0c263d18 @ 0xc263d18  (thumb)
 
 void FUN_0c263d18(undefined4 *param_1,undefined4 param_2)
 
@@ -25,7 +25,7 @@ void FUN_0c263d18(undefined4 *param_1,undefined4 param_2)
   FUN_0c263c34(*param_1,param_1[7],uVar3,1);
   iVar4 = FUN_0c25f86a(param_2,0x26);
   if (iVar4 != 0) {
-    func_0x0c3b466c(0xf0009,param_1,1);
+    bg_img_opa(0xf0009,param_1,1);
   }
   return;
 }

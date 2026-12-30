@@ -1,4 +1,4 @@
-//  @ 0xc36e828  (thumb)
+// FUN_0c36e828 @ 0xc36e828  (thumb)
 
 undefined8 FUN_0c36e828(void)
 

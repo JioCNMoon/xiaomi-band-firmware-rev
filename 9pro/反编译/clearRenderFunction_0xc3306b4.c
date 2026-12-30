@@ -19,7 +19,7 @@ void clearRenderFunction(int param_1)
     FUN_0c32934c();
   }
   FUN_0c32914c();
-  func_0x0c070790(*(undefined4 *)(unaff_r7 + 0xc));
+  FUN_0c070790(*(undefined4 *)(unaff_r7 + 0xc));
   return;
 }
 

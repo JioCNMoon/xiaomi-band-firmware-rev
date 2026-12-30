@@ -1,4 +1,4 @@
-//  @ 0xc29ebac  (thumb)
+// FUN_0c29ebac @ 0xc29ebac  (thumb)
 
 void FUN_0c29ebac(void)
 
@@ -10,7 +10,7 @@ void FUN_0c29ebac(void)
   
   uVar1 = *unaff_r5;
   *unaff_r6 = unaff_r4;
-  func_0x0c1f1558(uVar1);
+  FUN_0c1f1558(uVar1);
   return;
 }
 

@@ -1,4 +1,4 @@
-// FUN_0c14659c @ 0xc14659c  (FUN_0c3a2658)
+// FUN_0c14659c @ 0xc14659c  (thumb)
 
 void FUN_0c14659c(void)
 
@@ -11,10 +11,10 @@ void FUN_0c14659c(void)
   uint uStack_18;
   undefined4 uStack_14;
   
-  func_0x0c0ee1f4(&uStack_18);
+  FUN_0c0ee1f4(&uStack_18);
   uRam200f6310 = uStack_18;
   uRam200f6314 = uStack_14;
-  uVar5 = func_0x0c14a268(uStack_18,uStack_14,1);
+  uVar5 = FUN_0c14a268(uStack_18,uStack_14,1);
   uVar3 = (uint)(uVar5 >> 0x20);
   if (uVar5 != 0) {
     bVar4 = uRam200c89e8 <= (uint)uVar5;
@@ -23,7 +23,7 @@ void FUN_0c14659c(void)
       uVar1 = uVar5;
     }
     lVar2 = uVar1 + CONCAT44(uStack_14,uStack_18);
-    func_0x0c0ee324((int)lVar2,(int)((ulonglong)lVar2 >> 0x20),uVar3 - !bVar4);
+    FUN_0c0ee324((int)lVar2,(int)((ulonglong)lVar2 >> 0x20),uVar3 - !bVar4);
     uRam200f6308 = (int)uVar1;
     return;
   }

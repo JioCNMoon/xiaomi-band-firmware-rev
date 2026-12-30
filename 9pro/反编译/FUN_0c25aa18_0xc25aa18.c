@@ -1,4 +1,4 @@
-//  @ 0xc25aa18  (thumb)
+// FUN_0c25aa18 @ 0xc25aa18  (thumb)
 
 void FUN_0c25aa18(void)
 
@@ -12,7 +12,7 @@ void FUN_0c25aa18(void)
     *(undefined4 *)(iVar1 + 0x8c) = 0;
     uRam200cd704 = 0;
     uRam200cd700 = 0;
-    func_0x0c06b0e8(6,0x2c6b14f3,0x2c6bf31a,0x2c6b3838);
+    FUN_0c06b0e8(6,0x2c6b14f3,0x2c6bf31a,0x2c6b3838);
     FUN_0c2588b4();
   }
   return;

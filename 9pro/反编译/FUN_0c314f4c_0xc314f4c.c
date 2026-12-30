@@ -1,4 +1,4 @@
-//  @ 0xc314f4c  (thumb)
+// FUN_0c314f4c @ 0xc314f4c  (thumb)
 
 int FUN_0c314f4c(int param_1,int param_2,undefined4 param_3,int param_4)
 
@@ -7,7 +7,7 @@ int FUN_0c314f4c(int param_1,int param_2,undefined4 param_3,int param_4)
   undefined4 uVar2;
   byte bVar3;
   
-  iVar1 = func_0x0c071170(7);
+  iVar1 = FUN_0c071170(7);
   func_0x0c4349c0(iVar1,0,7);
   if (param_4 == -0x7ee8fbf6) {
     *(undefined1 *)(iVar1 + 6) = 0xd;

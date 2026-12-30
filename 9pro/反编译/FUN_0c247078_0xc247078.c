@@ -1,4 +1,4 @@
-//  @ 0xc247078  (thumb)
+// FUN_0c247078 @ 0xc247078  (thumb)
 
 void FUN_0c247078(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -20,10 +20,10 @@ void FUN_0c247078(undefined4 *param_1,undefined4 param_2,undefined4 param_3,unde
   param_1[10] = param_2;
   param_1[0xb] = param_4;
   param_1[0xc] = unaff_r6;
-  uRam200cc990 = func_0x0c0645e0(0x2c6ac05c);
-  uRam200cc9c4 = func_0x0c0645e0(0x2c6ac072);
-  uRam200cc9c8 = func_0x0c0645e0(0x2c6ac087);
-  uRam200cc98c = func_0x0c0645e0(0x2c6a8bdd);
+  uRam200cc990 = FUN_0c0645e0(0x2c6ac05c);
+  uRam200cc9c4 = FUN_0c0645e0(0x2c6ac072);
+  uRam200cc9c8 = FUN_0c0645e0(0x2c6ac087);
+  uRam200cc98c = FUN_0c0645e0(0x2c6a8bdd);
   return;
 }
 

@@ -1,4 +1,4 @@
-// app_verify_info @ 0xc0e0148  (FUN_0c3a2658)
+// app_verify_info @ 0xc0e0148  (thumb)
 
 undefined4 app_verify_info(int param_1,int param_2)
 

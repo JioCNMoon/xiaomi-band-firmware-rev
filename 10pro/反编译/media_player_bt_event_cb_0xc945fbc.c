@@ -1,4 +1,4 @@
-// media_player_bt_event_cb @ 0xc945fbc  (FUN_0c3a2658)
+// media_player_bt_event_cb @ 0xc945fbc  (thumb)
 
 undefined4 media_player_bt_event_cb(int param_1)
 

@@ -15,7 +15,7 @@ void render_sport_list_item(int param_1)
       *(int *)(iVar2 + 0x14) = *(int *)(iVar2 + 0x14) + -1;
       return;
     }
-    func_0x0c1d8498(*(undefined4 *)(iVar2 + 4));
+    FUN_0c1d8498(*(undefined4 *)(iVar2 + 4));
     uVar1 = *(undefined4 *)(param_1 + 0x14);
   }
   else {
@@ -24,7 +24,7 @@ void render_sport_list_item(int param_1)
     }
     uVar1 = *(undefined4 *)(param_1 + 8);
   }
-  func_0x0c1d8498(uVar1);
+  FUN_0c1d8498(uVar1);
   return;
 }
 

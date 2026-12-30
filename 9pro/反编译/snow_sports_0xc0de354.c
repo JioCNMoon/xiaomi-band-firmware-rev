@@ -25,7 +25,7 @@ void snow_sports(int param_1,int param_2,int param_3,int param_4)
   puVar9 = (undefined4 *)(param_3 + -4);
   for (iVar11 = 0; iVar11 < param_4; iVar11 = iVar11 + 1) {
     puVar9 = puVar9 + 1;
-    func_0x0c066740(*puVar9,iVar13);
+    FUN_0c066740(*puVar9,iVar13);
     piVar14 = (int *)(iVar12 + 0x30);
     iVar8 = *piVar14;
     for (iVar6 = 0; iVar6 < iVar7; iVar6 = iVar6 + 1) {

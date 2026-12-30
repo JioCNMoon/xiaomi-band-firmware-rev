@@ -1,10 +1,10 @@
-// FUN_0c13edc8 @ 0xc13edc8  (FUN_0c3a2658)
+// FUN_0c13edc8 @ 0xc13edc8  (thumb)
 
 void FUN_0c13edc8(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
   if (uRam200f55a8 == 0) {
-    func_0x0c12d368(0x200f55a8,4,param_3,0,param_4);
+    FUN_0c12d368(0x200f55a8,4,param_3,0,param_4);
     uRam200f55a8 = uRam200f55a8 +
                    (uint)((ulonglong)(uRam200f55a8 >> 10) * 0x44b83 >> 0x27) * -2000000000;
     if (uRam200f55a8 < 1000000000) {

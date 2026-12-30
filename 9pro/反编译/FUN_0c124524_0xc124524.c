@@ -1,4 +1,4 @@
-//  @ 0xc124524  (thumb)
+// FUN_0c124524 @ 0xc124524  (thumb)
 
 int FUN_0c124524(int param_1,int *param_2)
 
@@ -28,7 +28,7 @@ int FUN_0c124524(int param_1,int *param_2)
       else {
         iVar2 = iVar2 + 0x18;
       }
-      func_0x0c134a3c(param_1,iVar2,&iStack_18,&UNK_0c1a357d);
+      render_devices_view_sync(param_1,iVar2,&iStack_18,&UNK_0c1a357d);
       if (iStack_14 == 0) {
         iStack_18 = -1;
         *(undefined4 *)(param_1 + 0x820) = 0xffffffff;

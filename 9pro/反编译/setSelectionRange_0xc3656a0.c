@@ -16,11 +16,11 @@ undefined4 setSelectionRange(undefined4 *param_1,undefined4 param_2,undefined4 p
   }
   else {
     if ((*(char *)(param_1 + 1) == '\x02') &&
-       (iVar1 = func_0x0c06683a(*param_1,0x2c711fdc), iVar1 != 0)) {
+       (iVar1 = FUN_0c06683a(*param_1,0x2c711fdc), iVar1 != 0)) {
       uVar2 = func_0x0c434888(param_2);
-      func_0x0c0781a8(&bStack_24,param_2,uVar2);
-      uVar2 = func_0x0c07833a(&bStack_24,0x2c65f041);
-      func_0x0c07833a(uVar2,*param_1);
+      FUN_0c0781a8(&bStack_24,param_2,uVar2);
+      uVar2 = FUN_0c07833a(&bStack_24,0x2c65f041);
+      FUN_0c07833a(uVar2,*param_1);
       puVar3 = puStack_1c;
       if (-1 < (int)((uint)bStack_24 << 0x1f)) {
         puVar3 = auStack_23;
@@ -30,7 +30,7 @@ undefined4 setSelectionRange(undefined4 *param_1,undefined4 param_2,undefined4 p
         puStack_1c = auStack_23;
       }
       FUN_0c36552c(param_4,puStack_1c);
-      func_0x0c0761d8(&bStack_24);
+      FUN_0c0761d8(&bStack_24);
     }
     uVar2 = 1;
   }

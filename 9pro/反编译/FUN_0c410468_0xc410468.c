@@ -1,9 +1,9 @@
-//  @ 0xc410468  (thumb)
+// FUN_0c410468 @ 0xc410468  (thumb)
 
 void FUN_0c410468(undefined4 param_1,undefined4 param_2)
 
 {
-  func_0x0c18b3e0(2,0x2c7648a2,0x2c764896,0x49,0x2c7648a2,param_2);
+  city_list_create(2,0x2c7648a2,0x2c764896,0x49,0x2c7648a2,param_2);
   uRam200d7578 = 0;
   uRam200d792c = 0;
   uRam200d7928 = 0;

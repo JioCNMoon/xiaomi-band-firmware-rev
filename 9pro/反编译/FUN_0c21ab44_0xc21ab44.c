@@ -1,4 +1,4 @@
-//  @ 0xc21ab44  (thumb)
+// FUN_0c21ab44 @ 0xc21ab44  (thumb)
 
 void FUN_0c21ab44(int *param_1)
 
@@ -15,10 +15,10 @@ void FUN_0c21ab44(int *param_1)
       piRam200a35d0[1] = param_1[2];
       piVar2 = piRam200a35d0;
       if (iRam200a35c0 == 0) {
-        func_0x0c06b0e8(4,0x2c69aa51,0x2c6ea7f5,0x2c69c112);
+        FUN_0c06b0e8(4,0x2c69aa51,0x2c6ea7f5,0x2c69c112);
       }
       else {
-        iVar3 = func_0x0c220ff0(iRam200a35c0,piRam200a35d0);
+        iVar3 = FUN_0c220ff0(iRam200a35c0,piRam200a35d0);
         iVar1 = iRam200a35c0;
         if (iVar3 != 0) {
           if (*(short *)(iRam200a35c4 + 0x16) == 2) {
@@ -30,7 +30,7 @@ void FUN_0c21ab44(int *param_1)
             iStack_2c = *piVar2;
           }
           iStack_28 = piVar2[1];
-          func_0x0c1c0ad4(iVar1,0x32,&iStack_2c);
+          FUN_0c1c0ad4(iVar1,0x32,&iStack_2c);
           (*pcRam200a1d54)(*(undefined4 *)(iRam200a35c4 + 0x14));
         }
       }

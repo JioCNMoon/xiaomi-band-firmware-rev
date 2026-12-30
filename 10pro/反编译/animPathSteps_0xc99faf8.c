@@ -1,4 +1,4 @@
-// animPathSteps @ 0xc99faf8  (FUN_0c3a2658)
+// animPathSteps @ 0xc99faf8  (thumb)
 
 void animPathSteps(int param_1,undefined1 param_2)
 

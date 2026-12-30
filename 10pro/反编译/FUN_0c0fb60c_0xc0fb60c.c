@@ -1,4 +1,4 @@
-// FUN_0c0fb60c @ 0xc0fb60c  (FUN_0c3a2658)
+// FUN_0c0fb60c @ 0xc0fb60c  (thumb)
 
 uint FUN_0c0fb60c(int param_1,undefined8 *param_2)
 
@@ -19,9 +19,9 @@ uint FUN_0c0fb60c(int param_1,undefined8 *param_2)
   *(undefined4 *)((int)param_2 + 0x1c) = 0;
   *(undefined4 *)(param_2 + 4) = *(undefined4 *)(iVar5 + 0xa4);
   *(undefined4 *)((int)param_2 + 0x24) = 0;
-  uVar1 = func_0x0c12693c(iVar5);
+  uVar1 = lv_cache_entry_dec_ref(iVar5);
   if (-1 < (int)uVar1) {
-    uVar2 = func_0x0c105964(iVar5 + 0xd0);
+    uVar2 = FUN_0c105964(iVar5 + 0xd0);
     uVar1 = uVar2;
     switch(uVar2) {
     case 0xffffffac:
@@ -55,7 +55,7 @@ uint FUN_0c0fb60c(int param_1,undefined8 *param_2)
     case 0xfffffffe:
       break;
     }
-    func_0x0c12697c(iVar5);
+    FUN_0c12697c(iVar5);
   }
   return uVar1;
 }

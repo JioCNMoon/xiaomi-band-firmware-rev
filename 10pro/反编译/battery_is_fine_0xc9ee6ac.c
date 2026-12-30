@@ -1,4 +1,4 @@
-// battery_is_fine @ 0xc9ee6ac  (FUN_0c3a2658)
+// battery_is_fine @ 0xc9ee6ac  (thumb)
 
 void battery_is_fine(undefined4 param_1)
 

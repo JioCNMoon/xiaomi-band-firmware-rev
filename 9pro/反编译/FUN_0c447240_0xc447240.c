@@ -1,4 +1,6 @@
-//  @ 0xc447240  (thumb)
+// FUN_0c447240 @ 0xc447240  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c447240(void)
 
@@ -41,20 +43,20 @@ void FUN_0c447240(void)
   *(float *)(unaff_r8 + 0x1f8) = (float)*(byte *)((int)unaff_r4 + 0x4b);
   *(undefined4 *)(unaff_r8 + 0x1fc) = *(undefined4 *)(unaff_r4 + 0x2e);
   *(float *)(unaff_r8 + 0x200) = (float)(longlong)(int)(*unaff_r4 + 1);
-  func_0x0c486004(unaff_r9 - (uint)(byte)unaff_r4[0x31]);
-  fVar5 = (float)func_0x0c4866c8();
+  FUN_0c486004(unaff_r9 - (uint)(byte)unaff_r4[0x31]);
+  fVar5 = (float)FUN_0c4866c8();
   *(float *)(unaff_r8 + 0x204) = ABS(fVar5);
-  func_0x0c486004(unaff_r9 - (uint)(byte)unaff_r4[0x30]);
-  fVar5 = (float)func_0x0c4866c8();
+  FUN_0c486004(unaff_r9 - (uint)(byte)unaff_r4[0x30]);
+  fVar5 = (float)FUN_0c4866c8();
   fVar20 = (float)((ulonglong)unaff_d8 >> 0x20);
   *(float *)(unaff_r8 + 0x208) = ABS(fVar5);
-  func_0x0c486004((uint)(byte)unaff_r4[0x31] - (uint)(byte)unaff_r4[0x30]);
-  fVar6 = (float)func_0x0c4866c8();
+  FUN_0c486004((uint)(byte)unaff_r4[0x31] - (uint)(byte)unaff_r4[0x30]);
+  fVar6 = (float)FUN_0c4866c8();
   *(float *)(unaff_r8 + 0x20c) = ABS(fVar6);
   *(float *)(unaff_r8 + 0x210) = ABS(fVar5) / ABS(fVar6);
   *(undefined4 *)(unaff_r8 + 0x214) = *(undefined4 *)(unaff_r8 + 0x1dc);
   FUN_0c43e864(*(undefined4 *)(unaff_r8 + 0x30c));
-  uVar7 = func_0x0c4866c8();
+  uVar7 = FUN_0c4866c8();
   iVar11 = 0x3b;
   *(undefined4 *)(unaff_r8 + 0x218) = uVar7;
   iVar8 = *(int *)(unaff_r8 + 0xec);
@@ -139,7 +141,7 @@ void FUN_0c447240(void)
       fRam200e124c = fRam200e124c * 0.75;
     }
     else if (fVar20 != 0.0 && fVar20 < 0.0 == NAN(fVar20)) {
-      func_0x0c402198(fVar20,2);
+      FUN_0c402198(fVar20,2);
       if ((int)((uint)(fRam200d7370 - 1.0 < 0.0) << 0x1f) < 0) {
         fRam200d7370 = 1.0;
       }
@@ -165,7 +167,7 @@ void FUN_0c447240(void)
         }
       }
       else {
-        fRam200e1250 = fRam200e1250 * 0.8;
+        fRam200e1250 = fRam200e1250 * _FUN_0c4474c4;
         fVar5 = 0.75;
       }
     }
@@ -192,7 +194,7 @@ void FUN_0c447240(void)
       fRam200e124c = fRam200e124c * 0.895;
       goto LAB_0c4473a0;
     }
-    fRam200e1250 = fRam200e1250 * 0.714;
+    fRam200e1250 = fRam200e1250 * _FUN_0c4474ec;
     fVar5 = 0.607;
     break;
   case '\n':

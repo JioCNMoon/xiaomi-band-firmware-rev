@@ -1,0 +1,21 @@
+// FUN_0c529f80 @ 0xc529f80  (thumb)
+
+void FUN_0c529f80(int param_1)
+
+{
+  char cVar1;
+  int iVar2;
+  
+  FUN_0c130d20(6,0x2cbc9344,0x2cb988f8,0x2cd2e4b4);
+  if ((param_1 != 0) && (*(int *)(param_1 + 4) == 0x2ccdb900)) {
+    iVar2 = *(int *)(param_1 + 0x18);
+    FUN_0c130d20(6,0x2cbc9378,0x2cb891ac,0x2cd2e4b4,*(undefined1 *)(iVar2 + 8));
+    cVar1 = *(char *)(iVar2 + 8);
+    if ((cVar1 == '\x01') || (cVar1 == '\0')) {
+      cRam20119430 = cVar1;
+    }
+  }
+  return;
+}
+
+

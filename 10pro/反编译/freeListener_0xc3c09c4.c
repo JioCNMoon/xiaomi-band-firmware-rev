@@ -1,4 +1,4 @@
-// freeListener @ 0xc3c09c4  (FUN_0c3a2658)
+// freeListener @ 0xc3c09c4  (thumb)
 
 void freeListener(int param_1,int param_2)
 

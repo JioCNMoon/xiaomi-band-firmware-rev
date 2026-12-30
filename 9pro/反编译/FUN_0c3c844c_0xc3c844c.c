@@ -1,4 +1,4 @@
-//  @ 0xc3c844c  (thumb)
+// FUN_0c3c844c @ 0xc3c844c  (thumb)
 
 void FUN_0c3c844c(int param_1)
 
@@ -14,17 +14,17 @@ void FUN_0c3c844c(int param_1)
   short sVar9;
   short sVar10;
   
-  sVar4 = func_0x0c1ba2b8(param_1,0);
-  sVar5 = func_0x0c1ba2c6(param_1,0);
+  sVar4 = FUN_0c1ba2b8(param_1,0);
+  sVar5 = FUN_0c1ba2c6(param_1,0);
   if (*(char *)(param_1 + 0x2c) == '\0') {
-    sVar6 = func_0x0c434ef0(param_1);
+    sVar6 = FUN_0c434ef0(param_1);
   }
   else {
-    sVar6 = func_0x0c1c96b0(param_1,0);
+    sVar6 = FUN_0c1c96b0(param_1,0);
   }
-  sVar7 = func_0x0c1ba18c(param_1,0);
-  sVar8 = func_0x0c1ba19a(param_1,0);
-  func_0x0c1bb38a(param_1);
+  sVar7 = FUN_0c1ba18c(param_1,0);
+  sVar8 = FUN_0c1ba19a(param_1,0);
+  FUN_0c1bb38a(param_1);
   sVar1 = *(short *)(param_1 + 0x28);
   sVar2 = *(short *)(param_1 + 0x2e);
   if (*(char *)(param_1 + 0x2c) == '\0') {
@@ -50,8 +50,8 @@ void FUN_0c3c844c(int param_1)
     }
     sVar8 = ((sVar1 + -1) * sVar6 + sVar1 * *(short *)(param_1 + 0x26) + 1 + sVar7 + sVar8) - sVar4;
   }
-  func_0x0c1baf58(param_1,(int)sVar9,(int)sVar8);
-  func_0x0c1bb38a(param_1);
+  FUN_0c1baf58(param_1,(int)sVar9,(int)sVar8);
+  FUN_0c1bb38a(param_1);
   return;
 }
 

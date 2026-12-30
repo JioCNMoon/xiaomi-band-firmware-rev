@@ -1,4 +1,4 @@
-//  @ 0xc23b9e0  (thumb)
+// FUN_0c23b9e0 @ 0xc23b9e0  (thumb)
 
 undefined4 FUN_0c23b9e0(undefined4 param_1,undefined4 param_2)
 
@@ -17,11 +17,11 @@ undefined4 FUN_0c23b9e0(undefined4 param_1,undefined4 param_2)
   bool bVar7;
   
   do {
-    func_0x0c06b0e8(param_1,param_2);
+    FUN_0c06b0e8(param_1,param_2);
     if (*(char *)(unaff_r4 + 0x28) == '\x01') {
       if (*(int *)(unaff_r7 + 0x14) != 0) {
 LAB_0c23b9f0:
-        func_0x0c1ba740();
+        watch_breath();
         return *(undefined4 *)(unaff_r7 + 0x1c);
       }
     }
@@ -30,20 +30,20 @@ LAB_0c23b9f0:
     do {
       if ((*(uint *)(unaff_r5 + 0x14) == 0) ||
          ((*(uint *)(unaff_r7 + 0xc) & *(uint *)(unaff_r5 + 0x14)) != 0)) {
-        func_0x0c1ba740();
+        watch_breath();
         unaff_r6 = *(undefined4 *)(unaff_r7 + 0x1c);
       }
       do {
         unaff_r5 = *(int *)(unaff_r7 + 0x18);
         *(int *)(unaff_r7 + 0x18) = *(int *)(*(int *)(unaff_r7 + 0x18) + 0x40) + -0x3c;
         if (unaff_r5 + 0x3c == unaff_r4 + 0x30) {
-          func_0x0c06b0e8(6,0x2c648f93,0x2c6a5183,0x2c6a8230);
+          FUN_0c06b0e8(6,0x2c648f93,0x2c6a5183,0x2c6a8230);
           return unaff_r6;
         }
         unaff_r8 = unaff_r8 + 1;
-        func_0x0c06b0e8(6,0x2c6a6bd7);
+        FUN_0c06b0e8(6,0x2c6a6bd7);
         if (*(int *)(unaff_r4 + 0x2c) < unaff_r8) {
-          func_0x0c06b0e8(3,0x2c6a6bfd,0x2c6a5183,0x2c6a8230);
+          FUN_0c06b0e8(3,0x2c6a6bfd,0x2c6a5183,0x2c6a8230);
           return 0;
         }
         bVar1 = *(byte *)(unaff_r5 + 8);
@@ -60,12 +60,12 @@ LAB_0c23b9f0:
            (iVar2 = iVar2 + (uint)(0xffffffe2 < uVar6), bVar7 = uVar6 + 0x1d < uVar4,
            (int)((iVar2 - iVar5) - (uint)bVar7) < 0 ==
            (SBORROW4(iVar2,iVar5) != SBORROW4(iVar2 - iVar5,(uint)bVar7)))) {
-          func_0x0c06b0e8(4,0x2c6a6c91);
+          FUN_0c06b0e8(4,0x2c6a6c91);
         }
       }
     } while (1 < *(byte *)(unaff_r4 + 0x28) - 1);
     *(uint *)(unaff_r7 + 4) = (uint)*(byte *)(unaff_r4 + 0x28);
-    uVar3 = func_0x0c3b4510(unaff_r7 + 0x2c);
+    uVar3 = bg_main_stop(unaff_r7 + 0x2c);
     *(undefined4 *)(unaff_r7 + 0x14) = uVar3;
     param_1 = 6;
     param_2 = 0x2c6a6cd2;

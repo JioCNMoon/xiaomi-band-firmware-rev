@@ -1,4 +1,4 @@
-// move_one_fault_dir @ 0xc4327e8  (FUN_0c3a2658)
+// move_one_fault_dir @ 0xc4327e8  (thumb)
 
 void move_one_fault_dir(undefined4 param_1)
 
@@ -17,14 +17,14 @@ void move_one_fault_dir(undefined4 param_1)
       if (iVar1 != 7) {
         return;
       }
-      func_0x0c9a106c(iRam2010f0e8,0);
+      FUN_0c9a106c(iRam2010f0e8,0);
       func_0x0c4c8090(iRam2010f0e8);
       uRam2010f0da = 0;
       return;
     }
     uVar2 = 0x2cb91d64;
   }
-  func_0x0c130d20(3,0x2cb88760,0x2cb9406c,0x2cd1e1d4,uVar2);
+  FUN_0c130d20(3,0x2cb88760,0x2cb9406c,0x2cd1e1d4,uVar2);
   return;
 }
 

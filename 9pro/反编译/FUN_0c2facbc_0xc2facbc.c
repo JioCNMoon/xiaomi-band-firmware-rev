@@ -1,4 +1,4 @@
-//  @ 0xc2facbc  (thumb)
+// FUN_0c2facbc @ 0xc2facbc  (thumb)
 
 undefined4 FUN_0c2facbc(int param_1)
 
@@ -55,7 +55,7 @@ undefined4 FUN_0c2facbc(int param_1)
     for (; piVar3 != (int *)0x0; piVar3 = (int *)*piVar3) {
       if ((piVar3[5] != 0) && (*(int *)(iVar6 + 0xe) == piVar3[1])) {
         piVar3[5] = 0;
-        func_0x0c03caf8();
+        FUN_0c03caf8();
         break;
       }
     }

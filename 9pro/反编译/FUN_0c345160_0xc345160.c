@@ -1,4 +1,4 @@
-//  @ 0xc345160  (thumb)
+// FUN_0c345160 @ 0xc345160  (thumb)
 
 int FUN_0c345160(void)
 
@@ -8,7 +8,7 @@ int FUN_0c345160(void)
   int unaff_r6;
   
   do {
-    iVar1 = func_0x0c06674e(unaff_r4 + 10);
+    iVar1 = FUN_0c06674e(unaff_r4 + 10);
     if (iVar1 == 0) {
       return unaff_r4;
     }

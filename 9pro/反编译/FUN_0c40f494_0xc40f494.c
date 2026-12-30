@@ -1,29 +1,34 @@
-//  @ 0xc40f494  (thumb)
+// FUN_0c40f494 @ 0xc40f494  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
 
 void FUN_0c40f494(int param_1)
 
 {
-  *(undefined1 *)(param_1 + 0x10) = 0;
-  *(undefined2 *)(param_1 + 0x5e8) = 0;
-  *(undefined1 *)(param_1 + 0x5bd) = 0;
-  FUN_0c40aaa0(*(undefined4 *)(param_1 + 0x608));
-  FUN_0c40aaa0(*(undefined4 *)(param_1 + 0x604));
-  FUN_0c40aaa0(*(undefined4 *)(param_1 + 0x60c));
-  func_0x0c4349c0(param_1 + 0x48,0,0x168);
-  *(undefined2 *)(param_1 + 0x5e6) = 0;
-  func_0x0c4349c0(param_1 + 0x2c4,0,4);
-  func_0x0c4349c0(param_1 + 0x5ea,0,0x10);
-  func_0x0c4349c0(param_1 + 0x5fa,0,4);
-  *(undefined1 *)(param_1 + 0x5fd) = 0xff;
-  *(undefined4 *)(param_1 + 0x2c8) = 0xc47a0000;
-  *(undefined4 *)(param_1 + 0x2cc) = 0xc47a0000;
-  *(undefined4 *)(param_1 + 0x2d0) = 0xc47a0000;
-  *(undefined1 *)(param_1 + 0x5fe) = 0;
-  *(undefined2 *)(param_1 + 0x5de) = 0;
-  *(undefined2 *)(param_1 + 0x5e2) = 0;
-  *(undefined2 *)(param_1 + 0x5e4) = 0;
-  *(undefined4 *)(param_1 + 0x14) = 0;
-  func_0x0c18b3e0(2,0x2c76456c,0x2c76455d,0x49,0x2c76456c);
+  undefined4 unaff_r4;
+  undefined4 *unaff_r5;
+  int unaff_r8;
+  undefined4 unaff_r11;
+  undefined1 in_pc;
+  bool in_NG;
+  bool in_CY;
+  bool in_OV;
+  code *UNRECOVERED_JUMPTABLE;
+  
+  if (in_CY) {
+    *(undefined4 *)(param_1 + -0x537) = unaff_r11;
+  }
+  if (!in_OV) {
+    *unaff_r5 = unaff_r4;
+  }
+  if (in_NG) {
+                    /* WARNING: Bad instruction - Truncating control flow here */
+    halt_baddata();
+  }
+  *(undefined1 *)(unaff_r8 + 0x8a0) = in_pc;
+                    /* WARNING: Could not recover jumptable at 0x0c40f4a0. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*UNRECOVERED_JUMPTABLE)();
   return;
 }
 

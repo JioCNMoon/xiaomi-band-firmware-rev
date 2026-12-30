@@ -1,4 +1,4 @@
-//  @ 0xc3bf53c  (thumb)
+// FUN_0c3bf53c @ 0xc3bf53c  (thumb)
 
 void FUN_0c3bf53c(int param_1)
 
@@ -8,7 +8,7 @@ void FUN_0c3bf53c(int param_1)
     FUN_0c3bf38c(param_1);
   }
   else {
-    func_0x0c1d97ec(2,0x2c6c54a5,0x46d,0x2c74e484,0x2c74e0f1);
+    FUN_0c1d97ec(2,0x2c6c54a5,0x46d,0x2c74e484,0x2c74e0f1);
   }
   return;
 }

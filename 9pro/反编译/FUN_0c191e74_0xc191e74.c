@@ -1,4 +1,4 @@
-//  @ 0xc191e74  (thumb)
+// FUN_0c191e74 @ 0xc191e74  (thumb)
 
 undefined4 FUN_0c191e74(int *param_1,int param_2)
 
@@ -27,13 +27,13 @@ undefined4 FUN_0c191e74(int *param_1,int param_2)
     uVar1 = 0;
   }
   else {
-    uVar1 = func_0x0c486a24(param_1[0x19e],param_1[0x19f]);
+    uVar1 = FUN_0c486a24(param_1[0x19e],param_1[0x19f]);
   }
   *(undefined2 *)((int)param_1 + 0x5eb) = uVar1;
   *(undefined4 *)((int)param_1 + 0x5e7) = *(undefined4 *)(param_2 + 0x1c);
   if (*(int *)(param_2 + 0x14) != 0) {
     if (param_1[0x1a0] != 0 || param_1[0x1a1] != 0) {
-      uVar1 = func_0x0c486a24(param_1[0x19c],param_1[0x19d]);
+      uVar1 = FUN_0c486a24(param_1[0x19c],param_1[0x19d]);
       *(undefined2 *)((int)param_1 + 0x5ed) = uVar1;
     }
   }
@@ -82,23 +82,23 @@ undefined4 FUN_0c191e74(int *param_1,int param_2)
   *(char *)(param_1 + 400) =
        (0.0 < *(float *)(param_2 + 0xac)) * (char)(int)*(float *)(param_2 + 0xac);
   (**(code **)(*param_1 + 0x44))(param_1);
-  iVar2 = on_signal(param_1 + 0xb,(int)param_1 + 0x5c9,0x9f);
+  iVar2 = FUN_0c1895bc(param_1 + 0xb,(int)param_1 + 0x5c9,0x9f);
   if (iVar2 != 0x9f) {
     iVar2 = param_1[0x150];
-    puVar3 = (undefined4 *)func_0x0c064120();
-    func_0x0c06b0e8(3,0x2c6731e9,0x2c670e35,iVar2,*puVar3);
+    puVar3 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    FUN_0c06b0e8(3,0x2c6731e9,0x2c670e35,iVar2,*puVar3);
   }
   uVar5 = *(uint *)((int)param_1 + 0x635);
   if (uVar5 == 0) {
     uVar5 = *(uint *)((int)param_1 + 0x5d5);
   }
   param_1[0x33] = param_1[0x33] & 0xff000000U | uVar5 & 0xffffff;
-  func_0x0c06b0e8(6,0x2c673456,0x2c670e35,*(undefined4 *)((int)param_1 + 0x5df),
-                  *(undefined2 *)((int)param_1 + 0x5ef),*(undefined2 *)((int)param_1 + 0x5eb));
-  func_0x0c06b0e8(6,0x2c6733a7,0x2c670e35,*(undefined4 *)((int)param_1 + 0x5db),
-                  *(undefined2 *)((int)param_1 + 0x5ed),*(undefined2 *)((int)param_1 + 0x5eb));
+  FUN_0c06b0e8(6,0x2c673456,0x2c670e35,*(undefined4 *)((int)param_1 + 0x5df),
+               *(undefined2 *)((int)param_1 + 0x5ef),*(undefined2 *)((int)param_1 + 0x5eb));
+  FUN_0c06b0e8(6,0x2c6733a7,0x2c670e35,*(undefined4 *)((int)param_1 + 0x5db),
+               *(undefined2 *)((int)param_1 + 0x5ed),*(undefined2 *)((int)param_1 + 0x5eb));
   app_watchface_get_support_data_cb(param_1 + 0xb);
-  on_signal(param_1 + 1);
+  FUN_0c189714(param_1 + 1);
   return 1;
 }
 

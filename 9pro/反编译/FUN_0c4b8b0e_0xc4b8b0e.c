@@ -1,4 +1,4 @@
-//  @ 0xc4b8b0e  (thumb)
+// FUN_0c4b8b0e @ 0xc4b8b0e  (thumb)
 
 void FUN_0c4b8b0e(int *param_1,uint *param_2)
 
@@ -12,7 +12,7 @@ void FUN_0c4b8b0e(int *param_1,uint *param_2)
     uVar1 = uVar1 + 1;
   }
   if (*param_1 != 0) {
-    func_0x0c4b796c();
+    FUN_0c4b796c();
     *param_1 = 0;
   }
   return;

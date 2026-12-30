@@ -1,4 +1,4 @@
-//  @ 0xc26082c  (thumb)
+// FUN_0c26082c @ 0xc26082c  (thumb)
 
 void FUN_0c26082c(uint param_1,int param_2,uint *param_3)
 
@@ -9,7 +9,7 @@ void FUN_0c26082c(uint param_1,int param_2,uint *param_3)
   
   param_2 = param_2 * 0x28;
   uVar1 = *(undefined1 *)(param_2 + 0x200a79e0);
-  uVar3 = func_0x0c486028((float)param_1 / (float)*(uint *)(param_2 + 0x200a79dc));
+  uVar3 = FUN_0c486028((float)param_1 / (float)*(uint *)(param_2 + 0x200a79dc));
   *(undefined8 *)((int)param_3 + 0xe) = uVar3;
   *(uint *)((int)param_3 + 6) = param_1 / *(uint *)(param_2 + 0x200a79dc);
   sVar2 = (short)param_1;

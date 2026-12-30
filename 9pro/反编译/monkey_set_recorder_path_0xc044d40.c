@@ -16,7 +16,7 @@ monkey_set_recorder_path
   if ((param_1 == 0) || ((param_6 == 0 && (param_5 != 0)))) {
     param_3 = 0;
     param_6 = 0xc044d9f;
-    func_0x0c064b8a(0x2c5da8f8,0x103,0);
+    FUN_0c064b8a(0x2c5da8f8,0x103,0);
     param_1 = extraout_r1;
   }
   else {
@@ -27,7 +27,7 @@ monkey_set_recorder_path
     bVar6 = (param_5 + param_3) - 1 < (uint)lVar1;
     if ((int)((iVar5 - iVar4) - (uint)bVar6) < 0 ==
         (SBORROW4(iVar5,iVar4) != SBORROW4(iVar5 - iVar4,(uint)bVar6))) {
-      func_0x0c06b0e8(3,0x2c5da9fd,0x2c5db6d0);
+      FUN_0c06b0e8(3,0x2c5da9fd,0x2c5db6d0);
       return 0xfffffffa;
     }
   }

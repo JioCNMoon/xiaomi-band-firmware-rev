@@ -1,4 +1,4 @@
-// FUN_0c0e4898 @ 0xc0e4898  (FUN_0c3a2658)
+// FUN_0c0e4898 @ 0xc0e4898  (thumb)
 
 int FUN_0c0e4898(int param_1,int param_2,uint *param_3)
 
@@ -11,7 +11,7 @@ int FUN_0c0e4898(int param_1,int param_2,uint *param_3)
   int iStack_14;
   
   if (param_1 == 0) {
-    func_0x0c124180(0x2cb247d4,0x18e,0);
+    FUN_0c124180(0x2cb247d4,0x18e,0);
   }
   else if (param_2 == 0x601) {
     if (param_3 != (uint *)0x0) {
@@ -22,16 +22,16 @@ int FUN_0c0e4898(int param_1,int param_2,uint *param_3)
   else {
     if (0x601 < param_2) {
       if (param_2 == 0x603) {
-        uVar5 = func_0x0c67e758(*(undefined4 *)(param_1 + 0x28),*(undefined4 *)(param_1 + 0x2c),
-                                *(undefined2 *)(param_1 + 0x30),0);
+        uVar5 = FUN_0c67e758(*(undefined4 *)(param_1 + 0x28),*(undefined4 *)(param_1 + 0x2c),
+                             *(undefined2 *)(param_1 + 0x30),0);
         pcVar3 = (code *)**(undefined4 **)(param_1 + 0x20);
         iVar1 = (*pcVar3)(*(undefined4 **)(param_1 + 0x20),pcVar3,(int)uVar5,
                           (int)((ulonglong)uVar5 >> 0x20),*(undefined4 *)(param_1 + 0x3c));
         return iVar1;
       }
       if (param_2 == 0x60c) {
-        lVar4 = func_0x0c67e758(*(undefined4 *)(param_1 + 0x28),*(undefined4 *)(param_1 + 0x2c),
-                                *(undefined2 *)(param_1 + 0x30),0);
+        lVar4 = FUN_0c67e758(*(undefined4 *)(param_1 + 0x28),*(undefined4 *)(param_1 + 0x2c),
+                             *(undefined2 *)(param_1 + 0x30),0);
         iVar1 = (*(code *)**(undefined4 **)(param_1 + 0x20))
                           (*(undefined4 **)(param_1 + 0x20),(int)((ulonglong)lVar4 >> 0x20),
                            (int)(lVar4 + (ulonglong)*param_3),
@@ -62,7 +62,7 @@ LAB_0c0e4928:
         uVar2 = *(uint *)(param_1 + 0x2c);
         param_3[2] = *(uint *)(param_1 + 0x28);
         param_3[3] = uVar2;
-        func_0x0c130ab8(param_3 + 4,*(undefined4 *)(*(int *)(param_1 + 0x20) + 0x1c),0x61);
+        FUN_0c130ab8(param_3 + 4,*(undefined4 *)(*(int *)(param_1 + 0x20) + 0x1c),0x61);
         return 0;
       }
     }

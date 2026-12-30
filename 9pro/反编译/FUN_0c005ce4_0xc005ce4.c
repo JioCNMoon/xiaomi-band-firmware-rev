@@ -1,4 +1,4 @@
-//  @ 0xc005ce4  (thumb)
+// FUN_0c005ce4 @ 0xc005ce4  (thumb)
 
 undefined4 FUN_0c005ce4(uint param_1,int param_2)
 
@@ -40,7 +40,7 @@ undefined4 FUN_0c005ce4(uint param_1,int param_2)
       }
     }
     else {
-      func_0x0c009df2();
+      BreamHelper_SetLogging();
     }
     uVar2 = 0;
   }

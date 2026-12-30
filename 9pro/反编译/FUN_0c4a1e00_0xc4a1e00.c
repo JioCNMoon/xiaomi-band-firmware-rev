@@ -1,4 +1,4 @@
-//  @ 0xc4a1e00  (thumb)
+// FUN_0c4a1e00 @ 0xc4a1e00  (thumb)
 
 undefined4 FUN_0c4a1e00(float param_1,int param_2)
 
@@ -14,8 +14,8 @@ undefined4 FUN_0c4a1e00(float param_1,int param_2)
   undefined4 uStack_28;
   
   fVar2 = (param_1 / in_s15) * 3.1415927;
-  uVar1 = func_0x0c48c24c(fVar2);
-  fVar2 = (float)func_0x0c48c478(fVar2);
+  uVar1 = FUN_0c48c24c(fVar2);
+  fVar2 = (float)FUN_0c48c478(fVar2);
   func_0x0c4349c0(auStack_40,0);
   fStack_44 = -fVar2;
   uStack_28 = 0x3f800000;

@@ -11,7 +11,7 @@ alarm_enable_alarm(byte *param_1,undefined4 *param_2,undefined4 param_3,undefine
   undefined8 uVar5;
   byte *apbStack_24 [2];
   
-  puVar1 = (undefined4 *)func_0x0c064120();
+  puVar1 = (undefined4 *)nfc_app_bridge_sem_timedwait();
   *puVar1 = 0;
   *(undefined4 *)param_4 = 0;
   *(undefined4 *)((int)param_4 + 4) = 0;
@@ -28,11 +28,11 @@ alarm_enable_alarm(byte *param_1,undefined4 *param_2,undefined4 param_3,undefine
   }
   else {
 LAB_0c135600:
-    uVar5 = func_0x0c065cf0(pbVar2,apbStack_24,param_3);
+    uVar5 = FUN_0c065cf0(pbVar2,apbStack_24,param_3);
     if (param_2 != (undefined4 *)0x0) {
       *param_2 = apbStack_24[0];
     }
-    piVar3 = (int *)func_0x0c064120();
+    piVar3 = (int *)nfc_app_bridge_sem_timedwait();
     if (*piVar3 == 0x22) {
       return 1;
     }

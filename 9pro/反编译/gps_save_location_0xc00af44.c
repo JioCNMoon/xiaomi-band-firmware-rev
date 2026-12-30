@@ -12,16 +12,16 @@ undefined4 gps_save_location(uint param_1,int param_2,undefined4 param_3)
   byte *pbVar7;
   
   if (param_2 != 0) goto LAB_0c00af66;
-  func_0x0c00b0ac(0x12,0x20081117,0x200811e6,param_1,param_1,0,param_3);
+  BreamLtoData_Init(0x12,0x20081117,0x200811e6,param_1,param_1,0,param_3);
   uVar1 = 0x40b;
   do {
     while( true ) {
       func_0x0c00b744(0x200811b2,uVar1,0x2007fdd5);
 LAB_0c00af66:
-      func_0x0c00b14c();
+      LD2OS_writeFile();
       uVar3 = (uint)bRam20082c46;
       if (uVar3 < 10) break;
-      func_0x0c00b0ac(0x14,0x2008113b,0x200811e6,param_1,param_2,uVar3,param_3);
+      BreamLtoData_Init(0x14,0x2008113b,0x200811e6,param_1,param_2,uVar3,param_3);
       uVar1 = 0x414;
     }
     iVar2 = 0;
@@ -41,8 +41,8 @@ LAB_0c00af66:
       iVar2 = iVar2 + 1;
       piVar5 = piVar5 + 1;
     }
-    func_0x0c00b0ac(0x14,0x2008116f,0x200811e6,param_1,param_2,*(undefined1 *)(iVar2 + 0x20082c3c),
-                    param_3);
+    BreamLtoData_Init(0x14,0x2008116f,0x200811e6,param_1,param_2,*(undefined1 *)(iVar2 + 0x20082c3c)
+                      ,param_3);
     uVar1 = 0x41b;
   } while( true );
   while( true ) {
@@ -60,7 +60,7 @@ LAB_0c00afe6:
   *(int *)(uVar3 * 4 + 0x20082c14) = param_2;
 LAB_0c00af8c:
   bRam20082c46 = bRam20082c46 + 1;
-  func_0x0c00b15a();
+  BreamHelper_EnableBlindGalSearch();
   return 0;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc45ecde  (thumb)
+// FUN_0c45ecde @ 0xc45ecde  (thumb)
 
 byte * FUN_0c45ecde(byte *param_1,uint param_2)
 
@@ -31,7 +31,7 @@ byte * FUN_0c45ecde(byte *param_1,uint param_2)
       param_1 = (byte *)0x4;
     }
     else {
-      puVar2 = (undefined4 *)func_0x0c064120();
+      puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
       *puVar2 = 0x54;
       param_1 = (byte *)0xffffffff;
     }

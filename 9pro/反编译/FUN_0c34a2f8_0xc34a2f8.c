@@ -1,4 +1,4 @@
-//  @ 0xc34a2f8  (thumb)
+// FUN_0c34a2f8 @ 0xc34a2f8  (thumb)
 
 char FUN_0c34a2f8(int param_1)
 

@@ -13,8 +13,8 @@ void alipay_report_disconnect_event(int param_1)
   puVar6 = *(undefined1 **)(param_1 + 0x98);
   if ((int)(*(uint *)(param_1 + 0x14) << 0x1d) < 0) {
     *(uint *)(param_1 + 0x14) = *(uint *)(param_1 + 0x14) & 0xfffffffb;
-    func_0x0c2f8da8();
-    func_0x0c45bdec(param_1);
+    FUN_0c2f8da8();
+    FUN_0c45bdec(param_1);
     iVar5 = 0x10;
     iVar4 = 0x200b3760;
     do {

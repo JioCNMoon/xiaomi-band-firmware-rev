@@ -1,4 +1,4 @@
-// quickapp_uninstall @ 0xc33d638  (FUN_0c3a2658)
+// quickapp_uninstall @ 0xc33d638  (thumb)
 
 void quickapp_uninstall(int param_1,uint param_2)
 
@@ -26,7 +26,7 @@ void quickapp_uninstall(int param_1,uint param_2)
   }
 LAB_0c33d656:
   *(char *)(param_1 + 0x3f9) = (char)param_2;
-  func_0x0c130d20(6,0x2cb67674,0x2cd068a4,uVar2,uVar3);
+  FUN_0c130d20(6,0x2cb67674,0x2cd068a4,uVar2,uVar3);
   (**(code **)(*(int *)(param_1 + 0x574) + 0xec))(param_1);
   return;
 }

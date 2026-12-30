@@ -17,13 +17,13 @@ void destroy_encoder_thread(uint param_1,undefined4 param_2,undefined4 param_3)
     uVar5 = param_3;
   }
   uVar8 = 0x1f;
-  func_0x0c06b0e8(6,0x2c76e504,0x2c69c996,0x2c76fdbd,0x1f,uVar5);
+  FUN_0c06b0e8(6,0x2c76e504,0x2c69c996,0x2c76fdbd,0x1f,uVar5);
   psVar6 = psRam200a393c;
   do {
     if (psVar6 == (short *)0x0) {
       uVar4 = 0x2c76e51e;
 LAB_0c436adc:
-      func_0x0c06b0e8(6,uVar4,0x2c69c996,0x2c76fdbd,uVar8,uVar5);
+      FUN_0c06b0e8(6,uVar4,0x2c69c996,0x2c76fdbd,uVar8,uVar5);
       return;
     }
     if (*psVar6 == 0x1f) {
@@ -43,7 +43,7 @@ LAB_0c436adc:
 LAB_0c436b20:
   if (iVar7 == 0) {
 LAB_0c436b38:
-    func_0x0c3b466c(0x10000,0,1);
+    bg_img_opa(0x10000,0,1);
     return;
   }
   iVar3 = func_0x0c434c78(iVar7,iVar2);

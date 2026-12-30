@@ -11,7 +11,7 @@ void watch_heart(undefined4 param_1,int param_2,undefined4 *param_3,undefined1 p
   iVar2 = watch_temp();
   *(short *)(param_3 + 1) = (short)iVar2;
   if (iVar2 != 0) {
-    bVar1 = func_0x0c1c427c(param_1,param_2,0x53);
+    bVar1 = FUN_0c1c427c(param_1,param_2,0x53);
     *(byte *)(param_3 + 4) = bVar1;
     if (2 < bVar1) {
       if (param_2 != 0) {
@@ -28,10 +28,10 @@ void watch_heart(undefined4 param_1,int param_2,undefined4 *param_3,undefined1 p
           *(undefined1 *)(param_3 + 4) = param_4;
         }
       }
-      uVar4 = func_0x0c1c427c(param_1,param_2,0x52);
-      uVar4 = func_0x0c1c43ce(param_1,param_2,uVar4);
+      uVar4 = FUN_0c1c427c(param_1,param_2,0x52);
+      uVar4 = FUN_0c1c43ce(param_1,param_2,uVar4);
       *param_3 = uVar4;
-      uVar4 = func_0x0c1c427c(param_1,param_2,0x54);
+      uVar4 = FUN_0c1c427c(param_1,param_2,0x54);
       param_3[3] = uVar4;
       uVar3 = FUN_0c1ba7bc(param_1,param_2);
       *(byte *)((int)param_3 + 0x11) =

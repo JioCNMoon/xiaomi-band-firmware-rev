@@ -1,4 +1,4 @@
-//  @ 0xc11864c  (thumb)
+// FUN_0c11864c @ 0xc11864c  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c118604) */
 

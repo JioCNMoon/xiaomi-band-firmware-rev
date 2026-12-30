@@ -1,4 +1,4 @@
-//  @ 0xc03cbd0  (thumb)
+// FUN_0c03cbd0 @ 0xc03cbd0  (thumb)
 
 void FUN_0c03cbd0(undefined4 *param_1,undefined4 param_2,undefined4 param_3,uint param_4)
 
@@ -13,7 +13,7 @@ void FUN_0c03cbd0(undefined4 *param_1,undefined4 param_2,undefined4 param_3,uint
   if (param_1 != (undefined4 *)0x0) goto LAB_0c03cbe2;
   uVar2 = 0x113;
   do {
-    param_1 = (undefined4 *)func_0x0c064b8a(0x2c5d905b,uVar2,0,param_4,uVar5);
+    param_1 = (undefined4 *)FUN_0c064b8a(0x2c5d905b,uVar2,0,param_4,uVar5);
 LAB_0c03cbe2:
     param_4 = 0;
     bVar1 = (bool)isCurrentModePrivileged();

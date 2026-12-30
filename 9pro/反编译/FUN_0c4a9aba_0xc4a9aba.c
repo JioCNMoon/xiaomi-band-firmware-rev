@@ -1,4 +1,4 @@
-//  @ 0xc4a9aba  (thumb)
+// FUN_0c4a9aba @ 0xc4a9aba  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c001c72) */
 /* WARNING: Removing unreachable block (ram,0x0c4a9a3a) */

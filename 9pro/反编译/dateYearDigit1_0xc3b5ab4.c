@@ -7,7 +7,7 @@ undefined4 dateYearDigit1(uint param_1,uint param_2,undefined4 param_3)
   
   if ((param_2 == 0 && (5 < param_1) <= param_2) ||
      (uRam200adacc < param_2 || param_2 - uRam200adacc < (uint)(uRam200adac8 <= param_1))) {
-    func_0x0c06b0e8(3,0x2c74afde,0x2c6eea2e,0x2c74c36b,param_1,param_2);
+    FUN_0c06b0e8(3,0x2c74afde,0x2c6eea2e,0x2c74c36b,param_1,param_2);
     uVar1 = 1;
   }
   else {

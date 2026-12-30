@@ -1,4 +1,4 @@
-// FUN_0c041850 @ 0xc041850  (FUN_0c3a2658)
+// FUN_0c041850 @ 0xc041850  (thumb)
 
 undefined4 FUN_0c041850(int param_1,int *param_2)
 
@@ -12,7 +12,7 @@ undefined4 FUN_0c041850(int param_1,int *param_2)
     uVar2 = 5;
   }
   else {
-    func_0x0c0005d8(iVar1,0,0x18);
+    FUN_0c0005d8(iVar1,0,0x18);
     iVar1 = *param_2;
     if (*(int **)(param_1 + 0x5c) == (int *)0x0) {
       *(int *)(param_1 + 0x58) = iVar1;

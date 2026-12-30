@@ -1,4 +1,4 @@
-// FUN_0c129c1c @ 0xc129c1c  (FUN_0c3a2658)
+// FUN_0c129c1c @ 0xc129c1c  (thumb)
 
 int FUN_0c129c1c(int param_1)
 
@@ -9,13 +9,13 @@ int FUN_0c129c1c(int param_1)
   if (iVar1 != 0) {
     return iVar1;
   }
-  func_0x0c129d08(&UNK_0c1e9c11,param_1);
+  record_file_read_parse(&UNK_0c1e9c11,param_1);
   while ((*(int *)(param_1 + 0x34) != 0 || (*(char *)(param_1 + 0x38) != '\0'))) {
-    iVar1 = func_0x0c144f40(param_1 + 0x1c,param_1);
+    iVar1 = KZp(param_1 + 0x1c,param_1);
     if (iVar1 != 0) {
 LAB_0c129c4e:
-      func_0x0c129d20(0);
-      func_0x0c144f08(param_1);
+      FUN_0c129d20(0);
+      FUN_0c144f08(param_1);
       return iVar1;
     }
   }

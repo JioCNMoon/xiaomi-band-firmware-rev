@@ -1,4 +1,4 @@
-//  @ 0xc352298  (thumb)
+// FUN_0c352298 @ 0xc352298  (thumb)
 
 int FUN_0c352298(void)
 
@@ -6,7 +6,7 @@ int FUN_0c352298(void)
   int iVar1;
   undefined4 uVar2;
   
-  iVar1 = func_0x0c4916d8(0x90);
+  iVar1 = FUN_0c4916d8(0x90);
   *(int *)(iVar1 + 0x20) = iVar1 + 0x24;
   *(undefined4 *)(iVar1 + 0x24) = 0;
   *(undefined4 *)(iVar1 + 0x28) = 0;
@@ -33,7 +33,7 @@ int FUN_0c352298(void)
   *(undefined4 *)(iVar1 + 0x7c) = 0;
   *(undefined4 *)(iVar1 + 0x80) = 0;
   *(undefined4 *)(iVar1 + 0x44) = 0;
-  uVar2 = func_0x0c03acec();
+  uVar2 = FUN_0c03acec();
   *(undefined4 *)(iVar1 + 0x88) = uVar2;
   *(undefined4 *)(iVar1 + 0x8c) = 0;
   FUN_0c351508(iVar1);

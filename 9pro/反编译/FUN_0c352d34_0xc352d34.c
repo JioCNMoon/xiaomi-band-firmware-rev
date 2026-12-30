@@ -1,4 +1,4 @@
-//  @ 0xc352d34  (thumb)
+// FUN_0c352d34 @ 0xc352d34  (thumb)
 
 float FUN_0c352d34(float param_1,int param_2)
 
@@ -21,7 +21,7 @@ float FUN_0c352d34(float param_1,int param_2)
     fVar5 = fVar3 * fVar3 * fVar3;
     fVar4 = *(float *)(param_2 + 0x18) * 3.0 * fVar6 * fVar3 * fVar3 +
             fVar3 * *(float *)(param_2 + 0x14) * 3.0 * fVar6 * fVar6 + fVar5;
-    fVar1 = (float)func_0x0c48c2d4(param_1 - fVar4);
+    fVar1 = (float)FUN_0c48c2d4(param_1 - fVar4);
     fVar2 = *(float *)(param_2 + 0x24);
     if (fVar2 != fVar1 && fVar2 < fVar1 == (NAN(fVar2) || NAN(fVar1))) break;
     fVar1 = fVar3;

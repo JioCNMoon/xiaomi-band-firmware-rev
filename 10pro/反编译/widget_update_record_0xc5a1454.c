@@ -1,4 +1,4 @@
-// widget_update_record @ 0xc5a1454  (FUN_0c3a2658)
+// widget_update_record @ 0xc5a1454  (thumb)
 
 void widget_update_record(void)
 
@@ -36,7 +36,7 @@ void widget_update_record(void)
   case 0xd:
   case 0xe:
     if (iVar1 != 0xe) {
-      func_0x0c5a7438();
+      system_stop_sport();
     }
     uVar2 = 3;
     break;

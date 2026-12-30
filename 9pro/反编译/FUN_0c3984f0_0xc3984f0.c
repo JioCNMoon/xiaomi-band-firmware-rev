@@ -1,4 +1,4 @@
-//  @ 0xc3984f0  (thumb)
+// FUN_0c3984f0 @ 0xc3984f0  (thumb)
 
 void FUN_0c3984f0(void)
 
@@ -12,7 +12,7 @@ void FUN_0c3984f0(void)
   do {
     if (in_ZR != '\0') {
 LAB_0c3984dc:
-      func_0x0c382d38();
+      FUN_0c382d38();
       return;
     }
     iVar1 = func_0x0c434c78();

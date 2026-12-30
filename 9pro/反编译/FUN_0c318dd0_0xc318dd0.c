@@ -1,4 +1,4 @@
-//  @ 0xc318dd0  (thumb)
+// FUN_0c318dd0 @ 0xc318dd0  (thumb)
 
 void FUN_0c318dd0(int param_1,undefined4 param_2,ushort *param_3)
 
@@ -22,7 +22,7 @@ void FUN_0c318dd0(int param_1,undefined4 param_2,ushort *param_3)
       pcVar5 = *(code **)(iVar2 + 0x14);
     }
     if (pcVar5 != (code *)0x0) {
-      puVar3 = (ushort *)func_0x0c071170(6);
+      puVar3 = (ushort *)FUN_0c071170(6);
       *puVar3 = *param_3;
       puVar3[1] = param_3[1];
       puVar3[2] = 1;
@@ -30,7 +30,7 @@ void FUN_0c318dd0(int param_1,undefined4 param_2,ushort *param_3)
     }
   }
 LAB_0c318e04:
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

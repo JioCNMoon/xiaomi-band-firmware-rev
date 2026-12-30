@@ -17,12 +17,12 @@ void set_wm_def_remind(void)
   int *unaff_r9;
   int iVar10;
   
-  iVar1 = func_0x0c2fe30c(unaff_r4 + 0x10c,1);
+  iVar1 = clearExcept(unaff_r4 + 0x10c,1);
   if (iVar1 < 0) {
-    puVar2 = (undefined4 *)func_0x0c064120();
+    puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
     *(undefined4 *)(unaff_r7 + 0xc) = *puVar2;
-    puVar2 = (undefined4 *)func_0x0c064120();
-    func_0x0c068494(*puVar2);
+    puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    CURL_SSLVERSION_TLSv1_3(*puVar2);
     uVar3 = 3;
     iVar1 = *(int *)(unaff_r7 + 0xc);
     uVar7 = 0x2c6737dd;
@@ -31,20 +31,20 @@ void set_wm_def_remind(void)
     iVar9 = 0;
     *(undefined4 *)(unaff_r7 + 0x10) = 0;
     *(undefined4 *)(unaff_r7 + 0x14) = 0;
-    iVar4 = func_0x0c2ff458(iVar1,unaff_r7 + 0x10,8);
+    iVar4 = FUN_0c2ff458(iVar1,unaff_r7 + 0x10,8);
     if (iVar4 != 8) {
-      puVar2 = (undefined4 *)func_0x0c064120();
+      puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
       *(undefined4 *)(unaff_r7 + 0xc) = *puVar2;
-      puVar2 = (undefined4 *)func_0x0c064120();
-      func_0x0c068494(*puVar2);
-      func_0x0c06b0e8(3,0x2c6737f4,0x2c670e35,*(undefined4 *)(unaff_r7 + 0xc));
-      func_0x0c2fdba4(iVar1);
+      puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+      CURL_SSLVERSION_TLSv1_3(*puVar2);
+      FUN_0c06b0e8(3,0x2c6737f4,0x2c670e35,*(undefined4 *)(unaff_r7 + 0xc));
+      FUN_0c2fdba4(iVar1);
       return;
     }
     iVar4 = FUN_0c17fd9c(800);
     func_0x0c4349f0(unaff_r7 + 0x18,unaff_r9 + 0x158,0x50);
     iVar10 = 0;
-    while (uVar5 = func_0x0c2ff458(iVar1,iVar4,800), 0 < (int)uVar5) {
+    while (uVar5 = FUN_0c2ff458(iVar1,iVar4,800), 0 < (int)uVar5) {
       *(uint *)(unaff_r7 + 0xc) = uVar5 / 0x50;
       *(uint *)(unaff_r7 + 8) = (uVar5 / 0x50) * 0x50 + iVar4;
       iVar6 = unaff_r7 + 0x18;
@@ -63,9 +63,9 @@ void set_wm_def_remind(void)
       iVar10 = iVar10 + uVar5;
     }
     FUN_0c17fdac(iVar4);
-    func_0x0c2fdba4(iVar1);
+    FUN_0c2fdba4(iVar1);
     if (*(int *)(unaff_r7 + 0x10) * 0x50 - iVar10 != 0) {
-      func_0x0c06b0e8(4,0x2c67380c,0x2c670e35);
+      FUN_0c06b0e8(4,0x2c67380c,0x2c670e35);
     }
     iVar1 = *(int *)(unaff_r7 + 0x10);
     if (iVar1 == iVar9) {
@@ -74,7 +74,7 @@ void set_wm_def_remind(void)
     uVar3 = 4;
     uVar7 = 0x2c67381e;
   }
-  func_0x0c06b0e8(uVar3,uVar7,0x2c670e35,iVar1);
+  FUN_0c06b0e8(uVar3,uVar7,0x2c670e35,iVar1);
   return;
 }
 

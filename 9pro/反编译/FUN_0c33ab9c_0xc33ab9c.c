@@ -1,4 +1,4 @@
-//  @ 0xc33ab9c  (thumb)
+// FUN_0c33ab9c @ 0xc33ab9c  (thumb)
 
 void FUN_0c33ab9c(undefined4 param_1,undefined4 param_2,undefined4 param_3,code *param_4)
 
@@ -16,9 +16,9 @@ void FUN_0c33ab9c(undefined4 param_1,undefined4 param_2,undefined4 param_3,code 
       }
       if ((*(int *)(unaff_r4 + 0xc) != 0) &&
          (param_4 = *(code **)(*(int *)(unaff_r4 + 0xc) + 0x58), param_4 != (code *)0x0)) break;
-      iVar1 = func_0x0c3413d0(3);
+      iVar1 = FUN_0c3413d0(3);
       if (iVar1 != 0) {
-        func_0x0c06b0e8(3);
+        FUN_0c06b0e8(3);
       }
     }
     param_1 = *(undefined4 *)(unaff_r4 + 8);

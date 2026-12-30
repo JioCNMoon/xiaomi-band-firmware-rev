@@ -1,4 +1,4 @@
-//  @ 0xc009738  (thumb)
+// FUN_0c009738 @ 0xc009738  (thumb)
 
 void FUN_0c009738(uint param_1,int param_2)
 
@@ -22,7 +22,7 @@ void FUN_0c009738(uint param_1,int param_2)
     FUN_0c006454(0x3003,&stack0xfffffff6,0x20082b58,uVar2,param_1,param_2);
     FUN_0c006504(0x3003);
     if (param_2 != 0) {
-      func_0x0c00b4e4(200);
+      w11xx_check_dataready(200);
     }
   }
   return;

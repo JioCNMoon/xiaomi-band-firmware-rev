@@ -1,4 +1,4 @@
-// notifications_only_lock @ 0xc251dfc  (FUN_0c3a2658)
+// notifications_only_lock @ 0xc251dfc  (thumb)
 
 void notifications_only_lock(int param_1)
 
@@ -22,9 +22,9 @@ void notifications_only_lock(int param_1)
   *(int *)(param_1 + 0x20) = param_1;
   *(uint *)(param_1 + 0xc) = *(uint *)(param_1 + 0xc) & 0xfffffffb;
   *(undefined4 *)(param_1 + 0x168) = 1;
-  func_0x0c25fd7c(*(undefined4 *)(param_1 + 0x28));
+  FUN_0c25fd7c(*(undefined4 *)(param_1 + 0x28));
   if (*(int *)(param_1 + 0xc) << 0x1f < 0) {
-    func_0x0c25fd7c(*(undefined4 *)(param_1 + 0x2c));
+    FUN_0c25fd7c(*(undefined4 *)(param_1 + 0x2c));
   }
   (*pcRam200c9aec)(*(undefined4 *)(param_1 + 0x30));
   pcVar1 = pcRam200c9aec;

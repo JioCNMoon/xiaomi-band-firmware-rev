@@ -1,11 +1,11 @@
-//  @ 0xc06d7cc  (thumb)
+// FUN_0c06d7cc @ 0xc06d7cc  (thumb)
 
 void FUN_0c06d7cc(int param_1,undefined4 param_2,int param_3,int param_4)
 
 {
   char cVar1;
   
-  func_0x0c04a0d8(0x20097f60);
+  FUN_0c04a0d8(0x20097f60);
   cVar1 = *(char *)(param_1 + 0x2c);
   if (cVar1 == '\0') {
     if (param_3 == 0) {
@@ -31,7 +31,7 @@ void FUN_0c06d7cc(int param_1,undefined4 param_2,int param_3,int param_4)
       func_0x0c434870(param_2,param_3);
     }
   }
-  func_0x0c04a194(0x20097f60);
+  FUN_0c04a194(0x20097f60);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc3507e8  (thumb)
+// FUN_0c3507e8 @ 0xc3507e8  (thumb)
 
 void FUN_0c3507e8(int param_1,int param_2,byte param_3)
 
@@ -24,20 +24,20 @@ void FUN_0c3507e8(int param_1,int param_2,byte param_3)
     iVar2 = ((int)uVar5 >> 2) * -0x55555555;
     uVar6 = CONCAT44(0x15555555,iVar2 + 1U);
     if (0x15555555 < iVar2 + 1U) {
-      uVar6 = func_0x0c064b80();
+      uVar6 = FUN_0c064b80();
     }
     uVar1 = (uint)((ulonglong)uVar6 >> 0x20);
     if ((uVar5 < 0x7fffffed) && (uVar1 = iVar2 << 1, (uint)(iVar2 << 1) < (uint)uVar6)) {
       uVar1 = (uint)uVar6;
     }
-    func_0x0c187e34(auStack_2c,uVar1);
+    FUN_0c187e34(auStack_2c,uVar1);
     if (piStack_24 != (int *)0x0) {
       *piStack_24 = iStack_38;
       piStack_24[1] = iStack_34;
       piStack_24[2] = iStack_30;
     }
     piStack_24 = piStack_24 + 3;
-    func_0x0c187582(param_1 + 0x2c,auStack_2c);
+    FUN_0c187582(param_1 + 0x2c,auStack_2c);
     columnSpan(auStack_2c);
   }
   else {

@@ -1,4 +1,4 @@
-//  @ 0xc4bf6a4  (thumb)
+// FUN_0c4bf6a4 @ 0xc4bf6a4  (thumb)
 
 undefined4 FUN_0c4bf6a4(void)
 
@@ -7,7 +7,7 @@ undefined4 FUN_0c4bf6a4(void)
   undefined4 uVar2;
   undefined4 in_r3;
   
-  iVar1 = func_0x0c4bdd68(0xb);
+  iVar1 = FUN_0c4bdd68(0xb);
   if (iVar1 == -1) {
     uVar2 = 0;
   }

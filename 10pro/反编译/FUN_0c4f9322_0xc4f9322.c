@@ -1,0 +1,22 @@
+// FUN_0c4f9322 @ 0xc4f9322  (thumb)
+
+void FUN_0c4f9322(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 *puVar1;
+  undefined4 uVar2;
+  
+  puVar1 = (undefined4 *)FUN_0c4f5bc2();
+  if (puVar1 != (undefined4 *)0x0) {
+    uVar2 = FUN_0c4f7af4(puVar1,*puVar1,4);
+    if (param_2 == 0x1a) {
+      Inquiry_Cancel(uVar2,param_3,param_4);
+    }
+    else if (param_2 == 0x1b) {
+      FUN_0c4f927c(uVar2,param_3,param_4);
+    }
+  }
+  return;
+}
+
+

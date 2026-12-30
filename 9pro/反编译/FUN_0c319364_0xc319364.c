@@ -1,4 +1,4 @@
-//  @ 0xc319364  (thumb)
+// FUN_0c319364 @ 0xc319364  (thumb)
 
 void FUN_0c319364(int param_1,int param_2,int param_3)
 
@@ -32,7 +32,7 @@ void FUN_0c319364(int param_1,int param_2,int param_3)
   do {
     if ((int)uVar9 <= iVar7) {
       for (uVar8 = 0; uVar9 != uVar8; uVar8 = uVar8 + 1) {
-        puVar6 = (undefined2 *)func_0x0c071170(0x18);
+        puVar6 = (undefined2 *)FUN_0c071170(0x18);
         func_0x0c4349c0(puVar6,0,0x18);
         *(undefined1 *)(puVar6 + 8) = 1;
         uVar2 = *(undefined2 *)(aiStack_3c[0] + 0x74);
@@ -54,7 +54,7 @@ LAB_0c3193a4:
       puVar4 = (undefined1 *)FUN_0c31911c(&uStack_40,0x1a,*(undefined1 *)(param_2 + 1),2,uVar10);
       *puVar4 = uVar11;
       puVar4[1] = 0;
-      func_0x0c426e28(uStack_40,*(undefined2 *)(param_1 + 0x26),uVar10);
+      FUN_0c426e28(uStack_40,*(undefined2 *)(param_1 + 0x26),uVar10);
       return;
     }
     puVar12 = puVar12 + 1;

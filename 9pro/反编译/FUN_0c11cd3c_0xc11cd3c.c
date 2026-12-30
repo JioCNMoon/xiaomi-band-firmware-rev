@@ -1,4 +1,4 @@
-//  @ 0xc11cd3c  (thumb)
+// FUN_0c11cd3c @ 0xc11cd3c  (thumb)
 
 void FUN_0c11cd3c(int *param_1)
 
@@ -14,7 +14,7 @@ void FUN_0c11cd3c(int *param_1)
          ((((uVar2 = (uint)*(ushort *)(param_1[4] + 6), (int)(uVar2 << 0x1f) < 0 &&
             (-1 < (int)(uVar2 << 0x1c))) &&
            (*(char *)((int)param_1 + 0x1f) != '\0' || cRam200bc879 != '\0')) ||
-          (iStack_1c = fetch_scene_list(param_1 + 4), iStack_1c == 0)))) break;
+          (iStack_1c = FUN_0c10e6cc(param_1 + 4), iStack_1c == 0)))) break;
       *(short *)(iStack_1c + 4) = *(short *)(iStack_1c + 4) + 3;
       *(short *)(iStack_1c + 2) = *(short *)(iStack_1c + 2) + -3;
       if (*(short *)(iStack_1c + 6) == 0) {

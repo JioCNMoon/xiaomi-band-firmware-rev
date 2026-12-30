@@ -1,4 +1,4 @@
-//  @ 0xc14dbba  (thumb)
+// FUN_0c14dbba @ 0xc14dbba  (thumb)
 
 undefined8 FUN_0c14dbba(int param_1,int param_2,int param_3,undefined4 param_4)
 
@@ -43,7 +43,7 @@ LAB_0c14dc16:
     puVar2[0xc] = 0;
     puVar2[10] = 0;
     if (*(int *)(param_1 + 0x2c) != param_2) {
-      puVar3 = (undefined4 *)func_0x0c1533a0(param_1,puVar2,0x32,10,param_4);
+      puVar3 = (undefined4 *)FUN_0c1533a0(param_1,puVar2,0x32,10,param_4);
     }
     uVar4 = 0;
     goto code_r0x0c14dc7a;

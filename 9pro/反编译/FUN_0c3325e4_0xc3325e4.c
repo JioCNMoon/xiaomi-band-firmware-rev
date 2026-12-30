@@ -1,4 +1,4 @@
-//  @ 0xc3325e4  (thumb)
+// FUN_0c3325e4 @ 0xc3325e4  (thumb)
 
 void FUN_0c3325e4(undefined4 param_1,int param_2,undefined2 *param_3)
 
@@ -13,10 +13,10 @@ void FUN_0c3325e4(undefined4 param_1,int param_2,undefined2 *param_3)
     if ((puVar1 != (undefined4 *)0x0) && ((puVar1[8] & 0x80) == 0)) {
       puVar1[2] = 0;
       *puVar1 = 0;
-      func_0x0c3104f0(*(undefined2 *)(puVar1 + 9));
+      FUN_0c3104f0(*(undefined2 *)(puVar1 + 9));
       FUN_0c332558(puVar1);
     }
-    func_0x0c070790(param_3);
+    FUN_0c070790(param_3);
   }
   return;
 }

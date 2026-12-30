@@ -1,4 +1,4 @@
-//  @ 0xc188920  (thumb)
+// FUN_0c188920 @ 0xc188920  (thumb)
 
 void FUN_0c188920(int param_1)
 
@@ -19,7 +19,7 @@ void FUN_0c188920(int param_1)
   int iVar10;
   float fVar11;
   
-  func_0x0c06b0e8(6,0x2c6711a5,0x2c6710f8,*(undefined1 *)(param_1 + 0x189));
+  FUN_0c06b0e8(6,0x2c6711a5,0x2c6710f8,*(undefined1 *)(param_1 + 0x189));
   fVar11 = *(float *)(unaff_r4 + 0x18);
   piVar8 = *(int **)(unaff_r6 + 0x2fc);
   *(int *)(unaff_r7 + 8) = unaff_r8;

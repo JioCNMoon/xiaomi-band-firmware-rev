@@ -1,4 +1,4 @@
-//  @ 0xc084bb8  (thumb)
+// FUN_0c084bb8 @ 0xc084bb8  (thumb)
 
 undefined4 FUN_0c084bb8(int param_1,undefined4 *param_2,int param_3)
 
@@ -108,7 +108,7 @@ undefined4 FUN_0c084bb8(int param_1,undefined4 *param_2,int param_3)
 LAB_0c084cd6:
   *puVar5 = 0xff;
   uStack_54 = 0x43000002;
-  uVar8 = func_0x0c454afc(*(undefined4 *)(param_1 + 4),iVar6,puVar5 + (1 - iVar6),&uStack_54);
+  uVar8 = FUN_0c454afc(*(undefined4 *)(param_1 + 4),iVar6,puVar5 + (1 - iVar6),&uStack_54);
   return uVar8;
 }
 

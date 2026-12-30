@@ -1,4 +1,4 @@
-//  @ 0xc0b5a0c  (thumb)
+// FUN_0c0b5a0c @ 0xc0b5a0c  (thumb)
 
 uint FUN_0c0b5a0c(int *param_1,char *param_2)
 
@@ -19,7 +19,7 @@ uint FUN_0c0b5a0c(int *param_1,char *param_2)
     param_1[0x1d] = -1;
   }
   FUN_0c0b5896(*param_1,param_2);
-  if ((*(int *)(*param_1 + 8) << 0x1f < 0) && (uVar3 = func_0x0c0c66a6(param_1,0), uVar3 == 0)) {
+  if ((*(int *)(*param_1 + 8) << 0x1f < 0) && (uVar3 = FUN_0c0c66a6(param_1,0), uVar3 == 0)) {
     piVar1 = (int *)(param_2 + 0xc);
     if (*(ushort *)param_1[0xb] <= ((ushort *)param_1[0xb])[1]) {
       piVar1 = (int *)(param_2 + 0x10);

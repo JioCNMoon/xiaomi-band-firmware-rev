@@ -1,4 +1,4 @@
-//  @ 0xc320230  (thumb)
+// FUN_0c320230 @ 0xc320230  (thumb)
 
 void FUN_0c320230(undefined4 param_1,undefined4 param_2,char *param_3)
 
@@ -26,10 +26,10 @@ void FUN_0c320230(undefined4 param_1,undefined4 param_2,char *param_3)
       uVar4 = uVar4 + 0x18;
       if (puVar5 == (undefined1 *)0x0) {
 LAB_0c320290:
-        puVar5 = (undefined1 *)func_0x0c071170(uVar4);
+        puVar5 = (undefined1 *)FUN_0c071170(uVar4);
       }
       else if (uVar9 < uVar4) {
-        func_0x0c070790(puVar5);
+        FUN_0c070790(puVar5);
         uVar9 = uVar4;
         goto LAB_0c320290;
       }
@@ -66,9 +66,9 @@ LAB_0c320290:
       (**(code **)(iVar8 + 0x70))(0,0x16,puVar5,uVar4);
       *param_3 = *param_3 + -1;
     }
-    func_0x0c070790(puVar5);
+    FUN_0c070790(puVar5);
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc414a18  (thumb)
+// FUN_0c414a18 @ 0xc414a18  (thumb)
 
 void FUN_0c414a18(float *param_1,int param_2,float *param_3,float *param_4)
 
@@ -19,21 +19,21 @@ void FUN_0c414a18(float *param_1,int param_2,float *param_3,float *param_4)
   float fVar14;
   float fVar15;
   
-  iVar2 = func_0x0c3f0cb8(param_2,0x80);
+  iVar2 = FUN_0c3f0cb8(param_2,0x80);
   fVar11 = *(float *)(param_2 + iVar2 * 4);
-  iVar2 = func_0x0c3f0c80(param_2,0x80);
+  iVar2 = FUN_0c3f0c80(param_2,0x80);
   fVar10 = *(float *)(param_2 + iVar2 * 4);
-  iVar2 = func_0x0c3f0cb8(param_3,0x80);
+  iVar2 = FUN_0c3f0cb8(param_3,0x80);
   fVar15 = param_3[iVar2];
-  iVar2 = func_0x0c3f0c80(param_3,0x80);
+  iVar2 = FUN_0c3f0c80(param_3,0x80);
   fVar13 = param_3[iVar2];
-  iVar2 = func_0x0c3f0cb8(param_4,0x80);
+  iVar2 = FUN_0c3f0cb8(param_4,0x80);
   fVar14 = param_4[iVar2];
-  iVar2 = func_0x0c3f0c80(param_4,0x80);
+  iVar2 = FUN_0c3f0c80(param_4,0x80);
   pfVar5 = (float *)(param_2 + 0x10);
   fVar12 = param_4[iVar2];
-  fVar7 = (float)func_0x0c3f0db0(pfVar5,0x1f);
-  fVar8 = (float)func_0x0c3f0dec(pfVar5,0x1f);
+  fVar7 = (float)FUN_0c3f0db0(pfVar5,0x1f);
+  fVar8 = (float)FUN_0c3f0dec(pfVar5,0x1f);
   pfVar3 = param_1;
   do {
     fVar9 = *pfVar5;
@@ -88,8 +88,8 @@ void FUN_0c414a18(float *param_1,int param_2,float *param_3,float *param_4)
                      (uint)(fVar8 == fVar7 || !bVar1) * (int)fVar7);
     pfVar5 = pfVar5 + 1;
   } while (param_3 + 0x23 != pfVar4);
-  fVar7 = (float)func_0x0c3f0db0(param_1,0x1f);
-  fVar8 = (float)func_0x0c3f0dec(param_1,0x1f);
+  fVar7 = (float)FUN_0c3f0db0(param_1,0x1f);
+  fVar8 = (float)FUN_0c3f0dec(param_1,0x1f);
   do {
     fVar11 = *pfVar6;
     pfVar6 = pfVar6 + 1;

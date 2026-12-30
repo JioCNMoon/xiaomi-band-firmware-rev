@@ -1,4 +1,4 @@
-//  @ 0xc3db0c2  (thumb)
+// FUN_0c3db0c2 @ 0xc3db0c2  (thumb)
 
 void FUN_0c3db0c2(int *param_1)
 
@@ -9,13 +9,13 @@ void FUN_0c3db0c2(int *param_1)
       param_1[3] = 0;
     }
     if (0 < *param_1) {
-      func_0x0c2fdba4();
+      FUN_0c2fdba4();
     }
     if (param_1[3] != 0) {
-      func_0x0c070790();
+      FUN_0c070790();
       param_1[3] = 0;
     }
-    func_0x0c070790(param_1);
+    FUN_0c070790(param_1);
   }
   return;
 }

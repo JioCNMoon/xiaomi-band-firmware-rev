@@ -1,4 +1,4 @@
-//  @ 0xc1780ae  (thumb)
+// FUN_0c1780ae @ 0xc1780ae  (thumb)
 
 undefined8 FUN_0c1780ae(uint param_1,uint *param_2)
 

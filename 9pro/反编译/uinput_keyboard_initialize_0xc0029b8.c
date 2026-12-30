@@ -8,7 +8,7 @@ void uinput_keyboard_initialize(int param_1,undefined4 *param_2,uint param_3,und
   uint uVar3;
   int iVar4;
   
-  func_0x0c002958(param_1,param_3,param_3,param_4,param_1,param_3,param_3);
+  FUN_0c002958(param_1,param_3,param_3,param_4,param_1,param_3,param_3);
   iVar4 = *(int *)(param_1 * 4 + 0x2007fa20);
   uVar3 = (uint)(*(int *)(iVar4 + 0xc) << 0x12) >> 0x1b;
   while( true ) {

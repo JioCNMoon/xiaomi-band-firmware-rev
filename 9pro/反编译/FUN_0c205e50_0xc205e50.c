@@ -1,4 +1,4 @@
-//  @ 0xc205e50  (thumb)
+// FUN_0c205e50 @ 0xc205e50  (thumb)
 
 void FUN_0c205e50(void)
 

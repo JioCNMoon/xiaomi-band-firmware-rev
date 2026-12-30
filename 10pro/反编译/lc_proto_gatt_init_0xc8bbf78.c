@@ -1,9 +1,9 @@
-// lc_proto_gatt_init @ 0xc8bbf78  (FUN_0c3a2658)
+// lc_proto_gatt_init @ 0xc8bbf78  (thumb)
 
 undefined4 * lc_proto_gatt_init(undefined4 *param_1)
 
 {
-  func_0x0c8cb924();
+  FUN_0c8cb924();
   *(undefined1 *)(param_1 + 0x99) = 2;
   param_1[0x97] = 0;
   param_1[0x98] = 0;

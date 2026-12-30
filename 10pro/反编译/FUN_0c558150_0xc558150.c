@@ -1,0 +1,17 @@
+// FUN_0c558150 @ 0xc558150  (thumb)
+
+void FUN_0c558150(void)
+
+{
+  FUN_0c9e5158(0x12,0xf,&UNK_0c617e6d,0);
+  FUN_0c9e5158(0x12,0x14,&UNK_0c616d89,0);
+  FUN_0c9e5158(0x12,0x15,&UNK_0c6175d1,0);
+  FUN_0c9e5158(0x12,0x13,&UNK_0c616c21,0);
+  FUN_0c9e5158(0x12,0x12,&UNK_0c617205,0);
+  SCCWARC(0xd,&UNK_0c616f3d,0);
+  SCCWARC(0x16,&UNK_0c616fbd,0);
+  FUN_0c9e5158(1,0x1f,&UNK_0c616ee1,0);
+  return;
+}
+
+

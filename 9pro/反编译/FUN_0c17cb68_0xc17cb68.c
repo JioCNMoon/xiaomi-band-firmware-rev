@@ -1,4 +1,4 @@
-//  @ 0xc17cb68  (thumb)
+// FUN_0c17cb68 @ 0xc17cb68  (thumb)
 
 undefined8 FUN_0c17cb68(byte param_1,undefined4 param_2,undefined4 param_3,byte param_4)
 
@@ -21,17 +21,17 @@ undefined8 FUN_0c17cb68(byte param_1,undefined4 param_2,undefined4 param_3,byte 
   undefined8 uVar13;
   
   *(byte *)((int)unaff_r7 + 0x3a) = param_1 | param_4 & 0xe0;
-  iVar3 = func_0x0c16a7a0();
+  iVar3 = FUN_0c16a7a0();
   if (iVar3 == 0) {
     *(undefined1 *)(unaff_r7 + 0xe) = *(undefined1 *)((int)unaff_r7 + 0x17);
     iVar3 = FUN_0c17a92e();
-    if ((((iVar3 != 0) || (iVar3 = func_0x0c16a852(), iVar3 != 0)) ||
-        (iVar3 = func_0x0c16a852(), iVar3 != 0)) ||
-       (((iVar3 = func_0x0c16a852(), iVar3 != 0 || (iVar3 = func_0x0c16a852(), iVar3 != 0)) ||
-        ((iVar3 = func_0x0c16a7f6(), iVar3 != 0 ||
-         ((iVar3 = func_0x0c16a7f6(), iVar3 != 0 || (iVar3 = func_0x0c16a7f6(), iVar3 != 0))))))))
-    goto LAB_0c17cce2;
-    iVar3 = func_0x0c16a7f6();
+    if ((((iVar3 != 0) || (iVar3 = render_unlock_view(), iVar3 != 0)) ||
+        (iVar3 = render_unlock_view(), iVar3 != 0)) ||
+       (((iVar3 = render_unlock_view(), iVar3 != 0 || (iVar3 = render_unlock_view(), iVar3 != 0)) ||
+        ((iVar3 = videography_bt_state(), iVar3 != 0 ||
+         ((iVar3 = videography_bt_state(), iVar3 != 0 ||
+          (iVar3 = videography_bt_state(), iVar3 != 0)))))))) goto LAB_0c17cce2;
+    iVar3 = videography_bt_state();
     unaff_r7[3] = iVar3;
     if (iVar3 != 0) goto LAB_0c17cce2;
     if ((*(byte *)((int)unaff_r7 + 0x3a) & 4) == 0) {
@@ -44,7 +44,7 @@ undefined8 FUN_0c17cb68(byte param_1,undefined4 param_2,undefined4 param_3,byte 
     unaff_r7[2] = unaff_r7[6];
     iVar11 = iVar9 + unaff_r7[6] * 0x10;
     unaff_r7[1] = iVar11 + unaff_r7[0x19] * 8;
-    puVar4 = (undefined4 *)func_0x0c14e194();
+    puVar4 = (undefined4 *)FUN_0c14e194();
     if (puVar4 != (undefined4 *)0x0) {
       func_0x0c4349f0(puVar4,unaff_r7 + 8,0x48);
       *puVar4 = 1;
@@ -70,10 +70,10 @@ undefined8 FUN_0c17cb68(byte param_1,undefined4 param_2,undefined4 param_3,byte 
         for (iVar3 = 0; iVar3 < unaff_r7[2]; iVar3 = iVar3 + 1) {
           iVar11 = puVar4[10] + iVar3 * 0x10;
           iVar9 = FUN_0c17a92e();
-          if (((iVar9 != 0) || (iVar9 = func_0x0c16a7f6(), iVar9 != 0)) ||
-             (iVar9 = func_0x0c16a7f6(), iVar9 != 0)) goto LAB_0c17cce2;
+          if (((iVar9 != 0) || (iVar9 = videography_bt_state(), iVar9 != 0)) ||
+             (iVar9 = videography_bt_state(), iVar9 != 0)) goto LAB_0c17cce2;
           *(int *)(iVar11 + 8) = *(int *)(iVar11 + 8) + -1;
-          iVar9 = func_0x0c16a7a0();
+          iVar9 = FUN_0c16a7a0();
           if (iVar9 != 0) goto LAB_0c17cce2;
           *(byte *)(iVar11 + 0xc) =
                (byte)((*(byte *)((int)unaff_r7 + 0x17) & 0xf) << 3) |
@@ -87,9 +87,9 @@ undefined8 FUN_0c17cb68(byte param_1,undefined4 param_2,undefined4 param_3,byte 
           iVar11 = puVar4[0xb];
           unaff_r7[2] = iVar11;
           iVar9 = FUN_0c17a92e();
-          if ((iVar9 != 0) || (iVar9 = func_0x0c16a7f6(), iVar9 != 0)) goto LAB_0c17cce2;
+          if ((iVar9 != 0) || (iVar9 = videography_bt_state(), iVar9 != 0)) goto LAB_0c17cce2;
           *(short *)(iVar11 + iVar3 * 8 + 2) = (short)unaff_r7[7];
-          iVar9 = func_0x0c16a7a0();
+          iVar9 = FUN_0c16a7a0();
           if (iVar9 != 0) goto LAB_0c17cce2;
           *(undefined1 *)(unaff_r7[2] + *unaff_r7) = *(undefined1 *)((int)unaff_r7 + 0x17);
         }
@@ -98,7 +98,7 @@ undefined8 FUN_0c17cb68(byte param_1,undefined4 param_2,undefined4 param_3,byte 
       if (*(char *)((int)unaff_r5 + 0x22) == '\0') {
         iVar3 = unaff_r7[1] + (int)puVar4;
         unaff_r7[2] = uVar8;
-        iVar9 = func_0x0c16a874();
+        iVar9 = get_warmup_stretch_anim_period();
         uVar8 = unaff_r7[2];
         if (iVar9 != 0) goto LAB_0c17cce2;
 LAB_0c17ce66:
@@ -114,7 +114,7 @@ LAB_0c17ce66:
             uVar7 = *(undefined4 *)(iVar3 + uVar12 + 1);
             uVar5 = *unaff_r5;
             unaff_r7[1] = uVar8;
-            func_0x0c14ae6c(uVar5,uVar7);
+            FUN_0c14ae6c(uVar5,uVar7);
             uVar8 = unaff_r7[1];
           }
         }
@@ -125,17 +125,18 @@ LAB_0c17ce66:
           unaff_r5[2] = iVar3 + uVar8;
           goto LAB_0c17ce66;
         }
-        iVar3 = func_0x0c16a780();
+        iVar3 = media_main_sport_on_create();
         if (iVar3 != 0) goto LAB_0c17cce2;
       }
       if ((int)((uint)*(byte *)((int)puVar4 + 0x1a) << 0x1d) < 0) {
         iVar3 = FUN_0c17a92e();
-        if (((iVar3 != 0) || (iVar3 = func_0x0c16a7f6(), iVar3 != 0)) ||
-           (iVar3 = func_0x0c16a7f6(), iVar3 != 0)) goto LAB_0c17cce2;
+        if (((iVar3 != 0) || (iVar3 = videography_bt_state(), iVar3 != 0)) ||
+           (iVar3 = videography_bt_state(), iVar3 != 0)) goto LAB_0c17cce2;
         if (puVar4[0x15] != 0) {
-          iVar3 = func_0x0c14e194();
+          iVar3 = FUN_0c14e194();
           puVar4[0x16] = iVar3;
-          if ((iVar3 == 0) || (iVar3 = func_0x0c16a874(), iVar3 != 0)) goto LAB_0c17cce2;
+          if ((iVar3 == 0) || (iVar3 = get_warmup_stretch_anim_period(), iVar3 != 0))
+          goto LAB_0c17cce2;
         }
       }
       if (puVar4[0x10] != 0) {
@@ -157,7 +158,7 @@ LAB_0c17ce66:
   }
   else {
 LAB_0c17cce2:
-    func_0x0c14c0d0();
+    FUN_0c14c0d0();
   }
   puVar4 = (undefined4 *)0x0;
   uVar10 = 6;

@@ -1,4 +1,4 @@
-//  @ 0xc1ffc60  (thumb)
+// FUN_0c1ffc60 @ 0xc1ffc60  (thumb)
 
 bool FUN_0c1ffc60(int param_1,undefined1 param_2)
 
@@ -15,7 +15,7 @@ bool FUN_0c1ffc60(int param_1,undefined1 param_2)
     uStack_36 = 0x25;
     puStack_1c = &UNK_0c43b1dd;
     uStack_34 = param_2;
-    func_0x0c3ca850(auStack_3c);
+    FUN_0c3ca850(auStack_3c);
   }
   return param_1 == 0x25;
 }

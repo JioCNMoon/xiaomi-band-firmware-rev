@@ -5,7 +5,7 @@ void draw_detail_page_content
 
 {
   FUN_0c0e9dc4(0x200a0924,param_1,param_3,param_4,param_4);
-  func_0x0c0f0f68(param_1);
+  alipay_index_4_key(param_1);
   return;
 }
 

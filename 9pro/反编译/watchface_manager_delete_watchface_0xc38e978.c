@@ -15,9 +15,9 @@ void watchface_manager_delete_watchface
     uVar1 = *param_2;
   }
   if ((param_5 & 0xfd) == 0) {
-    uVar3 = func_0x0c486004(uVar1);
-    func_0x0c4860d8((int)uVar3,(int)((ulonglong)uVar3 >> 0x20),0xef9db22d,0x3fe3c6a7);
-    iVar2 = func_0x0c486638();
+    uVar3 = FUN_0c486004(uVar1);
+    FUN_0c4860d8((int)uVar3,(int)((ulonglong)uVar3 >> 0x20),0xef9db22d,0x3fe3c6a7);
+    iVar2 = FUN_0c486638();
     if ((param_5 == 2) && (*param_4 <= iVar2)) {
       iVar2 = *param_4;
     }

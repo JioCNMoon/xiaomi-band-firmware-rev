@@ -1,4 +1,4 @@
-// sports_control_segment_device @ 0xc5ac2a0  (FUN_0c3a2658)
+// sports_control_segment_device @ 0xc5ac2a0  (thumb)
 
 void sports_control_segment_device(undefined4 param_1)
 
@@ -30,8 +30,8 @@ void sports_control_segment_device(undefined4 param_1)
     iVar6 = iVar5 + 0x80;
     iVar2 = iStack_20;
     iVar9 = iStack_1c;
-    func_0x0c130d20(6,0x2cbe7ab8,0x2cbe6f9c,0x2cd3e660,puVar1[10],iVar7,iVar8,iVar5,iVar6,iStack_20,
-                    iStack_1c);
+    FUN_0c130d20(6,0x2cbe7ab8,0x2cbe6f9c,0x2cd3e660,puVar1[10],iVar7,iVar8,iVar5,iVar6,iStack_20,
+                 iStack_1c);
     iVar4 = puVar1[10];
     if (iVar4 == 5) {
       func_0x0c4c8960(puVar1[6],1);
@@ -48,9 +48,9 @@ void sports_control_segment_device(undefined4 param_1)
           func_0x0c4c8960(puVar1[7],1);
           iVar4 = puVar1[10];
           puVar1[10] = iVar4 + 1;
-          func_0x0c130d20(6,0x2cbe7b28,0x2cbe6f9c,0x2cd3e660,iVar4 + 1,iVar7,iVar8,iVar5,iVar6,iVar2
-                          ,iVar9);
-          func_0x0c9b29e4(*(undefined4 *)(puVar1[10] * 8 + 0x2cd3e6c0));
+          FUN_0c130d20(6,0x2cbe7b28,0x2cbe6f9c,0x2cd3e660,iVar4 + 1,iVar7,iVar8,iVar5,iVar6,iVar2,
+                       iVar9);
+          FUN_0c9b29e4(*(undefined4 *)(puVar1[10] * 8 + 0x2cd3e6c0));
           uStack_24 = CONCAT22(CONCAT11(uStack_24._3_1_,*(undefined1 *)(puVar1[10] * 8 + 0x2cd3e6c6)
                                        ),*(undefined2 *)(puVar1[10] * 8 + 0x2cd3e6c4));
           func_0x0c4c8cb8(puVar1[6],uStack_24,0);
@@ -61,7 +61,7 @@ void sports_control_segment_device(undefined4 param_1)
     }
     return;
   }
-  func_0x0c130d20(6,0x2cbe7a88,0x2cbe6f9c,0x2cd3e660);
+  FUN_0c130d20(6,0x2cbe7a88,0x2cbe6f9c,0x2cd3e660);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc14d484  (thumb)
+// FUN_0c14d484 @ 0xc14d484  (thumb)
 
 int FUN_0c14d484(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5,
                 int param_6,int param_7)
@@ -34,7 +34,7 @@ LAB_0c14d49e:
     return param_7;
   }
   if (*(short *)(param_3 + 6) == 0x29) {
-    puVar1 = (undefined4 *)func_0x0c17602c(param_1,&uStack_38,param_3,param_4,0x62);
+    puVar1 = (undefined4 *)algo_sleep_status_change_cb(param_1,&uStack_38,param_3,param_4,0x62);
     if (puVar1 == (undefined4 *)0x0) {
       return -1;
     }
@@ -46,12 +46,13 @@ LAB_0c14d49e:
     }
     iStack_28 = param_5;
     iStack_24 = param_6;
-    uVar6 = func_0x0c15e496(param_1,puVar1[3],uStack_38,iStack_34,puVar1[2],puVar1[3],2,&uStack_30);
+    uVar6 = sports_stats_stop(param_1,puVar1[3],uStack_38,iStack_34,puVar1[2],puVar1[3],2,&uStack_30
+                             );
     iVar2 = (int)((ulonglong)uVar6 >> 0x20);
     if (iVar2 == 6) {
       return -1;
     }
-    uVar6 = func_0x0c152500(param_1,iVar2,(int)uVar6,iVar2);
+    uVar6 = FUN_0c152500(param_1,iVar2,(int)uVar6,iVar2);
     if ((int)uVar6 == 0) {
       if (param_7 == 0) {
         return 0;
@@ -96,9 +97,9 @@ LAB_0c14d49e:
           }
           iVar4 = *(int *)(*(int *)(iVar4 + 0x18) + 0x34);
         } while (iVar4 != 0);
-        func_0x0c442d48(param_5,param_6);
+        FUN_0c442d48(param_5,param_6);
       }
-      uVar6 = func_0x0c152278(param_1,param_3,0);
+      uVar6 = FUN_0c152278(param_1,param_3,0);
       if ((int)uVar6 == 0) {
         iVar5 = *(int *)(param_3 + 0x18);
         iVar4 = *(int *)(iVar5 + 0x34);

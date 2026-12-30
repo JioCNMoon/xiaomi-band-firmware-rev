@@ -1,4 +1,4 @@
-// parseCommonValue @ 0xc44e4fc  (FUN_0c3a2658)
+// parseCommonValue @ 0xc44e4fc  (thumb)
 
 void parseCommonValue(undefined4 param_1,undefined1 param_2)
 

@@ -1,4 +1,4 @@
-// Write_Inquiry_Scan_Type @ 0xc392660  (FUN_0c3a2658)
+// Write_Inquiry_Scan_Type @ 0xc392660  (thumb)
 
 void Write_Inquiry_Scan_Type(int *param_1)
 
@@ -10,7 +10,7 @@ void Write_Inquiry_Scan_Type(int *param_1)
     Write_Voice_Setting();
     return;
   }
-  func_0x0c38f034(*(int *)(*param_1 + -0xc) + (int)param_1);
+  FUN_0c38f034(*(int *)(*param_1 + -0xc) + (int)param_1);
   return;
 }
 

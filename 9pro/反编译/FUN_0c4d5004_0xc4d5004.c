@@ -1,4 +1,4 @@
-//  @ 0xc4d5004  (thumb)
+// FUN_0c4d5004 @ 0xc4d5004  (thumb)
 
 void FUN_0c4d5004(int param_1)
 
@@ -9,7 +9,7 @@ void FUN_0c4d5004(int param_1)
   int iVar4;
   
   iVar4 = *(int *)(param_1 + 0x74);
-  func_0x0c0ec354(*(undefined4 *)(iVar4 + 0xf0));
+  FUN_0c0ec354(*(undefined4 *)(iVar4 + 0xf0));
   piVar3 = *(int **)(param_1 + 0x6c);
   while ((int *)(param_1 + 0x68) != piVar3) {
     iVar2 = *piVar3;
@@ -18,18 +18,18 @@ void FUN_0c4d5004(int param_1)
     piVar3[1] = 0;
     *piVar3 = 0;
     if (piVar3[-1] != 0) {
-      func_0x0c0e0aa0();
+      FUN_0c0e0aa0();
       piVar3[-1] = 0;
     }
-    func_0x0c0e0aa0(piVar3 + -1);
+    FUN_0c0e0aa0(piVar3 + -1);
     piVar3 = *(int **)(param_1 + 0x6c);
   }
-  func_0x0c0ec37c(*(undefined4 *)(iVar4 + 0xf0));
+  activity_widget_create(*(undefined4 *)(iVar4 + 0xf0));
   uVar1 = FUN_0c4ca1c8(0x2c7b62b0);
   if (uVar1 < 4) {
     return;
   }
-  func_0x0c06aeb8(6,0x2c7b62c0);
+  FUN_0c06aeb8(6,0x2c7b62c0);
   return;
 }
 

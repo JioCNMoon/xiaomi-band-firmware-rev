@@ -1,4 +1,4 @@
-//  @ 0xc4c06dc  (thumb)
+// FUN_0c4c06dc @ 0xc4c06dc  (thumb)
 
 undefined4 FUN_0c4c06dc(void)
 
@@ -8,7 +8,7 @@ undefined4 FUN_0c4c06dc(void)
   uint uVar3;
   
   FUN_0c4bfe90();
-  func_0x0c4bfeb0();
+  FUN_0c4bfeb0();
   FUN_0c4c06cc();
   for (uVar3 = 0; uVar3 < uRam200edda8; uVar3 = uVar3 + 1) {
     puVar1 = *(undefined4 **)(iRam200edda4 + uVar3 * 8);

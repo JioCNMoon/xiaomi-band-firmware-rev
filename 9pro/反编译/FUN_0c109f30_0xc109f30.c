@@ -1,4 +1,4 @@
-//  @ 0xc109f30  (thumb)
+// FUN_0c109f30 @ 0xc109f30  (thumb)
 
 int FUN_0c109f30(int param_1,undefined4 param_2,undefined4 param_3,int param_4,undefined4 param_5)
 
@@ -46,19 +46,19 @@ int FUN_0c109f30(int param_1,undefined4 param_2,undefined4 param_3,int param_4,u
   uStack_68 = param_2;
   uStack_64 = param_3;
   iStack_60 = param_1;
-  iVar2 = func_0x0c0f8b98(param_1,&UNK_0c17dfb1,&puStack_5c,
-                          *(int *)(param_1 + 0xc) - *(int *)(param_1 + 0x20),
-                          *(undefined4 *)(param_1 + 0x5c));
-  uStack_58 = func_0x0c0f90d6(param_1,uStack_58,uStack_50,0);
+  iVar2 = FUN_0c0f8b98(param_1,&UNK_0c17dfb1,&puStack_5c,
+                       *(int *)(param_1 + 0xc) - *(int *)(param_1 + 0x20),
+                       *(undefined4 *)(param_1 + 0x5c));
+  uStack_58 = alipay_ble_write(param_1,uStack_58,uStack_50,0);
   uStack_50 = 0;
-  func_0x0c0f81d4(param_1,uStack_4c,iStack_44 * 0x18);
-  func_0x0c0f81d4(param_1,uStack_40,iStack_38 << 4);
-  func_0x0c0f81d4(param_1,uStack_34,iStack_2c << 4);
+  FUN_0c0f81d4(param_1,uStack_4c,iStack_44 * 0x18);
+  FUN_0c0f81d4(param_1,uStack_40,iStack_38 << 4);
+  FUN_0c0f81d4(param_1,uStack_34,iStack_2c << 4);
   *(int *)(param_1 + 0x60) = *(int *)(param_1 + 0x60) + -0x10000;
   if ((iVar2 == 0) &&
      (iVar5 = *(int *)(*(int *)(param_1 + 0xc) + -0x10), *(char *)(iVar5 + 6) != '\0')) {
-    piVar3 = (int *)func_0x0c0f7ba8(*(undefined4 *)(*(int *)(param_1 + 0x10) + 0x28),
-                                    *(int *)(param_1 + 0x10),2,0);
+    piVar3 = (int *)FUN_0c0f7ba8(*(undefined4 *)(*(int *)(param_1 + 0x10) + 0x28),
+                                 *(int *)(param_1 + 0x10),2,0);
     iVar6 = piVar3[1];
     piVar4 = *(int **)(*(int *)(iVar5 + 0x10) + 8);
     *piVar4 = *piVar3;
@@ -68,7 +68,7 @@ int FUN_0c109f30(int param_1,undefined4 param_2,undefined4 param_3,int param_4,u
     if (((int)((uint)bVar1 << 0x19) < 0) &&
        ((int)((uint)*(byte *)(*(int *)(iVar5 + 0x10) + 5) << 0x1a) < 0)) {
       if ((*(byte *)(*piVar3 + 5) & 0x18) != 0) {
-        func_0x0c0f80b4(param_1);
+        FUN_0c0f80b4(param_1);
       }
     }
   }

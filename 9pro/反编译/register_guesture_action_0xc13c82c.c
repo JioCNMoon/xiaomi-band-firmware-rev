@@ -30,7 +30,7 @@ int register_guesture_action
       return iVar1;
     }
     uVar2 = func_0x0c434888(auStack_6c);
-    iVar1 = func_0x0c12c690(auStack_6c,uVar2,&uStack_15c,&uStack_160);
+    iVar1 = set_tray_text(auStack_6c,uVar2,&uStack_15c,&uStack_160);
     if (iVar1 != 0) {
       return iVar1;
     }
@@ -107,7 +107,7 @@ int register_guesture_action
   if ((int)((uint)*(byte *)((int)param_6 + 0x1d) << 0x1e) < 0) {
     param_2 = auStack_138;
   }
-  iVar1 = on_language_changed(param_2);
+  iVar1 = FUN_0c13b2fc(param_2);
   if (iVar1 == 0) {
     return 0x1b;
   }
@@ -118,10 +118,10 @@ int register_guesture_action
     *puVar5 = 0;
   }
   else {
-    puVar5 = (undefined1 *)on_language_changed(param_6[2]);
+    puVar5 = (undefined1 *)FUN_0c13b2fc(param_6[2]);
     if (puVar5 == (undefined1 *)0x0) goto LAB_0c13ca32;
   }
-  iVar3 = on_language_changed(*param_6);
+  iVar3 = FUN_0c13b2fc(*param_6);
   if (iVar3 == 0) {
     (*pcRam200a19cc)(puVar5);
 LAB_0c13ca32:
@@ -144,7 +144,7 @@ LAB_0c13ca32:
   }
   iVar1 = iVar4;
   if (param_6[3] != 0) {
-    iVar3 = on_language_changed();
+    iVar3 = FUN_0c13b2fc();
     if (iVar3 == 0) goto LAB_0c13ca32;
     iVar1 = FUN_0c137094(0x2c65770a,iVar4,iVar3);
     (*pcRam200a19cc)(iVar4);

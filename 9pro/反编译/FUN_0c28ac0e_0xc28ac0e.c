@@ -1,4 +1,4 @@
-//  @ 0xc28ac0e  (thumb)
+// FUN_0c28ac0e @ 0xc28ac0e  (thumb)
 
 void FUN_0c28ac0e(int param_1,int param_2)
 
@@ -42,7 +42,7 @@ void FUN_0c28ac0e(int param_1,int param_2)
       if (iVar2 < 0) {
         iVar2 = (int)(short)(0xe10 - ((uVar1 ^ (short)uVar1 >> 0xf) - ((short)uVar1 >> 0xf)));
       }
-      func_0x0c1dee00(*puVar6,iVar2);
+      pl_PL(*puVar6,iVar2);
     }
     if (param_2 != 0) {
       if (param_2 < 1) {

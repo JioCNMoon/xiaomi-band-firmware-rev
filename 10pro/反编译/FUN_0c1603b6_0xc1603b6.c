@@ -1,4 +1,4 @@
-// FUN_0c1603b6 @ 0xc1603b6  (FUN_0c3a2658)
+// FUN_0c1603b6 @ 0xc1603b6  (thumb)
 
 undefined1 FUN_0c1603b6(undefined4 param_1,byte param_2,uint param_3,undefined4 param_4)
 
@@ -29,7 +29,7 @@ undefined1 FUN_0c1603b6(undefined4 param_1,byte param_2,uint param_3,undefined4 
                         CONCAT11((byte)(((param_3 ^ 0x200) << 0x16) >> 0x1f),param_2 & 1 | bVar1));
   uStack_14 = param_4;
   uStack_10 = param_3;
-  uVar2 = func_0x0c16f580(param_1,&bStack_18);
+  uVar2 = FUN_0c16f580(param_1,&bStack_18);
   return uVar2;
 }
 

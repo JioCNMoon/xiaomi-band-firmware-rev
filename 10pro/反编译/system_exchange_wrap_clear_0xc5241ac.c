@@ -1,4 +1,4 @@
-// system_exchange_wrap_clear @ 0xc5241ac  (FUN_0c3a2658)
+// system_exchange_wrap_clear @ 0xc5241ac  (thumb)
 
 void system_exchange_wrap_clear(void)
 
@@ -9,9 +9,9 @@ void system_exchange_wrap_clear(void)
     func_0x0c4c8c08();
     iRam20118ecc = 0;
   }
-  uVar1 = func_0x0c3453f8();
-  func_0x0c5f7adc(0x2cb86ad0,uVar1);
-  func_0x0c9aebec(0x2cbc7dfc);
+  uVar1 = FUN_0c3453f8();
+  get_reminder_label_text(0x2cb86ad0,uVar1);
+  FUN_0c9aebec(0x2cbc7dfc);
   return;
 }
 

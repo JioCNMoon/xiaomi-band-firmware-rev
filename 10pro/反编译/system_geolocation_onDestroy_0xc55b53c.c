@@ -1,4 +1,6 @@
-// system_geolocation_onDestroy @ 0xc55b53c  (FUN_0c3a2658)
+// system_geolocation_onDestroy @ 0xc55b53c  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void system_geolocation_onDestroy(void)
 
@@ -8,7 +10,7 @@ void system_geolocation_onDestroy(void)
   
   func_0x0c4c8980(auStack_34,0,0x2c);
   uStack_30 = 0x290005;
-  (*pcRam200eb6e0)(auStack_34);
+  (*(code *)*_FUN_0c55b564)(auStack_34);
   return;
 }
 

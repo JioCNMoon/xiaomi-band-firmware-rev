@@ -1,5 +1,7 @@
 // weatherCurrentWeather @ 0xc3b7470  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 int weatherCurrentWeather(undefined4 param_1,int param_2,int param_3,int param_4)
 
 {
@@ -16,14 +18,14 @@ int weatherCurrentWeather(undefined4 param_1,int param_2,int param_3,int param_4
   else {
     iVar1 = weatherCurrentSunRiseHour(param_1);
     if (iVar1 == 0) {
-      func_0x0c06b0e8(3,0x2c74b5d7,0x2c74b575,0x2c74c908);
+      FUN_0c06b0e8(3,_weatherCurrentAirQualityLevel,_weatherCurrentWindLevel,0x2c74c908);
       param_4 = 0;
     }
     else {
-      func_0x0c06b56e();
-      iVar2 = func_0x0c083b10(&iStack_58,param_1,6);
+      FUN_0c06b56e();
+      iVar2 = daily_realtime(&iStack_58,param_1,6);
       if (iVar2 == 0) {
-        iVar2 = func_0x0c0843b4(iStack_58,param_2,0xffffffff,param_3,param_4,0);
+        iVar2 = FUN_0c0843b4(iStack_58,param_2,0xffffffff,param_3,param_4,0);
         if (iVar2 != 0) {
           param_4 = 0;
         }
@@ -34,10 +36,10 @@ int weatherCurrentWeather(undefined4 param_1,int param_2,int param_3,int param_4
     }
   }
   if (iStack_58 != 0) {
-    func_0x0c0840d4();
+    FUN_0c0840d4();
   }
   if (iVar1 != 0) {
-    func_0x0c03cc28(iVar1);
+    FUN_0c03cc28(iVar1);
   }
   return param_4;
 }

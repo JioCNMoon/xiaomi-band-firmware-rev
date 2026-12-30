@@ -1,4 +1,4 @@
-//  @ 0xc186e12  (thumb)
+// FUN_0c186e12 @ 0xc186e12  (thumb)
 
 void FUN_0c186e12(int param_1,undefined4 param_2,int param_3,undefined1 param_4)
 

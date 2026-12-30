@@ -1,4 +1,4 @@
-//  @ 0xc090890  (thumb)
+// FUN_0c090890 @ 0xc090890  (thumb)
 
 undefined4 FUN_0c090890(int param_1,int param_2)
 
@@ -9,8 +9,8 @@ undefined4 FUN_0c090890(int param_1,int param_2)
     uVar1 = 0xffffffea;
   }
   else {
-    func_0x0c138714(*(undefined4 *)(param_1 + 0x18),0x3c);
-    func_0x0c138714(*(undefined4 *)(param_1 + 0x18),0x271f,param_2);
+    FUN_0c138714(*(undefined4 *)(param_1 + 0x18),0x3c);
+    FUN_0c138714(*(undefined4 *)(param_1 + 0x18),0x271f,param_2);
     uVar1 = 0;
   }
   return uVar1;

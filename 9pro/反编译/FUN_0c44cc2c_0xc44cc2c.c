@@ -1,4 +1,4 @@
-//  @ 0xc44cc2c  (thumb)
+// FUN_0c44cc2c @ 0xc44cc2c  (thumb)
 
 void FUN_0c44cc2c(int param_1)
 
@@ -12,7 +12,7 @@ void FUN_0c44cc2c(int param_1)
   while( true ) {
     iVar2 = iVar1;
     if (iVar1 == 0) {
-      param_1 = func_0x0c064b8a(0x2c65dea0,0xb52a);
+      param_1 = FUN_0c064b8a(0x2c65dea0,0xb52a);
       iVar2 = iVar1;
     }
     iVar1 = *(int *)(iVar2 + 0xc);

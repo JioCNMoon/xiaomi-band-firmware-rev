@@ -1,4 +1,4 @@
-//  @ 0xc45ca18  (thumb)
+// FUN_0c45ca18 @ 0xc45ca18  (thumb)
 
 void FUN_0c45ca18(int param_1,uint param_2,int param_3,int param_4)
 

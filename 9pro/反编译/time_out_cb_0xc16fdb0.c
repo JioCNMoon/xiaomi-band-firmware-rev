@@ -29,13 +29,13 @@ undefined4 time_out_cb(void)
         if (*(char *)(unaff_r5 + 7) != '\0') {
           render_sports_realtime_view();
         }
-        func_0x0c180d66();
+        FUN_0c180d66();
         FUN_0c14ad84(*unaff_r5);
         if ((int)((uint)*(byte *)(unaff_r4 + 0x1a) << 0x1d) < 0) {
-          func_0x0c475160();
+          FUN_0c475160();
           FUN_0c14bbce();
           FUN_0c14bbce();
-          func_0x0c180d66();
+          FUN_0c180d66();
         }
         iVar2 = 0;
         while( true ) {

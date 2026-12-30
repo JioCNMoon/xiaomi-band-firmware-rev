@@ -1,4 +1,4 @@
-// media_data_read_manage_file @ 0xc943228  (FUN_0c3a2658)
+// media_data_read_manage_file @ 0xc943228  (thumb)
 
 void media_data_read_manage_file(int *param_1)
 
@@ -51,11 +51,11 @@ void media_data_read_manage_file(int *param_1)
     piVar3 = (int *)*piStack_1c;
     while( true ) {
       if ((int)((uint)bVar1 << 0x1f) < 0) {
-        func_0x0c688864(piVar2[9],piVar2[7] & 0xfffffffe);
-        func_0x0c688864(piVar2,0x2c);
+        FUN_0c688864(piVar2[9],piVar2[7] & 0xfffffffe);
+        FUN_0c688864(piVar2,0x2c);
       }
       else {
-        func_0x0c688864(piVar2,0x2c);
+        FUN_0c688864(piVar2,0x2c);
       }
       if (piVar3 == (int *)0x0) break;
       bVar1 = *(byte *)(piVar3 + 7);
@@ -64,7 +64,7 @@ void media_data_read_manage_file(int *param_1)
     }
   }
   if (iVar7 != 0) {
-    func_0x0c688864(iVar7,uVar4 << 2);
+    FUN_0c688864(iVar7,uVar4 << 2);
   }
   return;
 }

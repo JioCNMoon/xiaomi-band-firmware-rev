@@ -1,4 +1,4 @@
-// handle_add_world_clock_cb @ 0xc011ba8  (FUN_0c3a2658)
+// handle_add_world_clock_cb @ 0xc011ba8  (thumb)
 
 void handle_add_world_clock_cb(int param_1,uint param_2,int param_3)
 

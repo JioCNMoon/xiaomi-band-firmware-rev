@@ -12,7 +12,7 @@ char * async_apply_screen_state_change(int param_1,char *param_2,char *param_3)
   pcVar1 = (char *)FUN_0c37bb3c();
   if (param_2 != pcVar1) goto LAB_0c37bb90;
   do {
-    func_0x0c064b80();
+    FUN_0c064b80();
     do {
       FUN_0c3754e0(param_1,uVar3,unaff_r10);
 LAB_0c37bb90:

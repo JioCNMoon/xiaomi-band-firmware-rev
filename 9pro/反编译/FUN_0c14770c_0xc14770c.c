@@ -1,4 +1,4 @@
-//  @ 0xc14770c  (thumb)
+// FUN_0c14770c @ 0xc14770c  (thumb)
 
 undefined4 FUN_0c14770c(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -28,12 +28,12 @@ LAB_0c147796:
     if ((char)unaff_r11[1] == '\0') {
       FUN_0c1386ec(unaff_r11[2],0x2c659f0b);
     }
-    func_0x0c06a2d0(*(undefined4 *)(unaff_r4 + 0x90));
-    uVar3 = func_0x0c064a56(*(undefined4 *)(unaff_r4 + 0x90));
-    iVar1 = func_0x0c301460((int)uVar3,(int)((ulonglong)uVar3 >> 0x20),
-                            *(undefined4 *)(unaff_r4 + 0xa0),*(undefined4 *)(unaff_r4 + 0xa4));
+    FUN_0c06a2d0(*(undefined4 *)(unaff_r4 + 0x90));
+    uVar3 = FUN_0c064a56(*(undefined4 *)(unaff_r4 + 0x90));
+    iVar1 = FUN_0c301460((int)uVar3,(int)((ulonglong)uVar3 >> 0x20),*(undefined4 *)(unaff_r4 + 0xa0)
+                         ,*(undefined4 *)(unaff_r4 + 0xa4));
     if (iVar1 == 0) {
-      iVar1 = func_0x0c06b6bc(*(undefined4 *)(unaff_r4 + 0x90),0,2);
+      iVar1 = FUN_0c06b6bc(*(undefined4 *)(unaff_r4 + 0x90),0,2);
       if (iVar1 == 0) {
         *(undefined4 *)(unaff_r4 + 0x98) = 0;
         *(undefined4 *)(unaff_r4 + 0x9c) = 0;

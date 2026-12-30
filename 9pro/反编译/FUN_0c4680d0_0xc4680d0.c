@@ -1,4 +1,4 @@
-//  @ 0xc4680d0  (thumb)
+// FUN_0c4680d0 @ 0xc4680d0  (thumb)
 
 void FUN_0c4680d0(float param_1,float param_2,float param_3,undefined4 param_4,undefined4 param_5,
                  int param_6,int param_7)
@@ -22,7 +22,7 @@ void FUN_0c4680d0(float param_1,float param_2,float param_3,undefined4 param_4,u
   uVar4 = (uint)*(ushort *)((int)unaff_r4 + 0x12);
   puVar7 = *(undefined2 **)((int)unaff_r4 + 0x16);
   if (*(ushort *)(unaff_r4 + 4) <= uVar4) {
-    func_0x0c3f4cf8(param_4,5);
+    FUN_0c3f4cf8(param_4,5);
     uVar4 = (uint)*(ushort *)((int)unaff_r4 + 0x12);
   }
   if (uVar4 == 0) {
@@ -45,7 +45,7 @@ void FUN_0c4680d0(float param_1,float param_2,float param_3,undefined4 param_4,u
   }
   unaff_r4[2] = param_6;
   unaff_r4[3] = param_7;
-  lVar13 = func_0x0c486a7c((param_1 / 1000.0) * 6.871948e+10);
+  lVar13 = FUN_0c486a7c((param_1 / 1000.0) * 6.871948e+10);
   iVar10 = (int)((ulonglong)lVar13 >> 0x20);
   sVar5 = 0xf;
   if (lVar13 < 0x1000000000) {
@@ -66,7 +66,7 @@ void FUN_0c4680d0(float param_1,float param_2,float param_3,undefined4 param_4,u
   }
   puVar7[(uint)*(ushort *)((int)unaff_r4 + 0x12) * 8 + 2] = (short)iVar10;
   puVar7[(uint)*(ushort *)((int)unaff_r4 + 0x12) * 8 + 1] = (short)((uint)iVar10 >> 0x10);
-  lVar13 = func_0x0c486a7c((param_2 / 1000.0) * 6.871948e+10);
+  lVar13 = FUN_0c486a7c((param_2 / 1000.0) * 6.871948e+10);
   iVar10 = (int)((ulonglong)lVar13 >> 0x20);
   if (lVar13 < 0x1000000000) {
     lVar2 = lVar13;
@@ -91,7 +91,7 @@ void FUN_0c4680d0(float param_1,float param_2,float param_3,undefined4 param_4,u
   puVar7[(uint)*(ushort *)((int)unaff_r4 + 0x12) * 8 + 4] = (short)iVar10;
   uVar9 = sVar8 + sVar5;
   puVar7[(uint)*(ushort *)((int)unaff_r4 + 0x12) * 8 + 3] = (short)((uint)iVar10 >> 0x10);
-  lVar13 = func_0x0c486a7c((param_3 / 1000.0) * 6.871948e+10);
+  lVar13 = FUN_0c486a7c((param_3 / 1000.0) * 6.871948e+10);
   iVar10 = (int)((ulonglong)lVar13 >> 0x20);
   if (lVar13 < 0x1000000000) {
     lVar2 = lVar13;

@@ -1,4 +1,4 @@
-//  @ 0xc44b0d0  (thumb)
+// FUN_0c44b0d0 @ 0xc44b0d0  (thumb)
 
 undefined4 FUN_0c44b0d0(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -16,7 +16,7 @@ undefined4 FUN_0c44b0d0(undefined4 param_1,undefined4 param_2,int param_3,int pa
   if (uStack00000004 % 0x78 == 0) {
     uStack00000008 = (uint)*(byte *)(in_stack_00000070 + uStack00000004 + 0x37);
     uStack00000000 = 0x2c75e665;
-    func_0x0c18b3e0(2,0x2c75e665,0x2c771005,0x49);
+    city_list_create(2,0x2c75e665,0x2c771005,0x49);
   }
   return in_stack_00000074;
 }

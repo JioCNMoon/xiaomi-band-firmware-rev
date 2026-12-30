@@ -1,4 +1,4 @@
-//  @ 0xc2ce11e  (thumb)
+// FUN_0c2ce11e @ 0xc2ce11e  (thumb)
 
 void FUN_0c2ce11e(void)
 
@@ -9,7 +9,7 @@ void FUN_0c2ce11e(void)
   int in_stack_00000000;
   char in_stack_00000004;
   
-  puVar1 = (undefined4 *)func_0x0c07110c(1,0x10);
+  puVar1 = (undefined4 *)FUN_0c07110c(1,0x10);
   if (in_stack_00000000 << 0x16 < 0) {
     uVar3 = 0xe9;
   }
@@ -24,10 +24,10 @@ void FUN_0c2ce11e(void)
   iVar2 = iRam200c90c8;
   puVar1[1] = 0;
   *(undefined2 *)(puVar1 + 2) = 0;
-  iVar2 = func_0x0c11f9fc(iVar2 + 0xf8,0,puVar1);
+  iVar2 = FUN_0c11f9fc(iVar2 + 0xf8,0,puVar1);
   if (iVar2 < 0) {
-    func_0x0c06b0e8(3,0x2c68ae73,0x2c6526b4,0x2c6e12ee,0x2c62b487);
-    func_0x0c070790(puVar1);
+    FUN_0c06b0e8(3,0x2c68ae73,0x2c6526b4,0x2c6e12ee,0x2c62b487);
+    FUN_0c070790(puVar1);
   }
   return;
 }

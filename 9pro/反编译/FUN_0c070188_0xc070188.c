@@ -1,4 +1,4 @@
-//  @ 0xc070188  (thumb)
+// FUN_0c070188 @ 0xc070188  (thumb)
 
 void FUN_0c070188(undefined4 param_1,int param_2,int param_3)
 
@@ -32,9 +32,9 @@ void FUN_0c070188(undefined4 param_1,int param_2,int param_3)
           if (bVar1) {
             setBasePriority(0x80);
           }
-          func_0x0c498a60(0,&UNK_0c0f23ad,0x200b2c18);
-          func_0x0c4b1870(0,uRam200b2c1c);
-          func_0x0c4b17bc(0);
+          FUN_0c498a60(0,&UNK_0c0f23ad,0x200b2c18);
+          FUN_0c4b1870(0,uRam200b2c1c);
+          FUN_0c4b17bc(0);
           cRam200b2c31 = '\0';
           bVar1 = (bool)isCurrentModePrivileged();
           if (bVar1) {
@@ -53,7 +53,7 @@ void FUN_0c070188(undefined4 param_1,int param_2,int param_3)
         if (bVar1) {
           setBasePriority(0x80);
         }
-        func_0x0c4b17f8();
+        FUN_0c4b17f8();
         cRam200b2c31 = '\x01';
         bVar1 = (bool)isCurrentModePrivileged();
         if (bVar1) {

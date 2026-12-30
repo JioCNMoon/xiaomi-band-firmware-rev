@@ -1,4 +1,4 @@
-//  @ 0xc01fb02  (thumb)
+// FUN_0c01fb02 @ 0xc01fb02  (thumb)
 
 void FUN_0c01fb02(int param_1,int param_2,undefined4 param_3,int param_4)
 
@@ -117,7 +117,7 @@ code_r0x0c01fb02:
       uStack00000014 = in_stack_00000024;
       iStack00000000 = in_stack_00000038;
       iStack00000010 = 0x7fff;
-      uVar2 = disk_info(&stack0x00000138,param_2,unaff_r6);
+      uVar2 = FUN_0c01e174(&stack0x00000138,param_2,unaff_r6);
       iStack00000004 = in_stack_00000070 + in_r12 * 2;
       uStack00000018 = uVar10;
     }
@@ -126,7 +126,7 @@ code_r0x0c01fb02:
       uStack00000014 = in_stack_00000024;
       iStack00000010 = 0x7fff;
       iStack00000000 = in_stack_00000038;
-      uVar2 = disk_info(&stack0x00000138,param_2,unaff_r6);
+      uVar2 = FUN_0c01e174(&stack0x00000138,param_2,unaff_r6);
       iStack00000004 = in_stack_00000070 + in_r12 * 2;
       uStack00000018 = uVar10;
     }
@@ -135,7 +135,7 @@ LAB_0c01f112:
     uStack00000014 = in_stack_00000024;
     iStack00000000 = in_stack_00000038;
     iStack00000010 = 0x7fff;
-    uVar1 = disk_info(&stack0x00000138,in_stack_00000034,unaff_r6,iStack0000008c);
+    uVar1 = FUN_0c01e174(&stack0x00000138,in_stack_00000034,unaff_r6,iStack0000008c);
     psVar3 = unaff_r11;
 LAB_0c01f136:
     bVar14 = SBORROW4(in_stack_00000044,unaff_r6 * 8);
@@ -244,7 +244,7 @@ code_r0x0c01fc02:
         iStack00000000 = in_stack_00000038;
         iStack00000010 = 0x7fff;
         uStack00000014 = in_stack_00000024;
-        uVar2 = disk_info(&stack0x00000138,param_2,unaff_r6,in_stack_00000044);
+        uVar2 = FUN_0c01e174(&stack0x00000138,param_2,unaff_r6,in_stack_00000044);
         in_stack_00000734 = 0;
         uVar1 = uVar2;
         goto LAB_0c01f136;
@@ -335,7 +335,7 @@ joined_r0x0c01f48c:
     iStack00000004 = 0;
     iStack00000000 = in_stack_00000038;
     iStack00000010 = 0x7fff;
-    uVar2 = disk_info(&stack0x00000138,param_2,unaff_r6);
+    uVar2 = FUN_0c01e174(&stack0x00000138,param_2,unaff_r6);
     iStack00000004 = 0;
     uStack00000018 = in_stack_0000007c;
     in_stack_0000006c = iVar7;
@@ -346,7 +346,7 @@ joined_r0x0c01f48c:
     iStack00000010 = 0x7fff;
     iStack00000004 = 0;
     iStack00000000 = in_stack_00000038;
-    uVar2 = disk_info(&stack0x00000138,param_2,unaff_r6);
+    uVar2 = FUN_0c01e174(&stack0x00000138,param_2,unaff_r6);
     iStack00000004 = 0;
     uStack00000018 = in_stack_0000007c;
     in_stack_0000006c = iVar7;

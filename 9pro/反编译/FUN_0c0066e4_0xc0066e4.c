@@ -1,4 +1,4 @@
-//  @ 0xc0066e4  (thumb)
+// FUN_0c0066e4 @ 0xc0066e4  (thumb)
 
 void FUN_0c0066e4(int param_1)
 
@@ -9,13 +9,13 @@ void FUN_0c0066e4(int param_1)
   int iVar4;
   int iVar5;
   
-  func_0x0c00b14c();
+  LD2OS_writeFile();
   cVar2 = *(char *)(param_1 + 0x20082d40);
   *(undefined1 *)(param_1 + 0x20082d40) = 0xff;
   cVar3 = *(char *)(param_1 + 0x20082d3c);
   *(undefined1 *)(param_1 + 0x20082d3c) = 0xff;
   iVar5 = *(int *)(param_1 * 4 + 0x20082d2c);
-  func_0x0c00b15a();
+  BreamHelper_EnableBlindGalSearch();
   if (cVar2 == -1) {
     if (cVar3 == -1) {
       return;

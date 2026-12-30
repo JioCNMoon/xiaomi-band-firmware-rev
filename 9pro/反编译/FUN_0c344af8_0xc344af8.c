@@ -1,4 +1,4 @@
-//  @ 0xc344af8  (thumb)
+// FUN_0c344af8 @ 0xc344af8  (thumb)
 
 undefined4 FUN_0c344af8(void)
 
@@ -15,17 +15,17 @@ undefined4 FUN_0c344af8(void)
     if (iVar2 == 0) {
       iVar2 = FUN_0c3413d0(3);
       if (iVar2 != 0) {
-        func_0x0c06b0e8(3,0x2c700316);
+        FUN_0c06b0e8(3,0x2c700316);
       }
     }
     else {
-      cVar1 = func_0x0c323e18(&UNK_0c3ad5f9,iVar2 + 0xc,6);
+      cVar1 = FUN_0c323e18(&UNK_0c3ad5f9,iVar2 + 0xc,6);
       if (cVar1 == '\0') {
         return 0;
       }
       iVar2 = FUN_0c3413d0(3);
       if (iVar2 != 0) {
-        func_0x0c06b0e8(3,0x2c700335);
+        FUN_0c06b0e8(3,0x2c700335);
       }
     }
     uVar3 = 0xffffffff;

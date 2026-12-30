@@ -1,4 +1,4 @@
-// notifications_mass_data_page_handle @ 0xc952d2c  (FUN_0c3a2658)
+// notifications_mass_data_page_handle @ 0xc952d2c  (thumb)
 
 void notifications_mass_data_page_handle(int param_1,uint param_2,int param_3)
 

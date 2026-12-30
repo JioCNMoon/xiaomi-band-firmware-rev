@@ -1,4 +1,4 @@
-//  @ 0xc0821c8  (thumb)
+// FUN_0c0821c8 @ 0xc0821c8  (thumb)
 
 undefined4 FUN_0c0821c8(int param_1,int param_2,undefined4 *param_3)
 
@@ -81,7 +81,7 @@ LAB_0c08224a:
             uStack_a8 = FUN_0c0712f4(&uStack_78);
           }
           uStack_a0 = 0;
-          iVar10 = func_0x0c45f188(&uStack_a8);
+          iVar10 = FUN_0c45f188(&uStack_a8);
           if (-1 < iVar10) {
             return 0;
           }
@@ -96,7 +96,7 @@ LAB_0c08224a:
     (**(code **)(param_1 + 0x14))(param_1,0x2c5ea266,uVar9);
     return 0xffffffff;
   }
-  iVar10 = func_0x0c03b094(0,auStack_b8);
+  iVar10 = FUN_0c03b094(0,auStack_b8);
   if (iVar10 < 0) {
     pcVar11 = *(code **)(param_1 + 0x14);
     puVar5 = (undefined4 *)nfc_app_bridge_sem_timedwait();

@@ -20,7 +20,7 @@ void model_create_hashmap(undefined4 param_1)
   {
     auStack_1c[0] = 0x2c62996e;
   }
-  func_0x0c14ea7a(param_1,auStack_1c[0]);
+  FUN_0c14ea7a(param_1,auStack_1c[0]);
   return;
 }
 

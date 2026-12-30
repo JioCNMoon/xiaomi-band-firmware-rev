@@ -1,10 +1,10 @@
-// mifind_key_exist @ 0xc5d7588  (FUN_0c3a2658)
+// mifind_key_exist @ 0xc5d7588  (thumb)
 
 void mifind_key_exist(void)
 
 {
-  func_0x0c5d7258(0,&UNK_0c69757d);
-  func_0x0c403cf4();
+  FUN_0c5d7258(0,&UNK_0c69757d);
+  pad_hor();
   if (cRam2012279c == '\x04') {
     (*pcRam20122778)(1);
   }

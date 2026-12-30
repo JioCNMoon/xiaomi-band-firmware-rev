@@ -1,4 +1,4 @@
-//  @ 0xc0eb660  (thumb)
+// FUN_0c0eb660 @ 0xc0eb660  (thumb)
 
 undefined4 FUN_0c0eb660(int param_1,int param_2)
 
@@ -15,7 +15,7 @@ undefined4 FUN_0c0eb660(int param_1,int param_2)
     uVar3 = 0;
     do {
       if ((uVar3 & 3) == 0) {
-        uVar1 = func_0x0c0653c0();
+        uVar1 = FUN_0c0653c0();
       }
       *(char *)(param_1 + uVar3) = (char)(uVar1 >> ((uVar3 & 3) << 3));
       uVar3 = uVar3 + 1;

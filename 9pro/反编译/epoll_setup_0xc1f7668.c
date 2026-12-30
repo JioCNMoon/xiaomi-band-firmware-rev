@@ -3,7 +3,7 @@
 void epoll_setup(void)
 
 {
-  func_0x0c0645e0(0x2c68de7e);
+  FUN_0c0645e0(0x2c68de7e);
   return;
 }
 

@@ -90,24 +90,24 @@ LAB_0c13dbd2:
             iVar1 = 0x1b;
           }
           else {
-            iVar1 = func_0x0c1433c6(0x200bd7fc,0x2c6578ce,param_5,iVar8);
+            iVar1 = FUN_0c1433c6(0x200bd7fc,0x2c6578ce,param_5,iVar8);
           }
           goto LAB_0c13dca0;
         }
-        iVar1 = func_0x0c1433c6(0x200bd7fc,0x2c6578ef,param_5,pcVar6);
+        iVar1 = FUN_0c1433c6(0x200bd7fc,0x2c6578ef,param_5,pcVar6);
       }
       else {
         uVar3 = 0x2c6d3f50;
         if (*pcVar6 != 'o') {
           uVar3 = 0x2c62996e;
         }
-        iVar1 = func_0x0c1433c6(0x200bd80c,0x2c6578b9,param_5,uVar3,pcVar6);
+        iVar1 = FUN_0c1433c6(0x200bd80c,0x2c6578b9,param_5,uVar3,pcVar6);
       }
     }
     iVar8 = 0;
   }
 LAB_0c13dca0:
-  func_0x0c070790(iVar8);
+  FUN_0c070790(iVar8);
   return iVar1;
 }
 

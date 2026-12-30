@@ -1,4 +1,4 @@
-//  @ 0xc3db3e4  (thumb)
+// FUN_0c3db3e4 @ 0xc3db3e4  (thumb)
 
 void FUN_0c3db3e4(int param_1)
 
@@ -26,12 +26,12 @@ void FUN_0c3db3e4(int param_1)
   else {
     iVar2 = 0;
   }
-  func_0x0c1c2f4a(param_1,0);
-  func_0x0c1c2f3a(param_1,0xff000000,0);
-  func_0x0c1f0074(param_1,0);
-  func_0x0c434f50(param_1,0);
-  func_0x0c1c2faa(param_1,0);
-  func_0x0c1c309a(param_1,iVar2,0);
+  FUN_0c1c2f4a(param_1,0);
+  FUN_0c1c2f3a(param_1,0xff000000,0);
+  FUN_0c1f0074(param_1,0);
+  FUN_0c434f50(param_1,0);
+  FUN_0c1c2faa(param_1,0);
+  FUN_0c1c309a(param_1,iVar2,0);
   return;
 }
 

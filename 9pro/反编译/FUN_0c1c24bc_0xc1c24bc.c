@@ -1,4 +1,4 @@
-//  @ 0xc1c24bc  (thumb)
+// FUN_0c1c24bc @ 0xc1c24bc  (thumb)
 
 void FUN_0c1c24bc(undefined4 param_1,int param_2,int param_3,int param_4)
 
@@ -17,12 +17,12 @@ void FUN_0c1c24bc(undefined4 param_1,int param_2,int param_3,int param_4)
   if (param_2 != 0 || param_3 != 0) {
     if (param_4 == 1) {
       uVar1 = send_search_devices_cmd();
-      func_0x0c1d9218(&uStack_64);
+      FUN_0c1d9218(&uStack_64);
       puStack_54 = &UNK_0c240b11;
       uStack_64 = param_1;
       if (param_2 != 0) {
-        iVar2 = func_0x0c1d78fc(uVar1);
-        uStack_38 = func_0x0c1d79bc((iVar2 << 1) >> 2,0,param_2);
+        iVar2 = FUN_0c1d78fc(uVar1);
+        uStack_38 = FUN_0c1d79bc((iVar2 << 1) >> 2,0,param_2);
         if (399 < uStack_38) {
           uStack_38 = 400;
         }
@@ -39,11 +39,11 @@ void FUN_0c1c24bc(undefined4 param_1,int param_2,int param_3,int param_4)
         if (iVar2 != 1) {
           return;
         }
-        func_0x0c1dbb58(&uStack_64);
+        FUN_0c1dbb58(&uStack_64);
       }
       if (param_3 != 0) {
-        iVar2 = func_0x0c1d7920(uVar1);
-        uStack_38 = func_0x0c1d79bc((iVar2 << 1) >> 2,0,param_3);
+        iVar2 = FUN_0c1d7920(uVar1);
+        uStack_38 = FUN_0c1d79bc((iVar2 << 1) >> 2,0,param_3);
         if (399 < uStack_38) {
           uStack_38 = 400;
         }
@@ -58,15 +58,15 @@ void FUN_0c1c24bc(undefined4 param_1,int param_2,int param_3,int param_4)
         iStack_40 = iStack_44;
         iVar2 = FUN_0c1c0ad4(param_1,9,&uStack_64);
         if (iVar2 == 1) {
-          func_0x0c1dbb58(&uStack_64);
+          FUN_0c1dbb58(&uStack_64);
         }
       }
     }
     else {
-      func_0x0c1d8710(param_1,&UNK_0c2424a1);
-      func_0x0c1d8710(param_1,&UNK_0c240b6f);
+      FUN_0c1d8710(param_1,&UNK_0c2424a1);
+      FUN_0c1d8710(param_1,&UNK_0c240b6f);
       iVar2 = FUN_0c1c0ad4(param_1,9,0);
-      if ((iVar2 == 1) && (iVar2 = delay_update_view_cb(param_1,param_2,param_3), iVar2 == 1)) {
+      if ((iVar2 == 1) && (iVar2 = FUN_0c1c0b20(param_1,param_2,param_3), iVar2 == 1)) {
         FUN_0c1c0ad4(param_1,10,0);
       }
     }

@@ -21,7 +21,7 @@ int * flexDirection(int *param_1,undefined1 *param_2)
     piVar2 = (int *)FUN_0c34d536(piVar5,&puStack_24);
     if (piVar1 == piVar2) {
       iVar3 = (**(code **)(*param_1 + 0x50))(param_1);
-      piVar1 = (int *)func_0x0c4916d8(0x68);
+      piVar1 = (int *)FUN_0c4916d8(0x68);
       *piVar1 = 0x2c708880;
       piVar1[2] = 0;
       piVar1[3] = 0;
@@ -50,7 +50,7 @@ int * flexDirection(int *param_1,undefined1 *param_2)
       piVar2 = (int *)flexBasis(piVar5,&puStack_24);
       iVar3 = *piVar2;
       if (iVar3 == 0) {
-        iVar3 = func_0x0c4916d8(0x18);
+        iVar3 = FUN_0c4916d8(0x18);
         bVar6 = iVar3 != -0x10;
         if (bVar6) {
           ppuVar4 = (undefined1 **)puStack_28;
@@ -61,7 +61,7 @@ int * flexDirection(int *param_1,undefined1 *param_2)
         if (bVar6) {
           *(undefined4 *)(iVar3 + 0x14) = 0;
         }
-        func_0x0c1815ca(piVar5,puStack_24,piVar2,iVar3);
+        trial_restore_last_wf(piVar5,puStack_24,piVar2,iVar3);
       }
       *(int **)(iVar3 + 0x14) = piVar1;
     }

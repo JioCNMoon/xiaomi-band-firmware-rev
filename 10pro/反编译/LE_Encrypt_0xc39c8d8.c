@@ -1,4 +1,4 @@
-// LE_Encrypt @ 0xc39c8d8  (FUN_0c3a2658)
+// LE_Encrypt @ 0xc39c8d8  (thumb)
 
 undefined4 *
 LE_Encrypt(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
@@ -11,7 +11,7 @@ LE_Encrypt(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 
   *(undefined1 *)(param_1 + 3) = 0;
   *param_1 = 0x2cd12dc0;
   *(undefined1 *)(param_1 + 6) = 0;
-  func_0x0c366d84(param_1 + 7,0x10,0x2010a784,0xffffffff,param_4);
+  FUN_0c366d84(param_1 + 7,0x10,0x2010a784,0xffffffff,param_4);
   param_1[0xd] = 0;
   param_1[0xe] = 0;
   param_1[7] = 0x2cd11464;

@@ -11,7 +11,7 @@ void bes_nand_flash_partition_init(int param_1)
   }
   else {
     FUN_0c002e00();
-    func_0x0c0048fa(param_1);
+    FUN_0c0048fa(param_1);
   }
   cRam20081988 = cVar1;
   return;

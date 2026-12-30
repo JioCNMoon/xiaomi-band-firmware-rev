@@ -1,4 +1,4 @@
-//  @ 0xc2ba814  (thumb)
+// FUN_0c2ba814 @ 0xc2ba814  (thumb)
 
 void FUN_0c2ba814(int *param_1)
 
@@ -7,7 +7,7 @@ void FUN_0c2ba814(int *param_1)
   
   if (*param_1 == 0x2d) {
     sVar1 = (short)param_1[3];
-    func_0x0c06b0e8(6,0x2c6d69fd,0x2c6d561e,0x2c6d7246,sVar1);
+    FUN_0c06b0e8(6,0x2c6d69fd,0x2c6d561e,0x2c6d7246,sVar1);
     if (sVar1 == 0x2092) {
       if (param_1[1] != 0) {
         FUN_0c2b950c();

@@ -27,8 +27,8 @@ void FUN_0c2674f4(void)
   unaff_r4[2] = uVar3;
   unaff_r4[3] = uVar4;
   *(undefined1 *)(unaff_r7 + 0xe) = unaff_r8;
-  func_0x0c06b0e8(6,0x2c6b62b0,0x2c6bf31a,0x2c6b6a77);
-  func_0x0c25b500(0xe,unaff_r7 + 8);
+  FUN_0c06b0e8(6,0x2c6b62b0,0x2c6bf31a,0x2c6b6a77);
+  FUN_0c25b500(0xe,unaff_r7 + 8);
   return;
 }
 

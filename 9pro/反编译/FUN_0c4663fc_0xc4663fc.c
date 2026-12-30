@@ -1,4 +1,4 @@
-//  @ 0xc4663fc  (thumb)
+// FUN_0c4663fc @ 0xc4663fc  (thumb)
 
 void FUN_0c4663fc(int param_1,float *param_2,int param_3)
 
@@ -21,7 +21,7 @@ void FUN_0c4663fc(int param_1,float *param_2,int param_3)
   fVar5 = param_2[2];
   *(undefined4 *)(param_1 + 0x338) = uVar1;
   *(undefined4 *)(param_1 + 0x350) = uVar1;
-  fVar3 = (float)func_0x0c401ed8(fVar3 * fVar3 + fVar4 * fVar4 + fVar5 * fVar5);
+  fVar3 = (float)FUN_0c401ed8(fVar3 * fVar3 + fVar4 * fVar4 + fVar5 * fVar5);
   *(float *)(param_1 + 0x354) = param_2[param_3] / fVar3;
   return;
 }

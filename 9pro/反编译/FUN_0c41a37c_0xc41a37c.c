@@ -1,4 +1,4 @@
-//  @ 0xc41a37c  (thumb)
+// FUN_0c41a37c @ 0xc41a37c  (thumb)
 
 undefined1 * FUN_0c41a37c(undefined4 param_1,undefined4 param_2,undefined4 *param_3)
 
@@ -78,7 +78,7 @@ undefined1 * FUN_0c41a37c(undefined4 param_1,undefined4 param_2,undefined4 *para
           puStack00000020 = (undefined4 *)iVar10;
           if (in_stack_0000001c == (undefined4 *)0x2) {
             *(int *)(unaff_r4 + 0x5c) = iVar12 * 2;
-            iVar10 = func_0x0c486a24();
+            iVar10 = FUN_0c486a24();
             uVar2 = iVar10 + 200;
             if (uVar2 < 400) {
               uVar2 = 400;
@@ -89,7 +89,7 @@ undefined1 * FUN_0c41a37c(undefined4 param_1,undefined4 param_2,undefined4 *para
           }
           else {
             *(int *)(unaff_r4 + 0x5c) = iVar12;
-            iVar10 = func_0x0c486a24();
+            iVar10 = FUN_0c486a24();
             if (in_stack_0000001c == (undefined4 *)0x3) {
               uVar2 = iVar10 + 600;
               if (uVar2 < 0x960) {

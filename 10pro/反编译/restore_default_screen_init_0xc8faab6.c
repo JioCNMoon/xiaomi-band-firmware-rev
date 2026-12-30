@@ -1,4 +1,4 @@
-// restore_default_screen_init @ 0xc8faab6  (FUN_0c3a2658)
+// restore_default_screen_init @ 0xc8faab6  (thumb)
 
 void restore_default_screen_init(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
 

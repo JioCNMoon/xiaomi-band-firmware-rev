@@ -1,4 +1,4 @@
-// FUN_0c21a21c @ 0xc21a21c  (FUN_0c3a2658)
+// FUN_0c21a21c @ 0xc21a21c  (thumb)
 
 undefined4 FUN_0c21a21c(int *param_1,undefined1 param_2,undefined4 param_3,undefined4 param_4)
 

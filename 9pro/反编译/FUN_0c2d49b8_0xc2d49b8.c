@@ -1,4 +1,4 @@
-//  @ 0xc2d49b8  (thumb)
+// FUN_0c2d49b8 @ 0xc2d49b8  (thumb)
 
 void FUN_0c2d49b8(int param_1)
 
@@ -12,7 +12,7 @@ void FUN_0c2d49b8(int param_1)
   undefined4 uVar4;
   undefined4 uVar5;
   
-  func_0x0c1ba740(param_1 + unaff_r8,unaff_r7 + 0x14);
+  watch_breath(param_1 + unaff_r8,unaff_r7 + 0x14);
   uVar2 = uRam200d01b8;
   uVar1 = uRam200d01ac;
   iVar3 = *unaff_r5;

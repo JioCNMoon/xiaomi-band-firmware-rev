@@ -1,4 +1,4 @@
-//  @ 0xc3065f0  (thumb)
+// FUN_0c3065f0 @ 0xc3065f0  (thumb)
 
 void FUN_0c3065f0(int param_1,int param_2,int param_3)
 
@@ -12,7 +12,7 @@ void FUN_0c3065f0(int param_1,int param_2,int param_3)
   undefined4 uStack_24;
   
   if (((param_1 == 0) || (param_2 == 0)) || (iVar2 = param_1, param_3 == 0)) {
-    iVar2 = func_0x0c064b8a(0x2c6f0db6,0x98,0);
+    iVar2 = FUN_0c064b8a(0x2c6f0db6,0x98,0);
   }
   iStack_28 = *(int *)(iVar2 + 8);
   uStack_24 = *(undefined4 *)(iVar2 + 0xc);

@@ -1,4 +1,4 @@
-//  @ 0xc3108ce  (thumb)
+// FUN_0c3108ce @ 0xc3108ce  (thumb)
 
 void FUN_0c3108ce(int param_1,char *param_2)
 
@@ -15,7 +15,7 @@ void FUN_0c3108ce(int param_1,char *param_2)
       FUN_0c3107e6(param_1,*(uint *)(param_1 + 0x8c) & 2);
       if (*(int *)(iVar2 + 0x30) != 0) {
         *(undefined2 *)(iVar2 + 0x2e) = 0;
-        func_0x0c46a630(param_1,1000,0,8,3);
+        FUN_0c46a630(param_1,1000,0,8,3);
       }
     }
     else {

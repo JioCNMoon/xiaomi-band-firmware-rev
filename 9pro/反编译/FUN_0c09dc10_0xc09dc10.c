@@ -1,4 +1,4 @@
-//  @ 0xc09dc10  (thumb)
+// FUN_0c09dc10 @ 0xc09dc10  (thumb)
 
 void FUN_0c09dc10(int param_1,undefined4 param_2)
 
@@ -26,7 +26,7 @@ void FUN_0c09dc10(int param_1,undefined4 param_2)
       goto LAB_0c09dc54;
     }
     if (iVar1 == 0) break;
-    iVar2 = func_0x0c06b7aa(auStack_4018,1,iVar1,param_2);
+    iVar2 = num_redirects(auStack_4018,1,iVar1,param_2);
     if (iVar2 != iVar1) {
       param_1 = 0x2c6264a5;
 LAB_0c09dc54:
@@ -37,7 +37,7 @@ LAB_0c09dc58:
       } while( true );
     }
   }
-  iVar1 = func_0x0c06a1e0(param_2);
+  iVar1 = FUN_0c06a1e0(param_2);
   if (iVar1 == 0) {
     iVar1 = FUN_0c09cdcc(param_1);
     if (iVar1 == 0) {

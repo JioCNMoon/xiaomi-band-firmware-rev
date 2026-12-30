@@ -1,4 +1,4 @@
-// system_event_wrap_publish @ 0xc3c0518  (FUN_0c3a2658)
+// system_event_wrap_publish @ 0xc3c0518  (thumb)
 
 undefined4 * system_event_wrap_publish(undefined4 *param_1)
 
@@ -39,8 +39,8 @@ undefined4 * system_event_wrap_publish(undefined4 *param_1)
     }
   }
 LAB_0c3c055c:
-  func_0x0c688860(param_1[1]);
-  func_0x0c688864(param_1,0x14);
+  FUN_0c688860(param_1[1]);
+  FUN_0c688864(param_1,0x14);
   return param_1;
 }
 

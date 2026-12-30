@@ -49,7 +49,7 @@ void media_protocol_parse_song_add_request(int param_1,int param_2,char *param_3
         }
         if (*(ushort *)(iVar10 + 2) < 0xb) {
           FUN_0c11e52c(2);
-          goto LAB_0c11ea54;
+          goto media_main_on_stop;
         }
         iVar12 = *(ushort *)(iVar10 + 4) + 8;
         if (*(char *)(iVar10 + iVar12 + (uint)*(byte *)(iVar10 + iVar12)) != '\0') {
@@ -65,7 +65,7 @@ void media_protocol_parse_song_add_request(int param_1,int param_2,char *param_3
           if (cRam200bcf06 == '\x02') {
             iVar12 = iVar10 + uVar20 + 8;
             if (((*(char *)(iVar12 + 9) == '\0') &&
-                (iVar12 = func_0x0c06674e(0x200bcf86,iVar12 + 1,8), uVar2 = uRam200bcf54,
+                (iVar12 = FUN_0c06674e(0x200bcf86,iVar12 + 1,8), uVar2 = uRam200bcf54,
                 uVar19 = uRam200bcf50, iVar12 == 0)) && (*(char *)(iVar10 + uVar20 + 8) == '\t')) {
               bVar14 = bRam200bcf8f & 1;
               if ((bRam200bcf8f & 1) == 0) {
@@ -86,7 +86,7 @@ void media_protocol_parse_song_add_request(int param_1,int param_2,char *param_3
                   if (uVar22 <= uVar20) {
                     uVar17 = uVar22;
                   }
-                  iVar12 = parsing_protobuf(uVar17 * 0x13 + 0xd & 0xffff);
+                  iVar12 = FUN_0c11e4e0(uVar17 * 0x13 + 0xd & 0xffff);
                   if (iVar12 == 0) {
                     iVar12 = 0xe9;
                     goto LAB_0c11ec5c;
@@ -156,13 +156,13 @@ void media_protocol_parse_song_add_request(int param_1,int param_2,char *param_3
                     puVar13 = puVar13 + iVar18 + uVar19;
                   }
                   *(short *)(iVar12 + 2) = (short)puVar13 - (short)puVar23;
-                  iVar12 = func_0x0c44e07c(2,iVar12,uVar7 / 1000000 + uVar7 / 10000000 + 10);
+                  iVar12 = FUN_0c44e07c(2,iVar12,uVar7 / 1000000 + uVar7 / 10000000 + 10);
                 }
                 else {
                   bRam200bcf8f = bRam200bcf8f | 1;
-                  iVar12 = func_0x0c44e1dc(0);
+                  iVar12 = FUN_0c44e1dc(0);
                 }
-                if (iVar12 == 0) goto LAB_0c11ea54;
+                if (iVar12 == 0) goto media_main_on_stop;
               }
               else {
                 uRam200bcf4c = uRam200bcf50;
@@ -178,12 +178,12 @@ LAB_0c11ec5c:
             auStack_38[0] = CONCAT11(auStack_38[0]._1_1_,(char)iVar12);
           }
           else {
-            if (cRam200bcf06 != '\0') goto LAB_0c11ea54;
+            if (cRam200bcf06 != '\0') goto media_main_on_stop;
             auStack_38[0] = CONCAT11(auStack_38[0]._1_1_,3);
             auStack_2c[0] = 8;
             iVar12 = iVar10 + uVar20 + 8;
             if (((*(char *)(iVar10 + uVar20 + 8) == '\a') && (*(char *)(iVar12 + 9) == '\0')) &&
-               (iVar5 = func_0x0c06674e(0x200bcf86,iVar12 + 1), iVar5 == 0)) {
+               (iVar5 = FUN_0c06674e(0x200bcf86,iVar12 + 1), iVar5 == 0)) {
               pbVar16 = (byte *)(iVar12 + 0xb);
               sVar3 = 0;
               do {
@@ -228,12 +228,12 @@ LAB_0c11ec5c:
             uVar4 = 100;
           }
           (*pcRam200bd0b4)(uVar4,auStack_38);
-          goto LAB_0c11ea54;
+          goto media_main_on_stop;
         }
         iVar12 = iVar10 + uVar20 + 8;
         cVar1 = *(char *)(iVar12 + 9);
         if (cVar1 == '\0') {
-          iVar5 = func_0x0c06674e(0x200bcf86,iVar12 + 1,8);
+          iVar5 = FUN_0c06674e(0x200bcf86,iVar12 + 1,8);
           if (((iVar5 != 0) || ((uint)*(byte *)(iVar12 + 0xb) != iRam200bcf5c + 0xfU >> 4)) ||
              (*(char *)(iVar10 + uVar20 + 8) != '\a')) goto LAB_0c11eb9a;
           uVar19 = (uint)*(byte *)(iVar12 + 0xb) << 4;
@@ -251,8 +251,7 @@ LAB_0c11ec5c:
           iStack_3c = iVar10;
           (*pcRam200bd0b4)(0x62,acStack_40);
           iVar10 = 0;
-          if ((-1 < (int)((uint)bRam200bcf8f << 0x1f)) && (iVar10 = func_0x0c44e0d0(), iVar10 == 0))
-          {
+          if ((-1 < (int)((uint)bRam200bcf8f << 0x1f)) && (iVar10 = FUN_0c44e0d0(), iVar10 == 0)) {
             return;
           }
         }
@@ -307,7 +306,7 @@ LAB_0c11ea42:
   if (iVar10 == 0) {
     return;
   }
-LAB_0c11ea54:
+media_main_on_stop:
   FUN_0c10e620(iVar10);
   return;
 }

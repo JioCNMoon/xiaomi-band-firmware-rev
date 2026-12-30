@@ -12,17 +12,17 @@ void flex_track_place(void)
   int *unaff_r7;
   int iVar5;
   
-  func_0x0c068350(unaff_r7 + 0xc);
+  FUN_0c068350(unaff_r7 + 0xc);
   unaff_r7[1] = unaff_r4;
-  uVar2 = func_0x0c42b778(unaff_r7 + 0xc,unaff_r7 + 1);
+  uVar2 = FUN_0c42b778(unaff_r7 + 0xc,unaff_r7 + 1);
   iVar5 = unaff_r7[1];
-  func_0x0c068350(unaff_r7 + 2,0x25,0x2c5ea4d9,0x2c74aba4);
+  FUN_0c068350(unaff_r7 + 2,0x25,0x2c5ea4d9,0x2c74aba4);
   *unaff_r7 = unaff_r4;
-  uVar3 = func_0x0c42b778(unaff_r7 + 2);
+  uVar3 = FUN_0c42b778(unaff_r7 + 2);
   if ((*unaff_r7 != 0) || (iVar5 != 0)) {
-    piVar4 = (int *)func_0x0c07110c(1,0x1c);
+    piVar4 = (int *)FUN_0c07110c(1,0x1c);
     if (piVar4 != (int *)0x0) {
-      func_0x0c06b0e8(6,0x2c74abf2,0x2c6eea2e,0x2c74c6b5);
+      FUN_0c06b0e8(6,0x2c74abf2,0x2c6eea2e,0x2c74c6b5);
       piVar4[4] = unaff_r7[1];
       piVar4[3] = uVar2 >> 2;
       iVar5 = *unaff_r7;
@@ -36,14 +36,14 @@ void flex_track_place(void)
       *puVar1 = piVar4;
       return;
     }
-    func_0x0c06b0e8(3,0x2c74abbd,0x2c6eea2e,0x2c74c6b5);
+    FUN_0c06b0e8(3,0x2c74abbd,0x2c6eea2e,0x2c74c6b5);
   }
   if (unaff_r7[1] != 0) {
-    func_0x0c070790();
+    FUN_0c070790();
     unaff_r7[1] = 0;
   }
   if (*unaff_r7 != 0) {
-    func_0x0c070790();
+    FUN_0c070790();
   }
   return;
 }

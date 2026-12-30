@@ -1,4 +1,4 @@
-//  @ 0xc110bc4  (thumb)
+// FUN_0c110bc4 @ 0xc110bc4  (thumb)
 
 uint FUN_0c110bc4(void)
 
@@ -21,7 +21,7 @@ uint FUN_0c110bc4(void)
      (puVar2 = (undefined2 *)FUN_0c10e820(10), puVar2 != (undefined2 *)0x0)) {
     puVar2[4] = unaff_r9;
     *puVar2 = 0x502;
-    func_0x0c1166b8();
+    FUN_0c1166b8();
     FUN_0c110210(uRam200bb7f8,12000);
     if (bRam200bbc30 == 0) {
       iVar5 = 0x200bbbec;
@@ -31,7 +31,7 @@ uint FUN_0c110bc4(void)
           func_0x0c4349c0(unaff_r7 + 1,0,0x1c);
           uVar1 = *unaff_r4;
           *unaff_r11 = 0x11;
-          uVar3 = func_0x0c44e4e4(uVar1,0x11,0);
+          uVar3 = FUN_0c44e4e4(uVar1,0x11,0);
           if (uVar3 != 0) {
             return uVar3;
           }
@@ -45,7 +45,7 @@ uint FUN_0c110bc4(void)
       }
     }
   }
-  func_0x0c06b0e8(3,0x2c64d82c,0x2c64f040);
+  FUN_0c06b0e8(3,0x2c64d82c,0x2c64f040);
   return 3;
 }
 

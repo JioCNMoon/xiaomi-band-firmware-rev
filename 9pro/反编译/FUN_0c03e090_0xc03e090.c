@@ -1,4 +1,4 @@
-//  @ 0xc03e090  (thumb)
+// FUN_0c03e090 @ 0xc03e090  (thumb)
 
 uint FUN_0c03e090(int param_1,undefined4 param_2,uint param_3,uint param_4,uint param_5)
 
@@ -8,7 +8,7 @@ uint FUN_0c03e090(int param_1,undefined4 param_2,uint param_3,uint param_4,uint 
   
   if ((param_1 == 0) || (puVar1 = *(uint **)(param_1 + 0x1c), puVar1 == (uint *)0x0)) {
     puVar1 = (uint *)0x0;
-    func_0x0c064b8a(0x2c5d91ab,0x10e,0,param_4,param_4);
+    FUN_0c064b8a(0x2c5d91ab,0x10e,0,param_4,param_4);
     param_2 = extraout_r1;
   }
   if ((int)((uint)*(byte *)((int)puVar1 + 7) << 0x1f) < 0) {

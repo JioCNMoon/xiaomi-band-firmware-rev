@@ -1,4 +1,4 @@
-//  @ 0xc331bb0  (thumb)
+// FUN_0c331bb0 @ 0xc331bb0  (thumb)
 
 int FUN_0c331bb0(int param_1,byte param_2,int param_3,undefined4 param_4)
 
@@ -8,7 +8,7 @@ int FUN_0c331bb0(int param_1,byte param_2,int param_3,undefined4 param_4)
   int iVar3;
   int iVar4;
   
-  iVar3 = func_0x0c30eac0(param_3 + 6U & 0xff,0xc,param_3,param_4,param_4);
+  iVar3 = FUN_0c30eac0(param_3 + 6U & 0xff,0xc,param_3,param_4,param_4);
   uVar1 = *(ushort *)(iVar3 + 2);
   *(byte *)(iVar3 + 4 + (uint)uVar1) = (*(byte *)(param_1 + 0x15) & 1) << 1 | 1;
   iVar4 = iVar3 + 4 + (uint)uVar1;

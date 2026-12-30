@@ -1,4 +1,4 @@
-//  @ 0xc4338bc  (thumb)
+// FUN_0c4338bc @ 0xc4338bc  (thumb)
 
 void FUN_0c4338bc(void)
 
@@ -13,11 +13,11 @@ void FUN_0c4338bc(void)
   int unaff_r7;
   undefined4 unaff_r8;
   
-  func_0x0c1d9218();
+  FUN_0c1d9218();
   *(undefined **)(unaff_r7 + 0x14) = &UNK_0c29ebd5;
   *(undefined4 *)(unaff_r7 + 4) = unaff_r8;
   *(undefined4 *)(unaff_r7 + 0x10) = *(undefined4 *)(unaff_r7 + 0x6c);
-  iVar1 = func_0x0c1d7920(0);
+  iVar1 = FUN_0c1d7920(0);
   uVar2 = (iVar1 << 0xf) >> 0x10;
   uVar4 = 100000 / uVar2;
   iVar3 = (int)(short)((short)unaff_r5 + (short)unaff_r6);
@@ -36,7 +36,7 @@ void FUN_0c4338bc(void)
   *(undefined4 *)(unaff_r7 + 0x28) = unaff_r5;
   *(uint *)(unaff_r7 + 0x30) = uVar4;
   *(undefined **)(unaff_r7 + 0x20) = &UNK_0c25831f;
-  func_0x0c1dbb58(unaff_r7 + 4);
+  FUN_0c1dbb58(unaff_r7 + 4);
   return;
 }
 

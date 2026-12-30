@@ -1,4 +1,4 @@
-//  @ 0xc2fbd5c  (thumb)
+// FUN_0c2fbd5c @ 0xc2fbd5c  (thumb)
 
 void FUN_0c2fbd5c(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -7,10 +7,10 @@ void FUN_0c2fbd5c(undefined4 *param_1,undefined4 param_2,undefined4 param_3,unde
   
   puVar1 = param_1;
   if (param_1 == (undefined4 *)0x0) {
-    puVar1 = (undefined4 *)func_0x0c064b8a(0x2c6f0544,0x124,0,param_4,param_4);
+    puVar1 = (undefined4 *)FUN_0c064b8a(0x2c6f0544,0x124,0,param_4,param_4);
   }
   if (puVar1[0x21] != 0) {
-    func_0x0c072184();
+    FUN_0c072184();
   }
   *param_1 = 0;
   puVar1 = param_1;
@@ -20,7 +20,7 @@ void FUN_0c2fbd5c(undefined4 *param_1,undefined4 param_2,undefined4 param_3,unde
   }
   puRam20097354 = puVar1;
   puRam20097358 = param_1;
-  func_0x0c03caf8(0x20097348);
+  FUN_0c03caf8(0x20097348);
   return;
 }
 

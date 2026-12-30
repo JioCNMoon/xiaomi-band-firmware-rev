@@ -1,4 +1,6 @@
-// FUN_0c7f4500 @ 0xc7f4500  (FUN_0c3a2658)
+// FUN_0c7f4500 @ 0xc7f4500  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c7f4500(int param_1)
 
@@ -17,7 +19,7 @@ void FUN_0c7f4500(int param_1)
   piVar4 = *(int **)(*(int *)(param_1 + 4) + 0x28);
   if (piVar4 == (int *)0x0) {
     if (iVar1 != 0) {
-      func_0x0c688864(iVar1,0xc);
+      FUN_0c688864(iVar1,0xc);
     }
   }
   else {
@@ -28,16 +30,14 @@ void FUN_0c7f4500(int param_1)
       iVar3 = param_1 + 0xd;
     }
     *(int *)(iVar1 + 8) = iVar3;
+    uVar2 = _FUN_0c7f4594;
     if (*(char *)(param_1 + 0x18) == '\x04') {
       uVar2 = 0x2cc991fc;
-    }
-    else {
-      uVar2 = 0x2cc99208;
     }
     uStack_1c = 0;
     uStack_18 = 0;
     iStack_14 = 0;
-    func_0x0c15d974(&uStack_1c,uVar2);
+    FUN_0c15d974(&uStack_1c,uVar2);
     auStack_24[0] = *(undefined1 *)(param_1 + 0x18);
     uStack_20 = *(undefined4 *)(param_1 + 8);
     iVar1 = iStack_14;
@@ -46,10 +46,10 @@ void FUN_0c7f4500(int param_1)
     }
     (**(code **)(*piVar4 + 0xac))(piVar4,iVar1,auStack_24);
     if (*(int *)(param_1 + 8) != 0) {
-      func_0x0c688864(*(int *)(param_1 + 8),0xc);
+      FUN_0c688864(*(int *)(param_1 + 8),0xc);
     }
     if ((int)(uStack_1c << 0x1f) < 0) {
-      func_0x0c688864(iStack_14,uStack_1c & 0xfffffffe);
+      FUN_0c688864(iStack_14,uStack_1c & 0xfffffffe);
       return;
     }
   }

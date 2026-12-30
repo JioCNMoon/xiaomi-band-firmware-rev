@@ -31,7 +31,7 @@ undefined4 order_album_list(undefined4 param_1,undefined4 param_2,undefined1 par
   *(undefined1 *)(*(int *)(unaff_r4 + 0x9c) + 0x33) = *(undefined1 *)(unaff_r5 + 0x38);
   *(undefined1 *)(*(int *)(unaff_r4 + 0x9c) + 0x34) = *(undefined1 *)(unaff_r5 + 0x39);
   *(undefined1 *)(unaff_r4 + 0x52) = 1;
-  func_0x0c06b0e8(6,0x2c6716ed,0x2c6710f8,*(undefined1 *)(*(int *)(unaff_r4 + 0x9c) + 0x2e));
+  FUN_0c06b0e8(6,0x2c6716ed,0x2c6710f8,*(undefined1 *)(*(int *)(unaff_r4 + 0x9c) + 0x2e));
   func_0x0c4349c0(*(undefined4 *)(unaff_r4 + 0x98),0,5);
   iVar1 = **(int **)(unaff_r4 + 0x9c);
   if (iVar1 != 0) {

@@ -1,4 +1,4 @@
-// FUN_0c0a8480 @ 0xc0a8480  (FUN_0c3a2658)
+// FUN_0c0a8480 @ 0xc0a8480  (thumb)
 
 void FUN_0c0a8480(void)
 
@@ -12,8 +12,8 @@ void FUN_0c0a8480(void)
   puVar2 = *(undefined4 **)(iVar1 + 0xc);
   pcVar3 = (code *)*puVar2;
   uVar4 = puVar2[1];
-  func_0x0c0ad4e8();
-  func_0x0c0adae4(puVar2);
+  FUN_0c0ad4e8();
+  FUN_0c0adae4(puVar2);
   (*pcVar3)(uVar4);
   return;
 }

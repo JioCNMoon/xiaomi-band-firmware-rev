@@ -12,10 +12,10 @@ void wait_release(void)
   int iVar1;
   undefined4 uVar2;
   
-  func_0x0c1bba44(*(undefined4 *)(unaff_r4 + 0x38));
+  FUN_0c1bba44(*(undefined4 *)(unaff_r4 + 0x38));
   if (((unaff_r9 == 0) || (*(int *)(unaff_r4 + 0x38) == unaff_r9)) ||
      (-1 < *(int *)(unaff_r9 + 0x1c) << 0x1e)) {
-    func_0x0c1c098c(0x2c68db18);
+    FUN_0c1c098c(0x2c68db18);
     return;
   }
   *(int *)(unaff_r4 + 0x3c) = unaff_r9;
@@ -23,7 +23,7 @@ void wait_release(void)
   *(undefined4 *)(unaff_r8 + 8) = *(undefined4 *)(unaff_r7 + 0x10);
   *(undefined4 *)(unaff_r8 + 0x24) = *(undefined4 *)(unaff_r4 + 0x3c);
   iVar1 = *(int *)(unaff_r8 + 0x2c);
-  func_0x0c1c0ad4();
+  FUN_0c1c0ad4();
   *(undefined4 *)(unaff_r8 + 8) = uVar2;
   *(int *)(unaff_r8 + 0x24) = unaff_r4;
   if (unaff_r5 == 8) {

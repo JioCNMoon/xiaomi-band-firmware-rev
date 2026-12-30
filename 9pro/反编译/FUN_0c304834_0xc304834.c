@@ -1,4 +1,4 @@
-//  @ 0xc304834  (thumb)
+// FUN_0c304834 @ 0xc304834  (thumb)
 
 undefined4 * FUN_0c304834(int param_1)
 
@@ -14,7 +14,7 @@ undefined4 * FUN_0c304834(int param_1)
   do {
     puVar3 = (undefined4 *)*puVar5;
     iVar1 = func_0x0c434888(*puVar3);
-    iVar2 = func_0x0c066608(*puVar3,param_1,iVar1);
+    iVar2 = FUN_0c066608(*puVar3,param_1,iVar1);
     if (iVar2 == 0) {
       if (*(char *)(param_1 + iVar1) == '\0') {
         return puVar3;

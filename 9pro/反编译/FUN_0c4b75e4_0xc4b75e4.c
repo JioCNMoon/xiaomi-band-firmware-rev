@@ -1,4 +1,4 @@
-//  @ 0xc4b75e4  (thumb)
+// FUN_0c4b75e4 @ 0xc4b75e4  (thumb)
 
 void FUN_0c4b75e4(ushort *param_1,float *param_2,short *param_3)
 
@@ -27,7 +27,7 @@ void FUN_0c4b75e4(ushort *param_1,float *param_2,short *param_3)
   uVar9 = (uint)*param_1;
   uVar10 = (uint)param_1[1];
   iVar6 = ((int)(uVar9 * uVar10) >> 3) + 1;
-  iVar2 = func_0x0c4b78bc(iVar6);
+  iVar2 = FUN_0c4b78bc(iVar6);
   func_0x0c4349c0(iVar2,0,iVar6);
   iVar6 = 0;
   iVar7 = 0;
@@ -70,7 +70,7 @@ void FUN_0c4b75e4(ushort *param_1,float *param_2,short *param_3)
     iVar5 = iVar5 + uVar9;
     iVar6 = iVar6 + 8;
   }
-  psVar3 = (short *)func_0x0c4b78bc(uVar10 * 2);
+  psVar3 = (short *)FUN_0c4b78bc(uVar10 * 2);
   iVar6 = 0;
   for (psVar8 = psVar3; psVar3 + uVar10 != psVar8; psVar8 = psVar8 + 1) {
     for (iVar5 = 0; iVar5 < (int)uVar9; iVar5 = iVar5 + 1) {
@@ -81,7 +81,7 @@ void FUN_0c4b75e4(ushort *param_1,float *param_2,short *param_3)
   }
   auStack_2a[0] = 0;
   FUN_0c4b6eec(psVar3,uVar10,auStack_2a);
-  func_0x0c4b796c(psVar3);
+  FUN_0c4b796c(psVar3);
   for (uVar10 = 0; (int)uVar10 < (int)uVar9; uVar10 = uVar10 + 1) {
     iVar6 = 0;
     uVar4 = uVar10;
@@ -93,7 +93,7 @@ void FUN_0c4b75e4(ushort *param_1,float *param_2,short *param_3)
     } while (iVar6 <= (int)(uint)auStack_2a[0]);
     param_3 = param_3 + 1;
   }
-  func_0x0c4b796c(iVar2);
+  FUN_0c4b796c(iVar2);
   return;
 }
 

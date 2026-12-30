@@ -41,9 +41,9 @@ undefined4 sensor_humi(int param_1,undefined4 param_2,uint param_3)
   auStack_38[3] = iVar23 + iVar10;
   auStack_38[1] = iVar21;
   auStack_38[2] = iVar23;
-  func_0x0c027634(param_2,param_1 + 0x20,psVar16,psVar16 + auStack_38[3],iVar11);
-  func_0x0c027634(psVar16,param_1 + 0x28,psVar16,psVar16 + iVar23,iVar11 >> 1);
-  func_0x0c027634(psVar16,param_1 + 0x30,psVar16,psVar16 + iVar21,iVar10);
+  sha224WithRSAEncryption(param_2,param_1 + 0x20,psVar16,psVar16 + auStack_38[3],iVar11);
+  sha224WithRSAEncryption(psVar16,param_1 + 0x28,psVar16,psVar16 + iVar23,iVar11 >> 1);
+  sha224WithRSAEncryption(psVar16,param_1 + 0x30,psVar16,psVar16 + iVar21,iVar10);
   iVar10 = iVar14 + 0x7fffffff;
   sVar3 = psVar16[iVar10];
   psVar16[iVar10] = sVar3 >> 1;
@@ -277,7 +277,7 @@ undefined4 sensor_humi(int param_1,undefined4 param_2,uint param_3)
         iVar11 = iVar11 >> 8;
       }
       *puVar5 = (int)uVar19 / (iVar11 + 1);
-      sVar3 = func_0x0c02c55c();
+      sVar3 = FUN_0c02c55c();
       sVar3 = sVar3 + -0x400;
       iVar14 = (int)sVar3 * (int)sVar3 + iVar14;
       if ((int)uVar15 < 0x100000) {
@@ -338,8 +338,8 @@ undefined4 sensor_humi(int param_1,undefined4 param_2,uint param_3)
     iVar2 = (int6)iVar11 * (int6)(short)((uVar4 & 0x7f) * 0xd5) + (int6)iVar11 * 0x10000;
     sVar3 = (short)((uint6)iVar2 >> 0x10) + (short)((int)((uint6)iVar2 >> 0x10) << 1);
   }
-  iVar11 = func_0x0c026f78((int)((ulonglong)((longlong)sVar3 * 45000) >> 0x10) + -0x80);
-  iVar10 = func_0x0c026f78(iVar10);
+  iVar11 = FUN_0c026f78((int)((ulonglong)((longlong)sVar3 * 45000) >> 0x10) + -0x80);
+  iVar10 = FUN_0c026f78(iVar10);
   *(int *)(param_1 + 0x1264) = (iVar10 + -0x4000) * 2;
   iVar10 = ((int)(auStack_58[2] - *(int *)(param_1 + 100)) >> 4) * 3 +
            ((int)(auStack_58[0] - *(int *)(param_1 + 0x5c)) >> 4) +
@@ -405,8 +405,8 @@ undefined4 sensor_humi(int param_1,undefined4 param_2,uint param_3)
     puVar17 = puVar5 + 1;
     *piVar12 = (int)((uint6)((int6)(int)(*puVar5 - *piVar12) * (int6)(short)iVar11 +
                             (int6)*piVar12 * 0x10000) >> 0x10);
-    iVar10 = func_0x0c02c55c();
-    uVar6 = func_0x0c026f78(iVar10 * 3 + -0x1400 >> 4);
+    iVar10 = FUN_0c02c55c();
+    uVar6 = FUN_0c026f78(iVar10 * 3 + -0x1400 >> 4);
     *puVar18 = uVar6;
     puVar5 = puVar17;
     piVar12 = piVar12 + 1;

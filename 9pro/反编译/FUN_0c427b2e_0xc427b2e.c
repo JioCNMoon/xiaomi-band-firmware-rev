@@ -1,4 +1,4 @@
-//  @ 0xc427b2e  (thumb)
+// FUN_0c427b2e @ 0xc427b2e  (thumb)
 
 void FUN_0c427b2e(void)
 
@@ -10,7 +10,7 @@ void FUN_0c427b2e(void)
     (**(code **)(in_r3 + 0x2c))(*(undefined4 *)(unaff_r4 + 0x1c),*(undefined1 *)(unaff_r4 + 0x20));
   }
   if (*(char *)(unaff_r4 + 0x20) != '\0') {
-    func_0x0c070790(*(undefined4 *)(unaff_r4 + 0x1c));
+    FUN_0c070790(*(undefined4 *)(unaff_r4 + 0x1c));
   }
   return;
 }

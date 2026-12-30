@@ -1,4 +1,4 @@
-//  @ 0xc1e9260  (thumb)
+// FUN_0c1e9260 @ 0xc1e9260  (thumb)
 
 undefined4 FUN_0c1e9260(undefined4 param_1)
 
@@ -11,9 +11,9 @@ undefined4 FUN_0c1e9260(undefined4 param_1)
     uVar1 = 1;
     break;
   default:
-    func_0x0c1d97ec(2,0x2c685058,0x229,0x2c689436,0x2c685422,param_1);
-    func_0x0c1d97ec(3,0x2c685058,0x22a,0x2c689436,0x2c681931,0x2c6af372);
-    func_0x0c064b8a(0x2c685058,0x22a,0);
+    FUN_0c1d97ec(2,0x2c685058,0x229,0x2c689436,0x2c685422,param_1);
+    FUN_0c1d97ec(3,0x2c685058,0x22a,0x2c689436,0x2c681931,0x2c6af372);
+    FUN_0c064b8a(0x2c685058,0x22a,0);
   case 4:
   case 0xf:
     uVar1 = 0x77;

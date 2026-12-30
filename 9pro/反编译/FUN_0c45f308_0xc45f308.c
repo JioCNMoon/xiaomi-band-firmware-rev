@@ -1,4 +1,4 @@
-//  @ 0xc45f308  (thumb)
+// FUN_0c45f308 @ 0xc45f308  (thumb)
 
 int FUN_0c45f308(int param_1,int param_2)
 
@@ -38,7 +38,7 @@ int FUN_0c45f308(int param_1,int param_2)
   if (0xff < uStack_40) {
     return -7;
   }
-  iVar1 = func_0x0c41d69c();
+  iVar1 = bt_event_update_miwear_app_event();
   if (iVar1 < 0) {
     return iVar1;
   }
@@ -63,10 +63,10 @@ int FUN_0c45f308(int param_1,int param_2)
       goto LAB_0c45f396;
     }
   }
-  piVar3 = (int *)func_0x0c064120();
+  piVar3 = (int *)nfc_app_bridge_sem_timedwait();
   iVar2 = -*piVar3;
 LAB_0c45f396:
-  func_0x0c2fdba4(iVar1);
+  FUN_0c2fdba4(iVar1);
   return iVar2;
 }
 

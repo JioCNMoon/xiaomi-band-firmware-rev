@@ -1,4 +1,4 @@
-//  @ 0xc20702a  (thumb)
+// FUN_0c20702a @ 0xc20702a  (thumb)
 
 int FUN_0c20702a(undefined4 param_1,int param_2,undefined4 param_3,int param_4)
 

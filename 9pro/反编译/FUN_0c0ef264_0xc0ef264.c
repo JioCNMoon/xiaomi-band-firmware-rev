@@ -1,4 +1,4 @@
-//  @ 0xc0ef264  (thumb)
+// FUN_0c0ef264 @ 0xc0ef264  (thumb)
 
 void FUN_0c0ef264(int *param_1)
 

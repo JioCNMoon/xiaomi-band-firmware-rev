@@ -1,4 +1,4 @@
-//  @ 0xc37e34c  (thumb)
+// FUN_0c37e34c @ 0xc37e34c  (thumb)
 
 void FUN_0c37e34c(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
@@ -9,7 +9,7 @@ void FUN_0c37e34c(undefined4 param_1,undefined4 param_2,undefined4 param_3)
   uStack_14 = param_2;
   iVar1 = FUN_0c37e1d6(param_1,0x200d5b04,&uStack_14,param_3);
   if (iVar1 != 0) {
-    func_0x0c3853d0(param_1,uStack_14,param_3);
+    FUN_0c3853d0(param_1,uStack_14,param_3);
   }
   return;
 }

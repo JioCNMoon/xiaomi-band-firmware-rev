@@ -17,12 +17,12 @@ void scrollState(undefined4 param_1,undefined4 param_2,ushort *param_3)
     if (iVar8 == 0) {
       if (param_3 != (ushort *)0x0) {
 LAB_0c3341fa:
-        func_0x0c070790(param_3 + -4);
+        FUN_0c070790(param_3 + -4);
       }
       return;
     }
     uVar1 = param_3[6];
-    piVar4 = (int *)func_0x0c318c10(0,*(undefined2 *)(iVar8 + 0x10));
+    piVar4 = (int *)FUN_0c318c10(0,*(undefined2 *)(iVar8 + 0x10));
     if (piVar4 != (int *)0x0) {
       piVar4 = (int *)(uint)*(ushort *)(*piVar4 + 0x26);
     }

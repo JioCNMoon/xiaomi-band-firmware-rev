@@ -29,7 +29,7 @@ undefined4 status_init(undefined4 param_1,undefined4 param_2,undefined4 param_3,
     uVar4 = (uint)((ulonglong)(lVar9 + -1) >> 0x20);
     bVar7 = (uint)lVar8 <= (uint)(lVar9 + -1);
     if (uVar5 < uVar4 || uVar4 - uVar5 < (uint)bVar7) {
-      on_destroy(param_1,2,0x2c64c05a,(uVar4 - uVar5) - (uint)!bVar7);
+      FUN_0c105334(param_1,2,0x2c64c05a,(uVar4 - uVar5) - (uint)!bVar7);
     }
     while( true ) {
       iVar6 = (int)((ulonglong)lVar8 >> 0x20);

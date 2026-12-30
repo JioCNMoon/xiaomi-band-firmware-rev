@@ -1,4 +1,4 @@
-//  @ 0xc460a08  (thumb)
+// FUN_0c460a08 @ 0xc460a08  (thumb)
 
 int FUN_0c460a08(int param_1,undefined4 param_2,uint param_3,uint param_4)
 
@@ -15,7 +15,7 @@ int FUN_0c460a08(int param_1,undefined4 param_2,uint param_3,uint param_4)
   undefined4 uVar6;
   
   iVar7 = param_1 + 0x4c;
-  iVar1 = func_0x0c069dfc(iVar7);
+  iVar1 = ftp_entry_path(iVar7);
   if (-1 < iVar1) {
     bVar5 = 0;
     bVar8 = (bool)isCurrentModePrivileged();
@@ -35,30 +35,30 @@ int FUN_0c460a08(int param_1,undefined4 param_2,uint param_3,uint param_4)
         (*pcVar4)(param_1);
       }
       (**(code **)(*(int *)(param_1 + 0xac) + 0x34))(param_1,1);
-      iVar1 = func_0x0c03c074(param_1 + 0x14);
+      iVar1 = FUN_0c03c074(param_1 + 0x14);
       (**(code **)(*(int *)(param_1 + 0xac) + 0x34))(param_1,0);
     } while (-1 < iVar1);
     bVar8 = (bool)isCurrentModePrivileged();
     if (bVar8) {
       setBasePriority((uint)bVar5);
     }
-    lVar9 = func_0x0c03a90a();
+    lVar9 = FUN_0c03a90a();
     iVar2 = (int)((ulonglong)lVar9 >> 0x20);
     if (iVar1 < 0) {
 LAB_0c460a84:
-      func_0x0c069e8c(iVar7);
+      FUN_0c069e8c(iVar7);
     }
     else {
       do {
         iVar2 = (**(code **)(*(int *)(param_1 + 0xac) + 0x3c))(param_1,iVar2);
         if (iVar2 != 0) goto LAB_0c460a84;
-        func_0x0c4791d0(1000);
-        lVar10 = func_0x0c03a90a();
+        FUN_0c4791d0(1000);
+        lVar10 = FUN_0c03a90a();
         uVar3 = (uint)((ulonglong)(lVar10 - lVar9) >> 0x20);
         bVar8 = param_3 <= (uint)(lVar10 - lVar9);
         iVar2 = (uVar3 - param_4) - (uint)!bVar8;
       } while (uVar3 <= param_4 && (uint)bVar8 <= uVar3 - param_4);
-      func_0x0c069e8c(iVar7);
+      FUN_0c069e8c(iVar7);
       iVar1 = -0x6e;
     }
   }

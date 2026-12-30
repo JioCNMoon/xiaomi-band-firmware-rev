@@ -1,4 +1,4 @@
-//  @ 0xc28a220  (thumb)
+// FUN_0c28a220 @ 0xc28a220  (thumb)
 
 void FUN_0c28a220(void)
 
@@ -12,7 +12,7 @@ void FUN_0c28a220(void)
   
   iStack000001c0 = unaff_r6 + -0xfc;
   if (unaff_r4 < 0x6c) {
-    func_0x0c06b0e8(3,0x2c6c300a,0x2c68b293);
+    FUN_0c06b0e8(3,0x2c6c300a,0x2c68b293);
     if (unaff_r4 == -2) {
       uVar1 = 1;
     }
@@ -25,7 +25,7 @@ void FUN_0c28a220(void)
     uRam200c9670 = 1;
     uRam200a1e50 = unaff_r5;
   }
-  func_0x0c44f53e();
+  FUN_0c44f53e();
   return;
 }
 

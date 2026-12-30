@@ -1,4 +1,4 @@
-// fusion_device_add @ 0xc67ddc2  (FUN_0c3a2658)
+// fusion_device_add @ 0xc67ddc2  (thumb)
 
 ulonglong fusion_device_add(uint param_1)
 

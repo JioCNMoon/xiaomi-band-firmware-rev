@@ -1,4 +1,6 @@
-//  @ 0xc100f90  (thumb)
+// FUN_0c100f90 @ 0xc100f90  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c100f90(undefined4 *param_1,int param_2,int param_3)
 
@@ -35,15 +37,15 @@ void FUN_0c100f90(undefined4 *param_1,int param_2,int param_3)
   if (iVar4 + 1U < 0x40000000) goto LAB_0c100fe8;
   do {
     do {
-      iVar4 = func_0x0c0fb2f8(*param_1);
+      iVar4 = FUN_0c0fb2f8(*param_1);
 LAB_0c100fe8:
-      uVar3 = func_0x0c0f9d40(*param_1,iVar4 << 2,0);
+      uVar3 = FUN_0c0f9d40(*param_1,iVar4 << 2,0);
       *(undefined4 *)(param_2 + 0x34) = uVar3;
       *(int *)(param_2 + 0x14) = iVar2;
       FUN_0c100e40(param_1,uVar3,iVar4 << 2);
       iVar2 = FUN_0c100f08(param_1);
     } while (0xfffffff < iVar2 + 1U);
-    uVar3 = func_0x0c0f9d40(*param_1,iVar2 << 4,0);
+    uVar3 = FUN_0c0f9d40(*param_1,iVar2 << 4,0);
     *(undefined4 *)(param_2 + 0x30) = uVar3;
     *(int *)(param_2 + 0x10) = iVar2;
     for (iVar4 = 0; iVar4 < iVar2; iVar4 = iVar4 + 1) {
@@ -72,7 +74,7 @@ LAB_0c100fe8:
       case 0x14:
         iVar7 = FUN_0c100f16(param_1,param_2);
         if (iVar7 == 0) {
-          iVar7 = FUN_0c100e20(param_1,0x2c64b55e);
+          iVar7 = FUN_0c100e20(param_1,_FUN_0c1012dc);
         }
         *(int *)(iVar8 + iVar4 * 0x10) = iVar7;
         bVar6 = *(byte *)(iVar7 + 4) | 0x40;
@@ -91,7 +93,7 @@ LAB_0c1011ac:
     }
     iVar4 = FUN_0c100f08(param_1);
     if (iVar4 + 1U < 0x20000000) {
-      uVar3 = func_0x0c0f9d40(*param_1,iVar4 << 3,0);
+      uVar3 = FUN_0c0f9d40(*param_1,iVar4 << 3,0);
       *(undefined4 *)(param_2 + 0x3c) = uVar3;
       *(int *)(param_2 + 0xc) = iVar4;
       for (iVar2 = 0; iVar2 < iVar4; iVar2 = iVar2 + 1) {
@@ -108,7 +110,7 @@ LAB_0c1011ac:
       }
       iVar2 = FUN_0c100f08(param_1);
       if (iVar2 + 1U < 0x40000000) {
-        uVar3 = func_0x0c0f9d40(*param_1,iVar2 << 2,0);
+        uVar3 = FUN_0c0f9d40(*param_1,iVar2 << 2,0);
         *(undefined4 *)(param_2 + 0x38) = uVar3;
         *(int *)(param_2 + 0x1c) = iVar2;
         for (iVar4 = 0; iVar4 < iVar2; iVar4 = iVar4 + 1) {
@@ -116,23 +118,23 @@ LAB_0c1011ac:
         }
         for (iVar4 = 0; iVar4 < iVar2; iVar4 = iVar4 + 1) {
           iVar8 = *(int *)(param_2 + 0x38);
-          uVar3 = func_0x0c10ac98(*param_1);
+          uVar3 = FUN_0c10ac98(*param_1);
           *(undefined4 *)(iVar8 + iVar4 * 4) = uVar3;
           if (((int)((uint)*(byte *)(param_2 + 5) << 0x1a) < 0) &&
              ((*(byte *)(*(int *)(*(int *)(param_2 + 0x38) + iVar4 * 4) + 5) & 0x18) != 0)) {
-            func_0x0c0f80b4(*param_1,param_2);
+            FUN_0c0f80b4(*param_1,param_2);
           }
           FUN_0c100f90(param_1,*(undefined4 *)(*(int *)(param_2 + 0x38) + iVar4 * 4),
                        *(undefined4 *)(param_2 + 0x4c));
         }
         uVar3 = FUN_0c100f08(param_1);
-        uVar5 = func_0x0c0f9d40(*param_1,uVar3,0);
+        uVar5 = FUN_0c0f9d40(*param_1,uVar3,0);
         *(undefined4 *)(param_2 + 0x40) = uVar5;
         *(undefined4 *)(param_2 + 0x18) = uVar3;
         FUN_0c100e40(param_1,uVar5,uVar3);
         iVar2 = FUN_0c100f08(param_1);
         if (iVar2 + 1U < 0x20000000) {
-          uVar3 = func_0x0c0f9d40(*param_1,iVar2 << 3,0);
+          uVar3 = FUN_0c0f9d40(*param_1,iVar2 << 3,0);
           *(undefined4 *)(param_2 + 0x44) = uVar3;
           *(int *)(param_2 + 0x24) = iVar2;
           for (iVar4 = 0; iVar4 < iVar2; iVar4 = iVar4 + 1) {
@@ -145,7 +147,7 @@ LAB_0c1011ac:
           }
           iVar2 = FUN_0c100f08(param_1);
           if (iVar2 + 1U < 0x15555556) {
-            uVar3 = func_0x0c0f9d40(*param_1,iVar2 * 0xc,0);
+            uVar3 = FUN_0c0f9d40(*param_1,iVar2 * 0xc,0);
             *(undefined4 *)(param_2 + 0x48) = uVar3;
             *(int *)(param_2 + 0x20) = iVar2;
             for (iVar4 = 0; iVar4 < iVar2; iVar4 = iVar4 + 1) {

@@ -1,4 +1,4 @@
-//  @ 0xc29c338  (thumb)
+// FUN_0c29c338 @ 0xc29c338  (thumb)
 
 void FUN_0c29c338(void)
 
@@ -19,7 +19,7 @@ void FUN_0c29c338(void)
     uRam200c98e8 = *(undefined2 *)(*piRam200b9684 + 0x182);
     uRam200c98ea = *(undefined2 *)(*piRam200b9684 + 0x184);
   }
-  func_0x0c06b0e8(6,0x2c6cc743,0x2c6cd062,0x2c6cf523,uRam200c9870);
+  FUN_0c06b0e8(6,0x2c6cc743,0x2c6cd062,0x2c6cf523,uRam200c9870);
   uVar1 = uRam200c9870;
   if (uRam200c9870 < 100) {
     switch(uRam200c9870) {
@@ -82,9 +82,9 @@ void FUN_0c29c338(void)
   else if (uRam200c9870 == 0x12d) {
     uVar1 = 7;
   }
-  func_0x0c06b0e8(6,0x2c6cc75c,0x2c6cd062,0x2c6cf523,uVar1);
+  FUN_0c06b0e8(6,0x2c6cc75c,0x2c6cd062,0x2c6cf523,uVar1);
   uRam200c9870 = uVar1;
-  func_0x0c3b466c(0x27,0x200c986c,1);
+  bg_img_opa(0x27,0x200c986c,1);
   return;
 }
 

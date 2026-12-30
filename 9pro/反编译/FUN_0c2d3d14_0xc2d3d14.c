@@ -1,4 +1,4 @@
-//  @ 0xc2d3d14  (thumb)
+// FUN_0c2d3d14 @ 0xc2d3d14  (thumb)
 
 void FUN_0c2d3d14(int param_1)
 
@@ -27,9 +27,9 @@ LAB_0c2d3d96:
     if (iVar4 < (int)uVar6) {
       uStack_168 = uVar3;
     }
-    iVar4 = func_0x0c44f53e(auStack_178);
+    iVar4 = FUN_0c44f53e(auStack_178);
     if (iVar4 < 0) {
-      func_0x0c06b0e8(3,0x2c6e03ff,0x2c68b3f7,0x2c6e0f4b);
+      FUN_0c06b0e8(3,0x2c6e03ff,0x2c68b3f7,0x2c6e0f4b);
     }
     FUN_0c2d3b58(1);
     return;
@@ -41,7 +41,7 @@ LAB_0c2d3d34:
       piVar2 = *(int **)((int)piVar2 + iRam200a28ac)) {
     if (*piVar2 == *(int *)(*(int *)(param_1 + 0x14) + iVar5 * 4)) {
       FUN_0c2cd0b4(piVar2);
-      func_0x0c1d7ece(0x200a28ac,piVar2);
+      FUN_0c1d7ece(0x200a28ac,piVar2);
       iVar4 = iVar4 + 1;
       FUN_0c2ccbee(piVar2);
       piVar1 = piRam200a1e8c;
@@ -51,7 +51,7 @@ LAB_0c2d3d34:
   do {
     if (piVar1 == (int *)0x0) break;
     if (*piVar1 == *(int *)(*(int *)(param_1 + 0x14) + iVar5 * 4)) {
-      func_0x0c1d7ece(0x200a1e84);
+      FUN_0c1d7ece(0x200a1e84);
       iVar4 = iVar4 + 1;
       FUN_0c2ccbee(piVar1);
       break;

@@ -1,4 +1,4 @@
-//  @ 0xc30e194  (thumb)
+// FUN_0c30e194 @ 0xc30e194  (thumb)
 
 uint FUN_0c30e194(uint param_1,undefined4 param_2,int param_3,int param_4)
 

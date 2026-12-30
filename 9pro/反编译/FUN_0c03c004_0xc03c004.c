@@ -1,4 +1,4 @@
-//  @ 0xc03c004  (thumb)
+// FUN_0c03c004 @ 0xc03c004  (thumb)
 
 void FUN_0c03c004(int param_1,int param_2)
 
@@ -33,7 +33,7 @@ void FUN_0c03c004(int param_1,int param_2)
 LAB_0c03c022:
   FUN_0c03bfe0(param_2 + 0x18);
   FUN_0c03bfe0(param_2 + 0xc);
-  func_0x0c0707a4(param_2);
+  FUN_0c0707a4(param_2);
   return;
 }
 

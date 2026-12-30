@@ -17,7 +17,7 @@ void BreamHelper_EnterSuspend(int param_1,int param_2)
       uVar4 = (uint)(param_2 == 1);
     }
     uStack_14 = param_2;
-    uVar2 = func_0x0c00b14c();
+    uVar2 = LD2OS_writeFile();
     uVar1 = (ushort)(uVar4 << 8);
     if (param_1 == 0x50) {
       FUN_0c006454(0x302b,(int)&uStack_14 + 2);
@@ -30,7 +30,7 @@ void BreamHelper_EnterSuspend(int param_1,int param_2)
       uStack_14 = CONCAT22(uVar1 | uStack_14._2_2_ & 0xfcff,(undefined2)uStack_14);
     }
     FUN_0c006504(uVar3);
-    func_0x0c00b15a(uVar2);
+    BreamHelper_EnableBlindGalSearch(uVar2);
   }
   return;
 }

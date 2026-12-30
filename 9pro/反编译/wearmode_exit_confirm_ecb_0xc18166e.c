@@ -13,7 +13,7 @@ void wearmode_exit_confirm_ecb(int *param_1)
   int *piStack_2c;
   int aiStack_28 [3];
   
-  func_0x0c18d704(param_1 + 0x23,param_1[10],param_1 + 0xb);
+  widget_light11_enable(param_1 + 0x23,param_1[10],param_1 + 0xb);
   piVar2 = (int *)param_1[0x23];
   while (param_1 + 0x24 != piVar2) {
     if (*(int *)(piVar2[4] + 0x88) == 0) {
@@ -40,9 +40,9 @@ void wearmode_exit_confirm_ecb(int *param_1)
   piVar2 = (int *)param_1[0xd];
   piStack_2c = aiStack_28;
   while (piVar4 = piStack_2c, param_1 + 0xe != piVar2) {
-    piVar4 = (int *)func_0x0c18d84c(&piStack_2c,aiStack_28,&uStack_34,auStack_30,piVar2 + 4);
+    piVar4 = (int *)create_page_detail(&piStack_2c,aiStack_28,&uStack_34,auStack_30,piVar2 + 4);
     if (*piVar4 == 0) {
-      iVar1 = func_0x0c4916d8(0x14);
+      iVar1 = FUN_0c4916d8(0x14);
       *(int *)(iVar1 + 0x10) = piVar2[4];
       trial_restore_last_wf(&piStack_2c,uStack_34,piVar4,iVar1);
     }

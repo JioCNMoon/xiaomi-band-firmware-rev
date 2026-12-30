@@ -1,4 +1,4 @@
-//  @ 0xc32e1e0  (thumb)
+// FUN_0c32e1e0 @ 0xc32e1e0  (thumb)
 
 void FUN_0c32e1e0(void)
 
@@ -18,7 +18,7 @@ void FUN_0c32e1e0(void)
   bVar1 = *(byte *)(unaff_r5 + in_r3);
   *(ushort *)(unaff_r4 + 2) = (ushort)bVar1;
   if (bVar1 != 0) {
-    uVar2 = func_0x0c071170();
+    uVar2 = FUN_0c071170();
     *unaff_r4 = uVar2;
     if ((*unaff_r6 & 0x4000) == 0) {
       iVar3 = 3;

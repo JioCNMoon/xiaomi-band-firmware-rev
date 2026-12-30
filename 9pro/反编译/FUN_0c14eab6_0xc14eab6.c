@@ -1,4 +1,4 @@
-//  @ 0xc14eab6  (thumb)
+// FUN_0c14eab6 @ 0xc14eab6  (thumb)
 
 undefined4 FUN_0c14eab6(void)
 
@@ -8,7 +8,7 @@ undefined4 FUN_0c14eab6(void)
   int unaff_r7;
   undefined8 uVar2;
   
-  func_0x0c068350(unaff_r7 + 4);
+  FUN_0c068350(unaff_r7 + 4);
   uVar2 = FUN_0c14ea7a();
   if ((int)((ulonglong)uVar2 >> 0x20) == 6) {
     uVar1 = 0;

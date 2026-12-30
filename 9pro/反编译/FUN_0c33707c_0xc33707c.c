@@ -1,4 +1,4 @@
-//  @ 0xc33707c  (thumb)
+// FUN_0c33707c @ 0xc33707c  (thumb)
 
 void FUN_0c33707c(int param_1)
 
@@ -17,7 +17,7 @@ void FUN_0c33707c(int param_1)
       else if (-1 < (int)(uVar1 << 0xf)) {
         return;
       }
-      func_0x0c3370c4(param_1);
+      FUN_0c3370c4(param_1);
     }
   }
   else if ((int)(uVar1 << 0xf) < 0) {

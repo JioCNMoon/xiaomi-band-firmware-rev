@@ -1,4 +1,4 @@
-//  @ 0xc3c4108  (thumb)
+// FUN_0c3c4108 @ 0xc3c4108  (thumb)
 
 void FUN_0c3c4108(undefined4 param_1,undefined4 param_2,undefined4 param_3,byte param_4)
 
@@ -19,8 +19,8 @@ void FUN_0c3c4108(undefined4 param_1,undefined4 param_2,undefined4 param_3,byte 
   *(byte *)(unaff_r4 + 100) = *(byte *)(unaff_r4 + 100) & 0xfb;
   if (iVar1 != 0) {
     *(undefined4 *)(unaff_r4 + 0x30) = *(undefined4 *)(iVar1 + 8);
-    func_0x0c1ba740(unaff_r4 + 0x24,iVar1,0xc);
-    func_0x0c1d8498(iVar1);
+    watch_breath(unaff_r4 + 0x24,iVar1,0xc);
+    FUN_0c1d8498(iVar1);
   }
   *(byte *)(unaff_r4 + 100) = *(byte *)(unaff_r4 + 100) | 2;
   return;

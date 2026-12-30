@@ -1,4 +1,4 @@
-//  @ 0xc30b06c  (thumb)
+// FUN_0c30b06c @ 0xc30b06c  (thumb)
 
 undefined4 FUN_0c30b06c(undefined4 param_1,int *param_2,int param_3,uint param_4)
 
@@ -23,9 +23,9 @@ undefined4 FUN_0c30b06c(undefined4 param_1,int *param_2,int param_3,uint param_4
   uVar3 = *(uint *)(*(int *)(unaff_r5 + 8) + 0xc0);
   iVar1 = (uint)uVar4 + uVar3;
   *(uint *)(unaff_r4 + 0x28) = uVar3;
-  uVar2 = func_0x0c486984(iVar1 + -1,
-                          ((int)((ulonglong)uVar4 >> 0x20) + (uint)CARRY4((uint)uVar4,uVar3)) -
-                          (uint)(iVar1 == 0),uVar3,0);
+  uVar2 = FUN_0c486984(iVar1 + -1,
+                       ((int)((ulonglong)uVar4 >> 0x20) + (uint)CARRY4((uint)uVar4,uVar3)) -
+                       (uint)(iVar1 == 0),uVar3,0);
   *(undefined4 *)(unaff_r4 + 0x2c) = uVar2;
   uVar2 = *(undefined4 *)(unaff_r5 + 0x5c);
   *(undefined4 *)(unaff_r4 + 0x30) = *(undefined4 *)(unaff_r5 + 0x58);

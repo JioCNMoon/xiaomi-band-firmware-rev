@@ -1,4 +1,4 @@
-// FUN_0c02753c @ 0xc02753c  (FUN_0c3a2658)
+// FUN_0c02753c @ 0xc02753c  (thumb)
 
 void FUN_0c02753c(int param_1)
 
@@ -7,7 +7,7 @@ void FUN_0c02753c(int param_1)
   
   if (in_ZR == '\0') {
     if (param_1 == 0x18) {
-      func_0x0c0291dc(2);
+      FUN_0c0291dc(2);
     }
     FUN_0c027516();
     if (pcRam200b26d8 != (code *)0x0) {

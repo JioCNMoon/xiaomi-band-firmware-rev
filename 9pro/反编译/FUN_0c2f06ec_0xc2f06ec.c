@@ -1,4 +1,4 @@
-//  @ 0xc2f06ec  (thumb)
+// FUN_0c2f06ec @ 0xc2f06ec  (thumb)
 
 int FUN_0c2f06ec(int param_1)
 
@@ -18,7 +18,7 @@ int FUN_0c2f06ec(int param_1)
       *(byte *)(iVar4 + 0x1d) = bVar1 & 0xfe;
       pcVar3 = *(code **)(param_1 + 8);
       if ((pcVar3 == (code *)0x0) || (pcVar3 = *(code **)(pcVar3 + 0x30), pcVar3 == (code *)0x0)) {
-        func_0x0c064b8a(0x2c6eddd3,99,0);
+        FUN_0c064b8a(0x2c6eddd3,99,0);
       }
       iVar2 = (*pcVar3)();
       if (iVar2 < 0) {

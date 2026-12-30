@@ -1,4 +1,4 @@
-// dump_info @ 0xc434e54  (FUN_0c3a2658)
+// dump_info @ 0xc434e54  (thumb)
 
 void dump_info(undefined4 param_1)
 

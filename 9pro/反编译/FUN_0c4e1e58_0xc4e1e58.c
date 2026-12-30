@@ -1,4 +1,4 @@
-//  @ 0xc4e1e58  (thumb)
+// FUN_0c4e1e58 @ 0xc4e1e58  (thumb)
 
 undefined8 FUN_0c4e1e58(int param_1)
 
@@ -20,7 +20,7 @@ undefined8 FUN_0c4e1e58(int param_1)
     uStack_30 = uVar1 + *(byte *)(uStack_34 + param_1);
     uStack_2c = (((uStack_2c << 5 | uVar2) - uStack_2c) - (uint)bVar3) +
                 (uint)CARRY4(uVar1,(uint)*(byte *)(uStack_34 + param_1));
-    func_0x0c4e4dc0(0x2c7bc7ac,0x2c7bc754,0x2c7bc738,0x2c7bda64,0x28);
+    FUN_0c4e4dc0(0x2c7bc7ac,0x2c7bc754,0x2c7bc738,0x2c7bda64,0x28);
   }
   return CONCAT44(uStack_2c,uStack_30);
 }

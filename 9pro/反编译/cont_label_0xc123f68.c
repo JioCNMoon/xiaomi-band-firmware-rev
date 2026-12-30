@@ -14,7 +14,7 @@ uint cont_label(undefined4 param_1,int param_2)
   }
   else {
     param_2 = param_2 + (uVar2 - uVar1);
-    uVar3 = func_0x0c12c798(param_1,param_2);
+    uVar3 = free_incoming_data(param_1,param_2);
     if (uVar3 != 0) {
       if (uVar1 == uVar2) {
         uVar3 = 1;

@@ -1,4 +1,4 @@
-//  @ 0xc10af60  (thumb)
+// FUN_0c10af60 @ 0xc10af60  (thumb)
 
 undefined4 FUN_0c10af60(undefined4 param_1)
 
@@ -13,20 +13,20 @@ undefined4 FUN_0c10af60(undefined4 param_1)
   undefined1 auStack_84 [104];
   undefined4 uStack_1c;
   
-  iVar1 = on_create(param_1,&iStack_8c);
+  iVar1 = FUN_0c10ae4e(param_1,&iStack_8c);
   uVar2 = calculate_whether_have_fes(param_1,iStack_8c + 1);
   uVar3 = calculate_whether_have_fes(param_1,iStack_8c + 2);
-  iVar4 = func_0x0c0f7e52(iVar1,uVar2,auStack_84);
+  iVar4 = FUN_0c0f7e52(iVar1,uVar2,auStack_84);
   if (iVar4 == 0) {
-    uVar2 = on_destroy(param_1,iStack_8c + 1,0x2c64c229);
+    uVar2 = FUN_0c105334(param_1,iStack_8c + 1,0x2c64c229);
   }
   else {
     FUN_0c10541c(param_1,iStack_8c + 3);
     FUN_0c0ffd16(param_1,iStack_8c + 3);
-    parse_uorb(param_1,iVar1,1);
+    FUN_0c106984(param_1,iVar1,1);
     FUN_0c0ffc58(param_1,iVar1,1);
     puStack_88 = (undefined4 *)0x0;
-    iVar4 = func_0x0c0f7e7c(iVar1,uStack_1c,uVar3,&puStack_88);
+    iVar4 = FUN_0c0f7e7c(iVar1,uStack_1c,uVar3,&puStack_88);
     if (iVar4 == 0) {
       FUN_0c0ffd16(iVar1,0xfffffffe);
     }

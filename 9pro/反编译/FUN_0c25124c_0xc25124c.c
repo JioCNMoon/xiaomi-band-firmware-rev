@@ -1,4 +1,4 @@
-//  @ 0xc25124c  (thumb)
+// FUN_0c25124c @ 0xc25124c  (thumb)
 
 void FUN_0c25124c(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -7,7 +7,7 @@ void FUN_0c25124c(undefined4 param_1,int param_2,undefined4 param_3,undefined4 p
   int iVar2;
   
   if (param_2 == 0x12) {
-    func_0x0c1c2cf2(uRam200cc90c);
+    FUN_0c1c2cf2(uRam200cc90c);
     cRam200ccafc = (char)piRam200cc7c0[1];
     pageExitDestroy(uRam200cc90c);
     uRam200ccf28 = 0x2c6ae391;
@@ -22,7 +22,7 @@ void FUN_0c25124c(undefined4 param_1,int param_2,undefined4 param_3,undefined4 p
       else {
         uVar1 = 0x2c68b2c8;
       }
-      iVar2 = func_0x0c41d95c(uVar1,0,0x2c6ae401,*piRam200cc7c0,param_4);
+      iVar2 = FUN_0c41d95c(uVar1,0,0x2c6ae401,*piRam200cc7c0,param_4);
       if (iVar2 != 0) {
         FUN_0c250e8c(uRam200cc90c,cRam200ccafc);
         return;

@@ -1,4 +1,6 @@
-//  @ 0xc3f46dc  (thumb)
+// FUN_0c3f46dc @ 0xc3f46dc  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 float FUN_0c3f46dc(int *param_1)
 
@@ -11,7 +13,8 @@ float FUN_0c3f46dc(int *param_1)
   
   if (param_1 == (int *)0x0) {
     fVar5 = 0.0;
-    func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0xb0,0x2c75c4a4);
+    city_list_create(4,0x2c75c420,_weather_write_data_async_work,0x45,0x2c75c420,0x2c75c448,0xb0,
+                     0x2c75c4a4);
   }
   else {
     iVar4 = param_1[1];
@@ -20,7 +23,8 @@ float FUN_0c3f46dc(int *param_1)
       iVar2 = 0;
       do {
         while ((*param_1 == 0 || (iVar3 = param_1[2], iVar3 <= iVar2))) {
-          func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x7e,0x2c75c4c4);
+          city_list_create(4,0x2c75c420,_weather_write_data_async_work,0x45,0x2c75c420,0x2c75c448,
+                           0x7e,0x2c75c4c4);
           iVar4 = param_1[1];
           iVar2 = iVar2 + 1;
           fVar5 = fVar5 + 0.0;

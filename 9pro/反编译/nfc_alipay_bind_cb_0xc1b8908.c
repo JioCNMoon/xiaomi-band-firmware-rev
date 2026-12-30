@@ -15,7 +15,7 @@ void nfc_alipay_bind_cb(int *param_1,int param_2)
     uVar3 = (**(code **)(*param_1 + 0x18))(param_1);
     iVar2 = param_1[1];
     uVar4 = (**(code **)(*param_1 + 0x14))(param_1);
-    func_0x0c187988(iVar5,uVar3,iVar2,uVar4);
+    FUN_0c187988(iVar5,uVar3,iVar2,uVar4);
   }
   piVar1 = piRam200befb0;
   if (*(char *)(param_1[5] + 0x150) == '\x02') {
@@ -27,12 +27,12 @@ void nfc_alipay_bind_cb(int *param_1,int param_2)
       if (*piVar1 == 0) {
         return;
       }
-      func_0x0c3f5084(*piVar1,iVar2);
+      wm_data_analysis(*piVar1,iVar2);
       return;
     }
   }
   else if ((*(char *)(param_1[5] + 0x150) == '\x03') && (param_1[0x26] != 0)) {
-    func_0x0c17fdac();
+    FUN_0c17fdac();
     return;
   }
   (**(code **)(*param_1 + 0x48))(param_1);

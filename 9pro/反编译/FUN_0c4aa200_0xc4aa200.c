@@ -1,6 +1,6 @@
-//  @ 0xc4aa200  (thumb)
+// FUN_0c4aa200 @ 0xc4aa200  (thumb)
 
-bool thunk_FUN_0c4aa1d0(uint param_1)
+bool FUN_0c4aa200(uint param_1)
 
 {
   if (param_1 >= 2) {

@@ -1,10 +1,10 @@
-//  @ 0xc41e5a4  (thumb)
+// FUN_0c41e5a4 @ 0xc41e5a4  (thumb)
 
 void FUN_0c41e5a4(void)
 
 {
-  func_0x0c14c22c();
-  func_0x0c14cb08();
+  FUN_0c14c22c();
+  page_setting_ephemeris_sub();
   return;
 }
 

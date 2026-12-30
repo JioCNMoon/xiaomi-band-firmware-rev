@@ -1,4 +1,4 @@
-// FUN_0c194120 @ 0xc194120  (FUN_0c3a2658)
+// FUN_0c194120 @ 0xc194120  (thumb)
 
 uint FUN_0c194120(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
          undefined4 param_5,undefined4 param_6,byte *param_7,int param_8,undefined4 param_9,
@@ -25,11 +25,11 @@ uint FUN_0c194120(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   byte bStack_1a;
   byte bStack_19;
   
-  uVar2 = func_0x0c1939bc(param_1,0);
-  if ((uVar2 == 0) && (uVar2 = func_0x0c193b18(param_1,param_5,param_6), uVar2 == 0)) {
-    uVar2 = func_0x0c193cb0(param_1,param_9,param_2,param_10,param_2,auStack_2c);
+  uVar2 = FUN_0c1939bc(param_1,0);
+  if ((uVar2 == 0) && (uVar2 = FUN_0c193b18(param_1,param_5,param_6), uVar2 == 0)) {
+    uVar2 = FUN_0c193cb0(param_1,param_9,param_2,param_10,param_2,auStack_2c);
     if (uVar2 == 0) {
-      uVar2 = func_0x0c193f34(param_1,0,0,auStack_2c,&bStack_28,param_8);
+      uVar2 = FUN_0c193f34(param_1,0,0,auStack_2c,&bStack_28,param_8);
       if ((uVar2 == 0) && (param_8 != 0)) {
         uVar2 = (uint)(bStack_28 ^ *param_7);
         if (param_8 != 1) {
@@ -92,7 +92,7 @@ uint FUN_0c194120(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
           }
         }
         if (uVar2 != 0) {
-          func_0x0c1996f0(param_10,param_2);
+          FUN_0c1996f0(param_10,param_2);
           uVar2 = 0xffffffee;
         }
       }

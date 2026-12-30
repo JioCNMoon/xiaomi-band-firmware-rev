@@ -1,4 +1,4 @@
-//  @ 0xc4b4b90  (thumb)
+// FUN_0c4b4b90 @ 0xc4b4b90  (thumb)
 
 undefined4 FUN_0c4b4b90(char *param_1,int *param_2,int *param_3)
 
@@ -236,7 +236,7 @@ undefined4 FUN_0c4b4b90(char *param_1,int *param_2,int *param_3)
       fVar34 = *pfVar2;
       fVar33 = 1.6516363e+38;
       if (fVar34 != -88.0 && fVar34 < -88.0 == NAN(fVar34)) {
-        fVar33 = (float)func_0x0c48c028(-fVar34);
+        fVar33 = (float)FUN_0c48c028(-fVar34);
       }
       *pfVar2 = 1.0 / (fVar33 + 1.0);
       pfVar2 = pfVar2 + 1;

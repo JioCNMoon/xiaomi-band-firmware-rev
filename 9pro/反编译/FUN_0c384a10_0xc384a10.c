@@ -1,4 +1,4 @@
-//  @ 0xc384a10  (thumb)
+// FUN_0c384a10 @ 0xc384a10  (thumb)
 
 void FUN_0c384a10(int param_1,int *param_2)
 
@@ -8,10 +8,10 @@ void FUN_0c384a10(int param_1,int *param_2)
   undefined4 uStack_20;
   undefined4 uStack_1c;
   
-  bVar1 = func_0x0c1c427c(*(undefined4 *)(param_1 + 0x14),0,0x60);
-  func_0x0c3b3e8c((float)bVar1 / 255.0,&uStack_24,2);
+  bVar1 = FUN_0c1c427c(*(undefined4 *)(param_1 + 0x14),0,0x60);
+  FUN_0c3b3e8c((float)bVar1 / 255.0,&uStack_24,2);
   if ((int)((uint)*(byte *)(param_1 + 0xd8) << 0x1f) < 0) {
-    func_0x0c4908d4(*(undefined4 *)(param_1 + 0xe0),*(uint *)(param_1 + 0xd8) & 0xfffffffe);
+    FUN_0c4908d4(*(undefined4 *)(param_1 + 0xe0),*(uint *)(param_1 + 0xd8) & 0xfffffffe);
   }
   *(undefined4 *)(param_1 + 0xd8) = uStack_24;
   *(undefined4 *)(param_1 + 0xdc) = uStack_20;

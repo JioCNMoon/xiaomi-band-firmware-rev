@@ -1,4 +1,4 @@
-//  @ 0xc00993c  (thumb)
+// FUN_0c00993c @ 0xc00993c  (thumb)
 
 void FUN_0c00993c(uint param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 
@@ -60,7 +60,7 @@ LAB_0c0099de:
       uVar1 = uVar1 | 4;
     }
     FUN_0c006504(0x3067,uVar1);
-    func_0x0c00b4e4(1000);
+    w11xx_check_dataready(1000);
     FUN_0c006504(0x3067,uStack_1c._2_2_);
   }
   return;

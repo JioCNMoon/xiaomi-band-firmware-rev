@@ -1,4 +1,4 @@
-//  @ 0xc031b70  (thumb)
+// FUN_0c031b70 @ 0xc031b70  (thumb)
 
 longlong FUN_0c031b70(int param_1,int param_2,int param_3)
 

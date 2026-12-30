@@ -1,4 +1,4 @@
-//  @ 0xc2ef62c  (thumb)
+// FUN_0c2ef62c @ 0xc2ef62c  (thumb)
 
 void FUN_0c2ef62c(int param_1)
 
@@ -8,7 +8,7 @@ void FUN_0c2ef62c(int param_1)
   code *pcVar3;
   
   FUN_0c2d67ec(1);
-  func_0x0c06b0e8(6,0x2c6ed6f8);
+  FUN_0c06b0e8(6,0x2c6ed6f8);
   (**(code **)(iRam200d19e4 + 0x78))();
   if (*(char *)(*(int *)(param_1 + 4) + 0x2e) == '\0') {
     (**(code **)(iRam200d19e4 + 0x14))(0);
@@ -25,7 +25,7 @@ void FUN_0c2ef62c(int param_1)
   else {
     uVar1 = 7000;
   }
-  uVar1 = func_0x0c1da288(&UNK_0c36f691,uVar1,*(undefined4 *)(param_1 + 4));
+  uVar1 = FUN_0c1da288(&UNK_0c36f691,uVar1,*(undefined4 *)(param_1 + 4));
   *(undefined4 *)(param_1 + 0xc) = uVar1;
   return;
 }

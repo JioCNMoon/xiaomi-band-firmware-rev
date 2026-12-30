@@ -26,19 +26,19 @@ void update_structure_cont_detail_element
   uVar2 = health_get_cur_language();
   iVar9 = unaff_r4 + 0x4c;
   *unaff_r7 = 0x2c646fbc;
-  puVar3 = (undefined4 *)create_setting(iVar9);
+  puVar3 = (undefined4 *)FUN_0c198996(iVar9);
   *puVar3 = uVar2;
   uVar2 = FUN_0c198648();
   *unaff_r7 = 0x2c676430;
-  puVar3 = (undefined4 *)create_setting(iVar9);
+  puVar3 = (undefined4 *)FUN_0c198996(iVar9);
   *puVar3 = uVar2;
-  uVar2 = on_create();
+  uVar2 = FUN_0c198688();
   *unaff_r7 = 0x2c676438;
-  puVar3 = (undefined4 *)create_setting(iVar9);
+  puVar3 = (undefined4 *)FUN_0c198996(iVar9);
   *puVar3 = uVar2;
   uVar2 = FUN_0c1986b0();
   *unaff_r7 = 0x2c6763f0;
-  puVar3 = (undefined4 *)create_setting(iVar9);
+  puVar3 = (undefined4 *)FUN_0c198996(iVar9);
   *puVar3 = uVar2;
   *(int *)(unaff_r5 + 0x14) = unaff_r4;
   if (*(byte *)(unaff_r5 + 0x20) < 2) {
@@ -48,17 +48,17 @@ void update_structure_cont_detail_element
     uVar2 = FUN_0c1879d0();
     *(undefined4 *)(iVar9 + 0x14) = uVar2;
     iVar9 = *(int *)(unaff_r5 + 0x14);
-    uVar2 = func_0x0c440ca8(0x2c66bf40,10);
+    uVar2 = nuttx_audio_encode(0x2c66bf40,10);
     *(undefined4 *)(iVar9 + 4) = uVar2;
     iVar9 = *(int *)(unaff_r5 + 0x14);
-    uVar2 = func_0x0c441070(0x2c674ca0);
+    uVar2 = get_audbits_by_samplebits(0x2c674ca0);
     *(undefined4 *)(iVar9 + 8) = uVar2;
     iVar9 = *(int *)(unaff_r5 + 0x14);
     *unaff_r7 = 1;
-    uVar2 = func_0x0c084b24(0x2c674ca0,0);
+    uVar2 = FUN_0c084b24(0x2c674ca0,0);
     *(undefined4 *)(iVar9 + 0xc) = uVar2;
     iVar9 = *(int *)(unaff_r5 + 0x14);
-    uVar2 = func_0x0c441070(0x2c674c98);
+    uVar2 = get_audbits_by_samplebits(0x2c674c98);
     *(undefined4 *)(iVar9 + 0x1c) = uVar2;
   }
   else if (*(byte *)(unaff_r5 + 0x20) == 2) {
@@ -68,10 +68,10 @@ void update_structure_cont_detail_element
     uVar2 = FUN_0c1879d0();
     *(undefined4 *)(iVar9 + 0x14) = uVar2;
     iVar9 = *(int *)(unaff_r5 + 0x14);
-    uVar2 = func_0x0c441070(0x2c674cb8);
+    uVar2 = get_audbits_by_samplebits(0x2c674cb8);
     *(undefined4 *)(iVar9 + 0x18) = uVar2;
     iVar9 = *(int *)(unaff_r5 + 0x14);
-    uVar2 = func_0x0c441070(0x2c674ca8);
+    uVar2 = get_audbits_by_samplebits(0x2c674ca8);
     *(undefined4 *)(iVar9 + 0x24) = uVar2;
   }
   if (*(int *)(unaff_r5 + 0x10) == 0) {
@@ -144,10 +144,10 @@ void update_structure_cont_detail_element
   unaff_r7[0x16] = iVar9 + 0x228;
   puVar3 = (undefined4 *)FUN_0c17fd9c(0x104);
   if (puVar3 != (undefined4 *)0x0) {
-    func_0x0c47c478();
+    FUN_0c47c478();
   }
   *(undefined4 **)(unaff_r5 + 0x18) = puVar3;
-  uVar2 = func_0x0c441070(0x2c676450);
+  uVar2 = get_audbits_by_samplebits(0x2c676450);
   *puVar3 = uVar2;
   uVar2 = *(undefined4 *)(unaff_r6 + 0x14);
   uVar5 = *(undefined4 *)(unaff_r6 + 0x18);

@@ -1,4 +1,4 @@
-// cur_photo_idx @ 0xc41ed88  (FUN_0c3a2658)
+// cur_photo_idx @ 0xc41ed88  (thumb)
 
 void cur_photo_idx(void)
 

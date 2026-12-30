@@ -1,4 +1,4 @@
-//  @ 0xc206fec  (thumb)
+// FUN_0c206fec @ 0xc206fec  (thumb)
 
 int FUN_0c206fec(void)
 

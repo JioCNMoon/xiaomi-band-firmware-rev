@@ -1,4 +1,4 @@
-// FUN_0c018c30 @ 0xc018c30  (FUN_0c3a2658)
+// FUN_0c018c30 @ 0xc018c30  (thumb)
 
 int FUN_0c018c30(char *param_1,int param_2,int param_3,undefined4 param_4)
 
@@ -49,7 +49,7 @@ LAB_0c018ca2:
   if ((*param_1 != '\0') && (fVar2 == 1.3 || fVar2 < 1.3 != NAN(fVar2))) {
     return 0;
   }
-  iVar3 = func_0x0c016ff8(param_1);
+  iVar3 = FUN_0c016ff8(param_1);
   return (uint)(iVar3 == 0) << 2;
 }
 

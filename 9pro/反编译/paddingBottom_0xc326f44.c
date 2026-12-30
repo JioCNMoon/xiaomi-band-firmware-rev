@@ -23,7 +23,7 @@ void paddingBottom(undefined4 param_1,undefined4 param_2,int param_3,undefined4 
         uVar2 = *(undefined2 *)(*piRam200d4eac + 0x46);
         *(ushort *)(param_4 + 1) = 2 - *(ushort *)((int)param_4 + 6);
         auStack_1c[0] = (undefined1)uVar2;
-        uVar4 = func_0x0c071170();
+        uVar4 = FUN_0c071170();
         *param_4 = uVar4;
         func_0x0c4349f0(uVar4,auStack_1c + *(ushort *)((int)param_4 + 6),
                         2 - (uint)*(ushort *)((int)param_4 + 6));
@@ -39,9 +39,9 @@ LAB_0c327014:
   else if (cVar1 == '\b') {
     if (*(short *)((int)param_4 + 6) != 0) goto LAB_0c327010;
     *(undefined2 *)(param_4 + 1) = 1;
-    puVar5 = (undefined1 *)func_0x0c071170(1);
+    puVar5 = (undefined1 *)FUN_0c071170(1);
     *param_4 = puVar5;
-    iVar6 = func_0x0c310bd4(6);
+    iVar6 = FUN_0c310bd4(6);
     if (iVar6 == 0) {
       *puVar5 = 0;
     }
@@ -56,9 +56,9 @@ LAB_0c327014:
       iVar3 = func_0x0c434888(iVar6);
       if (iVar3 + 1U <= (uint)*(ushort *)((int)param_4 + 6)) goto LAB_0c327014;
       *(ushort *)(param_4 + 1) = (short)(iVar3 + 1U) - *(ushort *)((int)param_4 + 6);
-      uVar4 = func_0x0c071170();
+      uVar4 = FUN_0c071170();
       *param_4 = uVar4;
-      func_0x0c0669b4(uVar4,(uint)*(ushort *)((int)param_4 + 6) + iVar6);
+      FUN_0c0669b4(uVar4,(uint)*(ushort *)((int)param_4 + 6) + iVar6);
     }
 LAB_0c326f9a:
     uVar4 = 0;
@@ -66,7 +66,7 @@ LAB_0c326f9a:
   }
   uVar4 = 0xfc;
 LAB_0c326f9c:
-  func_0x0c32a64c(param_4,param_3,uVar4);
+  FUN_0c32a64c(param_4,param_3,uVar4);
   return;
 }
 

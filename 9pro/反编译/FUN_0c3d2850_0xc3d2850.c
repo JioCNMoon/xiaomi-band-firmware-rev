@@ -1,4 +1,4 @@
-//  @ 0xc3d2850  (thumb)
+// FUN_0c3d2850 @ 0xc3d2850  (thumb)
 
 void FUN_0c3d2850(undefined4 param_1,int *param_2)
 
@@ -21,33 +21,33 @@ LAB_0c3d2872:
     if (*(short *)(iVar5 + 0x30) != sVar1) {
       *(short *)(iVar5 + 0x30) = sVar1;
       if (sVar1 == 0x100) {
-        func_0x0c1bbaba(*(undefined4 *)(iVar5 + 0x38),1);
-        func_0x0c1bba44(*(undefined4 *)(iVar5 + 0x34),1);
+        FUN_0c1bbaba(*(undefined4 *)(iVar5 + 0x38),1);
+        FUN_0c1bba44(*(undefined4 *)(iVar5 + 0x34),1);
       }
       else {
-        func_0x0c1bbaba(*(undefined4 *)(iVar5 + 0x38),1);
-        func_0x0c1bbaba(*(undefined4 *)(iVar5 + 0x34),1);
+        FUN_0c1bbaba(*(undefined4 *)(iVar5 + 0x38),1);
+        FUN_0c1bbaba(*(undefined4 *)(iVar5 + 0x34),1);
         uVar2 = outline_opa(*(undefined4 *)(iVar5 + 0x38),4);
-        iVar3 = func_0x0c1d998c(*(undefined4 *)(iVar5 + 0x2c),uVar2);
+        iVar3 = FUN_0c1d998c(*(undefined4 *)(iVar5 + 0x2c),uVar2);
         iVar7 = iVar5 + 0x24;
         if (*(int *)(iVar5 + 0x2c) != iVar3) {
-          func_0x0c1c1c88(iVar7);
+          FUN_0c1c1c88(iVar7);
           func_0x0c4349c0(iVar3,0,4);
-          func_0x0c1e9be0(iVar7);
+          FUN_0c1e9be0(iVar7);
         }
         *(int *)(iVar5 + 0x2c) = iVar3;
         FUN_0c3bad90(*(undefined4 *)(iVar5 + 0x38),4,iVar7,iVar3,uVar2);
-        func_0x0c1e17d8(*(undefined4 *)(iVar5 + 0x34),iVar7);
-        func_0x0c1def2c(*(undefined4 *)(iVar5 + 0x34),*(undefined2 *)(iVar5 + 0x30));
-        func_0x0c1bafe2(*(undefined4 *)(iVar5 + 0x34),1,0);
-        func_0x0c1bba44(*(undefined4 *)(iVar5 + 0x38),1);
-        func_0x0c1bbaba(*(undefined4 *)(iVar5 + 0x34),1);
+        ingore_call_or_msg(*(undefined4 *)(iVar5 + 0x34),iVar7);
+        FUN_0c1def2c(*(undefined4 *)(iVar5 + 0x34),*(undefined2 *)(iVar5 + 0x30));
+        FUN_0c1bafe2(*(undefined4 *)(iVar5 + 0x34),1,0);
+        FUN_0c1bba44(*(undefined4 *)(iVar5 + 0x38),1);
+        FUN_0c1bbaba(*(undefined4 *)(iVar5 + 0x34),1);
       }
     }
   }
   else {
     if (uVar6 != uRam200adbc8) {
-      iVar3 = func_0x0c1c098c(0x2c754954);
+      iVar3 = FUN_0c1c098c(0x2c754954);
       if (iVar3 != 1) {
         return;
       }
@@ -70,7 +70,7 @@ LAB_0c3d2872:
         }
         uVar2 = 0x2c751a9a;
       }
-      func_0x0c3eac90(*puVar4,uVar2);
+      FUN_0c3eac90(*puVar4,uVar2);
     }
   }
   return;

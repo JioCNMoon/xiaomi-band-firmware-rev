@@ -1,4 +1,4 @@
-//  @ 0xc11f790  (thumb)
+// FUN_0c11f790 @ 0xc11f790  (thumb)
 
 undefined4 FUN_0c11f790(int param_1,undefined4 param_2,int param_3,undefined4 param_4)
 
@@ -12,7 +12,7 @@ undefined4 FUN_0c11f790(int param_1,undefined4 param_2,int param_3,undefined4 pa
   undefined4 uVar7;
   
   iVar5 = *(int *)(*(int *)(param_1 + 0x10) + 0x1c);
-  func_0x0c03c146(iVar5 + 0x10);
+  FUN_0c03c146(iVar5 + 0x10);
   switch(param_2) {
   case 0:
     if (param_3 != 0) {
@@ -82,7 +82,7 @@ undefined4 FUN_0c11f790(int param_1,undefined4 param_2,int param_3,undefined4 pa
   }
   (*pcVar4)(piVar2,uVar3,param_3);
 LAB_0c11f7c6:
-  func_0x0c03cc94(iVar5 + 0x10);
+  FUN_0c03cc94(iVar5 + 0x10);
   return 0;
 }
 

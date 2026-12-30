@@ -3,7 +3,7 @@
 undefined4 create_default_config_file(undefined4 param_1)
 
 {
-  func_0x0c19fa88();
+  retry_btn_cb();
   return param_1;
 }
 

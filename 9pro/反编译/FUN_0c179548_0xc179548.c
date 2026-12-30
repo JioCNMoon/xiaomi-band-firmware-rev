@@ -1,4 +1,4 @@
-//  @ 0xc179548  (thumb)
+// FUN_0c179548 @ 0xc179548  (thumb)
 
 undefined8 FUN_0c179548(void)
 
@@ -24,14 +24,14 @@ undefined8 FUN_0c179548(void)
   }
   if (iVar1 != 0) {
     if ((int)(in_stack_00000008 << 0x17) < 0) {
-      uStack_60 = func_0x0c485d68((undefined4)uStack_60,uStack_60._4_4_,0,0x409db000,puVar6,uVar4,
-                                  uVar7);
+      uStack_60 = hal_codec_set_adc_hbf_bypass_cnt
+                            ((undefined4)uStack_60,uStack_60._4_4_,0,0x409db000,puVar6,uVar4,uVar7);
     }
     uVar4 = (in_stack_00000008 << 0x18) >> 0x1c;
     iVar2 = *(int *)(&uStack_60 + uVar4);
     uVar4 = *(uint *)((int)&uStack_60 + uVar4 * 8 + 4);
-    iVar3 = func_0x0c486638();
-    lVar5 = func_0x0c486004();
+    iVar3 = FUN_0c486638();
+    lVar5 = FUN_0c486004();
     iVar1 = 0;
     if (lVar5 == CONCAT44(uVar4,iVar2)) goto LAB_0c17956c;
     if ((uVar4 & 0x7fffffff) < 0x7ff00000 || 0x7ff00000 - (uVar4 & 0x7fffffff) < (uint)(iVar2 == 0))

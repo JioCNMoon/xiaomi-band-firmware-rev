@@ -17,7 +17,7 @@ void endurance_test_skip_btn_event_cb(int param_1)
 code_r0x0c1cb1ae:
   uVar2 = *(undefined4 *)(unaff_r7 + 0x14);
   *(int *)(unaff_r9 + 0x10) = *(int *)(unaff_r9 + 0x10) - param_1;
-  func_0x0c0cc2ae(unaff_s16,uVar2);
+  FUN_0c0cc2ae(unaff_s16,uVar2);
   *(int *)(unaff_r9 + 0x14) = *(int *)(unaff_r9 + 0x14) + -1;
   (*(code *)unaff_r6[8])(*(undefined4 *)(unaff_r7 + 0x14),unaff_r6);
   unaff_r6[2] = unaff_r6[2] + 1;
@@ -27,11 +27,11 @@ code_r0x0c1cb1ae:
     if (iVar3 == 0) {
       unaff_r11 = unaff_r11 + 1;
       while (*(uint *)(unaff_r7 + 4) <= unaff_r11) {
-        func_0x0c0cc1a6(unaff_r6);
+        FUN_0c0cc1a6(unaff_r6);
         *(int *)(unaff_r7 + 0x10) = *(int *)(unaff_r7 + 0x10) + 1;
         if (*(uint *)(unaff_r10 + 0x58) <= *(uint *)(unaff_r7 + 0x10)) {
-          func_0x0c1d8498(*unaff_r4);
-          func_0x0c1d8498();
+          FUN_0c1d8498(*unaff_r4);
+          FUN_0c1d8498();
           return;
         }
         puVar1 = (undefined4 *)(*(int *)(unaff_r7 + 8) + 4);

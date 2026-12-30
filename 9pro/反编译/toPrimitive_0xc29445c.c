@@ -1,5 +1,7 @@
 // toPrimitive @ 0xc29445c  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 undefined4 toPrimitive(uint param_1)
 
 {
@@ -7,7 +9,7 @@ undefined4 toPrimitive(uint param_1)
   undefined4 uVar2;
   undefined4 uVar3;
   
-  func_0x0c06b0e8(6,0x2c6c710f,0x2c6cd029,0x2c6c9a1c,param_1);
+  FUN_0c06b0e8(6,0x2c6c710f,0x2c6cd029,0x2c6c9a1c,param_1);
   if (99 < param_1) {
     if (param_1 != 0x12d) {
       return 0x2c6c6db4;
@@ -37,7 +39,7 @@ undefined4 toPrimitive(uint param_1)
     uVar3 = 0x2c6c6f4f;
     break;
   case 5:
-    uVar3 = 0x2c6c6e6d;
+    uVar3 = _FUN_0c294580;
     break;
   case 6:
     uVar3 = 0x2c6c6ef3;

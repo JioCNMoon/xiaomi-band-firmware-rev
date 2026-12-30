@@ -1,4 +1,4 @@
-//  @ 0xc4d6e90  (thumb)
+// FUN_0c4d6e90 @ 0xc4d6e90  (thumb)
 
 void FUN_0c4d6e90(undefined4 param_1,undefined4 param_2,byte param_3)
 
@@ -12,7 +12,7 @@ void FUN_0c4d6e90(undefined4 param_1,undefined4 param_2,byte param_3)
   uStack_1c = param_2;
   func_0x0c4349f0(auStack_17,&uStack_1c);
   bStack_13 = param_3 ^ 1;
-  func_0x0c0e0f8c(param_1,&uStack_18,6);
+  FUN_0c0e0f8c(param_1,&uStack_18,6);
   return;
 }
 

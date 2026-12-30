@@ -1,4 +1,4 @@
-//  @ 0xc258888  (thumb)
+// FUN_0c258888 @ 0xc258888  (thumb)
 
 undefined1 FUN_0c258888(int param_1)
 
@@ -6,7 +6,7 @@ undefined1 FUN_0c258888(int param_1)
   int iVar1;
   undefined1 uVar2;
   
-  iVar1 = func_0x0c2606ac(0xc);
+  iVar1 = FUN_0c2606ac(0xc);
   if (param_1 == 2) {
     uVar2 = 5;
   }

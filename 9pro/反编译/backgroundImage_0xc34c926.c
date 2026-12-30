@@ -47,7 +47,7 @@ void backgroundImage(int *param_1,int param_2)
         if ((int *)piVar5[5] != (int *)0x0) {
           (**(code **)(*(int *)piVar5[5] + 4))();
         }
-        piVar5 = (int *)func_0x0c187812(param_1 + 0xe,piVar5);
+        piVar5 = (int *)FUN_0c187812(param_1 + 0xe,piVar5);
       }
     }
   }

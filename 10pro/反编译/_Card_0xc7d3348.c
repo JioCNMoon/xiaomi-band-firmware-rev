@@ -1,9 +1,9 @@
-// _Card @ 0xc7d3348  (FUN_0c3a2658)
+// _Card @ 0xc7d3348  (thumb)
 
 void _Card(undefined4 param_1)
 
 {
-  FUN_0c7a2898(param_1,0x2cda435c);
+  APP_ATTR_CMD_ID(param_1,0x2cda435c);
   return;
 }
 

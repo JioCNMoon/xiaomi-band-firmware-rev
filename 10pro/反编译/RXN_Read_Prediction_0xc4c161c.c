@@ -1,4 +1,4 @@
-// RXN_Read_Prediction @ 0xc4c161c  (FUN_0c3a2658)
+// RXN_Read_Prediction @ 0xc4c161c  (thumb)
 
 void RXN_Read_Prediction(int param_1)
 
@@ -17,7 +17,7 @@ void RXN_Read_Prediction(int param_1)
   undefined4 uStack_14;
   
   func_0x0c4c8980(&uStack_40,0,0x30);
-  func_0x0c4c0568(&uStack_40,auStack_3c);
+  FUN_0c4c0568(&uStack_40,auStack_3c);
   uStack_40 = *(undefined4 *)(param_1 + 2);
   uStack_2c = *(undefined2 *)(param_1 + 0x57);
   uStack_2a = *(undefined2 *)(param_1 + 0x12);
@@ -29,7 +29,7 @@ void RXN_Read_Prediction(int param_1)
   uStack_1c = *(undefined4 *)(param_1 + 0x49);
   uStack_20 = *(undefined4 *)(param_1 + 0x4d);
   uStack_24 = *(undefined4 *)(param_1 + 0x51);
-  func_0x0c4c0a44(0xe,0xd,&uStack_40,0x30);
+  FUN_0c4c0a44(0xe,0xd,&uStack_40,0x30);
   return;
 }
 

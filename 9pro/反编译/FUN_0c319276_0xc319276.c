@@ -1,4 +1,4 @@
-//  @ 0xc319276  (thumb)
+// FUN_0c319276 @ 0xc319276  (thumb)
 
 byte FUN_0c319276(int param_1)
 

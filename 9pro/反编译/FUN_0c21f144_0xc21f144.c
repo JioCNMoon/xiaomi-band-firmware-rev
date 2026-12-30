@@ -1,4 +1,4 @@
-//  @ 0xc21f144  (thumb)
+// FUN_0c21f144 @ 0xc21f144  (thumb)
 
 void FUN_0c21f144(undefined4 param_1)
 
@@ -17,7 +17,7 @@ void FUN_0c21f144(undefined4 param_1)
     }
     uVar1 = 0x46;
   }
-  func_0x0c1c1308(param_1,uVar1);
+  FUN_0c1c1308(param_1,uVar1);
   return;
 }
 

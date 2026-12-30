@@ -1,4 +1,4 @@
-// __lookupGetter__ @ 0xc409ff8  (FUN_0c3a2658)
+// __lookupGetter__ @ 0xc409ff8  (thumb)
 
 void __lookupGetter__(undefined4 param_1,int param_2)
 
@@ -11,8 +11,8 @@ void __lookupGetter__(undefined4 param_1,int param_2)
   do {
     if (piVar1 == (int *)0x0) {
 LAB_0c40a02e:
-      func_0x0c130d20(6,0x2cb8ba94,0x2cb8ba04,0x2cd1ac50,param_2,*(undefined4 *)(param_2 + 0x34),
-                      *(undefined4 *)(param_2 + 0x3c));
+      FUN_0c130d20(6,0x2cb8ba94,0x2cb8ba04,0x2cd1ac50,param_2,*(undefined4 *)(param_2 + 0x34),
+                   *(undefined4 *)(param_2 + 0x3c));
       if (*(int *)(param_2 + 0x34) != 0) {
         if (*(char *)(param_2 + 0x38) != '\0') {
           *(undefined4 *)(*(int *)(param_2 + 0x34) + 0x6c) = *(undefined4 *)(param_2 + 0x3c);
@@ -25,7 +25,7 @@ LAB_0c40a02e:
           if (iVar3 != 0) {
             iVar3 = 1;
           }
-          func_0x0c9b6f1c(iVar3);
+          FUN_0c9b6f1c(iVar3);
           iVar3 = *(int *)(param_2 + 0x3c);
         }
         else {
@@ -37,7 +37,7 @@ LAB_0c40a02e:
           while (piVar1 != (int *)0x0) {
             iVar2 = *piVar1;
             if (iVar3 == *(int *)(iVar2 + 0x34)) {
-              func_0x0c409eb4(iVar2,*(undefined4 *)(param_2 + 0x34),*(undefined1 *)(iVar2 + 0x74));
+              FUN_0c409eb4(iVar2,*(undefined4 *)(param_2 + 0x34),*(undefined1 *)(iVar2 + 0x74));
               return;
             }
             piVar1 = (int *)func_0x0c4c8810(0x200ced8c);

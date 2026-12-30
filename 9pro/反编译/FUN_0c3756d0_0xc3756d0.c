@@ -1,4 +1,4 @@
-//  @ 0xc3756d0  (thumb)
+// FUN_0c3756d0 @ 0xc3756d0  (thumb)
 
 byte * FUN_0c3756d0(int param_1,byte *param_2,byte *param_3)
 
@@ -34,7 +34,7 @@ LAB_0c3756de:
       goto LAB_0c37576c;
     }
     if (uVar3 - 0x5b < 2) goto LAB_0c37588a;
-    func_0x0c37d7bc(param_1);
+    FUN_0c37d7bc(param_1);
     param_2 = pbVar6;
 LAB_0c37570e:
   } while (param_3 == param_2);
@@ -53,11 +53,11 @@ LAB_0c375740:
   if (((param_3 == pbVar6) || (*param_2 != 0x5c)) || (param_2[1] != 0x7b)) goto LAB_0c3756de;
   pbVar10 = param_2 + 2;
   iStack_30 = 0;
-  pbVar6 = (byte *)func_0x0c427348(pbVar10,param_3,&iStack_30);
+  pbVar6 = (byte *)FUN_0c427348(pbVar10,param_3,&iStack_30);
   if ((pbVar6 != pbVar10) && (param_3 != pbVar6)) {
     if (*pbVar6 == 0x2c) {
       aiStack_2c[0] = -1;
-      pbVar2 = (byte *)func_0x0c427348(pbVar6 + 1,param_3,aiStack_2c);
+      pbVar2 = (byte *)FUN_0c427348(pbVar6 + 1,param_3,aiStack_2c);
       if ((((param_3 != pbVar2) && (param_3 != pbVar2 + 1)) &&
           ((*pbVar2 == 0x5c && (pbVar2[1] == 0x7d)))) &&
          ((pbVar6 = pbVar2 + 2, iVar4 = aiStack_2c[0], aiStack_2c[0] == -1 ||
@@ -72,7 +72,7 @@ LAB_0c375836:
     }
   }
   do {
-    func_0x0c064b80();
+    FUN_0c064b80();
     uVar3 = extraout_r1;
 LAB_0c37588a:
     if ((param_3 != pbVar6) && (uVar3 == 0x5c)) {
@@ -84,7 +84,7 @@ LAB_0c37588a:
       else if (bVar1 < 0x5d) {
         if (0x5a < bVar1) {
 LAB_0c3758ba:
-          func_0x0c37d7bc(param_1);
+          FUN_0c37d7bc(param_1);
           param_2 = pbVar7 + 2;
           goto LAB_0c37570e;
         }
@@ -92,7 +92,7 @@ LAB_0c3758ba:
       else if (bVar1 == 0x5e) goto LAB_0c3758ba;
     }
 LAB_0c375752:
-    pbVar6 = (byte *)func_0x0c37fd6c(param_1,pbVar7,param_3);
+    pbVar6 = (byte *)FUN_0c37fd6c(param_1,pbVar7,param_3);
 LAB_0c37576c:
     param_2 = pbVar6;
     if (pbVar7 != pbVar6) goto LAB_0c37570e;
@@ -103,7 +103,7 @@ LAB_0c37576c:
       if (*pbVar6 != 0x5c) {
         return pbVar7;
       }
-      iVar5 = func_0x0c37e8e8(param_1,pbVar6[1]);
+      iVar5 = FUN_0c37e8e8(param_1,pbVar6[1]);
       if (iVar5 == 0) {
         return pbVar7;
       }

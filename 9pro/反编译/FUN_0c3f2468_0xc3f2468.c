@@ -1,4 +1,4 @@
-//  @ 0xc3f2468  (thumb)
+// FUN_0c3f2468 @ 0xc3f2468  (thumb)
 
 void FUN_0c3f2468(undefined4 param_1,undefined4 param_2,int param_3,short *param_4,short *param_5,
                  int param_6,undefined4 param_7,int param_8,int param_9,int param_10,int param_11,

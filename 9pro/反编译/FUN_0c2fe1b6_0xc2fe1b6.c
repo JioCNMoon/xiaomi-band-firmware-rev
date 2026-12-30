@@ -1,4 +1,4 @@
-//  @ 0xc2fe1b6  (thumb)
+// FUN_0c2fe1b6 @ 0xc2fe1b6  (thumb)
 
 int FUN_0c2fe1b6(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
                 undefined4 param_5)
@@ -14,7 +14,7 @@ int FUN_0c2fe1b6(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefi
      ) {
     return iVar1;
   }
-  piVar2 = (int *)func_0x0c064120();
+  piVar2 = (int *)nfc_app_bridge_sem_timedwait();
   *piVar2 = -iVar1;
   return -1;
 }

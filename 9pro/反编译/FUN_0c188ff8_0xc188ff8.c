@@ -1,4 +1,4 @@
-//  @ 0xc188ff8  (thumb)
+// FUN_0c188ff8 @ 0xc188ff8  (thumb)
 
 void FUN_0c188ff8(int param_1,undefined4 param_2)
 
@@ -9,11 +9,11 @@ void FUN_0c188ff8(int param_1,undefined4 param_2)
   
   if (*(char *)(param_1 + 0xe) != '\0') {
     iVar1 = 4;
-    func_0x0c06b0e8(6,0x2c671365,0x2c6711f4,param_2);
+    FUN_0c06b0e8(6,0x2c671365,0x2c6711f4,param_2);
     auStack_1c[0] = uRam2c672d01;
     puVar2 = auStack_1c;
     do {
-      func_0x0c47d7b8(param_1,*(undefined1 *)puVar2);
+      FUN_0c47d7b8(param_1,*(undefined1 *)puVar2);
       iVar1 = iVar1 + -1;
       puVar2 = (undefined4 *)((int)puVar2 + 1);
     } while (iVar1 != 0);

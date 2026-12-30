@@ -1,4 +1,4 @@
-//  @ 0xc0fab24  (thumb)
+// FUN_0c0fab24 @ 0xc0fab24  (thumb)
 
 void FUN_0c0fab24(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
@@ -6,7 +6,7 @@ void FUN_0c0fab24(undefined4 param_1,undefined4 param_2,undefined4 param_3)
   int iVar1;
   uint uVar2;
   
-  func_0x0c0fea78();
+  FUN_0c0fea78();
   iVar1 = FUN_0c0fa220(param_1,0x2c64aa3e,param_3);
   uVar2 = *(uint *)(iVar1 + 0x60);
   *(uint *)(iVar1 + 0x60) = uVar2 - 1;

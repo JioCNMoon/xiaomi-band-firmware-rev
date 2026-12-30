@@ -1,4 +1,4 @@
-// lvx_list_item @ 0xc2be77c  (FUN_0c3a2658)
+// lvx_list_item @ 0xc2be77c  (thumb)
 
 void lvx_list_item(int param_1,undefined4 param_2)
 
@@ -17,17 +17,17 @@ void lvx_list_item(int param_1,undefined4 param_2)
   piVar7 = *(int **)(param_1 + 0x80);
   if (piVar7 != (int *)0x0) {
     piVar8 = piVar7 + 8;
-    func_0x0c2bdec4(piVar8,0,param_2);
+    FUN_0c2bdec4(piVar8,0,param_2);
     piVar7[7] = piVar7[7] | 2;
     if ((*piVar7 != 0) && (iVar1 = *(int *)(*piVar7 + 8), iVar1 != 0)) {
-      func_0x0c1261d2(iVar1,1);
+      FUN_0c1261d2(iVar1,1);
     }
-    uVar2 = func_0x0c2bdec4(piVar8,0,0x2cb4f1bc);
+    uVar2 = FUN_0c2bdec4(piVar8,0,0x2cb4f1bc);
     if (uVar2 < 0x40) {
-      func_0x0c2bdec4(piVar8,uVar2,param_2);
+      FUN_0c2bdec4(piVar8,uVar2,param_2);
     }
   }
-  uVar10 = FUN_0c12bcb8();
+  uVar10 = heapcheck();
   pcVar4 = (char *)((ulonglong)uVar10 >> 0x20);
   iVar1 = *(int *)((int)uVar10 + 0x80);
   if (*(int *)(iVar1 + 0x1c) != 0) {

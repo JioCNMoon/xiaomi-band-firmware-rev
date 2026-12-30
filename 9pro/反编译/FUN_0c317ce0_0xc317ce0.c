@@ -1,4 +1,4 @@
-//  @ 0xc317ce0  (thumb)
+// FUN_0c317ce0 @ 0xc317ce0  (thumb)
 
 void FUN_0c317ce0(undefined4 param_1,undefined4 param_2,undefined4 *param_3)
 
@@ -29,7 +29,7 @@ void FUN_0c317ce0(undefined4 param_1,undefined4 param_2,undefined4 *param_3)
       uVar1 = *(ushort *)(param_3 + 1);
       uVar7 = FUN_0c316ef8((uint)uVar1);
       if (param_3 == (undefined4 *)uVar7) {
-        uVar3 = func_0x0c071170(8);
+        uVar3 = FUN_0c071170(8);
         func_0x0c4349c0(uVar3,0,8);
         func_0x0c4349f0(uVar3,param_3,8);
         (*(code *)*param_3)(9,uVar3);

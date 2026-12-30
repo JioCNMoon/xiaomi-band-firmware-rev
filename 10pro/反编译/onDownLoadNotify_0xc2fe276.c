@@ -1,9 +1,9 @@
-// onDownLoadNotify @ 0xc2fe276  (FUN_0c3a2658)
+// onDownLoadNotify @ 0xc2fe276  (thumb)
 
 void onDownLoadNotify(void)
 
 {
-  func_0x0c138ff8();
+  aod_alarm_cb();
   return;
 }
 

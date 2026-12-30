@@ -1,4 +1,4 @@
-//  @ 0xc46a32c  (thumb)
+// FUN_0c46a32c @ 0xc46a32c  (thumb)
 
 void FUN_0c46a32c(ushort *param_1,ushort *param_2,undefined4 *param_3)
 
@@ -17,8 +17,8 @@ void FUN_0c46a32c(ushort *param_1,ushort *param_2,undefined4 *param_3)
       {
         if (*puVar3 == uVar1) goto LAB_0c46a35a;
       }
-      uVar2 = func_0x0c30e954(param_2[1] + 4);
-      func_0x0c30e976(param_3,uVar2);
+      uVar2 = FUN_0c30e954(param_2[1] + 4);
+      FUN_0c30e976(param_3,uVar2);
       func_0x0c4349f0(uVar2,param_2,param_2[1] + 4);
     }
 LAB_0c46a35a:

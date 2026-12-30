@@ -8,7 +8,7 @@ is_delete(uint *param_1,uint param_2,uint param_3,uint param_4,uint param_5,unde
   undefined4 uVar1;
   
   if ((param_7 == '\0') || ((param_2 & 0xf) == 0)) {
-    func_0x0c066740(param_1,0xb0);
+    FUN_0c066740(param_1,0xb0);
     uVar1 = 1;
     *(undefined2 *)((int)param_1 + 0xe) = param_6;
     *param_1 = param_2;
@@ -22,7 +22,7 @@ is_delete(uint *param_1,uint param_2,uint param_3,uint param_4,uint param_5,unde
     param_1[4] = 0;
   }
   else {
-    func_0x0c1d97ec(2,0x2c684c0e,0x10b,0x2c689331,0x2c685502,param_2);
+    FUN_0c1d97ec(2,0x2c684c0e,0x10b,0x2c689331,0x2c685502,param_2);
     uVar1 = 0;
   }
   return uVar1;

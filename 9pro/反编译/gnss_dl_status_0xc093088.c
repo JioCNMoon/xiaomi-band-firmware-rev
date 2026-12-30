@@ -12,13 +12,13 @@ int gnss_dl_status(int param_1)
   else {
     iVar1 = FUN_0c093064();
     if (-1 < iVar1) {
-      iVar1 = func_0x0c2fdba4(*(undefined4 *)(param_1 + 0x58));
+      iVar1 = FUN_0c2fdba4(*(undefined4 *)(param_1 + 0x58));
       if (iVar1 < 0) {
-        piVar2 = (int *)func_0x0c064120();
+        piVar2 = (int *)nfc_app_bridge_sem_timedwait();
         iVar1 = -*piVar2;
       }
       if (*(int *)(param_1 + 0x6c) != 0) {
-        func_0x0c070790();
+        FUN_0c070790();
         *(undefined4 *)(param_1 + 0x6c) = 0;
       }
     }

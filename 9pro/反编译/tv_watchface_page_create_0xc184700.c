@@ -6,14 +6,14 @@ void tv_watchface_page_create(int param_1)
   int iVar1;
   int iVar2;
   
-  iVar1 = func_0x0c064ea8(*(undefined4 *)(param_1 + 4),0x2c65c164);
+  iVar1 = FUN_0c064ea8(*(undefined4 *)(param_1 + 4),0x2c65c164);
   if (iVar1 == 0) {
-    func_0x0c06b0e8(4,0x2c667806,0x2c667578,*(undefined4 *)(param_1 + 4));
+    FUN_0c06b0e8(4,0x2c667806,0x2c667578,*(undefined4 *)(param_1 + 4));
   }
   else {
     watchface_trial_start(1,**(undefined4 **)(param_1 + 8),iVar1);
-    slideup_handler_cb(*(undefined4 *)(*(int *)(param_1 + 8) + 0x68),2,iVar1);
-    slideup_handler_cb(*(undefined4 *)(*(int *)(param_1 + 8) + 0x6c),3,iVar1);
+    FUN_0c182b78(*(undefined4 *)(*(int *)(param_1 + 8) + 0x68),2,iVar1);
+    FUN_0c182b78(*(undefined4 *)(*(int *)(param_1 + 8) + 0x6c),3,iVar1);
     watchface_trial_start(4,*(undefined4 *)(*(int *)(param_1 + 8) + 0x70),iVar1);
     watchface_trial_start(5,*(undefined2 *)(*(int *)(param_1 + 8) + 0x74),iVar1);
     watchface_trial_start(6,*(undefined2 *)(*(int *)(param_1 + 8) + 0x76),iVar1);
@@ -64,10 +64,10 @@ void tv_watchface_page_create(int param_1)
     watchface_trial_start(0x46,*(undefined1 *)(*(int *)(param_1 + 8) + 99),iVar1);
     watchface_trial_start(0x47,*(undefined1 *)(*(int *)(param_1 + 8) + 100),iVar1);
     iVar2 = *(int *)(param_1 + 8);
-    func_0x0c06b0e8(6,0x2c667829,0x2c667578,0x2c65c21b,*(undefined4 *)(iVar2 + 0x70),
-                    *(undefined4 *)(iVar2 + 0x2c),*(undefined2 *)(iVar2 + 0x74),
-                    *(undefined2 *)(iVar2 + 0x30));
-    func_0x0c06a1e0(iVar1);
+    FUN_0c06b0e8(6,0x2c667829,0x2c667578,0x2c65c21b,*(undefined4 *)(iVar2 + 0x70),
+                 *(undefined4 *)(iVar2 + 0x2c),*(undefined2 *)(iVar2 + 0x74),
+                 *(undefined2 *)(iVar2 + 0x30));
+    FUN_0c06a1e0(iVar1);
   }
   return;
 }

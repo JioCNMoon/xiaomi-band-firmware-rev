@@ -1,4 +1,4 @@
-//  @ 0xc0fea78  (thumb)
+// FUN_0c0fea78 @ 0xc0fea78  (thumb)
 
 int FUN_0c0fea78(undefined4 param_1,int *param_2)
 
@@ -16,7 +16,7 @@ int FUN_0c0fea78(undefined4 param_1,int *param_2)
   }
   if (iVar3 != 0) {
     uVar1 = FUN_0c0fd86c(param_1,0x2c64b2a3);
-    piVar2 = (int *)func_0x0c0f7c34(iVar3,uVar1);
+    piVar2 = (int *)FUN_0c0f7c34(iVar3,uVar1);
     if ((*(byte *)(piVar2 + 2) & 0xf) == 4) {
       return *piVar2 + 0x10;
     }

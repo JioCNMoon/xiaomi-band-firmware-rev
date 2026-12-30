@@ -1,4 +1,4 @@
-// dfx_uploader_do_convert_work @ 0xc432714  (FUN_0c3a2658)
+// dfx_uploader_do_convert_work @ 0xc432714  (thumb)
 
 void dfx_uploader_do_convert_work(int param_1,int param_2)
 
@@ -14,7 +14,7 @@ void dfx_uploader_do_convert_work(int param_1,int param_2)
     }
     uVar1 = 0x2cbda394;
   }
-  func_0x0c130d20(3,0x2cb88760,0x2cb9406c,0x2cd1e220,uVar1);
+  FUN_0c130d20(3,0x2cb88760,0x2cb9406c,0x2cd1e220,uVar1);
   return;
 }
 

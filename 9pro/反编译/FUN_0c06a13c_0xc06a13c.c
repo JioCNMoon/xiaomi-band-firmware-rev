@@ -1,4 +1,4 @@
-//  @ 0xc06a13c  (thumb)
+// FUN_0c06a13c @ 0xc06a13c  (thumb)
 
 int FUN_0c06a13c(code *param_1,undefined4 param_2)
 
@@ -25,7 +25,7 @@ LAB_0c06a164:
       goto LAB_0c06a164;
     }
     func_0x0c4349f0(auStack_38,psVar3,0x10);
-    iVar1 = func_0x0c03acec();
+    iVar1 = FUN_0c03acec();
     iVar5 = iRam20097cdc;
     iVar2 = 0;
     iRam20097cdc = iVar5;

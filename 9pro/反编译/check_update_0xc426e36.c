@@ -21,7 +21,7 @@ void check_update(int param_1,int param_2,undefined2 *param_3,int param_4,undefi
     uVar5 = 1;
   }
   auStack_2c[0] = 0;
-  puVar2 = (undefined1 *)func_0x0c31911c(auStack_2c,0x18,param_5,(param_4 + 4) * 2,uVar5);
+  puVar2 = (undefined1 *)FUN_0c31911c(auStack_2c,0x18,param_5,(param_4 + 4) * 2,uVar5);
   if (param_2 != 0) {
     puVar2[1] = (char)((ushort)*(undefined2 *)(param_2 + 0x34) >> 8);
     *puVar2 = (char)*(undefined2 *)(param_2 + 0x34);
@@ -56,14 +56,14 @@ void check_update(int param_1,int param_2,undefined2 *param_3,int param_4,undefi
     puVar6 = param_3;
     while (param_3 + param_4 != puVar6) {
       puVar8 = puVar6 + 1;
-      iVar3 = func_0x0c3190f0(param_1,*puVar6);
+      iVar3 = FUN_0c3190f0(param_1,*puVar6);
       puVar6 = puVar8;
       if (iVar3 != 0) {
         uVar1 = param_6 + 0xb;
         if ((int)((uint)*(byte *)(param_1 + 0x2b) << 0x1f) < 0) {
           uVar1 = param_6 + 0x13;
         }
-        func_0x0c31bea4(iVar3,uVar1 | 0x400);
+        FUN_0c31bea4(iVar3,uVar1 | 0x400);
       }
     }
   }

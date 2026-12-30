@@ -17,9 +17,9 @@ get_temperature_finally(undefined4 param_1,undefined4 param_2,int param_3,int pa
       }
     }
     else {
-      iVar2 = func_0x0c152ce0();
+      iVar2 = FUN_0c152ce0();
       if (iVar2 == 0) {
-        uVar1 = func_0x0c14d2a8(param_1,0x12);
+        uVar1 = FUN_0c14d2a8(param_1,0x12);
       }
       else {
         uVar1 = 0;
@@ -27,7 +27,7 @@ get_temperature_finally(undefined4 param_1,undefined4 param_2,int param_3,int pa
     }
   }
   else {
-    uVar1 = func_0x0c14d2cc();
+    uVar1 = FUN_0c14d2cc();
   }
   return uVar1;
 }

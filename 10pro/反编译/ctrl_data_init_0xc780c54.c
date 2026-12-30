@@ -1,9 +1,9 @@
-// ctrl_data_init @ 0xc780c54  (FUN_0c3a2658)
+// ctrl_data_init @ 0xc780c54  (thumb)
 
 void ctrl_data_init(void)
 
 {
-  func_0x0c13903c();
+  report_screen_on_count_power_event();
   return;
 }
 

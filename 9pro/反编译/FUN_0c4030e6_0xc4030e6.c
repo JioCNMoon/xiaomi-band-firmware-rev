@@ -1,4 +1,4 @@
-//  @ 0xc4030e6  (thumb)
+// FUN_0c4030e6 @ 0xc4030e6  (thumb)
 
 void FUN_0c4030e6(uint param_1,undefined4 param_2,uint param_3,uint param_4,undefined4 param_5,
                  int param_6)

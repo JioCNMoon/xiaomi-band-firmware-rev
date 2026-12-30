@@ -1,4 +1,4 @@
-// systemSensorFusionAltitude @ 0xc0746ca  (FUN_0c3a2658)
+// systemSensorFusionAltitude @ 0xc0746ca  (thumb)
 
 undefined4
 systemSensorFusionAltitude(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
@@ -9,20 +9,20 @@ systemSensorFusionAltitude(undefined4 param_1,undefined4 param_2,undefined4 para
   int aiStack_1c [2];
   
   aiStack_1c[0] = param_4;
-  iVar1 = func_0x0c04e240(param_1,1,uRam200c8ac6,0x7800,aiStack_1c);
+  iVar1 = FUN_0c04e240(param_1,1,uRam200c8ac6,0x7800,aiStack_1c);
   if ((aiStack_1c[0] == 0) && (iVar1 != 0)) {
-    uVar2 = H3F(param_2);
-    func_0x0c050a74(iVar1,0xfa2,uRam200c8ac4);
-    func_0x0c050a74(iVar1,0xfa8,0x44f);
-    func_0x0c050a74(iVar1,0xfa6,0);
-    func_0x0c050a74(iVar1,0xfb4,uRam200c8ac2);
-    func_0x0c050a74(iVar1,0xfaa,1);
-    func_0x0c050a74(iVar1,0xfac,0);
-    func_0x0c050a74(iVar1,0xfb6,1);
-    func_0x0c050a74(iVar1,0xfb0,0);
-    func_0x0c050a74(iVar1,0xfae,0);
-    func_0x0c050a74(iVar1,0xfb8,0xbb9);
-    func_0x0c050a74(iVar1,0xfc8,uVar2);
+    uVar2 = FUN_0c074668(param_2);
+    FUN_0c050a74(iVar1,0xfa2,uRam200c8ac4);
+    FUN_0c050a74(iVar1,0xfa8,0x44f);
+    FUN_0c050a74(iVar1,0xfa6,0);
+    FUN_0c050a74(iVar1,0xfb4,uRam200c8ac2);
+    FUN_0c050a74(iVar1,0xfaa,1);
+    FUN_0c050a74(iVar1,0xfac,0);
+    FUN_0c050a74(iVar1,0xfb6,1);
+    FUN_0c050a74(iVar1,0xfb0,0);
+    FUN_0c050a74(iVar1,0xfae,0);
+    FUN_0c050a74(iVar1,0xfb8,0xbb9);
+    FUN_0c050a74(iVar1,0xfc8,uVar2);
     uVar2 = 0;
     iRam200f76f8 = iVar1;
   }

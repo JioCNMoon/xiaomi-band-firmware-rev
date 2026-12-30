@@ -1,4 +1,4 @@
-//  @ 0xc4c1dbc  (thumb)
+// FUN_0c4c1dbc @ 0xc4c1dbc  (thumb)
 
 undefined4 FUN_0c4c1dbc(int param_1,float *param_2)
 
@@ -584,8 +584,8 @@ LAB_0c4c2aa6:
   *(float *)(param_1 + 100) = fVar19;
   if ((*(int *)(param_1 + 0x1c) < 0x8dd88) &&
      (iVar7 = *(int *)(param_1 + 0x1c) + 0x28, *(int *)(param_1 + 0x1c) = iVar7, 0x756e7 < iVar7)) {
-    func_0x0c486028(*(undefined4 *)(param_1 + 0x5c));
-    func_0x0c486028(*(undefined4 *)(param_1 + 0x58));
+    FUN_0c486028(*(undefined4 *)(param_1 + 0x5c));
+    FUN_0c486028(*(undefined4 *)(param_1 + 0x58));
     FUN_0c4be830(0x35,0x2c7af4e4);
     *(undefined4 *)(param_1 + 0x1c) = 1000;
   }

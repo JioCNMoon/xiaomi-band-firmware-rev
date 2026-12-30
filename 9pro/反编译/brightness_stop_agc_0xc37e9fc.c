@@ -12,7 +12,7 @@ void brightness_stop_agc(undefined4 param_1,undefined4 param_2,undefined4 param_
     FUN_0c37d7bc(param_1,7);
   }
   else {
-    func_0x0c477e16(param_4);
+    FUN_0c477e16(param_4);
   }
   return;
 }

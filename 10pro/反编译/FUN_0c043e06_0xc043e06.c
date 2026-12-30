@@ -1,4 +1,4 @@
-// FUN_0c043e06 @ 0xc043e06  (FUN_0c3a2658)
+// FUN_0c043e06 @ 0xc043e06  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c0272bc) */
 /* WARNING: Removing unreachable block (ram,0x0c0272e6) */
@@ -17,9 +17,9 @@ void FUN_0c043e06(uint param_1,undefined4 param_2,undefined4 param_3)
     uStack_14 = extraout_r1;
   }
   uStack_10 = param_3;
-  func_0x0c023edc(0x3029,(int)&uStack_14 + 2);
+  FUN_0c023edc(0x3029,(int)&uStack_14 + 2);
   uStack_14 = uStack_14 & 0xffe1ffff | 0x140000;
-  func_0x0c023f8c(0x3029);
+  FUN_0c023f8c(0x3029);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc2ce1a4  (thumb)
+// FUN_0c2ce1a4 @ 0xc2ce1a4  (thumb)
 
 uint FUN_0c2ce1a4(int param_1,int param_2,int param_3,int param_4)
 
@@ -41,7 +41,7 @@ uint FUN_0c2ce1a4(int param_1,int param_2,int param_3,int param_4)
             (uint)*(byte *)(iVar7 + 1) << 0x10 | (uint)*(byte *)(iVar7 + 2) << 8;
     uVar2 = 0x2c6ddaa3;
   }
-  func_0x0c06b0e8(6,uVar2,0x2c6526b4,0x2c6e12a3,uVar6);
+  FUN_0c06b0e8(6,uVar2,0x2c6526b4,0x2c6e12a3,uVar6);
   return uVar6;
 }
 

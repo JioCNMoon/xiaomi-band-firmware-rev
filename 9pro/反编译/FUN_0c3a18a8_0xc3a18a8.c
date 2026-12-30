@@ -1,4 +1,4 @@
-//  @ 0xc3a18a8  (thumb)
+// FUN_0c3a18a8 @ 0xc3a18a8  (thumb)
 
 void FUN_0c3a18a8(void)
 
@@ -43,15 +43,15 @@ void FUN_0c3a18a8(void)
   iVar2 = FUN_0c398a1e();
   if (iVar2 == 0) {
     if (*(char *)(unaff_r4 + 0x2ac) == '\0') {
-      iStack00000000 = func_0x0c1c076c();
+      iStack00000000 = interconnect_state_set();
       fVar4 = fVar5;
       if (*(char *)(unaff_r4 + 0x2ac) != '\0') goto LAB_0c3a19d0;
-      iVar2 = func_0x0c1c0824(*(undefined4 *)(unaff_r4 + 0x240));
+      iVar2 = FUN_0c1c0824(*(undefined4 *)(unaff_r4 + 0x240));
     }
     else {
-      iStack00000000 = func_0x0c1bbd02(*(undefined4 *)(unaff_r4 + 0x240));
+      iStack00000000 = FUN_0c1bbd02(*(undefined4 *)(unaff_r4 + 0x240));
 LAB_0c3a19d0:
-      iVar2 = func_0x0c1c1d68(*(undefined4 *)(unaff_r4 + 0x240));
+      iVar2 = FUN_0c1c1d68(*(undefined4 *)(unaff_r4 + 0x240));
     }
     if (((float)(longlong)iStack00000000 - fVar4 <= 0.0) || ((float)(longlong)iVar2 + fVar4 <= 0.0))
     goto LAB_0c3a19f0;
@@ -59,7 +59,7 @@ LAB_0c3a19d0:
   if ((*(float *)(unaff_r4 + 0x2f0) != 0.0) || (*(float *)(unaff_r4 + 0x2f4) != 0.0)) {
     FUN_0c39ec74(*(undefined4 *)(unaff_r4 + 0x240),(int)(short)(int)*(float *)(unaff_r4 + 0x2fc),
                  (int)(short)(int)*(float *)(unaff_r4 + 0x300));
-    func_0x0c1c0ad4(*(undefined4 *)(unaff_r4 + 0x240),0xb);
+    FUN_0c1c0ad4(*(undefined4 *)(unaff_r4 + 0x240),0xb);
     return;
   }
 LAB_0c3a19f0:
@@ -68,7 +68,7 @@ LAB_0c3a19f0:
   *(undefined4 *)(unaff_r4 + 0x2f4) = 0;
   *(undefined4 *)(unaff_r4 + 0x2fc) = 0;
   *(undefined4 *)(unaff_r4 + 0x300) = 0;
-  func_0x0c418078();
+  FUN_0c418078();
   return;
 }
 

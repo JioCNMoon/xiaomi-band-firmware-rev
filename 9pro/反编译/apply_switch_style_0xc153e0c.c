@@ -13,13 +13,14 @@ int apply_switch_style(undefined4 param_1,undefined4 param_2,undefined4 param_3,
   if (iVar1 != 0) {
     iVar1 = FUN_0c153df4(param_1,&uStack_28,param_3,param_4);
     if (iVar1 == 0) {
-      iVar2 = func_0x0c48660c(uStack_28,uStack_24 & 0x7fffffff,0xffffffff,0x7fefffff);
+      iVar2 = hal_codec_set_dac_hbf_bypass_cnt
+                        (uStack_28,uStack_24 & 0x7fffffff,0xffffffff,0x7fefffff);
       iVar1 = 0;
       if ((iVar2 == 0) &&
-         (iVar2 = func_0x0c4865f8(uStack_28,uStack_24 & 0x7fffffff,0xffffffff,0x7fefffff),
-         iVar2 == 0)) {
-        uVar3 = func_0x0c48cd10(uStack_28);
-        iVar1 = func_0x0c4865a8(uStack_28,uStack_24,(int)uVar3,(int)((ulonglong)uVar3 >> 0x20));
+         (iVar2 = FUN_0c4865f8(uStack_28,uStack_24 & 0x7fffffff,0xffffffff,0x7fefffff), iVar2 == 0))
+      {
+        uVar3 = FUN_0c48cd10(uStack_28);
+        iVar1 = FUN_0c4865a8(uStack_28,uStack_24,(int)uVar3,(int)((ulonglong)uVar3 >> 0x20));
         if (iVar1 != 0) {
           iVar1 = 1;
         }

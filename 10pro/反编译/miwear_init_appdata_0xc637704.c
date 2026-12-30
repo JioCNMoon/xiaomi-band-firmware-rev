@@ -1,4 +1,4 @@
-// miwear_init_appdata @ 0xc637704  (FUN_0c3a2658)
+// miwear_init_appdata @ 0xc637704  (thumb)
 
 undefined4 miwear_init_appdata(int param_1,int param_2,undefined4 param_3)
 
@@ -12,15 +12,15 @@ undefined4 miwear_init_appdata(int param_1,int param_2,undefined4 param_3)
   if ((param_2 < *(int *)(param_1 + 0xc0)) || (-1 < iVar1)) {
     auStack_14[0] = 10;
     uStack_10 = param_3;
-    iVar1 = func_0x0c1101a4(iVar1,0xe08,auStack_14);
+    iVar1 = FUN_0c1101a4(iVar1,0xe08,auStack_14);
     if (-1 < iVar1) {
       return 0;
     }
-    puVar2 = (undefined4 *)func_0x0c1245bc(iVar1);
-    func_0x0c130d20(3,0x2cc0c234,0x2cd48de8,*puVar2);
+    puVar2 = (undefined4 *)FUN_0c1245bc(iVar1);
+    FUN_0c130d20(3,0x2cc0c234,0x2cd48de8,*puVar2);
   }
   else {
-    func_0x0c130d20(3,0x2cc0c16c,0x2cd48de8);
+    FUN_0c130d20(3,0x2cc0c16c,0x2cd48de8);
   }
   return 0xffffffff;
 }

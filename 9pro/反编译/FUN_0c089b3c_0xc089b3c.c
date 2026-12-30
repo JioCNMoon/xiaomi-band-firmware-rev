@@ -1,4 +1,4 @@
-//  @ 0xc089b3c  (thumb)
+// FUN_0c089b3c @ 0xc089b3c  (thumb)
 
 int FUN_0c089b3c(byte *param_1,byte *param_2,int param_3)
 

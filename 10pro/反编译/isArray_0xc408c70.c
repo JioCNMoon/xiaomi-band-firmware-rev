@@ -1,4 +1,4 @@
-// isArray @ 0xc408c70  (FUN_0c3a2658)
+// isArray @ 0xc408c70  (thumb)
 
 void isArray(int param_1,int param_2)
 

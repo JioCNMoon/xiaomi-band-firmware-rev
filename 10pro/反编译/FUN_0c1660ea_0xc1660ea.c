@@ -1,4 +1,4 @@
-// FUN_0c1660ea @ 0xc1660ea  (FUN_0c3a2658)
+// FUN_0c1660ea @ 0xc1660ea  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c00184e) */
 
@@ -10,7 +10,7 @@ void FUN_0c1660ea(void)
   undefined4 uVar3;
   
   func_0x0c4c7c58();
-  func_0x0c172478(0,4);
+  FUN_0c172478(0,4);
   uVar3 = func_0x0c002230();
   bVar2 = bRam200fe45c | 8;
   bVar1 = bRam200fe45c == 0;

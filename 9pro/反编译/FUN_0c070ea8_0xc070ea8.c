@@ -1,4 +1,4 @@
-//  @ 0xc070ea8  (thumb)
+// FUN_0c070ea8 @ 0xc070ea8  (thumb)
 
 uint * FUN_0c070ea8(int param_1,uint *param_2,uint param_3)
 
@@ -43,7 +43,7 @@ LAB_0c070ede:
           param_3 = 0x2c5d8d27;
         }
         puVar4 = puVar4 + -2;
-        iVar2 = FUN_unresolved();
+        iVar2 = FUN_0c07053c();
         if (-1 < iVar2) break;
         param_3 = 0;
         uVar5 = 0x84;
@@ -56,7 +56,7 @@ LAB_0c070ede:
     uVar13 = uVar8 & 0xfffffffc;
     if (uVar9 <= uVar13) {
       if (uVar9 < uVar13) {
-        FUN_unresolved(param_1,puVar4,uVar9);
+        FUN_0c06f5ac(param_1,puVar4,uVar9);
       }
       FUN_0c070584(param_1);
       return param_2;

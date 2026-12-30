@@ -1,4 +1,4 @@
-//  @ 0xc2a3874  (thumb)
+// FUN_0c2a3874 @ 0xc2a3874  (thumb)
 
 undefined4 FUN_0c2a3874(int param_1)
 
@@ -28,7 +28,7 @@ undefined4 FUN_0c2a3874(int param_1)
   undefined2 uStack_38;
   undefined *puStack_2c;
   
-  uVar1 = func_0x0c3b64cc(*(undefined4 *)(iRam200cf228 + 0x30));
+  uVar1 = healthStepProgress(*(undefined4 *)(iRam200cf228 + 0x30));
   if (param_1 == 0) {
     func_0x0c4349c0(auStack_c0,0,0xa8);
     uStack_94 = 0x4f004f;
@@ -102,7 +102,7 @@ undefined4 FUN_0c2a3874(int param_1)
   uStack_98 = 0x2c6564ea;
   uStack_bc = 0x30;
   uStack_c4 = 0x2c6564ea;
-  func_0x0c3b6500(uVar1,&uStack_c8,uVar2);
+  healthStepKiloMeter(uVar1,&uStack_c8,uVar2);
   return uVar1;
 }
 

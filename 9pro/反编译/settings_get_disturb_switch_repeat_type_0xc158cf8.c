@@ -28,12 +28,12 @@ settings_get_disturb_switch_repeat_type
     iStack00000000 = unaff_r5;
     piStack00000008 = param_3;
     uStack0000000c = param_4;
-    iVar1 = setting_page_item_state();
+    iVar1 = FUN_0c156694();
     if (iVar1 < 0) {
       return 0xffffffff;
     }
     iStack00000000 = unaff_r7 + 0x20;
-    iVar1 = reset_setting();
+    iVar1 = FUN_0c157414();
     if (iVar1 != 0) {
       *(undefined8 *)(unaff_r7 + 0x30) = unaff_d8;
     }
@@ -41,7 +41,7 @@ settings_get_disturb_switch_repeat_type
     piStack00000008 = *(int **)(unaff_r7 + 0x30);
     uStack0000000c = *(undefined4 *)(unaff_r7 + 0x34);
     iStack00000000 = unaff_r5;
-    iVar2 = setting_page_item_state();
+    iVar2 = FUN_0c156694();
     iVar1 = unaff_r5;
     if (iVar2 < 0) {
       return 0xffffffff;
@@ -50,7 +50,7 @@ LAB_0c158d5e:
     if (unaff_r4[10] == 0x60) {
       if (*(int *)(unaff_r7 + 0x14) == 0) {
         FUN_0c1584be();
-        update_row_from_list();
+        FUN_0c15849e();
       }
       else {
         OptionalSwitcher_to_bool();
@@ -58,14 +58,14 @@ LAB_0c158d5e:
         **(int **)(unaff_r7 + 0xc) = iVar1 + 1;
       }
 LAB_0c158e6c:
-      uVar3 = on_create();
+      uVar3 = FUN_0c157794();
       return uVar3;
     }
-    iVar2 = on_create();
+    iVar2 = FUN_0c157794();
     if (iVar2 != 0) {
       return 0xffffffff;
     }
-    iVar2 = func_0x0c162954();
+    iVar2 = sport_setting_get_item();
     if (iVar2 != 0) {
       return 0xffffffff;
     }
@@ -74,7 +74,7 @@ LAB_0c158e6c:
       uVar3 = common_ecb();
       return uVar3;
     }
-    creat_row_to_list();
+    FUN_0c157294();
     unaff_r4[0xc] = 0;
     unaff_r4[1] = unaff_r4[5];
     iVar2 = set_fast_dnd_status();
@@ -82,7 +82,7 @@ LAB_0c158e6c:
       return 0xffffffff;
     }
     if (unaff_r4[4] != -0x7e) {
-      uVar3 = on_create();
+      uVar3 = FUN_0c157f00();
       return uVar3;
     }
     iVar2 = unaff_r4[6];
@@ -107,7 +107,7 @@ LAB_0c158e6c:
   FUN_0c14c0d0();
   iStack00000000 = unaff_r7 + 0x20;
   *(undefined8 *)(unaff_r4 + 8) = unaff_d8;
-  iVar2 = reset_setting();
+  iVar2 = FUN_0c157414();
   if (iVar2 != 0) {
     return 0xffffffff;
   }
@@ -119,7 +119,7 @@ LAB_0c158e6c:
     iStack00000000 = 1;
     *(int *)(unaff_r7 + 4) = *(int *)(unaff_r7 + 0x30);
     *(undefined4 *)(unaff_r7 + 8) = *(undefined4 *)(unaff_r7 + 0x34);
-    uVar6 = on_resume();
+    uVar6 = FUN_0c1587fe();
     FUN_0c14c0d0(*unaff_r4,(int)((ulonglong)uVar6 >> 0x20),*(undefined4 *)(unaff_r7 + 4),
                  *(undefined4 *)(unaff_r7 + 8));
     if ((int)uVar6 != 0) {

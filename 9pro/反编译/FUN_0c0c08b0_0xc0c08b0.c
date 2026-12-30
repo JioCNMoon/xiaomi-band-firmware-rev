@@ -1,4 +1,6 @@
-//  @ 0xc0c08b0  (thumb)
+// FUN_0c0c08b0 @ 0xc0c08b0  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 int FUN_0c0c08b0(undefined4 param_1)
 
@@ -45,7 +47,7 @@ LAB_0c0c0a3a:
       iVar3 = 0;
       goto LAB_0c0c0a3e;
     }
-    func_0x0c0669b4(iVar3,*(undefined4 *)(unaff_r4 + 0x2e8));
+    FUN_0c0669b4(iVar3,*(undefined4 *)(unaff_r4 + 0x2e8));
     pbVar12 = (byte *)(iVar3 + *(int *)(unaff_r4 + 0x2ec));
     for (uVar7 = 0; uVar7 < (uint)unaff_r7[4]; uVar7 = uVar7 + 1) {
       if (*(int *)unaff_r7[5] != *(int *)(iVar13 + 8)) {
@@ -171,7 +173,7 @@ LAB_0c0c0cc0:
       func_0x0c434888();
       iVar3 = lv_chart_get_point_pos_by_id();
       if (unaff_r7[3] == 0) {
-        func_0x0c0669b4(iVar3,*(undefined4 *)(unaff_r4 + 0x2e8));
+        FUN_0c0669b4(iVar3,*(undefined4 *)(unaff_r4 + 0x2e8));
         iVar13 = *(int *)(unaff_r4 + 0x2ec);
         *(undefined1 *)(iVar3 + iVar13) = 0x2d;
         pbVar12 = (byte *)(unaff_r7[10] + -1);
@@ -213,10 +215,11 @@ LAB_0c0c092e:
     pbVar16 = pbVar16 + 0x10;
     uVar19 = ((uint)(iVar14 * 0x239b961b) >> 0x11 | iVar14 * -0x34f28000) * -0x54f16877 ^ uVar19;
     uVar19 = (uVar2 + (uVar19 >> 0xd | uVar19 << 0x13)) * 5 + 0x561ccd1b;
-    uVar2 = ((uint)(unaff_r7[1] * -0x54f16877) >> 0x10 | unaff_r7[1] * -0x68770000) * 0x38b34ae5 ^
-            uVar2;
+    uVar2 = _FUN_0c0c0af0 * ((uint)(unaff_r7[1] * -0x54f16877) >> 0x10 | unaff_r7[1] * -0x68770000)
+            ^ uVar2;
     uVar2 = (uVar20 + (uVar2 >> 0xf | uVar2 << 0x11)) * 5 + 0xbcaa747;
-    uVar20 = ((uint)(iVar13 * 0x38b34ae5) >> 0xf | iVar13 * -0x6a360000) * -0x5e1c746d ^ uVar20;
+    uVar20 = ((uint)(_FUN_0c0c0af0 * iVar13) >> 0xf | _FUN_0c0c0af0 * iVar13 * 0x20000) *
+             -0x5e1c746d ^ uVar20;
     uVar20 = (uVar18 + (uVar20 >> 0x11 | uVar20 << 0xf)) * 5 + 0x96cd1c35;
     uVar18 = ((uint)(*unaff_r7 * -0x5e1c746d) >> 0xe | *unaff_r7 * 0x2e4c0000) * 0x239b961b ^ uVar18
     ;
@@ -228,7 +231,7 @@ LAB_0c0c092e:
     goto code_r0x0c0c0d56;
   case 2:
     uVar4 = 0;
-    goto code_r0x0c0c0d50;
+    goto lv_gpu_load_vgbuf;
   case 3:
     uVar4 = 0;
     goto code_r0x0c0c0d4a;
@@ -279,8 +282,8 @@ code_r0x0c0c0d04:
 code_r0x0c0c0d0a:
   uVar4 = uVar4 ^ (uint)pbVar12[9] << 8;
 code_r0x0c0c0d10:
-  uVar20 = uVar20 ^ ((pbVar12[8] ^ uVar4) * 0x38b34ae5 >> 0xf | (pbVar12[8] ^ uVar4) * -0x6a360000)
-                    * -0x5e1c746d;
+  uVar4 = _FUN_0c0c0af0 * (pbVar12[8] ^ uVar4);
+  uVar20 = uVar20 ^ (uVar4 >> 0xf | uVar4 * 0x20000) * -0x5e1c746d;
 code_r0x0c0c0d24:
   uVar4 = (uint)pbVar12[7] << 0x18;
 code_r0x0c0c0d28:
@@ -288,13 +291,13 @@ code_r0x0c0c0d28:
 code_r0x0c0c0d2e:
   uVar4 = uVar4 ^ (uint)pbVar12[5] << 8;
 code_r0x0c0c0d34:
-  uVar2 = uVar2 ^ ((uVar4 ^ pbVar12[4]) * -0x54f16877 >> 0x10 | (uVar4 ^ pbVar12[4]) * -0x68770000)
-                  * 0x38b34ae5;
+  uVar2 = uVar2 ^ _FUN_0c0c0af0 *
+                  ((uVar4 ^ pbVar12[4]) * -0x54f16877 >> 0x10 | (uVar4 ^ pbVar12[4]) * -0x68770000);
 code_r0x0c0c0d46:
   uVar4 = (uint)pbVar12[3] << 0x18;
 code_r0x0c0c0d4a:
   uVar4 = uVar4 | (uint)pbVar12[2] << 0x10;
-code_r0x0c0c0d50:
+lv_gpu_load_vgbuf:
   uVar4 = uVar4 ^ (uint)pbVar12[1] << 8;
 code_r0x0c0c0d56:
   uVar19 = uVar19 ^ ((*pbVar12 ^ uVar4) * 0x239b961b >> 0x11 | (*pbVar12 ^ uVar4) * -0x34f28000) *
@@ -302,10 +305,10 @@ code_r0x0c0c0d56:
 LAB_0c0c0d6a:
   iVar13 = (uVar7 ^ uVar18) + (uVar7 ^ uVar19) + (uVar7 ^ uVar2) + (uVar7 ^ uVar20);
   iVar5 = (uVar7 ^ uVar2) + iVar13;
-  iVar14 = func_0x0c0be6b0(iVar13,(uVar7 ^ uVar18) + iVar13,iVar5);
-  iVar5 = func_0x0c0be6b0(iVar5);
-  uVar23 = func_0x0c0be6b0((uVar7 ^ uVar20) + iVar13);
-  iVar13 = func_0x0c0be6b0((int)((ulonglong)uVar23 >> 0x20));
+  iVar14 = FUN_0c0be6b0(iVar13,(uVar7 ^ uVar18) + iVar13,iVar5);
+  iVar5 = FUN_0c0be6b0(iVar5);
+  uVar23 = FUN_0c0be6b0((uVar7 ^ uVar20) + iVar13);
+  iVar13 = FUN_0c0be6b0((int)((ulonglong)uVar23 >> 0x20));
   iVar14 = iVar14 + iVar5 + (int)uVar23 + iVar13;
   unaff_r7[0xb] = iVar5 + iVar14;
   unaff_r7[10] = iVar14;

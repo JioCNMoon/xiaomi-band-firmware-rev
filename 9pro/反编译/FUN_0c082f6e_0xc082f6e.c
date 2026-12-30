@@ -1,4 +1,4 @@
-//  @ 0xc082f6e  (thumb)
+// FUN_0c082f6e @ 0xc082f6e  (thumb)
 
 uint FUN_0c082f6e(undefined4 param_1,byte *param_2,uint param_3)
 

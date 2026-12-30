@@ -1,4 +1,4 @@
-//  @ 0xc3bc060  (thumb)
+// FUN_0c3bc060 @ 0xc3bc060  (thumb)
 
 void FUN_0c3bc060(undefined4 param_1,int param_2)
 
@@ -11,7 +11,7 @@ void FUN_0c3bc060(undefined4 param_1,int param_2)
     for (piVar2 = (int *)piVar1[1]; piVar2 != (int *)0x0;
         piVar2 = *(int **)((int)piVar2 + *piVar1 + 4)) {
       if (param_2 == *piVar2) {
-        func_0x0c1d7ece();
+        FUN_0c1d7ece();
         break;
       }
     }

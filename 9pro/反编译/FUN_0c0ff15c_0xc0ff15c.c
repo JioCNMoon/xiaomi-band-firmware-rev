@@ -1,4 +1,4 @@
-//  @ 0xc0ff15c  (thumb)
+// FUN_0c0ff15c @ 0xc0ff15c  (thumb)
 
 void FUN_0c0ff15c(int param_1,int *param_2,int *param_3,int *param_4,int *param_5)
 
@@ -40,7 +40,7 @@ void FUN_0c0ff15c(int param_1,int *param_2,int *param_3,int *param_4,int *param_
     if (param_5 == (int *)0x0) {
       param_2 = (int *)FUN_0c0fe956(param_1,piVar11,1);
       if ((*(byte *)(param_2 + 2) & 0xf) == 0) {
-        func_0x0c0faaa4(param_1,piVar11,0x2c66164f);
+        nfc_tap_pay_success(param_1,piVar11,0x2c66164f);
         piVar2 = extraout_r1;
         goto LAB_0c0ff26a;
       }
@@ -52,7 +52,7 @@ void FUN_0c0ff15c(int param_1,int *param_2,int *param_3,int *param_4,int *param_
          (param_2 = (int *)FUN_0c0fe930(iVar1,1,*(undefined4 *)(*(int *)(param_1 + 0x10) + 0xac)),
          param_2 == (int *)0x0)) {
         if ((char)param_5[2] == ' ') {
-          param_5 = (int *)func_0x0c0fa26c(param_1,unaff_r11,param_3);
+          param_5 = (int *)FUN_0c0fa26c(param_1,unaff_r11,param_3);
         }
         iVar1 = param_4[1];
         *param_5 = *param_4;
@@ -89,15 +89,15 @@ void FUN_0c0ff15c(int param_1,int *param_2,int *param_3,int *param_4,int *param_
       *(char *)(piVar2 + 0xe) = (char)param_4[2];
       *(int **)(param_1 + 0xc) = piVar2 + 0x10;
       if ((*(ushort *)(*(int *)(param_1 + 0x14) + 0x22) & 6) == 0) {
-        func_0x0c0fa028(param_1);
+        nfc_tap_pay_fail(param_1);
         return;
       }
 LAB_0c0ff26a:
-      func_0x0c0fa1a0(param_1,piVar2,0);
+      FUN_0c0fa1a0(param_1,piVar2,0);
       return;
     }
     if (*(byte *)(param_2 + 2) == 0x45) {
-      param_5 = (int *)func_0x0c0f890c(*param_2,param_3);
+      param_5 = (int *)wxpay_bind_token(*param_2,param_3);
       if ((*(byte *)(param_5 + 2) & 0xf) != 0) {
         iVar1 = param_4[1];
         *param_5 = *param_4;
@@ -116,7 +116,7 @@ joined_r0x0c0ff1c2:
         if ((bVar4 & 0x18) == 0) {
           return;
         }
-        func_0x0c0f8158(param_1,unaff_r11);
+        wxpay_key_time(param_1,unaff_r11);
         return;
       }
     }
@@ -126,7 +126,7 @@ joined_r0x0c0ff1c2:
     iStack_2c = iStack_2c + -1;
   } while (iStack_2c != 0);
   uVar13 = 0xc0ff2c3;
-  uVar14 = func_0x0c0fa220(param_1,0x2c64b376);
+  uVar14 = FUN_0c0fa220(param_1,0x2c64b376);
   puVar7 = (undefined1 *)((longlong)uVar14 >> 0x39);
   puVar8 = puVar7;
   piVar2 = piVar11;
@@ -194,16 +194,16 @@ LAB_0c0ff384:
           uVar5 = *(uint *)(iVar9 + 0xc);
         }
         if (~uVar10 <= uVar5) {
-          func_0x0c0fa220(param_5,0x2c64b3ad);
+          FUN_0c0fa220(param_5,0x2c64b3ad);
         }
         uVar10 = uVar10 + uVar5;
       }
       if (uVar10 < 0x29) {
         FUN_0c0fe452(iVar1,iVar6,puVar8);
-        iVar9 = func_0x0c0fb308(param_5,puVar8,uVar10);
+        iVar9 = start_nfc_reminder(param_5,puVar8,uVar10);
       }
       else {
-        iVar9 = func_0x0c0f9e2c(param_5,uVar10);
+        iVar9 = FUN_0c0f9e2c(param_5,uVar10);
         FUN_0c0fe452(iVar1,iVar6,iVar9 + 0x10);
       }
       piVar11 = (int *)(iVar1 + iVar6 * -0x10);
@@ -221,7 +221,7 @@ LAB_0c0ff32e:
         if ((*(byte *)(iVar1 + -0x18) & 0xf) - 3 < 2) {
           uVar10 = iVar1 - 0x10U;
         }
-        func_0x0c0faaa4(param_5,uVar10);
+        nfc_tap_pay_success(param_5,uVar10);
         goto LAB_0c0ff384;
       }
 LAB_0c0ff348:

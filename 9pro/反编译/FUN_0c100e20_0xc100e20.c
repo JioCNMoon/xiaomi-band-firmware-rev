@@ -1,4 +1,6 @@
-//  @ 0xc100e20  (thumb)
+// FUN_0c100e20 @ 0xc100e20  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c100e20(undefined4 *param_1,undefined4 param_2)
 
@@ -12,16 +14,16 @@ void FUN_0c100e20(undefined4 *param_1,undefined4 param_2)
   undefined8 uVar7;
   
   uVar2 = param_1[2];
-  FUN_0c100dfc(*param_1,0x2c64b522);
-  uVar7 = func_0x0c0f896c(*param_1,3);
+  FUN_0c100dfc(*param_1,_FUN_0c100e3c);
+  uVar7 = FUN_0c0f896c(*param_1,3);
   iVar6 = (int)((ulonglong)uVar7 >> 0x20);
   puVar4 = *(uint **)((int)uVar7 + 4);
   for (; uVar2 != 0; uVar2 = uVar2 - uVar5) {
     uVar3 = *puVar4;
     if (uVar3 == 0) {
-      iVar1 = func_0x0c10aa68(puVar4);
+      iVar1 = FUN_0c10aa68(puVar4);
       if (iVar1 == -1) {
-        FUN_0c100e20((int)uVar7,0x2c64b53d);
+        FUN_0c100e20((int)uVar7,_FUN_0c100e9c);
       }
       *puVar4 = *puVar4 + 1;
       uVar3 = puVar4[1] - 1;

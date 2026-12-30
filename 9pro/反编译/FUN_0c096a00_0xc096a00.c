@@ -1,4 +1,4 @@
-//  @ 0xc096a00  (thumb)
+// FUN_0c096a00 @ 0xc096a00  (thumb)
 
 undefined4 FUN_0c096a00(undefined4 *param_1)
 
@@ -65,7 +65,7 @@ undefined4 FUN_0c096a00(undefined4 *param_1)
           uVar1 = 0xb9;
         }
         puVar2 = (undefined4 *)0x0;
-        func_0x0c064b8a(0x2c624f7d,uVar1);
+        FUN_0c064b8a(0x2c624f7d,uVar1);
       }
       if (-1 < (int)(puVar3[7] << 0x1b)) break;
       puVar3 = (undefined4 *)*puVar3;

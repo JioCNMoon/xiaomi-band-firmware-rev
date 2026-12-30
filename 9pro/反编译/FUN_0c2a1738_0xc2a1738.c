@@ -1,4 +1,4 @@
-//  @ 0xc2a1738  (thumb)
+// FUN_0c2a1738 @ 0xc2a1738  (thumb)
 
 uint FUN_0c2a1738(int param_1)
 
@@ -18,16 +18,16 @@ uint FUN_0c2a1738(int param_1)
       uVar3 = 0x2c6ce094;
     }
     else {
-      func_0x0c4718a8(auStack_18,param_1 + 0xb,2);
+      FUN_0c4718a8(auStack_18,param_1 + 0xb,2);
       uStack_16 = 0;
-      uVar2 = func_0x0c065b16(auStack_18);
+      uVar2 = FUN_0c065b16(auStack_18);
       if (uVar2 < 0x19) {
         return uVar2 & 0xff;
       }
       uVar3 = 0x2c6ce0ad;
     }
   }
-  func_0x0c06b0e8(4,uVar3,0x2c6cd062,0x2c6cf3b5);
+  FUN_0c06b0e8(4,uVar3,0x2c6cd062,0x2c6cf3b5);
   return 0;
 }
 

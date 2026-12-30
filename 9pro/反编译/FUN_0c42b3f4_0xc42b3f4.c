@@ -1,4 +1,4 @@
-//  @ 0xc42b3f4  (thumb)
+// FUN_0c42b3f4 @ 0xc42b3f4  (thumb)
 
 int FUN_0c42b3f4(undefined4 param_1,undefined4 *param_2,undefined4 *param_3,undefined4 param_4,
                 undefined4 param_5,undefined4 param_6,undefined4 param_7,undefined4 param_8,
@@ -35,14 +35,14 @@ int FUN_0c42b3f4(undefined4 param_1,undefined4 *param_2,undefined4 *param_3,unde
   *(undefined4 *)(iVar5 + -0x10) = param_9;
   *(undefined4 *)(iVar5 + -0x14) = unaff_r5;
   *(undefined4 *)(iVar5 + -0x18) = param_8;
-  func_0x0c338af4(uRam200d4eb8,param_6,param_3 + 6,param_7);
+  FUN_0c338af4(uRam200d4eb8,param_6,param_3 + 6,param_7);
   iVar3 = iRam200d4eb0;
   while ((iVar3 != 0 &&
          (((*(short *)(iVar3 + 0xc) != 0xc || (*(char *)(iVar3 + 0xe) != '\x04')) ||
-          (iVar1 = func_0x0c06674e(param_6,*(undefined4 *)(iVar3 + 4)), iVar1 != 0))))) {
+          (iVar1 = FUN_0c06674e(param_6,*(undefined4 *)(iVar3 + 4)), iVar1 != 0))))) {
     iVar3 = *(int *)(iVar3 + -8);
   }
-  func_0x0c338b00(uRam200d4eb8);
+  FUN_0c338b00(uRam200d4eb8);
   return iVar3;
 }
 

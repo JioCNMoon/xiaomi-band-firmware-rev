@@ -1,4 +1,4 @@
-//  @ 0xc32416e  (thumb)
+// FUN_0c32416e @ 0xc32416e  (thumb)
 
 void FUN_0c32416e(int param_1,int param_2,undefined2 param_3,undefined4 param_4,undefined4 param_5)
 
@@ -8,7 +8,7 @@ void FUN_0c32416e(int param_1,int param_2,undefined2 param_3,undefined4 param_4,
   undefined4 uVar3;
   
   uVar3 = param_4;
-  iVar1 = func_0x0c071170(0x20);
+  iVar1 = FUN_0c071170(0x20);
   if (param_2 != 0) {
     func_0x0c4349f0(iVar1,param_2,0x10);
     param_2 = iVar1;

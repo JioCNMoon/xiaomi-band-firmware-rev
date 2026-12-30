@@ -1,4 +1,4 @@
-//  @ 0xc4ac116  (thumb)
+// FUN_0c4ac116 @ 0xc4ac116  (thumb)
 
 undefined4 FUN_0c4ac116(uint param_1,undefined4 param_2)
 
@@ -51,7 +51,7 @@ undefined4 FUN_0c4ac116(uint param_1,undefined4 param_2)
     }
     if ((char)uRam200e9ff6 == '\0') {
       cRam200e9ff5 = (char)uRam200e9ff6;
-      func_0x0c4abb8c();
+      FUN_0c4abb8c();
     }
     func_0x0c4347c8(uVar2);
     uVar2 = 0;

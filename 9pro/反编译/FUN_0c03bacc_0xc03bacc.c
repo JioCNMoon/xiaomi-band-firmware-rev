@@ -1,4 +1,4 @@
-//  @ 0xc03bacc  (thumb)
+// FUN_0c03bacc @ 0xc03bacc  (thumb)
 
 undefined4 FUN_0c03bacc(void)
 
@@ -13,7 +13,7 @@ undefined4 FUN_0c03bacc(void)
     iVar3 = (int)sVar2;
     iVar1 = iRam200b11d0;
     if (0x7e < iVar3) {
-      func_0x0c064b8a(0x2c5d8e4a,0xf1);
+      FUN_0c064b8a(0x2c5d8e4a,0xf1);
       sVar2 = (short)iVar3;
       iVar1 = extraout_r1;
     }

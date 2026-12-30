@@ -1,4 +1,4 @@
-//  @ 0xc310d50  (thumb)
+// FUN_0c310d50 @ 0xc310d50  (thumb)
 
 void FUN_0c310d50(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 

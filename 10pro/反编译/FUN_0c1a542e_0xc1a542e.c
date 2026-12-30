@@ -1,4 +1,4 @@
-// FUN_0c1a542e @ 0xc1a542e  (FUN_0c3a2658)
+// FUN_0c1a542e @ 0xc1a542e  (thumb)
 
 int FUN_0c1a542e(int *param_1)
 
@@ -13,10 +13,10 @@ int FUN_0c1a542e(int *param_1)
       param_1[0x38] = 2;
       *(undefined1 *)param_1[0x36] = 2;
       *(undefined1 *)(param_1[0x36] + 1) = uVar1;
-      iVar2 = func_0x0c1a2b64(param_1,1);
+      iVar2 = FUN_0c1a2b64(param_1,1);
     }
     else {
-      iVar2 = func_0x0c1a28c4();
+      iVar2 = FUN_0c1a28c4();
     }
     if ((iVar2 != -0x6880) && (*(undefined1 *)(param_1 + 0x2d) = 0, iVar2 == 0)) {
       iVar2 = param_1[0x2e];

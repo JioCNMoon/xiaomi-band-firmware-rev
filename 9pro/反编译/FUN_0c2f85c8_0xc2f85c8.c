@@ -1,4 +1,4 @@
-//  @ 0xc2f85c8  (thumb)
+// FUN_0c2f85c8 @ 0xc2f85c8  (thumb)
 
 void FUN_0c2f85c8(char *param_1)
 
@@ -11,7 +11,7 @@ void FUN_0c2f85c8(char *param_1)
   uVar1 = 0x108;
   while( true ) {
     iVar2 = 0;
-    func_0x0c064b8a(0x2c6f021f,uVar1);
+    FUN_0c064b8a(0x2c6f021f,uVar1);
 LAB_0c2f85e4:
     if ((byte)(*(char *)(iVar2 + 0x20) - 1U) < 0xfe) break;
     uVar1 = 0x10c;

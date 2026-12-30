@@ -1,4 +1,4 @@
-//  @ 0xc10c4d0  (thumb)
+// FUN_0c10c4d0 @ 0xc10c4d0  (thumb)
 
 void FUN_0c10c4d0(undefined4 param_1,undefined4 param_2,undefined4 param_3,uint param_4)
 
@@ -14,14 +14,14 @@ void FUN_0c10c4d0(undefined4 param_1,undefined4 param_2,undefined4 param_3,uint 
   undefined4 uStack_22c;
   undefined1 auStack_228 [516];
   
-  tail_add_content(param_1,0x2c77db45,param_3,0x2c64d062);
-  uVar1 = func_0x0c03e244();
+  FUN_0c108702(param_1,0x2c77db45,param_3,0x2c64d062);
+  uVar1 = lc_at_alarm_test();
   uVar5 = param_4;
-  if ((uVar1 != 0) || (uVar1 = func_0x0c03e244(param_3), uVar1 != 0)) {
+  if ((uVar1 != 0) || (uVar1 = lc_at_alarm_test(param_3), uVar1 != 0)) {
     FUN_0c10889c(param_1,0xfff0b9d8,0x2c64c4f1);
     uVar2 = FUN_0c0fff1c(param_1,0xffffffff);
     FUN_0c0ffd16(param_1,0xfffffffe);
-    if ((uVar2 == 0) && (uVar3 = func_0x0c06683a(uVar1,0x2c64c4fb), uVar5 = uVar1, uVar3 != 0)) {
+    if ((uVar2 == 0) && (uVar3 = FUN_0c06683a(uVar1,0x2c64c4fb), uVar5 = uVar1, uVar3 != 0)) {
       iVar4 = func_0x0c434888(uVar1);
       puStack_238 = auStack_228;
       uStack_234 = 0x200;
@@ -52,7 +52,7 @@ void FUN_0c10c4d0(undefined4 param_1,undefined4 param_2,undefined4 param_3,uint 
   }
   update_bar_color(param_1,uVar5);
 LAB_0c10c504:
-  control_btn_click_handler(param_1,0xfffffffd,param_2);
+  FUN_0c1097be(param_1,0xfffffffd,param_2);
   FUN_0c0ffd16(param_1,0xfffffffe);
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc385544  (thumb)
+// FUN_0c385544 @ 0xc385544  (thumb)
 
 undefined4 FUN_0c385544(int *param_1,undefined4 param_2,undefined4 param_3)
 
@@ -9,10 +9,10 @@ undefined4 FUN_0c385544(int *param_1,undefined4 param_2,undefined4 param_3)
   
   pcVar2 = *(code **)(*param_1 + 0x70);
   uVar1 = func_0x0c434888(param_2);
-  func_0x0c0781a8(auStack_24,param_2,uVar1);
-  uVar1 = func_0x0c3a95f4(auStack_24);
+  FUN_0c0781a8(auStack_24,param_2,uVar1);
+  uVar1 = FUN_0c3a95f4(auStack_24);
   uVar1 = (*pcVar2)(param_1,uVar1,param_3);
-  func_0x0c0761d8(auStack_24);
+  FUN_0c0761d8(auStack_24);
   return uVar1;
 }
 

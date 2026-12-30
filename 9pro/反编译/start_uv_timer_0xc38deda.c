@@ -21,7 +21,7 @@ void start_uv_timer(int ****param_1,int *param_2)
     do {
       ppppiVar2 = ppppiVar1;
       if (param_1 == ppppiVar2) {
-        func_0x0c19fa88();
+        retry_btn_cb();
         return;
       }
       ppppiVar1 = (int ****)ppppiVar2[1];

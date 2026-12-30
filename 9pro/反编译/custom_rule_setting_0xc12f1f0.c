@@ -41,7 +41,7 @@ int custom_rule_setting(undefined4 param_1,undefined4 param_2,undefined4 param_3
         iVar2 = free_incoming_data(uVar8,0x2c655a5c);
         piVar5 = piVar6;
         if (iVar2 == 0) {
-          func_0x0c0669b4(iVar4,uVar8);
+          FUN_0c0669b4(iVar4,uVar8);
           iVar2 = func_0x0c434888(iVar4);
           *(undefined1 *)(iVar4 + iVar2) = 0x2c;
           *(undefined1 *)(iVar4 + iVar2 + 1) = 0x20;

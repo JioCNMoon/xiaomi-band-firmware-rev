@@ -1,4 +1,4 @@
-//  @ 0xc1e6960  (thumb)
+// FUN_0c1e6960 @ 0xc1e6960  (thumb)
 
 void FUN_0c1e6960(float param_1,float param_2,short *param_3)
 

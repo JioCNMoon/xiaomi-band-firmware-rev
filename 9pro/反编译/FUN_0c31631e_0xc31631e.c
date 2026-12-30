@@ -1,4 +1,4 @@
-//  @ 0xc31631e  (thumb)
+// FUN_0c31631e @ 0xc31631e  (thumb)
 
 void FUN_0c31631e(undefined4 *param_1,char *param_2)
 
@@ -12,7 +12,7 @@ void FUN_0c31631e(undefined4 *param_1,char *param_2)
     if (*param_2 != '\0') {
       return;
     }
-    iVar1 = func_0x0c4286e0(param_1,param_2 + 4);
+    iVar1 = write_wdata_citylist(param_1,param_2 + 4);
     if (iVar1 == 0) {
       return;
     }

@@ -1,4 +1,4 @@
-// fileName @ 0xc409250  (FUN_0c3a2658)
+// fileName @ 0xc409250  (thumb)
 
 void fileName(void)
 

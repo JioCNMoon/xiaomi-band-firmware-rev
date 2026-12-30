@@ -8,7 +8,7 @@ undefined4 install_cb(void)
   uint unaff_r6;
   int unaff_r7;
   
-  parse_uorb();
+  FUN_0c106984();
   set_btn_click_handler();
   FUN_0c0ffc58();
   create_compass_view();

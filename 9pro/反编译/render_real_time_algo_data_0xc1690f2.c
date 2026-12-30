@@ -30,7 +30,7 @@ undefined8 render_real_time_algo_data(undefined4 param_1)
           goto LAB_0c169120;
         }
         if ((int)uVar7 != 0) {
-          on_language_changed(param_1,aiStack_40);
+          FUN_0c1521ee(param_1,aiStack_40);
           uVar3 = 0;
           if ((aiStack_40[0] << 0x1f < 0) ||
              ((uVar4 = extraout_r1, in_stack_00000008 != 0 && (aiStack_40[0] << 0x1e < 0))))

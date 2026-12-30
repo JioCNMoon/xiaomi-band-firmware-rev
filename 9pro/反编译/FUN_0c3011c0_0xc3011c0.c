@@ -1,4 +1,4 @@
-//  @ 0xc3011c0  (thumb)
+// FUN_0c3011c0 @ 0xc3011c0  (thumb)
 
 void FUN_0c3011c0(void)
 
@@ -8,9 +8,9 @@ void FUN_0c3011c0(void)
   
   iVar1 = iRam00000021;
   if (iRam00000021 == 0) {
-    func_0x0c064b8a(0x2c6f0da3,0x1ac,0,unaff_r4 >> 0x16,unaff_r4 >> 0x16);
+    FUN_0c064b8a(0x2c6f0da3,0x1ac,0,unaff_r4 >> 0x16,unaff_r4 >> 0x16);
   }
-  func_0x0c0707a4(iVar1);
+  FUN_0c0707a4(iVar1);
   iRam00000021 = 0;
   return;
 }

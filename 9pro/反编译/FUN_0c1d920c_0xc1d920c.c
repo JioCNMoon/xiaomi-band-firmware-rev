@@ -1,9 +1,9 @@
-//  @ 0xc1d920c  (thumb)
+// FUN_0c1d920c @ 0xc1d920c  (thumb)
 
 void FUN_0c1d920c(undefined4 param_1)
 
 {
-  func_0x0c066740(param_1,8);
+  FUN_0c066740(param_1,8);
   return;
 }
 

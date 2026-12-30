@@ -1,4 +1,4 @@
-//  @ 0xc1b4d60  (thumb)
+// FUN_0c1b4d60 @ 0xc1b4d60  (thumb)
 
 int FUN_0c1b4d60(int param_1)
 
@@ -16,7 +16,7 @@ int FUN_0c1b4d60(int param_1)
   if (iVar2 != -1) {
     uVar1 = **(undefined1 **)(param_1 + 4);
     iVar2 = *(int *)(param_1 + 0x10);
-    uVar3 = func_0x0c17fd9c(100);
+    uVar3 = FUN_0c17fd9c(100);
     auStack_84[0] = 0xb;
     uStack_7c = 0;
     uStack_80 = uVar1;

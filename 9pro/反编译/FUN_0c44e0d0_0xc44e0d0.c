@@ -1,4 +1,4 @@
-//  @ 0xc44e0d0  (thumb)
+// FUN_0c44e0d0 @ 0xc44e0d0  (thumb)
 
 undefined4 FUN_0c44e0d0(void)
 
@@ -43,7 +43,7 @@ undefined4 FUN_0c44e0d0(void)
     bVar6 = bRam200bcf8f;
   }
   bRam200bcf8f = bVar6;
-  iVar1 = func_0x0c11e4e0(uVar10 * 3 + 0xd & 0xffff);
+  iVar1 = FUN_0c11e4e0(uVar10 * 3 + 0xd & 0xffff);
   if (iVar1 == 0) {
     uVar2 = 0xe9;
   }

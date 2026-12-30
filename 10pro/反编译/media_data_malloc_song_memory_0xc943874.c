@@ -1,4 +1,4 @@
-// media_data_malloc_song_memory @ 0xc943874  (FUN_0c3a2658)
+// media_data_malloc_song_memory @ 0xc943874  (thumb)
 
 undefined4
 media_data_malloc_song_memory(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
@@ -64,7 +64,7 @@ LAB_0c9438d8:
     }
   }
 LAB_0c943882:
-  uVar2 = func_0x0c8b17a4(param_1,param_2,param_3,piVar4,param_4);
+  uVar2 = FUN_0c8b17a4(param_1,param_2,param_3,piVar4,param_4);
   return uVar2;
 }
 

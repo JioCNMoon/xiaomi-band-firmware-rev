@@ -1,9 +1,9 @@
-// dump_tasks @ 0xc36f11c  (FUN_0c3a2658)
+// dump_tasks @ 0xc36f11c  (thumb)
 
 void dump_tasks(void)
 
 {
-  func_0x0c67fbd0();
+  _fusion_msg_send_to_phone();
   return;
 }
 

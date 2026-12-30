@@ -11,7 +11,7 @@ void ecdhFactor(int *param_1,undefined1 *param_2)
     if (*param_1 == 0x51) {
       uStack_30 = 0x20;
       func_0x0c4349c0(auStack_2c,0,0x24);
-      func_0x0c201f48(auStack_2c,&uStack_30);
+      FUN_0c201f48(auStack_2c,&uStack_30);
       param_2[1] = 0;
       param_2[2] = 0;
       param_2[3] = 0;

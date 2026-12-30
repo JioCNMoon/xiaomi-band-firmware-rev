@@ -1,4 +1,4 @@
-// LE_Read_Buffer_Size @ 0xc39aecc  (FUN_0c3a2658)
+// LE_Read_Buffer_Size @ 0xc39aecc  (thumb)
 
 void LE_Read_Buffer_Size(int param_1)
 
@@ -18,11 +18,11 @@ void LE_Read_Buffer_Size(int param_1)
   uint uStack_2c;
   undefined1 uStack_20;
   
-  uVar2 = func_0x0c31afe0(0x2cb77874,0x1e);
+  uVar2 = FUN_0c31afe0(0x2cb77874,0x1e);
   uVar4 = (uint)uVar2;
   *(ushort *)(param_1 + 0x142) = uVar2;
-  func_0x0c130d20(6,0x2cb77920,0x2cb777d8,*(undefined1 *)(param_1 + 0x12e),
-                  *(undefined1 *)(param_1 + 0x12f),uVar4);
+  FUN_0c130d20(6,0x2cb77920,0x2cb777d8,*(undefined1 *)(param_1 + 0x12e),
+               *(undefined1 *)(param_1 + 0x12f),uVar4);
   if (((*(char *)(param_1 + 0x12e) == '\0') &&
       (uVar5 = (uint)*(byte *)(param_1 + 0x12f), uVar5 == 0)) && (*(short *)(param_1 + 0x142) != 0))
   {
@@ -30,10 +30,10 @@ void LE_Read_Buffer_Size(int param_1)
     uStack_34 = uVar5;
     uStack_30 = uVar5;
     uStack_2c = uVar5;
-    func_0x0c141fe0(0,&uStack_38);
+    FUN_0c141fe0(0,&uStack_38);
     uVar1 = uStack_38;
     uVar3 = *(undefined4 *)(param_1 + 0x144);
-    func_0x0c130d20(6,0x2cb77944,0x2cb777d8,uStack_38,uVar3,uVar4);
+    FUN_0c130d20(6,0x2cb77944,0x2cb777d8,uStack_38,uVar3,uVar4);
     if ((uint)*(ushort *)(param_1 + 0x142) <= (uVar1 - *(int *)(param_1 + 0x144)) / 0x3c) {
       *(uint *)(param_1 + 0x144) = uVar1;
       func_0x0c4c8980(&uStack_38,0,0x20);
@@ -43,11 +43,11 @@ void LE_Read_Buffer_Size(int param_1)
       uStack_44 = uVar5;
       uStack_40 = uVar5;
       uStack_3c = uVar5;
-      func_0x0c141fe0(0,&uStack_48);
+      FUN_0c141fe0(0,&uStack_48);
       uStack_2c = CONCAT31(uStack_2c._1_3_,3);
       uStack_30 = uStack_48;
-      func_0x0c130d20(6,0x2cb77964,0x2cb777d8,3,uVar3);
-      func_0x0c2297a0(*(undefined4 *)(param_1 + 0xf4),&uStack_38,uRam2cd46490);
+      FUN_0c130d20(6,0x2cb77964,0x2cb777d8,3,uVar3);
+      FUN_0c2297a0(*(undefined4 *)(param_1 + 0xf4),&uStack_38,uRam2cd46490);
     }
   }
   return;

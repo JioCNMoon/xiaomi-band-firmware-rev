@@ -186,8 +186,8 @@ LAB_0c1caa26:
           do {
             unaff_r7[4] = (int)(pbVar14 + unaff_r7[3]);
             if ((int)(pbVar14 + unaff_r7[3]) <= (int)pbVar10) {
-              func_0x0c1d8498();
-              func_0x0c1d8498(unaff_s16);
+              FUN_0c1d8498();
+              FUN_0c1d8498(unaff_s16);
               return 1;
             }
             unaff_r7[9] = unaff_r7[8] * (int)pbVar10;
@@ -255,7 +255,7 @@ LAB_0c1ca644:
                 while( true ) {
                   while( true ) {
                     while( true ) {
-                      func_0x0c064b8a(0x2c68194c,uVar8);
+                      FUN_0c064b8a(0x2c68194c,uVar8);
                       do {
                         accel_test((int)(uint)*(byte *)(unaff_s16 + ((int)pbVar14 >> 3)) >>
                                    (~(uint)pbVar14 & 7) & 1);
@@ -424,9 +424,9 @@ LAB_0c1ca644:
               }
               if ((int)((0x14U >> (uVar6 & 0xff)) << 0x1f) < 0) {
                 unaff_r7[4] = uVar7 + 3;
-                func_0x0c434e92();
-                func_0x0c434e92();
-                func_0x0c434e92();
+                nuttx_audio_close();
+                nuttx_audio_close();
+                nuttx_audio_close();
               }
               bVar16 = iVar11 != 0;
               iVar11 = iVar11 + -1;

@@ -1,4 +1,4 @@
-//  @ 0xc2f7a34  (thumb)
+// FUN_0c2f7a34 @ 0xc2f7a34  (thumb)
 
 undefined4 FUN_0c2f7a34(int param_1)
 
@@ -6,7 +6,7 @@ undefined4 FUN_0c2f7a34(int param_1)
   int *piVar1;
   undefined4 uVar2;
   
-  func_0x0c46a920();
+  FUN_0c46a920();
   piVar1 = (int *)0x200b39d8;
   do {
     piVar1 = (int *)*piVar1;

@@ -1,4 +1,4 @@
-//  @ 0xc09638c  (thumb)
+// FUN_0c09638c @ 0xc09638c  (thumb)
 
 void FUN_0c09638c(undefined4 *param_1,int param_2)
 
@@ -18,7 +18,7 @@ void FUN_0c09638c(undefined4 *param_1,int param_2)
   }
   else if (iVar2 == 4) {
     uVar1 = *param_1;
-    func_0x0c03c04c(param_1[0x10]);
+    battery_state(param_1[0x10]);
     FUN_0c0961e8(uVar1,&UNK_0c110191);
     uVar1 = param_1[0x10];
   }
@@ -26,9 +26,9 @@ void FUN_0c09638c(undefined4 *param_1,int param_2)
     if (iVar2 != 1) goto LAB_0c0963ce;
     uVar1 = param_1[-4];
   }
-  func_0x0c070790(uVar1);
+  FUN_0c070790(uVar1);
 LAB_0c0963ce:
-  func_0x0c070790(param_1 + -8);
+  FUN_0c070790(param_1 + -8);
   return;
 }
 

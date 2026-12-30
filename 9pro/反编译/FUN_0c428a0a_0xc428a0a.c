@@ -1,4 +1,4 @@
-//  @ 0xc428a0a  (thumb)
+// FUN_0c428a0a @ 0xc428a0a  (thumb)
 
 void FUN_0c428a0a(int param_1)
 
@@ -19,7 +19,7 @@ void FUN_0c428a0a(int param_1)
       return;
     }
 LAB_0c428a20:
-    func_0x0c2fef74(iVar1,0);
+    FUN_0c2fef74(iVar1,0);
   } while( true );
 }
 

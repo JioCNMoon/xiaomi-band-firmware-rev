@@ -1,4 +1,4 @@
-//  @ 0xc32f6c8  (thumb)
+// FUN_0c32f6c8 @ 0xc32f6c8  (thumb)
 
 void FUN_0c32f6c8(void)
 
@@ -15,7 +15,7 @@ void FUN_0c32f6c8(void)
     unaff_r4 = FUN_0c32a860(unaff_r4);
     in_ZR = unaff_r4 == 0;
   }
-  func_0x0c070790();
+  FUN_0c070790();
   return;
 }
 

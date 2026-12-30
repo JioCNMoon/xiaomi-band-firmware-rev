@@ -1,4 +1,4 @@
-//  @ 0xc0f1a20  (thumb)
+// FUN_0c0f1a20 @ 0xc0f1a20  (thumb)
 
 void FUN_0c0f1a20(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -16,7 +16,7 @@ void FUN_0c0f1a20(undefined4 param_1,undefined4 param_2,undefined4 param_3,int p
      (*(char *)(iVar2 + 0x35) == '\0')) {
     if (param_4 == 0) {
       uVar3 = settings_on_signal(param_3);
-      func_0x0c06b0e8(6,0x2c647a71,0x2c7439c5,0x2c64995d,uVar3);
+      FUN_0c06b0e8(6,0x2c647a71,0x2c7439c5,0x2c64995d,uVar3);
       *(undefined1 *)(iVar2 + 0x35) = 1;
       if (*(code **)(iVar2 + 0x40) != (code *)0x0) {
         (**(code **)(iVar2 + 0x40))(*(undefined4 *)(iVar1 + 0x2c));
@@ -35,7 +35,7 @@ void FUN_0c0f1a20(undefined4 param_1,undefined4 param_2,undefined4 param_3,int p
     }
     else {
       uVar3 = settings_on_signal(param_3);
-      func_0x0c06b0e8(3,0x2c647a51,0x2c7439c5,0x2c64995d,param_4,uVar3);
+      FUN_0c06b0e8(3,0x2c647a51,0x2c7439c5,0x2c64995d,param_4,uVar3);
     }
   }
   return;

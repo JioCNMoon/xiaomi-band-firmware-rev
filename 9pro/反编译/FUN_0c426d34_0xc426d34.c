@@ -1,4 +1,4 @@
-//  @ 0xc426d34  (thumb)
+// FUN_0c426d34 @ 0xc426d34  (thumb)
 
 void FUN_0c426d34(undefined4 param_1,undefined4 param_2,byte *param_3,ushort *param_4)
 
@@ -11,8 +11,8 @@ void FUN_0c426d34(undefined4 param_1,undefined4 param_2,byte *param_3,ushort *pa
   
   uStack_18 = 0;
   uStack_14 = 0;
-  func_0x0c4716d8(&uStack_18,param_1,param_2);
-  while (iVar3 = func_0x0c30e8ce(&uStack_18), iVar3 != 0) {
+  FUN_0c4716d8(&uStack_18,param_1,param_2);
+  while (iVar3 = FUN_0c30e8ce(&uStack_18), iVar3 != 0) {
     if (*(char *)(iVar3 + 3) == '\x01') {
       if ((int)((uint)*(byte *)(iVar3 + 4) << 0x1d) < 0) {
         *param_3 = *param_3 & 0xfd;
@@ -27,7 +27,7 @@ void FUN_0c426d34(undefined4 param_1,undefined4 param_2,byte *param_3,ushort *pa
         param_4[1] = uVar2;
       }
     }
-    func_0x0c070790(iVar3 + -8);
+    FUN_0c070790(iVar3 + -8);
   }
   return;
 }

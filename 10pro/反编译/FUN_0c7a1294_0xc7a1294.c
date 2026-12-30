@@ -1,4 +1,4 @@
-// FUN_0c7a1294 @ 0xc7a1294  (FUN_0c3a2658)
+// FUN_0c7a1294 @ 0xc7a1294  (thumb)
 
 int FUN_0c7a1294(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,7 +11,7 @@ int FUN_0c7a1294(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undef
   iStack_1c = 0;
   uStack_18 = param_3;
   uStack_14 = param_4;
-  iVar1 = func_0x0c7b1190(*param_1,&uStack_18,&iStack_1c);
+  iVar1 = FUN_0c7b1190(*param_1,&uStack_18,&iStack_1c);
   if (iVar1 != 0) {
     iVar1 = iStack_1c;
   }

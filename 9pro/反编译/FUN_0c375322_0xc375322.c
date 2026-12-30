@@ -1,4 +1,4 @@
-//  @ 0xc375322  (thumb)
+// FUN_0c375322 @ 0xc375322  (thumb)
 
 uint FUN_0c375322(int *param_1,int param_2)
 
@@ -40,16 +40,16 @@ uint FUN_0c375322(int *param_1,int param_2)
       iVar8 = *(int *)(param_2 + 0xc);
 code_r0x0c37538e:
       auStack_38[0] = 2;
-      fVar7 = (float)func_0x0c4882c0((float)(longlong)iVar8 / *(float *)(param_2 + 0x14));
+      fVar7 = (float)FUN_0c4882c0((float)(longlong)iVar8 / *(float *)(param_2 + 0x14));
       uVar9 = CONCAT44(uStack_30._4_4_,(int)fVar7);
-      goto LAB_0c3753a6;
+      goto code_r0x0c3753a6;
     case 4:
-      uVar9 = func_0x0c486004(*(undefined4 *)(param_2 + 8));
-      uVar10 = func_0x0c486004(*(undefined4 *)(param_2 + 0xc));
-      uVar9 = func_0x0c48632c((int)uVar9,(int)((ulonglong)uVar9 >> 0x20),(int)uVar10,
-                              (int)((ulonglong)uVar10 >> 0x20));
+      uVar9 = FUN_0c486004(*(undefined4 *)(param_2 + 8));
+      uVar10 = FUN_0c486004(*(undefined4 *)(param_2 + 0xc));
+      uVar9 = FUN_0c48632c((int)uVar9,(int)((ulonglong)uVar9 >> 0x20),(int)uVar10,
+                           (int)((ulonglong)uVar10 >> 0x20));
       auStack_38[0] = 1;
-      goto LAB_0c3753a6;
+      goto code_r0x0c3753a6;
     case 5:
       func_0x0c4349c0(auStack_38,0,0x10);
       uVar3 = *(undefined4 *)(param_2 + 0x10);
@@ -60,7 +60,7 @@ code_r0x0c37538e:
     }
     uVar9 = CONCAT44(uStack_30._4_4_,uVar3);
     auStack_38[0] = 2;
-LAB_0c3753a6:
+code_r0x0c3753a6:
     uStack_30 = uVar9;
     uVar2 = FUN_0c374c68(auStack_38,iVar4,iVar4 + 7);
 LAB_0c3753b0:

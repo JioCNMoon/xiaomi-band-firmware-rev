@@ -1,4 +1,4 @@
-//  @ 0xc0d3f38  (thumb)
+// FUN_0c0d3f38 @ 0xc0d3f38  (thumb)
 
 bool FUN_0c0d3f38(void)
 
@@ -8,11 +8,11 @@ bool FUN_0c0d3f38(void)
   
   iVar2 = *piRam200b9684;
   if (iVar2 == 0) {
-    func_0x0c06b0e8(6,0x2c63ba59,0x2c6cd062,0x2c63c42e);
+    FUN_0c06b0e8(6,0x2c63ba59,0x2c6cd062,0x2c63c42e);
     FUN_0c0d2228(0x2c63b393);
   }
   else {
-    uVar1 = func_0x0c065b16();
+    uVar1 = FUN_0c065b16();
     *(undefined2 *)(*piRam200b9684 + 200) = uVar1;
     FUN_0c0d2228(0x2c63ba22);
   }

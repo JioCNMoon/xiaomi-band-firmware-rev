@@ -1,4 +1,4 @@
-//  @ 0xc1376c2  (thumb)
+// FUN_0c1376c2 @ 0xc1376c2  (thumb)
 
 undefined4 FUN_0c1376c2(int param_1)
 
@@ -69,13 +69,13 @@ LAB_0c137616:
         if ((uVar1 == 0x20) && (unaff_r10 != 0)) {
           uVar3 = 0x2c62afaa;
 LAB_0c137878:
-          iVar2 = func_0x0c13bfb4(unaff_r7 + 0x10,uVar3,1);
+          iVar2 = FUN_0c13bfb4(unaff_r7 + 0x10,uVar3,1);
         }
         else {
-          uVar7 = on_create(uVar1,unaff_r5);
+          uVar7 = FUN_0c1337cc(uVar1,unaff_r5);
           uVar3 = (undefined4)((ulonglong)uVar7 >> 0x20);
           if (((int)uVar7 != 0) || ((uVar1 == 0x2f && (unaff_r6 != 0)))) goto LAB_0c137878;
-          iVar2 = func_0x0c13c7d0(unaff_r7 + 0x10,0x2c656491);
+          iVar2 = reinstall_app(unaff_r7 + 0x10,0x2c656491);
         }
         unaff_r5 = unaff_r5 + 1;
       } while (iVar2 == 0);

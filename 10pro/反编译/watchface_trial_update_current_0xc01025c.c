@@ -1,4 +1,4 @@
-// watchface_trial_update_current @ 0xc01025c  (FUN_0c3a2658)
+// watchface_trial_update_current @ 0xc01025c  (thumb)
 
 undefined2 *
 watchface_trial_update_current(undefined1 param_1,undefined4 param_2,undefined4 param_3)
@@ -33,7 +33,7 @@ watchface_trial_update_current(undefined1 param_1,undefined4 param_2,undefined4 
     iVar3 = (*pcRam200e0dac)(0xdc);
     puVar2[1] = iVar3;
     if (iVar3 != 0) {
-      func_0x0c010100(puVar2);
+      FUN_0c010100(puVar2);
       *(undefined4 **)(puVar1 + 0x14) = puVar2;
       goto LAB_0c010322;
     }
@@ -43,7 +43,7 @@ watchface_trial_update_current(undefined1 param_1,undefined4 param_2,undefined4 
   *(undefined4 *)(puVar1 + 0x14) = 0;
   func_0x0c0295c4(4,0x200a0881,0x200a08cf,(int)cRam2cd5489c,0x200a0881);
 LAB_0c010322:
-  func_0x0c0101f4(puVar1);
+  FUN_0c0101f4(puVar1);
   return puVar1;
 }
 

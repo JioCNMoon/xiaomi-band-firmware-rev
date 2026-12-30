@@ -1,4 +1,4 @@
-//  @ 0xc220a5c  (thumb)
+// FUN_0c220a5c @ 0xc220a5c  (thumb)
 
 void FUN_0c220a5c(undefined4 *param_1)
 
@@ -50,9 +50,9 @@ void FUN_0c220a5c(undefined4 *param_1)
       unaff_r9 = puVar6 + 1;
       unaff_r8 = unaff_r8 + 1;
       if (unaff_r6 == 7) {
-        func_0x0c1be9ee();
-        func_0x0c1bbaba();
-        func_0x0c1bbaba();
+        render_categories_list_item();
+        FUN_0c1bbaba();
+        FUN_0c1bbaba();
         return;
       }
       if (unaff_r6 != 6) break;

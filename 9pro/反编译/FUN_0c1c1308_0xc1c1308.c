@@ -1,4 +1,4 @@
-//  @ 0xc1c1308  (thumb)
+// FUN_0c1c1308 @ 0xc1c1308  (thumb)
 
 void FUN_0c1c1308(int param_1,int param_2)
 
@@ -13,7 +13,7 @@ void FUN_0c1c1308(int param_1,int param_2)
     **(short **)(param_1 + 0x10) = (short)param_2;
   }
   else {
-    func_0x0c1d97ec(2,0x2c67da26,0x16b,0x2c67e179,0x2c67da41);
+    FUN_0c1d97ec(2,0x2c67da26,0x16b,0x2c67e179,0x2c67da41);
   }
   return;
 }

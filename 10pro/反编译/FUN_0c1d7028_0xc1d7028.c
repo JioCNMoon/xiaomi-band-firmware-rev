@@ -1,0 +1,33 @@
+// FUN_0c1d7028 @ 0xc1d7028  (thumb)
+
+undefined4
+FUN_0c1d7028(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,byte *param_5)
+
+{
+  int iVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int *piVar4;
+  undefined8 uVar5;
+  
+  iVar1 = func_0x0c4c85b0(param_5);
+  if (((iVar1 != 0) && (*param_5 - 0x30 < 10)) ||
+     (iVar2 = FUN_0c1b48dc(*(undefined4 *)(param_1 + 0x10),param_5,iVar1), iVar2 == 0)) {
+    uVar5 = FUN_0c1d4b50(param_1,param_5,iVar1);
+    if ((int)((ulonglong)uVar5 >> 0x20) == 6) {
+      uVar3 = FUN_0c1c7794(param_1,0,param_3,param_4,0);
+      return uVar3;
+    }
+    iVar2 = FUN_0c1b5f30(*(undefined4 *)(param_1 + 0x10),(int)uVar5);
+  }
+  uVar3 = FUN_0c1c7794(param_1,0,param_3,param_4,iVar2);
+  if ((0xd3 < iVar2) &&
+     (piVar4 = *(int **)(*(int *)(*(int *)(param_1 + 0x10) + 0x38) + iVar2 * 4),
+     iVar1 = *piVar4 + -1, *piVar4 = iVar1, iVar1 < 1)) {
+    FUN_0c1b3ab0();
+    return uVar3;
+  }
+  return uVar3;
+}
+
+

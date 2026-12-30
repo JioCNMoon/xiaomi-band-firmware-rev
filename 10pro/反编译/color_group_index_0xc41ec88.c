@@ -1,11 +1,11 @@
-// color_group_index @ 0xc41ec88  (FUN_0c3a2658)
+// color_group_index @ 0xc41ec88  (thumb)
 
 void color_group_index(int param_1)
 
 {
-  func_0x0c130d20(4,0x2cb9055c,0x2cb91c34,0x2cd1d26c);
+  FUN_0c130d20(4,0x2cb9055c,0x2cb91c34,0x2cd1d26c);
   if (param_1 == 0) {
-    func_0x0c130d20(3,0x2cb88760,0x2cb8629c,0x2cd1d26c,0x2cbcd084);
+    FUN_0c130d20(3,0x2cb88760,0x2cb8629c,0x2cd1d26c,0x2cbcd084);
   }
   else {
     uRam2010e888 = 0;

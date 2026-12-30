@@ -1,4 +1,4 @@
-// get_cross_with_screen @ 0xc5c6490  (FUN_0c3a2658)
+// get_cross_with_screen @ 0xc5c6490  (thumb)
 
 void get_cross_with_screen(int param_1,int *param_2)
 
@@ -15,7 +15,7 @@ void get_cross_with_screen(int param_1,int *param_2)
   else {
     uVar3 = (**(code **)(*param_2 + 0x10))(param_2,&UNK_0c685941,uVar1);
   }
-  func_0x0c130d20(6,0x2cbf15ac,uVar1,uVar3);
+  FUN_0c130d20(6,0x2cbf15ac,uVar1,uVar3);
   if (param_2 != *(int **)(param_1 + 0x28)) {
     (**(code **)(**(int **)(param_1 + 0x28) + 0xc))();
     *(int **)(param_1 + 0x28) = param_2;

@@ -7,11 +7,11 @@ void min_height(byte *param_1,int param_2,int param_3,int param_4)
   byte *pbVar2;
   uint uVar3;
   
-  iVar1 = func_0x0c066682(param_3,0x2f);
+  iVar1 = FUN_0c066682(param_3,0x2f);
   if (iVar1 != 0) {
     param_3 = iVar1 + 1;
   }
-  iVar1 = func_0x0c066682(param_3,0x2e);
+  iVar1 = FUN_0c066682(param_3,0x2e);
   if (iVar1 == 0) {
     iVar1 = func_0x0c434888(param_3);
     iVar1 = iVar1 + param_3;

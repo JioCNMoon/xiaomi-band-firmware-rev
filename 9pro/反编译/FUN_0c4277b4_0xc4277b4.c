@@ -1,4 +1,6 @@
-//  @ 0xc4277b4  (thumb)
+// FUN_0c4277b4 @ 0xc4277b4  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c4277b4(void)
 
@@ -25,7 +27,7 @@ void FUN_0c4277b4(void)
        (fVar6 = ABS(fVar5), fVar6 != 3.4028235e+38 && fVar6 < 3.4028235e+38 == NAN(fVar6))) ||
       (NAN(fVar7))) ||
      (fVar7 = ABS(fVar7), fVar7 != 3.4028235e+38 && fVar7 < 3.4028235e+38 == NAN(fVar7))) {
-    func_0x0c06b0e8(3,0x2c76b87e,0x2c76b868,0x2c73f60d);
+    FUN_0c06b0e8(3,0x2c76b87e,_FUN_0c427808,0x2c73f60d);
     puVar2 = (undefined4 *)(**(code **)(*unaff_r5 + 0x18))();
     uVar3 = puVar2[1];
     uVar4 = puVar2[2];

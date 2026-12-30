@@ -1,4 +1,4 @@
-//  @ 0xc0930c0  (thumb)
+// FUN_0c0930c0 @ 0xc0930c0  (thumb)
 
 undefined4 FUN_0c0930c0(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 
@@ -9,7 +9,7 @@ undefined4 FUN_0c0930c0(int param_1,uint param_2,undefined4 param_3,undefined4 p
   bool bVar4;
   
   if ((*(uint *)(param_1 + 0x2c) & 3) != 0) {
-    func_0x0c064b8a(0x2c6246be,0x7c,0,*(uint *)(param_1 + 0x2c),param_4);
+    FUN_0c064b8a(0x2c6246be,0x7c,0,*(uint *)(param_1 + 0x2c),param_4);
   }
   FUN_0c09302e();
   if (param_2 != 0) {

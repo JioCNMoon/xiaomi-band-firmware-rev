@@ -1,4 +1,4 @@
-//  @ 0xc0cee44  (thumb)
+// FUN_0c0cee44 @ 0xc0cee44  (thumb)
 
 void FUN_0c0cee44(int param_1,int param_2,uint param_3,int param_4)
 
@@ -29,29 +29,29 @@ void FUN_0c0cee44(int param_1,int param_2,uint param_3,int param_4)
   if (param_4 == 0) {
     return;
   }
-  iVar1 = func_0x0c2ffc38(param_4,auStack_88);
+  iVar1 = maxSize(param_4,auStack_88);
   iVar4 = iStack_70;
   if (iVar1 == -1) {
-    puVar2 = (undefined4 *)func_0x0c064120();
+    puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
     uVar5 = *puVar2;
-    puVar2 = (undefined4 *)func_0x0c064120();
-    uVar3 = func_0x0c068494(*puVar2);
-    func_0x0c06b0e8(6,0x2c6a3465,uVar5,param_4,uVar3);
+    puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    uVar3 = CURL_SSLVERSION_TLSv1_3(*puVar2);
+    FUN_0c06b0e8(6,0x2c6a3465,uVar5,param_4,uVar3);
     iVar4 = 0;
   }
   if (iVar4 - 1U < 0xe1000) {
-    iVar1 = func_0x0c2fe30c(param_4,1);
+    iVar1 = clearExcept(param_4,1);
     if (iVar1 < 0) {
       uVar3 = 0x2c639228;
       goto LAB_0c0ceea0;
     }
-    iVar4 = func_0x0c2ff458(iVar1,pbRam200ba0a4,iVar4);
+    iVar4 = FUN_0c2ff458(iVar1,pbRam200ba0a4,iVar4);
     if (iVar4 < 0) {
-      func_0x0c06b0e8(6,0x2c63fda1);
-      func_0x0c2fdba4(iVar1);
+      FUN_0c06b0e8(6,0x2c63fda1);
+      FUN_0c2fdba4(iVar1);
     }
     else {
-      func_0x0c2fdba4(iVar1);
+      FUN_0c2fdba4(iVar1);
       if (pbRam200ba0a4 != (byte *)0x0) {
         uVar6 = (uint)*(ushort *)((int)puVar8 + 10);
         uVar7 = ((uint)(*(int *)pbRam200ba0a4 << 0xb) >> 0x15) + param_2 & 0xffff;
@@ -87,7 +87,7 @@ void FUN_0c0cee44(int param_1,int param_2,uint param_3,int param_4)
           }
 LAB_0c0cef3a:
           puVar8[10] = 0;
-          func_0x0c2fe1b4(*puVar8,0x2816,puVar8 + 4);
+          FUN_0c2fe1b4(*puVar8,0x2816,puVar8 + 4);
           return;
         }
         if (*(char *)((int)puVar8 + 0x1b) == ' ') {
@@ -113,11 +113,11 @@ LAB_0c0cef3a:
     uVar3 = 0x2c639212;
     iVar1 = iVar4;
 LAB_0c0ceea0:
-    func_0x0c06b0e8(6,uVar3,iVar1);
+    FUN_0c06b0e8(6,uVar3,iVar1);
   }
   uVar3 = 0x2c63fdc0;
 LAB_0c0ceea8:
-  func_0x0c06b0e8(6,uVar3);
+  FUN_0c06b0e8(6,uVar3);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc41a508  (thumb)
+// FUN_0c41a508 @ 0xc41a508  (thumb)
 
 undefined1 * FUN_0c41a508(void)
 
@@ -92,7 +92,7 @@ LAB_0c41a1b0:
         }
         *(int *)(unaff_r4 + 0x68) = iVar10;
         *(int *)(unaff_r4 + 0x5c) = (int)fVar16;
-        iVar10 = func_0x0c486a24();
+        iVar10 = FUN_0c486a24();
         if (in_stack_00000024 == 2) {
           uVar2 = iVar10 + 200;
           if (uVar2 < 400) {

@@ -12,7 +12,7 @@ undefined4 setKeepScreenOn(int param_1,undefined4 param_2,undefined1 *param_3)
   if (param_3 == (undefined1 *)0x0) {
     param_3 = auStack_60;
   }
-  iVar1 = func_0x0c428b0c(param_1 + 0x80,param_2);
+  iVar1 = addcardinfo_debug(param_1 + 0x80,param_2);
   if (iVar1 == 0) {
     uVar3 = 0xffffffff;
   }

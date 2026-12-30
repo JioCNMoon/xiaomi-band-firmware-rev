@@ -1,0 +1,63 @@
+// FUN_0c19278c @ 0xc19278c  (thumb)
+
+undefined4 FUN_0c19278c(int *param_1,int param_2,undefined4 param_3,undefined1 param_4)
+
+{
+  char cVar1;
+  int iVar2;
+  int *unaff_r4;
+  int unaff_r7;
+  
+  *(undefined1 *)((int)param_1 + 0x67) = param_4;
+  *(undefined1 *)((int)param_1 + 0x69) = *(undefined1 *)(param_2 + 0x6b);
+  *(short *)((int)param_1 + 0x6a) = (short)*(undefined4 *)(param_2 + 0xb4);
+  iVar2 = *param_1;
+  cVar1 = *(char *)((int)param_1 + *(int *)(iVar2 + -0xc) + 0x530);
+  if (cVar1 != '\0') {
+    cVar1 = '\x01';
+  }
+  *(char *)(param_1 + 0x1b) = cVar1;
+  *(undefined4 *)((int)param_1 + 0x6d) = *(undefined4 *)(param_2 + 0x70);
+  *(undefined4 *)((int)param_1 + 0x71) = *(undefined4 *)(param_2 + 0x74);
+  *(undefined4 *)((int)param_1 + 0x75) = *(undefined4 *)(param_2 + 0x78);
+  *(undefined4 *)((int)param_1 + 0x79) = *(undefined4 *)(param_2 + 0x7c);
+  *(undefined4 *)((int)param_1 + 0x7d) = *(undefined4 *)(param_2 + 0x80);
+  *(undefined4 *)((int)param_1 + 0x81) =
+       *(undefined4 *)((int)param_1 + *(int *)(iVar2 + -0xc) + 0x514);
+  *(short *)((int)param_1 + 0x85) =
+       (short)*(undefined4 *)((int)param_1 + *(int *)(iVar2 + -0xc) + 0x51c);
+  *(undefined4 *)((int)param_1 + 0x87) =
+       *(undefined4 *)((int)param_1 + *(int *)(iVar2 + -0xc) + 0x518);
+  *(undefined4 *)((int)param_1 + 0x8b) =
+       *(undefined4 *)((int)param_1 + *(int *)(iVar2 + -0xc) + 0x524);
+  *(undefined1 *)((int)param_1 + 0x8f) =
+       *(undefined1 *)((int)param_1 + *(int *)(iVar2 + -0xc) + 0x530);
+  *(undefined2 *)(param_1 + 0x24) = *(undefined2 *)(param_2 + 0xa2);
+  *(char *)((int)param_1 + 0xa1) =
+       (0.0 < *(float *)(param_2 + 0xb0)) * (char)(int)*(float *)(param_2 + 0xb0);
+  *(undefined1 *)((int)param_1 + 0x92) = *(undefined1 *)(param_2 + 0xa4);
+  *(undefined1 *)(param_1 + 0x26) = *(undefined1 *)(param_2 + 0xa5);
+  *(undefined2 *)((int)param_1 + 0x99) = *(undefined2 *)(param_2 + 0xb8);
+  *(undefined2 *)((int)param_1 + 0x9b) = *(undefined2 *)(param_2 + 0xba);
+  *(undefined2 *)((int)param_1 + 0x9d) = *(undefined2 *)(param_2 + 0xbc);
+  *(undefined2 *)((int)param_1 + 0x9f) = *(undefined2 *)(param_2 + 0xbe);
+  *(undefined4 *)((int)param_1 + 0x93) = *(undefined4 *)(param_2 + 0xa8);
+  *(char *)((int)param_1 + 0x97) =
+       (0.0 < *(float *)(param_2 + 0xac)) * (char)(int)*(float *)(param_2 + 0xac);
+  (**(code **)(iVar2 + 0x10))();
+  iVar2 = FUN_0c1895bc((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 0x2c,unaff_r4 + 7,0x8b);
+  if (iVar2 != 0x8b) {
+    *(undefined4 *)(unaff_r7 + 4) =
+         *(undefined4 *)((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 0x540);
+    nfc_app_bridge_sem_timedwait();
+    FUN_0c06b0e8(3,0x2c6731e9,0x2c670e35,*(undefined4 *)(unaff_r7 + 4));
+  }
+  *(uint *)((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 0xcc) =
+       *(uint *)((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 0xcc) & 0xff000000 |
+       *(uint *)((int)unaff_r4 + 0x2e) & 0xffffff;
+  app_watchface_get_support_data_cb((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 0x2c);
+  FUN_0c189714((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 4);
+  return 1;
+}
+
+

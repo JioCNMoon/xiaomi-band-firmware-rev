@@ -1,4 +1,4 @@
-//  @ 0xc35f45c  (thumb)
+// FUN_0c35f45c @ 0xc35f45c  (thumb)
 
 void FUN_0c35f45c(int param_1,int param_2,int param_3)
 
@@ -27,7 +27,7 @@ void FUN_0c35f45c(int param_1,int param_2,int param_3)
       if (0xfffffff4 < uVar6) {
         *piVar5 = param_3 + 1;
       }
-      uVar7 = func_0x0c15e46c(uVar4,param_2,piVar5,uVar6,0,3,0,0);
+      uVar7 = sport_set_algo_stop_args(uVar4,param_2,piVar5,uVar6,0,3,0,0);
       iVar1 = (int)((ulonglong)uVar7 >> 0x20);
       FUN_0c35baf8(uVar4,iVar1,piVar5,uVar6);
       uVar2 = extraout_r1;
@@ -39,7 +39,7 @@ void FUN_0c35f45c(int param_1,int param_2,int param_3)
       FUN_0c35baf8(uVar4,extraout_r1_01,puVar3[4],puVar3[5]);
       FUN_0c35baf8(uVar4,extraout_r1_02,puVar3[2],puVar3[3]);
     }
-    func_0x0c070790(puVar3);
+    FUN_0c070790(puVar3);
   }
   return;
 }

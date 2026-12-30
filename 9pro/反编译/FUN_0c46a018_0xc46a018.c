@@ -1,4 +1,4 @@
-//  @ 0xc46a018  (thumb)
+// FUN_0c46a018 @ 0xc46a018  (thumb)
 
 undefined4 FUN_0c46a018(int param_1,byte *param_2,int param_3)
 

@@ -1,11 +1,11 @@
-// FUN_0c4cfc48 @ 0xc4cfc48  (FUN_0c3a2658)
+// FUN_0c4cfc48 @ 0xc4cfc48  (thumb)
 
 void FUN_0c4cfc48(void)
 
 {
   uint uVar1;
   
-  func_0x0c130d20(6,0x2cbb51f4,0x2cb7aa24,0x2cd28f24);
+  FUN_0c130d20(6,0x2cbb51f4,0x2cb7aa24,0x2cd28f24);
   uVar1 = uRam2011499c;
   uRam201149a4 = 0;
   uRam2011499c = uRam2011499c & 0xffffff00;

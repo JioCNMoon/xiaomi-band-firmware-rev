@@ -1,4 +1,4 @@
-//  @ 0xc4051b0  (thumb)
+// FUN_0c4051b0 @ 0xc4051b0  (thumb)
 
 void FUN_0c4051b0(void)
 
@@ -7,7 +7,7 @@ void FUN_0c4051b0(void)
   int unaff_r4;
   undefined4 unaff_s18;
   
-  iVar1 = func_0x0c3fc3c0(*(undefined4 *)(unaff_r4 + 0x184),0);
+  iVar1 = FUN_0c3fc3c0(*(undefined4 *)(unaff_r4 + 0x184),0);
   if (iVar1 == 0) {
     if ((int)((uint)(*(float *)(unaff_r4 + 0x54) < 4.0) << 0x1f) < 0) {
       *(float *)(unaff_r4 + 0x180) = *(float *)(unaff_r4 + 0x54);

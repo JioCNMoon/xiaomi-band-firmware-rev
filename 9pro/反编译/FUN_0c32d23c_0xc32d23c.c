@@ -1,4 +1,4 @@
-//  @ 0xc32d23c  (thumb)
+// FUN_0c32d23c @ 0xc32d23c  (thumb)
 
 void FUN_0c32d23c(undefined4 param_1,undefined4 param_2,char *param_3)
 
@@ -37,12 +37,12 @@ void FUN_0c32d23c(undefined4 param_1,undefined4 param_2,char *param_3)
   if (*(int *)(iVar1 + 8) << 0x1d < 0) {
     iVar6 = FUN_0c323c48(iVar1);
     if (iVar6 == 0) {
-      func_0x0c42690c(iVar1,auStack_2c);
+      FUN_0c42690c(iVar1,auStack_2c);
     }
     goto LAB_0c32d390;
   }
   if (param_3[8] == '\0') {
-    pcVar2 = (char *)func_0x0c071170(0x1b);
+    pcVar2 = (char *)FUN_0c071170(0x1b);
     func_0x0c4349c0(pcVar2,0,0x1b);
     cVar4 = *param_3;
     *pcVar2 = cVar4;
@@ -52,13 +52,13 @@ void FUN_0c32d23c(undefined4 param_1,undefined4 param_2,char *param_3)
     }
     pcVar2[9] = '\x01';
     if (param_3[9] == '\x01') {
-      iVar6 = func_0x0c310bd4(8);
+      iVar6 = FUN_0c310bd4(8);
       if (iVar6 != 0) {
         cVar4 = '\x02';
         goto LAB_0c32d3b2;
       }
     }
-    else if ((param_3[9] == '\x02') && (iVar6 = func_0x0c310bd4(0xb), iVar6 != 0)) {
+    else if ((param_3[9] == '\x02') && (iVar6 = FUN_0c310bd4(0xb), iVar6 != 0)) {
       cVar4 = '\x04';
 LAB_0c32d3b2:
       pcVar2[9] = cVar4;
@@ -82,17 +82,17 @@ LAB_0c32d3b2:
     pcVar2[0x19] = (char)*(undefined2 *)(param_3 + 0x18);
     iVar6 = *(int *)*puRam200d4e84;
     if (iVar6 == 0) {
-      func_0x0c070790(pcVar2);
+      FUN_0c070790(pcVar2);
     }
     else {
       if (*(int *)(iVar6 + 0x13c) != 0) {
-        func_0x0c070790();
+        FUN_0c070790();
       }
       if (*pcVar2 == '\0') {
         func_0x0c4349f0(auStack_34,pcVar2 + 3,6);
         cStack_2e = pcVar2[2];
         uStack_2d = 1;
-        iVar3 = func_0x0c3157a4(auStack_34);
+        iVar3 = FUN_0c3157a4(auStack_34);
         if (iVar3 != 0) {
           func_0x0c4349f0(pcVar2 + 3,iVar3 + 0x40,6);
           pcVar2[2] = *(byte *)(iVar3 + 0x46) & 1;
@@ -103,13 +103,13 @@ LAB_0c32d3b2:
   }
   *(uint *)(iVar1 + 8) = *(uint *)(iVar1 + 8) | 0x4000;
   if (*param_3 == '\0') {
-    func_0x0c4268cc(auStack_2c);
+    weather_flag_read_data(auStack_2c);
   }
   else {
-    func_0x0c316170(0,0x4004);
+    FUN_0c316170(0,0x4004);
   }
 LAB_0c32d390:
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

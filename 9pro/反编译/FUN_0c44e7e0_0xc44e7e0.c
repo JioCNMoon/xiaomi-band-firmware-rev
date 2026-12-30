@@ -1,4 +1,4 @@
-//  @ 0xc44e7e0  (thumb)
+// FUN_0c44e7e0 @ 0xc44e7e0  (thumb)
 
 undefined4 FUN_0c44e7e0(int param_1,int param_2,int param_3,undefined4 param_4)
 
@@ -23,14 +23,14 @@ undefined4 FUN_0c44e7e0(int param_1,int param_2,int param_3,undefined4 param_4)
     goto LAB_0c44e810;
   }
   if ((char)piRam200bbd08[0x99] == '\r') {
-    iVar3 = func_0x0c10e38c();
+    iVar3 = crate_scene_list_page();
 LAB_0c44e85c:
     if (iVar3 != 0) {
       return 0xff;
     }
   }
   else if ((char)piRam200bbd08[0x99] == '!') {
-    iVar3 = func_0x0c10e38c();
+    iVar3 = crate_scene_list_page();
     goto LAB_0c44e85c;
   }
   iVar4 = piRam200bbd08[1];
@@ -50,7 +50,7 @@ LAB_0c44e810:
     func_0x0c4349c0(piVar1 + 0x93,0,0x18,2,param_4);
     piVar1 = piRam200bbd08;
     *(undefined1 *)((int)piRam200bbd08 + 0x261) = 1;
-    uVar2 = func_0x0c112634(piVar1,3);
+    uVar2 = FUN_0c112634(piVar1,3);
     return uVar2;
   }
   return 0xff;

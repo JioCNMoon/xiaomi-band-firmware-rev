@@ -1,4 +1,4 @@
-//  @ 0xc374f54  (thumb)
+// FUN_0c374f54 @ 0xc374f54  (thumb)
 
 void FUN_0c374f54(int param_1,undefined4 param_2,undefined4 param_3,uint param_4)
 
@@ -39,7 +39,7 @@ void FUN_0c374f54(int param_1,undefined4 param_2,undefined4 param_3,uint param_4
     iVar5 = 0;
   }
   while (iVar7 != iVar5) {
-    func_0x0c472672(iVar7);
+    FUN_0c472672(iVar7);
     iVar7 = iVar7 + 0x30;
     if (iVar7 - *piVar9 == 0xff0) {
       iVar7 = piVar9[1];
@@ -50,7 +50,7 @@ void FUN_0c374f54(int param_1,undefined4 param_2,undefined4 param_3,uint param_4
   while( true ) {
     uVar2 = *(int *)(param_1 + 8) - (int)*(undefined4 **)(param_1 + 4);
     if (uVar2 < 9) break;
-    func_0x0c4908d4(**(undefined4 **)(param_1 + 4),0xff0);
+    FUN_0c4908d4(**(undefined4 **)(param_1 + 4),0xff0);
     *(int *)(param_1 + 4) = *(int *)(param_1 + 4) + 4;
   }
   if (uVar2 == 4) {

@@ -1,4 +1,4 @@
-// wrist_state_cb @ 0xc9ee69c  (FUN_0c3a2658)
+// wrist_state_cb @ 0xc9ee69c  (thumb)
 
 void wrist_state_cb(undefined4 param_1)
 

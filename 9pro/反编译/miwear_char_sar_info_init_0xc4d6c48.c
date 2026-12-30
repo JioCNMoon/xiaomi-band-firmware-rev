@@ -15,7 +15,7 @@ miwear_char_sar_info_init
   }
   iVar1 = FUN_0c4ca1c8(0x2c7b6c38);
   if (iVar1 != 0) {
-    func_0x0c0ec318(0x2c7b6e28);
+    draw_alipay_select_list(0x2c7b6e28);
   }
   *param_7 = 1;
   *param_5 = param_6;

@@ -1,4 +1,4 @@
-// __promise_rejection_tracker @ 0xc113ba8  (FUN_0c3a2658)
+// __promise_rejection_tracker @ 0xc113ba8  (thumb)
 
 undefined4 __promise_rejection_tracker(int param_1,undefined4 param_2,undefined4 *param_3)
 
@@ -17,7 +17,7 @@ undefined4 __promise_rejection_tracker(int param_1,undefined4 param_2,undefined4
   undefined8 uStack_20;
   undefined8 uStack_18;
   
-  iVar1 = func_0x0c12332c(*(undefined4 *)(*(int *)(param_1 + 0x18) + 8),param_2,&uStack_58);
+  iVar1 = FUN_0c12332c(*(undefined4 *)(*(int *)(param_1 + 0x18) + 8),param_2,&uStack_58);
   if (-1 < iVar1) {
     func_0x0c4c8980((int)param_3 + 6,0,0x62);
     *(undefined8 *)(param_3 + 8) = uStack_38;
@@ -33,7 +33,7 @@ undefined4 __promise_rejection_tracker(int param_1,undefined4 param_2,undefined4
     param_3[6] = uStack_40;
     return 0;
   }
-  uVar2 = func_0x0c1143e0();
+  uVar2 = trans_service_info_frame();
   return uVar2;
 }
 

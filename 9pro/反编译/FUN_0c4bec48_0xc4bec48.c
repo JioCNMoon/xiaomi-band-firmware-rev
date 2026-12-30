@@ -1,4 +1,4 @@
-//  @ 0xc4bec48  (thumb)
+// FUN_0c4bec48 @ 0xc4bec48  (thumb)
 
 void FUN_0c4bec48(undefined4 param_1,undefined4 param_2,int param_3,uint param_4,int param_5,
                  int param_6,int param_7,undefined1 *param_8,int param_9)
@@ -43,10 +43,10 @@ void FUN_0c4bec48(undefined4 param_1,undefined4 param_2,int param_3,uint param_4
         uVar5 = param_1;
       }
       else {
-        func_0x0c068300(auStack_a8,0x2c688777,uVar1);
+        FUN_0c068300(auStack_a8,0x2c688777,uVar1);
         uVar5 = param_2;
       }
-      func_0x0c0665b6(uVar5,auStack_a8);
+      FUN_0c0665b6(uVar5,auStack_a8);
     }
     param_8 = param_8 + 0x20;
   } while (param_8 != puVar6);

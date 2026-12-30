@@ -1,4 +1,4 @@
-// lu_osahs @ 0xc1ba5bc  (FUN_0c3a2658)
+// lu_osahs @ 0xc1ba5bc  (thumb)
 
 void lu_osahs(int param_1,undefined4 param_2,int param_3,undefined4 param_4)
 
@@ -32,10 +32,10 @@ void lu_osahs(int param_1,undefined4 param_2,int param_3,undefined4 param_4)
             *(undefined1 *)(param_1 + 0x68) = 1;
             while (param_1 + 0x58 != iVar2) {
               if (*(int *)(iVar2 + -8) != 0) {
-                func_0x0c124180(0x2cb3a3ec,0x1604,0,*(int *)(iVar2 + -8),param_4);
+                FUN_0c124180(0x2cb3a3ec,0x1604,0,*(int *)(iVar2 + -8),param_4);
                 break;
               }
-              func_0x0c1b9d48(param_1,iVar2 + -8);
+              FUN_0c1b9d48(param_1,iVar2 + -8);
               iVar2 = *(int *)(param_1 + 0x5c);
             }
             *(undefined1 *)(param_1 + 0x68) = 0;

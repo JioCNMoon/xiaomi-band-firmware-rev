@@ -25,11 +25,11 @@ void angle_range(void)
   cVar1 = *(char *)(unaff_r4 + 0x68);
   *(float *)(unaff_r7 + 0x94) = (float)unaff_r5;
   *(byte *)(unaff_r7 + 0x89) = *(byte *)(unaff_r7 + 0x89) & 0xfb | (cVar1 == '\x01') << 2;
-  uVar2 = func_0x0c1e7c98(2,unaff_r7 + 0x78);
+  uVar2 = FUN_0c1e7c98(2,unaff_r7 + 0x78);
   *(undefined4 *)(unaff_r7 + 4) = uVar2;
-  uVar2 = func_0x0c1d9b80();
-  func_0x0c066740(uVar2,*(undefined4 *)(unaff_r7 + 4));
-  iVar3 = func_0x0c1ea444(uVar2,2,unaff_r7 + 0x14,unaff_r7 + 0x78);
+  uVar2 = FUN_0c1d9b80();
+  FUN_0c066740(uVar2,*(undefined4 *)(unaff_r7 + 4));
+  iVar3 = FUN_0c1ea444(uVar2,2,unaff_r7 + 0x14,unaff_r7 + 0x78);
   func_0x0c4349c0(unaff_r7 + 0x4c,0,0x14);
   *(undefined1 *)(unaff_r7 + 0x54) = 0xff;
   *(undefined1 *)(unaff_r7 + 0x4c) = 1;
@@ -48,7 +48,7 @@ void angle_range(void)
   *(undefined4 *)(unaff_r7 + 0x30) = *(undefined4 *)(unaff_r7 + 8);
   *(undefined4 *)(unaff_r7 + 0x34) = uVar4;
   if ((*(int *)(unaff_r4 + 0x24) == 0) ||
-     (iVar5 = func_0x0c1c1c78(*(int *)(unaff_r4 + 0x24),0), iVar5 == 0)) {
+     (iVar5 = FUN_0c1c1c78(*(int *)(unaff_r4 + 0x24),0), iVar5 == 0)) {
     *(undefined1 *)(unaff_r7 + 0x4c) = 0;
   }
   else {
@@ -59,8 +59,8 @@ void angle_range(void)
     *(int *)(unaff_r7 + 0x58) = unaff_r7 + 0x2c;
     *(int *)(unaff_r7 + 0x2c) = unaff_r7 + 0x20;
   }
-  func_0x0c1ebecc(uVar2,(int)(short)(iVar3 << 2),unaff_r7 + 0x4c,unaff_r7 + 0x38);
-  func_0x0c1d99dc(uVar2);
+  FUN_0c1ebecc(uVar2,(int)(short)(iVar3 << 2),unaff_r7 + 0x4c,unaff_r7 + 0x38);
+  FUN_0c1d99dc(uVar2);
   return;
 }
 

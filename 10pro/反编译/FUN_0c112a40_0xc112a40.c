@@ -1,4 +1,4 @@
-// FUN_0c112a40 @ 0xc112a40  (FUN_0c3a2658)
+// FUN_0c112a40 @ 0xc112a40  (thumb)
 
 uint FUN_0c112a40(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
 

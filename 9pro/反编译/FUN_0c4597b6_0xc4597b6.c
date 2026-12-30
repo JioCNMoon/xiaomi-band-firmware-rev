@@ -1,4 +1,4 @@
-//  @ 0xc4597b6  (thumb)
+// FUN_0c4597b6 @ 0xc4597b6  (thumb)
 
 int FUN_0c4597b6(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -7,9 +7,9 @@ int FUN_0c4597b6(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefi
   int iVar2;
   int iVar3;
   
-  iVar2 = func_0x0c1ba2b8(param_1,0,param_3,param_4,param_4);
-  sVar1 = func_0x0c1ba6ac(param_1,0);
-  iVar3 = func_0x0c1ba74a(param_1,0);
+  iVar2 = FUN_0c1ba2b8(param_1,0,param_3,param_4,param_4);
+  sVar1 = FUN_0c1ba6ac(param_1,0);
+  iVar3 = FUN_0c1ba74a(param_1,0);
   if (iVar3 << 0x1d < 0) {
     iVar2 = (int)(short)((short)iVar2 + sVar1);
   }

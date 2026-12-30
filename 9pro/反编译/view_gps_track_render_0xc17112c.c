@@ -28,7 +28,7 @@ undefined4 view_gps_track_render(undefined4 param_1)
       return 0;
     }
   }
-  uVar1 = func_0x0c14d222(param_1,0x2c66366f);
+  uVar1 = FUN_0c14d222(param_1,0x2c66366f);
   return uVar1;
 }
 

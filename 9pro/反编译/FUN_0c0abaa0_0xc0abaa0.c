@@ -1,4 +1,4 @@
-//  @ 0xc0abaa0  (thumb)
+// FUN_0c0abaa0 @ 0xc0abaa0  (thumb)
 
 uint FUN_0c0abaa0(int *param_1,undefined4 param_2,uint param_3)
 
@@ -14,10 +14,10 @@ uint FUN_0c0abaa0(int *param_1,undefined4 param_2,uint param_3)
   else if (((*(char *)(*param_1 + 5) != '\x01') ||
            ((uVar1 = FUN_0c0a528c(), uVar1 == 0 &&
             (((param_1[0x10] == 0 || (*(char *)(param_1[0x10] + 9) != '\x01')) ||
-             (uVar1 = func_0x0c0a9e9c(param_1), uVar1 == 0)))))) &&
+             (uVar1 = FUN_0c0a9e9c(param_1), uVar1 == 0)))))) &&
           ((uVar1 = lv_draw_label(param_1), uVar1 == 0xffff9500 || (uVar1 == 0)))) {
     if (param_1[1] == 0x1c) goto LAB_0c0abadc;
-    uVar1 = func_0x0c0b253c(param_1);
+    uVar1 = FUN_0c0b253c(param_1);
 LAB_0c0abad4:
     if (uVar1 == 0xffff9500) goto LAB_0c0abadc;
 LAB_0c0abada:
@@ -48,7 +48,7 @@ LAB_0c0abadc:
           }
           if (((code *)param_1[0x17] != (code *)0x0) &&
              (iVar2 = (*(code *)param_1[0x17])(param_1[0x15]), iVar2 == -1)) {
-            FUN_0c0a50c4(param_1,*(undefined4 *)(*param_1 + 0xb4));
+            ActSlpView(param_1,*(undefined4 *)(*param_1 + 0xb4));
           }
           uVar1 = FUN_0c0aa470(param_1,1);
           if ((uVar1 != 0) ||
@@ -73,7 +73,7 @@ LAB_0c0abadc:
 LAB_0c0abbda:
             if ((*(char *)(iVar2 + 0xc) == '\0') ||
                ((param_1[0x41] == 0 && (*(char *)(iVar2 + 7) == '\0')))) {
-              uVar1 = func_0x0c0aa374(param_1,1,100);
+              uVar1 = FUN_0c0aa374(param_1,1,100);
               goto LAB_0c0abada;
             }
             uVar1 = (uint)*(ushort *)(iVar2 + 4);
@@ -84,7 +84,7 @@ LAB_0c0abbda:
             if (bVar4) {
               param_1[2] = uVar1;
             }
-            uVar1 = func_0x0c0b3fcc(param_1);
+            uVar1 = FUN_0c0b3fcc(param_1);
             goto LAB_0c0abad4;
           }
           if (*(char *)param_1[0x1e] == '\0') {
@@ -109,10 +109,10 @@ LAB_0c0abbc0:
         }
         param_1[0x1f] = param_1[0x1e];
         if (0x1b < param_1[1]) {
-          FUN_0c0a50c4(param_1,0);
+          ActSlpView(param_1,0);
         }
       } while ((*(char *)(*param_1 + 4) != '\x01') || (param_1[2] != 3));
-      uVar1 = func_0x0c0b0630(param_1);
+      uVar1 = FUN_0c0b0630(param_1);
     } while( true );
   }
   return uVar1;

@@ -19,7 +19,7 @@ void on_clear_all_clicked(int param_1)
     uVar3 = 0x2c6509df;
     uVar2 = 0x2c650961;
   }
-  func_0x0c06b0e8(3,uVar2,0x2c653808,uVar3);
+  FUN_0c06b0e8(3,uVar2,0x2c653808,uVar3);
   return;
 }
 

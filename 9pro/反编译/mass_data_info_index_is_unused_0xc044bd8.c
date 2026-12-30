@@ -7,7 +7,7 @@ void mass_data_info_index_is_unused
   uint uVar1;
   int iVar2;
   
-  uVar1 = func_0x0c06f898(param_1 + 0xc);
+  uVar1 = FUN_0c06f898(param_1 + 0xc);
   if (uVar1 < 0x1d) {
     iVar2 = *(int *)(param_1 + 0x18) + uVar1;
   }
@@ -15,7 +15,7 @@ void mass_data_info_index_is_unused
     iVar2 = *(int *)(param_1 + 0x18) + 0x1c;
   }
   *(int *)(param_1 + 0x18) = iVar2;
-  func_0x0c2fa58c(param_1 + 4,1,4,iVar2,param_4);
+  FUN_0c2fa58c(param_1 + 4,1,4,iVar2,param_4);
   return;
 }
 

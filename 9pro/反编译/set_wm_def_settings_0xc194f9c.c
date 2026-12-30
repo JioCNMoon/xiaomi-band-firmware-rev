@@ -23,7 +23,7 @@ void set_wm_def_settings(undefined4 param_1,undefined4 param_2,undefined4 param_
   if (*(short *)(unaff_r4 + 0x633) == 0) {
     pillar_refresh();
   }
-  alarm_cb();
+  FUN_0c194e00();
   return;
 }
 

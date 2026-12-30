@@ -1,4 +1,4 @@
-// FUN_0c0f023c @ 0xc0f023c  (FUN_0c3a2658)
+// FUN_0c0f023c @ 0xc0f023c  (thumb)
 
 int FUN_0c0f023c(int param_1,int *param_2,undefined4 param_3,int param_4)
 
@@ -25,9 +25,9 @@ int FUN_0c0f023c(int param_1,int *param_2,undefined4 param_3,int param_4)
   
   if ((param_1 == 0) && (param_2 == (int *)0x0)) {
     piVar3 = param_2;
-    func_0x0c124180(0x2cb255bc,0x45,0);
+    FUN_0c124180(0x2cb255bc,0x45,0);
 LAB_0c0f02d0:
-    uVar4 = func_0x0c124180(0x2cb255bc,0x62);
+    uVar4 = FUN_0c124180(0x2cb255bc,0x62);
     coprocessor_storelong(0xc,in_cr2,(int)uVar4 + -0x32c);
     auStack_38[unaff_r5] = (char)uVar4;
     *(char *)((int)param_2 + param_4) = (char)param_1;
@@ -36,16 +36,16 @@ LAB_0c0f02d0:
     iStack_4c = unaff_r5;
     piStack_48 = param_2;
     puStack_44 = auStack_38;
-    func_0x0c0fa00c();
-    iVar2 = func_0x0c0fa908((int)uVar4,piVar3,&iStack_54);
+    FUN_0c0fa00c();
+    iVar2 = FUN_0c0fa908((int)uVar4,piVar3,&iStack_54);
     if (-1 < iVar2) {
       *(int *)(iStack_54 + 0x10) = (int)((ulonglong)uVar4 >> 0x20);
       *(ushort *)(iStack_54 + 0xe) = *(ushort *)(iStack_54 + 0xe) & 0xfff0 | 7;
       *(int *)(iStack_54 + 0x18) = param_4;
-      func_0x0c0fa02c();
+      HQDqD();
       return 0;
     }
-    func_0x0c0fa02c();
+    HQDqD();
     return iVar2;
   }
   iStack_30 = 0;
@@ -55,10 +55,10 @@ LAB_0c0f02d0:
   iStack_20 = 0;
   uStack_1c = 0;
   iStack_34 = param_1;
-  iVar1 = func_0x0c0fa06c(&iStack_34);
+  iVar1 = FUN_0c0fa06c(&iStack_34);
   iVar2 = iStack_30;
   if (iVar1 < 0) {
-    func_0x0c130d20(3,0x2cb254f4,0x2ccbed40,param_1);
+    FUN_0c130d20(3,0x2cb254f4,0x2ccbed40,param_1);
     iVar2 = -2;
   }
   else {
@@ -69,20 +69,20 @@ LAB_0c0f02d0:
       if (piVar3 != (int *)0x0) {
         *param_2 = iStack_30;
         if (iStack_20 != 0) {
-          func_0x0c138ff8();
+          aod_alarm_cb();
         }
         return 0;
       }
       goto LAB_0c0f02d0;
     }
-    func_0x0c130d20(3,0x2cb255e8,0x2ccbed40,param_1);
-    func_0x0c0fa7e4(iVar2);
+    FUN_0c130d20(3,0x2cb255e8,0x2ccbed40,param_1);
+    FUN_0c0fa7e4(iVar2);
     iVar2 = -0xf;
   }
   if (iStack_20 == 0) {
     return iVar2;
   }
-  func_0x0c138ff8();
+  aod_alarm_cb();
   return iVar2;
 }
 

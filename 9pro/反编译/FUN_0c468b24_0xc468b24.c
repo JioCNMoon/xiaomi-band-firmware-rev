@@ -1,4 +1,4 @@
-//  @ 0xc468b24  (thumb)
+// FUN_0c468b24 @ 0xc468b24  (thumb)
 
 void FUN_0c468b24(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -8,7 +8,7 @@ void FUN_0c468b24(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   code *pcVar3;
   int *piVar4;
   
-  iVar1 = func_0x0c3ca5ac(0xffffffff);
+  iVar1 = FUN_0c3ca5ac(0xffffffff);
   piVar4 = (int *)iVar1;
   while ((piVar4 != (int *)0x0 &&
          ((pcVar3 = (code *)piVar4[0x1a], pcVar3 == (code *)0x0 ||

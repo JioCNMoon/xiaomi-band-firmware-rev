@@ -1,4 +1,4 @@
-//  @ 0xc36272c  (thumb)
+// FUN_0c36272c @ 0xc36272c  (thumb)
 
 void FUN_0c36272c(void)
 
@@ -16,7 +16,7 @@ void FUN_0c36272c(void)
   uStack00000008 = 1;
   unaff_r7[2] = unaff_r9;
   unaff_r7[3] = unaff_r8;
-  uVar1 = func_0x0c15e46c();
+  uVar1 = sport_set_algo_stop_args();
   if ((int)((ulonglong)uVar1 >> 0x20) == 6) {
     *unaff_r7 = 6;
     unaff_r7[1] = (int)uVar1;

@@ -1,4 +1,4 @@
-//  @ 0xc1b1324  (thumb)
+// FUN_0c1b1324 @ 0xc1b1324  (thumb)
 
 void FUN_0c1b1324(int *param_1)
 
@@ -14,8 +14,8 @@ void FUN_0c1b1324(int *param_1)
     param_1[2] = 0;
     while (param_1 != piVar2) {
       piVar1 = (int *)piVar2[1];
-      func_0x0c4749bc(piVar2 + 2);
-      func_0x0c4908d4(piVar2,0x2c);
+      FUN_0c4749bc(piVar2 + 2);
+      FUN_0c4908d4(piVar2,0x2c);
       piVar2 = piVar1;
     }
   }

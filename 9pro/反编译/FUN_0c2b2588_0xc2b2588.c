@@ -1,4 +1,4 @@
-//  @ 0xc2b2588  (thumb)
+// FUN_0c2b2588 @ 0xc2b2588  (thumb)
 
 void FUN_0c2b2588(void)
 
@@ -30,7 +30,7 @@ LAB_0c2b2532:
     while( true ) {
       *(short *)(unaff_r7 + 0x36) = in_r3 + *(short *)(unaff_r7 + 0x32) + -1;
       unaff_r10 = unaff_r10 + 1;
-      func_0x0c1c1a90();
+      inquire_list_num();
       if (*(uint *)(unaff_r4 + 0x5a0) <= (uint)unaff_r10) {
         return;
       }
@@ -38,13 +38,13 @@ LAB_0c2b2532:
       iVar4 = unaff_r4 + iVar6;
       uVar5 = *(uint *)(iVar4 + 4);
       *(uint *)(unaff_r7 + 0x14) = uVar5;
-      uVar7 = func_0x0c486984(uVar5 - *(uint *)(unaff_r7 + 8),
-                              -*(int *)(unaff_r7 + 4) - (uint)(uVar5 < *(uint *)(unaff_r7 + 8)),0x3c
-                              ,0);
+      uVar7 = FUN_0c486984(uVar5 - *(uint *)(unaff_r7 + 8),
+                           -*(int *)(unaff_r7 + 4) - (uint)(uVar5 < *(uint *)(unaff_r7 + 8)),0x3c,0)
+      ;
       lVar2 = (uVar7 & 0xffffffff) * (ulonglong)unaff_r8;
-      sVar3 = func_0x0c486984((int)lVar2,
-                              unaff_r8 * (int)(uVar7 >> 0x20) + (int)uVar7 * ((int)unaff_r8 >> 0x1f)
-                              + (int)((ulonglong)lVar2 >> 0x20),*(undefined4 *)(unaff_r7 + 0x1c),0);
+      sVar3 = FUN_0c486984((int)lVar2,
+                           unaff_r8 * (int)(uVar7 >> 0x20) + (int)uVar7 * ((int)unaff_r8 >> 0x1f) +
+                           (int)((ulonglong)lVar2 >> 0x20),*(undefined4 *)(unaff_r7 + 0x1c),0);
       sVar3 = sVar3 + (short)*(undefined4 *)(unaff_r7 + 0xc);
       iVar4 = *(int *)(iVar4 + 8);
       *(short *)(unaff_r7 + 0x30) = sVar3;

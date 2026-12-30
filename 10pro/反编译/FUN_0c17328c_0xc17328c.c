@@ -1,7 +1,6 @@
-// FUN_0c17328c @ 0xc17328c  (FUN_0c3a2658)
+// FUN_0c17328c @ 0xc17328c  (thumb)
 
-uint FUN_0c17328c
-               (int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+uint FUN_0c17328c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
   undefined4 uVar1;
@@ -15,7 +14,7 @@ uint FUN_0c17328c
   uVar1 = 0x2b5;
   uVar2 = 0x2cccfd8e;
   while( true ) {
-    param_1 = func_0x0c124180(0x2ccdaf81,uVar1,uVar2);
+    param_1 = FUN_0c124180(0x2ccdaf81,uVar1,uVar2);
 LAB_0c1732a4:
     puVar3 = *(uint **)(param_1 * 0xc + 0x2ccdb008);
     if (-1 < (int)(puVar3[0x12] << 0x1f)) break;

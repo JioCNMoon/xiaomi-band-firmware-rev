@@ -3,7 +3,7 @@
 void image_coord_x(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  func_0x0c066740(param_1,0x74,param_3,param_4,param_4);
+  FUN_0c066740(param_1,0x74,param_3,param_4,param_4);
   *param_1 = 0xf00140;
   param_1[1] = 0xffffffff;
   param_1[2] = 0;

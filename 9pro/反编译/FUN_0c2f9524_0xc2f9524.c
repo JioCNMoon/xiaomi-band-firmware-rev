@@ -1,4 +1,4 @@
-//  @ 0xc2f9524  (thumb)
+// FUN_0c2f9524 @ 0xc2f9524  (thumb)
 
 void FUN_0c2f9524(int param_1,uint *param_2,uint *param_3,undefined4 *param_4)
 
@@ -11,7 +11,7 @@ void FUN_0c2f9524(int param_1,uint *param_2,uint *param_3,undefined4 *param_4)
   uint *puVar6;
   undefined8 uVar7;
   
-  func_0x0c46a920();
+  FUN_0c46a920();
   puVar1 = (undefined4 *)0x200af888;
   uVar2 = uRam200af888;
   uVar4 = uRam200af888;
@@ -50,7 +50,7 @@ void FUN_0c2f9524(int param_1,uint *param_2,uint *param_3,undefined4 *param_4)
         *param_4 = puVar6;
 LAB_0c2f9594:
         if ((param_2 < (uint *)0x200af88c) || ((uint *)0x200afa0b < param_2)) {
-          func_0x0c0707a4(param_2);
+          FUN_0c0707a4(param_2);
         }
         else {
           *param_2 = uVar4;
@@ -63,7 +63,7 @@ LAB_0c2f9594:
       uVar3 = 0xa3;
 LAB_0c2f955c:
       uVar4 = 0;
-      uVar7 = func_0x0c064b8a(0x2c6f02f0,uVar3);
+      uVar7 = FUN_0c064b8a(0x2c6f02f0,uVar3);
     }
     else if ((uint *)uVar2 == param_2) {
       uVar3 = 0x56;

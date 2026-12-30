@@ -1,4 +1,4 @@
-// alipay_npay_ble_recv_data_handle @ 0xc91e638  (FUN_0c3a2658)
+// alipay_npay_ble_recv_data_handle @ 0xc91e638  (thumb)
 
 void alipay_npay_ble_recv_data_handle(undefined4 param_1,short param_2)
 

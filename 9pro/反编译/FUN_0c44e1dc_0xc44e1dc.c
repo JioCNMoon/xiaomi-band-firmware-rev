@@ -1,4 +1,4 @@
-//  @ 0xc44e1dc  (thumb)
+// FUN_0c44e1dc @ 0xc44e1dc  (thumb)
 
 undefined4 FUN_0c44e1dc(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -15,7 +15,7 @@ undefined4 FUN_0c44e1dc(int param_1,undefined4 param_2,undefined4 param_3,undefi
   byte *pbVar10;
   undefined1 uVar11;
   
-  iVar2 = func_0x0c11e4e0(0x1f);
+  iVar2 = FUN_0c11e4e0(0x1f);
   if (iVar2 == 0) {
     uVar5 = 0xe9;
   }

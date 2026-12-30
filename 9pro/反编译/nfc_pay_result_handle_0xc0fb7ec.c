@@ -11,7 +11,7 @@ undefined4 nfc_pay_result_handle(void)
   undefined4 *unaff_r8;
   
   if (in_r3 == 0) {
-    uVar1 = func_0x0c10aa68(unaff_r4[0xe]);
+    uVar1 = FUN_0c10aa68(unaff_r4[0xe]);
   }
   else {
     pbVar3 = *(byte **)(unaff_r4[0xe] + 4);

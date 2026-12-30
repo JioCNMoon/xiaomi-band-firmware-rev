@@ -1,4 +1,4 @@
-//  @ 0xc11184c  (thumb)
+// FUN_0c11184c @ 0xc11184c  (thumb)
 
 void FUN_0c11184c(void)
 
@@ -11,7 +11,7 @@ void FUN_0c11184c(void)
   if (cRam200bc1f8 != '\x03') {
     return;
   }
-  psVar2 = (short *)fetch_scene_list(0x200bc570);
+  psVar2 = (short *)FUN_0c10e6cc(0x200bc570);
   if (psVar2 == (short *)0x0) {
     return;
   }
@@ -20,7 +20,7 @@ void FUN_0c11184c(void)
   if (sVar1 == 0x510) {
     cRam200bc5ad = cRam200bc5ad + '\x01';
     execute_alarm_callback(cRam200bc5ad,auStack_18);
-    func_0x0c45ca8c(1,8,auStack_18);
+    FUN_0c45ca8c(1,8,auStack_18);
   }
   else {
     if (sVar1 == 0x511) {

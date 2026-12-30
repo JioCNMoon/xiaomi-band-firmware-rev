@@ -12,7 +12,7 @@ undefined4 pm_dup(int param_1)
   }
   else {
     if (param_1 - 0x50U < 2) {
-      func_0x0c009d7c();
+      BreamHelper_EnterSuspend();
     }
     uVar1 = 0;
   }

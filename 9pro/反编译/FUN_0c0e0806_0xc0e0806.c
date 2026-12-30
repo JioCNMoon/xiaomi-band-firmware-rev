@@ -1,4 +1,4 @@
-//  @ 0xc0e0806  (thumb)
+// FUN_0c0e0806 @ 0xc0e0806  (thumb)
 
 uint FUN_0c0e0806(int *param_1,int *param_2)
 

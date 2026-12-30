@@ -1,4 +1,4 @@
-//  @ 0xc0cf2e4  (thumb)
+// FUN_0c0cf2e4 @ 0xc0cf2e4  (thumb)
 
 void FUN_0c0cf2e4(int param_1)
 
@@ -16,17 +16,17 @@ void FUN_0c0cf2e4(int param_1)
   func_0x0c4349f0(&uStack_38,0x200b8d64,0x20);
   uVar2 = FUN_0c0b4ed2(0x200b8d64,0x1e);
   if ((uRam200b8d82 == uVar2) && (cRam200b8d64 == -0x5b)) {
-    decoder_info();
+    FUN_0c0bc7b4();
     if (iVar1 != 0) {
       func_0x0c4349f0(param_1,auStack_37,0x1c);
       goto LAB_0c0cf32e;
     }
   }
   else {
-    decoder_info();
+    FUN_0c0bc7b4();
   }
-  puVar3 = (undefined4 *)func_0x0c064120();
-  func_0x0c06b0e8(4,0x2c63938e,*puVar3);
+  puVar3 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+  FUN_0c06b0e8(4,0x2c63938e,*puVar3);
 LAB_0c0cf32e:
   bVar5 = 0;
   pbVar4 = (byte *)(param_1 + -1);

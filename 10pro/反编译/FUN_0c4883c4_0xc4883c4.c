@@ -1,4 +1,4 @@
-// FUN_0c4883c4 @ 0xc4883c4  (FUN_0c3a2658)
+// FUN_0c4883c4 @ 0xc4883c4  (thumb)
 
 int FUN_0c4883c4(undefined4 *param_1)
 
@@ -8,7 +8,7 @@ int FUN_0c4883c4(undefined4 *param_1)
   undefined4 uVar3;
   undefined4 uVar4;
   
-  iVar1 = func_0x0c1390bc(0xd0);
+  iVar1 = screen_init(0xd0);
   if (iVar1 != 0) {
     uVar2 = param_1[1];
     uVar3 = param_1[2];
@@ -25,7 +25,7 @@ int FUN_0c4883c4(undefined4 *param_1)
     *(undefined4 *)(iVar1 + 0x1c) = uVar3;
     *(undefined4 *)(iVar1 + 0x20) = uVar4;
     *(undefined4 *)(iVar1 + 0x24) = param_1[8];
-    uVar2 = func_0x0c4882f0(param_1);
+    uVar2 = FUN_0c4882f0(param_1);
     *(int *)(iVar1 + 200) = iVar1 + 200;
     *(int *)(iVar1 + 0xcc) = iVar1 + 200;
     *(undefined4 *)(iVar1 + 0x28) = uVar2;

@@ -1,4 +1,4 @@
-//  @ 0xc3a086a  (thumb)
+// FUN_0c3a086a @ 0xc3a086a  (thumb)
 
 int * FUN_0c3a086a(int *param_1,uint *param_2,uint param_3)
 
@@ -46,7 +46,7 @@ int * FUN_0c3a086a(int *param_1,uint *param_2,uint param_3)
       }
     }
   }
-  piVar6 = (int *)func_0x0c4916d8(0x10);
+  piVar6 = (int *)FUN_0c4916d8(0x10);
   bVar8 = piVar6 != (int *)0xfffffff8;
   if (bVar8) {
     param_3 = *param_2;
@@ -74,12 +74,12 @@ int * FUN_0c3a086a(int *param_1,uint *param_2,uint param_3)
       uVar3 = 0;
     }
     uVar3 = (uVar3 ^ 1) + uVar5 * 2;
-    fVar9 = (float)func_0x0c488238(fVar9 / fVar10);
+    fVar9 = (float)FUN_0c488238(fVar9 / fVar10);
     uVar5 = (uint)(0.0 < fVar9) * (int)fVar9;
     if (uVar5 < uVar3) {
       uVar5 = uVar3;
     }
-    func_0x0c37ee90(param_1,uVar5);
+    FUN_0c37ee90(param_1,uVar5);
     uVar5 = param_1[1];
     if ((uVar5 & uVar5 - 1) == 0) {
       unaff_r6 = uVar7 & uVar5 - 1;

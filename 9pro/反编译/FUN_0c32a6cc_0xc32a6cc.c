@@ -1,4 +1,4 @@
-//  @ 0xc32a6cc  (thumb)
+// FUN_0c32a6cc @ 0xc32a6cc  (thumb)
 
 undefined4 FUN_0c32a6cc(undefined4 *param_1,int param_2,undefined4 param_3,uint param_4)
 
@@ -10,7 +10,7 @@ undefined4 FUN_0c32a6cc(undefined4 *param_1,int param_2,undefined4 param_3,uint 
   if (param_2 != 0xf0) {
     if (param_2 == 0xf1) {
       *(undefined2 *)(param_1 + 1) = 2;
-      uVar1 = func_0x0c071170(2);
+      uVar1 = FUN_0c071170(2);
       *param_1 = uVar1;
       func_0x0c4349c0(uVar1,0,2);
       return 0xc1;

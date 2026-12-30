@@ -18,7 +18,7 @@ void get_widget_v3_support_list(void)
     piVar2 = piVar2 + 1;
     if (*piVar2 != 0) {
       iStack_78 = iVar1;
-      parsing_protobuf(auStack_80);
+      FUN_0c114e88(auStack_80);
     }
     iVar1 = iVar1 + 1;
   } while (iVar1 != 3);
@@ -29,7 +29,7 @@ void get_widget_v3_support_list(void)
       iStack_78 = iVar1;
       func_0x0c4349c0(auStack_68,0,0x50);
       *(undefined1 *)(iVar1 + 0x10) = 3;
-      func_0x0c4760aa(*(undefined1 *)(iVar1 + 0x11));
+      FUN_0c4760aa(*(undefined1 *)(iVar1 + 0x11));
       auStack_68[0] = *(byte *)(iVar1 + 0x18) | 0x400;
       FUN_0c114fe4(*(undefined4 *)(iVar1 + 0x14),0xc,auStack_68);
       cRam200bc1ee = cRam200bc1ee + '\x01';

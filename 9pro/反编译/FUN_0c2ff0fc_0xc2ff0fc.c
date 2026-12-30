@@ -1,4 +1,4 @@
-//  @ 0xc2ff0fc  (thumb)
+// FUN_0c2ff0fc @ 0xc2ff0fc  (thumb)
 
 int FUN_0c2ff0fc(undefined4 param_1,int param_2,undefined4 param_3)
 
@@ -16,7 +16,7 @@ int FUN_0c2ff0fc(undefined4 param_1,int param_2,undefined4 param_3)
       return iVar2;
     }
   }
-  piVar1 = (int *)func_0x0c064120();
+  piVar1 = (int *)nfc_app_bridge_sem_timedwait();
   *piVar1 = -iVar2;
   return -1;
 }

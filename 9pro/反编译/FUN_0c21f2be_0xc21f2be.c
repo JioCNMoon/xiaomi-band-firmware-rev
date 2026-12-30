@@ -1,4 +1,4 @@
-//  @ 0xc21f2be  (thumb)
+// FUN_0c21f2be @ 0xc21f2be  (thumb)
 
 void FUN_0c21f2be(int param_1,int param_2)
 
@@ -19,25 +19,25 @@ void FUN_0c21f2be(int param_1,int param_2)
     iVar6 = *(int *)(param_1 + 4);
   }
   if (param_2 != 0) {
-    iVar2 = func_0x0c1c08d0(param_1);
-    iVar3 = func_0x0c1c08d0(param_2);
+    iVar2 = FUN_0c1c08d0(param_1);
+    iVar3 = FUN_0c1c08d0(param_2);
     iVar7 = *(int *)(param_2 + 4);
-    func_0x0c1c0ad4(iVar7,0x26,param_2);
-    func_0x0c1c0ad4(iVar6,0x26,param_1);
+    FUN_0c1c0ad4(iVar7,0x26,param_2);
+    FUN_0c1c0ad4(iVar6,0x26,param_1);
     *(int *)(**(int **)(iVar6 + 8) + iVar2 * 4) = param_2;
     *(int *)(param_2 + 4) = iVar6;
     *(int *)(**(int **)(iVar7 + 8) + iVar3 * 4) = param_1;
     *(int *)(param_1 + 4) = iVar7;
-    func_0x0c1c0ad4(iVar6,0x24,param_2);
-    func_0x0c1c0ad4(iVar6,0x25,param_2);
-    func_0x0c1c0ad4(iVar7,0x24,param_1);
-    func_0x0c1c0ad4(iVar7,0x25,param_1);
-    func_0x0c1bb38a(iVar6);
+    FUN_0c1c0ad4(iVar6,0x24,param_2);
+    FUN_0c1c0ad4(iVar6,0x25,param_2);
+    FUN_0c1c0ad4(iVar7,0x24,param_1);
+    FUN_0c1c0ad4(iVar7,0x25,param_1);
+    FUN_0c1bb38a(iVar6);
     if (iVar7 != iVar6) {
-      func_0x0c1bb38a(iVar7);
+      FUN_0c1bb38a(iVar7);
     }
-    piVar4 = (int *)func_0x0c47485a(*(undefined4 *)(param_1 + 8));
-    piVar5 = (int *)func_0x0c47485a(*(undefined4 *)(param_2 + 8));
+    piVar4 = (int *)FUN_0c47485a(*(undefined4 *)(param_1 + 8));
+    piVar5 = (int *)FUN_0c47485a(*(undefined4 *)(param_2 + 8));
     if ((piVar4 == piVar5) && (piVar4 != (int *)0x0)) {
       for (piVar5 = (int *)piVar4[1]; piVar5 != (int *)0x0;
           piVar5 = *(int **)((int)piVar5 + *piVar4 + 4)) {
@@ -50,15 +50,15 @@ void FUN_0c21f2be(int param_1,int param_2)
       }
       if ((param_1 == *(int *)piVar4[3]) ||
          (bVar8 = param_2 == *(int *)piVar4[3], param_2 = param_1, bVar8)) {
-        func_0x0c1bb78e(param_2);
+        FUN_0c1bb78e(param_2);
       }
     }
     return;
   }
-  iVar2 = func_0x0c1c08d0(param_1);
-  func_0x0c1c08d0(0);
-  func_0x0c1c0ad4(0,0x26,0);
-  func_0x0c1c0ad4(iVar6,0x26,param_1);
+  iVar2 = FUN_0c1c08d0(param_1);
+  FUN_0c1c08d0(0);
+  FUN_0c1c0ad4(0,0x26,0);
+  FUN_0c1c0ad4(iVar6,0x26,param_1);
   *(undefined4 *)(**(int **)(iVar6 + 8) + iVar2 * 4) = 0;
                     /* WARNING: Does not return */
   pcVar1 = (code *)software_udf(0xff,0xc21f3c6);

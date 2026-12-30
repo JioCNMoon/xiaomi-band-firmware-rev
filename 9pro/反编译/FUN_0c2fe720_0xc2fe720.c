@@ -1,4 +1,4 @@
-//  @ 0xc2fe720  (thumb)
+// FUN_0c2fe720 @ 0xc2fe720  (thumb)
 
 undefined4 FUN_0c2fe720(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -25,11 +25,11 @@ undefined4 FUN_0c2fe720(int param_1,undefined4 param_2,undefined4 param_3,undefi
     if (piVar3[2] != 0) {
       FUN_0c2f9d84();
     }
-    func_0x0c0707a4(piVar3);
+    FUN_0c0707a4(piVar3);
     uVar1 = 0;
   }
   FUN_0c2f9d84(iVar4);
-  func_0x0c0707a4(iVar5);
+  FUN_0c0707a4(iVar5);
   return uVar1;
 }
 

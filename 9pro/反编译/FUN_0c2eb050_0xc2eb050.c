@@ -1,4 +1,4 @@
-//  @ 0xc2eb050  (thumb)
+// FUN_0c2eb050 @ 0xc2eb050  (thumb)
 
 undefined4 FUN_0c2eb050(int param_1,uint param_2)
 
@@ -15,7 +15,7 @@ undefined4 FUN_0c2eb050(int param_1,uint param_2)
     }
     if (cStack_18 == '\x01') {
       FUN_0c2eafec(0x200cc430);
-      func_0x0c06b0e8(6,0x2c6eaaf1,0x2c6e92a0,0x2c6ebbfa);
+      FUN_0c06b0e8(6,0x2c6eaaf1,0x2c6e92a0,0x2c6ebbfa);
     }
     *(char *)(iRam200ba444 + 3) = cStack_18;
     break;
@@ -26,15 +26,15 @@ undefined4 FUN_0c2eb050(int param_1,uint param_2)
       return 0;
     }
     if (param_1 == 5) {
-      func_0x0c3cb868(((param_2 & 0xff) == 1) * '\x02');
+      FUN_0c3cb868(((param_2 & 0xff) == 1) * '\x02');
       *(char *)(iRam200ba444 + 5) = cStack_18;
     }
     else if (param_1 == 6) {
       if ((param_2 & 0xff) == 1) {
-        func_0x0c4356f0();
+        nuttx_hal_rtc_get();
       }
       else {
-        func_0x0c3cc894(0x2c6ac7b4);
+        FUN_0c3cc894(0x2c6ac7b4);
       }
       *(char *)(iRam200ba444 + 6) = cStack_18;
     }
@@ -53,10 +53,10 @@ undefined4 FUN_0c2eb050(int param_1,uint param_2)
     }
     switch(param_2 & 0xff) {
     case 0:
-      iVar1 = func_0x0c3dba6c(0);
+      iVar1 = FUN_0c3dba6c(0);
       break;
     case 1:
-      iVar1 = func_0x0c3ddb08();
+      iVar1 = FUN_0c3ddb08();
       break;
     case 2:
       uVar2 = 0x3c;
@@ -64,7 +64,7 @@ undefined4 FUN_0c2eb050(int param_1,uint param_2)
     case 3:
       uVar2 = 0xf0;
 code_r0x0c2eb116:
-      iVar1 = func_0x0c3e1900(uVar2);
+      iVar1 = FUN_0c3e1900(uVar2);
       break;
     default:
       return 0;
@@ -74,7 +74,7 @@ code_r0x0c2eb116:
     }
     break;
   default:
-    func_0x0c06b0e8(3,0x2c6eab39,0x2c6e92a0,0x2c6ebc46,param_1);
+    FUN_0c06b0e8(3,0x2c6eab39,0x2c6e92a0,0x2c6ebc46,param_1);
     return 0;
   case 10:
     uVar2 = FUN_0c2ea118(param_2);
@@ -101,10 +101,10 @@ code_r0x0c2eb116:
     if (iRam200ba444 == 0) {
       return 0;
     }
-    func_0x0c06b0e8(6,0x2c6eab14,0x2c6ac7b4,0x2c6ebb97,param_2 & 0xff);
+    FUN_0c06b0e8(6,0x2c6eab14,0x2c6ac7b4,0x2c6ebb97,param_2 & 0xff);
     *(char *)(iRam200ba444 + 0x13) = cStack_18;
   }
-  func_0x0c3b466c(7,0);
+  bg_img_opa(7,0);
   return 1;
 }
 

@@ -1,4 +1,4 @@
-// FUN_0c122d5c @ 0xc122d5c  (FUN_0c3a2658)
+// FUN_0c122d5c @ 0xc122d5c  (thumb)
 
 undefined4 FUN_0c122d5c(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -18,16 +18,16 @@ undefined4 FUN_0c122d5c(uint param_1,undefined4 param_2,undefined4 param_3,undef
       (iVar3 = *(int *)(((iVar3 << 0xe) >> 0x14) * 8 + 0x200ef7cc), iVar3 != 0)))) {
     bVar1 = *(byte *)(iVar5 + 0x200ef188);
     if ((bVar1 & 1) == 0) {
-      func_0x0c11b024(iVar3,1,bVar1 & 1,1,param_4);
+      FUN_0c11b024(iVar3,1,bVar1 & 1,1,param_4);
     }
-    func_0x0c1218c0(param_1);
+    FUN_0c1218c0(param_1);
     uVar4 = 0;
   }
   else {
     decode_update_device_info_frame(0xfffffff7);
     uVar4 = 0xffffffff;
   }
-  decode_remove_device_info_frame();
+  FUN_0c1143b4();
   return uVar4;
 }
 

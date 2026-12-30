@@ -1,4 +1,4 @@
-// FUN_0c5c2600 @ 0xc5c2600  (FUN_0c3a2658)
+// FUN_0c5c2600 @ 0xc5c2600  (thumb)
 
 int FUN_0c5c2600(undefined4 param_1,undefined4 param_2)
 
@@ -8,7 +8,7 @@ int FUN_0c5c2600(undefined4 param_1,undefined4 param_2)
   int iVar3;
   undefined4 uStack_1c;
   
-  func_0x0c130d20(6,0x2cbf0d54,0x2cb92d88,0x2cd40698,param_2);
+  FUN_0c130d20(6,0x2cbf0d54,0x2cb92d88,0x2cd40698,param_2);
   iVar2 = func_0x0c4c91f8(0x2cd40790,param_1);
   func_0x0c4c7d40(iVar2,0);
   *(undefined4 *)(iVar2 + 0x3c) = 0;
@@ -24,9 +24,9 @@ int FUN_0c5c2600(undefined4 param_1,undefined4 param_2)
   *(undefined1 *)(iVar2 + 0x58) = 0;
   *(undefined2 *)(iVar2 + 100) = 0;
   *(undefined1 *)(iVar2 + 0x66) = 0;
-  iVar3 = func_0x0c5c082c(uVar1,param_2);
+  iVar3 = FUN_0c5c082c(uVar1,param_2);
   if (iVar3 != 0) {
-    func_0x0c5c1fb4(iVar2,iVar3,param_2);
+    FUN_0c5c1fb4(iVar2,iVar3,param_2);
   }
   if (cRam20120318 == '\0') {
     func_0x0c4c9398(0x2012030c);
@@ -44,7 +44,7 @@ int FUN_0c5c2600(undefined4 param_1,undefined4 param_2)
     cRam20120318 = '\x01';
   }
   func_0x0c4c89f0(iVar2,0x2012030c,0);
-  func_0x0c3faacc(iVar2);
+  TEXT_LOWER(iVar2);
   return iVar2;
 }
 

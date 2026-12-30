@@ -1,4 +1,4 @@
-// on_call_reminder_keyevent @ 0xc95054c  (FUN_0c3a2658)
+// on_call_reminder_keyevent @ 0xc95054c  (thumb)
 
 undefined4 * on_call_reminder_keyevent(int param_1)
 
@@ -7,7 +7,7 @@ undefined4 * on_call_reminder_keyevent(int param_1)
   undefined4 uVar2;
   undefined4 uVar3;
   
-  puVar1 = (undefined4 *)func_0x0c689664(0x10);
+  puVar1 = (undefined4 *)FUN_0c689664(0x10);
   if (puVar1 != (undefined4 *)0x0) {
     *puVar1 = 0x2cdb66b0;
     uVar2 = *(undefined4 *)(param_1 + 8);

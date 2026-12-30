@@ -1,4 +1,4 @@
-// run_course @ 0xc23968c  (FUN_0c3a2658)
+// run_course @ 0xc23968c  (thumb)
 
 void run_course(int *param_1)
 

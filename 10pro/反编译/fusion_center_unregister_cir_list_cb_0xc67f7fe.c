@@ -1,4 +1,4 @@
-// fusion_center_unregister_cir_list_cb @ 0xc67f7fe  (FUN_0c3a2658)
+// fusion_center_unregister_cir_list_cb @ 0xc67f7fe  (thumb)
 
 void fusion_center_unregister_cir_list_cb
                (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)

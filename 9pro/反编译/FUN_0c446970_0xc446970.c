@@ -1,4 +1,4 @@
-//  @ 0xc446970  (thumb)
+// FUN_0c446970 @ 0xc446970  (thumb)
 
 void FUN_0c446970(void)
 
@@ -25,7 +25,7 @@ void FUN_0c446970(void)
   
   uStack00000094 = in_r3;
   uStack000000a8 = in_r3;
-  func_0x0c18788a(unaff_r4 + 0x1e0,&stack0x00000078,0x40);
+  FUN_0c18788a(unaff_r4 + 0x1e0,&stack0x00000078,0x40);
   *unaff_r7 = in_stack_00000078;
   unaff_r7[1] = in_stack_0000007c;
   unaff_r7[2] = in_stack_00000080;

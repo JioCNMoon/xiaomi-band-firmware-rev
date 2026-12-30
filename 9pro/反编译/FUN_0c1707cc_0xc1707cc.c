@@ -1,4 +1,4 @@
-//  @ 0xc1707cc  (thumb)
+// FUN_0c1707cc @ 0xc1707cc  (thumb)
 
 undefined4
 FUN_0c1707cc(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4,uint param_5,
@@ -14,7 +14,7 @@ FUN_0c1707cc(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_
   
   if (((-1 < (int)param_5) || (iVar5 = *(int *)(param_3 + 0x28), *(int *)(param_3 + 0x2c) != -7)) ||
      ((*(uint *)(iVar5 + 4) & 0x7fffffff) <= (param_5 & 0x7fffffff))) {
-    uVar3 = on_create(param_1);
+    uVar3 = FUN_0c15540c(param_1);
     return uVar3;
   }
   iVar1 = FUN_0c152214(4,in_stack_00000020);

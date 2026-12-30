@@ -1,0 +1,40 @@
+// FUN_0c18f9f0 @ 0xc18f9f0  (thumb)
+
+void FUN_0c18f9f0(int *param_1)
+
+{
+  byte *pbVar1;
+  
+  *(undefined1 *)(*(int *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x108) + 4) = 0x17;
+  *(undefined1 *)(*(int *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x108) + 6) = 3;
+  *(undefined1 *)(*(int *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x108) + 7) = 6;
+  *(undefined1 *)(*(int *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x108) + 8) = 2;
+  *(undefined2 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x80) = 4;
+  *(undefined2 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x90) = 8;
+  pbVar1 = *(byte **)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0);
+  *pbVar1 = *pbVar1 & 0xf0;
+  pbVar1 = *(byte **)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0);
+  *pbVar1 = *pbVar1 & 0xf;
+  FUN_0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0));
+  FUN_0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0x15);
+  FUN_0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),10);
+  FUN_0c474d6a(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb0),0xb);
+  pbVar1 = *(byte **)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb4);
+  *pbVar1 = *pbVar1 & 0xf0;
+  pbVar1 = *(byte **)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xb4);
+  *pbVar1 = *pbVar1 & 0xf;
+  pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x18);
+  pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,4);
+  pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x1a);
+  pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x29);
+  pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x2a);
+  pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x2c);
+  pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x2d);
+  pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x2e);
+  pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x2f);
+  pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x31);
+  pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x32);
+  return;
+}
+
+

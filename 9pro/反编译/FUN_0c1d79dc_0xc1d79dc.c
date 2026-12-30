@@ -1,4 +1,4 @@
-//  @ 0xc1d79dc  (thumb)
+// FUN_0c1d79dc @ 0xc1d79dc  (thumb)
 
 int FUN_0c1d79dc(short *param_1)
 

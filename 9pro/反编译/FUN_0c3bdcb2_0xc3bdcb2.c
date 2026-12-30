@@ -1,4 +1,4 @@
-//  @ 0xc3bdcb2  (thumb)
+// FUN_0c3bdcb2 @ 0xc3bdcb2  (thumb)
 
 int FUN_0c3bdcb2(int param_1,short param_2)
 
@@ -15,10 +15,10 @@ int FUN_0c3bdcb2(int param_1,short param_2)
     iVar2 = 0;
     if (((sVar5 <= param_2) && (sVar4 = *(short *)(param_1 + 0x82), param_2 <= sVar4)) &&
        (iVar2 = FUN_0c3bc5c6(), iVar2 != 0)) {
-      sVar1 = func_0x0c1c08d0();
+      sVar1 = FUN_0c1c08d0();
       iVar6 = (int)sVar1;
       do {
-        iVar3 = func_0x0c468b4c(*(undefined4 *)(iVar2 + 0x1c));
+        iVar3 = FUN_0c468b4c(*(undefined4 *)(iVar2 + 0x1c));
         if (iVar3 == 0) {
           if (param_2 == sVar5) {
             return iVar2;
@@ -28,7 +28,7 @@ int FUN_0c3bdcb2(int param_1,short param_2)
           sVar5 = sVar5 + -1;
         }
         iVar6 = (int)(short)((short)iVar6 + 1);
-        iVar2 = func_0x0c1c073c(param_1,iVar6);
+        iVar2 = FUN_0c1c073c(param_1,iVar6);
         sVar5 = sVar5 + 1;
         if (sVar4 < sVar5) goto LAB_0c3bdd68;
       } while (iVar2 != 0);

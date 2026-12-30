@@ -3,7 +3,7 @@
 undefined4 _props(void)
 
 {
-  func_0x0c2f76e4();
+  FUN_0c2f76e4();
   return 0xfffffff0;
 }
 

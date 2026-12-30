@@ -1,4 +1,4 @@
-//  @ 0xc3007bc  (thumb)
+// FUN_0c3007bc @ 0xc3007bc  (thumb)
 
 undefined4 FUN_0c3007bc(int param_1,int param_2,undefined4 param_3,int param_4)
 
@@ -13,7 +13,7 @@ undefined4 FUN_0c3007bc(int param_1,int param_2,undefined4 param_3,int param_4)
   piVar5 = *(int **)(param_1 + 0x14);
   iVar2 = param_4;
   if ((piVar5 == (int *)0x0) || (iVar2 = *(int *)(param_1 + 0x10), iVar2 == 0)) {
-    func_0x0c064b8a(0x2c6f0d6c,0x26a,0,iVar2,param_4);
+    FUN_0c064b8a(0x2c6f0d6c,0x26a,0,iVar2,param_4);
     param_2 = extraout_r1;
   }
   iVar2 = *(int *)(*(int *)(iVar2 + 0x1c) + 0x30);

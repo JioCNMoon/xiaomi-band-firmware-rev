@@ -8,7 +8,7 @@ uint setting_notice(uint param_1)
   bool in_CY;
   
   if (in_CY && !in_ZR) {
-    uVar1 = func_0x0c180694(param_1,0x2c661100,0x2c66109d,0x21);
+    uVar1 = FUN_0c180694(param_1,0x2c661100,0x2c66109d,0x21);
   }
   else {
     uVar1 = *(uint *)(((int)param_1 >> 5) * 4 + 0x2c661010) >> (param_1 & 0x1f) & 1;

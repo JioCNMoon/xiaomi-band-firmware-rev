@@ -1,4 +1,4 @@
-//  @ 0xc2170f4  (thumb)
+// FUN_0c2170f4 @ 0xc2170f4  (thumb)
 
 void FUN_0c2170f4(undefined4 param_1,int param_2)
 
@@ -11,7 +11,7 @@ void FUN_0c2170f4(undefined4 param_1,int param_2)
   else {
     uVar1 = 0xffffffff;
   }
-  func_0x0c1c2f3a(param_1,uVar1,0);
+  FUN_0c1c2f3a(param_1,uVar1,0);
   return;
 }
 

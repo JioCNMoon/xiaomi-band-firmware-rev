@@ -1,4 +1,4 @@
-//  @ 0xc2e0654  (thumb)
+// FUN_0c2e0654 @ 0xc2e0654  (thumb)
 
 void FUN_0c2e0654(void)
 
@@ -6,10 +6,10 @@ void FUN_0c2e0654(void)
   undefined4 in_r3;
   
   if (iRam200d09e0 == 0) {
-    func_0x0c06b0e8(3,0x2c6e5e8c,0x2c6e6851,0x2c6e8aa8,in_r3);
+    FUN_0c06b0e8(3,0x2c6e5e8c,0x2c6e6851,0x2c6e8aa8,in_r3);
   }
   else {
-    func_0x0c1c2784();
+    FUN_0c1c2784();
     iRam200d09e0 = 0;
   }
   return;

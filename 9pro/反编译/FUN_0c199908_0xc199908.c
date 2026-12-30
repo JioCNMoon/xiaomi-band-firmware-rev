@@ -1,4 +1,4 @@
-//  @ 0xc199908  (thumb)
+// FUN_0c199908 @ 0xc199908  (thumb)
 
 void FUN_0c199908(int param_1,byte *param_2)
 
@@ -27,25 +27,25 @@ void FUN_0c199908(int param_1,byte *param_2)
   iVar1 = FUN_0c187530(iVar4,auStack_24);
   param_1 = param_1 + 0x50;
   if (param_1 != iVar1) {
-    func_0x0c06b0e8(6,0x2c67500d,0x2c674d55,0xffffffff);
+    FUN_0c06b0e8(6,0x2c67500d,0x2c674d55,0xffffffff);
     auStack_24[0] = 0x2c674c88;
-    puVar2 = (undefined4 *)create_setting(iVar4,auStack_24);
+    puVar2 = (undefined4 *)FUN_0c198996(iVar4,auStack_24);
     (**(code **)(*(int *)*puVar2 + 0x24))((int *)*puVar2,uVar3,0xffffffff);
   }
   auStack_24[0] = 0x2c676430;
   iVar1 = FUN_0c187530(iVar4,auStack_24);
   if (param_1 != iVar1) {
-    func_0x0c06b0e8(6,0x2c67501b,0x2c674d55,0x1f);
+    FUN_0c06b0e8(6,0x2c67501b,0x2c674d55,0x1f);
     auStack_24[0] = 0x2c676430;
-    puVar2 = (undefined4 *)create_setting(iVar4,auStack_24);
+    puVar2 = (undefined4 *)FUN_0c198996(iVar4,auStack_24);
     (**(code **)(*(int *)*puVar2 + 0x24))((int *)*puVar2,uVar5,0x1f);
   }
   auStack_24[0] = 0x2c676438;
   iVar1 = FUN_0c187530(iVar4,auStack_24);
   if (param_1 != iVar1) {
-    func_0x0c06b0e8(6,0x2c67502d,0x2c674d55,1);
+    FUN_0c06b0e8(6,0x2c67502d,0x2c674d55,1);
     auStack_24[0] = 0x2c676438;
-    puVar2 = (undefined4 *)create_setting(iVar4,auStack_24);
+    puVar2 = (undefined4 *)FUN_0c198996(iVar4,auStack_24);
     (**(code **)(*(int *)*puVar2 + 0x24))((int *)*puVar2,uVar5,1);
   }
   return;

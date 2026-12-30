@@ -1,4 +1,4 @@
-//  @ 0xc206fc4  (thumb)
+// FUN_0c206fc4 @ 0xc206fc4  (thumb)
 
 int FUN_0c206fc4(uint param_1,int param_2,int param_3)
 

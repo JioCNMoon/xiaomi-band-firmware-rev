@@ -19,7 +19,7 @@ undefined4 optimization_content_label(void)
       *unaff_r10 = (int)unaff_r4;
       piVar2 = unaff_r10;
     }
-    func_0x0c123f24();
+    FUN_0c123f24();
     *(int *)(unaff_r6 + 0x404) = *(int *)(unaff_r6 + 0x404) + -1;
     do {
       piVar1 = unaff_r4;

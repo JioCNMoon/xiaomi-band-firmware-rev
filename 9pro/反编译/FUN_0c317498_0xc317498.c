@@ -1,4 +1,4 @@
-//  @ 0xc317498  (thumb)
+// FUN_0c317498 @ 0xc317498  (thumb)
 
 uint FUN_0c317498(char *param_1,undefined2 *param_2,uint param_3,int param_4,ushort param_5,
                  ushort param_6,ushort *param_7)

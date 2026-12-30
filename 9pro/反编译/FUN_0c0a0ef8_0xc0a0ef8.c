@@ -1,4 +1,4 @@
-//  @ 0xc0a0ef8  (thumb)
+// FUN_0c0a0ef8 @ 0xc0a0ef8  (thumb)
 
 int FUN_0c0a0ef8(uint *param_1,uint param_2,uint *param_3)
 
@@ -18,12 +18,12 @@ int FUN_0c0a0ef8(uint *param_1,uint param_2,uint *param_3)
   
   puVar2 = param_3;
 LAB_0c0a0f08:
-  iVar1 = func_0x0c0a6e2a(param_1,param_2,&iStack_30,0x31);
+  iVar1 = FUN_0c0a6e2a(param_1,param_2,&iStack_30,0x31);
   if (iVar1 == 0) {
     uVar9 = *param_1 + iStack_30;
     puVar7 = puVar2;
     do {
-      iVar1 = func_0x0c0a6e2a(param_1,uVar9,aiStack_2c,0x30);
+      iVar1 = FUN_0c0a6e2a(param_1,uVar9,aiStack_2c,0x30);
       if (iVar1 == 0) {
         pbVar8 = (byte *)*param_1 + aiStack_2c[0];
         if (aiStack_2c[0] < 1) {
@@ -32,7 +32,7 @@ LAB_0c0a0f82:
           goto LAB_0c0a0f1c;
         }
         *puVar7 = (uint)*(byte *)*param_1;
-        iVar1 = func_0x0c0a6e2a(param_1,pbVar8,puVar7 + 1,6);
+        iVar1 = FUN_0c0a6e2a(param_1,pbVar8,puVar7 + 1,6);
         if (iVar1 != 0) goto LAB_0c0a0f4e;
         uVar4 = *param_1;
         uVar3 = puVar7[1];
@@ -47,7 +47,7 @@ LAB_0c0a0f82:
         }
         *param_1 = uVar10 + 1;
         puVar7[3] = (uint)*(byte *)(uVar4 + uVar3);
-        iVar1 = func_0x0c0a6d90(param_1,pbVar8,puVar7 + 4);
+        iVar1 = lv_disp_set_theme(param_1,pbVar8,puVar7 + 4);
         if (iVar1 != 0) goto LAB_0c0a0f4e;
         uVar3 = *param_1;
         puVar7[5] = uVar3;
@@ -66,7 +66,7 @@ LAB_0c0a0f4e:
       }
       if (*param_1 == uVar9) goto LAB_0c0a1000;
       *(undefined1 *)(puVar7 + 7) = 1;
-      puVar2 = (uint *)func_0x0c07110c(1,0x20);
+      puVar2 = (uint *)FUN_0c07110c(1,0x20);
       puVar7[6] = (uint)puVar2;
       puVar7 = puVar2;
       if (puVar2 == (uint *)0x0) goto LAB_0c0a0f6c;
@@ -78,13 +78,13 @@ LAB_0c0a1000:
   if (uVar9 == param_2) {
     return 0;
   }
-  puVar2 = (uint *)func_0x0c07110c(1,0x20);
+  puVar2 = (uint *)FUN_0c07110c(1,0x20);
   puVar7[6] = (uint)puVar2;
   if (puVar2 == (uint *)0x0) {
 LAB_0c0a0f6c:
     iVar1 = -0x2880;
 LAB_0c0a0f1c:
-    func_0x0c0a70d8(param_3[6]);
+    FUN_0c0a70d8(param_3[6]);
     param_3[6] = 0;
     return iVar1;
   }

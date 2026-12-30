@@ -1,4 +1,4 @@
-//  @ 0xc37e690  (thumb)
+// FUN_0c37e690 @ 0xc37e690  (thumb)
 
 int FUN_0c37e690(void)
 
@@ -10,7 +10,7 @@ int FUN_0c37e690(void)
   undefined4 *unaff_r5;
   int unaff_r7;
   
-  func_0x0c4908d4(*(undefined4 *)(unaff_r4 + 0xe0),*(uint *)(unaff_r4 + 0xd8) & 0xfffffffe);
+  FUN_0c4908d4(*(undefined4 *)(unaff_r4 + 0xe0),*(uint *)(unaff_r4 + 0xd8) & 0xfffffffe);
   uVar1 = unaff_r5[1];
   uVar2 = unaff_r5[2];
   *(undefined4 *)(unaff_r4 + 0xd8) = *unaff_r5;
@@ -22,7 +22,7 @@ int FUN_0c37e690(void)
   else {
     iVar3 = unaff_r4 + 0xd9;
   }
-  func_0x0c07b534(unaff_r7 + 0x10);
+  FUN_0c07b534(unaff_r7 + 0x10);
   return iVar3;
 }
 

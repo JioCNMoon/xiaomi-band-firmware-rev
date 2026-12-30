@@ -16,7 +16,7 @@ undefined4 sport_setting_get_id_by_index(int param_1,undefined4 param_2)
       *(undefined4 *)(*(int *)(param_1 + 0x40) + 0x118) = 0xffffffff;
     }
     if (*(int *)(param_1 + 0x10) != 0x2c) break;
-    iVar2 = on_create(param_1);
+    iVar2 = FUN_0c157794(param_1);
     if (iVar2 != 0) {
       return 0xffffffff;
     }

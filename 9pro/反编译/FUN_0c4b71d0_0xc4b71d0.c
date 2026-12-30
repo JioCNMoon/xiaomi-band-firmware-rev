@@ -1,4 +1,4 @@
-//  @ 0xc4b71d0  (thumb)
+// FUN_0c4b71d0 @ 0xc4b71d0  (thumb)
 
 undefined4 FUN_0c4b71d0(void)
 
@@ -8,9 +8,9 @@ undefined4 FUN_0c4b71d0(void)
   float fVar3;
   
   fVar3 = (float)FUN_0c4b7188();
-  uVar2 = func_0x0c48cbac();
+  uVar2 = FUN_0c48cbac();
   if ((!NAN(fVar3)) && ((int)((uint)(fVar3 < 0.0) << 0x1f) < 0)) {
-    puVar1 = (undefined4 *)func_0x0c064120();
+    puVar1 = (undefined4 *)nfc_app_bridge_sem_timedwait();
     *puVar1 = 0x21;
     return 0xffc00000;
   }

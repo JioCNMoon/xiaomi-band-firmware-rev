@@ -1,4 +1,4 @@
-//  @ 0xc03b2a4  (thumb)
+// FUN_0c03b2a4 @ 0xc03b2a4  (thumb)
 
 int FUN_0c03b2a4(int param_1,code *param_2,undefined4 param_3)
 
@@ -9,7 +9,7 @@ int FUN_0c03b2a4(int param_1,code *param_2,undefined4 param_3)
   
   iVar1 = param_1;
   if (param_1 == 0) {
-    iVar1 = func_0x0c064b8a(0x2c5d8c9c,0x40,0);
+    iVar1 = FUN_0c064b8a(0x2c5d8c9c,0x40,0);
   }
   uVar2 = (uint)*(byte *)(iVar1 + 0xd);
   do {

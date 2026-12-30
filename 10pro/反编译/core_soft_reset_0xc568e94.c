@@ -1,4 +1,4 @@
-// core_soft_reset @ 0xc568e94  (FUN_0c3a2658)
+// core_soft_reset @ 0xc568e94  (thumb)
 
 void core_soft_reset(void)
 

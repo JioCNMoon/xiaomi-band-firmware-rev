@@ -7,10 +7,10 @@ int SeApi_App_Disconnect_lower_layer(int param_1)
   
   iVar1 = param_1;
   if (param_1 == 0) {
-    iVar1 = func_0x0c064b8a(0x2c5e273e,0x4fd,0);
+    iVar1 = FUN_0c064b8a(0x2c5e273e,0x4fd,0);
   }
   FUN_0c05f650(iVar1,1);
-  func_0x0c06b0e8(6,0x2c5e2755);
+  FUN_0c06b0e8(6,0x2c5e2755);
   iVar1 = process_data(param_1);
   if (iVar1 < 0) {
     FUN_0c05f650(param_1,0);

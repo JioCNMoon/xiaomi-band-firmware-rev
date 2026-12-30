@@ -17,7 +17,7 @@ void draw_recovetime_label
     *param_3 = *param_3 + 1;
   }
   uVar3 = 3;
-  hour_roller_event(param_1,param_5,uVar1,uVar2,param_5);
+  FUN_0c156196(param_1,param_5,uVar1,uVar2,param_5);
   draw_maxoxygen_label(param_1,extraout_r1,param_3,param_4,param_7,param_8,0,3,uVar3);
   FUN_0c14c0d0(param_1,extraout_r1_00,param_3,param_4);
   return;

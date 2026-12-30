@@ -1,0 +1,12 @@
+// FUN_0c3ac300 @ 0xc3ac300  (thumb)
+
+undefined4 * FUN_0c3ac300(undefined4 *param_1)
+
+{
+  *param_1 = 0x2cd135f0;
+  FUN_0c3a38cc();
+  FUN_0c688864(param_1,0x650);
+  return param_1;
+}
+
+

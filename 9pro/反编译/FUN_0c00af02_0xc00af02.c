@@ -1,4 +1,4 @@
-//  @ 0xc00af02  (thumb)
+// FUN_0c00af02 @ 0xc00af02  (thumb)
 
 void FUN_0c00af02(undefined4 param_1,undefined4 param_2)
 
@@ -11,7 +11,7 @@ void FUN_0c00af02(undefined4 param_1,undefined4 param_2)
   
   uVar4 = CONCAT44(param_2,param_1);
   if (in_ZR != '\0') {
-    func_0x0c00b0ac(0x11,0x200810c2,0x200811fc);
+    BreamLtoData_Init(0x11,0x200810c2,0x200811fc);
     uVar4 = func_0x0c00b744(0x200811c8,0x3da,0x200810f1);
   }
   uRam200811b1 = (undefined1)uVar4;

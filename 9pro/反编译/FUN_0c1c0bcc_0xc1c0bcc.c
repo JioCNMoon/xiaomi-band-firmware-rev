@@ -1,4 +1,4 @@
-//  @ 0xc1c0bcc  (thumb)
+// FUN_0c1c0bcc @ 0xc1c0bcc  (thumb)
 
 void FUN_0c1c0bcc(int param_1,uint param_2,int param_3)
 
@@ -14,10 +14,10 @@ void FUN_0c1c0bcc(int param_1,uint param_2,int param_3)
     return;
   }
   FUN_0c1bb38a();
-  iVar1 = draw_reminder_delay(param_3,4);
-  iVar2 = draw_reminder_delay(param_3,2);
-  iVar3 = draw_reminder_delay(param_3,1);
-  iVar4 = draw_reminder_delay(param_3,0x10);
+  iVar1 = FUN_0c1c0408(param_3,4);
+  iVar2 = FUN_0c1c0408(param_3,2);
+  iVar3 = FUN_0c1c0408(param_3,1);
+  iVar4 = FUN_0c1c0408(param_3,0x10);
   param_2 = param_2 & 0xff0000;
   if (iVar1 != 0) {
     if ((((param_2 != 0xf0000) && (param_2 != 0)) &&
@@ -50,7 +50,7 @@ void FUN_0c1c0bcc(int param_1,uint param_2,int param_3)
       iVar4 = *(int *)(param_1 + 8);
       if (iVar4 == 0) {
         if (uVar6 == 0) goto LAB_0c1c0c9c;
-        on_create(param_1);
+        FUN_0c1be870(param_1);
         iVar4 = *(int *)(param_1 + 8);
       }
       *(byte *)(iVar4 + 0x1a) = *(byte *)(iVar4 + 0x1a) & 0x3f | (byte)((uVar6 & 3) << 6);

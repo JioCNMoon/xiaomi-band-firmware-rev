@@ -1,4 +1,4 @@
-// dnd_rule_manager_init @ 0xc427c38  (FUN_0c3a2658)
+// dnd_rule_manager_init @ 0xc427c38  (thumb)
 
 void dnd_rule_manager_init(undefined4 param_1)
 

@@ -1,4 +1,4 @@
-//  @ 0xc4e1ce4  (thumb)
+// FUN_0c4e1ce4 @ 0xc4e1ce4  (thumb)
 
 undefined4 FUN_0c4e1ce4(undefined4 param_1,undefined4 param_2)
 
@@ -9,7 +9,7 @@ undefined4 FUN_0c4e1ce4(undefined4 param_1,undefined4 param_2)
   
   cVar1 = FUN_0c4e1ccc();
   if (cVar1 == '\x01') {
-    iVar2 = func_0x0c4f8d8c(4,param_1,param_2);
+    iVar2 = FUN_0c4f8d8c(4,param_1,param_2);
     if (iVar2 == 0) {
       uVar3 = 0;
     }
@@ -18,7 +18,7 @@ undefined4 FUN_0c4e1ce4(undefined4 param_1,undefined4 param_2)
     }
   }
   else {
-    func_0x0c4e4dc0(0x2c7bc61c,0x2c7bc614,0x2c7bc5fc,0x2c7bc6bc,0xb);
+    FUN_0c4e4dc0(0x2c7bc61c,0x2c7bc614,0x2c7bc5fc,0x2c7bc6bc,0xb);
     uVar3 = 4;
   }
   return uVar3;

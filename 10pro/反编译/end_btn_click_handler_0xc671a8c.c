@@ -1,4 +1,4 @@
-// end_btn_click_handler @ 0xc671a8c  (FUN_0c3a2658)
+// end_btn_click_handler @ 0xc671a8c  (thumb)
 
 int end_btn_click_handler(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -13,7 +13,7 @@ int end_btn_click_handler(uint param_1,undefined4 param_2,undefined4 param_3,und
     }
     if ((param_1 <= uRam201288f2) &&
        (((sRam201288f0 == 0 ||
-         (iVar2 = func_0x0c673ad8(uRam2012884d,0,0,sRam201288f0,param_4), iVar2 == 0)) ||
+         (iVar2 = FUN_0c673ad8(uRam2012884d,0,0,sRam201288f0,param_4), iVar2 == 0)) ||
         (*(char *)(iVar2 + 10) == '\0')))) {
       uRam201288f4 = (undefined2)param_1;
       uVar1 = uRam201288ec >> 2;
@@ -31,10 +31,10 @@ int end_btn_click_handler(uint param_1,undefined4 param_2,undefined4 param_3,und
           return 3;
         }
         uRam2012886e = uVar1;
-        func_0x0c6715ec(uVar3 + 0x2012885d);
+        FUN_0c6715ec(uVar3 + 0x2012885d);
       }
       else {
-        iVar2 = func_0x0c66f468();
+        iVar2 = FUN_0c66f468();
         if (iVar2 != 0) {
           uRam20128849 = 0;
           return iVar2;

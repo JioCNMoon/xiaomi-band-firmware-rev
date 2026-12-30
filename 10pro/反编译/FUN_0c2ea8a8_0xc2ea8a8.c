@@ -1,9 +1,9 @@
-// FUN_0c2ea8a8 @ 0xc2ea8a8  (FUN_0c3a2658)
+// FUN_0c2ea8a8 @ 0xc2ea8a8  (thumb)
 
 void FUN_0c2ea8a8(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  func_0x0c2f6f24(param_2,param_3,param_4);
+  FUN_0c2f6f24(param_2,param_3,param_4);
   return;
 }
 

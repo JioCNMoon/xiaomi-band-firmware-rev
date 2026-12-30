@@ -1,4 +1,4 @@
-//  @ 0xc30234c  (thumb)
+// FUN_0c30234c @ 0xc30234c  (thumb)
 
 undefined1
 FUN_0c30234c(int param_1,int param_2,int param_3,uint param_4,int param_5,int param_6,
@@ -39,7 +39,7 @@ LAB_0c302388:
     *param_7 = uVar2;
   }
   if ((param_5 != 0) && (0 < param_6)) {
-    func_0x0c06b0e8(3,0x2c6f135e,0x2c6f1d6b);
+    FUN_0c06b0e8(3,0x2c6f135e,0x2c6f1d6b);
   }
   return uVar3;
 }

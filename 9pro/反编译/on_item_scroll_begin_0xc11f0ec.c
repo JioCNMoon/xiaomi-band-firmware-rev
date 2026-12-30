@@ -23,12 +23,12 @@ char * on_item_scroll_begin(char *param_1,int param_2,char *param_3,int param_4)
         }
         pcVar1 = pcVar4 + 1;
       } while ((*pcVar4 != *param_3) ||
-              (iVar2 = func_0x0c06674e(pcVar4,param_3,param_4,*param_3,iVar5), iVar2 != 0));
+              (iVar2 = FUN_0c06674e(pcVar4,param_3,param_4,*param_3,iVar5), iVar2 != 0));
       return pcVar4;
     }
     uVar3 = 0x2c6505e9;
   }
-  func_0x0c06b0e8(3,uVar3,0x2c653a3f);
+  FUN_0c06b0e8(3,uVar3,0x2c653a3f);
   return (char *)0x0;
 }
 

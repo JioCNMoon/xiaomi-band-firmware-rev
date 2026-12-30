@@ -1,4 +1,4 @@
-//  @ 0xc27900a  (thumb)
+// FUN_0c27900a @ 0xc27900a  (thumb)
 
 uint FUN_0c27900a(undefined4 param_1,int param_2,char *param_3)
 

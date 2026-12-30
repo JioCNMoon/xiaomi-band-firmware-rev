@@ -1,4 +1,4 @@
-//  @ 0xc3809f0  (thumb)
+// FUN_0c3809f0 @ 0xc3809f0  (thumb)
 
 void FUN_0c3809f0(int param_1,undefined4 *param_2)
 
@@ -62,7 +62,7 @@ void FUN_0c3809f0(int param_1,undefined4 *param_2)
       *(undefined1 *)(iVar4 + 8) = *(undefined1 *)(iVar5 + 8);
     }
   }
-  func_0x0c187518(&iStack_58);
+  FUN_0c187518(&iStack_58);
   return;
 }
 

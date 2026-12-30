@@ -1,4 +1,4 @@
-// FUN_0c16863e @ 0xc16863e  (FUN_0c3a2658)
+// FUN_0c16863e @ 0xc16863e  (thumb)
 
 uint FUN_0c16863e(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -61,7 +61,7 @@ uint FUN_0c16863e(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
         do {
           iVar6 = func_0x0c4c9518();
           if (iVar6 == 0) {
-            uVar5 = func_0x0c228118(unaff_r4);
+            uVar5 = FUN_0c228118(unaff_r4);
             return uVar5;
           }
           unaff_r4 = *(uint *)(unaff_r4 + 4);
@@ -72,8 +72,8 @@ uint FUN_0c16863e(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
       return uVar1;
     case 2:
       do {
-code_r0x0c2286f8:
-        uVar5 = func_0x0c228118(uVar1);
+FUN_0c2286f8:
+        uVar5 = FUN_0c228118(uVar1);
         uVar1 = *(uint *)(unaff_r4 + 4);
         unaff_r5 = unaff_r5 | uVar5;
         unaff_r4 = uVar1;
@@ -83,9 +83,9 @@ code_r0x0c2286f8:
       }
       return unaff_r5;
     case 3:
-      goto code_r0x0c2286f8;
+      goto FUN_0c2286f8;
     default:
-      uVar5 = func_0x0c16ac28(0x193);
+      uVar5 = FUN_0c16ac28(0x193);
     }
   }
   return uVar5;

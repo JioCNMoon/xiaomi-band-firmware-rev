@@ -26,7 +26,7 @@ void arm_busfault(int param_1,int param_2,int param_3,int param_4,int param_5,in
             uVar2 = iVar3 - 1;
           }
           uVar2 = uVar2 & ~((int)uVar2 >> 0x1f);
-          func_0x0c01c5b8(param_7,uVar2);
+          FUN_0c01c5b8(param_7,uVar2);
           iVar4 = *(int *)(param_1 + 8) * iVar5 + param_2;
           sVar1 = (short)((int)(uVar2 * 0x400 + 0x200) >> (*puVar6 & 0xff)) + -0x200;
           *(short *)(param_4 + iVar4 * 2) = *(short *)(param_4 + iVar4 * 2) + sVar1;

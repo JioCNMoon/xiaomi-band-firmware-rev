@@ -1,4 +1,4 @@
-//  @ 0xc248d30  (thumb)
+// FUN_0c248d30 @ 0xc248d30  (thumb)
 
 void FUN_0c248d30(int param_1,char param_2)
 
@@ -37,7 +37,7 @@ void FUN_0c248d30(int param_1,char param_2)
     }
   }
   cStack_14f = cVar1;
-  func_0x0c44f53e(auStack_160);
+  FUN_0c44f53e(auStack_160);
   return;
 }
 

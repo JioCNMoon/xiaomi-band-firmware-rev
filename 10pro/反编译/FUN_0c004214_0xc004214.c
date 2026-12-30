@@ -1,4 +1,4 @@
-// FUN_0c004214 @ 0xc004214  (FUN_0c3a2658)
+// FUN_0c004214 @ 0xc004214  (thumb)
 
 void FUN_0c004214(undefined4 param_1,undefined4 *param_2,undefined4 param_3)
 
@@ -9,7 +9,7 @@ void FUN_0c004214(undefined4 param_1,undefined4 *param_2,undefined4 param_3)
   int iVar4;
   undefined8 uVar5;
   
-  uVar5 = func_0x0c0041cc(param_1,param_3);
+  uVar5 = FUN_0c0041cc(param_1,param_3);
   iVar4 = *(int *)((int)uVar5 * 4 + 0x2009d8f0);
   uVar3 = (uint)(*(int *)(iVar4 + 0xc) << 0x12) >> 0x1b;
   for (uVar1 = (uint)((ulonglong)uVar5 >> 0x20); (uVar3 != 0 && (3 < uVar1)); uVar1 = uVar1 - 4) {

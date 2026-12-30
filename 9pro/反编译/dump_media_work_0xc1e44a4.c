@@ -7,7 +7,7 @@ void dump_media_work(int param_1,int param_2)
   
   bVar1 = *(byte *)(param_1 + 0x50);
   if (((bVar1 & 8) == 0) && (*(int *)(param_1 + 0x24) != 0)) {
-    func_0x0c1d8498();
+    FUN_0c1d8498();
     *(uint *)(param_1 + 0x24) = bVar1 & 8;
   }
   if (param_2 != 0) {

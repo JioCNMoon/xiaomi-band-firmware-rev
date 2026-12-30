@@ -1,4 +1,4 @@
-// refresh_clock @ 0xc44c0a4  (FUN_0c3a2658)
+// refresh_clock @ 0xc44c0a4  (thumb)
 
 int refresh_clock(void)
 

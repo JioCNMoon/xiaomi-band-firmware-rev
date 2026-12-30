@@ -1,4 +1,4 @@
-// connect_callback @ 0xc978478  (FUN_0c3a2658)
+// connect_callback @ 0xc978478  (thumb)
 
 undefined4 connect_callback(int *param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 
@@ -53,7 +53,7 @@ LAB_0c9784d2:
     }
   }
 LAB_0c978542:
-  uVar2 = func_0x0c8c7a9c(param_1);
+  uVar2 = FUN_0c8c7a9c(param_1);
   return uVar2;
 LAB_0c9784dc:
   if ((int)((uint)*(byte *)(piVar4 + 5) << 0x1f) < 0) {

@@ -23,7 +23,7 @@ int share_device_current_id_index_get(int param_1)
   iVar9 = *(int *)(param_1 + 0x808);
   FUN_0c1309d0(aiStack_44 + 3);
   if (*(int *)(param_1 + 0x74) != 0) {
-    func_0x0c45c87c(param_1,5);
+    FUN_0c45c87c(param_1,5);
   }
   iVar7 = 0;
   uVar10 = 0xffffffff;
@@ -31,12 +31,12 @@ int share_device_current_id_index_get(int param_1)
   aiStack_44[2] = 0;
   iVar8 = 0;
   aiStack_44[0] = iVar9;
-  iVar1 = func_0x0c12c596(aiStack_44);
+  iVar1 = draw_message_empty(aiStack_44);
   iVar11 = -1;
   do {
     if (iVar1 == 0) {
       if (iVar8 != 0) {
-        func_0x0c47575e(iVar7,iVar8);
+        FUN_0c47575e(iVar7,iVar8);
         *(int *)(iVar9 + 0x18) = *(int *)(iVar9 + 0x18) + -1;
       }
       if (*(int *)(param_1 + 0x74) != 0) {
@@ -78,7 +78,7 @@ int share_device_current_id_index_get(int param_1)
       }
 LAB_0c134bb2:
     }
-    iVar1 = func_0x0c12c596(aiStack_44);
+    iVar1 = draw_message_empty(aiStack_44);
   } while( true );
 }
 

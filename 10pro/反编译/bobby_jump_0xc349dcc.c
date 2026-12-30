@@ -1,4 +1,4 @@
-// bobby_jump @ 0xc349dcc  (FUN_0c3a2658)
+// bobby_jump @ 0xc349dcc  (thumb)
 
 void bobby_jump(int param_1,undefined1 param_2,undefined1 *param_3)
 

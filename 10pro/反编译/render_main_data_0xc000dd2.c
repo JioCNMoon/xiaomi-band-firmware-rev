@@ -1,4 +1,4 @@
-// render_main_data @ 0xc000dd2  (FUN_0c3a2658)
+// render_main_data @ 0xc000dd2  (thumb)
 
 void render_main_data(uint param_1,undefined2 param_2,undefined4 param_3,ushort param_4)
 
@@ -16,7 +16,7 @@ void render_main_data(uint param_1,undefined2 param_2,undefined4 param_3,ushort 
   uStack_18 = param_3;
   uStack_1c._0_2_ = param_2;
   uStack_1c._2_2_ = param_4;
-  uVar3 = func_0x0c001fb4();
+  uVar3 = FUN_0c001fb4();
   if ((uVar3 & 1) == 0) {
     if ((int)(uVar3 << 0x1e) < 0) {
       sRam200b2792 = 4;
@@ -175,7 +175,7 @@ void render_main_data(uint param_1,undefined2 param_2,undefined4 param_3,ushort 
     uRam200b278c = func_0x0c0021b8();
   }
   func_0x0c0021d0();
-  FUN_unresolved();
+  enableswipe();
   return;
 }
 

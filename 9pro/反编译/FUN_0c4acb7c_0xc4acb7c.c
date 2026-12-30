@@ -1,4 +1,4 @@
-//  @ 0xc4acb7c  (thumb)
+// FUN_0c4acb7c @ 0xc4acb7c  (thumb)
 
 uint FUN_0c4acb7c(undefined4 *param_1,byte *param_2,int *param_3,int *param_4)
 
@@ -36,7 +36,7 @@ uint FUN_0c4acb7c(undefined4 *param_1,byte *param_2,int *param_3,int *param_4)
 LAB_0c4acbac:
   while( true ) {
     while( true ) {
-      func_0x0c064b8a(0x2c7abff0,uVar5,uVar8);
+      FUN_0c064b8a(0x2c7abff0,uVar5,uVar8);
       pbVar6 = extraout_r1;
 LAB_0c4acbb2:
       uStack_38 = uVar12 & 8;
@@ -83,7 +83,7 @@ LAB_0c4acbe6:
   bStack_2a = 0;
 LAB_0c4acbf6:
   if ((*(char *)(uVar11 * 8 + 0x200eaa14 + uVar10) == '\0') ||
-     (uVar15 = func_0x0c4ac9ac(uVar11,uVar10), iVar7 = (int)((ulonglong)uVar15 >> 0x20),
+     (uVar15 = FUN_0c4ac9ac(uVar11,uVar10), iVar7 = (int)((ulonglong)uVar15 >> 0x20),
      (int)uVar15 != 0)) {
 LAB_0c4acc06:
     uStack_38 = 1;

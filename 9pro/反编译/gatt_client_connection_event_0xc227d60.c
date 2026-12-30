@@ -20,7 +20,7 @@ void gatt_client_connection_event(void)
     if (iRam200cb7e0 == 0) {
       return;
     }
-    iVar3 = func_0x0c3dcf20();
+    iVar3 = FUN_0c3dcf20();
     if (iVar3 == 0) {
       return;
     }
@@ -28,23 +28,23 @@ void gatt_client_connection_event(void)
     uVar7 = 0x2c69f096;
   }
   else {
-    iVar5 = func_0x0c1ba6d8();
+    iVar5 = FUN_0c1ba6d8();
     if (iVar5 == 0) {
       return;
     }
-    iVar6 = func_0x0c1ba6d8(iVar6);
+    iVar6 = FUN_0c1ba6d8(iVar6);
     if (iVar6 == 0) {
       return;
     }
-    iVar3 = func_0x0c1ba6d8(iVar3);
+    iVar3 = FUN_0c1ba6d8(iVar3);
     if (iVar3 == 0) {
       return;
     }
-    iVar3 = func_0x0c1ba6d8(iVar1);
+    iVar3 = FUN_0c1ba6d8(iVar1);
     if (iVar3 == 0) {
       return;
     }
-    iVar3 = func_0x0c1ba6d8(iVar2);
+    iVar3 = FUN_0c1ba6d8(iVar2);
     if (iVar3 == 0) {
       return;
     }
@@ -52,7 +52,7 @@ void gatt_client_connection_event(void)
     uVar4 = 6;
     uVar7 = 0x2c69f0bc;
   }
-  func_0x0c06b0e8(uVar4,uVar7,0x2c69f009,0x2c6a0c6e);
+  FUN_0c06b0e8(uVar4,uVar7,0x2c69f009,0x2c6a0c6e);
   return;
 }
 

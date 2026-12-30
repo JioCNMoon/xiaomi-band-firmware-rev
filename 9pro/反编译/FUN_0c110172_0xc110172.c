@@ -1,4 +1,4 @@
-//  @ 0xc110172  (thumb)
+// FUN_0c110172 @ 0xc110172  (thumb)
 
 undefined4 FUN_0c110172(int param_1,uint param_2)
 
@@ -14,8 +14,8 @@ undefined4 FUN_0c110172(int param_1,uint param_2)
   int iStack_c;
   int iStack_8;
   
-  func_0x0c03b094(0,&uStack_10);
-  func_0x0c03b094(0,&uStack_10);
+  FUN_0c03b094(0,&uStack_10);
+  FUN_0c03b094(0,&uStack_10);
   iStack_8 = (param_2 % 1000) * 1000000 + iStack_8;
   uVar1 = iStack_8 / 1000000000;
   bVar7 = CARRY4(param_2 / 1000,uStack_10);
@@ -28,17 +28,17 @@ undefined4 FUN_0c110172(int param_1,uint param_2)
   }
   else {
     do {
-      iVar2 = func_0x0c03d81e(param_1,&uStack_10);
+      iVar2 = FUN_0c03d81e(param_1,&uStack_10);
       if (iVar2 != -1) {
         if (iVar2 == 0) {
           return 0;
         }
         break;
       }
-      piVar3 = (int *)func_0x0c064120();
+      piVar3 = (int *)nfc_app_bridge_sem_timedwait();
     } while (*piVar3 == 4);
-    puVar4 = (undefined4 *)func_0x0c064120();
-    func_0x0c06b0e8(7,0x2c64d367,0x2c64effe,0xf2,*puVar4,iStack_8);
+    puVar4 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    FUN_0c06b0e8(7,0x2c64d367,0x2c64effe,0xf2,*puVar4,iStack_8);
     uVar5 = 0xf2;
   }
   return uVar5;

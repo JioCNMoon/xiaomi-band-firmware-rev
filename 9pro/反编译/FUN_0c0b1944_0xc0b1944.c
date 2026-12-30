@@ -1,4 +1,4 @@
-//  @ 0xc0b1944  (thumb)
+// FUN_0c0b1944 @ 0xc0b1944  (thumb)
 
 int FUN_0c0b1944(undefined4 param_1,int param_2,uint *param_3,byte *param_4,int param_5,
                 byte *param_6,byte *param_7)

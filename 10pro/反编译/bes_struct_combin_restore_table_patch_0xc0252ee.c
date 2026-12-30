@@ -1,4 +1,4 @@
-// bes_struct_combin_restore_table_patch @ 0xc0252ee  (FUN_0c3a2658)
+// bes_struct_combin_restore_table_patch @ 0xc0252ee  (thumb)
 
 void bes_struct_combin_restore_table_patch(int param_1,int param_2,undefined4 param_3,int param_4)
 

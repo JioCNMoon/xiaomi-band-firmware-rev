@@ -1,4 +1,4 @@
-//  @ 0xc4a79c0  (thumb)
+// FUN_0c4a79c0 @ 0xc4a79c0  (thumb)
 
 /* WARNING: Possible PIC construction at 0x0c4a79dc: Changing call to branch */
 /* WARNING: Possible PIC construction at 0x0c4a7a50: Changing call to branch */
@@ -28,17 +28,17 @@ SUB_0c4347c8:
   }
   do {
     func_0x0c434630(param_1);
-    func_0x0c4afb54();
+    FUN_0c4afb54();
     iVar2 = func_0x0c434bf8();
     unaff_r6 = unaff_r6 + 1;
     if (9 < unaff_r6) {
       *unaff_r7 = '\x01';
       FUN_0c4a7224();
       func_0x0c434630(0x11,0x2c7aa9ab);
-      func_0x0c064b8a(0x2c7aaa61,0xb0b,0x2c6797c4);
+      FUN_0c064b8a(0x2c7aaa61,0xb0b,0x2c6797c4);
     }
     do {
-      iVar1 = func_0x0c4afb64();
+      iVar1 = FUN_0c4afb64();
       if ((iVar1 == 0) || (*unaff_r7 != '\0')) {
         func_0x0c4349d0();
         *unaff_r4 = *unaff_r4 + 1;

@@ -1,4 +1,4 @@
-//  @ 0xc13be58  (thumb)
+// FUN_0c13be58 @ 0xc13be58  (thumb)
 
 void FUN_0c13be58(int param_1)
 
@@ -34,8 +34,8 @@ void FUN_0c13be58(int param_1)
   *(undefined4 *)(param_1 + 0x6a0) = 0;
   *(undefined4 *)(param_1 + 0x6a4) = 0;
   *(uint *)(param_1 + 0x6b4) = *(uint *)(param_1 + 0x6b4) & 0x90;
-  done_cb(param_1,*(undefined4 *)(param_1 + 0x70c),*puVar1,*(undefined4 *)(param_1 + 0x704),
-          *(undefined4 *)(param_1 + 0x708),*(undefined4 *)(param_1 + 0x70c));
+  FUN_0c13bd40(param_1,*(undefined4 *)(param_1 + 0x70c),*puVar1,*(undefined4 *)(param_1 + 0x704),
+               *(undefined4 *)(param_1 + 0x708),*(undefined4 *)(param_1 + 0x70c));
   return;
 }
 

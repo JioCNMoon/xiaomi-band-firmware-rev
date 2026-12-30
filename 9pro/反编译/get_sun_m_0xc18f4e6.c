@@ -3,7 +3,7 @@
 void get_sun_m(void)
 
 {
-  func_0x0c44c31c();
+  FUN_0c44c31c();
   return;
 }
 

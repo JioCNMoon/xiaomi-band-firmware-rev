@@ -1,4 +1,4 @@
-//  @ 0xc0bddee  (thumb)
+// FUN_0c0bddee @ 0xc0bddee  (thumb)
 
 uint FUN_0c0bddee(int param_1,int param_2,int param_3)
 

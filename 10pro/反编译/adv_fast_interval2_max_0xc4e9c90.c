@@ -1,4 +1,4 @@
-// adv_fast_interval2_max @ 0xc4e9c90  (FUN_0c3a2658)
+// adv_fast_interval2_max @ 0xc4e9c90  (thumb)
 
 void adv_fast_interval2_max(undefined4 *param_1)
 
@@ -11,13 +11,13 @@ void adv_fast_interval2_max(undefined4 *param_1)
   undefined4 uVar6;
   
   (*(code *)*puRam200eb688)(0x200d5dc4,0);
-  func_0x0c9b6f1c(0);
+  FUN_0c9b6f1c(0);
   (*(code *)puRam200eb688[3])(0x200d5dc4);
   func_0x0c4c9578();
   uVar1 = func_0x0c4c9578();
-  puVar2 = (undefined4 *)func_0x0c13903c(0x1c);
+  puVar2 = (undefined4 *)report_screen_on_count_power_event(0x1c);
   if (puVar2 == (undefined4 *)0x0) {
-    func_0x0c130d20(3,0x2cbb75c8,0x2cb7aa24,0x2cd2aff8);
+    FUN_0c130d20(3,0x2cbb75c8,0x2cb7aa24,0x2cd2aff8);
   }
   else {
     uVar4 = param_1[1];
@@ -32,8 +32,8 @@ void adv_fast_interval2_max(undefined4 *param_1)
     puVar2[4] = param_1[4];
     puVar2[5] = uVar4;
     puVar2[6] = uVar5;
-    uVar4 = func_0x0c125c38(0x2cbbc154);
-    iVar3 = func_0x0c4ffb48(uVar1,0,uVar4,&UNK_0c5a9db9,puVar2);
+    uVar4 = FUN_0c125c38(0x2cbbc154);
+    iVar3 = FUN_0c4ffb48(uVar1,0,uVar4,&UNK_0c5a9db9,puVar2);
     uVar1 = func_0x0c4c8d58(iVar3,0);
     func_0x0c4c7fa0(uVar1,0x2cba0190);
     func_0x0c4c9188(uVar1,2,0,0x62);

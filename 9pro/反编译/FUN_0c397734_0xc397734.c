@@ -1,4 +1,4 @@
-//  @ 0xc397734  (thumb)
+// FUN_0c397734 @ 0xc397734  (thumb)
 
 void FUN_0c397734(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 *param_4)
 
@@ -17,11 +17,11 @@ void FUN_0c397734(undefined4 *param_1,undefined4 param_2,undefined4 param_3,unde
   *param_4 = 0;
   param_4[1] = 0;
   param_4[2] = 0;
-  func_0x0c0761d8(unaff_r7 + 0x14);
-  func_0x0c07833a();
-  uVar1 = func_0x0c37e620();
+  FUN_0c0761d8(unaff_r7 + 0x14);
+  FUN_0c07833a();
+  uVar1 = FUN_0c37e620();
   *unaff_r6 = uVar1;
-  func_0x0c0761d8();
+  FUN_0c0761d8();
   return;
 }
 

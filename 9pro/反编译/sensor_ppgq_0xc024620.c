@@ -49,12 +49,12 @@ undefined4 sensor_ppgq(undefined1 *param_1,short *param_2,short *param_3,int par
   psStack00000038 = param_2;
   iStack00000044 = param_4;
   puStack0000005c = param_1;
-  func_0x0c02ff5c(param_2,*(undefined4 *)(unaff_r6 + 0x12),(int)param_3[1]);
+  FUN_0c02ff5c(param_2,*(undefined4 *)(unaff_r6 + 0x12),(int)param_3[1]);
   iVar18 = unaff_r5 + (-unaff_r5 & 3U) + *unaff_r6 * 4;
-  func_0x0c024464();
+  FUN_0c024464();
   iVar6 = iVar18 + (-iVar18 & 3U);
   iVar18 = iVar18 + (-iVar18 & 3U) + in_stack_00000104 * 4;
-  func_0x0c0272cc((-unaff_r5 & 3U) + unaff_r5,iVar6,(int)*unaff_r6,in_stack_00000104);
+  FUN_0c0272cc((-unaff_r5 & 3U) + unaff_r5,iVar6,(int)*unaff_r6,in_stack_00000104);
   uVar10 = -iVar18 & 3;
   iVar7 = iVar18 + iVar7 * 4 + uVar10;
   if (0 < in_stack_00000104) {
@@ -139,8 +139,8 @@ LAB_0c0246b6:
         } while (psStack00000038 + iVar5 != psVar20);
       }
 LAB_0c0247aa:
-      func_0x0c028448(&stack0x000000b8,&stack0x00000068,psStack0000002c,iVar15);
-      iVar5 = func_0x0c0295f0(iStack00000024,&stack0x00000078,&stack0x00000098,&stack0x00000068);
+      FUN_0c028448(&stack0x000000b8,&stack0x00000068,psStack0000002c,iVar15);
+      iVar5 = FUN_0c0295f0(iStack00000024,&stack0x00000078,&stack0x00000098,&stack0x00000068);
       piStack00000020[1] = iVar5;
       iVar9 = iVar11 * *psVar2;
       iVar13 = *(int *)(psVar2 + 8);
@@ -149,26 +149,26 @@ LAB_0c0247aa:
       if (iVar15 != 0) {
         iStack00000024 = iStack00000024 + 0x10;
         iStack00000030 = iStack00000030 + 1;
-        sVar4 = func_0x0c02c55c((uint)*(byte *)(iVar5 + iVar15 + -1) -
-                                (uint)*(byte *)(iVar5 + iVar15));
+        sVar4 = FUN_0c02c55c((uint)*(byte *)(iVar5 + iVar15 + -1) - (uint)*(byte *)(iVar5 + iVar15))
+        ;
         piStack00000020 = piStack00000020 + 1;
         *piStack00000020 = (int)(short)(0x400 - sVar4) * (int)sVar1 + *piStack00000020;
         if (in_stack_00000104 == iStack00000030) break;
         goto LAB_0c0246b6;
       }
       iStack00000030 = iStack00000030 + 1;
-      sVar4 = func_0x0c02c55c(0x100 - (uint)*(byte *)(iVar13 + iVar9));
+      sVar4 = FUN_0c02c55c(0x100 - (uint)*(byte *)(iVar13 + iVar9));
       iStack00000024 = iStack00000024 + 0x10;
       piStack00000020 = piStack00000020 + 1;
       *piStack00000020 = (int)(short)(0x400 - sVar4) * (int)sVar1 + *piStack00000020;
     } while (iStack00000030 != in_stack_00000104);
   }
-  func_0x0c0272cc(iVar18 + uVar10,&stack0x00000064,in_stack_00000104,1);
+  FUN_0c0272cc(iVar18 + uVar10,&stack0x00000064,in_stack_00000104,1);
   puVar3 = puStack0000005c;
   psVar2 = psStack0000002c;
   *puStack0000005c = (char)*(undefined4 *)(iVar6 + in_stack_00000064 * 4);
   func_0x0c034bec(puStack0000005c + 1,iVar7 + in_stack_00000064 * 0x10,(int)psStack0000002c[1]);
-  func_0x0c02d65c(psStack00000038,puVar3,psVar2);
+  FUN_0c02d65c(psStack00000038,puVar3,psVar2);
   return *(undefined4 *)(iVar18 + uVar10);
 }
 

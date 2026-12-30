@@ -1,4 +1,4 @@
-//  @ 0xc115f04  (thumb)
+// FUN_0c115f04 @ 0xc115f04  (thumb)
 
 void FUN_0c115f04(int param_1)
 
@@ -10,7 +10,7 @@ void FUN_0c115f04(int param_1)
   }
   uRam200bc804 = 0;
   if (cRam200bc917 != '\x01') {
-    func_0x0c11ce00();
+    FUN_0c11ce00();
   }
   return;
 }

@@ -1,4 +1,4 @@
-// onPressed @ 0xc3ff5d0  (FUN_0c3a2658)
+// onPressed @ 0xc3ff5d0  (thumb)
 
 void onPressed(void)
 

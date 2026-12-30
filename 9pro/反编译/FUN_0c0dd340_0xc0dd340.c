@@ -1,4 +1,4 @@
-//  @ 0xc0dd340  (thumb)
+// FUN_0c0dd340 @ 0xc0dd340  (thumb)
 
 void FUN_0c0dd340(int *param_1,uint param_2)
 
@@ -42,7 +42,7 @@ void FUN_0c0dd340(int *param_1,uint param_2)
     iVar4 = *piVar1;
     iVar6 = piVar1[1];
     iVar5 = piVar1[2];
-    func_0x0c070790(piVar1);
+    FUN_0c070790(piVar1);
     *(int *)(iVar3 + 0x4c) = ((*(int *)(iVar3 + 0x4c) + -0x13) - iVar6) - iVar5;
     piVar1 = (int *)iVar4;
   }
@@ -52,7 +52,7 @@ void FUN_0c0dd340(int *param_1,uint param_2)
     iVar4 = piVar1[2];
     iVar2 = *piVar1;
     iVar5 = piVar1[1];
-    func_0x0c070790();
+    FUN_0c070790();
     *(int *)(iVar3 + 0x4c) = ((*(int *)(iVar3 + 0x4c) + -0x13) - iVar5) - iVar4;
     piVar1 = (int *)iVar2;
   }

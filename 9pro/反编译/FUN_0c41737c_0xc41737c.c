@@ -1,4 +1,4 @@
-//  @ 0xc41737c  (thumb)
+// FUN_0c41737c @ 0xc41737c  (thumb)
 
 float FUN_0c41737c(void)
 

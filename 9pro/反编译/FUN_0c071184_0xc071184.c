@@ -1,4 +1,4 @@
-//  @ 0xc071184  (thumb)
+// FUN_0c071184 @ 0xc071184  (thumb)
 
 int FUN_0c071184(int param_1,uint param_2)
 
@@ -18,7 +18,7 @@ int FUN_0c071184(int param_1,uint param_2)
     uVar3 = 0x16;
     goto LAB_0c071196;
   }
-  iVar2 = func_0x0c03e244(0x2c5e8018);
+  iVar2 = lc_at_alarm_test(0x2c5e8018);
   iVar4 = 0x2c65f041;
   if (iVar2 != 0) {
     iVar4 = iVar2;

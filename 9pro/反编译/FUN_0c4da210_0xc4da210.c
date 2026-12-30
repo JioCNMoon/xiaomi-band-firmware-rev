@@ -1,4 +1,4 @@
-//  @ 0xc4da210  (thumb)
+// FUN_0c4da210 @ 0xc4da210  (thumb)
 
 void FUN_0c4da210(int param_1,undefined4 param_2,undefined4 param_3)
 
@@ -9,7 +9,7 @@ void FUN_0c4da210(int param_1,undefined4 param_2,undefined4 param_3)
   iVar2 = *(int *)(param_1 + 0x2c);
   uVar1 = FUN_0c4ca1c8(0x2c7b9630);
   if (3 < uVar1) {
-    func_0x0c0ec318(0x2c7b963c,0x2c7b98a8,*(undefined1 *)(param_1 + 10),param_3);
+    draw_alipay_select_list(0x2c7b963c,0x2c7b98a8,*(undefined1 *)(param_1 + 10),param_3);
   }
                     /* WARNING: Could not recover jumptable at 0x0c4da23c. Too many branches */
                     /* WARNING: Treating indirect jump as call */

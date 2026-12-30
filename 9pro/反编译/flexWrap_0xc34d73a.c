@@ -10,7 +10,7 @@ void flexWrap(int *param_1,int param_2)
   if ((uint)param_1[4] < (uint)(param_1[3] + param_2)) {
     if (param_1[2] == 0) {
       if (*param_1 == 0) {
-        iVar1 = func_0x0c4916d8(1);
+        iVar1 = FUN_0c4916d8(1);
         *param_1 = iVar1;
         param_1[1] = iVar1;
       }

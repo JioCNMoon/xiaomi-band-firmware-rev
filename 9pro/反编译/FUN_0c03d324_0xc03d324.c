@@ -1,4 +1,4 @@
-//  @ 0xc03d324  (thumb)
+// FUN_0c03d324 @ 0xc03d324  (thumb)
 
 undefined4 FUN_0c03d324(undefined4 *param_1)
 
@@ -37,7 +37,7 @@ undefined4 FUN_0c03d324(undefined4 *param_1)
       else {
         do {
           if (param_1 == (undefined4 *)*puVar4) {
-            func_0x0c478604(puVar4,0x200af810);
+            FUN_0c478604(puVar4,0x200af810);
           }
           puVar4 = (undefined4 *)*puVar4;
         } while (puVar4 != (undefined4 *)0x0);
@@ -48,7 +48,7 @@ undefined4 FUN_0c03d324(undefined4 *param_1)
       if (bVar1) {
         setBasePriority((uint)bVar5);
       }
-      func_0x0c0707a4(param_1);
+      FUN_0c0707a4(param_1);
     }
     else {
       *param_1 = 0;

@@ -1,4 +1,4 @@
-//  @ 0xc36153c  (thumb)
+// FUN_0c36153c @ 0xc36153c  (thumb)
 
 void FUN_0c36153c(int *param_1)
 
@@ -8,7 +8,7 @@ void FUN_0c36153c(int *param_1)
   iVar1 = *param_1;
   if (iVar1 == 0) {
     FUN_0c35e5e0(3,0x2c6aaf8d,0x2c70d232,0x27a,0x2c70d26e,0x2c70d242,0x2c5e8ede,0x2c70ca36);
-    func_0x0c064b8a(0x2c70cf71,0x27a,0);
+    FUN_0c064b8a(0x2c70cf71,0x27a,0);
   }
   FUN_0c361458(iVar1);
   return;

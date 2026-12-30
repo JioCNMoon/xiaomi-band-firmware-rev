@@ -7,7 +7,7 @@ undefined4 settings_pwd_set_item_get_by_index(undefined4 param_1,int *param_2)
   undefined4 uVar2;
   
   if (param_2[2] == 0) {
-    if ((*param_2 == 0) && (iVar1 = refresh_ui(), iVar1 != 0)) {
+    if ((*param_2 == 0) && (iVar1 = FUN_0c1585fe(), iVar1 != 0)) {
       uVar2 = 0xffffffff;
     }
     else {

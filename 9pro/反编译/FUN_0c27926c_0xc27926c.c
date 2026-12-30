@@ -1,4 +1,4 @@
-//  @ 0xc27926c  (thumb)
+// FUN_0c27926c @ 0xc27926c  (thumb)
 
 int FUN_0c27926c(undefined4 param_1,undefined4 param_2)
 
@@ -13,7 +13,7 @@ int FUN_0c27926c(undefined4 param_1,undefined4 param_2)
   uStack_40 = param_1;
   uStack_3c = param_2;
   func_0x0c4349c0(auStack_34,0,0x2c);
-  func_0x0c06e72c(&uStack_40,auStack_34);
+  FUN_0c06e72c(&uStack_40,auStack_34);
   return (iStack_20 + 0x76c) * 10000 + iStack_24 * 100 + 100 + iStack_28;
 }
 

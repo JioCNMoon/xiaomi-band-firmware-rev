@@ -1,4 +1,4 @@
-//  @ 0xc402f08  (thumb)
+// FUN_0c402f08 @ 0xc402f08  (thumb)
 
 void FUN_0c402f08(undefined1 *param_1,int param_2,undefined2 *param_3,undefined2 param_4)
 

@@ -1,4 +1,4 @@
-//  @ 0xc1ca50c  (thumb)
+// FUN_0c1ca50c @ 0xc1ca50c  (thumb)
 
 undefined4 FUN_0c1ca50c(undefined4 param_1,int param_2)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c1ca50c(undefined4 param_1,int param_2)
   if (param_2 - 1U < 0x28) goto LAB_0c1ca522;
   uVar1 = 1000;
   do {
-    uVar3 = func_0x0c064b8a(0x2c68194c,uVar1,0);
+    uVar3 = FUN_0c064b8a(0x2c68194c,uVar1,0);
 LAB_0c1ca522:
     switch((int)uVar3) {
     case 1:

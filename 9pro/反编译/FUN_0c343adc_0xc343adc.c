@@ -1,4 +1,4 @@
-//  @ 0xc343adc  (thumb)
+// FUN_0c343adc @ 0xc343adc  (thumb)
 
 int FUN_0c343adc(void)
 
@@ -12,13 +12,13 @@ int FUN_0c343adc(void)
   else {
     iVar1 = FUN_0c3413d0(7);
     if (iVar1 != 0) {
-      func_0x0c06b0e8(7,0x2c6ff7eb);
+      FUN_0c06b0e8(7,0x2c6ff7eb);
     }
     uVar2 = (**(code **)(iRam200d55f8 + 8))(uRam200d55f4);
     iVar1 = (int)uVar2;
     if ((iVar1 != 0) && (iVar1 = FUN_0c3413d0(3,(int)((ulonglong)uVar2 >> 0x20),iVar1), iVar1 != 0))
     {
-      func_0x0c06b0e8(3,0x2c6ff813);
+      FUN_0c06b0e8(3,0x2c6ff813);
       iVar1 = 0;
     }
   }

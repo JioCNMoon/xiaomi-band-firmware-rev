@@ -1,4 +1,6 @@
-//  @ 0xc0ae874  (thumb)
+// FUN_0c0ae874 @ 0xc0ae874  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 int FUN_0c0ae874(undefined1 *param_1,undefined4 param_2)
 
@@ -27,13 +29,14 @@ int FUN_0c0ae874(undefined1 *param_1,undefined4 param_2)
     *(undefined4 *)(param_1 + 0x54) = 0x2c631cc8;
     *(undefined4 *)(param_1 + 0x3c) = 0x2c631cb0;
     *(undefined4 *)(param_1 + 0x40) = 1;
+    uVar2 = _FUN_0c0aeb70;
     *(undefined4 *)(param_1 + 0x30) = 0x2c631c98;
     *(undefined4 *)(param_1 + 0x34) = 1;
-    *(undefined4 *)(param_1 + 0x48) = 0x200a01c4;
+    *(undefined4 *)(param_1 + 0x48) = uVar2;
     *(undefined4 *)(param_1 + 0x44) = 1;
-    uVar2 = func_0x0c4848d8(param_1 + 4);
+    uVar2 = codec_int_stream_start(param_1 + 4);
     *(undefined4 *)(param_1 + 0x58) = uVar2;
-    uVar2 = func_0x0c4848d8(param_1 + 0x4c);
+    uVar2 = codec_int_stream_start(param_1 + 0x4c);
     *(undefined4 *)(param_1 + 0x5c) = uVar2;
     *(undefined4 *)(param_1 + 0x60) = 1;
     uVar3 = 0x2c631740;
@@ -53,14 +56,15 @@ int FUN_0c0ae874(undefined1 *param_1,undefined4 param_2)
     *(undefined4 *)(param_1 + 0x54) = 0x2c632a48;
     *(undefined4 *)(param_1 + 0x3c) = 0x2c632a2c;
     *(undefined4 *)(param_1 + 0x40) = 1;
+    uVar2 = _FUN_0c0aeb70;
     *(undefined4 *)(param_1 + 0x30) = 0x2c632a10;
     *(undefined4 *)(param_1 + 0x34) = 1;
-    *(undefined4 *)(param_1 + 0x48) = 0x200a01c4;
+    *(undefined4 *)(param_1 + 0x48) = uVar2;
     *(undefined4 *)(param_1 + 0x1c) = 1;
     *(undefined4 *)(param_1 + 0x44) = 1;
-    uVar2 = func_0x0c4848d8(param_1 + 4);
+    uVar2 = codec_int_stream_start(param_1 + 4);
     *(undefined4 *)(param_1 + 0x58) = uVar2;
-    uVar2 = func_0x0c4848d8(param_1 + 0x4c);
+    uVar2 = codec_int_stream_start(param_1 + 0x4c);
     uVar3 = 0x2c6323b4;
     *(undefined4 *)(param_1 + 0x5c) = uVar2;
     *(undefined4 *)(param_1 + 0x60) = 1;
@@ -81,13 +85,14 @@ int FUN_0c0ae874(undefined1 *param_1,undefined4 param_2)
     *(undefined4 *)(param_1 + 0x54) = 0x2c6337ec;
     *(undefined4 *)(param_1 + 0x3c) = 0x2c6337cc;
     *(undefined4 *)(param_1 + 0x40) = 1;
+    uVar2 = _FUN_0c0aeb70;
     *(undefined4 *)(param_1 + 0x30) = 0x2c6337ac;
     *(undefined4 *)(param_1 + 0x34) = 1;
-    *(undefined4 *)(param_1 + 0x48) = 0x200a01c4;
+    *(undefined4 *)(param_1 + 0x48) = uVar2;
     *(undefined4 *)(param_1 + 0x44) = 1;
-    uVar2 = func_0x0c4848d8(param_1 + 4);
+    uVar2 = codec_int_stream_start(param_1 + 4);
     *(undefined4 *)(param_1 + 0x58) = uVar2;
-    uVar2 = func_0x0c4848d8(param_1 + 0x4c);
+    uVar2 = codec_int_stream_start(param_1 + 0x4c);
     uVar3 = 0x2c63314c;
     *(undefined4 *)(param_1 + 0x5c) = uVar2;
     *(undefined4 *)(param_1 + 0x60) = 1;
@@ -108,13 +113,14 @@ int FUN_0c0ae874(undefined1 *param_1,undefined4 param_2)
     *(undefined4 *)(param_1 + 0x54) = 0x2c63493c;
     *(undefined4 *)(param_1 + 0x3c) = 0x2c63490c;
     *(undefined4 *)(param_1 + 0x40) = 1;
+    uVar2 = _FUN_0c0aeb70;
     *(undefined4 *)(param_1 + 0x30) = 0x2c6348dc;
     *(undefined4 *)(param_1 + 0x34) = 1;
-    *(undefined4 *)(param_1 + 0x48) = 0x200a01c4;
+    *(undefined4 *)(param_1 + 0x48) = uVar2;
     *(undefined4 *)(param_1 + 0x44) = 1;
-    uVar2 = func_0x0c4848d8(param_1 + 4);
+    uVar2 = codec_int_stream_start(param_1 + 4);
     *(undefined4 *)(param_1 + 0x58) = uVar2;
-    uVar2 = func_0x0c4848d8(param_1 + 0x4c);
+    uVar2 = codec_int_stream_start(param_1 + 0x4c);
     uVar3 = 0x2c63382c;
     *(undefined4 *)(param_1 + 0x5c) = uVar2;
     *(undefined4 *)(param_1 + 0x60) = 1;
@@ -135,13 +141,14 @@ int FUN_0c0ae874(undefined1 *param_1,undefined4 param_2)
     *(undefined4 *)(param_1 + 0x54) = 0x2c6360e8;
     *(undefined4 *)(param_1 + 0x3c) = 0x2c6360a4;
     *(undefined4 *)(param_1 + 0x40) = 1;
+    uVar2 = _FUN_0c0aeb70;
     *(undefined4 *)(param_1 + 0x30) = 0x2c636060;
     *(undefined4 *)(param_1 + 0x34) = 1;
-    *(undefined4 *)(param_1 + 0x48) = 0x200a01c4;
+    *(undefined4 *)(param_1 + 0x48) = uVar2;
     *(undefined4 *)(param_1 + 0x44) = 1;
-    uVar2 = func_0x0c4848d8(param_1 + 4);
+    uVar2 = codec_int_stream_start(param_1 + 4);
     *(undefined4 *)(param_1 + 0x58) = uVar2;
-    uVar2 = func_0x0c4848d8(param_1 + 0x4c);
+    uVar2 = codec_int_stream_start(param_1 + 0x4c);
     uVar3 = 0x2c63499c;
     *(undefined4 *)(param_1 + 0x5c) = uVar2;
     *(undefined4 *)(param_1 + 0x60) = 1;
@@ -168,9 +175,9 @@ int FUN_0c0ae874(undefined1 *param_1,undefined4 param_2)
     *(undefined4 *)(param_1 + 0x34) = 1;
     *(undefined4 *)(param_1 + 0x48) = 0x200a01c4;
     *(undefined4 *)(param_1 + 0x44) = 1;
-    uVar2 = func_0x0c4848d8(param_1 + 4);
+    uVar2 = codec_int_stream_start(param_1 + 4);
     *(undefined4 *)(param_1 + 0x58) = uVar2;
-    uVar2 = func_0x0c4848d8(param_1 + 0x4c);
+    uVar2 = codec_int_stream_start(param_1 + 0x4c);
     uVar3 = 0x2c62de80;
     *(undefined4 *)(param_1 + 0x5c) = uVar2;
     *(undefined4 *)(param_1 + 0x60) = 1;
@@ -197,9 +204,9 @@ int FUN_0c0ae874(undefined1 *param_1,undefined4 param_2)
     *(undefined4 *)(param_1 + 0x34) = 1;
     *(undefined4 *)(param_1 + 0x48) = 0x200a01c4;
     *(undefined4 *)(param_1 + 0x44) = 1;
-    uVar2 = func_0x0c4848d8(param_1 + 4);
+    uVar2 = codec_int_stream_start(param_1 + 4);
     *(undefined4 *)(param_1 + 0x58) = uVar2;
-    uVar2 = func_0x0c4848d8(param_1 + 0x4c);
+    uVar2 = codec_int_stream_start(param_1 + 0x4c);
     uVar3 = 0x2c62e580;
     *(undefined4 *)(param_1 + 0x5c) = uVar2;
     *(undefined4 *)(param_1 + 0x60) = 1;
@@ -226,28 +233,28 @@ int FUN_0c0ae874(undefined1 *param_1,undefined4 param_2)
     *(undefined4 *)(param_1 + 0x34) = 1;
     *(undefined4 *)(param_1 + 0x48) = 0x200a01c4;
     *(undefined4 *)(param_1 + 0x44) = 1;
-    uVar2 = func_0x0c4848d8(param_1 + 4);
+    uVar2 = codec_int_stream_start(param_1 + 4);
     *(undefined4 *)(param_1 + 0x58) = uVar2;
-    uVar2 = func_0x0c4848d8(param_1 + 0x4c);
+    uVar2 = codec_int_stream_start(param_1 + 0x4c);
     uVar3 = 0x2c62f720;
     *(undefined4 *)(param_1 + 0x5c) = uVar2;
     *(undefined4 *)(param_1 + 0x60) = 1;
     break;
   case 9:
     *(undefined **)(param_1 + 100) = &UNK_0c12e4fd;
-    iVar1 = func_0x0c4847dc(param_1 + 0x10,0x1db42);
+    iVar1 = FUN_0c4847dc(param_1 + 0x10,0x1db42);
     if (iVar1 == 0) {
       *(undefined4 *)(param_1 + 4) = 1;
       *(undefined4 *)(param_1 + 8) = 8;
       *(undefined4 *)(param_1 + 0xc) = 0x2c630df0;
-      uVar2 = func_0x0c4848d8(param_1 + 4);
+      uVar2 = codec_int_stream_start(param_1 + 4);
       *(undefined4 *)(param_1 + 0x4c) = 1;
       *(undefined4 *)(param_1 + 0x50) = 8;
       *(undefined4 *)(param_1 + 0x58) = uVar2;
       *(undefined4 *)(param_1 + 0x54) = 0x2c630dd0;
-      iVar1 = func_0x0c4847dc(param_1 + 0x28,9);
-      if ((iVar1 == 0) && (iVar1 = func_0x0c4847dc(param_1 + 0x40,1), iVar1 == 0)) {
-        func_0x0c484664(param_1 + 0x34);
+      iVar1 = FUN_0c4847dc(param_1 + 0x28,9);
+      if ((iVar1 == 0) && (iVar1 = FUN_0c4847dc(param_1 + 0x40,1), iVar1 == 0)) {
+        FUN_0c484664(param_1 + 0x34);
         uVar2 = 0xfe;
 code_r0x0c0aed9e:
         *(undefined4 *)(param_1 + 0x5c) = uVar2;
@@ -272,15 +279,16 @@ code_r0x0c0aed9e:
     *(undefined4 *)(param_1 + 0x54) = 0x2c631710;
     *(undefined4 *)(param_1 + 0x3c) = 0x2c6316f8;
     *(undefined4 *)(param_1 + 0x40) = 1;
+    uVar2 = _FUN_0c0aeb70;
     *(undefined4 *)(param_1 + 0x30) = 0x2c6316e0;
     *(undefined4 *)(param_1 + 0x34) = 1;
-    *(undefined4 *)(param_1 + 0x48) = 0x200a01c4;
+    *(undefined4 *)(param_1 + 0x48) = uVar2;
     *(undefined4 *)(param_1 + 0x14) = 1;
     *(undefined4 *)(param_1 + 0x20) = 1;
     *(undefined4 *)(param_1 + 0x44) = 1;
-    uVar2 = func_0x0c4848d8(param_1 + 4);
+    uVar2 = codec_int_stream_start(param_1 + 4);
     *(undefined4 *)(param_1 + 0x58) = uVar2;
-    uVar2 = func_0x0c4848d8(param_1 + 0x4c);
+    uVar2 = codec_int_stream_start(param_1 + 0x4c);
     uVar3 = 0x2c631198;
     *(undefined4 *)(param_1 + 0x5c) = uVar2;
     *(undefined4 *)(param_1 + 0x60) = 1;
@@ -301,16 +309,17 @@ code_r0x0c0aed9e:
     *(undefined4 *)(param_1 + 0x54) = 0x2c632378;
     *(undefined4 *)(param_1 + 0x3c) = 0x2c63235c;
     *(undefined4 *)(param_1 + 0x40) = 1;
+    uVar2 = _FUN_0c0aeb70;
     *(undefined4 *)(param_1 + 0x30) = 0x2c632340;
     *(undefined4 *)(param_1 + 0x34) = 1;
-    *(undefined4 *)(param_1 + 0x48) = 0x200a01c4;
+    *(undefined4 *)(param_1 + 0x48) = uVar2;
     *(undefined4 *)(param_1 + 0x14) = 1;
     *(undefined4 *)(param_1 + 0x20) = 1;
     *(undefined4 *)(param_1 + 0x4c) = 1;
     *(undefined4 *)(param_1 + 0x44) = 1;
-    uVar2 = func_0x0c4848d8(param_1 + 4);
+    uVar2 = codec_int_stream_start(param_1 + 4);
     *(undefined4 *)(param_1 + 0x58) = uVar2;
-    uVar2 = func_0x0c4848d8(param_1 + 0x4c);
+    uVar2 = codec_int_stream_start(param_1 + 0x4c);
     uVar3 = 0x2c631cf8;
     *(undefined4 *)(param_1 + 0x5c) = uVar2;
     *(undefined4 *)(param_1 + 0x60) = 1;
@@ -332,31 +341,32 @@ code_r0x0c0aed9e:
     *(undefined4 *)(param_1 + 0x54) = 0x2c63310c;
     *(undefined4 *)(param_1 + 0x3c) = 0x2c6330ec;
     *(undefined4 *)(param_1 + 0x40) = 1;
+    uVar2 = _FUN_0c0aeb70;
     *(undefined4 *)(param_1 + 0x30) = 0x2c6330cc;
     *(undefined4 *)(param_1 + 0x34) = 1;
-    *(undefined4 *)(param_1 + 0x48) = 0x200a01c4;
+    *(undefined4 *)(param_1 + 0x48) = uVar2;
     *(undefined4 *)(param_1 + 0x14) = 1;
     *(undefined4 *)(param_1 + 0x20) = 1;
     *(undefined4 *)(param_1 + 0x44) = 1;
-    uVar2 = func_0x0c4848d8(param_1 + 4);
+    uVar2 = codec_int_stream_start(param_1 + 4);
     *(undefined4 *)(param_1 + 0x58) = uVar2;
-    uVar2 = func_0x0c4848d8(param_1 + 0x4c);
+    uVar2 = codec_int_stream_start(param_1 + 0x4c);
     uVar3 = 0x2c632a84;
     *(undefined4 *)(param_1 + 0x5c) = uVar2;
     *(undefined4 *)(param_1 + 0x60) = 1;
     break;
   case 0xd:
     *(undefined **)(param_1 + 100) = &UNK_0c12dc01;
-    iVar1 = func_0x0c4847dc(param_1 + 0x10,0x98aa);
+    iVar1 = FUN_0c4847dc(param_1 + 0x10,0x98aa);
     if (iVar1 == 0) {
       *(undefined4 *)(param_1 + 4) = 1;
       *(undefined4 *)(param_1 + 8) = 0x10;
       *(undefined4 *)(param_1 + 0xc) = 0x2c630e50;
-      uVar2 = func_0x0c4848d8(param_1 + 4);
+      uVar2 = codec_int_stream_start(param_1 + 4);
       *(undefined4 *)(param_1 + 0x58) = uVar2;
-      iVar1 = func_0x0c4847dc(param_1 + 0x28,5);
-      if ((iVar1 == 0) && (iVar1 = func_0x0c4847dc(param_1 + 0x40,1), iVar1 == 0)) {
-        func_0x0c484664(param_1 + 0x34);
+      iVar1 = FUN_0c4847dc(param_1 + 0x28,5);
+      if ((iVar1 == 0) && (iVar1 = FUN_0c4847dc(param_1 + 0x40,1), iVar1 == 0)) {
+        FUN_0c484664(param_1 + 0x34);
         *(undefined4 *)(param_1 + 0x4c) = 1;
         *(undefined4 *)(param_1 + 0x50) = 0x10;
         *(undefined4 *)(param_1 + 0x54) = 0x2c630e10;

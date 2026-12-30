@@ -1,4 +1,4 @@
-//  @ 0xc3dc528  (thumb)
+// FUN_0c3dc528 @ 0xc3dc528  (thumb)
 
 void FUN_0c3dc528(int param_1,int param_2)
 

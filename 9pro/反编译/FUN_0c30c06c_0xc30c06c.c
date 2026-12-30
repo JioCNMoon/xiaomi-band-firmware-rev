@@ -1,4 +1,6 @@
-//  @ 0xc30c06c  (thumb)
+// FUN_0c30c06c @ 0xc30c06c  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 byte FUN_0c30c06c(byte *param_1,undefined4 param_2)
 
@@ -35,7 +37,8 @@ byte FUN_0c30c06c(byte *param_1,undefined4 param_2)
         FUN_0c30bcdc(param_1);
       }
       else {
-        iVar2 = FUN_0c30acb8(param_1,*(undefined4 *)(iVar3 + 0xdc4),0x2c6f3a07,bVar1 & 4,bVar1 & 4);
+        iVar2 = FUN_0c30acb8(param_1,*(undefined4 *)(iVar3 + 0xdc4),_FUN_0c30c140,bVar1 & 4,
+                             bVar1 & 4);
       }
       bVar1 = *param_1 & 1;
       if (iVar2 != 1) {

@@ -1,0 +1,86 @@
+// FUN_0c23e9f4 @ 0xc23e9f4  (thumb)
+
+void FUN_0c23e9f4(undefined4 *param_1,int param_2)
+
+{
+  uint uVar1;
+  byte *pbVar2;
+  int iVar3;
+  int iVar4;
+  uint uVar5;
+  
+  iVar4 = 1;
+  pbVar2 = (byte *)*param_1;
+  *param_1 = pbVar2 + 1;
+  uVar1 = (uint)*pbVar2;
+  *(undefined1 *)(param_2 + uVar1) = 1;
+  if (uVar1 - 0x30 < 10) {
+    if (pbVar2[1] != 0x2d) {
+      return;
+    }
+  }
+  else if (uVar1 - 0x61 < 0x1a) {
+    if (pbVar2[1] != 0x2d) {
+      return;
+    }
+    iVar4 = 3;
+  }
+  else {
+    if (0x19 < uVar1 - 0x41) {
+      return;
+    }
+    if (pbVar2[1] != 0x2d) {
+      return;
+    }
+    iVar4 = 2;
+  }
+  uVar5 = (uint)pbVar2[2];
+  if (uVar5 == 0x5c) {
+    uVar5 = (uint)pbVar2[3];
+    pbVar2 = pbVar2 + 4;
+  }
+  else {
+    pbVar2 = pbVar2 + 3;
+  }
+  if (uVar1 <= uVar5) {
+    if (uVar5 - 0x41 < 0x1a) {
+      iVar3 = 2;
+    }
+    else if (uVar5 - 0x61 < 0x1a) {
+      iVar3 = 3;
+    }
+    else {
+      if (9 < uVar5 - 0x30) {
+        return;
+      }
+      iVar3 = 1;
+    }
+    if (iVar4 == iVar3) {
+      do {
+        if (uVar5 == uVar1) {
+          *param_1 = pbVar2;
+          return;
+        }
+        do {
+          uVar1 = uVar1 + 1 & 0xff;
+          if ((uVar1 - 0x41 & 0xff) < 0x1a) {
+            iVar3 = 2;
+            goto LAB_0c23eaa8;
+          }
+          if ((uVar1 - 0x61 & 0xff) < 0x1a) {
+            iVar3 = 3;
+            goto LAB_0c23eaa8;
+          }
+        } while (9 < (uVar1 - 0x30 & 0xff));
+        iVar3 = 1;
+LAB_0c23eaa8:
+        if (iVar4 == iVar3) {
+          *(undefined1 *)(param_2 + uVar1) = 1;
+        }
+      } while( true );
+    }
+  }
+  return;
+}
+
+

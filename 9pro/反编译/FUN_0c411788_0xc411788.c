@@ -1,4 +1,4 @@
-//  @ 0xc411788  (thumb)
+// FUN_0c411788 @ 0xc411788  (thumb)
 
 uint FUN_0c411788(undefined4 param_1,undefined4 param_2,int param_3,byte param_4)
 
@@ -85,7 +85,7 @@ LAB_0c41114c:
   unaff_r4[4] = 0;
   uStack00000000 = 0x2c764538;
   uStack00000004 = unaff_r5;
-  func_0x0c18b3e0(2,0x2c764538,0x2c764a58,0x49);
+  city_list_create(2,0x2c764538,0x2c764a58,0x49);
   return unaff_r5;
 }
 

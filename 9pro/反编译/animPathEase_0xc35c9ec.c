@@ -13,7 +13,7 @@ void animPathEase(void)
   uStack00000000 = 0x2c709ca2;
   FUN_0c35c634();
   uStack00000000 = 0x2c70ee28;
-  func_0x0c170330();
+  FUN_0c170330();
   return;
 }
 

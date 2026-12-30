@@ -1,4 +1,4 @@
-//  @ 0xc333e6c  (thumb)
+// FUN_0c333e6c @ 0xc333e6c  (thumb)
 
 void FUN_0c333e6c(void)
 
@@ -8,7 +8,7 @@ void FUN_0c333e6c(void)
   
   uVar1 = FUN_0c331160();
   *(undefined1 *)(unaff_r8 + 3) = uVar1;
-  func_0x0c31a1a8();
+  FUN_0c31a1a8();
   return;
 }
 

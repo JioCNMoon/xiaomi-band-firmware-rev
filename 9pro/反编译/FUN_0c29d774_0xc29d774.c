@@ -1,9 +1,9 @@
-//  @ 0xc29d774  (thumb)
+// FUN_0c29d774 @ 0xc29d774  (thumb)
 
 void FUN_0c29d774(void)
 
 {
-  func_0x0c06b0e8(4,0x2c6ccde5,0x2c6ccdd8,0x2c6cf575);
+  FUN_0c06b0e8(4,0x2c6ccde5,0x2c6ccdd8,0x2c6cf575);
   uRam200cef50 = 0;
   uRam200cef48 = 0;
   uRam200cef40 = 0;

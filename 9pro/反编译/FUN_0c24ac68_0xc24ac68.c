@@ -1,4 +1,4 @@
-//  @ 0xc24ac68  (thumb)
+// FUN_0c24ac68 @ 0xc24ac68  (thumb)
 
 void FUN_0c24ac68(void)
 
@@ -25,14 +25,14 @@ void FUN_0c24ac68(void)
     }
     else {
       if (*(int *)(iVar3 + 0x60) != 0) {
-        func_0x0c3be240();
-        func_0x0c06b0e8(6,0x2c6ac794,0x2c6ad4a7,0x2c6adc6e,iRam200cc948,iVar1);
+        FUN_0c3be240();
+        FUN_0c06b0e8(6,0x2c6ac794,0x2c6ad4a7,0x2c6adc6e,iRam200cc948,iVar1);
         return;
       }
       uVar2 = 0x2c661f8e;
     }
   }
-  func_0x0c06b0e8(3,0x2c69f2c0,0x2c6b1b91,0x2c6adc6e,uVar2);
+  FUN_0c06b0e8(3,0x2c69f2c0,0x2c6b1b91,0x2c6adc6e,uVar2);
   return;
 }
 

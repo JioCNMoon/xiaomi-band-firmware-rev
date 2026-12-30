@@ -1,4 +1,4 @@
-// Write_Voice_Setting @ 0xc390dd8  (FUN_0c3a2658)
+// Write_Voice_Setting @ 0xc390dd8  (thumb)
 
 undefined4
 Write_Voice_Setting(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)

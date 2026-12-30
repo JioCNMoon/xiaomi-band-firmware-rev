@@ -1,4 +1,4 @@
-//  @ 0xc3a7bfc  (thumb)
+// FUN_0c3a7bfc @ 0xc3a7bfc  (thumb)
 
 void FUN_0c3a7bfc(void)
 
@@ -10,20 +10,20 @@ void FUN_0c3a7bfc(void)
   undefined4 uVar4;
   int iVar5;
   
-  iVar1 = func_0x0c1cb5b4();
+  iVar1 = FUN_0c1cb5b4();
   iVar3 = *(int *)(unaff_r4 + 0x268);
   if (*(char *)(unaff_r4 + 0x264) == '\x03') {
-    func_0x0c1b913a(iVar3,(uint)(*(int *)(iVar3 + 0x3c) << 0xb) >> 0x15);
+    FUN_0c1b913a(iVar3,(uint)(*(int *)(iVar3 + 0x3c) << 0xb) >> 0x15);
     iVar5 = *(int *)(unaff_r4 + 0x260);
     uVar2 = *(int *)(iVar3 + 0x3c) << 0xb;
   }
   else {
-    func_0x0c1b916c(iVar3,((uint)*(ushort *)(iVar3 + 0x3e) << 0x10) >> 0x15);
+    FUN_0c1b916c(iVar3,((uint)*(ushort *)(iVar3 + 0x3e) << 0x10) >> 0x15);
     iVar5 = *(int *)(unaff_r4 + 0x25c);
     uVar2 = (uint)*(ushort *)(iVar3 + 0x3e) << 0x10;
   }
   uVar4 = FPToFixed((float)(longlong)iVar5 / (float)(uVar2 >> 0x15),0x20,0x20,8,0,3);
-  func_0x0c434f68(*(undefined4 *)(unaff_r4 + 0x268),(int)(short)uVar4);
+  FUN_0c434f68(*(undefined4 *)(unaff_r4 + 0x268),(int)(short)uVar4);
   if (iVar1 != 1) {
     if ((int)((uint)*(byte *)(unaff_r4 + 0x240) << 0x1f) < 0) {
       iVar1 = *(int *)(unaff_r4 + 0x248);

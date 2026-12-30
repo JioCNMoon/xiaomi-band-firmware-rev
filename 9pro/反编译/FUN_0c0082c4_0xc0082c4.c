@@ -1,4 +1,4 @@
-//  @ 0xc0082c4  (thumb)
+// FUN_0c0082c4 @ 0xc0082c4  (thumb)
 
 uint FUN_0c0082c4(int param_1,uint param_2,int param_3,uint param_4)
 
@@ -21,7 +21,7 @@ uint FUN_0c0082c4(int param_1,uint param_2,int param_3,uint param_4)
     uStack_24 = param_2;
     iStack_20 = param_3;
     uStack_1c = param_4;
-    uVar2 = func_0x0c00b4b8();
+    uVar2 = FUN_0c00b4b8();
     uVar2 = FUN_0c008294(param_3,param_4,0x200809c8,uVar2 >> 4,iVar3);
     if (uVar2 + 2 < param_4) {
       *(undefined1 *)(param_3 + uVar2) = *(undefined1 *)(param_1 + 0x20080ab4);
@@ -29,7 +29,7 @@ uint FUN_0c0082c4(int param_1,uint param_2,int param_3,uint param_4)
       uVar2 = uVar2 + 2;
     }
     if (uVar2 + 7 < param_4) {
-      iVar3 = func_0x0c0086f4(param_2);
+      iVar3 = charger_pre_current_set(param_2);
       if (iVar3 == 0) {
         *(undefined1 *)(param_3 + uVar2) = 0x4d;
         pcVar7 = (char *)&uStack_24;
@@ -78,7 +78,7 @@ LAB_0c00839e:
       uVar2 = uVar9 + 1;
     }
     if (uVar2 < param_4) {
-      iVar3 = func_0x0c00b164();
+      iVar3 = FUN_0c00b164();
       if (iVar3 == 0) {
         if (iRam200afb14 == 0) {
           uVar4 = func_0x0c00b76c();

@@ -1,4 +1,4 @@
-//  @ 0xc3335b4  (thumb)
+// FUN_0c3335b4 @ 0xc3335b4  (thumb)
 
 void FUN_0c3335b4(undefined4 *param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -13,8 +13,8 @@ void FUN_0c3335b4(undefined4 *param_1,int param_2,undefined4 param_3,undefined4 
     if (*piVar1 == param_2) break;
     piVar1 = (int *)piVar1[-1];
   }
-  func_0x0c30ea04(param_1,piVar1,param_3,*piVar1,param_4);
-  func_0x0c070790(piVar1 + -1);
+  FUN_0c30ea04(param_1,piVar1,param_3,*piVar1,param_4);
+  FUN_0c070790(piVar1 + -1);
   return;
 }
 

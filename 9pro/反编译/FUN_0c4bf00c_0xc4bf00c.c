@@ -1,4 +1,4 @@
-//  @ 0xc4bf00c  (thumb)
+// FUN_0c4bf00c @ 0xc4bf00c  (thumb)
 
 void FUN_0c4bf00c(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -8,7 +8,7 @@ void FUN_0c4bf00c(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
   int iStack_14;
   
   iStack_14 = param_2;
-  iVar1 = func_0x0c4befbc(0,&iStack_14,param_3,param_4,param_1);
+  iVar1 = FUN_0c4befbc(0,&iStack_14,param_3,param_4,param_1);
   if (iVar1 != -1) {
     iStack_14 = iVar1;
   }

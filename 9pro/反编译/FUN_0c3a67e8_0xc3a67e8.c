@@ -1,4 +1,4 @@
-//  @ 0xc3a67e8  (thumb)
+// FUN_0c3a67e8 @ 0xc3a67e8  (thumb)
 
 void FUN_0c3a67e8(int param_1,int *param_2)
 
@@ -9,8 +9,8 @@ void FUN_0c3a67e8(int param_1,int *param_2)
   undefined4 uStack_20;
   undefined4 uStack_1c;
   
-  iVar1 = func_0x0c1ba81e(*(undefined4 *)(param_1 + 0x240),0);
-  func_0x0c0781a8(&uStack_24,0x2c6599dd,4);
+  iVar1 = watch_spo2(*(undefined4 *)(param_1 + 0x240),0);
+  FUN_0c0781a8(&uStack_24,0x2c6599dd,4);
   if (iVar1 == 2) {
     uVar2 = 0x2c6985cd;
   }
@@ -21,10 +21,10 @@ void FUN_0c3a67e8(int param_1,int *param_2)
     if (iVar1 != 1) goto LAB_0c3a6818;
     uVar2 = 0x2c7463e7;
   }
-  func_0x0c0783be(&uStack_24,uVar2);
+  FUN_0c0783be(&uStack_24,uVar2);
 LAB_0c3a6818:
   if ((int)((uint)*(byte *)(param_1 + 0xd8) << 0x1f) < 0) {
-    func_0x0c4908d4(*(undefined4 *)(param_1 + 0xe0),*(uint *)(param_1 + 0xd8) & 0xfffffffe);
+    FUN_0c4908d4(*(undefined4 *)(param_1 + 0xe0),*(uint *)(param_1 + 0xd8) & 0xfffffffe);
   }
   *(undefined4 *)(param_1 + 0xd8) = uStack_24;
   *(undefined4 *)(param_1 + 0xdc) = uStack_20;

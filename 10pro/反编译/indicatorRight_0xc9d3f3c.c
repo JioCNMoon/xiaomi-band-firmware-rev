@@ -1,4 +1,4 @@
-// indicatorRight @ 0xc9d3f3c  (FUN_0c3a2658)
+// indicatorRight @ 0xc9d3f3c  (thumb)
 
 undefined4
 indicatorRight(undefined4 param_1,int param_2,int param_3,int *param_4,undefined4 *param_5)
@@ -27,10 +27,10 @@ indicatorRight(undefined4 param_1,int param_2,int param_3,int *param_4,undefined
           uVar2 = *(undefined4 *)(iVar5 + 4);
           *param_5 = uVar2;
           piVar7 = param_4;
-          iVar6 = flexBasis(param_1,uVar2,*(undefined4 *)(iVar5 + 8));
+          iVar6 = FUN_0c9d08e4(param_1,uVar2,*(undefined4 *)(iVar5 + 8));
           *param_4 = iVar6;
           if (iVar6 == 0) {
-            func_0x0c130d20(3,0x2ccb3780,0x2cb8991c,0x2cdbea9c,piVar7);
+            FUN_0c130d20(3,0x2ccb3780,0x2cb8991c,0x2cdbea9c,piVar7);
             return 0xffffffff;
           }
           return *(undefined4 *)(iVar5 + 8);
@@ -40,7 +40,7 @@ indicatorRight(undefined4 param_1,int param_2,int param_3,int *param_4,undefined
       uVar3 = uVar3 + 1;
     } while (uVar3 != uVar4);
   }
-  func_0x0c130d20(3,0x2ccb36ac,0x2cb8991c,0x2cdbea9c,param_4);
+  FUN_0c130d20(3,0x2ccb36ac,0x2cb8991c,0x2cdbea9c,param_4);
   return 0xffffffff;
 }
 

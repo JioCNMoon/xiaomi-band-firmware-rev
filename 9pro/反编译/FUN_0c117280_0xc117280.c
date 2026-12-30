@@ -1,4 +1,4 @@
-//  @ 0xc117280  (thumb)
+// FUN_0c117280 @ 0xc117280  (thumb)
 
 int FUN_0c117280(void)
 
@@ -20,7 +20,7 @@ int FUN_0c117280(void)
           return 0xe6;
         }
         if (((uRam200bc6f8 & 0xffff) <= (uint)uRam200bcf9a) &&
-           (((sRam200bcf98 == 0 || (iVar2 = func_0x0c44e05c(uRam200bcef5), iVar2 == 0)) ||
+           (((sRam200bcf98 == 0 || (iVar2 = FUN_0c44e05c(uRam200bcef5), iVar2 == 0)) ||
             (*(char *)(iVar2 + 10) == '\0')))) {
           uRam200bcf92 = 0;
           uRam200bcef1 = 10;
@@ -28,7 +28,7 @@ int FUN_0c117280(void)
           uRam200bcf9c = (undefined2)uVar3;
           uVar1 = uRam200bcf94 >> 2;
           if ((0x1f < uRam200bcf94) || (cRam200bcf45 == '\0')) {
-            iVar2 = func_0x0c11d5b0();
+            iVar2 = FUN_0c11d5b0();
             if (iVar2 != 0) {
               uRam200bcef1 = 0;
               return iVar2;
@@ -40,7 +40,7 @@ int FUN_0c117280(void)
           cRam200bcef0 = '\a';
           uRam200bcf16 = uVar1;
           if (uVar3 < 0x10) {
-            func_0x0c11dea4((uVar3 + 0x15 & 0xff) + 0x200bcef0);
+            lvx_notification_insert_many_message((uVar3 + 0x15 & 0xff) + 0x200bcef0);
             return 0;
           }
         }
@@ -51,7 +51,7 @@ int FUN_0c117280(void)
         if (cRam200bc6d4 != '\x04') {
           return 0xea;
         }
-        iVar2 = func_0x0c11d534(uRam200bc6f8 & 0xffff,uRam200bc6f4);
+        iVar2 = scroll_hidden_cb(uRam200bc6f8 & 0xffff,uRam200bc6f4);
         return iVar2;
       }
       if (cRam200bcf04 == '\x01') {
@@ -68,7 +68,7 @@ int FUN_0c117280(void)
         bRam200bcf8f = bRam200bcf8f & 0xfe;
         uRam200bcf58 = uRam200bc6f4;
         uRam200bcf54 = (uint)bRam200bcf44;
-        iVar2 = func_0x0c44e1dc();
+        iVar2 = FUN_0c44e1dc();
         return iVar2;
       }
     }

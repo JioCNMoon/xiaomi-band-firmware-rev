@@ -1,9 +1,9 @@
-// qSFZF @ 0xc10710c  (FUN_0c3a2658)
+// qSFZF @ 0xc10710c  (thumb)
 
 void qSFZF(void)
 
 {
-  func_0x0c0f9e48();
+  FUN_0c0f9e48();
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc14bf98  (thumb)
+// FUN_0c14bf98 @ 0xc14bf98  (thumb)
 
 void FUN_0c14bf98(int param_1,int *param_2)
 
@@ -8,8 +8,8 @@ void FUN_0c14bf98(int param_1,int *param_2)
   
   iVar2 = *param_2;
   if (iVar2 < 1) {
-    func_0x0c06a09c(0x2c65deb2,*(byte *)(param_2 + 1) & 0xf,iVar2,*(byte *)(param_2 + 1) >> 4);
-    func_0x0c156ac8(param_1,param_2);
+    http_code(0x2c65deb2,*(byte *)(param_2 + 1) & 0xf,iVar2,*(byte *)(param_2 + 1) >> 4);
+    dnd_mode_change_cb(param_1,param_2);
     iVar2 = *param_2;
   }
   else {

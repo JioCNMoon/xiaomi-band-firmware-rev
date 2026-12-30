@@ -1,4 +1,4 @@
-// send_notice_timer_cb @ 0xc5aac3c  (FUN_0c3a2658)
+// send_notice_timer_cb @ 0xc5aac3c  (thumb)
 
 void send_notice_timer_cb(void)
 

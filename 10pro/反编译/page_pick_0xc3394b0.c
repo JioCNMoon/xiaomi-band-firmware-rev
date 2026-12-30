@@ -1,4 +1,4 @@
-// page_pick @ 0xc3394b0  (FUN_0c3a2658)
+// page_pick @ 0xc3394b0  (thumb)
 
 void page_pick(void)
 
@@ -6,13 +6,13 @@ void page_pick(void)
   byte *pbVar1;
   undefined4 in_r3;
   
-  func_0x0c130d20(7,0x2cb65b2c,0x2cd061c4,pbRam20106e3c[1],in_r3);
+  FUN_0c130d20(7,0x2cb65b2c,0x2cd061c4,pbRam20106e3c[1],in_r3);
   *pbRam20106e3c = *pbRam20106e3c & 0xfb;
   (**(code **)(pbRam20106e3c + 0xa8))(0);
-  func_0x0c135d0c(40000);
-  func_0x0c33b014(uRam20106e3a);
-  func_0x0c33b07c(uRam20106e39);
-  func_0x0c33b190(uRam20106e38);
+  FUN_0c135d0c(40000);
+  id_list(uRam20106e3a);
+  reminder_list(uRam20106e39);
+  focus_data_v2(uRam20106e38);
   *pbRam20106e3c = *pbRam20106e3c & 0xcf;
   *pbRam20106e3c = *pbRam20106e3c | 4;
   pbVar1 = pbRam20106e3c;

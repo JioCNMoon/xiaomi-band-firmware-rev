@@ -1,4 +1,4 @@
-// FUN_0c223e84 @ 0xc223e84  (FUN_0c3a2658)
+// FUN_0c223e84 @ 0xc223e84  (thumb)
 
 void FUN_0c223e84(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -6,7 +6,7 @@ void FUN_0c223e84(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   int iVar1;
   uint uVar2;
   
-  iVar1 = func_0x0c21fba0(param_1,param_1 + 0x1b8,param_3,param_4,param_4);
+  iVar1 = FUN_0c21fba0(param_1,param_1 + 0x1b8,param_3,param_4,param_4);
   if (iVar1 == 0) {
     uVar2 = *(uint *)(param_1 + 0x214);
     if ((int)(uVar2 << 0x1c) < 0) {

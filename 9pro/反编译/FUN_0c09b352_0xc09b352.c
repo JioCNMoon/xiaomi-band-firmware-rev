@@ -1,4 +1,4 @@
-//  @ 0xc09b352  (thumb)
+// FUN_0c09b352 @ 0xc09b352  (thumb)
 
 void FUN_0c09b352(undefined4 param_1,undefined4 param_2,uint *param_3)
 

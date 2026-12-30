@@ -1,4 +1,4 @@
-//  @ 0xc1c989c  (thumb)
+// FUN_0c1c989c @ 0xc1c989c  (thumb)
 
 void FUN_0c1c989c(int param_1)
 
@@ -70,13 +70,13 @@ void FUN_0c1c989c(int param_1)
     sVar4 = FUN_0c1c96b0();
   }
   else {
-    sVar4 = func_0x0c434ef0(param_1);
+    sVar4 = FUN_0c434ef0(param_1);
   }
   if ((int)((uint)bStack_55 << 0x1f) < 0) {
     uVar13 = FUN_0c1c96b0(param_1,0);
   }
   else {
-    uVar13 = func_0x0c434ef0(param_1);
+    uVar13 = FUN_0c434ef0(param_1);
   }
   if ((int)((uint)bStack_55 << 0x1f) < 0) {
     uVar14 = watch_sleep();
@@ -167,7 +167,7 @@ LAB_0c1c9a78:
   do {
     if ((*(int *)(*(int *)(param_1 + 8) + 4) <= (int)uVar32) || ((int)uVar32 < 0)) {
       if ((iVar15 == 0x27d1) || (iVar16 == 0x27d1)) {
-        func_0x0c482318(param_1);
+        FUN_0c482318(param_1);
       }
       FUN_0c1c0ad4(param_1,0x2d,0);
       return;
@@ -232,10 +232,10 @@ LAB_0c1c9a78:
         if ((bVar22 & 1) == 0) {
           if (iVar31 == 0) {
             piVar27 = (int *)0x2c6820c6;
-            func_0x0c1d97ec(3,0x2c6818f7,0x1bb,0x2c6820c6,0x2c681931,0x2c68191d);
+            FUN_0c1d97ec(3,0x2c6818f7,0x1bb,0x2c6820c6,0x2c681931,0x2c68191d);
             iVar33 = 0xc1c9cd1;
             iVar21 = iVar31;
-            func_0x0c064b8a(0x2c6818f7,0x1bb);
+            FUN_0c064b8a(0x2c6818f7,0x1bb);
             iVar19 = extraout_r1;
           }
           sVar6 = (short)(iVar19 / iVar31) * (short)piVar27[3];
@@ -323,8 +323,8 @@ LAB_0c1c9d9c:
           sStack_5c = (*pcVar25)(iVar19 + 0x14);
           sStack_5c = sVar10 - sStack_5c;
         }
-        uVar7 = func_0x0c44f230(iVar19);
-        uVar8 = func_0x0c44f220(iVar19);
+        uVar7 = FUN_0c44f230(iVar19);
+        uVar8 = FUN_0c44f220(iVar19);
         sVar2 = sStack_5c;
         sVar10 = *(short *)(iVar19 + 0x14);
         sVar11 = *(short *)(iVar19 + 0x16);
@@ -376,7 +376,7 @@ LAB_0c1c9d9c:
       iVar19 = endurance_test(param_1,((uint)bStack_55 << 0x1d) >> 0x1f,&uStack_54);
     }
     if (piStack_3c != (int *)0x0) {
-      func_0x0c1d99dc();
+      FUN_0c1d99dc();
     }
     if ((iVar12 == 1) && (-1 < (int)((uint)bStack_55 << 0x1f))) {
       sVar1 = -(sStack_62 + sVar4);

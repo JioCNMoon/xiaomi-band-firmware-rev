@@ -1,4 +1,4 @@
-//  @ 0xc29bc40  (thumb)
+// FUN_0c29bc40 @ 0xc29bc40  (thumb)
 
 void FUN_0c29bc40(void)
 
@@ -9,14 +9,14 @@ void FUN_0c29bc40(void)
   uint uVar4;
   undefined1 auStack_2b4 [664];
   
-  func_0x0c06b0e8(6,0x2c64244f,0x2c6cd062,0x2c6cf6ac);
-  iVar1 = func_0x0c4370e4(0x2c6cc4e2,iRam200b9684 + 0xa0e,0x3d4);
+  FUN_0c06b0e8(6,0x2c64244f,0x2c6cd062,0x2c6cf6ac);
+  iVar1 = hal_sched_timer_setup(0x2c6cc4e2,iRam200b9684 + 0xa0e,0x3d4);
   if (iVar1 != 0) {
-    iVar1 = func_0x0c4370e4(0x2c68ad9e,iRam200b9684 + 0xa0c,1);
+    iVar1 = hal_sched_timer_setup(0x2c68ad9e,iRam200b9684 + 0xa0c,1);
     uVar4 = (uint)*(byte *)(iRam200b9684 + 0xa0c);
-    func_0x0c06b0e8(6,0x2c6cc4eb,0x2c6cd062,0x2c6cf6ac,uVar4);
+    FUN_0c06b0e8(6,0x2c6cc4eb,0x2c6cd062,0x2c6cf6ac,uVar4);
     if (((iVar1 == 0) && (uVar4 != 0)) &&
-       (iVar1 = func_0x0c4370e4(0x2c6cc506,auStack_2b4,0x294), iVar1 == 0)) {
+       (iVar1 = hal_sched_timer_setup(0x2c6cc506,auStack_2b4,0x294), iVar1 == 0)) {
       iVar3 = 0xa2f;
       puVar2 = auStack_2b4;
       iVar1 = 0;
@@ -28,7 +28,7 @@ void FUN_0c29bc40(void)
         iVar3 = iVar3 + 0x62;
         puVar2 = puVar2 + 0x42;
       } while (iVar1 != 10);
-      func_0x0c46f540();
+      FUN_0c46f540();
     }
   }
   return;

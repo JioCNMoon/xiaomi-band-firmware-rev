@@ -1,4 +1,4 @@
-// media_volume_change_plus_cb @ 0xc94c254  (FUN_0c3a2658)
+// media_volume_change_plus_cb @ 0xc94c254  (thumb)
 
 undefined4 media_volume_change_plus_cb(undefined4 param_1,int *param_2,undefined4 param_3)
 
@@ -15,7 +15,7 @@ undefined4 media_volume_change_plus_cb(undefined4 param_1,int *param_2,undefined
   if (piVar2 != (int *)0x0) {
     (**(code **)(*piVar2 + 0xdc))(piVar2,0x10);
   }
-  uVar3 = func_0x0c8c9070(param_1,param_2,param_3);
+  uVar3 = FUN_0c8c9070(param_1,param_2,param_3);
   return uVar3;
 }
 

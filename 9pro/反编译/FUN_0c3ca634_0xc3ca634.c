@@ -1,4 +1,4 @@
-//  @ 0xc3ca634  (thumb)
+// FUN_0c3ca634 @ 0xc3ca634  (thumb)
 
 void FUN_0c3ca634(undefined4 param_1,int param_2,int param_3,int *param_4)
 
@@ -10,7 +10,7 @@ void FUN_0c3ca634(undefined4 param_1,int param_2,int param_3,int *param_4)
   {
     param_2 = *param_4;
   }
-  func_0x0c41e274();
+  lcd_recover_error_pin_init();
   return;
 }
 

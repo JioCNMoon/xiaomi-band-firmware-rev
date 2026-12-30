@@ -1,4 +1,4 @@
-//  @ 0xc17e490  (thumb)
+// FUN_0c17e490 @ 0xc17e490  (thumb)
 
 undefined8 FUN_0c17e490(uint param_1,uint param_2)
 
@@ -30,7 +30,7 @@ undefined8 FUN_0c17e490(uint param_1,uint param_2)
     break;
   case 0x1b:
     if ((int)param_1 < 0) {
-      uVar4 = func_0x0c485fe4();
+      uVar4 = FUN_0c485fe4();
       uVar2 = (uint)((ulonglong)uVar4 >> 0x20);
       param_1 = (uint)uVar4;
       uVar3 = uVar2 & 0x7fffffff;
@@ -45,7 +45,7 @@ undefined8 FUN_0c17e490(uint param_1,uint param_2)
     }
     break;
   default:
-    param_1 = func_0x0c064b80();
+    param_1 = FUN_0c064b80();
   case 0x16:
     param_1 = (uint)(char)param_1;
   }

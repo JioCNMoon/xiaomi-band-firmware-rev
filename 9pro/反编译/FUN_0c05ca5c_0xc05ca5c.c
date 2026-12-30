@@ -1,15 +1,15 @@
-//  @ 0xc05ca5c  (thumb)
+// FUN_0c05ca5c @ 0xc05ca5c  (thumb)
 
 void FUN_0c05ca5c(void)
 
 {
   int iVar1;
   
-  func_0x0c498a8e(uRam200b59dc);
-  func_0x0c049d4c(10000);
-  func_0x0c498a80(uRam200b59dc);
+  FUN_0c498a8e(uRam200b59dc);
+  wzpgUPdkovAeDCtl(10000);
+  FUN_0c498a80(uRam200b59dc);
   if (iRam200b6750 == 0) {
-    func_0x0c06b0e8(3,0x2c5dfa7f,0x2c5e2e80);
+    FUN_0c06b0e8(3,0x2c5dfa7f,0x2c5e2e80);
   }
   else {
     *(undefined1 *)(iRam200b6750 + 1) = 0;

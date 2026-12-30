@@ -1,4 +1,4 @@
-//  @ 0xc451eac  (thumb)
+// FUN_0c451eac @ 0xc451eac  (thumb)
 
 int FUN_0c451eac(byte *param_1,undefined1 *param_2)
 

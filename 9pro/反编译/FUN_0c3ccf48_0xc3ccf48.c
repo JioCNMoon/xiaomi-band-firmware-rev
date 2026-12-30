@@ -1,4 +1,4 @@
-//  @ 0xc3ccf48  (thumb)
+// FUN_0c3ccf48 @ 0xc3ccf48  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
@@ -19,12 +19,12 @@ FUN_0c3ccf48(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4
   
   if (0x5c < unaff_r4) {
     if ((unaff_r4 == 0x5d) || (unaff_r8 == 0x1a)) {
-      puVar5 = (undefined4 *)func_0x0c07110c(1,0x24,param_3,param_4,param_1);
+      puVar5 = (undefined4 *)FUN_0c07110c(1,0x24,param_3,param_4,param_1);
       if (puVar5 == (undefined4 *)0x0) {
-        func_0x0c06b0e8(6,0x2c74fbc0,0x2c68549b);
+        FUN_0c06b0e8(6,0x2c74fbc0,0x2c68549b);
       }
       else {
-        func_0x0c06b0e8(6,0x2c74fb91,0x2c68549b);
+        FUN_0c06b0e8(6,0x2c74fb91,0x2c68549b);
         bVar6 = unaff_r8 == 6;
         if (bVar6) {
           uVar4 = 1;
@@ -71,7 +71,7 @@ FUN_0c3ccf48(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4
       }
     }
     else {
-      func_0x0c06b0e8(6,0x2c74fb6d,0x2c68549b,0x2c75092b,param_1);
+      FUN_0c06b0e8(6,0x2c74fb6d,0x2c68549b,0x2c75092b,param_1);
       puVar5 = (undefined4 *)0x0;
     }
     return puVar5;

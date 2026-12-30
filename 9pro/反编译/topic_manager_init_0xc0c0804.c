@@ -1,5 +1,7 @@
 // topic_manager_init @ 0xc0c0804  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 uint topic_manager_init(int param_1)
 
 {
@@ -49,15 +51,15 @@ uint topic_manager_init(int param_1)
       return 0;
     }
     if ((uStack_3c == 0xffffffff) ||
-       (uVar4 = func_0x0c44f6ca(*(undefined4 *)(param_1 + 100),*(undefined4 *)(param_1 + 0x170),
-                                uStack_3c * 0x14 + *(int *)(param_1 + 0x164),&UNK_0c13e669),
-       uVar4 == 0)) {
+       (uVar4 = FUN_0c44f6ca(*(undefined4 *)(param_1 + 100),*(undefined4 *)(param_1 + 0x170),
+                             uStack_3c * 0x14 + *(int *)(param_1 + 0x164),&UNK_0c13e669), uVar4 == 0
+       )) {
       if (iStack_38 == -1) {
         uVar4 = 0;
       }
       else {
-        uVar4 = func_0x0c44f620(*(undefined4 *)(param_1 + 100),*(undefined4 *)(param_1 + 0x170),
-                                iStack_38 * 0x14 + *(int *)(param_1 + 0x164),&UNK_0c13e669);
+        uVar4 = FUN_0c44f620(*(undefined4 *)(param_1 + 100),*(undefined4 *)(param_1 + 0x170),
+                             iStack_38 * 0x14 + *(int *)(param_1 + 0x164),&UNK_0c13e669);
       }
     }
     *(uint *)(param_1 + 0x2d0) = uVar4;
@@ -70,11 +72,11 @@ uint topic_manager_init(int param_1)
     if ((((iVar3 != 0) || (iVar3 = FUN_0c0be6d4(param_1,0x10,&iStack_44), iVar3 != 0)) ||
         (iVar3 = FUN_0c0be6d4(param_1,1,&iStack_44), iVar3 != 0)) &&
        (((iStack_44 != -1 &&
-         (iVar3 = func_0x0c44f6ca(uVar17,*(undefined4 *)(param_1 + 0x170),
-                                  iStack_44 * 0x14 + *(int *)(param_1 + 0x164)), iVar3 != 0)) ||
+         (iVar3 = FUN_0c44f6ca(uVar17,*(undefined4 *)(param_1 + 0x170),
+                               iStack_44 * 0x14 + *(int *)(param_1 + 0x164)), iVar3 != 0)) ||
         ((iStack_40 != -1 &&
-         (iVar3 = func_0x0c44f620(*(undefined4 *)(param_1 + 100),*(undefined4 *)(param_1 + 0x170),
-                                  iStack_40 * 0x14 + *(int *)(param_1 + 0x164)), iVar3 != 0)))))) {
+         (iVar3 = FUN_0c44f620(*(undefined4 *)(param_1 + 100),*(undefined4 *)(param_1 + 0x170),
+                               iStack_40 * 0x14 + *(int *)(param_1 + 0x164)), iVar3 != 0)))))) {
       uVar4 = func_0x0c434888(iVar3);
       if (0x5b < uVar4) {
         uVar4 = 0x5b;
@@ -97,7 +99,7 @@ LAB_0c0c0afc:
     uVar4 = lv_chart_get_point_pos_by_id
                       (uVar17,uStack_50 * 0x11 + 1 + *(int *)(param_1 + 0x2ec),&iStack_54);
     if (iStack_54 != 0) goto LAB_0c0c0a3a;
-    func_0x0c0669b4(uVar4,*(undefined4 *)(param_1 + 0x2e8));
+    FUN_0c0669b4(uVar4,*(undefined4 *)(param_1 + 0x2e8));
     pbVar14 = (byte *)(uVar4 + *(int *)(param_1 + 0x2ec));
     for (uVar6 = 0; uVar6 < uStack_50; uVar6 = uVar6 + 1) {
       if (*puStack_4c != *(uint *)(iVar15 + 8)) {
@@ -224,7 +226,7 @@ LAB_0c0c0cc0:
       iVar15 = func_0x0c434888();
       uVar4 = lv_chart_get_point_pos_by_id(uVar17,iVar3 + 2 + iVar15,&iStack_54);
       if (iStack_54 != 0) goto LAB_0c0c0a3a;
-      func_0x0c0669b4(uVar4,*(undefined4 *)(param_1 + 0x2e8));
+      FUN_0c0669b4(uVar4,*(undefined4 *)(param_1 + 0x2e8));
       iVar15 = *(int *)(param_1 + 0x2ec);
       *(undefined1 *)(uVar4 + iVar15) = 0x2d;
       pbVar14 = (byte *)(iStack_38 + -1);
@@ -264,11 +266,11 @@ LAB_0c0c0cc0:
     pbVar18 = pbVar18 + 0x10;
     uVar21 = ((uint)(iVar15 * 0x239b961b) >> 0x11 | iVar15 * -0x34f28000) * -0x54f16877 ^ uVar21;
     uVar21 = (uVar5 + (uVar21 >> 0xd | uVar21 << 0x13)) * 5 + 0x561ccd1b;
-    uVar5 = ((uint)(*(int *)pbVar10 * -0x54f16877) >> 0x10 | *(int *)pbVar10 * -0x68770000) *
-            0x38b34ae5 ^ uVar5;
+    uVar5 = _FUN_0c0c0af0 *
+            ((uint)(*(int *)pbVar10 * -0x54f16877) >> 0x10 | *(int *)pbVar10 * -0x68770000) ^ uVar5;
     uVar5 = (uVar22 + (uVar5 >> 0xf | uVar5 << 0x11)) * 5 + 0xbcaa747;
-    uVar22 = ((uint)(*(int *)pbVar19 * 0x38b34ae5) >> 0xf | *(int *)pbVar19 * -0x6a360000) *
-             -0x5e1c746d ^ uVar22;
+    uVar22 = ((uint)(_FUN_0c0c0af0 * *(int *)pbVar19) >> 0xf |
+             _FUN_0c0c0af0 * *(int *)pbVar19 * 0x20000) * -0x5e1c746d ^ uVar22;
     uVar22 = (uVar20 + (uVar22 >> 0x11 | uVar22 << 0xf)) * 5 + 0x96cd1c35;
     uVar20 = ((uint)(*(int *)pbVar2 * -0x5e1c746d) >> 0xe | *(int *)pbVar2 * 0x2e4c0000) *
              0x239b961b ^ uVar20;
@@ -280,7 +282,7 @@ LAB_0c0c0cc0:
     goto code_r0x0c0c0d56;
   case 2:
     uVar7 = 0;
-    goto code_r0x0c0c0d50;
+    goto lv_gpu_load_vgbuf;
   case 3:
     uVar7 = 0;
     goto code_r0x0c0c0d4a;
@@ -331,8 +333,8 @@ code_r0x0c0c0d04:
 code_r0x0c0c0d0a:
   uVar7 = uVar7 ^ (uint)pbVar14[9] << 8;
 code_r0x0c0c0d10:
-  uVar22 = uVar22 ^ ((pbVar14[8] ^ uVar7) * 0x38b34ae5 >> 0xf | (pbVar14[8] ^ uVar7) * -0x6a360000)
-                    * -0x5e1c746d;
+  uVar7 = _FUN_0c0c0af0 * (pbVar14[8] ^ uVar7);
+  uVar22 = uVar22 ^ (uVar7 >> 0xf | uVar7 * 0x20000) * -0x5e1c746d;
 code_r0x0c0c0d24:
   uVar7 = (uint)pbVar14[7] << 0x18;
 code_r0x0c0c0d28:
@@ -340,13 +342,13 @@ code_r0x0c0c0d28:
 code_r0x0c0c0d2e:
   uVar7 = uVar7 ^ (uint)pbVar14[5] << 8;
 code_r0x0c0c0d34:
-  uVar5 = uVar5 ^ ((uVar7 ^ pbVar14[4]) * -0x54f16877 >> 0x10 | (uVar7 ^ pbVar14[4]) * -0x68770000)
-                  * 0x38b34ae5;
+  uVar5 = uVar5 ^ _FUN_0c0c0af0 *
+                  ((uVar7 ^ pbVar14[4]) * -0x54f16877 >> 0x10 | (uVar7 ^ pbVar14[4]) * -0x68770000);
 code_r0x0c0c0d46:
   uVar7 = (uint)pbVar14[3] << 0x18;
 code_r0x0c0c0d4a:
   uVar7 = uVar7 | (uint)pbVar14[2] << 0x10;
-code_r0x0c0c0d50:
+lv_gpu_load_vgbuf:
   uVar7 = uVar7 ^ (uint)pbVar14[1] << 8;
 code_r0x0c0c0d56:
   uVar21 = uVar21 ^ ((*pbVar14 ^ uVar7) * 0x239b961b >> 0x11 | (*pbVar14 ^ uVar7) * -0x34f28000) *
@@ -354,10 +356,10 @@ code_r0x0c0c0d56:
 LAB_0c0c0d6a:
   iVar15 = (uVar6 ^ uVar20) + (uVar6 ^ uVar21) + (uVar6 ^ uVar5) + (uVar6 ^ uVar22);
   iVar8 = (uVar6 ^ uVar5) + iVar15;
-  iVar3 = func_0x0c0be6b0(iVar15,(uVar6 ^ uVar20) + iVar15,iVar8);
-  iVar8 = func_0x0c0be6b0(iVar8);
-  uVar24 = func_0x0c0be6b0((uVar6 ^ uVar22) + iVar15);
-  iVar15 = func_0x0c0be6b0((int)((ulonglong)uVar24 >> 0x20));
+  iVar3 = FUN_0c0be6b0(iVar15,(uVar6 ^ uVar20) + iVar15,iVar8);
+  iVar8 = FUN_0c0be6b0(iVar8);
+  uVar24 = FUN_0c0be6b0((uVar6 ^ uVar22) + iVar15);
+  iVar15 = FUN_0c0be6b0((int)((ulonglong)uVar24 >> 0x20));
   iStack_38 = iVar3 + iVar8 + (int)uVar24 + iVar15;
   iStack_34 = iVar8 + iStack_38;
   auStack_2c[0] = iVar15 + iStack_38;

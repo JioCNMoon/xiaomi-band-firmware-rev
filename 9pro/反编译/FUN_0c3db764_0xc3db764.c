@@ -1,4 +1,4 @@
-//  @ 0xc3db764  (thumb)
+// FUN_0c3db764 @ 0xc3db764  (thumb)
 
 int FUN_0c3db764(undefined4 param_1,undefined4 param_2,uint param_3)
 
@@ -9,7 +9,7 @@ int FUN_0c3db764(undefined4 param_1,undefined4 param_2,uint param_3)
   bool bVar4;
   
   piVar1 = (int *)FUN_0c3db62c();
-  if ((piVar1 == (int *)0x0) || (uVar2 = func_0x0c1d7f7a(), uVar2 <= param_3)) {
+  if ((piVar1 == (int *)0x0) || (uVar2 = FUN_0c1d7f7a(), uVar2 <= param_3)) {
     iVar3 = 0;
   }
   else {

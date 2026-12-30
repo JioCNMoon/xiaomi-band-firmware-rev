@@ -69,7 +69,7 @@ int lb_content(int param_1,uint param_2,char *param_3,uint param_4,byte *param_5
 LAB_0c119246:
     param_5 = (byte *)(iRam200bbf94 + 0x13);
   }
-  iVar1 = func_0x0c06674e(param_5,param_3,uVar3);
+  iVar1 = FUN_0c06674e(param_5,param_3,uVar3);
   if (iVar1 != 0) {
     return 0;
   }

@@ -1,4 +1,4 @@
-//  @ 0xc07f978  (thumb)
+// FUN_0c07f978 @ 0xc07f978  (thumb)
 
 void FUN_0c07f978(int *param_1)
 
@@ -54,7 +54,7 @@ void FUN_0c07f978(int *param_1)
     uVar13 = (uVar8 << 8) >> 0x18;
     uVar9 = (uVar8 << 0x10) >> 0x18;
     uVar8 = uVar8 & 0xff;
-    goto code_r0x0c07fae4;
+    goto LAB_0c07fae4;
   case 3:
     uVar7 = (uint)*(ushort *)(param_1 + 3);
     if (uVar7 == 0) {
@@ -72,15 +72,15 @@ void FUN_0c07f978(int *param_1)
       iVar3 = 0;
     }
     else {
-      iVar3 = func_0x0c486984();
-      iVar4 = func_0x0c486984(piVar11[6],piVar11[7],sVar2,0);
+      iVar3 = FUN_0c486984();
+      iVar4 = FUN_0c486984(piVar11[6],piVar11[7],sVar2,0);
       uVar14 = iVar4 - iVar3 * iVar3;
       uVar12 = 0;
       uVar5 = uVar14;
       do {
         uVar7 = uVar12;
         if (uVar7 == 0 && uVar5 == 0) break;
-        lVar15 = func_0x0c486a24(0,uVar14,uVar7,uVar5);
+        lVar15 = FUN_0c486a24(0,uVar14,uVar7,uVar5);
         lVar15 = lVar15 + CONCAT44(uVar5,uVar7);
         uVar10 = (uint)((ulonglong)lVar15 >> 0x20);
         uVar12 = (uint)lVar15 >> 1 | uVar10 * -0x80000000;
@@ -100,7 +100,7 @@ void FUN_0c07f978(int *param_1)
     uVar13 = iVar3 % 1000;
     uVar8 = piVar11[1] % 1000;
     uVar6 = 0x2c5e8928;
-code_r0x0c07fae4:
+LAB_0c07fae4:
     http_code(uVar6,uVar14,uVar8,uVar9,uVar13,uVar10,uVar5,uVar12,uVar7);
     goto LAB_0c07f9f8;
   case -0xf:
@@ -121,7 +121,7 @@ code_r0x0c07fae4:
   case -0xc:
     iVar3 = FUN_0c06f4ac();
     uVar6 = 0x2c5e8897;
-    goto code_r0x0c07f9c8;
+    goto LAB_0c07f9c8;
   case -0xb:
     iVar3 = FUN_0c06f4ac();
     iVar4 = param_1[1];
@@ -132,29 +132,29 @@ code_r0x0c07fae4:
     uVar12 = (uint)*(ushort *)(param_1 + 4);
     uVar7 = param_1[1];
     uVar6 = 0x2c5e8852;
-    goto code_r0x0c07fa0a;
+    goto LAB_0c07fa0a;
   case -9:
     iVar3 = FUN_0c06f4ac();
     uVar12 = (uint)*(ushort *)(param_1 + 4);
     uVar7 = param_1[1];
     uVar6 = 0x2c5e86cd;
-    goto code_r0x0c07fa0a;
+    goto LAB_0c07fa0a;
   case -8:
     iVar3 = FUN_0c06f4ac();
     uVar6 = 0x2c5e87f9;
-    goto code_r0x0c07f9c8;
+    goto LAB_0c07f9c8;
   case -7:
     iVar3 = FUN_0c06f4ac();
     uVar12 = param_1[1];
     uVar7 = (uint)*(ushort *)(param_1 + 5);
     uVar6 = 0x2c5e86a6;
-    goto code_r0x0c07fa0a;
+    goto LAB_0c07fa0a;
   case -6:
     iVar3 = FUN_0c06f4ac();
     uVar12 = (uint)*(ushort *)(param_1 + 5);
     uVar7 = param_1[1];
     uVar6 = 0x2c5e87ba;
-    goto code_r0x0c07fa0a;
+    goto LAB_0c07fa0a;
   case -5:
     iVar3 = FUN_0c06f4ac();
     iVar4 = param_1[1];
@@ -165,13 +165,13 @@ code_r0x0c07fae4:
     uVar12 = (uint)*(ushort *)((int)param_1 + 0x12);
     uVar7 = param_1[1];
     uVar6 = 0x2c5e8782;
-code_r0x0c07fa0a:
+LAB_0c07fa0a:
     FUN_0c06a0ec(iVar3 + 0x1ac,uVar6,uVar7,uVar12);
     return;
   case -3:
     iVar3 = FUN_0c06f4ac();
     uVar6 = 0x2c5e8644;
-code_r0x0c07f9c8:
+LAB_0c07f9c8:
     FUN_0c06a0ec(iVar3 + 0x1ac,uVar6);
     return;
   case -2:

@@ -39,9 +39,9 @@ LAB_0c321bba:
     if (pcRam200d5264 != (code *)0x0) {
       (*pcRam200d5264)(*(undefined4 *)(param_3 + 8),*(undefined4 *)(param_3 + 0x10),1);
     }
-    func_0x0c070790(*(undefined4 *)(param_3 + 0xc));
+    FUN_0c070790(*(undefined4 *)(param_3 + 0xc));
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 LAB_0c321b8c:
   if (pcVar6 == (char *)0x0) goto LAB_0c321b9e;
@@ -60,7 +60,7 @@ LAB_0c321ba0:
   else {
     puVar3 = &UNK_0c3af41d;
   }
-  func_0x0c316b88(uRam200d513c,puVar3,puVar3,puVar7,1);
+  pluginsInstalled(uRam200d513c,puVar3,puVar3,puVar7,1);
   *(undefined4 *)(param_3 + 0xc) = 0;
   goto LAB_0c321bba;
 }

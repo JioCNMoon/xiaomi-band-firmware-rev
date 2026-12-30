@@ -1,4 +1,4 @@
-//  @ 0xc3258c8  (thumb)
+// FUN_0c3258c8 @ 0xc3258c8  (thumb)
 
 void FUN_0c3258c8(int param_1,undefined4 param_2,int param_3)
 
@@ -21,15 +21,15 @@ void FUN_0c3258c8(int param_1,undefined4 param_2,int param_3)
         else {
           puVar2 = &UNK_0c3b29a5;
         }
-        func_0x0c316b88(uRam200d5140,puVar2,puVar2,uVar3,0x28);
+        pluginsInstalled(uRam200d5140,puVar2,puVar2,uVar3,0x28);
       }
       else {
-        func_0x0c335478(uVar3,param_2,0,*(int *)(param_3 + 0xc),*(short *)(param_3 + 6),1);
+        FUN_0c335478(uVar3,param_2,0,*(int *)(param_3 + 0xc),*(short *)(param_3 + 6),1);
       }
     }
   }
-  func_0x0c070790(*(undefined4 *)(param_3 + 0xc));
-  func_0x0c070790(param_3);
+  FUN_0c070790(*(undefined4 *)(param_3 + 0xc));
+  FUN_0c070790(param_3);
   return;
 }
 

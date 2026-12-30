@@ -1,0 +1,331 @@
+// FUN_0c1b0934 @ 0xc1b0934  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0c1b0934(int param_1,uint param_2,uint param_3,byte *param_4)
+
+{
+  byte bVar1;
+  uint uVar2;
+  uint uVar3;
+  uint uVar4;
+  uint unaff_r4;
+  int unaff_r5;
+  int iVar5;
+  uint uVar6;
+  int unaff_r6;
+  int *unaff_r7;
+  uint unaff_r8;
+  uint unaff_r9;
+  uint uVar7;
+  int iVar8;
+  byte *pbVar9;
+  int in_r12;
+  int in_lr;
+  undefined4 uStack00000000;
+  undefined4 uStack00000004;
+  
+code_r0x0c1b0934:
+  iVar8 = ((int)unaff_r9 >> 3) + 1;
+  pbVar9 = (byte *)(uint)param_4[iVar8];
+  param_4[iVar8] = (byte)(param_1 << (unaff_r9 & 7)) | param_4[iVar8];
+  uVar7 = (uint)*param_4;
+  if (0x9c < uVar7 - 0x15) goto LAB_0c1b0a32;
+  if ((int)uVar7 <= (int)unaff_r4) goto LAB_0c1b0a32;
+  if ((int)uVar7 <= (int)param_2) goto LAB_0c1b0a32;
+  uVar7 = uVar7 * param_2 + unaff_r4;
+  iVar8 = ((int)uVar7 >> 3) + 1;
+  pbVar9 = (byte *)(uint)param_4[iVar8];
+  param_4[iVar8] = (byte)(param_1 << (uVar7 & 7)) | param_4[iVar8];
+  uVar7 = (uint)*param_4;
+  if (0x9c < uVar7 - 0x15) goto LAB_0c1b0a32;
+  if ((int)uVar7 <= in_r12) goto LAB_0c1b0a32;
+  if ((int)uVar7 <= (int)param_2) goto LAB_0c1b0a32;
+  uVar7 = uVar7 * param_2 + in_r12;
+  iVar8 = ((int)uVar7 >> 3) + 1;
+  pbVar9 = (byte *)(uint)param_4[iVar8];
+  param_4[iVar8] = (byte)(param_1 << (uVar7 & 7)) | param_4[iVar8];
+  uVar7 = (uint)*param_4;
+  if (0x9c < uVar7 - 0x15) goto LAB_0c1b0a32;
+  if ((int)uVar7 <= in_lr) goto LAB_0c1b0a32;
+  if ((int)uVar7 <= (int)param_2) goto LAB_0c1b0a32;
+  uVar7 = uVar7 * param_2 + in_lr;
+  iVar8 = ((int)uVar7 >> 3) + 1;
+  pbVar9 = (byte *)(uint)param_4[iVar8];
+  param_2 = param_2 + 1;
+  param_4[iVar8] = (byte)(param_1 << (uVar7 & 7)) | param_4[iVar8];
+  if (unaff_r8 != param_2) goto LAB_0c1b08d8;
+  uVar2 = unaff_r7[5];
+  uVar7 = unaff_r7[7] + 1;
+  pbVar9 = (byte *)(unaff_r7[6] + 1);
+  uVar4 = param_3;
+  if (uVar7 != uVar2) goto LAB_0c1b08ae;
+LAB_0c1b0a0e:
+  do {
+    unaff_r7[4] = unaff_r7[4] + 1;
+    param_3 = uVar4 + 1;
+    if (param_3 == uVar2) {
+      iVar8 = *unaff_r7;
+      if (6 < unaff_r7[2]) {
+        uVar4 = iVar8 + 6;
+        if (0x9c < *param_4 - 0x15) goto LAB_0c1b0a32;
+        if ((int)(uint)*param_4 <= (int)uVar4) goto LAB_0c1b0a32;
+        iVar5 = ((int)uVar4 >> 3) + 1;
+        param_4[iVar5] = (byte)(1 << (uVar4 & 7)) | param_4[iVar5];
+        uVar2 = iVar8 + 7;
+        if (0x9c < *param_4 - 0x15) goto LAB_0c1b0a32;
+        if ((int)(uint)*param_4 <= (int)uVar2) goto LAB_0c1b0a32;
+        iVar5 = ((int)uVar2 >> 3) + 1;
+        param_4[iVar5] = (byte)(1 << (uVar2 & 7)) | param_4[iVar5];
+        uVar3 = iVar8 + 8;
+        if (0x9c < *param_4 - 0x15) goto LAB_0c1b0a32;
+        if ((int)(uint)*param_4 <= (int)uVar3) goto LAB_0c1b0a32;
+        iVar8 = ((int)uVar3 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar3 & 7)) | param_4[iVar8];
+        uVar6 = (uint)*param_4;
+        if (0x9c < uVar6 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar6 <= (int)uVar4) goto LAB_0c1b0a32;
+        iVar8 = ((int)(uVar6 + uVar4) >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar6 + uVar4 & 7)) | param_4[iVar8];
+        uVar6 = (uint)*param_4;
+        if (0x9c < uVar6 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar6 <= (int)uVar2) goto LAB_0c1b0a32;
+        iVar8 = ((int)(uVar6 + uVar2) >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar6 + uVar2 & 7)) | param_4[iVar8];
+        uVar6 = (uint)*param_4;
+        if (0x9c < uVar6 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar6 <= (int)uVar3) goto LAB_0c1b0a32;
+        iVar8 = ((int)(uVar6 + uVar3) >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar6 + uVar3 & 7)) | param_4[iVar8];
+        bVar1 = *param_4;
+        if (0x9c < bVar1 - 0x15) goto LAB_0c1b0a32;
+        if ((int)(uint)bVar1 <= (int)uVar4) goto LAB_0c1b0a32;
+        uVar6 = (short)(ushort)bVar1 * 2 + uVar4;
+        iVar8 = ((int)uVar6 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar6 & 7)) | param_4[iVar8];
+        bVar1 = *param_4;
+        if (0x9c < bVar1 - 0x15) goto LAB_0c1b0a32;
+        if ((int)(uint)bVar1 <= (int)uVar2) goto LAB_0c1b0a32;
+        uVar6 = (short)(ushort)bVar1 * 2 + uVar2;
+        iVar8 = ((int)uVar6 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar6 & 7)) | param_4[iVar8];
+        bVar1 = *param_4;
+        if (0x9c < bVar1 - 0x15) goto LAB_0c1b0a32;
+        if ((int)(uint)bVar1 <= (int)uVar3) goto LAB_0c1b0a32;
+        uVar6 = (short)(ushort)bVar1 * 2 + uVar3;
+        iVar8 = ((int)uVar6 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar6 & 7)) | param_4[iVar8];
+        bVar1 = *param_4;
+        if (0x9c < bVar1 - 0x15) goto LAB_0c1b0a32;
+        if ((int)(uint)bVar1 <= (int)uVar4) goto LAB_0c1b0a32;
+        uVar6 = (short)(ushort)bVar1 * 3 + uVar4;
+        iVar8 = ((int)uVar6 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar6 & 7)) | param_4[iVar8];
+        bVar1 = *param_4;
+        if (0x9c < bVar1 - 0x15) goto LAB_0c1b0a32;
+        if ((int)(uint)bVar1 <= (int)uVar2) goto LAB_0c1b0a32;
+        uVar6 = (short)(ushort)bVar1 * 3 + uVar2;
+        iVar8 = ((int)uVar6 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar6 & 7)) | param_4[iVar8];
+        bVar1 = *param_4;
+        if (0x9c < bVar1 - 0x15) goto LAB_0c1b0a32;
+        if ((int)(uint)bVar1 <= (int)uVar3) goto LAB_0c1b0a32;
+        uVar6 = (short)(ushort)bVar1 * 3 + uVar3;
+        iVar8 = ((int)uVar6 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar6 & 7)) | param_4[iVar8];
+        bVar1 = *param_4;
+        if (0x9c < bVar1 - 0x15) goto LAB_0c1b0a32;
+        if ((int)(uint)bVar1 <= (int)uVar4) goto LAB_0c1b0a32;
+        uVar6 = (short)(ushort)bVar1 * 4 + uVar4;
+        iVar8 = ((int)uVar6 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar6 & 7)) | param_4[iVar8];
+        bVar1 = *param_4;
+        if (0x9c < bVar1 - 0x15) goto LAB_0c1b0a32;
+        if ((int)(uint)bVar1 <= (int)uVar2) goto LAB_0c1b0a32;
+        uVar6 = (short)(ushort)bVar1 * 4 + uVar2;
+        iVar8 = ((int)uVar6 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar6 & 7)) | param_4[iVar8];
+        uVar6 = (uint)*param_4;
+        if (0x9c < uVar6 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar6 <= (int)uVar3) goto LAB_0c1b0a32;
+        uVar6 = uVar3 + uVar6 * 4;
+        iVar8 = ((int)uVar6 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar6 & 7)) | param_4[iVar8];
+        bVar1 = *param_4;
+        if (0x9c < bVar1 - 0x15) goto LAB_0c1b0a32;
+        if ((int)(uint)bVar1 <= (int)uVar4) goto LAB_0c1b0a32;
+        uVar6 = (short)(ushort)bVar1 * 5 + uVar4;
+        iVar8 = ((int)uVar6 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar6 & 7)) | param_4[iVar8];
+        bVar1 = *param_4;
+        if (0x9c < bVar1 - 0x15) goto LAB_0c1b0a32;
+        if ((int)(uint)bVar1 <= (int)uVar2) goto LAB_0c1b0a32;
+        uVar6 = (short)(ushort)bVar1 * 5 + uVar2;
+        iVar8 = ((int)uVar6 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar6 & 7)) | param_4[iVar8];
+        bVar1 = *param_4;
+        if (0x9c < bVar1 - 0x15) goto LAB_0c1b0a32;
+        if ((int)(uint)bVar1 <= (int)uVar3) goto LAB_0c1b0a32;
+        uVar6 = (short)(ushort)bVar1 * 5 + uVar3;
+        iVar8 = ((int)uVar6 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar6 & 7)) | param_4[iVar8];
+        uVar6 = (uint)*param_4;
+        if (0x9c < uVar6 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar6 <= (int)uVar4) goto LAB_0c1b0a32;
+        iVar8 = ((int)(uVar4 * uVar6) >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar4 * uVar6 & 7)) | param_4[iVar8];
+        uVar6 = (uint)*param_4;
+        if (0x9c < uVar6 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar6 <= (int)uVar4) goto LAB_0c1b0a32;
+        iVar8 = ((int)(uVar4 * uVar6) >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar4 * uVar6 + 1 & 7)) | param_4[iVar8];
+        uVar6 = (uint)*param_4;
+        if (0x9c < uVar6 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar6 <= (int)uVar4) goto LAB_0c1b0a32;
+        uVar6 = uVar4 * uVar6 + 2;
+        iVar8 = ((int)uVar6 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar6 & 7)) | param_4[iVar8];
+        uVar6 = (uint)*param_4;
+        if (0x9c < uVar6 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar6 <= (int)uVar4) goto LAB_0c1b0a32;
+        uVar6 = uVar4 * uVar6 + 3;
+        iVar8 = ((int)uVar6 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar6 & 7)) | param_4[iVar8];
+        uVar6 = (uint)*param_4;
+        if (0x9c < uVar6 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar6 <= (int)uVar4) goto LAB_0c1b0a32;
+        uVar6 = uVar4 * uVar6 + 4;
+        iVar8 = ((int)uVar6 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar6 & 7)) | param_4[iVar8];
+        uVar6 = (uint)*param_4;
+        if (0x9c < uVar6 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar6 <= (int)uVar4) goto LAB_0c1b0a32;
+        uVar4 = uVar6 * uVar4 + 5;
+        iVar8 = ((int)uVar4 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar4 & 7)) | param_4[iVar8];
+        uVar4 = (uint)*param_4;
+        if (0x9c < uVar4 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar4 <= (int)uVar2) goto LAB_0c1b0a32;
+        iVar8 = ((int)(uVar2 * uVar4) >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar2 * uVar4 & 7)) | param_4[iVar8];
+        uVar4 = (uint)*param_4;
+        if (0x9c < uVar4 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar4 <= (int)uVar2) goto LAB_0c1b0a32;
+        uVar4 = uVar2 * uVar4 + 1;
+        iVar8 = ((int)uVar4 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar4 & 7)) | param_4[iVar8];
+        uVar4 = (uint)*param_4;
+        if (0x9c < uVar4 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar4 <= (int)uVar2) goto LAB_0c1b0a32;
+        uVar4 = uVar2 * uVar4 + 2;
+        iVar8 = ((int)uVar4 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar4 & 7)) | param_4[iVar8];
+        uVar4 = (uint)*param_4;
+        if (0x9c < uVar4 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar4 <= (int)uVar2) goto LAB_0c1b0a32;
+        uVar4 = uVar2 * uVar4 + 3;
+        iVar8 = ((int)uVar4 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar4 & 7)) | param_4[iVar8];
+        uVar4 = (uint)*param_4;
+        if (0x9c < uVar4 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar4 <= (int)uVar2) goto LAB_0c1b0a32;
+        uVar4 = uVar2 * uVar4 + 4;
+        iVar8 = ((int)uVar4 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar4 & 7)) | param_4[iVar8];
+        uVar4 = (uint)*param_4;
+        if (0x9c < uVar4 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar4 <= (int)uVar2) goto LAB_0c1b0a32;
+        uVar4 = uVar2 * uVar4 + 5;
+        iVar8 = ((int)uVar4 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar4 & 7)) | param_4[iVar8];
+        uVar4 = (uint)*param_4;
+        if (0x9c < uVar4 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar4 <= (int)uVar3) goto LAB_0c1b0a32;
+        iVar8 = ((int)(uVar3 * uVar4) >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar3 * uVar4 & 7)) | param_4[iVar8];
+        uVar4 = (uint)*param_4;
+        if (0x9c < uVar4 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar4 <= (int)uVar3) goto LAB_0c1b0a32;
+        iVar8 = ((int)(uVar3 * uVar4) >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar3 * uVar4 + 1 & 7)) | param_4[iVar8];
+        uVar4 = (uint)*param_4;
+        if (0x9c < uVar4 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar4 <= (int)uVar3) goto LAB_0c1b0a32;
+        iVar8 = ((int)(uVar3 * uVar4) >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar3 * uVar4 + 2 & 7)) | param_4[iVar8];
+        uVar4 = (uint)*param_4;
+        if (0x9c < uVar4 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar4 <= (int)uVar3) goto LAB_0c1b0a32;
+        iVar8 = ((int)(uVar3 * uVar4) >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar3 * uVar4 + 3 & 7)) | param_4[iVar8];
+        uVar4 = (uint)*param_4;
+        if (0x9c < uVar4 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar4 <= (int)uVar3) goto LAB_0c1b0a32;
+        uVar4 = uVar3 * uVar4 + 4;
+        iVar8 = ((int)uVar4 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar4 & 7)) | param_4[iVar8];
+        uVar4 = (uint)*param_4;
+        if (0x9c < uVar4 - 0x15) goto LAB_0c1b0a32;
+        if ((int)uVar4 <= (int)uVar3) goto LAB_0c1b0a32;
+        uVar7 = uVar3 * uVar4 + 5;
+        iVar8 = ((int)uVar7 >> 3) + 1;
+        param_4[iVar8] = (byte)(1 << (uVar7 & 7)) | param_4[iVar8];
+      }
+      return;
+    }
+    uVar7 = 0;
+    pbVar9 = (byte *)(unaff_r7 + 8);
+    if (unaff_r7[1] != uVar4) goto LAB_0c1b08b4;
+    uVar2 = unaff_r7[5];
+    uVar7 = 1;
+    pbVar9 = (byte *)((int)unaff_r7 + 0x21);
+    uVar4 = param_3;
+  } while (uVar2 == 1);
+LAB_0c1b08ae:
+  uVar4 = param_3;
+  if (param_3 == 0) goto LAB_0c1b0a4c;
+LAB_0c1b08b4:
+  do {
+    bVar1 = *pbVar9;
+    unaff_r4 = (uint)*(byte *)unaff_r7[4];
+    param_2 = bVar1 - 2;
+    unaff_r6 = unaff_r4 - 2;
+    if (-1 < unaff_r6) {
+      unaff_r7[6] = (int)pbVar9;
+      unaff_r7[7] = uVar7;
+      unaff_r8 = bVar1 + 3;
+      unaff_r5 = unaff_r4 - 1;
+      in_r12 = unaff_r4 + 1;
+      in_lr = unaff_r4 + 2;
+LAB_0c1b08d8:
+      uVar7 = (uint)*param_4;
+      if (((uVar7 - 0x15 < 0x9d) && (unaff_r6 < (int)uVar7)) && (param_2 < uVar7)) {
+        uVar7 = uVar7 * param_2 + unaff_r6;
+        iVar8 = ((int)uVar7 >> 3) + 1;
+        pbVar9 = (byte *)(uint)param_4[iVar8];
+        param_4[iVar8] = (byte)(param_1 << (uVar7 & 7)) | param_4[iVar8];
+        uVar7 = (uint)*param_4;
+        if (((uVar7 - 0x15 < 0x9d) && (unaff_r5 < (int)uVar7)) && ((int)param_2 < (int)uVar7)) {
+          unaff_r9 = uVar7 * param_2 + unaff_r5;
+          goto code_r0x0c1b0934;
+        }
+      }
+    }
+LAB_0c1b0a32:
+    uVar4 = 0x32f;
+    uStack00000000 = 0x2cb348d4;
+    uStack00000004 = 0x2cb38fc4;
+    param_4 = _FUN_0c1b0a70;
+    func_0x0c4c88b8(3,0x2cb38d10);
+    param_1 = func_0x0c4c8438();
+LAB_0c1b0a4c:
+    while (param_3 = uVar4, unaff_r7[3] == uVar7) {
+      uVar7 = unaff_r7[3] + 1;
+      uVar2 = unaff_r7[5];
+      pbVar9 = pbVar9 + 1;
+      if (uVar2 == uVar7) goto LAB_0c1b0a0e;
+    }
+  } while( true );
+}
+
+

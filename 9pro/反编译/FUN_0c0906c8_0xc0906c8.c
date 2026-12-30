@@ -1,4 +1,4 @@
-//  @ 0xc0906c8  (thumb)
+// FUN_0c0906c8 @ 0xc0906c8  (thumb)
 
 undefined4 FUN_0c0906c8(int param_1,int *param_2,int param_3)
 
@@ -10,14 +10,14 @@ undefined4 FUN_0c0906c8(int param_1,int *param_2,int param_3)
     uVar2 = 0xffffffea;
   }
   else {
-    iVar1 = func_0x0c071170(8);
+    iVar1 = FUN_0c071170(8);
     *param_2 = iVar1;
     if (iVar1 == 0) {
       uVar2 = 0xfffffff4;
     }
     else {
       *(int *)(iVar1 + 4) = param_1;
-      uVar2 = func_0x0c083b10(*param_2,param_3,4);
+      uVar2 = daily_realtime(*param_2,param_3,4);
     }
   }
   return uVar2;

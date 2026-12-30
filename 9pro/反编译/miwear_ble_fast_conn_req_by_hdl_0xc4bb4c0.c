@@ -48,13 +48,13 @@ void miwear_ble_fast_conn_req_by_hdl(int *param_1,uint *param_2,int *param_3)
                 );
     iVar2 = iStack_48;
     if ((iStack_4c - iStack_48) + 9U < 0x13) {
-      uVar17 = func_0x0c486004();
-      uVar17 = func_0x0c4860d8((int)uVar17,(int)((ulonglong)uVar17 >> 0x20),0x9999999a,0x3fe99999);
-      uVar18 = func_0x0c486004(iVar2);
-      uVar18 = func_0x0c4860d8((int)uVar18,(int)((ulonglong)uVar18 >> 0x20),0x9999999a,0x3fc99999);
-      func_0x0c485d6c((int)uVar17,(int)((ulonglong)uVar17 >> 0x20),(int)uVar18,
-                      (int)((ulonglong)uVar18 >> 0x20));
-      iVar2 = func_0x0c486638();
+      uVar17 = FUN_0c486004();
+      uVar17 = FUN_0c4860d8((int)uVar17,(int)((ulonglong)uVar17 >> 0x20),0x9999999a,0x3fe99999);
+      uVar18 = FUN_0c486004(iVar2);
+      uVar18 = FUN_0c4860d8((int)uVar18,(int)((ulonglong)uVar18 >> 0x20),0x9999999a,0x3fc99999);
+      FUN_0c485d6c((int)uVar17,(int)((ulonglong)uVar17 >> 0x20),(int)uVar18,
+                   (int)((ulonglong)uVar18 >> 0x20));
+      iVar2 = FUN_0c486638();
       fVar5 = fStack_40;
       if (-1 < (int)((uint)(fStack_44 < fStack_40) << 0x1f)) {
         fVar5 = fStack_44;
@@ -82,7 +82,7 @@ void miwear_ble_fast_conn_req_by_hdl(int *param_1,uint *param_2,int *param_3)
       }
       FUN_0c4b7138(pfVar3,0x7c);
       fVar14 = (float)FUN_0c4b71cc(0x42f80000,pfVar3);
-      func_0x0c4b796c(pfVar3);
+      FUN_0c4b796c(pfVar3);
       iVar8 = uVar10 * 0x28;
       iVar11 = iVar12 + iVar8;
       if ((fVar5 == 80.0 || fVar5 < 80.0 != NAN(fVar5)) ||
@@ -162,9 +162,9 @@ LAB_0c4bb6da:
         }
         else {
           auStack_3c[0] = 0;
-          uVar17 = func_0x0c486028(*(undefined4 *)(iVar11 + 0xc));
-          func_0x0c4860d8((int)uVar17,(int)((ulonglong)uVar17 >> 0x20),0x9999999a,0x3fa99999);
-          fVar5 = (float)func_0x0c4866c8();
+          uVar17 = FUN_0c486028(*(undefined4 *)(iVar11 + 0xc));
+          FUN_0c4860d8((int)uVar17,(int)((ulonglong)uVar17 >> 0x20),0x9999999a,0x3fa99999);
+          fVar5 = (float)FUN_0c4866c8();
           FUN_0c4b74fe(iVar8,auStack_3c);
           uVar16 = FUN_0c4bb3ec(-fVar5,fVar5,0,auStack_3c[0],0x3dcccccd);
           *(undefined4 *)(iVar11 + 0x10) = uVar16;

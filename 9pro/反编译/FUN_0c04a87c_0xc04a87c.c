@@ -1,4 +1,6 @@
-//  @ 0xc04a87c  (thumb)
+// FUN_0c04a87c @ 0xc04a87c  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 int * FUN_0c04a87c(undefined4 *param_1,int *param_2)
 
@@ -16,7 +18,7 @@ int * FUN_0c04a87c(undefined4 *param_1,int *param_2)
   
   piVar8 = (int *)0x200afb14;
   if ((iRam200afb14 != 0) ||
-     (((iVar1 = FUN_0c03bd08(), iVar1 == 0 && (func_0x0c479154(), iRam200afb14 != 0)) ||
+     (((iVar1 = FUN_0c03bd08(), iVar1 == 0 && (FUN_0c479154(), iRam200afb14 != 0)) ||
       (iVar1 = FUN_0c03bd08(), iVar1 != 0)))) {
     piVar5 = (int *)0x20097878;
     puVar7 = param_1;
@@ -38,7 +40,7 @@ int * FUN_0c04a87c(undefined4 *param_1,int *param_2)
         uVar3 = 0x6a;
         piVar5 = param_2;
         do {
-          piVar2 = (int *)func_0x0c064b8a(0x2c5db50b,uVar3,0);
+          piVar2 = (int *)FUN_0c064b8a(_FUN_0c04a94c,uVar3,0);
           do {
             (*pcVar4)(piVar2,*(undefined1 *)puVar7);
             do {

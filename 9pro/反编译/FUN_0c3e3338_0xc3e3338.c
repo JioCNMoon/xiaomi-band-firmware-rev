@@ -1,16 +1,16 @@
-//  @ 0xc3e3338  (thumb)
+// FUN_0c3e3338 @ 0xc3e3338  (thumb)
 
 void FUN_0c3e3338(void)
 
 {
   if (pcRam00000015 != (char *)0x0) {
     if ((*pcRam00000015 != '\0') && (cRam200c9ab5 == '\0')) {
-      func_0x0c06b0e8(6,0x2c7579a9,0x2c6d53ef,0x2c758cf5,uRam200d6d92,uRam200d6d90);
+      FUN_0c06b0e8(6,0x2c7579a9,0x2c6d53ef,0x2c758cf5,uRam200d6d92,uRam200d6d90);
       uRam200d6d94 = 7;
       puRam200d6da0 = &UNK_0c436481;
       puRam200d6dac = &UNK_0c4364bd;
-      func_0x0c3ca7b4(0x200d6d8c);
-      func_0x0c42a210();
+      FUN_0c3ca7b4(0x200d6d8c);
+      FUN_0c42a210();
     }
     FUN_0c3e3088();
   }

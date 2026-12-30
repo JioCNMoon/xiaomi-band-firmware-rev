@@ -1,4 +1,4 @@
-// system_crypto_wrap_decrypt @ 0xc3b86e8  (FUN_0c3a2658)
+// system_crypto_wrap_decrypt @ 0xc3b86e8  (thumb)
 
 undefined4 *
 system_crypto_wrap_decrypt

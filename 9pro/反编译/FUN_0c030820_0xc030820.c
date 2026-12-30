@@ -1,4 +1,4 @@
-//  @ 0xc030820  (thumb)
+// FUN_0c030820 @ 0xc030820  (thumb)
 
 void FUN_0c030820(int param_1,int param_2,short *param_3,int param_4,int *param_5,int param_6,
                  int param_7,int param_8)

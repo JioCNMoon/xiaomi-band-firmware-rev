@@ -3,7 +3,7 @@
 void reminder_update_tray(void)
 
 {
-  func_0x0c38dfd0();
+  FUN_0c38dfd0();
   return;
 }
 

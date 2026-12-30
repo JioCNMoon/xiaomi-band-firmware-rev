@@ -1,4 +1,4 @@
-// destory_sports_realtime_view @ 0xc8a39d4  (FUN_0c3a2658)
+// destory_sports_realtime_view @ 0xc8a39d4  (thumb)
 
 void destory_sports_realtime_view(void)
 

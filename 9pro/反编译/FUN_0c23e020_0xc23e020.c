@@ -1,4 +1,4 @@
-//  @ 0xc23e020  (thumb)
+// FUN_0c23e020 @ 0xc23e020  (thumb)
 
 void FUN_0c23e020(int param_1)
 
@@ -24,18 +24,18 @@ void FUN_0c23e020(int param_1)
     uVar6 = (uint)*pbVar7;
     uVar8 = (uint)bRam200cb689;
     if (*(char *)(iVar9 + 8) == '\0') {
-      func_0x0c06b0e8(6,0x2c6a7ea2,0x2c68b399,0x2c6a84e4,uVar8,uVar6);
+      FUN_0c06b0e8(6,0x2c6a7ea2,0x2c68b399,0x2c6a84e4,uVar8,uVar6);
       if (uVar8 != uVar6) {
         if (*(int *)(pbVar7 + 0x1c) == 0) {
-          uVar2 = func_0x0c1f0478(*(undefined4 *)(pbVar7 + 8));
+          uVar2 = FUN_0c1f0478(*(undefined4 *)(pbVar7 + 8));
           *(undefined4 *)(pbVar7 + 0x1c) = uVar2;
-          func_0x0c1bafe2(uVar2,7,0xfa,0);
-          func_0x0c1def2c(*(undefined4 *)(pbVar7 + 0x1c),0x99);
+          FUN_0c1bafe2(uVar2,7,0xfa,0);
+          FUN_0c1def2c(*(undefined4 *)(pbVar7 + 0x1c),0x99);
         }
         for (pbVar5 = *(byte **)(iVar9 + 0x10); pbVar5 != (byte *)0x0;
             pbVar5 = *(byte **)(pbVar5 + *(int *)(iVar9 + 0xc) + 4)) {
           if ((pbVar7 != pbVar5) && (*(int *)(pbVar5 + 0x1c) != 0)) {
-            func_0x0c1c2784();
+            FUN_0c1c2784();
             pbVar5[0x1c] = 0;
             pbVar5[0x1d] = 0;
             pbVar5[0x1e] = 0;
@@ -67,15 +67,15 @@ void FUN_0c23e020(int param_1)
         uStack_4c = uVar3;
         if (iVar9 == 0) {
           uStack_48 = 2;
-          uVar10 = func_0x0c06b470(0);
+          uVar10 = num_connects(0);
           uVar2 = 4;
         }
         else {
           uStack_48 = 1;
-          uVar10 = func_0x0c06b470(0);
+          uVar10 = num_connects(0);
           uVar2 = 0;
         }
-        func_0x0c3e23c4(0xc,uVar2,(int)uVar10,(int)((ulonglong)uVar10 >> 0x20),0,&uStack_54,4);
+        loadBinaryValue(0xc,uVar2,(int)uVar10,(int)((ulonglong)uVar10 >> 0x20),0,&uStack_54,4);
       }
     }
     else {
@@ -88,12 +88,12 @@ void FUN_0c23e020(int param_1)
         uVar1 = 6;
         uVar4 = 3;
       }
-      func_0x0c23692c(uVar1,0);
+      FUN_0c23692c(uVar1,0);
       FUN_0c239e74(uVar6);
       func_0x0c4349c0(&uStack_54,0,0x2c);
       uStack_50 = CONCAT22(0x31,uVar4);
       uStack_48 = uVar6;
-      func_0x0c3ca7b4(&uStack_54);
+      FUN_0c3ca7b4(&uStack_54);
     }
   }
   return;

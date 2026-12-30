@@ -1,4 +1,4 @@
-//  @ 0xc2af358  (thumb)
+// FUN_0c2af358 @ 0xc2af358  (thumb)
 
 void FUN_0c2af358(int param_1)
 
@@ -21,14 +21,14 @@ void FUN_0c2af358(int param_1)
   }
   FUN_0c2af2d4(uVar1);
 LAB_0c2af37a:
-  func_0x0c45d29c(0x200c8ac8);
-  func_0x0c3b466c(0xc0004,0,1);
-  func_0x0c1f02ec(*(undefined4 *)(iRam200cf3ac + 8),1);
+  FUN_0c45d29c(0x200c8ac8);
+  bg_img_opa(0xc0004,0,1);
+  FUN_0c1f02ec(*(undefined4 *)(iRam200cf3ac + 8),1);
   iVar2 = *(int *)(param_1 + 4);
   if (iVar2 != 0) {
     iVar2 = *(int *)(iVar2 + 4);
   }
-  func_0x0c1c2784(iVar2);
+  FUN_0c1c2784(iVar2);
   return;
 }
 

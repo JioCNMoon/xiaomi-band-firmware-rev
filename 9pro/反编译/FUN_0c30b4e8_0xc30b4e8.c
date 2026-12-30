@@ -1,4 +1,4 @@
-//  @ 0xc30b4e8  (thumb)
+// FUN_0c30b4e8 @ 0xc30b4e8  (thumb)
 
 int FUN_0c30b4e8(int param_1,int param_2,undefined1 *param_3,undefined4 *param_4)
 

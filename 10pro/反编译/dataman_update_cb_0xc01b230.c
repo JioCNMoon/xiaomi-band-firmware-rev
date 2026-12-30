@@ -1,4 +1,4 @@
-// dataman_update_cb @ 0xc01b230  (FUN_0c3a2658)
+// dataman_update_cb @ 0xc01b230  (thumb)
 
 uint dataman_update_cb(int param_1,undefined8 *param_2)
 
@@ -14,7 +14,7 @@ uint dataman_update_cb(int param_1,undefined8 *param_2)
   if ((*(char *)(param_1 + 0x318) == '\0') && (0 < *(int *)(param_1 + 0x300))) {
     uVar2 = uVar2 + *(int *)(param_1 + 0x300);
   }
-  uVar3 = JF(param_1);
+  uVar3 = FUN_0c0172c8(param_1);
   *param_2 = uVar3;
   uVar1 = *(uint *)(param_1 + 0x31c);
   if (*(uint *)(param_1 + 0x31c) < uVar2) {

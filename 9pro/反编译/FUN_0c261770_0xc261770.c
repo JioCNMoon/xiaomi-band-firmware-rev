@@ -1,4 +1,4 @@
-//  @ 0xc261770  (thumb)
+// FUN_0c261770 @ 0xc261770  (thumb)
 
 void FUN_0c261770(undefined4 param_1,int param_2,int param_3)
 
@@ -22,10 +22,10 @@ void FUN_0c261770(undefined4 param_1,int param_2,int param_3)
   if (piVar1[4] != 0) {
     uStack_1c = *(undefined4 *)(piVar1[4] + 4);
     uStack_20 = *(undefined4 *)(param_2 + 0xc);
-    func_0x0c06b0e8(6,0x2c6b51af,0x2c6bf31a,0x2c6b6874,param_1);
+    FUN_0c06b0e8(6,0x2c6b51af,0x2c6bf31a,0x2c6b6874,param_1);
     FUN_0c25b500(param_1,&uStack_20);
     if (param_3 != 0) {
-      func_0x0c3b4944(piVar3,0xf0002,param_3,uStack_20);
+      arc_img_src(piVar3,0xf0002,param_3,uStack_20);
     }
   }
   return;

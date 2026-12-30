@@ -1,4 +1,4 @@
-//  @ 0xc1b2204  (thumb)
+// FUN_0c1b2204 @ 0xc1b2204  (thumb)
 
 int FUN_0c1b2204(int param_1)
 
@@ -21,7 +21,7 @@ int FUN_0c1b2204(int param_1)
         (**(code **)(*piVar2 + 0x28))(piVar2,auStack_1c);
       }
       uVar3 = 0;
-      func_0x0c474e80(iVar1,*(char *)(iVar1 + 0x150) == '\x01');
+      ke_task_schedule_patch(iVar1,*(char *)(iVar1 + 0x150) == '\x01');
       *(undefined4 *)(iVar1 + 0x10) = 0;
       FUN_0c1b0a92(iVar1 + 0xa4);
       *(undefined1 *)(iVar1 + 0x150) = 0;

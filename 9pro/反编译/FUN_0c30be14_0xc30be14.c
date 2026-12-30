@@ -1,4 +1,4 @@
-//  @ 0xc30be14  (thumb)
+// FUN_0c30be14 @ 0xc30be14  (thumb)
 
 void FUN_0c30be14(int param_1,undefined4 param_2,uint param_3,int param_4)
 
@@ -39,7 +39,7 @@ void FUN_0c30be14(int param_1,undefined4 param_2,uint param_3,int param_4)
   iStack_80 = iVar10;
   iStack_7c = iVar6;
   for (; iVar6 <= iVar10; iVar10 = iVar10 + -1) {
-    iVar2 = func_0x0c428b0c(param_1 + 0x80,iVar10);
+    iVar2 = addcardinfo_debug(param_1 + 0x80,iVar10);
     uVar1 = *(undefined4 *)(param_1 + 8);
     if (iVar2 != 0) {
       uVar3 = FUN_0c307576(uVar1,iVar2,iVar10);
@@ -53,14 +53,14 @@ void FUN_0c30be14(int param_1,undefined4 param_2,uint param_3,int param_4)
           FUN_0c30b790(iVar9,uVar4,1,0xdc7);
         }
         else {
-          func_0x0c06b0e8(6,0x2c6f39e1,uVar4,iVar10);
+          FUN_0c06b0e8(6,0x2c6f39e1,uVar4,iVar10);
         }
       }
     }
   }
   if (iStack_8c != 0) {
     iVar6 = FUN_0c307b3a(iVar9);
-    func_0x0c46e8aa(param_1,iStack_88 + 1,iVar6);
+    FUN_0c46e8aa(param_1,iStack_88 + 1,iVar6);
     func_0x0c4349c0(iVar6 + iStack_8c,0,*(int *)(iVar9 + 0xc0) - iStack_8c);
     FUN_0c30bd24(param_1,iStack_88 + 1,iVar6,iStack_8c,1);
     FUN_0c307b8a(iVar9,iVar6);

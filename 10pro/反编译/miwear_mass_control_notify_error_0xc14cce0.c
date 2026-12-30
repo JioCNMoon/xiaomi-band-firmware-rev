@@ -1,4 +1,4 @@
-// miwear_mass_control_notify_error @ 0xc14cce0  (FUN_0c3a2658)
+// miwear_mass_control_notify_error @ 0xc14cce0  (thumb)
 
 undefined4 *
 miwear_mass_control_notify_error
@@ -13,15 +13,15 @@ miwear_mass_control_notify_error
   param_1[3] = 0x2ccca4bc;
   param_1[0x10] = 0x2ccca5dc;
   if (iVar1 < 0) {
-    func_0x0c688864(param_1[0xd],param_1[0xb] & 0xfffffffe,(uint)*(byte *)(param_1 + 0xb),iVar1,
-                    param_4);
+    FUN_0c688864(param_1[0xd],param_1[0xb] & 0xfffffffe,(uint)*(byte *)(param_1 + 0xb),iVar1,param_4
+                );
   }
   param_1[3] = 0x2ccca37c;
-  func_0x0c150fa0(param_1 + 4);
+  FUN_0c150fa0(param_1 + 4);
   param_1[2] = 0x2ccca500;
   *param_1 = 0x2ccca528;
   param_1[0x10] = 0x2ccca36c;
-  func_0x0c14bcdc(param_1 + 0x10);
+  FUN_0c14bcdc(param_1 + 0x10);
   return param_1;
 }
 

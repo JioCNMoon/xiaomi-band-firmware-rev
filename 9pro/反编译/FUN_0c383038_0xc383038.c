@@ -1,4 +1,4 @@
-//  @ 0xc383038  (thumb)
+// FUN_0c383038 @ 0xc383038  (thumb)
 
 undefined4 FUN_0c383038(int *param_1,int param_2,int param_3,undefined4 param_4)
 
@@ -18,7 +18,7 @@ undefined4 FUN_0c383038(int *param_1,int param_2,int param_3,undefined4 param_4)
   }
   do {
     if (piVar5 == piVar3) {
-      puVar1 = (undefined4 *)func_0x0c4916d8(0xc);
+      puVar1 = (undefined4 *)FUN_0c4916d8(0xc);
       piVar2 = (int *)param_1[0xf];
       puVar1[2] = param_2;
       *puVar1 = piVar5;
@@ -31,7 +31,7 @@ undefined4 FUN_0c383038(int *param_1,int param_2,int param_3,undefined4 param_4)
     piVar2 = piVar3 + 2;
     piVar3 = piVar4;
   } while (*piVar2 != param_3);
-  piVar2 = (int *)func_0x0c4916d8(0xc);
+  piVar2 = (int *)FUN_0c4916d8(0xc);
   piVar2[2] = param_2;
   *(int **)(*piVar4 + 4) = piVar2;
   *piVar2 = *piVar4;

@@ -58,28 +58,28 @@ undefined4 retry_idle_timeout(uint *param_1,undefined4 param_2,undefined4 param_
     uVar6 = FUN_0c4ba538(1.0 / (float)((uint)(fVar5 != 1e-06 && bVar1) * (int)fVar5 +
                                       (uint)(fVar5 == 1e-06 || !bVar1) * 0x358637bd),0x41855556,
                          0x3f0f5c27,0x3bba9c69);
-    uVar10 = func_0x0c486028(uVar6);
-    uVar10 = func_0x0c4860d8((int)uVar10,(int)((ulonglong)uVar10 >> 0x20),0x9999999a,0x3fd99999);
-    func_0x0c485d6c((int)uVar10,(int)((ulonglong)uVar10 >> 0x20),0,0);
-    uVar6 = func_0x0c4866c8();
+    uVar10 = FUN_0c486028(uVar6);
+    uVar10 = FUN_0c4860d8((int)uVar10,(int)((ulonglong)uVar10 >> 0x20),0x9999999a,0x3fd99999);
+    FUN_0c485d6c((int)uVar10,(int)((ulonglong)uVar10 >> 0x20),0,0);
+    uVar6 = FUN_0c4866c8();
     fVar5 = *(float *)(iVar3 + 0xc);
     bVar1 = fVar5 < 1e-06 == NAN(fVar5);
     uVar7 = FUN_0c4ba538(1.0 / (float)((uint)(fVar5 != 1e-06 && bVar1) * (int)fVar5 +
                                       (uint)(fVar5 == 1e-06 || !bVar1) * 0x358637bd),0x41855556,
                          0x3f0f5c27,0x3bba9c69);
-    uVar10 = func_0x0c486028(uVar7);
-    uVar10 = func_0x0c4860d8((int)uVar10,(int)((ulonglong)uVar10 >> 0x20),0x9999999a,0x3fd99999);
-    uVar11 = func_0x0c486028(uVar6);
-    uVar10 = func_0x0c485d6c((int)uVar10,(int)((ulonglong)uVar10 >> 0x20),(int)uVar11,
-                             (int)((ulonglong)uVar11 >> 0x20));
+    uVar10 = FUN_0c486028(uVar7);
+    uVar10 = FUN_0c4860d8((int)uVar10,(int)((ulonglong)uVar10 >> 0x20),0x9999999a,0x3fd99999);
+    uVar11 = FUN_0c486028(uVar6);
+    uVar10 = FUN_0c485d6c((int)uVar10,(int)((ulonglong)uVar10 >> 0x20),(int)uVar11,
+                          (int)((ulonglong)uVar11 >> 0x20));
     uVar6 = FUN_0c4ba538((float)(longlong)(int)*(char *)(iVar3 + 0x28),0x42960000,0x3d98ead6,
                          0x3e656041);
-    uVar11 = func_0x0c486028(uVar6);
-    uVar11 = func_0x0c4860d8((int)uVar11,(int)((ulonglong)uVar11 >> 0x20),0x9999999a,0x3fc99999);
-    func_0x0c4866c8((int)uVar10,(int)((ulonglong)uVar10 >> 0x20));
-    uVar6 = func_0x0c486028();
-    func_0x0c485d6c((int)uVar11,(int)((ulonglong)uVar11 >> 0x20),uVar6);
-    fVar5 = (float)func_0x0c4866c8();
+    uVar11 = FUN_0c486028(uVar6);
+    uVar11 = FUN_0c4860d8((int)uVar11,(int)((ulonglong)uVar11 >> 0x20),0x9999999a,0x3fc99999);
+    FUN_0c4866c8((int)uVar10,(int)((ulonglong)uVar10 >> 0x20));
+    uVar6 = FUN_0c486028();
+    FUN_0c485d6c((int)uVar11,(int)((ulonglong)uVar11 >> 0x20),uVar6);
+    fVar5 = (float)FUN_0c4866c8();
     if (fVar5 == 100.0 || fVar5 < 100.0 != NAN(fVar5)) {
       cStack_3c = (0.0 < fVar5) * (char)(int)fVar5;
     }

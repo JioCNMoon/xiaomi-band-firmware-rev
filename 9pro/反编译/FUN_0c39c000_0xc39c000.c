@@ -1,4 +1,4 @@
-//  @ 0xc39c000  (thumb)
+// FUN_0c39c000 @ 0xc39c000  (thumb)
 
 void FUN_0c39c000(void)
 
@@ -13,8 +13,8 @@ void FUN_0c39c000(void)
     FUN_0c3973da();
     iVar1 = *(int *)(*(int *)(unaff_r4 + 0x264) + 0x1c);
     if (iVar1 != 0) {
-      func_0x0c1d8710(iVar1,&UNK_0c416917);
-      func_0x0c1dee00(iVar1,0);
+      FUN_0c1d8710(iVar1,&UNK_0c416917);
+      pl_PL(iVar1,0);
     }
   }
   else {

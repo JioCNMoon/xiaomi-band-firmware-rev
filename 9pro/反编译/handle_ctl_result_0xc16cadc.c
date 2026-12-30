@@ -15,7 +15,7 @@ undefined4 handle_ctl_result(undefined4 param_1,undefined4 *param_2)
     *param_2 = 0;
   }
   else {
-    uVar3 = on_destroy(param_1,param_2,(int)uVar2,iVar1,uVar3);
+    uVar3 = FUN_0c1527ca(param_1,param_2,(int)uVar2,iVar1,uVar3);
   }
   return uVar3;
 }

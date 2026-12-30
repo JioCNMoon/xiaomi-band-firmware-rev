@@ -1,10 +1,10 @@
-//  @ 0xc320840  (thumb)
+// FUN_0c320840 @ 0xc320840  (thumb)
 
 void FUN_0c320840(undefined4 param_1,undefined4 param_2,int param_3)
 
 {
-  func_0x0c316c80(*(undefined4 *)(param_3 + 0x10));
-  func_0x0c070790(param_3 + -8);
+  FUN_0c316c80(*(undefined4 *)(param_3 + 0x10));
+  FUN_0c070790(param_3 + -8);
   return;
 }
 

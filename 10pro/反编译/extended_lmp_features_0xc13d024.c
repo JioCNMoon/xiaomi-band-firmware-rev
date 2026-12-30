@@ -1,9 +1,9 @@
-// extended_lmp_features @ 0xc13d024  (FUN_0c3a2658)
+// extended_lmp_features @ 0xc13d024  (thumb)
 
 void extended_lmp_features(void)
 
 {
-  func_0x0c13ce40();
+  FUN_0c13ce40();
   return;
 }
 

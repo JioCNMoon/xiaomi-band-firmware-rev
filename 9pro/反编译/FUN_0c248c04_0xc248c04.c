@@ -1,4 +1,4 @@
-//  @ 0xc248c04  (thumb)
+// FUN_0c248c04 @ 0xc248c04  (thumb)
 
 void FUN_0c248c04(int param_1)
 
@@ -28,7 +28,7 @@ void FUN_0c248c04(int param_1)
   case 4:
     func_0x0c4349c0(auStack_3c,0,0x2c);
     uStack_38 = 0x160012;
-    func_0x0c3ca7b4(auStack_3c);
+    FUN_0c3ca7b4(auStack_3c);
   default:
     goto LAB_0c248c3e;
   }
@@ -36,8 +36,8 @@ LAB_0c248c3c:
   cRam200cc5a9 = (char)iVar2;
 LAB_0c248c3e:
   if (cRam200cc5a9 != '\x02') {
-    func_0x0c251bf8(0x200cc5a8);
-    func_0x0c254f28();
+    FUN_0c251bf8(0x200cc5a8);
+    FUN_0c254f28();
   }
   return;
 }

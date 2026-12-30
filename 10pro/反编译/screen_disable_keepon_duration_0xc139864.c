@@ -1,4 +1,4 @@
-// screen_disable_keepon_duration @ 0xc139864  (FUN_0c3a2658)
+// screen_disable_keepon_duration @ 0xc139864  (thumb)
 
 uint screen_disable_keepon_duration(int param_1)
 
@@ -13,7 +13,7 @@ uint screen_disable_keepon_duration(int param_1)
 LAB_0c139880:
     bVar3 = *(byte *)(*(int *)(param_1 + 4) + 0x3c);
     if (bVar3 < 2) {
-      uVar4 = func_0x0c1402c0();
+      uVar4 = FUN_0c1402c0();
       return uVar4 & (int)uVar4 >> 0x1f;
     }
     *(byte *)(*(int *)(param_1 + 4) + 0x3c) = bVar3 - 1;
@@ -31,7 +31,7 @@ LAB_0c139880:
     }
     bVar3 = *(byte *)(*(int *)(param_1 + 4) + 0x36);
     if (bVar3 < 2) {
-      uVar4 = func_0x0c141534();
+      uVar4 = FUN_0c141534();
       return uVar4 & (int)uVar4 >> 0x1f;
     }
     *(byte *)(*(int *)(param_1 + 4) + 0x36) = bVar3 - 1;

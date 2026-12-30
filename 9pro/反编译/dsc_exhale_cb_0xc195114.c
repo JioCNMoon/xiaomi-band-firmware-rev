@@ -18,7 +18,7 @@ void dsc_exhale_cb(int *param_1,undefined4 param_2,undefined4 param_3,undefined4
   if (*(short *)((int)param_1 + 0x67) == 0) {
     pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x18,param_3,*param_1,param_4);
   }
-  alarm_cb(*(int *)(*param_1 + -0xc) + (int)param_1);
+  FUN_0c194e00(*(int *)(*param_1 + -0xc) + (int)param_1);
   return;
 }
 

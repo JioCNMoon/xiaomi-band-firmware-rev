@@ -58,7 +58,7 @@ undefined8 sport_start_widget_update(undefined4 param_1)
       if (0xfffffff4 < uVar6) {
         *piVar7 = *piVar7 + 1;
       }
-      uVar9 = on_language_changed(param_1,uVar6,uVar3,uVar4,uStack_38,iStack_34,piVar7,uVar6);
+      uVar9 = FUN_0c155398(param_1,uVar6,uVar3,uVar4,uStack_38,iStack_34,piVar7,uVar6);
       uVar5 = (undefined4)((ulonglong)uVar9 >> 0x20);
       if ((int)uVar9 < 0) goto LAB_0c16d870;
       uStack_38 = uVar1 + 1;

@@ -1,4 +1,4 @@
-//  @ 0xc0911cc  (thumb)
+// FUN_0c0911cc @ 0xc0911cc  (thumb)
 
 void FUN_0c0911cc(void)
 
@@ -22,11 +22,11 @@ void FUN_0c0911cc(void)
   }
   iVar2 = 3;
   do {
-    iVar1 = func_0x0c2fe1b4(uRam200b8bc4,0x2816,0x200b8bcc);
+    iVar1 = FUN_0c2fe1b4(uRam200b8bc4,0x2816,0x200b8bcc);
     if (-1 < iVar1) {
       return;
     }
-    func_0x0c06e82c(16000);
+    FUN_0c06e82c(16000);
     iVar2 = iVar2 + -1;
   } while (iVar2 != 0);
   return;

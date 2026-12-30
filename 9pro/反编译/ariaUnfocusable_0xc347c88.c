@@ -15,12 +15,12 @@ undefined4 ariaUnfocusable(undefined4 param_1,int param_2,undefined4 *param_3)
     return 0xffffffff;
   }
   FUN_0c346b04(*param_3,auStack_20);
-  uVar1 = func_0x0c065b16(param_3[1]);
-  uVar2 = func_0x0c065b16(param_3[2]);
+  uVar1 = FUN_0c065b16(param_3[1]);
+  uVar2 = FUN_0c065b16(param_3[2]);
   iVar3 = FUN_0c3413d0(7);
   if (iVar3 != 0) {
     uVar4 = FUN_0c3451e0(auStack_20);
-    func_0x0c06b0e8(7,0x2c702773,uVar4,uVar1,uVar2);
+    FUN_0c06b0e8(7,0x2c702773,uVar4,uVar1,uVar2);
   }
   iVar3 = FUN_0c345148(auStack_20);
   if (iVar3 == 0) {
@@ -44,7 +44,7 @@ undefined4 ariaUnfocusable(undefined4 param_1,int param_2,undefined4 *param_3)
     uVar4 = 7;
     uVar5 = 0x2c7027df;
   }
-  func_0x0c06b0e8(uVar4,uVar5);
+  FUN_0c06b0e8(uVar4,uVar5);
   return 0;
 }
 

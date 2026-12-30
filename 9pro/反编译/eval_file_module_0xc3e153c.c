@@ -9,7 +9,7 @@ void eval_file_module(void)
   if ((unaff_r4 == 0) ||
      (((iVar1 = FUN_0c3db5ce(), iVar1 == 0 && (iVar1 = FUN_0c3db5ce(), iVar1 == 0)) &&
       (iVar1 = FUN_0c3db5ce(), iVar1 == 0)))) {
-    func_0x0c06b0e8();
+    FUN_0c06b0e8();
   }
   else {
     *(byte *)(iVar1 + 0x98) = *(byte *)(iVar1 + 0x98) & 0xfe;

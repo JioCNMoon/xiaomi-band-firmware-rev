@@ -1,4 +1,4 @@
-// FUN_0c40a9ca @ 0xc40a9ca  (FUN_0c3a2658)
+// FUN_0c40a9ca @ 0xc40a9ca  (thumb)
 
 void FUN_0c40a9ca(int param_1)
 
@@ -7,7 +7,7 @@ void FUN_0c40a9ca(int param_1)
   int iVar2;
   undefined4 uVar3;
   
-  iVar1 = func_0x0c3fb858();
+  iVar1 = FUN_0c3fb858();
   if ((iVar1 == 9) && (*(int *)(param_1 + 0x38) != 0)) {
     iVar1 = func_0x0c4c9448(*(int *)(param_1 + 0x38),0,0x5a);
     func_0x0c4c7cf0(*(undefined4 *)(param_1 + 0x38));

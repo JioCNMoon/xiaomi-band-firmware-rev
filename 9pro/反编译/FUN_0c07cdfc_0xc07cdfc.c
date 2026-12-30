@@ -1,4 +1,4 @@
-//  @ 0xc07cdfc  (thumb)
+// FUN_0c07cdfc @ 0xc07cdfc  (thumb)
 
 undefined4 FUN_0c07cdfc(void)
 
@@ -30,7 +30,7 @@ LAB_0c07ce18:
     uVar1 = FUN_0c065b16(*(undefined4 *)(iVar4 + 8));
     goto LAB_0c07ce18;
   }
-  uVar2 = func_0x0c03acec();
+  uVar2 = FUN_0c03acec();
   uVar1 = uVar2;
 LAB_0c07ce34:
   do {

@@ -1,4 +1,4 @@
-//  @ 0xc18d750  (thumb)
+// FUN_0c18d750 @ 0xc18d750  (thumb)
 
 void FUN_0c18d750(int *param_1,undefined4 param_2,int *param_3)
 
@@ -20,10 +20,10 @@ void FUN_0c18d750(int *param_1,undefined4 param_2,int *param_3)
     for (piVar3 = *(int **)(unaff_r8 + 4); piVar3 != (int *)0x0; piVar3 = (int *)piVar3[1]) {
       while (uVar1 < (uint)piVar3[4]) {
         piVar3 = (int *)*piVar3;
-        if (piVar3 == (int *)0x0) goto LAB_0c18d768;
+        if (piVar3 == (int *)0x0) goto watchface_config_delete_album_image;
       }
     }
-LAB_0c18d768:
+watchface_config_delete_album_image:
     trial_restore_last_wf();
     piVar3 = param_1;
     if ((param_1 != (int *)0x0) && (piVar3 = (int *)param_1[2], piVar3 != (int *)0x0)) {
@@ -63,19 +63,19 @@ LAB_0c18d768:
     param_3 = param_1;
     param_1 = piVar3;
   } while (bVar6);
-  func_0x0c475008(param_3);
+  FUN_0c475008(param_3);
   if (param_1 != (int *)0x0) {
     do {
       piVar3 = param_1;
       param_1 = (int *)piVar3[2];
     } while (param_1 != (int *)0x0);
-    func_0x0c475008(piVar3);
+    FUN_0c475008(piVar3);
   }
   do {
     if (unaff_r6 == unaff_r10) {
       return;
     }
-    iVar2 = func_0x0c4916d8(0x14);
+    iVar2 = FUN_0c4916d8(0x14);
     piVar3 = *(int **)(unaff_r8 + 4);
     uVar1 = unaff_r6[4];
     *(uint *)(iVar2 + 0x10) = uVar1;

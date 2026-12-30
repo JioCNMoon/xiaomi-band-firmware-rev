@@ -1,4 +1,4 @@
-//  @ 0xc4b6fb0  (thumb)
+// FUN_0c4b6fb0 @ 0xc4b6fb0  (thumb)
 
 undefined4 FUN_0c4b6fb0(undefined4 *param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -12,7 +12,7 @@ undefined4 FUN_0c4b6fb0(undefined4 *param_1,int param_2,undefined4 param_3,undef
   }
   else {
     if (0 < param_2) {
-      func_0x0c4b7384(0,param_1,param_2,param_4,param_4);
+      FUN_0c4b7384(0,param_1,param_2,param_4,param_4);
       if (param_1 == (undefined4 *)0x0) {
         return 0xffffffff;
       }

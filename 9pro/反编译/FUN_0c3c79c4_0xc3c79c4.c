@@ -1,4 +1,4 @@
-//  @ 0xc3c79c4  (thumb)
+// FUN_0c3c79c4 @ 0xc3c79c4  (thumb)
 
 int FUN_0c3c79c4(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
@@ -19,7 +19,7 @@ int FUN_0c3c79c4(undefined4 param_1,undefined4 param_2,undefined4 param_3)
   uStack_24 = param_1;
   uStack_20 = param_2;
   uStack_1c = param_3;
-  iVar1 = func_0x0c41e3e8(&puStack_30,0x20);
+  iVar1 = FUN_0c41e3e8(&puStack_30,0x20);
   return iVar1 >> 0x1f;
 }
 

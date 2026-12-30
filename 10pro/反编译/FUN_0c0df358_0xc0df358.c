@@ -1,4 +1,4 @@
-// FUN_0c0df358 @ 0xc0df358  (FUN_0c3a2658)
+// FUN_0c0df358 @ 0xc0df358  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
@@ -28,17 +28,17 @@ undefined4 FUN_0c0df358(int param_1,uint param_2)
       setBasePriority(0x80);
     }
     *(short *)(param_1 + 4) = (short)(param_2 / 1000);
-    func_0x0c173904(0,(int)((ulonglong)param_2 * 0x10624dd3 >> 0x20),param_1,
-                    (int)((ulonglong)param_2 * 0x10624dd3));
-    func_0x0c1739ac(0,param_2 / 1000);
-    func_0x0c1738c8(0);
+    FUN_0c173904(0,(int)((ulonglong)param_2 * 0x10624dd3 >> 0x20),param_1,
+                 (int)((ulonglong)param_2 * 0x10624dd3));
+    FUN_0c1739ac(0,param_2 / 1000);
+    FUN_0c1738c8(0);
     bVar1 = (bool)isCurrentModePrivileged();
     if (bVar1) {
       setBasePriority((uint)bVar5);
     }
     return 0;
   }
-  uVar9 = func_0x0c124180(0x2cb23abc,0x1bb);
+  uVar9 = FUN_0c124180(0x2cb23abc,0x1bb);
   puVar3 = (uint *)((ulonglong)uVar9 >> 0x20);
   iVar2 = (int)uVar9;
   if ((iVar2 != 0) && (unaff_r4 = puVar3, puVar3 != (uint *)0x0)) {
@@ -53,17 +53,17 @@ undefined4 FUN_0c0df358(int param_1,uint param_2)
     }
     *puVar3 = bVar5 | uVar8;
     puVar3[1] = (uint)*(ushort *)(iVar2 + 4) * 1000;
-    uVar8 = func_0x0c173994(0);
+    uVar8 = FUN_0c173994(0);
     puVar3[2] = uVar8;
     return 0;
   }
   iVar4 = 0;
   uVar6 = 0xc0df3f3;
-  uVar9 = func_0x0c124180(0x2cb23abc,0x191,0);
+  uVar9 = FUN_0c124180(0x2cb23abc,0x191,0);
   iVar2 = (int)uVar9;
   if (iVar2 == 0) {
-    func_0x0c124180(0x2cb23abc,0xf3,0);
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+    FUN_0c124180(0x2cb23abc,0xf3,0);
+                    /* WARNING: Bad instruction - Truncating control flow here */
     halt_baddata();
   }
   bVar5 = 0;
@@ -76,11 +76,11 @@ undefined4 FUN_0c0df358(int param_1,uint param_2)
   if (bVar1) {
     setBasePriority(0x80);
   }
-  func_0x0c173904(0,(int)((ulonglong)uVar9 >> 0x20),iVar4 + -0xbc,0x80,unaff_r4,0x200b2460,
-                  &stack0xffffffe0,uVar6);
-  func_0x0c160360(0,&UNK_0c19f26d,iVar2);
-  func_0x0c1739ac(0,*(undefined2 *)(iVar2 + 4));
-  func_0x0c1738c8(0);
+  FUN_0c173904(0,(int)((ulonglong)uVar9 >> 0x20),iVar4 + -0xbc,0x80,unaff_r4,0x200b2460,
+               &stack0xffffffe0,uVar6);
+  compressed(0,&UNK_0c19f26d,iVar2);
+  FUN_0c1739ac(0,*(undefined2 *)(iVar2 + 4));
+  FUN_0c1738c8(0);
   *(undefined2 *)(iVar2 + 0x18) = 1;
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {

@@ -1,4 +1,4 @@
-//  @ 0xc3921a0  (thumb)
+// FUN_0c3921a0 @ 0xc3921a0  (thumb)
 
 void FUN_0c3921a0(int *param_1,int param_2)
 
@@ -28,9 +28,9 @@ void FUN_0c3921a0(int *param_1,int param_2)
     iVar4 = iRam200bf388;
     *(undefined4 *)(aiStack_54[0] + 0x1c) = 0;
     if (iVar4 != 0) {
-      uVar3 = func_0x0c46913a(param_1[1],(int)*(short *)(iVar4 + 0x14));
+      uVar3 = FUN_0c46913a(param_1[1],(int)*(short *)(iVar4 + 0x14));
       *(undefined4 *)(iVar1 + 0x30) = uVar3;
-      iVar4 = func_0x0c46913a(param_1[1],(int)*(short *)(iVar4 + 0x16));
+      iVar4 = FUN_0c46913a(param_1[1],(int)*(short *)(iVar4 + 0x16));
       iVar5 = *(int *)(iVar1 + 0x30);
       *(int *)(iVar1 + 0x34) = iVar4;
       if (iVar4 != 0 || iVar5 != 0) {
@@ -49,7 +49,7 @@ void FUN_0c3921a0(int *param_1,int param_2)
         (**(code **)(iVar2 + 0x18))(param_1,&uStack_48);
       }
     }
-    func_0x0c187518(aiStack_54);
+    FUN_0c187518(aiStack_54);
   }
   return;
 }

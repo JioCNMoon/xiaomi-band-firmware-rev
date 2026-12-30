@@ -1,4 +1,4 @@
-// analyze_notify_data @ 0xc950808  (FUN_0c3a2658)
+// analyze_notify_data @ 0xc950808  (thumb)
 
 void analyze_notify_data(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

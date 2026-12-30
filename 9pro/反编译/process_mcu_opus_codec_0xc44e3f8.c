@@ -16,7 +16,7 @@ undefined4 process_mcu_opus_codec(int param_1,int param_2)
     else {
       iRam200bbbe8 = param_1;
       iRam200bbce0 = param_2;
-      uVar1 = func_0x0c11400c(&UNK_0c1a3375);
+      uVar1 = grid_layout2_exit_edit(&UNK_0c1a3375);
     }
     iRam200bbce0 = 0;
     iRam200bbbe8 = 0;

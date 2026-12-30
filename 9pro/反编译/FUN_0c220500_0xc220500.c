@@ -1,4 +1,4 @@
-//  @ 0xc220500  (thumb)
+// FUN_0c220500 @ 0xc220500  (thumb)
 
 void FUN_0c220500(undefined4 param_1,int param_2,undefined4 *param_3,undefined4 *param_4)
 
@@ -338,9 +338,9 @@ void FUN_0c220500(undefined4 param_1,int param_2,undefined4 *param_3,undefined4 
     puVar10 = puVar10 + 1;
     puVar9 = puVar9 + 1;
   } while (iVar3 != 7);
-  func_0x0c1be9ee();
-  func_0x0c1bbaba();
-  func_0x0c1bbaba();
+  render_categories_list_item();
+  FUN_0c1bbaba();
+  FUN_0c1bbaba();
   return;
 }
 

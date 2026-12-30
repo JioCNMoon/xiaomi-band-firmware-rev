@@ -1,4 +1,4 @@
-//  @ 0xc417538  (thumb)
+// FUN_0c417538 @ 0xc417538  (thumb)
 
 float FUN_0c417538(int param_1,int param_2,int param_3)
 
@@ -40,7 +40,7 @@ float FUN_0c417538(int param_1,int param_2,int param_3)
     fVar5 = fVar5 + fVar6 * fVar7;
     iVar1 = iVar1 + 0xc;
   } while ((float *)(param_1 + 0xa0) != pfVar3);
-  fVar8 = (float)func_0x0c487eb0(fVar9 * fVar10);
+  fVar8 = (float)FUN_0c487eb0(fVar9 * fVar10);
   return ((float)(longlong)param_3 * fVar5) / fVar8;
 }
 

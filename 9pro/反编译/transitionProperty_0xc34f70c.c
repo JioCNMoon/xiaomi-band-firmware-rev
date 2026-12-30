@@ -14,7 +14,7 @@ bool transitionProperty(int param_1,int param_2)
   if ((*(ushort *)(param_1 + 0xe) & 0x400) != 0) goto LAB_0c34f726;
   uVar5 = 0x7c8;
   while( true ) {
-    func_0x0c064b8a(0x2c7071bf,uVar5);
+    FUN_0c064b8a(0x2c7071bf,uVar5);
     iVar2 = extraout_r1;
 LAB_0c34f726:
     if ((*(ushort *)(iVar2 + 0xe) & 0x400) != 0) break;
@@ -29,7 +29,7 @@ LAB_0c34f726:
       bVar1 = true;
     }
     else {
-      iVar2 = func_0x0c06674e(iVar3,iVar4,iVar2);
+      iVar2 = FUN_0c06674e(iVar3,iVar4,iVar2);
       bVar1 = iVar2 == 0;
     }
   }

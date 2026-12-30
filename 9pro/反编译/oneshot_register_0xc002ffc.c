@@ -10,8 +10,8 @@ undefined4 oneshot_register(undefined4 param_1)
 {
   FUN_0c002b88(param_1,8);
   FUN_0c002bc0(param_1,4);
-  func_0x0c002fd0(param_1,0xffffffff);
-  func_0x0c00b4e4(2);
+  FUN_0c002fd0(param_1,0xffffffff);
+  w11xx_check_dataready(2);
   return 0;
 }
 

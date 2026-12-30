@@ -1,4 +1,4 @@
-// FUN_0c172578 @ 0xc172578  (FUN_0c3a2658)
+// FUN_0c172578 @ 0xc172578  (thumb)
 
 int FUN_0c172578(int param_1,uint param_2,int param_3)
 
@@ -44,7 +44,7 @@ int FUN_0c172578(int param_1,uint param_2,int param_3)
     } while (uVar4 != 0);
     uRam40200280 = param_2 * 0x80 - 0x10 | uRam40200280 | 3;
   }
-  iVar5 = DH();
+  iVar5 = FUN_0c1723e0();
   func_0x0c4c8398(3);
   func_0x0c4c7b58(0);
   func_0x0c4c7e18(0x60);

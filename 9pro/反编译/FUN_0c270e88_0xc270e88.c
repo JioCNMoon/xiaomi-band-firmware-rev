@@ -1,4 +1,4 @@
-//  @ 0xc270e88  (thumb)
+// FUN_0c270e88 @ 0xc270e88  (thumb)
 
 void FUN_0c270e88(byte *param_1,int param_2)
 
@@ -11,14 +11,14 @@ void FUN_0c270e88(byte *param_1,int param_2)
     pbVar1 = param_1 + 0x4c;
     uVar2 = (uint)*param_1;
     if (uVar2 == 5) {
-      func_0x0c27c260(pbVar1,*puVar3);
+      FUN_0c27c260(pbVar1,*puVar3);
       param_1[0x58] = 2;
       param_1[0x59] = 0;
       param_1[0x5a] = 0;
       param_1[0x5b] = 0;
       *(undefined1 **)(param_1 + 0x54) = puVar3 + 2;
       *(undefined1 **)(param_1 + 0x50) = puVar3;
-      func_0x0c27c238(pbVar1,*(undefined4 *)(puVar3 + 0xcc));
+      FUN_0c27c238(pbVar1,*(undefined4 *)(puVar3 + 0xcc));
       param_1[0x4e] = 3;
     }
     else if (uVar2 < 6) {

@@ -1,4 +1,4 @@
-//  @ 0xc322dac  (thumb)
+// FUN_0c322dac @ 0xc322dac  (thumb)
 
 void FUN_0c322dac(void)
 
@@ -36,8 +36,8 @@ void FUN_0c322dac(void)
     }
     if ((uVar3 == 0) || (pbVar7 == pbVar6)) {
 LAB_0c322dea:
-      iVar2 = func_0x0c310f98();
-      iVar4 = func_0x0c071170(10);
+      iVar2 = FUN_0c310f98();
+      iVar4 = FUN_0c071170(10);
       *(int *)(iVar2 + 4) = iVar4;
       *(ushort *)(iVar4 + 8) =
            ~((ushort)~(ushort)(((uint)*(ushort *)(unaff_r5 + 0x10) << 0x11) >> 0x10) >> 1);
@@ -54,16 +54,16 @@ LAB_0c322e1c:
       unaff_r5 = *(int *)(unaff_r5 + -4);
       if (unaff_r5 == 0) {
         if (*unaff_r8 == 0) {
-          func_0x0c070790();
+          FUN_0c070790();
           if ((-1 < *unaff_r10 << 0x1e) || (iVar2 = FUN_0c3228a8(), iVar2 != 0)) {
             FUN_0c320e48();
           }
         }
         else {
           *(int **)(unaff_r4 + 0xc) = unaff_r8;
-          func_0x0c310398();
+          FUN_0c310398();
         }
-        func_0x0c070790();
+        FUN_0c070790();
         return;
       }
     } while ((*(char *)(unaff_r5 + 0xb) == '\x01') ||

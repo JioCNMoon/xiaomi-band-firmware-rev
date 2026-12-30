@@ -1,4 +1,4 @@
-// label_info @ 0xc45683e  (FUN_0c3a2658)
+// label_info @ 0xc45683e  (thumb)
 
 void label_info(undefined4 param_1,int param_2,int param_3,undefined4 param_4,undefined4 param_5,
                undefined4 param_6,undefined4 param_7)

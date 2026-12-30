@@ -1,0 +1,23 @@
+// FUN_0c6f8454 @ 0xc6f8454  (thumb)
+
+undefined4 FUN_0c6f8454(undefined1 *param_1,uint *param_2,undefined4 *param_3)
+
+{
+  undefined2 uVar1;
+  undefined4 uVar2;
+  
+  if ((param_1 == (undefined1 *)0x0) || (*param_2 < 0x103)) {
+    uVar2 = 0;
+  }
+  else {
+    *param_1 = (char)*param_3;
+    uVar1 = FUN_0c6f7fec(param_3[1] & 0xffff);
+    *(undefined2 *)(param_1 + 1) = uVar1;
+    func_0x0c4c8db0(param_1 + 3,param_3 + 2,param_3[1]);
+    uVar2 = 1;
+    *param_2 = 0x103;
+  }
+  return uVar2;
+}
+
+

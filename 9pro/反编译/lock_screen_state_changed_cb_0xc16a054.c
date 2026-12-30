@@ -19,7 +19,7 @@ lock_screen_state_changed_cb
     uVar3 = item_list_create(param_1,(int)((ulonglong)uVar3 >> 0x20),param_3,param_4,6);
     iVar1 = (int)((ulonglong)uVar3 >> 0x20);
     if (iVar1 != 6) {
-      func_0x0c475190(param_1,iVar1,(int)uVar3,iVar1,uVar2,1);
+      FUN_0c475190(param_1,iVar1,(int)uVar3,iVar1,uVar2,1);
     }
   }
   return uVar3;

@@ -1,4 +1,4 @@
-// Master_Link_Key @ 0xc38d828  (FUN_0c3a2658)
+// Master_Link_Key @ 0xc38d828  (thumb)
 
 undefined4 Master_Link_Key(int *param_1,int param_2)
 
@@ -86,26 +86,26 @@ undefined4 Master_Link_Key(int *param_1,int param_2)
     }
     *(byte *)((int)param_1 + 0x9e) = bStack_1c;
     (**(code **)(iVar4 + 0x28))(param_1);
-    iVar4 = func_0x0c36741c((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30,param_1 + 9,0x7f);
+    iVar4 = FUN_0c36741c((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30,param_1 + 9,0x7f);
     if (iVar4 != 0x7f) {
       uVar5 = *(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x658);
-      puVar2 = (undefined4 *)func_0x0c1245bc();
-      func_0x0c130d20(3,0x2cb75584,0x2cb71b50,uVar5,*puVar2);
+      puVar2 = (undefined4 *)FUN_0c1245bc();
+      FUN_0c130d20(3,0x2cb75584,0x2cb71b50,uVar5,*puVar2);
     }
     *(uint *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xd8) =
          *(uint *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xd8) & 0xff000000 |
          param_1[0xc] & 0xffffffU;
-    func_0x0c130d20(6,0x2cb75e90,0x2cb71b50,param_1[0xc],*(undefined2 *)((int)param_1 + 0x79));
+    FUN_0c130d20(6,0x2cb75e90,0x2cb71b50,param_1[0xc],*(undefined2 *)((int)param_1 + 0x79));
     FUN_0c366bd4((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30);
-    FUN_0c366ce0((int)param_1 + *(int *)(*param_1 + -0xc) + 8);
+    READCARD((int)param_1 + *(int *)(*param_1 + -0xc) + 8);
     uVar6 = CONCAT44(extraout_r1,1);
   }
   else {
     uVar6 = (**(code **)(iVar4 + 0x24))();
   }
-  func_0x0c110524(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x34),
-                  (int)((ulonglong)uVar6 >> 0x20),
-                  *(undefined2 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x96),0,0);
+  FUN_0c110524(*(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x34),
+               (int)((ulonglong)uVar6 >> 0x20),
+               *(undefined2 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x96),0,0);
   return (int)uVar6;
 }
 

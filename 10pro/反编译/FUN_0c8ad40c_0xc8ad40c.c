@@ -1,4 +1,4 @@
-// FUN_0c8ad40c @ 0xc8ad40c  (FUN_0c3a2658)
+// FUN_0c8ad40c @ 0xc8ad40c  (thumb)
 
 void FUN_0c8ad40c(int param_1)
 
@@ -18,7 +18,7 @@ void FUN_0c8ad40c(int param_1)
 joined_r0x0c8ad44c:
       uVar2 = (undefined4)((ulonglong)uVar4 >> 0x20);
       if ((int)uVar4 != 0) {
-        func_0x0c8ad284(param_1,uVar2,0x10000,0);
+        FUN_0c8ad284(param_1,uVar2,0x10000,0);
         return;
       }
       uVar3 = 0x20000;
@@ -35,7 +35,7 @@ joined_r0x0c8ad44c:
   }
   uVar3 = 0x40000;
 LAB_0c8ad42a:
-  func_0x0c8ad284(param_1,uVar2,uVar3,0);
+  FUN_0c8ad284(param_1,uVar2,uVar3,0);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc005d6c  (thumb)
+// FUN_0c005d6c @ 0xc005d6c  (thumb)
 
 undefined4 FUN_0c005d6c(uint param_1,uint param_2)
 
@@ -8,7 +8,7 @@ undefined4 FUN_0c005d6c(uint param_1,uint param_2)
   
   if (param_1 < 0x50) {
     if (param_2 < 4) {
-      uVar1 = func_0x0c00b4ac();
+      uVar1 = FUN_0c00b4ac();
       if ((5 < uVar1) && (param_2 < 2)) {
         param_2 = 2;
       }

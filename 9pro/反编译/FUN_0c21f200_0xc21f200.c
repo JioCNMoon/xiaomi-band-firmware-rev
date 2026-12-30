@@ -1,9 +1,9 @@
-//  @ 0xc21f200  (thumb)
+// FUN_0c21f200 @ 0xc21f200  (thumb)
 
 void FUN_0c21f200(void)
 
 {
-  func_0x0c1bba44(uRam00000016,1);
+  FUN_0c1bba44(uRam00000016,1);
   return;
 }
 

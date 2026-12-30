@@ -1,4 +1,4 @@
-//  @ 0xc05f3ca  (thumb)
+// FUN_0c05f3ca @ 0xc05f3ca  (thumb)
 
 void FUN_0c05f3ca(undefined4 param_1,undefined4 param_2,byte param_3,byte param_4)
 

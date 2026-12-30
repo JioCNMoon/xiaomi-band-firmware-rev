@@ -1,4 +1,4 @@
-//  @ 0xc07d152  (thumb)
+// FUN_0c07d152 @ 0xc07d152  (thumb)
 
 int FUN_0c07d152(int *param_1)
 
@@ -29,7 +29,7 @@ int FUN_0c07d152(int *param_1)
       uVar4 = uVar5 - uVar7;
     }
     for (; uVar6 < uVar4; uVar6 = uVar6 + iVar2) {
-      iVar2 = func_0x0c2ff0fc(*param_1,uVar6 + uVar7 + iVar1,uVar4 - uVar6);
+      iVar2 = FUN_0c2ff0fc(*param_1,uVar6 + uVar7 + iVar1,uVar4 - uVar6);
       if (iVar2 < 0) {
         piVar3 = (int *)nfc_app_bridge_sem_timedwait();
         return -*piVar3;

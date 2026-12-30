@@ -1,4 +1,4 @@
-//  @ 0xc3bc14a  (thumb)
+// FUN_0c3bc14a @ 0xc3bc14a  (thumb)
 
 void FUN_0c3bc14a(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -14,11 +14,11 @@ void FUN_0c3bc14a(undefined4 param_1,int param_2,undefined4 param_3,undefined4 p
   *(undefined2 *)(param_2 + 0x46) = 0;
   *(undefined4 *)(param_2 + 0x34) = 0;
   *(undefined1 *)(param_2 + 0x44) = 0;
-  func_0x0c1bbaba(param_2,2);
-  func_0x0c1bba44(param_2,0x80);
-  func_0x0c1bea14(param_2,3);
-  func_0x0c1be9ee(param_2,0);
-  func_0x0c1bea34(param_2,3);
+  FUN_0c1bbaba(param_2,2);
+  FUN_0c1bba44(param_2,0x80);
+  FUN_0c1bea14(param_2,3);
+  render_categories_list_item(param_2,0);
+  FUN_0c1bea34(param_2,3);
   return;
 }
 

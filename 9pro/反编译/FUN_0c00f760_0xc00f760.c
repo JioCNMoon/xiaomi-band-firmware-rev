@@ -1,4 +1,4 @@
-//  @ 0xc00f760  (thumb)
+// FUN_0c00f760 @ 0xc00f760  (thumb)
 
 int FUN_0c00f760(short *param_1,int param_2,int param_3,uint *param_4)
 
@@ -74,21 +74,21 @@ int FUN_0c00f760(short *param_1,int param_2,int param_3,uint *param_4)
     sVar6 = *(short *)((int)param_4 + 0xe);
   }
   else {
-    sVar6 = func_0x0c01bf44();
-    sVar7 = func_0x0c01bf44(param_4[2]);
-    sVar8 = func_0x0c01bf44((int)sVar6);
-    sVar9 = func_0x0c01bf44((int)sVar7);
+    sVar6 = FUN_0c01bf44();
+    sVar7 = FUN_0c01bf44(param_4[2]);
+    sVar8 = FUN_0c01bf44((int)sVar6);
+    sVar9 = FUN_0c01bf44((int)sVar7);
     uVar13 = (int)sVar6 * (int)sVar7;
     if ((int)param_4[1] <= (int)uVar13) {
       uVar13 = param_4[1];
     }
     param_4[1] = uVar13;
-    func_0x0c01be04(uVar13,(int)sVar6 * (int)sVar7 + 1);
+    bes_settime(uVar13,(int)sVar6 * (int)sVar7 + 1);
     iVar11 = (int)sVar8 - (int)sVar9;
     if (iVar11 < 0) {
       iVar11 = -iVar11;
     }
-    sVar6 = func_0x0c01bf44(0x40000000 - (int)extraout_var * (int)extraout_var);
+    sVar6 = FUN_0c01bf44(0x40000000 - (int)extraout_var * (int)extraout_var);
     sVar6 = (short)((((int)sVar6 * (int)(short)(((short)iVar11 * 0x7fff) / (sVar8 + 1 + (int)sVar9))
                       * 2 >> 0x10) - (int)(short)param_4[3]) / param_3) + (short)param_4[3];
     iVar11 = (int)*(short *)((int)param_4 + 0xe) + -0x28f / param_3;

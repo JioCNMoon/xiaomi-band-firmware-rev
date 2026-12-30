@@ -1,4 +1,4 @@
-//  @ 0xc2fc784  (thumb)
+// FUN_0c2fc784 @ 0xc2fc784  (thumb)
 
 undefined4 FUN_0c2fc784(int param_1,int param_2)
 
@@ -30,16 +30,16 @@ LAB_0c2fc7a4:
       iVar2 = iVar2 + 0xc;
     } while (iVar5 != 5);
     if (*(int *)(param_2 + 8) != 0) goto LAB_0c2fc7aa;
-    iVar2 = func_0x0c067596(param_1);
+    iVar2 = FUN_0c067596(param_1);
     if (iVar2 == 0) {
-      func_0x0c06b0e8(3,0x2c6f0587,0x2c6f0a14);
+      FUN_0c06b0e8(3,0x2c6f0587,0x2c6f0a14);
       return 0xfffffff4;
     }
-    func_0x0c06669c();
+    FUN_0c06669c();
     iVar5 = FUN_0c2f788c();
-    func_0x0c0707a4(iVar2);
+    FUN_0c0707a4(iVar2);
     if (iVar5 == 0) {
-      func_0x0c06b0e8(3,0x2c6f05a1,0x2c6f0a14,param_1);
+      FUN_0c06b0e8(3,0x2c6f05a1,0x2c6f0a14,param_1);
       return 0xfffffffe;
     }
 LAB_0c2fc7e0:

@@ -1,4 +1,4 @@
-//  @ 0xc2675cc  (thumb)
+// FUN_0c2675cc @ 0xc2675cc  (thumb)
 
 bool FUN_0c2675cc(int param_1,int *param_2)
 
@@ -16,7 +16,7 @@ bool FUN_0c2675cc(int param_1,int *param_2)
     func_0x0c4349c0(auStack_3c,0,0x2c);
     uStack_38 = 0xf000d;
     uStack_30 = uVar2;
-    func_0x0c3cd6a8(auStack_3c);
+    FUN_0c3cd6a8(auStack_3c);
   }
   return iVar1 == 0x2000003;
 }

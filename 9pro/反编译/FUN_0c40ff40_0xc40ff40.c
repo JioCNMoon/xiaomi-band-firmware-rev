@@ -1,4 +1,4 @@
-//  @ 0xc40ff40  (thumb)
+// FUN_0c40ff40 @ 0xc40ff40  (thumb)
 
 undefined4 FUN_0c40ff40(undefined4 param_1,undefined4 param_2,undefined2 param_3,int param_4)
 
@@ -9,8 +9,8 @@ undefined4 FUN_0c40ff40(undefined4 param_1,undefined4 param_2,undefined2 param_3
   undefined2 in_stack_00000054;
   
   *(undefined2 *)(param_4 + 0x240) = param_3;
-  func_0x0c486a24(*(undefined4 *)(unaff_r4 + 0x78),*(undefined4 *)(unaff_r4 + 0x7c),1000,0);
-  func_0x0c18b3e0(4,0x2c76456c,0x2c764834,0x45);
+  FUN_0c486a24(*(undefined4 *)(unaff_r4 + 0x78),*(undefined4 *)(unaff_r4 + 0x7c),1000,0);
+  city_list_create(4,0x2c76456c,0x2c764834,0x45);
   (*(code *)unaff_r5[0x15])(1);
   *(undefined4 *)(unaff_r4 + 0x1c) = *(undefined4 *)(unaff_r4 + 0x22);
   *(undefined2 *)(unaff_r4 + 0x20) = *(undefined2 *)(unaff_r4 + 0x26);

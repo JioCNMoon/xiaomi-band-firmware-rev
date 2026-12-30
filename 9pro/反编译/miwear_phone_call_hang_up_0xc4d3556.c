@@ -8,7 +8,7 @@ int miwear_phone_call_hang_up(void)
   undefined2 uStack_a;
   
   uStack_a = in_r3;
-  iVar1 = func_0x0c0e948c(0x2c7b1360,0x200ee4e0,&uStack_a);
+  iVar1 = FUN_0c0e948c(0x2c7b1360,0x200ee4e0,&uStack_a);
   if (iVar1 == 0) {
     FUN_0c4d3234();
     return 0;

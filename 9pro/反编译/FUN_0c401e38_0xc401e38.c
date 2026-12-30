@@ -1,4 +1,4 @@
-//  @ 0xc401e38  (thumb)
+// FUN_0c401e38 @ 0xc401e38  (thumb)
 
 undefined4 FUN_0c401e38(uint param_1,uint *param_2,uint *param_3)
 
@@ -38,17 +38,17 @@ undefined4 FUN_0c401e38(uint param_1,uint *param_2,uint *param_3)
     *param_2 = uVar2;
     do {
       puVar3 = puVar5 + 1;
-      uVar6 = func_0x0c486028(*puVar5);
-      uVar6 = func_0x0c4860d8((int)uVar6,(int)((ulonglong)uVar6 >> 0x20),0x18618618,0x3fa86186);
-      uVar7 = func_0x0c485d6c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),(int)uVar6,
-                              (int)((ulonglong)uVar6 >> 0x20));
+      uVar6 = FUN_0c486028(*puVar5);
+      uVar6 = FUN_0c4860d8((int)uVar6,(int)((ulonglong)uVar6 >> 0x20),0x18618618,0x3fa86186);
+      uVar7 = FUN_0c485d6c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),(int)uVar6,
+                           (int)((ulonglong)uVar6 >> 0x20));
       puVar5 = puVar3;
     } while (param_2 + 0x16 != puVar3);
     if (uVar2 < 10) {
       *param_3 = param_1;
     }
     else {
-      uVar2 = func_0x0c4866c8();
+      uVar2 = FUN_0c4866c8();
       *param_3 = uVar2;
     }
     uVar1 = 0;

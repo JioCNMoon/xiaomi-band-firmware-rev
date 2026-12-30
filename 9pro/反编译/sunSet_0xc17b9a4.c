@@ -10,8 +10,8 @@ sunSet(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param
   
   uVar2 = FUN_0c17b978();
   if ((int)uVar2 == 0) {
-    uVar1 = func_0x0c16c28a(param_1,(int)((ulonglong)uVar2 >> 0x20),param_3,param_4,param_5,param_6,
-                            param_7);
+    uVar1 = render_tips_label(param_1,(int)((ulonglong)uVar2 >> 0x20),param_3,param_4,param_5,
+                              param_6,param_7);
   }
   else {
     uVar1 = 0;

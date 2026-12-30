@@ -1,4 +1,4 @@
-//  @ 0xc307442  (thumb)
+// FUN_0c307442 @ 0xc307442  (thumb)
 
 bool FUN_0c307442(int param_1,int param_2)
 

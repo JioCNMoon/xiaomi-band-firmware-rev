@@ -1,4 +1,4 @@
-//  @ 0xc11896c  (thumb)
+// FUN_0c11896c @ 0xc11896c  (thumb)
 
 void FUN_0c11896c(int param_1)
 
@@ -17,7 +17,7 @@ void FUN_0c11896c(int param_1)
   }
   uVar2 = uRam200bc748;
   if (bRam200bc917 != 0) {
-    if ((param_1 != 0) || (param_1 = fetch_scene_list(0x200bc88c), param_1 != 0)) {
+    if ((param_1 != 0) || (param_1 = FUN_0c10e6cc(0x200bc88c), param_1 != 0)) {
       iVar7 = *(ushort *)(param_1 + 4) + 8 + param_1;
       func_0x0c4349f0(0x200bc87c,iVar7,2);
       cRam200bc884 = *(char *)(iVar7 + 2);

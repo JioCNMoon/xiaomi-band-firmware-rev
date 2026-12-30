@@ -1,4 +1,4 @@
-//  @ 0xc18fc94  (thumb)
+// FUN_0c18fc94 @ 0xc18fc94  (thumb)
 
 undefined4 FUN_0c18fc94(undefined4 param_1)
 

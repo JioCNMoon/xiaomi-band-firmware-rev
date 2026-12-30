@@ -1,4 +1,4 @@
-//  @ 0xc3bc024  (thumb)
+// FUN_0c3bc024 @ 0xc3bc024  (thumb)
 
 void FUN_0c3bc024(void)
 
@@ -11,16 +11,16 @@ void FUN_0c3bc024(void)
   
   while (unaff_r4 != (int *)0x0) {
     piVar1 = *(int **)((int)unaff_r4 + *unaff_r5 + 4);
-    func_0x0c1d7ece();
+    FUN_0c1d7ece();
     if ((unaff_r6 != 0) && (*unaff_r4 != 0)) {
-      func_0x0c1c2784();
+      FUN_0c1c2784();
     }
     if (unaff_r4[1] != 0) {
-      func_0x0c1d8498();
+      FUN_0c1d8498();
     }
     *unaff_r4 = unaff_r8;
     unaff_r4[1] = unaff_r8;
-    func_0x0c1d8498(unaff_r4);
+    FUN_0c1d8498(unaff_r4);
     unaff_r4 = piVar1;
   }
   return;

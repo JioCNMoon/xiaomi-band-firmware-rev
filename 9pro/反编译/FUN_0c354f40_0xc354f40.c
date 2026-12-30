@@ -1,4 +1,4 @@
-//  @ 0xc354f40  (thumb)
+// FUN_0c354f40 @ 0xc354f40  (thumb)
 
 undefined4 * FUN_0c354f40(int param_1,int *param_2,byte *param_3)
 

@@ -20,15 +20,15 @@ int __unm(void)
   }
   uStack_d4 = 0;
   func_0x0c4349c0(auStack_d0,0,0xb0);
-  func_0x0c068350(&uStack_d4,0xb4,0x2c5dd729,0x2c5de5bf,0x2c5dd74e);
+  FUN_0c068350(&uStack_d4,0xb4,0x2c5dd729,0x2c5de5bf,0x2c5dd74e);
   FUN_0c058904(&uStack_d4);
   uStack_d4 = 0;
   func_0x0c4349c0(auStack_d0,0,0xb0);
-  func_0x0c068350(&uStack_d4,0xb4,0x2c5dd784,0x2c5de5bf,0x2c5dd7a7);
+  FUN_0c068350(&uStack_d4,0xb4,0x2c5dd784,0x2c5de5bf,0x2c5dd7a7);
   FUN_0c058904(&uStack_d4);
   uStack_d4 = 0;
   func_0x0c4349c0(auStack_d0,0,0xb0);
-  func_0x0c068350(&uStack_d4,0xb4,0x2c5dd7cd,0x2c5de5bf,0x2c5dd7f0);
+  FUN_0c068350(&uStack_d4,0xb4,0x2c5dd7cd,0x2c5de5bf,0x2c5dd7f0);
   FUN_0c058904(&uStack_d4);
   if (cRam200b56bb == '\0') {
     puRam200b48ec = &UNK_0c0d880d;
@@ -51,11 +51,11 @@ int __unm(void)
   puRam200b48a8 = &UNK_0c0d6705;
   bRam20097bad = bRam20097bad | 1;
   puRam200b48cc = &UNK_0c0d64e9;
-  func_0x0c478a84();
-  func_0x0c049d4c(30000);
-  func_0x0c478626(0x200b555c,0,8);
+  FUN_0c478a84();
+  wzpgUPdkovAeDCtl(30000);
+  FUN_0c478626(0x200b555c,0,8);
   uRam200b56be = 0;
-  iVar1 = func_0x0c056f0c(0x2c5de810);
+  iVar1 = btstack_sdk_init(0x2c5de810);
   __shr(0xffffffff);
   if (iVar1 == 0) {
     psVar4 = (short *)0x2c5deaac;
@@ -74,20 +74,20 @@ int __unm(void)
     if (uVar5 == 0) {
       uStack_d4 = uVar5;
       func_0x0c4349c0(auStack_d0,0,0xb0);
-      func_0x0c068350(&uStack_d4,0xb4,0x2c5dd82a,0x2c5de518);
+      FUN_0c068350(&uStack_d4,0xb4,0x2c5dd82a,0x2c5de518);
     }
     else {
       uStack_d4 = 0;
       func_0x0c4349c0(auStack_d0,0,0xb0);
-      func_0x0c068350(&uStack_d4,0xb4,0x2c5dd808,0x2c5de518,uVar5);
+      FUN_0c068350(&uStack_d4,0xb4,0x2c5dd808,0x2c5de518,uVar5);
     }
     FUN_0c058904(&uStack_d4);
     uStack_d4 = 0;
     func_0x0c4349c0(auStack_d0,0,0xb0);
-    func_0x0c068350(&uStack_d4,0xb4,0x2c5dd84e);
+    FUN_0c068350(&uStack_d4,0xb4,0x2c5dd84e);
     FUN_0c058904(&uStack_d4);
     uRam20097bae = 400;
-    func_0x0c478af4();
+    FUN_0c478af4();
     if (cRam20097bac == '\0') {
       cRam200b56bc = cRam20097bac;
     }
@@ -110,7 +110,7 @@ int __unm(void)
     uRam200b56be = 0;
     uStack_d4 = 0;
     func_0x0c4349c0(auStack_d0,0,0xb0);
-    func_0x0c068350(&uStack_d4,0xb4,0x2c5dd874,iVar1);
+    FUN_0c068350(&uStack_d4,0xb4,0x2c5dd874,iVar1);
     FUN_0c058904(&uStack_d4);
   }
   return iVar1;

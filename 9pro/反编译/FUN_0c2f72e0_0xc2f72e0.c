@@ -1,4 +1,4 @@
-//  @ 0xc2f72e0  (thumb)
+// FUN_0c2f72e0 @ 0xc2f72e0  (thumb)
 
 undefined4 FUN_0c2f72e0(int param_1)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c2f72e0(int param_1)
     uVar3 = 0xfffffff7;
   }
   else if ((int)((uint)*(byte *)(param_1 + 0x1d) << 0x19) < 0) {
-    if (((sRam20096b34 < 1) || (iVar1 = func_0x0c06e94c(1), iVar1 < 1)) ||
+    if (((sRam20096b34 < 1) || (iVar1 = FUN_0c06e94c(1), iVar1 < 1)) ||
        (uVar2 = FUN_0c2f72ae(param_1), *(uint *)(param_1 + 0x78) <= uVar2)) {
       uVar3 = 0xfffffff5;
     }

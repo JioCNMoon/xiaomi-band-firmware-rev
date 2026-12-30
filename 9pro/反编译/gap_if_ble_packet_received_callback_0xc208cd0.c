@@ -11,12 +11,12 @@ void gap_if_ble_packet_received_callback
   *(char *)(unaff_r4 * 2) = (char)param_1;
   *(char *)(param_1 + unaff_r5) = (char)unaff_r5;
   if (param_1 == 0) {
-    func_0x0c06b0e8(3,0x2c695578,0x2c69902c,0x2c696758,param_4);
+    FUN_0c06b0e8(3,0x2c695578,0x2c69902c,0x2c696758,param_4);
   }
   else {
     iVar1 = func_0x0c434888();
-    func_0x0c3b7478(0x2c695545,0x2c695599,param_1,iVar1 + 1);
-    func_0x0c070790(param_1);
+    weatherCurrentWindSpeed(0x2c695545,0x2c695599,param_1,iVar1 + 1);
+    FUN_0c070790(param_1);
   }
   return;
 }

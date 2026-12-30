@@ -1,4 +1,4 @@
-// on_heartrate_guidance_create @ 0xc3a7480  (FUN_0c3a2658)
+// on_heartrate_guidance_create @ 0xc3a7480  (thumb)
 
 void on_heartrate_guidance_create(int param_1,int param_2)
 
@@ -32,7 +32,7 @@ void on_heartrate_guidance_create(int param_1,int param_2)
   *(undefined2 *)(*(int *)(param_1 + 0xc) + 0xe0) = *(undefined2 *)(param_2 + 0x34);
   *(undefined2 *)(*(int *)(param_1 + 0xc) + 0xe2) = *(undefined2 *)(param_2 + 0x36);
   *(undefined1 *)(*(int *)(param_1 + 0xc) + 0xe4) = *(undefined1 *)(param_2 + 0x38);
-  piVar1 = (int *)func_0x0c39d68c();
+  piVar1 = (int *)FUN_0c39d68c();
   iVar2 = *piVar1;
   bVar3 = iVar2 == 2;
   if (bVar3) {

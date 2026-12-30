@@ -1,4 +1,4 @@
-//  @ 0xc0905e4  (thumb)
+// FUN_0c0905e4 @ 0xc0905e4  (thumb)
 
 void FUN_0c0905e4(void)
 
@@ -26,7 +26,7 @@ void FUN_0c0905e4(void)
     }
     else {
       *(int *)((int)aiStack_30 + iVar1) = aiStack_1c[0];
-      func_0x0c0b4dbc(in_r3,in_stack_00000000,in_stack_00000004,puVar2);
+      FUN_0c0b4dbc(in_r3,in_stack_00000000,in_stack_00000004,puVar2);
     }
   }
   return;

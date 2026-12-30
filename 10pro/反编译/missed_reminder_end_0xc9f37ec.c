@@ -1,4 +1,4 @@
-// missed_reminder_end @ 0xc9f37ec  (FUN_0c3a2658)
+// missed_reminder_end @ 0xc9f37ec  (thumb)
 
 undefined4 missed_reminder_end(undefined4 param_1)
 

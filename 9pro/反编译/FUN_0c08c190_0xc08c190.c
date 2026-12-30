@@ -1,4 +1,4 @@
-//  @ 0xc08c190  (thumb)
+// FUN_0c08c190 @ 0xc08c190  (thumb)
 
 int FUN_0c08c190(int param_1,code *param_2,undefined4 param_3,int param_4)
 
@@ -39,8 +39,8 @@ int FUN_0c08c190(int param_1,code *param_2,undefined4 param_3,int param_4)
       iVar7 = *piStack_3c;
       iVar3 = iVar7 + 8;
       if (!bVar1) {
-        func_0x0c08b62c(iVar3,param_1 + 0x28);
-        func_0x0c08b380(iVar7 + 0x10,param_1 + 0x30);
+        FUN_0c08b62c(iVar3,param_1 + 0x28);
+        FUN_0c08b380(iVar7 + 0x10,param_1 + 0x30);
         iVar3 = iVar7 + 0x12;
         if (param_4 != 0) {
           (**(code **)(*piVar5 + 0x28))(piVar2);
@@ -62,7 +62,7 @@ LAB_0c08c260:
         uVar4 = 0;
       }
       piVar2 = piStack_3c;
-      func_0x0c08b62c(*piStack_3c,&iStack_38);
+      FUN_0c08b62c(*piStack_3c,&iStack_38);
       (**(code **)(*piVar5 + 0x28))(piVar2);
       bVar1 = true;
     }

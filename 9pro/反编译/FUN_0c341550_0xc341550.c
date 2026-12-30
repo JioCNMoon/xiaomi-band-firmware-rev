@@ -1,4 +1,4 @@
-//  @ 0xc341550  (thumb)
+// FUN_0c341550 @ 0xc341550  (thumb)
 
 void FUN_0c341550(int param_1,undefined1 *param_2)
 
@@ -16,7 +16,7 @@ void FUN_0c341550(int param_1,undefined1 *param_2)
     }
     uVar3 = 0x2c6fdb78;
 LAB_0c341566:
-    func_0x0c06b0e8(3,uVar3);
+    FUN_0c06b0e8(3,uVar3);
     return;
   }
   if (param_2 == (undefined1 *)0x0) {
@@ -27,7 +27,7 @@ LAB_0c341566:
     uVar3 = 0x2c6fdbaa;
     goto LAB_0c341566;
   }
-  iVar1 = func_0x0c339a68(param_2[1],param_2,9);
+  iVar1 = FUN_0c339a68(param_2[1],param_2,9);
   if (iVar1 == 0) {
     iVar1 = FUN_0c3413d0(3);
     if (iVar1 == 0) goto LAB_0c3415ba;
@@ -60,13 +60,13 @@ LAB_0c341566:
        (pcVar5 = *(code **)(*(int *)(iVar1 + 0x14) + 0xc), pcVar5 == (code *)0x0)) {
       iVar2 = FUN_0c3413d0(3);
       if (iVar2 != 0) {
-        func_0x0c06b0e8(3,0x2c6fdc49,0x2c7049b0);
+        FUN_0c06b0e8(3,0x2c6fdc49,0x2c7049b0);
       }
     }
     else {
       (*pcVar5)(*(undefined4 *)(iVar1 + 0x18));
     }
-    func_0x0c339a88(iVar1);
+    FUN_0c339a88(iVar1);
   case 3:
     goto LAB_0c3415ba;
   default:
@@ -79,12 +79,12 @@ LAB_0c341566:
 code_r0x0c341596:
   uVar3 = 3;
 LAB_0c341598:
-  func_0x0c06b0e8(uVar3,uVar4);
+  FUN_0c06b0e8(uVar3,uVar4);
 LAB_0c3415ba:
   if (*(int *)(param_2 + 4) != 0) {
-    func_0x0c070790(*(undefined4 *)(param_2 + 8));
+    FUN_0c070790(*(undefined4 *)(param_2 + 8));
   }
-  func_0x0c070790(param_2);
+  FUN_0c070790(param_2);
   return;
 }
 

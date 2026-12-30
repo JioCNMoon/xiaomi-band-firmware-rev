@@ -1,4 +1,4 @@
-//  @ 0xc2f96b4  (thumb)
+// FUN_0c2f96b4 @ 0xc2f96b4  (thumb)
 
 uint FUN_0c2f96b4(int param_1,int param_2,uint param_3)
 
@@ -11,7 +11,7 @@ uint FUN_0c2f96b4(int param_1,int param_2,uint param_3)
   if ((param_3 & 0x12c0) == 0) {
     if ((*(int *)(param_2 + 0x88) == 0) && (iVar2 = *(int *)(param_2 + 0x98), iVar2 == 0)) {
       if (*(char *)(param_2 + 0x34) != '\x04') {
-        uVar3 = func_0x0c064b8a(0x2c6edead,0x99);
+        uVar3 = FUN_0c064b8a(0x2c6edead,0x99);
       }
       iVar1 = (int)((ulonglong)uVar3 >> 0x20);
       if (*(int *)(iVar1 + 0xf0) != 0) {
@@ -33,7 +33,7 @@ uint FUN_0c2f96b4(int param_1,int param_2,uint param_3)
                    param_2 + 0xc);
       *(undefined4 *)(param_2 + 0xcc) = 0;
     }
-    func_0x0c0426ac(1,param_2 + 0xd0,&UNK_0c37b375,param_2,0,0);
+    FUN_0c0426ac(1,param_2 + 0xd0,&UNK_0c37b375,param_2,0,0);
   }
   return param_3;
 }

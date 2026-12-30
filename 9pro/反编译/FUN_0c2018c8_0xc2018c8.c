@@ -1,4 +1,4 @@
-//  @ 0xc2018c8  (thumb)
+// FUN_0c2018c8 @ 0xc2018c8  (thumb)
 
 void FUN_0c2018c8(int param_1,int param_2)
 
@@ -10,12 +10,12 @@ void FUN_0c2018c8(int param_1,int param_2)
   }
   else {
     if (param_2 != 0) {
-      func_0x0c1c2cf2();
+      FUN_0c1c2cf2();
       return;
     }
     uVar1 = 0x2c6d12c4;
   }
-  func_0x0c06b0e8(3,0x2c63b1de,0x2c695608,0x2c69472f,uVar1);
+  FUN_0c06b0e8(3,0x2c63b1de,0x2c695608,0x2c69472f,uVar1);
   return;
 }
 

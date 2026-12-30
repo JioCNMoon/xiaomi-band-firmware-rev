@@ -1,4 +1,4 @@
-//  @ 0xc0e9f6c  (thumb)
+// FUN_0c0e9f6c @ 0xc0e9f6c  (thumb)
 
 undefined2 FUN_0c0e9f6c(void)
 
@@ -17,7 +17,7 @@ undefined2 FUN_0c0e9f6c(void)
   else {
     uVar2 = *(undefined2 *)(iVar1 + 0x54);
   }
-  func_0x0c06b0e8(6,0x2c6420a9,0x2c7439c5,0x2c6464c2,uVar2);
+  FUN_0c06b0e8(6,0x2c6420a9,0x2c7439c5,0x2c6464c2,uVar2);
   return uVar2;
 }
 

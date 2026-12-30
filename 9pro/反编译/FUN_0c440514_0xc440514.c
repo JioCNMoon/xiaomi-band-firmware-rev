@@ -1,4 +1,4 @@
-//  @ 0xc440514  (thumb)
+// FUN_0c440514 @ 0xc440514  (thumb)
 
 void FUN_0c440514(char *param_1)
 
@@ -155,7 +155,7 @@ LAB_0c440776:
     }
     else {
 LAB_0c4408e2:
-      iVar16 = func_0x0c3f3b54(param_1);
+      iVar16 = general_page_active(param_1);
       if (iVar16 < 1) {
         if (2 < *(int *)(param_1 + 0x38)) goto LAB_0c440902;
         if (cVar14 != '\x01') goto LAB_0c44077e;
@@ -242,16 +242,16 @@ code_r0x0c440b38:
                 iVar27 = (int)sVar12 * (int)sVar12 + iVar27;
                 psVar31 = psVar31 + 1;
               } while (cVar14 != '\a');
-              uVar18 = func_0x0c486028((float)(longlong)iVar16 * (float)(longlong)iVar27);
-              uVar38 = func_0x0c489214(uVar18);
+              uVar18 = FUN_0c486028((float)(longlong)iVar16 * (float)(longlong)iVar27);
+              uVar38 = FUN_0c489214(uVar18);
               if (cVar29 < '_') {
                 cVar29 = '_';
               }
-              uVar39 = func_0x0c486004(iVar34);
-              uVar38 = func_0x0c48632c((int)uVar39,(int)((ulonglong)uVar39 >> 0x20),(int)uVar38,
-                                       (int)((ulonglong)uVar38 >> 0x20));
-              func_0x0c4860d8((int)uVar38,(int)((ulonglong)uVar38 >> 0x20),0,0x40590000);
-              cVar14 = func_0x0c486638();
+              uVar39 = FUN_0c486004(iVar34);
+              uVar38 = FUN_0c48632c((int)uVar39,(int)((ulonglong)uVar39 >> 0x20),(int)uVar38,
+                                    (int)((ulonglong)uVar38 >> 0x20));
+              FUN_0c4860d8((int)uVar38,(int)((ulonglong)uVar38 >> 0x20),0,0x40590000);
+              cVar14 = FUN_0c486638();
               if (cVar29 < cVar14) goto LAB_0c440988;
             }
           }
@@ -362,7 +362,7 @@ LAB_0c44088e:
               && (*(short *)(param_1 + iVar20 * 2 + 0xc0) < *(short *)(param_1 + iVar33 * 2 + 0xc0))
               ) {
         if ((5 < iVar16) && (5 < iVar32 - iVar16)) {
-          func_0x0c3f3afc(param_1 + 0xb8);
+          FUN_0c3f3afc(param_1 + 0xb8);
           cVar1 = param_1[0xb8] + -1;
           sVar6 = *(short *)(param_1 + iVar33 * 2 + 0xc0);
           *(short *)(param_1 + cVar1 * 0x28 + 0x168) = sVar10;

@@ -1,4 +1,4 @@
-//  @ 0xc0336fc  (thumb)
+// FUN_0c0336fc @ 0xc0336fc  (thumb)
 
 void FUN_0c0336fc(int param_1,int *param_2,int param_3,short param_4,int param_5,int param_6)
 

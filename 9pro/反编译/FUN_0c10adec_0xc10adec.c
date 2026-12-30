@@ -1,4 +1,4 @@
-//  @ 0xc10adec  (thumb)
+// FUN_0c10adec @ 0xc10adec  (thumb)
 
 uint FUN_0c10adec(uint param_1,uint param_2,uint param_3)
 
@@ -24,7 +24,7 @@ uint FUN_0c10adec(uint param_1,uint param_2,uint param_3)
         }
         uVar3 = (uint)*(byte *)(uVar2 + 1);
         if (uVar3 != 0x25) break;
-        iVar1 = on_create(param_1,*(char *)(uVar2 + 2));
+        iVar1 = FUN_0c10ad30(param_1,*(char *)(uVar2 + 2));
         param_2 = uVar2 + 2;
         if (iVar1 != 0) {
           return uVar4;

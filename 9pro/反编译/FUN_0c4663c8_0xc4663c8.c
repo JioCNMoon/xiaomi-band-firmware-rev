@@ -1,4 +1,4 @@
-//  @ 0xc4663c8  (thumb)
+// FUN_0c4663c8 @ 0xc4663c8  (thumb)
 
 void FUN_0c4663c8(float param_1,char *param_2,uint param_3,undefined4 *param_4,undefined4 *param_5)
 
@@ -91,7 +91,7 @@ void FUN_0c4663c8(float param_1,char *param_2,uint param_3,undefined4 *param_4,u
   *(float *)(unaff_r4 + 0xe8) = in_s11;
   *(float *)(unaff_r4 + 0xe4) = in_s12;
   *(float *)(unaff_r4 + 0xf4) = in_s13;
-  uVar4 = func_0x0c401fe8(param_1);
+  uVar4 = FUN_0c401fe8(param_1);
   *(undefined4 *)(unaff_r4 + 0xf8) = uVar4;
   return;
 }

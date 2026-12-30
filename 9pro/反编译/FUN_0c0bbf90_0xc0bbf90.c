@@ -1,4 +1,4 @@
-//  @ 0xc0bbf90  (thumb)
+// FUN_0c0bbf90 @ 0xc0bbf90  (thumb)
 
 int FUN_0c0bbf90(int param_1,undefined4 param_2,uint *param_3,undefined4 param_4,undefined4 param_5,
                 undefined1 param_6)
@@ -25,7 +25,7 @@ int FUN_0c0bbf90(int param_1,undefined4 param_2,uint *param_3,undefined4 param_4
   }
   FUN_0c0a6b70(auStack_2c);
   if (iVar1 != 0) {
-    func_0x0c0aa374(param_1,2,0x50);
+    FUN_0c0aa374(param_1,2,0x50);
   }
   return iVar1;
 }

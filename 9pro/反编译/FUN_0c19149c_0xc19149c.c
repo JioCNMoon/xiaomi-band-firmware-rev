@@ -1,4 +1,4 @@
-//  @ 0xc19149c  (thumb)
+// FUN_0c19149c @ 0xc19149c  (thumb)
 
 undefined4 FUN_0c19149c(int *param_1,int param_2)
 
@@ -59,15 +59,15 @@ undefined4 FUN_0c19149c(int *param_1,int param_2)
        (0.0 < *(float *)(param_2 + 0xb0)) * (char)(int)*(float *)(param_2 + 0xb0);
   *(undefined1 *)((int)param_1 + 0x62e) = *(undefined1 *)(param_2 + 0xa4);
   (**(code **)(*param_1 + 0x44))(param_1);
-  iVar1 = on_signal(param_1 + 0xb,(int)param_1 + 0x5c3,0x6e);
+  iVar1 = FUN_0c1895bc(param_1 + 0xb,(int)param_1 + 0x5c3,0x6e);
   if (iVar1 != 0x6e) {
     iVar1 = param_1[0x150];
-    puVar2 = (undefined4 *)func_0x0c064120();
-    func_0x0c06b0e8(3,0x2c6731e9,0x2c670e35,iVar1,*puVar2);
+    puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    FUN_0c06b0e8(3,0x2c6731e9,0x2c670e35,iVar1,*puVar2);
   }
   param_1[0x33] = param_1[0x33] & 0xff000000U | (uint)*(ushort *)(param_2 + 0x34);
   app_watchface_get_support_data_cb(param_1 + 0xb);
-  on_signal(param_1 + 1);
+  FUN_0c189714(param_1 + 1);
   return 1;
 }
 

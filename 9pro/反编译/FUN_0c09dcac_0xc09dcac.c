@@ -1,4 +1,4 @@
-//  @ 0xc09dcac  (thumb)
+// FUN_0c09dcac @ 0xc09dcac  (thumb)
 
 void FUN_0c09dcac(int param_1,uint param_2)
 
@@ -10,12 +10,12 @@ void FUN_0c09dcac(int param_1,uint param_2)
   undefined1 auStack_4018 [16384];
   
   while( true ) {
-    iVar1 = func_0x0c069f18(auStack_4018,1,0x4000,param_1);
+    iVar1 = FUN_0c069f18(auStack_4018,1,0x4000,param_1);
     uVar4 = *(byte *)(param_1 + 0x6e) & 2;
     iVar2 = iVar1;
     if ((*(byte *)(param_1 + 0x6e) & 2) != 0) {
-      func_0x0c06a110(0x2c6264d0);
-      iVar2 = func_0x0c06a344(1);
+      http_connect(0x2c6264d0);
+      iVar2 = FUN_0c06a344(1);
     }
     if (iVar2 == 0) break;
     iVar2 = FUN_0c09cce0(param_2,auStack_4018,iVar2);
@@ -41,7 +41,7 @@ LAB_0c09dd16:
       } while( true );
     }
   }
-  func_0x0c06a1e0(param_1);
+  FUN_0c06a1e0(param_1);
   iVar2 = FUN_0c09cdcc(param_2);
   if (iVar2 == 0) {
     return;

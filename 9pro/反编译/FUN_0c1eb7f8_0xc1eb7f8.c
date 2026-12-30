@@ -1,4 +1,4 @@
-//  @ 0xc1eb7f8  (thumb)
+// FUN_0c1eb7f8 @ 0xc1eb7f8  (thumb)
 
 undefined4
 FUN_0c1eb7f8(undefined4 param_1,byte *param_2,undefined4 param_3,int param_4,undefined4 param_5,
@@ -19,7 +19,7 @@ FUN_0c1eb7f8(undefined4 param_1,byte *param_2,undefined4 param_3,int param_4,und
   if ((param_4 == 0) &&
      (param_4 = FUN_0c1e8a3e(0x40,iVar4 * (((uint)*(ushort *)(param_2 + 2) << 0x10) >> 0x15)),
      param_4 == 0)) {
-    func_0x0c1d97ec(2,0x2c6850b7,0x29a,0x2c68922b,0x2c685b55);
+    FUN_0c1d97ec(2,0x2c6850b7,0x29a,0x2c68922b,0x2c685b55);
     return 0;
   }
   is_delete(auStack_e0,uVar5,((uint)*(ushort *)(param_2 + 2) << 0x10) >> 0x15,iVar4,param_4,1,1,
@@ -48,7 +48,7 @@ LAB_0c1eb89a:
   }
   power_consumption(uStack_cc,iVar4,param_1,iVar3,param_2,param_5,uVar2);
 LAB_0c1eb8c6:
-  func_0x0c1ba740(param_3,auStack_e0,0xb0);
+  watch_breath(param_3,auStack_e0,0xb0);
   return 1;
 }
 

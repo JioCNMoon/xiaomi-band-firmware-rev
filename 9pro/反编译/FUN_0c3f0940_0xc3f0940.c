@@ -1,4 +1,4 @@
-//  @ 0xc3f0940  (thumb)
+// FUN_0c3f0940 @ 0xc3f0940  (thumb)
 
 void FUN_0c3f0940(short *param_1)
 

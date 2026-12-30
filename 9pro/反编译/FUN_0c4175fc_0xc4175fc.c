@@ -1,4 +1,4 @@
-//  @ 0xc4175fc  (thumb)
+// FUN_0c4175fc @ 0xc4175fc  (thumb)
 
 uint FUN_0c4175fc(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
                  undefined4 param_5)
@@ -28,7 +28,7 @@ uint FUN_0c4175fc(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   func_0x0c4349c0(auStack_2c,0);
   ppuStack_24 = &puStack_44;
   uStack_20 = 3;
-  uVar1 = func_0x0c45f2d2(param_5,auStack_2c);
+  uVar1 = FUN_0c45f2d2(param_5,auStack_2c);
   return uVar1 & (int)uVar1 >> 0x1f;
 }
 

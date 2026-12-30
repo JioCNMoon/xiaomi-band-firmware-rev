@@ -1,5 +1,7 @@
 // doubleVl @ 0xc243f9c  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 void doubleVl(void)
 
 {
@@ -11,7 +13,7 @@ void doubleVl(void)
   if (iRam200cc14c == 0) {
     uVar3 = 0x2c75d60e;
 LAB_0c243faa:
-    func_0x0c06b0e8(3,0x2c69f2c0,0x2c6b1b91,0x2c6abade,uVar3);
+    FUN_0c06b0e8(3,0x2c69f2c0,0x2c6b1b91,0x2c6abade,uVar3);
   }
   else {
     uVar4 = 1;
@@ -21,12 +23,10 @@ LAB_0c243faa:
       if (uVar4 != 7) {
         uVar2 = (int)uRam200cbf2c >> (uVar4 & 0xff);
       }
-      if (iVar1 == 0) {
-        uVar3 = 0x2c6a9ae2;
-        goto LAB_0c243faa;
-      }
+      uVar3 = _FUN_0c244000;
+      if (iVar1 == 0) goto LAB_0c243faa;
       uVar4 = uVar4 + 1;
-      func_0x0c1f02ec(iVar1,uVar2 & 1);
+      FUN_0c1f02ec(iVar1,uVar2 & 1);
     } while (uVar4 != 8);
   }
   return;

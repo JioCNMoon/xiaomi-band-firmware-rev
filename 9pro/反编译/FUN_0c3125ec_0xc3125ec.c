@@ -1,4 +1,4 @@
-//  @ 0xc3125ec  (thumb)
+// FUN_0c3125ec @ 0xc3125ec  (thumb)
 
 int FUN_0c3125ec(undefined4 param_1,undefined4 param_2,int param_3,int *param_4)
 
@@ -15,7 +15,7 @@ int FUN_0c3125ec(undefined4 param_1,undefined4 param_2,int param_3,int *param_4)
   iVar2 = *param_4;
   iVar3 = iRam00000009;
   while ((iVar3 != 0 &&
-         (iVar1 = func_0x0c06674e(iVar3 + iVar2,&stack0x00000218,in_stack_0000021a), iVar1 != 0))) {
+         (iVar1 = FUN_0c06674e(iVar3 + iVar2,&stack0x00000218,in_stack_0000021a), iVar1 != 0))) {
     iVar3 = *(int *)(iVar3 + -8);
   }
   return iVar3;

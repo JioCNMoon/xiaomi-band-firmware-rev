@@ -1,4 +1,4 @@
-//  @ 0xc333fd4  (thumb)
+// FUN_0c333fd4 @ 0xc333fd4  (thumb)
 
 void FUN_0c333fd4(int param_1,undefined4 param_2,uint param_3)
 
@@ -9,9 +9,9 @@ void FUN_0c333fd4(int param_1,undefined4 param_2,uint param_3)
   bool bVar4;
   
   if ((*(char *)(param_1 + 0xf) == '\x04') == param_3) {
-    puVar1 = (ushort *)func_0x0c30e73e(0x10);
+    puVar1 = (ushort *)FUN_0c30e73e(0x10);
     *(undefined **)(puVar1 + 4) = &UNK_0c3b2949;
-    piVar2 = (int *)func_0x0c318c10(0,param_2);
+    piVar2 = (int *)FUN_0c318c10(0,param_2);
     if (piVar2 == (int *)0x0) {
       uVar3 = 0;
     }
@@ -31,10 +31,10 @@ void FUN_0c333fd4(int param_1,undefined4 param_2,uint param_3)
       puVar1[1] = uVar3;
     }
     if (param_3 == 1) {
-      func_0x0c30ef08(uRam200d4e84,&UNK_0c392c1d,&UNK_0c392c1d,puVar1,2);
+      FUN_0c30ef08(uRam200d4e84,&UNK_0c392c1d,&UNK_0c392c1d,puVar1,2);
     }
     else {
-      func_0x0c310404(puVar1);
+      FUN_0c310404(puVar1);
       *(undefined1 *)(param_1 + 0xf) = 4;
     }
   }

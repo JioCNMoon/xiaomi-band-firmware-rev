@@ -9,7 +9,7 @@ void silent_ota_file_is_exist(int *param_1)
     iVar1 = 0;
     while( true ) {
       if (param_1[4] <= iVar1) break;
-      insert_message(*param_1 + iVar1 * 0x10,param_1);
+      FUN_0c12d300(*param_1 + iVar1 * 0x10,param_1);
       iVar1 = iVar1 + 1;
     }
     (*pcRam200a19cc)();

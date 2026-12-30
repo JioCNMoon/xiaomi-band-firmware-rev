@@ -1,4 +1,4 @@
-//  @ 0xc3489ac  (thumb)
+// FUN_0c3489ac @ 0xc3489ac  (thumb)
 
 undefined4 FUN_0c3489ac(undefined4 param_1,int param_2,int param_3)
 
@@ -14,8 +14,8 @@ undefined4 FUN_0c3489ac(undefined4 param_1,int param_2,int param_3)
     iVar3 = 0;
     do {
       if (*(int *)(param_3 + iVar3 * 4) != 0) {
-        uVar1 = func_0x0c065b16();
-        func_0x0c427814(uVar1,1);
+        uVar1 = FUN_0c065b16();
+        lvx_frame_anim_pause(uVar1,1);
       }
       iVar3 = iVar3 + 1;
     } while (param_2 != iVar3);

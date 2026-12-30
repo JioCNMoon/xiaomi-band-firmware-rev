@@ -1,4 +1,4 @@
-//  @ 0xc0de406  (thumb)
+// FUN_0c0de406 @ 0xc0de406  (thumb)
 
 void FUN_0c0de406(int param_1,int param_2,int param_3,int param_4)
 
@@ -34,7 +34,7 @@ void FUN_0c0de406(int param_1,int param_2,int param_3,int param_4)
   puStack_3c = (undefined4 *)(param_3 + -4);
   for (iVar12 = 0; iVar12 < param_4; iVar12 = iVar12 + 1) {
     puStack_3c = puStack_3c + 1;
-    func_0x0c066740(*puStack_3c,iVar10);
+    FUN_0c066740(*puStack_3c,iVar10);
     puStack_40 = (undefined4 *)(iVar9 + 0x40);
     for (iVar3 = 0; iVar3 < iVar15; iVar3 = iVar3 + 1) {
       pbVar17 = (byte *)(*(int *)(param_2 + iVar12 * 4) + iVar3);

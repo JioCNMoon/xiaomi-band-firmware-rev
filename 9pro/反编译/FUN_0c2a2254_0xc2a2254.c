@@ -1,4 +1,4 @@
-//  @ 0xc2a2254  (thumb)
+// FUN_0c2a2254 @ 0xc2a2254  (thumb)
 
 void FUN_0c2a2254(void)
 
@@ -36,13 +36,13 @@ void FUN_0c2a2254(void)
     if ((uVar3 <= (uVar6 - 1 & 0xff)) || (uVar6 == 0xb)) {
       *(short *)(unaff_r5 + 0xa0c) =
            *(short *)(unaff_r5 + 0xa0c) - (short)*(undefined4 *)(unaff_r7 + 0xc);
-      func_0x0c06b0e8(6,0x2c6ce549,0x2c6cd062,0x2c6cf239);
-      setMonth();
-      func_0x0c46f540();
+      FUN_0c06b0e8(6,0x2c6ce549,0x2c6cd062,0x2c6cf239);
+      FUN_0c29bf34();
+      FUN_0c46f540();
       if (unaff_r10 == 0) {
         *(undefined4 *)*unaff_r9 = ((undefined4 *)*unaff_r9)[1];
       }
-      func_0x0c42cc48(8);
+      FUN_0c42cc48(8);
       return;
     }
     uVar1 = uVar6;

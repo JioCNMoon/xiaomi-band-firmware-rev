@@ -1,4 +1,4 @@
-//  @ 0xc1ea444  (thumb)
+// FUN_0c1ea444 @ 0xc1ea444  (thumb)
 
 short FUN_0c1ea444(undefined4 *param_1,undefined4 param_2,short *param_3,ushort *param_4)
 

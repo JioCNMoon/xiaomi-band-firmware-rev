@@ -1,4 +1,4 @@
-//  @ 0xc2de1c0  (thumb)
+// FUN_0c2de1c0 @ 0xc2de1c0  (thumb)
 
 void FUN_0c2de1c0(undefined4 param_1)
 
@@ -12,17 +12,17 @@ void FUN_0c2de1c0(undefined4 param_1)
   short sVar7;
   undefined4 *puVar8;
   
-  uVar1 = func_0x0c0645e0(0x2c6a4da4);
-  uVar1 = func_0x0c1f5500(param_1,uVar1,1,0,0);
-  func_0x0c1f01a2(uVar1,0xffffffff);
+  uVar1 = FUN_0c0645e0(0x2c6a4da4);
+  uVar1 = miwear_dfx_file_manager_set_sync_buffer_to_file_space(param_1,uVar1,1,0,0);
+  FUN_0c1f01a2(uVar1,0xffffffff);
   sVar7 = 0x26;
   puVar8 = (undefined4 *)0x200d0dbc;
   puVar4 = (undefined4 *)0x200d0da4;
   uVar5 = 0;
   do {
-    uVar1 = func_0x0c1bf09c(param_1);
+    uVar1 = FUN_0c1bf09c(param_1);
     *puVar4 = uVar1;
-    func_0x0c1baf58(uVar1,0x78);
+    FUN_0c1baf58(uVar1,0x78);
     if (uVar5 < 2) {
       uVar1 = *puVar4;
       sVar3 = sVar7;
@@ -36,14 +36,14 @@ void FUN_0c2de1c0(undefined4 param_1)
       }
       uVar1 = *puVar4;
     }
-    func_0x0c1bafe2(uVar1,1,(int)sVar3);
-    func_0x0c1c309a(*puVar4,0x7fff,0);
-    func_0x0c1f0074(*puVar4,0);
-    func_0x0c1bbaba(*puVar4,0x10);
-    func_0x0c1c2f4a(*puVar4,0x19,0);
-    func_0x0c1c2f3a(*puVar4,0xffffffff,0);
-    func_0x0c1c2faa(*puVar4,0);
-    uVar1 = func_0x0c1deba0(*puVar4);
+    FUN_0c1bafe2(uVar1,1,(int)sVar3);
+    FUN_0c1c309a(*puVar4,0x7fff,0);
+    FUN_0c1f0074(*puVar4,0);
+    FUN_0c1bbaba(*puVar4,0x10);
+    FUN_0c1c2f4a(*puVar4,0x19,0);
+    FUN_0c1c2f3a(*puVar4,0xffffffff,0);
+    FUN_0c1c2faa(*puVar4,0);
+    uVar1 = FUN_0c1deba0(*puVar4);
     *puVar8 = uVar1;
     if (uVar5 == 0) {
       uVar2 = 0x2c6a4db3;
@@ -66,12 +66,12 @@ void FUN_0c2de1c0(undefined4 param_1)
         uVar2 = 0x2c6a4e5b;
       }
     }
-    func_0x0c1e17d8(uVar1,uVar2);
+    ingore_call_or_msg(uVar1,uVar2);
     sVar7 = sVar7 + 0x8c;
-    func_0x0c1efff6(*puVar8);
-    func_0x0c1c1158(*puVar4,&UNK_0c35fc49,2,uVar5);
+    FUN_0c1efff6(*puVar8);
+    close_sync_timer(*puVar4,&UNK_0c35fc49,2,uVar5);
     uVar6 = uVar5 + 1;
-    func_0x0c1c1158(*puVar4,&UNK_0c35fc49,8,uVar5);
+    close_sync_timer(*puVar4,&UNK_0c35fc49,8,uVar5);
     puVar8 = puVar8 + 1;
     puVar4 = puVar4 + 1;
     uVar5 = uVar6;

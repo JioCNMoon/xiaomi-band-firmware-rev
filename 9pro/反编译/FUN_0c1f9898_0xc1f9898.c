@@ -1,4 +1,4 @@
-//  @ 0xc1f9898  (thumb)
+// FUN_0c1f9898 @ 0xc1f9898  (thumb)
 
 void FUN_0c1f9898(undefined4 param_1,undefined4 param_2,short param_3,int param_4)
 
@@ -13,7 +13,7 @@ void FUN_0c1f9898(undefined4 param_1,undefined4 param_2,short param_3,int param_
        (ushort)*(byte *)(unaff_r4 + 0x1b) + (ushort)*(byte *)(unaff_r4 + 0x1a) * 0x3c;
   *(undefined1 *)(unaff_r7 + 0x3a) = *(undefined1 *)(unaff_r4 + 0x10);
   *(undefined1 *)(unaff_r7 + 0x40) = *(undefined1 *)(unaff_r4 + 0x22);
-  func_0x0c2f40fc();
+  FUN_0c2f40fc();
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc0071ac  (thumb)
+// FUN_0c0071ac @ 0xc0071ac  (thumb)
 
 undefined4 FUN_0c0071ac(uint param_1,uint param_2)
 
@@ -19,8 +19,8 @@ undefined4 FUN_0c0071ac(uint param_1,uint param_2)
   if ((param_1 != 0x2a) && (param_2 == 7)) {
     param_2 = 6;
   }
-  uVar2 = func_0x0c00b14c();
-  uVar3 = func_0x0c007190();
+  uVar2 = LD2OS_writeFile();
+  uVar3 = FUN_0c007190();
   pbVar5 = (byte *)0x20082cc8;
   *(char *)(param_1 + 0x20082cc8) = (char)param_2;
   bVar1 = (byte)param_1;
@@ -42,7 +42,7 @@ undefined4 FUN_0c0071ac(uint param_1,uint param_2)
       param_2 = param_2 & 0xff;
       if ((uVar6 & 0xff) != param_2) {
         bRam20081244 = bVar1;
-        func_0x0c00b2c4(param_2);
+        FUN_0c00b2c4(param_2);
         FUN_0c00526c(uVar6 & 0xff,param_2);
         FUN_0c004dcc(param_2);
         bVar1 = bRam20081244;
@@ -89,7 +89,7 @@ undefined4 FUN_0c0071ac(uint param_1,uint param_2)
         if ((uVar3 & 0xff) != param_2) {
           FUN_0c004dcc(param_2);
           FUN_0c005384(uVar3 & 0xff,param_2);
-          func_0x0c00b2c4(param_2);
+          FUN_0c00b2c4(param_2);
           bVar1 = bRam20081244;
         }
       }
@@ -97,7 +97,7 @@ undefined4 FUN_0c0071ac(uint param_1,uint param_2)
   }
 LAB_0c0071de:
   bRam20081244 = bVar1;
-  func_0x0c00b15a(uVar2);
+  BreamHelper_EnableBlindGalSearch(uVar2);
   return 0;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc378b28  (thumb)
+// FUN_0c378b28 @ 0xc378b28  (thumb)
 
 int FUN_0c378b28(int param_1,int param_2,int param_3,int *param_4,ushort param_5)
 

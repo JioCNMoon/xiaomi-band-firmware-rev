@@ -1,4 +1,4 @@
-//  @ 0xc12f4fe  (thumb)
+// FUN_0c12f4fe @ 0xc12f4fe  (thumb)
 
 undefined4
 FUN_0c12f4fe(int param_1,undefined4 param_2,uint param_3,undefined1 *param_4,undefined4 param_5,
@@ -67,7 +67,7 @@ LAB_0c12f5be:
       }
     }
     if (uVar8 != 0) {
-      func_0x0c125168(param_1,puVar4,1000,0,9);
+      FUN_0c125168(param_1,puVar4,1000,0,9);
     }
   }
   return 0;

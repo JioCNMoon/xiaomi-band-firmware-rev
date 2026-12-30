@@ -1,4 +1,4 @@
-//  @ 0xc4a8624  (thumb)
+// FUN_0c4a8624 @ 0xc4a8624  (thumb)
 
 void FUN_0c4a8624(int param_1)
 
@@ -11,7 +11,7 @@ void FUN_0c4a8624(int param_1)
   }
   func_0x0c434610(iVar1);
   if (param_1 != 0) {
-    func_0x0c001ec4();
+    FUN_0c001ec4();
     func_0x0c434a50();
     func_0x0c4345d0();
     func_0x0c434678();

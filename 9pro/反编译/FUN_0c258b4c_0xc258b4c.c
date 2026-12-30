@@ -1,14 +1,14 @@
-//  @ 0xc258b4c  (thumb)
+// FUN_0c258b4c @ 0xc258b4c  (thumb)
 
 void FUN_0c258b4c(void)
 
 {
   if (piRam200cd480 != (int *)0x0) {
     if (*piRam200cd480 != 0) {
-      func_0x0c07bbb2();
+      FUN_0c07bbb2();
       *piRam200cd480 = 0;
     }
-    func_0x0c070790(piRam200cd480);
+    FUN_0c070790(piRam200cd480);
     piRam200cd480 = (int *)0x0;
   }
   return;

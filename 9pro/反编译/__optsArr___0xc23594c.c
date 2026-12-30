@@ -22,7 +22,7 @@ undefined4 __optsArr__(undefined4 param_1,undefined4 param_2,undefined4 param_3,
     }
     iVar3 = FUN_0c23590c(param_1);
     if (iVar3 == 0) {
-      func_0x0c06b0e8(6,0x2c6a3c17,0x2c6a2d1d,0x2c6a4420,param_4);
+      FUN_0c06b0e8(6,0x2c6a3c17,0x2c6a2d1d,0x2c6a4420,param_4);
       uVar2 = 0xffffffed;
     }
     else {
@@ -42,14 +42,14 @@ undefined4 __optsArr__(undefined4 param_1,undefined4 param_2,undefined4 param_3,
       *(int *)(iRam200c9178 + 4) = iVar3 + 0x68;
       iRam200c90dc = iRam200c90dc + 1;
       iRam200c9178 = iVar3 + 0x68;
-      func_0x0c3b7478(0x2c68a7c3,0x2c68a7a6,0x200c90dc,4);
+      weatherCurrentWindSpeed(0x2c68a7c3,0x2c68a7a6,0x200c90dc,4);
       FUN_0c22ecc4(*(undefined4 *)(iVar3 + 100));
-      func_0x0c3b7478(0x2c68a7c3,0x200c90e0,iVar3,0x70);
+      weatherCurrentWindSpeed(0x2c68a7c3,0x200c90e0,iVar3,0x70);
       uVar2 = 0;
     }
   }
   else {
-    func_0x0c06b0e8(6,0x2c6a3bf8,0x2c6a2d1d,0x2c6a42fd,param_4);
+    FUN_0c06b0e8(6,0x2c6a3bf8,0x2c6a2d1d,0x2c6a42fd,param_4);
     uVar2 = 0xfffffff0;
   }
   return uVar2;

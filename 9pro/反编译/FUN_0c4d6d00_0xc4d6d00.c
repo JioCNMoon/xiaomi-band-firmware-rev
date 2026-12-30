@@ -1,4 +1,4 @@
-//  @ 0xc4d6d00  (thumb)
+// FUN_0c4d6d00 @ 0xc4d6d00  (thumb)
 
 undefined4
 FUN_0c4d6d00(undefined4 param_1,int param_2,int param_3,int param_4,ushort *param_5,ushort param_6,
@@ -11,7 +11,7 @@ FUN_0c4d6d00(undefined4 param_1,int param_2,int param_3,int param_4,ushort *para
   if (*(char *)(param_4 + (uint)*param_5) != '\x01') {
     iVar2 = FUN_0c4ca1c8(0x2c7b6c38);
     if (iVar2 != 0) {
-      func_0x0c0ec318(0x2c7b6eb8);
+      draw_alipay_select_list(0x2c7b6eb8);
     }
     *param_7 = 1;
     *param_5 = param_6;

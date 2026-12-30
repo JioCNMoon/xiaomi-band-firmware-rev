@@ -3,7 +3,7 @@
 void notifications_set_small_icon(void)
 
 {
-  func_0x0c1bc8b8();
+  watch_sport_swim_outdoor();
   return;
 }
 

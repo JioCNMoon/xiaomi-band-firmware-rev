@@ -1,4 +1,4 @@
-//  @ 0xc24fbf8  (thumb)
+// FUN_0c24fbf8 @ 0xc24fbf8  (thumb)
 
 void FUN_0c24fbf8(void)
 
@@ -13,8 +13,8 @@ void FUN_0c24fbf8(void)
   func_0x0c4349c0(auStack_34,0,0x24);
   puStack_38 = &UNK_0c2d0935;
   puStack_24 = &UNK_0c2d0969;
-  uVar2 = func_0x0c0645e0(0x2c6ae065);
-  func_0x0c1f4f60(uVar1,5,0,uVar2,0,&puStack_38,2);
+  uVar2 = FUN_0c0645e0(0x2c6ae065);
+  wrist_wear_status_init(uVar1,5,0,uVar2,0,&puStack_38,2);
   return;
 }
 

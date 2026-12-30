@@ -1,4 +1,4 @@
-//  @ 0xc2dcc44  (thumb)
+// FUN_0c2dcc44 @ 0xc2dcc44  (thumb)
 
 void FUN_0c2dcc44(void)
 
@@ -141,7 +141,7 @@ LAB_0c2dccf2:
     if (unaff_r4 == uVar17) {
       uVar15 = uVar15 - 1 & 0xff;
     }
-    func_0x0c06b0e8(6,0x2c6e3e90,0x2c68b4ac,0x2c6e4d00);
+    FUN_0c06b0e8(6,0x2c6e3e90,0x2c68b4ac,0x2c6e4d00);
     iVar9 = *(int *)(unaff_r7 + 0x1c) + unaff_r7 + 0x60;
     *(char *)(iVar9 + -0x3c) = (char)uVar15;
     *(char *)(iVar9 + -0x40) = (char)uVar14;
@@ -249,13 +249,13 @@ LAB_0c2dccf2:
 LAB_0c2dceec:
   for (uVar13 = 0; uVar13 < *unaff_r6; uVar13 = uVar13 + 1) {
     FUN_0c2d81d0(unaff_r6 + (uint)uVar13 * 0x1c + 3);
-    func_0x0c06b0e8(6,0x2c6e3eaa,0x2c68b4ac,0x2c6e4d00);
+    FUN_0c06b0e8(6,0x2c6e3eaa,0x2c68b4ac,0x2c6e4d00);
   }
 LAB_0c2dcea8:
   *(int *)(unaff_r7 + 0x10) = unaff_r7 + 0x20;
   *(int *)(unaff_r7 + 0x18) = unaff_r7 + 0x24;
   for (uVar14 = 0; (uVar14 & 0xffff) < *(uint *)(unaff_r7 + 0x1c); uVar14 = uVar14 + 1) {
-    func_0x0c06b0e8(6,0x2c6e3f15,0x2c68b4ac,0x2c6e4d00);
+    FUN_0c06b0e8(6,0x2c6e3f15,0x2c68b4ac,0x2c6e4d00);
   }
   iVar9 = 0;
   uVar14 = 0;
@@ -299,7 +299,7 @@ LAB_0c2dcea8:
       puVar16 = puVar8 + 0x1c;
       *(int *)(unaff_r7 + 0x14) = *(int *)(unaff_r7 + 0x14) + 0x38;
       if (*(int *)(unaff_r7 + 4) <= iVar18) break;
-      func_0x0c06b0e8(6,0x2c6e3f2a,0x2c68b4ac,0x2c6e4d00);
+      FUN_0c06b0e8(6,0x2c6e3f2a,0x2c68b4ac,0x2c6e4d00);
       puVar10 = *(undefined4 **)(unaff_r7 + 0x14);
       uVar4 = puVar10[-0xc];
       uVar6 = puVar10[-0xb];
@@ -379,7 +379,7 @@ LAB_0c2dcea8:
     }
   }
   bRam200d05c8 = bVar12;
-  func_0x0c06b0e8(6,0x2c6e3f3f,0x2c68b4ac,0x2c6e4d00);
+  FUN_0c06b0e8(6,0x2c6e3f3f,0x2c68b4ac,0x2c6e4d00);
   if (1 < bRam200d05c8) {
     uVar17 = 0;
     for (uVar14 = uVar17; (uVar14 & 0xffff) < (uint)bRam200d05c8; uVar14 = uVar14 + 1) {
@@ -393,10 +393,10 @@ LAB_0c2dcea8:
   }
   for (uVar13 = 0; uVar13 < *unaff_r6; uVar13 = uVar13 + 1) {
     FUN_0c2d81d0(unaff_r6 + (uint)uVar13 * 0x1c + 3);
-    func_0x0c06b0e8(6,0x2c6e3eaa,0x2c68b4ac,0x2c6e4d00);
+    FUN_0c06b0e8(6,0x2c6e3eaa,0x2c68b4ac,0x2c6e4d00);
   }
-  func_0x0c1d967e();
-  func_0x0c06b0e8(6,0x2c6e3f5d,0x2c68b4ac,0x2c6e4d00);
+  min_label();
+  FUN_0c06b0e8(6,0x2c6e3f5d,0x2c68b4ac,0x2c6e4d00);
   return;
 }
 

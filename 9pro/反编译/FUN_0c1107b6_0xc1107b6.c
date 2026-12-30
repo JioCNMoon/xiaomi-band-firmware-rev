@@ -1,4 +1,4 @@
-//  @ 0xc1107b6  (thumb)
+// FUN_0c1107b6 @ 0xc1107b6  (thumb)
 
 undefined2 FUN_0c1107b6(int param_1,undefined4 param_2)
 

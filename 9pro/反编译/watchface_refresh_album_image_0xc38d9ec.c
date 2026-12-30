@@ -13,7 +13,7 @@ void watchface_refresh_album_image(int param_1,int *param_2,int param_3,int *par
   uint uVar8;
   
   if (*(char *)(param_1 + 0x260) == '\0') {
-    iVar1 = func_0x0c1c075e(*(undefined4 *)(param_1 + 0x14));
+    iVar1 = interconnect_state_clear(*(undefined4 *)(param_1 + 0x14));
     if (iVar1 == 0) {
       iVar1 = *param_2;
       iVar6 = *param_4;
@@ -24,14 +24,14 @@ void watchface_refresh_album_image(int param_1,int *param_2,int param_3,int *par
       uVar8 = 0;
       while( true ) {
         uVar7 = *(undefined4 *)(param_1 + 0x14);
-        uVar5 = func_0x0c1c075e(uVar7);
+        uVar5 = interconnect_state_clear(uVar7);
         if (uVar5 <= uVar8) break;
-        uVar7 = func_0x0c1c073c(uVar7,uVar8);
+        uVar7 = FUN_0c1c073c(uVar7,uVar8);
         if (param_3 == 0) {
-          iVar2 = func_0x0c1d37e0(uVar7,0);
+          iVar2 = FUN_0c1d37e0(uVar7,0);
         }
         else if (param_3 == 2) {
-          iVar2 = func_0x0c1d37e0(uVar7,*param_2);
+          iVar2 = FUN_0c1d37e0(uVar7,*param_2);
           if (*param_2 <= iVar2) {
             iVar2 = *param_2;
           }
@@ -47,12 +47,12 @@ void watchface_refresh_album_image(int param_1,int *param_2,int param_3,int *par
           iVar1 = iVar2;
         }
         if ((param_5 & 0xfd) == 0) {
-          iVar2 = func_0x0c1d3888(uVar7,(int)(short)iVar2);
-          iVar3 = func_0x0c418608(uVar7);
-          iVar4 = func_0x0c4185f8(uVar7);
+          iVar2 = FUN_0c1d3888(uVar7,(int)(short)iVar2);
+          iVar3 = FUN_0c418608(uVar7);
+          iVar4 = FUN_0c4185f8(uVar7);
           iVar4 = iVar4 + iVar2 + iVar3;
           if (iVar4 == 0) {
-            iVar4 = func_0x0c1d378a(uVar7);
+            iVar4 = FUN_0c1d378a(uVar7);
           }
           iVar6 = iVar6 + iVar4;
         }

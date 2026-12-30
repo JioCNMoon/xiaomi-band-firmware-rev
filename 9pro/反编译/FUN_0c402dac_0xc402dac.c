@@ -1,4 +1,4 @@
-//  @ 0xc402dac  (thumb)
+// FUN_0c402dac @ 0xc402dac  (thumb)
 
 float FUN_0c402dac(undefined4 param_1,undefined4 param_2,undefined4 param_3,float *param_4,
                   int param_5)

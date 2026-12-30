@@ -1,4 +1,4 @@
-// pressure_reminder @ 0xc358b98  (FUN_0c3a2658)
+// pressure_reminder @ 0xc358b98  (thumb)
 
 void pressure_reminder(void)
 
@@ -7,21 +7,21 @@ void pressure_reminder(void)
   byte abStack_c [4];
   
   abStack_c[0] = 0;
-  iVar1 = func_0x0c358284(0x20,abStack_c,1);
+  iVar1 = FUN_0c358284(0x20,abStack_c,1);
   if (iVar1 != 0) {
-    func_0x0c130d20(3,0x2cb6fc58);
+    FUN_0c130d20(3,0x2cb6fc58);
   }
   abStack_c[0] = abStack_c[0] & 0xfb;
-  iVar1 = func_0x0c3581d8(0x20,abStack_c);
+  iVar1 = FUN_0c3581d8(0x20,abStack_c);
   if (iVar1 != 0) {
-    func_0x0c130d20(3,0x2cb6fc80);
+    FUN_0c130d20(3,0x2cb6fc80);
   }
   abStack_c[0] = abStack_c[0] | 4;
-  iVar1 = func_0x0c3581d8(0x20,abStack_c);
+  iVar1 = FUN_0c3581d8(0x20,abStack_c);
   if (iVar1 == 0) {
     return;
   }
-  func_0x0c130d20(3,0x2cb6fc80);
+  FUN_0c130d20(3,0x2cb6fc80);
   return;
 }
 

@@ -1,4 +1,4 @@
-// FUN_0c15f85c @ 0xc15f85c  (FUN_0c3a2658)
+// FUN_0c15f85c @ 0xc15f85c  (thumb)
 
 undefined4 FUN_0c15f85c(void)
 
@@ -10,7 +10,7 @@ undefined4 FUN_0c15f85c(void)
   int iVar5;
   undefined4 in_lr;
   
-  iVar2 = func_0x0c1493ec();
+  iVar2 = FUN_0c1493ec();
   uVar4 = 0;
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {

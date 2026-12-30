@@ -1,4 +1,4 @@
-//  @ 0xc02059c  (thumb)
+// FUN_0c02059c @ 0xc02059c  (thumb)
 
 void FUN_0c02059c(int param_1,int param_2,int *param_3,int param_4,undefined4 param_5,
                  undefined4 param_6,int param_7,int param_8,int param_9,uint param_10,
@@ -38,9 +38,9 @@ void FUN_0c02059c(int param_1,int param_2,int *param_3,int param_4,undefined4 pa
 LAB_0c0205f4:
     if ((param_8 == 1) && (param_7 == 2)) {
       iVar10 = *param_3 + (iVar1 / 2) * 4;
-      bes_nand_bread(param_1,param_2,iVar2,param_4,param_5,param_6,iVar3,param_11,param_12);
-      bes_nand_bread(param_1,param_2 + iVar12 * 2,iVar10,param_4 + iVar9 * 2,param_5,param_6,iVar3,
-                     param_11,param_12);
+      FUN_0c01d934(param_1,param_2,iVar2,param_4,param_5,param_6,iVar3,param_11,param_12);
+      FUN_0c01d934(param_1,param_2 + iVar12 * 2,iVar10,param_4 + iVar9 * 2,param_5,param_6,iVar3,
+                   param_11,param_12);
       if (iVar12 < 1) {
         if (iVar11 < 1) {
           return;
@@ -75,7 +75,7 @@ LAB_0c0205fa:
       iStack_54 = param_4;
       iStack_50 = param_2;
       do {
-        bes_nand_bread(param_1,iStack_50,iVar2,iStack_54,param_5,param_6,iVar3,param_11,param_12);
+        FUN_0c01d934(param_1,iStack_50,iVar2,iStack_54,param_5,param_6,iVar3,param_11,param_12);
         if (0 < iVar11) {
           iVar5 = 0;
           iVar8 = 0;
@@ -101,7 +101,7 @@ LAB_0c0205fa:
     if (param_8 != 2) goto LAB_0c0205f4;
 LAB_0c0206fc:
     if (param_7 != 1) goto LAB_0c0205fa;
-    bes_nand_bread(param_1,param_2,iVar2,param_4,param_5,param_6,iVar3,param_11,param_12);
+    FUN_0c01d934(param_1,param_2,iVar2,param_4,param_5,param_6,iVar3,param_11,param_12);
     iVar3 = param_3[1] + (iVar1 / 2) * 4;
     func_0x0c034bec(iVar3,iVar2,iVar12 << 2);
     if (0 < iVar11) {

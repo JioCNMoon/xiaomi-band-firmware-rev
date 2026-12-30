@@ -1,4 +1,4 @@
-// ancs_get_app_attr @ 0xc9920e0  (FUN_0c3a2658)
+// ancs_get_app_attr @ 0xc9920e0  (thumb)
 
 void ancs_get_app_attr(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
                       int param_5,undefined4 param_6,undefined4 param_7)

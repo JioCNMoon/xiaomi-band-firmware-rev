@@ -19,7 +19,7 @@ void scroll_to_view(void)
   
   do {
     FUN_0c3bde8c();
-    func_0x0c1d8498(*(undefined4 *)(unaff_r4 + 0x94));
+    FUN_0c1d8498(*(undefined4 *)(unaff_r4 + 0x94));
     *(undefined4 *)(unaff_r4 + 0x94) = *(undefined4 *)(unaff_r7 + 4);
     if (*(char *)(unaff_r4 + 0xb5) < '\x01') {
       cVar2 = '\0';
@@ -42,7 +42,7 @@ void scroll_to_view(void)
             do {
               if ((int)*(short *)(unaff_r4 + 0x82) < unaff_r8 + -1) {
                 *(short *)(unaff_r4 + 0x82) = *(short *)(unaff_r4 + 0x82) + 1;
-                func_0x0c4721a8();
+                FUN_0c4721a8();
               }
               unaff_r5 = (int)(short)((short)unaff_r5 + 1);
             } while (unaff_r5 < *(short *)(unaff_r4 + 0xb0));
@@ -57,8 +57,8 @@ void scroll_to_view(void)
                 return;
               }
               FUN_0c3bde8c();
-              iVar1 = func_0x0c1d998c(*(undefined4 *)(unaff_r4 + 0x94),
-                                      (*(ushort *)(unaff_r4 + 0x98) - 1) * 0x14);
+              iVar1 = FUN_0c1d998c(*(undefined4 *)(unaff_r4 + 0x94),
+                                   (*(ushort *)(unaff_r4 + 0x98) - 1) * 0x14);
               if (iVar1 != 0) {
                 uVar4 = (uint)*(ushort *)(unaff_r4 + 0x98);
                 *(int *)(unaff_r4 + 0x94) = iVar1;
@@ -81,11 +81,11 @@ void scroll_to_view(void)
         }
       } while (*(short *)(unaff_r4 + 0x82) == unaff_r10);
       *(short *)(unaff_r4 + 0x80) = *(short *)(unaff_r4 + 0x80) + 1;
-      iVar5 = func_0x0c1d78e8(unaff_r9 * (*(ushort *)(unaff_r4 + 0x98) - 1));
+      iVar5 = FUN_0c1d78e8(unaff_r9 * (*(ushort *)(unaff_r4 + 0x98) - 1));
       *(int *)(unaff_r7 + 4) = iVar5;
     } while (iVar5 == 0);
-    func_0x0c1ba740(iVar5,*(int *)(unaff_r4 + 0x94) + 0x14,
-                    unaff_r9 * (*(ushort *)(unaff_r4 + 0x98) - 1));
+    watch_breath(iVar5,*(int *)(unaff_r4 + 0x94) + 0x14,
+                 unaff_r9 * (*(ushort *)(unaff_r4 + 0x98) - 1));
   } while( true );
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc35d808  (thumb)
+// FUN_0c35d808 @ 0xc35d808  (thumb)
 
 void FUN_0c35d808(undefined4 *param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -30,7 +30,7 @@ LAB_0c35d830:
       if ((((char)unaff_r5[1] != '\0') || ((uVar3 & 1) != 0)) || (param_2 == 5)) break;
       uVar1 = 0x1c0;
 LAB_0c35d844:
-      uVar1 = func_0x0c064b8a(0x2c70be7b,uVar1,0,uVar3,param_4);
+      uVar1 = FUN_0c064b8a(0x2c70be7b,uVar1,0,uVar3,param_4);
 LAB_0c35d84a:
       if ((uVar3 & 1) == 0) {
         uVar2 = 0x2c;

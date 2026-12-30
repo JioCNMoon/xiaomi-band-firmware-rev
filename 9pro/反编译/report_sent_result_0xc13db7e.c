@@ -26,12 +26,12 @@ undefined4 report_sent_result(undefined4 param_1,int param_2)
   iVar2 = *(int *)(unaff_r11 + 0x20);
   if (iVar2 != 0) {
     if ((param_2 != unaff_r5) && (iVar1 == 0)) {
-      iVar1 = func_0x0c1433c6(0x200bd7fc,0x2c6578ef);
+      iVar1 = FUN_0c1433c6(0x200bd7fc,0x2c6578ef);
     }
     iVar2 = 0;
   }
   *(int *)(unaff_r7 + 4) = iVar1;
-  func_0x0c070790(iVar2);
+  FUN_0c070790(iVar2);
   return *(undefined4 *)(unaff_r7 + 4);
 }
 

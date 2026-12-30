@@ -1,4 +1,4 @@
-//  @ 0xc36de42  (thumb)
+// FUN_0c36de42 @ 0xc36de42  (thumb)
 
 int FUN_0c36de42(int param_1,byte *param_2)
 
@@ -26,7 +26,7 @@ int FUN_0c36de42(int param_1,byte *param_2)
       iVar2 = *(int *)(iVar4 + 0x10);
       if (iVar2 != 0) {
         uVar1 = func_0x0c434888(iVar2);
-        iVar2 = func_0x0c4593c0(param_2,iVar2,uVar1);
+        iVar2 = FUN_0c4593c0(param_2,iVar2,uVar1);
         if (iVar2 == 0) {
           return iVar4;
         }

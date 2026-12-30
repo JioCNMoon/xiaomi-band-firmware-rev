@@ -17,7 +17,7 @@ show_incoming(uint param_1,int param_2,int param_3,undefined4 param_4,int param_
     param_6[1] = 0;
     goto LAB_0c12d3b2;
   }
-  puVar3 = (undefined4 *)func_0x0c475918();
+  puVar3 = (undefined4 *)FUN_0c475918();
   uVar2 = uRam2c656694;
   uVar1 = uRam2c656690;
   uVar6 = uRam2c65668c;

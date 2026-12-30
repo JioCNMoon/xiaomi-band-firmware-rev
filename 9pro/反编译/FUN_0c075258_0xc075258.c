@@ -1,4 +1,4 @@
-//  @ 0xc075258  (thumb)
+// FUN_0c075258 @ 0xc075258  (thumb)
 
 void FUN_0c075258(int param_1,int param_2,undefined4 param_3,uint *param_4,undefined1 *param_5,
                  undefined1 *param_6,uint *param_7,uint *param_8,uint *param_9,undefined4 *param_10)
@@ -36,7 +36,7 @@ LAB_0c075344:
 LAB_0c07529a:
   (*pcVar4)(&uStack_34,piVar2);
   if ((int)((uint)(byte)*param_9 << 0x1f) < 0) {
-    func_0x0c4908d4(param_9[2],*param_9 & 0xfffffffe);
+    FUN_0c4908d4(param_9[2],*param_9 & 0xfffffffe);
   }
   *param_9 = uStack_34;
   param_9[1] = uStack_30;
@@ -47,14 +47,14 @@ LAB_0c07529a:
   *param_6 = uVar1;
   (**(code **)(*piVar2 + 0x14))(&uStack_34,piVar2);
   if ((int)((uint)(byte)*param_7 << 0x1f) < 0) {
-    func_0x0c4908d4(param_7[2],*param_7 & 0xfffffffe);
+    FUN_0c4908d4(param_7[2],*param_7 & 0xfffffffe);
   }
   *param_7 = uStack_34;
   param_7[1] = uStack_30;
   param_7[2] = uStack_2c;
   (**(code **)(*piVar2 + 0x18))(&uStack_34,piVar2);
   if ((int)((uint)(byte)*param_8 << 0x1f) < 0) {
-    func_0x0c4908d4(param_8[2],*param_8 & 0xfffffffe);
+    FUN_0c4908d4(param_8[2],*param_8 & 0xfffffffe);
   }
   *param_8 = uStack_34;
   param_8[1] = uStack_30;

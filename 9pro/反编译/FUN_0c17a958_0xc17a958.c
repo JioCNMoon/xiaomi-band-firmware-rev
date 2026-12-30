@@ -1,4 +1,4 @@
-//  @ 0xc17a958  (thumb)
+// FUN_0c17a958 @ 0xc17a958  (thumb)
 
 undefined4
 FUN_0c17a958(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,int param_5,
@@ -25,13 +25,13 @@ FUN_0c17a958(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_
   undefined4 uStack_30;
   undefined4 uStack_2c;
   
-  pbVar1 = (byte *)func_0x0c152346(param_3,param_4);
+  pbVar1 = (byte *)FUN_0c152346(param_3,param_4);
   iVar8 = 0;
   apiStack_58[0] = (int *)0x0;
   apiStack_58[1] = (int *)0x0;
   puVar9 = (undefined4 *)(param_5 + -8);
   while( true ) {
-    piVar2 = (int *)func_0x0c14e194(param_1,0x20);
+    piVar2 = (int *)FUN_0c14e194(param_1,0x20);
     if (piVar2 == (int *)0x0) {
       if (iVar8 != 0) {
         del_vibrator_effect_segments(*(undefined4 *)(param_1 + 0x18),apiStack_58[0]);
@@ -54,7 +54,7 @@ FUN_0c17a958(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_
     piVar2[5] = uVar3;
     piVar7 = (int *)puVar9[2];
     uVar3 = puVar9[3];
-    iVar4 = func_0x0c152312(param_1);
+    iVar4 = FUN_0c152312(param_1);
     if (iVar4 == 0) {
       uVar3 = 3;
       piVar7 = (int *)0x0;
@@ -103,7 +103,7 @@ FUN_0c17a958(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_
     uStack_34 = 1;
     uStack_30 = *(undefined4 *)(pbVar1 + 0x18);
     uStack_2c = *(undefined4 *)(pbVar1 + 0x1c);
-    func_0x0c14dac4(param_1,&UNK_0c1f750d,5,apiStack_58 + 2);
+    FUN_0c14dac4(param_1,&UNK_0c1f750d,5,apiStack_58 + 2);
     del_vibrator_effect_segments(*(undefined4 *)(param_1 + 0x18),piVar2);
     del_vibrator_effect_segments(*(undefined4 *)(param_1 + 0x18),piVar7);
   }

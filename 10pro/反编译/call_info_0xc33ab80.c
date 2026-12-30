@@ -1,4 +1,4 @@
-// call_info @ 0xc33ab80  (FUN_0c3a2658)
+// call_info @ 0xc33ab80  (thumb)
 
 undefined4 call_info(int param_1,undefined4 param_2,uint *param_3,undefined4 param_4)
 
@@ -7,15 +7,15 @@ undefined4 call_info(int param_1,undefined4 param_2,uint *param_3,undefined4 par
   undefined4 *unaff_r4;
   
   if (param_1 == 0) {
-    func_0x0c124180(0x2cb66678,0x40b,0,param_4,param_4);
+    FUN_0c124180(0x2cb66678,0x40b,0,param_4,param_4);
 LAB_0c33abf0:
-    func_0x0c124180(0x2cb66678,0x40c,0);
+    FUN_0c124180(0x2cb66678,0x40c,0);
 LAB_0c33abfc:
-    uVar1 = func_0x0c9e5048(0x2ccdb8c8,&UNK_0c3fadc1);
+    uVar1 = FUN_0c9e5048(0x2ccdb8c8,&UNK_0c3fadc1);
     *unaff_r4 = uVar1;
 LAB_0c33abb6:
     if (iRam20106d34 == 0) {
-      iRam20106d34 = func_0x0c9e5048(0x2cd46454,&UNK_0c3fad5d);
+      iRam20106d34 = FUN_0c9e5048(0x2cd46454,&UNK_0c3fad5d);
     }
   }
   else {
@@ -40,7 +40,7 @@ LAB_0c33abb6:
       break;
     case 0x907:
       unaff_r4 = (undefined4 *)0x20106d38;
-      func_0x0c130d20(3,0x2cb666ec,0x2cd06318);
+      FUN_0c130d20(3,0x2cb666ec,0x2cd06318);
       if (iRam20106d38 == 0) goto LAB_0c33abfc;
       goto LAB_0c33abb6;
     default:

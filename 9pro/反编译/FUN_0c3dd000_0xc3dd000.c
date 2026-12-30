@@ -1,4 +1,4 @@
-//  @ 0xc3dd000  (thumb)
+// FUN_0c3dd000 @ 0xc3dd000  (thumb)
 
 int * FUN_0c3dd000(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -6,7 +6,7 @@ int * FUN_0c3dd000(int param_1,undefined4 param_2,undefined4 param_3,undefined4 
   int *piVar1;
   
   if (param_1 == 0) {
-    func_0x0c06b0e8(3,0x2c75543d,0x2c6eb22e,0x2c758b18,param_4);
+    FUN_0c06b0e8(3,0x2c75543d,0x2c6eb22e,0x2c758b18,param_4);
     piVar1 = (int *)0x0;
   }
   else {

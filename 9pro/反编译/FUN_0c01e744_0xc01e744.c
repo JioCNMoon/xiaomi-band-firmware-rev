@@ -1,4 +1,4 @@
-//  @ 0xc01e744  (thumb)
+// FUN_0c01e744 @ 0xc01e744  (thumb)
 
 uint FUN_0c01e744(int *param_1,short *param_2,short *param_3,int param_4,uint param_5,uint param_6,
                  undefined4 param_7,undefined4 param_8,short *param_9,undefined4 param_10,
@@ -132,8 +132,8 @@ LAB_0c01ebbe:
         FUN_0c01c5b8(iVar14,uVar12 >> 0x1f,1);
       }
     }
-    uVar6 = disk_info(param_1,psVar9,2,uVar6,param_6,param_7,param_8,param_9,0x7fff,param_10,iVar8,
-                      param_12);
+    uVar6 = FUN_0c01e174(param_1,psVar9,2,uVar6,param_6,param_7,param_8,param_9,0x7fff,param_10,
+                         iVar8,param_12);
     *psVar7 = psVar9[1] * sVar5;
     psVar7[1] = *psVar9 * sVar4;
     if (param_1[1] == 0) {
@@ -164,26 +164,26 @@ LAB_0c01ebbe:
     iVar8 = param_1[8] - iStack_2c;
     param_1[8] = iVar8;
     if ((int)uVar12 < iVar11) {
-      uVar6 = disk_info(param_1,param_3,param_4,iVar11,param_6,0,param_8,0,(int)sStack_38,0,
-                        param_11 >> (param_6 & 0xff),param_12);
+      uVar6 = FUN_0c01e174(param_1,param_3,param_4,iVar11,param_6,0,param_8,0,(int)sStack_38,0,
+                           param_11 >> (param_6 & 0xff),param_12);
       iVar11 = iVar11 - (iVar8 - param_1[8]);
       if ((0x18 < iVar11) && (iStack_30 != 0x4000)) {
         uVar12 = uVar12 + iVar11 + -0x18;
       }
-      uVar12 = disk_info(param_1,param_2,param_4,uVar12,param_6,param_7,param_8,param_9,0x7fff,
-                         param_10,param_11,param_12);
+      uVar12 = FUN_0c01e174(param_1,param_2,param_4,uVar12,param_6,param_7,param_8,param_9,0x7fff,
+                            param_10,param_11,param_12);
       iVar8 = param_1[1];
       uVar6 = uVar6 | uVar12;
     }
     else {
-      uVar6 = disk_info(param_1,param_2,param_4,uVar12,param_6,param_7,param_8,param_9,0x7fff,
-                        param_10,param_11,param_12);
+      uVar6 = FUN_0c01e174(param_1,param_2,param_4,uVar12,param_6,param_7,param_8,param_9,0x7fff,
+                           param_10,param_11,param_12);
       iVar8 = uVar12 - (iVar8 - param_1[8]);
       if ((0x18 < iVar8) && (iStack_30 != 0)) {
         iVar11 = iVar11 + iVar8 + -0x18;
       }
-      uVar12 = disk_info(param_1,param_3,param_4,iVar11,param_6,0,param_8,0,(int)sStack_38,0,
-                         param_11 >> (param_6 & 0xff),param_12);
+      uVar12 = FUN_0c01e174(param_1,param_3,param_4,iVar11,param_6,0,param_8,0,(int)sStack_38,0,
+                            param_11 >> (param_6 & 0xff),param_12);
       iVar8 = param_1[1];
       uVar6 = uVar6 | uVar12;
     }

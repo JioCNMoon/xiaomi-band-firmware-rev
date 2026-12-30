@@ -1,4 +1,4 @@
-//  @ 0xc03ad08  (thumb)
+// FUN_0c03ad08 @ 0xc03ad08  (thumb)
 
 int FUN_0c03ad08(uint param_1,int param_2)
 
@@ -32,7 +32,7 @@ int FUN_0c03ad08(uint param_1,int param_2)
   if (param_2 == 0) {
     while ((iRam200b2c10 != 0 &&
            (*(int *)(iRam200b2c10 + 0x14) < (int)(uint)(*(int *)(iRam200b2c10 + 0x10) == 0)))) {
-      iVar1 = func_0x0c064898(0x200b2c10);
+      iVar1 = FUN_0c064898(0x200b2c10);
       iVar2 = iRam200b2c10;
       if (iRam200b2c10 != 0) {
         uVar5 = *(uint *)(iRam200b2c10 + 0x10);

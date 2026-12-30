@@ -1,4 +1,4 @@
-//  @ 0xc3860f0  (thumb)
+// FUN_0c3860f0 @ 0xc3860f0  (thumb)
 
 undefined4 FUN_0c3860f0(int *param_1,int param_2)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c3860f0(int *param_1,int param_2)
   while( true ) {
     if (piVar2 == param_1 + 0xe) {
       aiStack_14[0] = param_2;
-      func_0x0c19f738(piVar2,aiStack_14);
+      create_zoon_view(piVar2,aiStack_14);
       iVar1 = aiStack_14[0];
       *(int **)(aiStack_14[0] + 0x34) = param_1;
       (**(code **)(*param_1 + 0x128))(param_1);

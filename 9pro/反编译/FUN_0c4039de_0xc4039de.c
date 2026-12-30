@@ -1,4 +1,4 @@
-//  @ 0xc4039de  (thumb)
+// FUN_0c4039de @ 0xc4039de  (thumb)
 
 undefined1
 FUN_0c4039de(int param_1,int param_2,int param_3,undefined4 param_4,undefined4 param_5,uint param_6,
@@ -34,7 +34,7 @@ FUN_0c4039de(int param_1,int param_2,int param_3,undefined4 param_4,undefined4 p
         if ((((unaff_r6 < 1) || (3 < unaff_r8 - unaff_r6)) || (!bVar2)) ||
            ((0xd0 < (in_lr + param_1 + param_2) - 0x1fU || (param_14 + param_9 < 0x1e)))) {
           param_3 = unaff_r7;
-          if ((param_11 < 900) && (iVar3 = func_0x0c3fc474(), iVar3 != 0)) {
+          if ((param_11 < 900) && (iVar3 = gattc_publish_miwear_event_disconnect(), iVar3 != 0)) {
             return 0;
           }
         }
@@ -56,7 +56,7 @@ FUN_0c4039de(int param_1,int param_2,int param_3,undefined4 param_4,undefined4 p
                   iVar7 = unaff_r8;
                   unaff_r8 = iVar7 + 1;
                   if (*(int *)(*(int *)(unaff_r4 + 0x70) + 4) <= unaff_r8) {
-                    iVar3 = func_0x0c3fc474();
+                    iVar3 = gattc_publish_miwear_event_disconnect();
                     if (iVar3 != 0) {
                       return 0;
                     }
@@ -100,9 +100,9 @@ FUN_0c4039de(int param_1,int param_2,int param_3,undefined4 param_4,undefined4 p
                     }
                     return 1;
                   }
-                  fVar10 = (float)func_0x0c3f44bc(*(undefined4 *)(unaff_r4 + 0x6c),unaff_r8);
+                  fVar10 = (float)FUN_0c3f44bc(*(undefined4 *)(unaff_r4 + 0x6c),unaff_r8);
                   unaff_r7 = (int)fVar10;
-                  fVar10 = (float)func_0x0c3f44bc(*(undefined4 *)(unaff_r4 + 0x70),unaff_r8);
+                  fVar10 = (float)FUN_0c3f44bc(*(undefined4 *)(unaff_r4 + 0x70),unaff_r8);
                   param_9._0_1_ = (char)(int)fVar10;
                   if ('\0' < (char)param_9) break;
                   if (7 < unaff_r7) {
@@ -111,7 +111,7 @@ FUN_0c4039de(int param_1,int param_2,int param_3,undefined4 param_4,undefined4 p
                       param_6 = *(uint *)(unaff_r4 + 0x9a4);
                     }
                     if ((10 < unaff_r7) && (param_11 < 0x708)) {
-                      iVar3 = func_0x0c3fc474();
+                      iVar3 = gattc_publish_miwear_event_disconnect();
                       if (iVar3 != 0) {
                         return 0;
                       }
@@ -124,11 +124,11 @@ FUN_0c4039de(int param_1,int param_2,int param_3,undefined4 param_4,undefined4 p
                     }
                   }
                 }
-                fVar10 = (float)func_0x0c3f44bc(*(undefined4 *)(unaff_r4 + 0xad8),unaff_r8);
+                fVar10 = (float)FUN_0c3f44bc(*(undefined4 *)(unaff_r4 + 0xad8),unaff_r8);
                 iVar11 = (int)fVar10;
-                fVar10 = (float)func_0x0c3f44bc(*(undefined4 *)(unaff_r4 + 0xab4),unaff_r8);
+                fVar10 = (float)FUN_0c3f44bc(*(undefined4 *)(unaff_r4 + 0xab4),unaff_r8);
                 if (((fVar10 == unaff_s16 || fVar10 < unaff_s16 != (NAN(fVar10) || NAN(unaff_s16)))
-                    && (fVar10 = (float)func_0x0c3f44bc(*(undefined4 *)(unaff_r4 + 0xab0),unaff_r8),
+                    && (fVar10 = (float)FUN_0c3f44bc(*(undefined4 *)(unaff_r4 + 0xab0),unaff_r8),
                        fVar10 == 20.0 || fVar10 < 20.0 != NAN(fVar10))) && (iVar11 < 0x79)) break;
                 if (((0xa0 < iVar11) && (0x1e < unaff_r7)) &&
                    (param_6 = (uint)*(byte *)(unaff_r4 + 0x9a1), param_6 != 0)) {
@@ -144,11 +144,11 @@ FUN_0c4039de(int param_1,int param_2,int param_3,undefined4 param_4,undefined4 p
               iVar8 = unaff_r9;
               iVar9 = unaff_r11;
             } while (((char)param_9 != '\x02') || (0x707 < param_11));
-            fVar10 = (float)func_0x0c3f44bc(*(undefined4 *)(unaff_r4 + 0xacc),unaff_r8);
+            fVar10 = (float)FUN_0c3f44bc(*(undefined4 *)(unaff_r4 + 0xacc),unaff_r8);
             param_12 = (int)fVar10;
-            fVar10 = (float)func_0x0c3f44bc(*(undefined4 *)(unaff_r4 + 0xad0),unaff_r8);
+            fVar10 = (float)FUN_0c3f44bc(*(undefined4 *)(unaff_r4 + 0xad0),unaff_r8);
             param_13 = (int)fVar10;
-            fVar10 = (float)func_0x0c3f44bc(*(undefined4 *)(unaff_r4 + 0xad4),unaff_r8);
+            fVar10 = (float)FUN_0c3f44bc(*(undefined4 *)(unaff_r4 + 0xad4),unaff_r8);
             param_10 = (int)fVar10;
             if ((iVar3 != 0 || param_7 != 0) || param_8 != 0) break;
             if ((param_12 == 0 && param_13 == 0) && param_10 == 0) {

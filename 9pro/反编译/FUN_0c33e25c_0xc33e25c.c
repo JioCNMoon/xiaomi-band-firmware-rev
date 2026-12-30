@@ -1,4 +1,4 @@
-//  @ 0xc33e25c  (thumb)
+// FUN_0c33e25c @ 0xc33e25c  (thumb)
 
 uint FUN_0c33e25c(int param_1)
 
@@ -14,9 +14,9 @@ uint FUN_0c33e25c(int param_1)
         return uVar2;
       }
     }
-    uVar1 = func_0x0c3413d0(4);
+    uVar1 = FUN_0c3413d0(4);
     if (uVar1 != 0) {
-      func_0x0c06b0e8(4,0x2c6fb055,param_1);
+      FUN_0c06b0e8(4,0x2c6fb055,param_1);
       uVar1 = 0;
     }
   }

@@ -1,4 +1,4 @@
-//  @ 0xc147288  (thumb)
+// FUN_0c147288 @ 0xc147288  (thumb)
 
 undefined4 * FUN_0c147288(undefined4 *param_1)
 
@@ -12,12 +12,12 @@ undefined4 * FUN_0c147288(undefined4 *param_1)
   int iStack_18;
   undefined4 uStack_14;
   
-  iVar1 = func_0x0c03b094(1,&uStack_30);
+  iVar1 = FUN_0c03b094(1,&uStack_30);
   if (iVar1 == 0) {
     iStack_18 = iStack_28 / 1000;
   }
   else {
-    func_0x0c46169c(&uStack_20);
+    FUN_0c46169c(&uStack_20);
     *param_1 = uStack_20;
     param_1[1] = uStack_1c;
     param_1[2] = iStack_18;

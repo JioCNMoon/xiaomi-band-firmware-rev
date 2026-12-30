@@ -25,13 +25,13 @@ undefined4 lv_freetpye_face_requester(int *param_1,int param_2,int param_3)
   uint uStack_2c;
   
   iVar9 = param_1[1];
-  uStack_48 = func_0x0c083a68(param_2);
+  uStack_48 = algo_osahs_mem(param_2);
   uStack_48 = uStack_48 ^ param_1[iVar9 + 2];
-  uStack_44 = func_0x0c083a68(param_2 + 4);
+  uStack_44 = algo_osahs_mem(param_2 + 4);
   uStack_44 = uStack_44 ^ param_1[iVar9 + 3];
-  uStack_40 = func_0x0c083a68(param_2 + 8);
+  uStack_40 = algo_osahs_mem(param_2 + 8);
   uStack_40 = uStack_40 ^ param_1[iVar9 + 4];
-  uVar2 = func_0x0c083a68(param_2 + 0xc);
+  uVar2 = algo_osahs_mem(param_2 + 0xc);
   bVar1 = false;
   iStack_54 = *param_1 >> 1;
   uStack_4c = uStack_48;

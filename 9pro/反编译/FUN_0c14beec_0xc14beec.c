@@ -1,4 +1,4 @@
-//  @ 0xc14beec  (thumb)
+// FUN_0c14beec @ 0xc14beec  (thumb)
 
 undefined4 FUN_0c14beec(int param_1,uint *param_2,uint param_3)
 
@@ -15,7 +15,7 @@ undefined4 FUN_0c14beec(int param_1,uint *param_2,uint param_3)
     iVar2 = *(int *)(param_1 + 0x18);
     if (*(uint *)(iVar2 + 0x2c) <= param_3) {
       param_3 = 0;
-      func_0x0c064b8a(0x2c65dea0,0xd18);
+      FUN_0c064b8a(0x2c65dea0,0xd18);
     }
     if ((((*(byte *)(*(int *)(*(int *)(iVar2 + 0x38) + param_3 * 4) + 0xb) & 0xc0) == 0x40) &&
         (iVar2 = FUN_0c14aa14(auStack_14), iVar2 != 0)) && (auStack_14[0] != 0xffffffff)) {

@@ -1,4 +1,4 @@
-//  @ 0xc3bb954  (thumb)
+// FUN_0c3bb954 @ 0xc3bb954  (thumb)
 
 void FUN_0c3bb954(void)
 
@@ -23,8 +23,8 @@ void FUN_0c3bb954(void)
   bool bVar13;
   
   *(char *)((int)unaff_r7 + 0x32) = (char)unaff_r11;
-  func_0x0c1c4b88();
-  uVar4 = func_0x0c1c191c(unaff_r7 + 6);
+  FUN_0c1c4b88();
+  uVar4 = FUN_0c1c191c(unaff_r7 + 6);
   uVar7 = *(uint *)(unaff_r4 + 0x28);
   uVar5 = *(uint *)(unaff_r4 + 0x40);
   sVar12 = (short)unaff_r7[2];
@@ -60,11 +60,11 @@ void FUN_0c3bb954(void)
     *(short *)((int)unaff_r7 + 0x12) = sVar6;
     *(short *)((int)unaff_r7 + 0x16) = sVar1;
     *(short *)(unaff_r7 + 5) = sVar9;
-    func_0x0c1c1a90();
+    inquire_list_num();
   }
   *unaff_r7 = iVar8;
   *(undefined2 *)(unaff_r7 + 0xc) = 0;
-  iVar8 = func_0x0c1ba684();
+  iVar8 = call_watchface_setting();
   bVar13 = unaff_r7[1] == 1;
   if (bVar13) {
     uVar5 = unaff_r7[2];
@@ -88,8 +88,8 @@ void FUN_0c3bb954(void)
     *(short *)((int)unaff_r7 + 0x12) = (short)uVar5;
   }
   *(short *)(unaff_r7 + 5) = sVar11;
-  func_0x0c1c1a90();
-  func_0x0c1c19b0(uVar4);
+  inquire_list_num();
+  render_devices_list(uVar4);
   return;
 }
 

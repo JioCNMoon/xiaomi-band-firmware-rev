@@ -1,4 +1,4 @@
-//  @ 0xc2ab75c  (thumb)
+// FUN_0c2ab75c @ 0xc2ab75c  (thumb)
 
 void FUN_0c2ab75c(byte param_1)
 
@@ -11,7 +11,7 @@ void FUN_0c2ab75c(byte param_1)
   auStack_70[0] = 2;
   bStack_67 = param_1 ^ 1;
   uStack_68 = 3;
-  func_0x0c2f40fc(auStack_70);
+  FUN_0c2f40fc(auStack_70);
   return;
 }
 

@@ -60,7 +60,7 @@ ulonglong new_record_audio_play(int *param_1)
     uVar16 = FUN_0c1509d8(iVar11);
     return uVar16;
   }
-  iVar2 = lock_timeout_cb(param_1,&bStack_92);
+  iVar2 = FUN_0c16a7a0(param_1,&bStack_92);
   if (iVar2 != 0) {
     return 0x600000000;
   }
@@ -87,7 +87,7 @@ ulonglong new_record_audio_play(int *param_1)
     }
     return ZEXT48((int *)uStack_88);
   case (int *)0x6:
-    iVar11 = on_destroy(param_1,&uStack_88);
+    iVar11 = FUN_0c16a7c6(param_1,&uStack_88);
     if (iVar11 != 0) {
       return 0x600000000;
     }
@@ -122,8 +122,8 @@ ulonglong new_record_audio_play(int *param_1)
           new_record_audio_play(param_1);
           if (extraout_r1 == 6) break;
           uStack_a0._4_4_ = (int *)uStack_88;
-          iVar11 = on_signal(piVar10,(int *)uStack_88,(int)uVar16,(int)(uVar16 >> 0x20),
-                             (int *)uStack_88);
+          iVar11 = FUN_0c156150(piVar10,(int *)uStack_88,(int)uVar16,(int)(uVar16 >> 0x20),
+                                (int *)uStack_88);
           FUN_0c14ae90(piVar10,uStack_a0._4_4_);
           uVar19 = CONCAT44(extraout_r1_01,(int *)uStack_a0);
           if (iVar11 < 0) goto code_r0x0c16b2f0;
@@ -151,7 +151,7 @@ ulonglong new_record_audio_play(int *param_1)
           new_record_audio_play(param_1);
           uVar19 = CONCAT44(extraout_r1_03,(int *)uStack_a0);
           if (extraout_r1_03 == 6) goto code_r0x0c16b2f0;
-          uVar17 = setting_page_item_state(piVar10,extraout_r1_03,uVar7,uVar6,piVar12);
+          uVar17 = FUN_0c156694(piVar10,extraout_r1_03,uVar7,uVar6,piVar12);
           uVar19 = CONCAT44((int)((ulonglong)uVar17 >> 0x20),(int *)uStack_a0);
           if ((int)uVar17 < 0) goto code_r0x0c16b2f0;
         }
@@ -163,7 +163,7 @@ ulonglong new_record_audio_play(int *param_1)
         if (extraout_r1_02 != 6) {
           iVar11 = extraout_r1_02;
           if (extraout_r1_02 != 3) {
-            uVar17 = on_signal(piVar10,extraout_r1_02,uVar7,uVar6,0x72);
+            uVar17 = FUN_0c156150(piVar10,extraout_r1_02,uVar7,uVar6,0x72);
             iVar11 = (int)((ulonglong)uVar17 >> 0x20);
             uVar19 = CONCAT44(iVar11,(int *)uStack_a0);
             if ((int)uVar17 < 0) goto code_r0x0c16b2f0;
@@ -193,7 +193,7 @@ code_r0x0c16b074:
         uStack_6f = (undefined1)uVar5;
         bStack_6e = (byte)((uVar5 << 0x14) >> 0x1c) |
                     (byte)((int)*(char *)((int)param_1 + 0x22) << 4) & 0x10 | bStack_6e & 0xe0;
-        uVar17 = lock_timeout_cb(param_1,&bStack_91);
+        uVar17 = FUN_0c16a7a0(param_1,&bStack_91);
         uVar19 = CONCAT44((int)((ulonglong)uVar17 >> 0x20),(int *)uStack_a0);
         if ((int)uVar17 == 0) {
           bStack_70 = bStack_91;
@@ -282,7 +282,7 @@ code_r0x0c16b074:
                                 uVar16 = CONCAT44(0xfffffffe,puVar3);
                                 if ((int)uVar17 != 0) goto code_r0x0c16b2f0;
                                 *(int *)(iVar2 + 8) = *(int *)(iVar2 + 8) + -1;
-                                uVar17 = lock_timeout_cb(param_1,&bStack_91);
+                                uVar17 = FUN_0c16a7a0(param_1,&bStack_91);
                                 uVar19 = CONCAT44((int)((ulonglong)uVar17 >> 0x20),(int *)uStack_a0)
                                 ;
                                 piVar10 = uStack_a0._4_4_;
@@ -312,7 +312,7 @@ code_r0x0c16b074:
                                 uVar16 = CONCAT44(0xfffffffe,puVar3);
                                 if ((int)uVar17 != 0) goto code_r0x0c16b2f0;
                                 *(short *)(iVar4 + 2) = (short)uStack_8c;
-                                uVar17 = lock_timeout_cb(param_1,&bStack_91);
+                                uVar17 = FUN_0c16a7a0(param_1,&bStack_91);
                                 uVar19 = CONCAT44((int)((ulonglong)uVar17 >> 0x20),(int *)uStack_a0)
                                 ;
                                 piVar10 = uStack_a0._4_4_;
@@ -479,7 +479,7 @@ code_r0x0c16b310:
             if (iVar4 == 0) goto code_r0x0c16b46a;
             for (; iVar11 < piVar13[8]; iVar11 = iVar11 + 1) {
               iVar14 = iVar11 * 0x14 + piVar13[7];
-              iVar4 = lock_timeout_cb(param_1,&uStack_8c);
+              iVar4 = FUN_0c16a7a0(param_1,&uStack_8c);
               if (iVar4 != 0) goto code_r0x0c16b46a;
               *(undefined1 *)(iVar14 + 8) = (undefined1)uStack_8c;
               if ((uStack_8c & 0xff) == 0) {
@@ -541,7 +541,7 @@ code_r0x0c16b46a:
     break;
   case (int *)0x10:
     piVar10 = (int *)*param_1;
-    iVar11 = lock_timeout_cb(param_1,&bStack_91);
+    iVar11 = FUN_0c16a7a0(param_1,&bStack_91);
     if (iVar11 != 0) {
       return 0x600000000;
     }
@@ -565,7 +565,7 @@ code_r0x0c16b46a:
       if (iVar2 == 6) {
         return 0x600000000;
       }
-      uVar17 = func_0x0c17b7bc(piVar10,iVar2,(int)uVar16,iVar2);
+      uVar17 = FUN_0c17b7bc(piVar10,iVar2,(int)uVar16,iVar2);
       iVar2 = (int)((ulonglong)uVar17 >> 0x20);
       uVar19 = CONCAT44(iVar2,(int *)uStack_a0);
       if ((int)uVar17 == 0) {
@@ -575,7 +575,7 @@ code_r0x0c16b46a:
       iStack_7c = 0;
       uStack_88 = uVar16;
       if (iStack_90 < 0) {
-        uVar19 = func_0x0c48607c(iStack_90,0);
+        uVar19 = FUN_0c48607c(iStack_90,0);
         uVar15 = (uint)((ulonglong)uVar19 >> 0x20);
         iStack_90 = (int)uVar19;
         uVar5 = uVar15 & 0x7fffffff;
@@ -591,7 +591,7 @@ code_r0x0c16b46a:
       iStack_74 = 0;
       iStack_80 = iStack_90;
       if ((int)uStack_8c < 0) {
-        uVar19 = func_0x0c48607c(uStack_8c,0);
+        uVar19 = FUN_0c48607c(uStack_8c,0);
         uVar15 = (uint)((ulonglong)uVar19 >> 0x20);
         uStack_8c = (uint)uVar19;
         uVar5 = uVar15 & 0x7fffffff;
@@ -605,7 +605,7 @@ code_r0x0c16b46a:
         }
       }
       uStack_78 = uStack_8c;
-      uVar18 = func_0x0c17b1c0(piVar10,iVar2,0,3,3,&uStack_88,bStack_91 + 0x15);
+      uVar18 = FUN_0c17b1c0(piVar10,iVar2,0,3,3,&uStack_88,bStack_91 + 0x15);
       iVar2 = (int)(uVar18 >> 0x20);
       if (iVar2 != 6) {
         if (*(char *)((int)param_1 + 0x23) != '\0') {
@@ -637,7 +637,7 @@ code_r0x0c16b844:
     }
     break;
   case (int *)0x13:
-    uVar16 = func_0x0c16b95c(param_1);
+    uVar16 = get_btn_y(param_1);
     return uVar16;
   case (int *)0x14:
     piVar10 = (int *)*param_1;

@@ -11,12 +11,12 @@ undefined8 class_chart_set_point_all_log_count(void)
   undefined4 unaff_r10;
   ulonglong uVar3;
   
-  func_0x0c14dd6e();
+  FUN_0c14dd6e();
   *(int *)(unaff_r7 + 0x1c) = extraout_r1;
   if (extraout_r1 == 6) {
 LAB_0c1727f2:
-    func_0x0c14c0d0();
-    func_0x0c14c0d0();
+    FUN_0c14c0d0();
+    FUN_0c14c0d0();
   }
   else {
     *(int *)(unaff_r7 + 0xc) = *(int *)(unaff_r7 + 0x24) + 4;
@@ -25,7 +25,7 @@ LAB_0c1727f2:
         uVar3 = 0x300000000;
       }
       else {
-        uVar3 = func_0x0c14ef0c();
+        uVar3 = FUN_0c14ef0c();
         if ((int)(uVar3 >> 0x20) == 6) goto LAB_0c1727f2;
       }
       uVar2 = (undefined4)(uVar3 >> 0x20);
@@ -35,10 +35,10 @@ LAB_0c1727f2:
             *(int *)uVar3 = *(int *)uVar3 + 1;
           }
           *(undefined4 *)(unaff_r7 + 4) = uVar2;
-          iVar1 = func_0x0c156196();
+          iVar1 = FUN_0c156196();
           uVar2 = *(undefined4 *)(unaff_r7 + 4);
           if (iVar1 < 0) {
-            func_0x0c14c0d0();
+            FUN_0c14c0d0();
             goto LAB_0c1727f2;
           }
         }
@@ -46,21 +46,21 @@ LAB_0c1727f2:
         iVar1 = func_0x0c434888(*(undefined4 *)(unaff_r7 + 0x20));
         *(int *)(unaff_r7 + 0x20) = *(int *)(unaff_r7 + 0x20) + iVar1 + 1;
       }
-      iVar1 = func_0x0c156694();
+      iVar1 = FUN_0c156694();
       *(int *)(unaff_r7 + 0xc) = *(int *)(unaff_r7 + 0xc) + 8;
       if (iVar1 < 0) goto LAB_0c1727f2;
       *(int *)(unaff_r7 + 0x18) = *(int *)(unaff_r7 + 0x18) + 1;
     }
-    iVar1 = func_0x0c156150();
-    if ((iVar1 < 0) || (iVar1 = func_0x0c156150(), iVar1 < 0)) goto LAB_0c1727f2;
-    iVar1 = func_0x0c156150();
+    iVar1 = FUN_0c156150();
+    if ((iVar1 < 0) || (iVar1 = FUN_0c156150(), iVar1 < 0)) goto LAB_0c1727f2;
+    iVar1 = FUN_0c156150();
     if (-1 < iVar1) {
-      func_0x0c14ad84();
+      FUN_0c14ad84();
       goto LAB_0c172664;
     }
   }
-  func_0x0c14c0d0();
-  func_0x0c14ad84();
+  FUN_0c14c0d0();
+  FUN_0c14ad84();
   unaff_r10 = 0;
   unaff_r8 = 6;
 LAB_0c172664:

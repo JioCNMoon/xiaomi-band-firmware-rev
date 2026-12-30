@@ -1,4 +1,4 @@
-//  @ 0xc0bac66  (thumb)
+// FUN_0c0bac66 @ 0xc0bac66  (thumb)
 
 int FUN_0c0bac66(int *param_1,int *param_2)
 
@@ -9,13 +9,13 @@ int FUN_0c0bac66(int *param_1,int *param_2)
   
   do {
     if (((*param_1 != *param_2) || (param_1[1] != param_2[1])) ||
-       (iVar1 = func_0x0c06674e(param_1[2],param_2[2]), iVar1 != 0)) {
+       (iVar1 = FUN_0c06674e(param_1[2],param_2[2]), iVar1 != 0)) {
       return -1;
     }
     iVar3 = param_1[3];
     iVar1 = param_2[3];
     if (((iVar3 != iVar1) || (param_1[4] != param_2[4])) ||
-       (iVar2 = func_0x0c06674e(param_1[5],param_2[5]), iVar2 != 0)) {
+       (iVar2 = FUN_0c06674e(param_1[5],param_2[5]), iVar2 != 0)) {
       if ((iVar3 != 0xc) && (iVar3 != 0x13)) {
         return -1;
       }

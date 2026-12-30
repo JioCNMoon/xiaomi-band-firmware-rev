@@ -1,4 +1,4 @@
-//  @ 0xc4daeb8  (thumb)
+// FUN_0c4daeb8 @ 0xc4daeb8  (thumb)
 
 short FUN_0c4daeb8(undefined1 *param_1,ushort *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -25,11 +25,11 @@ short FUN_0c4daeb8(undefined1 *param_1,ushort *param_2,undefined4 param_3,undefi
   if (cVar1 == '\x05') {
     param_1[1] = 5;
     uVar10 = (uint)param_2[6];
-    iVar4 = func_0x0c0e0a8c(uVar10);
+    iVar4 = hula_hoop(uVar10);
     if (iVar4 == 0) {
       iVar4 = FUN_0c4ca1c8(0x2c7b98bc);
       if (iVar4 != 0) {
-        func_0x0c0ec318(0x2c7b9bfc,0x2c7bacbc,uVar2,0x142,param_4);
+        draw_alipay_select_list(0x2c7b9bfc,0x2c7bacbc,uVar2,0x142,param_4);
         sVar7 = 1;
       }
     }
@@ -40,13 +40,13 @@ short FUN_0c4daeb8(undefined1 *param_1,ushort *param_2,undefined4 param_3,undefi
       if (*param_2 <= uVar8) {
         uVar8 = (uint)*param_2;
       }
-      func_0x0c0ec354(*(undefined4 *)(iVar9 + 0x2f0));
+      FUN_0c0ec354(*(undefined4 *)(iVar9 + 0x2f0));
       if ((*(int *)(param_2 + 0xc) != 0) && (iVar5 = *(int *)(param_2 + 0x14), iVar5 != 0)) {
         uVar6 = *(ushort *)(*(int *)(param_2 + 0xc) + 2) - 1 & 0xffff;
         sVar7 = 4;
         if (uVar6 < *param_2) {
           while( true ) {
-            iVar5 = func_0x0c06674e(iVar4,uVar10 * uVar6 + iVar5,uVar10);
+            iVar5 = FUN_0c06674e(iVar4,uVar10 * uVar6 + iVar5,uVar10);
             uVar3 = (short)uVar6 + 1;
             uVar6 = (uint)uVar3;
             if (iVar5 == 0) {
@@ -60,17 +60,17 @@ short FUN_0c4daeb8(undefined1 *param_1,ushort *param_2,undefined4 param_3,undefi
             iVar5 = *(int *)(param_2 + 0x14);
           }
         }
-        func_0x0c0ec37c(*(undefined4 *)(iVar9 + 0x2f0));
-        func_0x0c0e0aa0(iVar4);
+        activity_widget_create(*(undefined4 *)(iVar9 + 0x2f0));
+        FUN_0c0e0aa0(iVar4);
         return sVar7;
       }
-      func_0x0c0ec37c(*(undefined4 *)(iVar9 + 0x2f0));
+      activity_widget_create(*(undefined4 *)(iVar9 + 0x2f0));
       iVar4 = FUN_0c4ca1c8(0x2c7b98bc);
       if (iVar4 == 0) {
         sVar7 = 4;
       }
       else {
-        func_0x0c0ec318(0x2c7b9d6c,0x2c7bacbc,uVar2);
+        draw_alipay_select_list(0x2c7b9d6c,0x2c7bacbc,uVar2);
         sVar7 = 4;
       }
     }

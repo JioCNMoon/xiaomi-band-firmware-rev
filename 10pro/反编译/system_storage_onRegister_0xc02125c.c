@@ -1,4 +1,4 @@
-// system_storage_onRegister @ 0xc02125c  (FUN_0c3a2658)
+// system_storage_onRegister @ 0xc02125c  (thumb)
 
 undefined4 system_storage_onRegister(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 

@@ -1,4 +1,4 @@
-//  @ 0xc0f8d68  (thumb)
+// FUN_0c0f8d68 @ 0xc0f8d68  (thumb)
 
 undefined4 * FUN_0c0f8d68(code *param_1,undefined4 param_2)
 
@@ -43,7 +43,7 @@ undefined4 * FUN_0c0f8d68(code *param_1,undefined4 param_2)
     puVar1[0x34] = puVar5;
     puVar1[1] = 0;
     puVar1[0x46] = puVar5;
-    uStack_34 = func_0x0c06b470(0);
+    uStack_34 = num_connects(0);
     puStack_30 = puVar5;
     func_0x0c4349f0(auStack_2c,&puStack_30,4);
     puStack_30 = &uStack_34;

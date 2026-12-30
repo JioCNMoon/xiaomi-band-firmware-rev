@@ -1,4 +1,4 @@
-// clear_file_check @ 0xc9ee6fc  (FUN_0c3a2658)
+// clear_file_check @ 0xc9ee6fc  (thumb)
 
 void clear_file_check(undefined4 param_1)
 

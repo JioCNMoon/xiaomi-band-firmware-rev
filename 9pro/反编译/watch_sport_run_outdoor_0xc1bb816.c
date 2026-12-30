@@ -51,7 +51,7 @@ LAB_0c1bb8be:
           }
           if (piVar5 != (int *)0x0) {
             uVar2 = FUN_0c1b9edc(param_1);
-            iVar3 = func_0x0c1c0ad4(*piVar5,0xf,uVar2);
+            iVar3 = FUN_0c1c0ad4(*piVar5,0xf,uVar2);
             if (iVar3 != 1) {
               return 0;
             }
@@ -59,7 +59,7 @@ LAB_0c1bb8be:
           }
           *(int **)(param_1 + 0xc) = piVar4;
           uVar2 = FUN_0c1b9edc(param_1);
-          iVar3 = func_0x0c1c0ad4(*piVar4,0xe,uVar2);
+          iVar3 = FUN_0c1c0ad4(*piVar4,0xe,uVar2);
           if (iVar3 != 1) {
             return 0;
           }

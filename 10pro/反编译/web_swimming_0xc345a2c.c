@@ -1,4 +1,4 @@
-// web_swimming @ 0xc345a2c  (FUN_0c3a2658)
+// web_swimming @ 0xc345a2c  (thumb)
 
 int web_swimming(int param_1,undefined4 param_2,uint *param_3,undefined4 param_4)
 
@@ -8,7 +8,7 @@ int web_swimming(int param_1,undefined4 param_2,uint *param_3,undefined4 param_4
   int iVar3;
   
   if (param_1 == 0) {
-    param_1 = func_0x0c124180(0x2cb6c210,0x42b,0,param_4,param_4);
+    param_1 = FUN_0c124180(0x2cb6c210,0x42b,0,param_4,param_4);
 LAB_0c345a9c:
     iVar3 = 1;
   }
@@ -51,9 +51,9 @@ LAB_0c345a9c:
 LAB_0c345a66:
   *(undefined4 *)(param_1 + 0x2c) = param_4;
   *(undefined1 *)(param_1 + 0x30) = uVar1;
-  iVar3 = func_0x0c345590(param_1,0x31);
+  iVar3 = FUN_0c345590(param_1,0x31);
   if (iVar3 == 0) {
-    func_0x0c0ee7f0(8000);
+    FUN_0c0ee7f0(8000);
     return 0;
   }
   return iVar3;

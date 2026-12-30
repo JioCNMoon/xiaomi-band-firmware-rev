@@ -27,8 +27,8 @@ int * centerY(int *param_1,int *param_2)
     *param_1 = (int)piVar3;
   }
   param_1[2] = param_1[2] + -1;
-  func_0x0c18761a(param_1[1],param_2);
-  func_0x0c4908d4(param_2,0x20);
+  FUN_0c18761a(param_1[1],param_2);
+  FUN_0c4908d4(param_2,0x20);
   return piVar3;
 }
 

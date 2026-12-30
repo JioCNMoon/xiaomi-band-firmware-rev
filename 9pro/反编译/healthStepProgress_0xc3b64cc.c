@@ -6,9 +6,9 @@ healthStepProgress(undefined4 param_1,undefined4 param_2,undefined4 param_3,unde
 {
   undefined4 uVar1;
   
-  func_0x0c06b0e8(6,0x2c648e30,0x2c6d86f2,0x2c74c4c5,param_4);
-  uVar1 = func_0x0c1bef90(0x2c74d2dc,param_1);
-  func_0x0c1be908();
+  FUN_0c06b0e8(6,0x2c648e30,0x2c6d86f2,0x2c74c4c5,param_4);
+  uVar1 = FUN_0c1bef90(0x2c74d2dc,param_1);
+  pag_main_anim_state_changed_cb();
   return uVar1;
 }
 

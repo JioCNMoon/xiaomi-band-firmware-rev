@@ -1,4 +1,4 @@
-//  @ 0xc0ebd08  (thumb)
+// FUN_0c0ebd08 @ 0xc0ebd08  (thumb)
 
 undefined4 FUN_0c0ebd08(int param_1,byte *param_2)
 
@@ -15,10 +15,10 @@ undefined4 FUN_0c0ebd08(int param_1,byte *param_2)
   }
   else {
     iVar4 = 0x2c646b00;
-    func_0x0c0efa20(auStack_28);
+    FUN_0c0efa20(auStack_28);
     iVar5 = 0;
     while (*(int *)(iVar4 + 8) != 0) {
-      iVar1 = func_0x0c06674e(auStack_28,iVar4,6);
+      iVar1 = FUN_0c06674e(auStack_28,iVar4,6);
       iVar4 = iVar4 + 0x18;
       if (iVar1 == 0) {
         uVar2 = *(undefined4 *)(iVar5 * 0x18 + 0x2c646b10);

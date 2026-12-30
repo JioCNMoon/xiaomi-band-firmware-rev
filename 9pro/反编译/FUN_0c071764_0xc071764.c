@@ -1,4 +1,4 @@
-//  @ 0xc071764  (thumb)
+// FUN_0c071764 @ 0xc071764  (thumb)
 
 undefined4 FUN_0c071764(int param_1,int param_2,int *param_3,int param_4)
 
@@ -8,7 +8,7 @@ undefined4 FUN_0c071764(int param_1,int param_2,int *param_3,int param_4)
   
   if (param_2 == param_4) {
     FUN_0c070524();
-    func_0x0c49ab8c(1,&uStack_14,3);
+    FUN_0c49ab8c(1,&uStack_14,3);
     FUN_0c070a40(param_1);
     if (param_3 == (int *)0x0) {
       return 0xffffffea;

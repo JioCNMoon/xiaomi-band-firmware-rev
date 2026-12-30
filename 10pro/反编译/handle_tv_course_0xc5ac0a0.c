@@ -1,4 +1,4 @@
-// handle_tv_course @ 0xc5ac0a0  (FUN_0c3a2658)
+// handle_tv_course @ 0xc5ac0a0  (thumb)
 
 void handle_tv_course(undefined4 param_1)
 

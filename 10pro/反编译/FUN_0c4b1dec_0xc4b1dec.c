@@ -1,4 +1,4 @@
-// FUN_0c4b1dec @ 0xc4b1dec  (FUN_0c3a2658)
+// FUN_0c4b1dec @ 0xc4b1dec  (thumb)
 
 void FUN_0c4b1dec(void)
 
@@ -17,7 +17,7 @@ void FUN_0c4b1dec(void)
     iVar1 = func_0x0c4c8980(iRam20113510,0,0x58,iRam20113510,in_r3);
     if (iRam20113514 == 0) goto LAB_0c4b1e1c;
   }
-  func_0x0c99f498();
+  FUN_0c99f498();
   iRam20113514 = 0;
   iVar1 = iRam20113510;
   if (iRam20113510 == 0) {

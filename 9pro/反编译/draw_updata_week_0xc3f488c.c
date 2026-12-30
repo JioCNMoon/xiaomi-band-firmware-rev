@@ -13,7 +13,7 @@ undefined4 draw_updata_week(int *param_1)
   float fVar8;
   
   if (param_1 == (int *)0x0) {
-    func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0xd4,0x2c75c4a4);
+    city_list_create(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0xd4,0x2c75c4a4);
     fVar8 = 0.0;
   }
   else {
@@ -27,7 +27,7 @@ undefined4 draw_updata_week(int *param_1)
       do {
         while( true ) {
           if ((*param_1 != 0) && (iVar3 = param_1[2], iVar2 < iVar3)) break;
-          func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x7e,0x2c75c4c4);
+          city_list_create(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x7e,0x2c75c4c4);
           iVar4 = param_1[1];
           iVar2 = iVar2 + 1;
           fVar8 = fVar8 + fVar5 * fVar5;
@@ -44,9 +44,9 @@ LAB_0c3f4920:
     }
     fVar8 = fVar8 / fVar7;
   }
-  uVar6 = func_0x0c48cbac();
+  uVar6 = FUN_0c48cbac();
   if ((!NAN(fVar8)) && ((int)((uint)(fVar8 < 0.0) << 0x1f) < 0)) {
-    puVar1 = (undefined4 *)func_0x0c064120();
+    puVar1 = (undefined4 *)nfc_app_bridge_sem_timedwait();
     *puVar1 = 0x21;
     return 0xffc00000;
   }

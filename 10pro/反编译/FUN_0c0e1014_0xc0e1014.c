@@ -1,4 +1,4 @@
-// FUN_0c0e1014 @ 0xc0e1014  (FUN_0c3a2658)
+// FUN_0c0e1014 @ 0xc0e1014  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
@@ -30,8 +30,8 @@ void FUN_0c0e1014(undefined4 *param_1,undefined4 *param_2,undefined4 param_3,und
     }
     return;
   }
-  func_0x0c124180(0x2cb23e28,99,0,param_4,param_4);
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  FUN_0c124180(0x2cb23e28,99,0,param_4,param_4);
+                    /* WARNING: Bad instruction - Truncating control flow here */
   halt_baddata();
 }
 

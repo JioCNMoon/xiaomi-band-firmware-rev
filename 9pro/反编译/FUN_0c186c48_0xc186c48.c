@@ -1,4 +1,4 @@
-//  @ 0xc186c48  (thumb)
+// FUN_0c186c48 @ 0xc186c48  (thumb)
 
 void FUN_0c186c48(void)
 
@@ -41,7 +41,7 @@ LAB_0c186c4c:
             goto code_r0x0c186c48;
           }
           *(uint *)(unaff_r7 + 4) = uVar1;
-          iVar4 = on_signal(unaff_r7 + 8);
+          iVar4 = FUN_0c180b74(unaff_r7 + 8);
           if (iVar4 != 0) goto code_r0x0c186c48;
         }
         break;
@@ -52,11 +52,11 @@ LAB_0c186c4c:
   goto LAB_0c186be4;
 code_r0x0c186ba2:
   *(uint *)(unaff_r7 + 4) = uVar3 / 0x24c;
-  func_0x0c14abec();
-  func_0x0c14abec();
+  FUN_0c14abec();
+  FUN_0c14abec();
   if (uVar3 % 0x1c != 0) {
 LAB_0c186be4:
-    func_0x0c14abec();
+    FUN_0c14abec();
   }
   goto LAB_0c186c4c;
 }

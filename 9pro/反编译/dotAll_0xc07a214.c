@@ -35,8 +35,8 @@ int dotAll(undefined4 param_1,int param_2,int param_3,undefined4 param_4,int par
   FUN_0c076d6a(uStack_a8,0x200b7928);
   piVar2 = (int *)FUN_0c0735ec(&uStack_a8);
   cStack_a9 = '\0';
-  iVar3 = func_0x0c45aa64(aiStack_b4,param_3,param_4,&uStack_a8,*(undefined4 *)(param_5 + 4),param_6
-                          ,&cStack_a9,piVar2,&pbStack_a0,&pbStack_a4,auStack_28);
+  iVar3 = FUN_0c45aa64(aiStack_b4,param_3,param_4,&uStack_a8,*(undefined4 *)(param_5 + 4),param_6,
+                       &cStack_a9,piVar2,&pbStack_a0,&pbStack_a4,auStack_28);
   if (iVar3 != 0) {
     bVar11 = ((byte)*param_7 & 1) != 0;
     if (bVar11) {
@@ -50,7 +50,7 @@ int dotAll(undefined4 param_1,int param_2,int param_3,undefined4 param_4,int par
     }
     if (cStack_a9 != '\0') {
       uVar4 = (**(code **)(*piVar2 + 0x1c))(piVar2,0x2d);
-      lineNumber(param_7,uVar4);
+      FUN_0c076dba(param_7,uVar4);
     }
     uVar5 = (**(code **)(*piVar2 + 0x1c))(piVar2,0x30);
     pbVar6 = pbStack_a0;
@@ -79,7 +79,7 @@ int dotAll(undefined4 param_1,int param_2,int param_3,undefined4 param_4,int par
       if ((pbVar10 < pbVar6) || (pbVar6 + uVar5 <= pbVar10)) {
         uVar8 = uVar9 + uVar5;
         if (iVar3 - uVar5 < uVar9) {
-          func_0x0c45d878(param_7,iVar3,uVar8 - iVar3,uVar5,uVar5);
+          FUN_0c45d878(param_7,iVar3,uVar8 - iVar3,uVar5,uVar5);
         }
         if ((int)((uint)(byte)*param_7 << 0x1f) < 0) {
           pbVar6 = (byte *)param_7[2];
@@ -110,8 +110,8 @@ int dotAll(undefined4 param_1,int param_2,int param_3,undefined4 param_4,int par
           uStack_94 = (uint)(bStack_98 >> 1);
           puStack_90 = auStack_97;
         }
-        getMonth(param_7,puStack_90,uStack_94);
-        encodeURI(&bStack_98);
+        FUN_0c0782c0(param_7,puStack_90,uStack_94);
+        FUN_0c0761d8(&bStack_98);
       }
     }
   }

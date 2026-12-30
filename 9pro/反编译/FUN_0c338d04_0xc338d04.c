@@ -1,6 +1,6 @@
-//  @ 0xc338d04  (thumb)
+// FUN_0c338d04 @ 0xc338d04  (thumb)
 
-void thunk_FUN_0c3385b8(void)
+void FUN_0c338d04(void)
 
 {
   short sVar1;
@@ -26,20 +26,20 @@ void thunk_FUN_0c3385b8(void)
     }
     sVar1 = *(short *)(unaff_r5 + 0x10);
     if (sVar1 == 0) goto LAB_0c33836e;
-    goto code_r0x0c338614;
+    goto LAB_0c338614;
   case 5:
     *(undefined2 *)(unaff_r5 + 0xe) = 2;
     *(undefined2 *)(unaff_r5 + 0x1a) = 3;
     FUN_0c333ad8(*(undefined2 *)(unaff_r5 + 0x14),0x13);
     sVar1 = *(short *)(unaff_r5 + 0x10);
-code_r0x0c338614:
+LAB_0c338614:
     FUN_0c333ad8(sVar1,0x11);
   default:
     goto LAB_0c33836e;
   }
   *(undefined2 *)(unaff_r5 + 0x1a) = uVar2;
 LAB_0c33836e:
-  func_0x0c070790();
+  FUN_0c070790();
   return;
 }
 

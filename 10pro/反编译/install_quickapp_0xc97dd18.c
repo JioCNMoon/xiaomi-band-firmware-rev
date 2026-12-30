@@ -1,4 +1,4 @@
-// install_quickapp @ 0xc97dd18  (FUN_0c3a2658)
+// install_quickapp @ 0xc97dd18  (thumb)
 
 uint install_quickapp(byte *param_1,uint param_2)
 
@@ -13,7 +13,7 @@ uint install_quickapp(byte *param_1,uint param_2)
      ((((param_1[2] - 0x30 < 10 && (param_1[3] - 0x30 < 10)) &&
        ((param_1[4] - 0x30 < 10 && ((param_1[5] - 0x30 < 10 && (param_1[6] - 0x30 < 10)))))) &&
       (param_1[7] - 0x30 < 10)))) {
-    uVar2 = func_0x0c12bce8(param_1);
+    uVar2 = SCHED_FIFO(param_1);
     if (((param_2 == uVar2 / 10000) && (uVar4 = uVar2 % 10000, uVar4 < 0x514)) &&
        (uVar3 = uVar2 % 100, uVar3 < 0x20)) {
       if (0x4af < uVar4) {
@@ -39,7 +39,7 @@ uint install_quickapp(byte *param_1,uint param_2)
       }
     }
   }
-  func_0x0c130d20(3,0x2cca92a8,0x2cca920c,0x2cdb92fc,param_1);
+  FUN_0c130d20(3,0x2cca92a8,0x2cca920c,0x2cdb92fc,param_1);
   return 0;
 }
 

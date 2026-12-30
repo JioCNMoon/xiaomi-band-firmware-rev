@@ -10,7 +10,7 @@ myheadphone_list_item_click_event
   
   *param_3 = param_4;
   while( true ) {
-    iVar1 = func_0x0c069f94(auStack_1018,0x1000,param_1);
+    iVar1 = FUN_0c069f94(auStack_1018,0x1000,param_1);
     if (iVar1 == 0) {
       if (*(int *)(param_2 + 4) == 0) {
         return 0;
@@ -19,7 +19,7 @@ myheadphone_list_item_click_event
     }
     iVar1 = FUN_0c13c7b0(param_2,auStack_1018);
     if (iVar1 != 0) break;
-    iVar1 = func_0x0c0667a4(auStack_1018,10);
+    iVar1 = FUN_0c0667a4(auStack_1018,10);
     if (iVar1 != 0) {
       return 1;
     }

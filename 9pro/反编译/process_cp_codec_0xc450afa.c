@@ -25,21 +25,20 @@ int process_cp_codec(void)
   }
   else {
     uStack00000000 = unaff_r7 + 0x50U;
-    iVar2 = func_0x0c0a5c84();
+    iVar2 = FUN_0c0a5c84();
     if (iVar2 == 0) {
       uStack00000000 = (uint)*(byte *)(unaff_r8 + 0xa8);
-      iVar2 = func_0x0c0a91f4(unaff_r7 + 0x51);
+      iVar2 = FUN_0c0a91f4(unaff_r7 + 0x51);
       if (iVar2 == 0) {
         uStack00000000 = (uint)*(byte *)(unaff_r8 + 0xa8);
-        iVar2 = func_0x0c0a91f4(unaff_r9 + unaff_r7 + 0x50U,(unaff_r5 - 1) - unaff_r6,
-                                unaff_r7 + 0x51);
+        iVar2 = FUN_0c0a91f4(unaff_r9 + unaff_r7 + 0x50U,(unaff_r5 - 1) - unaff_r6,unaff_r7 + 0x51);
         if (iVar2 == 0) {
-          iVar2 = func_0x0c0a6150(*(undefined1 *)(unaff_r8 + 0xa8));
+          iVar2 = view_sport_history_update_index(*(undefined1 *)(unaff_r8 + 0xa8));
           if (iVar2 == 0) {
             iVar2 = -0x4080;
           }
           else {
-            iVar2 = func_0x0c0ab878(iVar2,0,0,unaff_r7 + 0x10);
+            iVar2 = draw_buf_rotate(iVar2,0,0,unaff_r7 + 0x10);
             if (iVar2 == 0) {
               bVar1 = *(byte *)(unaff_r7 + 0x50);
               pbVar5 = (byte *)(unaff_r7 + 0x51 + unaff_r6 * 2);
@@ -78,8 +77,8 @@ int process_cp_codec(void)
         }
       }
     }
-    func_0x0c0a64b0(unaff_r7 + 0x50,0x400);
-    func_0x0c0a64b0(unaff_r7 + 0x10,0x40);
+    FUN_0c0a64b0(unaff_r7 + 0x50,0x400);
+    FUN_0c0a64b0(unaff_r7 + 0x10,0x40);
   }
   return iVar2;
 }

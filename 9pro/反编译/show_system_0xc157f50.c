@@ -42,7 +42,7 @@ byte * show_system(int *param_1)
   }
   piVar12 = param_1 + 4;
   iVar14 = 0xc157f7d;
-  pbVar2 = (byte *)creat_row_to_list(param_1,piVar12);
+  pbVar2 = (byte *)FUN_0c157294(param_1,piVar12);
   pbVar6 = (byte *)param_1[0xe];
   uVar17 = CONCAT44(pbVar6,pbVar2);
   param_1[0xd] = (int)pbVar6;
@@ -80,7 +80,7 @@ byte * show_system(int *param_1)
       }
       pbVar2 = pbVar6;
     } while ((uVar8 < iStack_ac - 6U) ||
-            (iVar14 = on_destroy(*param_1,&puStack_b0,&iStack_ac,auStack_a8), iVar14 == 0));
+            (iVar14 = FUN_0c156f28(*param_1,&puStack_b0,&iStack_ac,auStack_a8), iVar14 == 0));
     iVar14 = 0;
 LAB_0c158202:
     if (puStack_b0 != auStack_a8) {
@@ -114,7 +114,7 @@ LAB_0c158202:
     case (undefined4 *)0xa:
     case (undefined4 *)0xc:
     case (undefined4 *)0xe:
-code_r0x0c1d7f9c:
+FUN_0c1d7f9c:
       if (!bVar15) {
         if (piVar4 == (int *)0x0) {
           pbVar13 = *(byte **)(pbVar2 + 8);
@@ -123,11 +123,11 @@ code_r0x0c1d7f9c:
           pbVar13 = *(byte **)((int)piVar4 + *(int *)pbVar2);
         }
         if (pbVar13 != pbVar6) {
-          uVar3 = func_0x0c1d7ece(pbVar2,pbVar6);
-          uVar3 = func_0x0c1d70a2(uVar3,pbVar13,pbVar6);
-          uVar3 = func_0x0c1d7096(uVar3,pbVar6,pbVar13);
-          uVar3 = func_0x0c1d7096(uVar3,piVar4,pbVar6);
-          pbVar2 = (byte *)func_0x0c1d70a2(uVar3,pbVar6,piVar4);
+          uVar3 = FUN_0c1d7ece(pbVar2,pbVar6);
+          uVar3 = FUN_0c1d70a2(uVar3,pbVar13,pbVar6);
+          uVar3 = FUN_0c1d7096(uVar3,pbVar6,pbVar13);
+          uVar3 = FUN_0c1d7096(uVar3,piVar4,pbVar6);
+          pbVar2 = (byte *)FUN_0c1d70a2(uVar3,pbVar6,piVar4);
           if (piVar4 == (int *)0x0) {
             *(byte **)(pbVar2 + 8) = pbVar6;
           }
@@ -163,7 +163,7 @@ code_r0x0c1d7f9c:
       if (piVar4 < (int *)0x17) {
         bVar16 = piVar4 != (int *)0x0;
         bVar15 = piVar4 == (int *)0x1;
-        goto code_r0x0c1d8244;
+        goto FUN_0c1d8244;
       }
       pbVar2 = (byte *)(uint)(piVar4 < (int *)0x2d);
       if (piVar4 < (int *)0x2a) {
@@ -196,13 +196,13 @@ code_r0x0c1d8266:
         uVar1 = 0x168 - uVar1;
       }
       pbVar2 = (byte *)(uint)uVar1;
-code_r0x0c1d8274:
+FUN_0c1d8274:
       return pbVar2;
     case (undefined4 *)0x7:
       VectorShiftRight(in_d24,0x37);
 code_r0x0c1d80f0:
-      pbStack_b4 = (byte *)func_0x0c1d8000((int)(short)(sVar5 + 0x5a));
-      uVar17 = func_0x0c1d8000((int)(short)(sVar5 + 0x5b));
+      pbStack_b4 = (byte *)FUN_0c1d8000((int)(short)(sVar5 + 0x5a));
+      uVar17 = FUN_0c1d8000((int)(short)(sVar5 + 0x5b));
       iVar14 = 10 - (int)param_1;
       piVar4 = (int *)0x200bfc14;
       in_r12 = iStack_ac * iVar14 + (int)puStack_b0 * (int)param_1;
@@ -211,16 +211,16 @@ code_r0x0c1d80f0:
       puVar7 = (undefined4 *)0xa;
       in_r12 = in_r12 / 10;
       piVar9 = (int *)((int)uVar17 * (int)param_1);
-code_r0x0c1d811c:
+FUN_0c1d811c:
       coprocessor_loadlong(3,in_cr4,puVar7);
       *piVar4 = in_r12 >> 5;
       piVar9 = (int *)((int)((int)pbStack_b4 * iVar14 + (int)piVar9) / (int)(puVar7 + 0x44));
-code_r0x0c1d8132:
+FUN_0c1d8132:
       pbRam200bfbdc = (byte *)((int)piVar9 >> 5);
       puVar7 = (undefined4 *)0x200a1cdc;
       break;
     case (undefined4 *)0xd:
-      goto code_r0x0c1d8274;
+      goto FUN_0c1d8274;
     case (undefined4 *)0xf:
       break;
     case (undefined4 *)0x10:
@@ -234,7 +234,7 @@ code_r0x0c1d8132:
     case (undefined4 *)0x17:
     case (undefined4 *)0x18:
     case (undefined4 *)0x19:
-code_r0x0c1d8244:
+FUN_0c1d8244:
       pbVar2 = (byte *)(uint)(bVar16 && !bVar15);
       if ((int *)0x5 < piVar4) {
         pbVar2 = pbVar2 + 1;
@@ -247,7 +247,7 @@ code_r0x0c1d8244:
     default:
       goto LAB_0c157f9c;
     }
-code_r0x0c1d813a:
+FUN_0c1d813a:
     *puVar7 = pbVar6;
     pbVar2 = pbRam200bfbdc;
     iVar14 = unaff_r9 * (int)pbRam200bfbdc - iRam200bfc14 * uVar10;
@@ -283,8 +283,8 @@ LAB_0c15810c:
   switch(uVar10) {
   case 0:
     puStack_b0 = (undefined1 *)(unaff_r11 + 1);
-    iStack_ac = func_0x0c1d8000((int)sVar5);
-    puStack_b0 = (undefined1 *)func_0x0c1d8000((int)(short)puStack_b0);
+    iStack_ac = FUN_0c1d8000((int)sVar5);
+    puStack_b0 = (undefined1 *)FUN_0c1d8000((int)(short)puStack_b0);
     goto code_r0x0c1d80f0;
   case 1:
   case 2:
@@ -294,20 +294,20 @@ LAB_0c15810c:
   case 6:
   case 7:
   case 8:
-    goto code_r0x0c1d7f9c;
+    goto FUN_0c1d7f9c;
   case 9:
-    goto code_r0x0c1d813a;
+    goto FUN_0c1d813a;
   case 10:
     break;
   case 0xb:
   case 0xc:
-    goto code_r0x0c1d8132;
+    goto FUN_0c1d8132;
   case 0xd:
     break;
   default:
     goto LAB_0c157f9c;
   }
-  goto code_r0x0c1d811c;
+  goto FUN_0c1d811c;
 }
 
 

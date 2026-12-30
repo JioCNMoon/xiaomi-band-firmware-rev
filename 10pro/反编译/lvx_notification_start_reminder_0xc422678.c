@@ -1,9 +1,9 @@
-// lvx_notification_start_reminder @ 0xc422678  (FUN_0c3a2658)
+// lvx_notification_start_reminder @ 0xc422678  (thumb)
 
 void lvx_notification_start_reminder(void)
 
 {
-  func_0x0c41e9fc();
+  FUN_0c41e9fc();
   return;
 }
 

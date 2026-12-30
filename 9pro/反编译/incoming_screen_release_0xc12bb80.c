@@ -3,7 +3,7 @@
 void incoming_screen_release(void)
 
 {
-  func_0x0c0a85dc();
+  FUN_0c0a85dc();
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc07d500  (thumb)
+// FUN_0c07d500 @ 0xc07d500  (thumb)
 
 int FUN_0c07d500(int param_1,undefined4 param_2,undefined4 *param_3)
 
@@ -27,7 +27,7 @@ int FUN_0c07d500(int param_1,undefined4 param_2,undefined4 *param_3)
     (**(code **)(param_1 + 0x14))(param_1,0x2c5ea2f9,*param_3);
     return -1;
   }
-  iVar2 = func_0x0c2fe30c(iVar1,1);
+  iVar2 = clearExcept(iVar1,1);
   if (iVar2 < 0) {
     uVar12 = *param_3;
     pcVar14 = *(code **)(param_1 + 0x14);
@@ -42,7 +42,7 @@ int FUN_0c07d500(int param_1,undefined4 param_2,undefined4 *param_3)
     iVar15 = -1;
   }
   else {
-    iVar15 = func_0x0c2ffc38(iVar4,auStack_90);
+    iVar15 = maxSize(iVar4,auStack_90);
     if (iVar15 == 0) {
       if ((uStack_88 & 0xf000) != 0x4000) {
         if ((uStack_88 & 0xf000) == 0x8000) {
@@ -60,7 +60,7 @@ int FUN_0c07d500(int param_1,undefined4 param_2,undefined4 *param_3)
         *puVar6 = 0;
       }
       uVar12 = FUN_0c06669c(param_3[1]);
-      iVar5 = setInt32(param_1,iVar4,uVar12);
+      iVar5 = FUN_0c07bd0c(param_1,iVar4,uVar12);
       if (iVar5 != 0) {
         FUN_0c07bbb2(iVar4);
         uVar12 = 0x26;
@@ -79,7 +79,7 @@ LAB_0c07d5fc:
         (**(code **)(param_1 + 0x14))(param_1,0x2c5ea3bb,*param_3);
       }
       else {
-        iVar7 = func_0x0c2fe30c(iVar4,uVar12,0x1b6);
+        iVar7 = clearExcept(iVar4,uVar12,0x1b6);
         if (iVar7 < 0) {
           uVar12 = *param_3;
           pcVar14 = *(code **)(param_1 + 0x14);
@@ -89,7 +89,7 @@ LAB_0c07d5fc:
         else {
           while( true ) {
             iVar11 = param_1 + 0x2c;
-            iVar9 = func_0x0c2ff458(iVar2,iVar11,0x400);
+            iVar9 = FUN_0c2ff458(iVar2,iVar11,0x400);
             if (iVar9 == 0) break;
             if (iVar9 < 0) {
               piVar10 = (int *)nfc_app_bridge_sem_timedwait();
@@ -109,7 +109,7 @@ LAB_0c07d674:
               goto LAB_0c07d6cc;
             }
             do {
-              iVar8 = func_0x0c2ff0fc(iVar7,iVar11,iVar9);
+              iVar8 = FUN_0c2ff0fc(iVar7,iVar11,iVar9);
               if (iVar8 < 0) {
                 piVar10 = (int *)nfc_app_bridge_sem_timedwait();
                 pcVar14 = *(code **)(param_1 + 0x14);
@@ -126,7 +126,7 @@ LAB_0c07d674:
           }
           iVar15 = 0;
 LAB_0c07d6cc:
-          func_0x0c2fdba4(iVar7);
+          FUN_0c2fdba4(iVar7);
         }
       }
       if (iVar5 != 0) {
@@ -137,7 +137,7 @@ LAB_0c07d6cc:
     FUN_0c07bbb2(iVar4);
   }
 LAB_0c07d586:
-  func_0x0c2fdba4(iVar2);
+  FUN_0c2fdba4(iVar2);
 LAB_0c07d562:
   FUN_0c07bbb2(iVar1);
   return iVar15;

@@ -26,10 +26,10 @@ void lv_gpu_load_vgbuf(uint param_1,uint param_2,byte *param_3,uint param_4)
           (param_4 ^ in_r12 ^ (uVar4 * 0x239b961b >> 0x11 | uVar4 * -0x34f28000) * -0x54f16877) +
           (param_4 ^ param_1) + (param_4 ^ in_lr);
   iVar5 = (param_4 ^ param_1) + iVar1;
-  iVar2 = func_0x0c0be6b0(iVar1,(param_4 ^ unaff_r9) + iVar1,iVar5);
-  iVar5 = func_0x0c0be6b0(iVar5);
-  uVar11 = func_0x0c0be6b0((param_4 ^ in_lr) + iVar1);
-  iVar1 = func_0x0c0be6b0((int)((ulonglong)uVar11 >> 0x20));
+  iVar2 = FUN_0c0be6b0(iVar1,(param_4 ^ unaff_r9) + iVar1,iVar5);
+  iVar5 = FUN_0c0be6b0(iVar5);
+  uVar11 = FUN_0c0be6b0((param_4 ^ in_lr) + iVar1);
+  iVar1 = FUN_0c0be6b0((int)((ulonglong)uVar11 >> 0x20));
   iVar2 = iVar2 + iVar5 + (int)uVar11 + iVar1;
   *(int *)(unaff_r7 + 0x2c) = iVar5 + iVar2;
   *(int *)(unaff_r7 + 0x28) = iVar2;

@@ -1,4 +1,4 @@
-//  @ 0xc2f90a0  (thumb)
+// FUN_0c2f90a0 @ 0xc2f90a0  (thumb)
 
 int FUN_0c2f90a0(void)
 
@@ -15,7 +15,7 @@ int FUN_0c2f90a0(void)
   char in_ZR;
   
   if (in_ZR == '\0') {
-    func_0x0c0669c8();
+    FUN_0c0669c8();
     iVar5 = 0;
   }
   else {
@@ -85,7 +85,7 @@ LAB_0c2f901c:
       uVar6 = *(undefined4 *)(unaff_r5 + 2);
       uVar4 = *(undefined4 *)(unaff_r5 + 0x82);
       uVar3 = *(undefined4 *)(unaff_r5 + 0x42);
-      func_0x0c46a920();
+      FUN_0c46a920();
       puVar2 = puRam200afb20;
       if (puRam200afb20 != (undefined4 *)0x0) {
         if ((undefined4 *)puRam200afb20[3] == (undefined4 *)0x0) {
@@ -100,7 +100,7 @@ LAB_0c2f901c:
         *puVar2 = uVar6;
         puVar2[1] = uVar4;
         puVar2[2] = uVar3;
-        func_0x0c46a920();
+        FUN_0c46a920();
         puVar2[3] = 0;
         if (puRam200b0548 == (undefined4 *)0x0) {
           puRam200b0548 = puVar2;

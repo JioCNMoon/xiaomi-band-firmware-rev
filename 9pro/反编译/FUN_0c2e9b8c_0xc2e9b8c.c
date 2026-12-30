@@ -1,4 +1,4 @@
-//  @ 0xc2e9b8c  (thumb)
+// FUN_0c2e9b8c @ 0xc2e9b8c  (thumb)
 
 void FUN_0c2e9b8c(char *param_1)
 
@@ -17,7 +17,7 @@ void FUN_0c2e9b8c(char *param_1)
     if (*pcVar3 == '\v') goto LAB_0c2e9bc0;
     uVar1 = 0x234;
     while( true ) {
-      func_0x0c064b8a(0x2c6e9eb6,uVar1,uVar2);
+      FUN_0c064b8a(0x2c6e9eb6,uVar1,uVar2);
       uVar2 = extraout_r1;
 LAB_0c2e9bc0:
       if (pcVar3[1] == '\x04') break;
@@ -27,11 +27,11 @@ LAB_0c2e9bc0:
     cStack_160 = *pcVar3;
     cStack_15f = pcVar3[1];
     uStack_15e = 100;
-    func_0x0c44f53e(&cStack_160);
-    func_0x0c06b0e8(6,0x2c6ea18f,0x2c6e919f,0x2c6ec295);
+    FUN_0c44f53e(&cStack_160);
+    FUN_0c06b0e8(6,0x2c6ea18f,0x2c6e919f,0x2c6ec295);
   }
   else {
-    func_0x0c06b0e8(3,0x2c69264e,0x2c6e919f,0x2c6ec295,*param_1);
+    FUN_0c06b0e8(3,0x2c69264e,0x2c6e919f,0x2c6ec295,*param_1);
   }
   return;
 }

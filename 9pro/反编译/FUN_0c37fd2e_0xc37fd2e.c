@@ -1,4 +1,4 @@
-//  @ 0xc37fd2e  (thumb)
+// FUN_0c37fd2e @ 0xc37fd2e  (thumb)
 
 undefined4 FUN_0c37fd2e(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -15,7 +15,7 @@ undefined4 FUN_0c37fd2e(undefined4 param_1,int param_2,undefined4 param_3,undefi
   }
   (**(code **)(**(int **)(param_2 + 8) + 0x10))
             (param_1,*(int **)(param_2 + 8),puStack_14,puStack_14 + uStack_18);
-  func_0x0c0761d8(&bStack_1c);
+  FUN_0c0761d8(&bStack_1c);
   return param_1;
 }
 

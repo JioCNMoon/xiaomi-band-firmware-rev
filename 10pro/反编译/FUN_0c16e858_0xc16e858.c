@@ -1,0 +1,42 @@
+// FUN_0c16e858 @ 0xc16e858  (thumb)
+
+uint FUN_0c16e858(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint *puVar1;
+  undefined4 uVar2;
+  int iVar3;
+  uint uVar4;
+  uint uVar5;
+  int iVar6;
+  
+  uVar4 = param_1 >> 4;
+  uVar5 = param_1 & 0xf;
+  if (param_1 < 0x20) goto LAB_0c16e87a;
+  func_0x0c4c83c0(0x11,0x2ccceebd,uVar4,uVar5,param_4);
+  uVar2 = 0x451;
+  uVar4 = 0x2ccceed2;
+  while( true ) {
+    param_1 = FUN_0c124180(0x2ccda810,uVar2);
+LAB_0c16e87a:
+    if (-1 < (int)(param_1 << 0x1c)) break;
+    func_0x0c4c83c0(0x12,0x2ccceeea);
+    uVar2 = 0x452;
+    uVar4 = 0x2cccef01;
+  }
+  iVar6 = *(int *)(uVar4 * 4 + 0x2ccda91c) + uVar5 * 0x20;
+  iVar3 = *(int *)(iVar6 + 0x108);
+  uVar4 = *(uint *)(iVar6 + 0x10c) & 0xfff;
+  iVar6 = iVar3;
+  do {
+    if (iVar6 == 0) {
+      return uVar4;
+    }
+    puVar1 = (uint *)(iVar6 + 0xc);
+    iVar6 = *(int *)(iVar6 + 8);
+    uVar4 = uVar4 + (*puVar1 & 0xfff);
+  } while (iVar3 != iVar6);
+  return uVar4;
+}
+
+

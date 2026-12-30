@@ -1,4 +1,4 @@
-//  @ 0xc2f17f4  (thumb)
+// FUN_0c2f17f4 @ 0xc2f17f4  (thumb)
 
 undefined4
 FUN_0c2f17f4(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 *param_4)
@@ -15,7 +15,7 @@ FUN_0c2f17f4(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4
   while( true ) {
     *param_4 = param_1;
     unaff_r4[1] = param_1;
-    unaff_r4 = (undefined4 *)func_0x0c0648b0(0x200afb18);
+    unaff_r4 = (undefined4 *)FUN_0c0648b0(0x200afb18);
     puVar2 = puRam200d2810;
     puVar3 = puRam200d2814;
     if (unaff_r4 != (undefined4 *)0x0) {
@@ -32,7 +32,7 @@ FUN_0c2f17f4(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4
     }
     puRam200d2814 = puVar3;
     puRam200d2810 = puVar2;
-    func_0x0c069e8c(0x200acce0);
+    FUN_0c069e8c(0x200acce0);
     if (unaff_r4 == (undefined4 *)0x0) break;
     param_4 = (undefined4 *)(uint)*(byte *)((int)unaff_r4 + 0x22);
     if (param_4 == (undefined4 *)0x0) {
@@ -48,7 +48,7 @@ FUN_0c2f17f4(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4
       *(undefined4 **)(unaff_r5 + 4) = unaff_r4;
       return 0;
     }
-    param_1 = func_0x0c064b8a(0x2c6ede6d,0x88,0);
+    param_1 = FUN_0c064b8a(0x2c6ede6d,0x88,0);
   }
   return 0xfffffff4;
 }

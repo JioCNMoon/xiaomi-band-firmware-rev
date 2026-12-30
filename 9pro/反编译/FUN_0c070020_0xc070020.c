@@ -1,4 +1,4 @@
-//  @ 0xc070020  (thumb)
+// FUN_0c070020 @ 0xc070020  (thumb)
 
 undefined4 FUN_0c070020(void)
 
@@ -24,9 +24,9 @@ undefined4 FUN_0c070020(void)
   if (bVar1) {
     setBasePriority(0x80);
   }
-  func_0x0c498a60(0,&UNK_0c0f23ad,iVar3,0x80);
-  func_0x0c4b1870(0,*(undefined1 *)(iVar2 + 4));
-  func_0x0c4b17bc(0);
+  FUN_0c498a60(0,&UNK_0c0f23ad,iVar3,0x80);
+  FUN_0c4b1870(0,*(undefined1 *)(iVar2 + 4));
+  FUN_0c4b17bc(0);
   *(undefined2 *)(iVar2 + 0x18) = 1;
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {

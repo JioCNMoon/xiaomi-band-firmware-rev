@@ -1,4 +1,4 @@
-// watchface_config_delete_all_video @ 0xc97a82c  (FUN_0c3a2658)
+// watchface_config_delete_all_video @ 0xc97a82c  (thumb)
 
 void watchface_config_delete_all_video(void)
 

@@ -1,4 +1,4 @@
-//  @ 0xc186c34  (thumb)
+// FUN_0c186c34 @ 0xc186c34  (thumb)
 
 void FUN_0c186c34(undefined4 param_1,uint param_2,int param_3)
 
@@ -17,7 +17,7 @@ void FUN_0c186c34(undefined4 param_1,uint param_2,int param_3)
 code_r0x0c186c34:
   if (in_ZR == '\0') {
     *(uint *)(unaff_r7 + 4) = param_2;
-    iVar2 = on_signal(unaff_r7 + 8);
+    iVar2 = FUN_0c180b74(unaff_r7 + 8);
     if (iVar2 == 0) goto LAB_0c186be4;
   }
   else {
@@ -54,11 +54,11 @@ LAB_0c186c4c:
   goto LAB_0c186be4;
 code_r0x0c186ba2:
   *(uint *)(unaff_r7 + 4) = uVar1 / 0x24c;
-  func_0x0c14abec();
-  func_0x0c14abec();
+  FUN_0c14abec();
+  FUN_0c14abec();
   if (uVar1 % 0x1c != 0) {
 LAB_0c186be4:
-    func_0x0c14abec();
+    FUN_0c14abec();
   }
   goto LAB_0c186c4c;
 }

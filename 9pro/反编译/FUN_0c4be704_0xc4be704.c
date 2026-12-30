@@ -1,4 +1,4 @@
-//  @ 0xc4be704  (thumb)
+// FUN_0c4be704 @ 0xc4be704  (thumb)
 
 undefined4 FUN_0c4be704(int param_1)
 
@@ -8,7 +8,7 @@ undefined4 FUN_0c4be704(int param_1)
   byte bStack_74;
   int iStack_6c;
   
-  iVar1 = func_0x0c4bdd68();
+  iVar1 = FUN_0c4bdd68();
   if (iVar1 != -1) {
     iVar1 = *(int *)(iVar1 * 0x10 + 0x2c7aeca8);
     if (iVar1 == 0) {

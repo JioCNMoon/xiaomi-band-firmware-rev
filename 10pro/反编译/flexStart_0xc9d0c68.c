@@ -1,4 +1,4 @@
-// flexStart @ 0xc9d0c68  (FUN_0c3a2658)
+// flexStart @ 0xc9d0c68  (thumb)
 
 undefined4 flexStart(undefined4 param_1,undefined4 param_2,uint *param_3,uint *param_4)
 
@@ -9,7 +9,7 @@ undefined4 flexStart(undefined4 param_1,undefined4 param_2,uint *param_3,uint *p
   uint uVar4;
   uint uVar5;
   
-  uVar4 = func_0x0c9d5f6c();
+  uVar4 = FUN_0c9d5f6c();
   uVar5 = *param_3;
   if (uVar5 != 0) {
     uVar5 = uVar5 | (uVar4 & 0xf) << 0x13;

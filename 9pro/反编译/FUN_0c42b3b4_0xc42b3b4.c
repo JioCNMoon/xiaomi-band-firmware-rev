@@ -1,4 +1,4 @@
-//  @ 0xc42b3b4  (thumb)
+// FUN_0c42b3b4 @ 0xc42b3b4  (thumb)
 
 void FUN_0c42b3b4(void)
 
@@ -7,9 +7,9 @@ void FUN_0c42b3b4(void)
   undefined4 uStack00000000;
   
   uStack00000000 = in_r3;
-  func_0x0c1bc8b8();
-  func_0x0c1bba44();
-  func_0x0c1c1158();
+  watch_sport_swim_outdoor();
+  FUN_0c1bba44();
+  close_sync_timer();
   return;
 }
 

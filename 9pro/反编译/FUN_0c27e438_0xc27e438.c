@@ -1,4 +1,4 @@
-//  @ 0xc27e438  (thumb)
+// FUN_0c27e438 @ 0xc27e438  (thumb)
 
 void FUN_0c27e438(undefined4 *param_1)
 
@@ -14,7 +14,7 @@ void FUN_0c27e438(undefined4 *param_1)
       iRam200cdfb4 = 2;
       FUN_0c27e294();
     }
-    func_0x0c06b0e8(6,0x2c6be6c9,0x2c6be5d5,0x2c6c0108,iRam200cdfb4);
+    FUN_0c06b0e8(6,0x2c6be6c9,0x2c6be5d5,0x2c6c0108,iRam200cdfb4);
   }
   return;
 }

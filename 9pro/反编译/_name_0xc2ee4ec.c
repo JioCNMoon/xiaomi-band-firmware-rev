@@ -3,7 +3,7 @@
 undefined4 _name(undefined4 param_1)
 
 {
-  func_0x0c4908d0();
+  FUN_0c4908d0();
   return param_1;
 }
 

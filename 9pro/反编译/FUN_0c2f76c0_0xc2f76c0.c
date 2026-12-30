@@ -1,4 +1,4 @@
-//  @ 0xc2f76c0  (thumb)
+// FUN_0c2f76c0 @ 0xc2f76c0  (thumb)
 
 uint FUN_0c2f76c0(byte *param_1)
 

@@ -9,7 +9,7 @@ void update_pwd_set_row_from_list(void)
     startup_upgrade_fail_cb();
   }
   else {
-    func_0x0c15e51e();
+    finish_runcourse_default_page();
   }
   return;
 }

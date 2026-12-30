@@ -1,4 +1,4 @@
-// cur_emoji_data @ 0xc9996a4  (FUN_0c3a2658)
+// cur_emoji_data @ 0xc9996a4  (thumb)
 
 void cur_emoji_data(int *param_1)
 
@@ -18,11 +18,11 @@ void cur_emoji_data(int *param_1)
     uVar2 = (uint)*(byte *)(iVar3 + 0x115);
     *(byte *)(iVar3 + 0x524) = *(byte *)(iVar3 + 0x524) | 1;
     if ((int)(uVar2 << 0x1d) < 0) {
-      func_0x0ca00e68(iVar3,0xca5da09);
+      func_0x0ca00e68(iVar3,&UNK_0ca5da09);
       uVar2 = (uint)*(byte *)(iVar3 + 0x115);
     }
     if ((int)(uVar2 << 0x1e) < 0) {
-      func_0x0ca00e68(iVar3,0xca5d995);
+      func_0x0ca00e68(iVar3,&UNK_0ca5d995);
     }
     *(byte *)(iVar3 + 0x115) = *(byte *)(iVar3 + 0x115) & 0xd8;
     *(undefined4 *)(iVar3 + 0x10c) = 0;

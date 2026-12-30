@@ -1,4 +1,4 @@
-// fontFamily @ 0xc9d0d64  (FUN_0c3a2658)
+// fontFamily @ 0xc9d0d64  (thumb)
 
 undefined4 fontFamily(undefined4 param_1,undefined4 param_2,uint *param_3,uint *param_4)
 
@@ -7,7 +7,7 @@ undefined4 fontFamily(undefined4 param_1,undefined4 param_2,uint *param_3,uint *
   uint uVar2;
   uint uVar3;
   
-  uVar2 = func_0x0c9d5f6c();
+  uVar2 = FUN_0c9d5f6c();
   uVar3 = *param_3;
   if (uVar3 != 0) {
     uVar3 = uVar3 | (uVar2 & 0xf) << 0x13;

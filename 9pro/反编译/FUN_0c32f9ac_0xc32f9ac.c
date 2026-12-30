@@ -1,4 +1,4 @@
-//  @ 0xc32f9ac  (thumb)
+// FUN_0c32f9ac @ 0xc32f9ac  (thumb)
 
 void FUN_0c32f9ac(undefined4 param_1,undefined4 param_2,undefined1 param_3,undefined1 *param_4)
 
@@ -37,7 +37,7 @@ void FUN_0c32f9ac(undefined4 param_1,undefined4 param_2,undefined1 param_3,undef
     uVar3 = *(uint *)(unaff_r7 + 0x14);
   }
   FUN_0c3288a6();
-  func_0x0c070790(*(undefined4 *)(unaff_r7 + 0xc));
+  FUN_0c070790(*(undefined4 *)(unaff_r7 + 0xc));
   return;
 }
 

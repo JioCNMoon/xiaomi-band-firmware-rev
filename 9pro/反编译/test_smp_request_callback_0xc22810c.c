@@ -22,9 +22,9 @@ void test_smp_request_callback(int param_1)
   }
   FUN_0c228050(uVar2,0);
 LAB_0c228120:
-  func_0x0c06b0e8(3,0x2c69f1cb,0x2c69cd8a,0x2c6a11b6,cVar1);
+  FUN_0c06b0e8(3,0x2c69f1cb,0x2c69cd8a,0x2c6a11b6,cVar1);
   if (iRam200cb8e4 != 0) {
-    func_0x0c1d8698();
+    FUN_0c1d8698();
     iRam200cb8e4 = 0;
   }
   return;

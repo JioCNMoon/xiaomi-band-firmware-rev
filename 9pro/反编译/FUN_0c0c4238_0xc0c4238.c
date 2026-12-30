@@ -1,4 +1,4 @@
-//  @ 0xc0c4238  (thumb)
+// FUN_0c0c4238 @ 0xc0c4238  (thumb)
 
 int FUN_0c0c4238(void)
 
@@ -98,7 +98,7 @@ LAB_0c0c42c0:
           for (uVar6 = 0; uVar6 < uVar7; uVar6 = uVar6 + 1) {
             uVar3 = FUN_0c0b61da(iVar9,iVar10,uVar2,iVar1);
             *(undefined4 *)(unaff_r7 + 0x74) = uVar3;
-            iVar4 = func_0x0c06674e(*(undefined4 *)(unaff_r7 + 0x48),uVar2,iVar1);
+            iVar4 = FUN_0c06674e(*(undefined4 *)(unaff_r7 + 0x48),uVar2,iVar1);
             if (iVar4 == 0) goto LAB_0c0c4482;
             iVar10 = iVar10 + iVar12;
           }

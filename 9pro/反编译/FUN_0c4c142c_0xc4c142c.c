@@ -1,4 +1,4 @@
-//  @ 0xc4c142c  (thumb)
+// FUN_0c4c142c @ 0xc4c142c  (thumb)
 
 undefined4 FUN_0c4c142c(float *param_1)
 
@@ -11,9 +11,9 @@ undefined4 FUN_0c4c142c(float *param_1)
   if (fVar3 < 0.0 != NAN(fVar3)) {
     return 0;
   }
-  uVar2 = func_0x0c48cbac();
+  uVar2 = FUN_0c48cbac();
   if ((!NAN(fVar3)) && ((int)((uint)(fVar3 < 0.0) << 0x1f) < 0)) {
-    puVar1 = (undefined4 *)func_0x0c064120();
+    puVar1 = (undefined4 *)nfc_app_bridge_sem_timedwait();
     *puVar1 = 0x21;
     return 0xffc00000;
   }

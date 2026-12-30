@@ -1,4 +1,4 @@
-//  @ 0xc019cda  (thumb)
+// FUN_0c019cda @ 0xc019cda  (thumb)
 
 int FUN_0c019cda(int *param_1,uint param_2,uint param_3,undefined4 param_4)
 

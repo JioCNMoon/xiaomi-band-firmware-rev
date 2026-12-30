@@ -1,4 +1,4 @@
-// edit_box_res @ 0xc357074  (FUN_0c3a2658)
+// edit_box_res @ 0xc357074  (thumb)
 
 void edit_box_res(int param_1,undefined1 param_2,undefined4 param_3)
 
@@ -38,9 +38,9 @@ void edit_box_res(int param_1,undefined1 param_2,undefined4 param_3)
   FUN_0c354920(0x38,1);
   FUN_0c354920(0x60,0x34);
   FUN_0c354920(0x5c,2);
-  func_0x0c354960(1);
+  FUN_0c354960(1);
   FUN_0c354920(0x5c,0);
-  func_0x0c354960(1);
+  FUN_0c354960(1);
   return;
 }
 

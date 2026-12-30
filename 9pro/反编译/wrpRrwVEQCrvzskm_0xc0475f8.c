@@ -93,8 +93,8 @@ LAB_0c0477aa:
       setBasePriority((uint)bVar4);
       return 0;
     case 0x115:
-      iVar7 = func_0x0c460a08(iVar10,iVar7,100000,0);
-      goto code_r0x0c04776a;
+      iVar7 = FUN_0c460a08(iVar10,iVar7,100000,0);
+      goto LAB_0c04776a;
     case 0x118:
       if ((int)param_3 < 0) {
         return -0x16;
@@ -109,7 +109,7 @@ LAB_0c0477aa:
       return 0;
     }
     iVar7 = FUN_0c047588(iVar10,param_1,param_3);
-code_r0x0c04776a:
+LAB_0c04776a:
     if (iVar7 == 0) {
       return 0;
     }

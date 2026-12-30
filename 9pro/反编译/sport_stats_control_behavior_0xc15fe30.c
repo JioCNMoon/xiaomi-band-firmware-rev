@@ -96,11 +96,11 @@ code_r0x0c1dfefe:
       }
       func_0x0c4349c0(&param_19,0,0x50);
       param_19 = (short)param_4;
-      iVar2 = func_0x0c1ea444(0x200bfdf8,1,&stack0xfffffff8,&param_19);
+      iVar2 = FUN_0c1ea444(0x200bfdf8,1,&stack0xfffffff8,&param_19);
       sVar1 = param_1[0x1c];
       func_0x0c4349c0(&stack0x00000088,0,0x50);
       in_stack_00000088 = (short)param_4 + sVar1;
-      sVar1 = func_0x0c1ea444(iVar2 * 4 + 0x200bfdf8,1,&param_5,&stack0x00000088);
+      sVar1 = FUN_0c1ea444(iVar2 * 4 + 0x200bfdf8,1,&param_5,&stack0x00000088);
       func_0x0c4349c0(&param_9,0,0x14);
       param_9._1_1_ = 1;
       param_10 = *(undefined4 *)(param_1 + 0x1a);
@@ -110,7 +110,7 @@ code_r0x0c1dfefe:
       param_17 = CONCAT22((param_15[3] + 1) - param_15[1],(param_15[2] + 1) - *param_15);
       param_18 = (uint)*pbVar5;
       param_16 = param_2;
-      func_0x0c1ebecc(0x200bfdf8,(int)(short)(((short)iVar2 + sVar1) * 4),&param_9,&param_14);
+      FUN_0c1ebecc(0x200bfdf8,(int)(short)(((short)iVar2 + sVar1) * 4),&param_9,&param_14);
       return;
     }
     if (param_2 != 0x3c) {
@@ -132,7 +132,7 @@ LAB_0c15fed4:
       goto LAB_0c15ff2a;
     }
     FUN_0c14ae90(*(undefined4 *)param_1,param_4);
-    main_list_item_click_cb(param_1,param_5);
+    FUN_0c15857e(param_1,param_5);
     switch(pbVar5) {
     case (byte *)0x1:
       goto LAB_0c15ff66;
@@ -155,7 +155,7 @@ LAB_0c15fe88:
     if (param_2 == 0xbc) goto LAB_0c15ff62;
     if ((0xbc < param_2) || (param_2 != 0xb6)) goto LAB_0c15ff2a;
 LAB_0c15ff32:
-    func_0x0c064b8a(0x2c65dea0,0x5ec8,0);
+    FUN_0c064b8a(0x2c65dea0,0x5ec8,0);
   }
   else {
     if (param_2 == 0xbc) goto LAB_0c15fe7a;
@@ -167,7 +167,7 @@ LAB_0c15ff62:
         goto LAB_0c15ff48;
       }
 LAB_0c15ff2a:
-      func_0x0c064b80();
+      FUN_0c064b80();
     }
     if ((byte *)0x1 < pbVar5) goto LAB_0c15ff32;
   }
@@ -180,7 +180,7 @@ LAB_0c15ff2a:
 LAB_0c15ff48:
   FUN_0c1584be(param_1,uVar3);
   create_pwd_set_row_to_list(param_1,param_4);
-  update_row_from_list(param_1,param_3 & 0xffff);
+  FUN_0c15849e(param_1,param_3 & 0xffff);
   return;
 }
 

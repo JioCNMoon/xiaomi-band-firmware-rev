@@ -1,9 +1,9 @@
-// startsWith @ 0xc406714  (FUN_0c3a2658)
+// startsWith @ 0xc406714  (thumb)
 
 void startsWith(void)
 
 {
-  FUN_0c3f8030();
+  LONG_CLIP();
   return;
 }
 

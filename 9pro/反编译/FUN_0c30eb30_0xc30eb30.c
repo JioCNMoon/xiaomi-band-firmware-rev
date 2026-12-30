@@ -1,4 +1,4 @@
-//  @ 0xc30eb30  (thumb)
+// FUN_0c30eb30 @ 0xc30eb30  (thumb)
 
 void FUN_0c30eb30(char param_1)
 

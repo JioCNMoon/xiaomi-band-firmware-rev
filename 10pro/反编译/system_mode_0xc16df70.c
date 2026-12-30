@@ -1,4 +1,4 @@
-// system_mode @ 0xc16df70  (FUN_0c3a2658)
+// system_mode @ 0xc16df70  (thumb)
 
 void system_mode(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -14,7 +14,7 @@ void system_mode(int param_1,undefined4 param_2,undefined4 param_3,undefined4 pa
     uVar2 = *puVar4;
     uVar1 = 1 << (uVar3 & 0xff);
     if ((uVar1 & uVar2) != 0) {
-      func_0x0c16df0c(param_1,uVar3 & 0xff,uVar1,uVar2,param_4);
+      FUN_0c16df0c(param_1,uVar3 & 0xff,uVar1,uVar2,param_4);
     }
     uVar3 = uVar3 + 1;
   } while (uVar3 != 8);

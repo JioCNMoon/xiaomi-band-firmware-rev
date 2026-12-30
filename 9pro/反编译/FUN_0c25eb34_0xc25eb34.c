@@ -1,4 +1,4 @@
-//  @ 0xc25eb34  (thumb)
+// FUN_0c25eb34 @ 0xc25eb34  (thumb)
 
 void FUN_0c25eb34(undefined4 param_1,undefined4 param_2,undefined4 param_3,uint param_4)
 
@@ -10,14 +10,14 @@ void FUN_0c25eb34(undefined4 param_1,undefined4 param_2,undefined4 param_3,uint 
   
   while( true ) {
     uStack00000000 = param_4;
-    func_0x0c06b0e8(param_1);
+    FUN_0c06b0e8(param_1);
     uVar1 = (uint)unaff_r6;
     unaff_r6 = unaff_r6 + 1;
     if (*(ushort *)(unaff_r4 + 0x10) <= uVar1) break;
     param_1 = 6;
     param_4 = (uint)*(byte *)(*(int *)(unaff_r4 + 0x14) + uVar1 * 4);
   }
-  func_0x0c3b466c(0xf000e);
+  bg_img_opa(0xf000e);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc42a330  (thumb)
+// FUN_0c42a330 @ 0xc42a330  (thumb)
 
 void FUN_0c42a330(undefined4 param_1)
 
@@ -14,7 +14,7 @@ void FUN_0c42a330(undefined4 param_1)
     uVar2 = 4;
     uVar1 = 1;
   }
-  func_0x0c1bafe2(param_1,uVar1,uVar2,0xf8);
+  FUN_0c1bafe2(param_1,uVar1,uVar2,0xf8);
   return;
 }
 

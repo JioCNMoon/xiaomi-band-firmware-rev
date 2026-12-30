@@ -1,0 +1,62 @@
+// FUN_0c0dd700 @ 0xc0dd700  (thumb)
+
+void FUN_0c0dd700(undefined4 param_1)
+
+{
+  bool bVar1;
+  undefined4 uVar2;
+  undefined1 auStack_d8 [16];
+  undefined1 auStack_c8 [44];
+  undefined1 auStack_9c [21];
+  undefined1 auStack_87 [32];
+  undefined1 auStack_67 [21];
+  undefined1 auStack_52 [51];
+  undefined1 auStack_1f [23];
+  
+  FUN_0c640128();
+  FUN_0c130d20(0,0x2cb23670,param_1);
+  FUN_0c130d20(0,0x2cb23680);
+  FUN_0c1496e0();
+  FUN_0c129f90();
+  FUN_0c1267d0(auStack_9c);
+  FUN_0c130d20(0,0x2cb2b904,auStack_9c,auStack_87,auStack_67,auStack_52,auStack_1f);
+  FUN_0c141fe0(0,auStack_d8);
+  FUN_0c134a70(auStack_d8,auStack_c8);
+  createForFragment(auStack_c8);
+  uVar2 = FUN_0c1316e4(auStack_c8);
+  FUN_0c130d20(0,0x2cb236a0,uVar2);
+  switch(param_1) {
+  case 0:
+    FUN_0c174af0();
+    break;
+  default:
+    FUN_0c002010(0x2210000);
+    func_0x0c4c8b20();
+    break;
+  case 3:
+    FUN_0c174b44();
+    break;
+  case 4:
+    snoop_enable();
+    break;
+  case 5:
+    FUN_0c174bb8();
+    break;
+  case 6:
+    FUN_0c174b28();
+  }
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    getBasePriority();
+  }
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority(0x80);
+  }
+  FUN_0c145eb4();
+  do {
+    WaitForInterrupt();
+  } while( true );
+}
+
+

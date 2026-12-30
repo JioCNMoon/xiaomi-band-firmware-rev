@@ -1,4 +1,4 @@
-// media_data @ 0xc33aa38  (FUN_0c3a2658)
+// media_data @ 0xc33aa38  (thumb)
 
 int media_data(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
               ushort param_5)

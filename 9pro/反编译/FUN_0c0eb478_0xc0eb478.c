@@ -1,4 +1,4 @@
-//  @ 0xc0eb478  (thumb)
+// FUN_0c0eb478 @ 0xc0eb478  (thumb)
 
 int FUN_0c0eb478(int param_1,int param_2)
 
@@ -16,7 +16,7 @@ int FUN_0c0eb478(int param_1,int param_2)
       if (iStack_164 == 0) {
         iStack_164 = 0x2c642844;
       }
-      func_0x0c06b0e8(3,0x2c6429db,0x2c7439c5,0x2c64643d,iStack_164);
+      FUN_0c06b0e8(3,0x2c6429db,0x2c7439c5,0x2c64643d,iStack_164);
     }
     else {
       if (((asStack_160[0] != 0x3508) || (sStack_158 != 0xf)) || (iRam200bab78 < 0xb)) {

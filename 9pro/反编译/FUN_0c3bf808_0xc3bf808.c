@@ -1,4 +1,4 @@
-//  @ 0xc3bf808  (thumb)
+// FUN_0c3bf808 @ 0xc3bf808  (thumb)
 
 void FUN_0c3bf808(void)
 
@@ -17,7 +17,7 @@ void FUN_0c3bf808(void)
   uVar1 = *(undefined4 *)(*(int *)(*(int *)(unaff_r4 + 0x54) + unaff_r5 * 4) + 0x18);
   *(undefined4 *)(unaff_r4 + 0x4c) = uVar1;
   *(byte *)(unaff_r4 + 0x69) = *(byte *)(unaff_r4 + 0x69) | 8;
-  func_0x0c1c2c40(uVar1,0);
+  FUN_0c1c2c40(uVar1,0);
   *(byte *)(unaff_r4 + 0x69) = *(byte *)(unaff_r4 + 0x69) & 0xf7;
   FUN_0c3bf53c();
   FUN_0c3bed62();

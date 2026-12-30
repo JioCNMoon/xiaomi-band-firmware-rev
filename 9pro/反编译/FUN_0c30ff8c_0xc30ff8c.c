@@ -1,4 +1,4 @@
-//  @ 0xc30ff8c  (thumb)
+// FUN_0c30ff8c @ 0xc30ff8c  (thumb)
 
 undefined4 FUN_0c30ff8c(int param_1,undefined4 param_2,uint param_3)
 
@@ -33,9 +33,9 @@ undefined4 FUN_0c30ff8c(int param_1,undefined4 param_2,uint param_3)
             }
           }
           if (0x62 < bVar2) {
-            func_0x0c46a6f2(iVar5,piVar6);
+            FUN_0c46a6f2(iVar5,piVar6);
             FUN_0c30ff2a();
-            func_0x0c070790(piVar6 + -2);
+            FUN_0c070790(piVar6 + -2);
           }
         }
         uVar3 = unaff_r6 * 6 & 0xff;

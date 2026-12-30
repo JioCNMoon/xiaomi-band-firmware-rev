@@ -1,4 +1,4 @@
-//  @ 0xc331c10  (thumb)
+// FUN_0c331c10 @ 0xc331c10  (thumb)
 
 void FUN_0c331c10(int param_1,int param_2,undefined4 param_3,uint param_4)
 
@@ -33,7 +33,7 @@ void FUN_0c331c10(int param_1,int param_2,undefined4 param_3,uint param_4)
     uVar5 = (undefined1)uVar6;
   }
   *(undefined1 *)(iVar3 + 0xc) = uVar5;
-  func_0x0c31a1a8(iVar2,*(undefined2 *)(param_1 + 0x10));
+  FUN_0c31a1a8(iVar2,*(undefined2 *)(param_1 + 0x10));
   return;
 }
 

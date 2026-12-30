@@ -17,10 +17,10 @@ void reminder_page_wake_up_on_destroy(void)
   int *unaff_r11;
   int iVar6;
   
-  func_0x0c442d48();
+  FUN_0c442d48();
   *(undefined4 *)(unaff_r4 + 0x20) = unaff_r8;
   *(undefined4 *)(unaff_r4 + 0x24) = unaff_r9;
-  uVar1 = func_0x0c442be8();
+  uVar1 = FUN_0c442be8();
   iVar3 = *(int *)(unaff_r5 + 0x10);
   uVar1 = uVar1 & *(int *)(unaff_r5 + 0x14) - 1U;
   iVar6 = *(int *)(iVar3 + uVar1 * 8);
@@ -43,7 +43,7 @@ void reminder_page_wake_up_on_destroy(void)
     else {
       iVar3 = *(int *)(unaff_r5 + 0x14) << 1;
     }
-    iVar6 = func_0x0c14e3dc();
+    iVar6 = FUN_0c14e3dc();
     if (iVar6 != 0) {
       uVar1 = unaff_r7[5];
       iVar4 = iVar6;
@@ -56,7 +56,7 @@ void reminder_page_wake_up_on_destroy(void)
       *unaff_r7 = iVar5 - 1;
       for (; unaff_r7[1] != uVar1; uVar1 = *(uint *)(uVar1 + 4)) {
         if (*(int *)(uVar1 - 0xc) == 0) {
-          uVar2 = func_0x0c442be8(*(undefined4 *)(uVar1 + 0x10),*(undefined4 *)(uVar1 + 0x14));
+          uVar2 = FUN_0c442be8(*(undefined4 *)(uVar1 + 0x10),*(undefined4 *)(uVar1 + 0x14));
           uVar2 = uVar2 & *unaff_r7;
           iVar3 = *(int *)(iVar6 + uVar2 * 8);
           *(uint *)(iVar3 + 4) = uVar1 + 8;

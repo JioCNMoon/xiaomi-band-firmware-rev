@@ -1,4 +1,4 @@
-//  @ 0xc37f21a  (thumb)
+// FUN_0c37f21a @ 0xc37f21a  (thumb)
 
 void FUN_0c37f21a(void)
 
@@ -38,7 +38,7 @@ void FUN_0c37f21a(void)
     }
     *(int *)(unaff_r7 + 0x14) = iVar5;
     *(uint *)(unaff_r7 + 0x18) = uVar7;
-    iVar5 = func_0x0c354ea6(unaff_r7 + 0x1c,unaff_r7 + 0x14);
+    iVar5 = FUN_0c354ea6(unaff_r7 + 0x1c,unaff_r7 + 0x14);
     if (-1 < iVar5) {
       if ((int)((uint)*(byte *)(unaff_r7 + 0x1c) << 0x1f) < 0) {
         uVar7 = *(uint *)(unaff_r7 + 0x20);
@@ -50,13 +50,13 @@ void FUN_0c37f21a(void)
       }
       *(int *)(unaff_r7 + 0x14) = iVar5;
       *(uint *)(unaff_r7 + 0x18) = uVar7;
-      iVar5 = func_0x0c354ea6(iVar10 + 0xc,unaff_r7 + 0x14);
+      iVar5 = FUN_0c354ea6(iVar10 + 0xc,unaff_r7 + 0x14);
       if (-1 < iVar5) goto LAB_0c37f346;
     }
   }
-  func_0x0c0761d8(unaff_r7 + 0x1c);
+  FUN_0c0761d8(unaff_r7 + 0x1c);
   if (*(int *)(unaff_r4 + 0x44) != *(int *)(unaff_r4 + 0x48)) {
-    func_0x0c421d60(unaff_r7 + 0x1c,unaff_r4 + 8,unaff_r7 + 0x10,unaff_r7 + 0x11);
+    FUN_0c421d60(unaff_r7 + 0x1c,unaff_r4 + 8,unaff_r7 + 0x10,unaff_r7 + 0x11);
     iVar10 = *(int *)(unaff_r4 + 0x44);
     *(int *)(unaff_r7 + 0xc) = (*(int *)(unaff_r4 + 0x48) - iVar10 >> 2) * -0x55555555;
     bVar1 = *(byte *)(unaff_r7 + 0x1c);
@@ -92,7 +92,7 @@ LAB_0c37f370:
         else {
           *(char **)(unaff_r7 + 4) = pcVar8;
           *(uint *)(unaff_r7 + 8) = uVar11;
-          iVar3 = func_0x0c06ee02(iVar5);
+          iVar3 = FUN_0c06ee02(iVar5);
           pcVar8 = *(char **)(unaff_r7 + 4);
           uVar11 = *(uint *)(unaff_r7 + 8);
           if (iVar3 == 0) goto LAB_0c37f346;
@@ -100,7 +100,7 @@ LAB_0c37f370:
       }
       iVar10 = iVar10 + 0xc;
     }
-    func_0x0c0761d8(unaff_r7 + 0x1c);
+    FUN_0c0761d8(unaff_r7 + 0x1c);
   }
   iVar5 = update_lv_root_pos(unaff_r4 + 8,*(undefined1 *)(unaff_r7 + 0x10),
                              *(undefined4 *)(unaff_r4 + 0x50));
@@ -123,7 +123,7 @@ LAB_0c37f142:
   unaff_r5[10] = uVar6;
   return;
 LAB_0c37f346:
-  func_0x0c0761d8(unaff_r7 + 0x1c);
+  FUN_0c0761d8(unaff_r7 + 0x1c);
   goto LAB_0c37f23e;
 }
 

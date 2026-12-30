@@ -1,5 +1,7 @@
 // name_translation @ 0xc1e8d9c  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 undefined4 name_translation(int param_1)
 
 {
@@ -17,7 +19,7 @@ undefined4 name_translation(int param_1)
     }
   }
   else if (param_1 == 0) {
-    func_0x0c1d97ec(2,0x2c685347,0x6f,0x2c6892c2);
+    FUN_0c1d97ec(2,0x2c685347,0x6f,0x2c6892c2);
   }
   return unaff_r8;
 }

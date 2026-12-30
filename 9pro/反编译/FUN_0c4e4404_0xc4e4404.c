@@ -1,4 +1,4 @@
-//  @ 0xc4e4404  (thumb)
+// FUN_0c4e4404 @ 0xc4e4404  (thumb)
 
 undefined1 FUN_0c4e4404(undefined4 param_1,undefined4 param_2)
 
@@ -9,7 +9,7 @@ undefined1 FUN_0c4e4404(undefined4 param_1,undefined4 param_2)
   bool bVar4;
   
   uVar1 = func_0x0c434888(param_1);
-  iVar2 = func_0x0c066608(param_1,param_2,uVar1);
+  iVar2 = FUN_0c066608(param_1,param_2,uVar1);
   bVar4 = iVar2 == 0;
   if (bVar4) {
     iVar2 = 1;

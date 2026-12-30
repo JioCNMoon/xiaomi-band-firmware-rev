@@ -1,4 +1,4 @@
-//  @ 0xc41e21c  (thumb)
+// FUN_0c41e21c @ 0xc41e21c  (thumb)
 
 int FUN_0c41e21c(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -17,13 +17,13 @@ int FUN_0c41e21c(undefined4 param_1,undefined4 param_2,int param_3)
     if (iVar3 == unaff_r6) {
       uVar2 = 0x2c754eae;
 LAB_0c41e258:
-      func_0x0c06b0e8(3,uVar2,0x2c69dc67,0x2c76b2cd);
+      FUN_0c06b0e8(3,uVar2,0x2c69dc67,0x2c76b2cd);
       return -1;
     }
     if (param_3 == *piVar1) {
       iVar3 = piVar1[1];
       *in_stack_00000018 = iVar3;
-      iVar3 = func_0x0c2e95b4(param_1,iVar3,piVar1[2]);
+      iVar3 = FUN_0c2e95b4(param_1,iVar3,piVar1[2]);
       *unaff_r4 = iVar3;
       if (iVar3 != 0) {
         return piVar1[2];

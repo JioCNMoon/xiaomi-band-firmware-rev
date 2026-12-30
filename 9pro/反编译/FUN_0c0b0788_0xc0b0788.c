@@ -1,4 +1,4 @@
-//  @ 0xc0b0788  (thumb)
+// FUN_0c0b0788 @ 0xc0b0788  (thumb)
 
 int FUN_0c0b0788(int param_1,uint param_2,uint param_3,uint param_4,uint param_5,uint *param_6)
 
@@ -45,7 +45,7 @@ LAB_0c0b087c:
           if (param_3 <= 0x10 - uVar1) {
             uVar4 = param_3;
           }
-          iVar2 = func_0x0c0b0cf4(param_1,&uStack_30,uVar1,uVar4,param_2,param_4);
+          iVar2 = FUN_0c0b0cf4(param_1,&uStack_30,uVar1,uVar4,param_2,param_4);
           if (iVar2 != 0) {
             return iVar2;
           }
@@ -69,7 +69,7 @@ LAB_0c0b087c:
           iVar3 = iVar2 - param_3;
           if (param_3 < 0x10) break;
           lv_img_decoder_built_in_line_true_color(param_1 + 0x168,iVar3);
-          iVar3 = func_0x0c0b0cf4(param_1,&uStack_30,0,0x10,extraout_r1,iVar7);
+          iVar3 = FUN_0c0b0cf4(param_1,&uStack_30,0,0x10,extraout_r1,iVar7);
           if (iVar3 != 0) {
             return iVar3;
           }
@@ -78,7 +78,7 @@ LAB_0c0b087c:
         }
         if (param_3 != 0) {
           lv_img_decoder_built_in_line_true_color(param_1 + 0x168,iVar3);
-          iVar2 = func_0x0c0b0cf4(param_1,&uStack_30,0,param_3,extraout_r1_00,iVar7);
+          iVar2 = FUN_0c0b0cf4(param_1,&uStack_30,0,param_3,extraout_r1_00,iVar7);
           if (iVar2 != 0) {
             return iVar2;
           }

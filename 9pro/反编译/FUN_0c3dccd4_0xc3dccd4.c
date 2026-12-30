@@ -1,4 +1,4 @@
-//  @ 0xc3dccd4  (thumb)
+// FUN_0c3dccd4 @ 0xc3dccd4  (thumb)
 
 void FUN_0c3dccd4(void)
 
@@ -7,7 +7,7 @@ void FUN_0c3dccd4(void)
   undefined4 *puVar1;
   uint uVar2;
   
-  func_0x0c09996e();
+  FUN_0c09996e();
   if (uRam200d6e04 != 0) {
     uVar2 = 0;
     while( true ) {
@@ -19,9 +19,9 @@ void FUN_0c3dccd4(void)
     uRam200cb740 = 4;
     uRam200cb75c = (undefined1)uRam200d6e04;
     iRam200cb758 = iRam200d6e00;
-    func_0x0c3b466c(0x1d,0x200cb740,1);
+    bg_img_opa(0x1d,0x200cb740,1);
     if (iRam200d6e00 != 0) {
-      func_0x0c1d8498();
+      FUN_0c1d8498();
     }
     iRam200d6e00 = 0;
     uRam200d6e04 = 0;

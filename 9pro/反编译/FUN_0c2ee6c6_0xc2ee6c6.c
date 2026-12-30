@@ -1,4 +1,4 @@
-//  @ 0xc2ee6c6  (thumb)
+// FUN_0c2ee6c6 @ 0xc2ee6c6  (thumb)
 
 undefined4 FUN_0c2ee6c6(int param_1,int param_2,uint *param_3,uint param_4)
 
@@ -7,7 +7,7 @@ undefined4 FUN_0c2ee6c6(int param_1,int param_2,uint *param_3,uint param_4)
   uint uVar2;
   undefined4 uVar3;
   
-  func_0x0c46a920();
+  FUN_0c46a920();
   if (param_2 == 0x1c) {
     if ((param_3 == (uint *)0x0) || (param_4 == 0)) {
 LAB_0c2ee722:
@@ -44,7 +44,7 @@ LAB_0c2ee722:
   }
   uVar3 = 0;
 LAB_0c2ee6e8:
-  func_0x0c2f76e4();
+  FUN_0c2f76e4();
   return uVar3;
 }
 

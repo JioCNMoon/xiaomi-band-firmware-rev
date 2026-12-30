@@ -10,7 +10,7 @@ uint goto_sport_page(int param_1,int param_2,undefined4 param_3,undefined4 param
   undefined4 uVar5;
   undefined4 uVar6;
   
-  iVar1 = create_row_to_list(param_1,0x29,param_3,param_4,param_4);
+  iVar1 = FUN_0c15761c(param_1,0x29,param_3,param_4,param_4);
   if (iVar1 == 0) {
     return 0;
   }
@@ -18,7 +18,7 @@ uint goto_sport_page(int param_1,int param_2,undefined4 param_3,undefined4 param
   uVar4 = *(undefined4 *)(param_1 + 0x18);
   uVar6 = *(undefined4 *)(param_1 + 4);
   uVar3 = *(undefined4 *)(param_1 + 0x30);
-  iVar1 = on_create(param_1);
+  iVar1 = FUN_0c157794(param_1);
   if (iVar1 != 0) {
     uVar2 = 0xffffffff;
     goto LAB_0c1609b2;
@@ -43,7 +43,7 @@ LAB_0c1609b2:
   *(undefined4 *)(param_1 + 8) = uVar5;
   *(undefined4 *)(param_1 + 0x38) = uVar4;
   *(undefined4 *)(param_1 + 0x30) = uVar3;
-  iVar1 = on_create(param_1);
+  iVar1 = FUN_0c157794(param_1);
   if (iVar1 != 0) {
     uVar2 = 0xffffffff;
   }

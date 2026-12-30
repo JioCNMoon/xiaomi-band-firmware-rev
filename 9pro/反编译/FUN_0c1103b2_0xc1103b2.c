@@ -1,4 +1,4 @@
-//  @ 0xc1103b2  (thumb)
+// FUN_0c1103b2 @ 0xc1103b2  (thumb)
 
 char FUN_0c1103b2(undefined4 param_1,undefined4 param_2,undefined2 param_3)
 
@@ -15,7 +15,7 @@ char FUN_0c1103b2(undefined4 param_1,undefined4 param_2,undefined2 param_3)
   else {
     *puVar1 = 0x50f;
     puVar1[4] = 0xf3;
-    func_0x0c1166b8();
+    FUN_0c1166b8();
     iVar2 = FUN_0c110210(uRam200bb7f8,4000);
     if (iVar2 == 0) {
       cVar3 = cRam200bbc30;
@@ -26,7 +26,7 @@ char FUN_0c1103b2(undefined4 param_1,undefined4 param_2,undefined2 param_3)
     else {
       cVar3 = '\x03';
     }
-    func_0x0c06b0e8(3,0x2c64d3c2,cVar3);
+    FUN_0c06b0e8(3,0x2c64d3c2,cVar3);
   }
   return cVar3;
 }

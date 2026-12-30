@@ -1,4 +1,4 @@
-//  @ 0xc11278c  (thumb)
+// FUN_0c11278c @ 0xc11278c  (thumb)
 
 ushort FUN_0c11278c(void)
 
@@ -12,7 +12,7 @@ ushort FUN_0c11278c(void)
   if (cRam200bbce5 == '\x01') {
     return 0;
   }
-  iVar2 = func_0x0c454bb0(&uStack_1c);
+  iVar2 = FUN_0c454bb0(&uStack_1c);
   iVar3 = iRam200bbd08;
   if (iVar2 != 0) {
     return 0xff;

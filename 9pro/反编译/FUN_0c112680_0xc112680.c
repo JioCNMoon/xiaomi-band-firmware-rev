@@ -1,4 +1,4 @@
-//  @ 0xc112680  (thumb)
+// FUN_0c112680 @ 0xc112680  (thumb)
 
 ushort FUN_0c112680(void)
 
@@ -20,7 +20,7 @@ ushort FUN_0c112680(void)
     cRam200bbce6 = 0;
     return 0;
   }
-  iVar2 = func_0x0c454bb0(&uStack_1c);
+  iVar2 = FUN_0c454bb0(&uStack_1c);
   iVar3 = iRam200bbd08;
   if (iVar2 != 0) {
     return 0xff;

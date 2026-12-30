@@ -1,4 +1,4 @@
-//  @ 0xc33153c  (thumb)
+// FUN_0c33153c @ 0xc33153c  (thumb)
 
 void FUN_0c33153c(int param_1,undefined4 param_2,byte *param_3,undefined4 param_4)
 
@@ -23,7 +23,7 @@ LAB_0c33154c:
   }
   func_0x0c4349f0(*piRam200d5350 + 0x14,param_3,8,piRam200d5350,param_4);
 LAB_0c331572:
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

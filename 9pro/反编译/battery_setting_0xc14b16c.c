@@ -11,7 +11,7 @@ void battery_setting(undefined4 param_1,undefined4 param_2,undefined4 param_3,un
   int iVar4;
   undefined8 uVar5;
   
-  uVar5 = func_0x0c152346(param_3,param_4,0xf);
+  uVar5 = FUN_0c152346(param_3,param_4,0xf);
   uVar2 = (undefined4)((ulonglong)uVar5 >> 0x20);
   iVar1 = (int)uVar5;
   if (iVar1 != 0) {

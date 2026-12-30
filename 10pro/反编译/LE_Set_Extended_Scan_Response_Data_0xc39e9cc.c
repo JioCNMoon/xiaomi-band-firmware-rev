@@ -1,4 +1,4 @@
-// LE_Set_Extended_Scan_Response_Data @ 0xc39e9cc  (FUN_0c3a2658)
+// LE_Set_Extended_Scan_Response_Data @ 0xc39e9cc  (thumb)
 
 void LE_Set_Extended_Scan_Response_Data(int param_1)
 
@@ -18,7 +18,7 @@ void LE_Set_Extended_Scan_Response_Data(int param_1)
   uStack_d4 = uRam200ce7e0;
   uStack_d0 = uRam200ce7e4;
   uStack_cc = uRam200ce7e8;
-  func_0x0c2297a0(*(undefined4 *)(param_1 + 0x20),auStack_e0,uRam2cd11308);
+  FUN_0c2297a0(*(undefined4 *)(param_1 + 0x20),auStack_e0,uRam2cd11308);
   return;
 }
 

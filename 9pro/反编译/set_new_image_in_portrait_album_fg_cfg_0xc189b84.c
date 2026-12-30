@@ -12,7 +12,7 @@ undefined4 set_new_image_in_portrait_album_fg_cfg(int param_1,int param_2,int pa
   
   if (param_4 == param_3) {
     puVar6 = *(undefined4 **)(param_2 + 4);
-    on_destroy(param_1,*puVar6);
+    FUN_0c189b00(param_1,*puVar6);
     *(undefined4 *)(param_1 + 0x4c) = *puVar6;
     uVar1 = *(ushort *)(puVar6 + 1);
     *(char *)(param_1 + 0x6c) = (char)uVar1;
@@ -50,7 +50,7 @@ undefined4 set_new_image_in_portrait_album_fg_cfg(int param_1,int param_2,int pa
       return 0;
     }
     puVar6 = *(undefined4 **)(param_2 + 4);
-    on_destroy(param_1,*puVar6);
+    FUN_0c189b00(param_1,*puVar6);
     *(undefined4 *)(param_1 + 0x4c) = *puVar6;
     iVar3 = puVar6[1];
     *(char *)(param_1 + 0x6c) = (char)iVar3;
@@ -83,7 +83,7 @@ undefined4 set_new_image_in_portrait_album_fg_cfg(int param_1,int param_2,int pa
     *(undefined2 *)(param_1 + 0x78) = *(undefined2 *)(puVar6 + 7);
     *(undefined2 *)(param_1 + 0x7a) = *(undefined2 *)((int)puVar6 + 0x1e);
   }
-  func_0x0c06b0e8(6,0x2c6716cc,0x2c6710f8);
+  FUN_0c06b0e8(6,0x2c6716cc,0x2c6710f8);
   *(undefined1 *)(param_1 + 0x52) = 1;
   return 1;
 }

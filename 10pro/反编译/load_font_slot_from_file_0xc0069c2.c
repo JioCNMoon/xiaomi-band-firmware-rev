@@ -1,4 +1,4 @@
-// load_font_slot_from_file @ 0xc0069c2  (FUN_0c3a2658)
+// load_font_slot_from_file @ 0xc0069c2  (thumb)
 
 undefined4 load_font_slot_from_file(int param_1,undefined4 param_2,uint param_3)
 

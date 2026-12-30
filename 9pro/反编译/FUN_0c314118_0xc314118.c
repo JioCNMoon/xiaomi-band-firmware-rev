@@ -1,4 +1,4 @@
-//  @ 0xc314118  (thumb)
+// FUN_0c314118 @ 0xc314118  (thumb)
 
 void FUN_0c314118(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -36,7 +36,7 @@ LAB_0c31412c:
       iVar1 = *(int *)(iVar2 + 4);
       if (iVar1 == iVar4) goto LAB_0c31412c;
     }
-    func_0x0c46a6f2(*piRam200d4e84 + 8,iVar4,iVar1,0,param_4);
+    FUN_0c46a6f2(*piRam200d4e84 + 8,iVar4,iVar1,0,param_4);
     FUN_0c3140d8(iVar4);
   } while( true );
 }

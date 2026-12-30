@@ -1,4 +1,4 @@
-//  @ 0xc4bf724  (thumb)
+// FUN_0c4bf724 @ 0xc4bf724  (thumb)
 
 undefined4 FUN_0c4bf724(undefined4 param_1,undefined4 *param_2,int param_3,float *param_4)
 
@@ -14,7 +14,7 @@ undefined4 FUN_0c4bf724(undefined4 param_1,undefined4 *param_2,int param_3,float
     iRam200edc88 = 1;
     iRam200edc8c = 0;
   }
-  iVar2 = func_0x0c0653c0();
+  iVar2 = FUN_0c0653c0();
   if (iRam200edc90 == 0) {
     if (param_4 == (float *)0x0) {
       iRam200edc88 = 99;
@@ -41,9 +41,9 @@ LAB_0c4bf79c:
        -1 < (int)((uint)(fVar6 < 1.0) << 0x1f))) {
       fRam200aee0c = fVar6;
     }
-    iVar2 = func_0x0c4bf6e4(param_1);
+    iVar2 = FUN_0c4bf6e4(param_1);
     if (iVar2 == -1) {
-      iVar2 = func_0x0c4bf6ac();
+      iVar2 = FUN_0c4bf6ac();
     }
     iVar4 = 20000;
     if (20000 < param_3) {

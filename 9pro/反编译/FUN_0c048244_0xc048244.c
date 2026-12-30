@@ -1,4 +1,4 @@
-//  @ 0xc048244  (thumb)
+// FUN_0c048244 @ 0xc048244  (thumb)
 
 code * FUN_0c048244(int *param_1)
 
@@ -16,7 +16,7 @@ code * FUN_0c048244(int *param_1)
   piVar5 = *(int **)(param_1[4] + 0x1c);
   piVar6 = piVar5 + 0x13;
   iVar7 = *piVar5;
-  func_0x0c069e40(piVar6);
+  FUN_0c069e40(piVar6);
   pcVar3 = *(code **)(*(int *)(iVar7 + 0xc) + 4);
   if ((pcVar3 == (code *)0x0) || (pcVar3 = (code *)(*pcVar3)(iVar7,param_1), -1 < (int)pcVar3)) {
     if ((*param_1 << 0x1f < 0) &&
@@ -40,12 +40,12 @@ code * FUN_0c048244(int *param_1)
     app_interconnection_write(param_1,piVar5,piVar4,0xffffffff);
     FUN_0c043398(param_1,piVar5,piVar4,0xffffffff);
     FUN_0c03bfe0(piVar4 + 4);
-    func_0x0c45b670(piVar5);
-    func_0x0c069ed4(piVar6);
-    func_0x0c0707a4(piVar4);
+    FUN_0c45b670(piVar5);
+    FUN_0c069ed4(piVar6);
+    FUN_0c0707a4(piVar4);
   }
   else {
-    func_0x0c069ed4(piVar6);
+    FUN_0c069ed4(piVar6);
   }
   return pcVar3;
 }

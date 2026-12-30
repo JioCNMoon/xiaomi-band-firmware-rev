@@ -1,4 +1,4 @@
-//  @ 0xc3c91a8  (thumb)
+// FUN_0c3c91a8 @ 0xc3c91a8  (thumb)
 
 void FUN_0c3c91a8(void)
 
@@ -28,7 +28,7 @@ void FUN_0c3c91a8(void)
     *(undefined4 *)(unaff_r7 + 0x3c) = 0xff;
     sVar1 = 0;
     *(undefined4 *)(unaff_r7 + 0x44) = 0x1500000;
-    iVar2 = func_0x0c1baf34();
+    iVar2 = watch_stress();
     bVar3 = iVar2 == 1;
     if (bVar3) {
       sVar1 = *(short *)(unaff_r7 + 0x46);
@@ -48,7 +48,7 @@ void FUN_0c3c91a8(void)
     iVar2 = unaff_r4 + 0x9c;
   }
   *(undefined **)(iVar2 + 8) = &UNK_0c4471b9;
-  func_0x0c1be9dc();
+  FUN_0c1be9dc();
   FUN_0c3c8e04();
   return;
 }

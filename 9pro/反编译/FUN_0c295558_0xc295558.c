@@ -1,13 +1,13 @@
-//  @ 0xc295558  (thumb)
+// FUN_0c295558 @ 0xc295558  (thumb)
 
 void FUN_0c295558(void)
 
 {
-  func_0x0c1bc8b8();
-  func_0x0c2eee14();
-  func_0x0c1e3e08();
-  func_0x0c1bc8b8();
-  func_0x0c1f0008();
+  watch_sport_swim_outdoor();
+  FUN_0c2eee14();
+  vibrate_custom_timer_cb();
+  watch_sport_swim_outdoor();
+  FUN_0c1f0008();
   return;
 }
 

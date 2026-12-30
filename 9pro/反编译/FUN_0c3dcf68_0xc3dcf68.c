@@ -1,4 +1,4 @@
-//  @ 0xc3dcf68  (thumb)
+// FUN_0c3dcf68 @ 0xc3dcf68  (thumb)
 
 void FUN_0c3dcf68(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 
@@ -12,7 +12,7 @@ void FUN_0c3dcf68(int param_1,uint param_2,undefined4 param_3,undefined4 param_4
   uVar1 = FUN_0c3dcf20();
   if (uVar1 != param_2) {
     if (param_1 == 0) {
-      func_0x0c06b0e8(3,0x2c755414,0x2c6eb22e,0x2c75900a);
+      FUN_0c06b0e8(3,0x2c755414,0x2c6eb22e,0x2c75900a);
     }
     else {
       for (piVar5 = piRam200d165c; piVar5 != (int *)0x0;

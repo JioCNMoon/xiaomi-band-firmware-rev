@@ -1,4 +1,4 @@
-//  @ 0xc2ceeb4  (thumb)
+// FUN_0c2ceeb4 @ 0xc2ceeb4  (thumb)
 
 undefined4 FUN_0c2ceeb4(undefined4 param_1,int param_2)
 
@@ -10,7 +10,7 @@ undefined4 FUN_0c2ceeb4(undefined4 param_1,int param_2)
   short *unaff_r5;
   
   if (*(int *)(param_2 + 0x10) == 0) {
-    func_0x0c06b0e8(6,0x2c6de15e,0x2c68b3f7,0x2c6e10fe);
+    FUN_0c06b0e8(6,0x2c6de15e,0x2c68b3f7,0x2c6e10fe);
   }
   else {
     iVar1 = func_0x0c434c78();

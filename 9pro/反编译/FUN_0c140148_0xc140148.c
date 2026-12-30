@@ -1,4 +1,4 @@
-//  @ 0xc140148  (thumb)
+// FUN_0c140148 @ 0xc140148  (thumb)
 
 void FUN_0c140148(byte *param_1)
 
@@ -19,22 +19,22 @@ void FUN_0c140148(byte *param_1)
     if (uVar3 == 0) {
 LAB_0c1401b2:
       *pbVar4 = 0;
-      func_0x0c070790(*unaff_r8);
+      FUN_0c070790(*unaff_r8);
       *unaff_r8 = unaff_r9;
       if (uVar3 != 0) {
-        func_0x0c070790(*unaff_r6);
+        FUN_0c070790(*unaff_r6);
         *unaff_r6 = uVar3;
       }
       return;
     }
-    iVar2 = func_0x0c0667be(unaff_r5,0x2c6580d5);
+    iVar2 = FUN_0c0667be(unaff_r5,0x2c6580d5);
     pbVar5 = unaff_r5 + iVar2;
-    func_0x0c0675c0(param_1,unaff_r5,iVar2);
+    FUN_0c0675c0(param_1,unaff_r5,iVar2);
     pbVar4 = param_1 + iVar2;
     if (*pbVar5 == 0x3a) {
       uVar3 = (uint)pbVar5[1];
       if (uVar3 != 0) {
-        uVar3 = func_0x0c06756c(pbVar5 + 1);
+        uVar3 = FUN_0c06756c(pbVar5 + 1);
       }
       goto LAB_0c1401b2;
     }

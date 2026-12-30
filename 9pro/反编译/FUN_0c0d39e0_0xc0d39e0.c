@@ -1,4 +1,4 @@
-//  @ 0xc0d39e0  (thumb)
+// FUN_0c0d39e0 @ 0xc0d39e0  (thumb)
 
 int FUN_0c0d39e0(int param_1)
 
@@ -17,12 +17,12 @@ int FUN_0c0d39e0(int param_1)
   else {
     uStack_28 = 0;
     auStack_24[0] = 0;
-    func_0x0c0674b4(param_1,0x2c75ca85,&uStack_28,auStack_24);
+    CURL_SSLVERSION_TLSv1_2(param_1,0x2c75ca85,&uStack_28,auStack_24);
     uVar2 = auStack_24[0];
     uVar1 = uStack_28;
     func_0x0c4349c0(0x200ba2b8,0,0x130);
-    iVar4 = func_0x0c2606c8();
-    func_0x0c06b0e8(4,0x2c63b8ac,0x2c6bf31a,0x2c63c3ab,uVar1,uVar2,iVar4);
+    iVar4 = FUN_0c2606c8();
+    FUN_0c06b0e8(4,0x2c63b8ac,0x2c6bf31a,0x2c63c3ab,uVar1,uVar2,iVar4);
     if (iVar4 == 0) {
       FUN_0c0d2228(0x2c63b8e2);
       return 1;

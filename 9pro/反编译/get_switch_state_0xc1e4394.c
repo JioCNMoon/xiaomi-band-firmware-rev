@@ -20,26 +20,26 @@ void get_switch_state(int param_1,int param_2)
     }
     aiStack_1c[0] = 0;
     while (*(char *)(param_2 + aiStack_1c[0]) != '\0') {
-      func_0x0c1d71dc(param_2,aiStack_1c);
-      uVar2 = func_0x0c1d715c();
+      FUN_0c1d71dc(param_2,aiStack_1c);
+      uVar2 = FUN_0c1d715c();
       add_obj_event(param_1,uVar2);
     }
   }
   if ((*(int *)(param_1 + 0x28) != 0) && (**(char **)(*(int *)(param_1 + 0x24) + 0x24) == '\0')) {
-    func_0x0c1bb38a(param_1);
+    FUN_0c1bb38a(param_1);
   }
   if ((int)((uint)*(byte *)(param_1 + 0x60) << 0x1d) < 0) {
     uVar2 = *(undefined4 *)(param_1 + 0x2c);
     iVar1 = func_0x0c434888(param_2);
-    iVar1 = func_0x0c1d998c(uVar2,iVar1 + 1);
+    iVar1 = FUN_0c1d998c(uVar2,iVar1 + 1);
     *(int *)(param_1 + 0x2c) = iVar1;
     if (iVar1 == 0) {
       return;
     }
-    func_0x0c0669b4(iVar1,param_2);
+    FUN_0c0669b4(iVar1,param_2);
     get_time_state(param_1);
   }
-  func_0x0c1c0ad4(param_1,0x1d,0);
+  FUN_0c1c0ad4(param_1,0x1d,0);
   return;
 }
 

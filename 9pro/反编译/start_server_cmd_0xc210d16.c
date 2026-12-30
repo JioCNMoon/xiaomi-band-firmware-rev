@@ -5,9 +5,9 @@ void start_server_cmd(void)
 {
   int *unaff_r4;
   
-  func_0x0c06b0e8(3);
+  FUN_0c06b0e8(3);
   if ((*(int *)(*unaff_r4 + 0x24) != 0) && (cRam200b9718 == '\x01')) {
-    handle_msg_received();
+    FUN_0c210abc();
   }
   return;
 }

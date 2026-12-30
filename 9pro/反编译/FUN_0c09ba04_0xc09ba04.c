@@ -1,4 +1,4 @@
-//  @ 0xc09ba04  (thumb)
+// FUN_0c09ba04 @ 0xc09ba04  (thumb)
 
 void FUN_0c09ba04(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -22,7 +22,7 @@ void FUN_0c09ba04(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
     iVar1 = *(int *)(iVar2 + 0x220);
     while (uVar4 = CONCAT44(iVar1,param_1), iVar1 != iVar3) {
       if (*(int *)(iVar2 + 0x220) == 0) {
-        uVar4 = func_0x0c064b8a(0x2c624f45,0xfa,0,iVar2,param_4);
+        uVar4 = FUN_0c064b8a(0x2c624f45,0xfa,0,iVar2,param_4);
       }
       iVar2 = (int)((ulonglong)uVar4 >> 0x20);
       param_1 = (int)uVar4;

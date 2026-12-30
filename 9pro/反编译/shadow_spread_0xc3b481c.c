@@ -8,7 +8,7 @@ void shadow_spread(int param_1,uint param_2,uint param_3)
   }
   *(uint *)(param_1 + 0x30) = param_2;
   *(uint *)(param_1 + 0x40) = param_2;
-  func_0x0c1bb38a();
+  FUN_0c1bb38a();
   return;
 }
 

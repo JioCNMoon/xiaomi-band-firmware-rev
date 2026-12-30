@@ -1,15 +1,15 @@
-// sports_control_device @ 0xc5ac9c8  (FUN_0c3a2658)
+// sports_control_device @ 0xc5ac9c8  (thumb)
 
 void sports_control_device(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
   undefined4 *puVar1;
   
-  func_0x0c130d20(6,0x2cbe7d10,0x2cbe6f9c,0x2cd3e80c,param_4);
+  FUN_0c130d20(6,0x2cbe7d10,0x2cbe6f9c,0x2cd3e80c,param_4);
   puVar1 = *(undefined4 **)(param_1 + 0x3c);
-  func_0x0c5b03c8();
+  ExtPict();
   if (puVar1[0xf] != 0) {
-    func_0x0c98151c();
+    FUN_0c98151c();
     puVar1[0xf] = 0;
   }
   check_tv_control();
@@ -31,7 +31,7 @@ void sports_control_device(int param_1,undefined4 param_2,undefined4 param_3,und
   if (puVar1[0x12] != 0) {
     func_0x0c4c8c08();
   }
-  func_0x0c138ff8(puVar1);
+  aod_alarm_cb(puVar1);
   return;
 }
 

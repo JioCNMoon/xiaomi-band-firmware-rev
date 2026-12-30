@@ -1,4 +1,4 @@
-//  @ 0xc119650  (thumb)
+// FUN_0c119650 @ 0xc119650  (thumb)
 
 void FUN_0c119650(undefined4 param_1,char *param_2)
 
@@ -32,11 +32,11 @@ void FUN_0c119650(undefined4 param_1,char *param_2)
         ((acStack_168[0] != '\x03' || ((param_2[0xc] != '\b' && (cRam200bc6fc != 'L')))))) &&
        (cRam200bc710 != '\x01')) {
       cRam200bc710 = 1;
-      func_0x0c45cb5c();
+      FUN_0c45cb5c();
       return;
     }
     cRam200bc710 = 0;
-    func_0x0c44df24(param_2);
+    FUN_0c44df24(param_2);
     return;
   case 0x44:
     if (bRam200bc6b0 == 6) {

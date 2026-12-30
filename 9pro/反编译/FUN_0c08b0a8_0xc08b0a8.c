@@ -1,4 +1,4 @@
-//  @ 0xc08b0a8  (thumb)
+// FUN_0c08b0a8 @ 0xc08b0a8  (thumb)
 
 undefined4
 FUN_0c08b0a8(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
@@ -17,7 +17,7 @@ FUN_0c08b0a8(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined
   iVar1 = FUN_0c08a9b8(puVar3,0x80);
   param_1[0x15] = iVar1;
   if (iVar1 == 0) {
-    func_0x0c4776c8(puVar3);
+    FUN_0c4776c8(puVar3);
     uVar2 = 0xffffffff;
   }
   else {

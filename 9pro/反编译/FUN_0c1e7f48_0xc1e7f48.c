@@ -1,4 +1,4 @@
-//  @ 0xc1e7f48  (thumb)
+// FUN_0c1e7f48 @ 0xc1e7f48  (thumb)
 
 void FUN_0c1e7f48(void)
 
@@ -8,13 +8,13 @@ void FUN_0c1e7f48(void)
   int iStack_c;
   
   iStack_c = 0;
-  iVar1 = func_0x0c4a0520(0,1,&iStack_c);
+  iVar1 = FUN_0c4a0520(0,1,&iStack_c);
   if (iVar1 != 0) {
     uVar2 = FUN_0c1e7ef0();
-    func_0x0c1d97ec(3,0x2c684ff4,0x70f,0x2c6892ed,0x2c685293,iVar1,uVar2);
+    FUN_0c1d97ec(3,0x2c684ff4,0x70f,0x2c6892ed,0x2c685293,iVar1,uVar2);
   }
   if (iStack_c != 0) {
-    func_0x0c4a0380();
+    hal_uart_get_status();
   }
   return;
 }

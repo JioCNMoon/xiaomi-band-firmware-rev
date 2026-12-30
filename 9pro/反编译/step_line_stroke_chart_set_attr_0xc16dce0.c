@@ -44,7 +44,7 @@ longlong step_line_stroke_chart_set_attr
   uVar5 = (uint)((ulonglong)uVar12 >> 0x20);
   if ((int)uVar12 == 0) {
     uVar12 = *param_6;
-    uVar13 = on_create(param_1);
+    uVar13 = FUN_0c16aa6c(param_1);
     uVar5 = (uint)((ulonglong)uVar13 >> 0x20);
     if ((int)uVar13 == 0) {
       if (param_5 < 2) {
@@ -76,7 +76,7 @@ LAB_0c16dd7a:
           if (iVar8 == 6) goto LAB_0c16dd7e;
         }
         else {
-          lVar14 = func_0x0c48607c(uStack_5c,iStack_60);
+          lVar14 = FUN_0c48607c(uStack_5c,iStack_60);
           uVar5 = (uint)((ulonglong)lVar14 >> 0x20);
           if ((uVar5 & 0x7fffffff) < 0x7ff00000 ||
               0x7ff00000 - (uVar5 & 0x7fffffff) < (uint)((int)lVar14 == 0)) {
@@ -87,7 +87,7 @@ LAB_0c16dd7a:
           iVar8 = -0xc;
         }
         uVar10 = (undefined4)lVar14;
-        lVar15 = refresh_ui(param_1,(int)((ulonglong)lVar14 >> 0x20),uVar2,uVar4,uVar10,iVar8);
+        lVar15 = FUN_0c154eb4(param_1,(int)((ulonglong)lVar14 >> 0x20),uVar2,uVar4,uVar10,iVar8);
         iVar9 = (int)((ulonglong)lVar15 >> 0x20);
         uVar3 = (undefined4)lVar15;
         lVar1 = lVar15;
@@ -103,7 +103,7 @@ LAB_0c16dd7a:
         iVar6 = (int)((ulonglong)uVar16 >> 0x20);
         lVar1 = CONCAT44(iVar6,uVar3);
         if (iVar6 == 6) goto LAB_0c16dd7e;
-        uVar16 = on_language_changed(param_1,iVar6,(int)uVar16,iVar6);
+        uVar16 = FUN_0c152500(param_1,iVar6,(int)uVar16,iVar6);
         uVar7 = (undefined4)((ulonglong)uVar16 >> 0x20);
         if ((int)uVar16 != 0) {
           if (param_7 != 0) {

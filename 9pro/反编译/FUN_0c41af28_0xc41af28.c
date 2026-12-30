@@ -1,4 +1,4 @@
-//  @ 0xc41af28  (thumb)
+// FUN_0c41af28 @ 0xc41af28  (thumb)
 
 undefined4 FUN_0c41af28(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -35,8 +35,8 @@ undefined4 FUN_0c41af28(int param_1,undefined4 param_2,undefined4 param_3,undefi
   fVar8 = (float)FUN_0c417534(puVar4,0,0xffffffff);
   fVar9 = (float)FUN_0c417534(puVar4,1,1);
   fVar10 = (float)FUN_0c417534(puVar4,2,0xffffffff);
-  fVar11 = (float)func_0x0c3f0d58(puVar4 + 0x3e,9);
-  fVar12 = (float)func_0x0c3f0d84(puVar4 + 0x3e,9);
+  fVar11 = (float)FUN_0c3f0d58(puVar4 + 0x3e,9);
+  fVar12 = (float)FUN_0c3f0d84(puVar4 + 0x3e,9);
   if (fVar9 == 0.0 || fVar9 < 0.0 != NAN(fVar9)) {
     if (fVar9 <= -0.6) goto LAB_0c41b0a4;
 LAB_0c41afca:
@@ -94,10 +94,10 @@ LAB_0c41b11c:
 LAB_0c41b124:
     uVar5 = 0xff;
   }
-  func_0x0c486028(fVar10);
-  func_0x0c486028(fVar9);
-  func_0x0c486028(fVar8);
-  func_0x0c18b3e0(2,0x2c76a369,0x2c76a3f2,0x49,0x2c76a369);
+  FUN_0c486028(fVar10);
+  FUN_0c486028(fVar9);
+  FUN_0c486028(fVar8);
+  city_list_create(2,0x2c76a369,0x2c76a3f2,0x49,0x2c76a369);
   *(undefined1 *)((int)puVar4 + 0xb1) = uVar5;
   uVar3 = extraout_r1_00;
 LAB_0c41b07c:

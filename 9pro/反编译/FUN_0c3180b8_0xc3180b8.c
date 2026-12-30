@@ -1,4 +1,4 @@
-//  @ 0xc3180b8  (thumb)
+// FUN_0c3180b8 @ 0xc3180b8  (thumb)
 
 void FUN_0c3180b8(undefined4 *param_1,undefined4 param_2,char *param_3)
 
@@ -14,7 +14,7 @@ void FUN_0c3180b8(undefined4 *param_1,undefined4 param_2,char *param_3)
     if (cVar2 == '\0') {
       cVar2 = '\x01';
     }
-    iVar1 = func_0x0c46a3ee(uVar3,cVar2);
+    iVar1 = pan_display(uVar3,cVar2);
   } while (iVar1 != 0);
   *(char *)(param_1 + 10) = cVar2;
   *param_3 = cVar2;

@@ -1,4 +1,4 @@
-//  @ 0xc03df64  (thumb)
+// FUN_0c03df64 @ 0xc03df64  (thumb)
 
 undefined4 FUN_0c03df64(void)
 
@@ -7,7 +7,7 @@ undefined4 FUN_0c03df64(void)
   
   pcVar1 = pcRam200af874;
   if (pcRam200af874 == (code *)0x0) {
-    func_0x0c064b8a(0x2c5d9187,0xc3);
+    FUN_0c064b8a(0x2c5d9187,0xc3);
   }
   (*pcVar1)(0x2c5da480,uRam200af870);
   return 0;

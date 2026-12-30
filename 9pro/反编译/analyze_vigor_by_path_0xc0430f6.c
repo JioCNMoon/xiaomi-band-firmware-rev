@@ -20,7 +20,7 @@ void analyze_vigor_by_path(int param_1,undefined4 param_2)
     if (bVar1) {
       setBasePriority(0x80);
     }
-    func_0x0c2fa58c(iVar2,1,param_2);
+    FUN_0c2fa58c(iVar2,1,param_2);
     bVar1 = (bool)isCurrentModePrivileged();
     if (bVar1) {
       setBasePriority((uint)bVar3);

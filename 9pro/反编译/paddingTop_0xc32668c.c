@@ -32,9 +32,9 @@ void paddingTop(void)
   
   do {
     if (in_r3 != 4) goto LAB_0c326642;
-    iVar5 = func_0x0c06674e(unaff_r10 + 1,0x2c6f7ffc,0xc);
-    if (((iVar5 == 0) && (iVar5 = func_0x0c06674e((int)unaff_r10 + 0x12,0x2c6f800a,2), iVar5 == 0))
-       && (uVar14 = unaff_r8, *(ushort *)(unaff_r10 + 4) == unaff_r6)) goto LAB_0c326646;
+    iVar5 = FUN_0c06674e(unaff_r10 + 1,0x2c6f7ffc,0xc);
+    if (((iVar5 == 0) && (iVar5 = FUN_0c06674e((int)unaff_r10 + 0x12,0x2c6f800a,2), iVar5 == 0)) &&
+       (uVar14 = unaff_r8, *(ushort *)(unaff_r10 + 4) == unaff_r6)) goto LAB_0c326646;
     unaff_r10 = unaff_r10 + 8;
 LAB_0c32663e:
     if (unaff_r5 <= unaff_r10) {
@@ -65,8 +65,8 @@ LAB_0c3266e6:
       unaff_r7[5] = puVar8;
       if (*(undefined4 **)(unaff_r7[6] + 4) <= unaff_r9) {
         *(ushort *)(unaff_r7[7] + 0xe) = *(ushort *)(unaff_r7[7] + 0xe) | 0x40;
-        func_0x0c426814(unaff_r7[1]);
-        func_0x0c070790(unaff_r7[6]);
+        trial_stop(unaff_r7[1]);
+        FUN_0c070790(unaff_r7[6]);
         return;
       }
       bVar1 = *(byte *)(puVar15 + 0xd);
@@ -92,10 +92,10 @@ LAB_0c3266e6:
         bVar13 = 1;
       }
       *unaff_r7 = puVar15 + 9;
-      iVar5 = func_0x0c06674e(puVar15 + 9,0x2c6f7ffc,0xc);
+      iVar5 = FUN_0c06674e(puVar15 + 9,0x2c6f7ffc,0xc);
       uVar9 = *unaff_r7;
       if (iVar5 == 0) {
-        iVar5 = func_0x0c06674e((int)puVar15 + 0x32,0x2c6f800a,2);
+        iVar5 = FUN_0c06674e((int)puVar15 + 0x32,0x2c6f800a,2);
         uVar9 = *unaff_r7;
         uVar12 = 0;
         if (iVar5 == 0) {
@@ -130,7 +130,7 @@ LAB_0c3266e6:
           uVar16 = (uint)((ulonglong)uVar17 >> 0x20);
           uVar9 = *unaff_r7;
           if ((uint)uVar17 < 0x80) {
-            iVar5 = func_0x0c30e954(0x14);
+            iVar5 = FUN_0c30e954(0x14);
             *(char *)(iVar5 + 0x10) = (char)uVar17;
             FUN_0c321220();
             uVar9 = *unaff_r7;

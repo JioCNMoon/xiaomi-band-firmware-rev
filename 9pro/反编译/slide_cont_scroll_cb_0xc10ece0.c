@@ -5,12 +5,12 @@ undefined1 * slide_cont_scroll_cb(uint param_1)
 {
   undefined1 *puVar1;
   
-  puVar1 = (undefined1 *)on_cpevent_changed();
+  puVar1 = (undefined1 *)FUN_0c10eca8();
   if (puVar1 != (undefined1 *)0x0) {
     if (0x6f < param_1) {
       return puVar1;
     }
-    func_0x0c4765d0(param_1);
+    FUN_0c4765d0(param_1);
   }
   if (cRam200bc598 == '\0') {
     puVar1 = (undefined1 *)0x200bc598;

@@ -1,4 +1,4 @@
-//  @ 0xc4b2d70  (thumb)
+// FUN_0c4b2d70 @ 0xc4b2d70  (thumb)
 
 bool FUN_0c4b2d70(float *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
                  undefined2 param_5,undefined2 param_6,undefined1 param_7)

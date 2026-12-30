@@ -8,7 +8,7 @@ void screen_lock_state_monitor_init(undefined4 param_1,int param_2,undefined4 pa
   
   func_0x0c4349f0(auStack_118,param_1,param_2);
   auStack_118[param_2] = 0;
-  func_0x0c065a9c(auStack_118,auStack_11c,param_3);
+  FUN_0c065a9c(auStack_118,auStack_11c,param_3);
   return;
 }
 

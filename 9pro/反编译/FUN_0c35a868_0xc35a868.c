@@ -1,4 +1,4 @@
-//  @ 0xc35a868  (thumb)
+// FUN_0c35a868 @ 0xc35a868  (thumb)
 
 ulonglong FUN_0c35a868(void)
 
@@ -12,26 +12,26 @@ ulonglong FUN_0c35a868(void)
   ulonglong uVar4;
   
   uVar4 = CONCAT44(unaff_r6,unaff_r5);
-  uVar1 = func_0x0c35c2f8();
+  uVar1 = FUN_0c35c2f8();
   uVar2 = func_0x0c434888();
-  func_0x0c0781a8(unaff_r7 + 0x14,uVar1,uVar2);
+  FUN_0c0781a8(unaff_r7 + 0x14,uVar1,uVar2);
   uVar1 = FUN_0c354edc(0x200d5994,unaff_r7 + 0x14);
   *(undefined4 *)(unaff_r7 + 0xc) = uVar1;
-  func_0x0c0761d8(unaff_r7 + 0x14);
+  FUN_0c0761d8(unaff_r7 + 0x14);
   iVar3 = *(int *)(unaff_r7 + 0xc);
   if (iVar3 != 0) {
     iVar3 = 1;
   }
   *(int *)(unaff_r7 + 0xc) = iVar3;
-  func_0x0c14c12c();
-  func_0x0c35baf8();
+  FUN_0c14c12c();
+  FUN_0c35baf8();
   if (*(int *)(unaff_r7 + 0xc) != 0) {
-    func_0x0c35baf8();
+    FUN_0c35baf8();
     uVar4 = funcScrollTo();
     if (0xfffffff4ffffffff < uVar4) {
       *(int *)uVar4 = *(int *)uVar4 + 1;
     }
-    func_0x0c155c18();
+    win_state_event_handler();
   }
   return uVar4;
 }

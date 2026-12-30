@@ -19,7 +19,7 @@ void get_local_device_class(int param_1)
                          *(short *)(iVar1 + 0x14) +
                          ((short)((*(short *)(iVar1 + 0x18) + 1) - *(short *)(iVar1 + 0x14)) >> 1));
     if ((*(byte *)(param_1 + 8) & 0x7f) == 7) {
-      func_0x0c45fde8(puVar2);
+      FUN_0c45fde8(puVar2);
       uRam200cac00 = *puVar2;
       uRam200cac04 = puVar2[1];
       uRam200cac60 = 0;
@@ -28,7 +28,7 @@ void get_local_device_class(int param_1)
       uStack_36 = 0x26;
       puStack_28 = &UNK_0c43b139;
       puStack_1c = &UNK_0c43b1dd;
-      func_0x0c3ca7b4(auStack_3c);
+      FUN_0c3ca7b4(auStack_3c);
       (**(code **)(iRam200a1d40 + 0x2c))(0x100000,uStack_40);
     }
   }

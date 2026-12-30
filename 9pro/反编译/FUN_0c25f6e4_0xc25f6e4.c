@@ -1,4 +1,4 @@
-//  @ 0xc25f6e4  (thumb)
+// FUN_0c25f6e4 @ 0xc25f6e4  (thumb)
 
 undefined8 FUN_0c25f6e4(byte *param_1,undefined4 param_2)
 

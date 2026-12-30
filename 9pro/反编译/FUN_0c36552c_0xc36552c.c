@@ -1,4 +1,4 @@
-//  @ 0xc36552c  (thumb)
+// FUN_0c36552c @ 0xc36552c  (thumb)
 
 uint FUN_0c36552c(undefined4 param_1,int param_2)
 
@@ -23,7 +23,7 @@ uint FUN_0c36552c(undefined4 param_1,int param_2)
   iStack_114 = param_2;
   if (param_2 == 0) {
     FUN_0c35e5e0(3,0x2c6aaf8d,0x2c711ec6,0x48c,0x2c711f11,0x2c711ed7,0x2c5e8ede,0x2c70d6eb);
-    func_0x0c064b8a(0x2c71199a,0x48c,0);
+    FUN_0c064b8a(0x2c71199a,0x48c,0);
     iStack_114 = extraout_r1;
   }
   iStack_11c = 0;
@@ -34,10 +34,10 @@ uint FUN_0c36552c(undefined4 param_1,int param_2)
   iStack_90 = 0;
   iStack_7c = 0;
   iStack_120 = 0;
-  func_0x0c09cea0(auStack_58);
+  FUN_0c09cea0(auStack_58);
   iVar1 = iStack_118;
   iVar4 = iStack_11c;
-  func_0x0c09986c(auStack_148);
+  FUN_0c09986c(auStack_148);
   if (iVar4 == 0) {
     iStack_118 = iVar4;
     uStack_144 = 6;
@@ -50,9 +50,9 @@ uint FUN_0c36552c(undefined4 param_1,int param_2)
     iStack_11c = iVar4;
     if (iVar1 != 0) {
       iStack_118 = iVar1;
-      func_0x0c09cea0(auStack_58);
+      FUN_0c09cea0(auStack_58);
     }
-    func_0x0c09986c(auStack_148);
+    FUN_0c09986c(auStack_148);
     uVar2 = FUN_0c3650c4(param_1,param_2,0,&UNK_0c3e5a51);
     if (uVar2 != 0) {
       uStack_144 = 6;
@@ -64,21 +64,21 @@ uint FUN_0c36552c(undefined4 param_1,int param_2)
       iStack_7c = 0;
       iStack_120 = 0;
       iStack_114 = param_2;
-      func_0x0c09cea0(auStack_58);
+      FUN_0c09cea0(auStack_58);
       iVar4 = iStack_11c;
-      func_0x0c09986c(auStack_148);
+      FUN_0c09986c(auStack_148);
       if (iVar4 == 0) {
         return uVar2;
       }
-      uVar3 = func_0x0c090b8c(iVar4);
+      uVar3 = FUN_0c090b8c(iVar4);
       FUN_0c35e5e0(3,0x2c711f30,0x2c711ec6,0x499,0x2c711ec6,iVar4,uVar3);
     }
   }
   else if (iVar4 == -0x14) {
-    iVar4 = func_0x0c09d700(0,auStack_148,param_2,0);
-    func_0x0c09986c(auStack_148);
+    iVar4 = FUN_0c09d700(0,auStack_148,param_2,0);
+    FUN_0c09986c(auStack_148);
     if (iVar4 != 0) {
-      uVar3 = func_0x0c090b8c(iVar4);
+      uVar3 = FUN_0c090b8c(iVar4);
       FUN_0c35e5e0(3,0x2c711f60,0x2c711ec6,0x4a3,0x2c711ec6,iVar4,uVar3);
     }
     return (uint)(iVar4 == 0);

@@ -1,4 +1,4 @@
-//  @ 0xc1c26e4  (thumb)
+// FUN_0c1c26e4 @ 0xc1c26e4  (thumb)
 
 void FUN_0c1c26e4(int param_1,undefined4 param_2)
 
@@ -9,7 +9,7 @@ void FUN_0c1c26e4(int param_1,undefined4 param_2)
   
   if ((*(int *)(param_1 + 8) == 0) || ((*(byte *)(*(int *)(param_1 + 8) + 0x18) & 0x30) == 0)) {
     iVar1 = FUN_0c1bbd02(param_1);
-    iVar2 = delay_btn_event_cb(param_1);
+    iVar2 = FUN_0c1c1d68(param_1);
     if ((iVar2 < 0) && (0 < iVar1)) {
       iVar3 = -iVar2;
       if (iVar1 <= -iVar2) {
@@ -20,7 +20,7 @@ void FUN_0c1c26e4(int param_1,undefined4 param_2)
   }
   if ((*(int *)(param_1 + 8) == 0) || ((*(byte *)(*(int *)(param_1 + 8) + 0x18) & 0xc) == 0)) {
     iVar1 = interconnect_state_set(param_1);
-    iVar2 = func_0x0c1c0824(param_1);
+    iVar2 = FUN_0c1c0824(param_1);
     iVar3 = watch_stress(param_1,0);
     if (iVar3 == 1) {
       if (-1 < iVar1) {

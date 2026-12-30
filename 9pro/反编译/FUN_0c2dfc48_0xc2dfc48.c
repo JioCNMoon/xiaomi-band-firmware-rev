@@ -1,4 +1,4 @@
-//  @ 0xc2dfc48  (thumb)
+// FUN_0c2dfc48 @ 0xc2dfc48  (thumb)
 
 void FUN_0c2dfc48(int param_1)
 
@@ -9,15 +9,15 @@ void FUN_0c2dfc48(int param_1)
   iVar2 = *(int *)(param_1 + 0xc);
   uVar1 = *(undefined4 *)(iVar2 * 4 + 0x200d0dbc);
   if ((*(byte *)(param_1 + 8) & 0x7f) == 2) {
-    func_0x0c44f130(uVar1,0x66);
+    FUN_0c44f130(uVar1,0x66);
   }
   else {
-    func_0x0c44f130(uVar1,0);
+    FUN_0c44f130(uVar1,0);
     if (iVar2 < 6) {
       FUN_0c2dfb60(*(undefined1 *)(iVar2 + 0x2c6e8cf2));
     }
     else {
-      func_0x0c06b0e8(4,0x2c6e5bc7,0x2c68b4ac,0x2c6e82d3,iVar2);
+      FUN_0c06b0e8(4,0x2c6e5bc7,0x2c68b4ac,0x2c6e82d3,iVar2);
     }
   }
   return;

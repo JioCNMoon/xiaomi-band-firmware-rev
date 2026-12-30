@@ -1,4 +1,4 @@
-//  @ 0xc299d78  (thumb)
+// FUN_0c299d78 @ 0xc299d78  (thumb)
 
 void FUN_0c299d78(void)
 
@@ -22,15 +22,15 @@ void FUN_0c299d78(void)
   uVar1 = *unaff_r4;
   unaff_r7[1] = &UNK_0c312879;
   unaff_r7[2] = &UNK_0c314369;
-  func_0x0c3be8d0(uVar1,unaff_r7 + 0x18);
-  func_0x0c3be8d0(*unaff_r4,unaff_r7 + 0x10);
-  func_0x0c3be8d0(*unaff_r4,unaff_r7 + 8);
-  func_0x0c3be8d0(*unaff_r4);
-  func_0x0c3be6bc(*unaff_r4,1);
-  func_0x0c3beb90(*unaff_r4,4);
-  func_0x0c3bf400(*unaff_r4);
+  FUN_0c3be8d0(uVar1,unaff_r7 + 0x18);
+  FUN_0c3be8d0(*unaff_r4,unaff_r7 + 0x10);
+  FUN_0c3be8d0(*unaff_r4,unaff_r7 + 8);
+  FUN_0c3be8d0(*unaff_r4);
+  FUN_0c3be6bc(*unaff_r4,1);
+  FUN_0c3beb90(*unaff_r4,4);
+  lv_calendar(*unaff_r4);
   if (iRam200cecb8 != 0) {
-    func_0x0c3bff20(*unaff_r4,(int)(short)iRam200cecb8);
+    FUN_0c3bff20(*unaff_r4,(int)(short)iRam200cecb8);
   }
   return;
 }

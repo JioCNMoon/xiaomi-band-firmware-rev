@@ -1,4 +1,4 @@
-//  @ 0xc0cb35c  (thumb)
+// FUN_0c0cb35c @ 0xc0cb35c  (thumb)
 
 void FUN_0c0cb35c(int param_1,int param_2,int *param_3)
 
@@ -17,7 +17,7 @@ void FUN_0c0cb35c(int param_1,int param_2,int *param_3)
   }
   iVar2 = *(int *)(param_1 + 0x8c);
   if (*(int *)(param_1 + 0x88) <= iVar2) {
-    uVar4 = func_0x0c4844c6(param_1,1);
+    uVar4 = FUN_0c4844c6(param_1,1);
     param_2 = (int)((ulonglong)uVar4 >> 0x20);
     param_1 = (int)uVar4;
   }

@@ -1,4 +1,4 @@
-//  @ 0xc452b64  (thumb)
+// FUN_0c452b64 @ 0xc452b64  (thumb)
 
 void FUN_0c452b64(int param_1)
 
@@ -8,7 +8,7 @@ void FUN_0c452b64(int param_1)
   uint uVar3;
   uint uVar4;
   
-  func_0x0c477d7a();
+  FUN_0c477d7a();
   *(undefined4 *)(param_1 + 0x2c) = 0;
   if ((*(uint *)(param_1 + 0x30) & 8) != 0) {
     if ((int)((uint)*(byte *)(param_1 + 0x20) << 0x1f) < 0) {
@@ -41,7 +41,7 @@ void FUN_0c452b64(int param_1)
     else {
       iVar2 = (*(uint *)(param_1 + 0x20) & 0xfffffffe) - 1;
     }
-    func_0x0c45d914(param_1 + 0x20,iVar2);
+    FUN_0c45d914(param_1 + 0x20,iVar2);
     if ((int)((uint)*(byte *)(param_1 + 0x20) << 0x1f) < 0) {
       uVar3 = *(uint *)(param_1 + 0x24);
       iVar2 = *(int *)(param_1 + 0x28);

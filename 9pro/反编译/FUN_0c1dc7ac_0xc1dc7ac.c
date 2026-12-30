@@ -1,4 +1,4 @@
-//  @ 0xc1dc7ac  (thumb)
+// FUN_0c1dc7ac @ 0xc1dc7ac  (thumb)
 
 void FUN_0c1dc7ac(int param_1,uint param_2)
 
@@ -46,7 +46,7 @@ void FUN_0c1dc7ac(int param_1,uint param_2)
     }
   }
   else {
-    func_0x0c1bb38a();
+    FUN_0c1bb38a();
   }
   FUN_0c1dc6f8();
   *(short *)(param_1 + 0x28) = (short)uVar7;

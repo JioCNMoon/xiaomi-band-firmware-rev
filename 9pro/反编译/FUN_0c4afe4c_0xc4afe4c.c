@@ -1,4 +1,4 @@
-//  @ 0xc4afe4c  (thumb)
+// FUN_0c4afe4c @ 0xc4afe4c  (thumb)
 
 void FUN_0c4afe4c(int param_1,uint param_2)
 
@@ -22,7 +22,7 @@ void FUN_0c4afe4c(int param_1,uint param_2)
     uVar2 = uVar4 >> 6;
     if (uVar2 - 1 < 0xfffe) break;
     func_0x0c434630(0x11,0x2c7acfe3,param_2);
-    func_0x0c064b8a(0x2c7ad2fd,0x106,0x2c6af372);
+    FUN_0c064b8a(0x2c7ad2fd,0x106,0x2c6af372);
 LAB_0c4afe9a:
     if (param_1 == 1) {
       func_0x0c434948();

@@ -1,4 +1,4 @@
-//  @ 0xc06b49c  (thumb)
+// FUN_0c06b49c @ 0xc06b49c  (thumb)
 
 undefined8 FUN_0c06b49c(void)
 
@@ -8,7 +8,7 @@ undefined8 FUN_0c06b49c(void)
   int iStack_14;
   uint uStack_10;
   
-  func_0x0c03b094(1,&uStack_18);
+  FUN_0c03b094(1,&uStack_18);
   uVar1 = (uint)((ulonglong)uStack_18 * 1000000000);
   return CONCAT44(iStack_14 * 1000000000 + (int)((ulonglong)uStack_18 * 1000000000 >> 0x20) +
                   ((int)uStack_10 >> 0x1f) + (uint)CARRY4(uVar1,uStack_10),uVar1 + uStack_10);

@@ -1,4 +1,4 @@
-//  @ 0xc3db2ee  (thumb)
+// FUN_0c3db2ee @ 0xc3db2ee  (thumb)
 
 void FUN_0c3db2ee(int param_1,char param_2,char param_3)
 
@@ -37,7 +37,7 @@ void FUN_0c3db2ee(int param_1,char param_2,char param_3)
   uStack_1d = *(undefined1 *)(iVar1 + 0xf);
   uStack_1c = *(undefined1 *)(iVar1 + 0x11);
   uStack_1b = *(undefined1 *)(iVar1 + 0x12);
-  func_0x0c065cf0(&uStack_28,0,10);
+  FUN_0c065cf0(&uStack_28,0,10);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc0a6b70  (thumb)
+// FUN_0c0a6b70 @ 0xc0a6b70  (thumb)
 
 void FUN_0c0a6b70(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -29,13 +29,13 @@ code_r0x0c0a6b94:
     break;
   case 7:
   case 8:
-    func_0x0c0aee96();
+    lv_gradient_calculate();
   }
-  func_0x0c070790(param_1[1]);
+  FUN_0c070790(param_1[1]);
 LAB_0c0a6b9e:
   if (param_1[2] != 0) {
     lv_disp_is_invalidation_enabled(param_1[2],(uint)*(byte *)(*param_1 + 6) << 1);
-    func_0x0c070790(param_1[2]);
+    FUN_0c070790(param_1[2]);
   }
   FUN_0c0a64b0(param_1,0xc);
   return;

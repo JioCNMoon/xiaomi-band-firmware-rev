@@ -1,4 +1,4 @@
-// findCallbackId @ 0xc540564  (FUN_0c3a2658)
+// findCallbackId @ 0xc540564  (thumb)
 
 uint findCallbackId(undefined4 param_1)
 
@@ -8,8 +8,8 @@ uint findCallbackId(undefined4 param_1)
   
   func_0x0c4c8090();
   iVar1 = func_0x0c4c9448(param_1,0,0x14);
-  func_0x0c53eb5c();
-  iVar2 = func_0x0c53f500();
+  FUN_0c53eb5c();
+  iVar2 = FUN_0c53f500();
   if (iVar2 == 0) {
     iVar1 = 100;
   }

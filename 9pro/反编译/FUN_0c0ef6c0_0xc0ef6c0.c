@@ -1,4 +1,4 @@
-//  @ 0xc0ef6c0  (thumb)
+// FUN_0c0ef6c0 @ 0xc0ef6c0  (thumb)
 
 void FUN_0c0ef6c0(int *param_1)
 
@@ -14,7 +14,7 @@ void FUN_0c0ef6c0(int *param_1)
     *(int *)(iVar1 + 4) = param_1[1];
     *param_1 = unaff_r6;
     param_1[1] = unaff_r6;
-    func_0x0c070790();
+    FUN_0c070790();
     param_1 = unaff_r5;
     unaff_r5 = (int *)unaff_r5[1];
   }

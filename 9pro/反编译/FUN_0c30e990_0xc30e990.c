@@ -1,4 +1,4 @@
-//  @ 0xc30e990  (thumb)
+// FUN_0c30e990 @ 0xc30e990  (thumb)
 
 int FUN_0c30e990(int *param_1,int param_2,int param_3,undefined4 param_4)
 

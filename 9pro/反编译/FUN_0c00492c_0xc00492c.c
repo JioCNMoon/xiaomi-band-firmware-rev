@@ -1,4 +1,4 @@
-//  @ 0xc00492c  (thumb)
+// FUN_0c00492c @ 0xc00492c  (thumb)
 
 undefined4 FUN_0c00492c(undefined4 param_1,uint param_2,uint param_3)
 
@@ -24,7 +24,7 @@ undefined4 FUN_0c00492c(undefined4 param_1,uint param_2,uint param_3)
   else {
     uVar6 = param_2 - 3 & 0xff;
     if (uVar6 < 2) {
-      uVar3 = func_0x0c003c0c();
+      uVar3 = FUN_0c003c0c();
       abStack_21[0] = FUN_0c003e7c(param_1);
       abStack_21[0] = abStack_21[0] ^ (abStack_21[0] ^ (byte)param_3) & (byte)uVar3;
       iVar5 = param_2 - 3;
@@ -52,7 +52,7 @@ undefined4 FUN_0c00492c(undefined4 param_1,uint param_2,uint param_3)
       abStack_21[0] = (bVar2 ^ bVar1) & (byte)(uVar3 >> 8) ^ bVar2;
     }
     else {
-      iVar5 = func_0x0c003bf4(param_1);
+      iVar5 = FUN_0c003bf4(param_1);
       if (-1 < iVar5 << 0x1f) {
         return 2;
       }

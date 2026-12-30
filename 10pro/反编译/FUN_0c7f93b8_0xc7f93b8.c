@@ -1,4 +1,4 @@
-// FUN_0c7f93b8 @ 0xc7f93b8  (FUN_0c3a2658)
+// FUN_0c7f93b8 @ 0xc7f93b8  (thumb)
 
 void FUN_0c7f93b8(int *param_1,int param_2,undefined4 param_3,uint param_4)
 
@@ -12,7 +12,7 @@ void FUN_0c7f93b8(int *param_1,int param_2,undefined4 param_3,uint param_4)
   else {
     iVar1 = (**(code **)(*param_1 + 0x48))();
   }
-  func_0x0c81a924(iVar1,param_2);
+  FUN_0c81a924(iVar1,param_2);
   return;
 }
 

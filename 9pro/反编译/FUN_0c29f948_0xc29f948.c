@@ -1,4 +1,4 @@
-//  @ 0xc29f948  (thumb)
+// FUN_0c29f948 @ 0xc29f948  (thumb)
 
 void FUN_0c29f948(void)
 
@@ -27,11 +27,11 @@ void FUN_0c29f948(void)
     unaff_r6 = unaff_r6 + -0x14;
   }
   FUN_0c29f640();
-  func_0x0c2a8ac8(0x2c68a8e1,&UNK_0c323061,0x200c98fc,0x14);
-  func_0x0c2a8ac8(0x2c68a8f3,&UNK_0c323061,0x200c91b4,0x10);
-  func_0x0c436168();
+  FUN_0c2a8ac8(0x2c68a8e1,&UNK_0c323061,0x200c98fc,0x14);
+  FUN_0c2a8ac8(0x2c68a8f3,&UNK_0c323061,0x200c91b4,0x10);
+  FUN_0c436168();
   FUN_0c29b974();
-  func_0x0c3b466c(0x1f0001,0x200aa770,1);
+  bg_img_opa(0x1f0001,0x200aa770,1);
   return;
 }
 

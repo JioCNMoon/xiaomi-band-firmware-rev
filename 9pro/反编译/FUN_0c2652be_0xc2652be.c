@@ -1,4 +1,4 @@
-//  @ 0xc2652be  (thumb)
+// FUN_0c2652be @ 0xc2652be  (thumb)
 
 void FUN_0c2652be(void)
 
@@ -11,13 +11,13 @@ void FUN_0c2652be(void)
   undefined4 uStack00000000;
   
   uStack00000000 = in_r3;
-  func_0x0c25f838();
+  FUN_0c25f838();
   uStack00000000 = 0x1a;
-  func_0x0c25f838();
+  FUN_0c25f838();
   uStack00000000 = 10;
-  func_0x0c25f838();
+  FUN_0c25f838();
   uStack00000000 = 0x11;
-  iVar1 = func_0x0c25f838();
+  iVar1 = FUN_0c25f838();
   iVar2 = unaff_r5 + iVar1 * 0x12;
   *(undefined1 *)(unaff_r5 + iVar1 * 0x12) = 0x12;
   *(undefined1 *)(iVar2 + 1) = 0;

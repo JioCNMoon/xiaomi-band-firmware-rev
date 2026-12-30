@@ -35,7 +35,7 @@ undefined8 projection_devices_list_release(undefined4 param_1)
   uVar9 = FUN_0c14dd80();
   iVar2 = (int)((ulonglong)uVar9 >> 0x20);
   if (iVar2 != 6) {
-    uVar10 = reset_setting(param_1,iVar2,uVar7,uVar8,0);
+    uVar10 = FUN_0c152eb4(param_1,iVar2,uVar7,uVar8,0);
     iVar3 = (int)((ulonglong)uVar10 >> 0x20);
     uVar7 = (undefined4)uVar10;
     if (iVar3 == 6) {
@@ -50,7 +50,7 @@ undefined8 projection_devices_list_release(undefined4 param_1)
       iVar5 = iVar4;
       if (iVar4 != 6) {
         while( true ) {
-          uVar11 = func_0x0c441f5c(param_1,iVar5,uVar7,iVar3,uVar10,aiStack_2c,iVar13,uVar8);
+          uVar11 = FUN_0c441f5c(param_1,iVar5,uVar7,iVar3,uVar10,aiStack_2c,iVar13,uVar8);
           iVar5 = (int)((ulonglong)uVar11 >> 0x20);
           uVar1 = (undefined4)uVar11;
           if (iVar5 == 6) break;
@@ -68,10 +68,10 @@ LAB_0c1692e6:
             iVar5 = extraout_r1_02;
             break;
           }
-          uVar11 = on_language_changed(param_1,0xffffffff,uVar1,0xffffffff,0);
+          uVar11 = FUN_0c154fe0(param_1,0xffffffff,uVar1,0xffffffff,0);
           iVar6 = (int)((ulonglong)uVar11 >> 0x20);
           if (iVar6 == 6) goto LAB_0c1692e6;
-          uVar12 = on_language_changed(param_1,iVar6,uVar1,0xffffffff,1);
+          uVar12 = FUN_0c154fe0(param_1,iVar6,uVar1,0xffffffff,1);
           iVar13 = (int)((ulonglong)uVar12 >> 0x20);
           if (iVar13 == 6) {
             FUN_0c14c0d0(param_1,6,(int)uVar11,iVar6);
@@ -79,7 +79,7 @@ LAB_0c1692e6:
             goto LAB_0c1692e6;
           }
           uVar8 = 0x4007;
-          uVar11 = reset_setting(param_1,iVar13,(int)uVar9,iVar2,uVar11,(int)uVar12);
+          uVar11 = FUN_0c156630(param_1,iVar13,(int)uVar9,iVar2,uVar11,(int)uVar12);
           iVar6 = (int)((ulonglong)uVar11 >> 0x20);
           if ((int)uVar11 < 0) goto LAB_0c1692e6;
           FUN_0c14c0d0(param_1,iVar6,uVar1,0xffffffff);

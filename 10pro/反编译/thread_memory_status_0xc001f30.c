@@ -1,4 +1,4 @@
-// thread_memory_status @ 0xc001f30  (FUN_0c3a2658)
+// thread_memory_status @ 0xc001f30  (thumb)
 
 int thread_memory_status
               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
@@ -14,14 +14,14 @@ int thread_memory_status
   uStack_14 = param_2;
   uStack_10 = param_3;
   uStack_c = param_4;
-  func_0x0c001f20();
+  FUN_0c001f20();
   uStack_14 = uRam200b052c;
   uStack_10 = uRam200b0530;
   uStack_c = uRam200b0534;
   func_0x0c002280(&uStack_14,0x200b279c);
   uStack_14 = 1000000;
   func_0x0c002280(&uStack_14,0x200b27b0);
-  iVar1 = func_0x0c002150(&uStack_14);
+  iVar1 = _HOOKKEY(&uStack_14);
   if (iVar1 == 0) {
     uRam200b27c4 = 3;
     func_0x0c002278();

@@ -24,7 +24,7 @@ int lua_topic_unsubscribe(undefined4 param_1,undefined4 param_2,undefined4 *para
   int iStack_28;
   int iStack_24;
   
-  iVar1 = func_0x0c3906c0();
+  iVar1 = sys_go_back_event();
   if (iVar1 != 0) {
     piVar4 = (int *)param_3[1];
     if (*piVar4 == 0x20000000 && piVar4[1] == 0) {
@@ -46,7 +46,7 @@ int lua_topic_unsubscribe(undefined4 param_1,undefined4 param_2,undefined4 *para
       iStack_2c = iVar2;
       iStack_28 = iVar3;
       iStack_24 = iVar5;
-      puStack_58 = (undefined4 *)func_0x0c4916d8(0x20);
+      puStack_58 = (undefined4 *)FUN_0c4916d8(0x20);
       *puStack_58 = 0x2c74c2d0;
       puStack_58[2] = uStack_38;
       puStack_58[3] = uStack_34;
@@ -54,8 +54,8 @@ int lua_topic_unsubscribe(undefined4 param_1,undefined4 param_2,undefined4 *para
       puStack_58[5] = iStack_2c;
       puStack_58[6] = iStack_28;
       puStack_58[7] = iStack_24;
-      func_0x0c3a6cb4(param_2,uVar6,auStack_68,iStack_2c,iVar1,iVar2,iVar3,iVar5);
-      func_0x0c37de68(auStack_68);
+      FUN_0c3a6cb4(param_2,uVar6,auStack_68,iStack_2c,iVar1,iVar2,iVar3,iVar5);
+      stay_normal(auStack_68);
       iVar1 = 0;
     }
     else {

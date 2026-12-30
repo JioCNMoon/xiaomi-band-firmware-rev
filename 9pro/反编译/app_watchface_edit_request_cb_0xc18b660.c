@@ -37,7 +37,7 @@ void app_watchface_edit_request_cb(void)
     uVar3 = 6;
     uVar4 = 0x2c671d51;
   }
-  func_0x0c06b0e8(uVar3,uVar4,0x2c6710ab);
+  FUN_0c06b0e8(uVar3,uVar4,0x2c6710ab);
   return;
 }
 

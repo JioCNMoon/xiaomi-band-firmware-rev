@@ -18,7 +18,7 @@ void add_obj_event(int param_1,int param_2)
     aiStack_18[0] = param_2;
     iVar1 = map_code(param_1,aiStack_18);
     if (iVar1 == 1) {
-      iVar1 = func_0x0c1d71dc(aiStack_24,0);
+      iVar1 = FUN_0c1d71dc(aiStack_24,0);
       if (*(int *)(param_1 + 0x38) != 0) {
         if ((int)((uint)*(byte *)(param_1 + 0x60) << 0x1d) < 0) {
           uVar2 = *(undefined4 *)(param_1 + 0x2c);
@@ -26,7 +26,7 @@ void add_obj_event(int param_1,int param_2)
         else {
           uVar2 = *(undefined4 *)(*(int *)(param_1 + 0x24) + 0x24);
         }
-        uVar3 = func_0x0c1d7342(uVar2);
+        uVar3 = FUN_0c1d7342(uVar2);
         if (*(uint *)(param_1 + 0x38) <= uVar3) {
           return;
         }
@@ -37,7 +37,7 @@ void add_obj_event(int param_1,int param_2)
           if (*(char *)(*(int *)(param_1 + 0x34) + iStack_1c) == '\0') {
             return;
           }
-          iVar4 = func_0x0c1d71dc(*(int *)(param_1 + 0x34),&iStack_1c);
+          iVar4 = FUN_0c1d71dc(*(int *)(param_1 + 0x34),&iStack_1c);
         } while (iVar1 != iVar4);
       }
       if ((int)((uint)*(byte *)(param_1 + 0x60) << 0x1d) < 0) {
@@ -45,7 +45,7 @@ void add_obj_event(int param_1,int param_2)
       }
       if ((*(int *)(param_1 + 0x28) != 0) && (**(char **)(*(int *)(param_1 + 0x24) + 0x24) == '\0'))
       {
-        func_0x0c1bb38a(param_1);
+        FUN_0c1bb38a(param_1);
       }
       set_quick_guesture_switch_state
                 (*(undefined4 *)(param_1 + 0x24),*(undefined4 *)(param_1 + 0x44),aiStack_18);
@@ -53,7 +53,7 @@ void add_obj_event(int param_1,int param_2)
       if ((int)((uint)*(byte *)(param_1 + 0x60) << 0x1d) < 0) {
         iVar1 = func_0x0c434888(*(undefined4 *)(param_1 + 0x2c));
         iVar4 = func_0x0c434888(aiStack_18);
-        iVar1 = func_0x0c1d998c(*(undefined4 *)(param_1 + 0x2c),iVar4 + iVar1 + 1);
+        iVar1 = FUN_0c1d998c(*(undefined4 *)(param_1 + 0x2c),iVar4 + iVar1 + 1);
         *(int *)(param_1 + 0x2c) = iVar1;
         if (iVar1 == 0) {
           return;
@@ -62,7 +62,7 @@ void add_obj_event(int param_1,int param_2)
         get_time_state(param_1);
       }
       save_app_icon_file_bin(param_1,*(int *)(param_1 + 0x44) + 1);
-      func_0x0c1c0ad4(param_1,0x1d,0);
+      FUN_0c1c0ad4(param_1,0x1d,0);
     }
   }
   return;

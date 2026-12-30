@@ -1,4 +1,4 @@
-//  @ 0xc40a334  (thumb)
+// FUN_0c40a334 @ 0xc40a334  (thumb)
 
 /* WARNING: Heritage AFTER dead removal. Example location: s1 : 0x0c40a3cc */
 /* WARNING: Restarted to delay deadcode elimination for space: register */
@@ -23,9 +23,9 @@ float FUN_0c40a334(ushort *param_1)
     fVar4 = 0.0;
   }
   else {
-    func_0x0c3f11c4(*(undefined4 *)(param_1 + 0xe));
+    FUN_0c3f11c4(*(undefined4 *)(param_1 + 0xe));
     extraout_s0 = (float)in_d0;
-    func_0x0c3f11c4();
+    FUN_0c3f11c4();
     fVar4 = *(float *)(param_1 + 0xc);
     fVar5 = (fVar4 - (fVar4 * extraout_s0 * fVar4) /
                      (extraout_s0 * fVar4 + *(float *)(param_1 + 10))) *
@@ -42,18 +42,18 @@ float FUN_0c40a334(ushort *param_1)
       uVar3 = uVar3 + 1;
     }
     *(float *)(param_1 + 0x10) = fVar4;
-    uVar7 = func_0x0c486004((int)(fVar4 / *(float *)(param_1 + 6) + 1.0));
-    uVar1 = func_0x0c486028(*(undefined4 *)(param_1 + 8));
+    uVar7 = FUN_0c486004((int)(fVar4 / *(float *)(param_1 + 6) + 1.0));
+    uVar1 = FUN_0c486028(*(undefined4 *)(param_1 + 8));
     fVar4 = *(float *)(param_1 + 2);
-    uVar7 = func_0x0c48f2f8(uVar1,(int)((ulonglong)in_d0 >> 0x20),(int)uVar7,
-                            (int)((ulonglong)uVar7 >> 0x20));
-    uVar8 = func_0x0c486028(1.0 - fVar4);
-    uVar7 = func_0x0c4860d8((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),(int)uVar7,
-                            (int)((ulonglong)uVar7 >> 0x20));
-    uVar8 = func_0x0c486028(fVar4);
-    func_0x0c485d6c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),(int)uVar8,
-                    (int)((ulonglong)uVar8 >> 0x20));
-    uVar1 = func_0x0c4866c8();
+    uVar7 = FUN_0c48f2f8(uVar1,(int)((ulonglong)in_d0 >> 0x20),(int)uVar7,
+                         (int)((ulonglong)uVar7 >> 0x20));
+    uVar8 = FUN_0c486028(1.0 - fVar4);
+    uVar7 = FUN_0c4860d8((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),(int)uVar7,
+                         (int)((ulonglong)uVar7 >> 0x20));
+    uVar8 = FUN_0c486028(fVar4);
+    FUN_0c485d6c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),(int)uVar8,
+                 (int)((ulonglong)uVar8 >> 0x20));
+    uVar1 = FUN_0c4866c8();
     *(undefined4 *)(param_1 + 10) = uVar1;
     fVar4 = extraout_s0;
   }

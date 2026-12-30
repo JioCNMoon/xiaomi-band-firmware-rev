@@ -1,4 +1,4 @@
-//  @ 0xc136f00  (thumb)
+// FUN_0c136f00 @ 0xc136f00  (thumb)
 
 undefined4 FUN_0c136f00(int param_1)
 
@@ -12,7 +12,7 @@ undefined4 FUN_0c136f00(int param_1)
   
   if (param_1 == 0) {
     uVar5 = 7;
-    func_0x0c13bf3c(unaff_r7 + 0x14);
+    FUN_0c13bf3c(unaff_r7 + 0x14);
     FUN_0c12dab8(unaff_r7 + 0x74);
   }
   else {

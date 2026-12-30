@@ -24,7 +24,7 @@ void bchlib_write(undefined4 param_1)
   uRam400850b0 = param_1;
   uRam400850b4 = param_1;
   func_0x0c0022a8(param_1,1);
-  func_0x0c001efc();
+  FUN_0c001efc();
   func_0x0c0021d0();
   uRam40085028 = 0xcafe03ff;
   (*(code *)0x27f367)();

@@ -7,7 +7,7 @@ void dateLunarMonth(undefined4 param_1,char *param_2)
   int iVar2;
   int iVar3;
   
-  func_0x0c06b0e8(6,0x2c74b177,0x2c6c299a,0x2c74c97e,param_1);
+  FUN_0c06b0e8(6,0x2c74b177,0x2c6c299a,0x2c74c97e,param_1);
   if (*param_2 == '\0') {
     for (iVar3 = 0; iVar3 < *(int *)(param_2 + 8); iVar3 = iVar3 + 1) {
       piVar1 = piRam200c9abc;

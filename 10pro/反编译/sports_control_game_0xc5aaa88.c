@@ -1,4 +1,4 @@
-// sports_control_game @ 0xc5aaa88  (FUN_0c3a2658)
+// sports_control_game @ 0xc5aaa88  (thumb)
 
 void sports_control_game(undefined4 param_1,undefined4 param_2)
 

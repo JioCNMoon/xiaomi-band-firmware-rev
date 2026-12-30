@@ -1,4 +1,4 @@
-//  @ 0xc301104  (thumb)
+// FUN_0c301104 @ 0xc301104  (thumb)
 
 void FUN_0c301104(undefined4 param_1,int param_2)
 
@@ -8,7 +8,7 @@ void FUN_0c301104(undefined4 param_1,int param_2)
   
   uVar2 = CONCAT44(param_2,param_1);
   if (param_2 == 0) {
-    uVar2 = func_0x0c064b8a(0x2c6f0da3,0x14e);
+    uVar2 = FUN_0c064b8a(0x2c6f0da3,0x14e);
   }
   uVar1 = *(ushort *)((int)((ulonglong)uVar2 >> 0x20) + 0xc);
   if (uVar1 < 0x80) {

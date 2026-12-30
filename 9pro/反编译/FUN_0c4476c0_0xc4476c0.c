@@ -1,4 +1,4 @@
-//  @ 0xc4476c0  (thumb)
+// FUN_0c4476c0 @ 0xc4476c0  (thumb)
 
 void FUN_0c4476c0(int *param_1)
 
@@ -11,9 +11,9 @@ void FUN_0c4476c0(int *param_1)
     uVar1 = 0x40000000;
     uVar2 = 0x3feb3333;
     uVar3 = 0x10;
-    func_0x0c18b3e0(2,0x2c75e2b1,0x2c770b1a,0x49,0x2c75e2b1);
+    city_list_create(2,0x2c75e2b1,0x2c770b1a,0x49,0x2c75e2b1);
     *(undefined1 *)(param_1 + 0xb7b) = 0;
-    func_0x0c18b3e0(2,0x2c75e2ec,0x2c770b2d,0x49,0x2c75e2ec,4,uVar1,uVar2,uVar3);
+    city_list_create(2,0x2c75e2ec,0x2c770b2d,0x49,0x2c75e2ec,4,uVar1,uVar2,uVar3);
     *param_1 = (int)(param_1 + 0x1a5);
     param_1[0x1a1] = 1;
     param_1[0x1a2] = 1;

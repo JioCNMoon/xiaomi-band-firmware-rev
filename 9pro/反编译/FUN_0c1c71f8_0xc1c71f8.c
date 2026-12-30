@@ -1,4 +1,4 @@
-//  @ 0xc1c71f8  (thumb)
+// FUN_0c1c71f8 @ 0xc1c71f8  (thumb)
 
 /* WARNING: Instruction at (ram,0x0c2472a4) overlaps instruction at (ram,0x0c2472a2)
     */
@@ -47,21 +47,21 @@ int FUN_0c1c71f8(uint param_1,int param_2,int param_3,undefined4 *param_4,int pa
       param_7[0x12] = -0x1a1b;
       param_7[0x13] = -0x1b;
       FUN_0c1bb38a(param_7,uVar7);
-      on_create(param_7,0,0x30000);
+      FUN_0c1c0d2c(param_7,0,0x30000);
     case 5:
       FUN_0c1c309a(param_7,0x1c,0);
-      func_0x0c3b47f4(param_7,0x1f,0xff);
+      outline_pad(param_7,0x1f,0xff);
       psVar4 = param_7;
       uVar7 = param_1;
     case 4:
-      func_0x0c3b481a(psVar4,uVar7);
+      shadow_ofs_y(psVar4,uVar7);
       *(char *)((int)param_7 + 0x39) = (char)param_5;
       FUN_0c1bb38a(param_7);
       *(undefined **)(param_7 + 0x1a) = &UNK_0c2c71b1;
       FUN_0c1bb38a(param_7);
       FUN_0c1bafe2(param_7,2,0,0x41);
-      uVar5 = func_0x0c1deba0(param_7);
-      func_0x0c1e17d8(uVar5,0x2c6ac1b5);
+      uVar5 = FUN_0c1deba0(param_7);
+      ingore_call_or_msg(uVar5,0x2c6ac1b5);
       iVar8 = FUN_0c1bafe2(uVar5,2,0,0x130);
       return iVar8;
     case 3:

@@ -1,4 +1,4 @@
-// FUN_0c1471e8 @ 0xc1471e8  (FUN_0c3a2658)
+// FUN_0c1471e8 @ 0xc1471e8  (thumb)
 
 int FUN_0c1471e8(void)
 
@@ -24,7 +24,7 @@ int FUN_0c1471e8(void)
   undefined4 uVar11;
   
   piVar6 = (int *)0x0;
-  lVar12 = func_0x0c124180(0x2cb2c250,0x58);
+  lVar12 = FUN_0c124180(0x2cb2c250,0x58);
   iVar9 = (int)((ulonglong)lVar12 >> 0x20);
   puVar7 = (ushort *)lVar12;
   *piVar6 = unaff_r4;
@@ -32,7 +32,7 @@ int FUN_0c1471e8(void)
   iStack_30 = unaff_r4;
   if ((puVar7 == (ushort *)0x0) || (iStack_30 = iVar9, lVar12 < 0)) {
     iVar9 = 0;
-    uVar13 = func_0x0c124180(0x2cb2c27c,0x41);
+    uVar13 = FUN_0c124180(0x2cb2c27c,0x41);
     piVar6 = (int *)uVar13;
     *(int *)iVar9 = iVar9;
     *(undefined4 *)(iVar9 + 4) = in_r3;
@@ -61,7 +61,7 @@ int FUN_0c1471e8(void)
       piVar6[1] = 0;
       *(short *)((int)piVar6 + 0x46) = (short)((uint6)uVar13 >> 0x20);
       piVar6[0x1b] = 0;
-      iVar9 = FUN_0c145604(piVar6);
+      iVar9 = systembrightnessrecovery(piVar6);
       if (iVar9 != 0) {
         uVar8 = 0;
         bVar3 = (bool)isCurrentModePrivileged();
@@ -77,30 +77,30 @@ int FUN_0c1471e8(void)
       return iVar9;
     }
     iVar9 = 0;
-    func_0x0c124180(0x2cb2c2a4,0x5a);
+    FUN_0c124180(0x2cb2c2a4,0x5a);
     *(int *)iVar9 = iVar9;
     *(undefined4 *)(iVar9 + 4) = uVar11;
     *(int **)(iVar9 + 8) = &iStack_30;
-    func_0x0c12693c();
+    lv_cache_entry_dec_ref();
     iVar9 = iRam00000027;
-    iVar5 = func_0x0c1496e0();
+    iVar5 = FUN_0c1496e0();
     if (iVar9 != iVar5) {
       while (0 < iRam0000002f) {
         iRam0000002b = iRam0000002b + 1;
-        func_0x0c12697c(0xb);
-        func_0x0c146944(0x1b);
-        func_0x0c12693c(0xb);
+        FUN_0c12697c(0xb);
+        FUN_0c146944(0x1b);
+        lv_cache_entry_dec_ref(0xb);
         iRam0000002b = iRam0000002b + -1;
       }
       iRam00000033 = iRam00000033 + 1;
-      iVar9 = func_0x0c12697c(0xb);
+      iVar9 = FUN_0c12697c(0xb);
       return iVar9;
     }
     iRam0000002f = iRam0000002f + 1;
-    iVar9 = func_0x0c12697c(0xb);
+    iVar9 = FUN_0c12697c(0xb);
     return iVar9;
   }
-  func_0x0c145eb4(puVar7,iVar9,piVar6 + 2);
+  FUN_0c145eb4(puVar7,iVar9,piVar6 + 2);
   bVar10 = 0;
   bVar3 = (bool)isCurrentModePrivileged();
   if (bVar3) {
@@ -114,11 +114,11 @@ int FUN_0c1471e8(void)
   while( true ) {
     iVar5 = (uint)*puVar7 << 0x10;
     if ((-1 < iVar5) || (iVar9 == 0)) goto LAB_0c14723c;
-    iVar5 = func_0x0c1470d0(puVar7);
+    iVar5 = FUN_0c1470d0(puVar7);
     if (iVar5 < 0) break;
     iVar9 = (int)(short)((ushort)iVar9 - 1);
   }
-  func_0x0c124180(0x2cb2c27c,0x5b,0);
+  FUN_0c124180(0x2cb2c27c,0x5b,0);
   iVar5 = extraout_r1;
 LAB_0c14723c:
   do {
@@ -135,7 +135,7 @@ LAB_0c14723c:
   if (bVar3) {
     setBasePriority((uint)bVar10);
   }
-  func_0x0c145ee8();
+  FUN_0c145ee8();
   return 0;
 }
 

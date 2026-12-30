@@ -3,7 +3,7 @@
 void send_conn_state_change(void)
 
 {
-  func_0x0c4a2ebc(&UNK_0c0caf69,1,0);
+  FUN_0c4a2ebc(&UNK_0c0caf69,1,0);
   return;
 }
 

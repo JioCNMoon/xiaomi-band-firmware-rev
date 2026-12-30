@@ -1,4 +1,4 @@
-//  @ 0xc1c3060  (thumb)
+// FUN_0c1c3060 @ 0xc1c3060  (thumb)
 
 void FUN_0c1c3060(undefined4 param_1,undefined4 param_2)
 

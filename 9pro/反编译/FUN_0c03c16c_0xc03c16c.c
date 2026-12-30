@@ -1,4 +1,4 @@
-//  @ 0xc03c16c  (thumb)
+// FUN_0c03c16c @ 0xc03c16c  (thumb)
 
 void FUN_0c03c16c(short *param_1)
 
@@ -16,7 +16,7 @@ void FUN_0c03c16c(short *param_1)
   iVar6 = 0;
   uVar4 = 0x4b;
   while( true ) {
-    func_0x0c064b8a(0x2c5d8f36,uVar4,iVar6);
+    FUN_0c064b8a(0x2c5d8f36,uVar4,iVar6);
     iVar6 = unaff_r5;
 LAB_0c03c184:
     if ((bRam200b0e6c < 6) || (iVar3 = FUN_0c03bd08(), iVar3 == 0)) break;

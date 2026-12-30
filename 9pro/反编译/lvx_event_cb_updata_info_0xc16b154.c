@@ -71,7 +71,7 @@ undefined8 lvx_event_cb_updata_info(undefined4 param_1,undefined4 param_2,int pa
         iVar5 = (int)((ulonglong)uVar14 >> 0x20);
         if ((int)uVar14 != 0) goto LAB_0c16b2ea;
         *(int *)(iVar8 + 8) = *(int *)(iVar8 + 8) + -1;
-        uVar14 = lock_timeout_cb();
+        uVar14 = FUN_0c16a7a0();
         iVar5 = (int)((ulonglong)uVar14 >> 0x20);
         if ((int)uVar14 != 0) goto LAB_0c16b2ea;
         *(byte *)(iVar8 + 0xc) =
@@ -91,7 +91,7 @@ undefined8 lvx_event_cb_updata_info(undefined4 param_1,undefined4 param_2,int pa
         iVar5 = (int)((ulonglong)uVar14 >> 0x20);
         if ((int)uVar14 != 0) goto LAB_0c16b2ea;
         *(short *)(iVar8 + iVar4 * 8 + 2) = (short)unaff_r7[7];
-        uVar14 = lock_timeout_cb();
+        uVar14 = FUN_0c16a7a0();
         iVar5 = (int)((ulonglong)uVar14 >> 0x20);
         if ((int)uVar14 != 0) goto LAB_0c16b2ea;
         *(undefined1 *)(iVar8 + *unaff_r7) = *(undefined1 *)((int)unaff_r7 + 0x17);

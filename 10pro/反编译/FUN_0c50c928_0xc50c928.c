@@ -1,4 +1,4 @@
-// FUN_0c50c928 @ 0xc50c928  (FUN_0c3a2658)
+// FUN_0c50c928 @ 0xc50c928  (thumb)
 
 void FUN_0c50c928(undefined4 param_1)
 
@@ -18,7 +18,7 @@ void FUN_0c50c928(undefined4 param_1)
   func_0x0c4c7b50(uVar2,&uStack_44);
   iVar1 = *(int *)(iVar1 + 0x18);
   if (iVar1 == 0) {
-    func_0x0c130d20(3,0x2cbb5308,0x2cb7aa24,0x2cd2c5f0);
+    FUN_0c130d20(3,0x2cbb5308,0x2cb7aa24,0x2cd2c5f0);
   }
   else {
     func_0x0c4c8980(auStack_3c,0,0x2c);

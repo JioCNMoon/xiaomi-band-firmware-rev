@@ -14,7 +14,7 @@ void wm_main_page_init(undefined4 param_1,undefined4 param_2,undefined4 param_3)
   uStack_30 = param_3;
   FUN_0c187e34(auStack_2c,1,param_3,&uStack_30);
   if (iStack_24 != 0) {
-    func_0x0c07813e(iStack_24,param_2);
+    FUN_0c07813e(iStack_24,param_2);
   }
   iStack_24 = iStack_24 + 0xc;
   FUN_0c187908(&uStack_38,auStack_2c);

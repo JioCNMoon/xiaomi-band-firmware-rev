@@ -1,4 +1,4 @@
-//  @ 0xc468dfa  (thumb)
+// FUN_0c468dfa @ 0xc468dfa  (thumb)
 
 void FUN_0c468dfa(int *param_1)
 
@@ -10,7 +10,7 @@ void FUN_0c468dfa(int *param_1)
   }
   iVar1 = *param_1;
   if (iVar1 != 0) {
-    func_0x0c4908d4(iVar1,param_1[3] - iVar1);
+    FUN_0c4908d4(iVar1,param_1[3] - iVar1);
   }
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc17dca4  (thumb)
+// FUN_0c17dca4 @ 0xc17dca4  (thumb)
 
 undefined8 FUN_0c17dca4(undefined4 param_1,undefined4 param_2,int *param_3,uint param_4)
 
@@ -70,7 +70,7 @@ LAB_0c17dd5c:
         }
         break;
       default:
-        func_0x0c064b80();
+        FUN_0c064b80();
         goto LAB_0c17dd5c;
       }
     }

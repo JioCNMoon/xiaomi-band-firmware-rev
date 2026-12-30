@@ -1,4 +1,4 @@
-//  @ 0xc30e722  (thumb)
+// FUN_0c30e722 @ 0xc30e722  (thumb)
 
 undefined4 FUN_0c30e722(undefined4 param_1,uint param_2)
 
@@ -9,7 +9,7 @@ undefined4 FUN_0c30e722(undefined4 param_1,uint param_2)
     uVar1 = 1;
   }
   else {
-    uVar1 = func_0x0c3186b4();
+    uVar1 = FUN_0c3186b4();
   }
   return uVar1;
 }

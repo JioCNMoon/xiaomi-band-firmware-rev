@@ -1,4 +1,4 @@
-//  @ 0xc06a4a0  (thumb)
+// FUN_0c06a4a0 @ 0xc06a4a0  (thumb)
 
 undefined4 FUN_0c06a4a0(void)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c06a4a0(void)
     uVar2 = 0xffffffff;
   }
   else {
-    uVar2 = func_0x0c2fe30c(iVar1,0xf,0x1b6);
+    uVar2 = clearExcept(iVar1,0xf,0x1b6);
   }
   return uVar2;
 }

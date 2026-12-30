@@ -16,16 +16,16 @@ undefined4 draw_focus_v2_detail(undefined4 param_1,undefined4 param_2,undefined4
   
   do {
     uStack00000008 = in_r12;
-    func_0x0c18b3e0(param_1,param_2,param_3);
+    city_list_create(param_1,param_2,param_3);
     fVar3 = (float)((ulonglong)unaff_d8 >> 0x20);
     unaff_d8 = CONCAT44(fVar3,(float)unaff_d8 + fVar3 * fVar3);
     while( true ) {
       unaff_r4 = unaff_r4 + 1;
       if (unaff_r5[1] <= unaff_r4) {
         fVar3 = (float)unaff_d8 / (float)(longlong)unaff_r5[1];
-        uVar4 = func_0x0c48cbac();
+        uVar4 = FUN_0c48cbac();
         if ((!NAN(fVar3)) && ((int)((uint)(fVar3 < 0.0) << 0x1f) < 0)) {
-          puVar1 = (undefined4 *)func_0x0c064120();
+          puVar1 = (undefined4 *)nfc_app_bridge_sem_timedwait();
           *puVar1 = 0x21;
           return 0xffc00000;
         }

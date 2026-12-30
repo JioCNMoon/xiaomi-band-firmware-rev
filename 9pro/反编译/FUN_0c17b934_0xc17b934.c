@@ -1,4 +1,4 @@
-//  @ 0xc17b934  (thumb)
+// FUN_0c17b934 @ 0xc17b934  (thumb)
 
 int FUN_0c17b934(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5)
 
@@ -25,7 +25,7 @@ int FUN_0c17b934(undefined4 param_1,undefined4 param_2,int param_3,int param_4,i
       uVar1 = 0x2c65e0ea;
     }
   }
-  func_0x0c14d222(param_1,0x2c6657cd,uVar1);
+  FUN_0c14d222(param_1,0x2c6657cd,uVar1);
   return 0;
 }
 

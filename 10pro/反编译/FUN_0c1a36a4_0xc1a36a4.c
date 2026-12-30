@@ -1,4 +1,4 @@
-// FUN_0c1a36a4 @ 0xc1a36a4  (FUN_0c3a2658)
+// FUN_0c1a36a4 @ 0xc1a36a4  (thumb)
 
 int FUN_0c1a36a4(int *param_1)
 
@@ -83,7 +83,7 @@ LAB_0c1a376a:
       return -0x6480;
     }
     if (((*(int *)(iVar2 + 0x22c) - 1U != uVar1) || (*pcVar3 == '\x03')) ||
-       (iVar2 = func_0x0c1a2eb4(), iVar2 == 0)) {
+       (iVar2 = FUN_0c1a2eb4(), iVar2 == 0)) {
       return -0x6580;
     }
   }

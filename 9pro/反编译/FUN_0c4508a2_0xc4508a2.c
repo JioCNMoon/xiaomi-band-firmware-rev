@@ -1,4 +1,4 @@
-//  @ 0xc4508a2  (thumb)
+// FUN_0c4508a2 @ 0xc4508a2  (thumb)
 
 int FUN_0c4508a2(int *param_1,int param_2,int *param_3)
 
@@ -7,7 +7,7 @@ int FUN_0c4508a2(int *param_1,int param_2,int *param_3)
   int iVar2;
   int iVar3;
   
-  iVar2 = func_0x0c0a6e2a();
+  iVar2 = FUN_0c0a6e2a();
   if (iVar2 == 0) {
     if (*param_3 == 0) {
       iVar2 = -0x60;

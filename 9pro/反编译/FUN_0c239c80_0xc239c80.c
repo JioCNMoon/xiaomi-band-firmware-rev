@@ -1,4 +1,4 @@
-//  @ 0xc239c80  (thumb)
+// FUN_0c239c80 @ 0xc239c80  (thumb)
 
 void FUN_0c239c80(void)
 
@@ -6,7 +6,7 @@ void FUN_0c239c80(void)
   uint uVar1;
   uint uVar2;
   
-  func_0x0c06b0e8(6,0x2c69cdc7,0x2c68b399,0x2c6a87b9);
+  FUN_0c06b0e8(6,0x2c69cdc7,0x2c68b399,0x2c6a87b9);
   uVar2 = 1;
   do {
     uVar1 = uVar2 | 0x310000;

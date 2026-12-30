@@ -1,4 +1,4 @@
-// mesure_ill_clicked @ 0xc60af14  (FUN_0c3a2658)
+// mesure_ill_clicked @ 0xc60af14  (thumb)
 
 void mesure_ill_clicked(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -33,7 +33,7 @@ void mesure_ill_clicked(int param_1,int param_2,undefined4 param_3,undefined4 pa
   }
   puVar3 = (undefined4 *)(*(int *)(param_1 + 0x10) + 0x38);
 LAB_0c60af2c:
-  iVar1 = func_0x0c61dad0(param_1,*puVar3,puVar2 + -4,puVar3,param_4);
+  iVar1 = FUN_0c61dad0(param_1,*puVar3,puVar2 + -4,puVar3,param_4);
   if (iVar1 != 0) {
     *(int *)(param_1 + 0xc) = *(int *)(param_1 + 0xc) + 0x10;
     return;

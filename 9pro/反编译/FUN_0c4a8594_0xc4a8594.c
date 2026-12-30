@@ -1,4 +1,4 @@
-//  @ 0xc4a8594  (thumb)
+// FUN_0c4a8594 @ 0xc4a8594  (thumb)
 
 void FUN_0c4a8594(undefined4 param_1,undefined4 param_2)
 
@@ -12,7 +12,7 @@ void FUN_0c4a8594(undefined4 param_1,undefined4 param_2)
     return;
   }
   uRam200aed10 = 0;
-  func_0x0c4af960(0);
+  file_upload_send_start(0);
   uVar2 = (uint)bRam200e9d91;
   do {
     bVar1 = uVar2 == 0;

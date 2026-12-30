@@ -1,4 +1,4 @@
-//  @ 0xc10ee70  (thumb)
+// FUN_0c10ee70 @ 0xc10ee70  (thumb)
 
 undefined4 FUN_0c10ee70(byte param_1,int param_2,int param_3,uint param_4,undefined1 *param_5)
 
@@ -50,7 +50,7 @@ undefined4 FUN_0c10ee70(byte param_1,int param_2,int param_3,uint param_4,undefi
         param_5 = param_5 + uVar8;
       }
     }
-    uVar6 = func_0x0c117e44(uRam200bc274,iVar5);
+    uVar6 = FUN_0c117e44(uRam200bc274,iVar5);
     bVar2 = false;
     uVar4 = uVar7 - 1;
     if (param_4 == 0) {
@@ -59,7 +59,7 @@ undefined4 FUN_0c10ee70(byte param_1,int param_2,int param_3,uint param_4,undefi
           cRam200bc1f8 = '\x04';
         }
         bRam200bc285 = bVar3;
-        func_0x0c116838(0x200bc258,0x514,3000);
+        media_volume_destroy(0x200bc258,0x514,3000);
       }
       else if (param_2 == 1) {
         bRam200bc4fa = bVar3;

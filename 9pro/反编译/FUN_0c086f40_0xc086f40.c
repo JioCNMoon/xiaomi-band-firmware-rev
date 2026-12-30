@@ -1,4 +1,4 @@
-//  @ 0xc086f40  (thumb)
+// FUN_0c086f40 @ 0xc086f40  (thumb)
 
 int FUN_0c086f40(undefined4 param_1,char *param_2)
 
@@ -68,7 +68,7 @@ int FUN_0c086f40(undefined4 param_1,char *param_2)
           iVar2 = activity_manager(param_1,&puStack_a0);
           if ((-1 < iVar2) && (iVar5 = iVar5 + 1, (byte)auStack_98[iVar1 + -1] - 0x30 < 10)) break;
           uStack_9c = uStack_9c + 1;
-          iVar2 = func_0x0c477c98(*puStack_a0);
+          iVar2 = FUN_0c477c98(*puStack_a0);
         } while (-1 < iVar2);
       }
       param_2 = pcVar3;

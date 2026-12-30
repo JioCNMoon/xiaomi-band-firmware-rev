@@ -1,4 +1,4 @@
-//  @ 0xc17fffc  (thumb)
+// FUN_0c17fffc @ 0xc17fffc  (thumb)
 
 undefined4
 FUN_0c17fffc(int param_1,int param_2,undefined4 *param_3,int param_4,undefined4 param_5,
@@ -24,8 +24,8 @@ FUN_0c17fffc(int param_1,int param_2,undefined4 *param_3,int param_4,undefined4 
     if (0xf < uVar1) {
       uVar7 = uVar7 >> 1;
     }
-    iVar2 = func_0x0c170726(*(undefined4 *)(param_1 + 0x20),*(undefined4 *)(param_1 + 0x28),
-                            uVar7 * *(int *)(param_1 + 0x24),uVar3,param_4);
+    iVar2 = screen_off_cb(*(undefined4 *)(param_1 + 0x20),*(undefined4 *)(param_1 + 0x28),
+                          uVar7 * *(int *)(param_1 + 0x24),uVar3,param_4);
     if (iVar2 == 0) {
       return 0xffffffff;
     }

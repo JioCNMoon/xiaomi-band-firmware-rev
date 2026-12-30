@@ -1,4 +1,4 @@
-// read_normal_widget_sort @ 0xc653644  (FUN_0c3a2658)
+// read_normal_widget_sort @ 0xc653644  (thumb)
 
 undefined4
 read_normal_widget_sort(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4)
@@ -11,7 +11,7 @@ read_normal_widget_sort(undefined4 param_1,undefined4 param_2,int param_3,undefi
   if (cRam20126ee2 == '\0') {
     return 0;
   }
-  func_0x0c12a3ec(0x20126ed4);
+  evt_sendconfirm(0x20126ed4);
   uRam20126ee0 = 1;
   return 0;
 }

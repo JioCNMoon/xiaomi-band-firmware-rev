@@ -1,4 +1,4 @@
-// getFileInfo @ 0xc3ee76a  (FUN_0c3a2658)
+// getFileInfo @ 0xc3ee76a  (thumb)
 
 int getFileInfo(int *param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -27,13 +27,13 @@ int getFileInfo(int *param_1,undefined4 param_2,undefined4 param_3,int param_4)
     uVar4 = (**(code **)(*param_1 + 0x24))();
   }
 LAB_0c3ee7a4:
-  iVar3 = func_0x0c12a8bc(piVar5,0x7f,0x2cb81f68,param_4 + 0x20,uVar4,param_1[4],param_1[1]);
+  iVar3 = FUN_0c12a8bc(piVar5,0x7f,0x2cb81f68,param_4 + 0x20,uVar4,param_1[4],param_1[1]);
   if (iVar3 < 1) {
-    func_0x0c130d20(3,0x2cb81fdc,0x2cb81f90,0x2cb81f7c,iVar3,piVar5);
+    FUN_0c130d20(3,0x2cb81fdc,0x2cb81f90,0x2cb81f7c,iVar3,piVar5);
     iVar3 = -1;
   }
   else {
-    iVar3 = func_0x0c12adcc(piVar5,0x2ccba568);
+    iVar3 = aKz(piVar5,0x2ccba568);
     param_1[2] = iVar3;
     iVar3 = -(uint)(iVar3 == 0);
   }

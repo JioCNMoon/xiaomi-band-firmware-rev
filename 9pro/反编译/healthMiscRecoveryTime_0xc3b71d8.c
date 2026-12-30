@@ -1,5 +1,7 @@
 // healthMiscRecoveryTime @ 0xc3b71d8  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 void healthMiscRecoveryTime(undefined4 *param_1)
 
 {
@@ -11,7 +13,7 @@ void healthMiscRecoveryTime(undefined4 *param_1)
   byte bVar6;
   
   pbVar5 = (byte *)*param_1;
-  uVar1 = func_0x0c1d967e(*(undefined4 *)(pbVar5 + (uint)pbVar5[0x94] * 8 + 8));
+  uVar1 = min_label(*(undefined4 *)(pbVar5 + (uint)pbVar5[0x94] * 8 + 8));
   if (uVar1 < 300) {
     return;
   }
@@ -36,7 +38,7 @@ LAB_0c3b7226:
         pbVar5[0x93] = 0;
         healthBloodDiastolicPressureKpa(*pbVar5,7,1000);
         bVar6 = *pbVar5;
-        uVar2 = 0x2c74b556;
+        uVar2 = _healthBloodSugarUpdateTsString;
       }
       else {
         if (*(int *)(pbVar5 + 0x90) == 8) {
@@ -48,7 +50,7 @@ LAB_0c3b7226:
         pbVar5[0x93] = 0;
         healthBloodDiastolicPressureKpa(*pbVar5,8,2000);
         bVar6 = *pbVar5;
-        uVar2 = 0x2c74b537;
+        uVar2 = _healthBloodSugarValue;
       }
       goto LAB_0c3b72d2;
     }
@@ -58,7 +60,7 @@ LAB_0c3b7226:
     uVar3 = bRam200d67f8 | uVar4;
     bRam200d67f8 = (byte)uVar3;
     if (uVar3 != uVar4) {
-      func_0x0c064b8a(0x2c74b4d8,0x8d,0);
+      FUN_0c064b8a(0x2c74b4d8,0x8d,0);
       goto LAB_0c3b7226;
     }
     if (10000 < uVar1) {
@@ -84,9 +86,9 @@ LAB_0c3b7226:
   pbVar5[0x93] = 0;
   healthBloodDiastolicPressureKpa(*pbVar5,9,3000);
   bVar6 = *pbVar5;
-  uVar2 = 0x2c74b518;
+  uVar2 = _healthMiscTodayVitalityValue;
 LAB_0c3b72d2:
-  func_0x0c06b0e8(6,uVar2,0x2c77c20c,0x2c74c83c,bVar6);
+  FUN_0c06b0e8(6,uVar2,0x2c77c20c,0x2c74c83c,bVar6);
   return;
 }
 

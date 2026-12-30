@@ -1,4 +1,4 @@
-//  @ 0xc1ef534  (thumb)
+// FUN_0c1ef534 @ 0xc1ef534  (thumb)
 
 void FUN_0c1ef534(int param_1)
 
@@ -12,7 +12,7 @@ void FUN_0c1ef534(int param_1)
   undefined4 uStack_30;
   
   uVar1 = *(undefined4 *)(param_1 + 0xc);
-  func_0x0c1d9218(&uStack_5c);
+  FUN_0c1d9218(&uStack_5c);
   uStack_3c = 0;
   uStack_38 = 0;
   uStack_34 = 10;

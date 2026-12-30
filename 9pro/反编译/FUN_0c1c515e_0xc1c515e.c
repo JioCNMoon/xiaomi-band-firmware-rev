@@ -1,4 +1,4 @@
-//  @ 0xc1c515e  (thumb)
+// FUN_0c1c515e @ 0xc1c515e  (thumb)
 
 undefined4 FUN_0c1c515e(undefined4 param_1,undefined4 param_2,uint param_3)
 
@@ -46,8 +46,8 @@ undefined4 FUN_0c1c515e(undefined4 param_1,undefined4 param_2,uint param_3)
     param_3 = unaff_r5;
   }
   param_3 = param_3 & ~((int)param_3 >> 0x1f);
-  func_0x0c066740(unaff_r6 + param_3,unaff_r5 - param_3);
-  func_0x0c066740();
+  FUN_0c066740(unaff_r6 + param_3,unaff_r5 - param_3);
+  FUN_0c066740();
   return 2;
 }
 

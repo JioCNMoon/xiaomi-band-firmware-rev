@@ -1,4 +1,4 @@
-// check_dfx_file_manager_file @ 0xc42d60c  (FUN_0c3a2658)
+// check_dfx_file_manager_file @ 0xc42d60c  (thumb)
 
 void check_dfx_file_manager_file(void)
 

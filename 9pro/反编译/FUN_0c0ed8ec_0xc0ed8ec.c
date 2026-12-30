@@ -1,4 +1,4 @@
-//  @ 0xc0ed8ec  (thumb)
+// FUN_0c0ed8ec @ 0xc0ed8ec  (thumb)
 
 undefined4 FUN_0c0ed8ec(undefined4 param_1,undefined4 param_2,uint param_3,int param_4)
 
@@ -17,8 +17,8 @@ undefined4 FUN_0c0ed8ec(undefined4 param_1,undefined4 param_2,uint param_3,int p
   puStack_14 = &UNK_0c0edb6c;
   func_0x0c4349f0(auStack_108,0xb,6);
   if (param_3 == 0) {
-    uVar1 = func_0x0c3451e0(auStack_108);
-    func_0x0c06b0e8(6,0x2c643770,0x2c640109,0x2c6459ea,uVar1,param_2);
+    uVar1 = FUN_0c3451e0(auStack_108);
+    FUN_0c06b0e8(6,0x2c643770,0x2c640109,0x2c6459ea,uVar1,param_2);
     FUN_0c0ed838(0,auStack_108);
     uRam200a095a = 0xffff;
     if (iRam200baf7c != 0) {
@@ -26,8 +26,8 @@ undefined4 FUN_0c0ed8ec(undefined4 param_1,undefined4 param_2,uint param_3,int p
     }
   }
   else if (param_3 == 2) {
-    uVar1 = func_0x0c3451e0(auStack_108);
-    func_0x0c06b0e8(6,0x2c64379e,0x2c640109,0x2c6459ea,uVar1,param_2);
+    uVar1 = FUN_0c3451e0(auStack_108);
+    FUN_0c06b0e8(6,0x2c64379e,0x2c640109,0x2c6459ea,uVar1,param_2);
     func_0x0c4349f0(0x200a0952,0xb,6);
     uRam200a0958 = (undefined2)param_2;
     uRam200a095a = FUN_0c0e9008(auStack_108,0);

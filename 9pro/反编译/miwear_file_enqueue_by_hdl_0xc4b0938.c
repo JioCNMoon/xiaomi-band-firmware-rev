@@ -17,7 +17,7 @@ void miwear_file_enqueue_by_hdl
   uVar1 = 0x2bd;
   uVar2 = 0x2c7ad00e;
   while( true ) {
-    uVar4 = func_0x0c064b8a(0x2c7ad284,uVar1,uVar2);
+    uVar4 = FUN_0c064b8a(0x2c7ad284,uVar1,uVar2);
 LAB_0c4b0950:
     puVar3 = *(undefined4 **)((int)uVar4 * 0xc + 0x2c7ad3c0);
     if ((puVar3[0x12] & 2) == 0) break;

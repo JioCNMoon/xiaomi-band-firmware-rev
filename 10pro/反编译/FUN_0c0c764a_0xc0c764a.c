@@ -1,4 +1,4 @@
-// FUN_0c0c764a @ 0xc0c764a  (FUN_0c3a2658)
+// FUN_0c0c764a @ 0xc0c764a  (thumb)
 
 void FUN_0c0c764a(void)
 
@@ -7,7 +7,7 @@ void FUN_0c0c764a(void)
   undefined4 uStack_14;
   
   uRam2013df2c = 0;
-  func_0x0c0ad508();
+  FUN_0c0ad508();
   if (cRam2013df34 != '\x01') {
     return;
   }

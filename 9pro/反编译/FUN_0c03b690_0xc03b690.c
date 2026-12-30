@@ -1,4 +1,4 @@
-//  @ 0xc03b690  (thumb)
+// FUN_0c03b690 @ 0xc03b690  (thumb)
 
 void FUN_0c03b690(int *param_1)
 
@@ -31,7 +31,7 @@ void FUN_0c03b690(int *param_1)
     param_1[1] = 0;
     iVar2 = FUN_0c03b590(param_1);
     if (iVar2 != 0) {
-      func_0x0c06ec7c(param_1,uVar1);
+      FUN_0c06ec7c(param_1,uVar1);
     }
   }
   return;

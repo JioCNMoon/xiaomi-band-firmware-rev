@@ -1,4 +1,4 @@
-//  @ 0xc111248  (thumb)
+// FUN_0c111248 @ 0xc111248  (thumb)
 
 undefined4 FUN_0c111248(int *param_1)
 
@@ -68,7 +68,7 @@ undefined4 FUN_0c111248(int *param_1)
     if (iVar10 + (uint)uVar4 <= (uint)param_1[3]) {
       param_1[0x2db] = iVar10;
       if (*(char *)((int)param_1 + 0xb76) == '\x01') {
-        func_0x0c06e82c(200000);
+        FUN_0c06e82c(200000);
         *(undefined1 *)((int)param_1 + 0xb76) = 0;
       }
       *(undefined1 *)(param_1 + 0x9a) = 0x5a;
@@ -108,7 +108,7 @@ LAB_0c1113e8:
     if (iVar9 + uVar11 <= (uint)param_1[3]) {
       param_1[0x2db] = iVar9;
       if (*(char *)((int)param_1 + 0xb76) == '\x01') {
-        func_0x0c06e82c(200000);
+        FUN_0c06e82c(200000);
         *(undefined1 *)((int)param_1 + 0xb76) = 0;
       }
       if (*(char *)(iVar10 + iVar9) != 'Z') {

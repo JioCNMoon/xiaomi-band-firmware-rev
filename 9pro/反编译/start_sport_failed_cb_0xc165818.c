@@ -22,7 +22,7 @@ undefined8 start_sport_failed_cb(int param_1,undefined4 param_2,undefined4 *para
     iVar4 = (int)uVar7;
     if ((iVar4 != 0) &&
        (iVar1 = FUN_0c150468(param_1,(int)((ulonglong)uVar7 >> 0x20),uVar5,uVar6), iVar1 != 0)) {
-      piVar2 = (int *)on_resume(param_1,iVar4,iVar1);
+      piVar2 = (int *)FUN_0c165620(param_1,iVar4,iVar1);
       if (piVar2 == (int *)0x0) {
 LAB_0c165896:
         piVar2 = (int *)0x0;
@@ -34,7 +34,7 @@ LAB_0c165896:
           goto LAB_0c165896;
         }
         *piVar2 = *piVar2 + 1;
-        uVar7 = func_0x0c16a18c(param_1,(int)((ulonglong)uVar7 >> 0x20),piVar2,0xfffffffd);
+        uVar7 = sp_count_down_del_timer(param_1,(int)((ulonglong)uVar7 >> 0x20),piVar2,0xfffffffd);
         iVar3 = (int)((ulonglong)uVar7 >> 0x20);
         if (iVar3 == 6) goto LAB_0c165896;
         FUN_0c14c0d0(param_1,iVar3,(int)uVar7,iVar3);
@@ -58,7 +58,7 @@ LAB_0c165896:
     FUN_0c14d222(param_1,0x2c662dc4);
     iVar4 = 0;
   }
-  uStack_30 = func_0x0c4751f4(*(undefined4 *)(param_1 + 0x18));
+  uStack_30 = FUN_0c4751f4(*(undefined4 *)(param_1 + 0x18));
   uVar7 = sport_set_algo_stop_args
                     (param_1,(int)((ulonglong)uStack_30 >> 0x20),param_3[2],param_3[3],0,3,1,
                      &uStack_30);

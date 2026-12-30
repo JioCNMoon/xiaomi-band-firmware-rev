@@ -1,4 +1,4 @@
-//  @ 0xc1bad46  (thumb)
+// FUN_0c1bad46 @ 0xc1bad46  (thumb)
 
 uint FUN_0c1bad46(undefined4 param_1,undefined4 param_2)
 
@@ -13,14 +13,14 @@ uint FUN_0c1bad46(undefined4 param_1,undefined4 param_2)
   int iVar8;
   uint uVar9;
   
-  sVar2 = func_0x0c1c427c(param_1,param_2,0x40);
-  if ((sVar2 == 0) || (bVar1 = func_0x0c1c427c(param_1,param_2,0x45), bVar1 < 3)) {
+  sVar2 = FUN_0c1c427c(param_1,param_2,0x40);
+  if ((sVar2 == 0) || (bVar1 = FUN_0c1c427c(param_1,param_2,0x45), bVar1 < 3)) {
     uVar9 = 0;
   }
   else {
-    sVar3 = func_0x0c1c427c(param_1,param_2,0x43);
-    uVar4 = func_0x0c1c427c(param_1,param_2,0x41);
-    sVar5 = func_0x0c1c427c(param_1,param_2,0x42);
+    sVar3 = FUN_0c1c427c(param_1,param_2,0x43);
+    uVar4 = FUN_0c1c427c(param_1,param_2,0x41);
+    sVar5 = FUN_0c1c427c(param_1,param_2,0x42);
     uVar9 = (uint)sVar5;
     if ((int)uVar9 < 0) {
       uVar9 = -uVar9;
@@ -34,9 +34,9 @@ uint FUN_0c1bad46(undefined4 param_1,undefined4 param_2)
     uVar9 = (uint)(short)(sVar3 + 1 + sVar2 / 2 + uVar4);
     uVar9 = uVar9 & ~((int)uVar9 >> 0x1f);
   }
-  sVar2 = func_0x0c1c427c(param_1,param_2,0x35);
-  if ((sVar2 != 0) && (bVar1 = func_0x0c1c427c(param_1,param_2,0x37), 2 < bVar1)) {
-    sVar3 = func_0x0c1c427c(param_1,param_2,0x38);
+  sVar2 = FUN_0c1c427c(param_1,param_2,0x35);
+  if ((sVar2 != 0) && (bVar1 = FUN_0c1c427c(param_1,param_2,0x37), 2 < bVar1)) {
+    sVar3 = FUN_0c1c427c(param_1,param_2,0x38);
     uVar6 = (int)sVar3 + (int)sVar2;
     if ((int)uVar6 < (int)uVar9) {
       uVar6 = uVar9;

@@ -1,4 +1,4 @@
-//  @ 0xc3d46fc  (thumb)
+// FUN_0c3d46fc @ 0xc3d46fc  (thumb)
 
 void FUN_0c3d46fc(int param_1,undefined4 param_2)
 
@@ -8,7 +8,7 @@ void FUN_0c3d46fc(int param_1,undefined4 param_2)
     uRam200d6c20 = 100;
   }
   FUN_0c3d469c(param_2,uRam200d6c20,0);
-  func_0x0c3d2d40();
+  FUN_0c3d2d40();
   return;
 }
 

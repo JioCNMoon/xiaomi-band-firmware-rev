@@ -1,4 +1,4 @@
-//  @ 0xc3c89ac  (thumb)
+// FUN_0c3c89ac @ 0xc3c89ac  (thumb)
 
 void FUN_0c3c89ac(void)
 
@@ -28,7 +28,7 @@ void FUN_0c3c89ac(void)
   *(int *)(iVar2 + 4) = piVar4[1];
   *piVar4 = 0;
   piVar4[1] = 0;
-  func_0x0c070790(piVar4);
+  FUN_0c070790(piVar4);
   return;
 }
 

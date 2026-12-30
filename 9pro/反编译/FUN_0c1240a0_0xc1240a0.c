@@ -1,4 +1,4 @@
-//  @ 0xc1240a0  (thumb)
+// FUN_0c1240a0 @ 0xc1240a0  (thumb)
 
 void FUN_0c1240a0(int param_1)
 
@@ -15,7 +15,7 @@ void FUN_0c1240a0(int param_1)
   int *piVar10;
   undefined8 uVar11;
   
-  uVar11 = func_0x0c06b470(0);
+  uVar11 = num_connects(0);
   iVar3 = (int)((ulonglong)uVar11 >> 0x20);
   uVar1 = (uint)uVar11;
   uVar4 = *(uint *)(param_1 + 0x410);

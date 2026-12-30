@@ -1,4 +1,4 @@
-//  @ 0xc3d29c2  (thumb)
+// FUN_0c3d29c2 @ 0xc3d29c2  (thumb)
 
 void FUN_0c3d29c2(int param_1)
 
@@ -11,7 +11,7 @@ void FUN_0c3d29c2(int param_1)
   undefined4 *puVar6;
   
   puVar6 = *(undefined4 **)(param_1 + 0x10);
-  iVar1 = func_0x0c1baf34(*(undefined4 *)(param_1 + 4),0);
+  iVar1 = watch_stress(*(undefined4 *)(param_1 + 4),0);
   psVar2 = (short *)*puVar6;
   if (iVar1 == 1) {
     iVar3 = (int)*psVar2;

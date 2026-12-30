@@ -1,4 +1,4 @@
-// FUN_0c48ab74 @ 0xc48ab74  (FUN_0c3a2658)
+// FUN_0c48ab74 @ 0xc48ab74  (thumb)
 
 void FUN_0c48ab74(char param_1)
 
@@ -18,7 +18,7 @@ void FUN_0c48ab74(char param_1)
   auStack_b4[0] = 9;
   uStack_14e = 0x301;
   func_0x0c4c8db0(auStack_b0,&uStack_154,0xa0);
-  func_0x0c9e52dc(auStack_b4,0);
+  FUN_0c9e52dc(auStack_b4,0);
   return;
 }
 

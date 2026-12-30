@@ -1,4 +1,4 @@
-//  @ 0xc32e494  (thumb)
+// FUN_0c32e494 @ 0xc32e494  (thumb)
 
 undefined4 FUN_0c32e494(ushort *param_1)
 
@@ -44,9 +44,9 @@ LAB_0c32e4c8:
           bVar10 = puVar4[3] == 0x2803;
         }
         else {
-          iVar5 = func_0x0c06674e(puVar4 + 3,0x2c6f7ffc);
+          iVar5 = FUN_0c06674e(puVar4 + 3,0x2c6f7ffc);
           if (iVar5 == 0) {
-            iVar5 = func_0x0c06674e(puVar4 + 10,0x2c6f800a);
+            iVar5 = FUN_0c06674e(puVar4 + 10,0x2c6f800a);
             bVar10 = false;
             if (iVar5 == 0) {
               bVar10 = puVar4[9] == 0x2803;
@@ -80,7 +80,7 @@ LAB_0c32e56a:
                 uVar3 = 4;
                 goto LAB_0c32e4a8;
               }
-              iVar5 = func_0x0c3350c8(*(int *)(unaff_r7 + 0xc) + 0x20,0);
+              iVar5 = FUN_0c3350c8(*(int *)(unaff_r7 + 0xc) + 0x20,0);
               func_0x0c4349c0(unaff_r7 + 0x10,0,8);
               if (iVar5 != 0) {
                 iVar6 = *(int *)(unaff_r7 + 0x40) + *(int *)(unaff_r7 + 4);
@@ -92,10 +92,10 @@ LAB_0c32e56a:
                    ((int)((uint)*(byte *)(iVar6 + 1) << 0x1a) < 0)) {
                   iVar9 = *(int *)(unaff_r7 + 4) + -8;
                   if (0 < iVar9) {
-                    func_0x0c3346cc(iVar6 + 0x2e,*(undefined4 *)(unaff_r7 + 0x40),iVar9,
-                                    unaff_r7 + 0x10);
+                    FUN_0c3346cc(iVar6 + 0x2e,*(undefined4 *)(unaff_r7 + 0x40),iVar9,unaff_r7 + 0x10
+                                );
                   }
-                  iVar6 = func_0x0c06674e(unaff_r7 + 0x10,*(int *)(unaff_r7 + 0x40) + iVar9,8);
+                  iVar6 = FUN_0c06674e(unaff_r7 + 0x10,*(int *)(unaff_r7 + 0x40) + iVar9,8);
                   if (iVar6 == 0) {
                     *(uint *)(iVar5 + 0x1c) = uVar7;
                     goto LAB_0c32e614;
@@ -122,7 +122,7 @@ LAB_0c32e614:
       goto LAB_0c32e4a8;
     }
     if ((uVar8 & 0xe) != 0) {
-      iVar5 = func_0x0c335350(*(int *)(unaff_r7 + 0xc) + 0x20,0x97,*(byte *)(unaff_r8 + 5) >> 7);
+      iVar5 = FUN_0c335350(*(int *)(unaff_r7 + 0xc) + 0x20,0x97,*(byte *)(unaff_r8 + 5) >> 7);
       if (iVar5 << 0x1e < 0) {
         if (iVar5 << 0x18 < 0) {
 LAB_0c32e65a:

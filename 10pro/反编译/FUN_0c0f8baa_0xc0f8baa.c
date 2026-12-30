@@ -1,4 +1,4 @@
-// FUN_0c0f8baa @ 0xc0f8baa  (FUN_0c3a2658)
+// FUN_0c0f8baa @ 0xc0f8baa  (thumb)
 
 uint FUN_0c0f8baa(uint param_1,undefined4 param_2,ushort *param_3,ushort *param_4)
 

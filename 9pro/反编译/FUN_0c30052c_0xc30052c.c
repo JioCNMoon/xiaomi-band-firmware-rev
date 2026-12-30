@@ -1,4 +1,4 @@
-//  @ 0xc30052c  (thumb)
+// FUN_0c30052c @ 0xc30052c  (thumb)
 
 bool FUN_0c30052c(int param_1,undefined4 *param_2,int param_3)
 
@@ -15,13 +15,13 @@ bool FUN_0c30052c(int param_1,undefined4 *param_2,int param_3)
   
   if (((param_1 == 0) || (param_2 == (undefined4 *)0x0)) || (iVar4 = param_3, param_3 == 0)) {
     iVar4 = 0;
-    func_0x0c064b8a(0x2c6f0c82,0x129);
+    FUN_0c064b8a(0x2c6f0c82,0x129);
   }
   if (*(char *)(iVar4 + 0x20) == '\0') {
     FUN_0c2fd458(iVar4,0x2c6f0d0f);
     *(undefined1 *)(param_3 + 0x20) = 1;
   }
-  uVar2 = func_0x0c46a8cc(*param_2);
+  uVar2 = FUN_0c46a8cc(*param_2);
   uVar3 = param_2[2];
   uVar6 = (uint)((ulonglong)(uint)param_2[4] * (ulonglong)uVar3);
   uVar5 = uVar3 * param_2[5] + (int)((ulonglong)(uint)param_2[4] * (ulonglong)uVar3 >> 0x20);

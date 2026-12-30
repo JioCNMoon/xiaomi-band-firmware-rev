@@ -1,4 +1,4 @@
-//  @ 0xc42cadc  (thumb)
+// FUN_0c42cadc @ 0xc42cadc  (thumb)
 
 void FUN_0c42cadc(int param_1)
 
@@ -63,10 +63,10 @@ void FUN_0c42cadc(int param_1)
       uRam200c9317 = (undefined1)*(ushort *)(param_1 + 0x18);
     }
   }
-  func_0x0c2a8ac8(0x2c6a9cf0,&UNK_0c323081,0x200c9315,4);
-  func_0x0c3b466c(0xe0002,0,1);
+  FUN_0c2a8ac8(0x2c6a9cf0,&UNK_0c323081,0x200c9315,4);
+  bg_img_opa(0xe0002,0,1);
   func_0x0c4349c0(&uStack_200,0,0x40);
-  func_0x0c2b5d48(&uStack_200);
+  FUN_0c2b5d48(&uStack_200);
   func_0x0c4349c0(auStack_1c0,0,0x60);
   auStack_1c0[0] = 5;
   uStack_1b8 = 7;
@@ -86,10 +86,10 @@ void FUN_0c42cadc(int param_1)
   uStack_180 = uStack_1cc;
   uStack_17c = uStack_1c8;
   uStack_178 = uStack_1c4;
-  func_0x0c2f40fc(auStack_1c0);
-  func_0x0c06b0e8(6,0x2c76c133,0x2c76c120,0x2c76d698);
+  FUN_0c2f40fc(auStack_1c0);
+  FUN_0c06b0e8(6,0x2c76c133,0x2c76c120,0x2c76d698);
 LAB_0c42cb30:
-  func_0x0c44f53e(auStack_160);
+  FUN_0c44f53e(auStack_160);
   return;
 }
 

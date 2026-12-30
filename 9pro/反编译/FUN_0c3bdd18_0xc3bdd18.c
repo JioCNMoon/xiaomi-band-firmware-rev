@@ -1,4 +1,4 @@
-//  @ 0xc3bdd18  (thumb)
+// FUN_0c3bdd18 @ 0xc3bdd18  (thumb)
 
 int FUN_0c3bdd18(void)
 
@@ -16,7 +16,7 @@ int FUN_0c3bdd18(void)
       return unaff_r4;
     }
     while( true ) {
-      unaff_r4 = func_0x0c1c073c();
+      unaff_r4 = FUN_0c1c073c();
       sVar1 = (short)unaff_r9;
       unaff_r9 = (int)(short)(sVar1 + 1);
       if (unaff_r8 < unaff_r9) {
@@ -25,7 +25,7 @@ int FUN_0c3bdd18(void)
       if (unaff_r4 == 0) {
         return 0;
       }
-      iVar2 = func_0x0c468b4c(*(undefined4 *)(unaff_r4 + 0x1c));
+      iVar2 = FUN_0c468b4c(*(undefined4 *)(unaff_r4 + 0x1c));
       if (iVar2 == 0) break;
       unaff_r9 = (int)sVar1;
     }

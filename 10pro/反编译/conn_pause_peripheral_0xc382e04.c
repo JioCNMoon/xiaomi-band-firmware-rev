@@ -1,4 +1,4 @@
-// conn_pause_peripheral @ 0xc382e04  (FUN_0c3a2658)
+// conn_pause_peripheral @ 0xc382e04  (thumb)
 
 void conn_pause_peripheral(undefined4 param_1,undefined1 param_2)
 
@@ -18,11 +18,11 @@ void conn_pause_peripheral(undefined4 param_1,undefined1 param_2)
   uStack_42 = 1;
   uStack_40 = 1;
   uStack_41 = param_2;
-  iVar1 = func_0x0c3708b4(param_1,&uStack_b4);
+  iVar1 = FUN_0c3708b4(param_1,&uStack_b4);
   if (iVar1 != 0) {
     return;
   }
-  func_0x0c130d20(6,0x2cb754b0,0x2cb71b50,0x2cb7480c);
+  FUN_0c130d20(6,0x2cb754b0,0x2cb71b50,0x2cb7480c);
   return;
 }
 

@@ -1,4 +1,4 @@
-// core_rtc_watchdog @ 0xc568fbc  (FUN_0c3a2658)
+// core_rtc_watchdog @ 0xc568fbc  (thumb)
 
 void core_rtc_watchdog(void)
 

@@ -1,4 +1,4 @@
-// dnQualifier @ 0xc5049b8  (FUN_0c3a2658)
+// dnQualifier @ 0xc5049b8  (thumb)
 
 void dnQualifier(void)
 

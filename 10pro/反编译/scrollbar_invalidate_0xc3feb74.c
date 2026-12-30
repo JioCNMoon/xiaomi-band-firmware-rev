@@ -1,4 +1,4 @@
-// scrollbar_invalidate @ 0xc3feb74  (FUN_0c3a2658)
+// scrollbar_invalidate @ 0xc3feb74  (thumb)
 
 /* WARNING: Type propagation algorithm not settling */
 
@@ -16,19 +16,19 @@ int scrollbar_invalidate(undefined4 param_1,uint param_2,undefined4 param_3)
     if (iRam2010cc58 == 0) {
       return 0;
     }
-    goto code_r0x0c3fec14;
+    goto LAB_0c3fec14;
   default:
-    func_0x0c130d20(3,0x2cb87e94,0x2cb877e8,0x2cd1969c,param_1);
+    FUN_0c130d20(3,0x2cb87e94,0x2cb877e8,0x2cd1969c,param_1);
     break;
   case 3:
     if (iRam2010cc58 != 0) {
-      iVar1 = func_0x0c4a3fc8(auStack_20);
+      iVar1 = FUN_0c4a3fc8(auStack_20);
       if ((iVar1 == 0) && (cStack_28 == '\x01')) {
-        func_0x0c130d20(6,0x2cb87e54,0x2cb877e8,0x2cd19688);
-        func_0x0c4a3900(auStack_20);
+        FUN_0c130d20(6,0x2cb87e54,0x2cb877e8,0x2cd19688);
+        FUN_0c4a3900(auStack_20);
       }
       *(char *)(iRam2010cc58 + 3) = cStack_28;
-      func_0x0c981584(9,0);
+      FUN_0c981584(9,0);
       return 1;
     }
     return 0;
@@ -44,33 +44,33 @@ int scrollbar_invalidate(undefined4 param_1,uint param_2,undefined4 param_3)
     }
     switch(param_1) {
     case 4:
-      func_0x0c9a8fa4(param_2 == 1);
+      FUN_0c9a8fa4(param_2 == 1);
       *(char *)(iRam2010cc58 + 4) = cStack_28;
       break;
     case 5:
-      func_0x0c9b2494((uint)(param_2 == 1) << 1);
+      FUN_0c9b2494((uint)(param_2 == 1) << 1);
       *(char *)(iRam2010cc58 + 5) = cStack_28;
       break;
     case 6:
-      func_0x0c9b3030(0x2cb87b40,param_2 == 1);
+      bounceOut(0x2cb87b40,param_2 == 1);
       *(char *)(iRam2010cc58 + 6) = cStack_28;
       break;
     default:
-      goto LAB_0c3febd0;
+      goto code_r0x0c3febd0;
     case 0x12:
-      iVar1 = func_0x0c31ae44(0x2cb87e10,param_2 == 1);
+      iVar1 = FUN_0c31ae44(0x2cb87e10,param_2 == 1);
       *(char *)(iRam2010cc58 + 0x17) = cStack_28;
       goto joined_r0x0c3fec98;
     case 0x14:
-      func_0x0c31ae44(0x2cb87e30,param_2 == 1);
+      FUN_0c31ae44(0x2cb87e30,param_2 == 1);
       *(char *)(iRam2010cc58 + 8) = cStack_28;
       break;
     case 0x15:
-      func_0x0c31ae44(0x2cb87e78,param_2 == 1);
+      FUN_0c31ae44(0x2cb87e78,param_2 == 1);
       *(char *)(iRam2010cc58 + 9) = cStack_28;
-      goto LAB_0c3febd0;
+      goto code_r0x0c3febd0;
     }
-    goto code_r0x0c3fec14;
+    goto LAB_0c3fec14;
   case 7:
     break;
   case 9:
@@ -79,26 +79,26 @@ int scrollbar_invalidate(undefined4 param_1,uint param_2,undefined4 param_3)
     }
     switch(param_2 & 0xff) {
     case 0:
-      func_0x0c9e040c(0);
-      goto code_r0x0c3fec14;
+      FUN_0c9e040c(0);
+      goto LAB_0c3fec14;
     case 1:
-      func_0x0c9e040c(1);
-      goto code_r0x0c3fec14;
+      FUN_0c9e040c(1);
+      goto LAB_0c3fec14;
     case 2:
-      iVar1 = func_0x0c9dcfbc(0x3c);
+      iVar1 = FUN_0c9dcfbc(0x3c);
       break;
     case 3:
-      iVar1 = func_0x0c9dcfbc(0xf0);
+      iVar1 = FUN_0c9dcfbc(0xf0);
       break;
     default:
-      goto LAB_0c3febd0;
+      goto code_r0x0c3febd0;
     }
 joined_r0x0c3fec98:
     if (iVar1 == 0) {
       return 0;
     }
-code_r0x0c3fec14:
-    func_0x0c981584(9,0);
+LAB_0c3fec14:
+    FUN_0c981584(9,0);
     return 1;
   case 0xb:
     iVar1 = set_style(param_2);
@@ -125,11 +125,11 @@ code_r0x0c3fec14:
     if (iRam2010cc58 != 0) {
       *(uint *)(iRam2010cc58 + 0x18) = param_2;
       *(undefined4 *)(iVar1 + 0x1c) = param_3;
-      func_0x0c981584(9,0,0,auStack_20);
+      FUN_0c981584(9,0,0,auStack_20);
       return 1;
     }
   }
-LAB_0c3febd0:
+code_r0x0c3febd0:
   return 0;
 }
 

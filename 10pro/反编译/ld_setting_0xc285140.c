@@ -1,4 +1,4 @@
-// ld_setting @ 0xc285140  (FUN_0c3a2658)
+// ld_setting @ 0xc285140  (thumb)
 
 void ld_setting(int *param_1)
 

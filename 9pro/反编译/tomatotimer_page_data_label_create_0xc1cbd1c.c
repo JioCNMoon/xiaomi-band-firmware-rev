@@ -38,10 +38,10 @@ void tomatotimer_page_data_label_create(void)
   
   bVar13 = *unaff_r10;
   if (bVar13 == 0) {
-    func_0x0c1d8498(iRam200bf534);
+    FUN_0c1d8498(iRam200bf534);
     puRam200bf54c = (uint *)0x200a1cc8;
     iRam200bf534 = 0x200a1cc8;
-    func_0x0c066740(0x200a1cc8,0);
+    FUN_0c066740(0x200a1cc8,0);
     uRam200bf550 = (uint)bVar13;
     *unaff_r10 = 1;
   }
@@ -75,9 +75,9 @@ void tomatotimer_page_data_label_create(void)
       bVar13 = *(byte *)((int)puRam200bf54c + 7) & 0x7f;
     }
     else if (uRam200bf550 < uVar11) {
-      uVar22 = func_0x0c1d78e8(uVar11);
+      uVar22 = FUN_0c1d78e8(uVar11);
       if ((int)uVar22 == 0) {
-        func_0x0c1d97ec(2,0x2c681c78,0x113,0x2c682130);
+        FUN_0c1d97ec(2,0x2c681c78,0x113,0x2c682130);
         puVar16 = (uint *)0x0;
         goto LAB_0c1cbedc;
       }
@@ -137,9 +137,9 @@ void tomatotimer_page_data_label_create(void)
           if (1 < *(byte *)(unaff_r5 + 0x18)) goto LAB_0c1cbf76;
           do {
             do {
-              func_0x0c1d97ec(3,0x2c681c78,0x148,0x2c68208c);
+              FUN_0c1d97ec(3,0x2c681c78,0x148,0x2c68208c);
               sVar10 = 0;
-              func_0x0c064b8a(0x2c681c78,0x148);
+              FUN_0c064b8a(0x2c681c78,0x148);
               iVar5 = extraout_r1_00;
 LAB_0c1cbf76:
               iVar6 = (int)(short)(ushort)*(byte *)(unaff_r5 + 0x14) * (int)sVar10 >> 8;
@@ -282,14 +282,14 @@ LAB_0c1cbedc:
     }
   }
   if (unaff_r8 != 0) {
-    func_0x0c1d99dc();
+    FUN_0c1d99dc();
   }
   if (*(int *)(unaff_r7 + 0xc) != -1) {
     render_devices_list(*(int *)(unaff_r7 + 0xc));
     render_sport_list_item(unaff_r7 + 0x54);
   }
   if ((puVar16 != (uint *)0x0) && (*(char *)((int)puVar16 + 7) < '\0')) {
-    func_0x0c1d8498(puVar16);
+    FUN_0c1d8498(puVar16);
   }
   return;
 }

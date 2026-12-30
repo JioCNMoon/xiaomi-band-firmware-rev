@@ -1,4 +1,4 @@
-//  @ 0xc006fdc  (thumb)
+// FUN_0c006fdc @ 0xc006fdc  (thumb)
 
 int FUN_0c006fdc(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -12,7 +12,7 @@ int FUN_0c006fdc(int param_1,undefined4 param_2,undefined4 param_3,undefined4 pa
   undefined4 uVar6;
   
   if (*(char *)(param_1 + 9) != '\0') {
-    func_0x0c00b0ac(0x10,0x2008084c);
+    BreamLtoData_Init(0x10,0x2008084c);
     func_0x0c00b744(0x20080861,0x78c,0x20080817);
     param_1 = extraout_r1;
   }

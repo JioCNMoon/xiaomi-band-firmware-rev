@@ -12,10 +12,10 @@ undefined8 handle_home_key_clicked(undefined4 param_1)
   
   iVar1 = FUN_0c153df4(param_1,&uStack_18,*in_stack_00000004,in_stack_00000004[1]);
   if (iVar1 == 0) {
-    iVar1 = func_0x0c48660c(uStack_18,uStack_14 & 0x7fffffff,0xffffffff,0x7fefffff);
+    iVar1 = hal_codec_set_dac_hbf_bypass_cnt(uStack_18,uStack_14 & 0x7fffffff,0xffffffff,0x7fefffff)
+    ;
     if ((iVar1 == 0) &&
-       (iVar1 = func_0x0c4865f8(uStack_18,uStack_14 & 0x7fffffff,0xffffffff,0x7fefffff), iVar1 == 0)
-       ) {
+       (iVar1 = FUN_0c4865f8(uStack_18,uStack_14 & 0x7fffffff,0xffffffff,0x7fefffff), iVar1 == 0)) {
       uVar2 = 1;
     }
     else {

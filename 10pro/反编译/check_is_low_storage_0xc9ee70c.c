@@ -1,4 +1,4 @@
-// check_is_low_storage @ 0xc9ee70c  (FUN_0c3a2658)
+// check_is_low_storage @ 0xc9ee70c  (thumb)
 
 void check_is_low_storage(undefined4 param_1)
 

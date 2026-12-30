@@ -1,4 +1,4 @@
-//  @ 0xc405b1c  (thumb)
+// FUN_0c405b1c @ 0xc405b1c  (thumb)
 
 undefined8 FUN_0c405b1c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -22,24 +22,24 @@ undefined8 FUN_0c405b1c(undefined4 param_1,undefined4 param_2,undefined4 param_3
   
   uStack00000018 = param_3;
   uStack0000001c = param_4;
-  uVar6 = func_0x0c486028();
-  func_0x0c486028(*(undefined4 *)(unaff_r4 + 0x14));
-  func_0x0c486028(*(undefined4 *)(unaff_r4 + 0x10));
-  func_0x0c401d18((int)uVar6,(int)((ulonglong)uVar6 >> 0x20),uStack00000018,uStack0000001c);
-  fVar2 = (float)func_0x0c4866c8();
+  uVar6 = FUN_0c486028();
+  FUN_0c486028(*(undefined4 *)(unaff_r4 + 0x14));
+  FUN_0c486028(*(undefined4 *)(unaff_r4 + 0x10));
+  FUN_0c401d18((int)uVar6,(int)((ulonglong)uVar6 >> 0x20),uStack00000018,uStack0000001c);
+  fVar2 = (float)FUN_0c4866c8();
   fVar5 = (float)unaff_d9 * (float)((ulonglong)unaff_d8 >> 0x20);
   bVar1 = fVar2 < fVar5 == (NAN(fVar2) || NAN(fVar5));
   fVar2 = (float)((uint)(fVar2 != fVar5 && bVar1) * (int)fVar5 +
                  (uint)(fVar2 == fVar5 || !bVar1) * (int)fVar2);
-  _uStack00000018 = func_0x0c486028(*(undefined4 *)(unaff_r4 + 0x1c));
-  uVar6 = func_0x0c486028(*(undefined4 *)(unaff_r4 + 0x18));
-  func_0x0c486028(*(undefined4 *)(unaff_r4 + 0x14));
-  func_0x0c486028(*(undefined4 *)(unaff_r4 + 0x10));
-  func_0x0c401d18((int)uVar6,(int)((ulonglong)uVar6 >> 0x20),uStack00000018,uStack0000001c);
-  func_0x0c4866c8();
-  iVar3 = func_0x0c3fc3c0(*(undefined4 *)(unaff_r4 + 0x18c),0);
+  _uStack00000018 = FUN_0c486028(*(undefined4 *)(unaff_r4 + 0x1c));
+  uVar6 = FUN_0c486028(*(undefined4 *)(unaff_r4 + 0x18));
+  FUN_0c486028(*(undefined4 *)(unaff_r4 + 0x14));
+  FUN_0c486028(*(undefined4 *)(unaff_r4 + 0x10));
+  FUN_0c401d18((int)uVar6,(int)((ulonglong)uVar6 >> 0x20),uStack00000018,uStack0000001c);
+  FUN_0c4866c8();
+  iVar3 = FUN_0c3fc3c0(*(undefined4 *)(unaff_r4 + 0x18c),0);
   if (iVar3 == 0) {
-    iVar3 = func_0x0c3fc3c0(extraout_s14);
+    iVar3 = FUN_0c3fc3c0(extraout_s14);
     if ((iVar3 != 0) ||
        (fVar5 = extraout_s13 + 50.0,
        extraout_s14_00 == fVar5 || extraout_s14_00 < fVar5 != (NAN(extraout_s14_00) || NAN(fVar5))))

@@ -1,4 +1,4 @@
-//  @ 0xc0333e8  (thumb)
+// FUN_0c0333e8 @ 0xc0333e8  (thumb)
 
 void FUN_0c0333e8(int param_1,int *param_2,int param_3)
 
@@ -18,7 +18,7 @@ void FUN_0c0333e8(int param_1,int *param_2,int param_3)
   uint uVar13;
   
   if (*(char *)(param_1 + 0x1299) == '\x02') {
-    sVar4 = func_0x0c026f78((param_2[99] + -0x600 >> 3) + 1 >> 1);
+    sVar4 = FUN_0c026f78((param_2[99] + -0x600 >> 3) + 1 >> 1);
     if (0 < *(int *)(param_1 + 0x11e0)) {
       iVar5 = 0;
       piVar9 = param_2 + -1;

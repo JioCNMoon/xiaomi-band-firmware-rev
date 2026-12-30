@@ -1,4 +1,4 @@
-//  @ 0xc313890  (thumb)
+// FUN_0c313890 @ 0xc313890  (thumb)
 
 void FUN_0c313890(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -18,7 +18,7 @@ void FUN_0c313890(undefined4 param_1,undefined4 param_2,int param_3)
       FUN_0c3134ac(iVar2,puVar1,0,0,0x102,0x70);
     }
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

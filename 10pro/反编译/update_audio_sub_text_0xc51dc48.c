@@ -1,4 +1,4 @@
-// update_audio_sub_text @ 0xc51dc48  (FUN_0c3a2658)
+// update_audio_sub_text @ 0xc51dc48  (thumb)
 
 void update_audio_sub_text(void)
 
@@ -36,11 +36,11 @@ void update_audio_sub_text(void)
     puVar6 = puVar7;
   } while (bVar8);
   *(undefined1 *)puVar7 = *(undefined1 *)puVar5;
-  iRam201188fc = func_0x0c9ae7d4(0xd0000006,0x2cba48a8);
+  iRam201188fc = FUN_0c9ae7d4(0xd0000006,0x2cba48a8);
   if (iRam201188fc != 0) {
     return;
   }
-  func_0x0c130d20(3,0x2cbc5c5c,0x2cbc5c48,0x2cd2d788);
+  FUN_0c130d20(3,0x2cbc5c5c,0x2cbc5c48,0x2cd2d788);
   return;
 }
 

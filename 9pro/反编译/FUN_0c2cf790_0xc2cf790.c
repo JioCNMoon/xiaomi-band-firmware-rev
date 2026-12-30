@@ -1,4 +1,4 @@
-//  @ 0xc2cf790  (thumb)
+// FUN_0c2cf790 @ 0xc2cf790  (thumb)
 
 void FUN_0c2cf790(void)
 
@@ -40,9 +40,9 @@ void FUN_0c2cf790(void)
   sStack_a20 = (short)iVar2 + (short)iVar4;
   uStack_a14 = 0x28;
   puStack_a1c = auStack_8e0;
-  iVar2 = func_0x0c44f53e(auStack_a30);
+  iVar2 = FUN_0c44f53e(auStack_a30);
   if (iVar2 < 0) {
-    func_0x0c06b0e8(3,0x2c6de2c9,0x2c68b3f7,0x2c6e0fd4);
+    FUN_0c06b0e8(3,0x2c6de2c9,0x2c68b3f7,0x2c6e0fd4);
   }
   return;
 }

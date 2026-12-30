@@ -1,4 +1,4 @@
-//  @ 0xc070080  (thumb)
+// FUN_0c070080 @ 0xc070080  (thumb)
 
 void FUN_0c070080(int param_1)
 
@@ -20,7 +20,7 @@ void FUN_0c070080(int param_1)
   if (bVar1) {
     setBasePriority(0x80);
   }
-  func_0x0c4b17f8(0);
+  FUN_0c4b17f8(0);
   *(undefined2 *)(param_1 + 0x18) = 0;
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {

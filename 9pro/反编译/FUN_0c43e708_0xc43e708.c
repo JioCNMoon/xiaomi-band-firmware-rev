@@ -1,4 +1,4 @@
-//  @ 0xc43e708  (thumb)
+// FUN_0c43e708 @ 0xc43e708  (thumb)
 
 void FUN_0c43e708(void)
 
@@ -17,7 +17,7 @@ void FUN_0c43e708(void)
     *(int *)(unaff_r4 + 4) = iVar1 + -1;
     *(undefined1 *)(*(int *)(unaff_r4 + 8) + iVar1 + -1) = 0;
   }
-  func_0x0c0761d8(unaff_r7 + 4);
+  FUN_0c0761d8(unaff_r7 + 4);
   return;
 }
 

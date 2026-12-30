@@ -1,4 +1,4 @@
-// insert_sort @ 0xc7772b4  (FUN_0c3a2658)
+// insert_sort @ 0xc7772b4  (thumb)
 
 void insert_sort(int param_1,undefined4 param_2,byte *param_3)
 
@@ -39,7 +39,7 @@ LAB_0c7772d0:
   *(undefined4 *)(iVar4 + 0x14) = *(undefined4 *)param_3;
   *(undefined4 *)(iVar4 + 0x18) = uVar2;
 LAB_0c7772de:
-  func_0x0c780c60(param_3);
+  status_init(param_3);
   return;
 }
 

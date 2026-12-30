@@ -1,4 +1,4 @@
-//  @ 0xc42868c  (thumb)
+// FUN_0c42868c @ 0xc42868c  (thumb)
 
 void FUN_0c42868c(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -16,11 +16,11 @@ void FUN_0c42868c(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
   }
   *(byte *)(unaff_r4 + 0xd) = bVar2;
 LAB_0c4285dc:
-  uVar1 = func_0x0c314288();
+  uVar1 = FUN_0c314288();
   *(undefined1 *)(unaff_r4 + 5) = uVar1;
-  func_0x0c314230();
-  func_0x0c310e10();
-  func_0x0c312aa4();
+  FUN_0c314230();
+  FUN_0c310e10();
+  FUN_0c312aa4();
   return;
 }
 

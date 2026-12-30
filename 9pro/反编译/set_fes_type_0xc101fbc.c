@@ -12,7 +12,7 @@ void set_fes_type(void)
   int unaff_r9;
   int unaff_r10;
   
-  puVar1 = (undefined4 *)func_0x0c0f88e4(*in_r3);
+  puVar1 = (undefined4 *)FUN_0c0f88e4(*in_r3);
   if ((*(byte *)(puVar1 + 2) & 0xf) == 0) {
     *(uint **)(unaff_r9 + 0x10) = unaff_r5;
     *(undefined4 *)(unaff_r6 + 0xc) = *(undefined4 *)(unaff_r9 + 4);

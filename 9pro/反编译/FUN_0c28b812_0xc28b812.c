@@ -1,4 +1,4 @@
-//  @ 0xc28b812  (thumb)
+// FUN_0c28b812 @ 0xc28b812  (thumb)
 
 undefined8 FUN_0c28b812(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -18,12 +18,12 @@ undefined8 FUN_0c28b812(undefined4 param_1,undefined4 param_2,undefined4 param_3
   uStack_1c = param_1;
   uStack_18 = param_4;
   uStack_14 = param_4;
-  uVar2 = func_0x0c3b59ec(&uStack_28);
+  uVar2 = timeHour12H(&uStack_28);
   uVar1 = (uint)((ulonglong)uVar2 >> 0x20);
   if (uVar1 == 0 && (5 < (uint)uVar2) <= uVar1) {
-    func_0x0c06b0e8(3,0x2c6c430a,0x2c6c1b50,0x2c6c5dfe,uVar2);
+    FUN_0c06b0e8(3,0x2c6c430a,0x2c6c1b50,0x2c6c5dfe,uVar2);
   }
-  func_0x0c06b0e8(6,0x2c69822c,0x2c6c1a08,0x2c6c5dfe,uVar2);
+  FUN_0c06b0e8(6,0x2c69822c,0x2c6c1a08,0x2c6c5dfe,uVar2);
   return uVar2;
 }
 

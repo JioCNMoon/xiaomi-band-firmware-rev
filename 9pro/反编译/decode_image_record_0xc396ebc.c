@@ -7,7 +7,7 @@ undefined4 * decode_image_record(int param_1)
   undefined4 uVar2;
   undefined4 uVar3;
   
-  puVar1 = (undefined4 *)func_0x0c4916d8(0x10);
+  puVar1 = (undefined4 *)FUN_0c4916d8(0x10);
   *puVar1 = 0x2c745fd0;
   uVar2 = *(undefined4 *)(param_1 + 8);
   uVar3 = *(undefined4 *)(param_1 + 0xc);

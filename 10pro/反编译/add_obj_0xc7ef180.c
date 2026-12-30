@@ -1,9 +1,9 @@
-// add_obj @ 0xc7ef180  (FUN_0c3a2658)
+// add_obj @ 0xc7ef180  (thumb)
 
 void add_obj(void)
 
 {
-  get_gesture_dir();
+  FUN_0c7e2b70();
   return;
 }
 

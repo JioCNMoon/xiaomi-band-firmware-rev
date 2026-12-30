@@ -1,4 +1,4 @@
-//  @ 0xc34e480  (thumb)
+// FUN_0c34e480 @ 0xc34e480  (thumb)
 
 undefined4 FUN_0c34e480(int param_1,int *param_2)
 
@@ -9,7 +9,7 @@ undefined4 FUN_0c34e480(int param_1,int *param_2)
   int iVar4;
   
   if (param_2 == (int *)0x0) {
-    func_0x0c06b0e8(6,0x2c706a7a,0x2c706a6b,0x2c706a67);
+    FUN_0c06b0e8(6,0x2c706a7a,0x2c706a6b,0x2c706a67);
     uVar1 = 2;
   }
   else {

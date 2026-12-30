@@ -1,4 +1,4 @@
-//  @ 0xc426c58  (thumb)
+// FUN_0c426c58 @ 0xc426c58  (thumb)
 
 void FUN_0c426c58(void)
 
@@ -16,7 +16,7 @@ void FUN_0c426c58(void)
     if (*piVar1 != 0) {
       *(ushort *)(unaff_r6 + 0x5e) =
            (ushort)(unaff_r9 << (unaff_r5 & 0xff)) | *(ushort *)(unaff_r6 + 0x5e);
-      func_0x0c30ec40(piVar1);
+      FUN_0c30ec40(piVar1);
     }
     bVar2 = unaff_r5 != 0;
     unaff_r5 = unaff_r5 - 1;

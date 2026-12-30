@@ -1,4 +1,4 @@
-//  @ 0xc3162b2  (thumb)
+// FUN_0c3162b2 @ 0xc3162b2  (thumb)
 
 void FUN_0c3162b2(undefined4 param_1,byte *param_2)
 

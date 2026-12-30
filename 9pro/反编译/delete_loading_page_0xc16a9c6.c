@@ -14,10 +14,10 @@ undefined8 delete_loading_page(undefined4 *param_1)
   uVar3 = *param_1;
   iVar1 = videography_bt_state(param_1,&uStack_24);
   if (iVar1 == 0) {
-    uVar4 = on_destroy(param_1,auStack_20);
+    uVar4 = FUN_0c16a7c6(param_1,auStack_20);
     if ((int)uVar4 == 0) {
-      uVar4 = func_0x0c17ade8(uVar3,(int)((ulonglong)uVar4 >> 0x20),0,3,uStack_24,0,0x14,
-                              auStack_20[0],0,0,0);
+      uVar4 = FUN_0c17ade8(uVar3,(int)((ulonglong)uVar4 >> 0x20),0,3,uStack_24,0,0x14,auStack_20[0],
+                           0,0,0);
       iVar2 = (int)((ulonglong)uVar4 >> 0x20);
       iVar1 = iVar2;
       if (iVar2 != 6) {

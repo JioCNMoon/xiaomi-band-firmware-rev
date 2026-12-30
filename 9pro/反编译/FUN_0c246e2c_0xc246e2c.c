@@ -1,4 +1,4 @@
-//  @ 0xc246e2c  (thumb)
+// FUN_0c246e2c @ 0xc246e2c  (thumb)
 
 void FUN_0c246e2c(int param_1)
 
@@ -9,7 +9,7 @@ void FUN_0c246e2c(int param_1)
   if ((*(byte *)(param_1 + 8) & 0x7f) == 7) {
     func_0x0c4349c0(auStack_34,0,0x2c);
     uStack_30 = 0x160035;
-    func_0x0c3ca7b4(auStack_34);
+    FUN_0c3ca7b4(auStack_34);
   }
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc2b717c  (thumb)
+// FUN_0c2b717c @ 0xc2b717c  (thumb)
 
 void FUN_0c2b717c(void)
 
@@ -11,15 +11,15 @@ void FUN_0c2b717c(void)
   undefined4 uStack_20;
   undefined4 uStack_1c;
   
-  uRam200cf7a8 = func_0x0c06b470(0);
-  func_0x0c03b094(1,0x200cf780);
+  uRam200cf7a8 = num_connects(0);
+  FUN_0c03b094(1,0x200cf780);
   if (*(int *)(iRam200cf69c + 0x3c) != 0) {
-    func_0x0c1c2784();
+    FUN_0c1c2784();
     *(undefined4 *)(iRam200cf69c + 0x3c) = 0;
   }
-  func_0x0c2ea340(acStack_2c,7);
+  FUN_0c2ea340(acStack_2c,7);
   if (acStack_2c[0] == '\x01') {
-    func_0x0c1c2cf2(uRam200cf6dc);
+    FUN_0c1c2cf2(uRam200cf6dc);
     FUN_0c2b3efc(uRam200cf6dc);
     uVar1 = uRam200cf7a8;
   }
@@ -31,7 +31,7 @@ void FUN_0c2b717c(void)
     uStack_20 = 0;
     uStack_1c = 0;
     uStack_24 = 4;
-    func_0x0c3ddc68(&uStack_24);
+    FUN_0c3ddc68(&uStack_24);
     uVar1 = uRam200cf7a8;
   }
   uRam200cf7a8._4_4_ = (undefined4)((ulonglong)uVar1 >> 0x20);

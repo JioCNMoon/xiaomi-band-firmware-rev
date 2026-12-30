@@ -10,7 +10,7 @@ void page_in_anim_ready_cb(void)
   undefined4 *unaff_r5;
   int *unaff_r6;
   
-  func_0x0c4908d4();
+  FUN_0c4908d4();
   uVar1 = unaff_r5[1];
   uVar2 = unaff_r5[2];
   *(undefined4 *)(unaff_r4 + 0xd8) = *unaff_r5;

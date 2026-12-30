@@ -18,7 +18,7 @@ LAB_0c169418:
     uVar2 = 0;
   }
   else {
-    iVar1 = func_0x0c17d730(param_1,(int)((ulonglong)uVar4 >> 0x20),uVar2,uVar3,param_3,param_4);
+    iVar1 = FUN_0c17d730(param_1,(int)((ulonglong)uVar4 >> 0x20),uVar2,uVar3,param_3,param_4);
     if (iVar1 < 0) {
       uVar2 = 0;
       uVar3 = 6;

@@ -1,4 +1,4 @@
-// compare_color_group @ 0xc97da14  (FUN_0c3a2658)
+// compare_color_group @ 0xc97da14  (thumb)
 
 void compare_color_group(undefined4 param_1)
 

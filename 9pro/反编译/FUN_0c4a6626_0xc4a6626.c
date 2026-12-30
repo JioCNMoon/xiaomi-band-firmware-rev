@@ -1,4 +1,4 @@
-//  @ 0xc4a6626  (thumb)
+// FUN_0c4a6626 @ 0xc4a6626  (thumb)
 
 void FUN_0c4a6626(uint param_1,undefined4 param_2,undefined4 param_3)
 
@@ -63,7 +63,7 @@ LAB_0c4a6658:
   uVar5 = 0x2c7a98f6;
   uVar2 = 0x2c7a997c;
 LAB_0c4a66aa:
-  param_2 = func_0x0c064b8a(uVar2,uVar4,uVar5);
+  param_2 = FUN_0c064b8a(uVar2,uVar4,uVar5);
   goto code_r0x0c4a66ae;
 LAB_0c4a66c2:
   func_0x0c434ca0(uVar6 | 0x2000,uStack_14 & 0xffff);
@@ -80,7 +80,7 @@ LAB_0c4a66c2:
       if (uStack_18 != 1) {
         func_0x0c434630(0x10,0x2c7a98a0);
         uVar2 = 0xc4a64cd;
-        func_0x0c064b8a(0x2c7a9957,0x48c,0x2c6797c4);
+        FUN_0c064b8a(0x2c7a9957,0x48c,0x2c6797c4);
         uStack_24 = in_stack_00000144 & 0xffff;
         uStack_20 = uVar7;
         uStack_1c = uVar2;

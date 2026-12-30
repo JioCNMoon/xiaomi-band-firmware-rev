@@ -1,4 +1,4 @@
-//  @ 0xc3ef43c  (thumb)
+// FUN_0c3ef43c @ 0xc3ef43c  (thumb)
 
 void FUN_0c3ef43c(int param_1)
 
@@ -10,7 +10,7 @@ void FUN_0c3ef43c(int param_1)
   puStack_10 = (uint *)(param_1 + 0x18);
   *puStack_10 = *(uint *)(param_1 + 0x18) & 0xfffffff3 | 8;
   uStack_c = 7;
-  func_0x0c4686b6(&puStack_10,4);
+  FUN_0c4686b6(&puStack_10,4);
   return;
 }
 

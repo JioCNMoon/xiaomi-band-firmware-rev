@@ -33,15 +33,15 @@ undefined4 attrList(undefined4 param_1,int param_2,undefined4 *param_3)
   if (param_2 < 5) {
     return 0xffffffff;
   }
-  uVar2 = func_0x0c065b16(*param_3);
+  uVar2 = FUN_0c065b16(*param_3);
   if (uVar2 < 0xf) {
-    uVar7 = func_0x0c065b16(param_3[1]);
-    uVar5 = func_0x0c065b16(param_3[2]);
-    uVar6 = func_0x0c065b16(param_3[3]);
-    cVar1 = func_0x0c065b16(param_3[4]);
+    uVar7 = FUN_0c065b16(param_3[1]);
+    uVar5 = FUN_0c065b16(param_3[2]);
+    uVar6 = FUN_0c065b16(param_3[3]);
+    cVar1 = FUN_0c065b16(param_3[4]);
     iVar3 = FUN_0c3413d0(7);
     if (iVar3 != 0) {
-      func_0x0c06b0e8(7,0x2c70307e,uVar2,uVar7,uVar5,uVar6,cVar1);
+      FUN_0c06b0e8(7,0x2c70307e,uVar2,uVar7,uVar5,uVar6,cVar1);
     }
     uStack_64 = uRam2c70497c;
     uStack_5e = uRam2c704982;
@@ -79,7 +79,7 @@ undefined4 attrList(undefined4 param_1,int param_2,undefined4 *param_3)
     uVar4 = 3;
     uVar7 = 0x2c703059;
   }
-  func_0x0c06b0e8(uVar4,uVar7);
+  FUN_0c06b0e8(uVar4,uVar7);
   return 0;
 }
 

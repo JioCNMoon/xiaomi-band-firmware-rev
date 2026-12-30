@@ -30,10 +30,10 @@ void removeEvent(void)
   *(short *)(unaff_r7 + 1) = (short)unaff_r8;
   iVar1 = FUN_0c34191c(1);
   if (iVar1 == 0) {
-    func_0x0c070790();
+    FUN_0c070790();
     iVar1 = FUN_0c3413d0(3);
     if (iVar1 != 0) {
-      func_0x0c06b0e8(3,0x2c70006f);
+      FUN_0c06b0e8(3,0x2c70006f);
     }
   }
   else {

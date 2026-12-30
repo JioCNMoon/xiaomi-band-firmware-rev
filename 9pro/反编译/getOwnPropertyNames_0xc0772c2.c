@@ -29,7 +29,7 @@ int * getOwnPropertyNames(int *param_1,int param_2,int param_3,int param_4,int p
         }
         else {
           uVar4 = iVar2 + 0x10U & 0xfffffff0;
-          iVar3 = func_0x0c4916d8(uVar4);
+          iVar3 = FUN_0c4916d8(uVar4);
           uStack_34 = uVar4 | 1;
           iStack_30 = iVar2;
           iStack_2c = iVar3;
@@ -42,10 +42,10 @@ int * getOwnPropertyNames(int *param_1,int param_2,int param_3,int param_4,int p
         }
         iVar3 = (**(code **)(*param_1 + 0x30))(param_1,iVar3,iVar2);
         if (iVar2 != iVar3) {
-          encodeURI(&uStack_34);
+          FUN_0c0761d8(&uStack_34);
           return (int *)0x0;
         }
-        encodeURI(&uStack_34);
+        FUN_0c0761d8(&uStack_34);
       }
       param_4 = param_4 - param_3;
       if ((param_4 < 1) ||

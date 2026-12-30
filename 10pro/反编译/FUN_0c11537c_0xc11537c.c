@@ -1,4 +1,4 @@
-// FUN_0c11537c @ 0xc11537c  (FUN_0c3a2658)
+// FUN_0c11537c @ 0xc11537c  (thumb)
 
 undefined4 FUN_0c11537c(int param_1,int param_2)
 
@@ -20,7 +20,7 @@ undefined4 FUN_0c11537c(int param_1,int param_2)
   if (param_2 != 0) {
     iVar3 = *(int *)(param_1 + 0x14c) - *(int *)(param_1 + 0x1c);
     if (iRam200c8568 << 0x10 < 0) {
-      func_0x0c130d20(6,0x2cb277cc,iVar3);
+      FUN_0c130d20(6,0x2cb277cc,iVar3);
     }
     if (iVar3 < 1) {
       return 0;
@@ -86,7 +86,7 @@ undefined4 FUN_0c11537c(int param_1,int param_2)
   puVar1[1] = uStack_24;
   puVar1[2] = uStack_20;
   puVar1[3] = uStack_1c;
-  uVar2 = func_0x0c115000(param_1);
+  uVar2 = FUN_0c115000(param_1);
   return uVar2;
 }
 

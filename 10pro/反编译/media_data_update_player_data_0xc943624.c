@@ -1,9 +1,9 @@
-// media_data_update_player_data @ 0xc943624  (FUN_0c3a2658)
+// media_data_update_player_data @ 0xc943624  (thumb)
 
 void media_data_update_player_data(void)
 
 {
-  FUN_unresolved();
+  FUN_0c8b15d0();
   return;
 }
 

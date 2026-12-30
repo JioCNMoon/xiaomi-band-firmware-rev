@@ -1,4 +1,4 @@
-//  @ 0xc30ff70  (thumb)
+// FUN_0c30ff70 @ 0xc30ff70  (thumb)
 
 undefined4 FUN_0c30ff70(int param_1,short *param_2,uint param_3,int param_4)
 
@@ -40,9 +40,9 @@ undefined4 FUN_0c30ff70(int param_1,short *param_2,uint param_3,int param_4)
             }
           }
           if (0x62 < bVar4) {
-            func_0x0c46a6f2(iVar7,piVar10,0,param_3,param_4);
+            FUN_0c46a6f2(iVar7,piVar10,0,param_3,param_4);
             FUN_0c30ff2a(param_1,*piVar10);
-            func_0x0c070790(piVar10 + -2);
+            FUN_0c070790(piVar10 + -2);
           }
         }
         bVar4 = bVar1 * '\x06';

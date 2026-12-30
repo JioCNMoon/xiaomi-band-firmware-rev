@@ -1,4 +1,4 @@
-//  @ 0xc321d1c  (thumb)
+// FUN_0c321d1c @ 0xc321d1c  (thumb)
 
 void FUN_0c321d1c(int param_1,undefined4 param_2,undefined4 *param_3)
 
@@ -17,15 +17,15 @@ void FUN_0c321d1c(int param_1,undefined4 param_2,undefined4 *param_3)
             *(ushort *)(iVar1 + 0xe) = *(ushort *)(iVar1 + 0xe) | 0x80;
           }
           else {
-            func_0x0c30ea04(0x200d52f0,iVar1);
+            FUN_0c30ea04(0x200d52f0,iVar1);
             FUN_0c321c60(iVar1);
           }
         }
       }
     }
   }
-  func_0x0c070790(*param_3);
-  func_0x0c070790(param_3);
+  FUN_0c070790(*param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

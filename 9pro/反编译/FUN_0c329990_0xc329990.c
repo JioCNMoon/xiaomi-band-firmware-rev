@@ -1,4 +1,4 @@
-//  @ 0xc329990  (thumb)
+// FUN_0c329990 @ 0xc329990  (thumb)
 
 int FUN_0c329990(int param_1)
 
@@ -19,11 +19,11 @@ int FUN_0c329990(int param_1)
     for (iVar3 = iRam200d5160; iVar3 != 0; iVar3 = *(int *)(iVar3 + -8)) {
       iVar4 = iVar5;
       if (*(char *)(iVar3 + 6) != '\x04') {
-        uVar1 = func_0x0c310ba8(param_1,*(undefined1 *)(param_1 + 6));
+        uVar1 = FUN_0c310ba8(param_1,*(undefined1 *)(param_1 + 6));
         if ((uVar1 < 2) && (*(char *)(iVar3 + 0x26) != -1)) {
           iVar2 = iVar3 + 0x20;
 LAB_0c3299cc:
-          iVar2 = func_0x0c3155b8(param_1,iVar2);
+          iVar2 = FUN_0c3155b8(param_1,iVar2);
         }
         else {
           iVar2 = iVar3;
@@ -31,7 +31,7 @@ LAB_0c3299cc:
           if (*(char *)(iVar3 + 0x26) != -1) {
             iVar2 = iVar3 + 0x20;
           }
-          iVar2 = func_0x0c31690c(param_1,iVar2);
+          iVar2 = FUN_0c31690c(param_1,iVar2);
         }
         if (iVar2 != 0) {
           if (iVar2 == 1) {

@@ -1,4 +1,4 @@
-//  @ 0xc4befb4  (thumb)
+// FUN_0c4befb4 @ 0xc4befb4  (thumb)
 
 void FUN_0c4befb4(undefined4 *param_1)
 
@@ -13,7 +13,7 @@ void FUN_0c4befb4(undefined4 *param_1)
   FUN_0c4be9c8(param_1,auStack_3c,auStack_4c,auStack_50);
   uVar2 = param_1[2];
   uVar3 = param_1[0x3c];
-  uVar1 = func_0x0c486a24(*param_1,param_1[1],1000000,0);
+  uVar1 = FUN_0c486a24(*param_1,param_1[1],1000000,0);
   FUN_0c4bed0c(0,auStack_3c,auStack_4c,auStack_50,uVar1,uVar3,uVar2);
   return;
 }

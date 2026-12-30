@@ -1,4 +1,4 @@
-//  @ 0xc3ca480  (thumb)
+// FUN_0c3ca480 @ 0xc3ca480  (thumb)
 
 int FUN_0c3ca480(uint param_1,int param_2)
 
@@ -37,7 +37,7 @@ int FUN_0c3ca480(uint param_1,int param_2)
         uVar3 = uVar3 - *puVar1 & 0xffff;
       } while( true );
     }
-    func_0x0c06b0e8(4,0x2c74ee57,0x2c74ea2c,0x2c750eec,param_1,uVar4);
+    FUN_0c06b0e8(4,0x2c74ee57,0x2c74ea2c,0x2c750eec,param_1,uVar4);
   }
   return 0;
 }

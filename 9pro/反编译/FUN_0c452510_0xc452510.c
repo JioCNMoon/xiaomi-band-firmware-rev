@@ -1,4 +1,4 @@
-//  @ 0xc452510  (thumb)
+// FUN_0c452510 @ 0xc452510  (thumb)
 
 undefined4 FUN_0c452510(undefined4 param_1,int param_2)
 
@@ -23,10 +23,10 @@ undefined4 FUN_0c452510(undefined4 param_1,int param_2)
   uStack_2c = 0;
   uStack_3c = param_1;
   puStack_20 = &uStack_40;
-  func_0x0c45bf68(&uStack_2c,0x2c658097);
+  FUN_0c45bf68(&uStack_2c,0x2c658097);
   uVar1 = uStack_38;
   iStack_34 = iStack_34 + 1;
-  func_0x0c08b180(&uStack_40,0x2c77e277,1);
+  FUN_0c08b180(&uStack_40,0x2c77e277,1);
   return uVar1;
 }
 

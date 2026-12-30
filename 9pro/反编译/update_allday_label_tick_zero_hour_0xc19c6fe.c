@@ -15,7 +15,7 @@ int * update_allday_label_tick_zero_hour
   iVar3 = *piVar2;
   bVar1 = iVar3 == 0;
   if (bVar1) {
-    iVar3 = func_0x0c4916d8(0x14);
+    iVar3 = FUN_0c4916d8(0x14);
     *(undefined4 *)(iVar3 + 0x10) = *param_5;
     trial_restore_last_wf(param_2,uStack_1c,piVar2,iVar3);
   }

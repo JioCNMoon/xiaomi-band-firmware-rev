@@ -14,7 +14,7 @@ undefined4 gpu_draw_path(void)
   do {
     uVar1 = FUN_0c0b61da();
     *(undefined4 *)(unaff_r7 + 0x74) = uVar1;
-    iVar2 = func_0x0c06674e(*(undefined4 *)(unaff_r7 + 0x48));
+    iVar2 = FUN_0c06674e(*(undefined4 *)(unaff_r7 + 0x48));
     if (iVar2 == 0) goto LAB_0c0c4482;
     unaff_r10 = unaff_r10 + 1;
   } while (unaff_r10 < unaff_r4);

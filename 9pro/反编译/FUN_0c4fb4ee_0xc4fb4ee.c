@@ -1,47 +1,57 @@
-//  @ 0xc4fb4ee  (thumb)
+// FUN_0c4fb4ee @ 0xc4fb4ee  (thumb)
 
-/* WARNING: Possible PIC construction at 0x0c4fb50e: Changing call to branch */
-/* WARNING: Possible PIC construction at 0x0c4fb520: Changing call to branch */
-/* WARNING: Possible PIC construction at 0x0c4fb52e: Changing call to branch */
-/* WARNING: Possible PIC construction at 0x0c4fb53c: Changing call to branch */
-/* WARNING: Possible PIC construction at 0x0c4fb548: Changing call to branch */
-/* WARNING: Possible PIC construction at 0x0c4fb554: Changing call to branch */
-/* WARNING: Possible PIC construction at 0x0c4fb560: Changing call to branch */
-/* WARNING: Possible PIC construction at 0x0c4fb57a: Changing call to branch */
-/* WARNING: Possible PIC construction at 0x0c4fb58c: Changing call to branch */
-/* WARNING: Removing unreachable block (ram,0x0c4fb57e) */
-/* WARNING: Removing unreachable block (ram,0x0c4fb584) */
-/* WARNING: Removing unreachable block (ram,0x0c4fb564) */
-/* WARNING: Removing unreachable block (ram,0x0c4fb5a0) */
-/* WARNING: Removing unreachable block (ram,0x0c4fb568) */
-/* WARNING: Removing unreachable block (ram,0x0c4fb58a) */
-/* WARNING: Removing unreachable block (ram,0x0c4fb56c) */
-/* WARNING: Removing unreachable block (ram,0x0c4fb558) */
-/* WARNING: Removing unreachable block (ram,0x0c4fb54c) */
-/* WARNING: Removing unreachable block (ram,0x0c4fb540) */
-/* WARNING: Removing unreachable block (ram,0x0c4fb532) */
-/* WARNING: Removing unreachable block (ram,0x0c4fb512) */
-/* WARNING: Removing unreachable block (ram,0x0c4fb518) */
-/* WARNING: Removing unreachable block (ram,0x0c4fb590) */
-
-void FUN_0c4fb4ee(int *param_1)
+void FUN_0c4fb4ee(undefined4 *param_1)
 
 {
-  int iVar1;
+  undefined4 *puVar1;
+  int iVar2;
+  int iVar3;
   
-  func_0x0c4fbde0();
-  iVar1 = param_1[6];
-  if (iVar1 == 0) {
-    func_0x0c4fbede(*param_1);
-    iVar1 = *param_1;
+  FUN_0c4fbde0();
+  iVar2 = param_1[6];
+  if (iVar2 != 0) {
+    if (*(int *)(iVar2 + 0x10) != 0) {
+      iVar3 = 0;
+      do {
+        FUN_0c4fbdb0(*(undefined4 *)(*(int *)(iVar2 + 0x10) + iVar3));
+        puVar1 = (undefined4 *)(*(int *)(iVar2 + 0x10) + iVar3);
+        iVar3 = iVar3 + 4;
+        FUN_0c4fc934(*puVar1);
+      } while (iVar3 != 0x2000);
+      FUN_0c4fc934(*(undefined4 *)(iVar2 + 0x10));
+    }
+    FUN_0c4fc934(iVar2);
   }
-  else if (*(int *)(iVar1 + 0x10) != 0) {
-    func_0x0c4fbdb0(**(undefined4 **)(iVar1 + 0x10));
-    iVar1 = **(int **)(iVar1 + 0x10);
-  }
+  iVar2 = 0;
+  FUN_0c4fbede(*param_1);
+  FUN_0c4fc934(*param_1);
+  *param_1 = 0;
+  FUN_0c4fc934(param_1[4]);
+  FUN_0c4fc934(param_1[5]);
+  FUN_0c4fbdb0(param_1[1]);
+  FUN_0c4fc934(param_1[1]);
+  FUN_0c4fbdc4(param_1[2]);
+  FUN_0c4fc934(param_1[2]);
+  FUN_0c4fc934(param_1[3]);
+  FUN_0c4fc934(param_1[8]);
+  iVar3 = param_1[7];
+  if (iVar3 != 0) {
+    if (*(int *)(iVar3 + 0x10) != 0) {
+      do {
+        FUN_0c4fbdb0(*(undefined4 *)(*(int *)(iVar3 + 0x10) + iVar2));
+        puVar1 = (undefined4 *)(*(int *)(iVar3 + 0x10) + iVar2);
+        iVar2 = iVar2 + 4;
+        FUN_0c4fc934(*puVar1);
+      } while (iVar2 != 0x2000);
+      FUN_0c4fc934(*(undefined4 *)(iVar3 + 0x10));
+    }
+    FUN_0c4fc934(iVar3);
+    FUN_0c4fc934(param_1[9]);
                     /* WARNING: Could not recover jumptable at 0x0c4fc938. Too many branches */
                     /* WARNING: Treating indirect jump as call */
-  (*pcRam200af2fc)(iVar1);
+    (*pcRam200af2fc)(param_1[10]);
+    return;
+  }
   return;
 }
 

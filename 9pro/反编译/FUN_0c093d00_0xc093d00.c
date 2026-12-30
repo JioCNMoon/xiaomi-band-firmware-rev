@@ -1,4 +1,4 @@
-//  @ 0xc093d00  (thumb)
+// FUN_0c093d00 @ 0xc093d00  (thumb)
 
 undefined4 FUN_0c093d00(uint param_1,int param_2,int param_3,int param_4,undefined4 param_5)
 
@@ -16,7 +16,7 @@ undefined4 FUN_0c093d00(uint param_1,int param_2,int param_3,int param_4,undefin
   if (piVar3 == (int *)0x7) goto LAB_0c093d28;
   uVar1 = 0x57f;
   while( true ) {
-    func_0x0c064b8a(0x2c62468a,uVar1,0,piVar3,iVar6);
+    FUN_0c064b8a(0x2c62468a,uVar1,0,piVar3,iVar6);
 LAB_0c093d28:
     if (*(int *)(param_2 + 0x68) < 0) {
       return 0xfffffff7;

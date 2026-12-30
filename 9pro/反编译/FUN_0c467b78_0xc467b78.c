@@ -1,4 +1,6 @@
-//  @ 0xc467b78  (thumb)
+// FUN_0c467b78 @ 0xc467b78  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c467b78(char *param_1,undefined4 param_2,int param_3,int param_4,undefined4 param_5)
 
@@ -18,7 +20,7 @@ void FUN_0c467b78(char *param_1,undefined4 param_2,int param_3,int param_4,undef
     uVar3 = (uint)*(ushort *)((int)piVar4 + 0x12);
     puVar5 = *(undefined2 **)((int)piVar4 + 0x16);
     if (*(ushort *)(piVar4 + 4) <= uVar3) {
-      func_0x0c3f4cf8(param_1,0x14,param_3,param_4,param_4);
+      FUN_0c3f4cf8(param_1,0x14,param_3,param_4,param_4);
       uVar3 = (uint)*(ushort *)((int)piVar4 + 0x12);
     }
     if (uVar3 == 0) {
@@ -32,7 +34,7 @@ void FUN_0c467b78(char *param_1,undefined4 param_2,int param_3,int param_4,undef
       if ((int)(iVar6 + (uint)(0xffff7fff < uVar2)) < 0 !=
           (SCARRY4(iVar6,0) != SCARRY4(iVar6,(uint)(0xffff7fff < uVar2)))) {
         iVar6 = -1;
-        uVar2 = 0xffff8000;
+        uVar2 = _FUN_0c467c08;
       }
       if ((int)(uint)(uVar2 < 0x8000) <= iVar6) {
         uVar2 = 0x7fff;

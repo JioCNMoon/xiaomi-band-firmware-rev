@@ -1,4 +1,4 @@
-// fusion_center_add_other_device @ 0xc67f060  (FUN_0c3a2658)
+// fusion_center_add_other_device @ 0xc67f060  (thumb)
 
 int fusion_center_add_other_device(code *param_1,undefined4 param_2,int param_3)
 
@@ -43,7 +43,7 @@ int fusion_center_add_other_device(code *param_1,undefined4 param_2,int param_3)
   uStack_1c0 = *(undefined4 *)(param_3 + 0x40);
   uStack_200 = 0xffffffff;
   while( true ) {
-    iVar1 = func_0x0c67ecbc(auStack_258,uStack_1c0);
+    iVar1 = FUN_0c67ecbc(auStack_258,uStack_1c0);
     if (iVar1 != 0) break;
     fusion_center_del_other_device(&uStack_200,0xc,auStack_258);
     iVar1 = (*param_1)(&uStack_200,param_2);
@@ -53,7 +53,7 @@ int fusion_center_add_other_device(code *param_1,undefined4 param_2,int param_3)
   }
   iVar1 = 9;
 LAB_0c67f0ce:
-  func_0x0c67ed54(&uStack_200);
+  FUN_0c67ed54(&uStack_200);
   return iVar1;
 }
 

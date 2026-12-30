@@ -1,4 +1,4 @@
-//  @ 0xc03d5c4  (thumb)
+// FUN_0c03d5c4 @ 0xc03d5c4  (thumb)
 
 int FUN_0c03d5c4(int param_1,undefined4 param_2,int param_3)
 
@@ -14,7 +14,7 @@ int FUN_0c03d5c4(int param_1,undefined4 param_2,int param_3)
   if ((param_1 != 0) && (param_3 != 0)) goto LAB_0c03d5e0;
   uVar4 = 100;
   while( true ) {
-    func_0x0c064b8a(0x2c5d910a,uVar4,0);
+    FUN_0c064b8a(0x2c5d910a,uVar4,0);
 LAB_0c03d5e0:
     iVar2 = iRam200b11d0;
     if (iRam200afb14 == 0) break;

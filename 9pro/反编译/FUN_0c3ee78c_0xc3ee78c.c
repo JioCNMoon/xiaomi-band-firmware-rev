@@ -1,4 +1,4 @@
-//  @ 0xc3ee78c  (thumb)
+// FUN_0c3ee78c @ 0xc3ee78c  (thumb)
 
 void FUN_0c3ee78c(void)
 
@@ -134,22 +134,22 @@ code_r0x0c3ee9e2:
         iVar15 = (int)sVar2 * (int)sVar1 + iVar15;
         psVar6 = psVar6 + 1;
       } while (cVar7 != '\0');
-      uVar5 = func_0x0c486028((float)(longlong)iVar12 * (float)(longlong)iVar4);
-      uVar17 = func_0x0c489214(uVar5);
-      uVar5 = func_0x0c486028((float)(longlong)iVar11 * (float)(longlong)iVar4);
-      uVar18 = func_0x0c489214(uVar5);
+      uVar5 = FUN_0c486028((float)(longlong)iVar12 * (float)(longlong)iVar4);
+      uVar17 = FUN_0c489214(uVar5);
+      uVar5 = FUN_0c486028((float)(longlong)iVar11 * (float)(longlong)iVar4);
+      uVar18 = FUN_0c489214(uVar5);
       iVar4 = in_r3 * 0x28 + unaff_r9;
-      uVar19 = func_0x0c486004(iVar8);
-      uVar17 = func_0x0c48632c((int)uVar19,(int)((ulonglong)uVar19 >> 0x20),(int)uVar17,
-                               (int)((ulonglong)uVar17 >> 0x20));
-      func_0x0c4860d8((int)uVar17,(int)((ulonglong)uVar17 >> 0x20),0,0x40590000);
-      uVar3 = func_0x0c486638();
+      uVar19 = FUN_0c486004(iVar8);
+      uVar17 = FUN_0c48632c((int)uVar19,(int)((ulonglong)uVar19 >> 0x20),(int)uVar17,
+                            (int)((ulonglong)uVar17 >> 0x20));
+      FUN_0c4860d8((int)uVar17,(int)((ulonglong)uVar17 >> 0x20),0,0x40590000);
+      uVar3 = FUN_0c486638();
       *(undefined1 *)(iVar4 + 0xab) = uVar3;
-      uVar17 = func_0x0c486004(iVar15);
-      uVar17 = func_0x0c48632c((int)uVar17,(int)((ulonglong)uVar17 >> 0x20),(int)uVar18,
-                               (int)((ulonglong)uVar18 >> 0x20));
-      func_0x0c4860d8((int)uVar17,(int)((ulonglong)uVar17 >> 0x20),0,0x40590000);
-      uVar3 = func_0x0c486638();
+      uVar17 = FUN_0c486004(iVar15);
+      uVar17 = FUN_0c48632c((int)uVar17,(int)((ulonglong)uVar17 >> 0x20),(int)uVar18,
+                            (int)((ulonglong)uVar18 >> 0x20));
+      FUN_0c4860d8((int)uVar17,(int)((ulonglong)uVar17 >> 0x20),0,0x40590000);
+      uVar3 = FUN_0c486638();
       *(undefined1 *)(iVar4 + 0xac) = uVar3;
       return;
     }

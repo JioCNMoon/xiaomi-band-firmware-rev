@@ -1,0 +1,59 @@
+// FUN_0c391250 @ 0xc391250  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined4 FUN_0c391250(undefined4 param_1,undefined4 param_2,undefined2 param_3,int param_4)
+
+{
+  int iVar1;
+  char cVar2;
+  undefined4 uVar3;
+  int unaff_r7;
+  bool bVar4;
+  
+  *(undefined2 *)(param_4 + 0x89) = param_3;
+  *(undefined1 *)(*(int *)(unaff_r7 + 0xc) + 0x8b) = *(undefined1 *)(*(int *)(unaff_r7 + 8) + 0xde);
+  *(undefined1 *)(*(int *)(unaff_r7 + 0xc) + 0x8c) = *(undefined1 *)(*(int *)(unaff_r7 + 8) + 0xdf);
+  *(undefined2 *)(*(int *)(unaff_r7 + 0xc) + 0x8d) = *(undefined2 *)(*(int *)(unaff_r7 + 8) + 0xe0);
+  *(undefined2 *)(*(int *)(unaff_r7 + 0xc) + 0x8f) = *(undefined2 *)(*(int *)(unaff_r7 + 8) + 0xe2);
+  *(undefined1 *)(*(int *)(unaff_r7 + 0xc) + 0x91) = *(undefined1 *)(*(int *)(unaff_r7 + 8) + 0xe4);
+  *(undefined1 *)(*(int *)(unaff_r7 + 0xc) + 0x92) = *(undefined1 *)(*(int *)(unaff_r7 + 8) + 0xa3);
+  *(undefined1 *)(*(int *)(unaff_r7 + 0xc) + 0x93) = *(undefined1 *)(*(int *)(unaff_r7 + 8) + 0x32);
+  *(undefined1 *)(*(int *)(unaff_r7 + 0xc) + 0x94) = *(undefined1 *)(*(int *)(unaff_r7 + 8) + 0x33);
+  *(undefined1 *)(*(int *)(unaff_r7 + 0xc) + 0x95) = *(undefined1 *)(*(int *)(unaff_r7 + 8) + 0x34);
+  *(undefined1 *)(*(int *)(unaff_r7 + 0xc) + 0x96) = *(undefined1 *)(*(int *)(unaff_r7 + 8) + 0xa4);
+  *(uint *)(*(int *)(unaff_r7 + 0xc) + 0x97) = (uint)*(ushort *)(*(int *)(unaff_r7 + 8) + 0x42);
+  *(uint *)(*(int *)(unaff_r7 + 0xc) + 0x9b) = (uint)*(ushort *)(*(int *)(unaff_r7 + 8) + 0x44);
+  *(uint *)(*(int *)(unaff_r7 + 0xc) + 0x9f) = (uint)*(ushort *)(*(int *)(unaff_r7 + 8) + 0x46);
+  *(uint *)(*(int *)(unaff_r7 + 0xc) + 0xa3) = (uint)*(ushort *)(*(int *)(unaff_r7 + 8) + 0x48);
+  *(uint *)(*(int *)(unaff_r7 + 0xc) + 0xa7) = (uint)*(ushort *)(*(int *)(unaff_r7 + 8) + 0x4a);
+  *(undefined1 *)(*(int *)(unaff_r7 + 0xc) + 0xab) = *(undefined1 *)(*(int *)(unaff_r7 + 8) + 0x75);
+  *(undefined1 *)(*(int *)(unaff_r7 + 0xc) + 0xac) = *(undefined1 *)(*(int *)(unaff_r7 + 8) + 0x76);
+  *(undefined1 *)(*(int *)(unaff_r7 + 0xc) + 0xad) = *(undefined1 *)(*(int *)(unaff_r7 + 8) + 0x77);
+  *(undefined1 *)(*(int *)(unaff_r7 + 0xc) + 0xae) = *(undefined1 *)(*(int *)(unaff_r7 + 8) + 0x78);
+  *(undefined1 *)(*(int *)(unaff_r7 + 0xc) + 0xaf) = *(undefined1 *)(*(int *)(unaff_r7 + 8) + 0x79);
+  (**(code **)(**(int **)(unaff_r7 + 0xc) + 0x24))(*(undefined4 *)(unaff_r7 + 0xc));
+  iVar1 = FUN_0c36741c(*(int *)(unaff_r7 + 0xc) + *(int *)(**(int **)(unaff_r7 + 0xc) + -0xc) + 0x30
+                       ,*(int *)(unaff_r7 + 0xc) + 0x2f,0x81);
+  bVar4 = iVar1 != 0x81;
+  if (bVar4) {
+    iVar1 = 1;
+  }
+  cVar2 = (char)iVar1;
+  if (!bVar4) {
+    cVar2 = '\0';
+  }
+  if (cVar2 != '\0') {
+    uVar3 = *(undefined4 *)
+             (*(int *)(unaff_r7 + 0xc) + *(int *)(**(int **)(unaff_r7 + 0xc) + -0xc) + 0x658);
+    FUN_0c1245bc();
+    FUN_0c130d20(3,0x2cd122ec,_FUN_0c3913f0,uVar3);
+  }
+  FUN_0c130d20(3,0x2cd12304,_FUN_0c3913f0,*(undefined4 *)(*(int *)(unaff_r7 + 0xc) + 0x3b));
+  iVar1 = *(int *)(unaff_r7 + 0xc) + *(int *)(**(int **)(unaff_r7 + 0xc) + -0xc);
+  *(uint *)(iVar1 + 0xd8) =
+       *(uint *)(iVar1 + 0xd8) & 0xff000000 | *(uint *)(*(int *)(unaff_r7 + 0xc) + 0x3b) & 0xffffff;
+  return 1;
+}
+
+

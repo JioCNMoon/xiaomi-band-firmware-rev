@@ -1,4 +1,4 @@
-// ignore_by_gesture_action @ 0xc9504c0  (FUN_0c3a2658)
+// ignore_by_gesture_action @ 0xc9504c0  (thumb)
 
 undefined4 * ignore_by_gesture_action(int param_1)
 
@@ -7,7 +7,7 @@ undefined4 * ignore_by_gesture_action(int param_1)
   undefined4 uVar2;
   undefined4 uVar3;
   
-  puVar1 = (undefined4 *)func_0x0c689664(0x10);
+  puVar1 = (undefined4 *)FUN_0c689664(0x10);
   if (puVar1 != (undefined4 *)0x0) {
     *puVar1 = 0x2cdb66d4;
     uVar2 = *(undefined4 *)(param_1 + 8);

@@ -1,4 +1,4 @@
-// compare_recolor @ 0xc97da40  (FUN_0c3a2658)
+// compare_recolor @ 0xc97da40  (thumb)
 
 void compare_recolor(undefined4 param_1)
 

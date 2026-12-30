@@ -1,4 +1,4 @@
-//  @ 0xc410218  (thumb)
+// FUN_0c410218 @ 0xc410218  (thumb)
 
 undefined4 FUN_0c410218(void)
 
@@ -8,8 +8,8 @@ undefined4 FUN_0c410218(void)
   undefined4 in_stack_00000050;
   undefined2 in_stack_00000054;
   
-  func_0x0c486a24();
-  func_0x0c18b3e0(4);
+  FUN_0c486a24();
+  city_list_create(4);
   (*(code *)unaff_r5[0x15])(2);
   FUN_0c40ab24(unaff_r5[2]);
   FUN_0c40aaa0(*(undefined4 *)(unaff_r5[2] + 0x224));

@@ -37,7 +37,7 @@ void watchface_manager_deal_edit_request
     uVar3 = 6;
     uVar4 = 0x2c671d51;
   }
-  func_0x0c06b0e8(uVar3,uVar4,0x2c6710ab,uVar5);
+  FUN_0c06b0e8(uVar3,uVar4,0x2c6710ab,uVar5);
   return;
 }
 

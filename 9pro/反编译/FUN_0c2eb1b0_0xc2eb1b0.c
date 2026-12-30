@@ -1,4 +1,4 @@
-//  @ 0xc2eb1b0  (thumb)
+// FUN_0c2eb1b0 @ 0xc2eb1b0  (thumb)
 
 void FUN_0c2eb1b0(char *param_1)
 
@@ -19,15 +19,15 @@ void FUN_0c2eb1b0(char *param_1)
   uVar6 = iVar5 + 0xd;
   uVar7 = *(undefined1 *)(iVar5 + 7);
   uVar2 = FUN_0c2eaefc(uVar6);
-  func_0x0c06b0e8(6,0x2c6eab68,0x2c624167,0x2c6ec367,uVar7,uVar2,*(undefined1 *)(iVar5 + 0xb),
-                  *(undefined1 *)(iVar5 + 9));
+  FUN_0c06b0e8(6,0x2c6eab68,0x2c624167,0x2c6ec367,uVar7,uVar2,*(undefined1 *)(iVar5 + 0xb),
+               *(undefined1 *)(iVar5 + 9));
   switch(*(undefined1 *)(iVar5 + 7)) {
   case 0:
     uRam200cc368 = 0;
     uRam200cc410 = 0;
     if (cRam200cc411 != '\0') {
       cRam200cc411 = 0;
-      func_0x0c46e964(0x2c6eabc3);
+      FUN_0c46e964(0x2c6eabc3);
       return;
     }
     if (piRam200cc360 == (int *)0x0) {
@@ -48,13 +48,13 @@ void FUN_0c2eb1b0(char *param_1)
       return;
     }
     pcVar4 = (code *)piRam200cc360[5];
-    goto code_r0x0c2eb250;
+    goto LAB_0c2eb250;
   case 3:
     if (piRam200cc360 == (int *)0x0) {
       return;
     }
     pcVar4 = (code *)piRam200cc360[6];
-code_r0x0c2eb250:
+LAB_0c2eb250:
     if (pcVar4 == (code *)0x0) {
       return;
     }
@@ -82,10 +82,10 @@ code_r0x0c2eb250:
     if (*(char *)(iVar5 + 0xb) != '\x01') {
       return;
     }
-    iVar5 = func_0x0c06674e(0x200cc36a,uVar6,6);
+    iVar5 = FUN_0c06674e(0x200cc36a,uVar6,6);
     if (iVar5 == 0) {
       if ((cRam200cc369 == '\x01') && (cRam200cc3b0 == '\0')) {
-        func_0x0c099a74(0x200cc3b8,&UNK_0c36afa1,0x4b0,0,0,0);
+        FUN_0c099a74(0x200cc3b8,&UNK_0c36afa1,0x4b0,0,0,0);
         return;
       }
       func_0x0c4349c0(0x200cc36a,0,6);
@@ -112,7 +112,7 @@ code_r0x0c2eb326:
       }
       cRam200cc369 = cVar1;
       func_0x0c4349f0(0x200cc36a,uVar6,6);
-      func_0x0c068350(0x200cc370,0x40,0x2c64bb12,iVar5 + 0x14);
+      FUN_0c068350(0x200cc370,0x40,0x2c64bb12,iVar5 + 0x14);
       if (piRam200cc360 == (int *)0x0) {
         return;
       }
@@ -145,7 +145,7 @@ code_r0x0c2eb326:
     cRam200cc3b0 = '\0';
     cRam200cc369 = '\x02';
     func_0x0c4349f0(0x200cc36a,uVar6,6);
-    func_0x0c068350(0x200cc370,0x40,0x2c64bb12,iVar5 + 0x14);
+    FUN_0c068350(0x200cc370,0x40,0x2c64bb12,iVar5 + 0x14);
     if ((piRam200cc360 != (int *)0x0) && ((code *)*piRam200cc360 != (code *)0x0)) {
       (*(code *)*piRam200cc360)(uVar6,2);
     }

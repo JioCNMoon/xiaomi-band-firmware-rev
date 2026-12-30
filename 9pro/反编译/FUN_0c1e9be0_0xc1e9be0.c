@@ -1,4 +1,4 @@
-//  @ 0xc1e9be0  (thumb)
+// FUN_0c1e9be0 @ 0xc1e9be0  (thumb)
 
 void FUN_0c1e9be0(byte *param_1)
 
@@ -23,7 +23,7 @@ void FUN_0c1e9be0(byte *param_1)
     iVar4 = FUN_0c1e7f94(iVar5,uVar2);
     uVar1 = *(ushort *)(param_1 + 2);
     iVar6 = *(int *)(param_1 + 8);
-    func_0x0c066740(piVar3 + 1,0xb0);
+    FUN_0c066740(piVar3 + 1,0xb0);
     piVar3[1] = iVar5;
     piVar3[2] = ((uint)uVar1 << 0x10) >> 0x15;
     piVar3[6] = iVar6 + 0xc0;

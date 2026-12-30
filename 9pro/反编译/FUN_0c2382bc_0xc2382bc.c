@@ -1,4 +1,4 @@
-//  @ 0xc2382bc  (thumb)
+// FUN_0c2382bc @ 0xc2382bc  (thumb)
 
 int FUN_0c2382bc(int *param_1)
 
@@ -14,7 +14,7 @@ int FUN_0c2382bc(int *param_1)
   iVar2 = iRam200cb93c;
   while (iVar1 = iVar3, iVar3 = iVar2 + -0x38, iVar3 != 0x200cb900) {
     if (*(int *)(iVar2 + -0x2c) == iVar4 >> 0x1f && *(int *)(iVar2 + -0x30) == iVar4) {
-      func_0x0c06b0e8(6,0x2c6a53a4,0x2c6a5183,0x2c6a85eb,iVar4,iVar4 >> 0x1f);
+      FUN_0c06b0e8(6,0x2c6a53a4,0x2c6a5183,0x2c6a85eb,iVar4,iVar4 >> 0x1f);
       if (*(char *)(iVar2 + -0x28) == '\0') {
         if ((char)param_1[10] != '\x01') {
           bVar5 = *(int *)(iVar2 + -0x14) == -1;
@@ -32,7 +32,7 @@ LAB_0c238340:
   }
   iVar3 = 0;
 LAB_0c2382f2:
-  func_0x0c06b0e8(6,0x2c6a514d,0x2c6a5183,0x2c6a85eb);
+  FUN_0c06b0e8(6,0x2c6a514d,0x2c6a5183,0x2c6a85eb);
   return iVar3;
 }
 

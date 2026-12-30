@@ -1,4 +1,4 @@
-// page_same_newguide_sport @ 0xc2d6966  (FUN_0c3a2658)
+// page_same_newguide_sport @ 0xc2d6966  (thumb)
 
 int page_same_newguide_sport
               (int param_1,int param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5)
@@ -26,7 +26,7 @@ int page_same_newguide_sport
   uStack_40 = 0;
   uStack_1c = 3;
   iStack_28 = param_1;
-  func_0x0c2d5330(&uStack_40,param_5);
+  FUN_0c2d5330(&uStack_40,param_5);
   iVar1 = iStack_24;
   iVar3 = iStack_28;
   iStack_20 = iStack_20 + 1;
@@ -38,12 +38,12 @@ int page_same_newguide_sport
   }
   if ((int)(uStack_1c << 0x1d) < 0) {
     if (iStack_24 != 0) {
-      iVar2 = func_0x0c2d0994(uStack_2c,iStack_24);
+      iVar2 = FUN_0c2d0994(uStack_2c,iStack_24);
       if (iVar2 == 0) {
         return iVar1;
       }
       if (iVar3 != 0) {
-        func_0x0c2d151c(iVar3,iVar2,iVar1);
+        FUN_0c2d151c(iVar3,iVar2,iVar1);
       }
       uStack_1c = uStack_1c & 0xfffffffb;
       iStack_20 = iStack_24;
@@ -65,7 +65,7 @@ LAB_0c2d6a2a:
       iVar3 = iStack_24 * 2 + 0x11;
     }
   }
-  iStack_28 = func_0x0c2d09c4(uStack_2c,iStack_28,iVar3);
+  iStack_28 = FUN_0c2d09c4(uStack_2c,iStack_28,iVar3);
   if (iStack_28 == 0) {
     return iVar1;
   }

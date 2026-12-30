@@ -1,4 +1,4 @@
-//  @ 0xc38eedc  (thumb)
+// FUN_0c38eedc @ 0xc38eedc  (thumb)
 
 void FUN_0c38eedc(int *param_1,int *param_2)
 
@@ -14,12 +14,12 @@ void FUN_0c38eedc(int *param_1,int *param_2)
     iVar2 = param_1[0x24];
     iVar5 = param_1[0x2c];
     iVar3 = param_1[0x1c];
-    iVar1 = func_0x0c1bbcc8(param_1[5]);
+    iVar1 = FUN_0c1bbcc8(param_1[5]);
     *param_2 = *param_2 + ((iVar5 + iVar2 + iVar3) - iVar1);
     iVar2 = param_1[0x26];
     iVar5 = param_1[0x2d];
     iVar3 = param_1[0x1e];
-    iVar1 = func_0x0c1bbd02(param_1[5]);
+    iVar1 = FUN_0c1bbd02(param_1[5]);
     param_2[1] = param_2[1] + ((iVar5 + iVar2 + iVar3) - iVar1);
     pcVar4 = *(code **)(*param_1 + 0x30);
   }

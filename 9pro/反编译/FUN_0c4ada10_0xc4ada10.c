@@ -1,4 +1,4 @@
-//  @ 0xc4ada10  (thumb)
+// FUN_0c4ada10 @ 0xc4ada10  (thumb)
 
 bool FUN_0c4ada10(uint param_1)
 

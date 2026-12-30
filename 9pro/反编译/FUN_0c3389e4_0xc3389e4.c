@@ -1,4 +1,4 @@
-//  @ 0xc3389e4  (thumb)
+// FUN_0c3389e4 @ 0xc3389e4  (thumb)
 
 void FUN_0c3389e4(undefined4 param_1,undefined4 param_2,undefined2 *param_3)
 
@@ -19,7 +19,7 @@ void FUN_0c3389e4(undefined4 param_1,undefined4 param_2,undefined2 *param_3)
     uVar2 = 4;
   }
   param_3[2] = uVar2;
-  func_0x0c31a124(param_3);
+  FUN_0c31a124(param_3);
   return;
 }
 

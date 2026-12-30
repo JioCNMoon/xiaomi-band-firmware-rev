@@ -1,4 +1,4 @@
-//  @ 0xc33491c  (thumb)
+// FUN_0c33491c @ 0xc33491c  (thumb)
 
 void FUN_0c33491c(undefined4 param_1,int param_2)
 
@@ -7,7 +7,7 @@ void FUN_0c33491c(undefined4 param_1,int param_2)
   int iVar2;
   
   iVar1 = FUN_0c331aa6(3,0x11);
-  func_0x0c30eb8c(param_2 + 0x1e,0x10);
+  FUN_0c30eb8c(param_2 + 0x1e,0x10);
   iVar2 = iVar1 + 1;
   if (*(char *)(param_2 + 0x60) == -0x7e) {
     FUN_0c3348ce(param_2,iVar2,0);

@@ -1,4 +1,4 @@
-//  @ 0xc2e66e2  (thumb)
+// FUN_0c2e66e2 @ 0xc2e66e2  (thumb)
 
 void FUN_0c2e66e2(void)
 
@@ -12,7 +12,7 @@ void FUN_0c2e66e2(void)
   _uStack_14 = CONCAT31((int3)((uint)in_r3 >> 8),1);
   uStack_10 = in_r3;
   uStack_c = in_r3;
-  func_0x0c3ddc68(&uStack_14);
+  FUN_0c3ddc68(&uStack_14);
   return;
 }
 

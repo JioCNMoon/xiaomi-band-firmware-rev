@@ -119,10 +119,10 @@ void sensor_uv(int param_1,int param_2,int param_3,int param_4,int param_5,int p
       if ((cVar47 == '\x02') && (iStack_c8 = iStack_104, (iVar15 * -2 + 3U & uStack_88) == 0)) {
         iVar11 = ((*(int *)(param_1 + 0x11ec) - iStack_104) - *(int *)(param_1 + 0x121c)) + -2;
         param_9 = (int *)0xc023e2f;
-        func_0x0c02451c(iVar36 + iVar11 * 2,
-                        param_2 + (*(int *)(param_1 + 0x11e8) * uStack_88 + iVar11) * 2,psVar46,
-                        *(int *)(param_1 + 0x11ec) - iVar11,*(int *)(param_1 + 0x121c),
-                        *(undefined4 *)(param_1 + 0x13e0));
+        sensor_prox(iVar36 + iVar11 * 2,
+                    param_2 + (*(int *)(param_1 + 0x11e8) * uStack_88 + iVar11) * 2,psVar46,
+                    *(int *)(param_1 + 0x11ec) - iVar11,*(int *)(param_1 + 0x121c),
+                    *(undefined4 *)(param_1 + 0x13e0));
         *(undefined4 *)(param_2 + 0x10fc) = 1;
         *(undefined4 *)(param_2 + 0x10ec) = *(undefined4 *)(param_1 + 0x11ec);
         cVar47 = *(char *)(param_3 + 0x1d);

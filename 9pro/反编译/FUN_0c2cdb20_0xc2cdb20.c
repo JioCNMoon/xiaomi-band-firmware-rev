@@ -1,4 +1,4 @@
-//  @ 0xc2cdb20  (thumb)
+// FUN_0c2cdb20 @ 0xc2cdb20  (thumb)
 
 void FUN_0c2cdb20(int *param_1)
 
@@ -278,7 +278,7 @@ void FUN_0c2cdb20(int *param_1)
     }
     uVar2 = 0x2c6da961;
   }
-  func_0x0c06b0e8(3,0x2c63b1de,0x2c6526b4,0x2c6e1704,uVar2);
+  FUN_0c06b0e8(3,0x2c63b1de,0x2c6526b4,0x2c6e1704,uVar2);
   return;
 }
 

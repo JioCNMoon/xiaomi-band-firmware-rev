@@ -1,4 +1,4 @@
-//  @ 0xc2317d0  (thumb)
+// FUN_0c2317d0 @ 0xc2317d0  (thumb)
 
 void FUN_0c2317d0(undefined4 param_1,int param_2)
 
@@ -10,7 +10,7 @@ void FUN_0c2317d0(undefined4 param_1,int param_2)
   if (pcVar1 != (code *)0x0) {
     (*pcVar1)(0);
   }
-  func_0x0c3e39a8(0x230000);
+  FUN_0c3e39a8(0x230000);
   *unaff_r4 = 0;
   return;
 }

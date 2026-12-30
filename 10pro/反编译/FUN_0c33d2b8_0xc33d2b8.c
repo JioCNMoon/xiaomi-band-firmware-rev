@@ -1,0 +1,26 @@
+// FUN_0c33d2b8 @ 0xc33d2b8  (thumb)
+
+void FUN_0c33d2b8(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_0c130c48(0x200cb600,param_1 + 0xc0,8,param_4,param_4);
+  if (iVar1 == 0) {
+    iVar1 = iRam200cb60c;
+    if (((param_2 == 1) || (iVar1 = iRam200cb610, param_2 == 2)) ||
+       (iVar1 = iRam200cb608, param_2 == 0)) {
+      if (iVar1 != 0) {
+        FUN_0c33d214(param_1);
+        return;
+      }
+    }
+    else {
+      FUN_0c130d20(3,0x2cb67540,0x2cd06684);
+    }
+  }
+  FUN_0c130d20(3,0x2cb67560,0x2cd06684);
+  return;
+}
+
+

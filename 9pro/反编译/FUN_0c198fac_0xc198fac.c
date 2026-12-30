@@ -1,4 +1,4 @@
-//  @ 0xc198fac  (thumb)
+// FUN_0c198fac @ 0xc198fac  (thumb)
 
 void FUN_0c198fac(int param_1,int param_2)
 
@@ -25,8 +25,8 @@ void FUN_0c198fac(int param_1,int param_2)
     *(short *)(*(int *)(param_1 + 8) + 0x24) = (short)uVar2;
     *(undefined4 *)(*(int *)(param_1 + 0xc) + 0xc0) = *(undefined4 *)(param_2 + 0xc);
     *(undefined4 *)(*(int *)(param_1 + 0xc) + 0xc4) = *(undefined4 *)(param_1 + 0x28);
-    func_0x0c06b0e8(7,0x2c674e43,0x2c674d55,*(undefined4 *)(*(int *)(param_1 + 0xc) + 0xc0),
-                    *(undefined4 *)(*(int *)(param_1 + 0xc) + 0xc4));
+    FUN_0c06b0e8(7,0x2c674e43,0x2c674d55,*(undefined4 *)(*(int *)(param_1 + 0xc) + 0xc0),
+                 *(undefined4 *)(*(int *)(param_1 + 0xc) + 0xc4));
   }
   else {
     if (sVar1 == 0xd) {

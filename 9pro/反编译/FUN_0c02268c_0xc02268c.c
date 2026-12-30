@@ -1,4 +1,4 @@
-//  @ 0xc02268c  (thumb)
+// FUN_0c02268c @ 0xc02268c  (thumb)
 
 void FUN_0c02268c(undefined4 *param_1,short *param_2,int param_3,int param_4,undefined4 param_5,
                  undefined4 param_6)
@@ -128,7 +128,7 @@ LAB_0c02292c:
   }
   *param_2 = (short)((*piVar8 + (piVar8[1] >> 1) >> 1) >> (uVar5 & 0xff)) + sVar6;
 LAB_0c02272e:
-  func_0x0c0143c4(param_2,&iStack_3c,0,0,4,iVar3,param_5,param_6);
+  FUN_0c0143c4(param_2,&iStack_3c,0,0,4,iVar3,param_5,param_6);
   iStack_38 = iStack_38 + (int)((ulonglong)((longlong)iStack_38 * 2) >> 0x10) * -2;
   iStack_3c = iStack_3c + (iStack_3c >> 0xd);
   iStack_34 = iStack_34 + (int)((ulonglong)((longlong)iStack_34 * 8) >> 0x10) * -2;

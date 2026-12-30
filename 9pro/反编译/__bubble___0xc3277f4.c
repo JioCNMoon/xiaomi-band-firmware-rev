@@ -15,7 +15,7 @@ undefined4 __bubble__(undefined4 param_1,undefined4 param_2,undefined4 param_3,u
   
   *(undefined4 *)(unaff_r4 + 8) = param_1;
   *unaff_r4 = param_4;
-  func_0x0c30e788(unaff_r5 + 0x110);
+  FUN_0c30e788(unaff_r5 + 0x110);
   FUN_0c327020();
   puVar4 = *(undefined1 **)(unaff_r4 + 8);
   func_0x0c4349f0(puVar4 + 8);
@@ -44,9 +44,9 @@ undefined4 __bubble__(undefined4 param_1,undefined4 param_2,undefined4 param_3,u
     FUN_0c324378();
   }
   else {
-    func_0x0c30ea58(unaff_r5 + 7,*(char *)(unaff_r5 + 0x10e),puVar2,0x20);
+    FUN_0c30ea58(unaff_r5 + 7,*(char *)(unaff_r5 + 0x10e),puVar2,0x20);
     (*pcVar5)(puVar4 + 8);
-    uVar1 = func_0x0c46a190(31000,&UNK_0c3a8255);
+    uVar1 = FUN_0c46a190(31000,&UNK_0c3a8255);
     *(undefined4 *)(puVar4 + 4) = uVar1;
   }
   return 1;

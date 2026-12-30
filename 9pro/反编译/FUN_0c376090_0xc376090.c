@@ -1,4 +1,4 @@
-//  @ 0xc376090  (thumb)
+// FUN_0c376090 @ 0xc376090  (thumb)
 
 void FUN_0c376090(int *param_1)
 
@@ -17,12 +17,12 @@ void FUN_0c376090(int *param_1)
     puStack_18 = (undefined1 *)0x0;
   }
   iVar1 = (**(code **)(*param_1 + 0x38))(param_1,param_1[0xd],&uStack_28);
-  func_0x0c364520(&uStack_28);
+  setAttrIndex(&uStack_28);
   if (iVar1 != 0) {
     uStack_28 = FUN_0c37527a(param_1);
     iVar1 = (**(code **)(*param_1 + 0xc))(param_1,1,&uStack_28);
     if (iVar1 != 0) {
-      func_0x0c3644e8(*(undefined4 *)(param_1[8] + 0x9c));
+      FUN_0c3644e8(*(undefined4 *)(param_1[8] + 0x9c));
     }
   }
   return;

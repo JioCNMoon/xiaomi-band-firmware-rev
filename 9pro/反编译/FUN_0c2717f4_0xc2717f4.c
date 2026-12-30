@@ -1,4 +1,4 @@
-//  @ 0xc2717f4  (thumb)
+// FUN_0c2717f4 @ 0xc2717f4  (thumb)
 
 void FUN_0c2717f4(void)
 
@@ -9,7 +9,7 @@ void FUN_0c2717f4(void)
     FUN_0c26a374(1);
     uRam200cd901 = 0;
     if (iRam200cd908 != 0) {
-      func_0x0c1d8698();
+      FUN_0c1d8698();
       iRam200cd908 = 0;
     }
   }

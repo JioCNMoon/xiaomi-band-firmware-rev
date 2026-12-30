@@ -1,4 +1,4 @@
-//  @ 0xc3c0080  (thumb)
+// FUN_0c3c0080 @ 0xc3c0080  (thumb)
 
 void FUN_0c3c0080(void)
 
@@ -16,7 +16,7 @@ void FUN_0c3c0080(void)
   FUN_0c3bed62();
   FUN_0c3bf53c();
   *(byte *)(unaff_r4 + 0x69) = *(byte *)(unaff_r4 + 0x69) | 8;
-  func_0x0c1c0ad4();
+  FUN_0c1c0ad4();
   *(byte *)(unaff_r4 + 0x69) = *(byte *)(unaff_r4 + 0x69) & 0xf7;
   iVar1 = FUN_0c3bebf8();
   if (iVar1 != -1) {

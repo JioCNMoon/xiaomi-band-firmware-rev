@@ -1,4 +1,4 @@
-//  @ 0xc260900  (thumb)
+// FUN_0c260900 @ 0xc260900  (thumb)
 
 uint FUN_0c260900(int *param_1,uint param_2,int param_3)
 
@@ -34,7 +34,7 @@ uint FUN_0c260900(int *param_1,uint param_2,int param_3)
     }
     if (param_3 == 8) {
       uVar1 = 0;
-      goto code_r0x0c2609d0;
+      goto LAB_0c2609d0;
     }
     if (param_3 != 4) {
       uVar1 = 0;
@@ -44,7 +44,7 @@ uint FUN_0c260900(int *param_1,uint param_2,int param_3)
 code_r0x0c2609e0:
     uVar1 = *(uint *)((int)param_1 + 6);
     if (((*(uint *)((int)param_1 + 6) == 0) && (uVar1 = uVar2, *param_1 == 0x18)) &&
-       (uVar1 = func_0x0c1e924c(), uVar1 == 0)) {
+       (uVar1 = FUN_0c1e924c(), uVar1 == 0)) {
       uVar1 = uVar2;
     }
     break;
@@ -57,7 +57,7 @@ code_r0x0c2609e0:
   case 8:
     uVar1 = (uint)*(byte *)(param_2 * 0x28 + 0x200a79e2);
     if (param_1 == (int *)0x0) break;
-code_r0x0c2609d0:
+LAB_0c2609d0:
     if (*(byte *)((int)param_1 + 5) != 0) {
       uVar1 = (uint)*(byte *)((int)param_1 + 5);
     }

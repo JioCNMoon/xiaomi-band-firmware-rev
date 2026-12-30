@@ -23,7 +23,7 @@ uint * getOwnPropertySymbols(uint *param_1)
         uVar2 = extraout_r1;
       }
       uVar4 = uVar3 + 4 & 0xfffffffc;
-      puVar1 = (uint *)func_0x0c4916d8(uVar4 << 2);
+      puVar1 = (uint *)FUN_0c4916d8(uVar4 << 2);
       *param_1 = uVar4 | 1;
       param_1[1] = uVar3;
       param_1[2] = (uint)puVar1;

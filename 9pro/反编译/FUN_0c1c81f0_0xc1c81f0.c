@@ -1,4 +1,4 @@
-//  @ 0xc1c81f0  (thumb)
+// FUN_0c1c81f0 @ 0xc1c81f0  (thumb)
 
 void FUN_0c1c81f0(int param_1,int param_2,undefined4 param_3)
 
@@ -29,7 +29,7 @@ void FUN_0c1c81f0(int param_1,int param_2,undefined4 param_3)
        *(byte *)(*piRam200bf4a4 + 0x10) & 0xbf | (byte)((*(byte *)(param_2 + 0x25) & 1) << 6);
   FUN_0c1c6378(param_1,param_3,param_2 + 8,&uStack_24);
   FUN_0c1c13e0(param_1);
-  uorb_wrist_tilt_handler(&uStack_24);
+  FUN_0c1c1c88(&uStack_24);
   return;
 }
 

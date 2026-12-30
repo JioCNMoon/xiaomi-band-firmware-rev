@@ -3,7 +3,7 @@
 void reject_btn_cb(void)
 
 {
-  on_reminder_create();
+  FUN_0c12c2dc();
   return;
 }
 

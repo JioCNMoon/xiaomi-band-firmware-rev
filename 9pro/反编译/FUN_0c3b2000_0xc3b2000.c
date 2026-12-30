@@ -1,4 +1,4 @@
-//  @ 0xc3b2000  (thumb)
+// FUN_0c3b2000 @ 0xc3b2000  (thumb)
 
 bool FUN_0c3b2000(int param_1,short param_2)
 

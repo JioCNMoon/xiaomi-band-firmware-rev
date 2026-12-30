@@ -1,4 +1,4 @@
-//  @ 0xc31bbe8  (thumb)
+// FUN_0c31bbe8 @ 0xc31bbe8  (thumb)
 
 void FUN_0c31bbe8(int param_1)
 
@@ -6,7 +6,7 @@ void FUN_0c31bbe8(int param_1)
   int iVar1;
   uint uVar2;
   
-  iVar1 = func_0x0c071170(9);
+  iVar1 = FUN_0c071170(9);
   uVar2 = *(uint *)(param_1 + 8);
   if (uVar2 != 0) {
     uVar2 = 1;
@@ -23,10 +23,10 @@ void FUN_0c31bbe8(int param_1)
   func_0x0c4349f0(iVar1,param_1,8);
   *(char *)(iVar1 + 8) = (char)uVar2;
   if (uVar2 == 0) {
-    func_0x0c46a6f2(*piRam200d4eac + 8,param_1);
-    func_0x0c070790(param_1 + -8);
+    FUN_0c46a6f2(*piRam200d4eac + 8,param_1);
+    FUN_0c070790(param_1 + -8);
   }
-  func_0x0c316b88(uRam200d4e84,&UNK_0c39689f,&UNK_0c39689f,iVar1,1);
+  pluginsInstalled(uRam200d4e84,&UNK_0c39689f,&UNK_0c39689f,iVar1,1);
   return;
 }
 

@@ -1,11 +1,11 @@
-// FUN_0c4b7818 @ 0xc4b7818  (FUN_0c3a2658)
+// FUN_0c4b7818 @ 0xc4b7818  (thumb)
 
 void FUN_0c4b7818(void)
 
 {
-  func_0x0c4b7660();
-  func_0x0c9db5e8(0x200d46d4);
-  func_0x0c9db5e8(0x200d469c);
+  FUN_0c4b7660();
+  FUN_0c9db5e8(0x200d46d4);
+  FUN_0c9db5e8(0x200d469c);
   return;
 }
 

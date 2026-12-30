@@ -1,4 +1,4 @@
-//  @ 0xc177e78  (thumb)
+// FUN_0c177e78 @ 0xc177e78  (thumb)
 
 int FUN_0c177e78(int param_1,int *param_2,int *param_3)
 
@@ -10,7 +10,7 @@ int FUN_0c177e78(int param_1,int *param_2,int *param_3)
   iVar2 = *param_2;
   if (iVar2 < (int)(*(uint *)(param_1 + 4) & 0x7fffffff)) {
     aiStack_24[0] = iVar2;
-    iVar1 = func_0x0c14b04c(param_1,iVar2);
+    iVar1 = FUN_0c14b04c(param_1,iVar2);
     if ((iVar1 == 0x2d) || (iVar1 == 0x2b)) {
       aiStack_24[0] = iVar2 + 1;
     }

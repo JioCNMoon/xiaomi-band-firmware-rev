@@ -1,4 +1,4 @@
-//  @ 0xc2be86c  (thumb)
+// FUN_0c2be86c @ 0xc2be86c  (thumb)
 
 void FUN_0c2be86c(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -13,17 +13,17 @@ void FUN_0c2be86c(undefined4 param_1,undefined4 param_2,int param_3)
   else {
     uVar1 = 0x2c69ff5b;
   }
-  func_0x0c1e4450(*(undefined4 *)(unaff_r5 + 0x1c),uVar1);
-  uVar1 = func_0x0c0645fa(0x2c6d7c56,0x2c6d7c44,*(undefined1 *)(unaff_r4 + 7));
-  func_0x0c068350(0x200cf90a,0x80,uVar1,*(undefined1 *)(unaff_r4 + 7));
-  func_0x0c1e3e08(*(undefined4 *)(unaff_r5 + 0x28),0x200cf90a);
+  check_support_language(*(undefined4 *)(unaff_r5 + 0x1c),uVar1);
+  uVar1 = FUN_0c0645fa(0x2c6d7c56,0x2c6d7c44,*(undefined1 *)(unaff_r4 + 7));
+  FUN_0c068350(0x200cf90a,0x80,uVar1,*(undefined1 *)(unaff_r4 + 7));
+  vibrate_custom_timer_cb(*(undefined4 *)(unaff_r5 + 0x28),0x200cf90a);
   if (*(char *)(unaff_r4 + 6) == '\0') {
     uVar1 = 0x2c7af0ac;
   }
   else {
     uVar1 = 0x2c69ff5b;
   }
-  func_0x0c1e4450(*(undefined4 *)(unaff_r5 + 0x2c),uVar1);
+  check_support_language(*(undefined4 *)(unaff_r5 + 0x2c),uVar1);
   return;
 }
 

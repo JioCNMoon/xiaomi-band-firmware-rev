@@ -1,4 +1,4 @@
-//  @ 0xc3caf40  (thumb)
+// FUN_0c3caf40 @ 0xc3caf40  (thumb)
 
 void FUN_0c3caf40(undefined4 param_1,int param_2)
 
@@ -15,7 +15,7 @@ void FUN_0c3caf40(undefined4 param_1,int param_2)
     if (param_2 != 1) {
       uVar2 = 0x2c5e0469;
     }
-    func_0x0c06b0e8(6,0x2c74f283,0x2c68549b,0x2c750f93,param_1,uVar2);
+    FUN_0c06b0e8(6,0x2c74f283,0x2c68549b,0x2c750f93,param_1,uVar2);
     uRam200bd2a4 = 0x2c74f278;
     if (param_2 == 1) {
       uVar2 = 3;
@@ -34,8 +34,8 @@ void FUN_0c3caf40(undefined4 param_1,int param_2)
       uStack_1c = 1;
     }
     uStack_20 = 1;
-    uVar3 = func_0x0c06b470(0);
-    func_0x0c3e23c4(0xf,2,(int)uVar3,(int)((ulonglong)uVar3 >> 0x20),0,&uStack_20,2);
+    uVar3 = num_connects(0);
+    loadBinaryValue(0xf,2,(int)uVar3,(int)((ulonglong)uVar3 >> 0x20),0,&uStack_20,2);
   }
   return;
 }

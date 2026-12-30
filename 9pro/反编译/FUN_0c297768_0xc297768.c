@@ -1,4 +1,4 @@
-//  @ 0xc297768  (thumb)
+// FUN_0c297768 @ 0xc297768  (thumb)
 
 void FUN_0c297768(void)
 
@@ -26,7 +26,7 @@ void FUN_0c297768(void)
   *(char *)(unaff_r7 + 0x7d) = (char)*(undefined4 *)(unaff_r7 + 0x2c);
   *(char *)(unaff_r7 + 0x7e) = (char)*(undefined4 *)(unaff_r7 + 0x30);
   func_0x0c4349f0(unaff_r7 + 0x1f0,unaff_r7 + 0x70,0x78);
-  func_0x0c44f53e(unaff_r7 + 0x1e8);
+  FUN_0c44f53e(unaff_r7 + 0x1e8);
   return;
 }
 

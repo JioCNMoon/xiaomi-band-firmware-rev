@@ -1,4 +1,4 @@
-//  @ 0xc08bbd0  (thumb)
+// FUN_0c08bbd0 @ 0xc08bbd0  (thumb)
 
 int FUN_0c08bbd0(int *param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -21,9 +21,9 @@ int FUN_0c08bbd0(int *param_1,undefined4 param_2,int param_3,int param_4)
     if ((iVar1 == 0) && (iVar1 = (**(code **)(*param_1 + 0x14))(piStack_34), iVar1 == 0)) {
       iVar6 = *piStack_34;
       param_1[0x14] = (int)piStack_34;
-      func_0x0c08b350(iVar6,param_1[0x2a]);
+      FUN_0c08b350(iVar6,param_1[0x2a]);
       uVar2 = (*(code *)param_1[0x12])(0x2c623328,10);
-      func_0x0c08b350(iVar6 + 4,uVar2);
+      FUN_0c08b350(iVar6 + 4,uVar2);
       *(undefined1 *)(iVar6 + 0xf) = 0;
       *(undefined1 *)(iVar6 + 0xe) = 0;
       *(undefined1 *)(iVar6 + 0xd) = 0;
@@ -32,8 +32,8 @@ int FUN_0c08bbd0(int *param_1,undefined4 param_2,int param_3,int param_4)
       *(undefined1 *)(iVar6 + 10) = 0;
       *(undefined1 *)(iVar6 + 9) = 0;
       *(undefined1 *)(iVar6 + 8) = 0;
-      func_0x0c08b390(iVar6 + 0x10,extraout_r1,param_1[0x24],param_1[0x25]);
-      func_0x0c08b390(iVar6 + 0x18,extraout_r1_00,param_1[0x26],param_1[0x27]);
+      FUN_0c08b390(iVar6 + 0x10,extraout_r1,param_1[0x24],param_1[0x25]);
+      FUN_0c08b390(iVar6 + 0x18,extraout_r1_00,param_1[0x26],param_1[0x27]);
       iVar3 = piStack_34[3];
       param_1[0x1a] = piStack_34[2];
       param_1[0x1b] = iVar3;
@@ -57,22 +57,22 @@ int FUN_0c08bbd0(int *param_1,undefined4 param_2,int param_3,int param_4)
     if (iVar1 == 0) {
       iVar1 = *piStack_34;
       param_1[0x14] = (int)piStack_34;
-      func_0x0c08b364(iVar1,param_1 + 0x2a);
+      FUN_0c08b364(iVar1,param_1 + 0x2a);
       if (param_1[0x2a] == -0x587d235) {
-        func_0x0c08b364(iVar1 + 4,&iStack_30);
+        FUN_0c08b364(iVar1 + 4,&iStack_30);
         iVar3 = (*(code *)param_1[0x12])(0x2c623328,10);
         if (iVar3 == iStack_30) {
-          func_0x0c08b62c(iVar1 + 8,param_1 + 0x22);
-          func_0x0c08b62c(iVar1 + 0x10,param_1 + 0x24);
-          func_0x0c08b62c(iVar1 + 0x18,param_1 + 0x26);
+          FUN_0c08b62c(iVar1 + 8,param_1 + 0x22);
+          FUN_0c08b62c(iVar1 + 0x10,param_1 + 0x24);
+          FUN_0c08b62c(iVar1 + 0x18,param_1 + 0x26);
           uVar4 = param_1[0x26];
           param_1[0x28] = uVar4 * 2;
           param_1[0x29] = param_1[0x27] * 2 + (uint)CARRY4(uVar4,uVar4);
           iVar3 = piStack_34[3];
           param_1[0x1a] = piStack_34[2];
           param_1[0x1b] = iVar3;
-          func_0x0c08b62c(iVar1 + 0x20,param_1 + 0x1e);
-          func_0x0c08b364(iVar1 + 0x28,param_1 + 0x1d);
+          FUN_0c08b62c(iVar1 + 0x20,param_1 + 0x1e);
+          FUN_0c08b364(iVar1 + 0x28,param_1 + 0x1d);
           *(short *)(param_1 + 0x1c) = ((short)iVar1 + 0x2c) - (short)*piStack_34;
           iVar1 = FUN_0c08b65e(param_1,param_1 + 0x1a,*piStack_34);
           if (iVar1 == 0) {

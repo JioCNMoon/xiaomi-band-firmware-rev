@@ -1,4 +1,4 @@
-//  @ 0xc0fd86c  (thumb)
+// FUN_0c0fd86c @ 0xc0fd86c  (thumb)
 
 undefined4 FUN_0c0fd86c(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 
@@ -18,7 +18,7 @@ undefined4 FUN_0c0fd86c(int param_1,uint param_2,undefined4 param_3,undefined4 p
     if (iVar1 != 0) {
       puVar4[1] = *(undefined4 *)(iVar5 + iVar3 * 8);
       uVar2 = func_0x0c434888(param_2);
-      uVar2 = func_0x0c0fb308(param_1,param_2,uVar2);
+      uVar2 = start_nfc_reminder(param_1,param_2,uVar2);
       *(undefined4 *)(iVar5 + iVar3 * 8) = uVar2;
       return uVar2;
     }

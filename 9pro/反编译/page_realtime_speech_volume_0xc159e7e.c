@@ -36,7 +36,7 @@ undefined8 page_realtime_speech_volume(void)
     }
     piStack00000000 = *(int **)(unaff_r7 + 0x84);
     uStack00000010 = 7;
-    iVar3 = setting_page_item_state();
+    iVar3 = FUN_0c156694();
     unaff_r8 = unaff_r8 + 2;
     if (iVar3 < 0) {
       uVar11 = FUN_0c14c0d0();
@@ -53,7 +53,7 @@ undefined8 page_realtime_speech_volume(void)
   }
   piStack00000000 = (int *)0xc8;
   uStack00000010 = 3;
-  on_signal();
+  FUN_0c156150();
   iVar3 = *(int *)(*(int *)(unaff_r11 + 0x18) + 0x8c);
   piStack00000008 = *(int **)(iVar3 + 8);
   uStack0000000c = *(uint *)(iVar3 + 0xc);
@@ -62,7 +62,7 @@ undefined8 page_realtime_speech_volume(void)
   }
   piStack00000000 = (int *)0x50;
   uStack00000010 = 3;
-  uVar11 = on_signal();
+  uVar11 = FUN_0c156150();
 LAB_0c159e28:
   *unaff_r4 = unaff_r6;
   unaff_r4[1] = unaff_r5;

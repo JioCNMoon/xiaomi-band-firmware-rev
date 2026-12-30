@@ -1,4 +1,4 @@
-//  @ 0xc14be48  (thumb)
+// FUN_0c14be48 @ 0xc14be48  (thumb)
 
 void FUN_0c14be48(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 
@@ -30,7 +30,7 @@ LAB_0c14be7c:
   }
   uVar2 = 0xc41;
   do {
-    uVar6 = func_0x0c064b8a(0x2c65dea0,uVar2,0,uVar4,param_4);
+    uVar6 = FUN_0c064b8a(0x2c65dea0,uVar2,0,uVar4,param_4);
     do {
       param_2 = (uint)((ulonglong)uVar6 >> 0x20);
       iVar3 = *(int *)((int)uVar6 + 0xc);

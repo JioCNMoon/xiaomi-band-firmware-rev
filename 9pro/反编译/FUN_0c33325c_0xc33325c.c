@@ -1,4 +1,4 @@
-//  @ 0xc33325c  (thumb)
+// FUN_0c33325c @ 0xc33325c  (thumb)
 
 int FUN_0c33325c(undefined4 param_1,uint param_2,int param_3,int param_4)
 
@@ -18,7 +18,7 @@ int FUN_0c33325c(undefined4 param_1,uint param_2,int param_3,int param_4)
       return iVar3;
     }
     if ((*(uint *)(iVar3 + 8) & 0xff00) == param_2 * 0x100) {
-      iVar1 = func_0x0c31690c(param_1,iVar3);
+      iVar1 = FUN_0c31690c(param_1,iVar3);
       if (iVar1 != 0) {
         return iVar3;
       }

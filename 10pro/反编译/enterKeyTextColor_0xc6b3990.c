@@ -1,4 +1,4 @@
-// enterKeyTextColor @ 0xc6b3990  (FUN_0c3a2658)
+// enterKeyTextColor @ 0xc6b3990  (thumb)
 
 undefined4 enterKeyTextColor(int param_1,int param_2,int param_3,undefined4 param_4)
 
@@ -10,7 +10,7 @@ undefined4 enterKeyTextColor(int param_1,int param_2,int param_3,undefined4 para
     return 1;
   }
   if ((param_2 - 1U & 0xff) < 0xf9) {
-    iVar1 = func_0x0c6b3644(param_2,*(undefined1 *)(param_1 + 0xdd),param_3,param_1,param_4);
+    iVar1 = FUN_0c6b3644(param_2,*(undefined1 *)(param_1 + 0xdd),param_3,param_1,param_4);
 LAB_0c6b39aa:
     if (iVar1 == 1) {
       *(float *)(param_1 + 0x18) = *(float *)(param_1 + 0x18) + 1.0;
@@ -32,7 +32,7 @@ LAB_0c6b39aa:
   }
   else {
     if (param_3 - 1U < 299) {
-      iVar1 = func_0x0c6b36a4(param_3);
+      iVar1 = FUN_0c6b36a4(param_3);
       goto LAB_0c6b39aa;
     }
 LAB_0c6b3a52:

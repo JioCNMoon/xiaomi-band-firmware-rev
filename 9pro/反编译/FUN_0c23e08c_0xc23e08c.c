@@ -1,4 +1,4 @@
-//  @ 0xc23e08c  (thumb)
+// FUN_0c23e08c @ 0xc23e08c  (thumb)
 
 void FUN_0c23e08c(void)
 
@@ -42,15 +42,15 @@ void FUN_0c23e08c(void)
   *(uint *)(unaff_r7 + 0xc) = uVar3;
   if (iVar1 == 0) {
     *(undefined4 *)(unaff_r7 + 0x10) = 2;
-    uVar5 = func_0x0c06b470(0);
+    uVar5 = num_connects(0);
     uVar2 = 4;
   }
   else {
     *(undefined4 *)(unaff_r7 + 0x10) = 1;
-    uVar5 = func_0x0c06b470(0);
+    uVar5 = num_connects(0);
     uVar2 = 0;
   }
-  func_0x0c3e23c4(0xc,uVar2,(int)uVar5,(int)((ulonglong)uVar5 >> 0x20));
+  loadBinaryValue(0xc,uVar2,(int)uVar5,(int)((ulonglong)uVar5 >> 0x20));
   return;
 }
 

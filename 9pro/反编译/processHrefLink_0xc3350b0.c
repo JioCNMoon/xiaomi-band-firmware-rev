@@ -3,7 +3,7 @@
 void processHrefLink(void)
 
 {
-  func_0x0c070790();
+  FUN_0c070790();
   return;
 }
 

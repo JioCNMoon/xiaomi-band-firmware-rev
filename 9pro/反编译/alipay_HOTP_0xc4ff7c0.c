@@ -10,7 +10,7 @@ int alipay_HOTP(int *param_1,int param_2,undefined4 param_3,undefined4 param_4)
     param_2 = 1;
   }
   if (*param_1 == 0) {
-    iVar1 = func_0x0c4ff590(param_2);
+    iVar1 = FUN_0c4ff590(param_2);
   }
   else {
     iVar1 = (*pcRam200af788)(param_1[2],0,param_2 << 2,pcRam200af788,param_4);

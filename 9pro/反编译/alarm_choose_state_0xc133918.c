@@ -26,7 +26,7 @@ void alarm_choose_state(int param_1)
     *(byte *)(param_1 + 0xc8e) = *(byte *)(param_1 + 0xc8e) & 0xfd;
   }
   *(undefined4 *)(param_1 + 0xc00) = 0;
-  func_0x0c12bf2c(param_1 + 0x228);
+  ota_mass_data_page_handle(param_1 + 0x228);
   return;
 }
 

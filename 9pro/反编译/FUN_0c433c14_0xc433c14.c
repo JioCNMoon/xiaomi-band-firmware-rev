@@ -1,4 +1,4 @@
-//  @ 0xc433c14  (thumb)
+// FUN_0c433c14 @ 0xc433c14  (thumb)
 
 void FUN_0c433c14(int *param_1,int *param_2,int *param_3,int param_4)
 
@@ -21,7 +21,7 @@ LAB_0c433c6a:
       *param_3 = iVar5;
       return;
     }
-    iVar1 = func_0x0c1d2528(iVar4);
+    iVar1 = FUN_0c1d2528(iVar4);
     iVar2 = *(int *)(iVar1 * 0x34 + 0x2c7700c8);
     if (iVar2 <= param_4) {
       param_4 = param_4 - iVar2;

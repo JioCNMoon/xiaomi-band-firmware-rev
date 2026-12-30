@@ -1,4 +1,4 @@
-//  @ 0xc406b64  (thumb)
+// FUN_0c406b64 @ 0xc406b64  (thumb)
 
 bool FUN_0c406b64(int param_1,short *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,7 +11,7 @@ bool FUN_0c406b64(int param_1,short *param_2,undefined4 param_3,undefined4 param
     *(undefined1 *)(param_2 + 6) = *(undefined1 *)(param_1 + 0xa8);
   }
   else {
-    func_0x0c18b3e0(2,0x2c75e40b,0x2c75e53e,param_4,param_4);
+    city_list_create(2,0x2c75e40b,0x2c75e53e,param_4,param_4);
   }
   return param_1 == 0;
 }

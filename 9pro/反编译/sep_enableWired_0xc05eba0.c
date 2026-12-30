@@ -23,17 +23,17 @@ int sep_enableWired(undefined4 param_1,uint param_2,uint param_3)
     uStack_10 = (ushort)*(byte *)(iRam200b3a28 + 0x24);
     uStack_e = 7;
     bStack_19 = (byte)param_3;
-    func_0x0c4785a4(param_3,auStack_c,2);
-    func_0x0c06b0e8(6,0x2c5e1476,param_1,param_3,auStack_c);
+    FUN_0c4785a4(param_3,auStack_c,2);
+    FUN_0c06b0e8(6,0x2c5e1476,param_1,param_3,auStack_c);
     uStack_18 = (undefined1)param_1;
     bStack_17 = (byte)param_3;
-    iVar1 = func_0x0c03ae20(*(undefined4 *)(iRam200b3a28 + 0x20),&uStack_14,&uStack_18,2);
+    iVar1 = FUN_0c03ae20(*(undefined4 *)(iRam200b3a28 + 0x20),&uStack_14,&uStack_18,2);
     if (-1 < iVar1) {
       return iVar1;
     }
     uVar2 = 0x2c5e14a9;
   }
-  func_0x0c06b0e8(1,uVar2,iVar1);
+  FUN_0c06b0e8(1,uVar2,iVar1);
   return iVar1;
 }
 

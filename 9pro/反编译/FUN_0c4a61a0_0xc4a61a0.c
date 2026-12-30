@@ -1,4 +1,4 @@
-//  @ 0xc4a61a0  (thumb)
+// FUN_0c4a61a0 @ 0xc4a61a0  (thumb)
 
 /* WARNING: Possible PIC construction at 0x0c4a7818: Changing call to branch */
 /* WARNING: Possible PIC construction at 0x0c4a7892: Changing call to branch */
@@ -21,7 +21,7 @@
 void FUN_0c4a61a0(void)
 
 {
-  func_0x0c4a7718();
+  hwtimer_alloc();
   func_0x0c4349d0();
   (*(code *)0x27f367)();
   return;

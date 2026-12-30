@@ -7,7 +7,7 @@ undefined8 num_connects(undefined4 *param_1)
   undefined4 uStack_20;
   undefined4 uStack_1c;
   
-  iVar1 = func_0x0c03b094(0,&uStack_20);
+  iVar1 = FUN_0c03b094(0,&uStack_20);
   if (iVar1 == 0) {
     if (param_1 != (undefined4 *)0x0) {
       *param_1 = uStack_20;

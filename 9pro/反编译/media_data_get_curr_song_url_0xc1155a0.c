@@ -12,10 +12,10 @@ void media_data_get_curr_song_url(undefined1 param_1,int param_2,int param_3)
   uStack_b3 = (undefined1)param_2;
   uStack_b2 = (undefined1)param_3;
   uStack_b4 = param_1;
-  while (iVar1 = fetch_scene_list(0x200bc75c), iVar1 != 0) {
+  while (iVar1 = FUN_0c10e6cc(0x200bc75c), iVar1 != 0) {
     FUN_0c10e620();
   }
-  while (iVar1 = fetch_scene_list(0x200bc750), iVar1 != 0) {
+  while (iVar1 = FUN_0c10e6cc(0x200bc750), iVar1 != 0) {
     FUN_0c10e620();
   }
   if (pcRam200bc74c != (code *)0x0) {

@@ -1,4 +1,4 @@
-//  @ 0xc39fb0c  (thumb)
+// FUN_0c39fb0c @ 0xc39fb0c  (thumb)
 
 undefined4 FUN_0c39fb0c(int *param_1,int *param_2,undefined4 param_3,int *param_4)
 
@@ -18,10 +18,10 @@ undefined4 FUN_0c39fb0c(int *param_1,int *param_2,undefined4 param_3,int *param_
     param_2 = piVar1 + 1;
   }
   *(undefined4 *)(unaff_r7 + 4) = unaff_r5;
-  func_0x0c364848(unaff_r4 + 0x94,param_2,unaff_r7 + 4);
+  FUN_0c364848(unaff_r4 + 0x94,param_2,unaff_r7 + 4);
   piVar1 = *(int **)(unaff_r7 + 4);
   (**(code **)(*piVar1 + 0xbc))(piVar1);
-  func_0x0c1c2840(piVar1[5],unaff_r4[5]);
+  FUN_0c1c2840(piVar1[5],unaff_r4[5]);
   (**(code **)(*unaff_r4 + 200))();
   return 0;
 }

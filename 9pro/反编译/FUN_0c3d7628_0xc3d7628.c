@@ -1,4 +1,4 @@
-//  @ 0xc3d7628  (thumb)
+// FUN_0c3d7628 @ 0xc3d7628  (thumb)
 
 undefined4 FUN_0c3d7628(uint param_1)
 
@@ -16,7 +16,7 @@ undefined4 FUN_0c3d7628(uint param_1)
   uVar3 = param_1 & 0xfff8;
   uRam200adbe4 = (undefined2)param_1;
   uRam200d6bdc = uRam200adbe4;
-  uRam200d6be5 = func_0x0c3d1574(uVar3,param_1);
+  uRam200d6be5 = FUN_0c3d1574(uVar3,param_1);
   if (uVar3 != 0x1428) {
     if (0x1428 < uVar3) {
       if (uVar3 < 0x3131) {

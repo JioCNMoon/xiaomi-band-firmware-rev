@@ -11,7 +11,7 @@ undefined8 get_vibrator_list_effect_item(int param_1)
   }
   else {
     if (*(int *)(param_1 + 4) == 0) {
-      func_0x0c17d45a(*(undefined4 *)(unaff_r8 + 0x18));
+      FUN_0c17d45a(*(undefined4 *)(unaff_r8 + 0x18));
     }
     uVar1 = 1;
   }

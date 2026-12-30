@@ -1,9 +1,9 @@
-//  @ 0xc1a06d8  (thumb)
+// FUN_0c1a06d8 @ 0xc1a06d8  (thumb)
 
 void FUN_0c1a06d8(int param_1)
 
 {
-  func_0x0c06b0e8(6,0x2c6767e7,0x2c6767cd,bRam200be426);
+  FUN_0c06b0e8(6,0x2c6767e7,0x2c6767cd,bRam200be426);
   if (bRam200be426 == 0) {
     *(undefined1 *)(param_1 + 0x10) = 0;
     if (*(char *)(param_1 + 8) != '\0') {

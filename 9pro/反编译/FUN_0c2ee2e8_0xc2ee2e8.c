@@ -1,4 +1,4 @@
-//  @ 0xc2ee2e8  (thumb)
+// FUN_0c2ee2e8 @ 0xc2ee2e8  (thumb)
 
 void FUN_0c2ee2e8(int param_1)
 
@@ -27,7 +27,7 @@ void FUN_0c2ee2e8(int param_1)
             ((short)((*(short *)(iVar4 + 0x18) + 1) - *(short *)(iVar4 + 0x14)) >> 1);
     sVar3 = *(short *)(iVar4 + 0x16) +
             ((short)((*(short *)(iVar4 + 0x1a) + 1) - *(short *)(iVar4 + 0x16)) >> 1);
-    func_0x0c3ba874(auStack_64);
+    FUN_0c3ba874(auStack_64);
     uStack_60 = 0x33;
     sStack_56 = sVar2;
     sStack_54 = sVar3;
@@ -36,7 +36,7 @@ void FUN_0c2ee2e8(int param_1)
     puStack_24 = &UNK_0c43b1dd;
     uStack_3e = uVar1;
     puStack_2c = auStack_64;
-    func_0x0c3ca850(auStack_44);
+    FUN_0c3ca850(auStack_44);
     uStack_68 = CONCAT22(sVar3,sVar2);
     (**(code **)(iRam200a1d40 + 0x2c))(0x10000,uStack_68);
   }

@@ -87,7 +87,7 @@ LAB_0c0846f0:
         }
       }
       else {
-        iVar10 = func_0x0c301728(iVar2,iVar8,iStack_2c,0,uStack_30);
+        iVar10 = FUN_0c301728(iVar2,iVar8,iStack_2c,0,uStack_30);
         if (iVar10 < 0) {
           piVar3 = (int *)nfc_app_bridge_sem_timedwait();
           *piVar3 = -iVar10;

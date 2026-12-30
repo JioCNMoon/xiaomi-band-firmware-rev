@@ -1,4 +1,4 @@
-//  @ 0xc32d660  (thumb)
+// FUN_0c32d660 @ 0xc32d660  (thumb)
 
 void FUN_0c32d660(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
@@ -14,9 +14,9 @@ void FUN_0c32d660(undefined4 param_1,undefined4 param_2,undefined4 param_3)
     *(undefined2 *)(unaff_r7 + 1) = *(undefined2 *)(iVar1 + 0xe);
     *(char *)((int)unaff_r7 + 6) = (char)*(undefined4 *)(iVar2 + 4);
     *(undefined1 *)((int)unaff_r7 + 7) = 1;
-    func_0x0c4266a0();
+    FUN_0c4266a0();
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

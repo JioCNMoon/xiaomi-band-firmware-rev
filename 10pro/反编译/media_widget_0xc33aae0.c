@@ -1,4 +1,4 @@
-// media_widget @ 0xc33aae0  (FUN_0c3a2658)
+// media_widget @ 0xc33aae0  (thumb)
 
 undefined4 media_widget(int param_1)
 

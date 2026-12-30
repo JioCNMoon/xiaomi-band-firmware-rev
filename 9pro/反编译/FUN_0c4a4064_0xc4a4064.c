@@ -1,4 +1,4 @@
-//  @ 0xc4a4064  (thumb)
+// FUN_0c4a4064 @ 0xc4a4064  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c4a4114) */
 /* WARNING: Removing unreachable block (ram,0x0c4a412c) */
@@ -19,10 +19,10 @@ undefined4 FUN_0c4a4064(void)
   undefined8 uVar3;
   
   func_0x0c434630(0x41,0x2c64bb12,0x2c7a47b7);
-  func_0x0c49ddc4(1);
+  FUN_0c49ddc4(1);
   func_0x0c4349c0(0x20096540,0,0x1f);
-  func_0x0c434bf0(0xc5966c9,0xc596681);
-  func_0x0c516998(0,0xc596449,0);
+  func_0x0c434bf0(&UNK_0c5966c9,&UNK_0c596681);
+  func_0x0c516998(0,&UNK_0c596449,0);
   func_0x0c516998(1,0,0);
   func_0x0c516c80(0);
   uRam2009656c = 160000;

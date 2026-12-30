@@ -1,4 +1,4 @@
-//  @ 0xc30b2f8  (thumb)
+// FUN_0c30b2f8 @ 0xc30b2f8  (thumb)
 
 uint FUN_0c30b2f8(int param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -70,7 +70,7 @@ LAB_0c30b354:
       uVar4 = 1;
     }
     else {
-      func_0x0c428944(aiStack_a8,abStack_b4);
+      uninstall_db_write(aiStack_a8,abStack_b4);
       bStack_98 = bStack_98 ^ abStack_b4[0];
       uVar7 = (uint)bStack_98;
       uStack_94 = uStack_94 ^ uStack_b0;
@@ -96,8 +96,8 @@ LAB_0c30b484:
           }
         }
         else {
-          iVar1 = func_0x0c306f50();
-          iVar2 = func_0x0c306f50(uStack_ac);
+          iVar1 = FUN_0c306f50();
+          iVar2 = FUN_0c306f50(uStack_ac);
           if (iVar1 + iVar2 + (uint)*(byte *)(uVar7 + 0x2c6f689c) != 1) goto LAB_0c30b484;
           iVar1 = 1;
         }

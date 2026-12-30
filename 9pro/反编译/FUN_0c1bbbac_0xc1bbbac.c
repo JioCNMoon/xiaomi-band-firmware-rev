@@ -1,4 +1,4 @@
-//  @ 0xc1bbbac  (thumb)
+// FUN_0c1bbbac @ 0xc1bbbac  (thumb)
 
 int FUN_0c1bbbac(int param_1,undefined4 *param_2)
 
@@ -23,18 +23,18 @@ int FUN_0c1bbbac(int param_1,undefined4 *param_2)
       uVar1 = 0;
       if ((*(ushort *)(param_1 + 0x20) & 0x80) == 0) {
         watch_sport_rope_skipping(param_1,auStack_28);
-        uVar1 = func_0x0c1d7a9a(auStack_28,&uStack_2c);
+        uVar1 = FUN_0c1d7a9a(auStack_28,&uStack_2c);
         if ((uVar1 != 0) && ((int)(uVar4 << 0xf) < 0)) {
           bStack_1c = 1;
           puStack_20 = &uStack_2c;
-          func_0x0c1c0ad4(param_1,0x11,&puStack_20);
+          FUN_0c1c0ad4(param_1,0x11,&puStack_20);
           uVar1 = (uint)bStack_1c;
         }
       }
     }
-    iVar2 = func_0x0c1d7a9a(param_1 + 0x14,&uStack_2c,0);
+    iVar2 = FUN_0c1d7a9a(param_1 + 0x14,&uStack_2c,0);
     if ((iVar2 != 0) || (*(int *)(param_1 + 0x1c) << 0xc < 0)) {
-      iVar2 = func_0x0c1c075e(param_1);
+      iVar2 = interconnect_state_clear(param_1);
       while (iVar2 = iVar2 + -1, -1 < iVar2) {
         iVar3 = FUN_0c1bbbac(*(undefined4 *)(**(int **)(param_1 + 8) + iVar2 * 4),&uStack_2c);
         if (iVar3 != 0) {

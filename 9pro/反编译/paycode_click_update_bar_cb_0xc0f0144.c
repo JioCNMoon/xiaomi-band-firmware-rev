@@ -10,11 +10,11 @@ undefined4 paycode_click_update_bar_cb(void)
   int unaff_r6;
   int iVar3;
   
-  func_0x0c06b0e8();
+  FUN_0c06b0e8();
   iVar1 = 0;
   while( true ) {
     if (*(int *)(unaff_r6 + 4) <= iVar1) {
-      func_0x0c06b0e8(6,0x2c6473c1,0x2c7439c5,0x2c649bab);
+      FUN_0c06b0e8(6,0x2c6473c1,0x2c7439c5,0x2c649bab);
       return 0xffffffff;
     }
     iVar3 = *(int *)(unaff_r6 + 8) + iVar1 * 0xc;

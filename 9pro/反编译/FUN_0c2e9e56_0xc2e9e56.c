@@ -1,4 +1,4 @@
-//  @ 0xc2e9e56  (thumb)
+// FUN_0c2e9e56 @ 0xc2e9e56  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c2e9e94) */
 /* WARNING: Removing unreachable block (ram,0x0c2e9e9c) */
@@ -43,12 +43,13 @@
 /* WARNING: Removing unreachable block (ram,0x0c2e9ede) */
 /* WARNING: Removing unreachable block (ram,0x0c2e9ed0) */
 /* WARNING: Removing unreachable block (ram,0x0c2e9ed8) */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c2e9e56(void)
 
 {
   software_bkpt(0x38);
-  func_0x0c06b0e8(3,0x2c69264e,0x2c6e919f,0x2c6ebc33,0xfe);
+  FUN_0c06b0e8(3,0x2c69264e,0x2c6e919f,0x2c6ebc33,0xfe);
   return;
 }
 

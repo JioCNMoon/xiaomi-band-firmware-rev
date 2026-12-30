@@ -1,4 +1,4 @@
-//  @ 0xc34f774  (thumb)
+// FUN_0c34f774 @ 0xc34f774  (thumb)
 
 int * FUN_0c34f774(int *param_1,int param_2,uint param_3)
 
@@ -15,7 +15,7 @@ int * FUN_0c34f774(int *param_1,int param_2,uint param_3)
   uVar4 = 0;
   uVar3 = 0x482;
   while( true ) {
-    func_0x0c064b8a(0x2c7071bf,uVar3);
+    FUN_0c064b8a(0x2c7071bf,uVar3);
 LAB_0c34f794:
     puVar1 = (ushort *)(uVar4 + 0xe);
     uVar4 = *puVar1 & 0x400;

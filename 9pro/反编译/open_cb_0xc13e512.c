@@ -30,7 +30,7 @@ int open_cb(void)
     if (iVar2 == 0) {
       func_0x0c4349f0(unaff_r7 + 0x11,unaff_r7 + 0xb,0x10);
       func_0x0c4349f0(unaff_r7 + 0x15,unaff_r7 + 5);
-      uVar3 = func_0x0c06b470(0);
+      uVar3 = num_connects(0);
       uVar4 = uVar3 + 0xb6109100;
       if (uVar3 < 0x49ef6f00) {
         iVar2 = 2;

@@ -1,4 +1,4 @@
-// draw_app_widget_item @ 0xc00c000  (FUN_0c3a2658)
+// draw_app_widget_item @ 0xc00c000  (thumb)
 
 void draw_app_widget_item(int param_1)
 
@@ -17,7 +17,7 @@ void draw_app_widget_item(int param_1)
   }
   *pfVar1 = fVar4;
   func_0x0c0293c4(*(undefined4 *)(param_1 + 0xd78));
-  fVar2 = (float)func_0x0c00bea4(*(undefined4 *)(param_1 + 0xd78));
+  fVar2 = (float)FUN_0c00bea4(*(undefined4 *)(param_1 + 0xd78));
   fVar4 = *(float *)(param_1 + 0xd84);
   if ((int)((uint)(fVar4 < fVar2) << 0x1f) < 0) {
     fVar4 = fVar2;
@@ -31,7 +31,7 @@ void draw_app_widget_item(int param_1)
   }
   *pfVar1 = fVar4;
   func_0x0c0293c4(*(undefined4 *)(param_1 + 0xd74));
-  fVar3 = (float)func_0x0c00bea4(*(undefined4 *)(param_1 + 0xd74));
+  fVar3 = (float)FUN_0c00bea4(*(undefined4 *)(param_1 + 0xd74));
   fVar4 = *(float *)(param_1 + 0xd80);
   if ((int)((uint)(fVar4 < fVar3) << 0x1f) < 0) {
     fVar4 = fVar3;
@@ -45,7 +45,7 @@ void draw_app_widget_item(int param_1)
   }
   *pfVar1 = fVar4;
   func_0x0c0293c4(*(undefined4 *)(param_1 + 0xd7c));
-  fVar5 = (float)func_0x0c00bea4(*(undefined4 *)(param_1 + 0xd7c));
+  fVar5 = (float)FUN_0c00bea4(*(undefined4 *)(param_1 + 0xd7c));
   fVar4 = *(float *)(param_1 + 0xd88);
   if ((int)((uint)(fVar4 < fVar5) << 0x1f) < 0) {
     fVar4 = fVar5;

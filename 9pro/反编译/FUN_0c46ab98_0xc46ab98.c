@@ -1,4 +1,4 @@
-//  @ 0xc46ab98  (thumb)
+// FUN_0c46ab98 @ 0xc46ab98  (thumb)
 
 void FUN_0c46ab98(int param_1)
 
@@ -18,7 +18,7 @@ void FUN_0c46ab98(int param_1)
       }
       iVar1 = 2;
     }
-    func_0x0c1c1c88();
+    FUN_0c1c1c88();
     *(byte *)(iVar1 * 0x68 + 0x200d1284) = *(byte *)(iVar1 * 0x68 + 0x200d1284) & 0xfe;
   }
   return;

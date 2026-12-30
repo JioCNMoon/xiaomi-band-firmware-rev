@@ -1,4 +1,4 @@
-// normal_widget_check @ 0xc6536dc  (FUN_0c3a2658)
+// normal_widget_check @ 0xc6536dc  (thumb)
 
 undefined4 normal_widget_check(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -9,7 +9,7 @@ undefined4 normal_widget_check(int param_1,undefined4 param_2,undefined4 param_3
   undefined4 uVar3;
   
   iVar4 = *(int *)(*(int *)(param_1 + 0x10) + 0x18);
-  func_0x0c12a32c(iVar4 + 0x10);
+  Bd_BB(iVar4 + 0x10);
   bVar2 = 0;
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {
@@ -27,7 +27,7 @@ undefined4 normal_widget_check(int param_1,undefined4 param_2,undefined4 param_3
     setBasePriority((uint)bVar2);
   }
   uRam20126ee1 = 0;
-  func_0x0c12a32c(0x20126ed4);
+  Bd_BB(0x20126ed4);
   return 0;
 }
 

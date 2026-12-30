@@ -1,4 +1,4 @@
-// check_is_duplicate @ 0xc9ee6ec  (FUN_0c3a2658)
+// check_is_duplicate @ 0xc9ee6ec  (thumb)
 
 void check_is_duplicate(undefined4 param_1)
 

@@ -1,4 +1,4 @@
-//  @ 0xc17e254  (thumb)
+// FUN_0c17e254 @ 0xc17e254  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c17e3ba) */
 /* WARNING: Removing unreachable block (ram,0x0c17e3ca) */
@@ -47,13 +47,13 @@ uint FUN_0c17e254(undefined4 param_1)
     auStack_24[0] = 0;
   }
   else {
-    iVar6 = func_0x0c15285e(param_1,auStack_24,in_stack_00000004[4],in_stack_00000004[5]);
+    iVar6 = FUN_0c15285e(param_1,auStack_24,in_stack_00000004[4],in_stack_00000004[5]);
     uVar8 = auStack_24[0];
     if (iVar6 != 0) {
       return 0;
     }
     if (in_stack_00000008 == 6) {
-      iVar6 = func_0x0c15285e(param_1,auStack_24,in_stack_00000004[6],in_stack_00000004[7]);
+      iVar6 = FUN_0c15285e(param_1,auStack_24,in_stack_00000004[6],in_stack_00000004[7]);
       if (iVar6 != 0) {
         return 0;
       }
@@ -191,7 +191,7 @@ code_r0x0c17e31a:
     break;
   case 0x1b:
     if ((int)uVar7 < 0) {
-      uVar9 = func_0x0c485fe4();
+      uVar9 = FUN_0c485fe4();
       uVar8 = (uint)((ulonglong)uVar9 >> 0x20) & 0x7fffffff;
       if (0x7fefffff < uVar8 && (uint)((uint)uVar9 == 0) <= 0x7ff00000 - uVar8) {
         return 0;
@@ -201,7 +201,7 @@ code_r0x0c17e31a:
     break;
   default:
 LAB_0c17e496:
-    uVar7 = func_0x0c064b80();
+    uVar7 = FUN_0c064b80();
   case 0x16:
     uVar7 = (uint)(char)uVar7;
   }

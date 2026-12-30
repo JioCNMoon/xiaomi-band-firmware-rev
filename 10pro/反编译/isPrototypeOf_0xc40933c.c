@@ -1,4 +1,4 @@
-// isPrototypeOf @ 0xc40933c  (FUN_0c3a2658)
+// isPrototypeOf @ 0xc40933c  (thumb)
 
 void isPrototypeOf(undefined4 param_1)
 

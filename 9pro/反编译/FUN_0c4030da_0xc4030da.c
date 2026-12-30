@@ -1,4 +1,4 @@
-//  @ 0xc4030da  (thumb)
+// FUN_0c4030da @ 0xc4030da  (thumb)
 
 void FUN_0c4030da(uint param_1,int param_2,uint param_3,uint param_4,undefined4 param_5,int param_6)
 

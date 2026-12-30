@@ -1,4 +1,4 @@
-//  @ 0xc380d60  (thumb)
+// FUN_0c380d60 @ 0xc380d60  (thumb)
 
 void FUN_0c380d60(void)
 
@@ -17,7 +17,7 @@ void FUN_0c380d60(void)
   float fVar7;
   float fVar8;
   
-  piVar1 = (int *)func_0x0c4916d8();
+  piVar1 = (int *)FUN_0c4916d8();
   if (piVar1 + 2 != (int *)0x0) {
     iVar2 = *(int *)(unaff_r7 + 0x2c);
     iVar3 = *(int *)(unaff_r7 + 0x30);
@@ -27,7 +27,7 @@ void FUN_0c380d60(void)
     *(undefined4 *)(unaff_r7 + 0x28) = 0;
     *(undefined4 *)(unaff_r7 + 0x2c) = 0;
     *(undefined4 *)(unaff_r7 + 0x30) = 0;
-    func_0x0c4691d0(piVar1 + 5,unaff_r7 + 0x34);
+    FUN_0c4691d0(piVar1 + 5,unaff_r7 + 0x34);
   }
   *piVar1 = 0;
   fVar7 = (float)unaff_r5[4];
@@ -35,8 +35,8 @@ void FUN_0c380d60(void)
   fVar8 = (float)unaff_r4 * fVar7;
   piVar1[1] = unaff_r8;
   if ((fVar6 != fVar8 && fVar6 < fVar8 == (NAN(fVar6) || NAN(fVar8))) || (unaff_r4 == 0)) {
-    func_0x0c488238(fVar6 / fVar7);
-    func_0x0c34ff16();
+    FUN_0c488238(fVar6 / fVar7);
+    FUN_0c34ff16();
     unaff_r4 = unaff_r5[1];
     if ((unaff_r4 & unaff_r4 - 1) == 0) {
       unaff_r6 = unaff_r8 & unaff_r4 - 1;
@@ -70,10 +70,10 @@ void FUN_0c380d60(void)
     *piVar4 = (int)piVar1;
   }
   unaff_r5[3] = unaff_r5[3] + 1;
-  func_0x0c1814d0(unaff_r7 + 0x34);
-  func_0x0c0761d8(unaff_r7 + 0x28);
-  func_0x0c1814d0(unaff_r7 + 0x1c);
-  iVar2 = func_0x0c34ccd2();
+  page_out_timer_cb(unaff_r7 + 0x34);
+  FUN_0c0761d8(unaff_r7 + 0x28);
+  page_out_timer_cb(unaff_r7 + 0x1c);
+  iVar2 = FUN_0c34ccd2();
   if (iVar2 != 0) {
     for (piVar1 = *(int **)(*(int *)(unaff_r7 + 8) + 8); piVar1 != (int *)0x0;
         piVar1 = (int *)*piVar1) {

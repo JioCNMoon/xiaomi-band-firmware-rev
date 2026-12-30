@@ -1,4 +1,4 @@
-// ota_upgrade_fail_cb @ 0xc9eef94  (FUN_0c3a2658)
+// ota_upgrade_fail_cb @ 0xc9eef94  (thumb)
 
 void ota_upgrade_fail_cb(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 

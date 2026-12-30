@@ -1,4 +1,4 @@
-//  @ 0xc4fd802  (thumb)
+// FUN_0c4fd802 @ 0xc4fd802  (thumb)
 
 int FUN_0c4fd802(int param_1,uint param_2)
 
@@ -10,7 +10,7 @@ int FUN_0c4fd802(int param_1,uint param_2)
   byte *pbVar5;
   byte *pbVar6;
   
-  if ((param_1 != 0) && (iVar1 = func_0x0c4fc928(0xa8), iVar1 != 0)) {
+  if ((param_1 != 0) && (iVar1 = FUN_0c4fc928(0xa8), iVar1 != 0)) {
     pbVar6 = (byte *)(iVar1 + 0x68);
     if (param_2 < 0x41) {
       func_0x0c4349f0(pbVar6,param_1,param_2);

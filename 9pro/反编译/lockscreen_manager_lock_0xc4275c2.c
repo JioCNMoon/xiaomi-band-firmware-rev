@@ -15,7 +15,7 @@ ushort * lockscreen_manager_lock
   undefined1 *puStack_14;
   
   puVar2 = (ushort *)(unaff_r7 >> 0x1c);
-  func_0x0c375574(&bStack_1c,param_3,param_4);
+  FUN_0c375574(&bStack_1c,param_3,param_4);
   if (-1 < (int)((uint)bStack_1c << 0x1f)) {
     uStack_18 = (uint)(bStack_1c >> 1);
     puStack_14 = auStack_1b;
@@ -43,7 +43,7 @@ ushort * lockscreen_manager_lock
   }
   pbVar3[0xb] = pbVar3[3];
 LAB_0c427626:
-  func_0x0c0761d8(&bStack_1c);
+  FUN_0c0761d8(&bStack_1c);
   return puVar2;
 }
 

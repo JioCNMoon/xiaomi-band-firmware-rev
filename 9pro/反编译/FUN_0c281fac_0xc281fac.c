@@ -1,4 +1,4 @@
-//  @ 0xc281fac  (thumb)
+// FUN_0c281fac @ 0xc281fac  (thumb)
 
 void FUN_0c281fac(void)
 

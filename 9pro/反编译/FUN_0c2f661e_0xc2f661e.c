@@ -1,4 +1,4 @@
-//  @ 0xc2f661e  (thumb)
+// FUN_0c2f661e @ 0xc2f661e  (thumb)
 
 uint FUN_0c2f661e(int param_1,int param_2)
 
@@ -22,10 +22,10 @@ uint FUN_0c2f661e(int param_1,int param_2)
     } while ((int *)*piVar4 != (int *)0x0);
     uVar5 = 0x80 - ((uint)*(byte *)((int)piVar4 + 5) + (uint)*(byte *)(piVar4 + 1));
   }
-  iVar2 = func_0x0c06e94c(1);
+  iVar2 = FUN_0c06e94c(1);
   if (iVar2 < 1) {
     if (piVar6 == (int *)0x0) {
-      iVar2 = func_0x0c06e94c(0);
+      iVar2 = FUN_0c06e94c(0);
       uVar5 = (*(ushort *)(param_1 + 0x1c) - 0x28) - (uint)*(byte *)(param_1 + 0x19) & 0xffff;
       if ((uint)(iVar2 << 7) <= uVar5) {
         uVar5 = iVar2 << 7;

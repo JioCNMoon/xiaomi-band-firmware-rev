@@ -1,4 +1,4 @@
-//  @ 0xc3089b0  (thumb)
+// FUN_0c3089b0 @ 0xc3089b0  (thumb)
 
 int FUN_0c3089b0(int param_1,undefined4 param_2,undefined4 param_3,uint *param_4)
 
@@ -32,14 +32,14 @@ int FUN_0c3089b0(int param_1,undefined4 param_2,undefined4 param_3,uint *param_4
       param_4[6] = (uint)(*(byte *)(bStack_2c + 0x2c6f689c) < 7);
       *(undefined1 *)(param_4 + 4) = uStack_41;
       param_4[5] = 0;
-      iVar2 = func_0x0c06674e(0x200d4e50,&uStack_30,0x10);
+      iVar2 = FUN_0c06674e(0x200d4e50,&uStack_30,0x10);
       *param_4 = (uint)(iVar2 != 0);
       if (iVar2 != 0) {
         uVar3 = *(undefined4 *)(param_1 + 0xf0);
         uStack_38 = uStack_30;
         uStack_34 = CONCAT13(uStack_24,CONCAT12(uStack_25,uStack_2a));
-        func_0x0c472ca0(uVar3,&uStack_38);
-        func_0x0c472ca0(uVar3,&uStack_34);
+        FUN_0c472ca0(uVar3,&uStack_38);
+        FUN_0c472ca0(uVar3,&uStack_34);
         uStack_40 = uStack_38;
         uStack_3c = uStack_34;
         uVar4 = uStack_3c;

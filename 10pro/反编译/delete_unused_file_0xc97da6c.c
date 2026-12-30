@@ -1,4 +1,4 @@
-// delete_unused_file @ 0xc97da6c  (FUN_0c3a2658)
+// delete_unused_file @ 0xc97da6c  (thumb)
 
 void delete_unused_file(undefined4 param_1)
 

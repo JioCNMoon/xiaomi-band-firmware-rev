@@ -1,4 +1,4 @@
-// font_list @ 0xc300460  (FUN_0c3a2658)
+// font_list @ 0xc300460  (thumb)
 
 void font_list(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -10,7 +10,7 @@ void font_list(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefin
   *(undefined4 *)(iVar1 + 0xc) = param_2;
   *(undefined4 *)(iVar1 + 4) = *param_1;
   *(undefined2 *)(iVar1 + 8) = *(undefined2 *)(param_1 + 1);
-  func_0x0c2f2a00(&UNK_0c3bfee5);
+  FUN_0c2f2a00(&UNK_0c3bfee5);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc0a63b0  (thumb)
+// FUN_0c0a63b0 @ 0xc0a63b0  (thumb)
 
 void FUN_0c0a63b0(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -9,9 +9,9 @@ void FUN_0c0a63b0(undefined4 *param_1,undefined4 param_2,undefined4 param_3,unde
   param_1[0x38] = 0;
   puVar2 = param_1 + 0x9d;
   func_0x0c4349c0(param_1 + 0x39,0,400,param_4,param_4);
-  func_0x0c0a36d4(puVar2);
+  FUN_0c0a36d4(puVar2);
   *param_1 = 0;
-  func_0x0c0aee88(param_1 + 2);
+  map_blended(param_1 + 2);
   iVar1 = FUN_0c0a3702(puVar2);
   if (iVar1 == 0) {
     iVar1 = param_1[0x38];

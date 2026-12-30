@@ -1,5 +1,7 @@
 // zoom_view_ver @ 0xc431f6c  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 void zoom_view_ver(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
 {
@@ -12,9 +14,9 @@ void zoom_view_ver(undefined4 param_1,undefined4 param_2,undefined4 param_3)
   int unaff_r6;
   int unaff_r7;
   
-  func_0x0c1baf58(param_1,param_3);
-  func_0x0c1bc8b8();
-  uVar3 = func_0x0c1deba0();
+  FUN_0c1baf58(param_1,param_3);
+  watch_sport_swim_outdoor();
+  uVar3 = FUN_0c1deba0();
   uVar1 = *(ushort *)(unaff_r6 + 2);
   if (99 < uVar1) {
     uVar4 = 0x2c76cd3a;
@@ -26,14 +28,14 @@ void zoom_view_ver(undefined4 param_1,undefined4 param_2,undefined4 param_3)
   switch(uVar1) {
   case 0:
   case 99:
-    iVar5 = func_0x0c2929d4();
+    iVar5 = FUN_0c2929d4();
     uVar4 = 0x2c76cd69;
     if (iVar5 != 0) {
       uVar4 = 0x2c76cd3a;
     }
     break;
   case 1:
-    iVar5 = func_0x0c2929d4();
+    iVar5 = FUN_0c2929d4();
     uVar6 = 0x2c76cd99;
     uVar4 = 0x2c76cdcb;
     goto code_r0x0c43209a;
@@ -45,7 +47,7 @@ void zoom_view_ver(undefined4 param_1,undefined4 param_2,undefined4 param_3)
     uVar4 = 0x2c76ce29;
     break;
   case 4:
-    uVar4 = 0x2c76cf16;
+    uVar4 = _bluelet_gap_set_scan_mode;
     break;
   case 5:
     uVar4 = 0x2c76ce58;
@@ -88,7 +90,7 @@ void zoom_view_ver(undefined4 param_1,undefined4 param_2,undefined4 param_3)
   case 0x31:
   case 0x39:
   case 0x3a:
-    iVar5 = func_0x0c2929d4();
+    iVar5 = FUN_0c2929d4();
     uVar6 = 0x2c76d05f;
     uVar4 = 0x2c76cdfc;
 code_r0x0c43209a:
@@ -114,19 +116,19 @@ code_r0x0c43209a:
     uVar4 = 0x2c76d031;
   }
 LAB_0c43200c:
-  func_0x0c1e17d8(uVar3,uVar4);
-  uVar3 = func_0x0c1debbc();
-  func_0x0c2eee14(uVar3,0x200ceb60,0xcc,0);
+  ingore_call_or_msg(uVar3,uVar4);
+  uVar3 = FUN_0c1debbc();
+  FUN_0c2eee14(uVar3,0x200ceb60,0xcc,0);
   sVar2 = *(short *)(unaff_r6 + 4);
   *(undefined4 *)(unaff_r7 + 8) = 0;
   *(undefined4 *)(unaff_r7 + 0xc) = 0;
   *(undefined4 *)(unaff_r7 + 0x10) = 0;
   *(undefined4 *)(unaff_r7 + 0x14) = 0;
-  uVar4 = func_0x0c29b6d0((int)sVar2);
-  func_0x0c068350(unaff_r7 + 8,0xf,0x2c6c1e55,uVar4);
-  func_0x0c1e3e08(uVar3,unaff_r7 + 8);
-  func_0x0c1c308a(uVar3,2,0);
-  func_0x0c1bc8b8(uVar3);
+  uVar4 = FUN_0c29b6d0((int)sVar2);
+  FUN_0c068350(unaff_r7 + 8,0xf,_alarm_disable_light_sleep,uVar4);
+  vibrate_custom_timer_cb(uVar3,unaff_r7 + 8);
+  FUN_0c1c308a(uVar3,2,0);
+  watch_sport_swim_outdoor(uVar3);
   return;
 }
 

@@ -1,4 +1,4 @@
-// _fusion_async_cb @ 0xc67deac  (FUN_0c3a2658)
+// _fusion_async_cb @ 0xc67deac  (thumb)
 
 ulonglong _fusion_async_cb(undefined4 param_1,uint param_2,uint param_3,uint param_4)
 

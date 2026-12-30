@@ -1,4 +1,4 @@
-//  @ 0xc43fdfc  (thumb)
+// FUN_0c43fdfc @ 0xc43fdfc  (thumb)
 
 void FUN_0c43fdfc(int param_1,uint param_2,undefined1 param_3,int param_4,ushort param_5)
 

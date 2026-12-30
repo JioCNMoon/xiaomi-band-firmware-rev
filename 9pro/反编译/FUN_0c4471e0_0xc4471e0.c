@@ -1,4 +1,6 @@
-//  @ 0xc4471e0  (thumb)
+// FUN_0c4471e0 @ 0xc4471e0  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c4471e0(void)
 
@@ -43,7 +45,7 @@ void FUN_0c4471e0(void)
       *unaff_r8 = *unaff_r8 * 0.75;
     }
     else if (fVar7 != 0.0 && fVar7 < 0.0 == NAN(fVar7)) {
-      func_0x0c402198(2);
+      FUN_0c402198(2);
       if ((int)((uint)(fRam200d7370 - 1.0 < 0.0) << 0x1f) < 0) {
         fRam200d7370 = 1.0;
       }
@@ -71,7 +73,7 @@ void FUN_0c4471e0(void)
         }
       }
       else {
-        *unaff_r8 = fVar8 * 0.8;
+        *unaff_r8 = fVar8 * _FUN_0c4474c4;
         fRam200e124c = 0.75;
       }
     }
@@ -98,7 +100,7 @@ void FUN_0c4471e0(void)
       *unaff_r8 = *unaff_r8 * 0.895;
       goto LAB_0c4473a0;
     }
-    *unaff_r8 = *unaff_r8 * 0.714;
+    *unaff_r8 = *unaff_r8 * _FUN_0c4474ec;
     fRam200e124c = 0.607;
     break;
   case '\n':

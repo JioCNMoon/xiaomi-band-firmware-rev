@@ -50,10 +50,10 @@ void fillColor(void)
     uVar2 = 0x2af;
   }
   while( true ) {
-    func_0x0c064b8a(_FUN_0c3557c8,uVar2,0);
+    FUN_0c064b8a(_FUN_0c3557c8,uVar2,0);
     iVar1 = FUN_0c35272c();
     if ((iVar1 != 0) && (iVar1 = FUN_0c35272c(), iVar1 != 0)) {
-      iVar1 = func_0x0c426226(unaff_r9 + 0x18);
+      iVar1 = FUN_0c426226(unaff_r9 + 0x18);
       if (iVar1 == 0) {
         return;
       }

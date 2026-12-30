@@ -1,4 +1,4 @@
-//  @ 0xc1f8044  (thumb)
+// FUN_0c1f8044 @ 0xc1f8044  (thumb)
 
 void FUN_0c1f8044(void)
 
@@ -53,8 +53,8 @@ void FUN_0c1f8044(void)
   if (uVar8 < uVar3) {
     *(uint *)(uVar9 + 0x60) = uVar8;
   }
-  func_0x0c433fae();
-  func_0x0c433fc4();
+  FUN_0c433fae();
+  FUN_0c433fc4();
   FUN_0c1f0008(&UNK_0c1f818c);
   return;
 }

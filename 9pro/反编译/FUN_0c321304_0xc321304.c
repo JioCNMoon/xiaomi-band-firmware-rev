@@ -1,4 +1,4 @@
-//  @ 0xc321304  (thumb)
+// FUN_0c321304 @ 0xc321304  (thumb)
 
 void FUN_0c321304(undefined2 param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -32,17 +32,17 @@ void FUN_0c321304(undefined2 param_1,undefined4 param_2,int param_3,int param_4)
           uStack_2c = param_1;
           func_0x0c4349f0(auStack_28,0x2c6f7ffc,0x10);
           uStack_1c = *(undefined2 *)(uVar5 * 2 + 0x2c6f8094);
-          iVar2 = func_0x0c32a3a4(&uStack_30,0x5a);
+          iVar2 = FUN_0c32a3a4(&uStack_30,0x5a);
           *(undefined4 *)(iVar2 + 0xc) = 0xffff0001;
-          uVar3 = func_0x0c32dd1c(auStack_28);
+          uVar3 = FUN_0c32dd1c(auStack_28);
           *(undefined4 *)(iVar2 + 0x10) = uVar3;
-          func_0x0c316b88(uRam200d513c,&UNK_0c3af0f5,&UNK_0c3af0f5,iVar2,1);
+          pluginsInstalled(uRam200d513c,&UNK_0c3af0f5,&UNK_0c3af0f5,iVar2,1);
         }
         break;
       }
     }
   }
-  func_0x0c070790(param_4);
+  FUN_0c070790(param_4);
   return;
 }
 

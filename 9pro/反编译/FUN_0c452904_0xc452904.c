@@ -1,4 +1,4 @@
-//  @ 0xc452904  (thumb)
+// FUN_0c452904 @ 0xc452904  (thumb)
 
 int FUN_0c452904(int param_1)
 
@@ -13,7 +13,7 @@ int FUN_0c452904(int param_1)
   if (param_1 == 0) {
     return 0;
   }
-  iVar1 = func_0x0c477c7c(uRam200980d4);
+  iVar1 = FUN_0c477c7c(uRam200980d4);
   if (iVar1 == 0) {
     return 0;
   }
@@ -60,7 +60,7 @@ int FUN_0c452904(int param_1)
     piVar5 = piVar3;
   }
 LAB_0c452958:
-  func_0x0c0834a4(iVar1);
+  FUN_0c0834a4(iVar1);
   return 0;
 }
 

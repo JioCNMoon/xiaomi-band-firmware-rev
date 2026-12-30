@@ -40,7 +40,7 @@ undefined4 create_message_row_to_list(undefined4 param_1,undefined4 param_2,uint
       uStack00000004 = (uint)*(byte *)(unaff_r8 + uVar3);
       uVar5 = 0x2c640eea;
     }
-    iVar1 = func_0x0c13665c(unaff_r5,5,uVar5,*(undefined1 *)(unaff_r8 + (param_3 >> 2)));
+    iVar1 = FUN_0c13665c(unaff_r5,5,uVar5,*(undefined1 *)(unaff_r8 + (param_3 >> 2)));
     unaff_r5 = unaff_r5 + iVar1;
     if (unaff_r4 == 0) break;
     iVar1 = 0;

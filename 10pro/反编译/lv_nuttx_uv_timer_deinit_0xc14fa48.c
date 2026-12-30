@@ -1,4 +1,4 @@
-// lv_nuttx_uv_timer_deinit @ 0xc14fa48  (FUN_0c3a2658)
+// lv_nuttx_uv_timer_deinit @ 0xc14fa48  (thumb)
 
 undefined1 *
 lv_nuttx_uv_timer_deinit

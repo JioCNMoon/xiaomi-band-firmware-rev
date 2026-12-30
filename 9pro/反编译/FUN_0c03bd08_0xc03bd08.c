@@ -1,4 +1,4 @@
-//  @ 0xc03bd08  (thumb)
+// FUN_0c03bd08 @ 0xc03bd08  (thumb)
 
 bool FUN_0c03bd08(void)
 
@@ -10,7 +10,7 @@ bool FUN_0c03bd08(void)
     if (bRam200b0e6c < 2) {
       return true;
     }
-    func_0x0c064b8a(0x2c5d8e6f,0x41);
+    FUN_0c064b8a(0x2c5d8e6f,0x41);
   }
   return *(int *)(iVar1 + 0xc) < 1;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc0fc484  (thumb)
+// FUN_0c0fc484 @ 0xc0fc484  (thumb)
 
 void FUN_0c0fc484(void)
 
@@ -10,11 +10,11 @@ void FUN_0c0fc484(void)
   int unaff_r7;
   int unaff_r9;
   
-  iVar2 = func_0x0c47694e();
+  iVar2 = FUN_0c47694e();
   if ((iVar2 == 0) && (unaff_r9 != 0x3b)) {
-    iVar2 = func_0x0c0fd1fc();
+    iVar2 = FUN_0c0fd1fc();
     if (*(byte *)(unaff_r7 + 0x20) - 0x12 < 2) {
-      func_0x0c0ff7f0();
+      FUN_0c0ff7f0();
       if (((*(char *)(unaff_r7 + 0x20) == '\x12') && (iVar2 == 1)) &&
          (*(char *)(unaff_r6[3] + 0xf) == '\0')) {
         *(uint *)(*(int *)(*unaff_r6 + 0x34) + *(int *)(unaff_r7 + 0x28) * 4) =
@@ -23,13 +23,13 @@ void FUN_0c0fc484(void)
       }
     }
     else if (iVar2 == 1) {
-      func_0x0c104a12();
+      remove_future_calendars_info();
     }
     else {
-      func_0x0c1049e6();
+      FUN_0c1049e6();
     }
   }
-  func_0x0c0ff6c0();
+  FUN_0c0ff6c0();
   lc_wxpay_secure_read();
   iVar2 = *(int *)(unaff_r4 + 0x30);
   uVar1 = FUN_0c0f81c6(iVar2);

@@ -1,4 +1,4 @@
-//  @ 0xc3167dc  (thumb)
+// FUN_0c3167dc @ 0xc3167dc  (thumb)
 
 void FUN_0c3167dc(int param_1,char *param_2)
 
@@ -28,7 +28,7 @@ void FUN_0c3167dc(int param_1,char *param_2)
       param_2[5] = '\x01';
       func_0x0c4349f0(pcVar4,param_2 + 0x12,6);
     }
-    iVar2 = func_0x0c42872c(param_2 + 0xc,6);
+    iVar2 = FUN_0c42872c(param_2 + 0xc,6);
     if (iVar2 == 0) {
       uVar3 = *(uint *)(param_1 + 0x8c) | 0x2000000;
     }

@@ -1,4 +1,4 @@
-//  @ 0xc4c9bf8  (thumb)
+// FUN_0c4c9bf8 @ 0xc4c9bf8  (thumb)
 
 undefined4 FUN_0c4c9bf8(undefined4 *param_1,ushort *param_2,undefined1 param_3,undefined1 param_4)
 

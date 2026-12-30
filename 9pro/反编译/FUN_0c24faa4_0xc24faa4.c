@@ -1,42 +1,42 @@
-//  @ 0xc24faa4  (thumb)
-
-/* WARNING: Possible PIC construction at 0x0c24fafe: Changing call to branch */
-/* WARNING: Removing unreachable block (ram,0x0c24fb02) */
-/* WARNING: Removing unreachable block (ram,0x0c24fb18) */
-/* WARNING: Removing unreachable block (ram,0x0c24fb38) */
-/* WARNING: Removing unreachable block (ram,0x0c24fb48) */
+// FUN_0c24faa4 @ 0xc24faa4  (thumb)
 
 undefined4 FUN_0c24faa4(void)
 
 {
-  undefined4 uVar1;
+  bool bVar1;
+  undefined4 uVar2;
+  int iVar3;
   undefined4 in_r3;
-  undefined4 unaff_r4;
-  undefined1 *unaff_r7;
-  undefined4 in_lr;
-  undefined1 auStack_48 [16];
-  undefined1 auStack_38 [44];
+  int unaff_r7;
+  undefined1 auStack_34 [16];
+  undefined *puStack_24;
+  undefined4 uStack_10;
   
-  if (-1 >= (int)(unaff_r7 + 2)) {
-    if (-1 < (int)(unaff_r7 + 2)) {
-      return 0xc;
+  bVar1 = unaff_r7 + 2 < 0;
+  if (!bVar1) {
+    uStack_10 = in_r3;
+    if (iRam200cd334 != 0) {
+      FUN_0c1c2784();
+      iRam200cd334 = FUN_0c3be6a0(uRam200cd114);
     }
-    unaff_r7 = auStack_38;
-    in_lr = 0xc24fb03;
-    register0x00000054 = (BADSPACEBASE *)auStack_48;
+    FUN_0c1bba44(uRam200cd32c,1);
+    FUN_0c1bbaba(iRam200cd334,1);
+    uVar2 = FUN_0c1f1d60(iRam200cd334,0x200a5f50);
+    return uVar2;
   }
-  *(undefined4 *)((int)register0x00000054 + -4) = in_lr;
-  *(undefined1 **)((int)register0x00000054 + -8) = unaff_r7;
-  *(undefined4 *)((int)register0x00000054 + -0xc) = unaff_r4;
-  *(undefined4 *)((int)register0x00000054 + -0x10) = in_r3;
-  if (iRam200cd334 != 0) {
-    func_0x0c1c2784();
-    iRam200cd334 = func_0x0c3be6a0(uRam200cd114);
+  uVar2 = 0xc;
+  if (bVar1) {
+    iVar3 = FUN_0c24fab4(10);
+    func_0x0c4349c0(auStack_34,0,0x24);
+    puStack_24 = &UNK_0c2d08fd;
+    uVar2 = FUN_0c0645e0(0x2c6ae016);
+    uVar2 = wrist_wear_status_init(iVar3,5,0,uVar2);
+    if (cRam200c9008 == '\v') {
+      FUN_0c1b913a(*(undefined4 *)(iVar3 + 0x44),0x144);
+      uVar2 = FUN_0c1bc880(*(undefined4 *)(iVar3 + 0x44));
+    }
   }
-  func_0x0c1bba44(uRam200cd32c,1);
-  func_0x0c1bbaba(iRam200cd334,1);
-  uVar1 = func_0x0c1f1d60(iRam200cd334,0x200a5f50);
-  return uVar1;
+  return uVar2;
 }
 
 

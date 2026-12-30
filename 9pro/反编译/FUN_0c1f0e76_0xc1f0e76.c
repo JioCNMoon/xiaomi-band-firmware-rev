@@ -1,10 +1,10 @@
-//  @ 0xc1f0e76  (thumb)
+// FUN_0c1f0e76 @ 0xc1f0e76  (thumb)
 
 void FUN_0c1f0e76(void)
 
 {
-  func_0x0c1bafe2();
-  func_0x0c1c1158();
+  FUN_0c1bafe2();
+  close_sync_timer();
   return;
 }
 

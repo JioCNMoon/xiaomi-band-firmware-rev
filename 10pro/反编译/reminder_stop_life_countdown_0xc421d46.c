@@ -1,4 +1,4 @@
-// reminder_stop_life_countdown @ 0xc421d46  (FUN_0c3a2658)
+// reminder_stop_life_countdown @ 0xc421d46  (thumb)
 
 void reminder_stop_life_countdown(undefined4 param_1,undefined4 param_2,undefined2 *param_3)
 
@@ -12,7 +12,7 @@ void reminder_stop_life_countdown(undefined4 param_1,undefined4 param_2,undefine
     iRam2010e9c8 = 0;
   }
   stop_screen_session(uRam2010e9d4);
-  func_0x0c130d20(4,0x2cb92718,0x2cb91c34,0x2cd1d5e4);
+  FUN_0c130d20(4,0x2cb92718,0x2cb91c34,0x2cd1d5e4);
   return;
 }
 

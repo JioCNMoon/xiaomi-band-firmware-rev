@@ -1,4 +1,4 @@
-//  @ 0xc031c48  (thumb)
+// FUN_0c031c48 @ 0xc031c48  (thumb)
 
 undefined4
 FUN_0c031c48(int param_1,int *param_2,undefined4 *param_3,int param_4,int param_5,int param_6,
@@ -81,11 +81,11 @@ FUN_0c031c48(int param_1,int *param_2,undefined4 *param_3,int param_4,int param_
                        (*(int *)(param_1 + 0x11e4) + *(int *)(param_1 + 0x11f0) + iVar14) * 2;
     iVar9 = (param_7 & 1) + param_7;
     iVar18 = iVar9 + iVar14 * 2;
-    func_0x0c03388c(param_1,aiStack_23fc,iVar9,iVar23 + iVar14 * -2,
-                    *(undefined4 *)(param_1 + 0x13e0),iVar24);
-    func_0x0c033e1c(param_1,aiStack_23fc,iVar18,iVar23,*(undefined4 *)(param_1 + 0x13e0),iVar24);
+    FUN_0c03388c(param_1,aiStack_23fc,iVar9,iVar23 + iVar14 * -2,*(undefined4 *)(param_1 + 0x13e0),
+                 iVar24);
+    FUN_0c033e1c(param_1,aiStack_23fc,iVar18,iVar23,*(undefined4 *)(param_1 + 0x13e0),iVar24);
     FUN_0c030480(param_1,aiStack_23fc,iVar18,iVar23,param_4,iVar24);
-    func_0x0c0333e8(param_1,aiStack_23fc,param_4);
+    FUN_0c0333e8(param_1,aiStack_23fc,param_4);
     if ((*(int *)(param_1 + 0x17c8) == 0) || (*(int *)(param_1 + 0x11b0) < 0x4e)) {
       iVar9 = *(int *)(param_1 + 0x11e0);
     }
@@ -210,7 +210,7 @@ LAB_0c031fa2:
     puVar10 = (undefined4 *)(param_1 + 0x12a0);
     if (iVar30 == 6) {
       if (bVar4) {
-        func_0x0c023e88(param_1,param_3,*(undefined4 *)(param_1 + 0x1670),0,param_4);
+        FUN_0c023e88(param_1,param_3,*(undefined4 *)(param_1 + 0x1670),0,param_4);
         brainpoolP512r1(param_3,(int)*(char *)(param_1 + 0x1299),(int)*(char *)(param_1 + 0x129a),
                         puVar10,*(undefined4 *)(param_1 + 0x11e4),iVar15);
         iVar18 = param_3[5] - (0x20 - LZCOUNT(param_3[7]));
@@ -252,7 +252,7 @@ LAB_0c032342:
           puVar27[3] = uVar17;
           puVar27 = puVar27 + 4;
         } while (puVar22 != puVar33);
-        func_0x0c023e88(param_1,param_3,*(undefined4 *)(param_1 + 0x1670),0,param_4);
+        FUN_0c023e88(param_1,param_3,*(undefined4 *)(param_1 + 0x1670),0,param_4);
         brainpoolP512r1(param_3,(int)*(char *)(param_1 + 0x1299),(int)*(char *)(param_1 + 0x129a),
                         puVar10,*(undefined4 *)(param_1 + 0x11e4),iVar15);
         if (param_3[5] - (0x20 - LZCOUNT(param_3[7])) <= param_5) goto LAB_0c031cc6;
@@ -324,13 +324,13 @@ LAB_0c0324de:
           }
         }
 LAB_0c03254a:
-        func_0x0c023e88(param_1,param_3,*(undefined4 *)(param_1 + 0x1670),0,param_4);
+        FUN_0c023e88(param_1,param_3,*(undefined4 *)(param_1 + 0x1670),0,param_4);
         brainpoolP512r1(param_3,(int)*(char *)(param_1 + 0x1299),(int)*(char *)(param_1 + 0x129a),
                         puVar10,*(undefined4 *)(param_1 + 0x11e4),iVar15);
       }
     }
     else {
-      func_0x0c023e88(param_1,param_3,*(undefined4 *)(param_1 + 0x1670),0,param_4);
+      FUN_0c023e88(param_1,param_3,*(undefined4 *)(param_1 + 0x1670),0,param_4);
       brainpoolP512r1(param_3,(int)*(char *)(param_1 + 0x1299),(int)*(char *)(param_1 + 0x129a),
                       puVar10,*(undefined4 *)(param_1 + 0x11e4),iVar15);
       iVar18 = param_3[5] - (0x20 - LZCOUNT(param_3[7]));

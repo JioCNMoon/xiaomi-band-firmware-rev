@@ -33,14 +33,14 @@ void msq_poll_initialize(void)
       } while ((int *)*piVar3 != (int *)0x0);
     }
   }
-  func_0x0c475008(*(undefined4 *)(*(int *)(unaff_r7 + 0x28) + 0xc0));
+  FUN_0c475008(*(undefined4 *)(*(int *)(unaff_r7 + 0x28) + 0xc0));
   iVar2 = *(int *)(unaff_r7 + 0x28);
   *(int **)(iVar2 + 0xbc) = piVar3;
   *(undefined4 *)(iVar2 + 0xc0) = 0;
   *(undefined4 *)(iVar2 + 0xc4) = 0;
-  func_0x0c35baf8();
-  func_0x0c35baf8();
-  func_0x0c35baf8();
+  FUN_0c35baf8();
+  FUN_0c35baf8();
+  FUN_0c35baf8();
   return;
 }
 

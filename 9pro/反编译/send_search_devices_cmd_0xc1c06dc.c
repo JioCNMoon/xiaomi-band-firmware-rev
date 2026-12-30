@@ -12,7 +12,7 @@ int send_search_devices_cmd(int param_1)
   iVar2 = iRam200bf2c4;
   do {
     if (iVar2 == 0) {
-      func_0x0c1d97ec(2,0x2c67d9f8,0x126,0x2c67e081,0x2c67da16);
+      FUN_0c1d97ec(2,0x2c67d9f8,0x126,0x2c67e081,0x2c67da16);
       return 0;
     }
     for (iVar1 = 0; *(int *)(iVar2 + 0x24) != iVar1; iVar1 = iVar1 + 1) {

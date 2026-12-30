@@ -1,4 +1,4 @@
-//  @ 0xc09f572  (thumb)
+// FUN_0c09f572 @ 0xc09f572  (thumb)
 
 int FUN_0c09f572(byte *param_1)
 
@@ -41,7 +41,7 @@ int FUN_0c09f572(byte *param_1)
     *(uint *)(param_1 + 0x78) = uVar2 | 0x10;
     return -0xd;
   }
-  iVar4 = func_0x0c0b08dc(param_1 + 0x20,param_1,0x10,param_1,auStack_1c);
+  iVar4 = lv_freetype_drop_face_id(param_1 + 0x20,param_1,0x10,param_1,auStack_1c);
   if (iVar4 != 0) {
     *(uint *)(param_1 + 0x78) = *(uint *)(param_1 + 0x78) | 0x10;
     return iVar4;

@@ -1,4 +1,4 @@
-// mountain_climbing @ 0xc375390  (FUN_0c3a2658)
+// mountain_climbing @ 0xc375390  (thumb)
 
 void mountain_climbing(int *param_1)
 
@@ -19,26 +19,26 @@ void mountain_climbing(int *param_1)
   else {
     *(undefined1 *)((int)param_1 + 0x52) = 0;
   }
-  iVar1 = func_0x0c3752f8(param_1);
+  iVar1 = FUN_0c3752f8(param_1);
   if (-1 < iVar1) {
     (**(code **)(*param_1 + 0x18))(param_1);
-    func_0x0c130d20(6,0x2cb72b48,0x2cb725ac,param_1 + 2);
+    FUN_0c130d20(6,0x2cb72b48,0x2cb725ac,param_1 + 2);
     if (-1 < param_1[1]) {
-      func_0x0c0f9e48();
+      FUN_0c0f9e48();
       param_1[1] = -1;
     }
   }
 LAB_0c3753ea:
   *(undefined1 *)((int)param_1 + 0x53) = 0;
-  func_0x0c36f560();
-  iVar1 = func_0x0c36f580();
+  FUN_0c36f560();
+  iVar1 = FUN_0c36f580();
   iStack_20 = param_1[0x13];
   if ((iStack_20 != 0) && (iVar1 != 0)) {
-    uStack_1c = func_0x0c3707b0();
-    iVar2 = func_0x0c370370(&iStack_20);
+    uStack_1c = FUN_0c3707b0();
+    iVar2 = FUN_0c370370(&iStack_20);
     iStack_20 = iVar1;
-    uStack_1c = func_0x0c3707b0();
-    iVar1 = func_0x0c370370(&iStack_20);
+    uStack_1c = FUN_0c3707b0();
+    iVar1 = FUN_0c370370(&iStack_20);
     if (iVar2 != iVar1) {
       func_0x0c4c8980((int)param_1 + 0x5e,0,0x3a);
       return;

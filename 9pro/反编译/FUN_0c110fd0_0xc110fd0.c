@@ -1,4 +1,4 @@
-//  @ 0xc110fd0  (thumb)
+// FUN_0c110fd0 @ 0xc110fd0  (thumb)
 
 int * FUN_0c110fd0(undefined4 param_1,undefined4 param_2,undefined4 param_3,uint param_4,
                   undefined4 param_5,undefined4 param_6,undefined4 param_7,int param_8)

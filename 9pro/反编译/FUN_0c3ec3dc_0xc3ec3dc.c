@@ -1,4 +1,4 @@
-//  @ 0xc3ec3dc  (thumb)
+// FUN_0c3ec3dc @ 0xc3ec3dc  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 /* WARNING: Removing unreachable block (ram,0x0c3ec436) */

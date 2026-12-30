@@ -1,4 +1,4 @@
-//  @ 0xc30f0cc  (thumb)
+// FUN_0c30f0cc @ 0xc30f0cc  (thumb)
 
 void FUN_0c30f0cc(void)
 
@@ -14,7 +14,7 @@ void FUN_0c30f0cc(void)
   if (unaff_r5 != 0) {
     iVar1 = FUN_0c30e6b0();
     if (iVar1 == 1) {
-      func_0x0c070790();
+      FUN_0c070790();
       if (unaff_r8 == 0) {
         return;
       }

@@ -1,4 +1,4 @@
-//  @ 0xc077560  (thumb)
+// FUN_0c077560 @ 0xc077560  (thumb)
 
 undefined4 FUN_0c077560(undefined4 param_1,uint param_2,undefined4 param_3,undefined1 param_4)
 
@@ -29,7 +29,7 @@ undefined4 FUN_0c077560(undefined4 param_1,uint param_2,undefined4 param_3,undef
     }
     if ((int)puVar1 - (int)puVar2 <= iVar3) goto LAB_0c0775b0;
   }
-  puVar1 = (undefined1 *)__lookupSetter__(param_2);
+  puVar1 = (undefined1 *)FUN_0c077058(param_2);
 LAB_0c0775b0:
   getOwnPropertyDescriptors(param_1,&uStack_24,puVar1);
   return param_1;

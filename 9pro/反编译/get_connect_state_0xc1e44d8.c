@@ -5,8 +5,8 @@ void get_connect_state(int param_1,int param_2)
 {
   byte bVar1;
   
-  func_0x0c1d8710(param_1,&UNK_0c25eb27);
-  func_0x0c1d8710(param_1,&UNK_0c25eb35);
+  FUN_0c1d8710(param_1,&UNK_0c25eb27);
+  FUN_0c1d8710(param_1,&UNK_0c25eb35);
   *(undefined4 *)(param_1 + 0x4c) = 0;
   bVar1 = *(byte *)(param_1 + 0x50);
   *(byte *)(param_1 + 0x50) = bVar1 & 0xdf | (param_2 - 2U < 3) << 5;

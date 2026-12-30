@@ -1,4 +1,4 @@
-// sineIn @ 0xc9b4998  (FUN_0c3a2658)
+// sineIn @ 0xc9b4998  (thumb)
 
 void sineIn(int param_1)
 
@@ -6,7 +6,7 @@ void sineIn(int param_1)
   int iVar1;
   undefined4 uVar2;
   undefined4 uVar3;
-  undefined4 uStack_38;
+  undefined *puStack_38;
   undefined4 uStack_34;
   undefined4 uStack_30;
   undefined4 uStack_2c;
@@ -26,13 +26,13 @@ void sineIn(int param_1)
     uStack_28 = 0;
   }
   uStack_34 = *(undefined4 *)(iVar1 + 8);
-  uStack_38 = 0xca745d5;
+  puStack_38 = &UNK_0ca745d5;
   uStack_30 = 0;
   uStack_24 = 0;
   uStack_1c = 4;
   uStack_2c = uVar3;
   uStack_20 = uVar2;
-  alipay_query_binding_result(&uStack_38);
+  alipay_query_binding_result(&puStack_38);
   return;
 }
 

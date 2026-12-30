@@ -1,4 +1,4 @@
-//  @ 0xc288250  (thumb)
+// FUN_0c288250 @ 0xc288250  (thumb)
 
 void FUN_0c288250(void)
 
@@ -7,21 +7,21 @@ void FUN_0c288250(void)
   
   *(undefined4 *)(in_r3 >> 0x17) = 0;
   if (iRam200ce7ac != 0) {
-    func_0x0c3b5ca0();
+    dateMonthLow();
   }
   iRam200ce7ac = 0;
   if (iRam200ce794 != 0) {
-    func_0x0c1d8698();
+    FUN_0c1d8698();
   }
   iRam200ce794 = 0;
   FUN_0c281b58();
   FUN_0c281b88();
   uRam200c9ab6 = 0;
-  func_0x0c06b0e8(6,0x2c6c29a5,0x2c6c299a,0x2c6c3646);
-  func_0x0c3dcaec(0x2c6c29be);
-  func_0x0c258612(0x2c6c29ce);
-  func_0x0c3cc940(0x2c624167,0);
-  func_0x0c3b466c(0x1f,0x200ce16c,0);
+  FUN_0c06b0e8(6,0x2c6c29a5,0x2c6c299a,0x2c6c3646);
+  FUN_0c3dcaec(0x2c6c29be);
+  FUN_0c258612(0x2c6c29ce);
+  FUN_0c3cc940(0x2c624167,0);
+  bg_img_opa(0x1f,0x200ce16c,0);
   return;
 }
 

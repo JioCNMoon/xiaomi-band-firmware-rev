@@ -1,9 +1,9 @@
-//  @ 0xc2cfb70  (thumb)
+// FUN_0c2cfb70 @ 0xc2cfb70  (thumb)
 
 void FUN_0c2cfb70(void)
 
 {
-  func_0x0c06b0e8(6,0x2c6de432,0x2c6e4987,0x2c6e102a);
+  FUN_0c06b0e8(6,0x2c6de432,0x2c6e4987,0x2c6e102a);
   FUN_0c2cfb40();
   uRam200d021c = 0;
   uRam200d0218 = 0;

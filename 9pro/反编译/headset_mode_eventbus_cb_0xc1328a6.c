@@ -16,11 +16,11 @@ int headset_mode_eventbus_cb(int param_1)
   if ((param_1 == 0) &&
      (((*(int *)(unaff_r8 + 8) == 0 && *(int *)(unaff_r8 + 0xc) == 0 ||
        (param_1 = FUN_0c12ef10(), param_1 == 0)) &&
-      (param_1 = func_0x0c13bfb4(unaff_r7 + 0x34,0x2c77f9e2,2), param_1 == 0)))) {
-    func_0x0c13bf12();
-    param_1 = func_0x0c451c58(unaff_r7 + 0x34);
+      (param_1 = FUN_0c13bfb4(unaff_r7 + 0x34,0x2c77f9e2,2), param_1 == 0)))) {
+    FUN_0c13bf12();
+    param_1 = FUN_0c451c58(unaff_r7 + 0x34);
     if (param_1 == 0) {
-      func_0x0c4518a0();
+      FUN_0c4518a0();
       iVar1 = *(int *)(*(int *)(unaff_r7 + 0x18) + 0xc);
       uVar2 = *(uint *)(unaff_r4 + 0x90);
       iVar3 = *(int *)(unaff_r4 + 0x94);
@@ -34,17 +34,17 @@ int headset_mode_eventbus_cb(int param_1)
       if (uVar2 != 0 || iVar3 != 0) {
         *(uint *)(unaff_r4 + 0x6a0) = uVar2;
         *(int *)(unaff_r4 + 0x6a4) = iVar3;
-        iVar1 = func_0x0c13dcf8();
+        iVar1 = rpk_install_status();
         if (iVar1 != 0) {
           unaff_r6 = 0x2a;
         }
         if (*(int *)(*(int *)(unaff_r7 + 0x18) + 8) == 0 &&
             *(int *)(*(int *)(unaff_r7 + 0x18) + 0xc) == 0) {
-          on_create();
+          FUN_0c12d600();
           *(byte *)(unaff_r4 + 0x12d) = *(byte *)(unaff_r4 + 0x12d) | 4;
           *(undefined1 *)(unaff_r4 + 0x100) = 0;
           *(uint *)(unaff_r4 + 0xec) = *(uint *)(unaff_r4 + 0xec) & 0xfffffffd;
-          func_0x0c125140();
+          FUN_0c125140();
         }
       }
       if (*(char *)(unaff_r11 + 0x2df) != '\x14') {
@@ -58,7 +58,7 @@ int headset_mode_eventbus_cb(int param_1)
     }
     FUN_0c12f298();
   }
-  func_0x0c13bf3c(unaff_r7 + 0x34);
+  FUN_0c13bf3c(unaff_r7 + 0x34);
   return param_1;
 }
 

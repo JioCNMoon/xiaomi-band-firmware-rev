@@ -62,14 +62,14 @@ void placeholderColor(int *param_1)
     *piVar2 = *piVar1;
     piVar2[1] = iVar7;
     piVar2[2] = iVar3;
-    goto code_r0x0c34e690;
+    goto LAB_0c34e690;
   case 5:
     *(char *)piVar2 = (char)*piVar1;
-code_r0x0c34e690:
+LAB_0c34e690:
     uVar6 = 1;
     piVar8 = piVar1;
     piVar4 = piVar2;
-code_r0x0c34e696:
+LAB_0c34e696:
     pageTransformOrigin(param_1,piVar8,piVar4,uVar6);
     break;
   case 6:
@@ -77,7 +77,7 @@ code_r0x0c34e696:
     uVar6 = 0xffffffff;
     piVar8 = piVar2;
     piVar4 = piVar1;
-    goto code_r0x0c34e696;
+    goto LAB_0c34e696;
   }
   *(char *)piVar2 = (char)*piVar1;
   iVar7 = param_1[8];

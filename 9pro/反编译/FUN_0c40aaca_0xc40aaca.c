@@ -1,4 +1,4 @@
-//  @ 0xc40aaca  (thumb)
+// FUN_0c40aaca @ 0xc40aaca  (thumb)
 
 void FUN_0c40aaca(int param_1)
 
@@ -7,7 +7,7 @@ void FUN_0c40aaca(int param_1)
   uint uVar2;
   uint uVar3;
   
-  func_0x0c3f0ab0(*(undefined4 *)(param_1 + 0x250));
+  FUN_0c3f0ab0(*(undefined4 *)(param_1 + 0x250));
   *(undefined1 *)(param_1 + 0x21) = 0;
   *(undefined1 *)(param_1 + 0x24) = 0;
   func_0x0c4349c0(param_1 + 0x5c,0,0xa0);

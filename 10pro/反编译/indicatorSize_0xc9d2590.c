@@ -1,4 +1,4 @@
-// indicatorSize @ 0xc9d2590  (FUN_0c3a2658)
+// indicatorSize @ 0xc9d2590  (thumb)
 
 undefined4 * indicatorSize(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -7,15 +7,15 @@ undefined4 * indicatorSize(undefined4 param_1,int param_2,undefined4 param_3,und
   undefined4 *puVar2;
   
   if (param_2 == 0) {
-    func_0x0c130d20(3,0x2ccb37ac,0x2cb8991c,0x2cdbe7a0,param_4);
+    FUN_0c130d20(3,0x2ccb37ac,0x2cb8991c,0x2cdbe7a0,param_4);
 LAB_0c9d25e6:
     puVar2 = (undefined4 *)0x0;
   }
   else {
-    iVar1 = func_0x0c9d09c4();
-    puVar2 = (undefined4 *)func_0x0c4061f4(0x14);
+    iVar1 = FUN_0c9d09c4();
+    puVar2 = (undefined4 *)normalize(0x14);
     if (puVar2 == (undefined4 *)0x0) {
-      func_0x0c130d20(3,0x2ccb3d4c,0x2cb8991c,0x2cdbe7a0,param_4);
+      FUN_0c130d20(3,0x2ccb3d4c,0x2cb8991c,0x2cdbe7a0,param_4);
       if (iVar1 == 0) goto LAB_0c9d25e6;
     }
     else {
@@ -30,7 +30,7 @@ LAB_0c9d25e6:
       *(undefined2 *)(puVar2 + 3) = *(undefined2 *)(iVar1 + 4);
       *(undefined2 *)((int)puVar2 + 0xe) = *(undefined2 *)(iVar1 + 6);
     }
-    func_0x0c138ff8(iVar1);
+    aod_alarm_cb(iVar1);
   }
   return puVar2;
 }

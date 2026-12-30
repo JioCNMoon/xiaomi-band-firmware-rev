@@ -1,4 +1,4 @@
-// pageName @ 0xc5ad930  (FUN_0c3a2658)
+// pageName @ 0xc5ad930  (thumb)
 
 void pageName(int param_1)
 
@@ -22,7 +22,7 @@ void pageName(int param_1)
   if (puVar1[0xc] != 0) {
     func_0x0c4c8c08();
   }
-  func_0x0c138ff8(puVar1);
+  aod_alarm_cb(puVar1);
   return;
 }
 

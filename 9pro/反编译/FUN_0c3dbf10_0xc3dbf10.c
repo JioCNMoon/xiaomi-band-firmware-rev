@@ -1,4 +1,4 @@
-//  @ 0xc3dbf10  (thumb)
+// FUN_0c3dbf10 @ 0xc3dbf10  (thumb)
 
 void FUN_0c3dbf10(undefined4 *param_1)
 
@@ -8,7 +8,7 @@ void FUN_0c3dbf10(undefined4 *param_1)
       FUN_0c3dbec4();
     }
     FUN_0c3db0c2(*param_1);
-    func_0x0c070790(param_1);
+    FUN_0c070790(param_1);
   }
   return;
 }

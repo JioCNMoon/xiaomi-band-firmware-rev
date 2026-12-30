@@ -1,4 +1,4 @@
-//  @ 0xc118ddc  (thumb)
+// FUN_0c118ddc @ 0xc118ddc  (thumb)
 
 void FUN_0c118ddc(undefined4 param_1,char *param_2)
 
@@ -39,11 +39,11 @@ void FUN_0c118ddc(undefined4 param_1,char *param_2)
     else {
       uRam200bbe96 = uVar1 | 0x20;
     }
-    goto code_r0x0c118e26;
+    goto LAB_0c118e26;
   case 5:
     uRam200bbe96 = uRam200bbe96 | 0x60;
-code_r0x0c118e26:
-    func_0x0c476214(0);
+LAB_0c118e26:
+    FUN_0c476214(0);
     break;
   case 9:
     uRam200bbe98 = 7;

@@ -1,4 +1,4 @@
-//  @ 0xc0d3860  (thumb)
+// FUN_0c0d3860 @ 0xc0d3860  (thumb)
 
 undefined4 FUN_0c0d3860(undefined4 param_1)
 
@@ -20,7 +20,7 @@ undefined4 FUN_0c0d3860(undefined4 param_1)
   iStack_64 = 0;
   uStack_70 = 0;
   uStack_6c = 0;
-  func_0x0c0674b4(param_1,0x2c75ca85,&iStack_68,&iStack_64);
+  CURL_SSLVERSION_TLSv1_2(param_1,0x2c75ca85,&iStack_68,&iStack_64);
   func_0x0c4349c0(auStack_40,0,0x30);
   iVar1 = iStack_64;
   fStack_28 = (float)(longlong)iStack_68;
@@ -43,13 +43,13 @@ undefined4 FUN_0c0d3860(undefined4 param_1)
     uStack_58 = 8;
   }
   auStack_60[0] = 8;
-  func_0x0c45c8b4(0x2c63c580,auStack_60,&uStack_70);
+  FUN_0c45c8b4(0x2c63c580,auStack_60,&uStack_70);
 LAB_0c0d38be:
-  uVar2 = func_0x0c486028(fStack_28);
-  uVar3 = func_0x0c486028(fStack_2c);
+  uVar2 = FUN_0c486028(fStack_28);
+  uVar3 = FUN_0c486028(fStack_2c);
   FUN_0c0d2228(0x2c63b884,(int)((ulonglong)uVar3 >> 0x20),(int)uVar2,(int)((ulonglong)uVar2 >> 0x20)
                ,uVar3);
-  func_0x0c45c8b4(0x2c63c568,auStack_40,&uStack_6c);
+  FUN_0c45c8b4(0x2c63c568,auStack_40,&uStack_6c);
   FUN_0c0d2228(0x2c63ba22);
   return 1;
 }

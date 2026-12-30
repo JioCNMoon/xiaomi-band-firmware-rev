@@ -1,4 +1,4 @@
-//  @ 0xc022298  (thumb)
+// FUN_0c022298 @ 0xc022298  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 /* WARNING: Restarted to delay deadcode elimination for space: stack */

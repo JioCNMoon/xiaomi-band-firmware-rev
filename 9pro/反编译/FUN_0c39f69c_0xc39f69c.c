@@ -1,4 +1,6 @@
-//  @ 0xc39f69c  (thumb)
+// FUN_0c39f69c @ 0xc39f69c  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c39f69c(void)
 
@@ -34,7 +36,7 @@ void FUN_0c39f69c(void)
       if (!bVar3) {
         iVar1 = unaff_r4 + 0xd;
       }
-      func_0x0c468c9a(unaff_r7 + 4,iVar1,*(undefined2 *)(unaff_r4 + 0x18));
+      FUN_0c468c9a(unaff_r7 + 4,iVar1,*(undefined2 *)(unaff_r4 + 0x18));
       if (uVar2 == 0) {
         uVar2 = *(ushort *)(unaff_r7 + 0x16) & 0xfffe;
       }
@@ -43,7 +45,7 @@ void FUN_0c39f69c(void)
       }
       *(ushort *)(unaff_r7 + 0x16) = uVar2;
       FUN_0c39f5fe();
-      func_0x0c0761d8(unaff_r7 + 8);
+      FUN_0c0761d8(unaff_r7 + 8);
     }
   }
   return;

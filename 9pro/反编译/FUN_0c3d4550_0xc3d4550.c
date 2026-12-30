@@ -1,4 +1,4 @@
-//  @ 0xc3d4550  (thumb)
+// FUN_0c3d4550 @ 0xc3d4550  (thumb)
 
 void FUN_0c3d4550(int param_1)
 
@@ -41,12 +41,12 @@ void FUN_0c3d4550(int param_1)
         uVar4 = (uint)(0.0 < fVar7) * (int)fVar7 & 0xff;
       }
       FUN_0c3d4528(iVar5,uVar6,uVar4);
-      func_0x0c3d2d40();
+      FUN_0c3d2d40();
       return;
     }
     uVar2 = 0x2c752183;
   }
-  func_0x0c06b0e8(3,uVar2,0x2c69dc67,0x2c75455c);
+  FUN_0c06b0e8(3,uVar2,0x2c69dc67,0x2c75455c);
   return;
 }
 

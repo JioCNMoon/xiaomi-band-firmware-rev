@@ -1,4 +1,4 @@
-// FUN_0c31ba42 @ 0xc31ba42  (FUN_0c3a2658)
+// FUN_0c31ba42 @ 0xc31ba42  (thumb)
 
 int FUN_0c31ba42(undefined4 *param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -18,7 +18,7 @@ int FUN_0c31ba42(undefined4 *param_1,undefined4 param_2,undefined4 param_3,int p
   
   uStack_90 = (undefined1)param_4;
   func_0x0c4c8980(auStack_98 + param_4,0,0x20);
-  iVar1 = FUN_unresolved(auStack_94);
+  iVar1 = FUN_0c31b82c(auStack_94);
   if (-1 < iVar1) {
     *param_1 = uStack_8c;
     param_1[1] = uStack_88;

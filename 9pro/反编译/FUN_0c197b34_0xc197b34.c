@@ -1,4 +1,4 @@
-//  @ 0xc197b34  (thumb)
+// FUN_0c197b34 @ 0xc197b34  (thumb)
 
 bool FUN_0c197b34(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 

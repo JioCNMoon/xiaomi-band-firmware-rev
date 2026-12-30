@@ -1,4 +1,4 @@
-// battery_screen_timeout @ 0xc66b728  (FUN_0c3a2658)
+// battery_screen_timeout @ 0xc66b728  (thumb)
 
 undefined4 battery_screen_timeout(int param_1)
 
@@ -8,7 +8,7 @@ undefined4 battery_screen_timeout(int param_1)
   ushort uVar3;
   
   if (param_1 == 0x20) {
-    puVar1 = (undefined4 *)func_0x0c660614(0xe);
+    puVar1 = (undefined4 *)FUN_0c660614(0xe);
     if (puVar1 == (undefined4 *)0x0) {
       return 3;
     }
@@ -18,7 +18,7 @@ undefined4 battery_screen_timeout(int param_1)
     *(undefined2 *)((int)puVar1 + 9) = 0x120;
   }
   else {
-    puVar1 = (undefined4 *)func_0x0c660614(0xc);
+    puVar1 = (undefined4 *)FUN_0c660614(0xc);
     if (puVar1 == (undefined4 *)0x0) {
       return 3;
     }
@@ -35,7 +35,7 @@ undefined4 battery_screen_timeout(int param_1)
   if (bRam2012881c == 0x20) {
     *(ushort *)(puVar1 + 3) = uVar3;
   }
-  func_0x0c66d788();
+  FUN_0c66d788();
   return 0;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc074fba  (thumb)
+// FUN_0c074fba @ 0xc074fba  (thumb)
 
 uint FUN_0c074fba(int *param_1,undefined4 param_2,byte *param_3)
 

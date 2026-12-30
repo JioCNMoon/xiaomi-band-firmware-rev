@@ -1,4 +1,4 @@
-//  @ 0xc3550b4  (thumb)
+// FUN_0c3550b4 @ 0xc3550b4  (thumb)
 
 void FUN_0c3550b4(void)
 
@@ -11,10 +11,10 @@ void FUN_0c3550b4(void)
   undefined8 uVar6;
   
   uVar5 = 0;
-  uVar6 = func_0x0c064b8a(0x2c7071bf,0x13b);
+  uVar6 = FUN_0c064b8a(0x2c7071bf,0x13b);
   iVar4 = (int)((ulonglong)uVar6 >> 0x20);
-  uVar1 = func_0x0c47021c(*(undefined4 *)((int)uVar6 + 0x10));
-  puVar2 = (uint *)func_0x0c426226((int)uVar6 + 0x18);
+  uVar1 = FUN_0c47021c(*(undefined4 *)((int)uVar6 + 0x10));
+  puVar2 = (uint *)FUN_0c426226((int)uVar6 + 0x18);
   if (puVar2 != (uint *)0x0) {
     func_0x0c4349c0(puVar2,0,0x10);
     if (iVar4 == 0) {

@@ -1,9 +1,9 @@
-// eventName @ 0xc2ff284  (FUN_0c3a2658)
+// eventName @ 0xc2ff284  (thumb)
 
 void eventName(void)
 
 {
-  FUN_0c2fdbac(0x2ccffcf0);
+  Bird(0x2ccffcf0);
   return;
 }
 

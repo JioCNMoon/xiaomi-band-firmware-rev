@@ -1,4 +1,4 @@
-//  @ 0xc01e9d6  (thumb)
+// FUN_0c01e9d6 @ 0xc01e9d6  (thumb)
 
 undefined4 FUN_0c01e9d6(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -41,7 +41,7 @@ undefined4 FUN_0c01e9d6(undefined4 param_1,undefined4 param_2,int param_3)
   uStack00000014 = in_stack_0000008c;
   uStack00000004 = in_stack_00000080;
   uStack00000010 = 0x7fff;
-  uVar3 = disk_info();
+  uVar3 = FUN_0c01e174();
   *unaff_r4 = -unaff_r10[1];
   unaff_r4[1] = *unaff_r10;
   if (*(int *)(unaff_r7 + 4) != 0) {

@@ -1,4 +1,4 @@
-//  @ 0xc075d5c  (thumb)
+// FUN_0c075d5c @ 0xc075d5c  (thumb)
 
 void FUN_0c075d5c(int *param_1,undefined4 param_2)
 
@@ -27,19 +27,19 @@ void FUN_0c075d5c(int *param_1,undefined4 param_2)
         *(undefined1 *)((int)param_1 + 0x81) = 0;
         param_1[0xe] = param_1[8];
         param_1[0xf] = param_1[0xd];
-        iVar4 = func_0x0c491714();
+        iVar4 = hal_dma_get_cur_src_remain_and_addr();
         param_1[8] = iVar4;
         *(undefined1 *)(param_1 + 0x20) = 1;
         return;
       }
       param_1[0xf] = param_1[0xd];
-      iVar4 = func_0x0c491714();
+      iVar4 = hal_dma_get_cur_src_remain_and_addr();
       uVar5 = 1;
       param_1[0xe] = iVar4;
     }
     else {
       if (((char)param_1[0x20] != '\0') && (param_1[8] != 0)) {
-        func_0x0c4908d8();
+        FUN_0c4908d8();
       }
       *(undefined1 *)(param_1 + 0x20) = *(undefined1 *)((int)param_1 + 0x81);
       param_1[0xd] = param_1[0xf];

@@ -1,4 +1,6 @@
-//  @ 0xc3cb3cc  (thumb)
+// FUN_0c3cb3cc @ 0xc3cb3cc  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c3cb3cc(int param_1)
 
@@ -27,9 +29,9 @@ void FUN_0c3cb3cc(int param_1)
   if (param_1 != 0) {
     func_0x0c4349f0(&uStack_74,0x200b5bd4,0x5c);
     func_0x0c4349f0(0x200b5cb8,&uStack_74,0x5c);
-    func_0x0c06b0e8(6,0x2c74f525,0x2c6eee02,0x2c750ed9,
-                    *(undefined4 *)((uint)bRam200b5cb8 * 4 + 0x2c6efe84),uRam200b5cc4,uRam200b5cc0,
-                    uRam200b5cf0,uRam200b5cec);
+    FUN_0c06b0e8(6,0x2c74f525,0x2c6eee02,0x2c750ed9,
+                 *(undefined4 *)((uint)bRam200b5cb8 * 4 + 0x2c6efe84),uRam200b5cc4,uRam200b5cc0,
+                 uRam200b5cf0,uRam200b5cec);
   }
   if (bRam200b5cb8 == 0) {
 LAB_0c3cb428:
@@ -49,12 +51,12 @@ LAB_0c3cb42a:
       if (bRam200b5cb8 != 2) {
         if (bRam200b5cb8 == 1) {
           FUN_0c3c7890(&uStack_74);
-          func_0x0c06b0e8(6,0x2c74f578,0x2c6eee02,0x2c750ed9,iStack_60 + 0x76c,iStack_64 + 1,
-                          uStack_68,uStack_6c,uStack_70,uStack_74);
+          FUN_0c06b0e8(6,0x2c74f578,0x2c6eee02,0x2c750ed9,iStack_60 + 0x76c,iStack_64 + 1,uStack_68,
+                       uStack_6c,uStack_70,uStack_74);
           iVar3 = FUN_0c3c6b86(0x200b5cbc,0x200b5ce8,&uStack_74);
           if (iVar3 == 0) {
             FUN_0c3cb358(0x2c74f5b4);
-            uVar2 = 0x200b5cbc;
+            uVar2 = _FUN_0c3cb584;
           }
           else {
             FUN_0c3cb2d0(0x2c74f5a6);
@@ -63,8 +65,8 @@ LAB_0c3cb42a:
           uVar2 = FUN_0c3c6b64(&uStack_74,uVar2);
           FUN_0c3c78ac(&uStack_74,uVar2,&uStack_a0);
           uStack_a0 = 0;
-          func_0x0c06b0e8(6,0x2c74f5c3,0x2c6eee02,0x2c750ed9,iStack_8c + 0x76c,iStack_90 + 1,
-                          uStack_94,uStack_98,uStack_9c,0);
+          FUN_0c06b0e8(6,0x2c74f5c3,0x2c6eee02,0x2c750ed9,iStack_8c + 0x76c,iStack_90 + 1,uStack_94,
+                       uStack_98,uStack_9c,0);
           FUN_0c3c78f8();
           uRam200b5d98 = uStack_a0;
           uRam200b5d9c = uStack_9c;

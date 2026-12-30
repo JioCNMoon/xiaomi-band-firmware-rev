@@ -1,5 +1,7 @@
 // wxpay_send2bt @ 0xc0fb03c  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 void wxpay_send2bt(int param_1)
 
 {
@@ -20,13 +22,13 @@ void wxpay_send2bt(int param_1)
   uVar1 = FUN_0c0f745e(param_1,(char)piVar8[3]);
   if (*(char *)((int)piVar8 + 0xe) != '\0') {
     uVar2 = FUN_0c0f8a18(*(undefined4 *)(iVar9 + 0x34),0x2c5e907a,5);
-    iVar4 = qrcode_pay_destroy(iVar9,uVar2,0);
-    if (iVar4 != 0) goto LAB_0c0fb05c;
+    iVar4 = FUN_0c0faf34(iVar9,uVar2,0);
+    if (iVar4 != 0) goto lc_wxpay_exist;
   }
   if ((*piVar8 != 0) && (*(char *)((int)piVar8 + 0xd) != '\0')) {
-    func_0x0c0ff6c0(param_1,0x36,uVar1,0,0,0);
+    FUN_0c0ff6c0(param_1,0x36,uVar1,0,0,0);
   }
-LAB_0c0fb05c:
+lc_wxpay_exist:
   *(int *)(param_1 + 0xc) = *piVar8;
   bVar6 = *(byte *)(piVar8 + 3);
   iVar4 = *(int *)(*(int *)(param_1 + 8) + 0x44);
@@ -49,13 +51,14 @@ LAB_0c0fb05c:
       iVar3 = FUN_0c0f8a18(*(undefined4 *)(iVar9 + 0x34),0x2c5e907a,5);
       iVar10 = iVar7 + iVar4 * 0x10;
       if (iVar11 != iVar3) goto LAB_0c0fb16e;
-      uVar1 = func_0x0c100dfc(*(undefined4 *)(iVar9 + 0x34),0x2c64aad5,*(undefined4 *)(iVar10 + 8));
+      uVar1 = FUN_0c100dfc(*(undefined4 *)(iVar9 + 0x34),_free_notify_data,
+                           *(undefined4 *)(iVar10 + 8));
       do {
         *(undefined4 *)(iVar9 + 0x10) = 0;
-        on_create(iVar9,uVar1);
+        FUN_0c0f91b0(iVar9,uVar1);
 LAB_0c0fb16e:
-        uVar1 = func_0x0c100dfc(*(undefined4 *)(iVar9 + 0x34),0x2c64aaf3,
-                                *(int *)(iVar7 + iVar4 * 0x10) + 0x10,*(undefined4 *)(iVar10 + 8));
+        uVar1 = FUN_0c100dfc(*(undefined4 *)(iVar9 + 0x34),0x2c64aaf3,
+                             *(int *)(iVar7 + iVar4 * 0x10) + 0x10,*(undefined4 *)(iVar10 + 8));
       } while( true );
     }
   }

@@ -1,4 +1,4 @@
-// bt_send_next_file @ 0xc42fbf4  (FUN_0c3a2658)
+// bt_send_next_file @ 0xc42fbf4  (thumb)
 
 undefined4 bt_send_next_file(int param_1,undefined2 *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -28,7 +28,7 @@ undefined4 bt_send_next_file(int param_1,undefined2 *param_2,undefined4 param_3,
       *(undefined1 *)(param_2 + 1) = *(undefined1 *)(param_1 + 0x40);
       return 1;
     }
-    func_0x0c130d20(6,0x2cb94118,0x2cb93db8,0x2cd1e028,param_4);
+    FUN_0c130d20(6,0x2cb94118,0x2cb93db8,0x2cd1e028,param_4);
     *param_2 = 0;
     param_2[1] = 0;
   }

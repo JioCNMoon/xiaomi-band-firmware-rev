@@ -1,4 +1,4 @@
-//  @ 0xc4adb08  (thumb)
+// FUN_0c4adb08 @ 0xc4adb08  (thumb)
 
 void FUN_0c4adb08(uint param_1)
 

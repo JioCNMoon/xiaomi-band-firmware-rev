@@ -65,7 +65,7 @@ LAB_0c38ea9c:
   *piVar2 = *param_2;
   *param_2 = 0;
   param_1[3] = param_1[3] + -1;
-  func_0x0c4908d4(param_2,0x20);
+  FUN_0c4908d4(param_2,0x20);
   return iVar7;
 }
 

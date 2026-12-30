@@ -1,4 +1,4 @@
-//  @ 0xc187dae  (thumb)
+// FUN_0c187dae @ 0xc187dae  (thumb)
 
 int FUN_0c187dae(int param_1,int param_2)
 

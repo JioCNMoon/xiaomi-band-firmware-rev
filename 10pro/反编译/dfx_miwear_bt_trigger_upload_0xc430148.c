@@ -1,4 +1,4 @@
-// dfx_miwear_bt_trigger_upload @ 0xc430148  (FUN_0c3a2658)
+// dfx_miwear_bt_trigger_upload @ 0xc430148  (thumb)
 
 void dfx_miwear_bt_trigger_upload(undefined4 param_1)
 

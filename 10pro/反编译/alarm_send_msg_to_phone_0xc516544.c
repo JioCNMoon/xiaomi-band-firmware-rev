@@ -1,4 +1,4 @@
-// alarm_send_msg_to_phone @ 0xc516544  (FUN_0c3a2658)
+// alarm_send_msg_to_phone @ 0xc516544  (thumb)
 
 void alarm_send_msg_to_phone(void)
 
@@ -9,7 +9,7 @@ void alarm_send_msg_to_phone(void)
   if (iVar1 != 7) {
     return;
   }
-  func_0x0c9d9860(0x22000f);
+  FUN_0c9d9860(0x22000f);
   return;
 }
 

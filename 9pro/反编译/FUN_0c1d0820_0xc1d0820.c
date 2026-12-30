@@ -1,4 +1,4 @@
-//  @ 0xc1d0820  (thumb)
+// FUN_0c1d0820 @ 0xc1d0820  (thumb)
 
 void FUN_0c1d0820(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -12,8 +12,9 @@ void FUN_0c1d0820(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 
   if (iVar2 != 0) {
     iVar4 = *(int *)(iVar2 + 4);
     uVar3 = FUN_0c1c073c(iVar2,1,param_3,param_4,param_4);
-    func_0x0c1e4450(uVar3,0x2c647a6b,*(undefined2 *)(iVar4 + 0x2c),
-                    *(undefined4 *)((*(char *)(iVar4 + 0x2e) + -1) * 4 + 0x2c5e5468));
+    check_support_language
+              (uVar3,0x2c647a6b,*(undefined2 *)(iVar4 + 0x2c),
+               *(undefined4 *)((*(char *)(iVar4 + 0x2e) + -1) * 4 + 0x2c5e5468));
     return;
   }
                     /* WARNING: Does not return */

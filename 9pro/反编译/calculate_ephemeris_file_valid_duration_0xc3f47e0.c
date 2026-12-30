@@ -23,7 +23,7 @@ undefined4 calculate_ephemeris_file_valid_duration(void)
       uStack00000004 = 0x2c75c448;
       uStack0000000c = 0x2c75c4c4;
       uStack00000008 = 0x7e;
-      func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45);
+      city_list_create(4,0x2c75c420,0x2c75c3fc,0x45);
       unaff_r4 = unaff_r4 + 1;
       unaff_d8 = CONCAT44(fVar3,(float)unaff_d8 + fVar3);
       if (unaff_r6 == unaff_r4) goto LAB_0c3f483e;

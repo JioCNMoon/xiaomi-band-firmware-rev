@@ -1,4 +1,4 @@
-//  @ 0xc0a3702  (thumb)
+// FUN_0c0a3702 @ 0xc0a3702  (thumb)
 
 int FUN_0c0a3702(int param_1)
 
@@ -9,7 +9,7 @@ int FUN_0c0a3702(int param_1)
     iVar1 = -0x1c;
   }
   else {
-    iVar1 = func_0x0c06b56e();
+    iVar1 = FUN_0c06b56e();
     if (iVar1 != 0) {
       iVar1 = -0x1e;
     }

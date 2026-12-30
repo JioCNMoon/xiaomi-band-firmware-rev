@@ -1,0 +1,10 @@
+// FUN_0c5e61b4 @ 0xc5e61b4  (thumb)
+
+void FUN_0c5e61b4(void)
+
+{
+  FUN_0c130d20(6,0x2cbaffac,0x2cbf71b0,0x2cd4328c);
+  return;
+}
+
+

@@ -1,4 +1,4 @@
-//  @ 0xc4b1548  (thumb)
+// FUN_0c4b1548 @ 0xc4b1548  (thumb)
 
 void FUN_0c4b1548(int param_1)
 
@@ -27,8 +27,8 @@ void FUN_0c4b1548(int param_1)
   }
   func_0x0c4347c8();
   if (bVar1) {
-    func_0x0c498c44(uRam200eaf74);
-    func_0x0c498c24(uRam200eaf74,0x28);
+    FUN_0c498c44(uRam200eaf74);
+    hal_i2c_mst_write(uRam200eaf74,0x28);
   }
   return;
 }

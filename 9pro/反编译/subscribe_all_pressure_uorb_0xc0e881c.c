@@ -9,17 +9,17 @@ void subscribe_all_pressure_uorb
   undefined1 uStack_12;
   
   if (*param_4 == 0x23) {
-    func_0x0c0f0790(param_2,param_3,0x200babf0,1);
+    FUN_0c0f0790(param_2,param_3,0x200babf0,1);
   }
   if (*param_4 == 0x21) {
     uStack_18 = uRam2c644ba9;
     uStack_14 = uRam2c644bad;
     uStack_12 = uRam2c644baf;
-    func_0x0c0f0790(param_2,param_3,&uStack_18,7);
+    FUN_0c0f0790(param_2,param_3,&uStack_18,7);
   }
   if (*param_4 == 0x1e) {
     uStack_18 = 0x111;
-    func_0x0c0f0790(param_2,param_3,&uStack_18,4);
+    FUN_0c0f0790(param_2,param_3,&uStack_18,4);
   }
   return;
 }

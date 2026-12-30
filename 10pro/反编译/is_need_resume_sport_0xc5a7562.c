@@ -1,4 +1,4 @@
-// is_need_resume_sport @ 0xc5a7562  (FUN_0c3a2658)
+// is_need_resume_sport @ 0xc5a7562  (thumb)
 
 void is_need_resume_sport(void)
 

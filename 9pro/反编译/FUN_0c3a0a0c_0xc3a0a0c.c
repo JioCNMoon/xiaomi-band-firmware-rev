@@ -1,4 +1,4 @@
-//  @ 0xc3a0a0c  (thumb)
+// FUN_0c3a0a0c @ 0xc3a0a0c  (thumb)
 
 int * FUN_0c3a0a0c(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -14,7 +14,7 @@ int * FUN_0c3a0a0c(undefined4 param_1,int param_2,undefined4 param_3,undefined4 
   uint uVar6;
   
   *(undefined4 *)(unaff_r7 + 4) = param_4;
-  uVar1 = func_0x0c452ae0(unaff_r7 + param_2);
+  uVar1 = FUN_0c452ae0(unaff_r7 + param_2);
   uVar4 = unaff_r8[1];
   if (uVar4 == 0) {
     piVar2 = (int *)0x0;

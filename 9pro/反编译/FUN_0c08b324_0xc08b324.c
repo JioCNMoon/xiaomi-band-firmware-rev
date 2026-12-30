@@ -1,4 +1,4 @@
-//  @ 0xc08b324  (thumb)
+// FUN_0c08b324 @ 0xc08b324  (thumb)
 
 byte FUN_0c08b324(byte *param_1)
 

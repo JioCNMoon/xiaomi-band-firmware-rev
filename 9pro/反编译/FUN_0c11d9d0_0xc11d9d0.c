@@ -1,4 +1,4 @@
-//  @ 0xc11d9d0  (thumb)
+// FUN_0c11d9d0 @ 0xc11d9d0  (thumb)
 
 void FUN_0c11d9d0(int param_1)
 
@@ -275,7 +275,7 @@ LAB_0c11da34:
   uRam200bcf92 = uRam200bcf92 + 0x10;
   if (bVar7 == 0) {
     if (iVar6 != 0) {
-LAB_0c11da48:
+FUN_0c11da48:
       iVar6 = 1;
       goto LAB_0c11da4a;
     }
@@ -285,7 +285,7 @@ LAB_0c11da48:
       if (iVar6 == 0) {
         return;
       }
-      goto LAB_0c11da48;
+      goto FUN_0c11da48;
     }
     if (uVar12 != 1) {
       if (uVar12 != 2) {

@@ -1,4 +1,4 @@
-// FUN_0c043e38 @ 0xc043e38  (FUN_0c3a2658)
+// FUN_0c043e38 @ 0xc043e38  (thumb)
 
 void FUN_0c043e38(void)
 
@@ -50,9 +50,9 @@ void FUN_0c043e38(void)
       goto LAB_0c043e72;
     }
   }
-  func_0x0c043d88();
+  FUN_0c043d88();
 LAB_0c043e72:
-  (*(code *)&UNK_0c224b4d)();
+  FUN_0c224b4c();
   return;
 }
 

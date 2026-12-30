@@ -1,4 +1,4 @@
-//  @ 0xc2594dc  (thumb)
+// FUN_0c2594dc @ 0xc2594dc  (thumb)
 
 int FUN_0c2594dc(uint param_1)
 
@@ -15,7 +15,7 @@ int FUN_0c2594dc(uint param_1)
     } while (iVar1 != 10);
   }
   else {
-    func_0x0c06b0e8(3,0x2c6b0cc1,0x2c6b3184,0x2c6b3c7d,param_1);
+    FUN_0c06b0e8(3,0x2c6b0cc1,0x2c6b3184,0x2c6b3c7d,param_1);
   }
   return 0;
 }

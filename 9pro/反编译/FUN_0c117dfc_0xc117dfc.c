@@ -1,4 +1,4 @@
-//  @ 0xc117dfc  (thumb)
+// FUN_0c117dfc @ 0xc117dfc  (thumb)
 
 void FUN_0c117dfc(undefined4 param_1,int param_2,char *param_3,int param_4)
 

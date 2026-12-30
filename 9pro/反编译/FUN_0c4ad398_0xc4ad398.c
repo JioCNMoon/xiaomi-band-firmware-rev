@@ -1,4 +1,4 @@
-//  @ 0xc4ad398  (thumb)
+// FUN_0c4ad398 @ 0xc4ad398  (thumb)
 
 void FUN_0c4ad398(void)
 
@@ -50,7 +50,7 @@ void FUN_0c4ad398(void)
         DataSynchronizationBarrier(0xf);
       }
       else {
-        func_0x0c498a40((int)(char)uVar2,0xc518a25);
+        FUN_0c498a40((int)(char)uVar2,&UNK_0c518a25);
       }
       uVar5 = (uint)(char)*pbVar8;
       bVar1 = *pbVar8;

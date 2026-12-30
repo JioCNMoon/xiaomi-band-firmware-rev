@@ -1,4 +1,4 @@
-//  @ 0xc198b90  (thumb)
+// FUN_0c198b90 @ 0xc198b90  (thumb)
 
 void FUN_0c198b90(int param_1,int param_2)
 
@@ -14,30 +14,30 @@ void FUN_0c198b90(int param_1,int param_2)
   *(undefined4 *)(*(int *)(param_1 + 0x10) + 0x84) = *(undefined4 *)(param_2 + 8);
   *(undefined4 *)(*(int *)(param_1 + 0x10) + 0x88) = *(undefined4 *)(param_2 + 0xc);
   iVar6 = *(int *)(param_1 + 0xc);
-  uVar7 = func_0x0c486028(*(undefined4 *)(param_2 + 8));
-  uVar7 = func_0x0c485d6c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0x9999999a,0x3fa99999);
-  func_0x0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40240000);
-  func_0x0c486638();
-  uVar7 = func_0x0c486004();
-  func_0x0c48632c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40240000);
-  uVar2 = func_0x0c4866c8();
+  uVar7 = FUN_0c486028(*(undefined4 *)(param_2 + 8));
+  uVar7 = FUN_0c485d6c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0x9999999a,0x3fa99999);
+  FUN_0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40240000);
+  FUN_0c486638();
+  uVar7 = FUN_0c486004();
+  FUN_0c48632c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40240000);
+  uVar2 = FUN_0c4866c8();
   *(undefined4 *)(iVar6 + 0x94) = uVar2;
   *(undefined1 *)(*(int *)(param_1 + 0xc) + 0x98) = *(undefined1 *)(param_2 + 0x10);
-  uVar7 = func_0x0c486028(*(undefined4 *)(param_2 + 0xc));
-  uVar7 = func_0x0c485d6c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0x9999999a,0x3fa99999);
-  func_0x0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40240000);
-  func_0x0c486638();
-  uVar7 = func_0x0c486004();
-  func_0x0c48632c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40240000);
-  uVar2 = func_0x0c4866c8();
+  uVar7 = FUN_0c486028(*(undefined4 *)(param_2 + 0xc));
+  uVar7 = FUN_0c485d6c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0x9999999a,0x3fa99999);
+  FUN_0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40240000);
+  FUN_0c486638();
+  uVar7 = FUN_0c486004();
+  FUN_0c48632c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40240000);
+  uVar2 = FUN_0c4866c8();
   *(undefined4 *)(*(int *)(param_1 + 0xc) + 0x9c) = uVar2;
   *(undefined1 *)(*(int *)(param_1 + 0xc) + 0xa0) = *(undefined1 *)(param_2 + 0x11);
-  uVar7 = func_0x0c486028(*(undefined4 *)(*(int *)(param_1 + 0xc) + 0x94));
-  func_0x0c06b0e8(7,0x2c674d5f,0x2c674d55);
-  func_0x0c06b0e8(7,0x2c674d7d,0x2c674d55,*(undefined1 *)(*(int *)(param_1 + 0xc) + 0x98),uVar7);
-  uVar7 = func_0x0c486028(*(undefined4 *)(*(int *)(param_1 + 0xc) + 0x9c));
-  func_0x0c06b0e8(7,0x2c674d9f,0x2c674d55);
-  func_0x0c06b0e8(7,0x2c674dbf,0x2c674d55,*(undefined1 *)(*(int *)(param_1 + 0xc) + 0xa0),uVar7);
+  uVar7 = FUN_0c486028(*(undefined4 *)(*(int *)(param_1 + 0xc) + 0x94));
+  FUN_0c06b0e8(7,0x2c674d5f,0x2c674d55);
+  FUN_0c06b0e8(7,0x2c674d7d,0x2c674d55,*(undefined1 *)(*(int *)(param_1 + 0xc) + 0x98),uVar7);
+  uVar7 = FUN_0c486028(*(undefined4 *)(*(int *)(param_1 + 0xc) + 0x9c));
+  FUN_0c06b0e8(7,0x2c674d9f,0x2c674d55);
+  FUN_0c06b0e8(7,0x2c674dbf,0x2c674d55,*(undefined1 *)(*(int *)(param_1 + 0xc) + 0xa0),uVar7);
   *(undefined2 *)(*(int *)(param_1 + 0xc) + 0xa2) = *(undefined2 *)(param_2 + 0x14);
   *(undefined1 *)(*(int *)(param_1 + 0xc) + 0xa4) = *(undefined1 *)(param_2 + 0x18);
   *(undefined1 *)(*(int *)(param_1 + 0xc) + 0xa5) = *(undefined1 *)(param_2 + 0x12);
@@ -67,21 +67,21 @@ LAB_0c198ca4:
   }
   *(undefined1 *)(*(int *)(param_1 + 0xc) + 0xa6) = uVar4;
 LAB_0c198caa:
-  uVar7 = func_0x0c486028(*(undefined4 *)(param_2 + 0x1c));
-  uVar7 = func_0x0c485d6c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0x9999999a,0x3fa99999);
-  func_0x0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40240000);
-  func_0x0c486638();
-  uVar7 = func_0x0c486004();
-  func_0x0c48632c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40240000);
-  uVar2 = func_0x0c4866c8();
+  uVar7 = FUN_0c486028(*(undefined4 *)(param_2 + 0x1c));
+  uVar7 = FUN_0c485d6c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0x9999999a,0x3fa99999);
+  FUN_0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40240000);
+  FUN_0c486638();
+  uVar7 = FUN_0c486004();
+  FUN_0c48632c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40240000);
+  uVar2 = FUN_0c4866c8();
   *(undefined4 *)(*(int *)(param_1 + 0xc) + 0xa8) = uVar2;
-  uVar7 = func_0x0c486004(*(undefined1 *)(param_2 + 0x20));
-  uVar7 = func_0x0c485d6c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x3fe00000);
-  func_0x0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40240000);
-  func_0x0c486638();
-  uVar7 = func_0x0c486004();
-  func_0x0c48632c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40240000);
-  uVar2 = func_0x0c4866c8();
+  uVar7 = FUN_0c486004(*(undefined1 *)(param_2 + 0x20));
+  uVar7 = FUN_0c485d6c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x3fe00000);
+  FUN_0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40240000);
+  FUN_0c486638();
+  uVar7 = FUN_0c486004();
+  FUN_0c48632c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40240000);
+  uVar2 = FUN_0c4866c8();
   *(undefined4 *)(*(int *)(param_1 + 0xc) + 0xac) = uVar2;
   uVar3 = *(uint *)(param_2 + 0x2c);
   uVar5 = uVar3 / 0xe10;
@@ -101,7 +101,7 @@ LAB_0c198caa:
   *(undefined2 *)(*(int *)(param_1 + 0xc) + 0xbc) = *(undefined2 *)(param_2 + 0x38);
   *(undefined2 *)(*(int *)(param_1 + 0xc) + 0xbe) = *(undefined2 *)(param_2 + 0x3a);
   if (iRam200a1ab4 == 2) {
-    func_0x0c06b0e8(6,0x2c674de3,0x2c674d55);
+    FUN_0c06b0e8(6,0x2c674de3,0x2c674d55);
     *(undefined1 *)(param_1 + 0x1c) = 1;
   }
   return;

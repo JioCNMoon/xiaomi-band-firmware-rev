@@ -23,7 +23,7 @@ void getOwnPropertyDescriptors(uint *param_1,char *param_2,char *param_3)
   }
   else {
     uVar6 = uVar5 + 0x10 & 0xfffffff0;
-    pcVar2 = (char *)func_0x0c4916d8(uVar6);
+    pcVar2 = (char *)FUN_0c4916d8(uVar6);
     *param_1 = uVar6 | 1;
     param_1[1] = uVar5;
     param_1[2] = (uint)pcVar2;

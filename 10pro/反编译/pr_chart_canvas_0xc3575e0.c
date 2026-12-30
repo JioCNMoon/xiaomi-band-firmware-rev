@@ -1,10 +1,10 @@
-// pr_chart_canvas @ 0xc3575e0  (FUN_0c3a2658)
+// pr_chart_canvas @ 0xc3575e0  (thumb)
 
 void pr_chart_canvas(undefined4 param_1,undefined4 param_2)
 
 {
   FUN_0c354920(2,0);
-  func_0x0c354960(10);
+  FUN_0c354960(10);
   FUN_0c354920(0x2a,0);
   FUN_0c354920(0x2b,5);
   FUN_0c354920(0x2c,0);
@@ -144,7 +144,7 @@ void pr_chart_canvas(undefined4 param_1,undefined4 param_2)
   FUN_0c354920(0x28,0x33);
   FUN_0c354920(0x29,0x33);
   FUN_0c354920(0x5c,2);
-  func_0x0c354960(1);
+  FUN_0c354960(1);
   FUN_0c354920(0x5c,0);
   return;
 }

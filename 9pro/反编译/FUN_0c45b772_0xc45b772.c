@@ -1,4 +1,4 @@
-//  @ 0xc45b772  (thumb)
+// FUN_0c45b772 @ 0xc45b772  (thumb)
 
 ulonglong FUN_0c45b772(undefined4 *param_1)
 

@@ -1,4 +1,4 @@
-//  @ 0xc4a0522  (thumb)
+// FUN_0c4a0522 @ 0xc4a0522  (thumb)
 
 int FUN_0c4a0522(int param_1,uint param_2,float *param_3,uint param_4)
 
@@ -17,7 +17,7 @@ int FUN_0c4a0522(int param_1,uint param_2,float *param_3,uint param_4)
          (iVar3 = hal_uart_get_status(), iVar3 != 0)) {
         return iVar3;
       }
-      func_0x0c49ee9c(4,&uStack_14);
+      FUN_0c49ee9c(4,&uStack_14);
       *param_3 = (float)(uint)((~uStack_14 & 0xb05) == 0);
       return 0;
     }

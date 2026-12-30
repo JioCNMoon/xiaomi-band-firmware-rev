@@ -1,4 +1,4 @@
-//  @ 0xc251898  (thumb)
+// FUN_0c251898 @ 0xc251898  (thumb)
 
 /* WARNING: Instruction at (ram,0x0c251a28) overlaps instruction at (ram,0x0c251a26)
     */
@@ -44,20 +44,20 @@ void FUN_0c251898(int param_1,undefined4 param_2,undefined4 param_3)
       iVar2 = iRam200ccc60;
       switch(bVar1 & 0x7f) {
       case 8:
-        func_0x0c3ddc68(unaff_r7 + 4);
+        FUN_0c3ddc68(unaff_r7 + 4);
         return;
       case 9:
         if (iRam200ccc60 != 0) {
-          uVar3 = func_0x0c0645e0(0x2c6ac269,param_2,param_3);
-          func_0x0c1e3e08(iVar2,uVar3);
+          uVar3 = FUN_0c0645e0(0x2c6ac269,param_2,param_3);
+          vibrate_custom_timer_cb(iVar2,uVar3);
 code_r0x0c251a5c:
-          func_0x0c1bbaba(iRam200ccc60,1);
+          FUN_0c1bbaba(iRam200ccc60,1);
           return;
         }
         break;
       case 10:
         if (iRam200ccc60 != 0) {
-          func_0x0c1bba44(iRam200ccc60,1);
+          FUN_0c1bba44(iRam200ccc60,1);
           return;
         }
         break;
@@ -67,7 +67,7 @@ code_r0x0c251a5c:
       default:
         goto LAB_0c251a44;
       }
-      func_0x0c06b0e8(3,0x2c69f2c0,0x2c6b1b91,0x2c6afb35);
+      FUN_0c06b0e8(3,0x2c69f2c0,0x2c6b1b91,0x2c6afb35);
 LAB_0c251a44:
       return;
     }
@@ -87,20 +87,20 @@ LAB_0c251a44:
   iStack_8 = unaff_r7;
   switch(bRam00000014 & 0x7f) {
   case 8:
-    func_0x0c3ddc68(&uStack_1c);
+    FUN_0c3ddc68(&uStack_1c);
     return;
   case 9:
     if (iRam200ccc60 != 0) {
-      uVar3 = func_0x0c0645e0(0x2c6a8d58);
-      func_0x0c1e3e08(iVar2,uVar3);
+      uVar3 = FUN_0c0645e0(0x2c6a8d58);
+      vibrate_custom_timer_cb(iVar2,uVar3);
 code_r0x0c2519c4:
-      func_0x0c1bbaba(iRam200ccc60,1);
+      FUN_0c1bbaba(iRam200ccc60,1);
       return;
     }
     break;
   case 10:
     if (iRam200ccc60 != 0) {
-      func_0x0c1bba44(iRam200ccc60,1);
+      FUN_0c1bba44(iRam200ccc60,1);
       return;
     }
     break;
@@ -110,7 +110,7 @@ code_r0x0c2519c4:
   default:
     goto LAB_0c2519ac;
   }
-  func_0x0c06b0e8(3,0x2c69f2c0,0x2c6b1b91,0x2c6af948);
+  FUN_0c06b0e8(3,0x2c69f2c0,0x2c6b1b91,0x2c6af948);
 LAB_0c2519ac:
   return;
 }

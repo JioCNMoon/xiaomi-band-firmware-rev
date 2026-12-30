@@ -1,4 +1,4 @@
-//  @ 0xc2fe668  (thumb)
+// FUN_0c2fe668 @ 0xc2fe668  (thumb)
 
 bool FUN_0c2fe668(int param_1,int param_2)
 

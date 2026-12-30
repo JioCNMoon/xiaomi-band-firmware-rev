@@ -1,4 +1,4 @@
-//  @ 0xc1f99b4  (thumb)
+// FUN_0c1f99b4 @ 0xc1f99b4  (thumb)
 
 void FUN_0c1f99b4(void)
 
@@ -20,15 +20,15 @@ void FUN_0c1f99b4(void)
   byte bStack_51;
   byte abStack_50 [64];
   
-  uVar1 = func_0x0c0e4bc4(auStack_18c);
+  uVar1 = FUN_0c0e4bc4(auStack_18c);
   if ((uVar1 & 0xfb) == 0) {
-    uRam200c9920 = func_0x0c06b470();
+    uRam200c9920 = num_connects();
     uRam200a0278 = uStack_178;
     func_0x0c4349f0(0x200a027c,auStack_110,0x60);
-    func_0x0c06b0e8(6,0x2c68e7c6,0x2c685930,0x2c690f5b,uRam200a0278);
+    FUN_0c06b0e8(6,0x2c68e7c6,0x2c685930,0x2c690f5b,uRam200a0278);
     uRam200a02e4 = uStack_17c;
     func_0x0c4349f0(0x200a02e8,auStack_170,0x60);
-    func_0x0c06b0e8(6,0x2c68e7e2,0x2c685930,0x2c690f5b,uRam200a02e4);
+    FUN_0c06b0e8(6,0x2c68e7e2,0x2c685930,0x2c690f5b,uRam200a02e4);
     iVar6 = 0x18;
     pbVar3 = &bStack_51;
     puVar5 = (ushort *)0x200a0352;
@@ -39,7 +39,7 @@ void FUN_0c1f99b4(void)
       puVar5 = puVar5 + 1;
       *puVar5 = (ushort)*pbVar3;
     } while (iVar6 != 0);
-    func_0x0c06b0e8(6,0x2c68e7fb,0x2c685930,0x2c690f5b,(uint)bStack_172);
+    FUN_0c06b0e8(6,0x2c68e7fb,0x2c685930,0x2c690f5b,(uint)bStack_172);
     uRam200a03bc = (uint)uStack_174;
     func_0x0c4349f0(0x200a03c0,auStack_b0,0x60);
     uVar2 = 6;
@@ -50,7 +50,7 @@ void FUN_0c1f99b4(void)
     uVar2 = 3;
     uVar4 = 0x2c68e79e;
   }
-  func_0x0c06b0e8(uVar2,uVar4,0x2c685930,0x2c690f5b,uVar1);
+  FUN_0c06b0e8(uVar2,uVar4,0x2c685930,0x2c690f5b,uVar1);
   return;
 }
 

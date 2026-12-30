@@ -1,9 +1,10 @@
-// FUN_0c37e4a0 @ 0xc37e4a0  (FUN_0c3a2658)
+// FUN_0c37e4a0 @ 0xc37e4a0  (thumb)
 
-undefined4 * FUN_0c37e4a0(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+undefined4 *
+FUN_0c37e4a0(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  func_0x0c371dd4(param_1,0x2cb745b0,param_3,param_4,param_4);
+  FUN_0c371dd4(param_1,0x2cb745b0,param_3,param_4,param_4);
   param_1[5] = 0xffffffff;
   param_1[6] = 0x29;
   param_1[0x11] = 10;

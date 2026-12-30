@@ -1,4 +1,4 @@
-// Adpt_Spp_DisconnectInd @ 0xc16075c  (FUN_0c3a2658)
+// Adpt_Spp_DisconnectInd @ 0xc16075c  (thumb)
 
 undefined4 Adpt_Spp_DisconnectInd(void)
 
@@ -9,7 +9,7 @@ undefined4 Adpt_Spp_DisconnectInd(void)
     uVar1 = 1;
   }
   else {
-    uVar1 = func_0x0c16063c();
+    uVar1 = FUN_0c16063c();
     iRam200f75fc = 0;
   }
   return uVar1;

@@ -1,4 +1,4 @@
-//  @ 0xc46a386  (thumb)
+// FUN_0c46a386 @ 0xc46a386  (thumb)
 
 short FUN_0c46a386(int param_1)
 

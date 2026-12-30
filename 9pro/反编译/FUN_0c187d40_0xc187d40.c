@@ -1,4 +1,4 @@
-//  @ 0xc187d40  (thumb)
+// FUN_0c187d40 @ 0xc187d40  (thumb)
 
 void FUN_0c187d40(void)
 
@@ -7,7 +7,7 @@ void FUN_0c187d40(void)
   
   iVar1 = FUN_0c187d20();
   if (0 < *(int *)(iVar1 + 4)) {
-    func_0x0c474dca();
+    FUN_0c474dca();
   }
   return;
 }

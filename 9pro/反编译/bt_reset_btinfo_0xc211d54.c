@@ -62,12 +62,12 @@ void bt_reset_btinfo(undefined4 param_1,int param_2,int param_3)
     }
     fRam200caad0 = fVar1;
     fRam200caad4 = fVar3;
-    func_0x0c06b0e8(6,0x2c6980e7,0x2c69769c,0x2c6995b9);
+    FUN_0c06b0e8(6,0x2c6980e7,0x2c69769c,0x2c6995b9);
     uRam200a3494 = 0;
     gatts_pressure_loop(uRam200cabc0);
   }
   else {
-    func_0x0c06b0e8(6,0x2c698106,0x2c69769c,0x2c699652);
+    FUN_0c06b0e8(6,0x2c698106,0x2c69769c,0x2c699652);
     fVar1 = *(float *)(param_3 + 0xc);
     if (fRam200caacc == fVar1 || fRam200caacc < fVar1 != (NAN(fRam200caacc) || NAN(fVar1))) {
       fVar1 = fVar1 - fRam200caacc;

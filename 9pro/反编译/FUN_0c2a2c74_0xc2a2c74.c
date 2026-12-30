@@ -1,4 +1,6 @@
-//  @ 0xc2a2c74  (thumb)
+// FUN_0c2a2c74 @ 0xc2a2c74  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0c2a2c74(uint param_1)
 
@@ -11,17 +13,17 @@ undefined4 FUN_0c2a2c74(uint param_1)
     if (param_1 != 0x12d) {
       return 0x2c6ce9ee;
     }
-    return 0x2c6ceae2;
+    return ___init;
   }
   switch(param_1) {
   case 0:
   case 99:
-    iVar1 = func_0x0c2929d4();
+    iVar1 = FUN_0c2929d4();
     uVar3 = 0x2c6cea1e;
     uVar2 = 0x2c6ce9ee;
     goto code_r0x0c2a2d0a;
   case 1:
-    iVar1 = func_0x0c2929d4();
+    iVar1 = FUN_0c2929d4();
     uVar3 = 0x2c6cea4f;
     uVar2 = 0x2c6cea82;
     goto code_r0x0c2a2d0a;
@@ -43,7 +45,7 @@ undefined4 FUN_0c2a2c74(uint param_1)
     uVar3 = 0x2c6ceba1;
     break;
   case 7:
-    uVar3 = 0x2c6ceae2;
+    uVar3 = ___init;
     break;
   case 9:
   case 10:
@@ -75,7 +77,7 @@ undefined4 FUN_0c2a2c74(uint param_1)
   case 0x31:
   case 0x39:
   case 0x3a:
-    iVar1 = func_0x0c2929d4();
+    iVar1 = FUN_0c2929d4();
     uVar3 = 0x2c6ced54;
     uVar2 = 0x2c6ceab4;
 code_r0x0c2a2d0a:

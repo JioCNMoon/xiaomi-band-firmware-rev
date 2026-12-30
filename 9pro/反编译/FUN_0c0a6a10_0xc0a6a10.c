@@ -1,4 +1,4 @@
-//  @ 0xc0a6a10  (thumb)
+// FUN_0c0a6a10 @ 0xc0a6a10  (thumb)
 
 void FUN_0c0a6a10(int *param_1,int param_2)
 
@@ -24,14 +24,14 @@ void FUN_0c0a6a10(int *param_1,int param_2)
   func_0x0c4349f0(aiStack_68,param_1,0x40);
   iVar3 = 10;
   do {
-    uVar1 = FUN_0c0a4f18(aiStack_68,0,4,8,0xc);
-    uVar1 = FUN_0c0a4f18(uVar1,1,5,9,0xd);
-    uVar1 = FUN_0c0a4f18(uVar1,2,6,10,0xe);
-    uVar1 = FUN_0c0a4f18(uVar1,3,7,0xb,0xf);
-    uVar1 = FUN_0c0a4f18(uVar1,0,5,10,0xf);
-    uVar1 = FUN_0c0a4f18(uVar1,1,6,0xb,0xc);
-    uVar1 = FUN_0c0a4f18(uVar1,2,7,8,0xd);
-    FUN_0c0a4f18(uVar1,3,4,9,0xe);
+    uVar1 = ActivityManager(aiStack_68,0,4,8,0xc);
+    uVar1 = ActivityManager(uVar1,1,5,9,0xd);
+    uVar1 = ActivityManager(uVar1,2,6,10,0xe);
+    uVar1 = ActivityManager(uVar1,3,7,0xb,0xf);
+    uVar1 = ActivityManager(uVar1,0,5,10,0xf);
+    uVar1 = ActivityManager(uVar1,1,6,0xb,0xc);
+    uVar1 = ActivityManager(uVar1,2,7,8,0xd);
+    ActivityManager(uVar1,3,4,9,0xe);
     iVar3 = iVar3 + -1;
   } while (iVar3 != 0);
   aiStack_68[0] = aiStack_68[0] + *param_1;

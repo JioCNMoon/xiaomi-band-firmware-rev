@@ -1,11 +1,11 @@
-// Read_Remote_Supported_Features @ 0xc38dbf0  (FUN_0c3a2658)
+// Read_Remote_Supported_Features @ 0xc38dbf0  (thumb)
 
 undefined4 *
 Read_Remote_Supported_Features
           (undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  func_0x0c38fd8c(param_1 + 0x62,0x2cb7f8f8,param_2,param_4,param_4);
+  FUN_0c38fd8c(param_1 + 0x62,0x2cb7f8f8,param_2,param_4,param_4);
   *param_1 = 0x2cd12108;
   param_1[0x62] = 0x2cd121b4;
   param_1[1] = 0;
@@ -28,7 +28,7 @@ Read_Remote_Supported_Features
   param_1[0x5f] = 0;
   param_1[0x60] = 0;
   *(undefined2 *)(param_1 + 0x5e) = 0;
-  func_0x0c38dac8(param_1,param_2);
+  FUN_0c38dac8(param_1,param_2);
   return param_1;
 }
 

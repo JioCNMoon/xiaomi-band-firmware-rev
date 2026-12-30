@@ -1,4 +1,4 @@
-//  @ 0xc26768a  (thumb)
+// FUN_0c26768a @ 0xc26768a  (thumb)
 
 void FUN_0c26768a(void)
 
@@ -28,8 +28,8 @@ void FUN_0c26768a(void)
   uVar2 = *puVar5;
   uStack00000004 = unaff_r7[3];
   uStack00000008 = (uint)bVar1;
-  func_0x0c259d88(1,uVar2,*unaff_r7,unaff_r7[1]);
-  func_0x0c260dd4((uint)bVar1,uVar2,0,0);
+  FUN_0c259d88(1,uVar2,*unaff_r7,unaff_r7[1]);
+  FUN_0c260dd4((uint)bVar1,uVar2,0,0);
   return;
 }
 

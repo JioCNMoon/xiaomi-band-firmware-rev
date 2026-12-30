@@ -1,4 +1,4 @@
-// lvx_zoom_picker_set_options @ 0xc44c21a  (FUN_0c3a2658)
+// lvx_zoom_picker_set_options @ 0xc44c21a  (thumb)
 
 void lvx_zoom_picker_set_options
                (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)

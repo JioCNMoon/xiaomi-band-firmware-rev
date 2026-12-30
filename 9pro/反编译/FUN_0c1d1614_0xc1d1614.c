@@ -1,4 +1,4 @@
-//  @ 0xc1d1614  (thumb)
+// FUN_0c1d1614 @ 0xc1d1614  (thumb)
 
 int FUN_0c1d1614(int param_1,int param_2)
 
@@ -46,8 +46,8 @@ int FUN_0c1d1614(int param_1,int param_2)
   else {
     uStack_1a = (undefined2)uVar5;
     if (cVar1 == '\x03') {
-      iVar3 = func_0x0c1d8b34(&uStack_1a,*(undefined4 *)(iVar3 + 8),*(undefined2 *)(iVar3 + 0x10),2,
-                              &UNK_0c24fa71);
+      iVar3 = FUN_0c1d8b34(&uStack_1a,*(undefined4 *)(iVar3 + 8),*(undefined2 *)(iVar3 + 0x10),2,
+                           &UNK_0c24fa71);
       if (iVar3 != 0) {
         iVar7 = *(int *)(iVar6 + 8) + iVar7;
         iVar3 = (uint)*(ushort *)(iVar7 + 6) + (iVar3 - *(int *)(iVar7 + 8) >> 1);
@@ -58,8 +58,8 @@ int FUN_0c1d1614(int param_1,int param_2)
       iVar3 = 0;
       goto LAB_0c1d16ac;
     }
-    iVar3 = func_0x0c1d8b34(&uStack_1a,*(undefined4 *)(iVar3 + 8),*(undefined2 *)(iVar3 + 0x10),2,
-                            &UNK_0c24fa71);
+    iVar3 = FUN_0c1d8b34(&uStack_1a,*(undefined4 *)(iVar3 + 8),*(undefined2 *)(iVar3 + 0x10),2,
+                         &UNK_0c24fa71);
     if (iVar3 == 0) goto LAB_0c1d16ac;
     iVar7 = *(int *)(iVar6 + 8) + iVar7;
     uVar5 = (uint)*(ushort *)(iVar7 + 6);

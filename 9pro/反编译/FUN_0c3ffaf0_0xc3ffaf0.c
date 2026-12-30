@@ -1,4 +1,4 @@
-//  @ 0xc3ffaf0  (thumb)
+// FUN_0c3ffaf0 @ 0xc3ffaf0  (thumb)
 
 undefined4
 FUN_0c3ffaf0(uint *param_1,undefined4 param_2,uint param_3,uint param_4,uint param_5,byte param_6,
@@ -95,7 +95,7 @@ FUN_0c3ffaf0(uint *param_1,undefined4 param_2,uint param_3,uint param_4,uint par
       if (param_7 == '\0' && cVar5 == '\0') {
         bStack_36 = 0;
         if (uVar14 == 0) {
-          func_0x0c4402a4(param_1,uVar8,&bStack_36,uVar13);
+          nuttx_audio_opus_decode(param_1,uVar8,&bStack_36,uVar13);
           bVar11 = bStack_36;
         }
         else {
@@ -126,13 +126,13 @@ FUN_0c3ffaf0(uint *param_1,undefined4 param_2,uint param_3,uint param_4,uint par
             }
             puVar10 = &uStack_30;
           }
-          func_0x0c440228(param_1,iVar7,puVar10,&bStack_35,&uStack_34);
+          FUN_0c440228(param_1,iVar7,puVar10,&bStack_35,&uStack_34);
           bVar3 = bStack_35;
           bStack_36 = bStack_35;
           bVar11 = bVar3;
           if (bStack_35 < 3) {
             uStack_28 = uStack_28 & 0xffffff00;
-            func_0x0c4402a4(param_1,uVar8,&uStack_28);
+            nuttx_audio_opus_decode(param_1,uVar8,&uStack_28);
             bStack_36 = (byte)uStack_28;
             bVar11 = (byte)uStack_28;
             if ((byte)uStack_28 < bVar3) {

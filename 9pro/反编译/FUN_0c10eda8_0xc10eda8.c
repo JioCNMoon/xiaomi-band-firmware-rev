@@ -1,4 +1,4 @@
-//  @ 0xc10eda8  (thumb)
+// FUN_0c10eda8 @ 0xc10eda8  (thumb)
 
 undefined1 * FUN_0c10eda8(uint param_1,int param_2)
 
@@ -18,7 +18,7 @@ undefined1 * FUN_0c10eda8(uint param_1,int param_2)
     }
     if (param_1 == 0) {
       param_1 = 0x10;
-      while (iVar2 = root_pos_change_cb(param_1), iVar2 != 0) {
+      while (iVar2 = FUN_0c10ed80(param_1), iVar2 != 0) {
         if (param_1 == 0xff) {
           return (undefined1 *)0x0;
         }
@@ -30,7 +30,7 @@ undefined1 * FUN_0c10eda8(uint param_1,int param_2)
       goto LAB_0c10edd0;
     }
   }
-  puVar1 = (undefined1 *)root_pos_change_cb(param_1);
+  puVar1 = (undefined1 *)FUN_0c10ed80(param_1);
   if (puVar1 != (undefined1 *)0x0) {
     return puVar1;
   }

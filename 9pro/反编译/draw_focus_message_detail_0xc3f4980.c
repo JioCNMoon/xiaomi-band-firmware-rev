@@ -13,7 +13,7 @@ undefined4 draw_focus_message_detail(int *param_1,int param_2,int param_3)
   float fVar8;
   
   if (param_1 == (int *)0x0) {
-    func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0xe2,0x2c75c4a4);
+    city_list_create(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0xe2,0x2c75c4a4);
     fVar4 = 0.0;
   }
   else {
@@ -35,7 +35,7 @@ undefined4 draw_focus_message_detail(int *param_1,int param_2,int param_3)
       fVar7 = fVar7 / fVar8;
       while( true ) {
         if ((*param_1 == 0) || (iVar3 = param_1[2], iVar3 <= param_2)) {
-          func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x7e,0x2c75c4c4);
+          city_list_create(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x7e,0x2c75c4c4);
           fVar6 = fVar7 * fVar7;
         }
         else {
@@ -51,9 +51,9 @@ undefined4 draw_focus_message_detail(int *param_1,int param_2,int param_3)
     }
     fVar4 = fVar4 / fVar8;
   }
-  uVar5 = func_0x0c48cbac();
+  uVar5 = FUN_0c48cbac();
   if ((!NAN(fVar4)) && ((int)((uint)(fVar4 < 0.0) << 0x1f) < 0)) {
-    puVar1 = (undefined4 *)func_0x0c064120();
+    puVar1 = (undefined4 *)nfc_app_bridge_sem_timedwait();
     *puVar1 = 0x21;
     return 0xffc00000;
   }

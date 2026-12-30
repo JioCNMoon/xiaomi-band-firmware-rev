@@ -1,4 +1,4 @@
-//  @ 0xc4a3148  (thumb)
+// FUN_0c4a3148 @ 0xc4a3148  (thumb)
 
 void FUN_0c4a3148(int param_1)
 
@@ -12,7 +12,7 @@ void FUN_0c4a3148(int param_1)
   uVar1 = 0xe44;
   uVar2 = 0x2c7a4135;
   while( true ) {
-    param_1 = func_0x0c064b8a(0x2c7a45b6,uVar1,uVar2);
+    param_1 = FUN_0c064b8a(0x2c7a45b6,uVar1,uVar2);
 LAB_0c4a3168:
     if ((*(int *)(param_1 + 0x104) != 0) &&
        (UNRECOVERED_JUMPTABLE = *(code **)(*(int *)(param_1 + 0x104) + 8),

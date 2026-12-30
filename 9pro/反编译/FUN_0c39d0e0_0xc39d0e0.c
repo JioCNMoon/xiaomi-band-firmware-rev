@@ -1,4 +1,4 @@
-//  @ 0xc39d0e0  (thumb)
+// FUN_0c39d0e0 @ 0xc39d0e0  (thumb)
 
 undefined4 FUN_0c39d0e0(int param_1,undefined4 param_2,int *param_3,undefined4 param_4,int param_5)
 
@@ -37,7 +37,7 @@ undefined4 FUN_0c39d0e0(int param_1,undefined4 param_2,int *param_3,undefined4 p
   iVar8 = param_1 + 0x4c;
   piStack_48 = param_3;
   uStack_44 = param_4;
-  iVar2 = func_0x0c37dfc2(iVar8,&piStack_48);
+  iVar2 = apply_touchpad_gesture(iVar8,&piStack_48);
   if (iVar2 != 0) {
     return 2;
   }
@@ -48,11 +48,11 @@ undefined4 FUN_0c39d0e0(int param_1,undefined4 param_2,int *param_3,undefined4 p
   piStack_40 = param_3;
   uStack_3c = param_4;
   uStack_34 = uVar5;
-  func_0x0c38eb08(&piStack_68,iVar8,&piStack_48);
+  FUN_0c38eb08(&piStack_68,iVar8,&piStack_48);
   piVar1 = piStack_68;
   iStack_80 = piStack_68[2];
   iStack_7c = piStack_68[3];
-  uVar3 = func_0x0c452ae0(&iStack_80,8);
+  uVar3 = FUN_0c452ae0(&iStack_80,8);
   piVar1[1] = uVar3;
   uVar4 = *(uint *)(param_1 + 0x50);
   if (uVar4 != 0) {
@@ -94,12 +94,12 @@ LAB_0c39d268:
       uVar3 = 0;
     }
     uVar4 = (uVar3 ^ 1) + uVar4 * 2;
-    fVar10 = (float)func_0x0c488238(fVar10 / *(float *)(param_1 + 0x5c));
+    fVar10 = (float)FUN_0c488238(fVar10 / *(float *)(param_1 + 0x5c));
     uVar3 = (uint)(0.0 < fVar10) * (int)fVar10;
     if (uVar3 < uVar4) {
       uVar3 = uVar4;
     }
-    func_0x0c38f138(iVar8,uVar3);
+    watchface_resume_update_data(iVar8,uVar3);
   }
   uVar9 = *(uint *)(param_1 + 0x50);
   uVar4 = piVar1[1];
@@ -136,7 +136,7 @@ LAB_0c39d1ae:
   piVar1 = piStack_68;
   piStack_68 = (int *)0x0;
   if (piVar1 != (int *)0x0) {
-    func_0x0c4908d4(piVar1,0x20);
+    FUN_0c4908d4(piVar1,0x20);
   }
   piStack_68 = *(int **)(param_1 + 0x240);
   iVar2 = *(int *)(param_1 + 4);
@@ -155,7 +155,7 @@ LAB_0c39d1ae:
   piStack_38 = param_3;
   uStack_34 = param_4;
   uStack_2c = uVar5;
-  puStack_70 = (undefined4 *)func_0x0c4916d8(0x28);
+  puStack_70 = (undefined4 *)FUN_0c4916d8(0x28);
   *puStack_70 = 0x2c746084;
   puStack_70[2] = piStack_48;
   puStack_70[3] = uStack_44;
@@ -165,8 +165,8 @@ LAB_0c39d1ae:
   puStack_70[7] = uStack_34;
   puStack_70[8] = puStack_30;
   puStack_70[9] = uStack_2c;
-  func_0x0c3a09c8(iVar2 + 4,&iStack_80);
-  func_0x0c37de68(&iStack_80);
+  FUN_0c3a09c8(iVar2 + 4,&iStack_80);
+  stay_normal(&iStack_80);
   return 0;
 }
 

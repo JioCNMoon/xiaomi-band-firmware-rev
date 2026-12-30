@@ -10,7 +10,7 @@ void draw_updata_holiday(int param_1,int *param_2,undefined4 param_3)
   
   iVar1 = FUN_0c0fd86c(param_1,param_3);
   if ((char)param_2[2] == 'E') {
-    puVar2 = (undefined4 *)func_0x0c0f88e4(*param_2,iVar1);
+    puVar2 = (undefined4 *)FUN_0c0f88e4(*param_2,iVar1);
     if ((*(byte *)(puVar2 + 2) & 0xf) != 0) {
       iVar1 = *(int *)(param_1 + 0xc);
       uVar4 = *(undefined4 *)(iVar1 + -0xc);
@@ -20,7 +20,7 @@ void draw_updata_holiday(int param_1,int *param_2,undefined4 param_3)
       if ((int)((uint)*(byte *)(*(int *)(param_1 + 0xc) + -8) << 0x19) < 0) {
         if (((int)((uint)*(byte *)(*param_2 + 5) << 0x1a) < 0) &&
            ((*(byte *)(*(int *)(*(int *)(param_1 + 0xc) + -0x10) + 5) & 0x18) != 0)) {
-          func_0x0c0f8158(param_1);
+          wxpay_key_time(param_1);
         }
       }
       iVar1 = *(int *)(param_1 + 0xc) + -0x10;

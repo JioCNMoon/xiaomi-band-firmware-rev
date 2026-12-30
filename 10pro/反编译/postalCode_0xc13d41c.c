@@ -1,4 +1,4 @@
-// postalCode @ 0xc13d41c  (FUN_0c3a2658)
+// postalCode @ 0xc13d41c  (thumb)
 
 int postalCode(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -7,7 +7,7 @@ int postalCode(int param_1,undefined4 param_2,undefined4 param_3,undefined4 para
   code *pcVar2;
   
   if (param_1 == 0) {
-    func_0x0c124180(0x2cb2b0dc,0x4b,0,param_4,param_4);
+    FUN_0c124180(0x2cb2b0dc,0x4b,0,param_4,param_4);
   }
   else {
     if (*(int *)(param_1 + 4) == 0) {
@@ -25,7 +25,7 @@ int postalCode(int param_1,undefined4 param_2,undefined4 param_3,undefined4 para
       return iVar1;
     }
   }
-  func_0x0c124180(0x2cb2b0dc,0x57);
+  FUN_0c124180(0x2cb2b0dc,0x57);
   return -0x16;
 }
 

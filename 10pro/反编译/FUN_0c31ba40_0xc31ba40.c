@@ -1,0 +1,34 @@
+// FUN_0c31ba40 @ 0xc31ba40  (thumb)
+
+int FUN_0c31ba40(undefined4 *param_1)
+
+{
+  int iVar1;
+  undefined1 auStack_94 [4];
+  undefined1 uStack_90;
+  undefined4 uStack_8c;
+  undefined4 uStack_88;
+  undefined4 uStack_84;
+  undefined4 uStack_80;
+  undefined4 uStack_7c;
+  undefined4 uStack_78;
+  undefined4 uStack_74;
+  undefined4 uStack_70;
+  
+  uStack_90 = 0xc;
+  func_0x0c4c8980(&uStack_8c,0,0x20);
+  iVar1 = FUN_0c31b82c(auStack_94);
+  if (-1 < iVar1) {
+    *param_1 = uStack_8c;
+    param_1[1] = uStack_88;
+    param_1[2] = uStack_84;
+    param_1[3] = uStack_80;
+    param_1[4] = uStack_7c;
+    param_1[5] = uStack_78;
+    param_1[6] = uStack_74;
+    param_1[7] = uStack_70;
+  }
+  return iVar1;
+}
+
+

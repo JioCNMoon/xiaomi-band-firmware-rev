@@ -36,7 +36,7 @@ undefined4 success_btn_cb(undefined4 param_1,int param_2)
       FUN_0c14c0ec();
     }
     if ((unaff_r6 & 0x202) == 0x200) {
-      iVar3 = on_language_changed();
+      iVar3 = FUN_0c152278();
       if (iVar3 != 0) {
         return 0xffffffff;
       }

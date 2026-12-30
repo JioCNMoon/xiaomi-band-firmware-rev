@@ -1,4 +1,4 @@
-// _norflash_api_free @ 0xc018180  (FUN_0c3a2658)
+// _norflash_api_free @ 0xc018180  (thumb)
 
 void _norflash_api_free(short *param_1,int param_2)
 

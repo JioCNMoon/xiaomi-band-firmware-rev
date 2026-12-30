@@ -1,4 +1,4 @@
-// FUN_0c612920 @ 0xc612920  (FUN_0c3a2658)
+// FUN_0c612920 @ 0xc612920  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
@@ -9,7 +9,7 @@ void FUN_0c612920(int param_1,undefined8 *param_2)
   undefined8 *puVar2;
   undefined4 uVar3;
   
-  puVar1 = (undefined4 *)func_0x0c61e830(param_1,param_2,0x17);
+  puVar1 = (undefined4 *)FUN_0c61e830(param_1,param_2,0x17);
   if ((*(byte *)(puVar1 + 2) & 0xf) != 0) {
     puVar2 = *(undefined8 **)(param_1 + 0xc);
     if (param_2 < puVar2) {
@@ -27,8 +27,8 @@ void FUN_0c612920(int param_1,undefined8 *param_2)
     *(undefined1 *)(param_2 + 1) = *(undefined1 *)(puVar1 + 2);
     return;
   }
-  func_0x0c612048(param_1,param_2,0x2cb4fc10);
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  FUN_0c612048(param_1,param_2,0x2cb4fc10);
+                    /* WARNING: Bad instruction - Truncating control flow here */
   halt_baddata();
 }
 

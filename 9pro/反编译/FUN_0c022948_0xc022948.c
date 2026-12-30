@@ -1,4 +1,4 @@
-//  @ 0xc022948  (thumb)
+// FUN_0c022948 @ 0xc022948  (thumb)
 
 int FUN_0c022948(short *param_1,int param_2,int *param_3,int param_4,int param_5)
 

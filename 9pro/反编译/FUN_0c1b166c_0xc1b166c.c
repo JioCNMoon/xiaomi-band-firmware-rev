@@ -1,10 +1,10 @@
-//  @ 0xc1b166c  (thumb)
+// FUN_0c1b166c @ 0xc1b166c  (thumb)
 
 undefined4 FUN_0c1b166c(undefined4 param_1)
 
 {
   Nfc_NfcID_GET_CARD_SWITCHER_TIME();
-  func_0x0c17fdac(param_1);
+  FUN_0c17fdac(param_1);
   return param_1;
 }
 

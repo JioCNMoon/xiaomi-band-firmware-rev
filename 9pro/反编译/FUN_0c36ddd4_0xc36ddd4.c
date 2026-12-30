@@ -1,4 +1,4 @@
-//  @ 0xc36ddd4  (thumb)
+// FUN_0c36ddd4 @ 0xc36ddd4  (thumb)
 
 void FUN_0c36ddd4(void)
 
@@ -20,7 +20,7 @@ void FUN_0c36ddd4(void)
     uVar2 = uVar2 + 1;
     *(uint *)(*(int *)(unaff_r4 + 0x18) + iVar3) = unaff_r5;
   }
-  func_0x0c070790();
+  FUN_0c070790();
   *(undefined4 *)(unaff_r4 + 0x18) = 0;
   *(undefined1 *)(unaff_r4 + 4) = 0;
   return;

@@ -12,7 +12,7 @@ void _onInit(int param_1,undefined4 param_2,int param_3)
       }
     }
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

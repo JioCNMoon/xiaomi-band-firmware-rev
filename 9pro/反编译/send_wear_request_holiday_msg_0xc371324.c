@@ -1,5 +1,7 @@
 // send_wear_request_holiday_msg @ 0xc371324  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 undefined4 send_wear_request_holiday_msg(undefined4 param_1,undefined4 param_2,int param_3)
 
 {
@@ -20,7 +22,7 @@ undefined4 send_wear_request_holiday_msg(undefined4 param_1,undefined4 param_2,i
     if (((*(int *)(param_3 + 0x10) != 0) && (iVar1 = func_0x0c434c78(), iVar1 != 0)) &&
        (iVar1 = func_0x0c434c78(*(undefined4 *)(*(int *)(unaff_r5 + unaff_r8) + 0x10)), iVar1 != 0))
     {
-      iVar1 = func_0x0c3643b4(*(undefined4 *)(*(int *)(unaff_r5 + unaff_r8) + 0x10),0);
+      iVar1 = FUN_0c3643b4(*(undefined4 *)(*(int *)(unaff_r5 + unaff_r8) + 0x10),0);
       *(int *)(*(int *)(unaff_r5 + unaff_r8) + 8) = iVar1;
       if (((iVar1 != 0x271c) && (iVar1 != 0x2763)) &&
          (*(char *)(*(int *)(unaff_r5 + unaff_r8) + 4) != '\0')) {
@@ -32,16 +34,17 @@ undefined4 send_wear_request_holiday_msg(undefined4 param_1,undefined4 param_2,i
         unaff_r9 = unaff_r9 + 1;
         iVar1 = *(int *)(unaff_r4 + 0x54);
         if (*(uint *)(iVar1 + 0xc) <= unaff_r9) {
-          func_0x0c0781a8(unaff_r7 + 0xc,0x2c75d42c,6);
+          FUN_0c0781a8(unaff_r7 + 0xc,0x2c75d42c,6);
           iVar1 = FUN_0c36de42(iVar1,unaff_r7 + 0xc);
-          func_0x0c0761d8(unaff_r7 + 0xc);
+          FUN_0c0761d8(unaff_r7 + 0xc);
           if (((iVar1 != 0) && (*(char *)(iVar1 + 4) == '\x03')) &&
-             ((func_0x0c35e5e0(2,0x2c73fc79,0x2c73e95a,0x377), *(char *)(iVar1 + 0x18) != '\0' &&
-              (*(int **)(unaff_r4 + 0x54) != (int *)0x0)))) {
+             ((FUN_0c35e5e0(2,0x2c73fc79,_lockscreen_manager_request_basic_key_input,0x377),
+              *(char *)(iVar1 + 0x18) != '\0' && (*(int **)(unaff_r4 + 0x54) != (int *)0x0)))) {
             (**(code **)(**(int **)(unaff_r4 + 0x54) + 4))();
             *(undefined4 *)(unaff_r4 + 0x54) = 0;
           }
-          if (*(int *)(unaff_r7 + 4) == 0) goto LAB_0c37130c;
+          uVar3 = _lockscreen_manager_request_basic_key_input;
+          if (*(int *)(unaff_r7 + 4) == 0) goto LAB_0c3711e4;
           puVar5 = *(undefined4 **)(unaff_r4 + 0x10);
           goto LAB_0c3712ba;
         }
@@ -59,16 +62,16 @@ LAB_0c3712ba:
     else {
       uVar2 = (uint)(*(byte *)(unaff_r4 + 0x48) >> 1);
     }
-    if ((uVar2 == 6) && (iVar1 = func_0x0c4593c0(unaff_r4 + 0x48,0x2c73f547), iVar1 == 0)) {
+    if ((uVar2 == 6) && (iVar1 = FUN_0c4593c0(unaff_r4 + 0x48,0x2c73f547), iVar1 == 0)) {
       uVar3 = *(undefined4 *)(unaff_r4 + 0x54);
-      func_0x0c0781a8(unaff_r7 + 0xc,0x2c66164f,5);
+      FUN_0c0781a8(unaff_r7 + 0xc,0x2c66164f,5);
       iVar1 = FUN_0c36de42(uVar3,unaff_r7 + 0xc);
-      func_0x0c0761d8(unaff_r7 + 0xc);
+      FUN_0c0761d8(unaff_r7 + 0xc);
       if (iVar1 != 0) {
         FUN_0c370678();
       }
     }
-LAB_0c37130c:
+LAB_0c3711e4:
     FUN_0c36fad4();
     return 1;
   }
@@ -87,7 +90,7 @@ LAB_0c371434:
   iVar1 = (**(code **)(*piVar4 + 8))(piVar4);
   if (iVar1 == 0xf) {
     if (piVar4[9] != 1) {
-      iVar1 = func_0x0c375262(piVar4);
+      iVar1 = lvx_tileview_add_indicator(piVar4);
       iVar1 = *(int *)(iVar1 + 0x30);
       goto LAB_0c371434;
     }
@@ -97,7 +100,7 @@ LAB_0c371434:
   else {
     (**(code **)(*piVar4 + 0xc))(piVar4,1);
     if (piVar4[0xc] == 0) {
-      func_0x0c35e5e0(3,0x2c73fcdd,0x2c73e95a,0x39a);
+      FUN_0c35e5e0(3,0x2c73fcdd,uVar3,0x39a);
     }
     else {
       (**(code **)(**(int **)(unaff_r4 + 0x30) + 0xc))();

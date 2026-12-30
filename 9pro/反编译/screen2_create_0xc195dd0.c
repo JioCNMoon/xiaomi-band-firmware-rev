@@ -13,21 +13,21 @@ void screen2_create(undefined4 param_1,undefined4 param_2,undefined4 param_3,und
   
   uStack00000000 = param_3;
   uStack00000004 = param_4;
-  func_0x0c06b0e8(param_1,param_2,0x2c670e35,0x2c6730f8);
+  FUN_0c06b0e8(param_1,param_2,0x2c670e35,0x2c6730f8);
   if (*(int *)(unaff_r4 + 0x1c) != 0) {
-    func_0x0c06b0e8(6,0x2c673bc8,0x2c670e35,0x2c6730f8);
-    update_pressure2();
+    FUN_0c06b0e8(6,0x2c673bc8,0x2c670e35,0x2c6730f8);
+    FUN_0c195ce0();
   }
-  uVar1 = on_pause();
+  uVar1 = FUN_0c193674();
   *(undefined4 *)(unaff_r4 + 0x1c) = uVar1;
-  uStack00000000 = func_0x0c441070(0x2c673004);
+  uStack00000000 = get_audbits_by_samplebits(0x2c673004);
   uStack00000004 = *(undefined4 *)(unaff_r4 + 0x20);
   *(uint *)(unaff_r4 + 0x24) = uStack00000000;
-  func_0x0c06b0e8(7,0x2c673bdf,0x2c670e35,0x2c6730f8);
+  FUN_0c06b0e8(7,0x2c673bdf,0x2c670e35,0x2c6730f8);
   if (*(char *)(unaff_r4 + 0x54) == '\0') {
     *(undefined1 *)(unaff_r4 + 0x54) = 1;
   }
-  reminder_start(*(undefined4 *)(unaff_r4 + 0x1c));
+  FUN_0c194b24(*(undefined4 *)(unaff_r4 + 0x1c));
   iVar2 = (**(code **)(**(int **)(unaff_r4 + 0x1c) + 8))();
   if (iVar2 != 0) {
     uStack00000000 = 0;
@@ -44,7 +44,7 @@ void screen2_create(undefined4 param_1,undefined4 param_2,undefined4 param_3,und
     }
   }
   uStack00000000 = (uint)*(byte *)(unaff_r5 + 0x38);
-  func_0x0c06b0e8(6,0x2c673c03,0x2c670e35,0x2c6730f8);
+  FUN_0c06b0e8(6,0x2c673c03,0x2c670e35,0x2c6730f8);
   if (*(char *)(unaff_r5 + 0x38) != '\0') {
     cmp_string();
   }

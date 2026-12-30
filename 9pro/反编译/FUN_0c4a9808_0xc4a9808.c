@@ -1,4 +1,4 @@
-//  @ 0xc4a9808  (thumb)
+// FUN_0c4a9808 @ 0xc4a9808  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c4a938e) */
 
@@ -19,7 +19,7 @@ undefined4 FUN_0c4a9808(undefined4 param_1)
   }
   bRam200e9e28 = bVar2;
   if (bVar2 == 0) {
-    func_0x0c4ab484();
+    FUN_0c4ab484();
     uStack_c = extraout_r1;
     func_0x0c434750(0x1115,(int)&uStack_c + 2);
     uStack_c = uStack_c & 0xfdffffff;
@@ -28,9 +28,9 @@ undefined4 FUN_0c4a9808(undefined4 param_1)
   }
   FUN_0c4a9378(3);
   if (cRam200e9e4e != '\0') {
-    func_0x0c4980c4(1);
+    FUN_0c4980c4(1);
     uRam403000bc = uRam403000bc & 0xfffffff7;
-    func_0x0c4aa0d8();
+    FUN_0c4aa0d8();
   }
   return 0;
 }

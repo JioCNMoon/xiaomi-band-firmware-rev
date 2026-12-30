@@ -1,4 +1,4 @@
-//  @ 0xc3de894  (thumb)
+// FUN_0c3de894 @ 0xc3de894  (thumb)
 
 int FUN_0c3de894(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,18 +11,18 @@ int FUN_0c3de894(undefined4 param_1,int param_2,undefined4 param_3,undefined4 pa
   undefined4 uVar6;
   
   if (param_2 == 0) {
-    func_0x0c06b0e8(3,0x2c752390,0x2c69dc67,0x2c758030);
+    FUN_0c06b0e8(3,0x2c752390,0x2c69dc67,0x2c758030);
     iVar5 = 0;
   }
   else {
     iVar4 = FUN_0c3de648(param_2,param_3,param_4,param_4,param_4);
     if (iVar4 == 0) {
-      func_0x0c06b0e8(3,0x2c752c9b,0x2c69dc67,0x2c758030);
+      FUN_0c06b0e8(3,0x2c752c9b,0x2c69dc67,0x2c758030);
       iVar5 = 0;
     }
     else {
-      iVar5 = func_0x0c1bef90(0x2c759314,param_1);
-      func_0x0c1be908();
+      iVar5 = FUN_0c1bef90(0x2c759314,param_1);
+      pag_main_anim_state_changed_cb();
       *(undefined4 *)(iVar5 + 0x4c) = param_3;
       *(undefined4 *)(iVar5 + 0x50) = param_4;
       *(int *)(iVar5 + 0x5c) = iVar4;
@@ -37,7 +37,7 @@ int FUN_0c3de894(undefined4 param_1,int param_2,undefined4 param_3,undefined4 pa
       *(uint *)(iVar5 + 0x3c) =
            bVar1 & 0x1f | (uVar2 & 0x7ff) << 10 | (uint)uVar3 << 0x15 |
            *(uint *)(iVar5 + 0x3c) & 0x300;
-      func_0x0c1e17d8(iVar5,iVar5 + 0x3c);
+      ingore_call_or_msg(iVar5,iVar5 + 0x3c);
     }
   }
   return iVar5;

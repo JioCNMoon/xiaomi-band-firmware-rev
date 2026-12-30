@@ -1,4 +1,4 @@
-//  @ 0xc10b38c  (thumb)
+// FUN_0c10b38c @ 0xc10b38c  (thumb)
 
 undefined4
 FUN_0c10b38c(undefined4 param_1,undefined4 param_2,undefined4 param_3,char *param_4,
@@ -21,7 +21,7 @@ FUN_0c10b38c(undefined4 param_1,undefined4 param_2,undefined4 param_3,char *para
   undefined4 uStack_22c;
   undefined1 auStack_228 [516];
   
-  if ((*param_4 != '\0') && (iVar1 = func_0x0c0667a4(param_2), iVar1 != 0)) {
+  if ((*param_4 != '\0') && (iVar1 = FUN_0c0667a4(param_2), iVar1 != 0)) {
     param_2 = FUN_0c100bf6(param_1,param_2,param_4,param_5);
   }
   pcStack_448 = acStack_438;
@@ -55,14 +55,14 @@ FUN_0c10b38c(undefined4 param_1,undefined4 param_2,undefined4 param_3,char *para
       pcVar5 = pcVar3 + 1;
       *pcVar3 = ';';
     }
-    pcVar3 = (char *)func_0x0c0667a4(pcVar5,0x3b);
+    pcVar3 = (char *)FUN_0c0667a4(pcVar5,0x3b);
     if (pcVar3 == (char *)0x0) {
       pcVar3 = pcVar4;
     }
     *pcVar3 = '\0';
-    iVar1 = func_0x0c064ea8(pcVar5,0x2c65c306);
+    iVar1 = FUN_0c064ea8(pcVar5,0x2c65c306);
   } while (iVar1 == 0);
-  func_0x0c06a1e0();
+  FUN_0c06a1e0();
   uVar2 = update_bar_color(param_1,pcVar5);
   return uVar2;
 }

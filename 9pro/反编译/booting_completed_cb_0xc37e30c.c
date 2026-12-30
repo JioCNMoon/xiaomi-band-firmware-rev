@@ -3,7 +3,7 @@
 void booting_completed_cb(void)
 
 {
-  func_0x0c3853d0();
+  FUN_0c3853d0();
   return;
 }
 

@@ -17,7 +17,7 @@ uint tGzRYzO50fKEx3sH(int *param_1,undefined1 *param_2,uint param_3,undefined4 p
   uVar2 = 0x1da;
   while( true ) {
     uVar1 = 0;
-    func_0x0c064b8a(0x2c5dad00,uVar2,0,iVar4,param_4);
+    FUN_0c064b8a(0x2c5dad00,uVar2,0,iVar4,param_4);
 LAB_0c048d6a:
     if (uVar1 == 0) {
       return param_3;
@@ -26,14 +26,14 @@ LAB_0c048d6a:
     if (iRam200afb14 == 0) break;
     uVar2 = 0x1f1;
   }
-  uVar1 = func_0x0c069dfc(iVar6);
+  uVar1 = ftp_entry_path(iVar6);
   if (-1 < (int)uVar1) {
     uVar1 = 0;
     uVar5 = uVar1;
     do {
       while( true ) {
         if (*(char *)(iVar6 + 0x33) == '\0') {
-          func_0x0c069e8c(iVar6);
+          FUN_0c069e8c(iVar6);
           if (uVar1 != 0) {
             return uVar1;
           }
@@ -45,7 +45,7 @@ LAB_0c048d6a:
         }
         if (*(ushort *)(iVar6 + 0x2a) != uVar3) break;
         if ((int)uVar5 < (int)uVar1) {
-          func_0x0c2fa58c(iVar6 + 0x3c,4,1);
+          FUN_0c2fa58c(iVar6 + 0x3c,4,1);
           while (*(short *)(iVar6 + 0x10) < 1) {
             FUN_0c03caf8(iVar6 + 0x10);
           }
@@ -54,12 +54,12 @@ LAB_0c048d6a:
           if (uVar1 == 0) {
             uVar1 = 0xfffffff5;
           }
-          func_0x0c069e8c(iVar6);
+          FUN_0c069e8c(iVar6);
           return uVar1;
         }
-        func_0x0c069e8c(iVar6);
+        FUN_0c069e8c(iVar6);
         uVar3 = FUN_0c03c074(iVar6 + 0x1c);
-        if (((int)uVar3 < 0) || (uVar3 = func_0x0c069dfc(iVar6), uVar5 = uVar1, (int)uVar3 < 0)) {
+        if (((int)uVar3 < 0) || (uVar3 = ftp_entry_path(iVar6), uVar5 = uVar1, (int)uVar3 < 0)) {
           if (uVar1 == 0) {
             return uVar3;
           }
@@ -71,14 +71,14 @@ LAB_0c048d6a:
       *(short *)(iVar6 + 0x28) = (short)uVar3;
       param_2 = param_2 + 1;
     } while (uVar1 < param_3);
-    uVar1 = dots_sample(iVar6);
+    uVar1 = FUN_0c042c2a(iVar6);
     if (*(ushort *)(iVar6 + 0x2e) < uVar1) {
-      func_0x0c2fa58c(iVar6 + 0x3c,4,1);
+      FUN_0c2fa58c(iVar6 + 0x3c,4,1);
     }
     while (*(short *)(iVar6 + 0x10) < 1) {
       FUN_0c03caf8(iVar6 + 0x10);
     }
-    func_0x0c069e8c(iVar6);
+    FUN_0c069e8c(iVar6);
     uVar1 = param_3;
   }
   return uVar1;

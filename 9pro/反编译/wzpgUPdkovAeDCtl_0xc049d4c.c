@@ -37,15 +37,15 @@ void wzpgUPdkovAeDCtl(uint param_1)
   }
   else {
     if (*(code **)(*piRam200b0e70 + 0xc) == (code *)0x0) {
-      func_0x0c47de10(piRam200b0e70,&uStack_40);
+      FUN_0c47de10(piRam200b0e70,&uStack_40);
     }
     else {
       (**(code **)(*piRam200b0e70 + 0xc))();
     }
     iVar1 = 1000000;
-    uStack_20 = func_0x0c486a24(param_1,0,1000000,0);
+    uStack_20 = FUN_0c486a24(param_1,0,1000000,0);
     iStack_18 = iVar1 * 1000;
-    func_0x0c064914(&uStack_40,&uStack_20,&uStack_30);
+    FUN_0c064914(&uStack_40,&uStack_20,&uStack_30);
     while (((int)((iStack_3c - iStack_2c) - (uint)(uStack_40 < uStack_30)) < 0 !=
             (SBORROW4(iStack_3c,iStack_2c) !=
             SBORROW4(iStack_3c - iStack_2c,(uint)(uStack_40 < uStack_30))) ||
@@ -54,7 +54,7 @@ void wzpgUPdkovAeDCtl(uint param_1)
              SBORROW4(iStack_2c - iStack_3c,(uint)(uStack_30 < uStack_40))) &&
             (iStack_38 < iStack_28))))) {
       if (*(code **)(*piRam200b0e70 + 0xc) == (code *)0x0) {
-        func_0x0c47de10(piRam200b0e70,&uStack_40);
+        FUN_0c47de10(piRam200b0e70,&uStack_40);
       }
       else {
         (**(code **)(*piRam200b0e70 + 0xc))();

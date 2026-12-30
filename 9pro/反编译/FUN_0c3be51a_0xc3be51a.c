@@ -1,4 +1,4 @@
-//  @ 0xc3be51a  (thumb)
+// FUN_0c3be51a @ 0xc3be51a  (thumb)
 
 void FUN_0c3be51a(int param_1,uint param_2)
 
@@ -13,14 +13,14 @@ void FUN_0c3be51a(int param_1,uint param_2)
     if (uVar2 - 3 < 3) {
       for (puVar4 = *(undefined4 **)(param_1 + 0x2c); puVar4 != (undefined4 *)0x0;
           puVar4 = *(undefined4 **)((int)puVar4 + *(int *)(param_1 + 0x24))) {
-        func_0x0c1d8498(*puVar4);
+        FUN_0c1d8498(*puVar4);
         *puVar4 = 0;
       }
     }
     if ((int)((0x28U >> (param_2 & 0xff)) << 0x1f) < 0) {
       for (piVar3 = *(int **)(param_1 + 0x2c); piVar3 != (int *)0x0;
           piVar3 = *(int **)((int)piVar3 + *(int *)(param_1 + 0x24))) {
-        iVar1 = func_0x0c1d78e8((uint)*(ushort *)(param_1 + 0x82) << 2);
+        iVar1 = FUN_0c1d78e8((uint)*(ushort *)(param_1 + 0x82) << 2);
         *piVar3 = iVar1;
         if (iVar1 == 0) {
           return;

@@ -1,4 +1,4 @@
-// alipay_nfc_tap_pay_offscreen @ 0xc333810  (FUN_0c3a2658)
+// alipay_nfc_tap_pay_offscreen @ 0xc333810  (thumb)
 
 void alipay_nfc_tap_pay_offscreen(void)
 

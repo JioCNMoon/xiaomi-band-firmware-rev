@@ -1,4 +1,4 @@
-//  @ 0xc1c48f0  (thumb)
+// FUN_0c1c48f0 @ 0xc1c48f0  (thumb)
 
 void FUN_0c1c48f0(int param_1,int param_2)
 
@@ -15,14 +15,14 @@ void FUN_0c1c48f0(int param_1,int param_2)
   
   puVar5 = *(undefined4 **)(param_1 + 0xc);
   FUN_0c1ba580(auStack_38,param_2 + 0x14);
-  uVar1 = func_0x0c474806(*(undefined4 *)(param_2 + 8));
-  func_0x0c1d79fc(auStack_38,uVar1,uVar1);
-  iVar2 = func_0x0c1d7a44(auStack_30,puVar5,auStack_38);
+  uVar1 = FUN_0c474806(*(undefined4 *)(param_2 + 8));
+  FUN_0c1d79fc(auStack_38,uVar1,uVar1);
+  iVar2 = FUN_0c1d7a44(auStack_30,puVar5,auStack_38);
   if (iVar2 == 0) {
     uVar3 = *(uint *)(param_2 + 0x1c) & 0x80000;
     if (uVar3 != 0) goto LAB_0c1c493a;
 LAB_0c1c499a:
-    iVar2 = func_0x0c1d7a44(&uStack_40,puVar5,param_2 + 0x14);
+    iVar2 = FUN_0c1d7a44(&uStack_40,puVar5,param_2 + 0x14);
     if (iVar2 == 0) goto LAB_0c1c49a8;
   }
   else {

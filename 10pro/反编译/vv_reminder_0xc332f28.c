@@ -1,4 +1,4 @@
-// vv_reminder @ 0xc332f28  (FUN_0c3a2658)
+// vv_reminder @ 0xc332f28  (thumb)
 
 uint vv_reminder(uint *param_1,uint param_2)
 
@@ -12,7 +12,7 @@ uint vv_reminder(uint *param_1,uint param_2)
   uint *puVar3;
   
   if ((param_1 == (uint *)0x0) || (param_2 == 0)) {
-    func_0x0c130d20(3,0x2cb6286c,0x2cb62860);
+    FUN_0c130d20(3,0x2cb6286c,0x2cb62860);
     return 0;
   }
   uVar7 = param_2 >> 1;

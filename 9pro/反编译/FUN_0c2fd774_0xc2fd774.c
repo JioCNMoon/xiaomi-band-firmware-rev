@@ -1,4 +1,4 @@
-//  @ 0xc2fd774  (thumb)
+// FUN_0c2fd774 @ 0xc2fd774  (thumb)
 
 int FUN_0c2fd774(int param_1,short *param_2,uint param_3)
 
@@ -34,12 +34,12 @@ int FUN_0c2fd774(int param_1,short *param_2,uint param_3)
         param_2 = param_2 + 1;
         uVar11 = 1;
       }
-      func_0x0c46a920();
+      FUN_0c46a920();
       piVar10 = (int *)iRam200d3064;
       do {
         if (piVar10 == (int *)0x0) {
           FUN_0c2f76e4();
-          iVar9 = func_0x0c2ffc1c(param_2,auStack_88,1);
+          iVar9 = FUN_0c2ffc1c(param_2,auStack_88,1);
           if (iVar9 < 0) {
             return iVar9;
           }
@@ -54,10 +54,10 @@ int FUN_0c2fd774(int param_1,short *param_2,uint param_3)
           }
           if (((*(char *)((int)piVar10 + 0x23) == '\x02') && (uVar8 == uVar11)) &&
              ((*(char *)((int)piVar10 + 0x21) == '\x01' &&
-              (iVar2 = func_0x0c066608(piVar10 + 0x16,param_2,0x6b), iVar2 == 0)))) {
+              (iVar2 = FUN_0c066608(piVar10 + 0x16,param_2,0x6b), iVar2 == 0)))) {
             *(char *)(iVar9 + 0x22) = (char)uVar11;
             *(undefined1 *)(iVar9 + 0x21) = *(undefined1 *)((int)piVar10 + 0x21);
-            func_0x0c0669c8(iVar9 + 0x58,param_2,0x6c);
+            FUN_0c0669c8(iVar9 + 0x58,param_2,0x6c);
             *(undefined1 *)(iVar9 + 0x23) = 1;
             iVar2 = iRam200d306c + 1;
             if (iVar2 < 0) {
@@ -92,7 +92,7 @@ int FUN_0c2fd774(int param_1,short *param_2,uint param_3)
   }
   return -9;
 LAB_0c2fd8b6:
-  func_0x0c064b8a(0x2c6f08ca,uVar4,uVar6);
+  FUN_0c064b8a(0x2c6f08ca,uVar4,uVar6);
 LAB_0c2fd8bc:
   *(undefined4 *)(iVar9 + 0x15c) = 0xfffffff0;
   *(undefined4 *)(iVar9 + 0x160) = 0;
@@ -109,14 +109,14 @@ LAB_0c2fd8bc:
   *(int *)((int)piVar10 + 0x164) = iVar2;
   FUN_0c2fa58c((int)piVar10 + 0xf4,2,1);
   if (*(short *)((int)piVar10 + 0xd8) < 1) {
-    func_0x0c03caf8((int)piVar10 + 0xd8);
+    FUN_0c03caf8((int)piVar10 + 0xd8);
   }
   if (uVar11 != 0) {
 LAB_0c2fd92c:
     iVar3 = FUN_0c2fce0e(iVar9,param_2);
     if (iVar3 < 0) goto LAB_0c2fd938;
     if (*(int *)(iVar9 + 0x38) == 0) goto code_r0x0c2fd956;
-    func_0x0c03caf8(iVar9 + 0xe4);
+    FUN_0c03caf8(iVar9 + 0xe4);
     if (uVar11 == 0) {
       uVar7 = 5;
 LAB_0c2fd96a:

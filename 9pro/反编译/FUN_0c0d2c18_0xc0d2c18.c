@@ -1,4 +1,4 @@
-//  @ 0xc0d2c18  (thumb)
+// FUN_0c0d2c18 @ 0xc0d2c18  (thumb)
 
 undefined4 FUN_0c0d2c18(void)
 
@@ -7,7 +7,7 @@ undefined4 FUN_0c0d2c18(void)
   undefined1 uStack_48;
   undefined1 auStack_47 [63];
   
-  iVar1 = func_0x0c0bc8b4(&uStack_48);
+  iVar1 = FUN_0c0bc8b4(&uStack_48);
   if (iVar1 == 0) {
     FUN_0c0d2228(0x2c63b1bc);
   }

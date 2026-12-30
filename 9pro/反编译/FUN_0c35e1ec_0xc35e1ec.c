@@ -1,4 +1,4 @@
-//  @ 0xc35e1ec  (thumb)
+// FUN_0c35e1ec @ 0xc35e1ec  (thumb)
 
 uint FUN_0c35e1ec(undefined4 *param_1,undefined4 *param_2)
 
@@ -35,7 +35,7 @@ LAB_0c35e22e:
   case 3:
     unaff_r8 = param_2 + 1;
     FUN_0c35d8f8(param_2,3);
-    puVar4 = (undefined4 *)func_0x0c433630(unaff_r8);
+    puVar4 = (undefined4 *)FUN_0c433630(unaff_r8);
     if (puVar4 != (undefined4 *)0x0) {
       *puVar4 = 0;
       *(undefined1 *)(puVar4 + 1) = 0;
@@ -51,7 +51,7 @@ LAB_0c35e22e:
       else {
         iVar2 = animPathCubicBezier(unaff_r8);
         if (*(char *)(iVar2 + 4) == '\0') {
-          piVar3 = (int *)func_0x0c433686(unaff_r8);
+          piVar3 = (int *)FUN_0c433686(unaff_r8);
           if (*piVar3 != 0) {
             FUN_0c35d39c(*param_2,10);
             FUN_0c35b802(param_2);
@@ -65,7 +65,7 @@ LAB_0c35e286:
       uVar6 = 0;
       uVar1 = 0x2c70bef0;
       while( true ) {
-        func_0x0c064b8a(uVar1,uVar5,uVar6);
+        FUN_0c064b8a(uVar1,uVar5,uVar6);
 LAB_0c35e28c:
         uVar6 = *(ushort *)(unaff_r6 + 0xe) & 0x400;
         if ((*(ushort *)(unaff_r6 + 0xe) & 0x400) != 0) break;
@@ -85,7 +85,7 @@ LAB_0c35e298:
   case 4:
     unaff_r8 = param_2 + 1;
     FUN_0c35d8f8(param_2,4);
-    puVar4 = (undefined4 *)func_0x0c433630(unaff_r8);
+    puVar4 = (undefined4 *)FUN_0c433630(unaff_r8);
     if (puVar4 != (undefined4 *)0x0) {
       *puVar4 = 0;
       *(undefined1 *)(puVar4 + 1) = 1;
@@ -107,7 +107,7 @@ LAB_0c35e298:
       param_1 = (undefined4 *)0x0;
       goto LAB_0c35e286;
     }
-    piVar3 = (int *)func_0x0c433686(unaff_r8);
+    piVar3 = (int *)FUN_0c433686(unaff_r8);
     if ((*piVar3 != 0) && (-1 < (int)((uint)*(byte *)(param_2 + 10) << 0x1f))) {
       FUN_0c35d39c(*param_2,10);
       FUN_0c35b802(param_2);

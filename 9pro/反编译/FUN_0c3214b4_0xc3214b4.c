@@ -1,4 +1,4 @@
-//  @ 0xc3214b4  (thumb)
+// FUN_0c3214b4 @ 0xc3214b4  (thumb)
 
 void FUN_0c3214b4(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -9,12 +9,12 @@ void FUN_0c3214b4(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
   do {
     if (puVar1 == (uint *)0x0) {
 LAB_0c3214fa:
-      func_0x0c070790(param_4);
+      FUN_0c070790(param_4);
       return;
     }
     if ((*puVar1 & 0xff00) == 0xb00) {
       if ((uint)(param_3 << 8) >> 0x18 == 2) {
-        func_0x0c46a2d0(1);
+        FUN_0c46a2d0(1);
         FUN_0c321474(puVar1);
       }
       else if (*(short *)(param_4 + 2) == 2) {

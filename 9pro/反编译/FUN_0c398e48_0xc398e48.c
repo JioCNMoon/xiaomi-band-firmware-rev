@@ -1,4 +1,4 @@
-//  @ 0xc398e48  (thumb)
+// FUN_0c398e48 @ 0xc398e48  (thumb)
 
 void FUN_0c398e48(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -12,7 +12,7 @@ void FUN_0c398e48(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   ppuStack_1c = &puStack_24;
   uStack_20 = param_3;
   uStack_4 = param_4;
-  func_0x0c06b0e8(*(undefined4 *)(param_1 * 4 + 0x2c7461e4),0x2c744a49,param_2,&uStack_20);
+  FUN_0c06b0e8(*(undefined4 *)(param_1 * 4 + 0x2c7461e4),0x2c744a49,param_2,&uStack_20);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc3d3094  (thumb)
+// FUN_0c3d3094 @ 0xc3d3094  (thumb)
 
 void FUN_0c3d3094(int param_1)
 
@@ -12,13 +12,13 @@ void FUN_0c3d3094(int param_1)
   }
   else {
     if (*(undefined4 **)(param_1 + 0x4c) != (undefined4 *)0x0) {
-      func_0x0c1c090c(**(undefined4 **)(param_1 + 0x4c),&UNK_0c4516f5,0);
+      disconnect_devs_cb(**(undefined4 **)(param_1 + 0x4c),&UNK_0c4516f5,0);
       return;
     }
     uVar2 = 0x2c75456e;
     uVar1 = 0x2c751ab3;
   }
-  func_0x0c06b0e8(3,uVar1,0x2c69dc67,uVar2);
+  FUN_0c06b0e8(3,uVar1,0x2c69dc67,uVar2);
   return;
 }
 

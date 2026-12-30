@@ -1,4 +1,4 @@
-//  @ 0xc2172d0  (thumb)
+// FUN_0c2172d0 @ 0xc2172d0  (thumb)
 
 void FUN_0c2172d0(void)
 
@@ -8,8 +8,8 @@ void FUN_0c2172d0(void)
   
   if (-1 < *(int *)(in_r3 + 0x1c) << 0x1f) {
     if (*(int *)(iRam200caeb8 + 0x1c) << 0x1f < 0) {
-      func_0x0c1bbaba(iRam200caeb8,1);
-      func_0x0c1bba44(*unaff_r4,1);
+      FUN_0c1bbaba(iRam200caeb8,1);
+      FUN_0c1bba44(*unaff_r4,1);
     }
   }
   return;

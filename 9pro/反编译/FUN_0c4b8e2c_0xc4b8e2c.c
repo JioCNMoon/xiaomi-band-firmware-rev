@@ -1,4 +1,4 @@
-//  @ 0xc4b8e2c  (thumb)
+// FUN_0c4b8e2c @ 0xc4b8e2c  (thumb)
 
 int FUN_0c4b8e2c(undefined4 param_1,undefined4 param_2)
 
@@ -34,57 +34,57 @@ int FUN_0c4b8e2c(undefined4 param_1,undefined4 param_2)
     *piRam200ec1f8 = *piRam200ec1f8 + 1;
     func_0x0c4349c0(auStack_48,0,0x18);
     uStack_40 = FUN_0c4b78bc(piVar2[3] * 0x24);
-    iVar3 = func_0x0c4b9520(param_1,*piRam200ec1f8,piVar14,auStack_48);
+    iVar3 = FUN_0c4b9520(param_1,*piRam200ec1f8,piVar14,auStack_48);
     if (iVar3 == 0) {
-      iVar3 = func_0x0c4b9608(auStack_48,piVar14,piRam200ec1f8 + 0x1b);
-      func_0x0c4b796c(uStack_40);
+      iVar3 = FUN_0c4b9608(auStack_48,piVar14,piRam200ec1f8 + 0x1b);
+      FUN_0c4b796c(uStack_40);
       piVar4 = piRam200ec1f8;
       if (iVar3 == 0) {
         piVar10 = piRam200ec1f8 + 0x21;
         piRam200ec1f8[1] = piRam200ec1f8[1] + 1;
-        iStack_54 = func_0x0c4b9b8c(piVar4 + 0x1b,piVar14,piVar10);
+        iStack_54 = FUN_0c4b9b8c(piVar4 + 0x1b,piVar14,piVar10);
         if (iStack_54 != 0) {
           return iStack_54;
         }
         puVar1 = (uint *)(piRam200ec1f8 + 1);
         piVar4 = piRam200ec1f8 + 0x21;
         piRam200ec1f8[2] = *puVar1 / 0x19;
-        func_0x0c4b9d4e(piVar4,*puVar1 / 0x19,piVar14);
+        FUN_0c4b9d4e(piVar4,*puVar1 / 0x19,piVar14);
         iStack_50 = iStack_54;
         iStack_4c = iStack_54;
         iStack_4c = FUN_0c4b78bc(piVar2[3] * 0x2c);
-        func_0x0c4ba514(piVar14,piRam200ec1f8 + 0x21,piRam200ec1f8[2],&iStack_54);
-        func_0x0c4ba570(piVar14,piRam200ec1f8 + 0x21,piRam200ec1f8[2],&iStack_54);
-        func_0x0c4ba7ba(piRam200ec1f8 + 0x2a,&iStack_54,piVar14,piRam200ec1f8 + 0x29);
+        FUN_0c4ba514(piVar14,piRam200ec1f8 + 0x21,piRam200ec1f8[2],&iStack_54);
+        retry_idle_timeout(piVar14,piRam200ec1f8 + 0x21,piRam200ec1f8[2],&iStack_54);
+        FUN_0c4ba7ba(piRam200ec1f8 + 0x2a,&iStack_54,piVar14,piRam200ec1f8 + 0x29);
         piVar4 = piRam200ec1f8 + 0x2b;
         puVar5 = (undefined4 *)FUN_0c4b78bc(piVar2[3] << 2);
         puVar6 = (undefined4 *)FUN_0c4b78bc(piVar2[3] << 2);
-        iVar3 = func_0x0c4ba8b8(piRam200ec1f8 + 0x21,piVar14,piVar4,puVar5,piRam200ec1f8 + 0x2a);
+        iVar3 = FUN_0c4ba8b8(piRam200ec1f8 + 0x21,piVar14,piVar4,puVar5,piRam200ec1f8 + 0x2a);
         puVar11 = puVar6;
         puVar13 = puVar5;
         for (uVar12 = 0; uVar12 < (uint)piVar2[3]; uVar12 = uVar12 + 1) {
           uVar7 = *puVar13;
           puVar13 = puVar13 + 1;
-          uVar7 = func_0x0c4baecc(uVar7,piVar14);
+          uVar7 = link_update_speed(uVar7,piVar14);
           *puVar11 = uVar7;
           puVar11 = puVar11 + 1;
         }
-        func_0x0c4ba9bc(piVar14,puVar6,puVar5);
+        FUN_0c4ba9bc(piVar14,puVar6,puVar5);
         uVar12 = 0;
         do {
           if ((uint)piVar2[3] <= uVar12) {
-            func_0x0c4baa8c(piVar14,&iStack_54,puVar6,piRam200ec1f8 + 0x29);
+            FUN_0c4baa8c(piVar14,&iStack_54,puVar6,piRam200ec1f8 + 0x29);
             uVar7 = FUN_0c4b78bc(piVar2[3] << 2);
             uVar8 = FUN_0c4b78bc(piVar2[3]);
-            func_0x0c4babe4(piVar14,piRam200ec1f8 + 0x29,piRam200ec1f8[2],uVar7,uVar8);
-            func_0x0c4bb4c0(piRam200ec1f8 + 0x21,piVar14,piRam200ec1f8 + 0x33);
+            FUN_0c4babe4(piVar14,piRam200ec1f8 + 0x29,piRam200ec1f8[2],uVar7,uVar8);
+            miwear_ble_fast_conn_req_by_hdl(piRam200ec1f8 + 0x21,piVar14,piRam200ec1f8 + 0x33);
             FUN_0c4b8c84(piVar14,puVar5,uVar7,uVar8,iStack_4c,piRam200ec1f8 + 0x33,
                          piRam200ec1f8 + 0x29,param_2);
-            func_0x0c4b796c(iStack_4c);
-            func_0x0c4b796c(puVar5);
-            func_0x0c4b796c(puVar6);
-            func_0x0c4b796c(uVar7);
-            func_0x0c4b796c(uVar8);
+            FUN_0c4b796c(iStack_4c);
+            FUN_0c4b796c(puVar5);
+            FUN_0c4b796c(puVar6);
+            FUN_0c4b796c(uVar7);
+            FUN_0c4b796c(uVar8);
             return iVar3;
           }
           if (piVar2[0x11] == 1) {
@@ -93,11 +93,11 @@ int FUN_0c4b8e2c(undefined4 param_1,undefined4 param_2)
             pfVar15 = (float *)(puVar6 + uVar12);
             if (fVar16 < (float)(uint)piVar2[0x12] ==
                 (NAN(fVar16) || NAN((float)(uint)piVar2[0x12]))) {
-              fVar16 = (float)func_0x0c4baecc(puVar5[uVar12],piVar14);
+              fVar16 = (float)link_update_speed(puVar5[uVar12],piVar14);
               *pfVar15 = fVar16;
             }
             else {
-              fVar16 = (float)func_0x0c4baecc(puVar5[uVar12],piVar14);
+              fVar16 = (float)link_update_speed(puVar5[uVar12],piVar14);
               *pfVar15 = fVar16;
               if ((fVar16 != 90.0 && fVar16 < 90.0 == NAN(fVar16)) && (fVar16 <= 96.0)) {
                 *pfVar15 = fVar16 + 1.0;

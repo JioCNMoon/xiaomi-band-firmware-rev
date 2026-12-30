@@ -1,4 +1,4 @@
-//  @ 0xc27ade4  (thumb)
+// FUN_0c27ade4 @ 0xc27ade4  (thumb)
 
 void FUN_0c27ade4(void)
 
@@ -10,7 +10,7 @@ void FUN_0c27ade4(void)
   int unaff_r7;
   
   *(int *)(unaff_r7 + 0xc0) = unaff_r4;
-  iVar1 = func_0x0c0e2724(0xa00000,1);
+  iVar1 = FUN_0c0e2724(0xa00000,1);
   if (iVar1 == 0) {
     uVar2 = 0x1e;
     uVar3 = 0;
@@ -24,7 +24,7 @@ void FUN_0c27ade4(void)
     uVar3 = 1;
     uVar2 = 0x35;
   }
-  func_0x0c42e904(uVar2,0,uVar3);
+  bt_event_setupwizard_status_update(uVar2,0,uVar3);
   return;
 }
 

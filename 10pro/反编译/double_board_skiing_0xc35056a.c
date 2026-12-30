@@ -1,4 +1,4 @@
-// double_board_skiing @ 0xc35056a  (FUN_0c3a2658)
+// double_board_skiing @ 0xc35056a  (thumb)
 
 void double_board_skiing(undefined4 *param_1,int param_2)
 
@@ -27,13 +27,13 @@ void double_board_skiing(undefined4 *param_1,int param_2)
 LAB_0c3505a4:
   if (uVar4 == 0) {
     func_0x0c4c8980(auStack_c4,0,0xb4);
-    func_0x0c12a8bc(auStack_c4,0xb4,0x2cb6e558,0x2cd0b41c);
-    func_0x0c352810(auStack_c4);
+    FUN_0c12a8bc(auStack_c4,0xb4,0x2cb6e558,0x2cd0b41c);
+    electronic(auStack_c4);
     return;
   }
   func_0x0c4c8980(auStack_c4,0,0xb4);
-  func_0x0c12a8bc(auStack_c4,0xb4,0x2cb6e534,0x2cd0b41c,uVar4);
-  func_0x0c352810(auStack_c4);
+  FUN_0c12a8bc(auStack_c4,0xb4,0x2cb6e534,0x2cd0b41c,uVar4);
+  electronic(auStack_c4);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc38f26c  (thumb)
+// FUN_0c38f26c @ 0xc38f26c  (thumb)
 
 void FUN_0c38f26c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -6,7 +6,7 @@ void FUN_0c38f26c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   short sVar1;
   
   sVar1 = FUN_0c38f1c4();
-  func_0x0c1c2e8a(*(undefined4 *)(param_1 + 0x14),0x6b,(int)sVar1,0,param_4);
+  ru_RU(*(undefined4 *)(param_1 + 0x14),0x6b,(int)sVar1,0,param_4);
   return;
 }
 

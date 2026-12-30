@@ -1,4 +1,4 @@
-//  @ 0xc3e2bf0  (thumb)
+// FUN_0c3e2bf0 @ 0xc3e2bf0  (thumb)
 
 void FUN_0c3e2bf0(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -56,11 +56,11 @@ void FUN_0c3e2bf0(undefined4 param_1,undefined4 param_2,int param_3)
   }
   uStack00000008 = *(undefined4 *)(unaff_r7 + 0x48);
   iStack00000004 = *(undefined4 *)(unaff_r7 + 4);
-  iVar2 = func_0x0c068350(uRam200d2968,0x100,0x2c75779a);
+  iVar2 = FUN_0c068350(uRam200d2968,0x100,0x2c75779a);
   uVar3 = uRam200d2968;
   if (iVar2 < 1) {
     iStack00000004 = iVar2;
-    func_0x0c06b0e8(3,0x2c75740a,0x2c6eeaad,0x2c758287);
+    FUN_0c06b0e8(3,0x2c75740a,0x2c6eeaad,0x2c758287);
   }
   else {
     if (unaff_r10 == 5) {

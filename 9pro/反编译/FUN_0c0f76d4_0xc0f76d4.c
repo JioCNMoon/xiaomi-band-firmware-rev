@@ -1,4 +1,4 @@
-//  @ 0xc0f76d4  (thumb)
+// FUN_0c0f76d4 @ 0xc0f76d4  (thumb)
 
 undefined4 FUN_0c0f76d4(int param_1,int param_2,uint param_3,int *param_4)
 
@@ -15,7 +15,7 @@ undefined4 FUN_0c0f76d4(int param_1,int param_2,uint param_3,int *param_4)
   uint uVar10;
   int iVar11;
   
-  iVar1 = func_0x0c10acce(param_1,param_3 + 1,param_2);
+  iVar1 = cross_view_force_show_watchface(param_1,param_3 + 1,param_2);
   *param_4 = iVar1;
   if (iVar1 != 0) {
     return 0x2c6aebad;

@@ -1,4 +1,4 @@
-//  @ 0xc3cdd9c  (thumb)
+// FUN_0c3cdd9c @ 0xc3cdd9c  (thumb)
 
 int FUN_0c3cdd9c(undefined4 *param_1)
 
@@ -24,7 +24,7 @@ int FUN_0c3cdd9c(undefined4 *param_1)
   if (iVar1 != 0) {
     if (param_1[1] == 0) {
       if (param_1[4] == 0) {
-        func_0x0c06b0e8(3,0x2c74ef38,0x2c64c861,0x2c750de4);
+        FUN_0c06b0e8(3,0x2c74ef38,0x2c64c861,0x2c750de4);
         return iVar1;
       }
       uStack_44 = *param_1;

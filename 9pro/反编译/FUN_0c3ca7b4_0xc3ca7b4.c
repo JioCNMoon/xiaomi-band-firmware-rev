@@ -1,4 +1,4 @@
-//  @ 0xc3ca7b4  (thumb)
+// FUN_0c3ca7b4 @ 0xc3ca7b4  (thumb)
 
 int FUN_0c3ca7b4(undefined4 *param_1)
 
@@ -30,7 +30,7 @@ int FUN_0c3ca7b4(undefined4 *param_1)
   }
   if (param_1[1] == 0) {
     if (param_1[4] == 0) {
-      func_0x0c06b0e8(3,0x2c74ef38,0x2c64c861,0x2c7507ab);
+      FUN_0c06b0e8(3,0x2c74ef38,0x2c64c861,0x2c7507ab);
       bRam200adb18 = 10;
       return iVar1;
     }
@@ -57,7 +57,7 @@ int FUN_0c3ca7b4(undefined4 *param_1)
     iVar2 = param_1[1];
     uVar3 = param_1[3];
   }
-  func_0x0c41e274(iVar2,uVar3,puVar4,puVar5);
+  lcd_recover_error_pin_init(iVar2,uVar3,puVar4,puVar5);
   FUN_0c3c6a58();
   bRam200adb18 = 10;
   return iVar1;

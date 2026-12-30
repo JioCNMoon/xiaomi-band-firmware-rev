@@ -1,4 +1,4 @@
-//  @ 0xc40a486  (thumb)
+// FUN_0c40a486 @ 0xc40a486  (thumb)
 
 void FUN_0c40a486(int param_1)
 
@@ -33,8 +33,8 @@ void FUN_0c40a486(int param_1)
   func_0x0c4349c0(param_1 + 0x1560,0,10);
   func_0x0c4349c0(param_1 + 0xd90,0,2000);
   func_0x0c4349c0(param_1 + 0xd18,0,0x78);
-  func_0x0c3f43dc(*(undefined4 *)(param_1 + 0x1570));
-  func_0x0c3f43dc(*(undefined4 *)(param_1 + 0x1574));
+  FUN_0c3f43dc(*(undefined4 *)(param_1 + 0x1570));
+  FUN_0c3f43dc(*(undefined4 *)(param_1 + 0x1574));
   *(undefined1 *)(param_1 + 0x1596) = 0;
   func_0x0c4349c0(param_1 + 0x1578,0,0x1e);
   *(undefined4 *)(param_1 + 0x1598) = 0;

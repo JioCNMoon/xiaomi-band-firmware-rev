@@ -1,4 +1,4 @@
-//  @ 0xc4105b4  (thumb)
+// FUN_0c4105b4 @ 0xc4105b4  (thumb)
 
 void FUN_0c4105b4(int param_1,undefined4 *param_2)
 
@@ -8,13 +8,13 @@ void FUN_0c4105b4(int param_1,undefined4 *param_2)
   uint uVar3;
   undefined4 *puVar4;
   
-  func_0x0c18b3e0(2,0x2c7648fe,0x2c7648ed,0x49,0x2c7648fe,0x2c764903,
-                  *(undefined1 *)((int)param_2 + 5));
+  city_list_create(2,0x2c7648fe,0x2c7648ed,0x49,0x2c7648fe,0x2c764903,
+                   *(undefined1 *)((int)param_2 + 5));
   if (param_1 != 0) {
-    func_0x0c18788a(param_1,param_2,8);
+    FUN_0c18788a(param_1,param_2,8);
     uVar3 = (uint)*(byte *)((int)param_2 + 6);
-    func_0x0c18b3e0(2,0x2c7648fe,0x2c764923,0x49,0x2c7648fe,*param_2,*(undefined1 *)(param_2 + 1),
-                    *(undefined1 *)((int)param_2 + 5),uVar3);
+    city_list_create(2,0x2c7648fe,0x2c764923,0x49,0x2c7648fe,*param_2,*(undefined1 *)(param_2 + 1),
+                     *(undefined1 *)((int)param_2 + 5),uVar3);
     uRam200d7dbc = 0;
     cVar1 = *(char *)(param_1 + 4);
     cVar2 = cVar1;
@@ -22,12 +22,12 @@ void FUN_0c4105b4(int param_1,undefined4 *param_2)
       cVar2 = '\x01';
     }
     *(char *)(param_1 + 8) = cVar2;
-    func_0x0c18b3e0(3,0x2c7648fe,0x2c764947,0x57,0x2c7648fe,cVar1,1,cVar2,uVar3);
+    city_list_create(3,0x2c7648fe,0x2c764947,0x57,0x2c7648fe,cVar1,1,cVar2,uVar3);
     *(undefined4 *)(param_1 + 0xc) = 0;
     *(undefined4 *)(param_1 + 0x10) = 0;
     *(undefined2 *)(param_1 + 0x1c) = 0;
-    func_0x0c3f43dc(*(undefined4 *)(param_1 + 0x14));
-    func_0x0c3f43dc(*(undefined4 *)(param_1 + 0x18));
+    FUN_0c3f43dc(*(undefined4 *)(param_1 + 0x14));
+    FUN_0c3f43dc(*(undefined4 *)(param_1 + 0x18));
     func_0x0c4349c0(param_1 + 0xce8,0,0x1c);
     *(undefined1 *)(param_1 + 0xcb4) = 0;
     FUN_0c40b074(*(undefined4 *)(param_1 + 0xcb8));
@@ -35,7 +35,7 @@ void FUN_0c4105b4(int param_1,undefined4 *param_2)
     FUN_0c410468();
     puVar4 = *(undefined4 **)(param_1 + 0xcc0);
     if (puVar4 != (undefined4 *)0x0) {
-      func_0x0c3f43dc(*puVar4);
+      FUN_0c3f43dc(*puVar4);
       *(undefined4 *)(puVar4[1] + 8) = 0;
       *(undefined4 *)puVar4[1] = 0x3f4ccccd;
       *(undefined4 *)(puVar4[1] + 4) = 0x3f8ccccd;

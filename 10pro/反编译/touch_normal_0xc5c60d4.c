@@ -1,4 +1,4 @@
-// touch_normal @ 0xc5c60d4  (FUN_0c3a2658)
+// touch_normal @ 0xc5c60d4  (thumb)
 
 void touch_normal(int param_1,undefined4 param_2)
 

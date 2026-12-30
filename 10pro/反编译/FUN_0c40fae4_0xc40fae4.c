@@ -1,6 +1,6 @@
-// FUN_0c40fae4 @ 0xc40fae4  (FUN_0c3a2658)
+// FUN_0c40fae4 @ 0xc40fae4  (thumb)
 
-/* WARNING: FUN_0c3fd070 at (ram,0x0c40fb70) overlaps instruction at (ram,0x0c40fb6e)
+/* WARNING: Instruction at (ram,0x0c40fb70) overlaps instruction at (ram,0x0c40fb6e)
     */
 
 void FUN_0c40fae4(uint param_1,undefined4 param_2,uint param_3,undefined4 param_4)
@@ -39,7 +39,7 @@ void FUN_0c40fae4(uint param_1,undefined4 param_2,uint param_3,undefined4 param_
       *unaff_r7 = (char)uVar7;
       unaff_r7[8] = (char)uVar7;
       unaff_r7[0x44] = uVar1;
-      FUN_0c403e60((int)uVar7 >> 0x18);
+      PcCmd((int)uVar7 >> 0x18);
       return;
     }
     *(undefined1 **)((int)register0x00000054 + -0x1c) = unaff_r7;
@@ -80,8 +80,8 @@ code_r0x0c40fb16:
   unaff_r7[0xee] = 1;
   unaff_r7[0xe7] = (char)uVar4 + cVar3 * -0x3c;
   unaff_r7[0xe2] = uVar1;
-  func_0x0c9e5204(unaff_r7 + 0xc0,0);
-  func_0x0c130d20(6,0x2cb8d004,0x2cb8ce58,0x2cd1b4f4);
+  FUN_0c9e5204(unaff_r7 + 0xc0,0);
+  FUN_0c130d20(6,0x2cb8d004,0x2cb8ce58,0x2cd1b4f4);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc0ff000  (thumb)
+// FUN_0c0ff000 @ 0xc0ff000  (thumb)
 
 int FUN_0c0ff000(void)
 
@@ -12,8 +12,8 @@ int FUN_0c0ff000(void)
   byte in_CY;
   
   if (unaff_r6 + 0x200000U < in_r3 || in_r3 - (unaff_r6 + 0x200000U) < (uint)in_CY) {
-    func_0x0c48607c();
-    iVar1 = func_0x0c4865e4();
+    FUN_0c48607c();
+    iVar1 = FUN_0c4865e4();
   }
   else {
     iVar1 = FUN_0c0feca0();
@@ -25,7 +25,7 @@ int FUN_0c0ff000(void)
       }
       return 1;
     }
-    iVar1 = func_0x0c4865f8();
+    iVar1 = FUN_0c4865f8();
   }
   if (iVar1 != 0) {
     iVar1 = 1;

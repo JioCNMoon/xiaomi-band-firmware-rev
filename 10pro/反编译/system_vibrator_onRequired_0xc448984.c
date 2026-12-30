@@ -1,4 +1,4 @@
-// system_vibrator_onRequired @ 0xc448984  (FUN_0c3a2658)
+// system_vibrator_onRequired @ 0xc448984  (thumb)
 
 void system_vibrator_onRequired(void)
 
@@ -15,8 +15,8 @@ void system_vibrator_onRequired(void)
   }
   if (cRam2010ffb9 != '\0') {
     if (iRam20110034 != 0) {
-      func_0x0c9b39e0(0x2cb97ca0);
-      func_0x0c9b2acc(iRam20110034);
+      FUN_0c9b39e0(0x2cb97ca0);
+      FUN_0c9b2acc(iRam20110034);
       iRam20110034 = 0;
     }
     func_0x0c4c8980(auStack_44,0,0x2c);

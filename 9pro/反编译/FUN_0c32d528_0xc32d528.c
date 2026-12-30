@@ -1,4 +1,4 @@
-//  @ 0xc32d528  (thumb)
+// FUN_0c32d528 @ 0xc32d528  (thumb)
 
 void FUN_0c32d528(int param_1,undefined4 param_2,int param_3)
 
@@ -23,10 +23,10 @@ void FUN_0c32d528(int param_1,undefined4 param_2,int param_3)
   else {
     iVar2 = FUN_0c32ce24(param_3);
     if (((iVar2 != 0) && (*(int *)(iVar2 + 8) << 0x1d < 0)) &&
-       (puVar3 = (undefined2 *)func_0x0c46a12c(*(undefined4 *)(iVar2 + 0x18),*puVar6),
+       (puVar3 = (undefined2 *)FUN_0c46a12c(*(undefined4 *)(iVar2 + 0x18),*puVar6),
        puVar3 != (undefined2 *)0x0)) {
       uVar1 = *puVar3;
-      puVar3 = (undefined2 *)func_0x0c30e954(6);
+      puVar3 = (undefined2 *)FUN_0c30e954(6);
       *puVar3 = uVar1;
       puVar3[1] = 2;
       if (*(short *)(puVar6 + 8) != 0) {
@@ -45,13 +45,13 @@ void FUN_0c32d528(int param_1,undefined4 param_2,int param_3)
       uStack_22 = (undefined1)*(undefined4 *)(iVar4 + 4);
       uStack_21 = 0;
       iVar2 = FUN_0c32a3a4(&puStack_28,0x73);
-      func_0x0c30e976(iVar2 + 0xc,puVar3);
-      func_0x0c316b88(uRam200d513c,&UNK_0c3af0f5,&UNK_0c3af0f5,iVar2,1);
+      FUN_0c30e976(iVar2 + 0xc,puVar3);
+      pluginsInstalled(uRam200d513c,&UNK_0c3af0f5,&UNK_0c3af0f5,iVar2,1);
       *(undefined4 *)(param_3 + 0xc) = 0;
     }
   }
-  func_0x0c070790(*(undefined4 *)(param_3 + 0xc));
-  func_0x0c070790(param_3);
+  FUN_0c070790(*(undefined4 *)(param_3 + 0xc));
+  FUN_0c070790(param_3);
   return;
 }
 

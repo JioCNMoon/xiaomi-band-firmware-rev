@@ -1,4 +1,4 @@
-// dnd_rule_create_active_end_time_alarm @ 0xc4294c0  (FUN_0c3a2658)
+// dnd_rule_create_active_end_time_alarm @ 0xc4294c0  (thumb)
 
 void dnd_rule_create_active_end_time_alarm(int param_1,int param_2)
 
@@ -10,12 +10,12 @@ void dnd_rule_create_active_end_time_alarm(int param_1,int param_2)
   }
   else {
     if (param_2 != 0) {
-      func_0x0c428e58(uRam2010ed40);
+      FUN_0c428e58(uRam2010ed40);
       return;
     }
     uVar1 = 0x2ccb98a4;
   }
-  func_0x0c130d20(3,0x2cb88760,0x2cb9406c,0x2cd1dd14,uVar1);
+  FUN_0c130d20(3,0x2cb88760,0x2cb9406c,0x2cd1dd14,uVar1);
   return;
 }
 

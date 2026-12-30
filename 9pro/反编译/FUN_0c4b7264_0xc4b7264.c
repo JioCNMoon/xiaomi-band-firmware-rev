@@ -1,4 +1,4 @@
-//  @ 0xc4b7264  (thumb)
+// FUN_0c4b7264 @ 0xc4b7264  (thumb)
 
 uint FUN_0c4b7264(uint param_1,uint param_2,uint param_3,uint param_4)
 

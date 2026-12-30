@@ -36,7 +36,7 @@ LAB_0c013cf6:
     do {
       if (param_3 <= iVar11) goto LAB_0c013cf6;
       if (iVar11 < 1) {
-        iVar5 = func_0x0c01be04(*puVar10 & 0xfffffff8,uVar9);
+        iVar5 = bes_settime(*puVar10 & 0xfffffff8,uVar9);
         uVar7 = -iVar5;
         piVar6[1] = (int)uVar7 >> 3;
       }
@@ -53,7 +53,7 @@ LAB_0c013cf6:
                           1);
           piVar12 = piVar12 + 1;
         } while (iVar11 != iVar5);
-        iVar5 = func_0x0c01be04((iVar8 + ((int)*puVar10 >> 3)) * 8,uVar9);
+        iVar5 = bes_settime((iVar8 + ((int)*puVar10 >> 3)) * 8,uVar9);
         uVar7 = -iVar5;
         iVar5 = 0;
         piVar6[1] = (int)uVar7 >> 3;

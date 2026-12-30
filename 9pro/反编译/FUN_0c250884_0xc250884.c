@@ -1,4 +1,4 @@
-//  @ 0xc250884  (thumb)
+// FUN_0c250884 @ 0xc250884  (thumb)
 
 void FUN_0c250884(int param_1)
 
@@ -13,7 +13,7 @@ void FUN_0c250884(int param_1)
     uVar3 = extraout_r1 & 0xff;
     if ((uVar3 == 2) || (uVar3 == 3)) {
       uRam200ccc58 = (char)extraout_r1;
-      iVar2 = func_0x0c3b7b30();
+      iVar2 = btmsg_client_start();
       uVar1 = uRam200ccc58;
       if (0 < iVar2) {
         FUN_0c24f528();

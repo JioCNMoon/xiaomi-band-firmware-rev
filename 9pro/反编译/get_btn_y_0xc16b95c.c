@@ -36,7 +36,7 @@ longlong get_btn_y(int *param_1)
         uVar5 = (undefined4)((ulonglong)uVar9 >> 0x20);
         lVar1 = CONCAT44(uVar5,uVar2);
         if ((int)uVar9 == 0) {
-          func_0x0c475190(iVar7,uVar5,uVar2,iVar6,uVar8);
+          FUN_0c475190(iVar7,uVar5,uVar2,iVar6,uVar8);
           return lVar10;
         }
       }

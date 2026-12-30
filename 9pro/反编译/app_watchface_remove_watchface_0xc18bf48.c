@@ -26,19 +26,19 @@ void app_watchface_remove_watchface(undefined4 param_1,undefined4 param_2)
   if (in_CY && !in_ZR) {
     return;
   }
-  iVar4 = func_0x0c44100a(param_2,0);
+  iVar4 = FUN_0c44100a(param_2,0);
   *(int *)(unaff_r7 + 0xc) = iVar4;
   if (iVar4 == 0) {
-    func_0x0c06b0e8(3,0x2c6712f2,0x2c671504);
+    FUN_0c06b0e8(3,0x2c6712f2,0x2c671504);
     return;
   }
   iVar4 = unaff_r4[0x10];
   uVar3 = (undefined1)unaff_r5;
   if (iVar4 != 0) {
-    uVar5 = func_0x0c440fd6();
+    uVar5 = FUN_0c440fd6();
     if (uVar5 < 0x18) {
       *(uint *)(unaff_r7 + 4) = uVar5;
-      iVar6 = func_0x0c441034();
+      iVar6 = FUN_0c441034();
       iVar10 = *(int *)(unaff_r7 + 4);
       if (iVar6 == *(int *)(iVar4 + 8)) {
         iVar6 = 0;
@@ -66,13 +66,13 @@ void app_watchface_remove_watchface(undefined4 param_1,undefined4 param_2)
       *(uint *)(iVar4 + 0x14) = iVar9 + 1U;
       iVar4 = iVar4 + (iVar10 * 4 + (unaff_r5 >> 5)) * 4;
       *(uint *)(iVar4 + 0x28) = 1 << (unaff_r5 & 0x1f) | *(uint *)(iVar4 + 0x28);
-      func_0x0c06b0e8(7,0x2c672085,0x2c671504,unaff_r4[6]);
+      FUN_0c06b0e8(7,0x2c672085,0x2c671504,unaff_r4[6]);
       if ((unaff_r4[0xb] == 0) || (iVar6 != 0)) {
-        create_bottom_item();
+        FUN_0c18b924();
         pcVar11 = *(code **)(*unaff_r4 + 0x5c);
-        func_0x0c441034();
+        FUN_0c441034();
         (*pcVar11)();
-        func_0x0c06b0e8(6,0x2c67210d,0x2c671504,0x249);
+        FUN_0c06b0e8(6,0x2c67210d,0x2c671504,0x249);
       }
       else if (cVar2 == '\0') {
         *(undefined1 *)((int)unaff_r4 + 0xe) = 1;
@@ -83,17 +83,17 @@ void app_watchface_remove_watchface(undefined4 param_1,undefined4 param_2)
       FUN_0c187aec();
       goto LAB_0c18bfa6;
     }
-    func_0x0c06b0e8(3,0x2c672074,0x2c671504);
+    FUN_0c06b0e8(3,0x2c672074,0x2c671504);
   }
-  func_0x0c06b0e8(3,0x2c6720fd,0x2c671504,0x2c6720ea);
+  FUN_0c06b0e8(3,0x2c6720fd,0x2c671504,0x2c6720ea);
 LAB_0c18bfa6:
   piVar12 = (int *)unaff_r4[0x28];
   if (piVar12 == (int *)0x0) {
-    func_0x0c06b0e8(3,0x2c672140,0x2c671504,0xfffffffd);
+    FUN_0c06b0e8(3,0x2c672140,0x2c671504,0xfffffffd);
   }
   else {
     *(int **)(unaff_r7 + 4) = unaff_r4 + 0x1e;
-    iVar4 = func_0x0c441034();
+    iVar4 = FUN_0c441034();
     uVar8 = *(undefined4 *)(unaff_r7 + 4);
     if (iVar4 == *piVar12) {
       *(undefined4 *)(unaff_r7 + 0xc) = 0;
@@ -122,11 +122,11 @@ LAB_0c18bfa6:
     piVar12[(unaff_r5 >> 5) + 3] = 1 << (unaff_r5 & 0x1f) | piVar12[(unaff_r5 >> 5) + 3];
     if ((unaff_r4[0x23] == 0) || (*(int *)(unaff_r7 + 0xc) != 0)) {
       *(undefined4 *)(unaff_r7 + 0xc) = uVar8;
-      create_bottom_item();
+      FUN_0c18b924();
       pcVar11 = *(code **)(*unaff_r4 + 0x5c);
-      func_0x0c441034();
+      FUN_0c441034();
       uVar8 = (*pcVar11)();
-      func_0x0c06b0e8(6,0x2c672158,0x2c671504,uVar8);
+      FUN_0c06b0e8(6,0x2c672158,0x2c671504,uVar8);
     }
     else if (cVar2 == '\0') {
       *(undefined1 *)((int)unaff_r4 + 0xe) = 1;
@@ -139,10 +139,10 @@ LAB_0c18bfa6:
   if (*(int *)(unaff_r7 + 8) != 0) {
     piVar12 = (int *)unaff_r4[0x1c];
     if (piVar12 == (int *)0x0) {
-      func_0x0c06b0e8(3,0x2c67217c,0x2c671504,0xfffffffd);
+      FUN_0c06b0e8(3,0x2c67217c,0x2c671504,0xfffffffd);
     }
     else {
-      iVar4 = func_0x0c441034();
+      iVar4 = FUN_0c441034();
       if (iVar4 == *piVar12) {
         iVar4 = 0;
       }
@@ -168,13 +168,13 @@ LAB_0c18bfa6:
         *(short *)(piVar12 + 3) = (short)piVar12[3] + 1;
       }
       *(short *)((int)piVar12 + 10) = *(short *)((int)piVar12 + 10) + 1;
-      func_0x0c06b0e8(4,0x2c672195,0x2c671504,(short)piVar12[3]);
+      FUN_0c06b0e8(4,0x2c672195,0x2c671504,(short)piVar12[3]);
       if ((unaff_r4[0x17] == 0) || (iVar4 != 0)) {
-        create_bottom_item();
+        FUN_0c18b924();
         pcVar11 = *(code **)(*unaff_r4 + 0x5c);
-        func_0x0c441034();
+        FUN_0c441034();
         (*pcVar11)();
-        func_0x0c06b0e8(6,0x2c6721d4,0x2c671504,0x26d);
+        FUN_0c06b0e8(6,0x2c6721d4,0x2c671504,0x26d);
       }
       else if (cVar2 == '\0') {
         *(undefined1 *)((int)unaff_r4 + 0xe) = 1;

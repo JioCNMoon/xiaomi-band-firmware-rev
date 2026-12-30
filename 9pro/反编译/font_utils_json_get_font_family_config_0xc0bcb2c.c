@@ -18,13 +18,14 @@ font_utils_json_get_font_family_config(int param_1,undefined4 param_2,undefined1
   
   iVar1 = FUN_0c0bc7ec(auStack_38);
   if (iVar1 == 0) {
-    func_0x0c06b0e8(1,0x2c636376);
+    FUN_0c06b0e8(1,0x2c636376);
   }
-  func_0x0c06b0e8(1,0x2c636386,auStack_38);
-  iVar1 = func_0x0c0674b4(auStack_38,0x2c6363a6,&uStack_28,auStack_24,auStack_20,auStack_1c,
-                          auStack_18,auStack_14);
+  FUN_0c06b0e8(1,0x2c636386,auStack_38);
+  iVar1 = CURL_SSLVERSION_TLSv1_2
+                    (auStack_38,0x2c6363a6,&uStack_28,auStack_24,auStack_20,auStack_1c,auStack_18,
+                     auStack_14);
   if (iVar1 < 1) {
-    func_0x0c06b0e8(1,0x2c63637f);
+    FUN_0c06b0e8(1,0x2c63637f);
   }
   puVar2 = (undefined1 *)(param_1 + -1);
   puVar4 = &uStack_28;

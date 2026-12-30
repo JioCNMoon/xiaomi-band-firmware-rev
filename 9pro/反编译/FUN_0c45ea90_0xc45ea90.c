@@ -1,4 +1,4 @@
-//  @ 0xc45ea90  (thumb)
+// FUN_0c45ea90 @ 0xc45ea90  (thumb)
 
 uint FUN_0c45ea90(undefined4 *param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4,
                  int param_5)

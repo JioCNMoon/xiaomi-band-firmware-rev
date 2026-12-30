@@ -1,4 +1,4 @@
-//  @ 0xc2a3a5c  (thumb)
+// FUN_0c2a3a5c @ 0xc2a3a5c  (thumb)
 
 void FUN_0c2a3a5c(undefined1 param_1)
 
@@ -11,7 +11,7 @@ void FUN_0c2a3a5c(undefined1 param_1)
   auStack_160[0] = 0x41102;
   uStack_158 = 5;
   uStack_150 = param_1;
-  func_0x0c44f53e(auStack_160);
+  FUN_0c44f53e(auStack_160);
   return;
 }
 

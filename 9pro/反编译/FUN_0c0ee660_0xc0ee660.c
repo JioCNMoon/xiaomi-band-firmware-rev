@@ -1,4 +1,4 @@
-//  @ 0xc0ee660  (thumb)
+// FUN_0c0ee660 @ 0xc0ee660  (thumb)
 
 undefined4 FUN_0c0ee660(void)
 
@@ -7,7 +7,7 @@ undefined4 FUN_0c0ee660(void)
   
   iVar1 = FUN_0c0e8f18();
   if (iVar1 == 0) {
-    on_details_destroy();
+    FUN_0c0e7c10();
   }
   return 1;
 }

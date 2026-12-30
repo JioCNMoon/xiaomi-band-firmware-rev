@@ -1,4 +1,4 @@
-//  @ 0xc303010  (thumb)
+// FUN_0c303010 @ 0xc303010  (thumb)
 
 undefined4 FUN_0c303010(void)
 
@@ -14,7 +14,7 @@ undefined4 FUN_0c303010(void)
   *(int **)(iVar1 + 4) = piVar2;
   *piVar2 = iVar1;
   FUN_0c302580();
-  func_0x0c070790();
+  FUN_0c070790();
   return 0;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc42aff8  (thumb)
+// FUN_0c42aff8 @ 0xc42aff8  (thumb)
 
 void FUN_0c42aff8(void)
 
@@ -12,11 +12,10 @@ void FUN_0c42aff8(void)
     iRam200b5c38 = iRam200ccb44;
     iRam200b5c3c = iRam200ccb48;
     uVar1 = ((int)uRam200ccb74 >> 0x1f) << 0x10 | uRam200ccb74 >> 0x10;
-    func_0x0c3c8820(0x2c6eecef,uVar1,uRam200ccb74 * 0x10000 + uRam200ccb70,
-                    iRam200ccb44 + iRam200ccb48 * 0x10000 + uVar1 +
-                    ((int)uRam200ccb70 >> 0x1f) + (uint)CARRY4(uRam200ccb74 * 0x10000,uRam200ccb70))
-    ;
-    func_0x0c3cb6a8(1);
+    FUN_0c3c8820(0x2c6eecef,uVar1,uRam200ccb74 * 0x10000 + uRam200ccb70,
+                 iRam200ccb44 + iRam200ccb48 * 0x10000 + uVar1 +
+                 ((int)uRam200ccb70 >> 0x1f) + (uint)CARRY4(uRam200ccb74 * 0x10000,uRam200ccb70));
+    FUN_0c3cb6a8(1);
   }
   return;
 }

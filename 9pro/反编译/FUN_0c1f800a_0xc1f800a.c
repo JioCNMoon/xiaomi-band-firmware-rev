@@ -1,4 +1,4 @@
-//  @ 0xc1f800a  (thumb)
+// FUN_0c1f800a @ 0xc1f800a  (thumb)
 
 void FUN_0c1f800a(void)
 
@@ -65,8 +65,8 @@ void FUN_0c1f800a(void)
   if (uVar8 < uVar3) {
     *(uint *)(in_stack_000001c0 + 0x60) = uVar8;
   }
-  func_0x0c433fae();
-  func_0x0c433fc4();
+  FUN_0c433fae();
+  FUN_0c433fc4();
   FUN_0c1f0008(&UNK_0c1f818c);
   return;
 }

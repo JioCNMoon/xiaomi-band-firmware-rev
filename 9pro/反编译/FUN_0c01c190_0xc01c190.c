@@ -1,4 +1,4 @@
-//  @ 0xc01c190  (thumb)
+// FUN_0c01c190 @ 0xc01c190  (thumb)
 
 void FUN_0c01c190(int *param_1,int param_2,int param_3,uint param_4)
 

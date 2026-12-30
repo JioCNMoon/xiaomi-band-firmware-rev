@@ -1,6 +1,8 @@
-//  @ 0xc188370  (thumb)
+// FUN_0c188370 @ 0xc188370  (thumb)
 
-void thunk_FUN_0c18832a(void)
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0c188370(void)
 
 {
   byte bVar1;
@@ -11,8 +13,8 @@ void thunk_FUN_0c18832a(void)
   int unaff_r6;
   int unaff_r7;
   
-  func_0x0c06b0e8(6);
-  func_0x0c06b0e8(6,0x2c67108f,0x2c670e35,*(undefined4 *)(unaff_r6 + 8));
+  FUN_0c06b0e8(6);
+  FUN_0c06b0e8(6,0x2c67108f,_FUN_0c18841c,*(undefined4 *)(unaff_r6 + 8));
   *(undefined1 *)(unaff_r7 + 200) = 0x2a;
   *(undefined1 *)(unaff_r7 + 0x70) = *(undefined1 *)(unaff_r4 + 8);
   *(undefined1 *)(unaff_r7 + 0x68) = 7;

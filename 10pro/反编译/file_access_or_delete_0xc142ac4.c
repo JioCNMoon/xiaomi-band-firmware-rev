@@ -1,4 +1,4 @@
-// file_access_or_delete @ 0xc142ac4  (FUN_0c3a2658)
+// file_access_or_delete @ 0xc142ac4  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
@@ -11,8 +11,8 @@ int file_access_or_delete(int param_1,code *param_2,undefined4 param_3,undefined
   int *piVar4;
   
   if (param_1 == 0) {
-    func_0x0c124180(0x2cb2b6a8,0x45,0,param_4,param_4);
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+    FUN_0c124180(0x2cb2b6a8,0x45,0,param_4,param_4);
+                    /* WARNING: Bad instruction - Truncating control flow here */
     halt_baddata();
   }
   piVar3 = *(int **)(param_1 + 0xc);

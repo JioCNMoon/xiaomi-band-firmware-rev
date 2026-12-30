@@ -1,4 +1,4 @@
-//  @ 0xc3dbc64  (thumb)
+// FUN_0c3dbc64 @ 0xc3dbc64  (thumb)
 
 void FUN_0c3dbc64(void)
 

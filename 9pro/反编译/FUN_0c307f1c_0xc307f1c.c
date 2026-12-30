@@ -1,4 +1,4 @@
-//  @ 0xc307f1c  (thumb)
+// FUN_0c307f1c @ 0xc307f1c  (thumb)
 
 void FUN_0c307f1c(byte *param_1)
 
@@ -11,11 +11,11 @@ void FUN_0c307f1c(byte *param_1)
   if (param_1 != (byte *)0x0) {
     iVar3 = *(int *)(param_1 + 8);
     *param_1 = *param_1 | 0x40;
-    uVar4 = func_0x0c06b470(0);
+    uVar4 = num_connects(0);
     *(undefined8 *)(param_1 + 0x60) = uVar4;
     *(undefined8 *)(param_1 + 0x68) = uVar4;
     if (*(int *)(iVar3 + 0x70) == 0) {
-      func_0x0c42eca4(param_1,0,0,0,0);
+      FUN_0c42eca4(param_1,0,0,0,0);
     }
     else {
       pbVar2 = param_1 + 0x88;

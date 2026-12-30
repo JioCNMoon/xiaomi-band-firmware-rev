@@ -17,7 +17,7 @@ void app_weather_get_local_temperature(void)
   int iVar7;
   undefined8 uVar8;
   
-  func_0x0c14c0ec();
+  FUN_0c14c0ec();
   uVar2 = *(int *)(unaff_r7 + 0x68) + 1;
   *unaff_r4 = (char)uVar2;
   if ((((uVar2 & 0xff) == 2) && (*(int *)(unaff_r4 + 0x14) == 0)) &&
@@ -46,8 +46,8 @@ void app_weather_get_local_temperature(void)
     *(undefined8 *)(unaff_r7 + 0x20) = uVar8;
     *(undefined4 *)(unaff_r7 + 0x28) = unaff_r8;
     *(undefined4 *)(unaff_r7 + 0x2c) = unaff_r9;
-    func_0x0c14dac4();
-    func_0x0c14ac2e(iVar4);
+    FUN_0c14dac4();
+    FUN_0c14ac2e(iVar4);
     del_vibrator_effect_segments(*(undefined4 *)(unaff_r5 + 0x18),iVar4);
     iVar4 = iVar7;
     iVar7 = *(int *)(iVar7 + 4);
@@ -56,7 +56,7 @@ void app_weather_get_local_temperature(void)
   puVar5 = *(undefined1 **)(unaff_r4 + iVar4 * 8 + 8);
   puVar6 = *(undefined1 **)(*(undefined1 **)(unaff_r4 + iVar4 * 8 + 8) + 4);
   while (unaff_r4 + iVar4 * 8 + 4 != puVar5) {
-    func_0x0c14ac2e(puVar5);
+    FUN_0c14ac2e(puVar5);
     del_vibrator_effect_segments(*(undefined4 *)(unaff_r5 + 0x18),puVar5);
     puVar5 = puVar6;
     puVar6 = *(undefined1 **)(puVar6 + 4);

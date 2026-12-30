@@ -1,4 +1,4 @@
-//  @ 0xc28b0b2  (thumb)
+// FUN_0c28b0b2 @ 0xc28b0b2  (thumb)
 
 void FUN_0c28b0b2(void)
 
@@ -22,7 +22,7 @@ void FUN_0c28b0b2(void)
   case 7:
     uVar1 = 4;
   }
-  func_0x0c3d3160(uRam200cea30,uVar1);
+  FUN_0c3d3160(uRam200cea30,uVar1);
   return;
 }
 

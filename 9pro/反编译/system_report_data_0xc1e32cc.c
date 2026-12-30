@@ -50,9 +50,9 @@ LAB_0c1e33a2:
         iVar12 = iVar6;
         do {
           if (*(short *)(iVar13 + 0x36) < *(short *)(iVar10 + 2)) {
-            func_0x0c1ba580(auStack_30,iVar10);
-            func_0x0c1ba580(iVar10,iVar13 + 0x34);
-            func_0x0c1ba580(iVar13 + 0x34,auStack_30);
+            FUN_0c1ba580(auStack_30,iVar10);
+            FUN_0c1ba580(iVar10,iVar13 + 0x34);
+            FUN_0c1ba580(iVar13 + 0x34,auStack_30);
             uVar1 = *(undefined1 *)(iVar6 + 0x134);
             *(undefined1 *)(iVar6 + 0x134) = *(undefined1 *)(iVar12 + 0x134);
             *(undefined1 *)(iVar12 + 0x134) = uVar1;
@@ -72,7 +72,7 @@ LAB_0c1e33a2:
         for (iVar12 = 0; iVar12 < (int)(uint)*(ushort *)(iVar7 + 0x19c); iVar12 = iVar12 + 1) {
           uVar2 = *(ushort *)(iVar9 + 0x154);
           for (iVar13 = iVar9; (uint)uVar2 + iVar9 != iVar13; iVar13 = iVar13 + 1) {
-            if ((*(char *)(iVar13 + 0x134) == '\0') && (iVar4 = func_0x0c1d7bd4(iVar6), iVar4 != 0))
+            if ((*(char *)(iVar13 + 0x134) == '\0') && (iVar4 = FUN_0c1d7bd4(iVar6), iVar4 != 0))
             goto LAB_0c1e346c;
           }
           (**(code **)(iVar10 + 0x38))
@@ -92,20 +92,20 @@ LAB_0c1e346c:
       uVar3 = uVar8 + 1;
       if (0x1f < (int)uVar3) {
         *(undefined4 *)(iVar7 + 0x34) = 0;
-        sVar5 = func_0x0c1d78fc(iVar7);
+        sVar5 = FUN_0c1d78fc(iVar7);
         *(undefined2 *)(iVar7 + 0x3a) = 0xef;
         *(undefined4 *)(iVar7 + 0x3c) = 0xf00000;
         *(short *)(iVar7 + 0x38) = sVar5 + -1;
-        sVar5 = func_0x0c1d78fc(iVar7);
+        sVar5 = FUN_0c1d78fc(iVar7);
         *(short *)(iVar7 + 0x40) = sVar5 + -1;
-        sVar5 = func_0x0c1d7920(iVar7);
+        sVar5 = FUN_0c1d7920(iVar7);
         uVar8 = 1;
         *(short *)(iVar7 + 0x42) = sVar5 + -1;
         *(undefined2 *)(iVar7 + 0x154) = 2;
         goto LAB_0c1e33a2;
       }
       iVar9 = (uVar8 + 7) * 8;
-      func_0x0c1ba580(iVar9 + 4 + iVar7);
+      FUN_0c1ba580(iVar9 + 4 + iVar7);
       iVar6 = 0xef;
       *(undefined2 *)(iVar12 + 6) = 0xef;
       *(undefined2 *)(iVar9 + iVar7 + 6) = 0xf0;

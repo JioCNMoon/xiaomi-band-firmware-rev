@@ -1,4 +1,4 @@
-//  @ 0xc3fc262  (thumb)
+// FUN_0c3fc262 @ 0xc3fc262  (thumb)
 
 void FUN_0c3fc262(void)
 
@@ -13,11 +13,12 @@ void FUN_0c3fc262(void)
   
   while (in_ZR == '\0') {
     if (unaff_r7 == 4) {
-      uVar1 = func_0x0c485d68(*unaff_r8,unaff_r8[1],*unaff_r6,unaff_r6[1]);
+      uVar1 = hal_codec_set_adc_hbf_bypass_cnt(*unaff_r8,unaff_r8[1],*unaff_r6,unaff_r6[1]);
       *(undefined8 *)(unaff_r6 + 200) = uVar1;
     }
     else {
-      uVar1 = func_0x0c485d68(unaff_r5[-0x106],unaff_r5[-0x105],unaff_r5[8],unaff_r5[9]);
+      uVar1 = hal_codec_set_adc_hbf_bypass_cnt
+                        (unaff_r5[-0x106],unaff_r5[-0x105],unaff_r5[8],unaff_r5[9]);
       *(undefined8 *)(unaff_r5 + 0xd0) = uVar1;
     }
     unaff_r6 = unaff_r6 + 8;

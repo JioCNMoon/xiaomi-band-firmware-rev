@@ -1,4 +1,4 @@
-//  @ 0xc333530  (thumb)
+// FUN_0c333530 @ 0xc333530  (thumb)
 
 void FUN_0c333530(int param_1)
 
@@ -15,8 +15,8 @@ void FUN_0c333530(int param_1)
   FUN_0c331858(2,param_1,*(undefined4 *)(param_1 + 8),0);
   puVar1 = puRam200d5140;
   if ((int)((uint)*(ushort *)(param_1 + 0xc) << 0x13) < 0) {
-    uVar2 = func_0x0c4264d8(*(undefined4 *)(param_1 + 8));
-    func_0x0c30ef08(puVar1,&UNK_0c3b3c09,&UNK_0c3b3c09,uVar2,0xc);
+    uVar2 = FUN_0c4264d8(*(undefined4 *)(param_1 + 8));
+    FUN_0c30ef08(puVar1,&UNK_0c3b3c09,&UNK_0c3b3c09,uVar2,0xc);
   }
   if ((int)((uint)*(ushort *)(param_1 + 0xc) << 0x1f) < 0) {
     FUN_0c330ffc(*(undefined4 *)*puRam200d5140,*(undefined4 *)(param_1 + 8),0);

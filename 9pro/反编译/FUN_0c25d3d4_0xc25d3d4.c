@@ -1,4 +1,4 @@
-//  @ 0xc25d3d4  (thumb)
+// FUN_0c25d3d4 @ 0xc25d3d4  (thumb)
 
 void FUN_0c25d3d4(int param_1,int param_2)
 
@@ -18,12 +18,12 @@ void FUN_0c25d3d4(int param_1,int param_2)
     uStack_2c = 2;
     iStack_20 = 2 - param_2;
     iStack_28 = param_1;
-    uStack_24 = func_0x0c2606ac(0x16);
-    func_0x0c06b0e8(6,0x2c6b253d,0x2c6bf31a,0x2c6b3810,param_1,uStack_24);
+    uStack_24 = FUN_0c2606ac(0x16);
+    FUN_0c06b0e8(6,0x2c6b253d,0x2c6bf31a,0x2c6b3810,param_1,uStack_24);
     FUN_0c25d354(&uStack_2c);
   }
   else {
-    func_0x0c06b0e8(3,0x2c6b251a,0x2c6bf31a,0x2c6b3810,param_1);
+    FUN_0c06b0e8(3,0x2c6b251a,0x2c6bf31a,0x2c6b3810,param_1);
   }
   return;
 }

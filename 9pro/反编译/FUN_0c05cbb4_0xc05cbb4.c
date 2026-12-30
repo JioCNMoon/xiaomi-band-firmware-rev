@@ -1,4 +1,4 @@
-//  @ 0xc05cbb4  (thumb)
+// FUN_0c05cbb4 @ 0xc05cbb4  (thumb)
 
 undefined4 FUN_0c05cbb4(void)
 
@@ -14,12 +14,12 @@ undefined4 FUN_0c05cbb4(void)
   do {
     cVar3 = '\x05';
     (**(code **)(iRam200b6750 + 0x9c))();
-    func_0x0c049d4c(iVar4);
+    wzpgUPdkovAeDCtl(iVar4);
     do {
       uStack_24 = CONCAT13(uStack_24._3_1_,0xaa01a0);
       iVar1 = (**(code **)(iRam200b6750 + 0x68))(0x5a,&uStack_24,3);
       if (iVar1 == 0) {
-        func_0x0c049d4c(1000);
+        wzpgUPdkovAeDCtl(1000);
         uStack_24 = CONCAT22(uStack_24._2_2_,0x2a0);
         iVar1 = (**(code **)(iRam200b6750 + 0x68))(0x5a,&uStack_24,2);
         if ((iVar1 != 0) ||
@@ -29,7 +29,7 @@ undefined4 FUN_0c05cbb4(void)
       }
       else {
 LAB_0c05cbf4:
-        func_0x0c049d4c(1000);
+        wzpgUPdkovAeDCtl(1000);
       }
       cVar3 = cVar3 + -1;
     } while (cVar3 != '\0');
@@ -47,7 +47,7 @@ LAB_0c05cc6c:
     if (iVar4 == 26000) {
       uVar2 = 0x2c5dfb85;
 LAB_0c05cc20:
-      func_0x0c06b0e8(3,uVar2,0x2c5e2eac);
+      FUN_0c06b0e8(3,uVar2,0x2c5e2eac);
       return 0xffffffff;
     }
   } while( true );

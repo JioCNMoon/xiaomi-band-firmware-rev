@@ -23,7 +23,7 @@ char * nfcl_memmem(undefined4 param_1,undefined4 param_2,char *param_3,uint para
     uVar6 = (uint)((ulonglong)uVar8 >> 0x20);
     uVar5 = (uint)uVar8;
     uVar3 = param_4;
-    uVar8 = func_0x0c486a24(uVar5,uVar6,param_4,uVar1);
+    uVar8 = FUN_0c486a24(uVar5,uVar6,param_4,uVar1);
     cVar2 = (char)uVar3;
     if ((int)uVar3 < 10) {
       cVar2 = cVar2 + '0';

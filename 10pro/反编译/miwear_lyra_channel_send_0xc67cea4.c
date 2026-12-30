@@ -1,4 +1,4 @@
-// miwear_lyra_channel_send @ 0xc67cea4  (FUN_0c3a2658)
+// miwear_lyra_channel_send @ 0xc67cea4  (thumb)
 
 void miwear_lyra_channel_send
                (undefined1 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
@@ -7,7 +7,7 @@ void miwear_lyra_channel_send
   uRam20128eb0 = param_1;
   uRam20128eb4 = param_2;
   uRam20128eb8 = param_3;
-  func_0x0c6751c4(iRam200e0bac + 0x58,0xd,0x20128eb0,param_3,param_4);
+  FUN_0c6751c4(iRam200e0bac + 0x58,0xd,0x20128eb0,param_3,param_4);
   return;
 }
 

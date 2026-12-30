@@ -1,4 +1,4 @@
-//  @ 0xc0ff2cc  (thumb)
+// FUN_0c0ff2cc @ 0xc0ff2cc  (thumb)
 
 void FUN_0c0ff2cc(int param_1,int param_2)
 
@@ -59,16 +59,16 @@ LAB_0c0ff384:
           uVar3 = *(uint *)(iVar4 + 0xc);
         }
         if (~uVar7 <= uVar3) {
-          func_0x0c0fa220(param_1,0x2c64b3ad);
+          FUN_0c0fa220(param_1,0x2c64b3ad);
         }
         uVar7 = uVar7 + uVar3;
       }
       if (uVar7 < 0x29) {
         FUN_0c0fe452(iVar5,iVar6,auStack_50);
-        iVar4 = func_0x0c0fb308(param_1,auStack_50,uVar7);
+        iVar4 = start_nfc_reminder(param_1,auStack_50,uVar7);
       }
       else {
-        iVar4 = func_0x0c0f9e2c(param_1,uVar7);
+        iVar4 = FUN_0c0f9e2c(param_1,uVar7);
         FUN_0c0fe452(iVar5,iVar6,iVar4 + 0x10);
       }
       piVar8 = (int *)(iVar5 + iVar6 * -0x10);
@@ -85,7 +85,7 @@ LAB_0c0ff32e:
         if ((*(byte *)(iVar5 + -0x18) & 0xf) - 3 < 2) {
           uVar7 = iVar5 - 0x10U;
         }
-        func_0x0c0faaa4(param_1,uVar7);
+        nfc_tap_pay_success(param_1,uVar7);
         goto LAB_0c0ff384;
       }
 LAB_0c0ff348:

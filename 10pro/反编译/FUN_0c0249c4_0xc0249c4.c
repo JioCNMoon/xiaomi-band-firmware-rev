@@ -1,4 +1,4 @@
-// FUN_0c0249c4 @ 0xc0249c4  (FUN_0c3a2658)
+// FUN_0c0249c4 @ 0xc0249c4  (thumb)
 
 int FUN_0c0249c4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,7 +11,7 @@ int FUN_0c0249c4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 pa
   int extraout_r1;
   
   if (*(char *)(param_1 + 9) != '\0') {
-    func_0x0c028c48(0x10,0x2009e67b);
+    FUN_0c028c48(0x10,0x2009e67b);
     func_0x0c02933c(0x200b0538,0x78c,0x2009e646);
     param_1 = extraout_r1;
   }
@@ -33,11 +33,11 @@ int FUN_0c0249c4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 pa
     bVar1 = bRam200b27fb == 0;
     bRam200b27fb = bVar2;
     if (bVar1) {
-      func_0x0c0224ec(uRam200b05ba);
+      FUN_0c0224ec(uRam200b05ba);
       uVar4 = uRam200b05bb;
-      func_0x0c0224ec(uRam200b05bb);
-      func_0x0c022720(uVar3);
-      func_0x0c022720(uVar4);
+      FUN_0c0224ec(uRam200b05bb);
+      FUN_0c022720(uVar3);
+      FUN_0c022720(uVar4);
     }
     eJC(3,0x200b24e0,0);
   }

@@ -13,7 +13,7 @@ void support_AOD(char *param_1,int param_2,byte param_3)
     *(byte *)(iVar2 + 0x10) = *(byte *)(iVar2 + 0x10) & 0xbf;
   }
   else {
-    func_0x0c066740(*(undefined4 *)(param_2 + 0x14),*(uint *)(param_2 + 0x28) & 0x7fffffff);
+    FUN_0c066740(*(undefined4 *)(param_2 + 0x14),*(uint *)(param_2 + 0x28) & 0x7fffffff);
     *(byte *)(param_2 + 0x2b) = *(byte *)(param_2 + 0x2b) | 0x80;
     iVar2 = *piVar1;
     *(byte *)(iVar2 + 0x10) = *(byte *)(iVar2 + 0x10) | 0x40;

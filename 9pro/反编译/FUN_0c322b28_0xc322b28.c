@@ -1,4 +1,4 @@
-//  @ 0xc322b28  (thumb)
+// FUN_0c322b28 @ 0xc322b28  (thumb)
 
 void FUN_0c322b28(undefined4 *param_1,int param_2)
 
@@ -17,7 +17,7 @@ void FUN_0c322b28(undefined4 *param_1,int param_2)
     *(undefined1 *)(param_1 + 4) = 0;
   }
   for (; cVar1 != '\0'; cVar1 = cVar1 + -1) {
-    func_0x0c310524(*param_1);
+    FUN_0c310524(*param_1);
   }
   return;
 }

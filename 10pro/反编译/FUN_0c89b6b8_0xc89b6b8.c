@@ -1,9 +1,8 @@
-// FUN_0c89b6b8 @ 0xc89b6b8  (FUN_0c3a2658)
+// FUN_0c89b6b8 @ 0xc89b6b8  (thumb)
 
 undefined4
-FUN_0c89b6b8
-          (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
-          undefined4 param_5,undefined4 param_6,undefined4 param_7,undefined4 param_8,int param_9)
+FUN_0c89b6b8(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+            undefined4 param_5,undefined4 param_6,undefined4 param_7,undefined4 param_8,int param_9)
 
 {
   int iVar1;
@@ -18,7 +17,7 @@ FUN_0c89b6b8
   iVar1 = *(int *)(param_9 + 8);
   iVar2 = *(int *)(param_9 + 0x10);
   piStack_48 = (int *)0x0;
-  piStack_48 = (int *)func_0x0c689664(0x40);
+  piStack_48 = (int *)FUN_0c689664(0x40);
   if (piStack_48 != (int *)0x0) {
     *(ulonglong *)(piStack_48 + 4) = CONCAT44(param_2,param_1);
     *(ulonglong *)(piStack_48 + 6) = CONCAT44(param_4,param_3);
@@ -29,7 +28,7 @@ FUN_0c89b6b8
     piStack_48[2] = iVar2;
     *piStack_48 = 0x2cdb2860;
   }
-  func_0x0c88e374(iVar1 + 0x4c,aiStack_58);
+  FUN_0c88e374(iVar1 + 0x4c,aiStack_58);
   if (piStack_48 != aiStack_58) {
     if (piStack_48 != (int *)0x0) {
       (**(code **)(*piStack_48 + 0x14))();

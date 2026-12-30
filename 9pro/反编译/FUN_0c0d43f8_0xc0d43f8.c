@@ -1,4 +1,4 @@
-//  @ 0xc0d43f8  (thumb)
+// FUN_0c0d43f8 @ 0xc0d43f8  (thumb)
 
 bool FUN_0c0d43f8(byte *param_1)
 
@@ -20,23 +20,23 @@ bool FUN_0c0d43f8(byte *param_1)
   }
   else {
     pbStack_44 = (byte *)0x0;
-    uVar3 = func_0x0c065a9c(param_1,&pbStack_44,10);
+    uVar3 = FUN_0c065a9c(param_1,&pbStack_44,10);
     if ((((pbStack_44 != (byte *)0x0) && (pbStack_44 != param_1)) &&
-        (bVar2 = *pbStack_44, bVar2 == 0)) && (piVar4 = (int *)func_0x0c064120(), *piVar4 != 0x22))
-    {
+        (bVar2 = *pbStack_44, bVar2 == 0)) &&
+       (piVar4 = (int *)nfc_app_bridge_sem_timedwait(), *piVar4 != 0x22)) {
       bVar1 = uVar3 < 200;
       if (!bVar1) {
         FUN_0c0d2228(0x2c63bd7d,uVar3);
         return bVar1;
       }
-      func_0x0c03b094(0,auStack_40);
+      FUN_0c03b094(0,auStack_40);
       uStack_48 = (uint)bVar2;
       func_0x0c4349c0(&uStack_2c,0,0x14);
-      uStack_2c = func_0x0c06b470(0);
+      uStack_2c = num_connects(0);
       uStack_24 = 1;
       uStack_21 = 1;
       uStack_28 = uVar3;
-      func_0x0c45c8b4(0x2c63c578,&uStack_2c,&uStack_48);
+      FUN_0c45c8b4(0x2c63c578,&uStack_2c,&uStack_48);
       FUN_0c0d2228(0x2c63bdb5,uVar3,uStack_48);
       return bVar1;
     }

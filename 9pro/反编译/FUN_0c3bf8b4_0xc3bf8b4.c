@@ -1,4 +1,4 @@
-//  @ 0xc3bf8b4  (thumb)
+// FUN_0c3bf8b4 @ 0xc3bf8b4  (thumb)
 
 void FUN_0c3bf8b4(int param_1,uint *param_2,int param_3)
 
@@ -78,32 +78,32 @@ void FUN_0c3bf8b4(int param_1,uint *param_2,int param_3)
     uVar2 = uStack_74;
     puVar5 = puStack_70;
     if ((*(char *)(param_1 + 0x11c) != '\0') && ((bVar1 & 1) != 0)) {
-      func_0x0c068300(&uStack_68,iVar7,uStack_74,puStack_70);
+      FUN_0c068300(&uStack_68,iVar7,uStack_74,puStack_70);
       goto LAB_0c3bf9c0;
     }
   }
   else {
     if (iVar4 == 3) {
       if ((*(char *)(param_1 + 0x11c) == '\0') || ((bVar1 & 1) == 0)) {
-        func_0x0c1e4450(param_1,iVar7,uStack_74,puStack_70,uStack_6c);
+        check_support_language(param_1,iVar7,uStack_74,puStack_70,uStack_6c);
         goto LAB_0c3bf9dc;
       }
-      func_0x0c068300(&uStack_68,iVar7,uStack_74,puStack_70,uStack_6c);
+      FUN_0c068300(&uStack_68,iVar7,uStack_74,puStack_70,uStack_6c);
     }
     else {
       if (iVar4 != 1) goto LAB_0c3bf9dc;
       if ((*(char *)(param_1 + 0x11c) == '\0') || ((bVar1 & 1) == 0)) {
-        func_0x0c1e4450(param_1,iVar7,uStack_74);
+        check_support_language(param_1,iVar7,uStack_74);
         goto LAB_0c3bf9dc;
       }
-      func_0x0c068300(&uStack_68);
+      FUN_0c068300(&uStack_68);
     }
 LAB_0c3bf9c0:
     iVar7 = param_1 + 0xdc;
     uVar2 = uVar8;
     puVar5 = &uStack_68;
   }
-  func_0x0c1e4450(param_1,iVar7,uVar2,puVar5);
+  check_support_language(param_1,iVar7,uVar2,puVar5);
 LAB_0c3bf9dc:
   *(char *)(param_1 + 0x59) = (char)uVar6;
   *(char *)(param_1 + 0x5a) = (char)uVar10;

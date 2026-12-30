@@ -1,4 +1,4 @@
-//  @ 0xc433c24  (thumb)
+// FUN_0c433c24 @ 0xc433c24  (thumb)
 
 void FUN_0c433c24(void)
 
@@ -24,7 +24,7 @@ LAB_0c433c6a:
       *unaff_r9 = unaff_r8;
       return;
     }
-    iVar1 = func_0x0c1d2528(iVar4);
+    iVar1 = FUN_0c1d2528(iVar4);
     iVar2 = *(int *)(iVar1 * 0x34 + 0x2c7700c8);
     if (iVar2 <= unaff_r4) {
       unaff_r4 = unaff_r4 - iVar2;

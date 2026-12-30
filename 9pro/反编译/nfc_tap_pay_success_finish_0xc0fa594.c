@@ -47,7 +47,7 @@ void nfc_tap_pay_success_finish(undefined4 param_1,undefined4 param_2,uint param
       do {
         iVar6 = *(int *)(iVar5 + 0xc) + uVar3 * 0x10 + -0x10;
         if ((*(byte *)(iVar6 + 8) & 0xf) != 0) {
-          calendar_destroy(param_1,iVar5,uVar3,iVar10,iVar6);
+          FUN_0c0fa54e(param_1,iVar5,uVar3,iVar10,iVar6);
         }
         iVar10 = iVar10 + (uint)(0xfffffffe < uVar3);
         bVar11 = uVar3 < uVar9;
@@ -67,12 +67,12 @@ void nfc_tap_pay_success_finish(undefined4 param_1,undefined4 param_2,uint param
     FUN_0c0f81ec(param_1,auStack_48);
     FUN_0c0f896c(param_1,4);
 LAB_0c0fa654:
-    param_4 = func_0x0c0fec2c(param_4);
+    param_4 = FUN_0c0fec2c(param_4);
     if ((0x1e < (int)param_4) || (uVar3 = param_4, 0xaaaaaaa < (uint)(1 << (param_4 & 0xff)))) {
       uVar3 = FUN_0c0fa220(param_1,0x2c623f94);
     }
     iVar10 = 0x18 << (uVar3 & 0xff);
-    puStack_38 = (undefined4 *)all_list_get_len(param_1,iVar10,0);
+    puStack_38 = (undefined4 *)FUN_0c0f9d40(param_1,iVar10,0);
     iStack_34 = (int)puStack_38 + iVar10;
     iVar10 = (int)puStack_38;
     do {

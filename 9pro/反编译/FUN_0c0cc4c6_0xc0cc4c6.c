@@ -1,4 +1,4 @@
-//  @ 0xc0cc4c6  (thumb)
+// FUN_0c0cc4c6 @ 0xc0cc4c6  (thumb)
 
 uint FUN_0c0cc4c6(uint *param_1,uint param_2,uint param_3,uint param_4)
 
@@ -150,7 +150,7 @@ LAB_0c0cc57c:
         iVar1 = piStack_38[0x17];
         iVar12 = *(int *)(piStack_38[10] + param_3 * 4);
         if ((iVar1 != iVar12) && (bVar14)) {
-          func_0x0c476f54(piStack_38,iVar12);
+          FUN_0c476f54(piStack_38,iVar12);
         }
         iVar2 = piStack_38[0x17];
         if ((iVar2 == 0) ||
@@ -159,7 +159,7 @@ LAB_0c0cc57c:
           uVar4 = 0;
         }
         if ((iVar1 != iVar12) && (bVar14)) {
-          func_0x0c476f54(piStack_38,iVar1);
+          FUN_0c476f54(piStack_38,iVar1);
         }
       }
       else {

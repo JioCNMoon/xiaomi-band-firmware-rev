@@ -67,7 +67,7 @@ render_sp_record_data_widget_detail
     if (0xfffffff4 < param_4) {
       *param_3 = *param_3 + 1;
     }
-    uVar19 = func_0x0c17be18();
+    uVar19 = FUN_0c17be18();
     iStack_6c = (int)uVar19 >> 0x1f;
     uVar2 = CONCAT44(uStack_68._4_4_,(int *)uStack_68);
     uVar3 = CONCAT44(uStack_60._4_4_,(undefined4)uStack_60);
@@ -77,8 +77,8 @@ LAB_0c16d5ec:
       uVar14 = (undefined4)uVar20;
       uStack_70 = (uint)uVar19;
       uVar21 = *param_6;
-      uVar22 = on_create(param_1,(int)((ulonglong)uVar19 >> 0x20),*(undefined4 *)param_6,
-                         *(undefined4 *)((int)param_6 + 4));
+      uVar22 = FUN_0c16aa6c(param_1,(int)((ulonglong)uVar19 >> 0x20),*(undefined4 *)param_6,
+                            *(undefined4 *)((int)param_6 + 4));
       uVar19 = CONCAT44((int)((ulonglong)uVar22 >> 0x20),uStack_70);
       uVar2 = CONCAT44(uStack_68._4_4_,(int *)uStack_68);
       uVar3 = CONCAT44(uStack_60._4_4_,(undefined4)uStack_60);
@@ -107,7 +107,7 @@ LAB_0c16d5ec:
             uVar13 = uVar13 + 1;
             iVar17 = iVar17 + (uint)bVar18;
             if (uVar6 != 0) {
-              uVar22 = on_language_changed(param_1,uVar6,uVar14,uVar15,uVar12,iVar16);
+              uVar22 = FUN_0c1550e8(param_1,uVar6,uVar14,uVar15,uVar12,iVar16);
               uVar3 = CONCAT44(uStack_60._4_4_,(undefined4)uStack_60);
               uStack_68._4_4_ = (uint)((ulonglong)uVar22 >> 0x20);
               if (uStack_68._4_4_ == 6) {
@@ -117,7 +117,7 @@ LAB_0c16d5ec:
               }
               break;
             }
-            uVar24 = heartrate_record(param_1,0,uVar14,uVar15,uVar12,iVar16,&uStack_68);
+            uVar24 = FUN_0c155034(param_1,0,uVar14,uVar15,uVar12,iVar16,&uStack_68);
             uVar3 = CONCAT44(uStack_60._4_4_,(undefined4)uStack_60);
             uVar2 = CONCAT44(uStack_68._4_4_,(int *)uStack_68);
             uVar8 = (undefined4)((ulonglong)uVar24 >> 0x20);
@@ -152,7 +152,7 @@ LAB_0c16d5ec:
                      (uint)(uStack_70 - uVar13 != 0);
           }
           if (uVar6 == 0) {
-            uVar23 = heartrate_record(param_1,uVar8,uVar14,uVar15,uVar12,iVar16,&uStack_60);
+            uVar23 = FUN_0c155034(param_1,uVar8,uVar14,uVar15,uVar12,iVar16,&uStack_60);
             uVar3 = CONCAT44(uStack_60._4_4_,(undefined4)uStack_60);
             uVar24 = CONCAT44(uStack_68._4_4_,(int *)uStack_68);
             uVar8 = (undefined4)((ulonglong)uVar23 >> 0x20);
@@ -163,7 +163,7 @@ LAB_0c16d5ec:
             if ((int)uVar23 != 0) goto LAB_0c16d6f6;
           }
           else {
-            uVar22 = on_language_changed(param_1,uVar8,uVar14,uVar15,uVar12,iVar16);
+            uVar22 = FUN_0c1550e8(param_1,uVar8,uVar14,uVar15,uVar12,iVar16);
             uStack_60._4_4_ = (int)((ulonglong)uVar22 >> 0x20);
             uVar19 = CONCAT44(uStack_60._4_4_,uStack_70);
             uVar2 = CONCAT44(uStack_68._4_4_,(int *)uStack_68);
@@ -175,7 +175,7 @@ LAB_0c16d6f6:
               iVar16 = 0;
             }
             else {
-              uVar19 = func_0x0c48607c(uVar12,iVar16);
+              uVar19 = FUN_0c48607c(uVar12,iVar16);
               uVar7 = (uint)((ulonglong)uVar19 >> 0x20);
               uVar12 = (uint)uVar19;
               uVar11 = uVar7 & 0x7fffffff;

@@ -1,11 +1,11 @@
-//  @ 0xc4cf5c0  (thumb)
+// FUN_0c4cf5c0 @ 0xc4cf5c0  (thumb)
 
 undefined4 FUN_0c4cf5c0(uint *param_1)
 
 {
   uint uVar1;
   
-  func_0x0c0ec354(param_1[0x41]);
+  FUN_0c0ec354(param_1[0x41]);
   uVar1 = *param_1;
   if ((int)(uVar1 << 0x1f) < 0) {
     uVar1 = uVar1 & 0xfffffffe;
@@ -86,7 +86,7 @@ undefined4 FUN_0c4cf5c0(uint *param_1)
     *param_1 = uVar1 & 0xffff7fff;
     *(undefined1 *)(param_1 + 0x3d) = 0;
   }
-  func_0x0c0ec37c(param_1[0x41]);
+  activity_widget_create(param_1[0x41]);
   return 0;
 }
 

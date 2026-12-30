@@ -1,4 +1,4 @@
-//  @ 0xc39c5d4  (thumb)
+// FUN_0c39c5d4 @ 0xc39c5d4  (thumb)
 
 undefined4 FUN_0c39c5d4(int param_1,undefined4 param_2,undefined4 param_3)
 
@@ -11,9 +11,9 @@ undefined4 FUN_0c39c5d4(int param_1,undefined4 param_2,undefined4 param_3)
   undefined4 uStack_14;
   
   uStack_14 = param_2;
-  iVar2 = func_0x0c37e178(0x200d6058,&uStack_14);
+  iVar2 = miwear_media_session_player_control(0x200d6058,&uStack_14);
   if (iVar2 == 0) {
-    uVar3 = func_0x0c386008(param_1,uStack_14);
+    uVar3 = FUN_0c386008(param_1,uStack_14);
   }
   else {
     pcVar4 = *(code **)(iVar2 + 0x14);

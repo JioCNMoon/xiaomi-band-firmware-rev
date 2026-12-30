@@ -1,4 +1,4 @@
-//  @ 0xc3f45e8  (thumb)
+// FUN_0c3f45e8 @ 0xc3f45e8  (thumb)
 
 void FUN_0c3f45e8(int *param_1,float *param_2,float *param_3)
 
@@ -11,7 +11,7 @@ void FUN_0c3f45e8(int *param_1,float *param_2,float *param_3)
   float fVar6;
   
   if (param_1 == (int *)0x0) {
-    func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x8a,0x2c75c4a4);
+    city_list_create(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x8a,0x2c75c4a4);
   }
   else {
     fVar4 = (float)FUN_0c3f44bc(param_1,0);
@@ -21,7 +21,7 @@ void FUN_0c3f45e8(int *param_1,float *param_2,float *param_3)
       iVar1 = 1;
       do {
         if ((*param_1 == 0) || (iVar3 = param_1[2], iVar3 <= iVar1)) {
-          func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x7e,0x2c75c4c4);
+          city_list_create(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x7e,0x2c75c4c4);
           iVar2 = param_1[1];
           fVar6 = 0.0;
         }

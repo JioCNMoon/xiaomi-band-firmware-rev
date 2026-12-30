@@ -28,7 +28,7 @@ undefined4 incoming_cancel_vibrator(undefined4 param_1,int param_2)
   else {
     iVar4 = 0x17;
   }
-  uVar1 = on_reminder_destroy(param_1,param_2 + 0x10,param_2 + 8,iVar4);
+  uVar1 = FUN_0c12ba38(param_1,param_2 + 0x10,param_2 + 8,iVar4);
   return uVar1;
 }
 

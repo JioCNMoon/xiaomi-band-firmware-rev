@@ -1,4 +1,4 @@
-//  @ 0xc39c588  (thumb)
+// FUN_0c39c588 @ 0xc39c588  (thumb)
 
 undefined4 FUN_0c39c588(int param_1,undefined4 param_2,undefined4 param_3)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c39c588(int param_1,undefined4 param_2,undefined4 param_3)
   undefined4 uStack_14;
   
   uStack_14 = param_2;
-  iVar2 = func_0x0c37e178(0x200d5f90,&uStack_14);
+  iVar2 = miwear_media_session_player_control(0x200d5f90,&uStack_14);
   if (iVar2 == 0) {
     uVar3 = reminder_stop_life_countdown(param_1,uStack_14);
   }

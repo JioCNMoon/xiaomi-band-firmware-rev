@@ -1,4 +1,4 @@
-// adapter_test @ 0xc70f5a4  (FUN_0c3a2658)
+// adapter_test @ 0xc70f5a4  (thumb)
 
 undefined4 adapter_test(undefined4 *param_1,undefined4 param_2,uint param_3,uint param_4)
 

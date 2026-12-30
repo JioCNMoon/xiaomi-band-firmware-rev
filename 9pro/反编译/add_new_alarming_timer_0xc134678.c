@@ -11,7 +11,7 @@ void add_new_alarming_timer(undefined4 param_1,undefined1 *param_2,int param_3)
   
   pbVar3 = abStack_98;
   uVar4 = param_3 - 1;
-  iVar2 = alarm_confirm_cb(param_1,abStack_98,uVar4 >> 1);
+  iVar2 = FUN_0c134570(param_1,abStack_98,uVar4 >> 1);
   if (iVar2 == 0) {
     for (; uVar4 != 0; uVar4 = uVar4 - 2) {
       uVar1 = *(undefined1 *)((*pbVar3 & 0xf) + 0x2c6569a7);

@@ -1,4 +1,4 @@
-//  @ 0xc35cd8c  (thumb)
+// FUN_0c35cd8c @ 0xc35cd8c  (thumb)
 
 int FUN_0c35cd8c(undefined4 param_1,longlong *param_2,int *param_3,uint param_4)
 
@@ -23,7 +23,7 @@ int FUN_0c35cd8c(undefined4 param_1,longlong *param_2,int *param_3,uint param_4)
       uVar5 = iVar4 + 0x7ff8000c;
       uVar2 = uVar5 * 2 >> 0x15;
       if (uVar2 < 0x43e) {
-        lVar6 = func_0x0c486aa4(uVar3,uVar5);
+        lVar6 = FUN_0c486aa4(uVar3,uVar5);
       }
       else if (uVar2 < 0x473) {
         uVar1 = uVar2 - 0x433;
@@ -46,7 +46,7 @@ LAB_0c35cdb4:
       lVar6 = (longlong)(int)uVar3;
       goto LAB_0c35cdb4;
     }
-    uVar7 = func_0x0c1525ea(param_1);
+    uVar7 = FUN_0c1525ea(param_1);
   } while ((int)(uVar7 >> 0x20) != 6);
   lVar6 = 0;
   iVar4 = -1;

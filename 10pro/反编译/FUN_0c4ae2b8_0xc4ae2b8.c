@@ -1,4 +1,4 @@
-// FUN_0c4ae2b8 @ 0xc4ae2b8  (FUN_0c3a2658)
+// FUN_0c4ae2b8 @ 0xc4ae2b8  (thumb)
 
 void FUN_0c4ae2b8(void)
 
@@ -10,7 +10,7 @@ void FUN_0c4ae2b8(void)
     iRam201133d0 = 0;
   }
   if (iRam201133cc != 0) {
-    func_0x0c9ae908();
+    FUN_0c9ae908();
     iRam201133cc = 0;
   }
   if (iRam201133c4 != 0) {

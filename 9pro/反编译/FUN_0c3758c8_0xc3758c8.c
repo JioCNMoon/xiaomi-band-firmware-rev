@@ -1,4 +1,4 @@
-//  @ 0xc3758c8  (thumb)
+// FUN_0c3758c8 @ 0xc3758c8  (thumb)
 
 byte * FUN_0c3758c8(int param_1,byte *param_2,byte *param_3,undefined4 param_4)
 
@@ -22,7 +22,7 @@ byte * FUN_0c3758c8(int param_1,byte *param_2,byte *param_3,undefined4 param_4)
       if (!bVar6) {
         uVar3 = (uVar3 << 0x15) >> 0x1f;
       }
-      puVar1 = (undefined4 *)func_0x0c4916d8(0xc);
+      puVar1 = (undefined4 *)FUN_0c4916d8(0xc);
       puVar1[1] = uVar5;
       *puVar1 = 0x2c7426cc;
       iVar4 = *(int *)(param_1 + 0x24);
@@ -42,7 +42,7 @@ byte * FUN_0c3758c8(int param_1,byte *param_2,byte *param_3,undefined4 param_4)
         param_3 = pbVar2 + 1;
       }
       else {
-        func_0x0c064b80();
+        FUN_0c064b80();
       }
     }
   }

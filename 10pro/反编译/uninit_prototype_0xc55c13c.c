@@ -1,4 +1,4 @@
-// uninit_prototype @ 0xc55c13c  (FUN_0c3a2658)
+// uninit_prototype @ 0xc55c13c  (thumb)
 
 void uninit_prototype(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

@@ -1,4 +1,4 @@
-//  @ 0xc4a3d8c  (thumb)
+// FUN_0c4a3d8c @ 0xc4a3d8c  (thumb)
 
 void FUN_0c4a3d8c(void)
 
@@ -7,7 +7,7 @@ void FUN_0c4a3d8c(void)
   
   uVar1 = func_0x0c4349d0();
   func_0x0c434af8(1);
-  func_0x0c4adad8();
+  FUN_0c4adad8();
   (*(code *)0x27f367)(uVar1);
   return;
 }

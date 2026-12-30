@@ -1,4 +1,4 @@
-//  @ 0xc41055c  (thumb)
+// FUN_0c41055c @ 0xc41055c  (thumb)
 
 void FUN_0c41055c(undefined4 param_1,undefined4 param_2)
 
@@ -8,7 +8,7 @@ void FUN_0c41055c(undefined4 param_1,undefined4 param_2)
   
   uStack00000008 = param_1;
   uStack0000000c = param_2;
-  func_0x0c18b3e0(2);
+  city_list_create(2);
   return;
 }
 

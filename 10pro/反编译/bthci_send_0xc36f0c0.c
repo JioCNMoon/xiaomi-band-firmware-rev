@@ -1,4 +1,4 @@
-// bthci_send @ 0xc36f0c0  (FUN_0c3a2658)
+// bthci_send @ 0xc36f0c0  (thumb)
 
 void bthci_send(void)
 

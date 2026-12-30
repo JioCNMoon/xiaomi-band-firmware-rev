@@ -1,4 +1,4 @@
-//  @ 0xc2c0d40  (thumb)
+// FUN_0c2c0d40 @ 0xc2c0d40  (thumb)
 
 void FUN_0c2c0d40(void)
 
@@ -17,7 +17,7 @@ void FUN_0c2c0d40(void)
     }
     uVar1 = 0x2c6d8714;
   }
-  func_0x0c06b0e8(6,uVar1,0x2c6d86f2,0x2c6d97af);
+  FUN_0c06b0e8(6,uVar1,0x2c6d86f2,0x2c6d97af);
   return;
 }
 

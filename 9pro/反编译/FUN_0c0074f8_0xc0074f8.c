@@ -1,4 +1,4 @@
-//  @ 0xc0074f8  (thumb)
+// FUN_0c0074f8 @ 0xc0074f8  (thumb)
 
 void FUN_0c0074f8(void)
 
@@ -36,7 +36,7 @@ void FUN_0c0074f8(void)
         }
       }
     }
-    func_0x0c00b4e4(100);
+    w11xx_check_dataready(100);
   }
   return;
 }

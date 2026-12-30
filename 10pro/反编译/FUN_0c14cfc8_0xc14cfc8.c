@@ -1,0 +1,26 @@
+// FUN_0c14cfc8 @ 0xc14cfc8  (thumb)
+
+undefined4 * FUN_0c14cfc8(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  
+  param_1[-2] = 0x2ccca5b4;
+  iVar1 = (uint)*(byte *)(param_1 + 9) << 0x1f;
+  *param_1 = 0x2ccca5c8;
+  param_1[1] = 0x2ccca4bc;
+  param_1[0xe] = 0x2ccca5dc;
+  if (iVar1 < 0) {
+    FUN_0c688864(param_1[0xb],param_1[9] & 0xfffffffe,(uint)*(byte *)(param_1 + 9),iVar1,param_4);
+  }
+  param_1[1] = 0x2ccca37c;
+  FUN_0c150fa0(param_1 + 2);
+  param_1[-2] = 0x2ccca528;
+  *param_1 = 0x2ccca500;
+  param_1[0xe] = 0x2ccca36c;
+  FUN_0c14bcdc(param_1 + 0xe);
+  FUN_0c688864(param_1 + -2,0x90);
+  return param_1 + -2;
+}
+
+

@@ -1,4 +1,4 @@
-//  @ 0xc21cc20  (thumb)
+// FUN_0c21cc20 @ 0xc21cc20  (thumb)
 
 void FUN_0c21cc20(undefined4 param_1)
 
@@ -11,7 +11,7 @@ void FUN_0c21cc20(undefined4 param_1)
   }
   iVar1 = FUN_0c21cbd4(0x200cac94);
   if (iVar1 != 0) {
-    func_0x0c224e54();
+    FUN_0c224e54();
     FUN_0c217e60(param_1);
   }
   iVar1 = removeKeyFrame();

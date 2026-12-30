@@ -1,4 +1,4 @@
-//  @ 0xc327404  (thumb)
+// FUN_0c327404 @ 0xc327404  (thumb)
 
 void FUN_0c327404(int param_1,int param_2,int param_3)
 
@@ -42,8 +42,8 @@ void FUN_0c327404(int param_1,int param_2,int param_3)
       } while (uVar9 != 0xf8);
       uVar7 = 0xf8;
 LAB_0c32745e:
-      func_0x0c30ea58(pcVar11,uVar7,pcVar8,0x20,1);
-      cVar3 = func_0x0c30ea58(pcVar11,uVar7,param_1 + 7,0x40,1);
+      FUN_0c30ea58(pcVar11,uVar7,pcVar8,0x20,1);
+      cVar3 = FUN_0c30ea58(pcVar11,uVar7,param_1 + 7,0x40,1);
       pcVar2 = pcRam200d517c;
       if (cVar3 != '\0') {
         cVar3 = cVar3 + -1;
@@ -58,7 +58,7 @@ LAB_0c3274c2:
       *pcVar8 = '\0';
     }
     (*pcVar1)(pcVar10 + 8);
-    uVar6 = func_0x0c46a190(31000,&UNK_0c3a8255,param_1);
+    uVar6 = FUN_0c46a190(31000,&UNK_0c3a8255,param_1);
     *(undefined4 *)(pcVar10 + 4) = uVar6;
   }
   return;

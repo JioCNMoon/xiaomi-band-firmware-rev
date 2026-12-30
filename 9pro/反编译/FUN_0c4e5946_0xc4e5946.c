@@ -1,4 +1,4 @@
-//  @ 0xc4e5946  (thumb)
+// FUN_0c4e5946 @ 0xc4e5946  (thumb)
 
 byte * FUN_0c4e5946(byte *param_1,int param_2,byte *param_3,int *param_4)
 

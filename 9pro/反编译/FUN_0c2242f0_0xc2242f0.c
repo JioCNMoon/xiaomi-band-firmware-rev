@@ -1,4 +1,4 @@
-//  @ 0xc2242f0  (thumb)
+// FUN_0c2242f0 @ 0xc2242f0  (thumb)
 
 void FUN_0c2242f0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -8,7 +8,7 @@ void FUN_0c2242f0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   undefined4 uVar3;
   char *pcVar4;
   
-  func_0x0c06b0e8(6,0x2c68580b,0x2c6ea7f5,0x2c69e13a,param_4);
+  FUN_0c06b0e8(6,0x2c68580b,0x2c6ea7f5,0x2c69e13a,param_4);
   if (*(int *)(param_1 + 0x1c) == 0) {
     uVar2 = 4;
     uVar3 = 0x2c685832;
@@ -28,7 +28,7 @@ LAB_0c22433a:
   else {
     if (0x35 < bVar1) {
       if (bVar1 == 0x54) {
-        func_0x0c06b0e8(6,0x2c69d2a5,0x2c6ea7f5,0x2c69e13a,param_4);
+        FUN_0c06b0e8(6,0x2c69d2a5,0x2c6ea7f5,0x2c69e13a,param_4);
         cubicIn(pcVar4 + 0x10);
         return;
       }
@@ -36,11 +36,11 @@ LAB_0c22433a:
         if (bVar1 != 0x53) {
           return;
         }
-        func_0x0c06b0e8(6,0x2c69d275,0x2c6ea7f5,0x2c69e13a,param_4);
+        FUN_0c06b0e8(6,0x2c69d275,0x2c6ea7f5,0x2c69e13a,param_4);
         FUN_0c22139c();
         return;
       }
-      func_0x0c06b0e8(6,0x2c69d2d5,0x2c6ea7f5,0x2c69e13a,param_4);
+      FUN_0c06b0e8(6,0x2c69d2d5,0x2c6ea7f5,0x2c69e13a,param_4);
       FUN_0c221510();
       return;
     }
@@ -59,7 +59,7 @@ LAB_0c22433a:
   }
   uVar2 = 6;
 LAB_0c22430e:
-  func_0x0c06b0e8(uVar2,uVar3,0x2c6ea7f5,0x2c69e13a,param_4);
+  FUN_0c06b0e8(uVar2,uVar3,0x2c6ea7f5,0x2c69e13a,param_4);
   return;
 }
 

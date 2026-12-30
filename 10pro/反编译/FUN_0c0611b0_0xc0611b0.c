@@ -1,4 +1,4 @@
-// FUN_0c0611b0 @ 0xc0611b0  (FUN_0c3a2658)
+// FUN_0c0611b0 @ 0xc0611b0  (thumb)
 
 int FUN_0c0611b0(int param_1,int param_2,int param_3)
 
@@ -36,7 +36,7 @@ int FUN_0c0611b0(int param_1,int param_2,int param_3)
       iVar6 = iVar6 + 1;
     }
   }
-  sVar1 = func_0x0c05aa80(iVar3);
+  sVar1 = FUN_0c05aa80(iVar3);
   iVar3 = (int)((ulonglong)((longlong)param_1 * (longlong)sVar1) >> 0x10) << 1;
   if (iVar6 < 4) {
     iVar3 = iVar3 << (1U - (iVar6 >> 1) & 0xff);

@@ -1,4 +1,4 @@
-//  @ 0xc4ba7f8  (thumb)
+// FUN_0c4ba7f8 @ 0xc4ba7f8  (thumb)
 
 void FUN_0c4ba7f8(float *param_1,int param_2,float *param_3)
 
@@ -27,8 +27,8 @@ void FUN_0c4ba7f8(float *param_1,int param_2,float *param_3)
   }
   fVar5 = 0.02;
   if ((int)((uint)(fVar4 < 0.02) << 0x1f) < 0) {
-    uVar7 = func_0x0c486028(fVar4);
-    iVar3 = func_0x0c4865f8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0x9abcaf48,0x3e7ad7f2);
+    uVar7 = FUN_0c486028(fVar4);
+    iVar3 = FUN_0c4865f8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0x9abcaf48,0x3e7ad7f2);
     fVar5 = fVar4;
     if (iVar3 == 0) {
       (*(code *)0x27674d)(param_3,0,param_2 << 2);

@@ -1,4 +1,4 @@
-//  @ 0xc0a528c  (thumb)
+// FUN_0c0a528c @ 0xc0a528c  (thumb)
 
 uint FUN_0c0a528c(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -28,7 +28,7 @@ uint FUN_0c0a528c(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 
         iVar2 = iVar2 + 8;
       }
       param_1[0x32] = iVar2;
-      FUN_0c0a5240(param_1,param_1[0x12]);
+      CaptureBTMsgClient(param_1,param_1[0x12]);
       uVar1 = 0;
     }
   }

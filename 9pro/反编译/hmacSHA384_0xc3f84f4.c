@@ -8,7 +8,7 @@ void hmacSHA384(undefined4 *param_1,undefined4 param_2)
   undefined4 in_lr;
   
   if (param_1 == (undefined4 *)0x0) {
-    func_0x0c18b3e0(4,0x2c75c7cc,0x2c75c9d9,0x45,0x2c75c7cc,param_2);
+    city_list_create(4,0x2c75c7cc,0x2c75c9d9,0x45,0x2c75c7cc,param_2);
     return;
   }
   *param_1 = 0;
@@ -32,8 +32,8 @@ void hmacSHA384(undefined4 *param_1,undefined4 param_2)
     *(undefined4 *)(iVar1 + 4) = 0;
     return;
   }
-  func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x5b,0x2c75c4a4,unaff_r4,in_lr)
-  ;
+  city_list_create(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448,0x5b,0x2c75c4a4,unaff_r4,in_lr
+                  );
   return;
 }
 

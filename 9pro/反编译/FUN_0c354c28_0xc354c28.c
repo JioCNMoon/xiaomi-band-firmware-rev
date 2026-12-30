@@ -1,4 +1,4 @@
-//  @ 0xc354c28  (thumb)
+// FUN_0c354c28 @ 0xc354c28  (thumb)
 
 undefined8 FUN_0c354c28(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -10,24 +10,24 @@ undefined8 FUN_0c354c28(undefined4 param_1,undefined4 param_2,undefined4 param_3
   undefined1 auStack_420 [1028];
   
   uStack_424 = param_4;
-  iVar1 = func_0x0c091e4c(auStack_420,&uStack_424);
+  iVar1 = FUN_0c091e4c(auStack_420,&uStack_424);
   puVar2 = auStack_420;
   if (iVar1 == 0) {
 LAB_0c354c88:
-    uVar3 = func_0x0c14e91c(param_1,puVar2,uStack_424);
+    uVar3 = FUN_0c14e91c(param_1,puVar2,uStack_424);
     if (puVar2 != auStack_420) {
-      func_0x0c14ad84(param_1,puVar2);
+      FUN_0c14ad84(param_1,puVar2);
     }
   }
   else {
     if (iVar1 == -0x69) {
-      puVar2 = (undefined1 *)func_0x0c14da68(param_1,uStack_424);
+      puVar2 = (undefined1 *)FUN_0c14da68(param_1,uStack_424);
       if (puVar2 == (undefined1 *)0x0) {
         return 0x600000000;
       }
-      iVar1 = func_0x0c091e4c(puVar2,&uStack_424);
+      iVar1 = FUN_0c091e4c(puVar2,&uStack_424);
       if (iVar1 == 0) goto LAB_0c354c88;
-      func_0x0c14ad84(param_1,puVar2);
+      FUN_0c14ad84(param_1,puVar2);
     }
     uVar3 = FUN_0c354ae4(param_1,iVar1);
   }

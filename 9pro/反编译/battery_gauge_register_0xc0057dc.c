@@ -28,9 +28,9 @@ battery_gauge_register(uint param_1,undefined4 param_2,undefined4 param_3,undefi
         uRam40000104 = 0x1f00;
         return 0xffffffff;
       }
-      func_0x0c00b14c();
+      LD2OS_writeFile();
       uRam40000110 = uRam40000110 & 0xfffffff | uVar3 * 0x10000000;
-      func_0x0c00b15a();
+      BreamHelper_EnableBlindGalSearch();
       uRam40000104 = uVar1 & 0xfffff6ff | 0x1600;
       uVar2 = uVar2 | 0x900;
     }

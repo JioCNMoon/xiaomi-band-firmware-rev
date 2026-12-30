@@ -1,4 +1,4 @@
-//  @ 0xc046f4c  (thumb)
+// FUN_0c046f4c @ 0xc046f4c  (thumb)
 
 int FUN_0c046f4c(int param_1,int param_2,undefined4 param_3,int param_4)
 
@@ -23,7 +23,7 @@ int FUN_0c046f4c(int param_1,int param_2,undefined4 param_3,int param_4)
     setBasePriority(0x80);
   }
   iVar6 = iVar5 + 4;
-  uVar2 = func_0x0c06f8b4(iVar6,param_2,param_3,0x80);
+  uVar2 = FUN_0c06f8b4(iVar6,param_2,param_3,0x80);
   if (uVar2 < param_4 + 1U) {
     param_4 = -0xc;
   }
@@ -40,9 +40,9 @@ int FUN_0c046f4c(int param_1,int param_2,undefined4 param_3,int param_4)
     }
     auStack_29[0] = (undefined1)param_2;
     if (-1 < param_4) {
-      func_0x0c06f978(iVar6,auStack_29,1);
-      func_0x0c06f978(iVar6,param_3,param_4);
-      func_0x0c2fa58c(iVar5 + 0x838,2,1);
+      FUN_0c06f978(iVar6,auStack_29,1);
+      FUN_0c06f978(iVar6,param_3,param_4);
+      FUN_0c2fa58c(iVar5 + 0x838,2,1);
       RQc3eQp1gEFboPYr(iVar5 + 0x18);
     }
   }

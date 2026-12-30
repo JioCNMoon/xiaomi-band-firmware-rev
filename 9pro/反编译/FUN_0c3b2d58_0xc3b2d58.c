@@ -1,4 +1,4 @@
-//  @ 0xc3b2d58  (thumb)
+// FUN_0c3b2d58 @ 0xc3b2d58  (thumb)
 
 void FUN_0c3b2d58(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -6,7 +6,7 @@ void FUN_0c3b2d58(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   if (*(char *)(param_1 + 0x248) == '\x01') {
     *(byte *)(*(int *)(param_1 + 0x244) + 0x14) = *(byte *)(*(int *)(param_1 + 0x244) + 0x14) & 0xfe
     ;
-    func_0x0c1d86bc();
+    FUN_0c1d86bc();
     *(undefined1 *)(param_1 + 0x248) = 0;
   }
   else {

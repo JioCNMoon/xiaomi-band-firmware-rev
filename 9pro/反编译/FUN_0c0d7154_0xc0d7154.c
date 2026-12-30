@@ -1,4 +1,6 @@
-//  @ 0xc0d7154  (thumb)
+// FUN_0c0d7154 @ 0xc0d7154  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c0d7154(int param_1,int param_2,int param_3,int param_4,int param_5)
 
@@ -63,7 +65,7 @@ void FUN_0c0d7154(int param_1,int param_2,int param_3,int param_4,int param_5)
     iVar7 = (iVar5 + iVar16 + iVar10) * 0x1b8d;
     iVar14 = (iVar16 + iVar10) * 0x85b + iVar7;
     iVar11 = iVar16 * 0x8f7 + iVar19 * 0x29cf + iVar14;
-    iVar4 = (iVar10 + iVar5) * -0x2175;
+    iVar4 = (iVar10 + iVar5) * _FUN_0c0d7500;
     iVar14 = iVar10 * -0x2f50 + iVar19 * -0x1151 + iVar4 + iVar14;
     iVar4 = iVar5 * 0x32c6 + iVar7 + iVar19 * -0x29cf + iVar4;
     iVar17 = ((iVar16 - iVar5) + (iVar19 - iVar10)) * 0x1151;
@@ -112,7 +114,7 @@ void FUN_0c0d7154(int param_1,int param_2,int param_3,int param_4,int param_5)
     iVar11 = (iVar5 + iVar16 + iVar10) * 0x1b8d;
     iVar14 = (iVar16 + iVar10) * 0x85b + iVar11;
     iVar20 = iVar16 * 0x8f7 + iVar9 * 0x29cf + iVar14;
-    iVar17 = (iVar10 + iVar5) * -0x2175;
+    iVar17 = _FUN_0c0d7500 * (iVar10 + iVar5);
     iVar14 = iVar10 * -0x2f50 + iVar9 * -0x1151 + iVar17 + iVar14;
     iVar17 = iVar17 + iVar5 * 0x32c6 + iVar11 + iVar9 * -0x29cf;
     iVar11 = iVar5 * -0x3f74 + iVar16 * -0x15a4 + iVar9 * -0x1151 + iVar11;

@@ -1,4 +1,4 @@
-//  @ 0xc36e934  (thumb)
+// FUN_0c36e934 @ 0xc36e934  (thumb)
 
 undefined4 FUN_0c36e934(undefined4 param_1)
 
@@ -30,7 +30,7 @@ undefined4 FUN_0c36e934(undefined4 param_1)
     if (iVar1 == 0) {
       uVar3 = *puStack_1c;
     }
-    uVar4 = func_0x0c14ea7a(param_1,uVar3);
+    uVar4 = FUN_0c14ea7a(param_1,uVar3);
   }
   return uVar4;
 }

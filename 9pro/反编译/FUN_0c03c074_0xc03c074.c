@@ -1,4 +1,4 @@
-//  @ 0xc03c074  (thumb)
+// FUN_0c03c074 @ 0xc03c074  (thumb)
 
 int FUN_0c03c074(short *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -16,7 +16,7 @@ int FUN_0c03c074(short *param_1,undefined4 param_2,undefined4 param_3,undefined4
   uVar3 = 0x50;
   while( true ) {
     while( true ) {
-      func_0x0c064b8a(0x2c5d8f21,uVar3,iVar4);
+      FUN_0c064b8a(0x2c5d8f21,uVar3,iVar4);
       iVar4 = unaff_r4;
 LAB_0c03c08e:
       if ((bRam200b0e6c < 6) || (iVar2 = FUN_0c03bd08(), iVar2 == 0)) break;
@@ -44,7 +44,7 @@ LAB_0c03c08e:
         *(undefined1 *)(unaff_r4 + 0x1c) = 5;
         FUN_0c03b538(unaff_r4,param_1 + 2);
         if (iVar4 != 0) {
-          func_0x0c06ec7c(iRam200b11d0,unaff_r4);
+          FUN_0c06ec7c(iRam200b11d0,unaff_r4);
         }
         iVar4 = (int)*(short *)(unaff_r4 + 0x22);
         if (iVar4 != 0) {

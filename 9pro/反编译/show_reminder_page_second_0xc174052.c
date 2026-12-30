@@ -8,8 +8,8 @@ undefined8 show_reminder_page_second(undefined4 param_1,undefined4 param_2)
   undefined4 uVar3;
   undefined4 *in_stack_00000004;
   
-  iVar1 = func_0x0c14d484(param_1,param_2,*in_stack_00000004,in_stack_00000004[1],
-                          in_stack_00000004[2],in_stack_00000004[3],0);
+  iVar1 = FUN_0c14d484(param_1,param_2,*in_stack_00000004,in_stack_00000004[1],in_stack_00000004[2],
+                       in_stack_00000004[3],0);
   if (iVar1 < 0) {
     uVar2 = 0;
     uVar3 = 6;

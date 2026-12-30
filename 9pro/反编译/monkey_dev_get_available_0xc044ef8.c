@@ -7,9 +7,9 @@ undefined4 monkey_dev_get_available(int param_1,undefined4 param_2,uint param_3,
   int iVar2;
   
   if ((param_3 & 3) == 1) {
-    iVar2 = func_0x0c071140(8);
+    iVar2 = FUN_0c071140(8);
     if (iVar2 == 0) {
-      func_0x0c06b0e8(3,0x2c5daa84,0x2c5db731);
+      FUN_0c06b0e8(3,0x2c5daa84,0x2c5db731);
       uVar1 = 0xfffffff4;
     }
     else {
@@ -19,7 +19,7 @@ undefined4 monkey_dev_get_available(int param_1,undefined4 param_2,uint param_3,
     }
   }
   else {
-    func_0x0c06b0e8(3,0x2c5daa60,0x2c5db731,param_4,param_4);
+    FUN_0c06b0e8(3,0x2c5daa60,0x2c5db731,param_4,param_4);
     uVar1 = 0xfffffff3;
   }
   return uVar1;

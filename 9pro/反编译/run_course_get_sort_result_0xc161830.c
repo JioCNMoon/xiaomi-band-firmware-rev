@@ -25,15 +25,15 @@ void run_course_get_sort_result(int param_1,int param_2,undefined4 param_3,undef
         repeat_end_tc_alarm_callback(param_1,6);
         FUN_0c1584be(param_1,0x11);
         FUN_0c1584be(param_1,0xb0);
-        uVar2 = data_cb(param_1,0x6a,0xffffffff);
+        uVar2 = FUN_0c1585b8(param_1,0x6a,0xffffffff);
         FUN_0c1584be(param_1,0x24);
-        update_row_from_list(param_1,0);
+        FUN_0c15849e(param_1,0);
         FUN_0c1584be(param_1,0x81);
         FUN_0c1584be(param_1,0x8b);
-        uVar3 = data_cb(param_1,0x6b,0xffffffff);
-        main_list_item_click_cb(param_1,uVar2);
+        uVar3 = FUN_0c1585b8(param_1,0x6b,0xffffffff);
+        FUN_0c15857e(param_1,uVar2);
         FUN_0c1584be(param_1,0xe);
-        main_list_item_click_cb(param_1,uVar3);
+        FUN_0c15857e(param_1,uVar3);
         uVar2 = 0xe;
       }
       else {
@@ -51,7 +51,7 @@ void run_course_get_sort_result(int param_1,int param_2,undefined4 param_3,undef
       if (param_2 == 0) {
         FUN_0c1584be(param_1,6);
       }
-      data_cb(param_1,0x6d,piVar5[5]);
+      FUN_0c1585b8(param_1,0x6d,piVar5[5]);
       param_2 = 1;
       iVar6 = 0;
     }
@@ -63,13 +63,13 @@ void run_course_get_sort_result(int param_1,int param_2,undefined4 param_3,undef
     }
     else {
       FUN_0c1584be(param_1,0x2a,*(int *)(iVar6 + 0x60),iVar6,param_4);
-      uVar2 = data_cb(param_1,0x69,0xffffffff);
+      uVar2 = FUN_0c1585b8(param_1,0x69,0xffffffff);
       FUN_0c1584be(param_1,0xe);
     }
     FUN_0c1584be(param_1,0xb6);
     repeat_end_tc_alarm_callback(param_1,8);
-    update_row_from_list(param_1,0);
-    main_list_item_click_cb(param_1,uVar2);
+    FUN_0c15849e(param_1,0);
+    FUN_0c15857e(param_1,uVar2);
     uVar4 = 0x28;
     goto LAB_0c161896;
   }

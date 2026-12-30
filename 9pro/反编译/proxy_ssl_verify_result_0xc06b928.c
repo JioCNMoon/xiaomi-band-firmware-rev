@@ -9,7 +9,7 @@ int proxy_ssl_verify_result(undefined4 param_1)
   int iVar4;
   undefined1 auStack_19 [5];
   
-  iVar1 = func_0x0c06f4ac();
+  iVar1 = FUN_0c06f4ac();
   iVar4 = iVar1 + 0x138;
   FUN_0c069e40(iVar1 + 0x13c);
   iVar2 = FUN_0c06b8c8(param_1,iVar4);
@@ -24,7 +24,7 @@ int proxy_ssl_verify_result(undefined4 param_1)
   }
   iVar2 = -1;
 LAB_0c06b97a:
-  iVar1 = func_0x0c06f4ac();
+  iVar1 = FUN_0c06f4ac();
   FUN_0c069ed4(iVar1 + 0x13c);
   return iVar2;
 }

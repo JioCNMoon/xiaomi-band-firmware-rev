@@ -123,10 +123,10 @@ void sensor_wake_gesture(int param_1,int param_2,int param_3,int param_4,int par
       if ((cVar48 == '\x02') && (iStack_e0 = iStack_11c, (iVar15 * -2 + 3U & uStack_a0) == 0)) {
         iVar11 = ((*(int *)(param_1 + 0x11ec) - iStack_11c) - *(int *)(param_1 + 0x121c)) + -2;
         unaff_r7 = (int *)0xc023e2f;
-        func_0x0c02451c(iVar36 + iVar11 * 2,
-                        param_2 + (*(int *)(param_1 + 0x11e8) * uStack_a0 + iVar11) * 2,psVar46,
-                        *(int *)(param_1 + 0x11ec) - iVar11,*(int *)(param_1 + 0x121c),
-                        *(undefined4 *)(param_1 + 0x13e0));
+        sensor_prox(iVar36 + iVar11 * 2,
+                    param_2 + (*(int *)(param_1 + 0x11e8) * uStack_a0 + iVar11) * 2,psVar46,
+                    *(int *)(param_1 + 0x11ec) - iVar11,*(int *)(param_1 + 0x121c),
+                    *(undefined4 *)(param_1 + 0x13e0));
         *(undefined4 *)(param_2 + 0x10fc) = 1;
         *(undefined4 *)(param_2 + 0x10ec) = *(undefined4 *)(param_1 + 0x11ec);
         cVar48 = *(char *)(param_3 + 0x1d);

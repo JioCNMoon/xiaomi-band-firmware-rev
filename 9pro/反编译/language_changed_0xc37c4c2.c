@@ -11,7 +11,7 @@ undefined4 language_changed(undefined4 param_1,int *param_2)
     uVar2 = 1;
   }
   else {
-    uVar2 = func_0x0c38613c(param_1,param_2);
+    uVar2 = FUN_0c38613c(param_1,param_2);
   }
   return uVar2;
 }

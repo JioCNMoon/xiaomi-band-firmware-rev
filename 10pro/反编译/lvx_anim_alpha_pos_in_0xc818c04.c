@@ -1,4 +1,4 @@
-// lvx_anim_alpha_pos_in @ 0xc818c04  (FUN_0c3a2658)
+// lvx_anim_alpha_pos_in @ 0xc818c04  (thumb)
 
 undefined4 * lvx_anim_alpha_pos_in(undefined4 *param_1)
 

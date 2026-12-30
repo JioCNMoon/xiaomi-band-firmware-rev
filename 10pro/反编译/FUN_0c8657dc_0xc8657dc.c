@@ -1,10 +1,10 @@
-// FUN_0c8657dc @ 0xc8657dc  (FUN_0c3a2658)
+// FUN_0c8657dc @ 0xc8657dc  (thumb)
 
 void FUN_0c8657dc(void)
 
 {
-  func_0x0c866990();
-  func_0x0c86603c();
+  FUN_0c866990();
+  FUN_0c86603c();
   return;
 }
 

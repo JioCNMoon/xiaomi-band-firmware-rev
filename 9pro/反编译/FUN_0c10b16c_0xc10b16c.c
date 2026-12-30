@@ -1,4 +1,4 @@
-//  @ 0xc10b16c  (thumb)
+// FUN_0c10b16c @ 0xc10b16c  (thumb)
 
 undefined4 FUN_0c10b16c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -15,7 +15,7 @@ undefined4 FUN_0c10b16c(undefined4 param_1,undefined4 param_2,undefined4 param_3
     else {
       app_mijia_start_timer(param_1,iVar1,param_3);
     }
-    control_btn_click_handler(param_1,0xfff0b9d8,param_2);
+    FUN_0c1097be(param_1,0xfff0b9d8,param_2);
   }
   FUN_0c10889c(param_1,0xfff0b9d8,param_2);
   return 1;

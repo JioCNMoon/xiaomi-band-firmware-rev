@@ -40,9 +40,9 @@ LAB_0c00d860:
       uRam40080004 = 0x800;
     }
 LAB_0c00d87c:
-    iVar1 = func_0x0c0099a4();
+    iVar1 = FUN_0c0099a4();
     do {
-      iVar2 = func_0x0c0099a4();
+      iVar2 = FUN_0c0099a4();
       uVar3 = iVar2 - iVar1;
     } while (uVar3 < 5);
   }
@@ -84,7 +84,7 @@ LAB_0c00d8d0:
   uRam40000064 = ~unaff_r5;
   uRam40000060 = unaff_r5;
   if ((unaff_r8 & 0x300002) != 0) {
-    func_0x0c0099d0(2);
+    FUN_0c0099d0(2);
   }
   uRam40000034 = ~*(uint *)(unaff_r7 + 0xec);
   uRam4000003c = ~*(uint *)(unaff_r7 + 0xe8);

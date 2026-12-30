@@ -1,4 +1,4 @@
-// handle_mobile_get_sport_status @ 0xc5aa3c8  (FUN_0c3a2658)
+// handle_mobile_get_sport_status @ 0xc5aa3c8  (thumb)
 
 void handle_mobile_get_sport_status(void)
 
@@ -10,10 +10,10 @@ void handle_mobile_get_sport_status(void)
   undefined4 uStack_18;
   undefined4 uStack_14;
   
-  func_0x0c130d20(6,0x2cb8e960,0x2cbe6f9c,0x2cd3e340);
-  iVar1 = func_0x0c135784(0x2cbe71cc,0);
+  FUN_0c130d20(6,0x2cb8e960,0x2cbe6f9c,0x2cd3e340);
+  iVar1 = FUN_0c135784(0x2cbe71cc,0);
   if (iVar1 != 0) {
-    func_0x0c130d20(6,0x2cbe71fc,0x2cbe6f9c,0x2cd3e340);
+    FUN_0c130d20(6,0x2cbe71fc,0x2cbe6f9c,0x2cd3e340);
     set_best_value((undefined4)uRam2011fed0,uRam2011fed0._4_4_,0);
   }
   uStack_14 = 0;
@@ -21,7 +21,7 @@ void handle_mobile_get_sport_status(void)
   uStack_28 = 0x3840;
   uStack_18 = 1;
   puStack_1c = &UNK_0c66a2b9;
-  uRam2011fed0 = func_0x0c980370(&uStack_28);
+  uRam2011fed0 = FUN_0c980370(&uStack_28);
   return;
 }
 

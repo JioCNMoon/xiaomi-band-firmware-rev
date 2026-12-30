@@ -1,4 +1,4 @@
-//  @ 0xc3dbdb0  (thumb)
+// FUN_0c3dbdb0 @ 0xc3dbdb0  (thumb)
 
 undefined4
 FUN_0c3dbdb0(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
@@ -20,7 +20,7 @@ FUN_0c3dbdb0(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined
     uVar2 = 0x2c758303;
     uVar1 = 0x2c6c56f5;
   }
-  func_0x0c06b0e8(3,uVar1,0x2c69dc67,uVar2,param_4);
+  FUN_0c06b0e8(3,uVar1,0x2c69dc67,uVar2,param_4);
   return 0;
 }
 

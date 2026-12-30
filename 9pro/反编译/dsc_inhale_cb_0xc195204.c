@@ -52,7 +52,7 @@ void dsc_inhale_cb(void)
           bVar6 = 8 < *(byte *)((int)piVar4 + 0x10);
         }
         if (!bVar6) {
-          uVar3 = func_0x0c19c658(iVar2 + 0x13c);
+          uVar3 = tv_nodata_create(iVar2 + 0x13c);
           FUN_0c18779a(uVar3,unaff_r7 + 2);
         }
       }

@@ -1,4 +1,4 @@
-//  @ 0xc01ca64  (thumb)
+// FUN_0c01ca64 @ 0xc01ca64  (thumb)
 
 void FUN_0c01ca64(int *param_1,int *param_2,int param_3,int param_4,int param_5,int *param_6,
                  uint param_7,int param_8,int param_9,int param_10,uint *param_11)
@@ -242,7 +242,7 @@ LAB_0c01cbaa:
           iVar3 = uVar13 + 1;
           iVar2 = (int)(uVar13 * uVar13 + uVar13) >> 1;
         }
-        bes_nand_bread(iVar18,iVar2,iVar3 + iVar2);
+        FUN_0c01c18c(iVar18,iVar2,iVar3 + iVar2);
       }
       else {
         if (param_1[0xc] == 0) {
@@ -281,7 +281,7 @@ LAB_0c01cff4:
             iVar14 = iVar3 + 3;
           }
           uStack_3c = uVar13 << 0xe;
-          bes_nand_bread(iVar18,iVar3,iVar14,iVar2 + iVar5);
+          FUN_0c01c18c(iVar18,iVar3,iVar14,iVar2 + iVar5);
         }
       }
 LAB_0c01cc96:

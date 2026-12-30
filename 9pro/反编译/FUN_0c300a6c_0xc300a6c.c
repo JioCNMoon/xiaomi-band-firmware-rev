@@ -1,4 +1,4 @@
-//  @ 0xc300a6c  (thumb)
+// FUN_0c300a6c @ 0xc300a6c  (thumb)
 
 int FUN_0c300a6c(int param_1,code *param_2,undefined4 param_3)
 
@@ -15,7 +15,7 @@ LAB_0c300a7a:
         return 0;
       }
       iVar2 = *(int *)(*(int *)(param_1 + 0x1c) + uVar3 * 8);
-      iVar1 = func_0x0c069e40(iVar2);
+      iVar1 = FUN_0c069e40(iVar2);
       if (iVar1 < 0) {
         return iVar1;
       }

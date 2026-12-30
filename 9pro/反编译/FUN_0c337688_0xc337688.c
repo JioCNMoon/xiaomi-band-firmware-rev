@@ -1,4 +1,4 @@
-//  @ 0xc337688  (thumb)
+// FUN_0c337688 @ 0xc337688  (thumb)
 
 void FUN_0c337688(void)
 
@@ -17,7 +17,7 @@ void FUN_0c337688(void)
   if (*(char *)(unaff_r7 + 0x18) != '\0') {
     FUN_0c332530();
   }
-  func_0x0c070790(*(undefined4 *)(unaff_r7 + 4));
+  FUN_0c070790(*(undefined4 *)(unaff_r7 + 4));
   return;
 }
 

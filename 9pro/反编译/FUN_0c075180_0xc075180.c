@@ -1,4 +1,4 @@
-//  @ 0xc075180  (thumb)
+// FUN_0c075180 @ 0xc075180  (thumb)
 
 undefined4 FUN_0c075180(undefined4 param_1,int *param_2,undefined4 param_3,undefined4 param_4)
 

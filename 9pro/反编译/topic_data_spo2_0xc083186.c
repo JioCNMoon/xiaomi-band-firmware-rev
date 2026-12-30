@@ -65,7 +65,7 @@ int topic_data_spo2(void)
     uVar5 = 5;
     iRam20098138 = 2;
 code_r0x0c08334a:
-    func_0x0c08af84(uVar5);
+    FUN_0c08af84(uVar5);
     break;
   case 6:
     puRam200980fc = puVar2;
@@ -110,7 +110,7 @@ code_r0x0c08334a:
       if (uRam20098148 == 0) {
         uRam20098148 = 4;
       }
-      iVar4 = func_0x0c08ab82(iRam2009813c,iRam20098140,uRam20098148 * iRam2009814c * 2);
+      iVar4 = FUN_0c08ab82(iRam2009813c,iRam20098140,uRam20098148 * iRam2009814c * 2);
       if (iVar4 == 0) {
         return -1;
       }
@@ -141,10 +141,10 @@ code_r0x0c08334a:
     return -9;
   default:
     if (in_stack_00000004 != (undefined4 *)0x0) {
-      iVar4 = func_0x0c08af3c(0x200980ec,in_stack_00000004,puRam200980fc,uRam20098100);
+      iVar4 = FUN_0c08af3c(0x200980ec,in_stack_00000004,puRam200980fc,uRam20098100);
       return iVar4;
     }
-    func_0x0c08a8ca(0x200980ec,0x44);
+    FUN_0c08a8ca(0x200980ec,0x44);
     uRam200980f0 = 0x2c6231ec;
     puRam200980fc = puVar2;
     uRam20098100 = uVar5;

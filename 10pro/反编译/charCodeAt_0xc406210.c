@@ -1,9 +1,9 @@
-// charCodeAt @ 0xc406210  (FUN_0c3a2658)
+// charCodeAt @ 0xc406210  (thumb)
 
 void charCodeAt(void)
 
 {
-  func_0x0c138ff8();
+  aod_alarm_cb();
   return;
 }
 

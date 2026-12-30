@@ -39,7 +39,7 @@ void read_point(int *param_1,int *param_2,int param_3,short *param_4,int param_5
   piVar8 = param_2 + param_7 * (iVar5 + -1);
   piVar11 = (int *)(param_3 + (param_5 >> 1) * 4);
   if (iVar9 < 1) {
-    func_0x0c01fda4(iVar6,piVar11);
+    FUN_0c01fda4(iVar6,piVar11);
   }
   else {
     psVar7 = (short *)(iVar12 + -2);
@@ -65,7 +65,7 @@ void read_point(int *param_1,int *param_2,int param_3,short *param_4,int param_5
            (int)((ulonglong)((longlong)iVar10 * (longlong)sVar2) >> 0x10) * -2;
       psVar14 = psVar15;
     } while (psVar15 != psVar13 + iVar9 + -0x80000000);
-    func_0x0c01fda4(iVar6,piVar11);
+    FUN_0c01fda4(iVar6,piVar11);
     iVar6 = 0;
     psVar16 = (short *)(iVar12 + iVar5 * 2);
     psVar17 = (short *)(iVar12 + (iVar9 + 0x7fffffff) * 2);

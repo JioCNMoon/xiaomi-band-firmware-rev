@@ -1,4 +1,4 @@
-//  @ 0xc41d6d0  (thumb)
+// FUN_0c41d6d0 @ 0xc41d6d0  (thumb)
 
 int FUN_0c41d6d0(void)
 
@@ -7,11 +7,11 @@ int FUN_0c41d6d0(void)
   int *piVar2;
   int unaff_r4;
   
-  iVar1 = func_0x0c2f04f0();
+  iVar1 = FUN_0c2f04f0();
   if (iVar1 < 0) {
-    piVar2 = (int *)func_0x0c064120();
+    piVar2 = (int *)nfc_app_bridge_sem_timedwait();
     unaff_r4 = -*piVar2;
-    func_0x0c2fdba4();
+    FUN_0c2fdba4();
   }
   return unaff_r4;
 }

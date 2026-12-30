@@ -1,4 +1,4 @@
-//  @ 0xc250da4  (thumb)
+// FUN_0c250da4 @ 0xc250da4  (thumb)
 
 void FUN_0c250da4(undefined4 param_1,int param_2)
 
@@ -17,8 +17,8 @@ void FUN_0c250da4(undefined4 param_1,int param_2)
   undefined2 uStack_3a;
   undefined2 uStack_38;
   
-  uVar1 = func_0x0c3b64cc();
-  func_0x0c1bafe2(uVar1,2,0,0x40);
+  uVar1 = healthStepProgress();
+  FUN_0c1bafe2(uVar1,2,0,0x40);
   uStack_70 = 0x2c6ae353;
   if (param_2 == 2) {
     uStack_70 = 0x2c6ae334;
@@ -40,9 +40,9 @@ void FUN_0c250da4(undefined4 param_1,int param_2)
   uStack_44 = uStack_70;
   uStack_3c = uVar2;
   uStack_3a = uVar2;
-  func_0x0c3b6500(uVar1,&uStack_70,2);
-  func_0x0c3b663c(uVar1,0xffff);
-  func_0x0c472374(uVar1);
+  healthStepKiloMeter(uVar1,&uStack_70,2);
+  healthHeartRateZone(uVar1,0xffff);
+  FUN_0c472374(uVar1);
   return;
 }
 

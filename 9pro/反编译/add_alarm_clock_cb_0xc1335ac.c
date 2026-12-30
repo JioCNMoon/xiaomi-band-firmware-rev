@@ -40,7 +40,7 @@ undefined4 add_alarm_clock_cb(undefined4 param_1,undefined1 *param_2)
       uStack_b0 = uVar6 & 0x1fffffff;
       uStack_ac = uVar6 >> 0x1d;
       if (0x3f < uVar6) {
-        uVar4 = func_0x0c1245e4(&uStack_b0,uVar4,uVar6 & 0xffffffc0);
+        uVar4 = FUN_0c1245e4(&uStack_b0,uVar4,uVar6 & 0xffffffc0);
         uVar6 = uVar6 & 0x3f;
       }
       func_0x0c4349f0(auStack_98,uVar4,uVar6);
@@ -50,7 +50,7 @@ undefined4 add_alarm_clock_cb(undefined4 param_1,undefined1 *param_2)
       iVar2 = uVar5 + 1;
       if (uVar6 < 8) {
         func_0x0c4349c0(auStack_98 + uVar5 + 1,0);
-        func_0x0c1245e4(&uStack_b0,auStack_98,0x40);
+        FUN_0c1245e4(&uStack_b0,auStack_98,0x40);
         uVar6 = 0x40;
         iVar2 = 0;
       }
@@ -58,7 +58,7 @@ undefined4 add_alarm_clock_cb(undefined4 param_1,undefined1 *param_2)
       uStack_b0 = uStack_b0 << 3;
       uStack_5c = uStack_ac;
       uStack_60 = uStack_b0;
-      func_0x0c1245e4(&uStack_b0,auStack_98,0x40);
+      FUN_0c1245e4(&uStack_b0,auStack_98,0x40);
       *param_2 = (char)uStack_a8;
       param_2[1] = (char)((uint)uStack_a8 >> 8);
       param_2[3] = (char)((uint)uStack_a8 >> 0x18);

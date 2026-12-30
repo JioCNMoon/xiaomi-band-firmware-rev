@@ -1,4 +1,4 @@
-//  @ 0xc0fe992  (thumb)
+// FUN_0c0fe992 @ 0xc0fe992  (thumb)
 
 byte FUN_0c0fe992(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
                  undefined1 param_5)

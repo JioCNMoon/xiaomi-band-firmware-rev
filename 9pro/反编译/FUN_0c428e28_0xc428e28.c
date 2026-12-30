@@ -1,4 +1,4 @@
-//  @ 0xc428e28  (thumb)
+// FUN_0c428e28 @ 0xc428e28  (thumb)
 
 int FUN_0c428e28(int param_1)
 
@@ -13,7 +13,7 @@ int FUN_0c428e28(int param_1)
   
   uVar6 = *(uint *)(param_1 + 0x40);
   iVar7 = *(int *)(param_1 + 0x44);
-  sVar2 = func_0x0c1d7f7a(0x200a28ac);
+  sVar2 = FUN_0c1d7f7a(0x200a28ac);
   iVar1 = iRam200a28ac;
   if (sVar2 == 0) {
     iVar3 = 1;

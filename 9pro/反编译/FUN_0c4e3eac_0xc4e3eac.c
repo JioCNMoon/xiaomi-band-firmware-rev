@@ -1,4 +1,4 @@
-//  @ 0xc4e3eac  (thumb)
+// FUN_0c4e3eac @ 0xc4e3eac  (thumb)
 
 void FUN_0c4e3eac(uint *param_1,int param_2,uint param_3)
 
@@ -25,7 +25,7 @@ void FUN_0c4e3eac(uint *param_1,int param_2,uint param_3)
              (uint)*(byte *)((int)param_1 + uStack_24 * 4 + 0x1b) << 0x18 |
              (uint)*(byte *)((int)param_1 + uStack_24 * 4 + 0x1a) << 0x10;
       }
-      func_0x0c4e40fc(param_1 + 2,auStack_64);
+      aid_get_profile_handle(param_1 + 2,auStack_64);
       uStack_1c = 0;
     }
   }

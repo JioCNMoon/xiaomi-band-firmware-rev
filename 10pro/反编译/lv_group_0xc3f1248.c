@@ -1,4 +1,4 @@
-// lv_group @ 0xc3f1248  (FUN_0c3a2658)
+// lv_group @ 0xc3f1248  (thumb)
 
 void lv_group(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,int param_5)
 
@@ -12,9 +12,9 @@ void lv_group(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 para
       return;
     }
     param_1[3] = 0;
-    iVar1 = func_0x0c12a7f0(param_1[2]);
+    iVar1 = FUN_0c12a7f0(param_1[2]);
     if (iVar1 != -1) {
-      func_0x0c112a7c();
+      FUN_0c112a7c();
     }
   }
   else {

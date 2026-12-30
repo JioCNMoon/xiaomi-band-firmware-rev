@@ -1,4 +1,4 @@
-// FUN_0c0220e6 @ 0xc0220e6  (FUN_0c3a2658)
+// FUN_0c0220e6 @ 0xc0220e6  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 /* WARNING: Removing unreachable block (ram,0x0c02218c) */
@@ -78,31 +78,31 @@ LAB_0c02223c:
   else {
     switch(*(char *)(unaff_r5 + -0x125)) {
     case '\0':
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
       halt_baddata();
     case '\x01':
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
       halt_baddata();
     case '\x02':
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
       halt_baddata();
     case '\x03':
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
       halt_baddata();
     case '\x04':
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
       halt_baddata();
     case '\x05':
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
       halt_baddata();
     case '\x06':
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
       halt_baddata();
     case '\a':
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
       halt_baddata();
     case '\b':
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
       halt_baddata();
     }
   }

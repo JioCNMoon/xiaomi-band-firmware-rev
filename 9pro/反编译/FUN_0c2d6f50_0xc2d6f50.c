@@ -1,4 +1,4 @@
-//  @ 0xc2d6f50  (thumb)
+// FUN_0c2d6f50 @ 0xc2d6f50  (thumb)
 
 int FUN_0c2d6f50(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -33,7 +33,7 @@ int FUN_0c2d6f50(int param_1,undefined4 param_2,undefined4 param_3,undefined4 pa
       }
     }
   }
-  func_0x0c06b0e8(7,0x2c6e26b2,param_1,uVar1,param_4);
+  FUN_0c06b0e8(7,0x2c6e26b2,param_1,uVar1,param_4);
   return param_1;
 }
 

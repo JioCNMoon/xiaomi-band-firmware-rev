@@ -1,4 +1,4 @@
-// quadraticIn @ 0xc9b45d8  (FUN_0c3a2658)
+// quadraticIn @ 0xc9b45d8  (thumb)
 
 void quadraticIn(int param_1,undefined4 param_2,undefined4 param_3,code *param_4)
 

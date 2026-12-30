@@ -1,4 +1,4 @@
-// screen_user_activity @ 0xc1392f8  (FUN_0c3a2658)
+// screen_user_activity @ 0xc1392f8  (thumb)
 
 uint screen_user_activity(undefined4 param_1,uint param_2,int *param_3)
 
@@ -6,11 +6,11 @@ uint screen_user_activity(undefined4 param_1,uint param_2,int *param_3)
   int *piVar1;
   uint uVar2;
   
-  func_0x0c141b40();
+  FUN_0c141b40();
   if (param_3 != (int *)0x0) {
     if (param_2 == 0) {
 LAB_0c139348:
-      func_0x0c141b50();
+      truncated();
       return 0;
     }
 LAB_0c13930e:
@@ -30,7 +30,7 @@ LAB_0c13930e:
       param_3 = piVar1;
     } while (piVar1 != (int *)0x0);
   }
-  func_0x0c141b50();
+  truncated();
   return param_2;
 }
 

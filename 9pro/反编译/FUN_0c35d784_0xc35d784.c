@@ -1,4 +1,4 @@
-//  @ 0xc35d784  (thumb)
+// FUN_0c35d784 @ 0xc35d784  (thumb)
 
 /* WARNING: Instruction at (ram,0x0c35d7ca) overlaps instruction at (ram,0x0c35d7c8)
     */
@@ -18,8 +18,8 @@ int * FUN_0c35d784(int *param_1,int param_2)
   else {
     iVar1 = param_1[4];
     if (iVar1 != 0) {
-      func_0x0c0761d8(iVar1 + 0xc);
-      func_0x0c4908d4(iVar1,0x18);
+      FUN_0c0761d8(iVar1 + 0xc);
+      FUN_0c4908d4(iVar1,0x18);
     }
     param_2 = *param_1;
     unaff_r5 = param_1;
@@ -34,7 +34,7 @@ int * FUN_0c35d784(int *param_1,int param_2)
   FUN_0c35d594(param_2 + 0x18);
   FUN_0c35d594(param_2 + 0xc);
   FUN_0c35d594(param_2);
-  func_0x0c4908d4(param_2,0x4c);
+  FUN_0c4908d4(param_2,0x4c);
   return unaff_r5;
 }
 

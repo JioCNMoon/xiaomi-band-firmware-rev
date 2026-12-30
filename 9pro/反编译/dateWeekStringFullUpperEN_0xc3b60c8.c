@@ -14,10 +14,10 @@ void dateWeekStringFullUpperEN(void)
   if (in_r3 == 0) {
     iVar4 = *(int *)(unaff_r5 + 8) + *(int *)(unaff_r4 + 0x24);
     if (*(int *)(unaff_r4 + 0x20) < iVar4) {
-      iVar1 = func_0x0c0710bc(*(undefined4 *)(unaff_r4 + 0x1c),iVar4 * 0x10);
+      iVar1 = FUN_0c0710bc(*(undefined4 *)(unaff_r4 + 0x1c),iVar4 * 0x10);
       *(int *)(unaff_r4 + 0x1c) = iVar1;
       if (iVar1 == 0) {
-        func_0x0c06b0e8(6,0x2c74b15c,0x2c6c299a,0x2c74c84f);
+        FUN_0c06b0e8(6,0x2c74b15c,0x2c6c299a,0x2c74c84f);
         *(undefined4 *)(unaff_r4 + 0x20) = 0;
         *(undefined4 *)(unaff_r4 + 0x24) = 0;
       }

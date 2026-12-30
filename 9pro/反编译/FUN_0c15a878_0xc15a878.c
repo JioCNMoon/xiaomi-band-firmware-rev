@@ -1,4 +1,4 @@
-//  @ 0xc15a878  (thumb)
+// FUN_0c15a878 @ 0xc15a878  (thumb)
 
 undefined8 FUN_0c15a878(int param_1,int param_2,undefined4 param_3,uint param_4)
 
@@ -31,10 +31,10 @@ undefined8 FUN_0c15a878(int param_1,int param_2,undefined4 param_3,uint param_4)
     }
     param_4 = *(uint *)(param_2 + 0x38 + iVar4 * 8) & 0x3ffffff;
   }
-  uVar10 = func_0x0c44caa4();
+  uVar10 = create_opus_encoder();
   piVar7 = (int *)uVar10;
   if ((int)(uVar10 >> 0x20) != 6) {
-    puVar2 = (ulonglong *)reset_setting();
+    puVar2 = (ulonglong *)FUN_0c1533a0();
     if (puVar2 == (ulonglong *)0x0) {
       FUN_0c14c0d0();
     }
@@ -46,7 +46,7 @@ undefined8 FUN_0c15a878(int param_1,int param_2,undefined4 param_3,uint param_4)
 LAB_0c15a8c8:
       FUN_0c14be04(*(undefined4 *)(unaff_r11 + 0x18),piVar7);
       if (*(int *)(unaff_r7 + 0x84) == -1) {
-        puVar3 = (undefined4 *)reset_setting();
+        puVar3 = (undefined4 *)FUN_0c1533a0();
         FUN_0c14ae90();
         if (puVar3 != (undefined4 *)0x0) {
           *puVar3 = 0;

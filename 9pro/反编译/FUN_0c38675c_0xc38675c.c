@@ -1,4 +1,4 @@
-//  @ 0xc38675c  (thumb)
+// FUN_0c38675c @ 0xc38675c  (thumb)
 
 void FUN_0c38675c(int param_1,uint param_2)
 
@@ -11,7 +11,7 @@ void FUN_0c38675c(int param_1,uint param_2)
     param_2 = 2;
   }
   else if ((param_2 - 1 & param_2) != 0) {
-    param_2 = func_0x0c07c8dc(param_2);
+    param_2 = FUN_0c07c8dc(param_2);
   }
   uVar1 = *(uint *)(param_1 + 4);
   if (uVar1 > param_2 || param_2 == uVar1) {
@@ -20,11 +20,11 @@ void FUN_0c38675c(int param_1,uint param_2)
     }
     fVar2 = (float)*(uint *)(param_1 + 0xc) / *(float *)(param_1 + 0x10);
     if ((uVar1 < 3) || ((uVar1 - 1 & uVar1) != 0)) {
-      fVar2 = (float)func_0x0c488238(fVar2);
-      uVar3 = func_0x0c07c8dc((uint)(0.0 < fVar2) * (int)fVar2);
+      fVar2 = (float)FUN_0c488238(fVar2);
+      uVar3 = FUN_0c07c8dc((uint)(0.0 < fVar2) * (int)fVar2);
     }
     else {
-      fVar2 = (float)func_0x0c488238(fVar2);
+      fVar2 = (float)FUN_0c488238(fVar2);
       uVar3 = (uint)(0.0 < fVar2) * (int)fVar2;
       if (1 < uVar3) {
         uVar3 = 1 << (0x20U - LZCOUNT(uVar3 - 1) & 0xff);

@@ -1,4 +1,4 @@
-//  @ 0xc29215c  (thumb)
+// FUN_0c29215c @ 0xc29215c  (thumb)
 
 void FUN_0c29215c(void)
 
@@ -17,9 +17,9 @@ void FUN_0c29215c(void)
   puStack_20 = &UNK_0c436481;
   puStack_14 = &UNK_0c436481;
   uStack_2c = 9;
-  func_0x0c3ca7b4(auStack_34);
+  FUN_0c3ca7b4(auStack_34);
   uStack_30 = 0x20008;
-  func_0x0c3cd6a8(auStack_34);
+  FUN_0c3cd6a8(auStack_34);
   return;
 }
 

@@ -1,4 +1,4 @@
-// try_set_default_watchface @ 0xc97d610  (FUN_0c3a2658)
+// try_set_default_watchface @ 0xc97d610  (thumb)
 
 undefined4
 try_set_default_watchface(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
@@ -7,7 +7,7 @@ try_set_default_watchface(undefined4 param_1,undefined4 param_2,undefined4 param
   undefined4 uVar1;
   
   if ((iRam2013dbbc == 0) || (param_4 == 0)) {
-    func_0x0c130d20(3,0x2cca91ec);
+    FUN_0c130d20(3,0x2cca91ec);
     uVar1 = 0xffffffff;
   }
   else {

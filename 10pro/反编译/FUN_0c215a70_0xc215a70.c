@@ -1,4 +1,4 @@
-// FUN_0c215a70 @ 0xc215a70  (FUN_0c3a2658)
+// FUN_0c215a70 @ 0xc215a70  (thumb)
 
 uint FUN_0c215a70(undefined4 *param_1,int param_2)
 

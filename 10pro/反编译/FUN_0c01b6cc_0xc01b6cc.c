@@ -1,7 +1,4 @@
-// FUN_0c01b6cc @ 0xc01b6cc  (FUN_0c3a2658)
-
-/* WARNING: Possible PIC construction at 0x0c01b70c: Changing call to branch */
-/* WARNING: Removing unreachable block (ram,0x0c01b710) */
+// FUN_0c01b6cc @ 0xc01b6cc  (thumb)
 
 void FUN_0c01b6cc(int param_1)
 
@@ -18,8 +15,10 @@ void FUN_0c01b6cc(int param_1)
   *(undefined2 *)(param_1 + 0x2e) = 0;
   *(undefined1 *)(param_1 + 0x25) = 0;
   func_0x0c02940c(param_1 + 0x26,0,5);
-  puVar1 = *(undefined4 **)(param_1 + 0x21c);
   *(undefined2 *)(param_1 + 0x2c) = 0xfc18;
+  FUN_0c020a1a(*(undefined4 *)(param_1 + 0x21c));
+  FUN_0c020a1a(*(undefined4 *)(param_1 + 0x220));
+  puVar1 = *(undefined4 **)(param_1 + 0x224);
   *puVar1 = 0;
   *(undefined2 *)(puVar1 + 1) = 0;
   *(undefined1 *)((int)puVar1 + 10) = 0;

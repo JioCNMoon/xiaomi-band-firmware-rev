@@ -14,15 +14,15 @@ void qrcode_auto_refresh_timer_cb
   uStack00000004 = (uint)param_2[1];
   uStack00000000 = (uint)*param_2;
   uStack0000000c = param_4;
-  func_0x0c06b0e8(param_1,0x2c643870,param_3,0x2c649684);
+  FUN_0c06b0e8(param_1,0x2c643870,param_3,0x2c649684);
   if (unaff_r5 == 2) {
-    func_0x0c06b0e8(6,0x2c64724d,0x2c7439c5,0x2c649684);
+    FUN_0c06b0e8(6,0x2c64724d,0x2c7439c5,0x2c649684);
     func_0x0c4349f0(0x200b8ca8);
-    func_0x0c4543f8();
+    FUN_0c4543f8();
   }
   else if ((unaff_r5 == 0) || (unaff_r5 == 3)) {
-    func_0x0c06b0e8(6,0x2c647273,0x2c7439c5,0x2c649684);
-    func_0x0c0a11a8();
+    FUN_0c06b0e8(6,0x2c647273,0x2c7439c5,0x2c649684);
+    FUN_0c0a11a8();
   }
   return;
 }

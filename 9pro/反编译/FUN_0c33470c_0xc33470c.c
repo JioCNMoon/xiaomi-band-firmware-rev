@@ -1,4 +1,4 @@
-//  @ 0xc33470c  (thumb)
+// FUN_0c33470c @ 0xc33470c  (thumb)
 
 void FUN_0c33470c(void)
 
@@ -93,7 +93,7 @@ LAB_0c334772:
     *(undefined1 *)(unaff_r9 + iVar9) = *unaff_r5;
     unaff_r5 = unaff_r5 + 1;
   }
-  func_0x0c070790();
+  FUN_0c070790();
   FUN_0c330dc6();
   return;
 }

@@ -1,4 +1,4 @@
-// FUN_0c16c770 @ 0xc16c770  (FUN_0c3a2658)
+// FUN_0c16c770 @ 0xc16c770  (thumb)
 
 float FUN_0c16c770(void)
 

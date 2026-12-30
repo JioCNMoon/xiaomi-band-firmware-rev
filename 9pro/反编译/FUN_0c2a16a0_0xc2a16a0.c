@@ -1,4 +1,4 @@
-//  @ 0xc2a16a0  (thumb)
+// FUN_0c2a16a0 @ 0xc2a16a0  (thumb)
 
 int FUN_0c2a16a0(void)
 
@@ -15,8 +15,8 @@ int FUN_0c2a16a0(void)
   iVar5 = iRam200b9684 + 0x63d7;
   do {
     iVar7 = iVar4 + -0xa3;
-    if ((iVar4 == 0) || (iVar2 = setUTCHours(iVar4,0x2c62996e), iVar2 == 0)) {
-      func_0x0c06b0e8(4,0x2c6cc51f,0x2c6cd062,0x2c6cf4e9);
+    if ((iVar4 == 0) || (iVar2 = FUN_0c29bd10(iVar4,0x2c62996e), iVar2 == 0)) {
+      FUN_0c06b0e8(4,0x2c6cc51f,0x2c6cd062,0x2c6cf4e9);
       return iVar7;
     }
     iVar6 = 0;
@@ -29,7 +29,7 @@ int FUN_0c2a16a0(void)
       if (iVar6 == 10) {
         return iVar7;
       }
-      iVar3 = func_0x0c06683a(iVar2,iVar4);
+      iVar3 = FUN_0c06683a(iVar2,iVar4);
       iVar2 = iVar2 + 0x62;
       if (iVar3 != 0) break;
       iVar6 = iVar6 + 1;

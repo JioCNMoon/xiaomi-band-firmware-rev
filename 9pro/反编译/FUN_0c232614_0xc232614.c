@@ -1,4 +1,4 @@
-//  @ 0xc232614  (thumb)
+// FUN_0c232614 @ 0xc232614  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c23261a) */
 /* WARNING: Removing unreachable block (ram,0x0c23263c) */

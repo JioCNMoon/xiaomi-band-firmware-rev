@@ -1,4 +1,4 @@
-//  @ 0xc38e096  (thumb)
+// FUN_0c38e096 @ 0xc38e096  (thumb)
 
 int * FUN_0c38e096(void)
 
@@ -46,7 +46,7 @@ int * FUN_0c38e096(void)
       }
     }
   }
-  piVar6 = (int *)func_0x0c4916d8(0x14);
+  piVar6 = (int *)FUN_0c4916d8(0x14);
   if (piVar6 != (int *)0xfffffff8) {
     piVar6[2] = *unaff_r10;
     *(undefined1 *)(piVar6 + 3) = 0;
@@ -58,7 +58,7 @@ int * FUN_0c38e096(void)
   fVar9 = (float)unaff_r4 * fVar8;
   piVar6[1] = unaff_r9;
   if ((fVar7 != fVar9 && fVar7 < fVar9 == (NAN(fVar7) || NAN(fVar9))) || (unaff_r4 == 0)) {
-    func_0x0c488238(fVar7 / fVar8);
+    FUN_0c488238(fVar7 / fVar8);
     FUN_0c37ee90();
     unaff_r4 = unaff_r8[1];
     if ((unaff_r4 & unaff_r4 - 1) == 0) {

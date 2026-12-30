@@ -11,25 +11,25 @@ int miwear_stats_generate_event_key
     if ((param_2 != 0) && (*(char *)(param_2 + (param_3 - 1U)) == '\0')) {
       if (0xfe < param_5 - 1U) goto LAB_0c41dad4;
       if (*(char *)(param_4 + (param_5 - 1U)) == '\0') {
-        iVar1 = func_0x0c066608(param_2,0x2c76a6f0,3);
+        iVar1 = FUN_0c066608(param_2,0x2c76a6f0,3);
         if ((iVar1 == 0) && (param_6 == '\0')) {
           return -1;
         }
-        iVar1 = func_0x0c03e244(param_2);
+        iVar1 = lc_at_alarm_test(param_2);
         if (iVar1 == 0) {
           iVar1 = FUN_0c41d9a0(param_2);
           if (iVar1 < 0) {
             return iVar1;
           }
-          iVar1 = func_0x0c0843b4(*(undefined4 *)(param_1 + iVar1 * 4),param_2,param_3,param_4,
-                                  param_5,0);
+          iVar1 = FUN_0c0843b4(*(undefined4 *)(param_1 + iVar1 * 4),param_2,param_3,param_4,param_5,
+                               0);
           return iVar1;
         }
-        iVar1 = func_0x0c45f08c(param_2,param_4);
+        iVar1 = FUN_0c45f08c(param_2,param_4);
         if (-1 < iVar1) {
           return iVar1;
         }
-        piVar2 = (int *)func_0x0c064120();
+        piVar2 = (int *)nfc_app_bridge_sem_timedwait();
         return -*piVar2;
       }
     }

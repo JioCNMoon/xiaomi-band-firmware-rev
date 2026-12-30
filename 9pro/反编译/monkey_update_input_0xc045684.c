@@ -21,7 +21,7 @@ undefined4 monkey_update_input(int *param_1,undefined4 param_2,uint param_3)
   undefined4 uStack_38;
   undefined4 uStack_34;
   
-  func_0x0c06b0e8(6,0x2c5dac1e);
+  FUN_0c06b0e8(6,0x2c5dac1e);
   if (*param_1 != 4) {
     return 0xffffffea;
   }
@@ -29,7 +29,7 @@ undefined4 monkey_update_input(int *param_1,undefined4 param_2,uint param_3)
     return 0;
   }
   if (param_3 == 0) {
-    func_0x0c481db8(1,param_1 + 0xc);
+    FUN_0c481db8(1,param_1 + 0xc);
     FUN_0c045628();
     goto LAB_0c045ccc;
   }
@@ -37,7 +37,7 @@ undefined4 monkey_update_input(int *param_1,undefined4 param_2,uint param_3)
   puVar3 = (undefined1 *)0x200978d8;
   do {
     iVar1 = iVar1 + 1;
-    func_0x0c47d5e8(*puVar3,puVar3[1]);
+    FUN_0c47d5e8(*puVar3,puVar3[1]);
     puVar3 = puVar3 + 2;
   } while (iVar1 != 0x33);
   uVar2 = 0;
@@ -48,16 +48,16 @@ undefined4 monkey_update_input(int *param_1,undefined4 param_2,uint param_3)
   uStack_38 = 0;
   uStack_34 = 0;
   uStack_50 = uStack_50 & 0xffffff00;
-  func_0x0c47d5e8(0xd3,4);
+  FUN_0c47d5e8(0xd3,4);
   puVar4 = &uStack_40;
   do {
-    func_0x0c47d5e8(0xd4,uVar2 & 0xff);
+    FUN_0c47d5e8(0xd4,uVar2 & 0xff);
     monkey_create(0xd0,&uStack_50,1);
     uVar2 = uVar2 + 1;
     *(undefined1 *)puVar4 = (undefined1)uStack_50;
     puVar4 = (undefined4 *)((int)puVar4 + 1);
   } while (uVar2 != 0x10);
-  func_0x0c47d5e8(0xd3,0);
+  FUN_0c47d5e8(0xd3,0);
   if ((((((uStack_40 & 0xff) != 0x77) || (uStack_40._1_1_ != 'w')) || (uStack_40._2_1_ != 'w')) ||
       ((uStack_40._3_1_ != 'w' || ((uStack_3c & 0xff) != 0x77)))) ||
      ((((uStack_3c._1_1_ != 'w' || ((uStack_3c._2_1_ != 'w' || (uStack_3c._3_1_ != 'w')))) ||
@@ -75,25 +75,25 @@ undefined4 monkey_update_input(int *param_1,undefined4 param_2,uint param_3)
     uStack_38 = 0;
     uStack_34 = 0;
     abStack_54[0] = 0;
-    func_0x0c47d5e8(0x23,0x10);
-    func_0x0c47d5e8(0x20,7);
-    func_0x0c47d5e8(0xd4,0);
-    func_0x0c47d5e8(0xd3,4);
-    func_0x0c47d5e8(0xd4,1);
+    FUN_0c47d5e8(0x23,0x10);
+    FUN_0c47d5e8(0x20,7);
+    FUN_0c47d5e8(0xd4,0);
+    FUN_0c47d5e8(0xd3,4);
+    FUN_0c47d5e8(0xd4,1);
     monkey_create(0xd0,abStack_54,1);
     bVar7 = abStack_54[0];
-    func_0x0c47d5e8(0xd3,0);
-    func_0x0c47d5e8(0xd4,0x40);
-    func_0x0c47d5e8(0xd3,4);
+    FUN_0c47d5e8(0xd3,0);
+    FUN_0c47d5e8(0xd4,0x40);
+    FUN_0c47d5e8(0xd3,4);
     puVar6 = &uStack_50;
     do {
-      func_0x0c47d5e8(0xd4,uVar2 & 0xff);
+      FUN_0c47d5e8(0xd4,uVar2 & 0xff);
       monkey_create(0xd0,abStack_54,1);
       uVar2 = uVar2 + 1;
       *(byte *)puVar6 = abStack_54[0];
       puVar6 = (uint *)((int)puVar6 + 1);
     } while (uVar2 != 0x10);
-    func_0x0c47d5e8(0xd3,0);
+    FUN_0c47d5e8(0xd3,0);
     uRam200b3708 = uStack_50 & 0xffff;
     if ((int)uStack_44 < 0) {
       bVar7 = bVar7 >> 6;
@@ -152,18 +152,18 @@ LAB_0c04584e:
     if (uRam200b3734 < 100) {
       uRam200b3734 = 0x471;
     }
-    func_0x0c47d5e8(0xd4,0x80);
-    func_0x0c47d5e8(0xd3,4);
+    FUN_0c47d5e8(0xd4,0x80);
+    FUN_0c47d5e8(0xd3,4);
     uVar2 = 0;
     pbVar5 = (byte *)&uStack_40;
     do {
-      func_0x0c47d5e8(0xd4,uVar2 & 0xff);
+      FUN_0c47d5e8(0xd4,uVar2 & 0xff);
       monkey_create(0xd0,abStack_54,1);
       uVar2 = uVar2 + 1;
       *pbVar5 = abStack_54[0];
       pbVar5 = pbVar5 + 1;
     } while (uVar2 != 0x10);
-    func_0x0c47d5e8(0xd3,0);
+    FUN_0c47d5e8(0xd3,0);
     if ((int)uStack_34 < 0) {
       uRam200b36fc = uStack_40 & 0xffff;
       uRam200b3714 = (uint)(uStack_3c._2_1_ >> 4) | (uStack_3c >> 8 & 0xff) << 4;
@@ -180,9 +180,9 @@ LAB_0c04584e:
       uRam200b3700 = 0x28c;
       uRam200b372c = 0x596;
     }
-    func_0x0c47d5e8(0xd4,0);
-    func_0x0c47d5e8(0xd3,4);
-    func_0x0c47d5e8(0xd3,0);
+    FUN_0c47d5e8(0xd4,0);
+    FUN_0c47d5e8(0xd3,4);
+    FUN_0c47d5e8(0xd3,0);
   }
   uRam2009794c = uRam200978cc;
   if (((uRam2009789c != 0) && (uRam20097894 != 0)) &&
@@ -230,17 +230,17 @@ LAB_0c04584e:
   uRam200977b4 = uRam200978b0;
   FUN_0c045628();
   uStack_40 = uStack_40 & 0xffffff00;
-  func_0x0c47d5e8(0x23,0x10);
+  FUN_0c47d5e8(0x23,0x10);
   monkey_create(0x66,&uStack_40,1);
   uStack_40 = uStack_40 | 0x44;
-  func_0x0c47d5e8(0x66);
+  FUN_0c47d5e8(0x66);
   uRam200b3f20 = 2;
   uRam200b3f0c = 0;
   uRam200b3f10 = 0;
   uRam200b3ef8 = 1;
   uRam200b3f1c = 0;
   uRam200b3f24 = 1;
-  dots_sample(1,param_1 + 0xc,&UNK_0c0c5da9,param_1,(uint)param_1[10] / 100,0);
+  FUN_0c0426ac(1,param_1 + 0xc,&UNK_0c0c5da9,param_1,(uint)param_1[10] / 100,0);
   *(undefined1 *)(param_1 + 0x14) = 0;
 LAB_0c045ccc:
   *(char *)(param_1 + 9) = (char)param_3;

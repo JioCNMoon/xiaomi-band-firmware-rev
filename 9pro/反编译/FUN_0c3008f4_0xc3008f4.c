@@ -1,4 +1,4 @@
-//  @ 0xc3008f4  (thumb)
+// FUN_0c3008f4 @ 0xc3008f4  (thumb)
 
 undefined4 FUN_0c3008f4(int *param_1)
 
@@ -9,7 +9,7 @@ undefined4 FUN_0c3008f4(int *param_1)
   char cStack_87;
   
   if ((param_1 == (int *)0x0) || (iVar1 = *param_1, iVar1 == 0)) {
-    iVar1 = func_0x0c064b8a(0x2c6f0d7d,0x360,0);
+    iVar1 = FUN_0c064b8a(0x2c6f0d7d,0x360,0);
   }
   if ((char)param_1[2] != '\0') {
     if (((*(ushort *)(iVar1 + 0xe) & 0xf) == 7) ||

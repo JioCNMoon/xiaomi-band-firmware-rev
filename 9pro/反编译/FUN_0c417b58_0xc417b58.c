@@ -1,4 +1,4 @@
-//  @ 0xc417b58  (thumb)
+// FUN_0c417b58 @ 0xc417b58  (thumb)
 
 void FUN_0c417b58(float param_1,float param_2,float param_3,float param_4,float param_5,
                  undefined4 param_6,float param_7,float param_8,float *param_9,float *param_10,

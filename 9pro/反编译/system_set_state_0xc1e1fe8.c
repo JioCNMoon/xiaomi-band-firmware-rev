@@ -25,12 +25,12 @@ void system_set_state(undefined4 param_1,int *param_2)
   undefined1 auStack_2c [11];
   byte bStack_21;
   
-  iVar3 = func_0x0c1c098c(0x2c6834f0);
+  iVar3 = FUN_0c1c098c(0x2c6834f0);
   if (iVar3 == 1) {
     iVar3 = *param_2;
     bVar7 = *(byte *)(param_2 + 2) & 0x7f;
     if (bVar7 == 0x14) {
-      iVar3 = func_0x0c1ba780(iVar3,0);
+      iVar3 = FUN_0c1ba780(iVar3,0);
       if (*(short *)param_2[4] < iVar3) {
         *(short *)param_2[4] = (short)iVar3;
       }
@@ -52,22 +52,22 @@ void system_set_state(undefined4 param_1,int *param_2)
             sVar11 = sVar1;
           }
         } while ((uVar8 & 0xffff) < (uint)*(ushort *)(iVar3 + 0x28));
-        sVar1 = func_0x0c1ba780(iVar3,0);
+        sVar1 = FUN_0c1ba780(iVar3,0);
         *psVar12 = sVar10 + sVar1;
         psVar12[1] = sVar11 + sVar1;
       }
     }
-    else if (((bVar7 == 0x16) && (uVar4 = func_0x0c1c12d0(param_2), *(short *)(iVar3 + 0x28) != 0))
-            && (*(int *)(iVar3 + 0x24) != 0)) {
-      func_0x0c1ba580(&sStack_34,iVar3 + 0x14);
-      sVar2 = func_0x0c1bbcc8(iVar3);
+    else if (((bVar7 == 0x16) && (uVar4 = sort_devices(param_2), *(short *)(iVar3 + 0x28) != 0)) &&
+            (*(int *)(iVar3 + 0x24) != 0)) {
+      FUN_0c1ba580(&sStack_34,iVar3 + 0x14);
+      sVar2 = FUN_0c1bbcc8(iVar3);
       uVar13 = 0;
-      sVar1 = func_0x0c1bbd02(iVar3);
+      sVar1 = FUN_0c1bbd02(iVar3);
       sVar10 = *(short *)(iVar3 + 0x1a);
       sVar11 = *(short *)(iVar3 + 0x16);
       sVar1 = sStack_32 - sVar1;
-      func_0x0c1c3e60(auStack_2c);
-      func_0x0c1bac18(iVar3,0,auStack_2c);
+      FUN_0c1c3e60(auStack_2c);
+      FUN_0c1bac18(iVar3,0,auStack_2c);
       sVar10 = ((sVar10 + 1) - sVar11) + sVar1;
       while (uVar8 = (uint)uVar13, (int)uVar8 < (int)(*(ushort *)(iVar3 + 0x28) - 1)) {
         iVar5 = *(int *)(iVar3 + 0x24);
@@ -85,7 +85,7 @@ void system_set_state(undefined4 param_1,int *param_2)
           sStack_3a = sStack_3a + sVar1;
           sStack_36 = *(short *)(iVar6 + 2) + sVar1;
         }
-        func_0x0c1c1904(uVar4,auStack_2c,&sStack_3c,&sStack_38);
+        disconnect_all_devices(uVar4,auStack_2c,&sStack_3c,&sStack_38);
         bStack_21 = bStack_21 & 0xfb;
       }
     }

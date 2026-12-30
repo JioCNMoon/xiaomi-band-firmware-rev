@@ -1,4 +1,4 @@
-// create_album_dir @ 0xc982e6c  (FUN_0c3a2658)
+// create_album_dir @ 0xc982e6c  (thumb)
 
 void create_album_dir(void)
 

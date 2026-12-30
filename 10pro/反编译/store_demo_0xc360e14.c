@@ -1,4 +1,4 @@
-// store_demo @ 0xc360e14  (FUN_0c3a2658)
+// store_demo @ 0xc360e14  (thumb)
 
 undefined4
 store_demo(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5)

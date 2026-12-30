@@ -1,4 +1,4 @@
-//  @ 0xc35eabc  (thumb)
+// FUN_0c35eabc @ 0xc35eabc  (thumb)
 
 undefined8 FUN_0c35eabc(void)
 
@@ -13,8 +13,8 @@ undefined8 FUN_0c35eabc(void)
   (**(code **)(*unaff_r4 + 0x9c))();
   piVar1 = (int *)FUN_0c35e80c();
   (**(code **)(*piVar1 + 0x48))();
-  func_0x0c3a9504();
-  func_0x0c14c12c();
+  FUN_0c3a9504();
+  FUN_0c14c12c();
   return 0x100000001;
 }
 

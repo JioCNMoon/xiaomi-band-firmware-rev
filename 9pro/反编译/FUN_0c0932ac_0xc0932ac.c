@@ -1,4 +1,4 @@
-//  @ 0xc0932ac  (thumb)
+// FUN_0c0932ac @ 0xc0932ac  (thumb)
 
 void FUN_0c0932ac(undefined4 *param_1,code *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -15,11 +15,11 @@ void FUN_0c0932ac(undefined4 *param_1,code *param_2,undefined4 param_3,undefined
       (*param_2)(*param_1,0,param_1[0xd]);
       return;
     }
-    func_0x0c064b8a(0x2c624641,0xee,0,0,param_4);
+    FUN_0c064b8a(0x2c624641,0xee,0,0,param_4);
   }
   if (*(char *)(param_1 + 1) == '\0') {
     if (0x10 < (int)param_2) {
-      func_0x0c06b0e8(3,0x2c6246d4,0x2c625d9c);
+      FUN_0c06b0e8(3,0x2c6246d4,0x2c625d9c);
       return;
     }
     iVar1 = param_1[0xb];
@@ -37,7 +37,7 @@ void FUN_0c0932ac(undefined4 *param_1,code *param_2,undefined4 param_3,undefined
     if ((code *)param_1[0xc] != (code *)0x0) {
       (*(code *)param_1[0xc])(*param_1,param_1 + 6,param_1[0xd]);
     }
-    func_0x0c070790(param_1[10]);
+    FUN_0c070790(param_1[10]);
     param_1[10] = 0;
     param_1[0xb] = 0;
     *(undefined1 *)(param_1 + 1) = 0;

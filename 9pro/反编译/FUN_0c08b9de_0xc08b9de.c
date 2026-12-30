@@ -1,4 +1,4 @@
-//  @ 0xc08b9de  (thumb)
+// FUN_0c08b9de @ 0xc08b9de  (thumb)
 
 int FUN_0c08b9de(int param_1,uint param_2,undefined4 param_3,undefined4 param_4,int param_5)
 
@@ -31,7 +31,7 @@ int FUN_0c08b9de(int param_1,uint param_2,undefined4 param_3,undefined4 param_4,
     iVar5 = piVar9[3];
     *(int *)(param_1 + 0x18) = piVar9[2];
     *(int *)(param_1 + 0x1c) = iVar5;
-    func_0x0c08b390(*(int *)puVar11[1] + *(ushort *)(param_1 + 0x24) + 0x12);
+    FUN_0c08b390(*(int *)puVar11[1] + *(ushort *)(param_1 + 0x24) + 0x12);
     piStack_30 = piVar9;
     uVar6 = param_5 + param_2;
     puVar7 = (undefined1 *)*piVar9;
@@ -57,7 +57,7 @@ int FUN_0c08b9de(int param_1,uint param_2,undefined4 param_3,undefined4 param_4,
         if (iVar5 != 0) {
           return iVar5;
         }
-        func_0x0c08b390(*apiStack_2c[0],apiStack_2c[0],piVar2[2],piVar2[3]);
+        FUN_0c08b390(*apiStack_2c[0],apiStack_2c[0],piVar2[2],piVar2[3]);
         (**(code **)(*piVar13 + 0x28))(piVar3);
         puVar7 = (undefined1 *)*piVar2;
         apiStack_2c[0] = piVar2;
@@ -77,7 +77,7 @@ int FUN_0c08b9de(int param_1,uint param_2,undefined4 param_3,undefined4 param_4,
       if (uVar8 <= uVar12 - uVar15) {
         uVar14 = uVar8;
       }
-      func_0x0c08a8f8(param_2,uVar15);
+      FUN_0c08a8f8(param_2,uVar15);
       uVar15 = uVar15 + uVar14;
     }
     puStack_34 = (uint *)&stack0x00000004;
@@ -85,7 +85,7 @@ int FUN_0c08b9de(int param_1,uint param_2,undefined4 param_3,undefined4 param_4,
     *(int *)(param_1 + 0x28) = piStack_30[2];
     *(int *)(param_1 + 0x2c) = iVar5;
     *(short *)(param_1 + 0x30) = (short)uVar15 - (short)*piStack_30;
-    func_0x0c08b390(*piVar9 + 8);
+    FUN_0c08b390(*piVar9 + 8);
     uVar1 = *(undefined2 *)(param_1 + 0x30);
     iVar5 = *piVar9;
     *(char *)(iVar5 + 0x11) = (char)uVar1;
@@ -108,7 +108,7 @@ int FUN_0c08b9de(int param_1,uint param_2,undefined4 param_3,undefined4 param_4,
           if ((int)uVar16 != 0) {
             return (int)uVar16;
           }
-          func_0x0c08b390(*apiStack_2c[0],(int)((ulonglong)uVar16 >> 0x20),piVar9[2],piVar9[3]);
+          FUN_0c08b390(*apiStack_2c[0],(int)((ulonglong)uVar16 >> 0x20),piVar9[2],piVar9[3]);
           (**(code **)(*piVar13 + 0x28))(piVar2);
           puVar7 = (undefined1 *)*piVar9;
           apiStack_2c[0] = piVar9;
@@ -128,7 +128,7 @@ int FUN_0c08b9de(int param_1,uint param_2,undefined4 param_3,undefined4 param_4,
         if (uVar10 <= uVar12 - uVar15) {
           uVar8 = uVar10;
         }
-        func_0x0c08a8f8(uVar6,uVar15);
+        FUN_0c08a8f8(uVar6,uVar15);
         uVar15 = uVar15 + uVar8;
       }
     }

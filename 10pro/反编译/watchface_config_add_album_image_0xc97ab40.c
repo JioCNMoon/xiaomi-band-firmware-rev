@@ -1,4 +1,4 @@
-// watchface_config_add_album_image @ 0xc97ab40  (FUN_0c3a2658)
+// watchface_config_add_album_image @ 0xc97ab40  (thumb)
 
 undefined4 watchface_config_add_album_image(undefined4 param_1,undefined4 param_2)
 
@@ -8,7 +8,7 @@ undefined4 watchface_config_add_album_image(undefined4 param_1,undefined4 param_
   undefined1 auStack_108 [244];
   
   if (iRam2013dba4 == 0) {
-    func_0x0c130d20(3,0x2cca8a20);
+    FUN_0c130d20(3,0x2cca8a20);
   }
   else {
     func_0x0ca00c08(auStack_108,0,0xf0);

@@ -17,7 +17,7 @@ int min_picker(undefined4 *param_1,uint param_2,int param_3)
     return 9;
   }
   if (*(short *)(iVar1 + 2) == 0) {
-LAB_0c1d7d40:
+FUN_0c1d7d40:
     iVar1 = (*pcVar3)(iVar1,*param_1,param_2,param_3);
   }
   else {
@@ -30,7 +30,7 @@ LAB_0c1d7d2a:
         param_3 = 0;
         iVar1 = param_1[1];
         pcVar3 = *(code **)(iVar1 + 0x18);
-        goto LAB_0c1d7d40;
+        goto FUN_0c1d7d40;
       }
     }
     else {

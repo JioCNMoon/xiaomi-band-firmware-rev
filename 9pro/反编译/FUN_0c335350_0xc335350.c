@@ -1,4 +1,4 @@
-//  @ 0xc335350  (thumb)
+// FUN_0c335350 @ 0xc335350  (thumb)
 
 uint FUN_0c335350(undefined4 param_1,uint param_2,undefined4 param_3)
 
@@ -7,7 +7,7 @@ uint FUN_0c335350(undefined4 param_1,uint param_2,undefined4 param_3)
   int iVar2;
   byte *pbVar3;
   
-  iVar2 = func_0x0c315f84();
+  iVar2 = FUN_0c315f84();
   if (iVar2 != 0) {
     pbVar3 = *(byte **)(iVar2 + 0x14);
     if (pbVar3 != (byte *)0x0) {

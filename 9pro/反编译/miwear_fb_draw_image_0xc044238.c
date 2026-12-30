@@ -15,7 +15,7 @@ int miwear_fb_draw_image(int param_1,char *param_2,int param_3,int param_4)
   goto LAB_0c044256;
   uVar2 = 0x1f0;
   while( true ) {
-    func_0x0c064b8a(0x2c5da973,uVar2,0);
+    FUN_0c064b8a(0x2c5da973,uVar2,0);
     pcVar3 = extraout_r1;
 LAB_0c044256:
     iVar4 = *(int *)(param_4 + 0x1c);
@@ -35,7 +35,7 @@ LAB_0c044256:
 LAB_0c044290:
           if ((*(uint *)(iVar4 + 0x44) & 0x24) != 0) {
             acStack_22[1] = 0xd;
-            iVar1 = func_0x0c2fedc0(iVar4 + 0x20,acStack_22 + 1,1);
+            iVar1 = FUN_0c2fedc0(iVar4 + 0x20,acStack_22 + 1,1);
             if (iVar1 < 0) {
               return iVar1;
             }
@@ -43,12 +43,12 @@ LAB_0c044290:
         }
       }
       else if (acStack_22[0] == '\n') goto LAB_0c044290;
-      iVar1 = func_0x0c2fedc0(iVar4 + 0x20,acStack_22,1);
+      iVar1 = FUN_0c2fedc0(iVar4 + 0x20,acStack_22,1);
       pcVar5 = pcVar5 + 1;
     } while (-1 < iVar1);
   }
   else {
-    iVar1 = func_0x0c2fedc0(iVar4 + 0x20);
+    iVar1 = FUN_0c2fedc0(iVar4 + 0x20);
   }
   return iVar1;
 }

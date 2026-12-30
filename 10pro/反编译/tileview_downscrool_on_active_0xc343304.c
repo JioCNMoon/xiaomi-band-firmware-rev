@@ -1,4 +1,4 @@
-// tileview_downscrool_on_active @ 0xc343304  (FUN_0c3a2658)
+// tileview_downscrool_on_active @ 0xc343304  (thumb)
 
 int tileview_downscrool_on_active(undefined4 param_1,int *param_2)
 
@@ -8,9 +8,9 @@ int tileview_downscrool_on_active(undefined4 param_1,int *param_2)
   
   *param_2 = 0;
   abStack_19[0] = 0;
-  iVar1 = func_0x0c63d9a0();
+  iVar1 = FUN_0c63d9a0();
   if (iVar1 == 0) {
-    iVar1 = func_0x0c343018(0x30,abStack_19);
+    iVar1 = FUN_0c343018(0x30,abStack_19);
     if (iVar1 < 0) {
       *param_2 = 0;
       return iVar1;

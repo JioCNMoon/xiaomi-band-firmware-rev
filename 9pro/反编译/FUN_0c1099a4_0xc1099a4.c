@@ -1,4 +1,4 @@
-//  @ 0xc1099a4  (thumb)
+// FUN_0c1099a4 @ 0xc1099a4  (thumb)
 
 undefined4
 FUN_0c1099a4(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
@@ -35,19 +35,19 @@ FUN_0c1099a4(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined
     FUN_0c0ffd9e(puVar4,0xfffffffe,1);
     FUN_0c0ffe22(puVar4,1);
     FUN_0c0ffe22(puVar4,0xfffffffd);
-    func_0x0c0fa1a0(puVar4,param_1[0xd] + -0x30,1);
+    FUN_0c0fa1a0(puVar4,param_1[0xd] + -0x30,1);
     iVar2 = FUN_0c0ffea4(puVar4,0xffffffff);
     if (iVar2 == 0) {
       FUN_0c0ffd16(puVar4,0xfffffffe);
     }
     else {
-      control_btn_click_handler(puVar4,2,uVar1);
+      FUN_0c1097be(puVar4,2,uVar1);
     }
     iVar2 = FUN_0c10889c(puVar4,2,uVar1);
     if (iVar2 == 0) {
-      uVar3 = on_signal(puVar4,1);
-      func_0x0c44eb2c(uVar3,0xfffffffe);
-      control_btn_click_handler(puVar4,2,uVar1);
+      uVar3 = FUN_0c108770(puVar4,1);
+      FUN_0c44eb2c(uVar3,0xfffffffe);
+      FUN_0c1097be(puVar4,2,uVar1);
     }
     FUN_0c0ffd9e(puVar4,0xfffffffe,1);
     uVar1 = 2;

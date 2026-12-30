@@ -1,4 +1,4 @@
-//  @ 0xc04731c  (thumb)
+// FUN_0c04731c @ 0xc04731c  (thumb)
 
 int FUN_0c04731c(int param_1,int param_2,int param_3)
 
@@ -7,7 +7,7 @@ int FUN_0c04731c(int param_1,int param_2,int param_3)
   int iVar2;
   
   iVar2 = *(int *)(param_1 + 0x14);
-  iVar1 = func_0x0c069dfc(iVar2 + 8);
+  iVar1 = ftp_entry_path(iVar2 + 8);
   if (-1 < iVar1) {
     if (param_3 == 0) {
       if (*(int *)(param_2 + 0x14) != 0) {
@@ -22,9 +22,9 @@ int FUN_0c04731c(int param_1,int param_2,int param_3)
     else {
       iVar1 = -0x10;
     }
-    func_0x0c069e8c(iVar2 + 8);
+    FUN_0c069e8c(iVar2 + 8);
     if (param_3 != 0) {
-      func_0x0c481ce0(iVar2,0);
+      codec_int_close(iVar2,0);
     }
   }
   return iVar1;

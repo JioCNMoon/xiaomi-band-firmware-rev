@@ -1,4 +1,4 @@
-// FUN_0c022318 @ 0xc022318  (FUN_0c3a2658)
+// FUN_0c022318 @ 0xc022318  (thumb)
 
 undefined4 FUN_0c022318(float param_1,float param_2,float param_3,int param_4,int param_5)
 
@@ -67,8 +67,8 @@ LAB_0c0223fa:
   iVar6 = 0;
   func_0x0c029344(uVar5,iVar7,0x19,0,param_4,param_5);
   if ((iVar6 == 0 && iVar4 == 0) && (uVar5 != 0 || iVar7 != 0)) {
-    func_0x0c021da0(param_4,extraout_r1,(int)((ulonglong)uVar5 * 1000),
-                    iVar7 * 1000 + (int)((ulonglong)uVar5 * 1000 >> 0x20),0x2012c578);
+    FUN_0c021da0(param_4,extraout_r1,(int)((ulonglong)uVar5 * 1000),
+                 iVar7 * 1000 + (int)((ulonglong)uVar5 * 1000 >> 0x20),0x2012c578);
   }
   return 0;
 }

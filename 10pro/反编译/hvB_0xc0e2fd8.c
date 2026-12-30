@@ -1,0 +1,20 @@
+// hvB @ 0xc0e2fd8  (thumb)
+
+uint hvB(int param_1,undefined4 param_2,uint param_3,uint param_4,uint param_5)
+
+{
+  uint *puVar1;
+  
+  puVar1 = *(uint **)(param_1 + 0x18);
+  if (puVar1 == (uint *)0x0) {
+    FUN_0c124180(0x2cb24324,0xee,0,param_4,param_4);
+  }
+  else if ((param_4 == 0 && (*puVar1 <= param_3) <= param_4) &&
+          (-(param_4 + CARRY4(param_5,param_3)) < (uint)(param_5 + param_3 <= *puVar1))) {
+    func_0x0c4c8db0(param_2,param_3 * (ushort)puVar1[1] + puVar1[2],param_5 * (ushort)puVar1[1]);
+    return param_5;
+  }
+  return 0xffffffea;
+}
+
+

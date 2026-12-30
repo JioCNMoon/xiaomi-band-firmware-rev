@@ -1,4 +1,4 @@
-//  @ 0xc1d361c  (thumb)
+// FUN_0c1d361c @ 0xc1d361c  (thumb)
 
 void FUN_0c1d361c(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -15,7 +15,7 @@ void FUN_0c1d361c(undefined4 param_1,int param_2,undefined4 param_3,undefined4 p
   *(undefined4 *)(param_2 + 0x28) = 0x10107e4;
   *(undefined4 *)(param_2 + 0x2c) = 0x10107e4;
   *(undefined2 *)(param_2 + 0x34) = 0;
-  func_0x0c066740(param_2 + 0x118,0xa8,param_3,0x10107e4,param_4);
+  FUN_0c066740(param_2 + 0x118,0xa8,param_3,0x10107e4,param_4);
   uVar4 = 0;
   piVar1 = (int *)(param_2 + 0x34);
   uVar5 = 0;
@@ -43,13 +43,13 @@ LAB_0c1d365c:
       uVar2 = FUN_0c1bef90(0x2c683350,param_2);
       pag_main_anim_state_changed_cb();
       *(undefined4 *)(param_2 + 0x24) = uVar2;
-      func_0x0c1d94bc(uVar2,param_2 + 0x38);
+      FUN_0c1d94bc(uVar2,param_2 + 0x38);
       iVar7 = *(int *)(param_2 + 0x24);
       for (uVar6 = 0; uVar6 < *(ushort *)(iVar7 + 0x30); uVar6 = uVar6 + 1) {
-        func_0x0c1ddce4(iVar7,uVar6,0x110);
+        FUN_0c1ddce4(iVar7,uVar6,0x110);
       }
       close_sync_timer(*(undefined4 *)(param_2 + 0x24),&UNK_0c250645,0x1b,0);
-      nfc_cjson_data_dump(*(undefined4 *)(param_2 + 0x24),0x2064);
+      FUN_0c1b913a(*(undefined4 *)(param_2 + 0x24),0x2064);
       compass_test(param_2,1);
       FUN_0c1c971c(*(undefined4 *)(param_2 + 0x24),1);
       FUN_0c1d2624(param_2,*(undefined2 *)(param_2 + 0x2c),(int)*(char *)(param_2 + 0x2e));

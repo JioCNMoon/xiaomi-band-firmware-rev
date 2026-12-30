@@ -1,4 +1,4 @@
-//  @ 0xc30adb8  (thumb)
+// FUN_0c30adb8 @ 0xc30adb8  (thumb)
 
 undefined8 FUN_0c30adb8(undefined4 param_1,undefined4 param_2,uint param_3,uint param_4,int param_5)
 

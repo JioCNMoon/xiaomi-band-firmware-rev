@@ -1,4 +1,4 @@
-//  @ 0xc2f0b48  (thumb)
+// FUN_0c2f0b48 @ 0xc2f0b48  (thumb)
 
 undefined4 FUN_0c2f0b48(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -50,11 +50,11 @@ undefined4 FUN_0c2f0b48(int param_1,undefined4 param_2,undefined4 param_3,undefi
     uVar4 = uVar4 | 0x18;
   }
   else if (((int)((uint)*(byte *)(unaff_r4 + 0x1d) << 0x19) < 0) &&
-          (iVar1 = func_0x0c2f72e0(), -1 < iVar1)) {
+          (iVar1 = FUN_0c2f72e0(), -1 < iVar1)) {
     uVar4 = uVar4 | 4;
   }
-  func_0x0c2fa58c(unaff_r7 + 4,1,uVar4);
-  func_0x0c2f76e4();
+  FUN_0c2fa58c(unaff_r7 + 4,1,uVar4);
+  FUN_0c2f76e4();
   return 0;
 }
 

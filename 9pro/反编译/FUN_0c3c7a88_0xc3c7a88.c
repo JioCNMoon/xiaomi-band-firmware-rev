@@ -1,4 +1,4 @@
-//  @ 0xc3c7a88  (thumb)
+// FUN_0c3c7a88 @ 0xc3c7a88  (thumb)
 
 void FUN_0c3c7a88(int param_1)
 
@@ -24,8 +24,8 @@ void FUN_0c3c7a88(int param_1)
       uVar2 = cVar1 == '\x01';
     }
   }
-  func_0x0c468abe(*(undefined4 *)(*(int *)(param_1 + 0xc) + 8),0,&UNK_0c446bcb,
-                  *(undefined4 *)(param_1 + 0x10),uVar4,uVar2,*(undefined4 *)(param_1 + 0x14));
+  FUN_0c468abe(*(undefined4 *)(*(int *)(param_1 + 0xc) + 8),0,&UNK_0c446bcb,
+               *(undefined4 *)(param_1 + 0x10),uVar4,uVar2,*(undefined4 *)(param_1 + 0x14));
   return;
 }
 

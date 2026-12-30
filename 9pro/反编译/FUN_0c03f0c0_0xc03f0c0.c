@@ -1,4 +1,4 @@
-//  @ 0xc03f0c0  (thumb)
+// FUN_0c03f0c0 @ 0xc03f0c0  (thumb)
 
 uint FUN_0c03f0c0(int *param_1,undefined4 param_2,uint param_3,uint param_4,uint param_5,int param_6
                  )
@@ -34,14 +34,14 @@ uint FUN_0c03f0c0(int *param_1,undefined4 param_2,uint param_3,uint param_4,uint
       uVar5 = (**(code **)(*param_1 + 4))();
     }
     if (uVar5 != param_5) {
-      func_0x0c06b0e8(3,0x2c5d9948,0x2c5da394,param_5,param_3,param_4,uVar5);
+      FUN_0c06b0e8(3,0x2c5d9948,0x2c5da394,param_5,param_3,param_4,uVar5);
     }
   }
   else {
     uVar5 = 0;
     for (uVar12 = param_5; uVar12 != 0; uVar12 = uVar12 - uVar8) {
       uVar13 = (uint)*(ushort *)(param_1 + 0x1d);
-      lVar17 = func_0x0c486984(param_3,param_4,uVar13,0);
+      lVar17 = FUN_0c486984(param_3,param_4,uVar13,0);
       iVar7 = (int)((ulonglong)lVar17 >> 0x20);
       uVar6 = (uint)lVar17;
       uVar5 = param_1[0x22];

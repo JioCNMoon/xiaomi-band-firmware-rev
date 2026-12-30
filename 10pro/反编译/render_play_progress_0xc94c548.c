@@ -1,4 +1,4 @@
-// render_play_progress @ 0xc94c548  (FUN_0c3a2658)
+// render_play_progress @ 0xc94c548  (thumb)
 
 void render_play_progress(int param_1,undefined4 param_2,undefined4 param_3)
 
@@ -9,7 +9,7 @@ void render_play_progress(int param_1,undefined4 param_2,undefined4 param_3)
   if (iVar1 == 0) {
     return;
   }
-  func_0x0c8c8480(param_1,param_2,param_3);
+  FUN_0c8c8480(param_1,param_2,param_3);
   return;
 }
 

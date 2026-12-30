@@ -1,11 +1,11 @@
-//  @ 0xc2b4fdc  (thumb)
+// FUN_0c2b4fdc @ 0xc2b4fdc  (thumb)
 
 void FUN_0c2b4fdc(void)
 
 {
   int iVar1;
   
-  func_0x0c06b0e8();
+  FUN_0c06b0e8();
   FUN_0c2b4adc();
   iVar1 = FUN_0c2b4cec();
   if (cRam200c8aca == '\x01') {

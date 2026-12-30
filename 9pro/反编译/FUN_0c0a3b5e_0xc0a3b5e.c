@@ -1,4 +1,4 @@
-//  @ 0xc0a3b5e  (thumb)
+// FUN_0c0a3b5e @ 0xc0a3b5e  (thumb)
 
 int FUN_0c0a3b5e(int param_1,undefined4 param_2,uint param_3)
 
@@ -24,21 +24,21 @@ int FUN_0c0a3b5e(int param_1,undefined4 param_2,uint param_3)
   undefined1 auStack_2c [8];
   
   if (((((param_3 & 0xffffffbf) == 0x80) || (param_3 == 0x100)) &&
-      (iVar1 = func_0x0c450ca0(param_3), iVar1 != 0)) && (*(int *)(iVar1 + 0x14) == 0x10)) {
-    func_0x0c0af4ea(param_1);
-    iVar1 = func_0x0c0af518(param_1,iVar1);
-    if ((iVar1 == 0) && (iVar1 = func_0x0c0af560(param_1,param_2,param_3,1), iVar1 == 0)) {
+      (iVar1 = FUN_0c450ca0(param_3), iVar1 != 0)) && (*(int *)(iVar1 + 0x14) == 0x10)) {
+    code128_encode_gs1(param_1);
+    iVar1 = FUN_0c0af518(param_1,iVar1);
+    if ((iVar1 == 0) && (iVar1 = FUN_0c0af560(param_1,param_2,param_3,1), iVar1 == 0)) {
       iStack_3c = iVar1;
       func_0x0c4349c0(auStack_38,0,0x10);
-      iVar1 = func_0x0c0b08dc(param_1,auStack_38,0x10,auStack_38,&iStack_3c);
+      iVar1 = lv_freetype_drop_face_id(param_1,auStack_38,0x10,auStack_38,&iStack_3c);
       if (iVar1 == 0) {
-        func_0x0c083a68(auStack_38);
+        algo_osahs_mem(auStack_38);
         uVar2 = FUN_0c09f98c();
-        func_0x0c083a68(auStack_34);
+        algo_osahs_mem(auStack_34);
         uVar3 = FUN_0c09f98c();
-        func_0x0c083a68(auStack_30);
+        algo_osahs_mem(auStack_30);
         uVar4 = FUN_0c09f98c();
-        func_0x0c083a68(auStack_2c);
+        algo_osahs_mem(auStack_2c);
         uVar5 = FUN_0c09f98c();
         iVar7 = 3;
         iVar13 = 4;

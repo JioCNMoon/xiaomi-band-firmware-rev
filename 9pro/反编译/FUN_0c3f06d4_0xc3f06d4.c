@@ -1,4 +1,4 @@
-//  @ 0xc3f06d4  (thumb)
+// FUN_0c3f06d4 @ 0xc3f06d4  (thumb)
 
 void FUN_0c3f06d4(int param_1,int param_2)
 
@@ -12,7 +12,7 @@ void FUN_0c3f06d4(int param_1,int param_2)
   if (iVar1 != 0) {
     if (iVar2 == param_1) {
       func_0x0c4349c0(auStack_134,0,0x11c);
-      func_0x0c4686fc(auStack_134);
+      FUN_0c4686fc(auStack_134);
       func_0x0c4349f0(param_2 + 0xd8,auStack_134,0x11c);
       *(undefined4 *)(param_2 + 0x1f8) = 0;
     }

@@ -1,4 +1,4 @@
-//  @ 0xc0bf814  (thumb)
+// FUN_0c0bf814 @ 0xc0bf814  (thumb)
 
 int FUN_0c0bf814(int param_1)
 
@@ -43,7 +43,7 @@ int FUN_0c0bf814(int param_1)
     }
   }
   *(uint *)(unaff_r4 + 0xc) = *(uint *)(unaff_r4 + 0xc) | uVar11;
-  func_0x0c476b28();
+  FUN_0c476b28();
   bVar17 = false;
   for (iVar3 = 0; iVar3 < *(int *)(unaff_r4 + 0x24); iVar3 = iVar3 + 1) {
     puVar6 = (uint *)0x2c638ca4;

@@ -53,7 +53,7 @@ LAB_0c0bbb60:
   iVar8 = -0x6c00;
 LAB_0c0bb6a0:
   lv_font_get_bitmap_fmt_txt(*(undefined4 *)(unaff_r7 + 0x3c));
-  func_0x0c070790(*(undefined4 *)(unaff_r7 + 0x3c));
+  FUN_0c070790(*(undefined4 *)(unaff_r7 + 0x3c));
   *(int *)(unaff_r7 + 0x34) = iVar8;
   goto LAB_0c0bb678;
   while (sVar2 != *psVar6) {
@@ -62,7 +62,7 @@ LAB_0c0bbd20:
     if (*psVar6 == 0) goto LAB_0c0bbb60;
   }
 LAB_0c0bbd2e:
-  iVar3 = func_0x0c0b0588(*(undefined4 *)(unaff_r7 + 0x3c));
+  iVar3 = FUN_0c0b0588(*(undefined4 *)(unaff_r7 + 0x3c));
   if ((iVar3 == 0) || (iVar8 != 0)) {
     if ((*(int *)(unaff_r7 + 0x30) != 1) || ((iVar8 != -0x2700 && (iVar8 != -0x7a00)))) {
       if ((*(int *)(unaff_r7 + 0x14) == 0) && (*(int *)(unaff_r7 + 0x30) == 2)) {
@@ -70,7 +70,7 @@ LAB_0c0bbd2e:
       }
       else if (iVar8 == 0) goto LAB_0c0bb712;
 LAB_0c0bbd76:
-      func_0x0c0aa374();
+      FUN_0c0aa374();
       goto LAB_0c0bb6a0;
     }
   }

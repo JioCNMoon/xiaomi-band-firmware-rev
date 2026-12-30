@@ -6,7 +6,7 @@ void nuttx_audio_opus_encode_close
 {
   if (param_1 != (undefined1 *)0x0) {
     *param_1 = 0;
-    func_0x0c18b3e0(2,0x2c75c820,0x2c770b3c,0x49,0x2c75c820,0,1,param_4);
+    city_list_create(2,0x2c75c820,0x2c770b3c,0x49,0x2c75c820,0,1,param_4);
   }
   return;
 }

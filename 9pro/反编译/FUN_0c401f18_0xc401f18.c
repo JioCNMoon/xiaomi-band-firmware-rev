@@ -1,4 +1,4 @@
-//  @ 0xc401f18  (thumb)
+// FUN_0c401f18 @ 0xc401f18  (thumb)
 
 bool FUN_0c401f18(float param_1,float param_2,uint param_3)
 

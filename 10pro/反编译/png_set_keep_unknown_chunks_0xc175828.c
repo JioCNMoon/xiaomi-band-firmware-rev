@@ -1,4 +1,4 @@
-// png_set_keep_unknown_chunks @ 0xc175828  (FUN_0c3a2658)
+// png_set_keep_unknown_chunks @ 0xc175828  (thumb)
 
 void png_set_keep_unknown_chunks(int *param_1)
 

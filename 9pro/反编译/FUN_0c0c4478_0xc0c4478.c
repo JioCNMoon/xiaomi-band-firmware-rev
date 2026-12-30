@@ -1,4 +1,4 @@
-//  @ 0xc0c4478  (thumb)
+// FUN_0c0c4478 @ 0xc0c4478  (thumb)
 
 undefined4 FUN_0c0c4478(void)
 
@@ -14,7 +14,7 @@ undefined4 FUN_0c0c4478(void)
   for (; unaff_r10 < unaff_r4; unaff_r10 = unaff_r10 + 1) {
     uVar4 = FUN_0c0b61da();
     *(undefined4 *)(unaff_r7 + 0x74) = uVar4;
-    iVar1 = func_0x0c06674e(*(undefined4 *)(unaff_r7 + 0x48));
+    iVar1 = FUN_0c06674e(*(undefined4 *)(unaff_r7 + 0x48));
     if (iVar1 == 0) goto LAB_0c0c4482;
   }
   if (unaff_r4 == unaff_r10) {

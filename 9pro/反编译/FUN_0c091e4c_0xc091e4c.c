@@ -1,4 +1,4 @@
-//  @ 0xc091e4c  (thumb)
+// FUN_0c091e4c @ 0xc091e4c  (thumb)
 
 int FUN_0c091e4c(undefined4 param_1,uint *param_2)
 
@@ -18,7 +18,7 @@ int FUN_0c091e4c(undefined4 param_1,uint *param_2)
   
   iVar1 = FUN_0c0909f4(0x2c658b15,param_1,param_2);
   if (iVar1 == -2) {
-    puVar2 = (undefined4 *)func_0x0c064120();
+    puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
     iVar7 = 0x1000;
     iVar1 = 0;
     *puVar2 = 0x26;
@@ -27,7 +27,7 @@ int FUN_0c091e4c(undefined4 param_1,uint *param_2)
       iVar1 = FUN_0c090b54(iVar7);
       if (iVar1 == 0) break;
       do {
-        iVar3 = func_0x0c45b3ec(auStack_3c,iVar1,iVar7,&iStack_40);
+        iVar3 = FUN_0c45b3ec(auStack_3c,iVar1,iVar7,&iStack_40);
       } while (iVar3 == 4);
       if (iVar3 != 0x22) {
         if (iVar3 != 0) {

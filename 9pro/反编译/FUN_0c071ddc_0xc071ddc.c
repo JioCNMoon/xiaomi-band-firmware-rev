@@ -1,4 +1,4 @@
-//  @ 0xc071ddc  (thumb)
+// FUN_0c071ddc @ 0xc071ddc  (thumb)
 
 undefined4 FUN_0c071ddc(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
@@ -18,7 +18,7 @@ undefined4 FUN_0c071ddc(undefined4 param_1,undefined4 param_2,undefined4 param_3
   if ((int)(uRame000ed2c << 1) < 0) {
     FUN_0c06b0e8(0,0x2c5e63d4,0x2c5e6e7b);
     if ((uVar4 & 0xff) != 0) {
-      uVar6 = FUN_0c071ba0(param_1,param_2,param_3);
+      uVar6 = WeakMap(param_1,param_2,param_3);
       return uVar6;
     }
     if ((uVar4 & 0xff00) != 0) {
@@ -72,7 +72,7 @@ LAB_0c071ebc:
   if (bVar1) {
     setBasePriority(0x80);
   }
-  func_0x0c03e694(0x2c5e645a,0xc0,0x2c5d8d27,param_2);
+  FUN_0c03e694(0x2c5e645a,0xc0,0x2c5d8d27,param_2);
   return 0;
 }
 

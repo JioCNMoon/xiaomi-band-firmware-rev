@@ -1,4 +1,4 @@
-//  @ 0xc2ee508  (thumb)
+// FUN_0c2ee508 @ 0xc2ee508  (thumb)
 
 undefined4 * FUN_0c2ee508(undefined4 *param_1)
 
@@ -9,10 +9,10 @@ undefined4 * FUN_0c2ee508(undefined4 *param_1)
     (**(code **)(*(int *)param_1[1] + 4))();
   }
   if (param_1[3] != 0) {
-    func_0x0c4908d8();
+    FUN_0c4908d8();
   }
   if (param_1[2] != 0) {
-    func_0x0c4908d8();
+    FUN_0c4908d8();
   }
   return param_1;
 }

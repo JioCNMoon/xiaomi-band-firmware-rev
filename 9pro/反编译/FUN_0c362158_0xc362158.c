@@ -1,4 +1,4 @@
-//  @ 0xc362158  (thumb)
+// FUN_0c362158 @ 0xc362158  (thumb)
 
 undefined4 FUN_0c362158(void)
 
@@ -9,9 +9,9 @@ undefined4 FUN_0c362158(void)
   undefined1 *unaff_r6;
   
   iVar1 = func_0x0c434888();
-  uVar2 = func_0x0c071170(iVar1 + 1);
-  func_0x0c0669b4();
-  iVar1 = func_0x0c06683a();
+  uVar2 = FUN_0c071170(iVar1 + 1);
+  FUN_0c0669b4();
+  iVar1 = FUN_0c06683a();
   if (iVar1 == 0) {
     uVar3 = 5;
   }

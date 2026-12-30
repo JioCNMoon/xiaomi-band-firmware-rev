@@ -1,4 +1,6 @@
-//  @ 0xc40400c  (thumb)
+// FUN_0c40400c @ 0xc40400c  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 byte * FUN_0c40400c(undefined2 *param_1)
 
@@ -12,15 +14,15 @@ byte * FUN_0c40400c(undefined2 *param_1)
   byte bVar7;
   uint uVar8;
   
-  pbVar2 = (byte *)func_0x0c18b3d0(0x2e8);
+  pbVar2 = (byte *)app_watchface_mass_data_handle(0x2e8);
   if (pbVar2 == (byte *)0x0) {
     return (byte *)0x0;
   }
   func_0x0c4349c0(pbVar2,0,0x2e8);
-  func_0x0c18b3e0(2,0x2c75e0ff,0x2c75e0f0,0x49,0x2c75e0ff,0x2c75e105);
+  city_list_create(2,0x2c75e0ff,0x2c75e0f0,0x49,0x2c75e0ff,_FUN_0c4040ec);
   uVar8 = (uint)*(byte *)((int)param_1 + 1);
-  func_0x0c18b3e0(2,0x2c75e0ff,0x2c75e126,0x49,0x2c75e0ff,*(undefined1 *)(param_1 + 1),
-                  *(undefined1 *)param_1,uVar8);
+  city_list_create(2,0x2c75e0ff,0x2c75e126,0x49,0x2c75e0ff,*(undefined1 *)(param_1 + 1),
+                   *(undefined1 *)param_1,uVar8);
   bVar7 = *(byte *)(param_1 + 1);
   *(undefined2 *)pbVar2 = *param_1;
   pbVar2[2] = bVar7;
@@ -47,7 +49,7 @@ LAB_0c404074:
   pbVar2[0x41] = 0;
   pbVar2[0x42] = 0;
   pbVar2[0x43] = 0;
-  func_0x0c46c4a0(pbVar2 + 0x34,0x68);
+  FUN_0c46c4a0(pbVar2 + 0x34,0x68);
   uVar6 = uRam2c763ce4;
   uVar4 = uRam2c763ce0;
   *(undefined4 *)(pbVar2 + 0x2d8) = uRam2c763cdc;
@@ -63,8 +65,8 @@ LAB_0c404074:
       *(undefined4 *)(pbVar2 + 0x2d8) = *(undefined4 *)(iVar3 + 0x2c763cdc);
       *(undefined4 *)(pbVar2 + 0x2dc) = uVar4;
       *(undefined4 *)(pbVar2 + 0x2e0) = uVar6;
-      func_0x0c18b3e0(2,0x2c75e0ff,0x2c75e13c,0x49,0x2c75e0ff,cVar1,*(undefined4 *)(pbVar2 + 0x2e0),
-                      uVar8);
+      city_list_create(2,0x2c75e0ff,0x2c75e13c,0x49,0x2c75e0ff,cVar1,*(undefined4 *)(pbVar2 + 0x2e0)
+                       ,uVar8);
       break;
     }
     iVar5 = iVar5 + 1;

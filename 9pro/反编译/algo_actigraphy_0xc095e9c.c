@@ -26,14 +26,14 @@ void algo_actigraphy(int param_1)
   if (*(int *)(param_1 + 0x34) != 0) {
     uStack_34 = 0;
     puStack_30 = (undefined *)0xffffffff;
-    puVar1 = (undefined *)func_0x0c03c460(3,&puStack_30,&uStack_34);
+    puVar1 = (undefined *)FUN_0c03c460(3,&puStack_30,&uStack_34);
     puVar6 = puVar1;
     if (puVar1 == (undefined *)0x0) goto LAB_0c095ed4;
     puVar6 = (undefined *)0x0;
     uVar5 = 0x88;
 LAB_0c095ece:
     while( true ) {
-      func_0x0c064b8a(0x2c624f10,uVar5,puVar6);
+      FUN_0c064b8a(0x2c624f10,uVar5,puVar6);
       puVar6 = puVar1;
 LAB_0c095ed4:
       iVar2 = FUN_0c095cee();
@@ -325,15 +325,16 @@ LAB_0c096152:
       uStack_2c = 0xffffffff;
       puStack_30 = &UNK_0c115de1;
       uStack_28 = 0x50;
-      iVar2 = func_0x0c03c26c(uVar5,&puStack_30,0);
-      if ((iVar2 == 0) || (piVar4 = (int *)func_0x0c064120(), *piVar4 == 0)) goto LAB_0c09619e;
+      iVar2 = FUN_0c03c26c(uVar5,&puStack_30,0);
+      if ((iVar2 == 0) || (piVar4 = (int *)nfc_app_bridge_sem_timedwait(), *piVar4 == 0))
+      goto LAB_0c09619e;
       uVar5 = 0x218;
       goto LAB_0c095ece;
     }
     uVar5 = *(undefined4 *)(param_1 + 0x34);
     func_0x0c4349c0(&puStack_30,0);
     puStack_30 = puVar6;
-    iVar2 = func_0x0c03c26c(uVar5,&puStack_30,0);
+    iVar2 = FUN_0c03c26c(uVar5,&puStack_30,0);
     if (iVar2 != 0) {
       uVar5 = 0xf4;
       goto LAB_0c095ece;
@@ -345,7 +346,7 @@ LAB_0c09619e:
       uVar5 = 0x91;
       goto LAB_0c095ece;
     }
-    iVar2 = func_0x0c03c460(3,&uStack_34,0);
+    iVar2 = FUN_0c03c460(3,&uStack_34,0);
     if (iVar2 != 0) {
       uVar5 = 0x94;
       puVar6 = (undefined *)0x0;

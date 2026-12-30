@@ -1,4 +1,4 @@
-//  @ 0xc2b56f4  (thumb)
+// FUN_0c2b56f4 @ 0xc2b56f4  (thumb)
 
 void FUN_0c2b56f4(int param_1)
 
@@ -13,7 +13,7 @@ void FUN_0c2b56f4(int param_1)
   iVar2 = *(int *)(param_1 + 0xc);
   iVar5 = *(int *)(param_1 + 0x10);
   if (iVar2 == 0) {
-    func_0x0c06b0e8(3,0x2c6d5761,0x2c6d2b51,0x2c6d7399);
+    FUN_0c06b0e8(3,0x2c6d5761,0x2c6d2b51,0x2c6d7399);
     return;
   }
   if (iVar5 == 0) {
@@ -47,9 +47,9 @@ LAB_0c2b5766:
     }
     aiStack_18[0] = cVar1 * 900 + aiStack_18[0];
     aiStack_18[1] = 0;
-    iVar2 = func_0x0c06e718(aiStack_18);
-    func_0x0c068350(*(undefined4 *)(iVar5 + 0x2c),0x10,0x2c6bc2c8,*(undefined4 *)(iVar2 + 8),
-                    *(undefined4 *)(iVar2 + 4));
+    iVar2 = FUN_0c06e718(aiStack_18);
+    FUN_0c068350(*(undefined4 *)(iVar5 + 0x2c),0x10,0x2c6bc2c8,*(undefined4 *)(iVar2 + 8),
+                 *(undefined4 *)(iVar2 + 4));
   }
 LAB_0c2b5744:
   if (*(int *)(iVar5 + 8) == 2) {

@@ -1,4 +1,4 @@
-//  @ 0xc31fd24  (thumb)
+// FUN_0c31fd24 @ 0xc31fd24  (thumb)
 
 void FUN_0c31fd24(uint param_1,uint param_2,int param_3)
 
@@ -17,7 +17,7 @@ void FUN_0c31fd24(uint param_1,uint param_2,int param_3)
     iVar4 = *(int *)(*piRam200d4eac + 0x50);
     if ((iVar4 != 0) && ((uint)*(ushort *)(iVar4 + 8) == param_1 >> 0x10)) {
       auStack_19[0] = (undefined1)param_1;
-      iVar1 = func_0x0c312630(*piRam200d4eac + 0x58,0,1,auStack_19);
+      iVar1 = FUN_0c312630(*piRam200d4eac + 0x58,0,1,auStack_19);
       if ((iVar1 != 0) && (param_2 != 0)) {
         if (*(char *)(iVar4 + 5) == '\a') {
           bVar2 = *(byte *)(iVar1 + 2) | 4;

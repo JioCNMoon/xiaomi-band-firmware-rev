@@ -1,4 +1,4 @@
-// hr_view @ 0xc491de0  (FUN_0c3a2658)
+// hr_view @ 0xc491de0  (thumb)
 
 void hr_view(undefined4 param_1)
 
@@ -19,19 +19,19 @@ void hr_view(undefined4 param_1)
   uStack_38 = CONCAT22(0x16,(undefined2)uStack_38);
   switch((int)(char)bVar1) {
   case 0:
-    FUN_0c4056cc(0x10);
+    LOG10E(0x10);
     uStack_38 = 0x20001;
     uStack_30 = 2;
     uStack_34 = 8;
     if (bVar1 < 5) {
       (*pcRam200eb6e4)(auStack_3c);
     }
-    func_0x0c44fe2c();
+    FUN_0c44fe2c();
     goto LAB_0c491e2e;
   case 1:
     uStack_38 = 0x100002;
     if (bVar1 < 5) {
-      func_0x0c44f65c(0x16);
+      FUN_0c44f65c(0x16);
       (*pcRam200eb6e4)(auStack_3c);
     }
     goto LAB_0c491e2e;
@@ -55,7 +55,7 @@ LAB_0c491e26:
     (*pcRam200eb6e4)(auStack_3c);
   }
 LAB_0c491e2e:
-  func_0x0c130d20(6,0x2cbaa490,0x2cba8be0,0x2cd247fc,(int)(char)bVar1);
+  FUN_0c130d20(6,0x2cbaa490,0x2cba8be0,0x2cd247fc,(int)(char)bVar1);
   return;
 }
 

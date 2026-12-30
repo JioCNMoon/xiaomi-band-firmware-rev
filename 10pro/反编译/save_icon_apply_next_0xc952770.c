@@ -1,4 +1,4 @@
-// save_icon_apply_next @ 0xc952770  (FUN_0c3a2658)
+// save_icon_apply_next @ 0xc952770  (thumb)
 
 void save_icon_apply_next(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 

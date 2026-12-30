@@ -1,4 +1,4 @@
-//  @ 0xc1d95d4  (thumb)
+// FUN_0c1d95d4 @ 0xc1d95d4  (thumb)
 
 void FUN_0c1d95d4(int param_1,int param_2,int param_3,int *param_4)
 
@@ -35,7 +35,7 @@ void FUN_0c1d95d4(int param_1,int param_2,int param_3,int *param_4)
     param_2 = param_2 + 4;
   }
   piRam200bf4a4 = (int *)uVar2;
-  func_0x0c066740(*(undefined4 *)(aiStack_188[0] + 0x60),0x58);
+  FUN_0c066740(*(undefined4 *)(aiStack_188[0] + 0x60),0x58);
   FUN_0c1d8498(*(undefined4 *)(aiStack_188[0] + 0x60));
   FUN_0c1bb38a(param_1);
   return;

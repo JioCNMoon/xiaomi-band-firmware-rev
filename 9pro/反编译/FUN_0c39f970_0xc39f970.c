@@ -1,4 +1,4 @@
-//  @ 0xc39f970  (thumb)
+// FUN_0c39f970 @ 0xc39f970  (thumb)
 
 void FUN_0c39f970(int *param_1)
 
@@ -8,10 +8,10 @@ void FUN_0c39f970(int *param_1)
   int iVar3;
   int iVar4;
   
-  func_0x0c19fa88(param_1 + 0x96);
+  retry_btn_cb(param_1 + 0x96);
   iVar3 = param_1[0x94] - param_1[0x93] >> 2;
   for (iVar4 = 0; iVar4 < iVar3; iVar4 = iVar4 + 1) {
-    piVar1 = (int *)func_0x0c4916d8(0xc);
+    piVar1 = (int *)FUN_0c4916d8(0xc);
     iVar2 = param_1[0x96];
     piVar1[1] = (int)(param_1 + 0x96);
     piVar1[2] = iVar4;

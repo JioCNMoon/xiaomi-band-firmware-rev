@@ -1,4 +1,4 @@
-//  @ 0xc0d3608  (thumb)
+// FUN_0c0d3608 @ 0xc0d3608  (thumb)
 
 void FUN_0c0d3608(undefined4 param_1)
 
@@ -31,20 +31,20 @@ void FUN_0c0d3608(undefined4 param_1)
   case 4:
     uVar2 = 0x2c63b7f1;
 code_r0x0c0d3648:
-    uVar8 = func_0x0c2fe30c(uVar2,0x401);
+    uVar8 = clearExcept(uVar2,0x401);
     iVar4 = (int)uVar8;
     if (iVar4 < 0) {
 code_r0x0c0d3650:
-      piVar3 = (int *)func_0x0c064120();
+      piVar3 = (int *)nfc_app_bridge_sem_timedwait();
       puVar5 = (undefined1 *)*piVar3;
       uVar2 = 0x2c63b7cf;
       goto LAB_0c0d3658;
     }
-    func_0x0c2fe1f4(iVar4,(int)((ulonglong)uVar8 >> 0x20),0x800,0,0);
-    iVar6 = func_0x0c2ff458(iVar4,auStack_a0,0x90);
-    func_0x0c2fdba4(iVar4);
+    FUN_0c2fe1f4(iVar4,(int)((ulonglong)uVar8 >> 0x20),0x800,0,0);
+    iVar6 = FUN_0c2ff458(iVar4,auStack_a0,0x90);
+    FUN_0c2fdba4(iVar4);
     if (iVar6 != 0x90) {
-      piVar3 = (int *)func_0x0c064120();
+      piVar3 = (int *)nfc_app_bridge_sem_timedwait();
       puVar5 = (undefined1 *)*piVar3;
 code_r0x0c0d3692:
       uVar2 = 0x2c63b7e0;
@@ -56,31 +56,31 @@ code_r0x0c0d3762:
   case 5:
     iStack_128 = 0;
     iStack_124 = 0;
-    iVar4 = func_0x0c4542d4(0x2c7d0bdf,&iStack_124,&iStack_128);
+    iVar4 = nandflash_block_is_bad(0x2c7d0bdf,&iStack_124,&iStack_128);
     if (-1 < iVar4) {
-      iVar4 = func_0x0c2fe30c(0x2c63b80a,0x401);
+      iVar4 = clearExcept(0x2c63b80a,0x401);
       if (-1 < iVar4) {
         func_0x0c4349c0(auStack_120,0,0x80);
-        func_0x0c2ff458(iVar4,auStack_120,0x7f);
-        func_0x0c2fdba4(iVar4);
-        func_0x0c06b0e8(6,0x2c64bb12,auStack_120);
+        FUN_0c2ff458(iVar4,auStack_120,0x7f);
+        FUN_0c2fdba4(iVar4);
+        FUN_0c06b0e8(6,0x2c64bb12,auStack_120);
       }
-      puVar5 = (undefined1 *)func_0x0c457664(0x2c6584c1,auStack_90,0x40);
+      puVar5 = (undefined1 *)multi_heap_malloc_impl(0x2c6584c1,auStack_90,0x40);
       if ((int)puVar5 < 0) goto code_r0x0c0d3692;
       func_0x0c4349c0(auStack_120,0,0x80);
-      puVar5 = (undefined1 *)func_0x0c457664(0x2c63b826,auStack_120,0x80);
+      puVar5 = (undefined1 *)multi_heap_malloc_impl(0x2c63b826,auStack_120,0x80);
       if ((int)puVar5 < 0) {
         uVar2 = 0x2c63b82f;
         goto LAB_0c0d3658;
       }
-      iVar4 = func_0x0c065b16(auStack_120);
+      iVar4 = FUN_0c065b16(auStack_120);
       func_0x0c4349c0(auStack_120,0,0x80);
-      puVar5 = (undefined1 *)func_0x0c457664(0x2c63b840,auStack_120,0x80);
+      puVar5 = (undefined1 *)multi_heap_malloc_impl(0x2c63b840,auStack_120,0x80);
       if ((int)puVar5 < 0) {
         uVar2 = 0x2c63b84a;
         goto LAB_0c0d3658;
       }
-      iVar6 = func_0x0c065b16(auStack_120);
+      iVar6 = FUN_0c065b16(auStack_120);
       if ((iStack_124 != iVar4) || (iVar6 != iStack_128)) {
         FUN_0c0d2228(0x2c63b85b,iStack_124,iVar4,iStack_128,iVar6);
         return;

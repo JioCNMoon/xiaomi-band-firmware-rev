@@ -1,4 +1,4 @@
-//  @ 0xc220e24  (thumb)
+// FUN_0c220e24 @ 0xc220e24  (thumb)
 
 void FUN_0c220e24(int param_1)
 
@@ -19,7 +19,7 @@ void FUN_0c220e24(int param_1)
   else {
     uStack_158 = 0;
   }
-  func_0x0c44f53e(auStack_160);
+  FUN_0c44f53e(auStack_160);
   return;
 }
 

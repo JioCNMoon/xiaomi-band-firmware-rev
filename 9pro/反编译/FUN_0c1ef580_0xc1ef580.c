@@ -1,4 +1,4 @@
-//  @ 0xc1ef580  (thumb)
+// FUN_0c1ef580 @ 0xc1ef580  (thumb)
 
 void FUN_0c1ef580(void)
 
@@ -6,15 +6,15 @@ void FUN_0c1ef580(void)
   int iVar1;
   
   if (iRam200c8d68 != 0) {
-    func_0x0c3b5ca0();
+    dateMonthLow();
     iRam200c8d68 = 0;
   }
   if (iRam200c9364 != 0) {
-    func_0x0c1d8498();
+    FUN_0c1d8498();
     iRam200c9364 = 0;
   }
   if (iRam200c8b50 != 0) {
-    func_0x0c1d8498();
+    FUN_0c1d8498();
     iRam200c8b50 = 0;
   }
   if (iRam200c9180 != 0) {
@@ -27,12 +27,12 @@ void FUN_0c1ef580(void)
     iVar1 = 0;
     do {
       if (*(int *)(iRam200c8d64 + iVar1) != 0) {
-        func_0x0c1d8498();
+        FUN_0c1d8498();
         *(undefined4 *)(iRam200c8d64 + iVar1) = 0;
       }
       iVar1 = iVar1 + 4;
     } while (iVar1 != 0x10);
-    func_0x0c1d8498(iRam200c8d64);
+    FUN_0c1d8498(iRam200c8d64);
     iRam200c8d64 = 0;
   }
   return;

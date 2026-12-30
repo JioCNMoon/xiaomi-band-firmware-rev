@@ -1,4 +1,4 @@
-//  @ 0xc4677e8  (thumb)
+// FUN_0c4677e8 @ 0xc4677e8  (thumb)
 
 void FUN_0c4677e8(float param_1,float param_2,int param_3,int param_4,int param_5)
 
@@ -13,7 +13,7 @@ void FUN_0c4677e8(float param_1,float param_2,int param_3,int param_4,int param_
     *(float *)(param_3 + 0x48) = param_1;
     *(float *)(param_3 + 0x4c) = param_2;
     *(char *)(param_3 + 0x54) = (char)param_5;
-    uVar3 = func_0x0c3ffa6c(param_3 + 0x44,0x82);
+    uVar3 = FUN_0c3ffa6c(param_3 + 0x44,0x82);
     *(undefined4 *)(param_3 + 0x50) = uVar3;
     if (*(char *)(param_3 + 0x1c) == '\0') {
       uVar1 = param_4 - 1;

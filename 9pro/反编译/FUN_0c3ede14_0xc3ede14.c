@@ -1,4 +1,4 @@
-//  @ 0xc3ede14  (thumb)
+// FUN_0c3ede14 @ 0xc3ede14  (thumb)
 
 void FUN_0c3ede14(int param_1)
 
@@ -13,46 +13,46 @@ void FUN_0c3ede14(int param_1)
   int unaff_r9;
   
   if (param_1 != 0) {
-    func_0x0c1c2784();
+    FUN_0c1c2784();
     *(undefined4 *)(unaff_r4 + 0x28) = 0;
   }
   if (*(int *)(unaff_r4 + 0x24) != 0) {
-    func_0x0c1c2784();
+    FUN_0c1c2784();
     *(undefined4 *)(unaff_r4 + 0x24) = 0;
   }
   if (unaff_r9 != 0) {
-    iVar1 = func_0x0c3bbf3c();
-    func_0x0c1e17d8();
+    iVar1 = FUN_0c3bbf3c();
+    ingore_call_or_msg();
     *(int *)(unaff_r4 + 0x24) = iVar1;
     *(undefined4 *)(iVar1 + 0x40) = 0;
     *(undefined4 *)(iVar1 + 0x44) = 0x5a0;
     *(undefined4 *)(iVar1 + 0x48) = 0;
     *(undefined4 *)(iVar1 + 0x4c) = 0x1c20;
-    func_0x0c3be840(iVar1);
+    FUN_0c3be840(iVar1);
   }
   if (unaff_r8 == 0) {
     puVar4 = (uint *)0xea60;
   }
   else {
-    iVar1 = func_0x0c3bbf3c();
-    func_0x0c1e17d8();
+    iVar1 = FUN_0c3bbf3c();
+    ingore_call_or_msg();
     *(int *)(unaff_r4 + 0x28) = iVar1;
     *(undefined4 *)(iVar1 + 0x40) = 0;
     *(undefined4 *)(iVar1 + 0x44) = 0xe10;
     *(undefined4 *)(iVar1 + 0x48) = 0;
     *(undefined4 *)(iVar1 + 0x4c) = 0xe10;
-    func_0x0c3be840(iVar1);
+    FUN_0c3be840(iVar1);
     puVar4 = (uint *)0x3e8;
   }
   if (unaff_r6 != 0) {
-    iVar1 = func_0x0c3bbf3c();
-    func_0x0c1e17d8();
+    iVar1 = FUN_0c3bbf3c();
+    ingore_call_or_msg();
     *(int *)(unaff_r4 + 0x2c) = iVar1;
     *(undefined4 *)(iVar1 + 0x40) = 0;
     *(undefined4 *)(iVar1 + 0x44) = 60000;
     *(undefined4 *)(iVar1 + 0x48) = 0;
     *(undefined4 *)(iVar1 + 0x4c) = 0xe10;
-    func_0x0c3be840(iVar1);
+    FUN_0c3be840(iVar1);
     puVar4 = (uint *)0x3e8;
   }
   puVar2 = *(uint **)(unaff_r4 + 0x30);
@@ -71,9 +71,9 @@ void FUN_0c3ede14(int param_1)
   }
   else {
     *(byte *)(iVar1 + 0x14) = *(byte *)(iVar1 + 0x14) & 0xfe;
-    func_0x0c1d86bc();
+    FUN_0c1d86bc();
   }
-  func_0x0c3b7c04();
+  lua_vibrator_start();
   return;
 }
 

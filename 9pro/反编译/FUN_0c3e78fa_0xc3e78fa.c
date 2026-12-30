@@ -1,4 +1,4 @@
-//  @ 0xc3e78fa  (thumb)
+// FUN_0c3e78fa @ 0xc3e78fa  (thumb)
 
 void FUN_0c3e78fa(undefined4 param_1)
 
@@ -13,7 +13,7 @@ void FUN_0c3e78fa(undefined4 param_1)
     uStack_14 = 0;
   }
   else {
-    pcVar2 = (char *)func_0x0c1d8e28();
+    pcVar2 = (char *)FUN_0c1d8e28();
     cVar3 = *pcVar2 + -0x30;
     if (pcVar2[1] != '\0') {
       cVar3 = pcVar2[1] + -0x30 + cVar3 * '\n';

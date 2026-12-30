@@ -1,4 +1,4 @@
-//  @ 0xc3311c4  (thumb)
+// FUN_0c3311c4 @ 0xc3311c4  (thumb)
 
 undefined1 FUN_0c3311c4(undefined4 param_1,int param_2,int param_3,undefined4 *param_4)
 
@@ -7,7 +7,7 @@ undefined1 FUN_0c3311c4(undefined4 param_1,int param_2,int param_3,undefined4 *p
   
   if (param_3 == 0xf1) {
     *(undefined2 *)(param_4 + 1) = 1;
-    pbVar1 = (byte *)func_0x0c071170();
+    pbVar1 = (byte *)FUN_0c071170();
     *param_4 = pbVar1;
     *pbVar1 = (byte)~(byte)((ushort)*(undefined2 *)(param_2 + 6) >> 8) >> 7;
   }

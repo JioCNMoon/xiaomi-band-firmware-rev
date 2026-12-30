@@ -1,4 +1,4 @@
-//  @ 0xc28f106  (thumb)
+// FUN_0c28f106 @ 0xc28f106  (thumb)
 
 void FUN_0c28f106(void)
 
@@ -8,7 +8,7 @@ void FUN_0c28f106(void)
   
   *(undefined4 *)(unaff_r7 + 4) = in_r3;
   *(undefined1 *)(unaff_r7 + 8) = 9;
-  func_0x0c3ca7b4();
+  FUN_0c3ca7b4();
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc446918  (thumb)
+// FUN_0c446918 @ 0xc446918  (thumb)
 
 void FUN_0c446918(void)
 
@@ -43,7 +43,7 @@ void FUN_0c446918(void)
     uStack000000a8 = 0;
     fStack00000094 = 0.0;
   }
-  func_0x0c18788a(unaff_r4 + 0x1e0,&stack0x00000078,0x40);
+  FUN_0c18788a(unaff_r4 + 0x1e0,&stack0x00000078,0x40);
   *unaff_r7 = uStack00000078;
   unaff_r7[1] = uStack0000007c;
   unaff_r7[2] = in_stack_00000080;

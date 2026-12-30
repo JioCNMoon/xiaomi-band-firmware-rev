@@ -1,9 +1,9 @@
-// Adraw_point @ 0xc86213c  (FUN_0c3a2658)
+// Adraw_point @ 0xc86213c  (thumb)
 
 void Adraw_point(void)
 
 {
-  func_0x0c8aad14();
+  FUN_0c8aad14();
   return;
 }
 

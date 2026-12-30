@@ -1,4 +1,4 @@
-// notifications_set_focus_v1_data @ 0xc951fa4  (FUN_0c3a2658)
+// notifications_set_focus_v1_data @ 0xc951fa4  (thumb)
 
 undefined4
 notifications_set_focus_v1_data(int param_1,uint param_2,undefined4 param_3,undefined4 *param_4)
@@ -29,7 +29,7 @@ notifications_set_focus_v1_data(int param_1,uint param_2,undefined4 param_3,unde
           if (param_2 == piVar2[1]) {
             if (piVar2[2] == param_2) {
 LAB_0c95200a:
-              uVar1 = func_0x0c8d0288();
+              uVar1 = FUN_0c8d0288();
               return uVar1;
             }
           }

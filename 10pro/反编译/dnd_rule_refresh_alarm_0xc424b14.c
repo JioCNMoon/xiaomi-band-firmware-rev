@@ -1,4 +1,4 @@
-// dnd_rule_refresh_alarm @ 0xc424b14  (FUN_0c3a2658)
+// dnd_rule_refresh_alarm @ 0xc424b14  (thumb)
 
 undefined4
 dnd_rule_refresh_alarm

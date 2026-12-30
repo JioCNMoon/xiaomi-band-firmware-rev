@@ -64,10 +64,10 @@ undefined4 link_update_retry(undefined4 param_1,undefined4 param_2,undefined4 *p
   FUN_0c4bdc98(&stack0x00000008,uVar3,&stack0x00000028);
   func_0x0c4349f0(unaff_r4 + 2,&stack0x00000028,uVar1);
   uVar1 = FUN_0c4bdad8();
-  func_0x0c068300(&stack0x00000028,0x2c63f367,uVar1);
+  FUN_0c068300(&stack0x00000028,0x2c63f367,uVar1);
   *puVar8 = _uStack00000028;
   puVar8[1] = in_stack_0000002c;
-  func_0x0c068300(&stack0x00000028,0x2c6954a7,iVar6 + -3,&stack0x00000030);
+  FUN_0c068300(&stack0x00000028,0x2c6954a7,iVar6 + -3,&stack0x00000030);
   *puVar9 = uStack00000028;
   if (unaff_r5 != (int *)0x0) {
     *unaff_r5 = iVar6;

@@ -1,4 +1,4 @@
-//  @ 0xc197670  (thumb)
+// FUN_0c197670 @ 0xc197670  (thumb)
 
 /* WARNING: Instruction at (ram,0x0c217808) overlaps instruction at (ram,0x0c217806)
     */
@@ -103,9 +103,9 @@ LAB_0c197770:
     }
     unaff_r9 = *(int *)(unaff_r5 + 0x24);
     if (unaff_r6 != 0) {
-      iVar3 = func_0x0c1d7f7a(0x200a35e0);
+      iVar3 = FUN_0c1d7f7a(_FUN_0c21789c);
       param_1 = (int *)(iVar3 - 1);
-      goto code_r0x0c2177ee;
+      goto FUN_0c2177ee;
     }
     if (unaff_r9 == 0) {
       return;
@@ -114,14 +114,14 @@ LAB_0c197770:
   case 7:
   case 8:
   case 0xc:
-    func_0x0c1d84c4();
-    func_0x0c070790();
+    FUN_0c1d84c4();
+    FUN_0c070790();
                     /* WARNING: Read-only address (ram,0x0c1977a0) is written */
     _UNK_0c1977a0 = 0;
     return;
   case 9:
   case 10:
-code_r0x0c2177ee:
+FUN_0c2177ee:
     if ((int)param_1 <= unaff_r9) {
       return;
     }
@@ -139,38 +139,38 @@ code_r0x0c2177f2:
   case 0xd:
     break;
   case 0xe:
-    goto code_r0x0c21786c;
+    goto FUN_0c21786c;
   default:
     goto LAB_0c197770;
   }
   *(int *)(unaff_r5 + 0x24) = iVar3;
   iVar7 = *(int *)(unaff_r5 + 8);
-  uVar13 = func_0x0c3e1a1c();
+  uVar13 = FUN_0c3e1a1c();
   *(undefined8 *)(unaff_r5 + 0x30) = uVar13;
-  iVar3 = func_0x0c1c075e(iVar7);
+  iVar3 = interconnect_state_clear(iVar7);
   iVar9 = 0xf;
   for (iVar8 = 0; iVar8 < iVar3; iVar8 = iVar8 + 1) {
-    uVar2 = func_0x0c1c073c(iVar7,iVar8);
+    uVar2 = FUN_0c1c073c(iVar7,iVar8);
     iVar6 = iVar9;
     if (*(int *)(*unaff_r8 + 0x24) <= iVar8) {
       iVar6 = iVar9 + 0x10;
     }
-    func_0x0c43392c(uVar2,0,0x7fffffff,iVar6);
+    FUN_0c43392c(uVar2,0,0x7fffffff,iVar6);
     iVar9 = iVar9 + 0x77;
   }
-  iVar3 = func_0x0c216be0();
-  func_0x0c1d8710(iVar7,&UNK_0c2978b1);
-  iVar8 = func_0x0c1bbd02(iVar7);
+  iVar3 = FUN_0c216be0();
+  FUN_0c1d8710(iVar7,&UNK_0c2978b1);
+  iVar8 = FUN_0c1bbd02(iVar7);
   if (iVar8 != iVar3) {
-    func_0x0c1d9218(&iStack_14);
+    FUN_0c1d9218(&iStack_14);
     iStack_14 = iVar7;
-    func_0x0c1bbd02(iVar7);
+    FUN_0c1bbd02(iVar7);
     puStack_10 = &UNK_0c2978b1;
-    iVar3 = func_0x0c1c0ad4(iVar7,9,&iStack_14);
+    iVar3 = FUN_0c1c0ad4(iVar7,9,&iStack_14);
     if (iVar3 == 1) {
       param_1 = &iStack_14;
-code_r0x0c21786c:
-      func_0x0c1dbb58(param_1);
+FUN_0c21786c:
+      FUN_0c1dbb58(param_1);
     }
   }
                     /* WARNING: Read-only address (ram,0x0c1977a0) is written */

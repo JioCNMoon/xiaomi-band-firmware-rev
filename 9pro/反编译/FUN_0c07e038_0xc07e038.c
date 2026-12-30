@@ -1,4 +1,4 @@
-//  @ 0xc07e038  (thumb)
+// FUN_0c07e038 @ 0xc07e038  (thumb)
 
 uint FUN_0c07e038(int param_1,undefined4 param_2,int param_3)
 
@@ -15,7 +15,7 @@ uint FUN_0c07e038(int param_1,undefined4 param_2,int param_3)
   bool bVar10;
   undefined1 auStack_48 [36];
   
-  iVar1 = func_0x0c2fe30c(*(undefined4 *)(param_3 + 4),1);
+  iVar1 = clearExcept(*(undefined4 *)(param_3 + 4),1);
   if (iVar1 < 0) {
     pcVar7 = *(code **)(param_1 + 0x14);
     puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
@@ -28,7 +28,7 @@ uint FUN_0c07e038(int param_1,undefined4 param_2,int param_3)
       uVar8 = 0;
       iVar9 = 0;
       while( true ) {
-        uVar4 = func_0x0c2ff458(iVar1,iVar3,0x400);
+        uVar4 = FUN_0c2ff458(iVar1,iVar3,0x400);
         if ((int)uVar4 < 0) break;
         if (uVar4 == 0) goto LAB_0c07e0c0;
         FUN_0c068350(auStack_48,0x20,0x2c5e805c,*(undefined4 *)(param_3 + 4),uVar8,iVar9);
@@ -41,11 +41,11 @@ uint FUN_0c07e038(int param_1,undefined4 param_2,int param_3)
       (**(code **)(param_1 + 0x14))(param_1,0x2c5ea2c5,0x2c5e804d,0x2c654db4,*puVar2);
       uVar4 = 0xffffffff;
 LAB_0c07e0c0:
-      func_0x0c2fdba4(iVar1);
+      FUN_0c2fdba4(iVar1);
       FUN_0c070790(iVar3);
       return uVar4;
     }
-    func_0x0c2fdba4(iVar1);
+    FUN_0c2fdba4(iVar1);
     pcVar7 = *(code **)(param_1 + 0x14);
     puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
     uVar5 = *puVar2;

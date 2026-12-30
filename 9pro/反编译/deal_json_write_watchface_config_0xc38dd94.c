@@ -43,8 +43,8 @@ LAB_0c38ddbe:
   for (; pppppuVar5 != &ppppuStack_1c; pppppuVar5 = (undefined4 *****)pppppuVar5[1]) {
     (*(code *)(*pppppuVar5[2])[0x3f])();
   }
-  func_0x0c19fa88(0x200d5de8);
-  func_0x0c19fa88(pppppuVar5);
+  retry_btn_cb(0x200d5de8);
+  retry_btn_cb(pppppuVar5);
   return;
 }
 

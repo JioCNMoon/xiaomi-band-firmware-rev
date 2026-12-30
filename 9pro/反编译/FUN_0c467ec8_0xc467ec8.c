@@ -1,4 +1,4 @@
-//  @ 0xc467ec8  (thumb)
+// FUN_0c467ec8 @ 0xc467ec8  (thumb)
 
 void FUN_0c467ec8(undefined4 param_1,undefined4 param_2,int param_3,undefined2 param_4)
 
@@ -26,9 +26,9 @@ void FUN_0c467ec8(undefined4 param_1,undefined4 param_2,int param_3,undefined2 p
   undefined4 in_stack_00000054;
   
   *(undefined2 *)(param_3 + 6) = param_4;
-  uVar7 = func_0x0c48632c(param_1,param_2,0,0x40c38800);
-  func_0x0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x41f00000);
-  lVar8 = func_0x0c486aa4();
+  uVar7 = FUN_0c48632c(param_1,param_2,0,0x40c38800);
+  FUN_0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x41f00000);
+  lVar8 = FUN_0c486aa4();
   iVar4 = (int)lVar8;
   if (lVar8 < 0x100000000) {
     if (lVar8 < -0x100000000) {
@@ -47,9 +47,9 @@ void FUN_0c467ec8(undefined4 param_1,undefined4 param_2,int param_3,undefined2 p
   }
   *(undefined2 *)(unaff_r5 + (uint)*(ushort *)(unaff_r4 + 0x12) * 0x1c + 0xc) = uVar6;
   *(undefined2 *)(unaff_r5 + (uint)*(ushort *)(unaff_r4 + 0x12) * 0x1c + 10) = uVar2;
-  uVar7 = func_0x0c48632c(in_stack_00000040,in_stack_00000044,0,0x408f4000);
-  func_0x0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x41100000);
-  uVar7 = func_0x0c486aa4();
+  uVar7 = FUN_0c48632c(in_stack_00000040,in_stack_00000044,0,0x408f4000);
+  FUN_0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x41100000);
+  uVar7 = FUN_0c486aa4();
   iVar4 = (int)((ulonglong)uVar7 >> 0x20);
   uVar5 = (uint)uVar7;
   if (iVar4 < (int)(uint)(uVar5 < 0x40000)) {
@@ -67,9 +67,9 @@ void FUN_0c467ec8(undefined4 param_1,undefined4 param_2,int param_3,undefined2 p
   unaff_r6 = uVar1 + unaff_r6;
   *(undefined2 *)(unaff_r5 + (uint)*(ushort *)(unaff_r4 + 0x12) * 0x1c + 0x12) = uVar2;
 LAB_0c467f72:
-  uVar7 = func_0x0c48632c(in_stack_00000030,in_stack_00000034,0,0x40590000);
-  func_0x0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40f00000);
-  uVar7 = func_0x0c486aa4();
+  uVar7 = FUN_0c48632c(in_stack_00000030,in_stack_00000034,0,0x40590000);
+  FUN_0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40f00000);
+  uVar7 = FUN_0c486aa4();
   iVar4 = (int)((ulonglong)uVar7 >> 0x20);
   if (iVar4 < (int)(uint)((uint)uVar7 < 0x10000)) {
     if (iVar4 < (int)(uint)((uint)uVar7 == 0)) {
@@ -83,9 +83,9 @@ LAB_0c467f72:
     uVar2 = 0xffff;
   }
   *(undefined2 *)(unaff_r5 + (uint)*(ushort *)(unaff_r4 + 0x12) * 0x1c + 0xe) = uVar2;
-  uVar7 = func_0x0c48632c(in_stack_00000038,in_stack_0000003c,0,0x40590000);
-  func_0x0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40f00000);
-  uVar7 = func_0x0c486aa4();
+  uVar7 = FUN_0c48632c(in_stack_00000038,in_stack_0000003c,0,0x40590000);
+  FUN_0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40f00000);
+  uVar7 = FUN_0c486aa4();
   iVar4 = (int)((ulonglong)uVar7 >> 0x20);
   if (iVar4 < (int)(uint)((uint)uVar7 < 0x10000)) {
     if (iVar4 < (int)(uint)((uint)uVar7 == 0)) {
@@ -99,9 +99,9 @@ LAB_0c467f72:
     uVar2 = 0xffff;
   }
   *(undefined2 *)(unaff_r5 + (uint)*(ushort *)(unaff_r4 + 0x12) * 0x1c + 0x10) = uVar2;
-  uVar7 = func_0x0c48632c(in_stack_00000048,in_stack_0000004c,0,0x40590000);
-  func_0x0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40f00000);
-  lVar8 = func_0x0c486aa4();
+  uVar7 = FUN_0c48632c(in_stack_00000048,in_stack_0000004c,0,0x40590000);
+  FUN_0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x40f00000);
+  lVar8 = FUN_0c486aa4();
   if ((int)((ulonglong)lVar8 >> 0x20) < (int)(uint)((uint)lVar8 < 0x10000)) {
     if (lVar8 < 0) {
       uVar2 = 0;
@@ -114,9 +114,9 @@ LAB_0c467f72:
     uVar2 = 0xffff;
   }
   *(undefined2 *)(unaff_r5 + (uint)*(ushort *)(unaff_r4 + 0x12) * 0x1c + 0x14) = uVar2;
-  uVar7 = func_0x0c48632c(in_stack_00000050,in_stack_00000054,0,0x412e8480);
-  func_0x0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x41f00000);
-  lVar8 = func_0x0c486aa4();
+  uVar7 = FUN_0c48632c(in_stack_00000050,in_stack_00000054,0,0x412e8480);
+  FUN_0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0,0x41f00000);
+  lVar8 = FUN_0c486aa4();
   if ((int)((ulonglong)lVar8 >> 0x20) < -1) {
     lVar8 = -0x100000000;
   }

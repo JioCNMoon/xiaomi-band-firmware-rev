@@ -1,4 +1,4 @@
-//  @ 0xc2b3e6c  (thumb)
+// FUN_0c2b3e6c @ 0xc2b3e6c  (thumb)
 
 void FUN_0c2b3e6c(int *param_1)
 
@@ -10,12 +10,12 @@ void FUN_0c2b3e6c(int *param_1)
   
   if ((*param_1 == 0xe0002) && (iRam200cf748 != 0)) {
     if (cRam200c9315 == '\x01') {
-      func_0x0c1f02ec(*(undefined4 *)(iRam200cf748 + 0x14));
-      func_0x0c1bbaba(*(undefined4 *)(iRam200cf748 + 0x18),1);
+      FUN_0c1f02ec(*(undefined4 *)(iRam200cf748 + 0x14));
+      FUN_0c1bbaba(*(undefined4 *)(iRam200cf748 + 0x18),1);
     }
     else {
-      func_0x0c1f02ec(*(undefined4 *)(iRam200cf748 + 0x14),0);
-      func_0x0c1bba44(*(undefined4 *)(iRam200cf748 + 0x18),1);
+      FUN_0c1f02ec(*(undefined4 *)(iRam200cf748 + 0x14),0);
+      FUN_0c1bba44(*(undefined4 *)(iRam200cf748 + 0x18),1);
     }
     iVar1 = iRam200cf748;
     if (cRam200c9316 == '\x01') {
@@ -28,11 +28,12 @@ void FUN_0c2b3e6c(int *param_1)
     else {
       uVar3 = 0x2c6d5237;
     }
-    uVar3 = func_0x0c0645e0(uVar3);
+    uVar3 = FUN_0c0645e0(uVar3);
     iVar2 = iRam200cf748;
     *(undefined4 *)(iVar1 + 0xc) = uVar3;
-    func_0x0c1e4450(*(undefined4 *)(*(int *)(iVar2 + 0x18) + 0x54),*(undefined4 *)(iVar2 + 0xc),
-                    *(undefined4 *)(iVar2 + 0x10));
+    check_support_language
+              (*(undefined4 *)(*(int *)(iVar2 + 0x18) + 0x54),*(undefined4 *)(iVar2 + 0xc),
+               *(undefined4 *)(iVar2 + 0x10));
   }
   return;
 }

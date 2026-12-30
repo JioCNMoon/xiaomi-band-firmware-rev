@@ -17,11 +17,11 @@ void updateStyle(undefined4 param_1,undefined4 param_2,uint param_3)
     else {
       uVar3 = 0x2c70110f;
     }
-    func_0x0c06b0e8(7,0x2c701498,0x2c704aa5,uVar1,uVar3);
+    FUN_0c06b0e8(7,0x2c701498,0x2c704aa5,uVar1,uVar3);
   }
   if (param_3 == 0) {
     FUN_0c345174(param_2);
-    func_0x0c339a88();
+    FUN_0c339a88();
   }
   else if (param_3 == 2) {
     iVar2 = FUN_0c345174(param_2);

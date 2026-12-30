@@ -14,7 +14,7 @@ int calendar_click_cb(int param_1,undefined4 param_2,undefined4 param_3)
   iStack_18 = 0;
   piStack_14 = (int *)0x0;
   uVar2 = FUN_0c0ffbb0();
-  iVar3 = func_0x0c44e958(uVar2,param_3,&piStack_14,&iStack_18);
+  iVar3 = FUN_0c44e958(uVar2,param_3,&piStack_14,&iStack_18);
   if (iVar3 != 0) {
     iVar5 = *(int *)(param_1 + 0xc);
     *(int *)(param_1 + 0xc) = iVar5 + -0x10;
@@ -25,7 +25,7 @@ int calendar_click_cb(int param_1,undefined4 param_2,undefined4 param_3)
     *(byte *)(piStack_14 + 2) = bVar1;
     if (((int)((uint)bVar1 << 0x19) < 0) && ((int)((uint)*(byte *)(iStack_18 + 5) << 0x1a) < 0)) {
       if ((*(byte *)(*piStack_14 + 5) & 0x18) != 0) {
-        func_0x0c0f80b4(param_1);
+        FUN_0c0f80b4(param_1);
       }
     }
   }

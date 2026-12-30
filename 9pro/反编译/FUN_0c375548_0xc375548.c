@@ -1,4 +1,4 @@
-//  @ 0xc375548  (thumb)
+// FUN_0c375548 @ 0xc375548  (thumb)
 
 undefined4 FUN_0c375548(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -14,7 +14,7 @@ undefined4 FUN_0c375548(undefined4 param_1,int param_2,undefined4 param_3,undefi
   uStack_18 = param_4;
   uStack_14 = param_3;
   if (piVar2 == (int *)0x0) {
-    uVar3 = func_0x0c064b80();
+    uVar3 = FUN_0c064b80();
     piVar2 = (int *)((ulonglong)uVar3 >> 0x20);
     uVar1 = (undefined4)uVar3;
   }

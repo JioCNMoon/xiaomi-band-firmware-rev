@@ -1,4 +1,4 @@
-//  @ 0xc119e4c  (thumb)
+// FUN_0c119e4c @ 0xc119e4c  (thumb)
 
 void FUN_0c119e4c(void)
 
@@ -61,22 +61,22 @@ void FUN_0c119e4c(void)
   flashlight_event_cb(3,0x200,1,uRam200bbc48);
   uRam200bbcd0 = 0x3020100;
   uRam200bbcd4 = 4;
-  uVar7 = func_0x0c06b49c();
-  uRam200bbc4c = func_0x0c486a24((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),1000000,0);
-  iVar4 = func_0x0c071170(0xc);
+  uVar7 = FUN_0c06b49c();
+  uRam200bbc4c = FUN_0c486a24((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),1000000,0);
+  iVar4 = FUN_0c071170(0xc);
   iVar2 = iRam200bbc38;
-  if ((iVar4 != 0) && (sVar1 = func_0x0c0649a4(iVar4,0,1), iVar2 = iVar4, sVar1 != 0)) {
-    func_0x0c07bbb2(iVar4);
+  if ((iVar4 != 0) && (sVar1 = FUN_0c0649a4(iVar4,0,1), iVar2 = iVar4, sVar1 != 0)) {
+    FUN_0c07bbb2(iVar4);
     iVar2 = iRam200bbc38;
   }
   iRam200bbc38 = iVar2;
   app_flashlight_show_warning();
   iVar2 = FUN_0c111164(0x200bcdd4,0x2c64fe7b);
   if (iVar2 == -1) {
-    func_0x0c06b0e8(3,0x2c64fe88);
+    FUN_0c06b0e8(3,0x2c64fe88);
   }
   uRam200bcdd8 = img_press_long_cb();
-  func_0x0c0669b4(auStack_36,0x2c64feb1);
+  FUN_0c0669b4(auStack_36,0x2c64feb1);
   uStack_38 = 0x2800;
   uStack_20 = 0x200bcdd0;
   uStack_1c = 0xfa;

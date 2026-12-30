@@ -1,4 +1,6 @@
-//  @ 0xc3ca32e  (thumb)
+// FUN_0c3ca32e @ 0xc3ca32e  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c3ca32e(void)
 
@@ -25,7 +27,7 @@ void FUN_0c3ca32e(void)
     if (iVar2 == 0) {
       if (bVar1 == 0) {
 LAB_0c3ca350:
-        func_0x0c06b0e8(6,0x2c74edfa,0x2c74ea2c,0x2c750b7a);
+        FUN_0c06b0e8(6,0x2c74edfa,_FUN_0c3ca390,0x2c750b7a);
         return;
       }
     }

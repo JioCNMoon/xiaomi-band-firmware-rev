@@ -1,5 +1,7 @@
 // anchor_y @ 0xc2234e8  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 void anchor_y(int param_1)
 
 {
@@ -21,8 +23,8 @@ void anchor_y(int param_1)
     func_0x0c4349c0(auStack_3c,0,0x2c);
     uStack_38 = 0x310005;
     uStack_30 = 0xff;
-    func_0x0c3ca7b4(auStack_3c);
-    uRam200cb544 = 1;
+    FUN_0c3ca7b4(auStack_3c);
+    *_miwear_gnss = 1;
     return;
   }
   if (cVar1 == '\x05') {
@@ -32,14 +34,14 @@ void anchor_y(int param_1)
     if (bRam200cb4e4 < 2) {
       return;
     }
-    iVar2 = func_0x0c23ab28();
+    iVar2 = FUN_0c23ab28();
     if ((iVar2 != 0) && (sRam200cb694 == 0)) {
-      func_0x0c06b0e8(6,0x2c69cdd8,0x2c69ecb0,0x2c69e344);
+      FUN_0c06b0e8(6,0x2c69cdd8,0x2c69ecb0,0x2c69e344);
       return;
     }
     func_0x0c4349c0(auStack_3c,0,0x2c);
     uStack_38 = 0x150002;
-    func_0x0c3ca7b4(auStack_3c);
+    FUN_0c3ca7b4(auStack_3c);
     return;
   }
   if (iRam200cb4e8 != 0) {
@@ -58,16 +60,16 @@ void anchor_y(int param_1)
   case '\x03':
     uVar3 = 2;
 code_r0x0c2235a8:
-    func_0x0c228050(uVar3,0);
+    FUN_0c228050(uVar3,0);
     goto code_r0x0c22358e;
   default:
     goto LAB_0c223522;
   }
-  func_0x0c228050(uVar3,0);
+  FUN_0c228050(uVar3,0);
   uRam200cb430 = 1;
   uRam200a3954 = 1;
 code_r0x0c22358e:
-  iRam200cb4e8 = func_0x0c1da288(&UNK_0c29efb9,500,0);
+  iRam200cb4e8 = FUN_0c1da288(&UNK_0c29efb9,500,0);
 LAB_0c223522:
   return;
 }

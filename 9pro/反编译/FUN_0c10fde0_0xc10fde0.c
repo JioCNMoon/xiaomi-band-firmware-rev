@@ -1,4 +1,4 @@
-//  @ 0xc10fde0  (thumb)
+// FUN_0c10fde0 @ 0xc10fde0  (thumb)
 
 void FUN_0c10fde0(uint param_1)
 
@@ -14,7 +14,7 @@ void FUN_0c10fde0(uint param_1)
     }
     if (uVar1 == 3) {
       if (((unaff_r4 == (byte *)0x0) || (*unaff_r4 != 0)) || (0x25 < *(ushort *)(unaff_r4 + 2))) {
-        func_0x0c06b0e8(3,0x2c64d2bd,0x2c64efe3);
+        FUN_0c06b0e8(3,0x2c64d2bd,0x2c64efe3);
       }
       else {
         func_0x0c4349f0(iRam200bbcdc + 3,unaff_r4 + 4);

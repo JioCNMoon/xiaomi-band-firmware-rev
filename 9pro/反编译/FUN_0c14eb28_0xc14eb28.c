@@ -1,4 +1,4 @@
-//  @ 0xc14eb28  (thumb)
+// FUN_0c14eb28 @ 0xc14eb28  (thumb)
 
 void FUN_0c14eb28(int param_1,uint param_2,int param_3)
 
@@ -9,14 +9,14 @@ void FUN_0c14eb28(int param_1,uint param_2,int param_3)
   undefined1 auStack_50 [68];
   
   if ((int)param_2 < 0) {
-    func_0x0c068350(auStack_50,0x40,0x2c77f1f0,param_2 & 0x7fffffff);
+    FUN_0c068350(auStack_50,0x40,0x2c77f1f0,param_2 & 0x7fffffff);
     FUN_0c14ea7a(param_1,auStack_50);
   }
   else {
     iVar2 = *(int *)(param_1 + 0x18);
     if (*(uint *)(iVar2 + 0x2c) <= param_2) {
       param_3 = 0;
-      func_0x0c064b8a(0x2c65dea0,0xcf1);
+      FUN_0c064b8a(0x2c65dea0,0xcf1);
       param_2 = extraout_r1;
     }
     piVar1 = *(int **)(*(int *)(iVar2 + 0x38) + param_2 * 4);

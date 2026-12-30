@@ -1,4 +1,4 @@
-//  @ 0xc3236c8  (thumb)
+// FUN_0c3236c8 @ 0xc3236c8  (thumb)
 
 undefined4 FUN_0c3236c8(void)
 
@@ -19,15 +19,15 @@ undefined4 FUN_0c3236c8(void)
     *unaff_r5 = in_r3;
   }
   if (unaff_r4 != (byte *)0x0) {
-    func_0x0c30ebf8(*(undefined4 *)(unaff_r4 + 0x10));
+    FUN_0c30ebf8(*(undefined4 *)(unaff_r4 + 0x10));
     unaff_r4[0x10] = 0;
     unaff_r4[0x11] = 0;
     unaff_r4[0x12] = 0;
     unaff_r4[0x13] = 0;
   }
-  iVar1 = func_0x0c310bd4(0xc);
+  iVar1 = FUN_0c310bd4(0xc);
   if (iVar1 == 0) {
-    func_0x0c426cec(0,0);
+    FUN_0c426cec(0,0);
   }
   else {
     if ((unaff_r4 == (byte *)0x0) || ((unaff_r4[1] & 1) == 0)) {

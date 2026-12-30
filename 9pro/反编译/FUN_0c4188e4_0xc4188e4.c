@@ -1,4 +1,4 @@
-//  @ 0xc4188e4  (thumb)
+// FUN_0c4188e4 @ 0xc4188e4  (thumb)
 
 void FUN_0c4188e4(int *param_1,int *param_2,undefined4 param_3,int param_4)
 
@@ -9,7 +9,7 @@ void FUN_0c4188e4(int *param_1,int *param_2,undefined4 param_3,int param_4)
   undefined4 in_cr2;
   
   coprocessor_load(0xc,in_cr2,param_4 + 0x1cc);
-  piVar1 = (int *)func_0x0c4916d8(0x20);
+  piVar1 = (int *)FUN_0c4916d8(0x20);
   *piVar1 = 0;
   piVar2 = (int *)param_2[4];
   if (piVar2 == (int *)0x0) {

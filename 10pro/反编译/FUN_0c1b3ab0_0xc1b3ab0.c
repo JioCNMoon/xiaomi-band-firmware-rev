@@ -1,4 +1,4 @@
-// FUN_0c1b3ab0 @ 0xc1b3ab0  (FUN_0c3a2658)
+// FUN_0c1b3ab0 @ 0xc1b3ab0  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c1b3b60) */
 /* WARNING: Removing unreachable block (ram,0x0c1b3b66) */
@@ -39,7 +39,7 @@ LAB_0c1b3b02:
       do {
         iVar2 = iVar3;
         if (iVar4 == 0) {
-          func_0x0c124180(0x2cb3a3ec,0xbe2);
+          FUN_0c124180(0x2cb3a3ec,0xbe2);
           goto LAB_0c1b3b02;
         }
         iVar4 = *(int *)(iVar2 + 0xc);
@@ -56,7 +56,7 @@ LAB_0c1b3b02:
   iVar4 = *(int *)(param_1 + 0x28) + -1;
   *(int *)(param_1 + 0x28) = iVar4;
   if (iVar4 < 0) {
-    func_0x0c124180(0x2cb3a3ec,0xbf6);
+    FUN_0c124180(0x2cb3a3ec,0xbf6);
                     /* WARNING: Does not return */
     pcVar1 = (code *)software_udf(0xff,0xc1b3bd4);
     (*pcVar1)();

@@ -1,4 +1,4 @@
-//  @ 0xc450c3c  (thumb)
+// FUN_0c450c3c @ 0xc450c3c  (thumb)
 
 uint FUN_0c450c3c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
                  undefined4 param_5,undefined4 param_6,undefined4 param_7,undefined4 param_8,
@@ -10,8 +10,8 @@ uint FUN_0c450c3c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   uint uVar3;
   byte abStack_28 [20];
   
-  uVar1 = func_0x0c09f7e4(param_1,0,param_2,param_3,param_4,param_5,param_6,param_7,param_8,
-                          abStack_28,param_10);
+  uVar1 = FUN_0c09f7e4(param_1,0,param_2,param_3,param_4,param_5,param_6,param_7,param_8,abStack_28,
+                       param_10);
   if (uVar1 == 0) {
     uVar2 = 0;
     while( true ) {
@@ -21,7 +21,7 @@ uint FUN_0c450c3c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
       uVar1 = uVar1 | *(byte *)(param_9 + uVar3) ^ abStack_28[uVar3];
     }
     if (uVar1 != 0) {
-      func_0x0c0a64c4(param_8,param_2);
+      lv_disp_is_invalidation_enabled(param_8,param_2);
       uVar1 = 0xfffffff1;
     }
   }

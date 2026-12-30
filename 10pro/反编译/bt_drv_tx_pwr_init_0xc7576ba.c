@@ -1,4 +1,4 @@
-// bt_drv_tx_pwr_init @ 0xc7576ba  (FUN_0c3a2658)
+// bt_drv_tx_pwr_init @ 0xc7576ba  (thumb)
 
 undefined4 bt_drv_tx_pwr_init(int param_1,int param_2)
 
@@ -10,10 +10,10 @@ undefined4 bt_drv_tx_pwr_init(int param_1,int param_2)
     if (param_1 == 2) {
       uVar1 = 0xf;
     }
-    func_0x0c751268(0,uVar1);
+    FUN_0c751268(0,uVar1);
     return 0;
   }
-  func_0x0c751268(0,uVar1 | 4);
+  FUN_0c751268(0,uVar1 | 4);
   return 0;
 }
 

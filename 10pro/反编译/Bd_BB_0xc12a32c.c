@@ -1,4 +1,4 @@
-// Bd_BB @ 0xc12a32c  (FUN_0c3a2658)
+// Bd_BB @ 0xc12a32c  (thumb)
 
 int Bd_BB(int param_1)
 
@@ -8,15 +8,15 @@ int Bd_BB(int param_1)
   undefined4 *puVar3;
   
   if (param_1 == 0) {
-    puVar3 = (undefined4 *)func_0x0c1245bc();
+    puVar3 = (undefined4 *)FUN_0c1245bc();
     *puVar3 = 0x16;
   }
   else {
-    iVar1 = func_0x0c14690c();
+    iVar1 = FUN_0c14690c();
     if (-1 < iVar1) {
       return iVar1;
     }
-    piVar2 = (int *)func_0x0c1245bc();
+    piVar2 = (int *)FUN_0c1245bc();
     *piVar2 = -iVar1;
   }
   return -1;

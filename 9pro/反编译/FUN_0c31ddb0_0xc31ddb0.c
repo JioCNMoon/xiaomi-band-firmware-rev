@@ -1,4 +1,4 @@
-//  @ 0xc31ddb0  (thumb)
+// FUN_0c31ddb0 @ 0xc31ddb0  (thumb)
 
 void FUN_0c31ddb0(void)
 
@@ -20,18 +20,18 @@ void FUN_0c31ddb0(void)
     for (; iVar5 = iVar6, unaff_r6 != 0; unaff_r6 = *(int *)(unaff_r6 + -8)) {
       while( true ) {
         if (iVar5 == 0) goto LAB_0c31ddd2;
-        iVar4 = func_0x0c06674e(iVar5,unaff_r6,0x10);
+        iVar4 = FUN_0c06674e(iVar5,unaff_r6,0x10);
         if (iVar4 == 0) break;
         iVar5 = *(int *)(iVar5 + -8);
       }
     }
-    puVar2 = (undefined4 *)func_0x0c30e73e(4);
-    func_0x0c30e788();
-    uVar3 = func_0x0c46a320(*unaff_r5);
+    puVar2 = (undefined4 *)FUN_0c30e73e(4);
+    FUN_0c30e788();
+    uVar3 = FUN_0c46a320(*unaff_r5);
     *puVar2 = uVar3;
     unaff_r4 = unaff_r4 - 1 & 0xffff;
 LAB_0c31ddd2:
-    func_0x0c30e936();
+    FUN_0c30e936();
     unaff_r5 = (int *)unaff_r5[-1];
     if ((unaff_r5 == (int *)0x0) || (unaff_r4 == 0)) {
       return;

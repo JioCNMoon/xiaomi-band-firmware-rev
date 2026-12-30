@@ -1,4 +1,4 @@
-//  @ 0xc178d18  (thumb)
+// FUN_0c178d18 @ 0xc178d18  (thumb)
 
 void FUN_0c178d18(undefined4 param_1,int param_2,int param_3)
 
@@ -8,7 +8,7 @@ void FUN_0c178d18(undefined4 param_1,int param_2,int param_3)
   uint uVar3;
   
   uVar3 = *(uint *)(param_2 + 4) & 0x7fffffff;
-  if ((param_3 < (int)uVar3) && (iVar1 = func_0x0c14b04c(param_2,param_3), iVar1 == 0x25)) {
+  if ((param_3 < (int)uVar3) && (iVar1 = FUN_0c14b04c(param_2,param_3), iVar1 == 0x25)) {
     if ((param_3 + 2 < (int)uVar3) && (iVar1 = FUN_0c178cb8(param_2,param_3 + 1,2), -1 < iVar1)) {
       return;
     }

@@ -15,14 +15,14 @@ int sport_data_release(void)
       return -1;
     }
     FUN_0c14ae6c();
-    iVar1 = on_create();
+    iVar1 = FUN_0c157794();
     if (iVar1 != 0) goto LAB_0c16559e;
-    iVar1 = create_row_to_list();
+    iVar1 = FUN_0c15761c();
     if (iVar1 == 0) {
       FUN_0c14ae6c();
     }
     else {
-      iVar1 = on_create();
+      iVar1 = FUN_0c157794();
       if (iVar1 != 0) goto LAB_0c16559e;
       iVar1 = system_settings_data_write(*(undefined4 *)(unaff_r4 + 0x10));
       if (iVar1 == 0) {
@@ -30,7 +30,7 @@ int sport_data_release(void)
         goto LAB_0c16559e;
       }
       FUN_0c14ae6c();
-      iVar1 = on_create();
+      iVar1 = FUN_0c157794();
       if (iVar1 != 0) goto LAB_0c16559e;
     }
     iVar1 = handle_start_sport_by_tv();
@@ -43,12 +43,12 @@ LAB_0c16559e:
     FUN_0c14ae90();
     FUN_0c14ae90();
     if (*(int *)(unaff_r4 + 0x10) != 0x2c) break;
-    iVar1 = on_create();
+    iVar1 = FUN_0c157794();
     if (iVar1 != 0) {
       return -1;
     }
   } while (*(int *)(unaff_r4 + 0x10) != 0x7d);
-  iVar1 = on_create();
+  iVar1 = FUN_0c157f00();
   if ((iVar1 == 0) && (iVar1 = handle_mobile_request(), iVar1 != 0)) {
     iVar1 = timeout_detect_cb();
     FUN_0c14ae90();
@@ -56,7 +56,7 @@ LAB_0c16559e:
       for (; unaff_r9 < *(int *)(unaff_r8 + 0x38); unaff_r9 = unaff_r9 + 1) {
         *(int *)(unaff_r9 * 0xc + *(int *)(unaff_r8 + 0x34) + 8) = iVar1;
       }
-      iVar1 = settings_item_get_by_index();
+      iVar1 = FUN_0c157f20();
       if (iVar1 != 0) {
         iVar1 = 1;
       }

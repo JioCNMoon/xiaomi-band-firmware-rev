@@ -1,4 +1,4 @@
-//  @ 0xc17a778  (thumb)
+// FUN_0c17a778 @ 0xc17a778  (thumb)
 
 undefined4 FUN_0c17a778(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -19,10 +19,10 @@ undefined4 FUN_0c17a778(undefined4 param_1,undefined4 param_2,int param_3)
   iVar6 = *(int *)(unaff_r7 + 0x30);
   iVar7 = *(int *)(unaff_r7 + 0x38);
   sVar1 = *(sbyte *)(param_3 + -0x15);
-  uVar8 = func_0x0c14da68(param_1,0x18);
+  uVar8 = FUN_0c14da68(param_1,0x18);
   piVar2 = (int *)uVar8;
   if (piVar2 == (int *)0x0) {
-    func_0x0c14c0d0(param_1,(int)((ulonglong)uVar8 >> 0x20),iVar5,*(undefined4 *)(unaff_r7 + 4));
+    FUN_0c14c0d0(param_1,(int)((ulonglong)uVar8 >> 0x20),iVar5,*(undefined4 *)(unaff_r7 + 4));
     uVar3 = 0xffffffff;
   }
   else {

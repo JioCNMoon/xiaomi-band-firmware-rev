@@ -1,4 +1,4 @@
-//  @ 0xc10e820  (thumb)
+// FUN_0c10e820 @ 0xc10e820  (thumb)
 
 int * FUN_0c10e820(int *param_1)
 
@@ -13,7 +13,7 @@ int * FUN_0c10e820(int *param_1)
   
   if (param_1 != (int *)0x0) {
     piVar5 = (int *)0x0;
-    on_pause();
+    FUN_0c10e5b0();
     pbVar7 = (byte *)0x200bbccf;
     for (bVar6 = 0; bVar6 < bRam200bbcd4; bVar6 = bVar6 + 1) {
       pbVar7 = pbVar7 + 1;
@@ -25,7 +25,7 @@ int * FUN_0c10e820(int *param_1)
     }
     if (bVar6 != bRam200bbcd4) {
 LAB_0c10e84e:
-      if (((*piVar5 != 0) || (iVar3 = on_destroy(), iVar3 == 1)) &&
+      if (((*piVar5 != 0) || (iVar3 = FUN_0c10e7cc(), iVar3 == 1)) &&
          (piVar4 = (int *)*piVar5, piVar4 != (int *)0x0)) {
         iVar3 = *piVar4;
         *piVar5 = iVar3;

@@ -1,4 +1,4 @@
-//  @ 0xc4214ba  (thumb)
+// FUN_0c4214ba @ 0xc4214ba  (thumb)
 
 uint FUN_0c4214ba(void)
 
@@ -18,8 +18,8 @@ uint FUN_0c4214ba(void)
   bool bVar5;
   undefined8 unaff_d8;
   
-  while ((((iVar1 = func_0x0c3ef2ac(*(undefined4 *)(unaff_r8 + 0x138)), iVar1 == 0 ||
-           (iVar1 = func_0x0c3ef2ac(*(undefined4 *)(unaff_r8 + 0x13c)), iVar1 == 0)) ||
+  while ((((iVar1 = FUN_0c3ef2ac(*(undefined4 *)(unaff_r8 + 0x138)), iVar1 == 0 ||
+           (iVar1 = FUN_0c3ef2ac(*(undefined4 *)(unaff_r8 + 0x13c)), iVar1 == 0)) ||
           (*(byte *)(unaff_r8 + 0x140) != unaff_r5)) || (*(byte *)(unaff_r8 + 0x141) != unaff_r6)))
   {
     unaff_r11 = unaff_r11 + 1;
@@ -61,7 +61,7 @@ LAB_0c42136e:
         *(undefined4 *)(unaff_r4 + 0xe8) = *(undefined4 *)(unaff_r4 + 0x1d8);
         *(undefined4 *)(unaff_r4 + 0xec) = *(undefined4 *)(unaff_r4 + 0x1dc);
         *(byte *)(unaff_r4 + 4) = *(byte *)(unaff_r4 + 4) | 1;
-        func_0x0c3ef6c4();
+        FUN_0c3ef6c4();
       }
 LAB_0c42152c:
       *(undefined4 *)(unaff_r4 + 300) = unaff_r7[0x17];

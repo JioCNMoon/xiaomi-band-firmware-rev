@@ -1,4 +1,4 @@
-//  @ 0xc12569c  (thumb)
+// FUN_0c12569c @ 0xc12569c  (thumb)
 
 undefined4 FUN_0c12569c(int param_1,int param_2)
 
@@ -56,9 +56,9 @@ undefined4 FUN_0c12569c(int param_1,int param_2)
         puVar2[1] = &UNK_0c1a35c1;
         puVar2[2] = &UNK_0c1a35d1;
         puVar2[3] = &UNK_0c1a35e1;
-        iVar10 = func_0x0c12d1a8(iVar10,&iStack_48,4,puVar2);
+        iVar10 = FUN_0c12d1a8(iVar10,&iStack_48,4,puVar2);
         if (iVar10 == 0) {
-          func_0x0c12d320(puVar2);
+          silent_ota_file_is_exist(puVar2);
           (*pcRam200a19cc)(puVar2);
           return 3;
         }
@@ -116,9 +116,9 @@ undefined4 FUN_0c12569c(int param_1,int param_2)
     if (bVar11) {
       puVar2[10] = iVar10;
     }
-    iVar10 = func_0x0c12d1a8(puVar2,&iStack_4c,4,iStack_4c);
+    iVar10 = FUN_0c12d1a8(puVar2,&iStack_4c,4,iStack_4c);
     if (iVar10 == 0) {
-      func_0x0c12d320(puVar2);
+      silent_ota_file_is_exist(puVar2);
       return 3;
     }
     bVar11 = false;
@@ -197,14 +197,14 @@ LAB_0c1257c4:
           }
         }
         iStack_48 = iVar10;
-        func_0x0c12d320(iVar3);
+        silent_ota_file_is_exist(iVar3);
         piVar4 = &iStack_48;
         iVar3 = param_1 + 0x60;
       }
       else {
         piVar4 = &iStack_4c;
       }
-      func_0x0c475b8a(iVar3,piVar4,4);
+      FUN_0c475b8a(iVar3,piVar4,4);
     }
 LAB_0c125910:
     iVar8 = iVar8 + 1;

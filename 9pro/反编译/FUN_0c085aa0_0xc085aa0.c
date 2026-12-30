@@ -1,4 +1,4 @@
-//  @ 0xc085aa0  (thumb)
+// FUN_0c085aa0 @ 0xc085aa0  (thumb)
 
 undefined4 FUN_0c085aa0(int param_1,uint *param_2,undefined4 param_3,int param_4)
 
@@ -35,7 +35,7 @@ undefined4 FUN_0c085aa0(int param_1,uint *param_2,undefined4 param_3,int param_4
     }
     uVar4 = FUN_0c082f6c(uVar4,pbVar5);
     uVar4 = (int)(uVar4 << 0x1f) >> 0x1f ^ uVar4 >> 1;
-    goto LAB_0c085b12;
+    goto code_r0x0c085b12;
   case 2:
   case 7:
   case 10:
@@ -78,13 +78,13 @@ code_r0x0c085af0:
     do {
       if (pbVar6 == pbVar5 + uVar4) {
         uVar4 = 0;
-        goto LAB_0c085b12;
+        goto code_r0x0c085b12;
       }
       bVar2 = *pbVar6;
       pbVar6 = pbVar6 + 1;
     } while ((bVar2 & 0x7f) == 0);
     uVar4 = 1;
-LAB_0c085b12:
+code_r0x0c085b12:
     *param_2 = uVar4;
     return 1;
   case 0xe:

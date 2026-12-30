@@ -1,4 +1,4 @@
-//  @ 0xc450ccc  (thumb)
+// FUN_0c450ccc @ 0xc450ccc  (thumb)
 
 int FUN_0c450ccc(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -12,10 +12,10 @@ int FUN_0c450ccc(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefi
     iVar1 = -0x6100;
   }
   else {
-    func_0x0c0af4ea(param_1);
-    iVar1 = func_0x0c0af518(param_1,iVar1);
+    code128_encode_gs1(param_1);
+    iVar1 = FUN_0c0af518(param_1,iVar1);
     if (iVar1 == 0) {
-      iVar1 = func_0x0c0af560(param_1,param_2,param_3,(int)(char)param_4,uVar2);
+      iVar1 = FUN_0c0af560(param_1,param_2,param_3,(int)(char)param_4,uVar2);
     }
   }
   return iVar1;

@@ -1,4 +1,4 @@
-//  @ 0xc2ee132  (thumb)
+// FUN_0c2ee132 @ 0xc2ee132  (thumb)
 
 undefined4 FUN_0c2ee132(byte *param_1,ushort *param_2,uint *param_3,undefined4 param_4)
 

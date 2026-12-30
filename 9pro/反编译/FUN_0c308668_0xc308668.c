@@ -1,4 +1,4 @@
-//  @ 0xc308668  (thumb)
+// FUN_0c308668 @ 0xc308668  (thumb)
 
 int * FUN_0c308668(int param_1,uint param_2,int param_3)
 
@@ -59,11 +59,11 @@ int * FUN_0c308668(int param_1,uint param_2,int param_3)
   else {
     piVar6 = (int *)(iVar4 + 0x14);
     if (piVar6 == *(int **)(iVar4 + 0x14)) {
-      iVar1 = func_0x0c071170(16000);
-      puVar2 = (undefined4 *)func_0x0c071170(8);
+      iVar1 = FUN_0c071170(16000);
+      puVar2 = (undefined4 *)FUN_0c071170(8);
       if ((iVar1 == 0) || (puVar2 == (undefined4 *)0x0)) {
-        func_0x0c070790(iVar1);
-        func_0x0c070790(puVar2);
+        FUN_0c070790(iVar1);
+        FUN_0c070790(puVar2);
       }
       else {
         piVar9 = (int *)(iVar1 + 0x20);
@@ -129,7 +129,7 @@ int * FUN_0c308668(int param_1,uint param_2,int param_3)
       *(int **)(iVar4 + 4) = piVar6;
       *(int *)(iVar7 + 0x174) = *(int *)(iVar7 + 0x174) + 1;
       piVar9[0x16] = param_3;
-      uVar12 = func_0x0c06b470(0);
+      uVar12 = num_connects(0);
       *(undefined8 *)(piVar9 + 0x10) = uVar12;
       *(undefined8 *)(piVar9 + 0xe) = uVar12;
       *(undefined8 *)(piVar9 + 0x12) = uVar12;

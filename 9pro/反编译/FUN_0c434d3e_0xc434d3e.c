@@ -1,4 +1,4 @@
-//  @ 0xc434d3e  (thumb)
+// FUN_0c434d3e @ 0xc434d3e  (thumb)
 
 void FUN_0c434d3e(byte *param_1)
 
@@ -14,7 +14,7 @@ void FUN_0c434d3e(byte *param_1)
     pbVar2 = param_1 + 1;
     uVar1 = (uint)(*param_1 >> 1);
   }
-  func_0x0c452ae0(pbVar2,uVar1);
+  FUN_0c452ae0(pbVar2,uVar1);
   return;
 }
 

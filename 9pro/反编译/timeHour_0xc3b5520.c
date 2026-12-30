@@ -26,13 +26,13 @@ void timeHour(int param_1,int param_2,int param_3,code *param_4)
   }
   piVar1[4] = 0;
   if ((param_3 == 0) || (*(char *)((int)piVar1 + 0x29) != '\0')) {
-    func_0x0c06b0e8(6,0x2c74ad5f,0x2c6eea2e,0x2c74c96a,iVar6,iVar5,(char)piVar1[10]);
+    FUN_0c06b0e8(6,0x2c74ad5f,0x2c6eea2e,0x2c74c96a,iVar6,iVar5,(char)piVar1[10]);
     if ((piVar1[3] != 0) && (iVar5 = (int)(short)piVar1[5], iVar5 != -1)) {
       *(undefined1 *)(piVar1[3] + iVar5 * 0x10 + 8) = 0;
       *(undefined1 *)(piVar1[3] + iVar5 * 0x10 + 9) = 0;
       *(undefined2 *)(piVar1 + 5) = 0xffff;
     }
-    func_0x0c09996e(piVar1 + -0x16);
+    FUN_0c09996e(piVar1 + -0x16);
     if (piVar1[-0x17] != iRam200adad4 || *piVar2 != iRam200adad0) {
       return;
     }
@@ -40,7 +40,7 @@ void timeHour(int param_1,int param_2,int param_3,code *param_4)
     iRam200adad4 = 0;
     return;
   }
-  func_0x0c06b0e8(6,0x2c74ad38,0x2c6eea2e,0x2c74c96a,iVar6,iVar5);
+  FUN_0c06b0e8(6,0x2c74ad38,0x2c6eea2e,0x2c74c96a,iVar6,iVar5);
   iVar5 = *piVar1;
   *(int *)piVar1[1] = iVar5;
   *(int *)(iVar5 + 4) = piVar1[1];
@@ -64,8 +64,8 @@ void timeHour(int param_1,int param_2,int param_3,code *param_4)
     (*param_4)(*piVar2,piVar1[-0x17],iVar5);
   }
 LAB_0c3b5576:
-  func_0x0c09996e(piVar1 + -0x16);
-  func_0x0c0961e8(piVar1 + -0x16,&UNK_0c435481);
+  FUN_0c09996e(piVar1 + -0x16);
+  FUN_0c0961e8(piVar1 + -0x16,&UNK_0c435481);
   return;
 }
 

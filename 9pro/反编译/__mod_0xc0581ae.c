@@ -15,7 +15,7 @@ undefined4 __mod(void)
   iVar2 = (uint)(0.0 < fVar1) * (int)fVar1;
   *unaff_r5 = iVar2;
   *(int *)(unaff_r4 + 0x48) = iVar2;
-  FUN_0c057f98();
+  __eq();
   return 0;
 }
 

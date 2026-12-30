@@ -1,4 +1,6 @@
-// sport_game_mode_close_notice @ 0xc5aa9e0  (FUN_0c3a2658)
+// sport_game_mode_close_notice @ 0xc5aa9e0  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void sport_game_mode_close_notice(int param_1)
 
@@ -6,7 +8,7 @@ void sport_game_mode_close_notice(int param_1)
   int iVar1;
   undefined4 *puVar2;
   
-  func_0x0c5abfb8();
+  handle_start_sport_by_tv();
   puVar2 = *(undefined4 **)(param_1 + 0x3c);
   *puVar2 = 0;
   puVar2[1] = 0;
@@ -33,18 +35,18 @@ void sport_game_mode_close_notice(int param_1)
   if (puVar2[0x12] != 0) {
     func_0x0c4c8c08();
   }
-  func_0x0c138ff8(puVar2);
-  iVar1 = func_0x0c135784(0x2cbe7398,0);
+  aod_alarm_cb(puVar2);
+  iVar1 = FUN_0c135784(0x2cbe7398,0);
   if (iVar1 != 0) {
     return;
   }
-  iVar1 = func_0x0c12abe0(0x2cbe7398);
+  iVar1 = hostname(0x2cbe7398);
   if (-1 < iVar1) {
-    func_0x0c130d20(6,0x2cbe73dc,0x2cbe6f9c,0x2cd3e3e0);
+    FUN_0c130d20(6,0x2cbe73dc,0x2cbe6f9c,_FUN_0c5aaa78);
     return;
   }
-  puVar2 = (undefined4 *)func_0x0c1245bc();
-  func_0x0c130d20(6,0x2cbe73b4,0x2cbe6f9c,0x2cd3e3e0,*puVar2);
+  puVar2 = (undefined4 *)FUN_0c1245bc();
+  FUN_0c130d20(6,0x2cbe73b4,0x2cbe6f9c,_FUN_0c5aaa78,*puVar2);
   return;
 }
 

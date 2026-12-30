@@ -1,4 +1,4 @@
-//  @ 0xc3239c8  (thumb)
+// FUN_0c3239c8 @ 0xc3239c8  (thumb)
 
 void FUN_0c3239c8(undefined4 param_1,undefined4 param_2,ushort *param_3,short param_4)
 
@@ -16,7 +16,7 @@ void FUN_0c3239c8(undefined4 param_1,undefined4 param_2,ushort *param_3,short pa
       FUN_0c3235b4(0,0x16820c19,0,0,&UNK_0c39f1a9);
     }
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

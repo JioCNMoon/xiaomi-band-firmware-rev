@@ -1,9 +1,9 @@
-//  @ 0xc171656  (thumb)
+// FUN_0c171656 @ 0xc171656  (thumb)
 
 void FUN_0c171656(void)
 
 {
-  func_0x0c1567e4();
+  smart_disturb_sleep_disenable();
   return;
 }
 

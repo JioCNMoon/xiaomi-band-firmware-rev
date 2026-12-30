@@ -1,4 +1,4 @@
-// FUN_0c445f18 @ 0xc445f18  (FUN_0c3a2658)
+// FUN_0c445f18 @ 0xc445f18  (thumb)
 
 undefined4 FUN_0c445f18(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -6,7 +6,7 @@ undefined4 FUN_0c445f18(undefined4 param_1,undefined4 param_2,undefined4 param_3
   undefined4 uVar1;
   
   uVar1 = func_0x0c4c81e0(param_1,0,param_3,param_4,param_4);
-  sensor_linear_accel_uncal();
+  chartDataSetsParse();
   func_0x0c4c83f8(uVar1,0);
   func_0x0c4c8420(uVar1,0x150);
   func_0x0c4c80e8(uVar1,0x200007d1);

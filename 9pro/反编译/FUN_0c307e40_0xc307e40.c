@@ -1,4 +1,4 @@
-//  @ 0xc307e40  (thumb)
+// FUN_0c307e40 @ 0xc307e40  (thumb)
 
 int FUN_0c307e40(int param_1,int param_2,uint param_3,int param_4)
 
@@ -22,7 +22,7 @@ int FUN_0c307e40(int param_1,int param_2,uint param_3,int param_4)
       do {
         puVar1 = (undefined4 *)FUN_0c307d80(param_1);
         if (puVar1 == (undefined4 *)0x0) {
-          func_0x0c06b0e8(6,0x2c6f260a);
+          FUN_0c06b0e8(6,0x2c6f260a);
           return 0;
         }
         uVar6 = uVar6 + 1;

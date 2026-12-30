@@ -1,4 +1,4 @@
-//  @ 0xc345ea0  (thumb)
+// FUN_0c345ea0 @ 0xc345ea0  (thumb)
 
 void FUN_0c345ea0(void)
 
@@ -25,7 +25,7 @@ void FUN_0c345ea0(void)
     uVar1 = FUN_0c3451e0((int)((ulonglong)uVar3 >> 0x20));
     uVar2 = 0x2c70143b;
   }
-  func_0x0c06b0e8(7,uVar2,0x2c704c2a,uVar1,in_r3);
+  FUN_0c06b0e8(7,uVar2,0x2c704c2a,uVar1,in_r3);
   return;
 }
 

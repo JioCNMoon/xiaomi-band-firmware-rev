@@ -1,4 +1,4 @@
-// FUN_0c04b978 @ 0xc04b978  (FUN_0c3a2658)
+// FUN_0c04b978 @ 0xc04b978  (thumb)
 
 void FUN_0c04b978(void)
 
@@ -21,7 +21,7 @@ void FUN_0c04b978(void)
   isThreadModePrivileged();
   cVar2 = isUsingMainStack();
   if (cVar2 == '\x01') {
-    func_0x0c04b5b8();
+    FUN_0c04b5b8();
   }
   else {
     linear_ext_grad_create();

@@ -1,4 +1,4 @@
-//  @ 0xc3cf0ec  (thumb)
+// FUN_0c3cf0ec @ 0xc3cf0ec  (thumb)
 
 void FUN_0c3cf0ec(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4)
 
@@ -19,14 +19,14 @@ void FUN_0c3cf0ec(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   *(undefined1 *)(unaff_r7 + 0xab) = param_4;
   *(undefined1 *)(unaff_r7 + 0xd0) = param_4;
   *(undefined1 *)(unaff_r7 + 0xda) = param_4;
-  func_0x0c1c1a90(param_1,unaff_r7 + 0xa8);
+  inquire_list_num(param_1,unaff_r7 + 0xa8);
   *(undefined1 *)(unaff_r7 + 0xab) = unaff_r9;
   *(undefined1 *)(unaff_r7 + 0xd0) = unaff_r8;
   *(undefined1 *)(unaff_r7 + 0xda) = unaff_r6;
   uVar1 = *(undefined1 *)(unaff_r7 + 0xda);
   *(undefined1 *)(unaff_r7 + 0xf4) = 0;
   *(undefined1 *)(unaff_r7 + 0xda) = 0;
-  func_0x0c1ba580(unaff_r7 + 0x30,unaff_r7 + 0x40);
+  FUN_0c1ba580(unaff_r7 + 0x30,unaff_r7 + 0x40);
   sVar2 = (short)*(undefined4 *)(unaff_r7 + 0x10) + *(short *)(unaff_r7 + 0x30);
   sVar3 = (short)*(undefined4 *)(unaff_r7 + 0xc) + *(short *)(unaff_r7 + 0x32);
   sVar4 = *(short *)(unaff_r7 + 0x34) - (short)*(undefined4 *)(unaff_r7 + 0x24);
@@ -47,17 +47,17 @@ void FUN_0c3cf0ec(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
     *(short *)(unaff_r7 + 0x32) = sVar2 + -2;
     *(short *)(unaff_r7 + 0x36) = sVar2 + 2;
   }
-  func_0x0c1c4b88(unaff_r7 + 0x48);
-  uVar6 = func_0x0c1c191c(unaff_r7 + 0x48,0);
-  func_0x0c1c1a90();
+  FUN_0c1c4b88(unaff_r7 + 0x48);
+  uVar6 = FUN_0c1c191c(unaff_r7 + 0x48,0);
+  inquire_list_num();
   *(undefined1 *)(unaff_r7 + 0xab) = 0;
   *(undefined1 *)(unaff_r7 + 0xd0) = 0;
   *(undefined1 *)(unaff_r7 + 0xf4) = 0;
   *(undefined1 *)(unaff_r7 + 0xda) = uVar1;
-  func_0x0c1c1a90();
-  func_0x0c1c1a0c(unaff_r7 + 0x48);
-  func_0x0c1c19b0(uVar6);
-  func_0x0c1c0ad4();
+  inquire_list_num();
+  render_sport_list_item(unaff_r7 + 0x48);
+  render_devices_list(uVar6);
+  FUN_0c1c0ad4();
   return;
 }
 

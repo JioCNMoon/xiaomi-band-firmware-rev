@@ -1,4 +1,4 @@
-// FUN_0c12a11c @ 0xc12a11c  (FUN_0c3a2658)
+// FUN_0c12a11c @ 0xc12a11c  (thumb)
 
 undefined4 FUN_0c12a11c(uint param_1,int *param_2)
 
@@ -17,7 +17,7 @@ undefined4 FUN_0c12a11c(uint param_1,int *param_2)
       param_1 = 1 << (0x20U - LZCOUNT(param_1) & 0xff);
     }
     param_2[1] = param_1;
-    puVar1 = (undefined4 *)func_0x0c13903c(param_1 << 2);
+    puVar1 = (undefined4 *)report_screen_on_count_power_event(param_1 << 2);
     *param_2 = (int)puVar1;
     if (puVar1 != (undefined4 *)0x0) {
       uVar2 = 1;

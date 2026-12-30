@@ -1,4 +1,4 @@
-//  @ 0xc31a32e  (thumb)
+// FUN_0c31a32e @ 0xc31a32e  (thumb)
 
 int FUN_0c31a32e(undefined4 *param_1,uint param_2,uint param_3,int param_4,int param_5)
 
@@ -27,7 +27,7 @@ LAB_0c31a370:
         if (uVar1 != 0) {
           func_0x0c4349f0(puVar4 + 2,puVar5 + 2);
         }
-        func_0x0c070790(puVar5 + -2);
+        FUN_0c070790(puVar5 + -2);
       }
 LAB_0c31a3b4:
       iVar3 = (int)puVar4 + param_3 + 4;

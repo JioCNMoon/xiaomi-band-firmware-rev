@@ -1,4 +1,4 @@
-//  @ 0xc2940f8  (thumb)
+// FUN_0c2940f8 @ 0xc2940f8  (thumb)
 
 /* WARNING: Heritage AFTER dead removal. Example location: s1 : 0x0c294154 */
 /* WARNING: Restarted to delay deadcode elimination for space: register */
@@ -18,26 +18,27 @@ void FUN_0c2940f8(int param_1,int param_2,int param_3,short *param_4,short *para
   uint uVar9;
   undefined8 uVar10;
   
-  func_0x0c06b0e8(6,0x2c6c6cad,0x2c6cd062,0x2c6c9b9c,param_2,param_3);
+  FUN_0c06b0e8(6,0x2c6c6cad,0x2c6cd062,0x2c6c9b9c,param_2,param_3);
   iVar5 = param_3 - param_2;
   if ((param_3 != param_1) || (param_2 == param_3)) {
     iVar5 = iVar5 + 1;
   }
   fVar8 = (float)(longlong)(((param_1 - param_2) * 0xe2) / iVar5);
-  uVar10 = func_0x0c486028(fVar8);
+  uVar10 = FUN_0c486028(fVar8);
   uVar2 = (undefined4)uVar10;
-  uVar7 = func_0x0c48f2f8(uVar2,(int)((ulonglong)in_d0 >> 0x20),0);
+  uVar7 = FUN_0c48f2f8(uVar2,(int)((ulonglong)in_d0 >> 0x20),0);
   uVar6 = (undefined4)((ulonglong)uVar7 >> 0x20);
-  uVar10 = func_0x0c4860d8(uVar2,(int)((ulonglong)uVar10 >> 0x20),0x43808851,0x3ff3d2a8);
-  uVar10 = func_0x0c485d68((int)uVar10,(int)((ulonglong)uVar10 >> 0x20),0x6b8f9b13,0x40289d43);
-  uVar7 = func_0x0c4860d8((int)uVar7,uVar6,0x4c836651,0xbf767232);
-  uVar10 = func_0x0c485d6c((int)uVar10,(int)((ulonglong)uVar10 >> 0x20),(int)uVar7,
-                           (int)((ulonglong)uVar7 >> 0x20));
-  uVar7 = func_0x0c48f2f8(uVar2,uVar6,0);
-  uVar7 = func_0x0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0x652a3772,0xbe963689);
-  func_0x0c485d6c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),(int)uVar10,
-                  (int)((ulonglong)uVar10 >> 0x20));
-  fVar3 = (float)func_0x0c4866c8();
+  uVar10 = FUN_0c4860d8(uVar2,(int)((ulonglong)uVar10 >> 0x20),0x43808851,0x3ff3d2a8);
+  uVar10 = hal_codec_set_adc_hbf_bypass_cnt
+                     ((int)uVar10,(int)((ulonglong)uVar10 >> 0x20),0x6b8f9b13,0x40289d43);
+  uVar7 = FUN_0c4860d8((int)uVar7,uVar6,0x4c836651,0xbf767232);
+  uVar10 = FUN_0c485d6c((int)uVar10,(int)((ulonglong)uVar10 >> 0x20),(int)uVar7,
+                        (int)((ulonglong)uVar7 >> 0x20));
+  uVar7 = FUN_0c48f2f8(uVar2,uVar6,0);
+  uVar7 = FUN_0c4860d8((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),0x652a3772,0xbe963689);
+  FUN_0c485d6c((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),(int)uVar10,
+               (int)((ulonglong)uVar10 >> 0x20));
+  fVar3 = (float)FUN_0c4866c8();
   uVar9 = (uint)fVar8;
   uVar4 = uVar9 & 0xffff;
   sVar1 = (short)(int)fVar3;

@@ -1,4 +1,4 @@
-//  @ 0xc0c8070  (thumb)
+// FUN_0c0c8070 @ 0xc0c8070  (thumb)
 
 undefined4 FUN_0c0c8070(ushort *param_1,int param_2)
 

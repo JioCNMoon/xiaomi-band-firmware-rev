@@ -1,4 +1,4 @@
-//  @ 0xc1df658  (thumb)
+// FUN_0c1df658 @ 0xc1df658  (thumb)
 
 undefined4 FUN_0c1df658(int param_1,undefined1 *param_2)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c1df658(int param_1,undefined1 *param_2)
   }
   else {
     *param_2 = 0;
-    iVar1 = func_0x0c1bbcd8();
+    iVar1 = FUN_0c1bbcd8();
     uVar2 = 0;
     *(float *)(param_2 + 4) = (float)(longlong)iVar1;
   }

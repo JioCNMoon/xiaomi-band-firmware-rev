@@ -1,4 +1,4 @@
-//  @ 0xc3c74ec  (thumb)
+// FUN_0c3c74ec @ 0xc3c74ec  (thumb)
 
 void FUN_0c3c74ec(undefined4 param_1,undefined4 param_2)
 
@@ -8,9 +8,9 @@ void FUN_0c3c74ec(undefined4 param_1,undefined4 param_2)
   
   iVar1 = (**(code **)(iRam200a1de8 + 0xc))();
   if (*(int *)(iVar1 + 0x18) != 0) {
-    func_0x0c070790();
+    FUN_0c070790();
   }
-  uVar2 = func_0x0c06756c(param_2);
+  uVar2 = FUN_0c06756c(param_2);
   *(undefined4 *)(iVar1 + 0x18) = uVar2;
   return;
 }

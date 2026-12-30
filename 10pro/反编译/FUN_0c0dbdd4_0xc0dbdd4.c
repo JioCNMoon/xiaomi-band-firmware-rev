@@ -1,4 +1,4 @@
-// FUN_0c0dbdd4 @ 0xc0dbdd4  (FUN_0c3a2658)
+// FUN_0c0dbdd4 @ 0xc0dbdd4  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
@@ -10,7 +10,7 @@ void FUN_0c0dbdd4(void)
   int iVar3;
   undefined4 uVar4;
   
-  iVar3 = func_0x0c0dffec(0);
+  iVar3 = FUN_0c0dffec(0);
   isThreadModePrivileged();
   cVar1 = isUsingMainStack();
   if (cVar1 == '\x01') {
@@ -19,14 +19,14 @@ void FUN_0c0dbdd4(void)
     if (bVar2) {
       setProcessStackPointer(uVar4);
     }
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
     halt_baddata();
   }
   bVar2 = (bool)isCurrentModePrivileged();
   if (bVar2) {
     setMainStackPointer(iVar3 + 0x1000);
   }
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
   halt_baddata();
 }
 

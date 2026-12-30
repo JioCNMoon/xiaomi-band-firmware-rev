@@ -1,4 +1,4 @@
-//  @ 0xc0bd22a  (thumb)
+// FUN_0c0bd22a @ 0xc0bd22a  (thumb)
 
 void FUN_0c0bd22a(int param_1,undefined4 *param_2,int param_3,undefined4 param_4)
 
@@ -9,9 +9,9 @@ void FUN_0c0bd22a(int param_1,undefined4 *param_2,int param_3,undefined4 param_4
   undefined4 *puVar4;
   int iVar5;
   
-  func_0x0c0bce44(param_1,param_3,param_3,param_4,param_4);
-  func_0x0c0bce44(param_2 + 0x20,param_3 + 8);
-  func_0x0c0bce44(param_1 + 0x100,param_3 + 0x10);
+  FUN_0c0bce44(param_1,param_3,param_3,param_4,param_4);
+  FUN_0c0bce44(param_2 + 0x20,param_3 + 8);
+  FUN_0c0bce44(param_1 + 0x100,param_3 + 0x10);
   iVar2 = param_1;
   puVar4 = param_2;
   iVar5 = param_1;

@@ -1,4 +1,4 @@
-//  @ 0xc0f4574  (thumb)
+// FUN_0c0f4574 @ 0xc0f4574  (thumb)
 
 void FUN_0c0f4574(undefined4 param_1,int param_2,int param_3,undefined4 param_4)
 
@@ -21,7 +21,7 @@ void FUN_0c0f4574(undefined4 param_1,int param_2,int param_3,undefined4 param_4)
   if ((cVar1 != '\0') && (*(int *)(param_2 + -0xc) != 0)) {
     FUN_0c0f2a12(uVar3,*(int *)(param_2 + -0xc),*(undefined4 *)(param_2 + -8),cVar1,param_4);
   }
-  func_0x0c070790(param_2 + -0x24);
+  FUN_0c070790(param_2 + -0x24);
   return;
 }
 

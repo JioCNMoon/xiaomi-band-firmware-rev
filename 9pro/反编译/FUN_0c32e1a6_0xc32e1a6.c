@@ -1,4 +1,4 @@
-//  @ 0xc32e1a6  (thumb)
+// FUN_0c32e1a6 @ 0xc32e1a6  (thumb)
 
 void FUN_0c32e1a6(undefined4 param_1,int param_2,ushort *param_3,undefined4 param_4,
                  undefined1 param_5)
@@ -12,7 +12,7 @@ void FUN_0c32e1a6(undefined4 param_1,int param_2,ushort *param_3,undefined4 para
   undefined4 uVar6;
   
   uVar6 = param_4;
-  puVar3 = (undefined4 *)func_0x0c30e954(0x10);
+  puVar3 = (undefined4 *)FUN_0c30e954(0x10);
   uVar2 = param_3[1];
   *(short *)((int)puVar3 + 10) = (short)param_4;
   *(ushort *)(puVar3 + 1) = uVar2;
@@ -27,7 +27,7 @@ void FUN_0c32e1a6(undefined4 param_1,int param_2,ushort *param_3,undefined4 para
     bVar1 = *(byte *)((int)param_3 + iVar5 + 6);
     *(ushort *)(puVar3 + 2) = (ushort)bVar1;
     if (bVar1 != 0) {
-      uVar4 = func_0x0c071170();
+      uVar4 = FUN_0c071170();
       *puVar3 = uVar4;
       if ((*param_3 & 0x4000) == 0) {
         iVar5 = 3;

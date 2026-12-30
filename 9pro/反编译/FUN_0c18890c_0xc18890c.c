@@ -1,4 +1,4 @@
-//  @ 0xc18890c  (thumb)
+// FUN_0c18890c @ 0xc18890c  (thumb)
 
 void FUN_0c18890c(int param_1,int param_2)
 
@@ -23,7 +23,7 @@ void FUN_0c18890c(int param_1,int param_2)
   uint uStack_164;
   undefined4 uStack_160;
   
-  func_0x0c06b0e8(6,0x2c6711a5,0x2c6710f8,*(undefined1 *)(param_1 + 0x189));
+  FUN_0c06b0e8(6,0x2c6711a5,0x2c6710f8,*(undefined1 *)(param_1 + 0x189));
   fVar9 = *(float *)(param_2 + 0x18);
   uVar1 = *(ushort *)(param_2 + 4);
   iVar8 = **(int **)(param_1 + 0x2fc);

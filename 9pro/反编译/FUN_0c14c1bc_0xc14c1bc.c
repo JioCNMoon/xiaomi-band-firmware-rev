@@ -1,4 +1,4 @@
-//  @ 0xc14c1bc  (thumb)
+// FUN_0c14c1bc @ 0xc14c1bc  (thumb)
 
 void FUN_0c14c1bc(undefined4 param_1,int *param_2)
 
@@ -14,7 +14,7 @@ void FUN_0c14c1bc(undefined4 param_1,int *param_2)
   if (iVar2 < 1) {
     piVar1 = param_2;
     if (iVar2 != 0) {
-      func_0x0c064b8a(0x2c65dea0,0x121d,0);
+      FUN_0c064b8a(0x2c65dea0,0x121d,0);
       piVar1 = extraout_r1;
     }
     if ((char)piVar1[6] != '\0') {

@@ -1,4 +1,4 @@
-//  @ 0xc20700a  (thumb)
+// FUN_0c20700a @ 0xc20700a  (thumb)
 
 int FUN_0c20700a(void)
 

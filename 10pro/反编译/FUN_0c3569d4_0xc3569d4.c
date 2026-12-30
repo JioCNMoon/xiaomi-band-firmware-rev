@@ -1,7 +1,7 @@
-// FUN_0c3569d4 @ 0xc3569d4  (FUN_0c3a2658)
+// FUN_0c3569d4 @ 0xc3569d4  (thumb)
 
 void FUN_0c3569d4(int param_1,undefined1 *param_2,int param_3,int param_4,int param_5,int param_6,
-            int param_7,int param_8)
+                 int param_7,int param_8)
 
 {
   ushort uVar1;
@@ -147,13 +147,13 @@ void FUN_0c3569d4(int param_1,undefined1 *param_2,int param_3,int param_4,int pa
     if ((((*(char *)(param_1 + 0x35) == '\0') || ((param_4 < 0xcf851 && (param_6 < 850000)))) &&
         ((*(char *)(param_1 + 0x71) == '\0' || (param_7 < 0xcf851)))) &&
        ((*(char *)(param_1 + 0xad) == '\0' || (param_8 < 0xcf851)))) {
-LAB_0c356c4e:
+code_r0x0c356c4e:
       uVar7 = 3;
     }
     else if (((0xdb < *(ushort *)(param_2 + 2)) ||
              (((0xdb < *(ushort *)(param_2 + 4) || (0xdb < *(ushort *)(param_2 + 6))) ||
               (0xdb < *(ushort *)(param_2 + 8))))) || (0xdb < *(ushort *)(param_2 + 10))) {
-LAB_0c356a82:
+code_r0x0c356a82:
       uVar7 = 5;
     }
     break;
@@ -235,8 +235,8 @@ LAB_0c356a82:
       if (((0xdb < *(ushort *)(param_2 + 2)) ||
           (((0xdb < *(ushort *)(param_2 + 4) || (0xdb < *(ushort *)(param_2 + 6))) ||
            (0xdb < *(ushort *)(param_2 + 8))))) || (0xdb < *(ushort *)(param_2 + 10)))
-      goto LAB_0c356a82;
-      goto LAB_0c356c4e;
+      goto code_r0x0c356a82;
+      goto code_r0x0c356c4e;
     }
     uVar7 = 4;
     break;

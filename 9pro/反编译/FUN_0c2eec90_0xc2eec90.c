@@ -1,4 +1,4 @@
-//  @ 0xc2eec90  (thumb)
+// FUN_0c2eec90 @ 0xc2eec90  (thumb)
 
 void FUN_0c2eec90(undefined4 param_1,int param_2)
 
@@ -40,34 +40,34 @@ void FUN_0c2eec90(undefined4 param_1,int param_2)
   uStack_28 = 0xffffffff;
   *(undefined4 *)(param_2 + 0x5c) = 0xffffffff;
   *(undefined4 *)(param_2 + 0x60) = uStack_24;
-  func_0x0c1bbaba(param_2,8);
-  func_0x0c1bbaba(param_2,0x10);
+  FUN_0c1bbaba(param_2,8);
+  FUN_0c1bbaba(param_2,0x10);
   if (cRam200d29c9 == '\0') {
     cRam200d29c9 = '\x01';
-    func_0x0c1d920c(0x200d2f80);
-    func_0x0c1d9e5e(0x200d2f80,0xff);
-    func_0x0c1d9e50(0x200d2f80,0xff68696a);
-    func_0x0c1d9e88(0x200d2f80,0xff);
-    func_0x0c1d9e96(0x200d2f80,0);
-    func_0x0c1d9ea4(0x200d2f80,0);
-    func_0x0c1d9f22(0x200d2f80,10);
-    func_0x0c1d284c(0x200d2f80,0);
-    func_0x0c1d920c(0x200d2f74);
-    func_0x0c1d9e5e(0x200d2f74,0xff);
-    func_0x0c1d9e50(0x200d2f74,0xffffffff);
-    func_0x0c1d9e88(0x200d2f80,0xff);
-    func_0x0c1d9e96(0x200d2f80,0);
-    func_0x0c1d9ea4(0x200d2f80,0);
-    func_0x0c1d9f22(0x200d2f74,0);
-    func_0x0c1d284c(0x200d2f74,0);
+    FUN_0c1d920c(0x200d2f80);
+    FUN_0c1d9e5e(0x200d2f80,0xff);
+    FUN_0c1d9e50(0x200d2f80,0xff68696a);
+    FUN_0c1d9e88(0x200d2f80,0xff);
+    FUN_0c1d9e96(0x200d2f80,0);
+    FUN_0c1d9ea4(0x200d2f80,0);
+    FUN_0c1d9f22(0x200d2f80,10);
+    FUN_0c1d284c(0x200d2f80,0);
+    FUN_0c1d920c(0x200d2f74);
+    FUN_0c1d9e5e(0x200d2f74,0xff);
+    FUN_0c1d9e50(0x200d2f74,0xffffffff);
+    FUN_0c1d9e88(0x200d2f80,0xff);
+    FUN_0c1d9e96(0x200d2f80,0);
+    FUN_0c1d9ea4(0x200d2f80,0);
+    FUN_0c1d9f22(0x200d2f74,0);
+    FUN_0c1d284c(0x200d2f74,0);
   }
-  func_0x0c1c2d28(param_2,0x200d2f80,0);
-  func_0x0c1c2d28(param_2,0x200d2f74,0x20000);
+  FUN_0c1c2d28(param_2,0x200d2f80,0);
+  FUN_0c1c2d28(param_2,0x200d2f74,0x20000);
   FUN_0c2eebd0();
-  func_0x0c1c0d2c(param_2,0x200cafa0,0x20000);
-  func_0x0c1c2d28(param_2,0x200cafa0,0x20000);
-  func_0x0c1c0d2c(param_2,0x200cb7a4,0x20000);
-  func_0x0c1c2d28(param_2,0x200cb7a4,0x20000);
+  FUN_0c1c0d2c(param_2,0x200cafa0,0x20000);
+  FUN_0c1c2d28(param_2,0x200cafa0,0x20000);
+  FUN_0c1c0d2c(param_2,0x200cb7a4,0x20000);
+  FUN_0c1c2d28(param_2,0x200cb7a4,0x20000);
   return;
 }
 

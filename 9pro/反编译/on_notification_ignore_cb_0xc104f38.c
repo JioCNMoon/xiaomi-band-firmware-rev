@@ -10,7 +10,7 @@ void on_notification_ignore_cb(undefined4 param_1,undefined1 *param_2,undefined4
   switch(*param_2) {
   case 9:
     FUN_0c0ff7bc(param_1,param_3);
-    detail_refresh(param_1,param_3,param_2[8]);
+    FUN_0c104918(param_1,param_3,param_2[8]);
     return;
   case 10:
     uVar1 = remove_future_calendars_info(param_1,param_3);

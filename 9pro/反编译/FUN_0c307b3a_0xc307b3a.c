@@ -1,4 +1,4 @@
-//  @ 0xc307b3a  (thumb)
+// FUN_0c307b3a @ 0xc307b3a  (thumb)
 
 undefined4 FUN_0c307b3a(int param_1)
 
@@ -21,7 +21,7 @@ undefined4 FUN_0c307b3a(int param_1)
     iVar2 = iVar2 + 1;
   } while (iVar2 != 6);
   *(int *)(param_1 + 0xe14) = *(int *)(param_1 + 0xe14) + 1;
-  uVar1 = func_0x0c071170(*(undefined4 *)(param_1 + 0xc0));
+  uVar1 = FUN_0c071170(*(undefined4 *)(param_1 + 0xc0));
   return uVar1;
 }
 

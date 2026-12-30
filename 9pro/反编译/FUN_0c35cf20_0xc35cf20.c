@@ -1,4 +1,4 @@
-//  @ 0xc35cf20  (thumb)
+// FUN_0c35cf20 @ 0xc35cf20  (thumb)
 
 undefined4 FUN_0c35cf20(undefined4 param_1)
 

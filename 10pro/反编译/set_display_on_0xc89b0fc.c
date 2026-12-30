@@ -1,4 +1,4 @@
-// set_display_on @ 0xc89b0fc  (FUN_0c3a2658)
+// set_display_on @ 0xc89b0fc  (thumb)
 
 undefined4
 set_display_on(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
@@ -18,7 +18,7 @@ set_display_on(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefine
   iVar1 = *(int *)(param_9 + 8);
   iVar2 = *(int *)(param_9 + 0x10);
   piStack_48 = (int *)0x0;
-  piStack_48 = (int *)func_0x0c689664(0x40);
+  piStack_48 = (int *)FUN_0c689664(0x40);
   if (piStack_48 != (int *)0x0) {
     *(ulonglong *)(piStack_48 + 4) = CONCAT44(param_2,param_1);
     *(ulonglong *)(piStack_48 + 6) = CONCAT44(param_4,param_3);
@@ -29,7 +29,7 @@ set_display_on(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefine
     piStack_48[2] = iVar2;
     *piStack_48 = 0x2cdb268c;
   }
-  func_0x0c88e374(iVar1 + 0x4c,aiStack_58);
+  FUN_0c88e374(iVar1 + 0x4c,aiStack_58);
   if (piStack_48 != aiStack_58) {
     if (piStack_48 != (int *)0x0) {
       (**(code **)(*piStack_48 + 0x14))();

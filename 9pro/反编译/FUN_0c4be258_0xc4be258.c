@@ -1,4 +1,4 @@
-//  @ 0xc4be258  (thumb)
+// FUN_0c4be258 @ 0xc4be258  (thumb)
 
 int FUN_0c4be258(void)
 
@@ -16,7 +16,7 @@ int FUN_0c4be258(void)
   undefined4 in_stack_00000018;
   undefined4 in_stack_0000001c;
   
-  func_0x0c4bdd9c();
+  FUN_0c4bdd9c();
   iVar1 = FUN_0c4bddd0();
   uVar3 = 0;
   *unaff_r9 = 0;

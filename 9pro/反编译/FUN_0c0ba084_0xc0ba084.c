@@ -1,4 +1,4 @@
-//  @ 0xc0ba084  (thumb)
+// FUN_0c0ba084 @ 0xc0ba084  (thumb)
 
 uint FUN_0c0ba084(int param_1,int *param_2)
 
@@ -210,7 +210,7 @@ LAB_0c0ba112:
   FUN_0c0b66ba(iVar16,iStack_54);
   FUN_0c0b66ba(iVar16,uStack_4c);
   FUN_0c0b66ba(iVar16,uVar13);
-  func_0x0c45c89a(param_1 + 0x6c,0xc1345ed);
+  FUN_0c45c89a(param_1 + 0x6c,&UNK_0c1345ed);
   return auStack_34[0];
 }
 

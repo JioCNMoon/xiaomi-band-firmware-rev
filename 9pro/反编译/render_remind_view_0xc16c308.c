@@ -27,7 +27,7 @@ undefined4 render_remind_view(undefined4 param_1,uint *param_2,undefined4 param_
     uVar6 = FUN_0c14ec14(param_1,(int)((ulonglong)uVar6 >> 0x20),param_3,0xffffffff,0x3f);
     iVar2 = (int)((ulonglong)uVar6 >> 0x20);
     if (iVar2 != 6) {
-      uVar7 = on_language_changed(param_1,iVar2,(int)uVar6,iVar2);
+      uVar7 = FUN_0c152500(param_1,iVar2,(int)uVar6,iVar2);
       uVar3 = (undefined4)((ulonglong)uVar7 >> 0x20);
       uVar6 = CONCAT44(uVar3,0x101);
       if ((int)uVar7 == 0) {
@@ -50,7 +50,7 @@ LAB_0c16c376:
     uVar6 = FUN_0c14ec14(param_1,uVar3,param_3,0xffffffff,0x40);
     iVar2 = (int)((ulonglong)uVar6 >> 0x20);
     if (iVar2 == 6) goto LAB_0c16c55a;
-    uVar6 = on_language_changed(param_1,iVar2,(int)uVar6,iVar2);
+    uVar6 = FUN_0c152500(param_1,iVar2,(int)uVar6,iVar2);
     uVar3 = (undefined4)((ulonglong)uVar6 >> 0x20);
     uVar4 = uVar5 | 0x200;
     if ((int)uVar6 != 0) {
@@ -64,7 +64,7 @@ LAB_0c16c376:
     uVar6 = FUN_0c14ec14(param_1,uVar3,param_3,0xffffffff,0x41);
     iVar2 = (int)((ulonglong)uVar6 >> 0x20);
     if (iVar2 == 6) goto LAB_0c16c55a;
-    uVar6 = on_language_changed(param_1,iVar2,(int)uVar6,iVar2);
+    uVar6 = FUN_0c152500(param_1,iVar2,(int)uVar6,iVar2);
     uVar3 = (undefined4)((ulonglong)uVar6 >> 0x20);
     uVar5 = uVar4 | 0x400;
     if ((int)uVar6 != 0) {

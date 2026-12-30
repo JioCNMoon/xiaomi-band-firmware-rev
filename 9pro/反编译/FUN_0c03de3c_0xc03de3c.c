@@ -1,4 +1,4 @@
-//  @ 0xc03de3c  (thumb)
+// FUN_0c03de3c @ 0xc03de3c  (thumb)
 
 void FUN_0c03de3c(int *param_1)
 
@@ -15,7 +15,7 @@ void FUN_0c03de3c(int *param_1)
   if ((param_1 != (int *)0x0) && (iVar2 = *param_1, iVar2 != 0)) goto LAB_0c03de56;
   uVar3 = 0xa1;
   while( true ) {
-    iVar2 = func_0x0c064b8a(0x2c5d9172,uVar3,0);
+    iVar2 = FUN_0c064b8a(0x2c5d9172,uVar3,0);
 LAB_0c03de56:
     bVar8 = 0;
     bVar1 = (bool)isCurrentModePrivileged();

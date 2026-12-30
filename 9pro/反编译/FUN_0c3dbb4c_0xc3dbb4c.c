@@ -1,4 +1,4 @@
-//  @ 0xc3dbb4c  (thumb)
+// FUN_0c3dbb4c @ 0xc3dbb4c  (thumb)
 
 void FUN_0c3dbb4c(undefined1 param_1)
 
@@ -17,7 +17,7 @@ void FUN_0c3dbb4c(undefined1 param_1)
   uStack_15f = param_1;
   uVar1 = FUN_0c3dbaec();
   uStack_150 = (undefined1)((uVar1 ^ 1) << 1);
-  func_0x0c44f53e(&uStack_160);
+  FUN_0c44f53e(&uStack_160);
   return;
 }
 

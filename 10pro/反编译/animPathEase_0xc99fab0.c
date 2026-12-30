@@ -1,4 +1,4 @@
-// animPathEase @ 0xc99fab0  (FUN_0c3a2658)
+// animPathEase @ 0xc99fab0  (thumb)
 
 void animPathEase(int param_1,uint param_2,uint param_3)
 

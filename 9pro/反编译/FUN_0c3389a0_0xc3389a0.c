@@ -1,4 +1,4 @@
-//  @ 0xc3389a0  (thumb)
+// FUN_0c3389a0 @ 0xc3389a0  (thumb)
 
 void FUN_0c3389a0(undefined4 param_1,undefined4 param_2,undefined2 *param_3,undefined4 param_4)
 
@@ -19,7 +19,7 @@ void FUN_0c3389a0(undefined4 param_1,undefined4 param_2,undefined2 *param_3,unde
       FUN_0c334294(piVar1,(uint)(ushort)param_3[2] << 8 | 1);
     }
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

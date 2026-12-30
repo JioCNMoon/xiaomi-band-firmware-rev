@@ -1,4 +1,4 @@
-//  @ 0xc33a828  (thumb)
+// FUN_0c33a828 @ 0xc33a828  (thumb)
 
 void FUN_0c33a828(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -13,9 +13,9 @@ void FUN_0c33a828(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
     for (iVar3 = *(int *)(iRam200d5494 + 4); iVar3 != iVar1; iVar3 = *(int *)(iVar3 + 4)) {
       if ((*(int *)(iVar3 + 0xc) == 0) ||
          (pcVar4 = *(code **)(*(int *)(iVar3 + 0xc) + 0xc), pcVar4 == (code *)0x0)) {
-        iVar2 = func_0x0c3413d0(3);
+        iVar2 = FUN_0c3413d0(3);
         if (iVar2 != 0) {
-          func_0x0c06b0e8(3,0x2c6f8c08,0x2c6fcddb);
+          FUN_0c06b0e8(3,0x2c6f8c08,0x2c6fcddb);
         }
       }
       else {

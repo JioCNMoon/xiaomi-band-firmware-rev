@@ -28,12 +28,12 @@ void connection_state_callback(int param_1)
         if (cRam200cac14 != '\0') {
           return;
         }
-        func_0x0c46aa64(&uStack_24);
+        FUN_0c46aa64(&uStack_24);
       }
       cRam200cac60 = '\0';
       test_server_read_request_callback();
     }
-    func_0x0c20ead4();
+    FUN_0c20ead4();
   }
   return;
 }

@@ -20,7 +20,7 @@ void topic_algo_hr_handler(undefined4 *param_1)
   *(undefined2 *)(param_1 + 8) = 0;
   *(undefined4 **)(unaff_r7 + 4) = param_1;
   create_zoon_view();
-  puVar1 = (undefined4 *)func_0x0c17fd9c(0x38);
+  puVar1 = (undefined4 *)FUN_0c17fd9c(0x38);
   if (puVar1 != (undefined4 *)0x0) {
     puVar1[1] = unaff_r5;
     *puVar1 = 0x2c678414;

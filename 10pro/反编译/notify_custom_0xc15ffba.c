@@ -1,4 +1,4 @@
-// notify_custom @ 0xc15ffba  (FUN_0c3a2658)
+// notify_custom @ 0xc15ffba  (thumb)
 
 undefined4 * notify_custom(void)
 
@@ -14,10 +14,10 @@ undefined4 * notify_custom(void)
     auStack_14[0] = 4;
     uVar1 = screen_init(0x1c);
     *puVar4 = uVar1;
-    iVar2 = func_0x0c144db4(uVar1,auStack_14);
+    iVar2 = FUN_0c144db4(uVar1,auStack_14);
     if (iVar2 != 0) {
-      puVar3 = (undefined4 *)func_0x0c1245bc();
-      func_0x0c130d20(3,0x2cccb4f1,0x2ccd3bad,iVar2,*puVar3);
+      puVar3 = (undefined4 *)FUN_0c1245bc();
+      FUN_0c130d20(3,0x2cccb4f1,0x2ccd3bad,iVar2,*puVar3);
     }
     return puVar4;
   }

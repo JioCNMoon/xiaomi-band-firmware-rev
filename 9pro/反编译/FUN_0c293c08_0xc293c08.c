@@ -1,4 +1,4 @@
-//  @ 0xc293c08  (thumb)
+// FUN_0c293c08 @ 0xc293c08  (thumb)
 
 void FUN_0c293c08(void)
 
@@ -7,7 +7,7 @@ void FUN_0c293c08(void)
   undefined4 uStack00000000;
   
   uStack00000000 = in_r3;
-  func_0x0c06b0e8(3,0x2c63b1de,0x2c6c66a1,0x2c6c9fbb);
+  FUN_0c06b0e8(3,0x2c63b1de,0x2c6c66a1,0x2c6c9fbb);
   return;
 }
 

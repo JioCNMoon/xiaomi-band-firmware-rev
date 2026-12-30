@@ -1,4 +1,4 @@
-//  @ 0xc4c09f0  (thumb)
+// FUN_0c4c09f0 @ 0xc4c09f0  (thumb)
 
 int FUN_0c4c09f0(undefined4 param_1,int param_2,undefined4 param_3)
 
@@ -12,24 +12,24 @@ int FUN_0c4c09f0(undefined4 param_1,int param_2,undefined4 param_3)
   int iStack_1c;
   
   uVar4 = FUN_0c4bf174();
-  iVar1 = func_0x0c4bf26c(1);
+  iVar1 = FUN_0c4bf26c(1);
   if (iVar1 != 0) {
-    uVar2 = func_0x0c486984((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),1000000,0);
+    uVar2 = FUN_0c486984((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),1000000,0);
     FUN_0c4bf18c(0x2c7af2b6,iRam200ee1d4,param_1,param_2,param_3,uVar2);
     iRam200ee1d4 = iRam200ee1d4 + 1;
   }
-  iVar1 = func_0x0c4bf2b8();
+  iVar1 = FUN_0c4bf2b8();
   if (iVar1 != 0) {
     iVar1 = FUN_0c4bf9c0(param_1,0,&iStack_1c);
     if (iVar1 == -1) {
       iVar1 = FUN_0c4bfacc(param_1,0,&uStack_24);
       if (iVar1 + 1 == 0) {
-        iVar1 = func_0x0c4bfa68(param_1,0,&uStack_24);
+        iVar1 = FUN_0c4bfa68(param_1,0,&uStack_24);
         if (iVar1 == -1) goto LAB_0c4c0a38;
         iVar3 = FUN_0c4bfec4();
         if (param_2 == iVar3) {
           if (param_2 == 0) {
-            func_0x0c4bfc14(iVar1);
+            FUN_0c4bfc14(iVar1);
             iVar1 = 0;
             goto LAB_0c4c0a38;
           }
@@ -65,7 +65,7 @@ int FUN_0c4c09f0(undefined4 param_1,int param_2,undefined4 param_3)
   }
   iVar1 = 0;
 LAB_0c4c0a38:
-  iVar3 = func_0x0c4bf26c(1);
+  iVar3 = FUN_0c4bf26c(1);
   if (iVar3 != 0) {
     FUN_0c4bff24();
   }

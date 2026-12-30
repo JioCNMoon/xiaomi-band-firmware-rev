@@ -1,4 +1,4 @@
-//  @ 0xc0f8534  (thumb)
+// FUN_0c0f8534 @ 0xc0f8534  (thumb)
 
 undefined4 FUN_0c0f8534(int param_1,code *param_2,undefined4 param_3)
 
@@ -19,7 +19,7 @@ undefined4 FUN_0c0f8534(int param_1,code *param_2,undefined4 param_3)
   uStack_c = 0;
   uStack_7c = *(undefined4 *)(param_1 + 0x30);
   *(undefined4 **)(param_1 + 0x30) = &uStack_7c;
-  iVar2 = func_0x0c4844b0(auStack_78);
+  iVar2 = FUN_0c4844b0(auStack_78);
   if (iVar2 == 0) {
     (*param_2)(param_1,param_3);
   }

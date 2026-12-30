@@ -24,9 +24,9 @@ int repeate_rule_setting(int param_1,int param_2,int param_3,undefined4 param_4)
   *(undefined4 *)(iVar4 + 0x260) = *(undefined4 *)(param_1 + 0x164);
   *(undefined4 *)(iVar4 + 0x264) = *(undefined4 *)(param_1 + 0x1b8);
   if (iVar5 != 0) {
-    func_0x0c13bf3c(iVar5 + 0x1a4);
-    func_0x0c12bf2c(iVar5 + 0x18);
-    func_0x0c13c6e0(param_1 + 0x824);
+    FUN_0c13bf3c(iVar5 + 0x1a4);
+    ota_mass_data_page_handle(iVar5 + 0x18);
+    miwear_pb_msg_prepare_install(param_1 + 0x824);
     if (param_2 != 0) {
       return param_2;
     }
@@ -41,7 +41,7 @@ int repeate_rule_setting(int param_1,int param_2,int param_3,undefined4 param_4)
       if ((int)((iVar5 - iVar1) - (uint)bVar6) < 0 ==
           (SBORROW4(iVar5,iVar1) != SBORROW4(iVar5 - iVar1,(uint)bVar6))) {
         FUN_0c12f298(param_1,0x2c655c17,iVar1,uVar2,param_4);
-        func_0x0c1244dc(iVar4,2);
+        FUN_0c1244dc(iVar4,2);
         return 0x34;
       }
     }

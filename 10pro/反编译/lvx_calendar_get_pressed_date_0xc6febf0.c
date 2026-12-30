@@ -1,4 +1,4 @@
-// lvx_calendar_get_pressed_date @ 0xc6febf0  (FUN_0c3a2658)
+// lvx_calendar_get_pressed_date @ 0xc6febf0  (thumb)
 
 void lvx_calendar_get_pressed_date(void)
 

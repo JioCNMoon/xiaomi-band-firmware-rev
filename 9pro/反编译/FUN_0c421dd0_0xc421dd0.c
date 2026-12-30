@@ -1,4 +1,4 @@
-//  @ 0xc421dd0  (thumb)
+// FUN_0c421dd0 @ 0xc421dd0  (thumb)
 
 void FUN_0c421dd0(undefined1 *param_1,undefined1 *param_2)
 
@@ -17,10 +17,10 @@ void FUN_0c421dd0(undefined1 *param_1,undefined1 *param_2)
   uint uVar11;
   
   if (uRam200d621c != 0) {
-    piVar2 = (int *)func_0x0c34d40c(0x200d6218);
+    piVar2 = (int *)columnReverse(0x200d6218);
     for (; (piVar2 != (int *)0x0 && (param_1 != param_2)); param_1 = param_1 + 0x10) {
       *(undefined1 *)(piVar2 + 2) = *param_1;
-      func_0x0c477d7a(piVar2 + 3,param_1 + 4);
+      FUN_0c477d7a(piVar2 + 3,param_1 + 4);
       uVar11 = (uint)*(byte *)(piVar2 + 2);
       piVar5 = (int *)*piVar2;
       piVar2[1] = uVar11;
@@ -60,12 +60,12 @@ void FUN_0c421dd0(undefined1 *param_1,undefined1 *param_2)
           uVar11 = 0;
         }
         uVar6 = (uVar11 ^ 1) + uRam200d621c * 2;
-        fVar9 = (float)func_0x0c488238(fVar9 / fRam200d6228);
+        fVar9 = (float)FUN_0c488238(fVar9 / fRam200d6228);
         uVar11 = (uint)(0.0 < fVar9) * (int)fVar9;
         if (uVar11 < uVar6) {
           uVar11 = uVar6;
         }
-        func_0x0c38675c(0x200d6218,uVar11);
+        FUN_0c38675c(0x200d6218,uVar11);
       }
       uVar11 = uRam200d621c;
       uVar6 = piVar2[1];
@@ -101,7 +101,7 @@ void FUN_0c421dd0(undefined1 *param_1,undefined1 *param_2)
 LAB_0c421e52:
       piVar2 = piVar5;
     }
-    func_0x0c422928(piVar2);
+    FUN_0c422928(piVar2);
   }
   param_1 = param_1 + 4;
   do {
@@ -138,10 +138,10 @@ LAB_0c421e52:
         }
       }
     }
-    piVar2 = (int *)func_0x0c4916d8(0x18);
+    piVar2 = (int *)FUN_0c4916d8(0x18);
     if (piVar2 != (int *)0xfffffff8) {
       *(undefined1 *)(piVar2 + 2) = param_1[-4];
-      func_0x0c07813e(piVar2 + 3,param_1);
+      FUN_0c07813e(piVar2 + 3,param_1);
     }
     *piVar2 = 0;
     fVar9 = fRam200d6228;
@@ -159,12 +159,12 @@ LAB_0c421e52:
         uVar7 = 0;
       }
       uVar7 = (uVar7 ^ 1) + uVar11 * 2;
-      fVar9 = (float)func_0x0c488238(fVar8 / fVar9);
+      fVar9 = (float)FUN_0c488238(fVar8 / fVar9);
       uVar11 = (uint)(0.0 < fVar9) * (int)fVar9;
       if (uVar11 < uVar7) {
         uVar11 = uVar7;
       }
-      func_0x0c38675c(0x200d6218,uVar11);
+      FUN_0c38675c(0x200d6218,uVar11);
       uVar11 = uRam200d621c;
       if ((uRam200d621c & uRam200d621c - 1) == 0) {
         unaff_r6 = uVar6 & uRam200d621c - 1;

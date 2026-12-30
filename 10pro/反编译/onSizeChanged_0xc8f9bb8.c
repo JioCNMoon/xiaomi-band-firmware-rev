@@ -1,4 +1,4 @@
-// onSizeChanged @ 0xc8f9bb8  (FUN_0c3a2658)
+// onSizeChanged @ 0xc8f9bb8  (thumb)
 
 void onSizeChanged(int *param_1)
 
@@ -51,11 +51,11 @@ void onSizeChanged(int *param_1)
     piVar3 = (int *)*piStack_1c;
     while( true ) {
       if ((int)((uint)bVar1 << 0x1f) < 0) {
-        func_0x0c688864(piVar2[4],piVar2[2] & 0xfffffffe);
-        func_0x0c688864(piVar2,0x18);
+        FUN_0c688864(piVar2[4],piVar2[2] & 0xfffffffe);
+        FUN_0c688864(piVar2,0x18);
       }
       else {
-        func_0x0c688864(piVar2,0x18);
+        FUN_0c688864(piVar2,0x18);
       }
       if (piVar3 == (int *)0x0) break;
       bVar1 = *(byte *)(piVar3 + 2);
@@ -64,7 +64,7 @@ void onSizeChanged(int *param_1)
     }
   }
   if (iVar7 != 0) {
-    func_0x0c688864(iVar7,uVar4 << 2);
+    FUN_0c688864(iVar7,uVar4 << 2);
   }
   return;
 }

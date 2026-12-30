@@ -1,4 +1,4 @@
-//  @ 0xc3617f8  (thumb)
+// FUN_0c3617f8 @ 0xc3617f8  (thumb)
 
 void FUN_0c3617f8(int param_1,int param_2)
 

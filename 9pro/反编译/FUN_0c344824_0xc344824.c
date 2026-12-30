@@ -1,4 +1,6 @@
-//  @ 0xc344824  (thumb)
+// FUN_0c344824 @ 0xc344824  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c344824(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -14,7 +16,7 @@ void FUN_0c344824(undefined4 param_1,undefined4 param_2,undefined4 param_3,int p
     if (iVar1 == 0) {
       return;
     }
-    func_0x0c06b0e8(4,0x2c700140,0x2c704fa7);
+    FUN_0c06b0e8(4,0x2c700140,_FUN_0c3448ec);
     return;
   }
   iVar1 = FUN_0c344650();
@@ -27,7 +29,7 @@ void FUN_0c344824(undefined4 param_1,undefined4 param_2,undefined4 param_3,int p
   }
   else {
     func_0x0c4349c0(&iStack_24,0,0xc);
-    iStack_24 = func_0x0c071170(0x20);
+    iStack_24 = FUN_0c071170(0x20);
     if (iStack_24 == 0) {
       iVar1 = FUN_0c3413d0(3);
       if (iVar1 == 0) {
@@ -37,9 +39,9 @@ void FUN_0c344824(undefined4 param_1,undefined4 param_2,undefined4 param_3,int p
     }
     else {
       func_0x0c4349f0(iStack_24,param_2,0x20);
-      iStack_20 = func_0x0c071170(param_4);
+      iStack_20 = FUN_0c071170(param_4);
       if (iStack_20 == 0) {
-        func_0x0c070790(iStack_24);
+        FUN_0c070790(iStack_24);
         iVar1 = FUN_0c3413d0(3);
         if (iVar1 == 0) {
           return;
@@ -54,8 +56,8 @@ void FUN_0c344824(undefined4 param_1,undefined4 param_2,undefined4 param_3,int p
           FUN_0c341220();
           return;
         }
-        func_0x0c070790(iStack_24);
-        func_0x0c070790(iStack_20);
+        FUN_0c070790(iStack_24);
+        FUN_0c070790(iStack_20);
         iVar1 = FUN_0c3413d0(3);
         if (iVar1 == 0) {
           return;
@@ -64,7 +66,7 @@ void FUN_0c344824(undefined4 param_1,undefined4 param_2,undefined4 param_3,int p
       }
     }
   }
-  func_0x0c06b0e8(3,uVar2);
+  FUN_0c06b0e8(3,uVar2);
   return;
 }
 

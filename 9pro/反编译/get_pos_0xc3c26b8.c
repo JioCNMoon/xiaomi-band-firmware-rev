@@ -14,7 +14,7 @@ void get_pos(int *param_1)
   short sStack_24;
   
   iVar3 = *param_1;
-  iVar1 = func_0x0c1c1298();
+  iVar1 = FUN_0c1c1298();
   if ((iVar1 != 0) && (*(int *)(iVar1 + 0x34) == 0x50000)) {
     for (iVar1 = *(int *)(iVar3 + 0x28); iVar1 != 0;
         iVar1 = *(int *)(*(int *)(iVar3 + 0x24) + iVar1 + 4)) {
@@ -27,12 +27,12 @@ void get_pos(int *param_1)
         uStack_2c = uStack_34;
         if ((int)((0x12U >> (*(byte *)(iVar3 + 0x88) & 7)) << 0x1f) < 0) {
           *(undefined2 *)(iVar1 + 0x10) = 1;
-          uVar2 = func_0x0c1d998c(*(undefined4 *)(iVar1 + 0x14),0x14);
+          uVar2 = FUN_0c1d998c(*(undefined4 *)(iVar1 + 0x14),0x14);
           *(undefined4 *)(iVar1 + 0x14) = uVar2;
-          func_0x0c1ba740(uVar2,&uStack_34,0x14);
+          watch_breath(uVar2,&uStack_34,0x14);
         }
         else {
-          func_0x0c1d97ec(2,0x2c6bde47,0xc13,0x2c74e580,0x2c74e307);
+          FUN_0c1d97ec(2,0x2c6bde47,0xc13,0x2c74e580,0x2c74e307);
         }
       }
     }

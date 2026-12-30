@@ -1,4 +1,4 @@
-// nx_mount @ 0xc651d58  (FUN_0c3a2658)
+// nx_mount @ 0xc651d58  (thumb)
 
 int nx_mount(undefined1 param_1,uint param_2)
 
@@ -7,20 +7,20 @@ int nx_mount(undefined1 param_1,uint param_2)
   uint uVar2;
   undefined1 auStack_19 [5];
   
-  func_0x0c130d20(6,0x2cc16578,0x2cb9da58,0x2cd4b768);
-  iVar1 = func_0x0c603830();
+  FUN_0c130d20(6,0x2cc16578,0x2cb9da58,0x2cd4b768);
+  iVar1 = FUN_0c603830();
   uVar2 = *(uint *)(iVar1 + 0x6c);
   if (uVar2 == param_2) {
     auStack_19[0] = param_1;
-    iVar1 = func_0x0c603830();
-    iVar1 = func_0x0c72739c(*(undefined1 *)(iVar1 + 0x68),uVar2 & 0xffff,auStack_19,1);
+    iVar1 = FUN_0c603830();
+    iVar1 = FUN_0c72739c(*(undefined1 *)(iVar1 + 0x68),uVar2 & 0xffff,auStack_19,1);
     if (iVar1 != 0) {
-      func_0x0c130d20(3,0x2cc16448,0x2cb9da58,0x2cd4b768,iVar1);
+      FUN_0c130d20(3,0x2cc16448,0x2cb9da58,0x2cd4b768,iVar1);
       return iVar1;
     }
   }
   else {
-    func_0x0c130d20(3,0x2cc1646c,0x2cb9da58,0x2cd4b768,param_2);
+    FUN_0c130d20(3,0x2cc1646c,0x2cb9da58,0x2cd4b768,param_2);
     iVar1 = -1;
   }
   return iVar1;

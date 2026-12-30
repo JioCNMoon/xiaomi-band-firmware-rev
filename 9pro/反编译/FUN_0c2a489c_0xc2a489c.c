@@ -1,4 +1,4 @@
-//  @ 0xc2a489c  (thumb)
+// FUN_0c2a489c @ 0xc2a489c  (thumb)
 
 void FUN_0c2a489c(int param_1)
 
@@ -12,10 +12,10 @@ void FUN_0c2a489c(int param_1)
     }
     uRam200c930e = 1;
     uRam200c930f = 1;
-    func_0x0c1f02ec(*(undefined4 *)(iRam200cf230 + 0xc));
-    func_0x0c1c2784(iVar1);
-    func_0x0c45d47c(0x200c930e);
-    func_0x0c2ae2f0(3);
+    FUN_0c1f02ec(*(undefined4 *)(iRam200cf230 + 0xc));
+    FUN_0c1c2784(iVar1);
+    FUN_0c45d47c(0x200c930e);
+    FUN_0c2ae2f0(3);
   }
   return;
 }

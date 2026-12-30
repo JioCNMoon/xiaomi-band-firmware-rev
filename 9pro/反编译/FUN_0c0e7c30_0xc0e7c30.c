@@ -1,4 +1,4 @@
-//  @ 0xc0e7c30  (thumb)
+// FUN_0c0e7c30 @ 0xc0e7c30  (thumb)
 
 void FUN_0c0e7c30(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
@@ -8,7 +8,7 @@ void FUN_0c0e7c30(undefined4 param_1,undefined4 param_2,undefined4 param_3)
   
   uStack_10 = param_2;
   uStack_c = param_3;
-  func_0x0c454e1c(uRam200bb0bc,param_1,0xc,&uStack_10,8,0xffffffff);
+  FUN_0c454e1c(uRam200bb0bc,param_1,0xc,&uStack_10,8,0xffffffff);
   return;
 }
 

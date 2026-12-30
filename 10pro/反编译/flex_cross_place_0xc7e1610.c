@@ -1,4 +1,4 @@
-// flex_cross_place @ 0xc7e1610  (FUN_0c3a2658)
+// flex_cross_place @ 0xc7e1610  (thumb)
 
 void flex_cross_place(int *param_1)
 

@@ -1,4 +1,4 @@
-//  @ 0xc417ce4  (thumb)
+// FUN_0c417ce4 @ 0xc417ce4  (thumb)
 
 void FUN_0c417ce4(void)
 
@@ -11,14 +11,14 @@ void FUN_0c417ce4(void)
     if (unaff_r4 <= unaff_r5) {
       return;
     }
-    iVar1 = func_0x0c45f2c0();
+    iVar1 = FUN_0c45f2c0();
     if (iVar1 < 0) break;
     if (iVar1 == 0) {
       return;
     }
     unaff_r5 = unaff_r5 + iVar1;
   }
-  func_0x0c064650();
+  nfc_bridge_stack_msgq_init();
   return;
 }
 

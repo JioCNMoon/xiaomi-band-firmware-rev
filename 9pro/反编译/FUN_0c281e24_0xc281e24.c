@@ -1,4 +1,4 @@
-//  @ 0xc281e24  (thumb)
+// FUN_0c281e24 @ 0xc281e24  (thumb)
 
 undefined4 FUN_0c281e24(int param_1)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c281e24(int param_1)
   else if (**(int **)(param_1 + 0xc) != 0x1000003) {
     return 0;
   }
-  func_0x0c3c903c();
+  FUN_0c3c903c();
   return 1;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc1d69b2  (thumb)
+// FUN_0c1d69b2 @ 0xc1d69b2  (thumb)
 
 void FUN_0c1d69b2(void)
 
@@ -14,7 +14,7 @@ void FUN_0c1d69b2(void)
   int unaff_r9;
   int unaff_r11;
   
-  uVar1 = func_0x0c1d967e(*(undefined4 *)(unaff_r4 + 0x34));
+  uVar1 = min_label(*(undefined4 *)(unaff_r4 + 0x34));
   if (unaff_r9 * unaff_r9 + unaff_r11 < unaff_r5) {
     if ((*(ushort *)(*unaff_r6 + 0x1c) < uVar1) &&
        (bVar3 = *(byte *)(unaff_r4 + 0x3c), -1 < (int)((uint)bVar3 << 0x1d))) {
@@ -25,7 +25,7 @@ void FUN_0c1d69b2(void)
     }
   }
   else {
-    uVar1 = func_0x0c1d81e6();
+    uVar1 = shadow_top();
     uVar1 = uVar1 % 0x168;
     *(undefined4 *)(unaff_r7 + 0x58) = *(undefined4 *)(unaff_r4 + 0x24);
     bVar3 = *(byte *)(unaff_r4 + 0x3c) & 3;

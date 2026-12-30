@@ -29,7 +29,7 @@ LAB_0c0f895e:
     }
   }
   else if (bVar3 == 0x13) {
-    uVar4 = func_0x0c0feca0(*param_2,param_2[1],&uStack_18,0);
+    uVar4 = FUN_0c0feca0(*param_2,param_2[1],&uStack_18,0);
     puVar2 = (undefined4 *)((ulonglong)uVar4 >> 0x20);
     if ((int)uVar4 != 0) goto LAB_0c0f895e;
   }

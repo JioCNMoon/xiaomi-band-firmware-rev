@@ -17,7 +17,7 @@ int lb_total(void)
     return 0;
   }
   FUN_0c115f74();
-  iRam200bc6ec = func_0x0c071170(iRam200bc6e8);
+  iRam200bc6ec = FUN_0c071170(iRam200bc6e8);
   if (iRam200bc6ec == 0) {
     launcher_page_get_icon_appid(0xb,auStack_c4);
     auStack_c4[0] = 3;
@@ -43,10 +43,10 @@ int lb_total(void)
       if ((uVar3 == 4) && (cRam200bcf45 != '\0')) {
         cRam200bcef0 = 6;
         uRam200bcf16 = 4;
-        func_0x0c11de0c(0x200bcf05);
+        message_ignore_cb(0x200bcf05);
         return 0;
       }
-      iVar2 = func_0x0c11d5b0(uVar3);
+      iVar2 = FUN_0c11d5b0(uVar3);
       if (iVar2 == 0) {
         cRam200bcef0 = 6;
         return 0;
@@ -67,14 +67,14 @@ int lb_total(void)
       if (iRam200bcf4c != 0) {
         bRam200bcf8f = bRam200bcf8f & 0xfe;
         uRam200bcf60 = (uint)bRam200bcf44;
-        iVar2 = func_0x0c44e0d0();
+        iVar2 = FUN_0c44e0d0();
         return iVar2;
       }
       uRam200bc6f0 = 0;
       return 3;
     }
     if (cVar1 == '\x04') {
-      iVar2 = func_0x0c11d500();
+      iVar2 = draw_notifications_message_item();
       return iVar2;
     }
   }

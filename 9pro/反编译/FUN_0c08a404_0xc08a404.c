@@ -1,4 +1,4 @@
-//  @ 0xc08a404  (thumb)
+// FUN_0c08a404 @ 0xc08a404  (thumb)
 
 undefined4 FUN_0c08a404(undefined4 *param_1,int param_2,int *param_3)
 
@@ -26,7 +26,7 @@ undefined4 FUN_0c08a404(undefined4 *param_1,int param_2,int *param_3)
       uVar1 = (**(code **)(*(int *)(*(int *)*param_1 + 4) + 0x4c))(param_1,&UNK_0c10b27f,&uStack_24)
       ;
       *param_3 = iStack_1c;
-      func_0x0c477a4c(&uStack_24);
+      FUN_0c477a4c(&uStack_24);
     }
   }
   return uVar1;

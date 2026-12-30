@@ -1,4 +1,4 @@
-//  @ 0xc124fec  (thumb)
+// FUN_0c124fec @ 0xc124fec  (thumb)
 
 undefined4 FUN_0c124fec(int param_1,int *param_2)
 
@@ -15,8 +15,8 @@ undefined4 FUN_0c124fec(int param_1,int *param_2)
   
   if (*(char *)(param_1 + 0xe8) == '\0') {
     if (*(int *)(param_1 + 0x5c) != 0) {
-      func_0x0c1309d0(&uStack_30);
-      iVar1 = func_0x0c475918(0,0,0,*(undefined4 *)(param_1 + 0x5c));
+      FUN_0c1309d0(&uStack_30);
+      iVar1 = FUN_0c475918(0,0,0,*(undefined4 *)(param_1 + 0x5c));
       *(int *)(param_1 + 0x5c) = iVar1;
       uVar2 = *(uint *)(iVar1 + 0x10);
       iVar3 = *(int *)(iVar1 + 0x14);

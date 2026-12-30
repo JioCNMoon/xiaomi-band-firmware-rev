@@ -1,4 +1,4 @@
-//  @ 0xc37f454  (thumb)
+// FUN_0c37f454 @ 0xc37f454  (thumb)
 
 void FUN_0c37f454(int param_1)
 
@@ -14,8 +14,8 @@ void FUN_0c37f454(int param_1)
     else {
       param_1 = param_1 + 0x245;
     }
-    uVar1 = func_0x0c065b16(param_1);
-    func_0x0c1e5260(iVar2,uVar1,0);
+    uVar1 = FUN_0c065b16(param_1);
+    FUN_0c1e5260(iVar2,uVar1,0);
   }
   return;
 }

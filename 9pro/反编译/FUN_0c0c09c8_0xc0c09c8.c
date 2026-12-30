@@ -1,4 +1,6 @@
-//  @ 0xc0c09c8  (thumb)
+// FUN_0c0c09c8 @ 0xc0c09c8  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c0c09c8(uint param_1,uint param_2,byte *param_3,uint param_4)
 
@@ -36,14 +38,15 @@ void FUN_0c0c09c8(uint param_1,uint param_2,byte *param_3,uint param_4)
     unaff_r8 = unaff_r8 + 0x10;
     uVar4 = ((uint)(iVar2 * 0x239b961b) >> 0x11 | iVar2 * -0x34f28000) * -0x54f16877 ^ in_r12;
     in_r12 = (param_1 + (uVar4 >> 0xd | uVar4 << 0x13)) * 5 + 0x561ccd1b;
-    unaff_r11 = 0x38b34ae5;
-    param_1 = ((uint)(unaff_r7[1] * -0x54f16877) >> 0x10 | unaff_r7[1] * -0x68770000) * 0x38b34ae5 ^
-              param_1;
+    param_1 = _FUN_0c0c0af0 *
+              ((uint)(unaff_r7[1] * -0x54f16877) >> 0x10 | unaff_r7[1] * -0x68770000) ^ param_1;
     param_1 = (uVar10 + (param_1 >> 0xf | param_1 << 0x11)) * 5 + 0xbcaa747;
-    uVar10 = ((uint)(iVar1 * 0x38b34ae5) >> 0xf | iVar1 * -0x6a360000) * -0x5e1c746d ^ uVar10;
+    uVar10 = ((uint)(_FUN_0c0c0af0 * iVar1) >> 0xf | _FUN_0c0c0af0 * iVar1 * 0x20000) * -0x5e1c746d
+             ^ uVar10;
     param_2 = *unaff_r7 * -0x5e1c746d;
     in_lr = -0x6932e3cb;
     unaff_r5 = (unaff_r9 + (uVar10 >> 0x11 | uVar10 << 0xf)) * 5;
+    unaff_r11 = _FUN_0c0c0af0;
   }
   switch(param_4 & 0xf) {
   case 1:
@@ -51,7 +54,7 @@ void FUN_0c0c09c8(uint param_1,uint param_2,byte *param_3,uint param_4)
     goto code_r0x0c0c0d56;
   case 2:
     uVar4 = 0;
-    goto code_r0x0c0c0d50;
+    goto lv_gpu_load_vgbuf;
   case 3:
     uVar4 = 0;
     goto code_r0x0c0c0d4a;
@@ -119,7 +122,7 @@ code_r0x0c0c0d46:
   uVar4 = (uint)param_3[3] << 0x18;
 code_r0x0c0c0d4a:
   uVar4 = uVar4 | (uint)param_3[2] << 0x10;
-code_r0x0c0c0d50:
+lv_gpu_load_vgbuf:
   uVar4 = uVar4 ^ (uint)param_3[1] << 8;
 code_r0x0c0c0d56:
   in_r12 = in_r12 ^ ((*param_3 ^ uVar4) * 0x239b961b >> 0x11 | (*param_3 ^ uVar4) * -0x34f28000) *
@@ -127,10 +130,10 @@ code_r0x0c0c0d56:
 LAB_0c0c0d6a:
   iVar1 = (param_4 ^ unaff_r9) + (param_4 ^ in_r12) + (param_4 ^ param_1) + (param_4 ^ uVar10);
   iVar5 = (param_4 ^ param_1) + iVar1;
-  iVar2 = func_0x0c0be6b0(iVar1,(param_4 ^ unaff_r9) + iVar1,iVar5);
-  iVar5 = func_0x0c0be6b0(iVar5);
-  uVar11 = func_0x0c0be6b0((param_4 ^ uVar10) + iVar1);
-  iVar1 = func_0x0c0be6b0((int)((ulonglong)uVar11 >> 0x20));
+  iVar2 = FUN_0c0be6b0(iVar1,(param_4 ^ unaff_r9) + iVar1,iVar5);
+  iVar5 = FUN_0c0be6b0(iVar5);
+  uVar11 = FUN_0c0be6b0((param_4 ^ uVar10) + iVar1);
+  iVar1 = FUN_0c0be6b0((int)((ulonglong)uVar11 >> 0x20));
   iVar2 = iVar2 + iVar5 + (int)uVar11 + iVar1;
   unaff_r7[0xb] = iVar5 + iVar2;
   unaff_r7[10] = iVar2;

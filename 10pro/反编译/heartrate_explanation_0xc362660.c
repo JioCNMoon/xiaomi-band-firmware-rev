@@ -1,4 +1,4 @@
-// heartrate_explanation @ 0xc362660  (FUN_0c3a2658)
+// heartrate_explanation @ 0xc362660  (thumb)
 
 void heartrate_explanation(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

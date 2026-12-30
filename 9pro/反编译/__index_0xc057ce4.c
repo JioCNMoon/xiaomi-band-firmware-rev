@@ -8,14 +8,14 @@ void __index(int param_1,int param_2,uint param_3,undefined1 *param_4)
   int iVar3;
   
   if (param_1 == 0) {
-    func_0x0c06b0e8(3,0x2c5dd369);
+    FUN_0c06b0e8(3,0x2c5dd369);
   }
   else {
     iVar3 = 0;
     do {
-      puVar1 = (undefined1 *)func_0x0c056134(param_1,param_2 + iVar3);
+      puVar1 = (undefined1 *)gui_test_gatts_write_request_callback(param_1,param_2 + iVar3);
       if (puVar1 == (undefined1 *)0x0) {
-        func_0x0c056b94(param_1,iVar3 + param_2 & 0xff);
+        property_set_cb(param_1,iVar3 + param_2 & 0xff);
         return;
       }
       *param_4 = *puVar1;

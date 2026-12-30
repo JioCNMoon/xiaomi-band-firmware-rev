@@ -1,4 +1,4 @@
-//  @ 0xc07de20  (thumb)
+// FUN_0c07de20 @ 0xc07de20  (thumb)
 
 undefined4 FUN_0c07de20(int param_1,int param_2,undefined4 *param_3)
 

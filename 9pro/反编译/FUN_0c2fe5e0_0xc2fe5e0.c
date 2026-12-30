@@ -1,4 +1,4 @@
-//  @ 0xc2fe5e0  (thumb)
+// FUN_0c2fe5e0 @ 0xc2fe5e0  (thumb)
 
 undefined4 FUN_0c2fe5e0(void)
 
@@ -13,7 +13,7 @@ undefined4 FUN_0c2fe5e0(void)
     uVar1 = 0;
   }
   else {
-    piVar2 = (int *)func_0x0c064120();
+    piVar2 = (int *)nfc_app_bridge_sem_timedwait();
     *piVar2 = -unaff_r4;
     uVar1 = 0xffffffff;
   }

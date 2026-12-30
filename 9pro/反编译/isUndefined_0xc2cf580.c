@@ -13,14 +13,14 @@ void isUndefined(int param_1,int param_2)
   else {
     uVar2 = 0x200a28ac;
   }
-  piVar3 = (int *)func_0x0c1d7e94(uVar2);
+  piVar3 = (int *)FUN_0c1d7e94(uVar2);
   FUN_0c2cef50(piVar3 + 2,param_1);
   if (*(char *)((int)piVar3 + 0x1f) == '\x03') {
     uRam200d0208 = 1;
   }
   FUN_0c2cf414(piVar3,0);
   if ((param_2 == 1) && (*(char *)(param_1 + 0xc) != '\x0f')) {
-    func_0x0c46e9f0(piVar3);
+    FUN_0c46e9f0(piVar3);
   }
   else {
     piVar3[0xe] = 5;

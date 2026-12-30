@@ -1,4 +1,4 @@
-//  @ 0xc0757d8  (thumb)
+// FUN_0c0757d8 @ 0xc0757d8  (thumb)
 
 void FUN_0c0757d8(int param_1,int *param_2,int *param_3,uint param_4,undefined4 *param_5,
                  undefined4 *param_6,int *param_7,char param_8,int param_9,undefined4 param_10,

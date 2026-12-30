@@ -1,4 +1,4 @@
-//  @ 0xc188054  (thumb)
+// FUN_0c188054 @ 0xc188054  (thumb)
 
 void FUN_0c188054(undefined4 param_1,int param_2,int param_3)
 
@@ -10,7 +10,7 @@ void FUN_0c188054(undefined4 param_1,int param_2,int param_3)
     if (iVar1 == 0) {
       iVar1 = 0x2c670e2e;
     }
-    func_0x0c06b0e8(3,0x2c670e3c,0x2c670e35,iVar1);
+    FUN_0c06b0e8(3,0x2c670e3c,0x2c670e35,iVar1);
   }
   return;
 }

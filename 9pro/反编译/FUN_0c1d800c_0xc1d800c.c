@@ -1,4 +1,4 @@
-//  @ 0xc1d800c  (thumb)
+// FUN_0c1d800c @ 0xc1d800c  (thumb)
 
 uint FUN_0c1d800c(short param_1,undefined4 param_2,undefined4 param_3,short param_4)
 

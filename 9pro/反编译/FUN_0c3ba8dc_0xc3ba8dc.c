@@ -1,4 +1,4 @@
-//  @ 0xc3ba8dc  (thumb)
+// FUN_0c3ba8dc @ 0xc3ba8dc  (thumb)
 
 void FUN_0c3ba8dc(int param_1)
 
@@ -16,7 +16,7 @@ void FUN_0c3ba8dc(int param_1)
   iVar5 = 0;
   for (iVar4 = 0; iVar4 < param_1; iVar4 = iVar4 + 1) {
     iVar2 = FUN_0c3b385c();
-    if ((iVar2 != 0) && (iVar2 = func_0x0c1c4020(iVar2,unaff_r7 + 0xc), iVar2 == 1)) {
+    if ((iVar2 != 0) && (iVar2 = FUN_0c1c4020(iVar2,unaff_r7 + 0xc), iVar2 == 1)) {
       sVar3 = (short)*(undefined4 *)(unaff_r7 + 4);
       if (iVar4 == param_1 + -1) {
         sVar3 = 0;
@@ -30,9 +30,9 @@ void FUN_0c3ba8dc(int param_1)
   }
   *(short *)(unaff_r4 + 0x7a) = (short)iVar5;
   *(short *)(unaff_r4 + 0x7c) = (short)uVar6;
-  uVar1 = func_0x0c3b2c1c();
+  uVar1 = FUN_0c3b2c1c();
   *(undefined4 *)(unaff_r7 + 0xc) = uVar1;
-  func_0x0c1c1b86(unaff_r4 + 0x72,iVar5,uVar6,(int)*(short *)(unaff_r4 + 0x7e));
+  app_timer_create_new(unaff_r4 + 0x72,iVar5,uVar6,(int)*(short *)(unaff_r4 + 0x7e));
   return;
 }
 

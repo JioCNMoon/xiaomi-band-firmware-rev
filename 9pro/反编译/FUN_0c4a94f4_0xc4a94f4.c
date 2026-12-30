@@ -1,4 +1,4 @@
-//  @ 0xc4a94f4  (thumb)
+// FUN_0c4a94f4 @ 0xc4a94f4  (thumb)
 
 void FUN_0c4a94f4(ushort param_1,int param_2)
 

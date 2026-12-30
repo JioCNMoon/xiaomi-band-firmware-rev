@@ -1,4 +1,4 @@
-//  @ 0xc2cf5a0  (thumb)
+// FUN_0c2cf5a0 @ 0xc2cf5a0  (thumb)
 
 void FUN_0c2cf5a0(void)
 
@@ -13,7 +13,7 @@ void FUN_0c2cf5a0(void)
   }
   FUN_0c2cf414();
   if ((unaff_r6 == 1) && (*(char *)(unaff_r5 + 0xc) != '\x0f')) {
-    func_0x0c46e9f0();
+    FUN_0c46e9f0();
   }
   else {
     unaff_r4[0xe] = 5;

@@ -1,4 +1,4 @@
-//  @ 0xc12fa7c  (thumb)
+// FUN_0c12fa7c @ 0xc12fa7c  (thumb)
 
 int FUN_0c12fa7c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -30,12 +30,12 @@ LAB_0c12fab2:
       if ((*(int *)(param_1 + 0xc7c) != 0) || (uVar4 != 0)) {
         if (iVar3 == 0x191) {
 LAB_0c12fad6:
-          uVar4 = func_0x0c12b7b0(param_1 + 0x8f4,uVar1,0x191,iVar3,param_4);
+          uVar4 = ota_timer_cb(param_1 + 0x8f4,uVar1,0x191,iVar3,param_4);
           if (uVar4 == 0) {
             *(byte *)(param_1 + 0xc8c) = *(byte *)(param_1 + 0xc8c) | 0x20;
           }
           if ((*(int *)(param_1 + 0x8f8) == 8) && (0xb < *(byte *)(iVar5 + 0x2df))) {
-            on_create(param_1,0x2c655bfd);
+            FUN_0c12d600(param_1,0x2c655bfd);
             if (-1 < (int)((uint)*(byte *)(iVar5 + 0x208) << 0x19)) {
               *(byte *)(iVar5 + 0x208) = *(byte *)(iVar5 + 0x208) | 0x40;
             }
@@ -55,7 +55,7 @@ LAB_0c12fad6:
         iVar3 = *(int *)(param_1 + 0xe8);
         if (iVar3 == 0x197) {
 LAB_0c12fb3e:
-          iVar3 = func_0x0c12b7b0(param_1 + 0x904,0xffffffbf,uVar2,iVar3,param_4);
+          iVar3 = ota_timer_cb(param_1 + 0x904,0xffffffbf,uVar2,iVar3,param_4);
           if (iVar3 == 0) {
             *(byte *)(param_1 + 0xc8c) = *(byte *)(param_1 + 0xc8c) | 0x20;
             goto LAB_0c12fb5a;

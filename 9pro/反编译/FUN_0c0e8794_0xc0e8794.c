@@ -1,4 +1,4 @@
-//  @ 0xc0e8794  (thumb)
+// FUN_0c0e8794 @ 0xc0e8794  (thumb)
 
 int FUN_0c0e8794(undefined4 param_1,undefined4 param_2,undefined4 param_3,byte param_4)
 
@@ -13,14 +13,14 @@ int FUN_0c0e8794(undefined4 param_1,undefined4 param_2,undefined4 param_3,byte p
   iVar3 = 0;
   bStack_1f9 = param_4;
   func_0x0c4349c0(auStack_1f8,0,0x1e0);
-  func_0x0c4d3e64(auStack_1f8,&bStack_1f9);
+  FUN_0c4d3e64(auStack_1f8,&bStack_1f9);
   uVar4 = (uint)bStack_1f9;
   puVar2 = auStack_1f8;
   while( true ) {
     if ((int)uVar4 <= iVar3) {
       return 0;
     }
-    iVar1 = func_0x0c3451cc(puVar2,param_1);
+    iVar1 = FUN_0c3451cc(puVar2,param_1);
     puVar2 = puVar2 + 0x30;
     if (iVar1 != 0) break;
     iVar3 = iVar3 + 1;

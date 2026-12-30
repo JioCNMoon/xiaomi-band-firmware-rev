@@ -1,4 +1,4 @@
-//  @ 0xc3d27ba  (thumb)
+// FUN_0c3d27ba @ 0xc3d27ba  (thumb)
 
 void FUN_0c3d27ba(int param_1,undefined4 param_2,int param_3)
 
@@ -11,8 +11,8 @@ void FUN_0c3d27ba(int param_1,undefined4 param_2,int param_3)
     FUN_0c3d27a4();
   }
   else {
-    func_0x0c429e24(param_1,*(int *)(param_1 + 0x88),*(undefined4 *)(param_1 + 100),
-                    ((uint)*(byte *)(*(int *)(param_1 + 0x88) + 0x18) << 0x1e) >> 0x1f);
+    FUN_0c429e24(param_1,*(int *)(param_1 + 0x88),*(undefined4 *)(param_1 + 100),
+                 ((uint)*(byte *)(*(int *)(param_1 + 0x88) + 0x18) << 0x1e) >> 0x1f);
   }
   return;
 }

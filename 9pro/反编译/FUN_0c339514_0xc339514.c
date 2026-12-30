@@ -1,4 +1,4 @@
-//  @ 0xc339514  (thumb)
+// FUN_0c339514 @ 0xc339514  (thumb)
 
 uint FUN_0c339514(undefined4 param_1,int param_2,int param_3,uint param_4)
 
@@ -16,7 +16,7 @@ uint FUN_0c339514(undefined4 param_1,int param_2,int param_3,uint param_4)
     }
     else if ((uRam200d52d4 & 0x300) == 0x300) {
       FUN_0c338af4(uRam200d4ea0);
-      iVar2 = func_0x0c312630(0x200d5150,0,6,param_2,uVar4);
+      iVar2 = FUN_0c312630(0x200d5150,0,6,param_2,uVar4);
       if (iVar2 == 0) {
         uVar1 = 0;
       }
@@ -26,7 +26,7 @@ uint FUN_0c339514(undefined4 param_1,int param_2,int param_3,uint param_4)
         }
         iVar2 = iVar2 + 0x47;
         for (uVar4 = 0; uVar1 = uVar4 & 0xff, uVar1 < param_4; uVar4 = uVar4 + 1) {
-          iVar3 = func_0x0c42872c(iVar2,0x10);
+          iVar3 = FUN_0c42872c(iVar2,0x10);
           if (iVar3 != 0) break;
           func_0x0c4349f0(param_3 + uVar4 * 0x10,iVar2,0x10);
           iVar2 = iVar2 + 0x10;

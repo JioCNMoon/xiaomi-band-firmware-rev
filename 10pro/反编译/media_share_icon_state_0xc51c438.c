@@ -1,9 +1,9 @@
-// media_share_icon_state @ 0xc51c438  (FUN_0c3a2658)
+// media_share_icon_state @ 0xc51c438  (thumb)
 
 void media_share_icon_state(void)
 
 {
-  func_0x0c9d9860(0x220011);
+  FUN_0c9d9860(0x220011);
   return;
 }
 

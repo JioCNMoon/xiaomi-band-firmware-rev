@@ -1,4 +1,4 @@
-// FUN_0c3a9828 @ 0xc3a9828  (FUN_0c3a2658)
+// FUN_0c3a9828 @ 0xc3a9828  (thumb)
 
 void FUN_0c3a9828(int param_1)
 
@@ -15,7 +15,7 @@ void FUN_0c3a9828(int param_1)
   bVar1 = *(byte *)(param_1 + 0x20);
   uVar4 = (uint)bVar1;
   if (*(char *)(param_1 + 0x28) != *(char *)(param_1 + 0x29)) {
-    func_0x0c130d20(6,0x2cb791e0,0x2cb78308);
+    FUN_0c130d20(6,0x2cb791e0,0x2cb78308);
     *(undefined4 *)(*(int *)(param_1 + 0x10) + 0x50) = 0;
     *(undefined4 *)(*(int *)(param_1 + 0x10) + 0x54) = 0;
     *(undefined4 *)(*(int *)(param_1 + 0x10) + 0x5c) = 0;
@@ -40,8 +40,8 @@ void FUN_0c3a9828(int param_1)
   fVar7 = *(float *)(*(int *)(param_1 + 8) + 0x14);
   if ((int)((uint)(fVar7 < 65534.0) << 0x1f) < 0) {
     if (*(int *)(param_1 + 0x3c) == 0x7fffffff) {
-      uVar8 = func_0x0c67ddfc(ABS(fVar7));
-      iVar2 = func_0x0c67e3cc((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),0xd2f1a9fc,0x3f50624d);
+      uVar8 = FUN_0c67ddfc(ABS(fVar7));
+      iVar2 = FUN_0c67e3cc((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),0xd2f1a9fc,0x3f50624d);
       if (iVar2 == 0) goto LAB_0c3a9962;
     }
     iVar2 = *(int *)(param_1 + 0xc);
@@ -71,7 +71,7 @@ void FUN_0c3a9828(int param_1)
              (char)*(undefined4 *)(param_1 + 0x3c) - (char)iVar6;
         iVar2 = *(int *)(param_1 + 0x3c);
         if (0x7f < iVar2 - iVar6) {
-          func_0x0c130d20(3,0x2cb791f0,0x2cb78308,iVar6 - iVar2,iVar6,iVar2);
+          FUN_0c130d20(3,0x2cb791f0,0x2cb78308,iVar6 - iVar2,iVar6,iVar2);
           iVar2 = *(int *)(param_1 + 0x3c);
         }
         iVar2 = iVar2 - (uint)*(byte *)(*(int *)(param_1 + 8) + 0x18);
@@ -82,7 +82,7 @@ void FUN_0c3a9828(int param_1)
              (char)iVar6 - (char)*(undefined4 *)(param_1 + 0x3c);
         iVar2 = *(int *)(param_1 + 0x3c);
         if (0x7f < iVar6 - iVar2) {
-          func_0x0c130d20(3,0x2cb791f0,0x2cb78308,iVar6 - iVar2,iVar6,iVar2);
+          FUN_0c130d20(3,0x2cb791f0,0x2cb78308,iVar6 - iVar2,iVar6,iVar2);
           iVar2 = *(int *)(param_1 + 0x3c);
         }
         iVar2 = (uint)*(byte *)(*(int *)(param_1 + 8) + 0x18) + iVar2;

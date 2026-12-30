@@ -36,7 +36,7 @@ void timeCentiSecondLow(int param_1,int *param_2,int *param_3)
     }
     *(undefined1 *)(unaff_r4 + 0x89) = 1;
     uRam200d6a5a = 1;
-    func_0x0c3b2b38();
+    FUN_0c3b2b38();
     uRam200d6a5a = 0;
   }
   isShown();

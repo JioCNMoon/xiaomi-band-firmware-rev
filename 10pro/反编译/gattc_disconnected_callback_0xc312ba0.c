@@ -1,4 +1,4 @@
-// gattc_disconnected_callback @ 0xc312ba0  (FUN_0c3a2658)
+// gattc_disconnected_callback @ 0xc312ba0  (thumb)
 
 undefined4 gattc_disconnected_callback(int param_1)
 

@@ -1,4 +1,4 @@
-//  @ 0xc1b114c  (thumb)
+// FUN_0c1b114c @ 0xc1b114c  (thumb)
 
 void FUN_0c1b114c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -17,12 +17,11 @@ void FUN_0c1b114c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   if ((((in_stack_00000018 != 0) && (0 < *(int *)(in_stack_00000018 + 4))) &&
       (uStack00000000 = param_1, uStack00000004 = param_2, uStack00000008 = param_3,
       uStack0000000c = param_4,
-      iVar2 = func_0x0c2ff0fc(*(int *)(in_stack_00000018 + 4),&stack0x00000000,0x12,param_4,param_4)
-      , -1 < iVar2)) &&
-     (iVar2 = func_0x0c2ff0fc(*(undefined4 *)(iVar1 + 4),uStack00000012,
-                              (uint)CONCAT11(uStack00000010,uStack0000000c._3_1_) << 1), -1 < iVar2)
-     ) {
-    func_0x0c2ffe20(*(undefined4 *)(iVar1 + 4));
+      iVar2 = FUN_0c2ff0fc(*(int *)(in_stack_00000018 + 4),&stack0x00000000,0x12,param_4,param_4),
+      -1 < iVar2)) &&
+     (iVar2 = FUN_0c2ff0fc(*(undefined4 *)(iVar1 + 4),uStack00000012,
+                           (uint)CONCAT11(uStack00000010,uStack0000000c._3_1_) << 1), -1 < iVar2)) {
+    FUN_0c2ffe20(*(undefined4 *)(iVar1 + 4));
   }
   return;
 }

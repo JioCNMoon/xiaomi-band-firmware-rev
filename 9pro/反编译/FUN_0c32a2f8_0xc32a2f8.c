@@ -1,4 +1,4 @@
-//  @ 0xc32a2f8  (thumb)
+// FUN_0c32a2f8 @ 0xc32a2f8  (thumb)
 
 void FUN_0c32a2f8(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -12,7 +12,7 @@ void FUN_0c32a2f8(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 
     while (puVar2 = puVar3, puVar2 != (uint *)0x0) {
       puVar3 = (uint *)puVar2[-1];
       if (1 < *puVar2) {
-        uVar1 = func_0x0c46a716(uRam200d5160,puVar2[3]);
+        uVar1 = FUN_0c46a716(uRam200d5160,puVar2[3]);
         FUN_0c328ad8(uVar1,puVar2,0xc4);
       }
     }

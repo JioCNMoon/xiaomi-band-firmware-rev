@@ -1,4 +1,4 @@
-//  @ 0xc241628  (thumb)
+// FUN_0c241628 @ 0xc241628  (thumb)
 
 void FUN_0c241628(void)
 
@@ -11,9 +11,9 @@ void FUN_0c241628(void)
   uStack_10 = 0;
   uStack_c = 0;
   uStack_14 = 0x14;
-  iRam200a4990 = func_0x0c3ddc68(&uStack_14);
+  iRam200a4990 = FUN_0c3ddc68(&uStack_14);
   if (iRam200a4990 < 0) {
-    func_0x0c06b0e8(3,0x2c6a959e,0x2c6a98b9,0x2c6aba35);
+    FUN_0c06b0e8(3,0x2c6a959e,0x2c6a98b9,0x2c6aba35);
   }
   return;
 }

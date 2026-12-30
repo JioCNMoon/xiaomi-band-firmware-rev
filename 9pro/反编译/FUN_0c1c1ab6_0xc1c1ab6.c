@@ -1,4 +1,4 @@
-//  @ 0xc1c1ab6  (thumb)
+// FUN_0c1c1ab6 @ 0xc1c1ab6  (thumb)
 
 void FUN_0c1c1ab6(byte *param_1,uint param_2,int param_3,uint param_4)
 
@@ -11,7 +11,7 @@ void FUN_0c1c1ab6(byte *param_1,uint param_2,int param_3,uint param_4)
   
   iVar4 = *(int *)(param_1 + 8);
   if ((*param_1 & 0x1f) == 5) {
-    uVar5 = update_row_from_list(5);
+    uVar5 = FUN_0c1c13f8(5);
     uVar1 = (uint)((int)uVar5 << 0x15) >> 0x18;
     *(char *)(uVar1 * (int)((ulonglong)uVar5 >> 0x20) +
               uVar1 * (int)(short)(ushort)((uint)(*(int *)param_1 << 0xb) >> 0x15) *

@@ -1,4 +1,4 @@
-// watchface_config_get_preview_path @ 0xc97cf1c  (FUN_0c3a2658)
+// watchface_config_get_preview_path @ 0xc97cf1c  (thumb)
 
 undefined4 watchface_config_get_preview_path(int *param_1)
 
@@ -15,7 +15,7 @@ undefined4 watchface_config_get_preview_path(int *param_1)
     }
     return 0x2013dba8;
   }
-  func_0x0c130d20(3,0x2cca8990,0x2cdb9114);
+  FUN_0c130d20(3,0x2cca8990,0x2cdb9114);
   return 0;
 }
 

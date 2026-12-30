@@ -1,4 +1,4 @@
-// lv_style @ 0xc3f0f00  (FUN_0c3a2658)
+// lv_style @ 0xc3f0f00  (thumb)
 
 int lv_style(int param_1,int param_2)
 
@@ -14,13 +14,13 @@ int lv_style(int param_1,int param_2)
       return 0;
     }
     func_0x0c4c8980(auStack_3c,0,0x2c);
-    uStack_48 = func_0x0c131664(0);
-    func_0x0c1349ac(&uStack_48,auStack_3c);
-    iVar1 = func_0x0c12b9ac(*(undefined4 *)(param_1 + 8),0x2cb417c4,param_2 + 10);
+    uStack_48 = FUN_0c131664(0);
+    FUN_0c1349ac(&uStack_48,auStack_3c);
+    iVar1 = FUN_0c12b9ac(*(undefined4 *)(param_1 + 8),0x2cb417c4,param_2 + 10);
     if (*(char *)(param_2 + 9) != '\0') {
-      iVar2 = func_0x0c12a7f0(*(undefined4 *)(param_1 + 8));
+      iVar2 = FUN_0c12a7f0(*(undefined4 *)(param_1 + 8));
       if (iVar2 != -1) {
-        func_0x0c112a7c();
+        FUN_0c112a7c();
       }
     }
   }

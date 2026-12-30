@@ -9,7 +9,7 @@ void _clearTimeoutHandlers(int param_1,undefined4 param_2,undefined4 param_3,und
   
   iVar1 = *(int *)(param_1 + 0x14);
   if (iVar1 == 0) {
-    iVar1 = func_0x0c064b8a(0x2c6f0307,0x13a,0,param_4,param_4);
+    iVar1 = FUN_0c064b8a(0x2c6f0307,0x13a,0,param_4,param_4);
   }
   uVar2 = (**(code **)((uint)*(byte *)(iVar1 + 0xb) * 0xc + 0x2c6f0a84))();
   if (0 < (int)uVar2) {

@@ -1,4 +1,4 @@
-//  @ 0xc09321c  (thumb)
+// FUN_0c09321c @ 0xc09321c  (thumb)
 
 undefined4 FUN_0c09321c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -16,7 +16,7 @@ undefined4 FUN_0c09321c(int param_1,undefined4 param_2,undefined4 param_3,undefi
       if (*(byte *)(param_1 + 8) == 7) goto LAB_0c093250;
       uVar1 = 0x60e;
       while( true ) {
-        func_0x0c064b8a(0x2c62468a,uVar1,0,uVar2,param_4);
+        FUN_0c064b8a(0x2c62468a,uVar1,0,uVar2,param_4);
         param_2 = extraout_r1;
 LAB_0c093250:
         *(uint *)(param_1 + 0x2c) = uVar2 | 0x1000;

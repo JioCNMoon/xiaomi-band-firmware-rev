@@ -115,7 +115,7 @@ undefined8 goto_sport_record_details_cb(undefined4 param_1)
         uVar3 = uVar12;
       }
       else {
-        uVar19 = func_0x0c48607c(uVar12,uVar8,uVar3);
+        uVar19 = FUN_0c48607c(uVar12,uVar8,uVar3);
         uVar15 = (uint)((ulonglong)uVar19 >> 0x20);
         uVar3 = (uint)uVar19;
         uVar16 = uVar15 & 0x7fffffff;
@@ -139,7 +139,7 @@ undefined8 goto_sport_record_details_cb(undefined4 param_1)
         uVar8 = uVar8 + uStack_3c + CARRY4(uVar12,uStack_40);
         uStack_48 = uVar15;
         uStack_44 = uVar8;
-        uVar20 = func_0x0c442bbe(uVar1,uVar5,&iStack_54,&uStack_58);
+        uVar20 = nuttx_audio_open(uVar1,uVar5,&iStack_54,&uStack_58);
         uVar6 = (uint)((ulonglong)uVar20 >> 0x20);
         uVar12 = uStack_40;
         uVar3 = uStack_3c;
@@ -176,7 +176,7 @@ undefined8 goto_sport_record_details_cb(undefined4 param_1)
             }
 LAB_0c16e726:
             if (uVar7 != (int)uVar11 >> 0x1f) {
-              uVar20 = func_0x0c48607c(uVar11,uVar7);
+              uVar20 = FUN_0c48607c(uVar11,uVar7);
               uVar7 = (uint)((ulonglong)uVar20 >> 0x20);
               uVar11 = (uint)uVar20;
               uVar6 = uVar7 & 0x7fffffff;
@@ -210,7 +210,7 @@ LAB_0c16e8de:
                       iVar2 = 0;
                     }
                     else {
-                      uVar20 = func_0x0c48607c(uVar12,iVar2);
+                      uVar20 = FUN_0c48607c(uVar12,iVar2);
                       uVar6 = (uint)((ulonglong)uVar20 >> 0x20);
                       uVar12 = (uint)uVar20;
                       if ((uVar6 & 0x7fffffff) < 0x7ff00000 ||
@@ -233,7 +233,7 @@ LAB_0c16e8de:
                     *piVar10 = *piVar10 + 1;
                   }
                   uVar16 = uVar8;
-                  iVar4 = on_language_changed(param_1,uVar6,uVar1,uVar5,uVar6,uVar8,piVar10,uVar3);
+                  iVar4 = FUN_0c155398(param_1,uVar6,uVar1,uVar5,uVar6,uVar8,piVar10,uVar3);
                   bVar18 = 0xfffffffe < uVar6;
                   uVar6 = uVar6 + 1;
                   uVar8 = uVar8 + bVar18;
@@ -260,7 +260,7 @@ LAB_0c16e8de:
                       (SBORROW4(iVar2,uStack_5c) !=
                       SBORROW4(iVar2 - uStack_5c,(uint)(uVar12 < uStack_60)))) goto LAB_0c16e8de;
                   uVar16 = uVar6;
-                  uVar20 = func_0x0c441c2c(param_1,uVar6,uVar1,uVar5,uStack_60 - 1,uVar6);
+                  uVar20 = FUN_0c441c2c(param_1,uVar6,uVar1,uVar5,uStack_60 - 1,uVar6);
                   uStack_60 = uStack_60 - 1;
                   uStack_5c = uVar6;
                 }
@@ -276,7 +276,7 @@ LAB_0c16e718:
               (SBORROW4(uVar3,uVar8) != SBORROW4(uVar3 - uVar8,(uint)(uVar12 < uVar15))))
           goto LAB_0c16e726;
           uVar16 = uVar3;
-          uVar20 = heartrate_record(param_1,uVar6,uVar1,uVar5,uVar12,uVar3,&uStack_30);
+          uVar20 = FUN_0c155034(param_1,uVar6,uVar1,uVar5,uVar12,uVar3,&uStack_30);
           uVar6 = (uint)((ulonglong)uVar20 >> 0x20);
           if ((int)uVar20 < 0) break;
           if ((int)uVar20 != 0) {

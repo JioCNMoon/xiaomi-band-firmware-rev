@@ -8,7 +8,7 @@ void quickapp_rpk_install_cleanup(int param_1)
   iVar1 = 0;
   while( true ) {
     if (*(int *)(param_1 + 0xd4c) <= iVar1) break;
-    func_0x0c1242c4(*(undefined4 *)(*(int *)(param_1 + 0xd50) + iVar1 * 4));
+    FUN_0c1242c4(*(undefined4 *)(*(int *)(param_1 + 0xd50) + iVar1 * 4));
     *(undefined4 *)(*(int *)(param_1 + 0xd50) + iVar1 * 4) = 0;
     iVar1 = iVar1 + 1;
   }

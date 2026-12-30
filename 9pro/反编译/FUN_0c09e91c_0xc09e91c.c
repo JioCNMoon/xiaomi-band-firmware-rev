@@ -1,4 +1,4 @@
-//  @ 0xc09e91c  (thumb)
+// FUN_0c09e91c @ 0xc09e91c  (thumb)
 
 int FUN_0c09e91c(int param_1,int param_2,uint param_3,undefined4 param_4,int param_5,
                 undefined1 *param_6)
@@ -17,22 +17,22 @@ int FUN_0c09e91c(int param_1,int param_2,uint param_3,undefined4 param_4,int par
   
   if ((param_2 == 0) || (param_2 == 1)) {
     if (param_3 - 0x10 < 0xfffff1) {
-      iVar1 = func_0x0c0b1498(param_1 + 0x118,param_4,auStack_58);
+      iVar1 = FUN_0c0b1498(param_1 + 0x118,param_4,auStack_58);
       if (iVar1 == 0) {
         uVar5 = param_3 >> 4;
         param_3 = param_3 & 0xf;
         while (bVar7 = uVar5 != 0, uVar5 = uVar5 - 1, bVar7) {
           if (((param_3 != 0) && (param_2 == 0)) && (uVar5 == 0)) {
             func_0x0c4349f0(auStack_48,auStack_58,0x10);
-            func_0x0c0ae804(auStack_58);
+            lv_event_get_draw_part_dsc(auStack_58);
           }
-          func_0x0c0a7b60(auStack_38,param_5,auStack_58,0x10);
-          iVar2 = func_0x0c0b1d80(param_1,param_2,auStack_38);
+          FUN_0c0a7b60(auStack_38,param_5,auStack_58,0x10);
+          iVar2 = fs_dir_close(param_1,param_2,auStack_38);
           if (iVar2 != 0) {
             return iVar2;
           }
-          func_0x0c0a7b60(param_6,auStack_38,auStack_58,0x10);
-          func_0x0c0ae804(auStack_58);
+          FUN_0c0a7b60(param_6,auStack_38,auStack_58,0x10);
+          lv_event_get_draw_part_dsc(auStack_58);
           param_6 = param_6 + 0x10;
           param_5 = param_5 + 0x10;
         }
@@ -49,12 +49,12 @@ int FUN_0c09e91c(int param_1,int param_2,uint param_3,undefined4 param_4,int par
             *puVar3 = puVar3[-0x10];
             puVar3 = puVar4;
           } while (puVar4 != param_6 + param_3);
-          func_0x0c0a7b60(auStack_38,param_5,puVar6,param_3);
-          func_0x0c0a7b60(auStack_38 + param_3,param_6 + -0x10 + param_3,puVar6 + param_3,
-                          0x10 - param_3);
-          iVar1 = func_0x0c0b1d80(param_1,param_2,auStack_38);
+          FUN_0c0a7b60(auStack_38,param_5,puVar6,param_3);
+          FUN_0c0a7b60(auStack_38 + param_3,param_6 + -0x10 + param_3,puVar6 + param_3,
+                       0x10 - param_3);
+          iVar1 = fs_dir_close(param_1,param_2,auStack_38);
           if (iVar1 == 0) {
-            func_0x0c0a7b60(param_6 + -0x10,auStack_38,puVar6,0x10);
+            FUN_0c0a7b60(param_6 + -0x10,auStack_38,puVar6,0x10);
           }
         }
       }

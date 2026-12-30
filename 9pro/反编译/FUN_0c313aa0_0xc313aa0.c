@@ -1,4 +1,4 @@
-//  @ 0xc313aa0  (thumb)
+// FUN_0c313aa0 @ 0xc313aa0  (thumb)
 
 void FUN_0c313aa0(undefined4 param_1,byte *param_2)
 
@@ -22,7 +22,7 @@ void FUN_0c313aa0(undefined4 param_1,byte *param_2)
     iVar2 = FUN_0c30f132(pbVar10,pbVar10 + param_2[1],iVar11,0);
     if (iVar2 == 0) goto LAB_0c313bba;
     bVar1 = param_2[1];
-    pcVar3 = (char *)func_0x0c071170();
+    pcVar3 = (char *)FUN_0c071170();
     FUN_0c30f330(pbVar10,pbVar10 + bVar1,pcVar3,iVar11,0);
     iVar11 = FUN_0c310d88(param_1,0,uVar9,0);
     if (iVar11 != 0) {
@@ -67,7 +67,7 @@ LAB_0c313b78:
   else {
 LAB_0c313bba:
     iVar2 = param_2[1] + 3;
-    pcVar3 = (char *)func_0x0c071170(iVar2);
+    pcVar3 = (char *)FUN_0c071170(iVar2);
     *pcVar3 = '>';
     pcVar3[1] = param_2[1] + 1;
     pcVar3[2] = *param_2;

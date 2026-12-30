@@ -3,7 +3,7 @@
 void activitymanager_page_register(void)
 
 {
-  func_0x0c3860f0();
+  FUN_0c3860f0();
   return;
 }
 

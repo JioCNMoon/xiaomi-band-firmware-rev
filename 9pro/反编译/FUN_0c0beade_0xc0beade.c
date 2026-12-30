@@ -1,4 +1,4 @@
-//  @ 0xc0beade  (thumb)
+// FUN_0c0beade @ 0xc0beade  (thumb)
 
 void FUN_0c0beade(int param_1,int param_2,undefined4 param_3)
 

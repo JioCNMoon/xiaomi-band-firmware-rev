@@ -1,4 +1,4 @@
-//  @ 0xc092b88  (thumb)
+// FUN_0c092b88 @ 0xc092b88  (thumb)
 
 void FUN_0c092b88(undefined4 param_1,int param_2,uint param_3)
 
@@ -22,7 +22,7 @@ void FUN_0c092b88(undefined4 param_1,int param_2,uint param_3)
   uVar2 = 0x3a9;
 LAB_0c092b9c:
   param_3 = 0;
-  uVar9 = func_0x0c064b8a(0x2c62466a,uVar2);
+  uVar9 = FUN_0c064b8a(0x2c62466a,uVar2);
 LAB_0c092ba2:
   piVar3 = (int *)((ulonglong)uVar9 >> 0x20);
   iVar1 = (int)uVar9;

@@ -3,7 +3,7 @@
 void draw_updata_main(void)
 
 {
-  func_0x0c1bc8b8();
+  watch_sport_swim_outdoor();
   return;
 }
 

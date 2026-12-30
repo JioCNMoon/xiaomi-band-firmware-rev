@@ -13,9 +13,9 @@ void bmi220_register(int param_1)
   
   bVar1 = *(byte *)(param_1 + 8);
   iVar2 = *(int *)(param_1 + 0xc);
-  func_0x0c06b0e8(4,0x2c691f4c,0x2c68a8b2,0x2c69440c,iVar2);
+  FUN_0c06b0e8(4,0x2c691f4c,0x2c68a8b2,0x2c69440c,iVar2);
   if ((bVar1 & 0x7f) == 4) {
-    func_0x0c06b0e8(4,0x2c691f4c,0x2c68a8b2,0x2c69440c,iVar2);
+    FUN_0c06b0e8(4,0x2c691f4c,0x2c68a8b2,0x2c69440c,iVar2);
     uStack_3d = 1;
     func_0x0c4349c0(auStack_3c,0,0x2c);
     uStack_38 = (ushort)(iVar2 == 1);
@@ -26,7 +26,7 @@ void bmi220_register(int param_1)
     else {
       puStack_30 = (undefined1 *)0x0;
     }
-    func_0x0c3ca7b4(auStack_3c);
+    FUN_0c3ca7b4(auStack_3c);
   }
   return;
 }

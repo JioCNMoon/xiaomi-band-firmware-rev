@@ -8,7 +8,7 @@ void get_auddevice_by_devicetype
   
   if (*param_1 == 0) {
     param_1[1] = 0x14;
-    iVar1 = func_0x0c1811c4(0x14,0x18,param_3,0,param_4);
+    iVar1 = switch_watchface_dial(0x14,0x18,param_3,0,param_4);
     *param_1 = iVar1;
   }
   return;

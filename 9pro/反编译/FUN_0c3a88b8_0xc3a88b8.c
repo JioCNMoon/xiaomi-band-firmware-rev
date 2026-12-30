@@ -1,4 +1,4 @@
-//  @ 0xc3a88b8  (thumb)
+// FUN_0c3a88b8 @ 0xc3a88b8  (thumb)
 
 void FUN_0c3a88b8(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -13,10 +13,10 @@ void FUN_0c3a88b8(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   else {
     *(undefined4 *)(param_1 + 0x24c) = 0;
     *(undefined4 *)(param_1 + 0x250) = *(undefined4 *)(param_1 + 0x260);
-    func_0x0c1dbae8(iVar1);
+    FUN_0c1dbae8(iVar1);
     **(undefined4 **)(param_1 + 0x244) = *(undefined4 *)(param_1 + 0x268);
     *(byte *)(iVar1 + 0x14) = *(byte *)(iVar1 + 0x14) & 0xfe;
-    func_0x0c1d86bc();
+    FUN_0c1d86bc();
     *(undefined1 *)(param_1 + 0x248) = 0;
   }
   return;

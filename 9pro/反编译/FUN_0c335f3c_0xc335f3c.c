@@ -1,4 +1,4 @@
-//  @ 0xc335f3c  (thumb)
+// FUN_0c335f3c @ 0xc335f3c  (thumb)
 
 void FUN_0c335f3c(int param_1,uint param_2)
 
@@ -74,7 +74,7 @@ LAB_0c335f72:
   else if (*(short *)(param_1 + 0xe) == 3) {
     if (unaff_r6 == 0) {
       if ((int)((uint)*(ushort *)(param_1 + 0xc) << 0x13) < 0) {
-        func_0x0c426538(param_1,*(uint *)(param_1 + 8) & 0x1f | 0x40);
+        FUN_0c426538(param_1,*(uint *)(param_1 + 8) & 0x1f | 0x40);
       }
       else {
         FUN_0c335e98(param_1);
@@ -83,7 +83,7 @@ LAB_0c335f72:
     else {
       *(undefined2 *)(param_1 + 0xe) = 0;
       FUN_0c331858(2,param_1,*(undefined4 *)(param_1 + 8),8);
-      func_0x0c30e9e6(param_1 + 0x68);
+      FUN_0c30e9e6(param_1 + 0x68);
       FUN_0c333448(param_1);
     }
   }

@@ -1,4 +1,4 @@
-//  @ 0xc426784  (thumb)
+// FUN_0c426784 @ 0xc426784  (thumb)
 
 int FUN_0c426784(int param_1)
 
@@ -6,14 +6,14 @@ int FUN_0c426784(int param_1)
   int iVar1;
   char unaff_r4;
   
-  if ((param_1 == 0) || (iVar1 = func_0x0c42872c(param_1,6), iVar1 != 0)) {
+  if ((param_1 == 0) || (iVar1 = FUN_0c42872c(param_1,6), iVar1 != 0)) {
     iVar1 = 1;
   }
   else {
-    iVar1 = func_0x0c071170(8);
+    iVar1 = FUN_0c071170(8);
     func_0x0c4349f0();
     *(undefined1 *)(iVar1 + 6) = 0xff;
-    iVar1 = func_0x0c323e48(unaff_r4 + '\x01',&UNK_0c3a5f55,iVar1);
+    iVar1 = FUN_0c323e48(unaff_r4 + '\x01',&UNK_0c3a5f55,iVar1);
     if (iVar1 != 0) {
       iVar1 = 1;
     }

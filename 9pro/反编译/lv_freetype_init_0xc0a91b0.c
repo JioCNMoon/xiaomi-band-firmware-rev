@@ -12,7 +12,7 @@ LAB_0c0a91ea:
   else {
     switch(*(undefined1 *)(*param_1 + 4)) {
     case 3:
-      uVar1 = func_0x0c0a910c(param_1[1]);
+      uVar1 = FUN_0c0a910c(param_1[1]);
       break;
     case 4:
       uVar1 = FUN_0c0a4cec(param_1[1]);
@@ -23,7 +23,7 @@ LAB_0c0a91ea:
       break;
     case 7:
     case 8:
-      uVar1 = func_0x0c0aefc8(param_1[1]);
+      uVar1 = FUN_0c0aefc8(param_1[1]);
       break;
     default:
       goto LAB_0c0a91ea;

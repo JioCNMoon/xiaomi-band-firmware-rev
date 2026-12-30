@@ -1,4 +1,4 @@
-//  @ 0xc3a7e6e  (thumb)
+// FUN_0c3a7e6e @ 0xc3a7e6e  (thumb)
 
 bool FUN_0c3a7e6e(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -32,7 +32,7 @@ bool FUN_0c3a7e6e(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   if (iVar3 != iVar2) {
     *(int *)(param_1 + 0x24c) = iVar3;
   }
-  func_0x0c1dbc38(iVar1,iVar3,0,iVar2,param_4);
+  FUN_0c1dbc38(iVar1,iVar3,0,iVar2,param_4);
   return iVar3 != iVar2;
 }
 

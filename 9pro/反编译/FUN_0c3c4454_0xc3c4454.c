@@ -1,4 +1,6 @@
-//  @ 0xc3c4454  (thumb)
+// FUN_0c3c4454 @ 0xc3c4454  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c3c4454(void)
 
@@ -21,7 +23,7 @@ void FUN_0c3c4454(void)
   
   while( true ) {
     unaff_r9 = unaff_r9 + 1;
-    func_0x0c1c0ad4();
+    FUN_0c1c0ad4();
     if (unaff_r6 < unaff_r9) break;
     sVar1 = (short)((unaff_r9 * (*(int *)(unaff_r7 + 8) - (int)*(short *)(unaff_r7 + 0x3c))) /
                    unaff_r6) + (short)*(undefined4 *)(unaff_r7 + 0x14);
@@ -39,20 +41,20 @@ void FUN_0c3c4454(void)
     *(undefined2 *)(unaff_r7 + 0x24) = uVar6;
     *(int *)(unaff_r7 + 0xa4) = unaff_r7 + 0x28;
     *(int *)(unaff_r7 + 0xa8) = unaff_r7 + 0x24;
-    uVar4 = func_0x0c1d8286(unaff_r6 - unaff_r9,0);
+    uVar4 = FUN_0c1d8286(unaff_r6 - unaff_r9,0);
     *(undefined4 *)(unaff_r7 + 0xc0) = uVar4;
     if ((bVar9) || (-1 < *(char *)(unaff_r5 + 9))) {
       *(undefined4 *)(unaff_r7 + 0x94) = 0;
       *(undefined4 *)(unaff_r7 + 0xac) = 0;
-      func_0x0c1c0ad4();
+      FUN_0c1c0ad4();
     }
     else {
-      func_0x0c068350(unaff_r7 + 0x44,0x10,0x2c683dc1,uVar4);
+      FUN_0c068350(unaff_r7 + 0x44,0x10,_set_focus_cb,uVar4);
       *(int *)(unaff_r7 + 0x94) = unaff_r7 + 0x54;
       *(int *)(unaff_r7 + 0xac) = unaff_r7 + 0x44;
-      func_0x0c1c0ad4();
-      func_0x0c1d9f40(unaff_r7 + 0x2c,*(undefined4 *)(unaff_r7 + 0xac),
-                      *(undefined4 *)(unaff_r7 + 0x58),(int)*(short *)(unaff_r7 + 0x72));
+      FUN_0c1c0ad4();
+      FUN_0c1d9f40(unaff_r7 + 0x2c,*(undefined4 *)(unaff_r7 + 0xac),*(undefined4 *)(unaff_r7 + 0x58)
+                   ,(int)*(short *)(unaff_r7 + 0x72));
       sVar3 = (short)((uint)(((int)*(short *)(unaff_r7 + 0x2e) -
                              ((int)*(short *)(unaff_r7 + 0x2e) >> 0x1f)) * 0x8000) >> 0x10);
       sVar2 = *(short *)(unaff_r7 + 0x26) - sVar3;
@@ -71,13 +73,13 @@ void FUN_0c3c4454(void)
       }
       *(short *)(unaff_r7 + 0x34) = sVar7;
       if ((*(short *)(unaff_r4 + 0x16) <= sVar3) && (sVar2 <= *(short *)(unaff_r4 + 0x1a))) {
-        func_0x0c1c5d14();
+        FUN_0c1c5d14();
       }
     }
     iVar5 = (int)*(short *)(unaff_r7 + 0x3c) / 2;
     if (((int)*(short *)(unaff_r4 + 0x16) <= *(short *)(unaff_r7 + 0x2a) + iVar5) &&
        (*(short *)(unaff_r7 + 0x26) - iVar5 <= (int)*(short *)(unaff_r4 + 0x1a))) {
-      func_0x0c1c1904();
+      disconnect_all_devices();
     }
   }
   return;

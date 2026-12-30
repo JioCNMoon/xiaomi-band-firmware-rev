@@ -1,4 +1,4 @@
-//  @ 0xc39da30  (thumb)
+// FUN_0c39da30 @ 0xc39da30  (thumb)
 
 int FUN_0c39da30(undefined4 param_1,undefined4 param_2,undefined4 *param_3)
 
@@ -11,7 +11,7 @@ int FUN_0c39da30(undefined4 param_1,undefined4 param_2,undefined4 *param_3)
   undefined1 uStack_1c;
   undefined1 *puStack_18;
   
-  iVar1 = func_0x0c3906c0();
+  iVar1 = sys_go_back_event();
   if (iVar1 != 0) {
     piVar2 = (int *)param_3[1];
     if (*piVar2 == 0x200 && piVar2[1] == 0) {
@@ -20,8 +20,8 @@ int FUN_0c39da30(undefined4 param_1,undefined4 param_2,undefined4 *param_3)
       uStack_1c = *(undefined1 *)piVar2[2];
       uStack_28 = 0x2c745cb8;
       puStack_18 = (undefined1 *)&uStack_28;
-      func_0x0c3a6cb4(param_2,uStack_24,&uStack_28);
-      func_0x0c37de68(&uStack_28);
+      FUN_0c3a6cb4(param_2,uStack_24,&uStack_28);
+      stay_normal(&uStack_28);
       iVar1 = 0;
     }
     else {

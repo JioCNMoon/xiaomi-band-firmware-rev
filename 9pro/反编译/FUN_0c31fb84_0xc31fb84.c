@@ -1,4 +1,4 @@
-//  @ 0xc31fb84  (thumb)
+// FUN_0c31fb84 @ 0xc31fb84  (thumb)
 
 void FUN_0c31fb84(uint param_1,int param_2)
 
@@ -20,7 +20,7 @@ void FUN_0c31fb84(uint param_1,int param_2)
   if ((uint)*(ushort *)(iVar3 + 8) != param_1 >> 0x10) {
     return;
   }
-  puVar1 = (undefined1 *)func_0x0c312630(*piRam200d4eac + 0x58,0,1,&uStack_1a);
+  puVar1 = (undefined1 *)FUN_0c312630(*piRam200d4eac + 0x58,0,1,&uStack_1a);
   if (puVar1 == (undefined1 *)0x0) {
     return;
   }
@@ -37,7 +37,7 @@ void FUN_0c31fb84(uint param_1,int param_2)
   if (*(char *)(iVar3 + 5) == '\x04') {
     if ((param_2 != 0) || (*(char *)(iVar3 + 6) == '\x0e')) {
 LAB_0c31fc02:
-      func_0x0c070790(*(undefined4 *)(puVar1 + 0x1c));
+      FUN_0c070790(*(undefined4 *)(puVar1 + 0x1c));
       *(undefined4 *)(puVar1 + 0x1c) = 0;
 LAB_0c31fc1a:
       renderPage(iVar3,param_2,1);

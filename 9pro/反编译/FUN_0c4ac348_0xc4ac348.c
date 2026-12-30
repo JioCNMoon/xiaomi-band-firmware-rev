@@ -1,4 +1,4 @@
-//  @ 0xc4ac348  (thumb)
+// FUN_0c4ac348 @ 0xc4ac348  (thumb)
 
 undefined4 FUN_0c4ac348(char *param_1)
 
@@ -28,7 +28,7 @@ undefined4 FUN_0c4ac348(char *param_1)
   undefined1 uStack_3a;
   int iStack_38;
   int iStack_34;
-  undefined4 uStack_30;
+  undefined *puStack_30;
   undefined4 uStack_2c;
   
   if (*param_1 != '\0') {
@@ -170,11 +170,11 @@ undefined4 FUN_0c4ac348(char *param_1)
       }
       iVar13 = func_0x0c434708();
       if (iVar13 == 1) {
-        *(undefined4 *)(iRame000ed08 + 0x174) = 0xc52c229;
+        *(undefined **)(iRame000ed08 + 0x174) = &UNK_0c52c229;
         DataSynchronizationBarrier(0xf);
       }
       else {
-        func_0x0c498a40(0x4d,0xc518a25,0xc52c229);
+        FUN_0c498a40(0x4d,&UNK_0c518a25,&UNK_0c52c229);
       }
       uRame000e44d = 0xa0;
       uRame000e288 = 0x2000;
@@ -210,11 +210,11 @@ undefined4 FUN_0c4ac348(char *param_1)
         uStack_42 = 4000;
         uStack_40 = 0x202;
         uStack_3b = 0x2e;
-        uStack_30 = 0xc52c2cd;
+        puStack_30 = &UNK_0c52c2cd;
         uStack_2c = 0;
         uStack_3a = 0;
         iStack_34 = iVar13;
-        iVar13 = func_0x0c4ad000(2,0);
+        iVar13 = file_upload_suspend_callback(2,0);
         uStack_44 = (undefined1)iVar13;
         if (iVar13 == 0xff) {
           uVar5 = 0x2c7abd3b;
@@ -231,12 +231,12 @@ undefined4 FUN_0c4ac348(char *param_1)
               uVar4 = 16000;
             }
             uStack_42 = (undefined2)(uVar4 >> 2);
-            func_0x0c4aca64(iVar10,&uStack_44);
+            FUN_0c4aca64(iVar10,&uStack_44);
             iStack_34 = iStack_34 + uVar4;
             iVar14 = iVar14 + uVar4;
             iVar10 = iVar10 + 0x10;
           }
-          iVar13 = func_0x0c4ace74(0x200ea210,&uStack_44);
+          iVar13 = FUN_0c4ace74(0x200ea210,&uStack_44);
           if (iVar13 == 0) {
             iVar13 = *(int *)(param_1 + 0x18);
             uVar3 = *(uint *)(param_1 + 0x1c);
@@ -257,7 +257,7 @@ undefined4 FUN_0c4ac348(char *param_1)
               uStack_40 = 0x202;
               uStack_3a = 0x2f;
               iStack_38 = iVar13;
-              iVar13 = func_0x0c4ad000();
+              iVar13 = file_upload_suspend_callback();
               uStack_44 = (undefined1)iVar13;
               if (iVar13 == 0xff) {
                 uVar5 = 0x2c7abd89;
@@ -274,12 +274,12 @@ undefined4 FUN_0c4ac348(char *param_1)
                     uVar12 = 16000;
                   }
                   uStack_42 = (undefined2)(uVar12 >> 2);
-                  func_0x0c4aca64(iVar10,&uStack_44);
+                  FUN_0c4aca64(iVar10,&uStack_44);
                   iStack_38 = iStack_38 + uVar12;
                   iVar14 = iVar14 + uVar12;
                   iVar10 = iVar10 + 0x10;
                 }
-                iVar13 = func_0x0c4ace74(0x200ea000,&uStack_44);
+                iVar13 = FUN_0c4ace74(0x200ea000,&uStack_44);
                 if (iVar13 == 0) {
                   pcRam200ea200 = param_1;
                   cRam200ea208 = 1;

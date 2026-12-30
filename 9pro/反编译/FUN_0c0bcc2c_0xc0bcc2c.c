@@ -1,4 +1,4 @@
-//  @ 0xc0bcc2c  (thumb)
+// FUN_0c0bcc2c @ 0xc0bcc2c  (thumb)
 
 undefined4 FUN_0c0bcc2c(int param_1,undefined4 param_2,int *param_3,int param_4)
 
@@ -12,7 +12,7 @@ undefined4 FUN_0c0bcc2c(int param_1,undefined4 param_2,int *param_3,int param_4)
       iVar1 = *param_3;
     }
     else {
-      iVar1 = func_0x0c065a9c(param_3,0,10);
+      iVar1 = FUN_0c065a9c(param_3,0,10);
     }
     if ((iVar1 == 0x23) || (iVar1 == 0x28)) {
       *(int *)(param_1 + 0x40) = iVar1;

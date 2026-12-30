@@ -1,4 +1,4 @@
-//  @ 0xc188a4c  (thumb)
+// FUN_0c188a4c @ 0xc188a4c  (thumb)
 
 void FUN_0c188a4c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -14,7 +14,7 @@ void FUN_0c188a4c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   cVar7 = *(char *)(param_1 + 0x52);
   if (cVar7 != '\0') {
     if (*(ushort *)(param_1 + 0x6a) <= *(ushort *)(param_1 + 0x68)) {
-      func_0x0c06b0e8(3,0x2c6711bf,0x2c6710f8,*(ushort *)(param_1 + 0x68),param_4);
+      FUN_0c06b0e8(3,0x2c6711bf,0x2c6710f8,*(ushort *)(param_1 + 0x68),param_4);
       *(undefined2 *)(param_1 + 0x68) = 0;
     }
     func_0x0c4349f0(*(int *)(param_1 + 100) + (uint)*(ushort *)(param_1 + 0x68),

@@ -1,0 +1,29 @@
+// exclamsmall @ 0xc40704c  (thumb)
+
+void exclamsmall(undefined4 param_1)
+
+{
+  undefined4 uStack_70;
+  undefined *puStack_6c;
+  undefined4 uStack_4c;
+  undefined4 uStack_48;
+  undefined4 uStack_44;
+  undefined4 uStack_40;
+  undefined2 uStack_2c;
+  
+  func_0x0c4c88c8(param_1,&UNK_0c4c6f81);
+  FUN_0c130d20(6,0x2cb8b2f0,0x2cb8a020,0x2cd1a970);
+  FUN_0c988bd0(param_1,0x2cb8b310);
+  func_0x0c4c8930(&uStack_70);
+  uStack_40 = 2000;
+  puStack_6c = &UNK_0c4c6f81;
+  uStack_4c = 0;
+  uStack_48 = 0x80000000;
+  uStack_44 = 0xe10;
+  uStack_2c = 0xffff;
+  uStack_70 = param_1;
+  func_0x0c4c7ce0(&uStack_70);
+  return;
+}
+
+

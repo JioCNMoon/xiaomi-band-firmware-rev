@@ -10,7 +10,7 @@ void scroll_by_bounded(void)
   do {
     if (*(short *)(unaff_r4 + 0x82) < unaff_r8) {
       *(short *)(unaff_r4 + 0x82) = *(short *)(unaff_r4 + 0x82) + 1;
-      func_0x0c4721a8();
+      FUN_0c4721a8();
     }
     unaff_r5 = (int)(short)((short)unaff_r5 + 1);
   } while (unaff_r5 < *(short *)(unaff_r4 + 0xb0));

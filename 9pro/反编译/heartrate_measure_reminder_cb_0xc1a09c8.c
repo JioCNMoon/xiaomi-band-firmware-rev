@@ -3,7 +3,7 @@
 void heartrate_measure_reminder_cb(void)
 
 {
-  func_0x0c06b0e8();
+  FUN_0c06b0e8();
   return;
 }
 

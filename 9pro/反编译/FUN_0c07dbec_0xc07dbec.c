@@ -1,4 +1,4 @@
-//  @ 0xc07dbec  (thumb)
+// FUN_0c07dbec @ 0xc07dbec  (thumb)
 
 int FUN_0c07dbec(int param_1,int param_2,undefined4 *param_3)
 
@@ -23,7 +23,7 @@ int FUN_0c07dbec(int param_1,int param_2,undefined4 *param_3)
   else {
     iVar5 = func_0x0c434c78(uVar6,0x2c62b0ac);
     if (iVar5 == 0) {
-      iVar5 = func_0x0c03e244(0x2c5ea421);
+      iVar5 = lc_at_alarm_test(0x2c5ea421);
       if (iVar5 == 0) {
         iVar5 = 0x2c5ea3f6;
       }
@@ -34,7 +34,7 @@ int FUN_0c07dbec(int param_1,int param_2,undefined4 *param_3)
     else {
       iVar5 = func_0x0c434c78(uVar6,0x2c6f6a08);
       if (iVar5 == 0) {
-        setUint32();
+        FUN_0c07c004();
         iVar8 = FUN_0c06756c();
         iVar3 = CURL_SSLVERSION_TLSv1_1();
         iVar5 = 0;
@@ -46,21 +46,21 @@ int FUN_0c07dbec(int param_1,int param_2,undefined4 *param_3)
       }
     }
   }
-  iVar1 = func_0x0c2ffc38(iVar3,auStack_80);
+  iVar1 = maxSize(iVar3,auStack_80);
   if (-1 < iVar1) {
     if ((uStack_78 & 0xf000) == 0x4000) {
       iVar3 = FUN_0c0651ec(iVar3,0);
       if (iVar3 != 0) {
-        func_0x0c03bacc();
-        iVar4 = func_0x0c03e244(0x2c5e8018);
+        FUN_0c03bacc();
+        iVar4 = lc_at_alarm_test(0x2c5e8018);
         iVar1 = 0x2c65f041;
         if (iVar4 != 0) {
           iVar1 = iVar4;
         }
-        func_0x0c45f08c(0x2c5e8015,iVar1);
-        iVar1 = func_0x0c45f08c(0x2c5e8018,iVar3);
+        FUN_0c45f08c(0x2c5e8015,iVar1);
+        iVar1 = FUN_0c45f08c(0x2c5e8018,iVar3);
         FUN_0c070790(iVar3);
-        func_0x0c03b900();
+        FUN_0c03b900();
         if (iVar1 == 0) goto LAB_0c07dce4;
       }
     }

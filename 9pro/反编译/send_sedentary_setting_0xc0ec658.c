@@ -10,7 +10,7 @@ void send_sedentary_setting(void)
   uint unaff_r8;
   int *unaff_r10;
   
-  while (iVar1 = func_0x0c06674e(unaff_r4[4]), iVar1 != 0) {
+  while (iVar1 = FUN_0c06674e(unaff_r4[4]), iVar1 != 0) {
     do {
       unaff_r4 = unaff_r6;
       unaff_r6 = (int *)unaff_r4[1];
@@ -23,9 +23,9 @@ void send_sedentary_setting(void)
   unaff_r4[1] = 0;
   *unaff_r4 = 0;
   event_track_app_event_stop(unaff_r4 + 2);
-  func_0x0c070790(unaff_r4);
+  FUN_0c070790(unaff_r4);
 LAB_0c0ec682:
-  func_0x0c03cc28(0x200a095c);
+  FUN_0c03cc28(0x200a095c);
   return;
 }
 

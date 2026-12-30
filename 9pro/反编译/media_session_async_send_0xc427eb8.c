@@ -8,7 +8,7 @@ media_session_async_send(undefined4 param_1,undefined4 param_2,undefined4 param_
   undefined4 uStack_c;
   
   uStack_c = 0;
-  if ((param_4 != 3) && (iVar1 = func_0x0c35ca36(param_1,&uStack_c), iVar1 == 0)) {
+  if ((param_4 != 3) && (iVar1 = FUN_0c35ca36(param_1,&uStack_c), iVar1 == 0)) {
     uStack_c = 0;
   }
   return uStack_c;

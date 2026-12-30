@@ -1,4 +1,4 @@
-//  @ 0xc14e7ae  (thumb)
+// FUN_0c14e7ae @ 0xc14e7ae  (thumb)
 
 undefined4 FUN_0c14e7ae(undefined4 *param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -13,7 +13,7 @@ undefined4 FUN_0c14e7ae(undefined4 *param_1,undefined4 param_2,int param_3,int p
       uVar2 = FUN_0c14e708(param_1,param_3,0,*(uint *)(param_3 + 4) & 0x7fffffff);
     }
     else {
-      uVar4 = func_0x0c156764(*param_1);
+      uVar4 = FUN_0c156764(*param_1);
       iVar3 = (int)((ulonglong)uVar4 >> 0x20);
       iVar1 = (int)uVar4;
       if (iVar3 == 6) {

@@ -1,4 +1,4 @@
-//  @ 0xc12efac  (thumb)
+// FUN_0c12efac @ 0xc12efac  (thumb)
 
 int FUN_0c12efac(int param_1,int param_2,undefined4 param_3)
 
@@ -40,9 +40,9 @@ LAB_0c12efe6:
   do {
     for (piVar6 = (int *)auStack_30[iVar7]; piVar6 != (int *)0x0; piVar6 = (int *)piVar6[1]) {
       iVar4 = *piVar6;
-      pbVar1 = (byte *)func_0x0c0667a4(iVar4,0x3a);
+      pbVar1 = (byte *)FUN_0c0667a4(iVar4,0x3a);
       if (pbVar1 == (byte *)0x0) {
-        pbVar1 = (byte *)func_0x0c0667a4(iVar4,0x3b);
+        pbVar1 = (byte *)FUN_0c0667a4(iVar4,0x3b);
         if (pbVar1 != (byte *)0x0) {
           pbVar8 = pbVar1 + 1;
           do {
@@ -53,7 +53,7 @@ LAB_0c12efe6:
               if (pbVar8[-1] == 0x3b) {
                 pbVar9 = (byte *)(*pcRam200a1a04)(iVar4);
                 if (pbVar9 == (byte *)0x0) {
-                  func_0x0c13bf3c(param_3);
+                  FUN_0c13bf3c(param_3);
                   return 0x1b;
                 }
                 pbVar9[(int)(pbVar8 + (-1 - *piVar6))] = 0x3a;
@@ -96,7 +96,7 @@ LAB_0c12f092:
              (((iVar4 = alarm_del_cb(pbVar1,0x2c655a4d,0xe), iVar4 == 0 &&
                (iVar4 = alarm_del_cb(pbVar1,0x2c65416a,7), iVar4 == 0)) ||
               (iVar4 = focus_systray_push(param_1), iVar4 != 0)))) {
-            iVar4 = func_0x0c13c7d0(param_3,0x2c63ffd7,pbVar1);
+            iVar4 = reinstall_app(param_3,0x2c63ffd7,pbVar1);
             if (pbVar9 != (byte *)0x0) {
 LAB_0c12f0be:
               (*pcRam200a19cc)(pbVar9);

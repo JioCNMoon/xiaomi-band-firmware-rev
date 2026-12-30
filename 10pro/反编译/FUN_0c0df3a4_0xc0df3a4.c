@@ -1,4 +1,4 @@
-// FUN_0c0df3a4 @ 0xc0df3a4  (FUN_0c3a2658)
+// FUN_0c0df3a4 @ 0xc0df3a4  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
@@ -26,16 +26,16 @@ undefined4 FUN_0c0df3a4(int param_1,uint *param_2)
     }
     *param_2 = bVar4 | uVar6;
     param_2[1] = (uint)*(ushort *)(param_1 + 4) * 1000;
-    uVar6 = func_0x0c173994(0);
+    uVar6 = FUN_0c173994(0);
     param_2[2] = uVar6;
     return 0;
   }
   iVar3 = 0;
-  uVar7 = func_0x0c124180(0x2cb23abc,0x191,0);
+  uVar7 = FUN_0c124180(0x2cb23abc,0x191,0);
   iVar2 = (int)uVar7;
   if (iVar2 == 0) {
-    func_0x0c124180(0x2cb23abc,0xf3,0);
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+    FUN_0c124180(0x2cb23abc,0xf3,0);
+                    /* WARNING: Bad instruction - Truncating control flow here */
     halt_baddata();
   }
   bVar4 = 0;
@@ -48,10 +48,10 @@ undefined4 FUN_0c0df3a4(int param_1,uint *param_2)
   if (bVar1) {
     setBasePriority(0x80);
   }
-  func_0x0c173904(0,(int)((ulonglong)uVar7 >> 0x20),iVar3 + -0xbc,0x80,unaff_r4);
-  func_0x0c160360(0,&UNK_0c19f26d,iVar2);
-  func_0x0c1739ac(0,*(undefined2 *)(iVar2 + 4));
-  func_0x0c1738c8(0);
+  FUN_0c173904(0,(int)((ulonglong)uVar7 >> 0x20),iVar3 + -0xbc,0x80,unaff_r4);
+  compressed(0,&UNK_0c19f26d,iVar2);
+  FUN_0c1739ac(0,*(undefined2 *)(iVar2 + 4));
+  FUN_0c1738c8(0);
   *(undefined2 *)(iVar2 + 0x18) = 1;
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {

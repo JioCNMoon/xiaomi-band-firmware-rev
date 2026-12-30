@@ -1,4 +1,4 @@
-// Write_Inquiry_Transmit_Power_Level @ 0xc392f14  (FUN_0c3a2658)
+// Write_Inquiry_Transmit_Power_Level @ 0xc392f14  (thumb)
 
 void Write_Inquiry_Transmit_Power_Level(int param_1)
 
@@ -12,11 +12,11 @@ void Write_Inquiry_Transmit_Power_Level(int param_1)
   }
   if (cVar1 != '\x02') {
     if (cVar1 == '\0') {
-      func_0x0c391c24(param_1 + -0x248);
+      FUN_0c391c24(param_1 + -0x248);
     }
     return;
   }
-  func_0x0c387848();
+  FUN_0c387848();
   return;
 }
 

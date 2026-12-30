@@ -1,4 +1,4 @@
-//  @ 0xc30254a  (thumb)
+// FUN_0c30254a @ 0xc30254a  (thumb)
 
 uint FUN_0c30254a(undefined4 param_1,undefined4 param_2,uint param_3)
 

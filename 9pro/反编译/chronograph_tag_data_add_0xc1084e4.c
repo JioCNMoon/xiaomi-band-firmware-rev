@@ -33,7 +33,7 @@ undefined4 chronograph_tag_data_add(undefined4 param_1)
     update_bar_color(param_1,0x2c62996e);
   }
   else {
-    timer_screen_release(param_1,(uVar2 - 1) + iVar1,(1 - uVar2) + uVar5);
+    FUN_0c107dac(param_1,(uVar2 - 1) + iVar1,(1 - uVar2) + uVar5);
   }
   return 1;
 }

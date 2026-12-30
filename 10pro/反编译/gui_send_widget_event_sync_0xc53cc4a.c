@@ -1,4 +1,4 @@
-// gui_send_widget_event_sync @ 0xc53cc4a  (FUN_0c3a2658)
+// gui_send_widget_event_sync @ 0xc53cc4a  (thumb)
 
 void gui_send_widget_event_sync(void)
 
@@ -14,9 +14,9 @@ void gui_send_widget_event_sync(void)
   uStack_40 = 0x20119ba4;
   uRam20119bb0 = uRam20119b70;
   uStack_44 = 0;
-  func_0x0c981584(0x20001,&uStack_44);
+  FUN_0c981584(0x20001,&uStack_44);
   if (iRam20119b68 != 0) {
-    func_0x0c99d07c();
+    FUN_0c99d07c();
   }
   func_0x0c4c8980(auStack_3c,0,0x2c);
   uStack_38 = 0x20004;

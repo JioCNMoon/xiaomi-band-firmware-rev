@@ -1,4 +1,4 @@
-//  @ 0xc469e2c  (thumb)
+// FUN_0c469e2c @ 0xc469e2c  (thumb)
 
 uint FUN_0c469e2c(undefined4 *param_1,undefined4 *param_2)
 
@@ -17,7 +17,7 @@ uint FUN_0c469e2c(undefined4 *param_1,undefined4 *param_2)
   case 1:
     break;
   case 2:
-    uVar2 = func_0x0c426170(param_2[-1],*param_1);
+    uVar2 = close_blockdriver(param_2[-1],*param_1);
     if (uVar2 != 0) {
       uVar8 = *param_1;
       *param_1 = param_2[-1];
@@ -39,7 +39,7 @@ uint FUN_0c469e2c(undefined4 *param_1,undefined4 *param_2)
     iVar7 = 0;
     puVar1 = param_1 + 3;
     while (puVar5 = puVar1, param_2 != puVar5) {
-      iVar3 = func_0x0c426170(*puVar5,puVar5[-1]);
+      iVar3 = close_blockdriver(*puVar5,puVar5[-1]);
       puVar1 = puVar5 + 1;
       if (iVar3 != 0) {
         uVar8 = *puVar5;
@@ -48,7 +48,7 @@ uint FUN_0c469e2c(undefined4 *param_1,undefined4 *param_2)
           puVar6 = puVar4 + -1;
           *puVar4 = *puVar6;
           if (param_1 == puVar6) break;
-          iVar3 = func_0x0c426170(uVar8,puVar4[-2]);
+          iVar3 = close_blockdriver(uVar8,puVar4[-2]);
           puVar4 = puVar6;
         } while (iVar3 != 0);
         iVar7 = iVar7 + 1;

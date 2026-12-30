@@ -37,7 +37,7 @@ code * app_interconnection_write(undefined4 param_1,int *param_2,int *param_3,ui
         }
         param_2[3] = auStack_24[0];
         param_3[9] = param_4;
-        func_0x0c45b670(param_2);
+        FUN_0c45b670(param_2);
         return pcVar4;
       }
     }

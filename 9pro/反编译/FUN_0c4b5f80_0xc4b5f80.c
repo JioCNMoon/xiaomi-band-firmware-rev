@@ -1,4 +1,4 @@
-//  @ 0xc4b5f80  (thumb)
+// FUN_0c4b5f80 @ 0xc4b5f80  (thumb)
 
 void FUN_0c4b5f80(undefined4 param_1,undefined1 *param_2,short param_3,undefined1 param_4,
                  undefined1 param_5,undefined1 param_6,byte param_7,byte param_8,byte param_9,
@@ -24,7 +24,7 @@ void FUN_0c4b5f80(undefined4 param_1,undefined1 *param_2,short param_3,undefined
   param_2[6] = param_9;
   *(int *)(param_2 + 0xc) = iVar1;
   *(uint *)(param_2 + 0x10) = iVar1 + (uVar2 + 2 + (uVar3 >> 2)) * 4;
-  *(undefined4 *)(param_2 + 0x14) = 0xc5350d1;
+  *(undefined **)(param_2 + 0x14) = &UNK_0c5350d1;
   return;
 }
 

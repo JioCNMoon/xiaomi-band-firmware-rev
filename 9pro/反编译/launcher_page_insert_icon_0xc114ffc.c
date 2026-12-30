@@ -10,7 +10,7 @@ void launcher_page_insert_icon(void)
     (*pcRam200bc1e8)(2);
   }
   if ((uRam200bbe4c & 0x8121) == 1) {
-    uVar1 = func_0x0c114ebc(auStack_24);
+    uVar1 = FUN_0c114ebc(auStack_24);
     get_watchface_slot_app_widget_index(0xf,uVar1);
   }
   return;

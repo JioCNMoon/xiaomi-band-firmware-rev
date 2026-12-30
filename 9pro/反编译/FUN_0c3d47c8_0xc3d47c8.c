@@ -1,4 +1,4 @@
-//  @ 0xc3d47c8  (thumb)
+// FUN_0c3d47c8 @ 0xc3d47c8  (thumb)
 
 void FUN_0c3d47c8(undefined4 param_1,uint param_2,int param_3,uint param_4)
 
@@ -48,7 +48,7 @@ void FUN_0c3d47c8(undefined4 param_1,uint param_2,int param_3,uint param_4)
   }
   uRam200d6c18 = param_4;
   FUN_0c3d469c(uVar1,unaff_r5,0);
-  func_0x0c3d2d40();
+  FUN_0c3d2d40();
   return;
 }
 

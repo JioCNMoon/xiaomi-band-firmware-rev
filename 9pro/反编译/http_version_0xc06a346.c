@@ -22,12 +22,12 @@ undefined4 http_version(void)
   byte abStack_92 [102];
   
   iVar1 = iRam200b11d0;
-  func_0x0c03bacc();
+  FUN_0c03bacc();
   *(ushort *)(iVar1 + 0x1e) = *(ushort *)(iVar1 + 0x1e) | 4;
-  func_0x0c03b900();
-  func_0x0c06f4b8();
+  FUN_0c03b900();
+  FUN_0c06f4b8();
   FUN_0c06a2d0(0);
-  func_0x0c03fb54();
+  FUN_0c03fb54();
   iVar1 = func_0x0c434888();
   uVar6 = iVar1 + 5;
   uVar9 = iVar1 + 0xbU;
@@ -86,7 +86,7 @@ LAB_0c06a3b2:
           pcVar4 = (char *)((int)uVar15 + 1);
           *pcVar4 = cVar7;
         } while (pbVar12 + (iVar13 - (int)pbVar3) != (byte *)0x0);
-        iVar11 = func_0x0c2ffc38(0xb,abStack_92 + 2);
+        iVar11 = maxSize(0xb,abStack_92 + 2);
         if ((iVar11 < 0) && (piVar5 = (int *)nfc_app_bridge_sem_timedwait(), *piVar5 == 2)) {
           puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
           *puVar2 = 0;

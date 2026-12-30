@@ -1,4 +1,4 @@
-//  @ 0xc17c028  (thumb)
+// FUN_0c17c028 @ 0xc17c028  (thumb)
 
 undefined8
 FUN_0c17c028(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4,int param_5,
@@ -36,13 +36,13 @@ LAB_0c17c046:
     iVar10 = iVar1 + -1;
     iStack_3c = iVar10;
     if (param_5 < 2) goto LAB_0c17c06c;
-    iVar9 = func_0x0c153df4(param_1,&uStack_38,param_6[2],param_6[3]);
+    iVar9 = FUN_0c153df4(param_1,&uStack_38,param_6[2],param_6[3]);
     uVar11 = uStack_38._4_4_;
     uVar4 = (undefined4)uStack_38;
     uVar14 = CONCAT44(uStack_38._4_4_,(undefined4)uStack_38);
     if (iVar9 != 0) goto LAB_0c17c046;
-    iVar9 = func_0x0c48660c((undefined4)uStack_38,uStack_38._4_4_,(undefined4)uStack_38,
-                            uStack_38._4_4_);
+    iVar9 = hal_codec_set_dac_hbf_bypass_cnt
+                      ((undefined4)uStack_38,uStack_38._4_4_,(undefined4)uStack_38,uStack_38._4_4_);
     if (iVar9 != 0) {
       iStack_3c = 0;
 LAB_0c17c06c:
@@ -50,28 +50,28 @@ LAB_0c17c06c:
       iVar10 = -1;
       goto LAB_0c17c072;
     }
-    iVar9 = func_0x0c4865e4(uVar4,uVar11,0,0);
+    iVar9 = FUN_0c4865e4(uVar4,uVar11,0,0);
     if (iVar9 != 0) {
-      uVar13 = func_0x0c486004(iVar10);
-      iVar10 = func_0x0c4865f8((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),uVar4,uVar11);
+      uVar13 = FUN_0c486004(iVar10);
+      iVar10 = FUN_0c4865f8((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),uVar4,uVar11);
       if (iVar10 != 0) goto LAB_0c17c0e0;
       goto LAB_0c17c06c;
     }
-    uVar14 = func_0x0c486004(iVar1);
-    uVar14 = func_0x0c485d6c((int)uVar14,(int)((ulonglong)uVar14 >> 0x20),uVar4,uVar11);
+    uVar14 = FUN_0c486004(iVar1);
+    uVar14 = FUN_0c485d6c((int)uVar14,(int)((ulonglong)uVar14 >> 0x20),uVar4,uVar11);
     uStack_38 = uVar14;
-    iVar10 = func_0x0c4865bc((int)uVar14,(int)((ulonglong)uVar14 >> 0x20),0,0);
+    iVar10 = FUN_0c4865bc((int)uVar14,(int)((ulonglong)uVar14 >> 0x20),0,0);
     if (iVar10 == 0) {
 LAB_0c17c0e0:
-      iStack_3c = func_0x0c486638((int)uVar14,(int)((ulonglong)uVar14 >> 0x20));
+      iStack_3c = FUN_0c486638((int)uVar14,(int)((ulonglong)uVar14 >> 0x20));
       goto LAB_0c17c06c;
     }
     goto LAB_0c17c10e;
   }
   iStack_3c = 0;
   if ((1 < param_5) &&
-     (iVar10 = func_0x0c441d04(param_1,&iStack_3c,param_6[2],param_6[3],iVar1,iVar1), iVar10 != 0))
-  goto LAB_0c17c046;
+     (iVar10 = nuttx_audio_encode_close(param_1,&iStack_3c,param_6[2],param_6[3],iVar1,iVar1),
+     iVar10 != 0)) goto LAB_0c17c046;
   iVar9 = 1;
   iVar10 = iVar1;
 LAB_0c17c072:
@@ -88,16 +88,16 @@ LAB_0c17c072:
       goto LAB_0c17c178;
     }
     lVar15 = (longlong)iVar7;
-    uVar14 = func_0x0c486004(iVar7);
+    uVar14 = FUN_0c486004(iVar7);
     iVar2 = 1;
     uStack_38 = uVar14;
   }
   else {
 LAB_0c17c178:
     iVar5 = iVar5 + 0x7ff8000c;
-    lVar15 = func_0x0c486aa4(iVar7,iVar5);
-    uVar14 = func_0x0c48607c();
-    iVar2 = func_0x0c4865a8((int)uVar14,(int)((ulonglong)uVar14 >> 0x20),iVar7,iVar5);
+    lVar15 = FUN_0c486aa4(iVar7,iVar5);
+    uVar14 = FUN_0c48607c();
+    iVar2 = FUN_0c4865a8((int)uVar14,(int)((ulonglong)uVar14 >> 0x20),iVar7,iVar5);
     uStack_38 = CONCAT44(iVar5,iVar7);
     if (iVar2 != 0) {
       iVar2 = 1;
@@ -113,7 +113,7 @@ LAB_0c17c178:
   case 0x17:
     if (iVar2 != 0) {
       bVar12 = iStack_44 == 0 && uVar8 == (uVar8 & 0xff);
-code_r0x0c17c1b6:
+LAB_0c17c1b6:
       if (bVar12) {
         iVar5 = *(int *)(param_3 + 0x2c);
         if (iVar9 == 1) {
@@ -138,7 +138,7 @@ code_r0x0c17c1b6:
       if (bVar12) {
         bVar12 = (int)(char)lVar15 == uVar8;
       }
-      goto code_r0x0c17c1b6;
+      goto LAB_0c17c1b6;
     }
     break;
   case 0x18:
@@ -147,7 +147,7 @@ code_r0x0c17c1b6:
       if (bVar12) {
         bVar12 = (int)(short)lVar15 == uVar8;
       }
-code_r0x0c17c21a:
+LAB_0c17c21a:
       if (bVar12) {
         do {
           iVar1 = iStack_3c;
@@ -162,12 +162,12 @@ code_r0x0c17c21a:
   case 0x19:
     if (iVar2 != 0) {
       bVar12 = iStack_44 == 0 && uVar8 == (uVar8 & 0xffff);
-      goto code_r0x0c17c21a;
+      goto LAB_0c17c21a;
     }
     break;
   case 0x1a:
     if ((iVar2 != 0) && (iStack_44 == (int)uVar8 >> 0x1f)) {
-code_r0x0c17c25a:
+LAB_0c17c25a:
       do {
         iVar1 = iStack_3c;
         if (iVar10 == iVar1) goto LAB_0c17c200;
@@ -177,14 +177,14 @@ code_r0x0c17c25a:
     }
     break;
   case 0x1b:
-    if ((iVar2 != 0) && (iStack_44 == 0)) goto code_r0x0c17c25a;
+    if ((iVar2 != 0) && (iStack_44 == 0)) goto LAB_0c17c25a;
     break;
   case 0x1c:
-    iVar1 = func_0x0c48660c(uVar4,uVar11,uVar4,uVar11);
+    iVar1 = hal_codec_set_dac_hbf_bypass_cnt(uVar4,uVar11,uVar4,uVar11);
     if (iVar1 == 0) {
-      fVar3 = (float)func_0x0c4866c8(uVar4,uVar11);
-      uVar14 = func_0x0c486028();
-      iVar1 = func_0x0c4865a8((int)uVar14,(int)((ulonglong)uVar14 >> 0x20),uVar4,uVar11);
+      fVar3 = (float)FUN_0c4866c8(uVar4,uVar11);
+      uVar14 = FUN_0c486028();
+      iVar1 = FUN_0c4865a8((int)uVar14,(int)((ulonglong)uVar14 >> 0x20),uVar4,uVar11);
       if (iVar1 == 0) break;
       do {
         iVar1 = iStack_3c;
@@ -202,7 +202,7 @@ code_r0x0c17c25a:
     goto LAB_0c17c2c8;
   case 0x1d:
     iVar5 = *(int *)(param_3 + 0x2c);
-    iVar1 = func_0x0c48660c(uVar4,uVar11,uVar4,uVar11);
+    iVar1 = hal_codec_set_dac_hbf_bypass_cnt(uVar4,uVar11,uVar4,uVar11);
     if (iVar1 != 0) {
       if (param_7 == -1) {
         iVar7 = iStack_3c;
@@ -210,7 +210,7 @@ code_r0x0c17c25a:
           iVar1 = iVar7;
           if (iVar10 == iVar1) goto LAB_0c17c2ae;
           puVar6 = (undefined4 *)(iVar9 * -8 + (iVar1 + iVar9) * 8 + iVar5);
-          iVar2 = func_0x0c48660c(*puVar6,puVar6[1]);
+          iVar2 = hal_codec_set_dac_hbf_bypass_cnt(*puVar6,puVar6[1]);
           iVar7 = iVar1 + iVar9;
         } while (iVar2 == 0);
         goto LAB_0c17c2c8;
@@ -222,7 +222,7 @@ code_r0x0c17c25a:
       iVar1 = iVar7;
       if (iVar10 == iVar1) goto LAB_0c17c200;
       puVar6 = (undefined4 *)(iVar9 * -8 + (iVar1 + iVar9) * 8 + iVar5);
-      iVar2 = func_0x0c4865a8(*puVar6,puVar6[1],uVar4,uVar11);
+      iVar2 = FUN_0c4865a8(*puVar6,puVar6[1],uVar4,uVar11);
       iVar7 = iVar1 + iVar9;
     } while (iVar2 == 0);
     goto LAB_0c17c1d4;

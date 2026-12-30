@@ -1,4 +1,4 @@
-//  @ 0xc220d40  (thumb)
+// FUN_0c220d40 @ 0xc220d40  (thumb)
 
 void FUN_0c220d40(int param_1)
 
@@ -36,9 +36,9 @@ void FUN_0c220d40(int param_1)
         uVar4 = 0x1ea;
         iVar1 = 0;
       }
-      sVar2 = func_0x0c1d8286(iVar3,iVar6,iVar1,uVar4,uVar7);
+      sVar2 = FUN_0c1d8286(iVar3,iVar6,iVar1,uVar4,uVar7);
       *(uint *)(iVar5 + 0x1c) = *(uint *)(iVar5 + 0x1c) & 0xfffffffe;
-      func_0x0c44f1ac(*(undefined4 *)(param_1 + 0x48),(int)sVar2);
+      FUN_0c44f1ac(*(undefined4 *)(param_1 + 0x48),(int)sVar2);
     }
     else {
       *(uint *)(iVar5 + 0x1c) = *(uint *)(iVar5 + 0x1c) | 1;

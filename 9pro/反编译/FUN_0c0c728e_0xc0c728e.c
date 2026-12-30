@@ -1,4 +1,4 @@
-//  @ 0xc0c728e  (thumb)
+// FUN_0c0c728e @ 0xc0c728e  (thumb)
 
 uint FUN_0c0c728e(int *param_1,uint *param_2,int param_3)
 

@@ -1,4 +1,4 @@
-//  @ 0xc0d4748  (thumb)
+// FUN_0c0d4748 @ 0xc0d4748  (thumb)
 
 undefined4 FUN_0c0d4748(int param_1,int param_2,int param_3)
 
@@ -16,7 +16,7 @@ undefined4 FUN_0c0d4748(int param_1,int param_2,int param_3)
   unaff_r4[5] = unaff_r7;
   software_bkpt(0xf5);
   if (unaff_r4 == (int *)0x63) {
-    param_1 = func_0x0c045370();
+    param_1 = FUN_0c045370();
   }
   if (param_1 < 0) {
     uVar1 = 0;

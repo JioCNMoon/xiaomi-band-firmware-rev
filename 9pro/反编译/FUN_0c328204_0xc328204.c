@@ -1,4 +1,4 @@
-//  @ 0xc328204  (thumb)
+// FUN_0c328204 @ 0xc328204  (thumb)
 
 undefined4 FUN_0c328204(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c328204(int param_1,undefined4 param_2,undefined4 param_3,undefi
   if (iVar1 != 0) {
     iVar2 = FUN_0c3273d8();
     if (*(char *)(param_1 + 9) < '\0') {
-      func_0x0c46a450(iVar1 + 0x20,param_1);
+      FUN_0c46a450(iVar1 + 0x20,param_1);
     }
     uVar3 = *(uint *)(iVar1 + 8) | 1;
     *(uint *)(iVar1 + 8) = uVar3;

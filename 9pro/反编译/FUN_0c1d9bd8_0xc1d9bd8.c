@@ -1,4 +1,4 @@
-//  @ 0xc1d9bd8  (thumb)
+// FUN_0c1d9bd8 @ 0xc1d9bd8  (thumb)
 
 uint FUN_0c1d9bd8(undefined1 param_1)
 
@@ -22,7 +22,7 @@ uint FUN_0c1d9bd8(undefined1 param_1)
       uVar3 = uRam200bf494;
       if (uVar4 == 0) {
         FUN_0c1d97ec(3,0x2c683aa3,0xcb,0x2c683f29,0x2c67dd5c,0x2c683b19,0x2c683afd);
-        uVar3 = func_0x0c064b8a(0x2c683aa3,0xcb,0);
+        uVar3 = FUN_0c064b8a(0x2c683aa3,0xcb,0);
       }
       uVar1 = FUN_0c1d998c(uVar3,uVar4);
       if (uVar1 == 0) {

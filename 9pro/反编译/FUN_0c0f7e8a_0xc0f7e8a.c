@@ -1,4 +1,4 @@
-//  @ 0xc0f7e8a  (thumb)
+// FUN_0c0f7e8a @ 0xc0f7e8a  (thumb)
 
 int FUN_0c0f7e8a(int param_1,int param_2,int param_3,int *param_4)
 
@@ -23,7 +23,7 @@ int FUN_0c0f7e8a(int param_1,int param_2,int param_3,int *param_4)
       return 0x2c64a777;
     }
     uVar1 = FUN_0c0f70fe(param_2);
-    iVar2 = func_0x0c10acce(iVar2,param_3,uVar1);
+    iVar2 = cross_view_force_show_watchface(iVar2,param_3,uVar1);
     if (iVar2 != 0) goto LAB_0c0f7f06;
   }
   if (*(int *)(param_1 + 0x14) == param_2) {

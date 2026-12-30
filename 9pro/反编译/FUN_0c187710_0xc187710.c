@@ -1,4 +1,4 @@
-//  @ 0xc187710  (thumb)
+// FUN_0c187710 @ 0xc187710  (thumb)
 
 void FUN_0c187710(void)
 

@@ -1,4 +1,6 @@
-//  @ 0xc2c587c  (thumb)
+// FUN_0c2c587c @ 0xc2c587c  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c2c587c(void)
 
@@ -81,9 +83,9 @@ void FUN_0c2c587c(void)
   }
   uStack_142 = 1;
   uStack_12e = 1;
-  iVar1 = func_0x0c44f53e(auStack_158);
+  iVar1 = FUN_0c44f53e(auStack_158);
   if (iVar1 < 0) {
-    func_0x0c06b0e8(3,0x2c6da2f8,0x2c6e44b8,0x2c6dcbc2);
+    FUN_0c06b0e8(3,0x2c6da2f8,0x2c6e44b8,_FUN_0c2c5970);
   }
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc39f570  (thumb)
+// FUN_0c39f570 @ 0xc39f570  (thumb)
 
 void FUN_0c39f570(void)
 
@@ -9,7 +9,7 @@ void FUN_0c39f570(void)
   if (100 < unaff_r4) {
                     /* WARNING: Could not recover jumptable at 0x0c39f57c. Too many branches */
                     /* WARNING: Treating indirect jump as call */
-    (*(code *)(&LAB_0c39f580 + unaff_r7))();
+    (*(FUN_0c39f580 + unaff_r7))();
     return;
   }
   return;

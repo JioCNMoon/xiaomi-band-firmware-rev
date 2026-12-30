@@ -1,4 +1,4 @@
-//  @ 0xc412884  (thumb)
+// FUN_0c412884 @ 0xc412884  (thumb)
 
 undefined4 FUN_0c412884(void)
 
@@ -10,8 +10,8 @@ undefined4 FUN_0c412884(void)
   float fVar3;
   float unaff_s18;
   
-  func_0x0c486028();
-  func_0x0c18b3e0(2);
+  FUN_0c486028();
+  city_list_create(2);
   fVar1 = *(float *)(unaff_r4 + 0x724);
   fVar2 = (float)unaff_d8;
   if (fVar1 != fVar2 && fVar1 < fVar2 == (NAN(fVar1) || NAN(fVar2))) {
@@ -19,11 +19,11 @@ undefined4 FUN_0c412884(void)
     if (((fVar1 != fVar3 && fVar1 < fVar3 == (NAN(fVar1) || NAN(fVar3))) &&
         (fVar1 != unaff_s18 && fVar1 < unaff_s18 == (NAN(fVar1) || NAN(unaff_s18)))) &&
        ((int)((uint)(fVar2 + fVar3 + unaff_s18 < *(float *)(unaff_r4 + 0x728)) << 0x1f) < 0)) {
-      func_0x0c18b3e0(2);
+      city_list_create(2);
       return 1;
     }
   }
-  func_0x0c18b3e0(2,0x2c764a78,0x2c764a80,0x49);
+  city_list_create(2,0x2c764a78,0x2c764a80,0x49);
   return 0;
 }
 

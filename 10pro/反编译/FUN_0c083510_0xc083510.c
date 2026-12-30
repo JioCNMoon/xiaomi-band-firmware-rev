@@ -1,4 +1,4 @@
-// FUN_0c083510 @ 0xc083510  (FUN_0c3a2658)
+// FUN_0c083510 @ 0xc083510  (thumb)
 
 void FUN_0c083510(undefined1 *param_1)
 
@@ -10,12 +10,12 @@ void FUN_0c083510(undefined1 *param_1)
   undefined4 uStack_1c;
   int iStack_18;
   
-  func_0x0c0ada18(&uStack_1c,param_1,0xc);
-  func_0x0c0ada24(param_1,0,0xc);
+  FUN_0c0ada18(&uStack_1c,param_1,0xc);
+  FUN_0c0ada24(param_1,0,0xc);
   if (iStack_18 == 0x5aa521e0) {
     *(ushort *)(param_1 + 2) = *(ushort *)(param_1 + 2) | 8;
   }
-  uVar1 = func_0x0c0a95dc(uStack_1c & 0x1f);
+  uVar1 = FUN_0c0a95dc(uStack_1c & 0x1f);
   param_1[1] = uVar1;
   uVar2 = *(ushort *)(param_1 + 2);
   *(ushort *)(param_1 + 6) = uStack_1c._2_2_ >> 5;

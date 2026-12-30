@@ -30,7 +30,7 @@ int app_widget_on_pause(int param_1,uint param_2,int param_3)
           uVar6 = (uint)*(byte *)(uVar9 + 8);
           iVar3 = 0;
           if ((uVar6 != 1) && (param_3 = uVar6 << 0x1c, param_3 != 0)) {
-            on_destroy(param_1,uVar9,0x2c64c1ea);
+            FUN_0c105cf0(param_1,uVar9,0x2c64c1ea);
             goto LAB_0c10ac3e;
           }
         }
@@ -40,15 +40,15 @@ int app_widget_on_pause(int param_1,uint param_2,int param_3)
       }
       else {
 LAB_0c10ac3e:
-        func_0x0c0f8afc(param_1,param_3);
+        FUN_0c0f8afc(param_1,param_3);
         iVar2 = calendar_get_info_data(param_1,uVar9,uVar9 + 0x10);
         iVar3 = param_3;
         if (iVar2 != 0) {
           iVar2 = (uVar9 + 0x20) - uVar6;
-          iVar3 = func_0x0c0f8b98(param_1,&UNK_0c185bef,0,iVar2,0);
+          iVar3 = FUN_0c0f8b98(param_1,&UNK_0c185bef,0,iVar2,0);
           if (iVar3 != 0) {
             if (param_3 == -2) goto LAB_0c10abd8;
-            func_0x0c0f8048(param_1,0x2c64c216);
+            FUN_0c0f8048(param_1,0x2c64c216);
           }
           *(int *)(param_1 + 0xc) = *(int *)(param_1 + 0x20) + iVar2;
           iVar3 = param_3;
@@ -80,7 +80,7 @@ LAB_0c10abd8:
     param_3 = iVar3;
     if ((((int)((uint)bVar1 << 0x19) < 0) && ((int)((uint)*(byte *)(iVar8 + 5) << 0x1a) < 0)) &&
        ((*(byte *)(*(int *)(iVar8 + 0x10) + 5) & 0x18) != 0)) {
-      func_0x0c0f80b4(param_1,iVar8);
+      FUN_0c0f80b4(param_1,iVar8);
     }
   } while( true );
 }

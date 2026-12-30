@@ -1,4 +1,4 @@
-//  @ 0xc1502ec  (thumb)
+// FUN_0c1502ec @ 0xc1502ec  (thumb)
 
 int * FUN_0c1502ec(undefined4 param_1,uint *param_2,int *param_3,int param_4,int param_5)
 
@@ -22,7 +22,7 @@ int * FUN_0c1502ec(undefined4 param_1,uint *param_2,int *param_3,int param_4,int
     iVar12 = -7;
   }
   else {
-    uVar13 = func_0x0c156764();
+    uVar13 = FUN_0c156764();
     iVar12 = (int)((ulonglong)uVar13 >> 0x20);
     param_3 = (int *)uVar13;
     if (iVar12 == 6) goto LAB_0c15030e;
@@ -57,7 +57,7 @@ LAB_0c15030e:
           iVar7 = iVar6 + 2;
           uVar5 = ((uVar5 & 0x3ff) << 10 | uVar4 & 0x3ff) + 0x10000;
         }
-        uVar13 = func_0x0c180dd4(pbVar10,uVar5);
+        uVar13 = app_watchface_take_snapshot(pbVar10,uVar5);
         uVar5 = (uint)((ulonglong)uVar13 >> 0x20);
         pbVar10 = pbVar10 + (int)uVar13;
         iVar6 = iVar7;

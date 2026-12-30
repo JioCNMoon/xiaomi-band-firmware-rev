@@ -1,4 +1,4 @@
-// animPathCubicBezier @ 0xc99fa98  (FUN_0c3a2658)
+// animPathCubicBezier @ 0xc99fa98  (thumb)
 
 void animPathCubicBezier(int param_1,undefined4 param_2)
 

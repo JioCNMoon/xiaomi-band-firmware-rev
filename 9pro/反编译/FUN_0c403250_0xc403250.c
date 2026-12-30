@@ -1,4 +1,4 @@
-//  @ 0xc403250  (thumb)
+// FUN_0c403250 @ 0xc403250  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c403212) */
 
@@ -24,12 +24,12 @@ void FUN_0c403250(void)
     if (in_r3 != 0) {
       iStack00000004 = *unaff_r8;
       uStack00000000 = in_r3;
-      func_0x0c461c20(*(undefined4 *)(unaff_r4 + 0xc),10,*unaff_r5,unaff_r5[1]);
+      FUN_0c461c20(*(undefined4 *)(unaff_r4 + 0xc),10,*unaff_r5,unaff_r5[1]);
     }
     uStack00000000 = (uint)unaff_r7[0x8c];
     if (uStack00000000 != 0) {
       iStack00000004 = unaff_r8[0x23];
-      func_0x0c461c20(*(undefined4 *)(unaff_r4 + 0xc),0xb,*unaff_r5,unaff_r5[1]);
+      FUN_0c461c20(*(undefined4 *)(unaff_r4 + 0xc),0xb,*unaff_r5,unaff_r5[1]);
     }
     uVar2 = *unaff_r5;
     uVar3 = unaff_r5[1];
@@ -37,7 +37,7 @@ void FUN_0c403250(void)
     *(uint *)(unaff_r4 + 0x44) = uVar3;
     iStack00000004 = 0;
     uStack00000000 = (uint)(400 < *(ushort *)(unaff_r11 + (int)unaff_r7 * 2));
-    func_0x0c461c20(*(undefined4 *)(unaff_r4 + 0xc),9,uVar2,uVar3);
+    FUN_0c461c20(*(undefined4 *)(unaff_r4 + 0xc),9,uVar2,uVar3);
     puVar4 = unaff_r5;
     do {
       unaff_r8 = unaff_r8 + 1;
@@ -54,7 +54,7 @@ void FUN_0c403250(void)
     ;
     uStack00000000 = 0x96;
     iStack00000004 = unaff_r9;
-    func_0x0c461c20(*(undefined4 *)(unaff_r4 + 0xc),0);
+    FUN_0c461c20(*(undefined4 *)(unaff_r4 + 0xc),0);
     in_r3 = (uint)*unaff_r7;
   } while( true );
 }

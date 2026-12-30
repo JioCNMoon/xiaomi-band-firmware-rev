@@ -1,4 +1,4 @@
-// destory_sport_end_anim_view @ 0xc89f5dc  (FUN_0c3a2658)
+// destory_sport_end_anim_view @ 0xc89f5dc  (thumb)
 
 void destory_sport_end_anim_view(int param_1,undefined4 param_2)
 
@@ -13,7 +13,7 @@ void destory_sport_end_anim_view(int param_1,undefined4 param_2)
   else {
     iVar1 = func_0x0c4c9518(param_2,0x2cb2d204);
     if (iVar1 != 0) {
-      func_0x0c9089b4(1,0x2cca69f8,0x2cca69d8,param_2);
+      FUN_0c9089b4(1,0x2cca69f8,0x2cca69d8,param_2);
       return;
     }
     uVar2 = 1;

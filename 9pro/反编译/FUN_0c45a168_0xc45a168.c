@@ -1,4 +1,4 @@
-//  @ 0xc45a168  (thumb)
+// FUN_0c45a168 @ 0xc45a168  (thumb)
 
 void FUN_0c45a168(float *param_1,int param_2,undefined4 *param_3,int param_4)
 
@@ -19,15 +19,15 @@ void FUN_0c45a168(float *param_1,int param_2,undefined4 *param_3,int param_4)
   iVar7 = 0;
   pfVar8 = (float *)0x200e1268;
   do {
-    fVar9 = (float)func_0x0c48c24c(((float)(longlong)iVar7 * 6.2831855) /
-                                   (float)(longlong)(param_2 + -1));
+    fVar9 = (float)FUN_0c48c24c(((float)(longlong)iVar7 * 6.2831855) /
+                                (float)(longlong)(param_2 + -1));
     fVar10 = *param_1;
     param_1 = param_1 + 1;
     iVar7 = iVar7 + 1;
     *pfVar8 = (-fVar9 * 0.5 + 0.5) * fVar10;
     pfVar8 = pfVar8 + 1;
   } while (param_2 != iVar7);
-  iVar7 = func_0x0c3f0e44(uRam200dbdc0,0x200e1268);
+  iVar7 = FUN_0c3f0e44(uRam200dbdc0,0x200e1268);
   iVar3 = iVar7 + 0x20;
   pfVar8 = (float *)0x200e1de8;
   do {

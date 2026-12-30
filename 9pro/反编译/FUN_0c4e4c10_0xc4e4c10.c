@@ -1,4 +1,4 @@
-//  @ 0xc4e4c10  (thumb)
+// FUN_0c4e4c10 @ 0xc4e4c10  (thumb)
 
 /* WARNING: Type propagation algorithm not settling */
 
@@ -55,15 +55,14 @@ int FUN_0c4e4c10(undefined4 param_1,uint *param_2)
           auStack_28[7] = 0xf;
         }
         else {
-          func_0x0c068350(param_1,*param_2,0x2c7bdfb8,&uStack_38,&uStack_30,auStack_28 + 1,
-                          &uStack_50);
+          FUN_0c068350(param_1,*param_2,0x2c7bdfb8,&uStack_38,&uStack_30,auStack_28 + 1,&uStack_50);
           uVar4 = func_0x0c434888(param_1);
           *param_2 = uVar4;
-          func_0x0c4e4dc0(0x2c7bdfc8,0x2c7bdd04,0x2c7bdcf3,0x2c7be178,0x155,&uStack_38);
-          func_0x0c4e4dc0(0x2c7bdff4,0x2c7bdd04,0x2c7bdcf3,0x2c7be178,0x156,&uStack_30);
-          func_0x0c4e4dc0(0x2c7be020,0x2c7bdd04,0x2c7bdcf3,0x2c7be178,0x157,auStack_28 + 1);
-          func_0x0c4e4dc0(0x2c7be04c,0x2c7bdd04,0x2c7bdcf3,0x2c7be178,0x158,&uStack_50);
-          func_0x0c4e4dc0(0x2c7be078,0x2c7bdd04,0x2c7bdcf3,0x2c7be178,0x159,param_1);
+          FUN_0c4e4dc0(0x2c7bdfc8,0x2c7bdd04,0x2c7bdcf3,0x2c7be178,0x155,&uStack_38);
+          FUN_0c4e4dc0(0x2c7bdff4,0x2c7bdd04,0x2c7bdcf3,0x2c7be178,0x156,&uStack_30);
+          FUN_0c4e4dc0(0x2c7be020,0x2c7bdd04,0x2c7bdcf3,0x2c7be178,0x157,auStack_28 + 1);
+          FUN_0c4e4dc0(0x2c7be04c,0x2c7bdd04,0x2c7bdcf3,0x2c7be178,0x158,&uStack_50);
+          FUN_0c4e4dc0(0x2c7be078,0x2c7bdd04,0x2c7bdcf3,0x2c7be178,0x159,param_1);
           auStack_28[7] = 0;
         }
       }

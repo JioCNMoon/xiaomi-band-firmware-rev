@@ -1,4 +1,4 @@
-//  @ 0xc4fb448  (thumb)
+// FUN_0c4fb448 @ 0xc4fb448  (thumb)
 
 /* WARNING: Possible PIC construction at 0x0c4fab3c: Changing call to branch */
 /* WARNING: Possible PIC construction at 0x0c4fab68: Changing call to branch */
@@ -13,7 +13,7 @@
 /* WARNING: Removing unreachable block (ram,0x0c4fab62) */
 /* WARNING: Removing unreachable block (ram,0x0c4fab4c) */
 
-void thunk_FUN_0c4fab28(void)
+void FUN_0c4fb448(void)
 
 {
   undefined1 auStack_30 [32];

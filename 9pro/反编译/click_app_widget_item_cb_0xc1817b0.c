@@ -9,10 +9,10 @@ int click_app_widget_item_cb(undefined4 param_1,undefined4 *param_2)
   undefined4 uStack_1c;
   
   puVar2 = param_2;
-  piVar1 = (int *)func_0x0c1875bc(param_1,&uStack_1c);
+  piVar1 = (int *)FUN_0c1875bc(param_1,&uStack_1c);
   iVar3 = *piVar1;
   if (iVar3 == 0) {
-    iVar3 = func_0x0c4916d8(0x1c);
+    iVar3 = FUN_0c4916d8(0x1c);
     if (iVar3 != -0x10) {
       puVar2 = (undefined4 *)*param_2;
     }

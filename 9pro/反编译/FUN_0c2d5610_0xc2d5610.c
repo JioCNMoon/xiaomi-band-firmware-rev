@@ -1,4 +1,4 @@
-//  @ 0xc2d5610  (thumb)
+// FUN_0c2d5610 @ 0xc2d5610  (thumb)
 
 void FUN_0c2d5610(void)
 
@@ -8,13 +8,13 @@ void FUN_0c2d5610(void)
   
   uVar1 = in_r3;
   if (iRam200d031c != 0) {
-    func_0x0c1d8698();
+    FUN_0c1d8698();
     in_r3 = 0;
     iRam200d031c = 0;
   }
-  func_0x0c3b466c(0x3c0001,0,0,in_r3,uVar1);
+  bg_img_opa(0x3c0001,0,0,in_r3,uVar1);
   if (iRam200d0650 != 0) {
-    func_0x0c1bba44(iRam200d0650,0x10);
+    FUN_0c1bba44(iRam200d0650,0x10);
   }
   return;
 }

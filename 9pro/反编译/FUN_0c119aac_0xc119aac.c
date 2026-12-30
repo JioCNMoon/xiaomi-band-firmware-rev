@@ -1,4 +1,4 @@
-//  @ 0xc119aac  (thumb)
+// FUN_0c119aac @ 0xc119aac  (thumb)
 
 undefined4 FUN_0c119aac(int param_1)
 
@@ -47,7 +47,7 @@ undefined4 FUN_0c119aac(int param_1)
     if (bRam200bc6b0 != 0x15) {
       return 1;
     }
-    if ((cRam200bcf04 == '\x01') && (iVar3 = func_0x0c44e018(0xffff,1), iVar3 == 0)) {
+    if ((cRam200bcf04 == '\x01') && (iVar3 = FUN_0c44e018(0xffff,1), iVar3 == 0)) {
       uRam200bcf06 = 6;
       uRam200bcef0 = 10;
       cRam200bcf04 = 2;
@@ -65,7 +65,7 @@ undefined4 FUN_0c119aac(int param_1)
   switch(bRam200bc6b0) {
   case 0:
     uRam200bc710 = 0;
-    func_0x0c45cb5c();
+    FUN_0c45cb5c();
     break;
   case 1:
     if (cRam200bc6e1 == '\0') {
@@ -87,7 +87,7 @@ code_r0x0c119b44:
     goto code_r0x0c119ae6;
   case 2:
     uVar2 = *(undefined4 *)(param_1 + 0x10);
-    iVar3 = subscribe_all_protobuf(uVar2,*(undefined4 *)(param_1 + 0xc),0);
+    iVar3 = FUN_0c11520c(uVar2,*(undefined4 *)(param_1 + 0xc),0);
     if (iVar3 == 0) {
       uRam200bc6f8 = *(undefined4 *)(param_1 + 0xc);
       uRam200bc6f4 = uVar2;

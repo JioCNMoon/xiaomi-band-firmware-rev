@@ -1,4 +1,4 @@
-//  @ 0xc117908  (thumb)
+// FUN_0c117908 @ 0xc117908  (thumb)
 
 void FUN_0c117908(int param_1,int param_2)
 
@@ -92,7 +92,7 @@ void FUN_0c117908(int param_1,int param_2)
     }
     uRam200bc81a = uStack_124;
     func_0x0c4349f0(auStack_119,0x200bc814,5);
-    func_0x0c4760e4(uRam200bc81f,uRam200bc810,0);
+    FUN_0c4760e4(uRam200bc81f,uRam200bc810,0);
     bVar1 = bRam200bc878;
   }
   else if (param_1 == 0xf0) {
@@ -101,7 +101,7 @@ void FUN_0c117908(int param_1,int param_2)
   else {
     bVar1 = (byte)uRam200bc748;
     if ((uRam200bc748 & 2) == 0) {
-      func_0x0c11cf84(0x200bc74c);
+      draw_focusv2_ticket_message_page(0x200bc74c);
       bVar1 = bVar1 & 2;
       if (bRam200bc878 - 1 < 2) {
         (**(code **)(iRam200bc91c + 0xc))();

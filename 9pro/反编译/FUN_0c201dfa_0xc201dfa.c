@@ -1,4 +1,4 @@
-//  @ 0xc201dfa  (thumb)
+// FUN_0c201dfa @ 0xc201dfa  (thumb)
 
 undefined4 FUN_0c201dfa(int param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -9,7 +9,7 @@ undefined4 FUN_0c201dfa(int param_1,undefined4 *param_2,undefined4 param_3,undef
   *param_2 = param_4;
   puVar2 = (undefined1 *)(param_1 + -1);
   while (puVar2 != (undefined1 *)(param_1 + 0xf)) {
-    uVar1 = func_0x0c0653c0();
+    uVar1 = FUN_0c0653c0();
     puVar2 = puVar2 + 1;
     *puVar2 = uVar1;
   }

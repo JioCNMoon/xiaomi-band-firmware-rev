@@ -1,4 +1,4 @@
-//  @ 0xc45cdc4  (thumb)
+// FUN_0c45cdc4 @ 0xc45cdc4  (thumb)
 
 void FUN_0c45cdc4(float param_1,byte *param_2,float *param_3)
 
@@ -25,8 +25,8 @@ void FUN_0c45cdc4(float param_1,byte *param_2,float *param_3)
   fVar15 = *(float *)(param_2 + 0x10);
   uVar9 = (uint)*param_2;
   if ((pfVar6 != (float *)0x0) &&
-     (afStack_34[0] = param_1,
-     iVar1 = func_0x0c3fc27e(0,uVar9,1,pfVar6,afStack_34,0x200e1d6c,param_2), iVar1 == 0)) {
+     (afStack_34[0] = param_1, iVar1 = FUN_0c3fc27e(0,uVar9,1,pfVar6,afStack_34,0x200e1d6c,param_2),
+     iVar1 == 0)) {
     pfVar8 = (float *)0x200e1dbc;
     pfVar2 = (float *)0x200e1dbc;
     pfVar4 = (float *)0x200e1d6c;
@@ -39,7 +39,7 @@ void FUN_0c45cdc4(float param_1,byte *param_2,float *param_3)
       pfVar2 = pfVar2 + 1;
     }
     pfVar7 = (float *)0x200e1d80;
-    iVar1 = func_0x0c3fc27e(0x3ca3d70a,uVar9,1,0x200e1dbc,afStack_34,0x200e1d80,param_2);
+    iVar1 = FUN_0c3fc27e(0x3ca3d70a,uVar9,1,0x200e1dbc,afStack_34,0x200e1d80,param_2);
     if (iVar1 == 0) {
       pfVar5 = (float *)0x200e1d80;
       pfVar4 = (float *)0x200e1dbc;
@@ -50,7 +50,7 @@ void FUN_0c45cdc4(float param_1,byte *param_2,float *param_3)
         pfVar4 = pfVar4 + 1;
       }
       pfVar2 = (float *)0x200e1d94;
-      iVar1 = func_0x0c3fc27e(0x3ca3d70a,uVar9,1,0x200e1dbc,afStack_34,0x200e1d94,param_2);
+      iVar1 = FUN_0c3fc27e(0x3ca3d70a,uVar9,1,0x200e1dbc,afStack_34,0x200e1d94,param_2);
       if (iVar1 == 0) {
         pfVar5 = (float *)0x200e1d94;
         for (pfVar4 = pfVar6; pfVar4 != pfVar10; pfVar4 = pfVar4 + 1) {
@@ -60,7 +60,7 @@ void FUN_0c45cdc4(float param_1,byte *param_2,float *param_3)
           pfVar8 = pfVar8 + 1;
         }
         pfVar8 = (float *)0x200e1da8;
-        iVar1 = func_0x0c3fc27e(0x3d23d70a,uVar9,1,0x200e1dbc,afStack_34,0x200e1da8,param_2);
+        iVar1 = FUN_0c3fc27e(0x3d23d70a,uVar9,1,0x200e1dbc,afStack_34,0x200e1da8,param_2);
         pfVar4 = pfVar6;
         if (iVar1 == 0) {
           for (; pfVar4 != pfVar10; pfVar4 = pfVar4 + 1) {

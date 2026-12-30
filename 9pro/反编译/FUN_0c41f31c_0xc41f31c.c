@@ -1,4 +1,4 @@
-//  @ 0xc41f31c  (thumb)
+// FUN_0c41f31c @ 0xc41f31c  (thumb)
 
 void FUN_0c41f31c(void)
 
@@ -24,13 +24,13 @@ void FUN_0c41f31c(void)
   *(int *)(iVar1 + 0x14) = *(int *)(*(int *)(unaff_r7 + 0x240) + 0x14) + 1;
   iVar1 = iVar1 + *(int *)(unaff_r7 + 0x24c) * 4;
   *(int *)(iVar1 + 0x18) = *(int *)(iVar1 + 0x18) + 1;
-  uVar2 = func_0x0c3f028c(unaff_s20);
+  uVar2 = FUN_0c3f028c(unaff_s20);
   *(undefined4 *)(unaff_r4 + 0x1d8) = uVar2;
   if ((unaff_r9 & 0xfd) == 0) {
     unaff_d9 = (ulonglong)
                (uint)((float)((ulonglong)unaff_d8 >> 0x20) + (float)((ulonglong)uVar3 >> 0x20));
   }
-  uVar2 = func_0x0c3f028c((int)unaff_d9);
+  uVar2 = FUN_0c3f028c((int)unaff_d9);
   *(undefined4 *)(unaff_r4 + 0x1dc) = uVar2;
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc1f1e9e  (thumb)
+// FUN_0c1f1e9e @ 0xc1f1e9e  (thumb)
 
 undefined4
 FUN_0c1f1e9e(int param_1,int param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5)
@@ -9,8 +9,8 @@ FUN_0c1f1e9e(int param_1,int param_2,undefined4 param_3,undefined4 param_4,undef
   
   uVar1 = FUN_0c1f020a();
   uVar2 = FUN_0c1debbc(*(undefined4 *)(param_1 + 0x24));
-  func_0x0c1c305a(uVar2,param_2,0);
-  func_0x0c1c303a(uVar2,param_3,0);
+  FUN_0c1c305a(uVar2,param_2,0);
+  FUN_0c1c303a(uVar2,param_3,0);
   FUN_0c1f1e08(uVar2,param_5,&stack0x00000004);
   if (*(short *)(param_1 + 0x28) < *(short *)(param_2 + 10)) {
     *(short *)(param_1 + 0x28) = *(short *)(param_2 + 10);

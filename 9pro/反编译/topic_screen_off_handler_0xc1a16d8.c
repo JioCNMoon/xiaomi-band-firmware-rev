@@ -18,7 +18,7 @@ void topic_screen_off_handler
   iVar1 = iRam200a1ac0;
   if (0 < iRam200a1ac0) {
     func_0x0c4349c0(&uStack_38,0,0x20);
-    uStack_34 = func_0x0c06b470(0);
+    uStack_34 = num_connects(0);
     uStack_30 = param_5;
     uStack_2c = param_6;
     uStack_28 = param_7;
@@ -34,7 +34,7 @@ void topic_screen_off_handler
       uStack_20 = 0;
     }
     uStack_37 = param_3;
-    func_0x0c187aaa(0x2c673024,iVar1,&uStack_38);
+    FUN_0c187aaa(0x2c673024,iVar1,&uStack_38);
   }
   return;
 }

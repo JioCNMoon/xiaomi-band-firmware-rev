@@ -1,4 +1,4 @@
-//  @ 0xc089f32  (thumb)
+// FUN_0c089f32 @ 0xc089f32  (thumb)
 
 uint * FUN_0c089f32(uint *param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 

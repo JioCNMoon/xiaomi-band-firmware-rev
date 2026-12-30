@@ -1,4 +1,4 @@
-// rest_total_time_label @ 0xc2d4f34  (FUN_0c3a2658)
+// rest_total_time_label @ 0xc2d4f34  (thumb)
 
 undefined4 rest_total_time_label(undefined1 *param_1,int param_2)
 
@@ -12,16 +12,16 @@ undefined4 rest_total_time_label(undefined1 *param_1,int param_2)
   undefined4 uStack_20;
   undefined4 uStack_1c;
   
-  iVar1 = func_0x0c110a98(0x2cb24088,0x401);
+  iVar1 = FUN_0c110a98(0x2cb24088,0x401);
   if (-1 < iVar1) {
-    iVar2 = func_0x0c11129c(iVar1,param_1,param_2);
+    iVar2 = FUN_0c11129c(iVar1,param_1,param_2);
     if (0 < iVar2) {
-      func_0x0c0f9e48(iVar1);
+      FUN_0c0f9e48(iVar1);
       return 0;
     }
-    func_0x0c0f9e48(iVar1);
+    FUN_0c0f9e48(iVar1);
   }
-  uVar3 = func_0x0c1493ec();
+  uVar3 = FUN_0c1493ec();
   if (param_1 != (undefined1 *)0x0) {
     if (param_2 == 0) {
       return 0;
@@ -44,7 +44,7 @@ undefined4 rest_total_time_label(undefined1 *param_1,int param_2)
   if (param_2 < 0x14) {
     return 0;
   }
-  func_0x0c1315c8(&uStack_28,0);
+  FUN_0c1315c8(&uStack_28,0);
   *(undefined4 *)(param_1 + 8) = uStack_24;
   *(undefined4 *)(param_1 + 4) = uStack_28;
   *(undefined4 *)(param_1 + 0xc) = uStack_20;

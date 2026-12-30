@@ -1,4 +1,4 @@
-//  @ 0xc3462b8  (thumb)
+// FUN_0c3462b8 @ 0xc3462b8  (thumb)
 
 undefined4 FUN_0c3462b8(void)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c3462b8(void)
   iVar1 = FUN_0c3413d0(7);
   if (iVar1 != 0) {
     uVar2 = FUN_0c3451e0(auStack_10);
-    func_0x0c06b0e8(7,0x2c701720,0x2c705103,uVar2);
+    FUN_0c06b0e8(7,0x2c701720,0x2c705103,uVar2);
   }
   return 0;
 }

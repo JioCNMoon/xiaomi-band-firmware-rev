@@ -1,4 +1,4 @@
-//  @ 0xc247f48  (thumb)
+// FUN_0c247f48 @ 0xc247f48  (thumb)
 
 void FUN_0c247f48(void)
 
@@ -8,16 +8,16 @@ void FUN_0c247f48(void)
   int iVar3;
   
   if (iRam200cc6b0 == 0) {
-    iVar1 = func_0x0c1debbc();
+    iVar1 = FUN_0c1debbc();
     iRam200cc6b0 = iVar1;
-    uVar2 = func_0x0c2f3b20(0x200ca520);
-    func_0x0c1c305a(iVar1,uVar2,0);
-    func_0x0c1c303a(iRam200cc6b0,0xff999999,0);
-    func_0x0c1c308a(iRam200cc6b0,2,0);
-    func_0x0c1baf58(iRam200cc6b0,0x144,0x27d1);
-    func_0x0c1bafe2(iRam200cc6b0,2,0,0xd5);
+    uVar2 = FUN_0c2f3b20(0x200ca520);
+    FUN_0c1c305a(iVar1,uVar2,0);
+    FUN_0c1c303a(iRam200cc6b0,0xff999999,0);
+    FUN_0c1c308a(iRam200cc6b0,2,0);
+    FUN_0c1baf58(iRam200cc6b0,0x144,0x27d1);
+    FUN_0c1bafe2(iRam200cc6b0,2,0,0xd5);
   }
-  iVar3 = func_0x0c4350d0();
+  iVar3 = FUN_0c4350d0();
   iVar1 = iRam200cc6b0;
   if (iVar3 == 0) {
     uVar2 = 0x2c6ac2b1;
@@ -25,8 +25,8 @@ void FUN_0c247f48(void)
   else {
     uVar2 = 0x2c6ac28f;
   }
-  uVar2 = func_0x0c0645e0(uVar2);
-  func_0x0c1e3e08(iVar1,uVar2);
+  uVar2 = FUN_0c0645e0(uVar2);
+  vibrate_custom_timer_cb(iVar1,uVar2);
   return;
 }
 

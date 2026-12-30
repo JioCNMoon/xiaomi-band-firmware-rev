@@ -1,19 +1,19 @@
-//  @ 0xc2b673c  (thumb)
+// FUN_0c2b673c @ 0xc2b673c  (thumb)
 
 void FUN_0c2b673c(void)
 
 {
   int unaff_s16;
   
-  func_0x0c1c308a();
-  func_0x0c1c308a();
-  func_0x0c1e3e08();
-  func_0x0c1e3e08();
+  FUN_0c1c308a();
+  FUN_0c1c308a();
+  vibrate_custom_timer_cb();
+  vibrate_custom_timer_cb();
   if (unaff_s16 != 0) {
-    func_0x0c1e3e08();
-    func_0x0c1bc8b8();
+    vibrate_custom_timer_cb();
+    watch_sport_swim_outdoor();
   }
-  func_0x0c1f0008();
+  FUN_0c1f0008();
   return;
 }
 

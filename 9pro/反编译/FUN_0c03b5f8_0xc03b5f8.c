@@ -1,4 +1,4 @@
-//  @ 0xc03b5f8  (thumb)
+// FUN_0c03b5f8 @ 0xc03b5f8  (thumb)
 
 void FUN_0c03b5f8(undefined4 *param_1,undefined2 param_2)
 
@@ -15,7 +15,7 @@ void FUN_0c03b5f8(undefined4 *param_1,undefined2 param_2)
   uVar2 = 0x4d;
   do {
     while( true ) {
-      uVar5 = func_0x0c064b8a(0x2c5d8d99,uVar2);
+      uVar5 = FUN_0c064b8a(0x2c5d8d99,uVar2);
 LAB_0c03b612:
       piVar1 = (int *)uVar5;
       if ((char)piVar1[7] == '\a') break;
@@ -43,7 +43,7 @@ LAB_0c03b636:
         *(undefined2 *)((int)param_1 + 0x22) = param_2;
         iVar4 = FUN_0c03b590(param_1);
         if (iVar4 != 0) {
-          func_0x0c06ec7c(param_1,(int)((ulonglong)uVar5 >> 0x20));
+          FUN_0c06ec7c(param_1,(int)((ulonglong)uVar5 >> 0x20));
         }
         return;
       }

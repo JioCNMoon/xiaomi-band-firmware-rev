@@ -1,4 +1,4 @@
-//  @ 0xc223174  (thumb)
+// FUN_0c223174 @ 0xc223174  (thumb)
 
 void FUN_0c223174(void)
 
@@ -11,7 +11,7 @@ void FUN_0c223174(void)
       puVar3 = *(undefined2 **)((int)puVar3 + iRam200a3938 + 4)) {
     iVar1 = (**(code **)(iRam200a1de8 + 4))(*puVar3);
     if ((iVar1 == 0) || (*(code **)(iVar1 + 0x1c) == (code *)0x0)) {
-      func_0x0c06b0e8(3,0x2c69cd32,0x2c69c996,0x2c69e0d9,*puVar3);
+      FUN_0c06b0e8(3,0x2c69cd32,0x2c69c996,0x2c69e0d9,*puVar3);
     }
     else {
       uVar2 = (**(code **)(iVar1 + 0x1c))();

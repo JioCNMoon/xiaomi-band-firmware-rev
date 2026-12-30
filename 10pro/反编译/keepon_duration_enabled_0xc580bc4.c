@@ -1,4 +1,4 @@
-// keepon_duration_enabled @ 0xc580bc4  (FUN_0c3a2658)
+// keepon_duration_enabled @ 0xc580bc4  (thumb)
 
 undefined4 keepon_duration_enabled(void)
 

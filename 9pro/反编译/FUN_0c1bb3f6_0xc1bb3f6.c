@@ -1,4 +1,4 @@
-//  @ 0xc1bb3f6  (thumb)
+// FUN_0c1bb3f6 @ 0xc1bb3f6  (thumb)
 
 void FUN_0c1bb3f6(void)
 
@@ -8,12 +8,12 @@ void FUN_0c1bb3f6(void)
   undefined4 *unaff_r5;
   
   if (in_r3 << 0x1e < 0) {
-    func_0x0c1c2784();
+    FUN_0c1c2784();
   }
   *(undefined4 *)(unaff_r4 + 0x14) = 0;
   *(byte *)(unaff_r4 + 0x28) = *(byte *)(unaff_r4 + 0x28) & 0xfe;
   *(undefined4 *)(unaff_r4 + 0x18) = 0;
-  func_0x0c45d264(*unaff_r5,0x60);
+  FUN_0c45d264(*unaff_r5,0x60);
   FUN_0c1bb38a(*(undefined4 *)(unaff_r4 + 0x10));
   return;
 }

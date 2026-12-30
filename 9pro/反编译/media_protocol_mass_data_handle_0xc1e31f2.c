@@ -35,8 +35,8 @@ void media_protocol_mass_data_handle(int param_1,int param_2,int param_3,uint pa
   if ((param_1 != param_3) || (unaff_r5 != param_4)) {
     *(short *)(unaff_r4 + 0x34) = (short)param_3;
     *(short *)(unaff_r4 + 0x36) = (short)param_4;
-    func_0x0c1bb38a();
-    func_0x0c1c0ad4();
+    FUN_0c1bb38a();
+    FUN_0c1c0ad4();
   }
   return;
 }

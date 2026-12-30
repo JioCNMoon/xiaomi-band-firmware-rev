@@ -1,0 +1,17 @@
+// FUN_0c510c6c @ 0xc510c6c  (thumb)
+
+void FUN_0c510c6c(void)
+
+{
+  FUN_0c9d8ddc();
+  FUN_0c9d8d54();
+  FUN_0c9d8e7c();
+  if (iRam2011781c != 0) {
+    func_0x0c4c8c08();
+    iRam2011781c = 0;
+  }
+  iRam2011781c = func_0x0c4c7ed0(&UNK_0c5d079d,1000,0);
+  return;
+}
+
+

@@ -11,7 +11,7 @@ undefined4 in_ID(int param_1,undefined1 *param_2)
   }
   else {
     *param_2 = 0;
-    iVar1 = func_0x0c1bc44c();
+    iVar1 = FUN_0c1bc44c();
     uVar2 = 0;
     *(float *)(param_2 + 4) = (float)(longlong)iVar1;
   }

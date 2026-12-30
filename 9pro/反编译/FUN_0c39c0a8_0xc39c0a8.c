@@ -1,4 +1,4 @@
-//  @ 0xc39c0a8  (thumb)
+// FUN_0c39c0a8 @ 0xc39c0a8  (thumb)
 
 void FUN_0c39c0a8(int param_1,undefined4 param_2,byte *param_3)
 
@@ -17,8 +17,8 @@ void FUN_0c39c0a8(int param_1,undefined4 param_2,byte *param_3)
   iVar8 = param_1 + 0x268;
   pbVar6 = param_3;
   uStack_1c = param_2;
-  func_0x0c078bfa(param_1 + 0x280);
-  iVar3 = func_0x0c37e178(iVar8,&uStack_1c);
+  FUN_0c078bfa(param_1 + 0x280);
+  iVar3 = miwear_media_session_player_control(iVar8,&uStack_1c);
   if (iVar3 != 0) {
     pbVar4 = (byte *)reminder_on_dnd_mode(iVar8,&uStack_1c);
     bVar1 = *pbVar4;
@@ -58,18 +58,18 @@ void FUN_0c39c0a8(int param_1,undefined4 param_2,byte *param_3)
         }
         goto LAB_0c39c12e;
       }
-      iVar3 = func_0x0c06ee02();
+      iVar3 = FUN_0c06ee02();
       if (iVar3 == 0) goto LAB_0c39c12e;
     }
   }
 LAB_0c39c152:
   uVar5 = reminder_on_dnd_mode(iVar8,&uStack_1c);
-  func_0x0c477d7a(uVar5,param_3);
+  FUN_0c477d7a(uVar5,param_3);
 LAB_0c39c12e:
   if ((*(int *)(*(int *)(param_1 + 0x264) + 0x1c) == 0) && (*(char *)(param_1 + 0x27c) == '\0')) {
     *(undefined1 *)(param_1 + 0x27c) = 1;
   }
-  func_0x0c03cc28(param_1 + 0x280);
+  FUN_0c03cc28(param_1 + 0x280);
   return;
 }
 

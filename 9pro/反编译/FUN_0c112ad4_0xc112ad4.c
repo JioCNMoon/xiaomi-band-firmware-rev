@@ -1,4 +1,4 @@
-//  @ 0xc112ad4  (thumb)
+// FUN_0c112ad4 @ 0xc112ad4  (thumb)
 
 void FUN_0c112ad4(int param_1,uint param_2)
 
@@ -8,7 +8,7 @@ void FUN_0c112ad4(int param_1,uint param_2)
   byte *pbVar3;
   uint uVar4;
   
-  on_pause();
+  FUN_0c10e5b0();
   if (param_1 == 0) {
     uVar1 = 3;
     iVar2 = 0x200bbd5c;

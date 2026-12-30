@@ -1,4 +1,4 @@
-//  @ 0xc1c4ec4  (thumb)
+// FUN_0c1c4ec4 @ 0xc1c4ec4  (thumb)
 
 void FUN_0c1c4ec4(int param_1,undefined4 param_2,undefined4 param_3,uint param_4)
 
@@ -92,7 +92,7 @@ LAB_0c1c4d3e:
         }
         unaff_r9 = unaff_r9 + 1;
       }
-      func_0x0c1d99dc();
+      FUN_0c1d99dc();
       return;
     }
     uVar8 = unaff_r8 + 4;

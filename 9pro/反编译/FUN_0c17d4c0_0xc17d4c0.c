@@ -1,4 +1,4 @@
-//  @ 0xc17d4c0  (thumb)
+// FUN_0c17d4c0 @ 0xc17d4c0  (thumb)
 
 undefined4 FUN_0c17d4c0(int param_1)
 
@@ -18,17 +18,17 @@ undefined4 FUN_0c17d4c0(int param_1)
   uVar7 = *(undefined4 *)(param_1 + 4);
 LAB_0c17d4e2:
   if (*(int *)(param_1 + 0x10) == -0x7f) {
-    func_0x0c068350(auStack_3c,0x14,0x2c65846d,
-                    (*(int *)(param_1 + 0x38) - *(int *)(param_1 + 0x18)) + -2,
-                    *(int *)(param_1 + 0x18) + 1);
-    iVar1 = func_0x0c157794(param_1);
+    FUN_0c068350(auStack_3c,0x14,0x2c65846d,
+                 (*(int *)(param_1 + 0x38) - *(int *)(param_1 + 0x18)) + -2,
+                 *(int *)(param_1 + 0x18) + 1);
+    iVar1 = FUN_0c157794(param_1);
     if (iVar1 != 0) {
       return 0xffffffff;
     }
     iVar1 = *(int *)(param_1 + 0x10);
     if (iVar1 + 0x27 < 0 == SCARRY4(iVar1,0x27)) {
       if (iVar1 == 0x3b) {
-        iVar1 = func_0x0c157794(param_1);
+        iVar1 = FUN_0c157794(param_1);
         if (iVar1 != 0) {
           return 0xffffffff;
         }
@@ -68,7 +68,7 @@ LAB_0c17d548:
   *(undefined4 *)(param_1 + 8) = uVar6;
   *(undefined4 *)(param_1 + 0x38) = uVar5;
   *(undefined4 *)(param_1 + 0x30) = uVar3;
-  uVar3 = func_0x0c157794(param_1);
+  uVar3 = FUN_0c157794(param_1);
   return uVar3;
 LAB_0c17d5ae:
   iVar1 = func_0x0c434c78(auStack_3c,0x2c665800);

@@ -16,7 +16,7 @@ void create_switch_item(int param_1)
     *(undefined4 *)(iVar1 + 0x1b8) = 0;
     *(undefined4 *)(param_1 + 0xc90) = 0;
     *(byte *)(param_1 + 0x12d) = *(byte *)(param_1 + 0x12d) & 0xf7;
-    on_create(param_1,0x2c657568);
+    FUN_0c12d600(param_1,0x2c657568);
   }
   return;
 }

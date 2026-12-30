@@ -1,4 +1,4 @@
-//  @ 0xc35ac74  (thumb)
+// FUN_0c35ac74 @ 0xc35ac74  (thumb)
 
 void FUN_0c35ac74(longlong *param_1,uint *param_2,uint *param_3)
 

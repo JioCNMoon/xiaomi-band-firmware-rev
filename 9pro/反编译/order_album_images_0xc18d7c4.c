@@ -55,19 +55,19 @@ code_r0x0c18d7c4:
         } while ((int *)*unaff_r6 != (int *)0x0);
       }
       if ((unaff_r4 == (int *)0x0) || (unaff_r10 == unaff_r6)) {
-        func_0x0c475008(unaff_r4);
+        FUN_0c475008(unaff_r4);
         if (piVar4 != (int *)0x0) {
           do {
             piVar3 = piVar4;
             piVar4 = (int *)piVar3[2];
           } while (piVar4 != (int *)0x0);
-          func_0x0c475008(piVar3);
+          FUN_0c475008(piVar3);
         }
         do {
           if (unaff_r6 == unaff_r10) {
             return;
           }
-          iVar1 = func_0x0c4916d8(0x14);
+          iVar1 = FUN_0c4916d8(0x14);
           piVar4 = *(int **)(unaff_r8 + 4);
           uVar2 = unaff_r6[4];
           *(uint *)(iVar1 + 0x10) = uVar2;

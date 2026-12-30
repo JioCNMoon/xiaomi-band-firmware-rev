@@ -1,4 +1,4 @@
-//  @ 0xc37b7ba  (thumb)
+// FUN_0c37b7ba @ 0xc37b7ba  (thumb)
 
 byte * FUN_0c37b7ba(byte *param_1,undefined4 param_2,uint param_3,undefined4 param_4)
 
@@ -35,7 +35,7 @@ LAB_0c37b726:
       if (param_1[1] != 0x7b) goto LAB_0c37b75a;
       unaff_r7[1] = unaff_r7[1] + 1;
       unaff_r7[2] = 0;
-      pbVar5 = (byte *)func_0x0c427138(param_1 + 2);
+      pbVar5 = (byte *)data_manager_register_src(param_1 + 2);
       param_4 = unaff_r7[1];
       if (pbVar5 != param_1 + 2) goto LAB_0c37b840;
       goto LAB_0c37b83c;
@@ -69,7 +69,7 @@ LAB_0c37b75e:
         else if (bVar1 < 0x5d) {
           if (0x5a < bVar1) {
 LAB_0c37b8ee:
-            func_0x0c37d7bc();
+            FUN_0c37d7bc();
             param_1 = unaff_r6 + 2;
             goto LAB_0c37b726;
           }
@@ -89,8 +89,7 @@ LAB_0c37b8ee:
       }
       *unaff_r7 = pbVar4;
       if (param_1 == pbVar4) {
-        if (((pbVar5 != unaff_r5) && (*param_1 == 0x5c)) && (iVar2 = func_0x0c37e8e8(), iVar2 != 0))
-        {
+        if (((pbVar5 != unaff_r5) && (*param_1 == 0x5c)) && (iVar2 = FUN_0c37e8e8(), iVar2 != 0)) {
           param_1 = param_1 + 2;
         }
         goto LAB_0c37b7ca;
@@ -105,13 +104,13 @@ LAB_0c37b83c:
       do {
         while( true ) {
           do {
-            pbVar5 = (byte *)func_0x0c064b80();
+            pbVar5 = (byte *)FUN_0c064b80();
 LAB_0c37b840:
           } while (pbVar5 == unaff_r5);
           if (*pbVar5 != 0x2c) break;
           unaff_r7[3] = 0xffffffff;
           unaff_r7[1] = param_4;
-          pbVar5 = (byte *)func_0x0c427138(pbVar5 + 1);
+          pbVar5 = (byte *)data_manager_register_src(pbVar5 + 1);
           if (((unaff_r5 != pbVar5) && (unaff_r5 != pbVar5 + 1)) &&
              ((param_4 = unaff_r7[1], *pbVar5 == 0x5c && (pbVar5[1] == 0x7d)))) {
             pbVar5 = pbVar5 + 2;
@@ -122,7 +121,7 @@ LAB_0c37b840:
       pbVar5 = pbVar5 + 2;
       goto LAB_0c37b754;
     }
-    func_0x0c37d7bc();
+    FUN_0c37d7bc();
   } while( true );
 }
 

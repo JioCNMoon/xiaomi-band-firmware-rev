@@ -1,4 +1,4 @@
-//  @ 0xc3070a4  (thumb)
+// FUN_0c3070a4 @ 0xc3070a4  (thumb)
 
 void FUN_0c3070a4(int param_1)
 
@@ -10,7 +10,7 @@ void FUN_0c3070a4(int param_1)
   *(undefined4 *)(param_1 + 0x160) = 0;
   *(undefined4 *)(param_1 + 0x164) = 0;
   if (*(int *)(param_1 + 0x15c) == 0) {
-    puVar1 = (undefined4 *)func_0x0c071170(0x24);
+    puVar1 = (undefined4 *)FUN_0c071170(0x24);
     if (puVar1 == (undefined4 *)0x0) goto LAB_0c3070c0;
     *(undefined4 **)(param_1 + 0x15c) = puVar1;
     puVar1[1] = 0;

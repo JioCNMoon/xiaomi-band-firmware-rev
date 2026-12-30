@@ -1,4 +1,4 @@
-//  @ 0xc2fbea4  (thumb)
+// FUN_0c2fbea4 @ 0xc2fbea4  (thumb)
 
 uint FUN_0c2fbea4(int param_1,int *param_2,uint param_3,int *param_4)
 
@@ -26,7 +26,7 @@ uint FUN_0c2fbea4(int param_1,int *param_2,uint param_3,int *param_4)
   uVar2 = 0x29e;
   while( true ) {
     while( true ) {
-      func_0x0c064b8a(0x2c6ede94,uVar2,0);
+      FUN_0c064b8a(0x2c6ede94,uVar2,0);
       piVar3 = extraout_r1;
 LAB_0c2fbed0:
       iVar7 = *piVar3;
@@ -41,7 +41,7 @@ LAB_0c2fbed0:
     if (((int)param_4 < 0) || ((param_3 & 0x40) != 0)) {
       return 0xfffffff5;
     }
-    func_0x0c46a920();
+    FUN_0c46a920();
     param_3 = 0;
     do {
       iVar1 = _addTimeoutHandler(iVar5);
@@ -55,9 +55,9 @@ LAB_0c2fbed0:
       iStack_2c = iVar1;
       iVar1 = FUN_0c2f8c70(&UNK_0c37a98d,iVar5,&uStack_34);
       if (-1 < iVar1) {
-        func_0x0c03caf8(&uStack_34);
+        FUN_0c03caf8(&uStack_34);
       }
-      func_0x0c03bfe0(&uStack_34);
+      FUN_0c03bfe0(&uStack_34);
       FUN_0c2f8d30(iVar5);
     } while (-1 < iVar1);
     FUN_0c2f76e4();
@@ -69,7 +69,7 @@ LAB_0c2fbf18:
     uVar4 = uVar6;
   }
   func_0x0c4349f0(unaff_r10,(uint *)(iVar1 + 4),uVar4);
-  func_0x0c0707a4(iVar1);
+  FUN_0c0707a4(iVar1);
   if (iVar7 == 0) {
     return uVar4;
   }

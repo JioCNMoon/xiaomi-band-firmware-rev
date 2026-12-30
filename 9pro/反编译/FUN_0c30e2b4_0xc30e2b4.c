@@ -1,4 +1,4 @@
-//  @ 0xc30e2b4  (thumb)
+// FUN_0c30e2b4 @ 0xc30e2b4  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
@@ -34,9 +34,9 @@ LAB_0c30e2c8:
   case 1:
   case 4:
     uStack_14 = uVar4;
-    iVar3 = func_0x0c37e1d6(uVar2,0x200d5e14,&uStack_14,uVar5);
+    iVar3 = FUN_0c37e1d6(uVar2,0x200d5e14,&uStack_14,uVar5);
     if (iVar3 != 0) {
-      func_0x0c3853d0(uVar2,uStack_14,uVar5);
+      FUN_0c3853d0(uVar2,uStack_14,uVar5);
     }
     return;
   case 3:
@@ -44,9 +44,9 @@ LAB_0c30e2c8:
     uVar1 = uVar9;
   case 2:
     uStack_14 = (uint)((ulonglong)uVar1 >> 0x20);
-    iVar3 = func_0x0c37e1d6(uVar2,uVar4);
+    iVar3 = FUN_0c37e1d6(uVar2,uVar4);
     if (iVar3 != 0) {
-      func_0x0c3855d0((int)uVar1,uStack_14,uVar6);
+      FUN_0c3855d0((int)uVar1,uStack_14,uVar6);
     }
     return;
   case 5:
@@ -61,9 +61,9 @@ LAB_0c30e2c8:
     uStack_1c = uVar8;
   case 0:
     puVar7[-1] = uVar4;
-    iVar3 = func_0x0c37e3fc(uVar2,0x200d5ec8,puVar7 + -1,uVar5);
+    iVar3 = FUN_0c37e3fc(uVar2,0x200d5ec8,puVar7 + -1,uVar5);
     if (iVar3 != 0) {
-      func_0x0c38607c(uVar2,puVar7[-1],uVar5);
+      FUN_0c38607c(uVar2,puVar7[-1],uVar5);
     }
     return;
   default:

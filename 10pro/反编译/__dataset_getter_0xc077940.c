@@ -1,4 +1,4 @@
-// __dataset_getter @ 0xc077940  (FUN_0c3a2658)
+// __dataset_getter @ 0xc077940  (thumb)
 
 void __dataset_getter(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 

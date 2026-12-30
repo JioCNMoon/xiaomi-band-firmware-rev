@@ -75,7 +75,7 @@ undefined4 btstack_sdk_init(int *param_1)
                       puVar12 = puVar12 + 4;
                     } while (iVar5 != 7);
                     if (uVar3 == 0x1000) {
-                      func_0x0c478626(0x200b555c,0,8);
+                      FUN_0c478626(0x200b555c,0,8);
                       if (pcRam200b48ac != (code *)0x0) {
                         (*pcRam200b48ac)();
                       }

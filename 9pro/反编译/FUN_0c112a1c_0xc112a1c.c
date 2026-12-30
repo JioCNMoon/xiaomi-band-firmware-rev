@@ -1,4 +1,4 @@
-//  @ 0xc112a1c  (thumb)
+// FUN_0c112a1c @ 0xc112a1c  (thumb)
 
 void FUN_0c112a1c(int param_1)
 
@@ -7,7 +7,7 @@ void FUN_0c112a1c(int param_1)
   int *piVar2;
   byte bVar3;
   
-  on_pause();
+  FUN_0c10e5b0();
   bVar3 = 0;
   piVar1 = (int *)0x200bcd28;
   do {
@@ -18,7 +18,7 @@ void FUN_0c112a1c(int param_1)
   } while (param_1 != *piVar2);
   uRam200a1994 = (undefined2)piVar2[1];
   FUN_0c111f94(param_1);
-  func_0x0c44e55c(0x20,0x200a1994);
+  FUN_0c44e55c(0x20,0x200a1994);
   FUN_0c1121a4(param_1);
   app_mijia_show_loaderr_page(0x200bcd28,param_1,0x200bcd25);
 LAB_0c112a66:

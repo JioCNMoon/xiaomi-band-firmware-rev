@@ -1,6 +1,6 @@
-//  @ 0xc435cdc  (thumb)
+// FUN_0c435cdc @ 0xc435cdc  (thumb)
 
-void thunk_FUN_0c435e26(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
+void FUN_0c435cdc(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
 {
   char cVar1;
@@ -34,16 +34,16 @@ void thunk_FUN_0c435e26(undefined4 param_1,undefined4 param_2,undefined4 param_3
     iStack00000000 = unaff_r8;
     iStack00000014 = param_4;
     uStack00000018 = param_3;
-    func_0x0c06b0e8(6,0x2c76e447,0x2c6d1b07,0x2c76fea6);
+    FUN_0c06b0e8(6,0x2c76e447,0x2c6d1b07,0x2c76fea6);
     iVar8 = unaff_r4;
     while( true ) {
       unaff_r8 = unaff_r8 + 1;
       unaff_r4 = iVar8 + 0x1c;
       if (unaff_r8 == 3) {
-        func_0x0c29b8a0();
-        func_0x0c29f3b0();
-        func_0x0c4360dc();
-        func_0x0c06b0e8(6,0x2c76e4ec,0x2c6d1b07,0x2c770013);
+        FUN_0c29b8a0();
+        FUN_0c29f3b0();
+        FUN_0c4360dc();
+        FUN_0c06b0e8(6,0x2c76e4ec,0x2c6d1b07,0x2c770013);
         return;
       }
       uVar4 = 3;
@@ -72,14 +72,14 @@ void thunk_FUN_0c435e26(undefined4 param_1,undefined4 param_2,undefined4 param_3
     *(int *)(unaff_r7 + 0x2c) = iVar3;
     *(uint *)(unaff_r7 + 0x30) = uVar9;
     *(int *)(unaff_r7 + 0x34) = iVar6;
-    uVar2 = func_0x0c486984(uVar5 - uVar10,iVar3 - (uint)(uVar5 < uVar10),0x15180,0);
+    uVar2 = FUN_0c486984(uVar5 - uVar10,iVar3 - (uint)(uVar5 < uVar10),0x15180,0);
     *(undefined4 *)(iVar8 + 0x140) = uVar2;
-    uVar2 = func_0x0c486984(uVar9 - uVar10,iVar6 - (uint)(uVar9 < uVar10),0x15180,0);
+    uVar2 = FUN_0c486984(uVar9 - uVar10,iVar6 - (uint)(uVar9 < uVar10),0x15180,0);
     *(undefined4 *)(iVar8 + 0x13c) = uVar2;
-    func_0x0c06e72c(unaff_r7 + 0x28,unaff_r7 + 0x68);
+    FUN_0c06e72c(unaff_r7 + 0x28,unaff_r7 + 0x68);
     *(int *)(iVar8 + 300) = *(int *)(unaff_r7 + 0x78) + 1;
     *(undefined4 *)(iVar8 + 0x130) = *(undefined4 *)(unaff_r7 + 0x74);
-    func_0x0c06e72c(unaff_r7 + 0x30,unaff_r7 + 0x68);
+    FUN_0c06e72c(unaff_r7 + 0x30,unaff_r7 + 0x68);
     param_3 = *(undefined4 *)(unaff_r7 + 0x74);
     param_4 = *(int *)(unaff_r7 + 0x78) + 1;
     *(int *)(iVar8 + 0x134) = param_4;

@@ -4,19 +4,19 @@ void onInit(void)
 
 {
   if (iRam200d0d70 != 0) {
-    func_0x0c1d8698();
+    FUN_0c1d8698();
     iRam200d0d70 = 0;
   }
   if (iRam200d0b48 != 0) {
-    func_0x0c1c2784();
+    FUN_0c1c2784();
     iRam200d0b48 = 0;
   }
   if (iRam200d08f8 != 0) {
-    func_0x0c1d8698();
+    FUN_0c1d8698();
     iRam200d08f8 = 0;
   }
   if (iRam200d0ddc != 0) {
-    func_0x0c3b5ca0();
+    dateMonthLow();
     iRam200d0ddc = 0;
   }
   uRam200d0880 = 0;

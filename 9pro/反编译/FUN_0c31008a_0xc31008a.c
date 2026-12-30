@@ -1,4 +1,4 @@
-//  @ 0xc31008a  (thumb)
+// FUN_0c31008a @ 0xc31008a  (thumb)
 
 void FUN_0c31008a(void)
 
@@ -10,7 +10,7 @@ void FUN_0c31008a(void)
   
   do {
     FUN_0c30ff2a();
-    func_0x0c070790(unaff_r4);
+    FUN_0c070790(unaff_r4);
     while (iVar1 = FUN_0c30e8ce(unaff_r6), iVar1 == 0) {
       unaff_r6 = unaff_r6 + 8;
       if (unaff_r6 == unaff_r8) {

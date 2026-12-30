@@ -1,4 +1,4 @@
-//  @ 0xc29cd7c  (thumb)
+// FUN_0c29cd7c @ 0xc29cd7c  (thumb)
 
 void FUN_0c29cd7c(int param_1)
 
@@ -16,14 +16,14 @@ void FUN_0c29cd7c(int param_1)
   undefined8 uStack_20;
   
   if (param_1 == 0) {
-    func_0x0c06b0e8(4,0x2c6cc50e,0x2c6cd062,0x2c6cf79b);
+    FUN_0c06b0e8(4,0x2c6cc50e,0x2c6cd062,0x2c6cf79b);
     return;
   }
   iVar5 = (uint)*(byte *)(param_1 + 0xd9) + (uint)*(byte *)(param_1 + 0xd8) * 0x3c;
   iVar7 = (uint)*(byte *)(param_1 + 0xd7) + (uint)*(byte *)(param_1 + 0xd6) * 0x3c;
   uVar9 = iVar5 - iVar7 & 0xffff;
-  uStack_20 = func_0x0c06b470(0);
-  iVar1 = func_0x0c0712b4(&uStack_20);
+  uStack_20 = num_connects(0);
+  iVar1 = FUN_0c0712b4(&uStack_20);
   uVar8 = (iVar7 + 0x5a0) - iVar5 & 0xffff;
   uVar4 = uVar8 / 3;
   uVar6 = *(int *)(iVar1 + 4) + *(int *)(iVar1 + 8) * 0x3c & 0xffff;

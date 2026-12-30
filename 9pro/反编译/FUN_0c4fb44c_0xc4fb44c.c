@@ -1,36 +1,19 @@
-//  @ 0xc4fb44c  (thumb)
+// FUN_0c4fb44c @ 0xc4fb44c  (thumb)
 
-/* WARNING: Control flow encountered bad instruction data */
+/* WARNING: Removing unreachable block (ram,0x0c201788) */
 
-void FUN_0c4fb44c(void)
+undefined4 FUN_0c4fb44c(void)
 
 {
-  int unaff_r7;
-  int unaff_r8;
-  uint in_r12;
-  undefined4 in_pc;
-  char in_NG;
-  undefined1 in_CY;
-  char in_OV;
-  undefined8 uVar1;
-  undefined8 in_d19;
-  undefined8 in_d25;
+  undefined4 uStack_120;
+  undefined1 auStack_11c [252];
   
-  func_0x0c4fabb8();
-  if (in_NG == in_OV) {
-    software_interrupt(0x2b0c4);
-  }
-  if ((bool)in_CY && in_r12 + !(bool)in_CY != 0x3f) {
-    uVar1 = VectorAdd(in_d19,in_d25,8,0);
-    SatQ(uVar1,8,0);
-                    /* WARNING: Bad instruction - Truncating control flow here */
-    halt_baddata();
-  }
-  *(undefined4 *)(unaff_r8 + -0x107) = in_pc;
-                    /* WARNING: Could not recover jumptable at 0x0c20174e. Too many branches */
-                    /* WARNING: Treating indirect jump as call */
-  (*(code *)(in_r12 & unaff_r7 << 2))();
-  return;
+  FUN_0c4fabb8();
+  uStack_120 = 0;
+  func_0x0c4349c0(auStack_11c,0,0xfc);
+  FUN_0c068350(&uStack_120,0x100,0x2c7c2d3b);
+  FUN_0c06b0e8(6,0x2c692833,0x2c63be27,0x2c6944c1,&uStack_120);
+  return 1;
 }
 
 

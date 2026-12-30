@@ -11,7 +11,7 @@ void rsa_sign_file(int param_1)
   else {
     uVar1 = 0x2c6a8c1f;
   }
-  func_0x0c417d3a(uVar1,*(undefined4 *)(*(int *)(param_1 + 0xc) * 4 + 0x2c6adca8));
+  FUN_0c417d3a(uVar1,*(undefined4 *)(*(int *)(param_1 + 0xc) * 4 + 0x2c6adca8));
   return;
 }
 

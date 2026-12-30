@@ -1,4 +1,4 @@
-//  @ 0xc0449ac  (thumb)
+// FUN_0c0449ac @ 0xc0449ac  (thumb)
 
 int FUN_0c0449ac(int *param_1,undefined4 *param_2)
 
@@ -27,7 +27,7 @@ int FUN_0c0449ac(int *param_1,undefined4 *param_2)
       uVar1 = 0x3b5;
     }
 LAB_0c0449c6:
-    func_0x0c064b8a(0x2c5da11d,uVar1);
+    FUN_0c064b8a(0x2c5da11d,uVar1);
   }
   else if (*(int *)(iVar3 + 0x18) == 0) {
     uVar1 = 0x3a3;

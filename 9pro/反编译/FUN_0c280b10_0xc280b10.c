@@ -1,4 +1,4 @@
-//  @ 0xc280b10  (thumb)
+// FUN_0c280b10 @ 0xc280b10  (thumb)
 
 void FUN_0c280b10(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -11,7 +11,7 @@ void FUN_0c280b10(undefined4 param_1,undefined4 param_2,undefined4 param_3,int p
   }
   FUN_0c2807c4(param_1);
   FUN_0c27cfd8(param_1);
-  func_0x0c0645e0(0x2c6bf4d6);
+  FUN_0c0645e0(0x2c6bf4d6);
   FUN_0c280984(param_1);
   return;
 }

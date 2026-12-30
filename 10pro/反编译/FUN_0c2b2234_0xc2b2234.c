@@ -1,4 +1,4 @@
-// FUN_0c2b2234 @ 0xc2b2234  (FUN_0c3a2658)
+// FUN_0c2b2234 @ 0xc2b2234  (thumb)
 
 void FUN_0c2b2234(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -22,7 +22,7 @@ void FUN_0c2b2234(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   puVar1[10] = *(int *)(param_1 + 0x78) * *(int *)(param_1 + 0x70);
   if (*(int *)(param_1 + 0x138) == 2) {
     puVar1[1] = &UNK_0c372191;
-    iVar2 = func_0x0c2bac10();
+    iVar2 = FUN_0c2bac10();
     puVar4 = &UNK_0c370f35;
     if (iVar2 != 0) {
       puVar4 = &UNK_0c37ac31;
@@ -40,7 +40,7 @@ void FUN_0c2b2234(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   }
   else {
     puVar1[1] = &UNK_0c3707fd;
-    iVar2 = func_0x0c2bac20();
+    iVar2 = FUN_0c2bac20();
     puVar4 = &UNK_0c370825;
     if (iVar2 != 0) {
       puVar4 = &UNK_0c37ac3d;

@@ -16,8 +16,8 @@ void show_cqr(void)
   
   *unaff_r4 = unaff_r5;
   unaff_r4[1] = unaff_r6;
-  iVar1 = func_0x0c486638();
-  lVar4 = func_0x0c486004();
+  iVar1 = FUN_0c486638();
+  lVar4 = FUN_0c486004();
   uVar2 = (undefined4)((ulonglong)lVar4 >> 0x20);
   iVar3 = 0;
   if (lVar4 != CONCAT44(unaff_r9,unaff_r8)) {

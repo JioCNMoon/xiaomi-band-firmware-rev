@@ -1,4 +1,4 @@
-//  @ 0xc4cc20c  (thumb)
+// FUN_0c4cc20c @ 0xc4cc20c  (thumb)
 
 undefined4 FUN_0c4cc20c(uint param_1)
 
@@ -21,7 +21,7 @@ undefined4 FUN_0c4cc20c(uint param_1)
         piVar2 = (int *)piVar6[10];
         if (piVar2 != (int *)0x0) {
           if (*piVar6 != 0) {
-            func_0x0c0ec354(*piVar6);
+            FUN_0c0ec354(*piVar6);
             piVar2 = (int *)piVar6[10];
           }
           piVar4 = (int *)piVar2[1];
@@ -37,26 +37,26 @@ undefined4 FUN_0c4cc20c(uint param_1)
               *(int *)(iVar3 + 4) = piVar4[1];
               *piVar4 = 0;
               piVar4[1] = 0;
-              func_0x0c0e0aa0(piVar4);
+              FUN_0c0e0aa0(piVar4);
               piVar4 = (int *)((int *)piVar6[10])[1];
             } while (piVar4 != (int *)piVar6[10]);
           }
-          func_0x0c0e0aa0();
+          FUN_0c0e0aa0();
           if (*piVar6 != 0) {
-            func_0x0c0ec37c();
+            activity_widget_create();
           }
         }
         if (piVar6[0xe] != 0) {
-          func_0x0c0e9410();
-          func_0x0c0e9368(piVar6[0xe]);
+          FUN_0c0e9410();
+          FUN_0c0e9368(piVar6[0xe]);
         }
         if (piVar6[0xf] != 0) {
-          func_0x0c0e9410();
-          func_0x0c0e9368(piVar6[0xf]);
+          FUN_0c0e9410();
+          FUN_0c0e9368(piVar6[0xf]);
         }
         if (piVar6[0xd] != 0) {
-          func_0x0c0e9410();
-          func_0x0c0e9368(piVar6[0xd]);
+          FUN_0c0e9410();
+          FUN_0c0e9368(piVar6[0xd]);
         }
         piVar2 = (int *)((int *)piVar6[9])[1];
         piVar4 = piVar2;
@@ -67,7 +67,7 @@ undefined4 FUN_0c4cc20c(uint param_1)
               (*(code *)piVar4[8])(*(undefined2 *)((int)piVar6 + 6),0xffffffff,piVar4[9]);
             }
             if (*piVar6 != 0) {
-              func_0x0c0ec354();
+              FUN_0c0ec354();
             }
             iVar3 = *piVar4;
             *(int *)piVar4[1] = iVar3;
@@ -75,21 +75,21 @@ undefined4 FUN_0c4cc20c(uint param_1)
             *piVar4 = 0;
             piVar4[1] = 0;
             if (*piVar6 != 0) {
-              func_0x0c0ec37c();
+              activity_widget_create();
             }
             if (piVar4[4] != 0) {
-              func_0x0c0e0aa0();
+              FUN_0c0e0aa0();
               piVar4[4] = 0;
             }
             if (piVar4[0xc] == 0) {
-              func_0x0c0e0aa0(piVar4);
+              FUN_0c0e0aa0(piVar4);
               piVar2 = (int *)piVar6[9];
               piVar5 = (int *)piVar7[1];
             }
             else {
-              func_0x0c0e9410();
-              func_0x0c0e9368(piVar4[0xc]);
-              func_0x0c0e0aa0(piVar4);
+              FUN_0c0e9410();
+              FUN_0c0e9368(piVar4[0xc]);
+              FUN_0c0e0aa0(piVar4);
               piVar2 = (int *)piVar6[9];
               piVar5 = (int *)piVar7[1];
             }
@@ -98,11 +98,11 @@ undefined4 FUN_0c4cc20c(uint param_1)
             piVar7 = piVar5;
           } while (bVar1);
         }
-        func_0x0c0e0aa0(piVar2);
+        FUN_0c0e0aa0(piVar2);
         if (*piVar6 != 0) {
-          func_0x0c0ec730();
+          FUN_0c0ec730();
         }
-        func_0x0c0e0aa0(piVar6);
+        FUN_0c0e0aa0(piVar6);
         piVar2 = (int *)piRam200aef44[1];
         piVar6 = piRam200aef44;
         while (piVar4 = piVar2, piVar6 != (int *)0x200aef40) {
@@ -112,7 +112,7 @@ undefined4 FUN_0c4cc20c(uint param_1)
             *(int *)(iVar3 + 4) = piVar6[1];
             *piVar6 = 0;
             piVar6[1] = 0;
-            func_0x0c0e0aa0();
+            FUN_0c0e0aa0();
             piVar2 = (int *)piVar4[1];
             piVar6 = piVar4;
           }

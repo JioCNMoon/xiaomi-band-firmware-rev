@@ -1,13 +1,13 @@
-//  @ 0xc2e8306  (thumb)
+// FUN_0c2e8306 @ 0xc2e8306  (thumb)
 
 void FUN_0c2e8306(void)
 
 {
   char *unaff_r4;
   
-  func_0x0c06b0e8();
+  FUN_0c06b0e8();
   if (*unaff_r4 != '\0') {
-    func_0x0c232794();
+    FUN_0c232794();
   }
   return;
 }

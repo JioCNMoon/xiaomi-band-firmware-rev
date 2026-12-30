@@ -1,4 +1,4 @@
-// LE_Remote_Connection_Parameter_Request_Reply @ 0xc39d13c  (FUN_0c3a2658)
+// LE_Remote_Connection_Parameter_Request_Reply @ 0xc39d13c  (thumb)
 
 undefined4 * LE_Remote_Connection_Parameter_Request_Reply(undefined4 *param_1)
 

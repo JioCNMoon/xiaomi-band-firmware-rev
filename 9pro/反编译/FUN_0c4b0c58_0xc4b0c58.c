@@ -1,4 +1,4 @@
-//  @ 0xc4b0c58  (thumb)
+// FUN_0c4b0c58 @ 0xc4b0c58  (thumb)
 
 undefined4 FUN_0c4b0c58(uint param_1,int param_2,int param_3,int param_4,uint *param_5)
 
@@ -16,7 +16,7 @@ undefined4 FUN_0c4b0c58(uint param_1,int param_2,int param_3,int param_4,uint *p
   undefined1 uStack_3c;
   undefined1 uStack_3a;
   int iStack_38;
-  undefined4 uStack_30;
+  undefined *puStack_30;
   
   uVar2 = param_1;
   if (param_1 < 4) goto LAB_0c4b0c82;
@@ -25,7 +25,7 @@ undefined4 FUN_0c4b0c58(uint param_1,int param_2,int param_3,int param_4,uint *p
   uVar6 = 0x2c7ad00e;
   while( true ) {
     while( true ) {
-      uVar2 = func_0x0c064b8a(0x2c7ad2b2,uVar5,uVar6);
+      uVar2 = FUN_0c064b8a(0x2c7ad2b2,uVar5,uVar6);
 LAB_0c4b0c82:
       if (*(char *)(uVar2 * 0xc + 0x2c7ad3c4) != 'N') break;
       func_0x0c434630(0x11,0x2c7ad023,param_1);
@@ -82,7 +82,7 @@ LAB_0c4b0d08:
   *(int *)(param_1 * 4 + 0x200eaf44) = param_3;
   func_0x0c4349c0(auStack_44,0,0x1c);
   auStack_44[0] = *(undefined1 *)(param_1 + 0x200eaf40);
-  uStack_30 = 0xc530389;
+  puStack_30 = &UNK_0c530389;
   uStack_3e = 0x204;
   uStack_3c = 1;
   uStack_3a = uVar1;

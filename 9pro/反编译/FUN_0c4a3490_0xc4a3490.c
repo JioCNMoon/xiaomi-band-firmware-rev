@@ -1,4 +1,4 @@
-//  @ 0xc4a3490  (thumb)
+// FUN_0c4a3490 @ 0xc4a3490  (thumb)
 
 undefined4 FUN_0c4a3490(int param_1,char *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -9,7 +9,7 @@ undefined4 FUN_0c4a3490(int param_1,char *param_2,undefined4 param_3,undefined4 
   uVar1 = param_4;
   if (((param_1 == 0) || (uVar1 = 0x200ae3c0, param_1 != 0x200ae3c0)) || (param_2 == (char *)0x0)) {
     func_0x0c434630(0x11,0x2c64bb12,0x2c7a467a,uVar1,param_4);
-    func_0x0c064b8a(0x2c7a4599,0x10d1,0x2c7a4314);
+    FUN_0c064b8a(0x2c7a4599,0x10d1,0x2c7a4314);
     param_2 = extraout_r1;
   }
   if ((*param_2 == '\0') && (param_2[10] == '\0')) {

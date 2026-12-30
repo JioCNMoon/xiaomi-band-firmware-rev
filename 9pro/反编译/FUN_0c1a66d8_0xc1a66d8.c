@@ -1,4 +1,4 @@
-//  @ 0xc1a66d8  (thumb)
+// FUN_0c1a66d8 @ 0xc1a66d8  (thumb)
 
 void FUN_0c1a66d8(int param_1,int param_2)
 
@@ -43,8 +43,8 @@ void FUN_0c1a66d8(int param_1,int param_2)
       aiStack_10[0] = param_1;
       break;
     case '\x06':
-      func_0x0c1b1b56(param_1 + 0x70,&UNK_0c22fee1,param_1);
-      func_0x0c1b1b34(param_1 + 0x70,0);
+      FUN_0c1b1b56(param_1 + 0x70,&UNK_0c22fee1,param_1);
+      FUN_0c1b1b34(param_1 + 0x70,0);
       return;
     case '\a':
       puVar2 = &UNK_0c233f91;
@@ -57,7 +57,7 @@ void FUN_0c1a66d8(int param_1,int param_2)
       goto LAB_0c1a6758;
     }
   }
-  func_0x0c1b1b56(iVar1,puVar2,piVar3);
+  FUN_0c1b1b56(iVar1,puVar2,piVar3);
 LAB_0c1a6758:
   return;
 }

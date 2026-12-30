@@ -1,4 +1,4 @@
-// nfc_nfcid_set_config_callback @ 0xc8de2a4  (FUN_0c3a2658)
+// nfc_nfcid_set_config_callback @ 0xc8de2a4  (thumb)
 
 void nfc_nfcid_set_config_callback(int param_1,int *param_2)
 
@@ -11,7 +11,7 @@ void nfc_nfcid_set_config_callback(int param_1,int *param_2)
   else {
     uVar1 = 0x2cbab2d4;
   }
-  func_0x0c15d974(param_1 + 0xd0,uVar1);
+  FUN_0c15d974(param_1 + 0xd0,uVar1);
   if ((int)((uint)*(byte *)(param_1 + 0xd0) << 0x1f) < 0) {
     param_1 = *(int *)(param_1 + 0xd8);
   }

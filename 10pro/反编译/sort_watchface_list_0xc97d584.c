@@ -1,4 +1,4 @@
-// sort_watchface_list @ 0xc97d584  (FUN_0c3a2658)
+// sort_watchface_list @ 0xc97d584  (thumb)
 
 undefined4
 sort_watchface_list(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
@@ -10,7 +10,7 @@ sort_watchface_list(undefined4 param_1,undefined4 param_2,undefined4 param_3,und
     uVar1 = (**(code **)(iRam2013dbbc + 0x68))(iRam2013dbbc,param_1,param_2,param_3);
     return uVar1;
   }
-  func_0x0c130d20(3,0x2cca91ec,param_3,0x2013dbbc,param_4);
+  FUN_0c130d20(3,0x2cca91ec,param_3,0x2013dbbc,param_4);
   return 0xffffffff;
 }
 

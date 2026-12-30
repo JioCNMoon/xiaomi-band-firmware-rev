@@ -1,4 +1,4 @@
-//  @ 0xc2c2f40  (thumb)
+// FUN_0c2c2f40 @ 0xc2c2f40  (thumb)
 
 void FUN_0c2c2f40(void)
 
@@ -23,13 +23,13 @@ void FUN_0c2c2f40(void)
     iVar1 = iRam200cf900;
     if (iRam200cf900 != 0) {
       *(byte *)(iRam200cfe04 + 0x14) = *(byte *)(iRam200cfe04 + 0x14) & 0xfe;
-      func_0x0c1d86bc();
-      func_0x0c1dbae8(iVar2);
-      func_0x0c06b0e8(6,0x2c6d8dca,0x2c6e44b8,0x2c6d9ac8,*(undefined1 *)(iVar1 + 0x10));
+      FUN_0c1d86bc();
+      FUN_0c1dbae8(iVar2);
+      FUN_0c06b0e8(6,0x2c6d8dca,0x2c6e44b8,0x2c6d9ac8,*(undefined1 *)(iVar1 + 0x10));
       if (*(char *)(iVar1 + 0x10) == '\0') {
         FUN_0c2c0b04(iVar1);
       }
-      func_0x0c472374(*(undefined4 *)(iVar1 + 0x40));
+      FUN_0c472374(*(undefined4 *)(iVar1 + 0x40));
     }
   }
   return;

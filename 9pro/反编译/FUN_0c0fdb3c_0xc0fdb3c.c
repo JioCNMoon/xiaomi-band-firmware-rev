@@ -1,4 +1,4 @@
-//  @ 0xc0fdb3c  (thumb)
+// FUN_0c0fdb3c @ 0xc0fdb3c  (thumb)
 
 undefined4 FUN_0c0fdb3c(int param_1,int param_2)
 
@@ -54,8 +54,8 @@ undefined4 FUN_0c0fdb3c(int param_1,int param_2)
       if ((int)uVar7 <= iVar3) goto LAB_0c0fdc18;
       iVar3 = iVar4;
     } while (*(char *)(*(int *)(unaff_r10 + 0x40) + iVar4) == '\0');
-    iVar3 = func_0x0c0f7114(unaff_r10);
-    iVar4 = func_0x0c0f7114(unaff_r10,uVar7);
+    iVar3 = wxpay_appid(unaff_r10);
+    iVar4 = wxpay_appid(unaff_r10,uVar7);
     if (iVar3 != iVar4) goto LAB_0c0fdc3e;
 LAB_0c0fdc18:
     while( true ) {
@@ -67,9 +67,9 @@ LAB_0c0fdc1a:
       }
       puVar5[4] = puVar5[4] + -4;
       *(ushort *)((int)puVar5 + 0x22) = *(ushort *)((int)puVar5 + 0x22) | 0x20;
-      func_0x0c0f896c(param_1,1);
+      FUN_0c0f896c(param_1,1);
 LAB_0c0fdc3e:
-      uVar2 = func_0x0c0f7114(unaff_r10,uVar7);
+      uVar2 = wxpay_appid(unaff_r10,uVar7);
       FUN_0c0fdaa4(param_1,2,uVar2,0,0);
     }
   }

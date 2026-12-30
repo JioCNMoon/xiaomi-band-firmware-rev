@@ -1,4 +1,4 @@
-// fusion_image_update_storage @ 0xc67dde2  (FUN_0c3a2658)
+// fusion_image_update_storage @ 0xc67dde2  (thumb)
 
 ulonglong fusion_image_update_storage(uint param_1)
 

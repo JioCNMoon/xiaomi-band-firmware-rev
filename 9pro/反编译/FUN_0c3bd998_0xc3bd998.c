@@ -1,4 +1,4 @@
-//  @ 0xc3bd998  (thumb)
+// FUN_0c3bd998 @ 0xc3bd998  (thumb)
 
 void FUN_0c3bd998(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -31,7 +31,7 @@ void FUN_0c3bd998(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
            (uVar5 = uVar6, (int)(uVar6 + uVar2) < 0 != SBORROW4(uVar6,-uVar2))) {
           uVar5 = (int)(short)-uVar2;
         }
-        func_0x0c1c24bc(param_1,(int)(short)((short)uVar5 - sVar1),0,0,param_4);
+        FUN_0c1c24bc(param_1,(int)(short)((short)uVar5 - sVar1),0,0,param_4);
         *(short *)(param_1 + 0x48) = (short)uVar5;
       }
     }

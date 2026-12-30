@@ -1,4 +1,4 @@
-//  @ 0xc1879ac  (thumb)
+// FUN_0c1879ac @ 0xc1879ac  (thumb)
 
 void FUN_0c1879ac(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

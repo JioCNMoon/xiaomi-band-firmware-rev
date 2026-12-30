@@ -1,4 +1,4 @@
-// activityIndex @ 0xc865650  (FUN_0c3a2658)
+// activityIndex @ 0xc865650  (thumb)
 
 void activityIndex(void)
 

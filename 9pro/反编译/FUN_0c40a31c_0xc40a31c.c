@@ -1,4 +1,4 @@
-//  @ 0xc40a31c  (thumb)
+// FUN_0c40a31c @ 0xc40a31c  (thumb)
 
 void FUN_0c40a31c(int param_1)
 
@@ -14,7 +14,7 @@ void FUN_0c40a31c(int param_1)
   }
   uStack00000008 = in_stack_00000004;
   uStack00000000 = 0x5b;
-  func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448);
+  city_list_create(4,0x2c75c420,0x2c75c3fc,0x45,0x2c75c420,0x2c75c448);
   return;
 }
 

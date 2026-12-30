@@ -1,4 +1,4 @@
-// outdoor_skating @ 0xc3506a0  (FUN_0c3a2658)
+// outdoor_skating @ 0xc3506a0  (thumb)
 
 void outdoor_skating(uint param_1,int param_2)
 
@@ -19,10 +19,10 @@ void outdoor_skating(uint param_1,int param_2)
     return;
   }
   func_0x0c4c8980(auStack_c4,0,0xb4);
-  func_0x0c12a8bc(auStack_c4,0xb4,0x2cb6e5fc,0x2cd0b3e0);
-  func_0x0c352810(auStack_c4);
+  FUN_0c12a8bc(auStack_c4,0xb4,0x2cb6e5fc,0x2cd0b3e0);
+  electronic(auStack_c4);
   do {
-                    /* WARNING: Do nothing block with FUN_0c44e618 loop */
+                    /* WARNING: FUN_0c1269da nothing block with infinite loop */
   } while( true );
 }
 

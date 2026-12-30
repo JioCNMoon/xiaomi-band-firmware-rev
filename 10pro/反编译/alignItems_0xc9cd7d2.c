@@ -1,4 +1,4 @@
-// alignItems @ 0xc9cd7d2  (FUN_0c3a2658)
+// alignItems @ 0xc9cd7d2  (thumb)
 
 undefined4
 alignItems(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,int param_5,
@@ -65,7 +65,7 @@ alignItems(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 p
       param_6 = param_6 + 1;
     }
   }
-  uVar1 = FUN_0c9cd732(param_1,param_2,param_3,param_4,param_5,param_6,param_10,param_11);
+  uVar1 = deviceid(param_1,param_2,param_3,param_4,param_5,param_6,param_10,param_11);
   return uVar1;
 }
 

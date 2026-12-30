@@ -1,4 +1,4 @@
-//  @ 0xc203450  (thumb)
+// FUN_0c203450 @ 0xc203450  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
@@ -17,25 +17,25 @@ void FUN_0c203450(undefined4 param_1,undefined4 param_2,undefined4 param_3)
                     /* WARNING: Bad instruction - Truncating control flow here */
       halt_baddata();
     }
-    func_0x0c1bbaba(0xc,param_2,param_3,0xb3);
+    FUN_0c1bbaba(0xc,param_2,param_3,0xb3);
     unaff_r9 = FUN_0c1deba0();
     ingore_call_or_msg(unaff_r9,0x2c693078);
   }
-  func_0x0c1bafe2(unaff_r9,2);
+  FUN_0c1bafe2(unaff_r9,2);
   uVar1 = FUN_0c1debbc();
-  func_0x0c2eee14(uVar1,0x200ba28c,0xff);
-  func_0x0c1bafe2(uVar1,2);
-  uVar2 = func_0x0c0645e0(0x2c6931ee);
+  FUN_0c2eee14(uVar1,0x200ba28c,0xff);
+  FUN_0c1bafe2(uVar1,2);
+  uVar2 = FUN_0c0645e0(0x2c6931ee);
   vibrate_custom_timer_cb(uVar1,uVar2);
-  func_0x0c0645e0(0x2c6930a8);
+  FUN_0c0645e0(0x2c6930a8);
   uVar1 = FUN_0c20295c();
-  func_0x0c1c1158(uVar1,&UNK_0c281471,7);
-  func_0x0c06b0e8(6,0x2c693324,0x2c63be27,0x2c694d5f);
+  close_sync_timer(uVar1,&UNK_0c281471,7);
+  FUN_0c06b0e8(6,0x2c693324,0x2c63be27,0x2c694d5f);
   if ((0x252 < *unaff_r6) || (0x252 < *unaff_r4)) {
     *unaff_r6 = 0;
     *unaff_r4 = 0;
     FUN_0c20305c(uRam200ca540);
-    func_0x0c06b0e8(6,0x2c693341,0x2c63be27,0x2c694d5f);
+    FUN_0c06b0e8(6,0x2c693341,0x2c63be27,0x2c694d5f);
   }
   return;
 }

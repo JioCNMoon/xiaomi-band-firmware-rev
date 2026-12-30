@@ -16,7 +16,7 @@ void charger_manage(int param_1,int param_2,int param_3,int param_4,short param_
   else {
     param_4 = param_4 >> ((iVar1 + -7) * 2 & 0xffU);
   }
-  sVar2 = func_0x0c01bee4(param_4);
+  sVar2 = bes_io_direction(param_4);
   puVar3 = (undefined2 *)(param_2 + -2);
   iVar4 = 0;
   puVar5 = (undefined4 *)(param_1 + -4);

@@ -1,4 +1,4 @@
-//  @ 0xc110260  (thumb)
+// FUN_0c110260 @ 0xc110260  (thumb)
 
 undefined1
 FUN_0c110260(int param_1,int param_2,undefined2 param_3,undefined4 param_4,undefined2 *param_5,
@@ -28,7 +28,7 @@ FUN_0c110260(int param_1,int param_2,undefined2 param_3,undefined4 param_4,undef
         puVar2[1] = (short)param_2;
         puVar2[2] = 4;
         func_0x0c4349f0(puVar2 + 6,param_1,param_2);
-        func_0x0c1166b8(puVar2);
+        FUN_0c1166b8(puVar2);
       }
       iVar3 = FUN_0c110210(uRam200bb7e8,param_6);
       if (iVar3 == 0) {
@@ -36,7 +36,7 @@ FUN_0c110260(int param_1,int param_2,undefined2 param_3,undefined4 param_4,undef
         uVar1 = uRam200bbc30;
       }
       else {
-        func_0x0c06b0e8(3,0x2c64d398);
+        FUN_0c06b0e8(3,0x2c64d398);
         uRam200bbd18 = 0xff;
         uVar1 = 3;
       }

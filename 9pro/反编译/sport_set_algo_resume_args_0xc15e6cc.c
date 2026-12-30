@@ -18,7 +18,7 @@ void sport_set_algo_resume_args
   uVar1 = extraout_r1;
   if (puVar2 != (undefined4 *)0x0) {
     if (param_2[0xf] != 0) goto LAB_0c15e6f6;
-    func_0x0c064b8a(0x2c65dea0,0x4c0f);
+    FUN_0c064b8a(0x2c65dea0,0x4c0f);
     uVar1 = extraout_r1_00;
     puVar3 = puVar2;
     do {

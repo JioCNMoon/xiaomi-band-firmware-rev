@@ -22,9 +22,9 @@ void bts_ble_get_address(undefined4 *param_1)
       uVar3 = *param_1;
       bVar5 = *(byte *)(param_1 + 2) & 0x7f;
       if (bVar5 == 1) {
-        func_0x0c1b9f2c(uRam200bf388,&uStack_44);
+        FUN_0c1b9f2c(uRam200bf388,&uStack_44);
         uStack_44 = CONCAT22(uStack_44._2_2_ + -0xa5,(short)uStack_44 + -4);
-        func_0x0c47e520(uVar3,uStack_44,0x200ca800);
+        FUN_0c47e520(uVar3,uStack_44,0x200ca800);
         iVar6 = (int)cRam200ca803;
         if (iVar6 < 1) {
           return;
@@ -39,19 +39,19 @@ void bts_ble_get_address(undefined4 *param_1)
         }
         cRam200a2fe0 = (char)uVar4;
         uRam200ca7f8 = 1;
-        func_0x0c06b0e8(6,0x2c695474,0x2c69902c,0x2c696ba1,(int)cRam200a2fe0);
-        func_0x0c1bb38a(uVar3);
-        func_0x0c06b0e8(6,0x2c69548a,0x2c69902c,0x2c696c82,uRam200ca800,(int)cRam200ca802,
-                        (int)cRam200ca803);
+        FUN_0c06b0e8(6,0x2c695474,0x2c69902c,0x2c696ba1,(int)cRam200a2fe0);
+        FUN_0c1bb38a(uVar3);
+        FUN_0c06b0e8(6,0x2c69548a,0x2c69902c,0x2c696c82,uRam200ca800,(int)cRam200ca802,
+                     (int)cRam200ca803);
         return;
       }
       if (bVar5 == 8) {
         uRam200ca7f8 = 0;
-        func_0x0c1bb38a(uVar3);
+        FUN_0c1bb38a(uVar3);
         uStack_44 = 0;
-        func_0x0c1b9f2c(uRam200bf388,&uStack_48);
+        FUN_0c1b9f2c(uRam200bf388,&uStack_48);
         uStack_48 = CONCAT22(uStack_48._2_2_ + -0xa5,(short)uStack_48 + -4);
-        func_0x0c47e520(uVar3,uStack_48,&uStack_44);
+        FUN_0c47e520(uVar3,uStack_48,&uStack_44);
         return;
       }
       if (bVar5 != 7) {
@@ -61,12 +61,12 @@ void bts_ble_get_address(undefined4 *param_1)
       func_0x0c4349c0(&uStack_44,0,0x2c);
       uStack_40 = 0x450001;
       puStack_38 = &uStack_48;
-      func_0x0c3ca7b4(&uStack_44);
+      FUN_0c3ca7b4(&uStack_44);
       return;
     }
     uVar3 = 0x2c695464;
   }
-  func_0x0c06b0e8(3,0x2c63b1de,0x2c695608,0x2c696c82,uVar3);
+  FUN_0c06b0e8(3,0x2c63b1de,0x2c695608,0x2c696c82,uVar3);
   return;
 }
 

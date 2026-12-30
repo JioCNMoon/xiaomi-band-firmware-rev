@@ -1,4 +1,4 @@
-// INVALID_IRQn @ 0xc611fa8  (FUN_0c3a2658)
+// INVALID_IRQn @ 0xc611fa8  (thumb)
 
 void INVALID_IRQn(int param_1)
 
@@ -13,7 +13,7 @@ void INVALID_IRQn(int param_1)
   iVar1 = param_1;
   if (iVar4 != 0) goto LAB_0c611fba;
   do {
-    iVar1 = func_0x0c61230c(param_1,2);
+    iVar1 = FUN_0c61230c(param_1,2);
 LAB_0c611fba:
     puVar2 = *(undefined8 **)(iVar1 + 0xc);
     iVar3 = *(int *)(iVar1 + 0x20);
@@ -26,7 +26,7 @@ LAB_0c611fba:
     iVar3 = *(int *)(iVar1 + 0xc);
     iVar4 = iVar3 + 0x10;
     *(int *)(iVar1 + 0xc) = iVar4;
-    func_0x0c613014(iVar1,iVar3 + -0x10,1);
+    FUN_0c613014(iVar1,iVar3 + -0x10,1);
   } while( true );
 }
 

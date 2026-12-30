@@ -1,4 +1,4 @@
-//  @ 0xc2eea34  (thumb)
+// FUN_0c2eea34 @ 0xc2eea34  (thumb)
 
 undefined4 FUN_0c2eea34(int param_1,int param_2)
 
@@ -21,7 +21,7 @@ undefined4 FUN_0c2eea34(int param_1,int param_2)
     if (7 < param_2) {
       param_2 = 8;
     }
-    piVar1 = (int *)func_0x0c071140(param_2 * 8 + 0x10);
+    piVar1 = (int *)FUN_0c071140(param_2 * 8 + 0x10);
     if (piVar1 == (int *)0x0) {
       return 0xfffffff4;
     }
@@ -37,12 +37,12 @@ undefined4 FUN_0c2eea34(int param_1,int param_2)
       *piVar1 = (int)piVar3;
     } while (piVar1 + param_2 * 2 != piVar4);
   }
-  func_0x0c46a920();
-  func_0x0c46a9c4(iVar6);
+  FUN_0c46a920();
+  FUN_0c46a9c4(iVar6);
   *(int **)(iVar6 + 0xbc) = piVar1;
-  func_0x0c2f76e4();
-  func_0x0c46a920();
-  iVar2 = func_0x0c2f7214(iVar6 + 0x20,*(undefined2 *)(iVar6 + 0x5e));
+  FUN_0c2f76e4();
+  FUN_0c46a920();
+  iVar2 = FUN_0c2f7214(iVar6 + 0x20,*(undefined2 *)(iVar6 + 0x5e));
   if (iVar2 == 0) {
     iVar2 = 0;
     piVar1 = (int *)0x200d2fac;
@@ -61,7 +61,7 @@ undefined4 FUN_0c2eea34(int param_1,int param_2)
     uVar5 = 0xffffff9e;
   }
 LAB_0c2eeaaa:
-  func_0x0c2f76e4();
+  FUN_0c2f76e4();
   return uVar5;
 }
 

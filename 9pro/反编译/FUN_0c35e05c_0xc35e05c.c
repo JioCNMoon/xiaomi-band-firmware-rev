@@ -1,4 +1,4 @@
-//  @ 0xc35e05c  (thumb)
+// FUN_0c35e05c @ 0xc35e05c  (thumb)
 
 undefined4 FUN_0c35e05c(undefined4 *param_1,undefined4 param_2)
 
@@ -22,10 +22,10 @@ undefined4 FUN_0c35e05c(undefined4 *param_1,undefined4 param_2)
     return uVar4;
   case 1:
     uVar4 = 0;
-    goto code_r0x0c35e094;
+    goto FUN_0c35e094;
   case 2:
     uVar4 = 1;
-code_r0x0c35e094:
+FUN_0c35e094:
     uVar4 = FUN_0c35d878(param_2,uVar4);
     return uVar4;
   case 3:
@@ -35,14 +35,14 @@ code_r0x0c35e094:
       do {
         iVar2 = FUN_0c34f4f0(param_1);
         if (unaff_r6 == iVar2) {
-          uVar4 = func_0x0c426f68(param_2);
+          uVar4 = FUN_0c426f68(param_2);
           return uVar4;
         }
         uVar5 = *(ushort *)(unaff_r6 + 0xe) & 0x400;
         if ((*(ushort *)(unaff_r6 + 0xe) & 0x400) == 0) {
           uVar4 = 0x6f2;
 LAB_0c35e0d2:
-          func_0x0c064b8a(0x2c7071bf,uVar4,uVar5);
+          FUN_0c064b8a(0x2c7071bf,uVar4,uVar5);
         }
         uVar4 = FUN_0c34f43c(unaff_r6);
         uVar1 = transitionDuration(unaff_r6);
@@ -63,7 +63,7 @@ LAB_0c35e0d2:
       while( true ) {
         iVar3 = totalAngle(param_1);
         if (iVar2 == iVar3) {
-          uVar4 = func_0x0c426f28(param_2);
+          uVar4 = FUN_0c426f28(param_2);
           return uVar4;
         }
         iVar3 = FUN_0c35e05c(iVar2,param_2);

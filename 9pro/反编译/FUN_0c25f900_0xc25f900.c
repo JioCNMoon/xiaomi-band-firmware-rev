@@ -1,4 +1,4 @@
-//  @ 0xc25f900  (thumb)
+// FUN_0c25f900 @ 0xc25f900  (thumb)
 
 undefined4 FUN_0c25f900(undefined4 *param_1)
 

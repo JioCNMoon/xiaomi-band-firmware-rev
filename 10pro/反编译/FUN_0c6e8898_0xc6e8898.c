@@ -1,0 +1,33 @@
+// FUN_0c6e8898 @ 0xc6e8898  (thumb)
+
+void FUN_0c6e8898(void)
+
+{
+  undefined1 *puVar1;
+  short sVar2;
+  
+  sVar2 = 0x15;
+  puVar1 = (undefined1 *)0x20137250;
+  while (sVar2 = sVar2 + -1, sVar2 != 0) {
+    *puVar1 = 0;
+    puVar1 = puVar1 + 1;
+  }
+  sVar2 = 0x259;
+  puVar1 = (undefined1 *)0x20136ff8;
+  while (sVar2 = sVar2 + -1, sVar2 != 0) {
+    *puVar1 = 0;
+    puVar1 = puVar1 + 1;
+  }
+  sRam20137568 = 0x41;
+  puVar1 = (undefined1 *)0x20136fb8;
+  while( true ) {
+    sRam20137568 = sRam20137568 + -1;
+    if (sRam20137568 == 0) break;
+    *puVar1 = 0;
+    puVar1 = puVar1 + 1;
+  }
+  uRam20137260 = 0x151;
+  return;
+}
+
+

@@ -15,7 +15,7 @@ LAB_0c170fee:
       param_3 = (int *)param_3[10];
       if (*piVar1 == -7) goto LAB_0c170fee;
     }
-    param_3 = (int *)func_0x0c14d222(param_1,0x2c64a79b);
+    param_3 = (int *)FUN_0c14d222(param_1,0x2c64a79b);
   }
   return param_3;
 }

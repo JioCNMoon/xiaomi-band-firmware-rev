@@ -1,4 +1,4 @@
-//  @ 0xc3d2b1a  (thumb)
+// FUN_0c3d2b1a @ 0xc3d2b1a  (thumb)
 
 void FUN_0c3d2b1a(int param_1)
 
@@ -20,18 +20,18 @@ void FUN_0c3d2b1a(int param_1)
     iVar2 = *(int *)(iVar2 + 4);
   }
   if (*(int *)(iVar3 + 0x2c) != 0) {
-    func_0x0c1c1c88(iVar3 + 0x24);
-    func_0x0c1d8498(*(undefined4 *)(iVar3 + 0x2c));
+    FUN_0c1c1c88(iVar3 + 0x24);
+    FUN_0c1d8498(*(undefined4 *)(iVar3 + 0x2c));
     *(undefined4 *)(iVar3 + 0x2c) = 0;
   }
   if (iVar5 == 0) {
     return;
   }
   uVar4 = *(undefined4 *)(iVar5 + 0x60);
-  uVar1 = func_0x0c1b9ba4();
-  func_0x0c1c2840(uVar4,uVar1);
-  func_0x0c1bba44(*(undefined4 *)(iVar5 + 0x60),1);
-  func_0x0c46d58c(iVar5);
+  uVar1 = show_cur_battery();
+  FUN_0c1c2840(uVar4,uVar1);
+  FUN_0c1bba44(*(undefined4 *)(iVar5 + 0x60),1);
+  FUN_0c46d58c(iVar5);
   return;
 }
 

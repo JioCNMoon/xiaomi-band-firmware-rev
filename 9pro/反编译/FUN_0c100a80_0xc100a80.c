@@ -1,4 +1,4 @@
-//  @ 0xc100a80  (thumb)
+// FUN_0c100a80 @ 0xc100a80  (thumb)
 
 int FUN_0c100a80(int *param_1,uint param_2,int param_3,undefined4 param_4)
 
@@ -28,20 +28,20 @@ int FUN_0c100a80(int *param_1,uint param_2,int param_3,undefined4 param_4)
       uVar9 = uVar5;
     }
     if ((int *)*param_1 == param_1 + 4) {
-      func_0x0c106ea8(iVar7);
-      puVar2 = (undefined4 *)func_0x0c10a58c(iVar7,8,0);
+      FUN_0c106ea8(iVar7);
+      puVar2 = (undefined4 *)FUN_0c10a58c(iVar7,8,0);
       *puVar2 = 0;
       puVar2[1] = 0;
       iVar3 = FUN_0c0ffe44(iVar7,0x2c64b4cf);
       if (iVar3 != 0) {
         FUN_0c1009cc(iVar7,0x2c64b704,0);
       }
-      func_0x0c476750(iVar7,0xfffffffe);
+      FUN_0c476750(iVar7,0xfffffffe);
       iVar3 = 2;
       FUN_0c0ffd9e(iVar7,param_3 + -1);
       iVar6 = *(int *)(iVar7 + 0x14);
       sVar1 = *(short *)(iVar6 + 0x20);
-      func_0x0c10ab10(iVar7,*(int *)(iVar7 + 0xc) + param_3 * 0x10);
+      home_backspace_scheduling(iVar7,*(int *)(iVar7 + 0xc) + param_3 * 0x10);
       sVar4 = (short)iVar6;
       if (-2 < sVar1) {
         iVar3 = *(int *)(iVar7 + 0x14);

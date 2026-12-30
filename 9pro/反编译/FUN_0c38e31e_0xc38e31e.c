@@ -1,4 +1,4 @@
-//  @ 0xc38e31e  (thumb)
+// FUN_0c38e31e @ 0xc38e31e  (thumb)
 
 void FUN_0c38e31e(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 

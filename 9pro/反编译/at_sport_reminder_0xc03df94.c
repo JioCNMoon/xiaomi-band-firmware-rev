@@ -9,7 +9,7 @@ undefined4 at_sport_reminder(int param_1,undefined2 *param_2)
   
   uVar3 = CONCAT44(param_2,param_1);
   if (param_1 == 0) {
-    uVar3 = func_0x0c064b8a(0x2c5d919c,0x11f,0);
+    uVar3 = FUN_0c064b8a(0x2c5d919c,0x11f,0);
   }
   if ((int)((ulonglong)uVar3 >> 0x20) == 0) {
     uVar1 = 0xffffffea;

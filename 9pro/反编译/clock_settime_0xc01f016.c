@@ -125,13 +125,13 @@ void clock_settime(void)
       if (in_stack_00000734 == 0) goto joined_r0x0c01f47a;
       if (in_stack_00000738 == unaff_r7) goto joined_r0x0c01f9dc;
       if (in_stack_0000002c == unaff_r7) {
-        uVar3 = disk_info(&stack0x00000138,iVar7,in_r3);
+        uVar3 = FUN_0c01e174(&stack0x00000138,iVar7,in_r3);
       }
       else {
-        uVar3 = disk_info(&stack0x00000138,iVar7,in_r3);
+        uVar3 = FUN_0c01e174(&stack0x00000138,iVar7,in_r3);
       }
 LAB_0c01f112:
-      uVar4 = disk_info(&stack0x00000138,in_stack_00000034,in_r3,iStack00000044 >> 1);
+      uVar4 = FUN_0c01e174(&stack0x00000138,in_stack_00000034,in_r3,iStack00000044 >> 1);
     }
     else {
       uVar11 = (((int)*(short *)(in_stack_00000060 + in_stack_00000028 * 2) << (unaff_r4 & 0xff)) -
@@ -176,10 +176,10 @@ LAB_0c01f4a0:
       else {
         if (in_stack_00000738 != unaff_r7) {
           if (in_stack_0000002c == unaff_r7) {
-            uVar3 = disk_info(&stack0x00000138,iVar7,in_r3);
+            uVar3 = FUN_0c01e174(&stack0x00000138,iVar7,in_r3);
           }
           else {
-            uVar3 = disk_info(&stack0x00000138,iVar7,in_r3);
+            uVar3 = FUN_0c01e174(&stack0x00000138,iVar7,in_r3);
           }
           goto LAB_0c01f112;
         }
@@ -202,7 +202,7 @@ joined_r0x0c01f9dc:
           goto LAB_0c01f4a0;
         }
       }
-      uVar3 = disk_info(&stack0x00000138,iVar7,in_r3,iStack00000044);
+      uVar3 = FUN_0c01e174(&stack0x00000138,iVar7,in_r3,iStack00000044);
       in_stack_00000734 = 0;
       uVar4 = uVar3;
     }

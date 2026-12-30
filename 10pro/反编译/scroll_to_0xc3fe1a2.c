@@ -1,4 +1,4 @@
-// scroll_to @ 0xc3fe1a2  (FUN_0c3a2658)
+// scroll_to @ 0xc3fe1a2  (thumb)
 
 void scroll_to(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -21,15 +21,15 @@ void scroll_to(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefine
   uStack_1c = param_4;
   uStack_18 = param_4;
   uStack_14 = param_4;
-  iVar1 = func_0x0c9849c0();
+  iVar1 = FUN_0c9849c0();
   if (iVar1 == 0) {
-    func_0x0c130d20(6,0x2cb87b50,0x2cb87b40,0x2cd196c4);
-    func_0x0c4033fc(7);
-    func_0x0c402dcc(0);
+    FUN_0c130d20(6,0x2cb87b50,0x2cb87b40,0x2cd196c4);
+    FUN_0c4033fc(7);
+    BoardInit(0);
     return;
   }
-  func_0x0c130d20(6,0x2cb87b64,0x2cb87b40,0x2cd196c4);
-  func_0x0c4033d4(&uStack_30);
+  FUN_0c130d20(6,0x2cb87b64,0x2cb87b40,0x2cd196c4);
+  Waitobj(&uStack_30);
   return;
 }
 

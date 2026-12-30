@@ -1,4 +1,4 @@
-// FUN_0c7f9c4c @ 0xc7f9c4c  (FUN_0c3a2658)
+// FUN_0c7f9c4c @ 0xc7f9c4c  (thumb)
 
 void FUN_0c7f9c4c(int *param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 
@@ -17,12 +17,12 @@ void FUN_0c7f9c4c(int *param_1,uint param_2,undefined4 param_3,undefined4 param_
   uStack_18 = param_3;
   uStack_14 = param_4;
   if (((param_2 & 0xfff) == 0x106) &&
-     (uVar4 = func_0x0c7ff07c(uVar3,&uStack_18), param_2 = (uint)((ulonglong)uVar4 >> 0x20),
+     (uVar4 = FUN_0c7ff07c(uVar3,&uStack_18), param_2 = (uint)((ulonglong)uVar4 >> 0x20),
      (uint)*(byte *)(param_1 + 0x10) != (uint)uVar4)) {
     *(char *)(param_1 + 0x10) = (char)uVar4;
     if (*(code **)(*param_1 + 0x44) == (code *)&UNK_0c8b9af1) {
       if (param_1[0xf] != 0) {
-        get_wrap(param_1);
+        find_wear_reminder_start(param_1);
         piVar2 = (int *)param_1[0xf];
         param_2 = extraout_r1;
         if ((piVar2 != (int *)0x0) &&
@@ -39,7 +39,7 @@ void FUN_0c7f9c4c(int *param_1,uint param_2,undefined4 param_3,undefined4 param_
             }
             if ((bVar1 & 0xfb) == 1) goto LAB_0c7f9c64;
           }
-          func_0x0c7f93a8(param_1);
+          FUN_0c7f93a8(param_1);
           param_2 = extraout_r1_01;
         }
       }
@@ -50,7 +50,7 @@ void FUN_0c7f9c4c(int *param_1,uint param_2,undefined4 param_3,undefined4 param_
     }
   }
 LAB_0c7f9c64:
-  func_0x0c7ff124(uVar3,param_2,uStack_18,uStack_14);
+  FUN_0c7ff124(uVar3,param_2,uStack_18,uStack_14);
   return;
 }
 

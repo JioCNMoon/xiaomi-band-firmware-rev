@@ -1,4 +1,4 @@
-//  @ 0xc31ae8a  (thumb)
+// FUN_0c31ae8a @ 0xc31ae8a  (thumb)
 
 int FUN_0c31ae8a(int param_1,int param_2,int param_3,ushort *param_4)
 
@@ -171,7 +171,7 @@ LAB_0c31afd2:
         iVar2 = (uint)*(byte *)(param_3 + 2) + (uint)*(byte *)(param_3 + 1) * 0x100;
         if (iVar2 == 4) {
           auStack_34[0] = 1;
-          func_0x0c46085c(param_3 + 3,auStack_34,param_4 + 4);
+          FUN_0c46085c(param_3 + 3,auStack_34,param_4 + 4);
         }
         else if (iVar2 == 8) {
           if (*(char *)(param_3 + 4) == '\0') {

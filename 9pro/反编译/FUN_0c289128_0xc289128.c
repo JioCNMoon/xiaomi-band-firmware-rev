@@ -1,4 +1,4 @@
-//  @ 0xc289128  (thumb)
+// FUN_0c289128 @ 0xc289128  (thumb)
 
 undefined4 FUN_0c289128(void)
 
@@ -9,8 +9,8 @@ undefined4 FUN_0c289128(void)
   iVar1 = iRam200ce6a0;
   if ((iRam200ce72c != 0) && (-1 < *(int *)(iRam200ce72c + 0x1c) << 0x1f)) {
     if (-1 < *(int *)(iRam200ce6a0 + 0x1c) << 0x1f) {
-      uVar2 = func_0x0c0645e0(uRam200ce6a4);
-      func_0x0c1e3e08(iVar1,uVar2);
+      uVar2 = FUN_0c0645e0(uRam200ce6a4);
+      vibrate_custom_timer_cb(iVar1,uVar2);
     }
   }
   if (iRam200ce730 != 0) {

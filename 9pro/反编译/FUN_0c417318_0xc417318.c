@@ -1,4 +1,4 @@
-//  @ 0xc417318  (thumb)
+// FUN_0c417318 @ 0xc417318  (thumb)
 
 float FUN_0c417318(undefined4 param_1,float *param_2)
 

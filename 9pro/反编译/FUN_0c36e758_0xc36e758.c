@@ -1,4 +1,4 @@
-//  @ 0xc36e758  (thumb)
+// FUN_0c36e758 @ 0xc36e758  (thumb)
 
 undefined8
 FUN_0c36e758(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,

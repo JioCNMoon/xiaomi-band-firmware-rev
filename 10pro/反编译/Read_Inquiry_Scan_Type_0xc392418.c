@@ -1,4 +1,4 @@
-// Read_Inquiry_Scan_Type @ 0xc392418  (FUN_0c3a2658)
+// Read_Inquiry_Scan_Type @ 0xc392418  (thumb)
 
 undefined1 Read_Inquiry_Scan_Type(int *param_1,int param_2)
 
@@ -20,10 +20,10 @@ undefined1 Read_Inquiry_Scan_Type(int *param_1,int param_2)
     piVar3 = param_1 + 0x60;
     auStack_19[0] =
          *(undefined1 *)(*(int *)((int)piVar3 + *(int *)(param_1[0x60] + -0xc) + 0x118) + 7);
-    func_0x0c36741c((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30,auStack_19);
-    func_0x0c36741c((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30,
-                    *(int *)((int)piVar3 + *(int *)(param_1[0x60] + -0xc) + 0xc0) + 1,
-                    *(ushort *)((int)piVar3 + *(int *)(param_1[0x60] + -0xc) + 0x96) - 1);
+    FUN_0c36741c((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30,auStack_19);
+    FUN_0c36741c((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30,
+                 *(int *)((int)piVar3 + *(int *)(param_1[0x60] + -0xc) + 0xc0) + 1,
+                 *(ushort *)((int)piVar3 + *(int *)(param_1[0x60] + -0xc) + 0x96) - 1);
     LE_Transmit_Power_Reporting(piVar3,param_2);
     return (char)param_1[0x173];
   }
@@ -31,10 +31,10 @@ undefined1 Read_Inquiry_Scan_Type(int *param_1,int param_2)
     if (cVar1 == '\0') {
       auStack_19[0] =
            *(undefined1 *)(*(int *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x118) + 7);
-      func_0x0c36741c((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30,auStack_19,1);
+      FUN_0c36741c((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30,auStack_19,1);
       iVar2 = *(int *)(*param_1 + -0xc);
-      func_0x0c36741c((int)param_1 + iVar2 + 0x30,*(int *)((int)param_1 + iVar2 + 0xc0) + 1,
-                      *(ushort *)((int)param_1 + iVar2 + 0x96) - 1);
+      FUN_0c36741c((int)param_1 + iVar2 + 0x30,*(int *)((int)param_1 + iVar2 + 0xc0) + 1,
+                   *(ushort *)((int)param_1 + iVar2 + 0x96) - 1);
       Write_Hold_Mode_Activity(param_1,param_2);
       return (char)param_1[0x173];
     }
@@ -43,11 +43,11 @@ undefined1 Read_Inquiry_Scan_Type(int *param_1,int param_2)
   piVar3 = param_1 + 0x92;
   auStack_19[0] =
        *(undefined1 *)(*(int *)((int)piVar3 + *(int *)(param_1[0x92] + -0xc) + 0x118) + 7);
-  func_0x0c36741c((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30,auStack_19,1);
-  func_0x0c36741c((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30,
-                  *(int *)((int)piVar3 + *(int *)(param_1[0x92] + -0xc) + 0xc0) + 1,
-                  *(ushort *)((int)piVar3 + *(int *)(param_1[0x92] + -0xc) + 0x96) - 1);
-  func_0x0c387c14(piVar3,param_2);
+  FUN_0c36741c((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30,auStack_19,1);
+  FUN_0c36741c((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30,
+               *(int *)((int)piVar3 + *(int *)(param_1[0x92] + -0xc) + 0xc0) + 1,
+               *(ushort *)((int)piVar3 + *(int *)(param_1[0x92] + -0xc) + 0x96) - 1);
+  FUN_0c387c14(piVar3,param_2);
   *(short *)(param_1 + 0x16c) = (short)*(undefined4 *)(param_2 + 0xb8);
   return (char)param_1[0x173];
 }

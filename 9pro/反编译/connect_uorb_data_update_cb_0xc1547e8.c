@@ -13,14 +13,14 @@ undefined8 connect_uorb_data_update_cb(void)
   undefined8 uVar5;
   longlong lVar6;
   
-  uVar5 = func_0x0c4860d8();
+  uVar5 = FUN_0c4860d8();
   uVar3 = (uint)((ulonglong)uVar5 >> 0x20);
   iVar1 = (int)uVar5;
   if (*(int *)(unaff_r7 + 0x10) != 0) {
     uVar3 = uVar3 + 0x80000000;
   }
-  iVar2 = func_0x0c486638(iVar1,uVar3);
-  lVar6 = func_0x0c486004();
+  iVar2 = FUN_0c486638(iVar1,uVar3);
+  lVar6 = FUN_0c486004();
   iVar4 = 0;
   if (lVar6 != CONCAT44(uVar3,iVar1)) {
     if ((uVar3 & 0x7fffffff) < 0x7ff00000 || 0x7ff00000 - (uVar3 & 0x7fffffff) < (uint)(iVar1 == 0))

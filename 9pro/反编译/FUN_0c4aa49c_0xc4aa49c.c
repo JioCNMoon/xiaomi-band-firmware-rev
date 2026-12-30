@@ -1,4 +1,4 @@
-//  @ 0xc4aa49c  (thumb)
+// FUN_0c4aa49c @ 0xc4aa49c  (thumb)
 
 undefined4 FUN_0c4aa49c(void)
 
@@ -15,11 +15,11 @@ undefined4 FUN_0c4aa49c(void)
     while ((uRam2c79ef68 & 0x2e0e0) != 0) {
       puVar4 = (undefined1 *)(uint)bRam2c79ef64;
       func_0x0c434630(0x13,0x2c7ab168);
-      func_0x0c064b8a(0x2c7ab790,0x54f,0x2c6af372);
+      FUN_0c064b8a(0x2c7ab790,0x54f,0x2c6af372);
     }
     *puVar4 = 1;
   }
-  func_0x0c001e68();
+  FUN_0c001e68();
   func_0x0c434ac8();
   func_0x0c434768();
   uRam200e9e4e = 1;

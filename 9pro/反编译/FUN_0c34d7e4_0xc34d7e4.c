@@ -1,4 +1,4 @@
-//  @ 0xc34d7e4  (thumb)
+// FUN_0c34d7e4 @ 0xc34d7e4  (thumb)
 
 undefined4 FUN_0c34d7e4(undefined4 param_1,int param_2,int param_3)
 
@@ -10,7 +10,7 @@ undefined4 FUN_0c34d7e4(undefined4 param_1,int param_2,int param_3)
   if (iRam200d55ec == 0) {
     iRam200d55ec = 0x200a14d0;
   }
-  while (iVar1 = func_0x0c45eba4(param_2,param_3,0x2c65c268,0x200ad7d4,0,1), iVar1 != -1) {
+  while (iVar1 = FUN_0c45eba4(param_2,param_3,0x2c65c268,0x200ad7d4,0,1), iVar1 != -1) {
     if (iVar1 == 0x68) goto LAB_0c34d834;
   }
   if (param_2 < 2) goto LAB_0c34d824;
@@ -25,7 +25,7 @@ undefined4 FUN_0c34d7e4(undefined4 param_1,int param_2,int param_3)
   } while (puVar3 != (undefined4 *)0x2c7099e0);
   if (iVar1 < 0) {
 LAB_0c34d824:
-    func_0x0c06a09c(0x2c7035cd,*(undefined4 *)(param_3 + 4));
+    http_code(0x2c7035cd,*(undefined4 *)(param_3 + 4));
 LAB_0c34d834:
     fontSize();
   }

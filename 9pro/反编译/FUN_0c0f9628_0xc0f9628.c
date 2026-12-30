@@ -1,4 +1,4 @@
-//  @ 0xc0f9628  (thumb)
+// FUN_0c0f9628 @ 0xc0f9628  (thumb)
 
 int FUN_0c0f9628(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -44,8 +44,8 @@ int FUN_0c0f9628(int param_1,undefined4 param_2,undefined4 param_3,undefined4 pa
         piVar9 = (int *)0x0;
       }
       else {
-        piVar9 = (int *)func_0x0c0fe930(piVar9,3,*(undefined4 *)(param_1 + 0xb4),
-                                        (uint)*(byte *)((int)piVar9 + 6),param_4);
+        piVar9 = (int *)FUN_0c0fe930(piVar9,3,*(undefined4 *)(param_1 + 0xb4),
+                                     (uint)*(byte *)((int)piVar9 + 6),param_4);
       }
     }
     if ((*(int *)(iVar5 + 0x18) != 0) && ((*(byte *)(*(int *)(iVar5 + 0x18) + 5) & 0x18) != 0)) {
@@ -86,8 +86,8 @@ code_r0x0c0f97ac:
     }
     else {
       iVar7 = *piVar9;
-      iVar6 = func_0x0c0667a4(iVar7 + 0x10,0x6b);
-      iVar7 = func_0x0c0667a4(iVar7 + 0x10,0x76);
+      iVar6 = FUN_0c0667a4(iVar7 + 0x10,0x6b);
+      iVar7 = FUN_0c0667a4(iVar7 + 0x10,0x76);
       if ((iVar6 == 0) && (iVar7 == 0)) goto code_r0x0c0f97ac;
       *(byte *)(iVar5 + 5) = *(byte *)(iVar5 + 5) & 0xdf;
       if (iVar6 == 0) {

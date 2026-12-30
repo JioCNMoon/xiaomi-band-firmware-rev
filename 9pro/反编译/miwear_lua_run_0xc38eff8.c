@@ -6,7 +6,7 @@ undefined4 * miwear_lua_run(int param_1)
   undefined4 *puVar1;
   undefined4 uVar2;
   
-  puVar1 = (undefined4 *)func_0x0c4916d8(0x38);
+  puVar1 = (undefined4 *)FUN_0c4916d8(0x38);
   *puVar1 = 0x2c74493c;
   puVar1[2] = *(undefined4 *)(param_1 + 8);
   uVar2 = *(undefined4 *)(param_1 + 0x14);

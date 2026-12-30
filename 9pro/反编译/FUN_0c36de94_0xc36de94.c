@@ -1,4 +1,4 @@
-//  @ 0xc36de94  (thumb)
+// FUN_0c36de94 @ 0xc36de94  (thumb)
 
 int FUN_0c36de94(int param_1)
 
@@ -24,7 +24,7 @@ int FUN_0c36de94(int param_1)
     } while (iVar1 == 0);
     *(int *)(unaff_r7 + 4) = iVar1;
     func_0x0c434888(iVar1);
-    param_1 = func_0x0c4593c0();
+    param_1 = FUN_0c4593c0();
   } while( true );
 }
 

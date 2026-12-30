@@ -21,7 +21,7 @@ void widget_structure_update(int *param_1,uint param_2)
     uVar2 = param_2 - uVar2;
     if ((uint)(iVar4 - (int)puVar3) < uVar2) {
       if ((int)param_2 < 0) {
-        uVar7 = func_0x0c064b80();
+        uVar7 = FUN_0c064b80();
         param_2 = (uint)((ulonglong)uVar7 >> 0x20);
         iVar1 = (int)uVar7;
       }
@@ -35,7 +35,7 @@ void widget_structure_update(int *param_1,uint param_2)
       else {
         param_2 = 0x7fffffff;
       }
-      func_0x0c474b38(auStack_2c,param_2);
+      FUN_0c474b38(auStack_2c,param_2);
       puVar3 = puStack_24 + uVar2;
       for (; puStack_24 != puVar3; puStack_24 = puStack_24 + 1) {
         if (puStack_24 != (undefined1 *)0x0) {
@@ -43,7 +43,7 @@ void widget_structure_update(int *param_1,uint param_2)
         }
       }
       FUN_0c187582(param_1,auStack_2c);
-      func_0x0c474b16(auStack_2c);
+      FUN_0c474b16(auStack_2c);
     }
     else {
       puVar6 = puVar3 + uVar2;

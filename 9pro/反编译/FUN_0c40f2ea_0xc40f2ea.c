@@ -1,4 +1,4 @@
-//  @ 0xc40f2ea  (thumb)
+// FUN_0c40f2ea @ 0xc40f2ea  (thumb)
 
 void FUN_0c40f2ea(undefined4 param_1,undefined4 param_2)
 
@@ -8,7 +8,7 @@ void FUN_0c40f2ea(undefined4 param_1,undefined4 param_2)
   undefined4 uStack00000000;
   
   uStack00000000 = param_2;
-  func_0x0c18b3e0(4,param_2,0x2c764503);
+  city_list_create(4,param_2,0x2c764503);
   *(undefined1 *)(unaff_r4 + 0xec) = 1;
   *(short *)(*unaff_r7 + 0x12) = *(short *)(*unaff_r7 + 0x12) + 1;
   *(undefined1 *)(unaff_r4 + 0xed) = 0;

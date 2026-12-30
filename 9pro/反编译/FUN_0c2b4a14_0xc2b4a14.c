@@ -1,4 +1,4 @@
-//  @ 0xc2b4a14  (thumb)
+// FUN_0c2b4a14 @ 0xc2b4a14  (thumb)
 
 void FUN_0c2b4a14(int param_1,undefined4 param_2,undefined4 param_3)
 
@@ -11,7 +11,7 @@ void FUN_0c2b4a14(int param_1,undefined4 param_2,undefined4 param_3)
   if (param_1 != 0) {
     uVar3 = (uint)bRam200cf644;
     if (uVar3 == 5) {
-      func_0x0c06b0e8(4,0x2c6d5389,0x2c6d5373,0x2c6d731f);
+      FUN_0c06b0e8(4,0x2c6d5389,0x2c6d5373,0x2c6d731f);
     }
     else {
       iVar2 = iRam200cf374;
@@ -20,7 +20,7 @@ void FUN_0c2b4a14(int param_1,undefined4 param_2,undefined4 param_3)
       }
       bRam200cf644 = bRam200cf644 + 1;
       uStack_14 = param_2;
-      uVar1 = func_0x0c435e6c(0x22,param_3,iVar2,param_1,&uStack_14);
+      uVar1 = FUN_0c435e6c(0x22,param_3,iVar2,param_1,&uStack_14);
       *(undefined4 *)(uVar3 * 4 + 0x200cf648) = uVar1;
     }
   }

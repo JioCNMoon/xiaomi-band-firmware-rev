@@ -9,13 +9,13 @@ int close_sync_timer(int param_1,undefined4 param_2,undefined1 param_3,undefined
   int iVar4;
   
   uVar1 = param_4;
-  on_create();
+  FUN_0c1be870();
   iVar2 = *(int *)(param_1 + 8);
   bVar3 = *(byte *)(iVar2 + 0x1a) & 0xc0 | *(byte *)(iVar2 + 0x1a) + 1 & 0x3f;
   *(byte *)(iVar2 + 0x1a) = bVar3;
   iVar4 = *(int *)(param_1 + 8);
-  uVar1 = func_0x0c1d998c(*(undefined4 *)(iVar4 + 0xc),(*(byte *)(iVar4 + 0x1a) & 0x3f) * 0xc,iVar2,
-                          bVar3,uVar1);
+  uVar1 = FUN_0c1d998c(*(undefined4 *)(iVar4 + 0xc),(*(byte *)(iVar4 + 0x1a) & 0x3f) * 0xc,iVar2,
+                       bVar3,uVar1);
   *(undefined4 *)(iVar4 + 0xc) = uVar1;
   *(undefined4 *)
    (*(int *)(*(int *)(param_1 + 8) + 0xc) +

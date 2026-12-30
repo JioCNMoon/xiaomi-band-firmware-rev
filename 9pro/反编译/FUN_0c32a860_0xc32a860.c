@@ -1,4 +1,4 @@
-//  @ 0xc32a860  (thumb)
+// FUN_0c32a860 @ 0xc32a860  (thumb)
 
 void FUN_0c32a860(ushort *param_1,uint param_2)
 

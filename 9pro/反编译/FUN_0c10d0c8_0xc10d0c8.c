@@ -1,4 +1,4 @@
-//  @ 0xc10d0c8  (thumb)
+// FUN_0c10d0c8 @ 0xc10d0c8  (thumb)
 
 uint FUN_0c10d0c8(int param_1,int param_2,int param_3)
 
@@ -50,13 +50,13 @@ LAB_0c10d13a:
         goto LAB_0c10d10e;
       }
     }
-    uVar2 = func_0x0c0f8534(param_2,&UNK_0c17df5d,&iStack_28);
+    uVar2 = FUN_0c0f8534(param_2,&UNK_0c17df5d,&iStack_28);
     while (auStack_24[0] = uVar2, 1 < (int)uVar2) {
       iVar1 = *(int *)(param_2 + 0x14);
       while( true ) {
         if (iVar1 == 0) {
           *(char *)(param_2 + 6) = (char)uVar2;
-          func_0x0c0f8afc(param_2,uVar2,*(undefined4 *)(param_2 + 0xc));
+          FUN_0c0f8afc(param_2,uVar2,*(undefined4 *)(param_2 + 0xc));
           *(undefined4 *)(*(int *)(param_2 + 0x14) + 4) = *(undefined4 *)(param_2 + 0xc);
           goto LAB_0c10d174;
         }
@@ -64,12 +64,12 @@ LAB_0c10d13a:
         iVar1 = *(int *)(iVar1 + 8);
       }
       app_widget_on_pause(param_2,*(int *)(param_2 + 0x20) + *(int *)(iVar1 + 0x1c),uVar2);
-      func_0x0c0f8afc(param_2,uVar2,*(int *)(param_2 + 0x20) + *(int *)(iVar1 + 0x1c));
+      FUN_0c0f8afc(param_2,uVar2,*(int *)(param_2 + 0x20) + *(int *)(iVar1 + 0x1c));
       *(int *)(param_2 + 0x14) = iVar1;
       *(byte *)(param_2 + 7) = (byte)*(undefined2 *)(iVar1 + 0x22) & 1;
-      func_0x0c0f959c(param_2);
+      wxpay_get_sn(param_2);
       *(undefined4 *)(param_2 + 0x5c) = *(undefined4 *)(iVar1 + 0x14);
-      uVar2 = func_0x0c0f8534(param_2,&UNK_0c17de11,auStack_24);
+      uVar2 = FUN_0c0f8534(param_2,&UNK_0c17de11,auStack_24);
     }
 LAB_0c10d174:
     if (auStack_24[0] != 1) {

@@ -1,4 +1,4 @@
-//  @ 0xc065104  (thumb)
+// FUN_0c065104 @ 0xc065104  (thumb)
 
 int FUN_0c065104(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -15,7 +15,7 @@ LAB_0c065136:
   }
   else {
     do {
-      iVar1 = func_0x0c04a87c(*(undefined4 *)(param_1 + 0x14),*(undefined4 *)(param_1 + 0x1c));
+      iVar1 = FUN_0c04a87c(*(undefined4 *)(param_1 + 0x14),*(undefined4 *)(param_1 + 0x1c));
       if (-1 < iVar1) goto LAB_0c065136;
     } while (iVar1 == -4);
   }

@@ -1,4 +1,4 @@
-// dnd_rule_manager_report_sync_with_phone @ 0xc425d0c  (FUN_0c3a2658)
+// dnd_rule_manager_report_sync_with_phone @ 0xc425d0c  (thumb)
 
 int dnd_rule_manager_report_sync_with_phone(undefined4 param_1)
 
@@ -47,21 +47,21 @@ int dnd_rule_manager_report_sync_with_phone(undefined4 param_1)
   }
   iVar3 = func_0x0c4c7a40(0x19000);
   if (iVar3 == 0) {
-    func_0x0c130d20(3,0x2cb934a0,0x2cb9406c,0x2cd1dbd8);
+    FUN_0c130d20(3,0x2cb934a0,0x2cb9406c,0x2cd1dbd8);
   }
   else {
-    func_0x0c70f540(&uStack_50,iVar3,0x19000);
+    FUN_0c70f540(&uStack_50,iVar3,0x19000);
     uStack_2c = uStack_50;
     uStack_28 = uStack_4c;
     uStack_24 = uStack_48;
     iStack_20 = iStack_44;
     uStack_1c = uStack_40;
-    iVar5 = func_0x0c70fc74(&uStack_2c,0x2cd934bc,&uStack_38);
+    iVar5 = FUN_0c70fc74(&uStack_2c,0x2cd934bc,&uStack_38);
     iVar2 = iStack_20;
     if (iVar5 != 0) {
-      iVar6 = func_0x0c9fe7ac(0x2cb934e0,0x2cb934d8,iVar3,iStack_20);
+      iVar6 = FUN_0c9fe7ac(0x2cb934e0,0x2cb934d8,iVar3,iStack_20);
       if (iVar2 != iVar6) {
-        func_0x0c130d20(3,0x2cb93500,0x2cb9406c,0x2cd1dbd8);
+        FUN_0c130d20(3,0x2cb93500,0x2cb9406c,0x2cd1dbd8);
         return 0;
       }
       func_0x0c4c7aa8(iVar3);
@@ -71,7 +71,7 @@ int dnd_rule_manager_report_sync_with_phone(undefined4 param_1)
       }
       return iVar5;
     }
-    func_0x0c130d20(3,0x2cb934bc,0x2cb9406c,0x2cd1dbd8);
+    FUN_0c130d20(3,0x2cb934bc,0x2cb9406c,0x2cd1dbd8);
     func_0x0c4c7aa8(iVar3);
   }
   if (iStack_34 != 0) {

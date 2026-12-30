@@ -1,4 +1,4 @@
-// to_evt_key @ 0xc9c4ebc  (FUN_0c3a2658)
+// to_evt_key @ 0xc9c4ebc  (thumb)
 
 int to_evt_key(uint param_1,undefined4 param_2,undefined4 param_3,uint param_4)
 
@@ -11,14 +11,14 @@ int to_evt_key(uint param_1,undefined4 param_2,undefined4 param_3,uint param_4)
         switch(param_1) {
         case 0x2708:
         case 10000:
-          iVar1 = func_0x0c9c405c();
+          iVar1 = FUN_0c9c405c();
           if (iVar1 != 0) {
             iVar1 = 1;
           }
           return iVar1;
         case 0x2718:
         case 0x2720:
-          iVar1 = func_0x0c9c405c();
+          iVar1 = FUN_0c9c405c();
           iVar1 = iVar1 + -1;
           if (iVar1 != 0) {
             iVar1 = 1;
@@ -40,7 +40,7 @@ int to_evt_key(uint param_1,undefined4 param_2,undefined4 param_3,uint param_4)
       else if ((param_1 != 0x3268) && (param_1 != 0x3270)) {
         return 0;
       }
-      iVar1 = func_0x0c9c6160();
+      iVar1 = FUN_0c9c6160();
       iVar1 = iVar1 + -1;
       if (iVar1 != 0) {
         iVar1 = 1;
@@ -49,7 +49,7 @@ int to_evt_key(uint param_1,undefined4 param_2,undefined4 param_3,uint param_4)
     }
   }
 LAB_0c9c4f46:
-  iVar1 = func_0x0c9c6160();
+  iVar1 = FUN_0c9c6160();
   if (iVar1 != 0) {
     iVar1 = 1;
   }

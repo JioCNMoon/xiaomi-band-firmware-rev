@@ -26,18 +26,18 @@ int tdcVpqgU(int param_1,undefined4 param_2,uint param_3,int param_4)
 LAB_0c40337a:
     if (*(int *)(param_1 + 0x9a4) == 1) {
       uVar2 = *(ushort *)(param_1 + 0x94c);
-      fVar9 = (float)func_0x0c3f44bc(*(undefined4 *)(param_1 + 0x70),0xe);
+      fVar9 = (float)FUN_0c3f44bc(*(undefined4 *)(param_1 + 0x70),0xe);
       if ((((fVar9 == 2.0) &&
-           (fVar9 = (float)func_0x0c3f44bc(*(undefined4 *)(param_1 + 0x6c),0xe),
+           (fVar9 = (float)FUN_0c3f44bc(*(undefined4 *)(param_1 + 0x6c),0xe),
            fVar9 != 120.0 && fVar9 < 120.0 == NAN(fVar9))) &&
-          (fVar9 = (float)func_0x0c3f44bc(*(undefined4 *)(param_1 + 0xab0),0xe),
+          (fVar9 = (float)FUN_0c3f44bc(*(undefined4 *)(param_1 + 0xab0),0xe),
           fVar9 != 12.0 && fVar9 < 12.0 == NAN(fVar9))) &&
-         (fVar9 = (float)func_0x0c3f44bc(*(undefined4 *)(param_1 + 0xab4),0xe),
+         (fVar9 = (float)FUN_0c3f44bc(*(undefined4 *)(param_1 + 0xab4),0xe),
          fVar9 != 300.0 && fVar9 < 300.0 == NAN(fVar9))) {
         iVar6 = 3;
       }
       else {
-        fVar9 = (float)func_0x0c3f46dc(*(undefined4 *)(param_1 + 0x6c));
+        fVar9 = (float)FUN_0c3f46dc(*(undefined4 *)(param_1 + 0x6c));
         if ((((int)((uint)(fVar9 < 60.0) << 0x1f) < 0) && (0x96 < uVar7)) && (300 < uVar5)) {
           fVar9 = (float)(longlong)(int)((uint)uVar2 * 1000) / 600.0;
           iVar6 = (uint)(((uint)(0.0 < fVar9) * (int)fVar9 & 0xffff) < 900) << 2;
@@ -46,16 +46,16 @@ LAB_0c40337a:
           iVar6 = 0;
         }
       }
-      fVar9 = (float)func_0x0c3f44bc(*(undefined4 *)(param_1 + 0xab0),0xe);
+      fVar9 = (float)FUN_0c3f44bc(*(undefined4 *)(param_1 + 0xab0),0xe);
       fVar10 = (float)*(ushort *)(param_1 + 0xa5a);
       if (fVar9 != fVar10 && fVar9 < fVar10 == (NAN(fVar9) || NAN(fVar10))) {
-        fVar9 = (float)func_0x0c3f44bc(*(undefined4 *)(param_1 + 0xab0),0xe);
+        fVar9 = (float)FUN_0c3f44bc(*(undefined4 *)(param_1 + 0xab0),0xe);
         *(ushort *)(param_1 + 0xa5a) = (ushort)(0.0 < fVar9) * (short)(int)fVar9;
       }
-      fVar9 = (float)func_0x0c3f44bc(*(undefined4 *)(param_1 + 0xab4),0xe);
+      fVar9 = (float)FUN_0c3f44bc(*(undefined4 *)(param_1 + 0xab4),0xe);
       fVar10 = (float)*(ushort *)(param_1 + 0xa66);
       if (fVar9 != fVar10 && fVar9 < fVar10 == (NAN(fVar9) || NAN(fVar10))) {
-        fVar9 = (float)func_0x0c3f44bc(*(undefined4 *)(param_1 + 0xab4),0xe);
+        fVar9 = (float)FUN_0c3f44bc(*(undefined4 *)(param_1 + 0xab4),0xe);
         *(ushort *)(param_1 + 0xa66) = (ushort)(0.0 < fVar9) * (short)(int)fVar9;
       }
     }

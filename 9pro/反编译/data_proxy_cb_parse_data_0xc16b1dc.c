@@ -26,7 +26,7 @@ undefined8 data_proxy_cb_parse_data(void)
       iVar3 = FUN_0c16a81c();
       if ((iVar3 != 0) || (iVar3 = videography_bt_state(), iVar3 != 0)) goto LAB_0c16b2ea;
       *(short *)(iVar7 + iVar5 * 8 + 2) = (short)unaff_r7[7];
-      iVar3 = lock_timeout_cb();
+      iVar3 = FUN_0c16a7a0();
       if (iVar3 != 0) goto LAB_0c16b2ea;
       *(undefined1 *)(iVar7 + *unaff_r7) = *(undefined1 *)((int)unaff_r7 + 0x17);
     }

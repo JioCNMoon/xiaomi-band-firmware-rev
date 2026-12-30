@@ -1,4 +1,4 @@
-// free_sparring @ 0xc34eac4  (FUN_0c3a2658)
+// free_sparring @ 0xc34eac4  (thumb)
 
 void free_sparring(uint param_1)
 

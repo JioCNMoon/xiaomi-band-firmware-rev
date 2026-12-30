@@ -31,10 +31,10 @@ LAB_0c209cd4:
           }
           *unaff_r7 = *(undefined4 *)(unaff_r5 + 0xc);
           unaff_r7[1] = unaff_r9;
-          func_0x0c0712d4();
+          FUN_0c0712d4();
           *unaff_r7 = *(undefined4 *)(unaff_r5 + 0x10);
           unaff_r7[1] = unaff_r9;
-          func_0x0c0712d4();
+          FUN_0c0712d4();
           iVar2 = unaff_r7[0x20];
           iVar1 = unaff_r7[10];
           if (((((unaff_r7[0x15] == iVar2) && (unaff_r7[0x16] == unaff_r7[0x21])) &&

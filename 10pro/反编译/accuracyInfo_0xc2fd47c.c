@@ -1,4 +1,4 @@
-// accuracyInfo @ 0xc2fd47c  (FUN_0c3a2658)
+// accuracyInfo @ 0xc2fd47c  (thumb)
 
 void accuracyInfo(undefined4 *param_1)
 
@@ -8,7 +8,7 @@ void accuracyInfo(undefined4 *param_1)
   
   uStack_10 = *param_1;
   uStack_c = *(undefined2 *)(param_1 + 1);
-  func_0x0c302e54(&uStack_10);
+  FUN_0c302e54(&uStack_10);
   return;
 }
 

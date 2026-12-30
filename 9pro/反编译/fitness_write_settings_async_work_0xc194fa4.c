@@ -20,7 +20,7 @@ void fitness_write_settings_async_work(void)
   if (*(short *)(unaff_r4 + 0x633) == 0) {
     pillar_refresh();
   }
-  alarm_cb();
+  FUN_0c194e00();
   return;
 }
 

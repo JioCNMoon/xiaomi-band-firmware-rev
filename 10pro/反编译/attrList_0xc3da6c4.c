@@ -1,4 +1,4 @@
-// attrList @ 0xc3da6c4  (FUN_0c3a2658)
+// attrList @ 0xc3da6c4  (thumb)
 
 int attrList(int param_1)
 
@@ -38,9 +38,9 @@ int attrList(int param_1)
   uint uStack_1c;
   
   uVar1 = **(ushort **)(param_1 + 4);
-  FUN_0c3da524();
+  visibilitychange();
   uVar4 = (uint)bRam2010b9d9;
-  uVar2 = func_0x0c3da6a8();
+  uVar2 = FUN_0c3da6a8();
   if (uVar2 < uVar4) {
     return -1;
   }
@@ -76,8 +76,8 @@ int attrList(int param_1)
   uStack_24 = uRam200ce858 & 0xff | (uRam200ce85c & 0xff) << 8 | (uRam200ce860 & 0xff) << 0x10 |
               iRam200ce864 << 0x18;
   uStack_74 = (uint)uVar1;
-  FUN_unresolved(&uStack_8c,0x14);
-  iVar3 = func_0x0c6de754(&uStack_78,0x60,&uStack_8c);
+  FUN_0c3da238(&uStack_8c,0x14);
+  iVar3 = FUN_0c6de754(&uStack_78,0x60,&uStack_8c);
   if (iVar3 != 0) {
     iVar3 = 1;
   }

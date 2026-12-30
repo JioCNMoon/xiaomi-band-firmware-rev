@@ -1,4 +1,4 @@
-//  @ 0xc426e28  (thumb)
+// FUN_0c426e28 @ 0xc426e28  (thumb)
 
 void FUN_0c426e28(undefined4 param_1,uint param_2,int param_3)
 

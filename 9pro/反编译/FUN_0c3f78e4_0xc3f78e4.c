@@ -1,4 +1,4 @@
-//  @ 0xc3f78e4  (thumb)
+// FUN_0c3f78e4 @ 0xc3f78e4  (thumb)
 
 void FUN_0c3f78e4(undefined1 *param_1,int param_2,undefined4 param_3)
 
@@ -49,10 +49,10 @@ void FUN_0c3f78e4(undefined1 *param_1,int param_2,undefined4 param_3)
   param_1[0xb] = 0;
   *(undefined2 *)(param_1 + 0xc) = 0;
   param_1[0xe] = 0;
-  nfc_nfcid_capability_set_callback(param_1 + 0x7c);
-  nfc_nfcid_capability_set_callback(param_1 + 0x88);
-  nfc_nfcid_capability_set_callback(param_1 + 0x94);
-  nfc_nfcid_capability_set_callback(param_1 + 0xa0);
+  FUN_0c3ecc48(param_1 + 0x7c);
+  FUN_0c3ecc48(param_1 + 0x88);
+  FUN_0c3ecc48(param_1 + 0x94);
+  FUN_0c3ecc48(param_1 + 0xa0);
   uVar1 = FUN_0c3ee714(9,0x2c75d920,0x2c75d8b0);
   *(undefined4 *)(param_1 + 0xac) = uVar1;
   uVar1 = FUN_0c3ee714(5,0x2c75d968,0x2c75d8f8);
@@ -95,7 +95,7 @@ void FUN_0c3f78e4(undefined1 *param_1,int param_2,undefined4 param_3)
   param_1[0x318] = 0;
   *(undefined4 *)(param_1 + 0x330) = 0;
   *(undefined4 *)(param_1 + 0x334) = 0;
-  func_0x0c18b3e0(2,0x2c6768b5,0x2c75c751,0x49,0x2c6768b5,0x27e3);
+  city_list_create(2,0x2c6768b5,0x2c75c751,0x49,0x2c6768b5,0x27e3);
   return;
 }
 

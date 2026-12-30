@@ -20,7 +20,7 @@ undefined4 _render(int param_1)
   if (-1 < iRam200d52d4 << 0x1f) {
     return 0;
   }
-  iVar3 = func_0x0c312630(0x200d5150,0,6,param_1 + 4);
+  iVar3 = FUN_0c312630(0x200d5150,0,6,param_1 + 4);
   if (iVar3 == 0) {
     uVar4 = FUN_0c32448c(0x100);
     if (0x1d < uVar4) {
@@ -134,11 +134,11 @@ LAB_0c32cb7e:
     if (uVar4 <= uVar6) {
       uVar6 = uVar4;
     }
-    iVar7 = func_0x0c06674e(iVar3 + 7,pbVar9 + 2,uVar6);
+    iVar7 = FUN_0c06674e(iVar3 + 7,pbVar9 + 2,uVar6);
     if (iVar7 == 0) goto LAB_0c32cb7e;
   }
   *(uint *)(iVar3 + 0x108) = *(uint *)(iVar3 + 0x108) & 0xfffffdff;
-  cVar2 = func_0x0c30ea58(pbVar9 + 2,uVar4,iVar3 + 7,0x40,1);
+  cVar2 = FUN_0c30ea58(pbVar9 + 2,uVar4,iVar3 + 7,0x40,1);
   if (cVar2 != '\0') {
     cVar2 = cVar2 + -1;
   }

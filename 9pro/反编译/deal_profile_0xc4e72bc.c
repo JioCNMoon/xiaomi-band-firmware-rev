@@ -29,7 +29,7 @@ void deal_profile(undefined4 *param_1)
   uStack_30 = 0;
   uStack_2c = 0;
   uStack_40 = 0x12;
-  func_0x0c201cf4(&uStack_3c,&uStack_40);
+  FUN_0c201cf4(&uStack_3c,&uStack_40);
   acStack_48[0] = '\0';
   acStack_48[1] = '\0';
   acStack_48[2] = '\0';

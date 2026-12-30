@@ -1,4 +1,4 @@
-//  @ 0xc159c60  (thumb)
+// FUN_0c159c60 @ 0xc159c60  (thumb)
 
 undefined8 FUN_0c159c60(void)
 
@@ -29,7 +29,7 @@ undefined8 FUN_0c159c60(void)
     uVar11 = (*(code *)((uint)*(ushort *)(in_r3 * 2 + 0xc159c68) * 2 + 0xc159c68))();
     return uVar11;
   }
-  func_0x0c064b80();
+  FUN_0c064b80();
   uVar2 = *unaff_r10;
   *(ushort **)(unaff_r7 + 0x78) = unaff_r10 + 1;
   *(uint *)(unaff_r7 + 0x80) = (uint)uVar2;
@@ -44,7 +44,7 @@ undefined8 FUN_0c159c60(void)
       if (0xfffffff4 < (uint)puVar7[1]) {
         *(int *)*puVar7 = *(int *)*puVar7 + 1;
       }
-      uVar11 = setting_page_item_state();
+      uVar11 = FUN_0c156694();
       puVar7 = puVar7 + 2;
       iVar6 = iVar6 + 1;
     } while (-1 < (int)uVar11);

@@ -1,4 +1,4 @@
-//  @ 0xc31c1d4  (thumb)
+// FUN_0c31c1d4 @ 0xc31c1d4  (thumb)
 
 void FUN_0c31c1d4(undefined4 *param_1,uint param_2)
 
@@ -9,7 +9,7 @@ void FUN_0c31c1d4(undefined4 *param_1,uint param_2)
   bVar1 = *(byte *)(param_1 + 0x1e);
   if (bVar1 < 10) {
     if (7 < bVar1) {
-      func_0x0c3191c6();
+      FUN_0c3191c6();
       return;
     }
     bVar2 = bVar1 == 2;

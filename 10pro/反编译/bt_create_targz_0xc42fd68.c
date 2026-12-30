@@ -1,4 +1,4 @@
-// bt_create_targz @ 0xc42fd68  (FUN_0c3a2658)
+// bt_create_targz @ 0xc42fd68  (thumb)
 
 uint bt_create_targz(int param_1,int param_2,int param_3)
 

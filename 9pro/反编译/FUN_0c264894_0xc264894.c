@@ -1,4 +1,4 @@
-//  @ 0xc264894  (thumb)
+// FUN_0c264894 @ 0xc264894  (thumb)
 
 undefined4 FUN_0c264894(void)
 
@@ -7,17 +7,17 @@ undefined4 FUN_0c264894(void)
   undefined4 uVar2;
   undefined8 uVar3;
   
-  func_0x0c068350();
-  uVar3 = func_0x0c2fe30c();
+  FUN_0c068350();
+  uVar3 = clearExcept();
   iVar1 = (int)uVar3;
   if (iVar1 < 0) {
-    func_0x0c064120();
-    func_0x0c06b0e8(3,0x2c6b5829,0x2c6bf31a,0x2c6b6921);
+    nfc_app_bridge_sem_timedwait();
+    FUN_0c06b0e8(3,0x2c6b5829,0x2c6bf31a,0x2c6b6921);
     uVar2 = 0xffffffff;
   }
   else {
-    uVar2 = func_0x0c2fe1f4(iVar1,(int)((ulonglong)uVar3 >> 0x20),0,0);
-    func_0x0c2fdba4(iVar1);
+    uVar2 = FUN_0c2fe1f4(iVar1,(int)((ulonglong)uVar3 >> 0x20),0,0);
+    FUN_0c2fdba4(iVar1);
   }
   return uVar2;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc20ffb8  (thumb)
+// FUN_0c20ffb8 @ 0xc20ffb8  (thumb)
 
 void FUN_0c20ffb8(void)
 
@@ -10,7 +10,7 @@ void FUN_0c20ffb8(void)
   uStack_10 = 0;
   uStack_c = 0;
   uStack_14 = 3;
-  func_0x0c3ddc68(&uStack_14);
+  FUN_0c3ddc68(&uStack_14);
   return;
 }
 

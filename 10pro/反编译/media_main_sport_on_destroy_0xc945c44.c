@@ -1,4 +1,4 @@
-// media_main_sport_on_destroy @ 0xc945c44  (FUN_0c3a2658)
+// media_main_sport_on_destroy @ 0xc945c44  (thumb)
 
 undefined4
 media_main_sport_on_destroy(undefined4 param_1,uint param_2,undefined4 param_3,undefined4 param_4)
@@ -58,7 +58,7 @@ LAB_0c945c98:
     }
   }
 LAB_0c945cd6:
-  uVar1 = func_0x0c8c83e8(param_1,param_2,param_3,piVar3,param_4);
+  uVar1 = FUN_0c8c83e8(param_1,param_2,param_3,piVar3,param_4);
   return uVar1;
 }
 

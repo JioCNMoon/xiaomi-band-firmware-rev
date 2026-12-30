@@ -1,4 +1,4 @@
-//  @ 0xc06feb0  (thumb)
+// FUN_0c06feb0 @ 0xc06feb0  (thumb)
 
 undefined4 FUN_0c06feb0(int param_1,uint param_2,int param_3,undefined4 param_4)
 
@@ -22,7 +22,7 @@ undefined4 FUN_0c06feb0(int param_1,uint param_2,int param_3,undefined4 param_4)
     if (param_3 != 0xf) {
       return 0;
     }
-    func_0x0c4784e8(param_4);
+    FUN_0c4784e8(param_4);
     return 0;
   }
   iVar1 = (int)uVar5 + iVar4 * 0x10;
@@ -59,7 +59,7 @@ code_r0x0c06ff00:
 LAB_0c06ff02:
   uVar2 = *(uint *)(iVar1 + 4) & 0xff00ff00 | param_2 | 0x10000;
   *(uint *)(param_1 + (short)param_2 * 0x10 + 4) = uVar2;
-  func_0x0c498ab6(param_2,*(undefined1 *)(param_1 + iVar4 + 0xd),uVar2,&UNK_0c0ebe7d);
+  FUN_0c498ab6(param_2,*(undefined1 *)(param_1 + iVar4 + 0xd),uVar2,&UNK_0c0ebe7d);
   return uVar3;
 }
 

@@ -1,4 +1,4 @@
-// FUN_0c03d6ba @ 0xc03d6ba  (FUN_0c3a2658)
+// FUN_0c03d6ba @ 0xc03d6ba  (thumb)
 
 void FUN_0c03d6ba(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4)
 
@@ -10,7 +10,7 @@ void FUN_0c03d6ba(undefined4 *param_1,undefined4 param_2,undefined4 param_3,unde
   
   _uStack_c = CONCAT31((int3)((uint)param_2 >> 8),param_4);
   puStack_10 = param_1;
-  iVar1 = func_0x0c04424c(0xb,&puStack_10);
+  iVar1 = FUN_0c04424c(0xb,&puStack_10);
   if (iVar1 == 0) {
     *param_1 = puStack_10;
   }

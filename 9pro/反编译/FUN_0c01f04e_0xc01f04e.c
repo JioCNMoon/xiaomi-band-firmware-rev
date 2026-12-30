@@ -1,4 +1,4 @@
-//  @ 0xc01f04e  (thumb)
+// FUN_0c01f04e @ 0xc01f04e  (thumb)
 
 void FUN_0c01f04e(void)
 
@@ -115,7 +115,7 @@ void FUN_0c01f04e(void)
             iStack00000004 = 0;
             iStack00000000 = in_stack_00000038;
             iStack00000010 = 0x7fff;
-            uVar3 = disk_info(&stack0x00000138,iVar7,unaff_r6);
+            uVar3 = FUN_0c01e174(&stack0x00000138,iVar7,unaff_r6);
             iStack00000004 = 0;
           }
           else {
@@ -124,7 +124,7 @@ void FUN_0c01f04e(void)
             iStack00000010 = 0x7fff;
             iStack00000004 = 0;
             iStack00000000 = in_stack_00000038;
-            uVar3 = disk_info(&stack0x00000138,iVar7,unaff_r6);
+            uVar3 = FUN_0c01e174(&stack0x00000138,iVar7,unaff_r6);
             iStack00000004 = 0;
           }
           goto LAB_0c01f112;
@@ -161,7 +161,7 @@ code_r0x0c01fc02:
       uStack00000014 = in_stack_00000024;
       iStack00000000 = in_stack_00000038;
       iStack00000010 = 0x7fff;
-      uVar3 = disk_info(&stack0x00000138,iVar7,unaff_r6,in_stack_00000044);
+      uVar3 = FUN_0c01e174(&stack0x00000138,iVar7,unaff_r6,in_stack_00000044);
       in_stack_00000734 = 0;
       uVar4 = uVar3;
     }
@@ -240,7 +240,7 @@ LAB_0c01f4a0:
           uStack00000014 = in_stack_00000024;
           iStack00000000 = in_stack_00000038;
           iStack00000010 = 0x7fff;
-          uVar3 = disk_info(&stack0x00000138,iVar7,unaff_r6);
+          uVar3 = FUN_0c01e174(&stack0x00000138,iVar7,unaff_r6);
           iStack00000004 = in_stack_00000070 + uVar9 * 2;
         }
         else {
@@ -248,7 +248,7 @@ LAB_0c01f4a0:
           uStack00000014 = in_stack_00000024;
           iStack00000010 = 0x7fff;
           iStack00000000 = in_stack_00000038;
-          uVar3 = disk_info(&stack0x00000138,iVar7,unaff_r6);
+          uVar3 = FUN_0c01e174(&stack0x00000138,iVar7,unaff_r6);
           iStack00000004 = in_stack_00000070 + uVar9 * 2;
         }
 LAB_0c01f112:
@@ -257,7 +257,7 @@ LAB_0c01f112:
         iStack00000000 = in_stack_00000038;
         iStack00000010 = 0x7fff;
         uStack00000018 = uVar12;
-        uVar4 = disk_info(&stack0x00000138,in_stack_00000034,unaff_r6,in_stack_00000044 >> 1);
+        uVar4 = FUN_0c01e174(&stack0x00000138,in_stack_00000034,unaff_r6,in_stack_00000044 >> 1);
       }
     }
     in_stack_00000170 = 0;

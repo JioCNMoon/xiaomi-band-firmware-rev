@@ -1,4 +1,4 @@
-// media_protocol_find_songlist @ 0xc9463f4  (FUN_0c3a2658)
+// media_protocol_find_songlist @ 0xc9463f4  (thumb)
 
 void media_protocol_find_songlist(int param_1)
 

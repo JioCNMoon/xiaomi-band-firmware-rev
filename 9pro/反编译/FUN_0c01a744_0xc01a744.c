@@ -1,4 +1,4 @@
-//  @ 0xc01a744  (thumb)
+// FUN_0c01a744 @ 0xc01a744  (thumb)
 
 uint FUN_0c01a744(int param_1,uint param_2,int param_3,int param_4,uint param_5,undefined4 param_6,
                  short param_7,int param_8)
@@ -25,13 +25,13 @@ uint FUN_0c01a744(int param_1,uint param_2,int param_3,int param_4,uint param_5,
   charger_manage(param_8,param_1,param_2,uVar3,(int)param_7);
   if ((param_2 == param_3 * 2 || (int)(param_2 + param_3 * -2) < 0 != SBORROW4(param_2,param_3 * 2))
      || (param_4 == 0)) goto nfc_stack_bridge;
-  iVar15 = func_0x0c01c0dc(*(int *)((param_4 + -1) * 4 + 0x3c029f38) * param_3 + param_2);
+  iVar15 = up_progmem_write(*(int *)((param_4 + -1) * 4 + 0x3c029f38) * param_3 + param_2);
   lVar2 = (longlong)((short)param_2 * 0x7fff) * (longlong)iVar15;
   uVar1 = (ushort)((ulonglong)lVar2 >> 0x10) >> 0xf | (ushort)((int)((ulonglong)lVar2 >> 0x20) << 1)
   ;
   iVar15 = (int)(short)uVar1 * (int)(short)uVar1 >> 0x10;
-  uVar3 = func_0x0c01bfd8(iVar15);
-  func_0x0c01bfd8(0x7fff - iVar15);
+  uVar3 = FUN_0c01bfd8(iVar15);
+  FUN_0c01bfd8(0x7fff - iVar15);
   if ((int)(param_2 + param_5 * -8) < 0 == SBORROW4(param_2,param_5 * 8)) {
     iVar15 = 1;
     do {

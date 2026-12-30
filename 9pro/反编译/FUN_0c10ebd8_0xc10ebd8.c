@@ -1,4 +1,4 @@
-//  @ 0xc10ebd8  (thumb)
+// FUN_0c10ebd8 @ 0xc10ebd8  (thumb)
 
 int * FUN_0c10ebd8(uint param_1)
 
@@ -11,15 +11,15 @@ int * FUN_0c10ebd8(uint param_1)
   
   if (param_1 < 4) {
     iVar4 = param_1 + 2;
-    on_pause();
+    FUN_0c10e5b0();
     if (*(ushort *)(iVar4 * 0x10 + 0x200bbc3a) <= *(ushort *)(iVar4 * 0x10 + 0x200bbc3c)) {
       app_flashlight_show_warning();
       piVar3 = (int *)FUN_0c10e820(*(undefined2 *)(iVar4 * 0x10 + 0x200bbc38));
       return piVar3;
     }
     iVar5 = param_1 * 0x10;
-    if (((*(int *)(param_1 * 0x10 + 0x200bbc50) != 0) || (iVar1 = on_destroy(param_1), iVar1 == 1))
-       && (piVar3 = *(int **)(iVar5 + 0x200bbc50), piVar3 != (int *)0x0)) {
+    if (((*(int *)(param_1 * 0x10 + 0x200bbc50) != 0) || (iVar1 = FUN_0c10e7cc(param_1), iVar1 == 1)
+        ) && (piVar3 = *(int **)(iVar5 + 0x200bbc50), piVar3 != (int *)0x0)) {
       iVar1 = *piVar3;
       *(int *)(iVar5 + 0x200bbc50) = iVar1;
       if (iVar1 == 0) {

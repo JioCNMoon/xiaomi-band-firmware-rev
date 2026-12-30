@@ -1,4 +1,4 @@
-//  @ 0xc421d60  (thumb)
+// FUN_0c421d60 @ 0xc421d60  (thumb)
 
 ushort * FUN_0c421d60(ushort *param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -10,7 +10,7 @@ ushort * FUN_0c421d60(ushort *param_1,int param_2,undefined4 param_3,undefined4 
   uint uStack_18;
   undefined1 *puStack_14;
   
-  func_0x0c0774d0(&bStack_1c,param_3,param_4);
+  getOwnPropertyDescriptors(&bStack_1c,param_3,param_4);
   if (-1 < (int)((uint)bStack_1c << 0x1f)) {
     uStack_18 = (uint)(bStack_1c >> 1);
     puStack_14 = auStack_1b;
@@ -38,7 +38,7 @@ ushort * FUN_0c421d60(ushort *param_1,int param_2,undefined4 param_3,undefined4 
   }
   pbVar2[0xb] = pbVar2[3];
 LAB_0c421db6:
-  func_0x0c0761d8(&bStack_1c);
+  FUN_0c0761d8(&bStack_1c);
   return param_1;
 }
 

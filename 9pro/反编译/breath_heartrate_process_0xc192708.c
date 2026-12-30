@@ -65,18 +65,18 @@ undefined4 breath_heartrate_process(int *param_1,int param_2,undefined4 param_3,
   *(char *)((int)param_1 + 0x97) =
        (0.0 < *(float *)(param_2 + 0xac)) * (char)(int)*(float *)(param_2 + 0xac);
   (**(code **)(iVar2 + 0x10))();
-  iVar2 = on_signal((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 0x2c,unaff_r4 + 7,0x8b);
+  iVar2 = FUN_0c1895bc((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 0x2c,unaff_r4 + 7,0x8b);
   if (iVar2 != 0x8b) {
     *(undefined4 *)(unaff_r7 + 4) =
          *(undefined4 *)((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 0x540);
-    func_0x0c064120();
-    func_0x0c06b0e8(3,0x2c6731e9,0x2c670e35,*(undefined4 *)(unaff_r7 + 4));
+    nfc_app_bridge_sem_timedwait();
+    FUN_0c06b0e8(3,0x2c6731e9,0x2c670e35,*(undefined4 *)(unaff_r7 + 4));
   }
   *(uint *)((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 0xcc) =
        *(uint *)((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 0xcc) & 0xff000000 |
        *(uint *)((int)unaff_r4 + 0x2e) & 0xffffff;
   app_watchface_get_support_data_cb((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 0x2c);
-  on_signal((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 4);
+  FUN_0c189714((int)unaff_r4 + *(int *)(*unaff_r4 + -0xc) + 4);
   return 1;
 }
 

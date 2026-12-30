@@ -1,6 +1,6 @@
-//  @ 0xc4cc838  (thumb)
+// FUN_0c4cc838 @ 0xc4cc838  (thumb)
 
-void thunk_FUN_0c4cd6ec(void)
+void FUN_0c4cc838(void)
 
 {
   if (pcRam200ee49c != (code *)0x0) {

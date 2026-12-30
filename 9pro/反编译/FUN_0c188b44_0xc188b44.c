@@ -1,4 +1,4 @@
-//  @ 0xc188b44  (thumb)
+// FUN_0c188b44 @ 0xc188b44  (thumb)
 
 void FUN_0c188b44(int param_1)
 
@@ -12,7 +12,7 @@ void FUN_0c188b44(int param_1)
   
   iVar2 = *(int *)(param_1 + 0x2c);
   if (iVar2 == 0) {
-    func_0x0c06b0e8(3,0x2c6711e3,0x2c6711dc);
+    FUN_0c06b0e8(3,0x2c6711e3,0x2c6711dc);
   }
   else {
     *(int *)(param_1 + 0x40) = iVar2;
@@ -21,7 +21,7 @@ void FUN_0c188b44(int param_1)
     *(undefined1 *)(iVar2 + 5) = 0;
     *(undefined1 *)(iVar2 + 6) = 0;
     *(undefined1 *)(iVar2 + 7) = 0;
-    uVar1 = func_0x0c06b470(0);
+    uVar1 = num_connects(0);
     *(undefined4 *)(*(int *)(param_1 + 0x40) + 8) = uVar1;
     iVar2 = *(int *)(param_1 + 0x40);
     *(undefined1 *)(iVar2 + 0xc) = 0;

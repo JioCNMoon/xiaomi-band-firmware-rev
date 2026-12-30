@@ -1,4 +1,4 @@
-//  @ 0xc4b03f8  (thumb)
+// FUN_0c4b03f8 @ 0xc4b03f8  (thumb)
 
 void FUN_0c4b03f8(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -14,7 +14,7 @@ void FUN_0c4b03f8(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 
   uVar4 = param_1;
   if (3 < param_1) {
     func_0x0c434630(0x11,0x2c7acffa,param_1,param_4,param_4);
-    uVar4 = func_0x0c064b8a(0x2c7ad2ee,0x1fa,0x2c7ad00e);
+    uVar4 = FUN_0c064b8a(0x2c7ad2ee,0x1fa,0x2c7ad00e);
   }
   bVar3 = *(byte *)(uVar4 * 0xc + 0x2c7ad3c4);
   uVar4 = (uint)(char)bVar3;

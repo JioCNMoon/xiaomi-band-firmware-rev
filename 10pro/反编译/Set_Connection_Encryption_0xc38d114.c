@@ -1,4 +1,4 @@
-// Set_Connection_Encryption @ 0xc38d114  (FUN_0c3a2658)
+// Set_Connection_Encryption @ 0xc38d114  (thumb)
 
 void Set_Connection_Encryption(int *param_1)
 
@@ -13,7 +13,7 @@ void Set_Connection_Encryption(int *param_1)
   float fVar8;
   
   iVar5 = *(int *)(*param_1 + -0x3c);
-  func_0x0c38e6f8((int)param_1 + *(int *)(*(int *)((int)param_1 + iVar5) + -0xc) + iVar5);
+  Flow_Spec_Modify_Complete((int)param_1 + *(int *)(*(int *)((int)param_1 + iVar5) + -0xc) + iVar5);
   iVar4 = *(int *)((int)param_1 + iVar5);
   fVar8 = *(float *)((int)param_1 + *(int *)(iVar4 + -0xc) + iVar5 + 0x668);
   if (-1 < (int)((uint)(fVar8 < 65535.0) << 0x1f)) {
@@ -38,13 +38,13 @@ void Set_Connection_Encryption(int *param_1)
     uVar3 = (uint)(0.0 < fVar8) * (int)fVar8 & 0xffff;
   }
   *(short *)((int)param_1 + iVar5 + 0x19) = (short)uVar3;
-  iVar4 = func_0x0c36741c((int)param_1 + *(int *)(iVar4 + -0xc) + iVar5 + 8,(int)param_1 + iVar5 + 4
-                          ,0x1a);
+  iVar4 = FUN_0c36741c((int)param_1 + *(int *)(iVar4 + -0xc) + iVar5 + 8,(int)param_1 + iVar5 + 4,
+                       0x1a);
   if (iVar4 != 0x1a) {
     uVar6 = *(undefined4 *)
              ((int)param_1 + *(int *)(*(int *)((int)param_1 + iVar5) + -0xc) + iVar5 + 0x658);
-    puVar1 = (undefined4 *)func_0x0c1245bc();
-    func_0x0c130d20(3,0x2cb75510,0x2cb71b50,uVar6,*puVar1);
+    puVar1 = (undefined4 *)FUN_0c1245bc();
+    FUN_0c130d20(3,0x2cb75510,0x2cb71b50,uVar6,*puVar1);
   }
   *(undefined1 *)((int)param_1 + iVar5 + 9) = 0;
   *(undefined1 *)((int)param_1 + iVar5 + 10) = 0;

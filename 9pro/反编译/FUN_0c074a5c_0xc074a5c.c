@@ -1,4 +1,4 @@
-//  @ 0xc074a5c  (thumb)
+// FUN_0c074a5c @ 0xc074a5c  (thumb)
 
 undefined4
 FUN_0c074a5c(undefined4 param_1,int param_2,undefined4 param_3,undefined4 *param_4,
@@ -10,7 +10,7 @@ FUN_0c074a5c(undefined4 param_1,int param_2,undefined4 param_3,undefined4 *param
   undefined4 uStack_1c;
   
   uStack_1c = *(undefined4 *)(param_2 + 0x1c);
-  func_0x0c076d6a();
+  FUN_0c076d6a();
   piVar1 = (int *)FUN_0c0735ec(&uStack_1c,0x200b7930);
   (**(code **)(*piVar1 + 0x30))(piVar1,0x2c5e6724,0x2c5e6744,param_3);
   piVar1 = (int *)FUN_0c0735ec(&uStack_1c,0x200b7944);

@@ -1,4 +1,4 @@
-//  @ 0xc36259a  (thumb)
+// FUN_0c36259a @ 0xc36259a  (thumb)
 
 void FUN_0c36259a(int param_1)
 
@@ -20,7 +20,7 @@ void FUN_0c36259a(int param_1)
       (**(code **)(**(int **)(param_1 + 0x10) + 0x20))(*(int **)(param_1 + 0x10),1);
       *(undefined4 *)(param_1 + 0x10) = 0;
       (**(code **)(*piVar1 + 0x48))(piVar1);
-      func_0x0c3a9504();
+      FUN_0c3a9504();
     }
     uVar7 = (**(code **)(*piVar1 + 0x24))(piVar1);
     uVar3 = (undefined4)((ulonglong)uVar7 >> 0x20);

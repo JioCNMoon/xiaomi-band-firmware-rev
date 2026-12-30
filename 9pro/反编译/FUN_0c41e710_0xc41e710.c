@@ -1,4 +1,4 @@
-//  @ 0xc41e710  (thumb)
+// FUN_0c41e710 @ 0xc41e710  (thumb)
 
 void FUN_0c41e710(uint param_1)
 
@@ -17,15 +17,15 @@ void FUN_0c41e710(uint param_1)
   uVar3 = param_1;
   if (param_1 != 0) {
     if (0x3fffffff < param_1) {
-      uVar3 = func_0x0c064b80();
+      uVar3 = FUN_0c064b80();
     }
-    uVar3 = func_0x0c4916d8(uVar3 << 2);
+    uVar3 = FUN_0c4916d8(uVar3 << 2);
   }
   iVar2 = uRam200d5d14;
   bVar1 = uRam200d5d14 != 0;
   uRam200d5d14 = uVar3;
   if (bVar1) {
-    func_0x0c4908d4(iVar2,uRam200d5d18 << 2);
+    FUN_0c4908d4(iVar2,uRam200d5d18 << 2);
   }
   uRam200d5d18 = param_1;
   if (param_1 != 0) {

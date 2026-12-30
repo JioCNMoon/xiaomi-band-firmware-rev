@@ -1,4 +1,4 @@
-//  @ 0xc32f116  (thumb)
+// FUN_0c32f116 @ 0xc32f116  (thumb)
 
 void FUN_0c32f116(void)
 
@@ -43,7 +43,7 @@ void FUN_0c32f116(void)
   if (iVar4 != 0) {
     if (unaff_r6 == 0x71) {
       iVar4 = FUN_0c3272b0(uVar2);
-      iVar4 = func_0x0c335350(iVar4 + 0x20,0x100,0);
+      iVar4 = FUN_0c335350(iVar4 + 0x20,0x100,0);
       if (iVar4 == 0x100) goto LAB_0c32f1b8;
     }
     else if (unaff_r6 == 0x74) {

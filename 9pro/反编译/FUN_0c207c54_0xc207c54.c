@@ -1,4 +1,4 @@
-//  @ 0xc207c54  (thumb)
+// FUN_0c207c54 @ 0xc207c54  (thumb)
 
 void FUN_0c207c54(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -9,7 +9,7 @@ void FUN_0c207c54(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   undefined4 uStack00000000;
   
   uStack00000000 = param_4;
-  func_0x0c06b0e8(param_1,0x2c69519b,param_3,0x2c696bef);
+  FUN_0c06b0e8(param_1,0x2c69519b,param_3,0x2c696bef);
   uVar1 = unaff_r5[1];
   *unaff_r4 = *unaff_r5;
   unaff_r4[1] = uVar1;

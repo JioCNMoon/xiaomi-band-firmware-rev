@@ -1,4 +1,4 @@
-//  @ 0xc31767a  (thumb)
+// FUN_0c31767a @ 0xc31767a  (thumb)
 
 void FUN_0c31767a(uint *param_1,undefined2 *param_2,ushort *param_3)
 

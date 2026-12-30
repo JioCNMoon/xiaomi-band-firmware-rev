@@ -1,4 +1,4 @@
-//  @ 0xc3bed7c  (thumb)
+// FUN_0c3bed7c @ 0xc3bed7c  (thumb)
 
 undefined4 * FUN_0c3bed7c(int param_1,int param_2,undefined4 param_3,int param_4)
 
@@ -16,15 +16,15 @@ undefined4 * FUN_0c3bed7c(int param_1,int param_2,undefined4 param_3,int param_4
   if (param_2 < 0) {
     param_2 = param_2 + param_4;
   }
-  iVar1 = func_0x0c1c075e();
+  iVar1 = interconnect_state_clear();
   iVar5 = 0;
   while( true ) {
     if (iVar1 == iVar4) {
       return (undefined4 *)0x0;
     }
-    puVar2 = (undefined4 *)func_0x0c1c073c(param_1,iVar4);
+    puVar2 = (undefined4 *)FUN_0c1c073c(param_1,iVar4);
     if (puVar2 == (undefined4 *)0x0) break;
-    iVar3 = func_0x0c474846(*puVar2,0x2c74e6e8);
+    iVar3 = FUN_0c474846(*puVar2,0x2c74e6e8);
     if (iVar3 != 0) {
       if (param_2 == iVar5) {
         return puVar2;

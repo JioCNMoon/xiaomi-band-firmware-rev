@@ -1,4 +1,4 @@
-//  @ 0xc3f4822  (thumb)
+// FUN_0c3f4822 @ 0xc3f4822  (thumb)
 
 float FUN_0c3f4822(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -17,7 +17,7 @@ float FUN_0c3f4822(undefined4 param_1,undefined4 param_2,undefined4 param_3,unde
   do {
     uStack00000004 = in_lr;
     uStack00000008 = in_r12;
-    func_0x0c18b3e0(param_1,param_2,param_3,param_4);
+    city_list_create(param_1,param_2,param_3,param_4);
     fVar2 = (float)((ulonglong)unaff_d8 >> 0x20);
     unaff_d8 = CONCAT44(fVar2,(float)unaff_d8 + fVar2);
     while( true ) {

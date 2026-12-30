@@ -1,4 +1,4 @@
-//  @ 0xc06b5fc  (thumb)
+// FUN_0c06b5fc @ 0xc06b5fc  (thumb)
 
 int FUN_0c06b5fc(int param_1)
 
@@ -27,8 +27,8 @@ int FUN_0c06b5fc(int param_1)
       bVar1 = *(byte *)(param_1 + 0x6f);
       *(undefined1 *)(param_1 + 0x6f) = 0;
       iVar3 = (iVar4 - iVar5) + (uint)bVar1;
-      func_0x0c2fe1f4(*(undefined4 *)(param_1 + 0x18),1,-iVar3,-(iVar3 >> 0x1f) - (uint)(iVar3 != 0)
-                      ,1);
+      FUN_0c2fe1f4(*(undefined4 *)(param_1 + 0x18),1,-iVar3,-(iVar3 >> 0x1f) - (uint)(iVar3 != 0),1)
+      ;
       iVar3 = extraout_r1 >> 0x1f;
     }
   }

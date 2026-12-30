@@ -10,8 +10,8 @@ void print_stress_distribute(int *param_1,undefined4 param_2)
   if ((char)param_1[2] == '\0') {
     uVar1 = 0x2c62996e;
   }
-  func_0x0c068350(auStack_110,0x100,0x2c5da94b,*(undefined4 *)(*param_1 * 8 + 0x2c5db938),uVar1,
-                  param_2);
+  FUN_0c068350(auStack_110,0x100,0x2c5da94b,*(undefined4 *)(*param_1 * 8 + 0x2c5db938),uVar1,param_2
+              );
   mass_write_cache_timer_handler(param_1,auStack_110);
   return;
 }

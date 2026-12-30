@@ -1,4 +1,4 @@
-//  @ 0xc06c7c6  (thumb)
+// FUN_0c06c7c6 @ 0xc06c7c6  (thumb)
 
 undefined4
 FUN_0c06c7c6(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,

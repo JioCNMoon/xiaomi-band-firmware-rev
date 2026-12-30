@@ -1,4 +1,4 @@
-//  @ 0xc14ace0  (thumb)
+// FUN_0c14ace0 @ 0xc14ace0  (thumb)
 
 uint FUN_0c14ace0(uint param_1)
 
@@ -10,7 +10,7 @@ uint FUN_0c14ace0(uint param_1)
     uVar1 = *(uint *)(((int)param_1 >> 5) * 4 + 0x2c661000) >> (param_1 & 0x1f) & 1;
   }
   else {
-    iVar2 = func_0x0c1808ec();
+    iVar2 = remove_watchface();
     if (iVar2 == 0) {
       uVar1 = (uint)(param_1 - 0x200c < 2);
     }

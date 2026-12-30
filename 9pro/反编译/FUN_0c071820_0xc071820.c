@@ -1,4 +1,4 @@
-//  @ 0xc071820  (thumb)
+// FUN_0c071820 @ 0xc071820  (thumb)
 
 uint FUN_0c071820(int param_1,undefined4 param_2,uint param_3,int param_4,uint param_5,int param_6)
 
@@ -41,7 +41,7 @@ LAB_0c0718f2:
     iVar8 = (int)(uVar7 << uVar4) >> (uint)*(byte *)(param_1 + 0x22);
     iVar2 = 1 << (*(byte *)(param_1 + 0x22) - uVar4 & 0xff);
     iVar3 = uVar7 - iVar2 * ((int)uVar7 / iVar2);
-    iVar2 = func_0x0c49ad48(1,iVar8,iVar3,0,(uVar5 << uVar4) + param_6,1 << sVar1);
+    iVar2 = hal_i2c_sm_proc(1,iVar8,iVar3,0,(uVar5 << uVar4) + param_6,1 << sVar1);
     if (iVar2 != 0) {
       if (iVar2 != 0x11) {
         FUN_0c06b0e8(3,0x2c5e5ee8,0x2c5e6ef1,0x2c5e6f7a,0x13f,iVar2);

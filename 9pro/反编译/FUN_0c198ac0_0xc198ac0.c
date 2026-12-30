@@ -1,4 +1,4 @@
-//  @ 0xc198ac0  (thumb)
+// FUN_0c198ac0 @ 0xc198ac0  (thumb)
 
 void FUN_0c198ac0(undefined4 param_1,int param_2,undefined4 param_3,int param_4)
 
@@ -49,7 +49,7 @@ void FUN_0c198ac0(undefined4 param_1,int param_2,undefined4 param_3,int param_4)
         } while ((int *)*piVar3 != (int *)0x0);
       }
     }
-    func_0x0c06b0e8(6,0x2c674d2b,0x2c674d24);
+    FUN_0c06b0e8(6,0x2c674d2b,0x2c674d24);
   }
   return;
 }

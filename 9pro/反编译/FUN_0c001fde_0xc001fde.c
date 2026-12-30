@@ -1,4 +1,4 @@
-//  @ 0xc001fde  (thumb)
+// FUN_0c001fde @ 0xc001fde  (thumb)
 
 void FUN_0c001fde(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -9,8 +9,8 @@ void FUN_0c001fde(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   func_0x0c002200();
   func_0x0c002278();
   func_0x0c002310();
-  func_0x0c002104();
-  func_0x0c002080();
+  FUN_0c002104();
+  FUN_0c002080();
   func_0x0c002328(3);
   func_0x0c0022d8(3);
   func_0x0c002260(3);
@@ -20,7 +20,7 @@ void FUN_0c001fde(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   if (iVar1 != 0) {
     func_0x0c0022c8();
   }
-  func_0x0c00204c();
+  FUN_0c00204c();
   FUN_0c000db0();
   FUN_0c0018b2();
   oneshot_initialize();

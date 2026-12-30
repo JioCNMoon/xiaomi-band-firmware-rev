@@ -1,4 +1,4 @@
-//  @ 0xc1ffc68  (thumb)
+// FUN_0c1ffc68 @ 0xc1ffc68  (thumb)
 
 bool FUN_0c1ffc68(undefined4 param_1,undefined1 param_2)
 
@@ -13,7 +13,7 @@ bool FUN_0c1ffc68(undefined4 param_1,undefined1 param_2)
     in_stack_00000018 = &UNK_0c43b139;
     in_stack_00000024 = &UNK_0c43b1dd;
     in_stack_0000000c = param_2;
-    func_0x0c3ca850(&stack0x00000004);
+    FUN_0c3ca850(&stack0x00000004);
   }
   return in_ZR != '\0';
 }

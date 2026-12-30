@@ -7,7 +7,7 @@ void app_watchface_prepare_install_cb
   int iVar1;
   
   if (*(char *)(param_1 + 0xe) != '\0') {
-    func_0x0c06b0e8(6,0x2c671365,0x2c671504,param_2,param_4);
+    FUN_0c06b0e8(6,0x2c671365,0x2c671504,param_2,param_4);
     get_installed_watchface_literal(param_1,param_1 + 0x18);
     get_installed_watchface_literal(param_1,param_1 + 0x48);
     get_installed_watchface_literal(param_1,param_1 + 0x78);

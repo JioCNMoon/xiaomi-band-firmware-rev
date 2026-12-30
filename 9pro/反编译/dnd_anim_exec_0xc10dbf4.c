@@ -129,7 +129,7 @@ LAB_0c10dcf0:
 LAB_0c10dd32:
         if (0xfe < (uVar9 + 2 & 0xffff)) goto LAB_0c10dcf6;
       }
-      uVar4 = on_destroy(iVar12);
+      uVar4 = FUN_0c10cd74(iVar12);
       uVar6 = (short)extraout_r1 + 2;
       *(char *)(unaff_r4 + extraout_r1 + 0x2e) = (char)((ushort)uVar4 >> 8);
       *(char *)(unaff_r4 + extraout_r1 + 0x2f) = (char)uVar4;

@@ -1,4 +1,4 @@
-//  @ 0xc20fd48  (thumb)
+// FUN_0c20fd48 @ 0xc20fd48  (thumb)
 
 void FUN_0c20fd48(undefined4 param_1,undefined4 param_2,int *param_3)
 

@@ -1,4 +1,4 @@
-//  @ 0xc3073f4  (thumb)
+// FUN_0c3073f4 @ 0xc3073f4  (thumb)
 
 int FUN_0c3073f4(int param_1,undefined4 param_2,uint param_3,int param_4,uint *param_5,uint *param_6
                 )

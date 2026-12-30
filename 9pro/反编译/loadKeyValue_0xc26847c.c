@@ -11,13 +11,13 @@ void loadKeyValue(undefined4 param_1)
   undefined4 uVar6;
   longlong lVar7;
   
-  uVar1 = func_0x0c2606ac(5);
-  func_0x0c2606ac(0xc);
-  iVar2 = func_0x0c27b3cc();
-  lVar7 = func_0x0c2606ac(0x11);
-  iVar3 = func_0x0c260728();
+  uVar1 = FUN_0c2606ac(5);
+  FUN_0c2606ac(0xc);
+  iVar2 = FUN_0c27b3cc();
+  lVar7 = FUN_0c2606ac(0x11);
+  iVar3 = FUN_0c260728();
   if ((iVar3 == 0) || (((iVar2 != 0 && (lVar7 == 0)) || (cRam200cd957 != '\0')))) {
-    iVar3 = func_0x0c260728();
+    iVar3 = FUN_0c260728();
     if ((iVar3 == 0) || ((iVar2 == 0 && (cRam200cd957 == '\0')))) {
       if (((((uVar1 & 0xfffd) == 0x80) || (iVar2 != 0)) && (lVar7 == 0)) || (cRam200cd957 != '\0'))
       {
@@ -40,7 +40,7 @@ void loadKeyValue(undefined4 param_1)
     uVar5 = 0;
   }
 LAB_0c2684ba:
-  func_0x0c1bafe2(param_1,uVar4,uVar5,uVar6);
+  FUN_0c1bafe2(param_1,uVar4,uVar5,uVar6);
   return;
 }
 

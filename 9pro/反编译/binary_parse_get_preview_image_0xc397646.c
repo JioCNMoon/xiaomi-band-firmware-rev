@@ -9,10 +9,10 @@ void binary_parse_get_preview_image(int param_1,undefined4 param_2)
   
   uVar2 = *(undefined4 *)(param_1 + 0x14);
   uVar1 = func_0x0c434888(param_2);
-  func_0x0c0781a8(auStack_1c,param_2,uVar1);
-  uVar1 = func_0x0c41811c(auStack_1c);
-  func_0x0c1bea4c(uVar2,uVar1);
-  func_0x0c0761d8(auStack_1c);
+  FUN_0c0781a8(auStack_1c,param_2,uVar1);
+  uVar1 = FUN_0c41811c(auStack_1c);
+  FUN_0c1bea4c(uVar2,uVar1);
+  FUN_0c0761d8(auStack_1c);
   return;
 }
 

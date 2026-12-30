@@ -19,7 +19,7 @@ void borderRightWidth(int param_1)
       else if (*(short *)((int)piVar3 + 6) == 0x1124) {
         puVar2 = (undefined4 *)piVar3[3];
         puVar2[2] = puVar2[2] & 0xfffffffe;
-        func_0x0c3355ec(*puVar2);
+        FUN_0c3355ec(*puVar2);
         *(undefined2 *)(piVar3 + 1) = 3;
       }
     }

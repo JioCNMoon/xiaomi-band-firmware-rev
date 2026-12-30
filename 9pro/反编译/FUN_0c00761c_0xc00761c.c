@@ -1,4 +1,4 @@
-//  @ 0xc00761c  (thumb)
+// FUN_0c00761c @ 0xc00761c  (thumb)
 
 void FUN_0c00761c(uint param_1)
 
@@ -10,7 +10,7 @@ void FUN_0c00761c(uint param_1)
   bool bVar5;
   
   uRam40168050 = (param_1 & 3) << 3 | uRam40168050 & 0xff9fffe7 | 0x600000;
-  func_0x0c00b4e4(10);
+  w11xx_check_dataready(10);
   if (cRam20082ac5 == '\0') {
     uVar1 = 0;
     uVar3 = uRam40168048;
@@ -39,7 +39,7 @@ void FUN_0c00761c(uint param_1)
           }
         }
       }
-      func_0x0c00b4e4(100);
+      w11xx_check_dataready(100);
     }
     return;
   }

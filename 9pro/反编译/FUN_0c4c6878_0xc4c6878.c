@@ -1,4 +1,4 @@
-//  @ 0xc4c6878  (thumb)
+// FUN_0c4c6878 @ 0xc4c6878  (thumb)
 
 undefined4 FUN_0c4c6878(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -17,20 +17,20 @@ undefined4 FUN_0c4c6878(undefined4 param_1,undefined4 param_2,undefined4 param_3
   undefined4 uStack_1c;
   
   uStack_38 = 0;
-  iVar1 = func_0x0c4cd4ac();
+  iVar1 = FUN_0c4cd4ac();
   if (iVar1 == 0) {
-    iVar1 = func_0x0c4ca1c8(0x2c7af624);
+    iVar1 = FUN_0c4ca1c8(0x2c7af624);
     if (iVar1 != 0) {
-      func_0x0c0ec318(0x2c7af630,0x2c7af884,param_1);
+      draw_alipay_select_list(0x2c7af630,0x2c7af884,param_1);
     }
   }
   else {
-    uVar2 = func_0x0c4c70ac(param_2,param_3,param_4,&uStack_38);
+    uVar2 = FUN_0c4c70ac(param_2,param_3,param_4,&uStack_38);
     if (uVar2 != 0) {
-      uVar3 = func_0x0c4ca1c8(0x2c7af624);
+      uVar3 = FUN_0c4ca1c8(0x2c7af624);
       if (4 < uVar3) {
-        iVar4 = func_0x0c0eb6d8();
-        func_0x0c0ec318(0x2c7af658,iVar4 - *(int *)(iVar1 + 0x3a4));
+        iVar4 = notification_reply_sms_data_init();
+        draw_alipay_select_list(0x2c7af658,iVar4 - *(int *)(iVar1 + 0x3a4));
       }
       uStack_30 = uStack_38;
       uStack_28 = 0;
@@ -39,8 +39,8 @@ undefined4 FUN_0c4c6878(undefined4 param_1,undefined4 param_2,undefined4 param_3
       uStack_1c = 0;
       uStack_34 = 0x101;
       uStack_2c = uVar2 & 0xffff;
-      func_0x0c4cc844(iVar1,&uStack_34);
-      func_0x0c0e0aa0(uStack_38);
+      FUN_0c4cc844(iVar1,&uStack_34);
+      FUN_0c0e0aa0(uStack_38);
       return 0xffffffff;
     }
   }

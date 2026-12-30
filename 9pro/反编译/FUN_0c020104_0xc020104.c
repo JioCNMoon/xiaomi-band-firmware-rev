@@ -1,4 +1,4 @@
-//  @ 0xc020104  (thumb)
+// FUN_0c020104 @ 0xc020104  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
@@ -101,7 +101,7 @@ code_r0x0c020104:
   } while (in_stack_00000020 != in_stack_00000018);
 LAB_0c0200b6:
   in_stack_0000001c = in_stack_0000006c;
-code_r0x0c0200ba:
+LAB_0c0200ba:
   in_stack_00000068 = in_stack_00000068 + -1;
   in_stack_00000060 = in_stack_00000060 + -1;
   iVar6 = in_stack_00000064 + -4;
@@ -165,7 +165,7 @@ code_r0x0c0200ba:
         piVar26 = piVar26 + 0x10;
       } while (iVar6 != iVar5);
     }
-    goto code_r0x0c0200ba;
+    goto LAB_0c0200ba;
   case 3:
     break;
   case 4:

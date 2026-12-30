@@ -1,4 +1,4 @@
-// page_3load @ 0xc2e1908  (FUN_0c3a2658)
+// page_3load @ 0xc2e1908  (thumb)
 
 void page_3load(float param_1,int param_2)
 
@@ -30,11 +30,11 @@ LAB_0c2e1948:
     iVar2 = (int)param_1 + -0x20000000;
   }
 LAB_0c2e1966:
-  iVar1 = func_0x0c2df358(param_2 + 0x18);
+  iVar1 = FUN_0c2df358(param_2 + 0x18);
   if (iVar2 != *(int *)(iVar1 + 0x10)) {
-    iVar1 = func_0x0c2df358(param_2 + 0x18);
+    iVar1 = FUN_0c2df358(param_2 + 0x18);
     *(int *)(iVar1 + 0x10) = iVar2;
-    func_0x0c2de3e4(param_2);
+    FUN_0c2de3e4(param_2);
     return;
   }
   return;

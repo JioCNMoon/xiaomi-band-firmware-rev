@@ -1,4 +1,4 @@
-//  @ 0xc1d7d10  (thumb)
+// FUN_0c1d7d10 @ 0xc1d7d10  (thumb)
 
 int FUN_0c1d7d10(int param_1,uint param_2,undefined4 param_3,int param_4)
 
@@ -13,7 +13,7 @@ int FUN_0c1d7d10(int param_1,uint param_2,undefined4 param_3,int param_4)
     return 9;
   }
   if (*(short *)(param_1 + 2) == 0) {
-LAB_0c1d7d40:
+FUN_0c1d7d40:
     iVar1 = (*unaff_r5)(param_1,*unaff_r4,param_2,param_4);
   }
   else {
@@ -26,7 +26,7 @@ LAB_0c1d7d2a:
         param_4 = 0;
         param_1 = unaff_r4[1];
         unaff_r5 = *(code **)(param_1 + 0x18);
-        goto LAB_0c1d7d40;
+        goto FUN_0c1d7d40;
       }
     }
     else {

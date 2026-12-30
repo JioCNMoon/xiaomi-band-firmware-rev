@@ -1,4 +1,4 @@
-//  @ 0xc398ccc  (thumb)
+// FUN_0c398ccc @ 0xc398ccc  (thumb)
 
 undefined4 * FUN_0c398ccc(undefined4 *param_1)
 
@@ -17,7 +17,7 @@ undefined4 * FUN_0c398ccc(undefined4 *param_1)
   iVar7 = param_1[1];
   *param_1 = 0x2c745650;
   puStack_24 = param_1;
-  piVar2 = (int *)func_0x0c3a09fc(iVar7 + 0x38,&puStack_24);
+  piVar2 = (int *)FUN_0c3a09fc(iVar7 + 0x38,&puStack_24);
   if (piVar2 == (int *)0x0) goto LAB_0c398d6c;
   uVar6 = *(uint *)(iVar7 + 0x3c);
   uVar5 = piVar2[1];
@@ -74,9 +74,9 @@ LAB_0c398d3e:
   *piVar3 = *piVar2;
   *piVar2 = 0;
   *(int *)(iVar7 + 0x44) = *(int *)(iVar7 + 0x44) + -1;
-  func_0x0c4908d4(piVar2,0xc);
+  FUN_0c4908d4(piVar2,0xc);
 LAB_0c398d6c:
-  func_0x0c38a1f4(param_1);
+  FUN_0c38a1f4(param_1);
   return param_1;
 }
 

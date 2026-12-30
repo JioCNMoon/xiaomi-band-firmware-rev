@@ -1,4 +1,4 @@
-// FUN_0c8b2080 @ 0xc8b2080  (FUN_0c3a2658)
+// FUN_0c8b2080 @ 0xc8b2080  (thumb)
 
 void FUN_0c8b2080(int param_1,undefined4 param_2)
 

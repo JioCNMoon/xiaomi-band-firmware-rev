@@ -1,4 +1,4 @@
-//  @ 0xc38cc38  (thumb)
+// FUN_0c38cc38 @ 0xc38cc38  (thumb)
 
 void FUN_0c38cc38(float param_1,int *param_2,undefined4 param_3)
 
@@ -11,9 +11,9 @@ void FUN_0c38cc38(float param_1,int *param_2,undefined4 param_3)
   float fStack_20;
   
   uVar1 = func_0x0c434888(param_3);
-  func_0x0c0781a8(auStack_24,param_3,uVar1);
-  iVar2 = func_0x0c3a95b8(auStack_24);
-  func_0x0c0761d8(auStack_24);
+  FUN_0c0781a8(auStack_24,param_3,uVar1);
+  iVar2 = FUN_0c3a95b8(auStack_24);
+  FUN_0c0761d8(auStack_24);
   iVar3 = (**(code **)(*param_2 + 0x68))(param_2,param_3,auStack_24);
   if (iVar3 != 0) goto LAB_0c38cca0;
   if (iVar2 == 0x7e) {
@@ -39,7 +39,7 @@ LAB_0c38ccd2:
     }
   }
 LAB_0c38cca0:
-  uVar1 = func_0x0c486028();
+  uVar1 = FUN_0c486028();
   (**(code **)(*param_2 + 0x58))(uVar1,param_2,iVar2);
   return;
 }

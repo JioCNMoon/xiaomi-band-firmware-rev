@@ -1,4 +1,4 @@
-// linear_ext_grad_create @ 0xc04b504  (FUN_0c3a2658)
+// linear_ext_grad_create @ 0xc04b504  (thumb)
 
 void linear_ext_grad_create(void)
 
@@ -19,7 +19,7 @@ void linear_ext_grad_create(void)
     }
   }
   InstructionSynchronizationBarrier(0xf);
-  func_0x0c04b5b8(0);
+  FUN_0c04b5b8(0);
   bVar2 = (bool)isCurrentModePrivileged();
   if (bVar2) {
     setThreadModePrivileged(cVar1 == '\x01');

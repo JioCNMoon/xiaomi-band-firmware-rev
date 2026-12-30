@@ -1,4 +1,4 @@
-// Nfc_NfcID_CRACK_SECTORS @ 0xc14e1ec  (FUN_0c3a2658)
+// Nfc_NfcID_CRACK_SECTORS @ 0xc14e1ec  (thumb)
 
 void Nfc_NfcID_CRACK_SECTORS(int *param_1,undefined4 param_2,uint param_3)
 
@@ -12,16 +12,16 @@ void Nfc_NfcID_CRACK_SECTORS(int *param_1,undefined4 param_2,uint param_3)
     param_1[0x12] = iVar1;
     if (iVar1 != 0) {
       param_1[0x20] = param_3 | 8;
-      if ((-1 < (int)(param_3 << 0x1e)) || (iVar1 = func_0x0c12b198(iVar1,0,2), iVar1 == 0)) {
-        func_0x0c14bd94(*(int *)(*param_1 + -0xc) + (int)param_1,0);
+      if ((-1 < (int)(param_3 << 0x1e)) || (iVar1 = FUN_0c12b198(iVar1,0,2), iVar1 == 0)) {
+        FUN_0c14bd94(*(int *)(*param_1 + -0xc) + (int)param_1,0);
         return;
       }
-      func_0x0c12aea0(param_1[0x12]);
+      FUN_0c12aea0(param_1[0x12]);
       param_1[0x12] = 0;
     }
   }
   iVar1 = *(int *)(*param_1 + -0xc) + (int)param_1;
-  func_0x0c14bd94(iVar1,*(uint *)(iVar1 + 0x10) | 4);
+  FUN_0c14bd94(iVar1,*(uint *)(iVar1 + 0x10) | 4);
   return;
 }
 

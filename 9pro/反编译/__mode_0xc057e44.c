@@ -11,7 +11,7 @@ void __mode(undefined4 param_1,byte *param_2)
   byte bStack_14;
   byte bStack_13;
   
-  func_0x0c056bf2(param_1,0x1002b,2,&bStack_14);
+  gattc_discover_timeout(param_1,0x1002b,2,&bStack_14);
   uVar2 = (uint)param_2[3];
   uVar5 = (uint)param_2[2];
   if (uVar2 != 0) {
@@ -48,7 +48,7 @@ void __mode(undefined4 param_1,byte *param_2)
   }
   bStack_13 = bStack_13 | (byte)(uVar2 << 3) | (byte)(uVar5 << 1) | (byte)(uVar1 << 2);
   FUN_0c057d80(param_1,0x1002b,2,&bStack_14);
-  func_0x0c056bf2(param_1,0x2f,1,&bStack_14);
+  gattc_discover_timeout(param_1,0x2f,1,&bStack_14);
   uVar2 = (uint)param_2[0xb];
   uVar5 = (uint)param_2[10];
   if (uVar2 != 0) {

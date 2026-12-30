@@ -1,0 +1,29 @@
+// FUN_0c470f24 @ 0xc470f24  (thumb)
+
+void FUN_0c470f24(void)
+
+{
+  int iVar1;
+  undefined1 *puVar2;
+  undefined1 auStack_58 [68];
+  
+  uRam20111000 = FUN_0c981450(0x18,&UNK_0c52fd8d,0);
+  FUN_0c981450(0x190001,&UNK_0c530275,0);
+  func_0x0c4c8980(auStack_58,0,0x40);
+  FUN_0c12a83c(auStack_58,0x2cb9f9b0,0x2cb9f9a4);
+  puVar2 = auStack_58;
+  FUN_0c130d20(6,0x2cb9f9c0,0x2cb60da8,0x2cd22200,auStack_58);
+  iVar1 = FUN_0c135784(auStack_58,0);
+  if (iVar1 != 0) {
+    FUN_0c130d20(6,0x2cb9fa04,0x2cb60da8,0x2cd22200,puVar2);
+    return;
+  }
+  FUN_0c130d20(6,0x2cb9f9e0,0x2cb60da8,0x2cd22200,puVar2);
+  uRam20110ffc = FUN_0c9e5048(0x2ccdb8c8,&UNK_0c530201,0);
+  uRam20111004 = FUN_0c981450(10,&UNK_0c53030d,0,0);
+  FUN_0c982f18(&UNK_0c5301ad);
+  FUN_0c46fee0();
+  return;
+}
+
+

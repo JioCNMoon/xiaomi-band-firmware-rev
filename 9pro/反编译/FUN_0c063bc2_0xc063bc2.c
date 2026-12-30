@@ -1,4 +1,4 @@
-//  @ 0xc063bc2  (thumb)
+// FUN_0c063bc2 @ 0xc063bc2  (thumb)
 
 byte * FUN_0c063bc2(undefined4 param_1,undefined4 param_2,byte *param_3)
 

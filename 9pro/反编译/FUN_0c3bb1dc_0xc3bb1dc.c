@@ -1,4 +1,4 @@
-//  @ 0xc3bb1dc  (thumb)
+// FUN_0c3bb1dc @ 0xc3bb1dc  (thumb)
 
 void FUN_0c3bb1dc(int param_1,undefined4 param_2,short *param_3)
 
@@ -24,8 +24,7 @@ void FUN_0c3bb1dc(int param_1,undefined4 param_2,short *param_3)
   int iStack_98;
   uint uStack_94;
   int iStack_90;
-  int iStack_74;
-  undefined *puStack_70;
+  int aiStack_74 [3];
   undefined4 uStack_68;
   undefined *puStack_64;
   undefined4 *puStack_5c;
@@ -80,12 +79,12 @@ void FUN_0c3bb1dc(int param_1,undefined4 param_2,short *param_3)
     }
     iStack_c8 = *(int *)(param_3 + 0xe);
   }
-  puVar1 = (undefined4 *)func_0x0c071170(0xc);
+  puVar1 = (undefined4 *)FUN_0c071170(0xc);
   if (puVar1 == (undefined4 *)0x0) {
-    func_0x0c06b0e8(3,0x2c6a911d,0x2c6d86f8,0x2c74c3e0);
+    FUN_0c06b0e8(3,0x2c6a911d,0x2c6d86f8,0x2c74c3e0);
   }
   else {
-    func_0x0c066740(puVar1,0xc);
+    FUN_0c066740(puVar1,0xc);
     if (param_1 == 0) {
       uVar2 = 0;
     }
@@ -93,10 +92,10 @@ void FUN_0c3bb1dc(int param_1,undefined4 param_2,short *param_3)
       uVar2 = *(undefined4 *)(param_1 + 4);
     }
     FUN_0c3baf4c(uVar2,param_1,puVar1,psVar3);
-    func_0x0c1bba44(param_1,1);
+    FUN_0c1bba44(param_1,1);
     *puVar1 = param_2;
     puVar1[2] = 2;
-    func_0x0c1d9218(aiStack_c0);
+    FUN_0c1d9218(aiStack_c0);
     puStack_a4 = &UNK_0c258359;
     aiStack_c0[1] = 0xc433601;
     puStack_b0 = &UNK_0c436431;
@@ -109,13 +108,13 @@ void FUN_0c3bb1dc(int param_1,undefined4 param_2,short *param_3)
     uStack_94 = (uint)uVar5;
     iStack_90 = -(uVar4 & 0xffff);
     healthStepCountDigit2();
-    func_0x0c1d9218(&iStack_74);
+    FUN_0c1d9218(aiStack_74);
     iStack_4c = iStack_c4;
     puStack_58 = &UNK_0c258359;
     uStack_68 = 0;
     puStack_64 = &UNK_0c436431;
-    puStack_70 = &UNK_0c433649;
-    iStack_74 = param_1;
+    aiStack_74[1] = 0xc433649;
+    aiStack_74[0] = param_1;
     puStack_5c = puVar1;
     iStack_54 = iVar7;
     iStack_50 = iVar7;
@@ -123,12 +122,12 @@ void FUN_0c3bb1dc(int param_1,undefined4 param_2,short *param_3)
     iStack_44 = -(uVar4 & 0xffff);
     healthStepCountDigit2();
     if (iStack_c8 == 0) {
-      func_0x0c1dbb58(&iStack_74);
-      func_0x0c1dbb58(aiStack_c0);
+      FUN_0c1dbb58(aiStack_74);
+      FUN_0c1dbb58(aiStack_c0);
     }
     else {
-      func_0x0c46e680(iStack_c8,&iStack_74);
-      func_0x0c46e680(iStack_c8,aiStack_c0);
+      FUN_0c46e680(iStack_c8,aiStack_74);
+      FUN_0c46e680(iStack_c8,aiStack_c0);
     }
   }
   return;

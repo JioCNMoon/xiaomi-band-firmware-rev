@@ -1,4 +1,4 @@
-//  @ 0xc0640fe  (thumb)
+// FUN_0c0640fe @ 0xc0640fe  (thumb)
 
 int FUN_0c0640fe(int param_1)
 

@@ -1,4 +1,4 @@
-//  @ 0xc330860  (thumb)
+// FUN_0c330860 @ 0xc330860  (thumb)
 
 void FUN_0c330860(void)
 
@@ -9,8 +9,8 @@ void FUN_0c330860(void)
   int unaff_r11;
   
   *(undefined4 *)(unaff_r11 + 0x14) = in_r3;
-  iVar1 = func_0x0c30e9ca();
-  func_0x0c070790(iVar1 + -4);
+  iVar1 = FUN_0c30e9ca();
+  FUN_0c070790(iVar1 + -4);
   *(byte *)(unaff_r11 + 10) = *(byte *)(unaff_r11 + 10) | 2;
   if ((int)((uint)*(byte *)(unaff_r11 + 10) << 0x1e) < 0) {
     *(byte *)(unaff_r11 + 10) = *(byte *)(unaff_r11 + 10) & 0xfd;
@@ -22,7 +22,7 @@ void FUN_0c330860(void)
     FUN_0c32934c();
   }
   FUN_0c32914c();
-  func_0x0c070790(*(undefined4 *)(unaff_r7 + 0xc));
+  FUN_0c070790(*(undefined4 *)(unaff_r7 + 0xc));
   return;
 }
 

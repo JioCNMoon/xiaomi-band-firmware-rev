@@ -1,4 +1,4 @@
-//  @ 0xc092a44  (thumb)
+// FUN_0c092a44 @ 0xc092a44  (thumb)
 
 void FUN_0c092a44(int param_1,int param_2,uint param_3)
 
@@ -21,7 +21,7 @@ void FUN_0c092a44(int param_1,int param_2,uint param_3)
   while( true ) {
     while( true ) {
       while( true ) {
-        func_0x0c064b8a(0x2c62466a,uVar2,0);
+        FUN_0c064b8a(0x2c62466a,uVar2,0);
         iVar6 = extraout_r1;
 LAB_0c092a5c:
         iVar1 = *(int *)(iVar6 + 0x24);

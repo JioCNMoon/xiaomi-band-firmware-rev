@@ -32,7 +32,7 @@ void media_protocol_remove_songowner(undefined4 param_1,undefined4 param_2,uint 
       else {
         uVar2 = 0x20;
       }
-      func_0x0c476320(uVar2);
+      FUN_0c476320(uVar2);
     }
   }
   else {
@@ -44,10 +44,10 @@ void media_protocol_remove_songowner(undefined4 param_1,undefined4 param_2,uint 
     else {
       iVar1 = lvx_notification_remove_all_normal_message(0);
       if (iVar1 != 0) {
-        while (iVar3 = fetch_scene_list(iVar1 + 0x10), iVar3 != 0) {
+        while (iVar3 = FUN_0c10e6cc(iVar1 + 0x10), iVar3 != 0) {
           FUN_0c10e620();
         }
-        while (iVar3 = fetch_scene_list(iVar1 + 4), iVar3 != 0) {
+        while (iVar3 = FUN_0c10e6cc(iVar1 + 4), iVar3 != 0) {
           FUN_0c10e620();
         }
       }

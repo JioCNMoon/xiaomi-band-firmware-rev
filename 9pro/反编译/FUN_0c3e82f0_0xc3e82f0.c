@@ -1,4 +1,4 @@
-//  @ 0xc3e82f0  (thumb)
+// FUN_0c3e82f0 @ 0xc3e82f0  (thumb)
 
 undefined4 FUN_0c3e82f0(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -16,7 +16,7 @@ undefined4 FUN_0c3e82f0(undefined4 param_1,undefined4 param_2,undefined4 param_3
   else {
     uVar2 = 0xff;
   }
-  func_0x0c107540(param_1,(int)((ulonglong)uVar3 >> 0x20),uVar2,(int)uVar2 >> 0x1f);
+  FUN_0c107540(param_1,(int)((ulonglong)uVar3 >> 0x20),uVar2,(int)uVar2 >> 0x1f);
   return 1;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc153eac  (thumb)
+// FUN_0c153eac @ 0xc153eac  (thumb)
 
 undefined4 FUN_0c153eac(void)
 
@@ -20,8 +20,8 @@ undefined4 FUN_0c153eac(void)
   longlong lVar8;
   
   if ((!in_CY || in_ZR) || ((unaff_r5 != 0 && (unaff_r5 + 0xbU < 0x12)))) {
-    on_language_changed();
-    if ((extraout_r1 != 6) && (on_language_changed(), extraout_r1_00 != 6)) {
+    FUN_0c15237c();
+    if ((extraout_r1 != 6) && (FUN_0c15237c(), extraout_r1_00 != 6)) {
       if ((extraout_r1 == -7) || (extraout_r1_00 == -7)) {
         uVar6 = FUN_0c1507f4();
         *(undefined8 *)(unaff_r4 + -0x10) = uVar6;
@@ -35,15 +35,15 @@ undefined4 FUN_0c153eac(void)
   }
   else {
 LAB_0c153f36:
-    iVar1 = reset_setting();
+    iVar1 = FUN_0c153d88();
     if (iVar1 == 0) {
-      iVar1 = reset_setting();
+      iVar1 = FUN_0c153d88();
       if (iVar1 == 0) {
-        lVar7 = func_0x0c485d6c(unaff_r7[2],unaff_r7[3],*unaff_r7,unaff_r7[1]);
+        lVar7 = FUN_0c485d6c(unaff_r7[2],unaff_r7[3],*unaff_r7,unaff_r7[1]);
         uVar3 = (uint)((ulonglong)lVar7 >> 0x20);
         iVar1 = (int)lVar7;
-        iVar2 = func_0x0c486638();
-        lVar8 = func_0x0c486004();
+        iVar2 = FUN_0c486638();
+        lVar8 = FUN_0c486004();
         if (lVar7 == lVar8) {
           iVar5 = 0;
           iVar1 = iVar2;

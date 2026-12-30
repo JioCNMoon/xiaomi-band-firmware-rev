@@ -9,9 +9,9 @@ undefined4 execute_scene(int param_1,undefined4 param_2,undefined4 param_3,undef
   iVar1 = FUN_0c0ffea4(param_1,1,param_3,param_4,param_4);
   iVar2 = param_1;
   if (iVar1 != -1) {
-    iVar2 = fetch_scene_list();
+    iVar2 = FUN_0c10d078();
   }
-  on_signal(param_1,(*(uint *)(iVar2 + 0x60) & 0xffff0000) == 0);
+  FUN_0c108770(param_1,(*(uint *)(iVar2 + 0x60) & 0xffff0000) == 0);
   return 1;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc1e4f9a  (thumb)
+// FUN_0c1e4f9a @ 0xc1e4f9a  (thumb)
 
 void FUN_0c1e4f9a(uint param_1,undefined4 param_2,undefined4 param_3,char *param_4)
 
@@ -19,7 +19,7 @@ LAB_0c1e4f80:
     if (*param_4 == '\n') goto LAB_0c1e4f80;
     if (unaff_r8 <= unaff_r4) {
       uStack00000000 = 0x2c683c60;
-      func_0x0c1d97ec(2,0x2c684625,0xfa,0x2c684c87);
+      FUN_0c1d97ec(2,0x2c684625,0xfa,0x2c684c87);
       goto LAB_0c1e4f80;
     }
     *(char *)(unaff_r6 + unaff_r4) = *param_4;

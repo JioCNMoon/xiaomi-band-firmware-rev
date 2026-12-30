@@ -1,4 +1,4 @@
-//  @ 0xc03388c  (thumb)
+// FUN_0c03388c @ 0xc03388c  (thumb)
 
 void FUN_0c03388c(int param_1,int param_2,undefined4 param_3,int param_4,undefined4 param_5,
                  uint param_6)
@@ -29,19 +29,19 @@ void FUN_0c03388c(int param_1,int param_2,undefined4 param_3,int param_4,undefin
   iVar12 = param_6 + (param_6 & 1);
   iVar10 = param_4 + (iVar8 - *(int *)(param_1 + 0x11c0)) * 2;
   iVar9 = param_6 + (param_6 & 1) + *(int *)(param_1 + 0x11c0) * 2;
-  FUN_0c030368(iVar12,iVar10);
+  DLCHayMedium(iVar12,iVar10);
   iVar6 = *(int *)(param_1 + 0x11f0);
   iVar10 = iVar10 + iVar6 * 2;
   iVar11 = iVar12 + iVar6 * 2;
   func_0x0c034bec(iVar11,iVar10,(*(int *)(param_1 + 0x11c0) + iVar6 * -2) * 2);
   iVar6 = *(int *)(param_1 + 0x11c0) + *(int *)(param_1 + 0x11f0) * -2;
-  FUN_0c030368(iVar11 + iVar6 * 2,iVar10 + iVar6 * 2,2);
-  FUN_0c031ba8(auStack_6c,auStack_f0,iVar12,*(undefined4 *)(param_1 + 0x11c0),
+  DLCHayMedium(iVar11 + iVar6 * 2,iVar10 + iVar6 * 2,2);
+  DLCKaiMedium(auStack_6c,auStack_f0,iVar12,*(undefined4 *)(param_1 + 0x11c0),
                *(int *)(param_1 + 0x1224) + 1,param_5,iVar9);
   auStack_6c[0] =
        (int)((uint6)((int6)(int)auStack_6c[0] * 0x42 + (int6)(int)auStack_6c[0] * 0x10000) >> 0x10)
        + 1;
-  iVar6 = func_0x0c0301dc(auStack_ec,auStack_6c,*(undefined4 *)(param_1 + 0x1224));
+  iVar6 = FUN_0c0301dc(auStack_ec,auStack_6c,*(undefined4 *)(param_1 + 0x1224));
   if (iVar6 < 1) {
     iVar6 = 1;
   }
@@ -82,7 +82,7 @@ void FUN_0c03388c(int param_1,int param_2,undefined4 param_3,int param_4,undefin
     }
   }
   *(int *)(param_2 + 0x188) = iVar10;
-  FUN_0c033688(aiStack_ac,auStack_ec,*(undefined4 *)(param_1 + 0x1224));
+  DLCRoundBold(aiStack_ac,auStack_ec,*(undefined4 *)(param_1 + 0x1224));
   iVar6 = *(int *)(param_1 + 0x1224);
   if (0 < iVar6) {
     puVar3 = auStack_cc + iVar6;
@@ -123,12 +123,10 @@ LAB_0c033a04:
                                              0x1333) * 0x10000) >> 0x10)) * 0x10000) >> 0x10);
     uVar1 = SignedSaturate(uVar7,0xf);
     SignedDoesSaturate(uVar7,0xf);
-    iVar6 = func_0x0c030924(param_3,param_2 + 0x7c,param_1 + 0x1296,param_1 + 0x1298,
-                            param_1 + 0x21ac,*(undefined4 *)(param_1 + 0x11bc),
-                            *(undefined4 *)(param_1 + 0x1228),uVar1,
-                            *(undefined4 *)(param_1 + 0x11dc),*(undefined4 *)(param_1 + 0x1220),
-                            *(undefined4 *)(param_1 + 0x11e0),*(undefined4 *)(param_1 + 0x13e0),
-                            iVar9);
+    iVar6 = FUN_0c030924(param_3,param_2 + 0x7c,param_1 + 0x1296,param_1 + 0x1298,param_1 + 0x21ac,
+                         *(undefined4 *)(param_1 + 0x11bc),*(undefined4 *)(param_1 + 0x1228),uVar1,
+                         *(undefined4 *)(param_1 + 0x11dc),*(undefined4 *)(param_1 + 0x1220),
+                         *(undefined4 *)(param_1 + 0x11e0),*(undefined4 *)(param_1 + 0x13e0),iVar9);
     if (iVar6 == 0) {
       *(undefined1 *)(param_1 + 0x1299) = 2;
       return;

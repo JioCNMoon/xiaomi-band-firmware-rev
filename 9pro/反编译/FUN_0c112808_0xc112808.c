@@ -1,4 +1,4 @@
-//  @ 0xc112808  (thumb)
+// FUN_0c112808 @ 0xc112808  (thumb)
 
 uint FUN_0c112808(void)
 
@@ -21,14 +21,14 @@ uint FUN_0c112808(void)
   if (cRam200bbce5 == '\x01') {
     return 0;
   }
-  iVar2 = func_0x0c071170(0x8c);
+  iVar2 = FUN_0c071170(0x8c);
   iRam200bbb1c = iVar2;
   if (iVar2 != 0) {
-    iVar3 = func_0x0c454bb0(&uStack_24);
+    iVar3 = FUN_0c454bb0(&uStack_24);
     iVar1 = iRam200bbd08;
     if (iVar3 != 0) {
       if (iRam200bbb1c != 0) {
-        func_0x0c07bbb2();
+        FUN_0c07bbb2();
       }
       return 0xff;
     }
@@ -62,7 +62,7 @@ uint FUN_0c112808(void)
 LAB_0c1128ac:
   FUN_0c110ea4(&uStack_24);
   if (iRam200bbb1c != 0) {
-    func_0x0c07bbb2();
+    FUN_0c07bbb2();
   }
   return uVar4;
 }

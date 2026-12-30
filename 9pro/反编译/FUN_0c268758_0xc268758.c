@@ -1,4 +1,4 @@
-//  @ 0xc268758  (thumb)
+// FUN_0c268758 @ 0xc268758  (thumb)
 
 void FUN_0c268758(int *param_1)
 
@@ -13,17 +13,17 @@ void FUN_0c268758(int *param_1)
   if (iVar5 != 0) {
     iVar5 = *(int *)(iVar5 + 4);
   }
-  uVar1 = func_0x0c1c073c(iVar5,0);
-  uVar2 = func_0x0c1c073c(iVar5,1);
-  uVar3 = func_0x0c1c073c(iVar5,0xfffffffe);
-  uVar4 = func_0x0c1c073c(iVar5,0xffffffff);
-  func_0x0c1c2f4a(uVar3,0xff,0);
-  func_0x0c1bba44(uVar3,2);
-  func_0x0c1c2f4a(uVar4,0x99,0);
-  func_0x0c1bbaba(uVar4,2);
-  func_0x0c3bda96(uVar4,0x2c6b729a);
-  func_0x0c3b49f0(uVar1,uRam200cda84 / 1000 - uRam200cd960 / 1000);
-  func_0x0c3b49f0(uVar2,(uRam200cda84 % 1000) / 10);
+  uVar1 = FUN_0c1c073c(iVar5,0);
+  uVar2 = FUN_0c1c073c(iVar5,1);
+  uVar3 = FUN_0c1c073c(iVar5,0xfffffffe);
+  uVar4 = FUN_0c1c073c(iVar5,0xffffffff);
+  FUN_0c1c2f4a(uVar3,0xff,0);
+  FUN_0c1bba44(uVar3,2);
+  FUN_0c1c2f4a(uVar4,0x99,0);
+  FUN_0c1bbaba(uVar4,2);
+  FUN_0c3bda96(uVar4,0x2c6b729a);
+  text_color(uVar1,uRam200cda84 / 1000 - uRam200cd960 / 1000);
+  text_color(uVar2,(uRam200cda84 % 1000) / 10);
   return;
 }
 

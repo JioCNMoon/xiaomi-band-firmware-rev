@@ -1,4 +1,4 @@
-//  @ 0xc24f5a0  (thumb)
+// FUN_0c24f5a0 @ 0xc24f5a0  (thumb)
 
 void FUN_0c24f5a0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -13,7 +13,7 @@ void FUN_0c24f5a0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   if (bRam200ccfec == 0) goto LAB_0c24f5b4;
   switch(bRam200ccfec) {
   case 1:
-    func_0x0c1e17d8(uRam200ccfd4,0x2c6adf25,param_3,0x200ccfd4,param_4);
+    ingore_call_or_msg(uRam200ccfd4,0x2c6adf25,param_3,0x200ccfd4,param_4);
     FUN_0c24f538();
     goto LAB_0c24f5e4;
   case 2:
@@ -31,7 +31,7 @@ void FUN_0c24f5a0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   default:
     goto LAB_0c24f5e4;
   }
-  func_0x0c1e17d8(*puVar2,0x2c6adf25,param_3,puVar2,param_4);
+  ingore_call_or_msg(*puVar2,0x2c6adf25,param_3,puVar2,param_4);
 LAB_0c24f5e4:
   bRam200ccfec = bRam200ccfec - 1;
   uVar3 = (uint)bRam200ccfec;
@@ -43,7 +43,7 @@ LAB_0c24f5e4:
   }
   if (uVar3 == 0) {
 LAB_0c24f5b4:
-    func_0x0c1bbaba(uRam200cd04c,1);
+    FUN_0c1bbaba(uRam200cd04c,1);
     if (cRam200ccc58 == '\x01') {
       if (cRam200ccff4 == '\0') {
         uVar1 = 0x2c6adf85;

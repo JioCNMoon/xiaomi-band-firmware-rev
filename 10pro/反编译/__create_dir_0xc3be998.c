@@ -1,4 +1,4 @@
-// __create_dir @ 0xc3be998  (FUN_0c3a2658)
+// __create_dir @ 0xc3be998  (thumb)
 
 void __create_dir(int param_1,int param_2,int param_3)
 
@@ -39,7 +39,7 @@ void __create_dir(int param_1,int param_2,int param_3)
     uStack_3c = 4;
     iStack_80 = 0;
     uStack_74 = 0;
-    func_0x0c141fe0(0,&iStack_80);
+    FUN_0c141fe0(0,&iStack_80);
     iStack_58 = iStack_80 - *(int *)(param_1 + 0xd8);
     if (0 < iStack_58) {
       iStack_54 = *(int *)(param_1 + 0xe0);
@@ -59,7 +59,7 @@ void __create_dir(int param_1,int param_2,int param_3)
     uStack_3c = 6;
     iStack_80 = 0;
     uStack_74 = 0;
-    func_0x0c141fe0(0,&iStack_80);
+    FUN_0c141fe0(0,&iStack_80);
     iStack_58 = iStack_80 - *(int *)(param_1 + 0xf8);
     if (*(char *)(param_1 + 0x114) == '\0') {
       *(int *)(param_1 + 0x110) = iStack_58;
@@ -74,17 +74,17 @@ void __create_dir(int param_1,int param_2,int param_3)
     uStack_44 = *(undefined4 *)(param_1 + 0x10c);
     iStack_54 = param_3;
   }
-  func_0x0c2297a0(*(undefined4 *)(param_1 + 0xd0),auStack_70,uRam2cdc30bc);
-  func_0x0c130d20(6,0x2cb7b0f8,0x2cb7aefc,iStack_68,iStack_60,iStack_58,iStack_54,iStack_50,
-                  iStack_4c,iStack_48,uStack_44,iStack_40);
+  FUN_0c2297a0(*(undefined4 *)(param_1 + 0xd0),auStack_70,uRam2cdc30bc);
+  FUN_0c130d20(6,0x2cb7b0f8,0x2cb7aefc,iStack_68,iStack_60,iStack_58,iStack_54,iStack_50,iStack_4c,
+               iStack_48,uStack_44,iStack_40);
   if ((*(char *)(param_1 + 0x114) != '\0') && (param_3 == 1)) {
     iStack_80 = 0;
     uStack_7c = 0;
     uStack_78 = 0;
     uStack_74 = 0;
-    func_0x0c141fe0(0,&iStack_80);
+    FUN_0c141fe0(0,&iStack_80);
     *(ulonglong *)(param_1 + 0xf8) = CONCAT44(uStack_7c,iStack_80);
-    func_0x0c130d20(6,0x2cb7b120,0x2cb7aefc);
+    FUN_0c130d20(6,0x2cb7b120,0x2cb7aefc);
     *(undefined4 *)(param_1 + 0x108) = 0;
     *(undefined4 *)(param_1 + 0x10c) = 0;
     *(undefined4 *)(param_1 + 0x100) = 0;

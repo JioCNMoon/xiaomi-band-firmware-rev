@@ -21,9 +21,9 @@ activities_sedentary_reminder(undefined4 param_1,undefined4 param_2,int param_3,
   uint auStack_60 [17];
   
   puVar6 = auStack_a1 + 1;
-  func_0x0c44ed60(param_2,(undefined1 *)((int)register0x00000054 + -0x121) + 0x21);
-  func_0x0c44ed60(param_3,puVar6);
-  func_0x0c44ed60(param_3 + 0x20,auStack_a1 + 0x21);
+  FUN_0c44ed60(param_2,(undefined1 *)((int)register0x00000054 + -0x121) + 0x21);
+  FUN_0c44ed60(param_3,puVar6);
+  FUN_0c44ed60(param_3 + 0x20,auStack_a1 + 0x21);
   iVar2 = unsubscribe_eventbus(puVar6,0x10);
   if ((iVar2 != 0) || (iVar2 = FUN_0c0e78de(0x2c646a54,puVar6,8), iVar2 != 1)) {
     return 6;
@@ -78,7 +78,7 @@ activities_sedentary_reminder(undefined4 param_1,undefined4 param_2,int param_3,
     if (iVar2 != 0) {
       return 1;
     }
-    func_0x0c44ed60((undefined1 *)((int)register0x00000054 + -0x121) + 1,param_4);
+    FUN_0c44ed60((undefined1 *)((int)register0x00000054 + -0x121) + 1,param_4);
     return 0;
   }
   return 6;

@@ -1,9 +1,9 @@
-// bes_nand_markbad @ 0xc36f134  (FUN_0c3a2658)
+// bes_nand_markbad @ 0xc36f134  (thumb)
 
 void bes_nand_markbad(void)
 
 {
-  func_0x0c684530();
+  FUN_0c684530();
   return;
 }
 

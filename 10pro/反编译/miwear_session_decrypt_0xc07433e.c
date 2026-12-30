@@ -1,4 +1,4 @@
-// miwear_session_decrypt @ 0xc07433e  (FUN_0c3a2658)
+// miwear_session_decrypt @ 0xc07433e  (thumb)
 
 undefined4
 miwear_session_decrypt(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)

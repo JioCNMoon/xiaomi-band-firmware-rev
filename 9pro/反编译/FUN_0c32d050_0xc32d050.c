@@ -1,4 +1,4 @@
-//  @ 0xc32d050  (thumb)
+// FUN_0c32d050 @ 0xc32d050  (thumb)
 
 void FUN_0c32d050(int param_1)
 
@@ -25,8 +25,8 @@ void FUN_0c32d050(int param_1)
     *(char *)(param_1 + 9) = (char)*(undefined4 *)(unaff_r4 + 8);
   }
   *unaff_r6 = 0;
-  func_0x0c3353e4(param_1);
-  func_0x0c070790();
+  FUN_0c3353e4(param_1);
+  FUN_0c070790();
   return;
 }
 

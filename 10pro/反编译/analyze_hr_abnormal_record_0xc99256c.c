@@ -1,4 +1,4 @@
-// analyze_hr_abnormal_record @ 0xc99256c  (FUN_0c3a2658)
+// analyze_hr_abnormal_record @ 0xc99256c  (thumb)
 
 void analyze_hr_abnormal_record(int param_1,undefined4 param_2,undefined4 param_3)
 

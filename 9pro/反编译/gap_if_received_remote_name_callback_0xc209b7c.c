@@ -17,10 +17,10 @@ int gap_if_received_remote_name_callback
     *(int *)(unaff_r7 + 4) = param_4;
     *(undefined4 *)(unaff_r7 + 8) = param_3;
     *(undefined4 *)(unaff_r7 + 0xc) = unaff_r5;
-    func_0x0c0712d4(unaff_r7 + 8,unaff_r7 + 0x50);
+    FUN_0c0712d4(unaff_r7 + 8,unaff_r7 + 0x50);
     *(undefined4 *)(unaff_r7 + 8) = *(undefined4 *)(*(int *)(unaff_r7 + 4) + 0x10);
     *(undefined4 *)(unaff_r7 + 0xc) = unaff_r5;
-    func_0x0c0712d4(unaff_r7 + 8,unaff_r7 + 0x24);
+    FUN_0c0712d4(unaff_r7 + 8,unaff_r7 + 0x24);
     if ((((*(int *)(unaff_r7 + 0x5c) == *(int *)(unaff_r7 + 0x88)) &&
          (*(int *)(unaff_r7 + 0x60) == *(int *)(unaff_r7 + 0x8c))) &&
         (*(int *)(unaff_r7 + 100) == *(int *)(unaff_r7 + 0x90))) &&
@@ -43,10 +43,10 @@ int gap_if_received_remote_name_callback
     }
     *(undefined4 *)(unaff_r7 + 8) = *(undefined4 *)(iVar1 + 0xc);
     *(undefined4 *)(unaff_r7 + 0xc) = 0;
-    func_0x0c0712d4(unaff_r7 + 8,unaff_r7 + 0x50);
+    FUN_0c0712d4(unaff_r7 + 8,unaff_r7 + 0x50);
     *(undefined4 *)(unaff_r7 + 8) = *(undefined4 *)(iVar1 + 0x10);
     *(undefined4 *)(unaff_r7 + 0xc) = 0;
-    func_0x0c0712d4(unaff_r7 + 8,unaff_r7 + 0x24);
+    FUN_0c0712d4(unaff_r7 + 8,unaff_r7 + 0x24);
     if (((*(int *)(unaff_r7 + 0x5c) == *(int *)(unaff_r7 + 0x88)) &&
         (*(int *)(unaff_r7 + 0x60) == *(int *)(unaff_r7 + 0x8c))) &&
        ((*(int *)(unaff_r7 + 100) == *(int *)(unaff_r7 + 0x90) &&

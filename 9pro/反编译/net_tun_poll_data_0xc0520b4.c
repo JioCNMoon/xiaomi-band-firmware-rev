@@ -7,7 +7,7 @@ void net_tun_poll_data(undefined1 param_1)
   
   puVar1 = (undefined1 *)FUN_0c04b8a4(0x24);
   if (puVar1 == (undefined1 *)0x0) {
-    func_0x0c460ac4(1,1,0x2c5dbb99,0x2c5dcfb6,0x3c0);
+    FUN_0c460ac4(1,1,0x2c5dbb99,0x2c5dcfb6,0x3c0);
   }
   else {
     *puVar1 = 0;

@@ -1,4 +1,4 @@
-//  @ 0xc1c840e  (thumb)
+// FUN_0c1c840e @ 0xc1c840e  (thumb)
 
 void FUN_0c1c840e(int param_1,uint param_2,ushort *param_3)
 
@@ -26,7 +26,7 @@ void FUN_0c1c840e(int param_1,uint param_2,ushort *param_3)
   if (-1 < (int)(param_2 << 0x1f)) {
     iVar12 = iVar1 + -1;
   }
-  iVar4 = func_0x0c1d9b80(iVar9);
+  iVar4 = FUN_0c1d9b80(iVar9);
   puVar7 = param_3;
   for (iVar8 = 0; iVar8 < param_1; iVar8 = iVar8 + 1) {
     iStack_2c = param_2 * puVar7[param_1 + -1];
@@ -108,7 +108,7 @@ void FUN_0c1c840e(int param_1,uint param_2,ushort *param_3)
     } while (iVar6 < param_1);
     puVar7 = puVar7 + 1;
   }
-  func_0x0c1d99dc(iVar4);
+  FUN_0c1d99dc(iVar4);
   return;
 }
 

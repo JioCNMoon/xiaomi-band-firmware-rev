@@ -1,4 +1,4 @@
-//  @ 0xc2a02c4  (thumb)
+// FUN_0c2a02c4 @ 0xc2a02c4  (thumb)
 
 void FUN_0c2a02c4(int param_1)
 
@@ -36,14 +36,13 @@ void FUN_0c2a02c4(int param_1)
   cVar3 = *(char *)(iRam200cf018 + iVar11 * 2 + 0x1d7);
   iVar13 = iVar11 + 0x2d;
   if (cVar3 == '\0') {
-    func_0x0c06b0e8(6,0x2c6cdcbe,0x2c6d1b07,0x2c6cf0ac,iVar11);
+    FUN_0c06b0e8(6,0x2c6cdcbe,0x2c6d1b07,0x2c6cf0ac,iVar11);
     iVar11 = iRam200cf018;
     if (iRam200cf018 == 0) goto LAB_0c2a03e6;
-    func_0x0c06b470(auStack_40);
+    num_connects(auStack_40);
     iVar14 = iRam200c91e4;
     uVar7 = iVar13 * 0x15180 + *(int *)(iVar11 + 0x4c);
-    func_0x0c06b0e8(6,0x2c6cdce8,0x2c6d1b07,0x2c6cf0ac,*(undefined1 *)(iVar11 + 0x17c + iVar13 * 2))
-    ;
+    FUN_0c06b0e8(6,0x2c6cdce8,0x2c6d1b07,0x2c6cf0ac,*(undefined1 *)(iVar11 + 0x17c + iVar13 * 2));
     cVar3 = *(char *)(iVar11 + 0x17c + iVar13 * 2);
     if (cVar3 == '\x01') {
       iVar9 = 0x200c91e0;
@@ -103,10 +102,10 @@ void FUN_0c2a02c4(int param_1)
     }
     goto LAB_0c2a0522;
   }
-  func_0x0c06b0e8(6,0x2c6cdc88,0x2c6d1b07,0x2c6cefca);
+  FUN_0c06b0e8(6,0x2c6cdc88,0x2c6d1b07,0x2c6cefca);
   iVar14 = iRam200cf018;
   if (iRam200cf018 == 0) goto LAB_0c2a03e6;
-  func_0x0c06b470(auStack_60);
+  num_connects(auStack_60);
   uVar12 = iVar13 * 0x15180 + *(int *)(iVar14 + 0x4c);
   func_0x0c4349c0(&iStack_50,0,0x10);
   uVar7 = (uint)*(byte *)(iVar14 + 0x44);
@@ -149,7 +148,7 @@ void FUN_0c2a02c4(int param_1)
     }
     func_0x0c4349f0(iRam200c91e4 * 0x14 + 0x200c9238,&uStack_54,0x14);
     iRam200c91e4 = iRam200c91e4 + 1;
-    iVar11 = func_0x0c2a94e4(0x200c9238,iRam200c91e4 * 0x14);
+    iVar11 = FUN_0c2a94e4(0x200c9238,iRam200c91e4 * 0x14);
     if (-1 < iVar11) goto LAB_0c2a03d6;
     uVar8 = 0x2c6cefca;
     uVar4 = 0x2c6cdca4;
@@ -209,19 +208,19 @@ LAB_0c2a04de:
 LAB_0c2a04e6:
   *(undefined4 *)(iVar11 + 0x200c9240) = auStack_40[0];
 LAB_0c2a0522:
-  iVar11 = func_0x0c2a94e4(0x200c9238,iVar14 * 0x14);
+  iVar11 = FUN_0c2a94e4(0x200c9238,iVar14 * 0x14);
   if (iVar11 < 0) {
     uVar8 = 0x2c6cf0ac;
     uVar4 = 0x2c6cdcfb;
 LAB_0c2a03d0:
-    func_0x0c06b0e8(3,uVar4,0x2c6d1b07,uVar8);
+    FUN_0c06b0e8(3,uVar4,0x2c6d1b07,uVar8);
   }
 LAB_0c2a03d6:
   FUN_0c29f640();
-  func_0x0c436168();
+  FUN_0c436168();
   FUN_0c29fb44(iVar13,1);
 LAB_0c2a03e6:
-  func_0x0c3b466c(0x1f0001,1);
+  bg_img_opa(0x1f0001,1);
   return;
 }
 

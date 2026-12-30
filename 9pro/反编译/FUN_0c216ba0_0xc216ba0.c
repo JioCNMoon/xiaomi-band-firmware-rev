@@ -1,4 +1,4 @@
-//  @ 0xc216ba0  (thumb)
+// FUN_0c216ba0 @ 0xc216ba0  (thumb)
 
 void FUN_0c216ba0(int param_1)
 
@@ -15,7 +15,7 @@ void FUN_0c216ba0(int param_1)
     func_0x0c4349c0(auStack_3c,0,0x2c);
     uStack_38 = 0x100003;
     iStack_30 = iVar1;
-    func_0x0c3ca7b4(auStack_3c);
+    FUN_0c3ca7b4(auStack_3c);
   }
   return;
 }

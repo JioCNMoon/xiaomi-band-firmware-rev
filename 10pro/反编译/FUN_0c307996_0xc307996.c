@@ -1,0 +1,24 @@
+// FUN_0c307996 @ 0xc307996  (thumb)
+
+void FUN_0c307996(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
+                 undefined4 param_5)
+
+{
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  undefined4 uStack_24;
+  undefined4 uStack_20;
+  undefined2 uStack_1c;
+  
+  uStack_28 = 0;
+  uStack_24 = 0;
+  uStack_2c = 0;
+  uStack_20 = 0;
+  uStack_1c = 0;
+  FUN_0c2e8f68(param_2,&uStack_2c);
+  FUN_0c12a810(0x2cb5a748,0x2cd00524,&uStack_2c,param_3);
+  FUN_0c126d90(0x2cb5a770,param_5,param_4);
+  return;
+}
+
+

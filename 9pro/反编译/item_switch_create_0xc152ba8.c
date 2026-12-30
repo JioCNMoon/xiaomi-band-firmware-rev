@@ -25,12 +25,12 @@ uint item_switch_create(undefined4 param_1,uint param_2,undefined4 param_3,int p
   case 0:
     *(int *)(unaff_r7 + 4) = param_4;
     *(uint *)(unaff_r7 + 8) = uVar2;
-    uVar5 = func_0x0c486004();
+    uVar5 = FUN_0c486004();
     param_4 = (int)((ulonglong)uVar5 >> 0x20);
     unaff_r6 = (int)uVar5;
     if (*(int *)(unaff_r7 + 8) == 0) {
 code_r0x0c152c3c:
-      uVar5 = func_0x0c486004();
+      uVar5 = FUN_0c486004();
       iVar3 = (int)((ulonglong)uVar5 >> 0x20);
       unaff_r5 = (int)uVar5;
       goto code_r0x0c152c5a;
@@ -40,11 +40,11 @@ code_r0x0c152c56:
     iVar3 = unaff_r10 + 0x7ff8000c;
 code_r0x0c152c5a:
     if (*(int *)(unaff_r7 + 0xc) != 0) {
-      iVar1 = func_0x0c48660c(unaff_r6,param_4,unaff_r5,iVar3);
+      iVar1 = hal_codec_set_dac_hbf_bypass_cnt(unaff_r6,param_4,unaff_r5,iVar3);
       if (iVar1 != 0) {
-        iVar1 = func_0x0c48660c(unaff_r6,param_4,unaff_r6,param_4);
+        iVar1 = hal_codec_set_dac_hbf_bypass_cnt(unaff_r6,param_4,unaff_r6,param_4);
         bVar4 = iVar1 == 0;
-        iVar3 = func_0x0c48660c(unaff_r5,iVar3,unaff_r5,iVar3);
+        iVar3 = hal_codec_set_dac_hbf_bypass_cnt(unaff_r5,iVar3,unaff_r5,iVar3);
         if (iVar3 != 0) {
           bVar4 = !bVar4;
         }
@@ -54,7 +54,7 @@ code_r0x0c152c5a:
         return (uint)(param_4 == iVar3 && unaff_r6 == unaff_r5);
       }
     }
-    iVar3 = func_0x0c4865a8(unaff_r6,param_4,unaff_r5,iVar3);
+    iVar3 = FUN_0c4865a8(unaff_r6,param_4,unaff_r5,iVar3);
     if (iVar3 == 0) {
       return 0;
     }
@@ -79,7 +79,7 @@ code_r0x0c152c5a:
   case 0xfffffff9:
     if (uVar2 == 0xfffffff9) {
       *(int *)(unaff_r7 + 0xc) = param_4;
-      iVar3 = func_0x0c4420fc();
+      iVar3 = FUN_0c4420fc();
       param_2 = (uint)(iVar3 == 0);
       goto LAB_0c152c08;
     }

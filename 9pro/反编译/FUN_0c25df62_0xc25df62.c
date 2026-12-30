@@ -1,4 +1,4 @@
-//  @ 0xc25df62  (thumb)
+// FUN_0c25df62 @ 0xc25df62  (thumb)
 
 uint FUN_0c25df62(uint param_1)
 
@@ -17,7 +17,7 @@ uint FUN_0c25df62(uint param_1)
       goto LAB_0c25df94;
     }
 LAB_0c25dfac:
-    iVar1 = func_0x0c27aa14();
+    iVar1 = FUN_0c27aa14();
     if (iVar1 == 0) {
       bVar4 = 0x3a < *(uint *)(param_1 + 0x24);
       bVar3 = *(uint *)(param_1 + 0x24) == 0x3b;

@@ -1,4 +1,4 @@
-//  @ 0xc07551a  (thumb)
+// FUN_0c07551a @ 0xc07551a  (thumb)
 
 int FUN_0c07551a(int *param_1,undefined4 *param_2,int param_3,undefined4 param_4)
 

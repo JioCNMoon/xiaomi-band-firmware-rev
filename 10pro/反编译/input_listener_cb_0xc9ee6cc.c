@@ -1,4 +1,4 @@
-// input_listener_cb @ 0xc9ee6cc  (FUN_0c3a2658)
+// input_listener_cb @ 0xc9ee6cc  (thumb)
 
 void input_listener_cb(undefined4 param_1)
 

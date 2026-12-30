@@ -86,7 +86,7 @@ void topic_daily_measure_pressure_handler(undefined1 param_1,int param_2,char pa
   cVar1 = *(char *)(unaff_r5 + 8);
   *(char *)(unaff_r4 + 0x1c) = cVar1;
   if (cVar1 != '\0') {
-    func_0x0c06b0e8(6,0x2c674fa0,0x2c674d55);
+    FUN_0c06b0e8(6,0x2c674fa0,0x2c674d55);
   }
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc2f7244  (thumb)
+// FUN_0c2f7244 @ 0xc2f7244  (thumb)
 
 undefined4 FUN_0c2f7244(int param_1)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c2f7244(int param_1)
   uint uVar6;
   
   iVar5 = *(int *)(param_1 + 0x90);
-  iVar1 = func_0x0c1e828c(param_1 + 0x28);
+  iVar1 = FUN_0c1e828c(param_1 + 0x28);
   if (iVar1 - *(int *)(param_1 + 100) < 0) {
     uVar6 = *(int *)(param_1 + 100) - iVar1;
   }

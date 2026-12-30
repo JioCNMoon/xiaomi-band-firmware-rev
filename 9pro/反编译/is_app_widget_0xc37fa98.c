@@ -31,7 +31,7 @@ void is_app_widget(int param_1,undefined4 *param_2)
     uVar2 = *(undefined4 *)(param_1 + 0x40);
     param_2[0xf] = *(undefined4 *)(param_1 + 0x3c);
     param_2[0x10] = uVar2;
-    func_0x0c07813e(param_2 + 0x11,param_1 + 0x44);
+    FUN_0c07813e(param_2 + 0x11,param_1 + 0x44);
     FUN_0c375106(param_2 + 0x14,param_1 + 0x50);
   }
   return;

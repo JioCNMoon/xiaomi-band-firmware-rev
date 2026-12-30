@@ -1,4 +1,4 @@
-//  @ 0xc154794  (thumb)
+// FUN_0c154794 @ 0xc154794  (thumb)
 
 /* WARNING: Heritage AFTER dead removal. Example location: s1 : 0x0c1547e2 */
 /* WARNING: Restarted to delay deadcode elimination for space: register */
@@ -33,7 +33,7 @@ undefined8 FUN_0c154794(void)
     uVar13 = 0x1999999999999998;
   }
   else {
-    uVar13 = func_0x0c486a24(-unaff_r4,(int)-unaff_r4 >> 0x1f);
+    uVar13 = FUN_0c486a24(-unaff_r4,(int)-unaff_r4 >> 0x1f);
   }
   uVar10 = (uint)((ulonglong)uVar13 >> 0x20);
   uVar8 = 0;
@@ -45,7 +45,7 @@ undefined8 FUN_0c154794(void)
     cVar1 = *pcVar12;
     if (cVar1 == '\0') break;
     *(uint *)(unaff_r7 + 4) = uVar10;
-    uVar14 = on_language_changed(cVar1,uVar7);
+    uVar14 = FUN_0c151f40(cVar1,uVar7);
     uVar7 = (uint)((ulonglong)uVar14 >> 0x20);
     uVar6 = (uint)uVar14;
     if ((int)unaff_r4 <= (int)uVar6) break;
@@ -62,22 +62,22 @@ undefined8 FUN_0c154794(void)
       unaff_r6 = unaff_r6 + 1;
     }
   }
-  uVar13 = func_0x0c48606c(uVar8);
+  uVar13 = FUN_0c48606c(uVar8);
   if (unaff_r6 != 0) {
-    uVar14 = func_0x0c486004(unaff_r6);
-    uVar3 = func_0x0c486004();
-    uVar14 = func_0x0c48f2f8(uVar3,(int)((ulonglong)in_d0 >> 0x20),(int)uVar14,
-                             (int)((ulonglong)uVar14 >> 0x20));
-    uVar13 = func_0x0c4860d8((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),(int)uVar14,
-                             (int)((ulonglong)uVar14 >> 0x20));
+    uVar14 = FUN_0c486004(unaff_r6);
+    uVar3 = FUN_0c486004();
+    uVar14 = FUN_0c48f2f8(uVar3,(int)((ulonglong)in_d0 >> 0x20),(int)uVar14,
+                          (int)((ulonglong)uVar14 >> 0x20));
+    uVar13 = FUN_0c4860d8((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),(int)uVar14,
+                          (int)((ulonglong)uVar14 >> 0x20));
   }
   uVar7 = (uint)((ulonglong)uVar13 >> 0x20);
   iVar4 = (int)uVar13;
   if (*(int *)(unaff_r7 + 0x10) != 0) {
     uVar7 = uVar7 + 0x80000000;
   }
-  iVar5 = func_0x0c486638(iVar4,uVar7);
-  lVar15 = func_0x0c486004();
+  iVar5 = FUN_0c486638(iVar4,uVar7);
+  lVar15 = FUN_0c486004();
   iVar11 = 0;
   if (lVar15 != CONCAT44(uVar7,iVar4)) {
     if ((uVar7 & 0x7fffffff) < 0x7ff00000 || 0x7ff00000 - (uVar7 & 0x7fffffff) < (uint)(iVar4 == 0))

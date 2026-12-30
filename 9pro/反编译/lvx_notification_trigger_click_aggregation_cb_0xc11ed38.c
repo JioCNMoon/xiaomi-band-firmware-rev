@@ -65,7 +65,7 @@ void lvx_notification_trigger_click_aggregation_cb
     puVar2 = puVar2 + iVar3 + uVar5;
   }
   *(short *)(unaff_r6 + 2) = (short)puVar2 - (short)unaff_r8;
-  iVar3 = func_0x0c44e07c(2);
+  iVar3 = FUN_0c44e07c(2);
   if (iVar3 != 0) {
     uRam200bcf04 = 1;
     *(char *)(unaff_r7 + 0x20) = (char)iVar3;

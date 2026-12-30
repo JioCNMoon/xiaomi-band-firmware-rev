@@ -1,4 +1,4 @@
-// FUN_0c14831c @ 0xc14831c  (FUN_0c3a2658)
+// FUN_0c14831c @ 0xc14831c  (thumb)
 
 void FUN_0c14831c(int param_1)
 
@@ -10,13 +10,13 @@ void FUN_0c14831c(int param_1)
   while (piVar1 != (int *)0x0) {
     while (iVar2 = *piVar1, *(int *)(param_1 + 0x2ac) = iVar2, iVar2 != 0) {
       *piVar1 = 0;
-      func_0x0c1478d8();
+      FUN_0c1478d8();
       piVar1 = *(int **)(param_1 + 0x2ac);
       if (piVar1 == (int *)0x0) goto LAB_0c148340;
     }
     *(undefined4 *)(param_1 + 0x2b0) = 0;
     *piVar1 = 0;
-    func_0x0c1478d8();
+    FUN_0c1478d8();
     piVar1 = *(int **)(param_1 + 0x2ac);
   }
 LAB_0c148340:
@@ -28,14 +28,14 @@ LAB_0c148340:
     while (iVar2 = *piVar1, *(int *)(param_1 + 0x2b4) = iVar2, iVar2 == 0) {
       *(undefined4 *)(param_1 + 0x2b8) = 0;
       *piVar1 = 0;
-      func_0x0c148144();
+      FUN_0c148144();
       piVar1 = *(int **)(param_1 + 0x2b4);
       if (piVar1 == (int *)0x0) {
         return;
       }
     }
     *piVar1 = 0;
-    func_0x0c148144();
+    FUN_0c148144();
     piVar1 = *(int **)(param_1 + 0x2b4);
   } while( true );
 }

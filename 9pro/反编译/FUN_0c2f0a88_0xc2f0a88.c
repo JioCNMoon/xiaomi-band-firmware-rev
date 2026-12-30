@@ -1,4 +1,4 @@
-//  @ 0xc2f0a88  (thumb)
+// FUN_0c2f0a88 @ 0xc2f0a88  (thumb)
 
 void FUN_0c2f0a88(undefined4 param_1,undefined4 param_2,uint param_3,int param_4)
 
@@ -20,7 +20,7 @@ code_r0x0c2f0a88:
     }
     uVar3 = 0x180;
     while( true ) {
-      iVar2 = func_0x0c064b8a(0x2c6ede0b,uVar3,0);
+      iVar2 = FUN_0c064b8a(0x2c6ede0b,uVar3,0);
       cVar1 = *(char *)(iVar2 + 1);
       if (cVar1 == '\x01') break;
       if (cVar1 == '\x06') {

@@ -1,4 +1,4 @@
-// FUN_0c000954 @ 0xc000954  (FUN_0c3a2658)
+// FUN_0c000954 @ 0xc000954  (thumb)
 
 undefined4 FUN_0c000954(void)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c000954(void)
     uVar1 = 0xffffffff;
   }
   else {
-    func_0x0c164380();
+    FUN_0c164380();
     iVar2 = 0;
     do {
       *(int *)(extraout_r1 + 0x98) = iVar2;

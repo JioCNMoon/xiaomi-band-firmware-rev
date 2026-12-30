@@ -1,4 +1,4 @@
-//  @ 0xc188f18  (thumb)
+// FUN_0c188f18 @ 0xc188f18  (thumb)
 
 void FUN_0c188f18(int param_1,uint *param_2)
 
@@ -11,16 +11,16 @@ void FUN_0c188f18(int param_1,uint *param_2)
   if (*(char *)((int)param_2 + 0x12) == '\0') {
     return;
   }
-  iVar1 = func_0x0c44100a(*param_2,0);
+  iVar1 = FUN_0c44100a(*param_2,0);
   if (iVar1 == 0) {
     uVar4 = *param_2;
     uVar3 = 0x2c6711f4;
     uVar2 = 0x2c6712f2;
 LAB_0c188f36:
-    func_0x0c06b0e8(3,uVar2,uVar3,uVar4);
+    FUN_0c06b0e8(3,uVar2,uVar3,uVar4);
   }
   else {
-    func_0x0c06b0e8(3,0x2c671302,0x2c671285,*(undefined1 *)((int)param_2 + 0x12));
+    FUN_0c06b0e8(3,0x2c671302,0x2c671285,*(undefined1 *)((int)param_2 + 0x12));
     if (*(char *)((int)param_2 + 0x12) == '\0') {
       uVar4 = *(uint *)(param_1 + 0x7ac);
       if ((*param_2 - 0x3c < uVar4) && (uVar4 <= *param_2)) {

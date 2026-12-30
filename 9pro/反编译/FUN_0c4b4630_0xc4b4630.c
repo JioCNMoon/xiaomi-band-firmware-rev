@@ -1,6 +1,6 @@
-//  @ 0xc4b4630  (thumb)
+// FUN_0c4b4630 @ 0xc4b4630  (thumb)
 
-float thunk_FUN_0c4b429c(int param_1,int param_2)
+float FUN_0c4b4630(int param_1,int param_2)
 
 {
   ushort *puVar1;
@@ -37,9 +37,9 @@ float thunk_FUN_0c4b429c(int param_1,int param_2)
       puVar1 = puVar1 + 1;
     }
     if ((uVar4 != 0) && (uVar5 != 0)) {
-      uVar2 = func_0x0c486028((float)uVar5 / (float)uVar4);
-      uVar9 = func_0x0c18789e(uVar2);
-      fVar8 = (float)func_0x0c4866c8((int)uVar9,(int)((ulonglong)uVar9 >> 0x20));
+      uVar2 = FUN_0c486028((float)uVar5 / (float)uVar4);
+      uVar9 = FUN_0c18789e(uVar2);
+      fVar8 = (float)FUN_0c4866c8((int)uVar9,(int)((ulonglong)uVar9 >> 0x20));
       return -fVar8;
     }
   }

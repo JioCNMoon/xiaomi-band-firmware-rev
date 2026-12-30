@@ -1,4 +1,4 @@
-//  @ 0xc318748  (thumb)
+// FUN_0c318748 @ 0xc318748  (thumb)
 
 undefined4 FUN_0c318748(int *param_1,uint param_2,uint param_3)
 
@@ -180,7 +180,7 @@ LAB_0c318818:
       pcVar18[1] = (char)((ushort)uVar5 >> 8);
       *pcVar18 = (char)uVar5;
     }
-    func_0x0c426e28(iVar14,*(undefined2 *)((int)param_1 + 0x62),(short)param_1[0x19]);
+    FUN_0c426e28(iVar14,*(undefined2 *)((int)param_1 + 0x62),(short)param_1[0x19]);
     uVar6 = 1;
   }
   else {

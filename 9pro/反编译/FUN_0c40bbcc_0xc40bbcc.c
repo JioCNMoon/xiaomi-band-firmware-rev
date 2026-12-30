@@ -1,4 +1,4 @@
-//  @ 0xc40bbcc  (thumb)
+// FUN_0c40bbcc @ 0xc40bbcc  (thumb)
 
 uint FUN_0c40bbcc(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -39,7 +39,7 @@ uint FUN_0c40bbcc(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
           uVar4 = uVar4 + 1) {
         uStack00000000 = 0x2c75e582;
         uStack00000004 = uVar4 - 1;
-        func_0x0c18b3e0(4,0x2c75e582,0x2c763e5a,0x45);
+        city_list_create(4,0x2c75e582,0x2c763e5a,0x45);
         *(undefined1 *)(*(int *)(param_1 + 0xe08) + (uVar4 - 1) + 0x38) = 1;
       }
     }
@@ -51,14 +51,14 @@ uint FUN_0c40bbcc(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
       uVar4 = (uint)*(byte *)((*(byte *)(iVar2 + 0x748) - 1) * 0xc + iVar2 + 0x74c);
       uStack00000000 = 0x2c75e582;
       uStack00000004 = uVar4;
-      func_0x0c18b3e0(4,0x2c75e582,0x2c763e69,0x45);
+      city_list_create(4,0x2c75e582,0x2c763e69,0x45);
     }
     uVar3 = (uint)*(ushort *)(*(int *)(param_1 + 0xe08) + 0x740);
     if (uVar3 != 0) {
       uVar4 = (uint)*(byte *)(*(int *)(param_1 + 0xe08) + uVar3 + 0x37);
       uStack00000000 = 0x2c75e582;
       uStack00000004 = uVar4;
-      func_0x0c18b3e0(4,0x2c75e582,0x2c763e81,0x45);
+      city_list_create(4,0x2c75e582,0x2c763e81,0x45);
       if (uVar4 < 2) {
         uVar4 = 1;
         iVar2 = *(int *)(param_1 + 0xe08);

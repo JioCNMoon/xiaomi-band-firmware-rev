@@ -1,4 +1,4 @@
-// on_call_reminder_destroy @ 0xc950528  (FUN_0c3a2658)
+// on_call_reminder_destroy @ 0xc950528  (thumb)
 
 undefined4 on_call_reminder_destroy(int param_1)
 

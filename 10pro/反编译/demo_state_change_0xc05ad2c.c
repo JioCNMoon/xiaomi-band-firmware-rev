@@ -1,4 +1,4 @@
-// demo_state_change @ 0xc05ad2c  (FUN_0c3a2658)
+// demo_state_change @ 0xc05ad2c  (thumb)
 
 void demo_state_change(int *param_1,int param_2,int param_3,uint param_4)
 

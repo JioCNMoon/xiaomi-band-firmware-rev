@@ -1,4 +1,4 @@
-// FUN_0c1aba28 @ 0xc1aba28  (FUN_0c3a2658)
+// FUN_0c1aba28 @ 0xc1aba28  (thumb)
 
 bool FUN_0c1aba28(int *param_1)
 
@@ -9,7 +9,7 @@ bool FUN_0c1aba28(int *param_1)
   undefined8 uStack_50;
   undefined1 auStack_44 [48];
   
-  uStack_50 = func_0x0c131664(0);
+  uStack_50 = FUN_0c131664(0);
   piVar1 = (int *)FUN_0c199708(&uStack_50,auStack_44);
   if (piVar1 != (int *)0x0) {
     iVar3 = piVar1[2];

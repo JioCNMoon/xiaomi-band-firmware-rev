@@ -1,4 +1,4 @@
-//  @ 0xc047094  (thumb)
+// FUN_0c047094 @ 0xc047094  (thumb)
 
 int FUN_0c047094(uint *param_1,int param_2,int param_3,undefined4 param_4)
 
@@ -12,9 +12,9 @@ int FUN_0c047094(uint *param_1,int param_2,int param_3,undefined4 param_4)
   
   iVar6 = *(int *)(param_1[4] + 0x1c);
   if ((iVar6 == 0) || (param_2 == 0)) {
-    func_0x0c064b8a(0x2c5dad00,0x288,0,param_1[4],param_4);
+    FUN_0c064b8a(0x2c5dad00,0x288,0,param_1[4],param_4);
   }
-  iVar1 = func_0x0c069dfc(iVar6);
+  iVar1 = ftp_entry_path(iVar6);
   if (-1 < iVar1) {
     if (param_3 == 0) {
       if (*(undefined4 **)(param_2 + 0x14) == (undefined4 *)0x0) {
@@ -33,7 +33,7 @@ int FUN_0c047094(uint *param_1,int param_2,int param_3,undefined4 param_4)
         if (*piVar3 == 0) {
           *(int *)(iVar6 + iVar5 * 4 + 0x3c) = param_2;
           *(int *)(param_2 + 0x14) = iVar6 + (iVar5 + 0xf) * 4;
-          uVar2 = dots_sample(iVar6);
+          uVar2 = FUN_0c042c2a(iVar6);
           uVar4 = *param_1 & 2;
           if (uVar4 != 0) {
             uVar4 = (uint)((int)uVar2 <
@@ -50,7 +50,7 @@ int FUN_0c047094(uint *param_1,int param_2,int param_3,undefined4 param_4)
              (*(char *)(iVar6 + 0x33) == '\0')) {
             uVar4 = uVar4 | 8;
           }
-          func_0x0c2fa58c(iVar6 + 0x3c,4,uVar4);
+          FUN_0c2fa58c(iVar6 + 0x3c,4,uVar4);
           goto LAB_0c047128;
         }
         iVar5 = iVar5 + 1;
@@ -59,7 +59,7 @@ int FUN_0c047094(uint *param_1,int param_2,int param_3,undefined4 param_4)
       *(undefined4 *)(param_2 + 0x14) = 0;
     }
 LAB_0c047128:
-    func_0x0c069e8c(iVar6);
+    FUN_0c069e8c(iVar6);
   }
   return iVar1;
 }

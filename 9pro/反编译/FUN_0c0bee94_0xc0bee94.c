@@ -1,4 +1,4 @@
-//  @ 0xc0bee94  (thumb)
+// FUN_0c0bee94 @ 0xc0bee94  (thumb)
 
 undefined4 FUN_0c0bee94(int param_1,uint param_2,uint param_3,undefined4 param_4)
 
@@ -27,7 +27,7 @@ undefined4 FUN_0c0bee94(int param_1,uint param_2,uint param_3,undefined4 param_4
       iVar3 = iVar7 - iVar6;
       iVar4 = iVar2;
     }
-    func_0x0c476c90(iVar3,iVar4,param_4,uVar5 << 0x1f,param_4);
+    FUN_0c476c90(iVar3,iVar4,param_4,uVar5 << 0x1f,param_4);
     uVar1 = 0;
   }
   else {

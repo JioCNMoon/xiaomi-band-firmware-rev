@@ -1,4 +1,4 @@
-//  @ 0xc38629c  (thumb)
+// FUN_0c38629c @ 0xc38629c  (thumb)
 
 void FUN_0c38629c(undefined4 param_1,int param_2)
 
@@ -12,7 +12,7 @@ void FUN_0c38629c(undefined4 param_1,int param_2)
     *(byte *)(param_2 + 0x18) = *(byte *)(param_2 + 0x18) | 4;
   }
   else {
-    func_0x0c38dfd0(param_1,param_2);
+    FUN_0c38dfd0(param_1,param_2);
   }
   return;
 }

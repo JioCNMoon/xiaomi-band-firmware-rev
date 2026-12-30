@@ -1,4 +1,4 @@
-//  @ 0xc33919e  (thumb)
+// FUN_0c33919e @ 0xc33919e  (thumb)
 
 void FUN_0c33919e(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -9,7 +9,7 @@ void FUN_0c33919e(undefined4 *param_1,undefined4 param_2,undefined4 param_3,unde
   if (pcVar1 != (code *)0x0) {
     (*pcVar1)(*param_1,param_1[0x19],param_2,pcVar1,param_4);
   }
-  func_0x0c070790(param_1);
+  FUN_0c070790(param_1);
   return;
 }
 

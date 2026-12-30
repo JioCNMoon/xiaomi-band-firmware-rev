@@ -1,4 +1,4 @@
-// __event_topic_cb @ 0xc3c09bc  (FUN_0c3a2658)
+// __event_topic_cb @ 0xc3c09bc  (thumb)
 
 void __event_topic_cb(int param_1,int param_2)
 

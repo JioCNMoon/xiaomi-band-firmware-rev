@@ -1,4 +1,4 @@
-//  @ 0xc46ab58  (thumb)
+// FUN_0c46ab58 @ 0xc46ab58  (thumb)
 
 void FUN_0c46ab58(void)
 
@@ -13,7 +13,7 @@ void FUN_0c46ab58(void)
     uStack_d8 = 0xb0009;
     uStack_d4 = 0x101;
     uStack_ce = 1;
-    func_0x0c433d4c(&uStack_d8,0);
+    FUN_0c433d4c(&uStack_d8,0);
   }
   return;
 }

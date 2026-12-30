@@ -1,4 +1,4 @@
-//  @ 0xc00b2c4  (thumb)
+// FUN_0c00b2c4 @ 0xc00b2c4  (thumb)
 
 uint FUN_0c00b2c4(uint param_1)
 
@@ -28,7 +28,7 @@ uint FUN_0c00b2c4(uint param_1)
     return (uint)uVar9;
   }
   if (cRam2008123a == '\0') {
-    uVar4 = (*(code *)&UNK_0c080b85)();
+    uVar4 = FUN_0c080b84();
     return uVar4;
   }
   uStack_20 = 0;
@@ -110,7 +110,7 @@ LAB_0c0093a6:
     FUN_0c008778(uVar6,uRam20081238);
     if (uVar8 <= uVar7) goto LAB_0c00936a;
   }
-  func_0x0c00b4e4(10);
+  w11xx_check_dataready(10);
 LAB_0c00936a:
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {

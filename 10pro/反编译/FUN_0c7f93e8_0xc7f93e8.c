@@ -1,4 +1,4 @@
-// FUN_0c7f93e8 @ 0xc7f93e8  (FUN_0c3a2658)
+// FUN_0c7f93e8 @ 0xc7f93e8  (thumb)
 
 void FUN_0c7f93e8(int param_1,int *param_2)
 
@@ -27,7 +27,7 @@ void FUN_0c7f93e8(int param_1,int *param_2)
       }
       piStack_20 = (int *)param_2[4];
       if (piStack_20 == (int *)0x0) {
-        func_0x0c81a750(iVar2,aiStack_30);
+        FUN_0c81a750(iVar2,aiStack_30);
         if (piStack_20 == aiStack_30) goto LAB_0c7f9454;
       }
       else {
@@ -38,7 +38,7 @@ void FUN_0c7f93e8(int param_1,int *param_2)
         else {
           piStack_20 = (int *)(**(code **)(*piStack_20 + 8))();
         }
-        func_0x0c81a750(iVar2,aiStack_30);
+        FUN_0c81a750(iVar2,aiStack_30);
         if (piStack_20 == aiStack_30) {
 LAB_0c7f9454:
           (**(code **)(aiStack_30[0] + 0x10))(aiStack_30);

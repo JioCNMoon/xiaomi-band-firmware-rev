@@ -1,4 +1,4 @@
-//  @ 0xc08f39c  (thumb)
+// FUN_0c08f39c @ 0xc08f39c  (thumb)
 
 undefined4 FUN_0c08f39c(int *param_1)
 
@@ -27,7 +27,7 @@ undefined4 FUN_0c08f39c(int *param_1)
       return 0xffffffff;
     }
   }
-  puVar3 = (undefined4 *)func_0x0c064120();
+  puVar3 = (undefined4 *)nfc_app_bridge_sem_timedwait();
   *puVar3 = 0x16;
   return 0xffffffff;
 }

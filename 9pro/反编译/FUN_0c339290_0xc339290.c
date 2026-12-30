@@ -1,4 +1,4 @@
-//  @ 0xc339290  (thumb)
+// FUN_0c339290 @ 0xc339290  (thumb)
 
 undefined4 FUN_0c339290(undefined4 param_1,int *param_2,int param_3)
 
@@ -10,7 +10,7 @@ undefined4 FUN_0c339290(undefined4 param_1,int *param_2,int param_3)
   
   iVar2 = FUN_0c338dc8(*param_2);
   if ((iVar2 == 0) && (piRam200d5494 != (int *)0x0)) {
-    piVar3 = (int *)func_0x0c071170(0x10);
+    piVar3 = (int *)FUN_0c071170(0x10);
     piVar3[3] = param_3;
     piVar3[2] = *param_2;
     piVar1 = piRam200d5494;

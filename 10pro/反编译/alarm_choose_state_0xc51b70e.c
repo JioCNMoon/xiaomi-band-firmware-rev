@@ -1,4 +1,4 @@
-// alarm_choose_state @ 0xc51b70e  (FUN_0c3a2658)
+// alarm_choose_state @ 0xc51b70e  (thumb)
 
 void alarm_choose_state(void)
 

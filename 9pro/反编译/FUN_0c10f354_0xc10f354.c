@@ -1,4 +1,4 @@
-//  @ 0xc10f354  (thumb)
+// FUN_0c10f354 @ 0xc10f354  (thumb)
 
 undefined4 FUN_0c10f354(int param_1)
 
@@ -21,7 +21,7 @@ undefined4 FUN_0c10f354(int param_1)
     uRam200bc278 = 0;
   }
   cRam200bc500 = cRam200bc500 + '\x01';
-  uVar1 = func_0x0c1167ae(6,&uStack_108,&UNK_0c193e79);
+  uVar1 = app_launcher_del(6,&uStack_108,&UNK_0c193e79);
   return uVar1;
 }
 

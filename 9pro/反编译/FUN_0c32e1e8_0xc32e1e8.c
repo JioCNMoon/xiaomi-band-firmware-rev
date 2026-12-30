@@ -1,4 +1,4 @@
-//  @ 0xc32e1e8  (thumb)
+// FUN_0c32e1e8 @ 0xc32e1e8  (thumb)
 
 void FUN_0c32e1e8(void)
 
@@ -9,7 +9,7 @@ void FUN_0c32e1e8(void)
   int unaff_r5;
   ushort *unaff_r6;
   
-  uVar1 = func_0x0c071170();
+  uVar1 = FUN_0c071170();
   *unaff_r4 = uVar1;
   if ((*unaff_r6 & 0x4000) == 0) {
     iVar2 = 3;

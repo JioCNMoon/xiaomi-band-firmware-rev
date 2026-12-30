@@ -1,4 +1,4 @@
-// bizSign @ 0xc251fac  (FUN_0c3a2658)
+// bizSign @ 0xc251fac  (thumb)
 
 void bizSign(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

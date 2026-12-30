@@ -1,4 +1,4 @@
-//  @ 0xc3088fe  (thumb)
+// FUN_0c3088fe @ 0xc3088fe  (thumb)
 
 void FUN_0c3088fe(undefined4 param_1,int param_2,undefined4 param_3)
 

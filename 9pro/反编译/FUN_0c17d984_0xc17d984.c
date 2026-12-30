@@ -1,4 +1,4 @@
-//  @ 0xc17d984  (thumb)
+// FUN_0c17d984 @ 0xc17d984  (thumb)
 
 /* WARNING: Instruction at (ram,0x0c1fda30) overlaps instruction at (ram,0x0c1fda2e)
     */
@@ -66,7 +66,7 @@ undefined4 * FUN_0c17d984(undefined4 *param_1,int param_2)
     uVar4 = uVar6 - 0x62;
     if ((uVar4 & 0xff) < 0x17) {
       puVar7 = param_1;
-      puVar3 = (undefined4 *)0xc17d9c8;
+      puVar3 = (undefined4 *)&UNK_0c17d9c8;
       switch(uVar4) {
       case 0:
         return param_1;
@@ -87,50 +87,50 @@ undefined4 * FUN_0c17d984(undefined4 *param_1,int param_2)
       case 0x15:
         VectorRoundHalvingAdd(unaff_d11,in_d2,2,1);
       case 4:
-        func_0x0c1bafe2();
-        func_0x0c1d9218(&stack0xffffffdc);
+        FUN_0c1bafe2();
+        FUN_0c1d9218(&stack0xffffffdc);
         uVar6 = 0;
-        func_0x0c1dbb58(&stack0xffffffdc);
-        pbVar8 = (byte *)func_0x0c1debbc(param_2);
-        func_0x0c1baf58(pbVar8,0x140,0x27d1);
-        func_0x0c1bc8b8(pbVar8);
-        uVar1 = func_0x0c2f3b20(0x200c9c94);
-        func_0x0c1c305a(pbVar8,uVar1,0);
-        func_0x0c1c308a(pbVar8,2,0);
-        func_0x0c1c304a(pbVar8,0xff,0);
+        FUN_0c1dbb58(&stack0xffffffdc);
+        pbVar8 = (byte *)FUN_0c1debbc(param_2);
+        FUN_0c1baf58(pbVar8,0x140,0x27d1);
+        watch_sport_swim_outdoor(pbVar8);
+        uVar1 = FUN_0c2f3b20(0x200c9c94);
+        FUN_0c1c305a(pbVar8,uVar1,0);
+        FUN_0c1c308a(pbVar8,2,0);
+        FUN_0c1c304a(pbVar8,0xff,0);
       case 0xc:
-        puVar7 = (undefined4 *)func_0x0c1c13ec();
+        puVar7 = (undefined4 *)async_cb();
       case 0x10:
         uVar4 = uVar6;
         puVar3 = puVar7;
         uVar6 = uVar4;
       case 0x12:
-        func_0x0c1c303a(pbVar8,puVar3,uVar4);
+        FUN_0c1c303a(pbVar8,puVar3,uVar4);
         puVar7 = (undefined4 *)0x2c68febe;
       case 0x13:
       case 0x16:
-        uVar1 = func_0x0c0645e0(puVar7);
-        func_0x0c1e3e08(pbVar8,uVar1);
-        uVar1 = func_0x0c1debbc(param_2);
-        func_0x0c1baf58(uVar1,0x144,0x27d1);
-        func_0x0c1bc8b8(uVar1,pbVar8,0xe,uVar6);
-        func_0x0c1c303a(uVar1,0xff999999,uVar6);
-        func_0x0c1c304a(uVar1,0x99,uVar6);
-        uVar2 = func_0x0c2f3b20(0x200c90b8);
-        func_0x0c1c305a(uVar1,uVar2,uVar6);
-        func_0x0c1c308a(uVar1,2,uVar6);
-        uVar2 = func_0x0c0645e0(0x2c68fecd);
-        func_0x0c1e3e08(uVar1,uVar2);
+        uVar1 = FUN_0c0645e0(puVar7);
+        vibrate_custom_timer_cb(pbVar8,uVar1);
+        uVar1 = FUN_0c1debbc(param_2);
+        FUN_0c1baf58(uVar1,0x144,0x27d1);
+        watch_sport_swim_outdoor(uVar1,pbVar8,0xe,uVar6);
+        FUN_0c1c303a(uVar1,0xff999999,uVar6);
+        FUN_0c1c304a(uVar1,0x99,uVar6);
+        uVar2 = FUN_0c2f3b20(0x200c90b8);
+        FUN_0c1c305a(uVar1,uVar2,uVar6);
+        FUN_0c1c308a(uVar1,2,uVar6);
+        uVar2 = FUN_0c0645e0(0x2c68fecd);
+        vibrate_custom_timer_cb(uVar1,uVar2);
         if (uRam200c9b4c != 0) {
-          func_0x0c1d8698();
+          FUN_0c1d8698();
           uRam200c9b4c = uVar6;
         }
-        uRam200c9b4c = func_0x0c1da288(&UNK_0c27dce1,2000,0);
+        uRam200c9b4c = FUN_0c1da288(&UNK_0c27dce1,2000,0);
         if (puRam200c9a60 != (undefined4 *)0x0) {
-          func_0x0c1d8698();
+          FUN_0c1d8698();
           puRam200c9a60 = (undefined4 *)0x0;
         }
-        puRam200c9a60 = (undefined4 *)func_0x0c1da288(&UNK_0c27d4e9,40000,param_1);
+        puRam200c9a60 = (undefined4 *)FUN_0c1da288(&UNK_0c27d4e9,40000,param_1);
         return puRam200c9a60;
       case 0x14:
                     /* WARNING: Bad instruction - Truncating control flow here */

@@ -1,0 +1,37 @@
+// FUN_0c06892c @ 0xc06892c  (thumb)
+
+undefined4 FUN_0c06892c(int param_1,int param_2,int param_3,int param_4,undefined4 param_5)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar2 = (*(int *)(param_1 + 0x11c) - *(int *)(param_1 + 0x124)) * 2;
+  func_0x0c0c79b0(param_1 + (*(int *)(param_1 + 0x124) + 0x54) * 2,param_3,iVar2);
+  iVar1 = *(int *)(param_1 + 0x108);
+  if (iVar1 == 2) {
+    FUN_0c061dc0(param_1,param_2,param_1 + 0xa8,*(undefined4 *)(param_1 + 0x11c),param_5);
+    FUN_0c061dc0(param_1,param_2 + *(int *)(param_1 + 0x120) * 2,param_3 + iVar2,
+                 param_4 - *(int *)(param_1 + 0x11c),param_5);
+  }
+  else if (iVar1 == 3) {
+    FUN_0c064428(param_1,param_2,param_1 + 0xa8,*(undefined4 *)(param_1 + 0x11c),param_5);
+    FUN_0c064428(param_1,param_2 + *(int *)(param_1 + 0x120) * 2,param_3 + iVar2,
+                 param_4 - *(int *)(param_1 + 0x11c),param_5);
+  }
+  else if (iVar1 == 1) {
+    FUN_0c065658(param_1,param_2,param_1 + 0xa8,*(undefined4 *)(param_1 + 0x11c));
+    FUN_0c065658(param_1,param_2 + *(int *)(param_1 + 0x120) * 2,param_3 + iVar2,
+                 param_4 - *(int *)(param_1 + 0x11c));
+  }
+  else {
+    func_0x0c0c79b0(param_2,param_1 + 0xa8,*(int *)(param_1 + 0x11c) << 1);
+    func_0x0c0c79b0(param_2 + *(int *)(param_1 + 0x120) * 2,param_3 + iVar2,
+                    (param_4 - *(int *)(param_1 + 0x11c)) * 2);
+  }
+  func_0x0c0c79b0(param_1 + 0xa8,param_3 + (param_4 - *(int *)(param_1 + 0x124)) * 2,
+                  *(int *)(param_1 + 0x124) << 1);
+  return 0;
+}
+
+

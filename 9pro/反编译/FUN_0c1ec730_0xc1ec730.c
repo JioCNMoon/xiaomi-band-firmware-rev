@@ -1,4 +1,4 @@
-//  @ 0xc1ec730  (thumb)
+// FUN_0c1ec730 @ 0xc1ec730  (thumb)
 
 undefined4 FUN_0c1ec730(void)
 
@@ -17,11 +17,11 @@ undefined4 FUN_0c1ec730(void)
     iVar1 = *(int *)(unaff_r7 + 0xc) + 1;
     if (*(int *)(unaff_r7 + 0x10) <= iVar1) break;
     *(int *)(unaff_r7 + 0xc) = iVar1;
-    func_0x0c1ba740(unaff_r5,unaff_r9);
+    watch_breath(unaff_r5,unaff_r9);
     func_0x0c4349c0(unaff_r5 + unaff_r6);
   }
   if (unaff_r11 != 0) {
-    func_0x0c1d8498();
+    FUN_0c1d8498();
   }
   return 1;
 }

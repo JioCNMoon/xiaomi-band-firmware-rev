@@ -1,4 +1,4 @@
-//  @ 0xc25f700  (thumb)
+// FUN_0c25f700 @ 0xc25f700  (thumb)
 
 void FUN_0c25f700(void)
 

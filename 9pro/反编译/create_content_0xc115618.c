@@ -9,7 +9,7 @@ undefined4 create_content(void)
   uVar1 = uRam200bbe96 & 0xfffe;
   if (((int)((uint)uRam200bbe96 << 0x1f) < 0) && (cRam200bbe98 != '\0')) {
     uRam200bbe96 = uVar1 | 2;
-    func_0x0c4763e4(0);
+    bes_struct_combin_restore_table_patch(0);
   }
   else {
     abStack_b4[0] = (byte)uRam200bbe96 & 0x20;

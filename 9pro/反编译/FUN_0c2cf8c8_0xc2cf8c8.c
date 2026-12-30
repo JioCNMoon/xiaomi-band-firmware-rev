@@ -1,4 +1,4 @@
-//  @ 0xc2cf8c8  (thumb)
+// FUN_0c2cf8c8 @ 0xc2cf8c8  (thumb)
 
 void FUN_0c2cf8c8(undefined4 *param_1)
 
@@ -24,9 +24,9 @@ void FUN_0c2cf8c8(undefined4 *param_1)
   uStack_144 = param_1[0xb];
   uStack_140 = *(undefined2 *)(param_1 + 0xc);
   uStack_13c = param_1[0xd];
-  iVar1 = func_0x0c44f53e(auStack_160);
+  iVar1 = FUN_0c44f53e(auStack_160);
   if (iVar1 < 0) {
-    func_0x0c06b0e8(3,0x2c6de35d,0x2c68b3f7,0x2c6e0e6a);
+    FUN_0c06b0e8(3,0x2c6de35d,0x2c68b3f7,0x2c6e0e6a);
   }
   return;
 }

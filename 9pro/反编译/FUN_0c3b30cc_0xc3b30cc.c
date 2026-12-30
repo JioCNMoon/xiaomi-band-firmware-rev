@@ -1,4 +1,4 @@
-//  @ 0xc3b30cc  (thumb)
+// FUN_0c3b30cc @ 0xc3b30cc  (thumb)
 
 undefined4 FUN_0c3b30cc(int param_1,int param_2,undefined4 param_3)
 
@@ -12,7 +12,7 @@ undefined4 FUN_0c3b30cc(int param_1,int param_2,undefined4 param_3)
     }
     param_1 = param_1 + 0x38;
   }
-  func_0x0c0783be(param_1,param_3);
+  FUN_0c0783be(param_1,param_3);
   return 1;
 }
 

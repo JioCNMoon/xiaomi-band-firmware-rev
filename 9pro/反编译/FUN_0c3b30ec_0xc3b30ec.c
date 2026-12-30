@@ -1,4 +1,4 @@
-//  @ 0xc3b30ec  (thumb)
+// FUN_0c3b30ec @ 0xc3b30ec  (thumb)
 
 void FUN_0c3b30ec(undefined4 param_1,int param_2)
 
@@ -42,9 +42,9 @@ void FUN_0c3b30ec(undefined4 param_1,int param_2)
   else {
     cVar2 = -1;
   }
-  cVar1 = func_0x0c1c427c(param_1,0,0x60);
+  cVar1 = FUN_0c1c427c(param_1,0,0x60);
   if (cVar2 != cVar1) {
-    func_0x0c435086(param_1,cVar2);
+    FUN_0c435086(param_1,cVar2);
   }
   return;
 }

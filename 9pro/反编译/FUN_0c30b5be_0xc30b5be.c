@@ -1,4 +1,4 @@
-//  @ 0xc30b5be  (thumb)
+// FUN_0c30b5be @ 0xc30b5be  (thumb)
 
 /* WARNING: Type propagation algorithm not settling */
 

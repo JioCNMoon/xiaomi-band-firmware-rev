@@ -1,4 +1,4 @@
-//  @ 0xc433d4c  (thumb)
+// FUN_0c433d4c @ 0xc433d4c  (thumb)
 
 undefined4 FUN_0c433d4c(undefined4 param_1,undefined4 param_2)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c433d4c(undefined4 param_1,undefined4 param_2)
   auStack_28[0] = 1;
   uStack_24 = 1;
   uStack_20 = param_1;
-  func_0x0c3e9c34(auStack_28,1,param_2,0);
+  FUN_0c3e9c34(auStack_28,1,param_2,0);
   return 0;
 }
 

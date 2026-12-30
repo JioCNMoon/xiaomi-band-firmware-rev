@@ -13,11 +13,11 @@ int report_share_device_player_data_to_ui
     iVar2 = (*pcRam200a19c8)(1,0x10);
     puVar1[0x248] = iVar2;
     if (iVar2 != 0) {
-      iVar2 = func_0x0c06f4ac();
+      iVar2 = FUN_0c06f4ac();
       puVar1[0x50] = iVar2 + 0x138;
-      iVar2 = func_0x0c06f4ac();
+      iVar2 = FUN_0c06f4ac();
       puVar1[0x51] = iVar2 + 0xc4;
-      iVar2 = func_0x0c06f4ac();
+      iVar2 = FUN_0c06f4ac();
       puVar1[0x5e] = &UNK_0c0eb7ab;
       puVar1[0x61] = &UNK_0c0e9f19;
       puVar1[0x59] = 0;
@@ -37,7 +37,7 @@ int report_share_device_player_data_to_ui
       puVar1[0x56] = 5;
       *(ushort *)((int)puVar1 + 0x66a) = *(ushort *)((int)puVar1 + 0x66a) & 0xfbfe | 0x400;
       puVar1[0x57] = 0xffffffff;
-      func_0x0c12bf00(puVar1 + 0x8a,puVar1);
+      check_wrist_uid_remove(puVar1 + 0x8a,puVar1);
       *(byte *)((int)puVar1 + 0x66f) = *(byte *)((int)puVar1 + 0x66f) & 0xcf | 0x30;
       *(byte *)((int)puVar1 + 0x3fd) = *(byte *)((int)puVar1 + 0x3fd) & 0xf4 | 0xb;
       puVar1[0x130] = 0xffffffff;
@@ -48,14 +48,14 @@ int report_share_device_player_data_to_ui
       puVar1[0x189] = 0;
       puVar1[0x18a] = 0xf;
       puVar1[0x18b] = 0;
-      func_0x0c451fb0();
+      FUN_0c451fb0();
       if ((*pcRam200a1a08 != '\b') &&
-         ((((iVar2 = on_resume(puVar1 + 0x14d,0x2c6556b2), iVar2 != 0 ||
-            (iVar2 = on_resume(puVar1 + 0x14e,0x2c6556b2), iVar2 != 0)) ||
-           (iVar2 = on_resume(puVar1 + 0x14b,0x2c6556a4), iVar2 != 0)) ||
-          (iVar2 = on_resume(puVar1 + 0x14c,0x2c6556a4), iVar2 != 0)))) {
-        func_0x0c1235e8(puVar1[0x248]);
-        func_0x0c13bf3c(puVar1 + 0x209);
+         ((((iVar2 = FUN_0c1333ac(puVar1 + 0x14d,0x2c6556b2), iVar2 != 0 ||
+            (iVar2 = FUN_0c1333ac(puVar1 + 0x14e,0x2c6556b2), iVar2 != 0)) ||
+           (iVar2 = FUN_0c1333ac(puVar1 + 0x14b,0x2c6556a4), iVar2 != 0)) ||
+          (iVar2 = FUN_0c1333ac(puVar1 + 0x14c,0x2c6556a4), iVar2 != 0)))) {
+        FUN_0c1235e8(puVar1[0x248]);
+        FUN_0c13bf3c(puVar1 + 0x209);
         alarm_choose_state(puVar1);
         (*pcRam200a19cc)(puVar1);
         return iVar2;
@@ -77,7 +77,7 @@ int report_share_device_player_data_to_ui
       puVar1[0x20c] = 0x19000;
       puVar1[0x20a] = 0;
       puVar1[0x20b] = 0;
-      func_0x0c475ab0(puVar1);
+      FUN_0c475ab0(puVar1);
       puVar1[0x208] = 0xffffffff;
       puVar1[0x1ad] = puVar1[0x1ad] | 0x10;
       puVar1[0x210] = 0xffffffff;

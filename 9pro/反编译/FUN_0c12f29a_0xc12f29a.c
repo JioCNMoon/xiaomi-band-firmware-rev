@@ -1,4 +1,4 @@
-//  @ 0xc12f29a  (thumb)
+// FUN_0c12f29a @ 0xc12f29a  (thumb)
 
 void FUN_0c12f29a(int param_1)
 
@@ -8,10 +8,10 @@ void FUN_0c12f29a(int param_1)
   undefined1 auStack_118 [264];
   
   if (((int)((uint)*(byte *)(param_1 + 0x66c) << 0x1a) < 0) || (*(int *)(param_1 + 0x138) != 0)) {
-    iVar1 = func_0x0c136624(auStack_118,0x100,in_stack_00000000,&stack0x00000004,&stack0x00000004);
+    iVar1 = aod_btn(auStack_118,0x100,in_stack_00000000,&stack0x00000004,&stack0x00000004);
     if ((*(int *)(param_1 + 0x138) != 0) && (-1 < (int)((uint)*(byte *)(param_1 + 0xc8c) << 0x1c)))
     {
-      func_0x0c0669b4(*(int *)(param_1 + 0x138),auStack_118);
+      FUN_0c0669b4(*(int *)(param_1 + 0x138),auStack_118);
       *(byte *)(param_1 + 0xc8c) = *(byte *)(param_1 + 0xc8c) | 8;
     }
     auStack_118[iVar1] = 10;

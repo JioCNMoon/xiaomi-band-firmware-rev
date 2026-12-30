@@ -84,19 +84,19 @@ LAB_0c1bc068:
   if (*(short *)(unaff_r4 + 0x3a) == 0) {
     *(undefined2 *)(unaff_r4 + 0x3a) = 0x1fff;
   }
-  func_0x0c1c0ad4();
+  FUN_0c1c0ad4();
   if ((-1 < (int)((uint)*(byte *)(unaff_r4 + 5) << 0x1e)) && (*(int *)(unaff_r4 + 0x14) != 0)) {
     if ((*(byte *)(unaff_r4 + 0x40) & 0xf) == 3) {
-      uVar3 = func_0x0c1c0824();
+      uVar3 = FUN_0c1c0824();
       *(undefined4 *)(unaff_r7 + 0x1c) = uVar3;
-      func_0x0c1c076c();
+      interconnect_state_set();
       iVar4 = FUN_0c1ba3e4();
       uVar10 = 0;
     }
     else {
       uVar3 = FUN_0c1bbd02();
       *(undefined4 *)(unaff_r7 + 0x1c) = uVar3;
-      func_0x0c1c1d68();
+      FUN_0c1c1d68();
       uVar10 = FUN_0c1ba3e4();
       iVar4 = 0;
     }
@@ -143,7 +143,7 @@ LAB_0c1bc068:
     if ((int)*(short *)(unaff_r4 + 0x38) < iVar4 + sVar1) {
       iVar4 = (int)(short)(*(short *)(unaff_r4 + 0x38) - sVar1);
     }
-    func_0x0c1c0b20();
+    FUN_0c1c0b20();
     if (-1 < (int)((uint)*(byte *)(unaff_r4 + 5) << 0x1e)) {
       *(short *)(unaff_r4 + 0x18) = (short)iVar4 + *(short *)(unaff_r4 + 0x18);
       *(short *)(unaff_r4 + 0x1a) = (short)uVar10 + *(short *)(unaff_r4 + 0x1a);

@@ -1,4 +1,4 @@
-//  @ 0xc1121a4  (thumb)
+// FUN_0c1121a4 @ 0xc1121a4  (thumb)
 
 uint FUN_0c1121a4(int param_1)
 
@@ -32,7 +32,7 @@ uint FUN_0c1121a4(int param_1)
         iVar4 = iVar4 + 0x2c;
         if (unaff_r4 == 0) {
 LAB_0c1121dc:
-          iVar2 = func_0x0c03d3c8(*(undefined4 *)(uVar1 * 0x2c + 0x200bb80c));
+          iVar2 = FUN_0c03d3c8(*(undefined4 *)(uVar1 * 0x2c + 0x200bb80c));
           if (iVar2 == 0) {
             uVar1 = 0;
           }

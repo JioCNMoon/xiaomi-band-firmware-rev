@@ -1,6 +1,6 @@
-//  @ 0xc00de30  (thumb)
+// FUN_0c00de30 @ 0xc00de30  (thumb)
 
-void thunk_FUN_0c00de18(void)
+void FUN_0c00de30(void)
 
 {
   uRam40085018 = 0xcafe0000;

@@ -1,4 +1,4 @@
-// projection_ctrl_tv @ 0xc5ac150  (FUN_0c3a2658)
+// projection_ctrl_tv @ 0xc5ac150  (thumb)
 
 void projection_ctrl_tv(int param_1)
 
@@ -18,7 +18,7 @@ void projection_ctrl_tv(int param_1)
   if (puVar1[0xb] != 0) {
     func_0x0c4c8c08();
   }
-  func_0x0c138ff8(puVar1);
+  aod_alarm_cb(puVar1);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc4be0cc  (thumb)
+// FUN_0c4be0cc @ 0xc4be0cc  (thumb)
 
 /* WARNING: Type propagation algorithm not settling */
 
@@ -106,7 +106,7 @@ undefined4 FUN_0c4be0cc(int param_1)
         uStack00000029 = (undefined1)(in_stack_0000003c >> 8);
         in_stack_00000024 = in_stack_00000038;
         uStack0000002a = (undefined1)(in_stack_0000003c >> 0x10);
-        if ((unaff_r6 == 1) && (iVar4 = func_0x0c06674e((int)&stack0x00000024 + 1), iVar4 == 0)) {
+        if ((unaff_r6 == 1) && (iVar4 = FUN_0c06674e((int)&stack0x00000024 + 1), iVar4 == 0)) {
           return 2;
         }
         iVar4 = 7;
@@ -129,7 +129,7 @@ undefined4 FUN_0c4be0cc(int param_1)
       in_stack_00000030 = in_stack_00000044;
       in_stack_00000034 = (undefined1)in_stack_00000048;
     } while (unaff_r6 != 0);
-    param_1 = func_0x0c06674e((int)&stack0x00000024 + 1);
+    param_1 = FUN_0c06674e((int)&stack0x00000024 + 1);
     unaff_r8 = 3;
   } while( true );
 }

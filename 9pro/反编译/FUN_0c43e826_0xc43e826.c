@@ -1,4 +1,4 @@
-//  @ 0xc43e826  (thumb)
+// FUN_0c43e826 @ 0xc43e826  (thumb)
 
 void FUN_0c43e826(undefined4 param_1,undefined4 param_2,int param_3)
 

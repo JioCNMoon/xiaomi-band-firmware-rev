@@ -1,4 +1,4 @@
-//  @ 0xc0f8b98  (thumb)
+// FUN_0c0f8b98 @ 0xc0f8b98  (thumb)
 
 int FUN_0c0f8b98(int param_1,undefined4 param_2,undefined4 param_3,int param_4,undefined4 param_5)
 
@@ -16,9 +16,9 @@ int FUN_0c0f8b98(int param_1,undefined4 param_2,undefined4 param_3,int param_4,u
   if (iVar2 != 0) {
     *(undefined4 *)(param_1 + 0x14) = uVar4;
     *(undefined1 *)(param_1 + 7) = uVar1;
-    iVar2 = func_0x0c10ab7c(param_1,*(int *)(param_1 + 0x20) + param_4,iVar2);
+    iVar2 = app_widget_on_pause(param_1,*(int *)(param_1 + 0x20) + param_4,iVar2);
     FUN_0c0f8afc(param_1,iVar2,*(int *)(param_1 + 0x20) + param_4);
-    func_0x0c0f959c(param_1);
+    wxpay_get_sn(param_1);
   }
   *(undefined4 *)(param_1 + 0x5c) = uVar3;
   return iVar2;

@@ -1,4 +1,4 @@
-//  @ 0xc4fb734  (thumb)
+// FUN_0c4fb734 @ 0xc4fb734  (thumb)
 
 int FUN_0c4fb734(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
                 undefined4 param_5,undefined4 param_6,undefined4 param_7,int param_8,
@@ -24,15 +24,15 @@ int FUN_0c4fb734(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undef
   }
   uStack_8c = 0;
   uVar7 = *param_1;
-  uVar2 = func_0x0c4fbc28(param_1,&uStack_8c);
-  uVar3 = func_0x0c4fbc74(param_1,&uStack_90);
-  func_0x0c4ff3e0(param_8,uVar2);
-  func_0x0c4ff524(param_6,uVar3);
+  uVar2 = FUN_0c4fbc28(param_1,&uStack_8c);
+  uVar3 = FUN_0c4fbc74(param_1,&uStack_90);
+  FUN_0c4ff3e0(param_8,uVar2);
+  FUN_0c4ff524(param_6,uVar3);
   uStack_94 = 0x20;
-  iVar1 = func_0x0c4fd10e(uVar7,uVar3,1,1,param_2,param_3,param_4,param_5,auStack_88,&uStack_94);
+  iVar1 = FUN_0c4fd10e(uVar7,uVar3,1,1,param_2,param_3,param_4,param_5,auStack_88,&uStack_94);
   if (iVar1 == 0) {
     puVar5 = auStack_68;
-    iVar1 = func_0x0c4fceb4(param_1,uVar2,auStack_88,uStack_94,puVar5);
+    iVar1 = FUN_0c4fceb4(param_1,uVar2,auStack_88,uStack_94,puVar5);
     if (iVar1 == 0) {
       if (param_12 == '\x01') {
         puVar4 = auStack_68 + 8;
@@ -65,8 +65,8 @@ int FUN_0c4fb734(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undef
   }
   (*pcRam200f0188)(uVar2,iVar1);
 LAB_0c4fb7ce:
-  func_0x0c4fbca8(param_1,uStack_90);
-  func_0x0c4fbc5c(param_1,uStack_8c);
+  FUN_0c4fbca8(param_1,uStack_90);
+  FUN_0c4fbc5c(param_1,uStack_8c);
   return iVar1;
 }
 

@@ -10,7 +10,7 @@ int sport_check_storage(int param_1,int param_2,undefined4 param_3,int param_4)
   uint uStack_18;
   
   if ((param_1 == 0) || (param_4 = *(int *)(param_1 + 0x10), param_4 == 0)) {
-    func_0x0c064b8a(0x2c5da11d,0x34f,0);
+    FUN_0c064b8a(0x2c5da11d,0x34f,0);
   }
   iVar1 = FUN_0c0449ac(*(undefined4 *)(param_4 + 0x1c),&iStack_1c);
   if (-1 < iVar1) {

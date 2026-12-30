@@ -1,4 +1,4 @@
-//  @ 0xc33745c  (thumb)
+// FUN_0c33745c @ 0xc33745c  (thumb)
 
 void FUN_0c33745c(void)
 
@@ -15,7 +15,7 @@ void FUN_0c33745c(void)
   if (iVar1 != 0) {
     FUN_0c334fb4();
   }
-  func_0x0c070790(*(undefined4 *)(unaff_r7 + 4));
+  FUN_0c070790(*(undefined4 *)(unaff_r7 + 4));
   return;
 }
 

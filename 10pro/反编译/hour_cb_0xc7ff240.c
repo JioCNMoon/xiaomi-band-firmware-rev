@@ -1,9 +1,9 @@
-// hour_cb @ 0xc7ff240  (FUN_0c3a2658)
+// hour_cb @ 0xc7ff240  (thumb)
 
 void hour_cb(undefined4 param_1)
 
 {
-  func_0x0c688864(param_1,8);
+  FUN_0c688864(param_1,8);
   return;
 }
 

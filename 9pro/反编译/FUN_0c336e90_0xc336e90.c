@@ -1,4 +1,4 @@
-//  @ 0xc336e90  (thumb)
+// FUN_0c336e90 @ 0xc336e90  (thumb)
 
 void FUN_0c336e90(int param_1)
 
@@ -48,7 +48,7 @@ void FUN_0c336e90(int param_1)
       func_0x0c4349f0((undefined1 *)((int)puVar6 + 0x82),
                       *(int *)(*(int *)(iVar5 + 0xc) + 0x18) + 0x20,0x40);
       func_0x0c4349f0(puVar6,*(int *)(*(int *)(iVar5 + 0xc) + 0x18) + 0x60,0x10);
-      func_0x0c070790(*(undefined4 *)(*(int *)(iVar5 + 0xc) + 0x18));
+      FUN_0c070790(*(undefined4 *)(*(int *)(iVar5 + 0xc) + 0x18));
       *(undefined4 *)(*(int *)(iVar5 + 0xc) + 0x18) = 0;
     }
     if (*(int *)(iVar5 + 0x20) << 0x19 < 0) {
@@ -101,7 +101,7 @@ LAB_0c337018:
     uVar4 = 1;
 LAB_0c33701a:
     if (((*(uint *)(iVar5 + 0x20) ^ 0x40) << 0x19) >> 0x1f == uVar4) {
-      func_0x0c30eb8c(puVar6,3);
+      FUN_0c30eb8c(puVar6,3);
       if (999999 < *puVar6) {
         uVar4 = *puVar6 % 1000000;
         *(undefined1 *)((int)puVar6 + 3) = 0;

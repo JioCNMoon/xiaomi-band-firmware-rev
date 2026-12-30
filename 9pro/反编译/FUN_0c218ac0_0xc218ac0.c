@@ -1,4 +1,4 @@
-//  @ 0xc218ac0  (thumb)
+// FUN_0c218ac0 @ 0xc218ac0  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c218af0) */
 
@@ -50,22 +50,22 @@ LAB_0c218b40:
     bVar1 = iVar9 == iVar6 && iVar7 == iVar5;
     bVar2 = iVar9 != iVar6 || iVar7 != iVar5;
   }
-  func_0x0c06b0e8(6,0x2c69a1bd,0x2c69a05d,0x2c69bec8,param_3,piVar3[2],iVar5,iVar6,uVar8);
-  func_0x0c1f6ae4(&UNK_0c218cc4,uVar8,piVar3[2],0,0,0);
-  func_0x0c1f67f8(&UNK_0c218cc4,2);
-  func_0x0c1c11e4(&UNK_0c218cc4,&UNK_0c298921);
-  func_0x0c1c1158(&UNK_0c218cc4,&UNK_0c298921,7,param_3);
+  FUN_0c06b0e8(6,0x2c69a1bd,0x2c69a05d,0x2c69bec8,param_3,piVar3[2],iVar5,iVar6,uVar8);
+  FUN_0c1f6ae4(&UNK_0c218cc4,uVar8,piVar3[2],0,0,0);
+  FUN_0c1f67f8(&UNK_0c218cc4,2);
+  FUN_0c1c11e4(&UNK_0c218cc4,&UNK_0c298921);
+  close_sync_timer(&UNK_0c218cc4,&UNK_0c298921,7,param_3);
   if (bVar2) {
     uVar8 = 0x66;
   }
   else {
     uVar8 = 0xff;
   }
-  func_0x0c1c304a(0x6820f9e9,uVar8,0);
-  func_0x0c1c2fca(0xaf004908,uVar8,0);
-  func_0x0c44f140(0x200cae30,0xffffffff);
-  func_0x0c44f130(0x200cae30,0xff);
-  func_0x0c1c2fca(0x200cae30,-bVar1,0);
+  FUN_0c1c304a(0x6820f9e9,uVar8,0);
+  FUN_0c1c2fca(0xaf004908,uVar8,0);
+  FUN_0c44f140(0x200cae30,0xffffffff);
+  FUN_0c44f130(0x200cae30,0xff);
+  FUN_0c1c2fca(0x200cae30,-bVar1,0);
   return;
 }
 

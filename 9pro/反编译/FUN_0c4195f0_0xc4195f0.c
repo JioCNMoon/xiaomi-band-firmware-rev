@@ -1,4 +1,4 @@
-//  @ 0xc4195f0  (thumb)
+// FUN_0c4195f0 @ 0xc4195f0  (thumb)
 
 void FUN_0c4195f0(void)
 
@@ -30,9 +30,9 @@ void FUN_0c4195f0(void)
          (600 < unaff_r5 - *(int *)(unaff_r4 + 0x230))) && (unaff_r10 < 3)))) {
       *(uint *)(unaff_r4 + 600) = unaff_r5;
       *(int *)(unaff_r4 + 0x25c) = unaff_r6;
-      func_0x0c18b3e0(3,0x2c769edc,0x2c76a007,0x57);
+      city_list_create(3,0x2c769edc,0x2c76a007,0x57);
       if (*(int *)(unaff_r4 + 4) != 0) {
-        func_0x0c18b3e0(2,0x2c769edc,0x2c76a01f,0x49);
+        city_list_create(2,0x2c769edc,0x2c76a01f,0x49);
                     /* WARNING: Could not recover jumptable at 0x0c4195d6. Too many branches */
                     /* WARNING: Treating indirect jump as call */
         (**(code **)(unaff_r4 + 4))(1,0,*(undefined4 *)(unaff_r4 + 8));
@@ -44,7 +44,7 @@ void FUN_0c4195f0(void)
     *(uint *)(unaff_r4 + 0x230) = unaff_r5;
     *(int *)(unaff_r4 + 0x234) = unaff_r6;
     if (*(int *)(unaff_r4 + 0x25c) != 0 || *(int *)(unaff_r4 + 600) != 0) {
-      func_0x0c18b3e0(2,0x2c769edc,0x2c769fb2,0x49);
+      city_list_create(2,0x2c769edc,0x2c769fb2,0x49);
       *(undefined4 *)(unaff_r4 + 600) = 0;
       *(undefined4 *)(unaff_r4 + 0x25c) = 0;
     }
@@ -60,7 +60,7 @@ void FUN_0c4195f0(void)
             if (*(int *)(unaff_r4 + 0x20) < 5) {
               return;
             }
-            func_0x0c18b3e0(2,0x2c769edc,0x2c769ff3,0x49);
+            city_list_create(2,0x2c769edc,0x2c769ff3,0x49);
           }
           else {
             uVar1 = unaff_r6 - *(int *)(unaff_r4 + 0x23c);
@@ -72,7 +72,7 @@ void FUN_0c4195f0(void)
             if (*(int *)(unaff_r4 + 0x20) < 5) {
               return;
             }
-            func_0x0c18b3e0(2,0x2c769edc,0x2c769fde,0x49);
+            city_list_create(2,0x2c769edc,0x2c769fde,0x49);
           }
           iVar3 = FUN_0c419220();
           if (iVar3 != 0) {
@@ -82,8 +82,8 @@ void FUN_0c4195f0(void)
         }
       }
       else {
-        func_0x0c486028(fVar6);
-        func_0x0c18b3e0(2,0x2c769edc,0x2c769fca,0x49);
+        FUN_0c486028(fVar6);
+        city_list_create(2,0x2c769edc,0x2c769fca,0x49);
       }
     }
   }

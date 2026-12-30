@@ -1,4 +1,4 @@
-//  @ 0xc30f330  (thumb)
+// FUN_0c30f330 @ 0xc30f330  (thumb)
 
 void FUN_0c30f330(byte *param_1,byte *param_2,byte *param_3,undefined4 param_4,char param_5)
 

@@ -1,4 +1,4 @@
-// FUN_0c31b160 @ 0xc31b160  (FUN_0c3a2658)
+// FUN_0c31b160 @ 0xc31b160  (thumb)
 
 int FUN_0c31b160(undefined4 param_1,int param_2,int param_3)
 
@@ -44,15 +44,15 @@ int FUN_0c31b160(undefined4 param_1,int param_2,int param_3)
       } while (uVar2 <= uVar8 && uVar8 - uVar2 != 0);
     }
     acStack_118[param_3 * 2] = '\0';
-    iVar3 = func_0x0c1425b4(param_1);
+    iVar3 = NMkh(param_1);
     if (iVar3 == 0) {
       iVar3 = func_0x0c4c85b0(acStack_118);
-      iVar3 = func_0x0c31a734(param_1,acStack_118,iVar3 + 1,0);
+      iVar3 = FUN_0c31a734(param_1,acStack_118,iVar3 + 1,0);
       return iVar3;
     }
-    iVar3 = func_0x0c142610(param_1,acStack_118,1);
+    iVar3 = FUN_0c142610(param_1,acStack_118,1);
     if (iVar3 < 0) {
-      piVar4 = (int *)func_0x0c1245bc();
+      piVar4 = (int *)FUN_0c1245bc();
       return -*piVar4;
     }
   }

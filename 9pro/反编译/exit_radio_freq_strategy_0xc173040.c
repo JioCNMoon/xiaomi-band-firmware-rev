@@ -14,10 +14,10 @@ void exit_radio_freq_strategy
   if (piVar2 != (int *)0x0) {
     for (piVar1 = (int *)piVar2[2]; piVar1 != piVar2 + 1; piVar1 = (int *)piVar1[1]) {
       if (*piVar2 == 0) {
-        func_0x0c14b15c(param_1,param_2,piVar1[4],piVar1[5],param_5);
+        FUN_0c14b15c(param_1,param_2,piVar1[4],piVar1[5],param_5);
         param_2 = extraout_r1;
       }
-      func_0x0c14b15c(param_1,param_2,piVar1[6],piVar1[7],param_5);
+      FUN_0c14b15c(param_1,param_2,piVar1[6],piVar1[7],param_5);
       param_2 = extraout_r1_00;
     }
   }

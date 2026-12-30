@@ -1,5 +1,7 @@
 // setting_destroy @ 0xc0fc63c  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 void setting_destroy(int param_1,undefined1 *param_2,int param_3,undefined4 param_4)
 
 {
@@ -26,7 +28,7 @@ void setting_destroy(int param_1,undefined1 *param_2,int param_3,undefined4 para
       *(undefined4 *)(*(int *)(iVar4 + 0x38) + iVar5 * 4) = 0;
     }
   }
-  aiStack_60[0] = func_0x0c10ac98(uVar7);
+  aiStack_60[0] = FUN_0c10ac98(uVar7);
   iVar3 = piVar6[8];
   iVar5 = *(int *)(iVar4 + 0x38);
   piVar6[8] = iVar3 + 1;
@@ -39,7 +41,7 @@ void setting_destroy(int param_1,undefined1 *param_2,int param_3,undefined4 para
   FUN_0c0f80f6(param_1,aiStack_60,auStack_70);
   query_result_timer_cb(param_1,0x28);
   if (param_3 != 0) {
-    uVar7 = ble_notify_data_handle(param_1,0x2c65b572,4);
+    uVar7 = ble_notify_data_handle(param_1,_sports_wxpay_update_paycode,4);
     draw_rebind(param_1,uVar7);
     FUN_0c0fac68(param_1,1);
   }
@@ -59,7 +61,7 @@ LAB_0c0fc7ec:
         break;
       }
       if (*(int *)(param_1 + 0x10) != 0x124) {
-        on_create(param_1,0x2c64acc2);
+        FUN_0c0f91b0(param_1,0x2c64acc2);
         goto LAB_0c0fc7ec;
       }
       uVar7 = nfc_broadcast_data_handle(param_1);
@@ -73,20 +75,20 @@ LAB_0c0fc7ec:
   *(undefined1 *)(iVar4 + 6) = uVar1;
   if (iVar3 != 0) {
     *(undefined1 *)(*piVar6 + 7) = 1;
-    func_0x0c0ff6c0(piVar6,0x51,uVar1,0,0,0);
+    FUN_0c0ff6c0(piVar6,0x51,uVar1,0,0,0);
   }
-  func_0x0c0ff7a4(piVar6,*(undefined1 *)((int)piVar6 + 0x32));
+  FUN_0c0ff7a4(piVar6,*(undefined1 *)((int)piVar6 + 0x32));
   query_result_timer_cb(param_1,0x29);
-  alipay_nfc_start_adv(param_1);
+  FUN_0c0fc614(param_1);
   *(undefined4 *)(aiStack_60[0] + 0x2c) = *(undefined4 *)(param_1 + 4);
   get_next_next_solar_festival(param_1,0x106,0x109,param_4);
   iVar4 = *(int *)(*(int *)(param_1 + 0x30) + 4);
-  uVar7 = func_0x0c0ff660(iVar4,(*(int *)(iVar4 + 0x20) + -1) * 0x8000 | 0x4f);
+  uVar7 = FUN_0c0ff660(iVar4,(*(int *)(iVar4 + 0x20) + -1) * 0x8000 | 0x4f);
   *(undefined4 *)(param_2 + 0x10) = 0xffffffff;
   *(undefined4 *)(param_2 + 0x14) = 0xffffffff;
   *param_2 = 0x11;
   *(undefined4 *)(param_2 + 8) = uVar7;
-  func_0x0c1049e6(iVar4,param_2);
+  FUN_0c1049e6(iVar4,param_2);
   goto_destroy(param_1);
   return;
 }

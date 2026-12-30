@@ -1,4 +1,4 @@
-//  @ 0xc08ceb8  (thumb)
+// FUN_0c08ceb8 @ 0xc08ceb8  (thumb)
 
 int FUN_0c08ceb8(int param_1)
 
@@ -24,8 +24,8 @@ int FUN_0c08ceb8(int param_1)
         if (iVar1 != 0) {
           return iVar1;
         }
-        func_0x0c08b62c(*puStack_24,&iStack_20);
-        iVar1 = func_0x0c08b5ec(piVar4,puVar2);
+        FUN_0c08b62c(*puStack_24,&iStack_20);
+        iVar1 = FUN_0c08b5ec(piVar4,puVar2);
         if (iVar1 != 0) {
           return iVar1;
         }

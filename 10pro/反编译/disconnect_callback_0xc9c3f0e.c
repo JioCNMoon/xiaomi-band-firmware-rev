@@ -1,4 +1,4 @@
-// disconnect_callback @ 0xc9c3f0e  (FUN_0c3a2658)
+// disconnect_callback @ 0xc9c3f0e  (thumb)
 
 void disconnect_callback(undefined4 param_1,int param_2,undefined4 param_3,int param_4)
 
@@ -37,19 +37,19 @@ void disconnect_callback(undefined4 param_1,int param_2,undefined4 param_3,int p
   auStack_24._0_4_ = 0x10000;
   fStack_28 = 0.0;
   uStack_2c = 0;
-  uVar3 = func_0x0c9c4eb8();
+  uVar3 = FUN_0c9c4eb8();
   auStack_24[1] = uVar3;
-  iVar4 = func_0x0c9c1510((float)(longlong)(int)uVar1,0);
+  iVar4 = FUN_0c9c1510((float)(longlong)(int)uVar1,0);
   fVar2 = (float)(longlong)(int)uVar1;
   if (iVar4 == 0) {
     auStack_24[2] = 0;
     fVar2 = fStack_28;
   }
   fStack_28 = fVar2;
-  func_0x0c9c30a4(param_2,&uStack_2c,0);
-  iVar4 = func_0x0c9b2f3c();
+  FUN_0c9c30a4(param_2,&uStack_2c,0);
+  iVar4 = FUN_0c9b2f3c();
   if (iVar4 == 1) {
-    func_0x0c9b3010(0x2ccb1cb0);
+    FUN_0c9b3010(0x2ccb1cb0);
   }
 LAB_0c9c3fb6:
   return;

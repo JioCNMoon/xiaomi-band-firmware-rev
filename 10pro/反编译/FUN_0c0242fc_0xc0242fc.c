@@ -1,4 +1,4 @@
-// FUN_0c0242fc @ 0xc0242fc  (FUN_0c3a2658)
+// FUN_0c0242fc @ 0xc0242fc  (thumb)
 
 undefined4 FUN_0c0242fc(int param_1,undefined4 *param_2,int param_3,uint param_4)
 
@@ -12,12 +12,12 @@ undefined4 FUN_0c0242fc(int param_1,undefined4 *param_2,int param_3,uint param_4
   undefined8 uVar6;
   
   if ((int)((uint)*(byte *)((int)param_2 + 0xb) << 0x1e) < 0) {
-    func_0x0c028c48(0x11,0x2009e2e4,param_1,param_4,param_4);
+    FUN_0c028c48(0x11,0x2009e2e4,param_1,param_4,param_4);
     param_3 = 0x2009e2c0;
     func_0x0c02933c(0x200b056f,0x294);
     param_2 = extraout_r1;
   }
-  if ((param_4 == 0) || (iVar1 = func_0x0c0242dc(*param_2), (iVar1 - 1U & param_4) != 0)) {
+  if ((param_4 == 0) || (iVar1 = FUN_0c0242dc(*param_2), (iVar1 - 1U & param_4) != 0)) {
     uVar2 = 0xffffffff;
   }
   else {
@@ -45,7 +45,7 @@ undefined4 FUN_0c0242fc(int param_1,undefined4 *param_2,int param_3,uint param_4
       uVar2 = 0;
     }
     do {
-      uVar6 = func_0x0c02405c(param_1,uVar2);
+      uVar6 = FUN_0c02405c(param_1,uVar2);
       uVar2 = (undefined4)((ulonglong)uVar6 >> 0x20);
     } while ((int)uVar6 != 0);
   }

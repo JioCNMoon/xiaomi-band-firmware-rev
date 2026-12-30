@@ -1,4 +1,4 @@
-//  @ 0xc4e4662  (thumb)
+// FUN_0c4e4662 @ 0xc4e4662  (thumb)
 
 byte FUN_0c4e4662(byte param_1)
 

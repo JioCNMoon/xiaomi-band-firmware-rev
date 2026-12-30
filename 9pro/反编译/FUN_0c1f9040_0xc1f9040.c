@@ -1,4 +1,6 @@
-//  @ 0xc1f9040  (thumb)
+// FUN_0c1f9040 @ 0xc1f9040  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c1f9040(void)
 
@@ -7,10 +9,10 @@ void FUN_0c1f9040(void)
   int unaff_r5;
   undefined4 *unaff_r9;
   
-  func_0x0c1bc8b8();
-  func_0x0c0645e0(0x2c689911);
-  func_0x0c3bdb78();
-  func_0x0c1c1158();
+  watch_sport_swim_outdoor();
+  FUN_0c0645e0(0x2c689911);
+  FUN_0c3bdb78();
+  close_sync_timer();
   iRam200c9984 = unaff_r5;
   if ((unaff_r5 == 7) || (unaff_r5 == 0xb)) {
     uVar1 = 0x2c68e494;
@@ -28,15 +30,15 @@ void FUN_0c1f9040(void)
     if (-1 < unaff_r5 << 0x1c) goto LAB_0c1f9086;
     uVar1 = 0x2c68e381;
   }
-  func_0x0c0645e0(uVar1);
+  FUN_0c0645e0(uVar1);
   vibrate_custom_timer_cb();
 LAB_0c1f9086:
-  func_0x0c1bc8b8();
-  func_0x0c1bc8b8();
-  func_0x0c1bc8b8();
+  watch_sport_swim_outdoor();
+  watch_sport_swim_outdoor();
+  watch_sport_swim_outdoor();
   if ((iRam200c9984 == 7) || (iRam200c9984 == 0xb)) {
-    func_0x0c1bba44(*unaff_r9,0x10);
-    func_0x0c1bea14(*unaff_r9,0xc);
+    FUN_0c1bba44(*unaff_r9,0x10);
+    FUN_0c1bea14(*unaff_r9,0xc);
   }
   return;
 }

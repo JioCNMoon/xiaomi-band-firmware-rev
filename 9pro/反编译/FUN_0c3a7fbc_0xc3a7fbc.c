@@ -1,4 +1,4 @@
-//  @ 0xc3a7fbc  (thumb)
+// FUN_0c3a7fbc @ 0xc3a7fbc  (thumb)
 
 void FUN_0c3a7fbc(void)
 
@@ -11,7 +11,7 @@ void FUN_0c3a7fbc(void)
   int *unaff_r6;
   
   if ((int)((uint)*(byte *)(unaff_r4 + 0xd8) << 0x1f) < 0) {
-    func_0x0c4908d4(*(undefined4 *)(unaff_r4 + 0xe0),*(uint *)(unaff_r4 + 0xd8) & 0xfffffffe);
+    FUN_0c4908d4(*(undefined4 *)(unaff_r4 + 0xe0),*(uint *)(unaff_r4 + 0xd8) & 0xfffffffe);
   }
   uVar1 = unaff_r5[1];
   uVar2 = unaff_r5[2];

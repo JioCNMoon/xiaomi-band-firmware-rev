@@ -9,8 +9,8 @@ void oneshot_ioctl(uint param_1)
   if (!in_CY || in_ZR) {
     if (param_1 == 0) {
       FUN_0c00524c(4);
-      func_0x0c00b4e4(2000);
-      func_0x0c009738(1);
+      w11xx_check_dataready(2000);
+      FUN_0c009738(1);
     }
     if (bRam200819e0 == 0) {
       uRam40080004 = 0x200;

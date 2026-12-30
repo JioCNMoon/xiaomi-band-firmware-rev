@@ -1,4 +1,4 @@
-//  @ 0xc1de738  (thumb)
+// FUN_0c1de738 @ 0xc1de738  (thumb)
 
 void FUN_0c1de738(void)
 
@@ -15,14 +15,14 @@ void FUN_0c1de738(void)
   int unaff_r7;
   int unaff_r9;
   
-  iVar2 = func_0x0c1c1780();
+  iVar2 = FUN_0c1c1780();
   if (iVar2 == 2) {
     FUN_0c1d9f40(unaff_r7 + 0x4c);
     uVar6 = (uint)*(short *)(unaff_r7 + 0x4c);
     uVar7 = (int)*(short *)(unaff_r7 + 0x4e);
   }
   else {
-    iVar3 = func_0x0c1c4020();
+    iVar3 = FUN_0c1c4020();
     if (iVar3 == 1) {
       uVar6 = (uint)(*(int *)(unaff_r7 + 0x4c) << 0xb) >> 0x15;
       uVar7 = ((uint)*(ushort *)(unaff_r7 + 0x4e) << 0x10) >> 0x15;
@@ -47,7 +47,7 @@ void FUN_0c1de738(void)
   if (iVar2 == 2) {
     *(short *)(unaff_r7 + 0x1a) = sVar4 + unaff_r5;
     *(short *)(unaff_r7 + 0x1e) = sVar4 + unaff_r5 + -1 + (short)uVar7;
-    func_0x0c1c5d14();
+    FUN_0c1c5d14();
   }
   else {
     sVar4 = sVar4 + (short)((int)((int)(short)((*(short *)(unaff_r4 + 0x1a) + 1) - sVar4) - uVar7) /
@@ -55,16 +55,16 @@ void FUN_0c1de738(void)
     *(short *)(unaff_r7 + 0x1a) = sVar4;
     *(uint *)(unaff_r7 + 4) = uVar6;
     *(short *)(unaff_r7 + 0x1e) = sVar4 + (short)uVar7 + -1;
-    func_0x0c1c3df4(unaff_r7 + 0x4c);
-    func_0x0c1bab84();
+    FUN_0c1c3df4(unaff_r7 + 0x4c);
+    FUN_0c1bab84();
     *(short *)(unaff_r7 + 0x50) = (short)(*(int *)(unaff_r7 + 4) / 2);
     *(short *)(unaff_r7 + 0x52) = (short)((int)uVar7 / 2);
-    uVar1 = func_0x0c1bae4e();
+    uVar1 = FUN_0c1bae4e();
     *(undefined2 *)(unaff_r7 + 0x4c) = uVar1;
-    func_0x0c1c6378();
+    FUN_0c1c6378();
   }
-  func_0x0c1c3e1c(unaff_r7 + 0x4c);
-  func_0x0c1baae4();
+  FUN_0c1c3e1c(unaff_r7 + 0x4c);
+  FUN_0c1baae4();
   FUN_0c1d9f40(unaff_r7 + 0x14);
   sVar4 = unaff_r5 + *(short *)(unaff_r4 + 0x16);
   *(short *)(unaff_r7 + 0x1a) = sVar4;
@@ -85,9 +85,9 @@ void FUN_0c1de738(void)
   }
   *(short *)(unaff_r7 + 0x1c) = sVar5;
   *(short *)(unaff_r7 + 0x18) = sVar4;
-  func_0x0c1c5d14();
+  FUN_0c1c5d14();
   if (*(int *)(unaff_r4 + 0x28) == 0) {
-    func_0x0c1d99dc();
+    FUN_0c1d99dc();
   }
   return;
 }

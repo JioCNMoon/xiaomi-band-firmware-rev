@@ -1,4 +1,4 @@
-//  @ 0xc1898c4  (thumb)
+// FUN_0c1898c4 @ 0xc1898c4  (thumb)
 
 void FUN_0c1898c4(int param_1,int param_2)
 
@@ -48,9 +48,9 @@ void FUN_0c1898c4(int param_1,int param_2)
   if (!bVar9) {
     bVar7 = 8;
   }
-  func_0x0c068350(iVar3 + (int)auStack_98,0x80 - iVar3,uVar4,*(undefined4 *)(param_1 + 0x20));
+  FUN_0c068350(iVar3 + (int)auStack_98,0x80 - iVar3,uVar4,*(undefined4 *)(param_1 + 0x20));
   func_0x0c4349c0(auStack_f8,0,0x60);
-  iVar3 = func_0x0c2ffc38(auStack_98,auStack_f8);
+  iVar3 = maxSize(auStack_98,auStack_f8);
   if (iVar3 == 0) {
     if ((int)(uint)(uStack_e0 < 5) <= iStack_dc) {
       bVar7 = bVar7 | *(byte *)(param_1 + 0xe);
@@ -58,8 +58,8 @@ void FUN_0c1898c4(int param_1,int param_2)
     }
   }
   else {
-    puVar8 = (undefined4 *)func_0x0c064120();
-    func_0x0c06b0e8(3,0x2c67162c,0x2c671623,*puVar8);
+    puVar8 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    FUN_0c06b0e8(3,0x2c67162c,0x2c671623,*puVar8);
   }
   bVar7 = *(byte *)(param_1 + 0xe) & ~bVar7;
 LAB_0c189960:

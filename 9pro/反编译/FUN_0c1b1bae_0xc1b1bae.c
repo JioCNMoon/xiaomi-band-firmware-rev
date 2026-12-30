@@ -1,4 +1,4 @@
-//  @ 0xc1b1bae  (thumb)
+// FUN_0c1b1bae @ 0xc1b1bae  (thumb)
 
 void FUN_0c1b1bae(int param_1)
 
@@ -11,7 +11,7 @@ void FUN_0c1b1bae(int param_1)
   *(int **)(*piVar2 + 4) = piVar1;
   *piVar1 = *piVar2;
   *(int *)(param_1 + 8) = *(int *)(param_1 + 8) + -1;
-  func_0x0c4908d4(piVar2,0xc);
+  FUN_0c4908d4(piVar2,0xc);
   return;
 }
 

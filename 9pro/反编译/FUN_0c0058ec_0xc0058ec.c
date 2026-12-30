@@ -1,4 +1,4 @@
-//  @ 0xc0058ec  (thumb)
+// FUN_0c0058ec @ 0xc0058ec  (thumb)
 
 undefined4 FUN_0c0058ec(uint param_1)
 
@@ -30,9 +30,9 @@ undefined4 FUN_0c0058ec(uint param_1)
           uRam40000104 = 0x3e000;
           return 0xffffffff;
         }
-        func_0x0c00b14c();
+        LD2OS_writeFile();
         uRam40000180 = uRam40000180 & 0xe1ffffff | uVar4 * 0x2000000;
-        func_0x0c00b15a();
+        BreamHelper_EnableBlindGalSearch();
         uRam40000104 = uVar1 & 0xfffedfff | 0x2c000;
         uVar3 = uVar3 | 0x12000;
       }

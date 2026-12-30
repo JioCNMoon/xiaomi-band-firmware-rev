@@ -8,11 +8,11 @@ void pressure_global_reminder(int *param_1,uint param_2)
   uint extraout_r1;
   
   if (0xccccccc < param_2) {
-    func_0x0c064b80();
+    FUN_0c064b80();
     param_2 = extraout_r1;
   }
   param_2 = param_2 * 0x14;
-  iVar1 = func_0x0c4916d8(param_2);
+  iVar1 = FUN_0c4916d8(param_2);
   *param_1 = iVar1;
   param_1[2] = iVar1 + param_2;
   for (iVar2 = iVar1; iVar2 != iVar1 + param_2; iVar2 = iVar2 + 0x14) {

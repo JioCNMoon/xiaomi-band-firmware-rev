@@ -1,4 +1,4 @@
-//  @ 0xc006014  (thumb)
+// FUN_0c006014 @ 0xc006014  (thumb)
 
 int FUN_0c006014(int param_1,undefined4 param_2,uint param_3,uint param_4)
 
@@ -17,14 +17,14 @@ int FUN_0c006014(int param_1,undefined4 param_2,uint param_3,uint param_4)
   
   if (param_1 - 0x50U < 2) {
     if (param_3 != 1) {
-      func_0x0c00b0ac(0x12,0x20080138);
+      BreamLtoData_Init(0x12,0x20080138);
       uVar9 = func_0x0c00b744(0x200801b1,0x2a4);
       *(int *)(int)uVar9 = (int)uVar9;
       uRam00000008 = unaff_r4;
       *(undefined4 *)((int)((ulonglong)uVar9 >> 0x20) * 0x80 + 4) = unaff_r4;
-      uVar3 = func_0x0c00b14c();
+      uVar3 = LD2OS_writeFile();
       do {
-        iVar4 = func_0x0c00b6dc(0);
+        iVar4 = w11xx_set_calibvalue(0);
       } while (iVar4 == 0);
       iVar4 = 0;
       puVar8 = (undefined1 *)0x8;
@@ -32,8 +32,8 @@ int FUN_0c006014(int param_1,undefined4 param_2,uint param_3,uint param_4)
         if (iVar4 == unaff_r6 * 0x40) {
           iVar4 = 0;
 LAB_0c0060d8:
-          func_0x0c00b6f0(0);
-          func_0x0c00b15a(uVar3);
+          FUN_0c00b6f0(0);
+          BreamHelper_EnableBlindGalSearch(uVar3);
           return iVar4;
         }
         iVar5 = FUN_0c005fb8(*puVar8,puVar8[1],1);
@@ -55,8 +55,8 @@ LAB_0c0060d8:
         puVar8 = puVar8 + 4;
       } while( true );
     }
-    func_0x0c009f26();
-    func_0x0c005fa8();
+    gnss_log_file_write();
+    FUN_0c005fa8();
   }
   else {
     if (param_3 == 1) {

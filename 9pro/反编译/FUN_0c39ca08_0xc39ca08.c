@@ -1,4 +1,4 @@
-//  @ 0xc39ca08  (thumb)
+// FUN_0c39ca08 @ 0xc39ca08  (thumb)
 
 undefined4 FUN_0c39ca08(void)
 
@@ -15,8 +15,8 @@ undefined4 FUN_0c39ca08(void)
     *unaff_r7 = 0x2c745e44;
     unaff_r7[1] = uVar2;
     unaff_r7[4] = unaff_r7;
-    func_0x0c3a09c8(iVar1 + 4);
-    func_0x0c37de68();
+    FUN_0c3a09c8(iVar1 + 4);
+    stay_normal();
     (**(code **)(**(int **)(unaff_r4 + 0x240) + 0x38))();
   }
   return 0;

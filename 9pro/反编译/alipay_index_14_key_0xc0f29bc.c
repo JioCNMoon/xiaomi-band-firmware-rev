@@ -14,7 +14,7 @@ void alipay_index_14_key(undefined4 param_1,undefined2 param_2,undefined4 param_
   *(undefined1 *)(iVar2 + 10) = 1;
   *(int *)(iVar2 + 0x10) = iVar1 + 1;
   func_0x0c4349c0(iVar2 + 0x14,0,iVar1 + 1,1,param_4);
-  func_0x0c0669b4(iVar2 + 0x14,param_3);
+  FUN_0c0669b4(iVar2 + 0x14,param_3);
   FUN_0c0f23e8(iVar2);
   return;
 }

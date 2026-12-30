@@ -1,4 +1,4 @@
-//  @ 0xc26aa3c  (thumb)
+// FUN_0c26aa3c @ 0xc26aa3c  (thumb)
 
 void FUN_0c26aa3c(int *param_1)
 
@@ -19,7 +19,7 @@ void FUN_0c26aa3c(int *param_1)
     if (cRam200cd8f8 == '\0') {
       uVar4 = 0x2c6b7691;
       cRam200cd8f8 = '\x02';
-      goto code_r0x0c26aa6e;
+      goto LAB_0c26aa6e;
     }
     if (cRam200cd8f8 == '\x03') {
       cRam200cd8f8 = '\x04';
@@ -35,22 +35,23 @@ void FUN_0c26aa3c(int *param_1)
       iVar1 = 0x2b;
     }
     if (cRam200cd8f8 == '\x02') {
-      func_0x0c1b90fe(iVar2,iVar1);
+      nfc_nfcid_crack_sector_callback(iVar2,iVar1);
       if (sRam200cd9ba < 0x2c) {
-        func_0x0c06b0e8(6,0x2c6b76ab,0x2c6bf31a,0x2c6b93b3);
-        func_0x0c1e17d8(iVar2,0x2c6b7160);
-        func_0x0c1e17d8(iVar3,0x2c6b7184);
-        func_0x0c1b90fe(iVar3,0x143);
-        func_0x0c1e17d8(uVar4,0x2c6b71ac);
+        FUN_0c06b0e8(6,0x2c6b76ab,0x2c6bf31a,0x2c6b93b3);
+        ingore_call_or_msg(iVar2,0x2c6b7160);
+        ingore_call_or_msg(iVar3,0x2c6b7184);
+        nfc_nfcid_crack_sector_callback(iVar3,0x143);
+        ingore_call_or_msg(uVar4,0x2c6b71ac);
         cRam200cd8f8 = '\x03';
       }
     }
-    else if ((cRam200cd8f8 == '\x04') && (func_0x0c1b90fe(iVar2,iVar1), 0x142 < sRam200cd9ba)) {
-      func_0x0c06b0e8(6,0x2c6b76c5,0x2c6bf31a,0x2c6b93b3);
+    else if ((cRam200cd8f8 == '\x04') &&
+            (nfc_nfcid_crack_sector_callback(iVar2,iVar1), 0x142 < sRam200cd9ba)) {
+      FUN_0c06b0e8(6,0x2c6b76c5,0x2c6bf31a,0x2c6b93b3);
       cRam200cd8f8 = '\x06';
-      func_0x0c3dc540(0x2c69a799);
+      FUN_0c3dc540(0x2c69a799);
       if (iRam200cda90 != 0) {
-        func_0x0c1c2784();
+        FUN_0c1c2784();
         iRam200cda90 = 0;
       }
       FUN_0c268314();
@@ -60,8 +61,8 @@ void FUN_0c26aa3c(int *param_1)
     goto LAB_0c26aa8c;
   case 7:
     uVar4 = 0x2c6b766e;
-code_r0x0c26aa6e:
-    func_0x0c06b0e8(6,uVar4,0x2c6bf31a,0x2c6b93b3);
+LAB_0c26aa6e:
+    FUN_0c06b0e8(6,uVar4,0x2c6bf31a,0x2c6b93b3);
     break;
   case 8:
     if ((cRam200cd8f8 == '\x04') || (cRam200cd8f8 == '\x02')) {
@@ -69,9 +70,9 @@ code_r0x0c26aa6e:
     }
   }
   if (iRam200cd8ec != 0) {
-    func_0x0c1dbae8();
+    FUN_0c1dbae8();
     *(byte *)(iRam200cd8ec + 0x14) = *(byte *)(iRam200cd8ec + 0x14) & 0xfe;
-    func_0x0c1d86bc();
+    FUN_0c1d86bc();
   }
 LAB_0c26aa8c:
   return;

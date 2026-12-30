@@ -1,4 +1,4 @@
-//  @ 0xc00dfc4  (thumb)
+// FUN_0c00dfc4 @ 0xc00dfc4  (thumb)
 
 void FUN_0c00dfc4(void)
 
@@ -19,7 +19,7 @@ void FUN_0c00dfc4(void)
     }
   }
   InstructionSynchronizationBarrier(0xf);
-  func_0x0c00e078(0);
+  FUN_0c00e078(0);
   bVar2 = (bool)isCurrentModePrivileged();
   if (bVar2) {
     setThreadModePrivileged(cVar1 == '\x01');

@@ -1,4 +1,4 @@
-//  @ 0xc096ffe  (thumb)
+// FUN_0c096ffe @ 0xc096ffe  (thumb)
 
 void FUN_0c096ffe(undefined4 *param_1,int *param_2,int *param_3)
 

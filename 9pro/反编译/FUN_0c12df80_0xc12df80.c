@@ -1,4 +1,4 @@
-//  @ 0xc12df80  (thumb)
+// FUN_0c12df80 @ 0xc12df80  (thumb)
 
 undefined4 FUN_0c12df80(int param_1,undefined4 *param_2,int *param_3)
 
@@ -22,7 +22,7 @@ LAB_0c12dfbc:
     uVar3 = 0x3d;
   }
   else {
-    iVar2 = func_0x0c0667a4(param_1,0x3d);
+    iVar2 = FUN_0c0667a4(param_1,0x3d);
     if (iVar2 == 0) {
       iVar6 = 0;
     }
@@ -54,7 +54,7 @@ LAB_0c12dfbc:
             iVar8 = iVar8 + 1;
           }
           else {
-            iVar5 = func_0x0c0667a4(0x2c6566b9);
+            iVar5 = FUN_0c0667a4(0x2c6566b9);
             if (iVar5 == 0) goto LAB_0c12e03e;
             iVar9 = iVar5 + -0x2c6566b9 + iVar9 * 0x40;
           }

@@ -1,4 +1,4 @@
-// FUN_0c9e528e @ 0xc9e528e  (FUN_0c3a2658)
+// FUN_0c9e528e @ 0xc9e528e  (thumb)
 
 undefined4 FUN_0c9e528e(int *param_1)
 
@@ -11,14 +11,14 @@ undefined4 FUN_0c9e528e(int *param_1)
     iVar1 = *param_1;
     *(int *)param_1[1] = iVar1;
     *(int *)(iVar1 + 4) = param_1[1];
-    func_0x0c138ff8();
+    aod_alarm_cb();
     if ((int *)piVar2[0xb] == piVar2 + 10) {
       iVar1 = *piVar2;
       *(int *)piVar2[1] = iVar1;
       *(int *)(iVar1 + 4) = piVar2[1];
       *piVar2 = 0;
       piVar2[1] = 0;
-      func_0x0c9e587c(piVar2 + 2,piVar2[9]);
+      BGRX8888(piVar2 + 2,piVar2[9]);
     }
   }
   else {

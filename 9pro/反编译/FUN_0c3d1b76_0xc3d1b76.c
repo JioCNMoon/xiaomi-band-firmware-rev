@@ -1,4 +1,4 @@
-//  @ 0xc3d1b76  (thumb)
+// FUN_0c3d1b76 @ 0xc3d1b76  (thumb)
 
 void FUN_0c3d1b76(int param_1)
 
@@ -13,7 +13,7 @@ void FUN_0c3d1b76(int param_1)
       if (*(char *)(iVar1 + 0x24) == '\0') {
         *(undefined4 *)(iVar1 + 0x20) = 0x80000000;
       }
-      func_0x0c47078e(*(undefined2 *)(iVar1 + 0x18),iVar1);
+      FUN_0c47078e(*(undefined2 *)(iVar1 + 0x18),iVar1);
     }
     iVar2 = iVar1 + 8;
   } while (iVar2 != param_1 + 0x98);

@@ -1,4 +1,4 @@
-//  @ 0xc2cdab2  (thumb)
+// FUN_0c2cdab2 @ 0xc2cdab2  (thumb)
 
 uint FUN_0c2cdab2(int param_1)
 
@@ -14,14 +14,14 @@ uint FUN_0c2cdab2(int param_1)
   bool bVar9;
   
   iVar2 = func_0x0c434888();
-  iVar3 = func_0x0c07110c(iVar2,1);
+  iVar3 = FUN_0c07110c(iVar2,1);
   iVar4 = 0;
   uVar8 = 0;
   pbVar5 = (byte *)(iVar3 + -1);
   do {
     if (iVar2 <= iVar4) {
       if (iVar3 != 0) {
-        func_0x0c070790();
+        FUN_0c070790();
       }
       return uVar8;
     }

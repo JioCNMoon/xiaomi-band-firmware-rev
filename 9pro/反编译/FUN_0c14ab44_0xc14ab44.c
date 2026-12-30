@@ -1,4 +1,4 @@
-//  @ 0xc14ab44  (thumb)
+// FUN_0c14ab44 @ 0xc14ab44  (thumb)
 
 /* WARNING: Type propagation algorithm not settling */
 
@@ -19,7 +19,7 @@ void FUN_0c14ab44(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   undefined4 auStack_28 [3];
   
   piVar9 = (int *)auStack_30;
-  puVar2 = (undefined4 *)func_0x0c152346(param_3,param_4,0xf);
+  puVar2 = (undefined4 *)FUN_0c152346(param_3,param_4,0xf);
   uVar4 = (uint)*(byte *)(puVar2 + 1);
   puVar7 = param_8;
   if (param_7 < (int)uVar4) {

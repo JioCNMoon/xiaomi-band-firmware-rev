@@ -1,4 +1,4 @@
-//  @ 0xc440cc4  (thumb)
+// FUN_0c440cc4 @ 0xc440cc4  (thumb)
 
 undefined4 FUN_0c440cc4(int *param_1,int *param_2,undefined4 param_3)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c440cc4(int *param_1,int *param_2,undefined4 param_3)
   undefined2 auStack_110 [4];
   short *psStack_108;
   
-  psVar1 = (short *)func_0x0c17fd9c((param_1[1] - *param_1) + 2);
+  psVar1 = (short *)FUN_0c17fd9c((param_1[1] - *param_1) + 2);
   psVar3 = psVar1 + 1;
   *psVar1 = (short)param_1[1] - (short)*param_1;
   iVar5 = param_1[1];
@@ -22,9 +22,9 @@ undefined4 FUN_0c440cc4(int *param_1,int *param_2,undefined4 param_3)
   func_0x0c4349c0(auStack_110,0,0xe8);
   auStack_110[0] = 2;
   psStack_108 = psVar1;
-  func_0x0c19ac34(param_2,(param_1[1] - *param_1) * -0x6db6db63 + 0x150);
+  widget_structure_update(param_2,(param_1[1] - *param_1) * -0x6db6db63 + 0x150);
   uVar2 = func_0x0c513b5c(param_3,auStack_110,*param_2,param_2[1] - *param_2);
-  func_0x0c17fdac(psVar1);
+  FUN_0c17fdac(psVar1);
   return uVar2;
 }
 

@@ -1,4 +1,4 @@
-// widget_get_one_hour_pressure_avg_value @ 0xc9992a4  (FUN_0c3a2658)
+// widget_get_one_hour_pressure_avg_value @ 0xc9992a4  (thumb)
 
 void widget_get_one_hour_pressure_avg_value
                (undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)

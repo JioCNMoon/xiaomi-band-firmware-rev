@@ -1,4 +1,4 @@
-// FUN_0c03d556 @ 0xc03d556  (FUN_0c3a2658)
+// FUN_0c03d556 @ 0xc03d556  (thumb)
 
 int FUN_0c03d556(int param_1,uint param_2,undefined4 param_3)
 
@@ -6,13 +6,13 @@ int FUN_0c03d556(int param_1,uint param_2,undefined4 param_3)
   int iVar1;
   int iVar2;
   
-  iVar1 = func_0x0c03c6cc();
+  iVar1 = FUN_0c03c6cc();
   if (iVar1 == 0) {
     iVar1 = 3;
   }
   else if ((*(int *)(param_1 + (*(int *)(param_1 + 0x700) + 0x1be) * 4) + 0x10U <
             *(uint *)(param_1 + 0x6f4)) ||
-          ((iVar1 = NF(param_1), iVar1 == 0 && (iVar1 = func_0x0c03d0bc(param_1), iVar1 == 0)))) {
+          ((iVar1 = FUN_0c03d0fc(param_1), iVar1 == 0 && (iVar1 = FUN_0c03d0bc(param_1), iVar1 == 0)))) {
     iVar1 = 0;
     iVar2 = param_1 + *(int *)(param_1 + 0x700) * 4;
     *(uint *)(*(int *)(iVar2 + 0x6ec) + *(int *)(iVar2 + 0x6f8)) = param_2 | 0x30010000;

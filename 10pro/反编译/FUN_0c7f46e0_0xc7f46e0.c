@@ -1,4 +1,4 @@
-// FUN_0c7f46e0 @ 0xc7f46e0  (FUN_0c3a2658)
+// FUN_0c7f46e0 @ 0xc7f46e0  (thumb)
 
 void FUN_0c7f46e0(int param_1)
 
@@ -13,7 +13,7 @@ void FUN_0c7f46e0(int param_1)
   piVar1 = *(int **)(*(int *)(param_1 + 4) + 0x28);
   if (piVar1 == (int *)0x0) {
     if (iVar3 != 0) {
-      func_0x0c688864(iVar3,8);
+      FUN_0c688864(iVar3,8);
     }
   }
   else {
@@ -28,7 +28,7 @@ void FUN_0c7f46e0(int param_1)
     uStack_14 = *(undefined4 *)(param_1 + 8);
     (**(code **)(*piVar1 + 0xac))(piVar1,0x2cc991fc,auStack_18);
     if (*(int *)(param_1 + 8) != 0) {
-      func_0x0c688864(*(int *)(param_1 + 8),8);
+      FUN_0c688864(*(int *)(param_1 + 8),8);
     }
   }
   return;

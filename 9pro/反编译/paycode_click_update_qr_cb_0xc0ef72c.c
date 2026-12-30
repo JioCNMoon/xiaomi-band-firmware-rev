@@ -8,7 +8,7 @@ void paycode_click_update_qr_cb(void)
   undefined1 unaff_r4;
   
   uRam00000013 = unaff_r4;
-  puVar2 = (undefined4 *)func_0x0c071170(0xc);
+  puVar2 = (undefined4 *)FUN_0c071170(0xc);
   if (puVar2 != (undefined4 *)0x0) {
     puVar2[2] = 0xb;
     *puVar2 = puRam200a160c;

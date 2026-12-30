@@ -3,8 +3,8 @@
 void get_next(void)
 
 {
-  func_0x0c1d9dd0();
-  func_0x0c1d9dd0();
+  FUN_0c1d9dd0();
+  FUN_0c1d9dd0();
   return;
 }
 

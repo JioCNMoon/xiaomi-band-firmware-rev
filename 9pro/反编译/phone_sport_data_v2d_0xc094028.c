@@ -12,7 +12,7 @@ void phone_sport_data_v2d(int param_1,undefined4 param_2,undefined4 param_3,unde
   bool bVar5;
   
   FUN_0c093008(*(undefined4 *)(param_1 + 4),param_1 + 0x44,param_3,param_4,param_4);
-  func_0x0c47710a(param_1);
+  FUN_0c47710a(param_1);
   uVar3 = *(uint *)(param_1 + 0x2c);
   if ((int)(uVar3 << 0x1d) < 0) {
     uVar2 = uVar3 & 0xfffffffb;
@@ -53,7 +53,7 @@ LAB_0c0940bc:
       if (iVar4 == 0) {
         return;
       }
-      func_0x0c064b8a(0x2c62468a,0x686,0);
+      FUN_0c064b8a(0x2c62468a,0x686,0);
     }
     unaff_r9 = unaff_r9 + 1;
     FUN_0c09284c(*unaff_r9);

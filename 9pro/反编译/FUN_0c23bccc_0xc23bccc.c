@@ -1,4 +1,4 @@
-//  @ 0xc23bccc  (thumb)
+// FUN_0c23bccc @ 0xc23bccc  (thumb)
 
 void FUN_0c23bccc(int param_1)
 
@@ -16,10 +16,10 @@ void FUN_0c23bccc(int param_1)
   
   iVar5 = *(int *)(param_1 + 0xc);
   if (iVar5 == 0) {
-    func_0x0c06b0e8(6,0x2c63b1de,0x2c6a5183,0x2c6a8948,0x2c6a6fad);
+    FUN_0c06b0e8(6,0x2c63b1de,0x2c6a5183,0x2c6a8948,0x2c6a6fad);
   }
   else {
-    func_0x0c1ba740(auStack_48,*(undefined4 *)(iVar5 + 0xa0),0x38);
+    watch_breath(auStack_48,*(undefined4 *)(iVar5 + 0xa0),0x38);
     iVar2 = 0;
     for (iVar3 = iVar5;
         (iVar1 = iStack_34, iVar2 < *(int *)(iVar5 + 0x10) &&
@@ -36,22 +36,22 @@ void FUN_0c23bccc(int param_1)
     if (*(int *)(iVar3 + 0x40) == 4) {
       uVar4 = *(undefined4 *)(iVar3 + 0x14);
       iVar3 = iStack_34;
-      func_0x0c06b0e8(6,0x2c6a6fb4,0x2c6a5183,0x2c6a8948,uVar4,iStack_34);
+      FUN_0c06b0e8(6,0x2c6a6fb4,0x2c6a5183,0x2c6a8948,uVar4,iStack_34);
       if ((*(int *)(*(int *)(iVar5 + 0xa0) + 0x14) != iStack_34) ||
          (*(char *)(*(int *)(iVar5 + 0xa0) + 8) != cStack_40)) {
-        func_0x0c06b0e8(6,0x2c6a6121,0x2c6a5183,0x2c6a8948,uVar4,iVar3);
-        func_0x0c1ba740(*(undefined4 *)(iVar5 + 0xa0),auStack_48,0x38);
+        FUN_0c06b0e8(6,0x2c6a6121,0x2c6a5183,0x2c6a8948,uVar4,iVar3);
+        watch_breath(*(undefined4 *)(iVar5 + 0xa0),auStack_48,0x38);
       }
-      func_0x0c3c90b8();
+      FUN_0c3c90b8();
     }
     else {
       *(undefined4 *)(iVar3 + 0x40) = 2;
-      func_0x0c06b0e8(6,0x2c6a6fd5,0x2c6a5183,0x2c6a8948,
-                      *(undefined4 *)(*(int *)(iVar5 + 0xa0) + 0x14),iStack_34);
-      func_0x0c1ba740(*(undefined4 *)(iVar5 + 0xa0),auStack_48,0x38);
+      FUN_0c06b0e8(6,0x2c6a6fd5,0x2c6a5183,0x2c6a8948,*(undefined4 *)(*(int *)(iVar5 + 0xa0) + 0x14)
+                   ,iStack_34);
+      watch_breath(*(undefined4 *)(iVar5 + 0xa0),auStack_48,0x38);
       func_0x0c4349c0(auStack_74,0,0x2c);
       uStack_70 = 0x280004;
-      func_0x0c3ca7b4(auStack_74);
+      FUN_0c3ca7b4(auStack_74);
     }
   }
   return;

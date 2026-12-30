@@ -31,7 +31,7 @@ void nfc_clear_issue_nfc3(int *param_1,undefined4 param_2,undefined4 param_3,und
     if ((iVar6 != 0) && (iVar2 != 0)) {
       uStack_40 = 0;
       uStack_44 = 2;
-      puVar3 = (undefined2 *)func_0x0c17fd9c(iVar2 + 4);
+      puVar3 = (undefined2 *)FUN_0c17fd9c(iVar2 + 4);
       func_0x0c4349f0(puVar3 + 1,iVar6,iVar2);
       *puVar3 = (short)iVar2;
       uStack_38 = func_0x0c4349c0(auStack_34,0,0x10);
@@ -41,9 +41,9 @@ void nfc_clear_issue_nfc3(int *param_1,undefined4 param_2,undefined4 param_3,und
       auStack_34[0] = 1;
       uStack_44 = CONCAT13((char)iVar1,CONCAT12(0x13,(undefined2)uStack_44));
       puStack_24 = puVar3;
-      uVar4 = func_0x0c17fd9c(0x80);
-      iVar1 = func_0x0c3b5020(4,6,&uStack_3c,8,uVar4,0x80);
-      func_0x0c17fdac(puVar3);
+      uVar4 = FUN_0c17fd9c(0x80);
+      iVar1 = bg_grad(4,6,&uStack_3c,8,uVar4,0x80);
+      FUN_0c17fdac(puVar3);
       if (iVar1 - 1U < 0x7f) {
         nfc_readcard_fail(iVar5,uVar4,iVar1);
       }

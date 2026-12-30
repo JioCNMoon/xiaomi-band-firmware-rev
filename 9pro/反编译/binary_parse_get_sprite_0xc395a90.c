@@ -3,7 +3,7 @@
 void binary_parse_get_sprite(void)
 
 {
-  func_0x0c385dcc();
+  pos_table_index();
   return;
 }
 

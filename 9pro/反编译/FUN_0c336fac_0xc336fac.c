@@ -1,4 +1,4 @@
-//  @ 0xc336fac  (thumb)
+// FUN_0c336fac @ 0xc336fac  (thumb)
 
 void FUN_0c336fac(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -61,7 +61,7 @@ LAB_0c337018:
 LAB_0c33701a:
     if (((*(uint *)(unaff_r4 + 0x20) ^ 0x40) << 0x19) >> 0x1f == uVar2) {
       *(undefined4 *)(unaff_r7 + 4) = uVar3;
-      func_0x0c30eb8c();
+      FUN_0c30eb8c();
       iVar5 = *(int *)(unaff_r7 + 4);
       if (999999 < *unaff_r5) {
         uVar2 = *unaff_r5 % 1000000;

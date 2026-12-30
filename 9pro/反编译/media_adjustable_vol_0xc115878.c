@@ -57,7 +57,7 @@ void media_adjustable_vol(int param_1,int param_2)
       }
     }
     else if (cRam200bbe9c != '\x05') {
-      func_0x0c4763e4(3);
+      bes_struct_combin_restore_table_patch(3);
     }
     FUN_0c10e620(iRam200bbe80);
     iRam200bbe80 = 0;

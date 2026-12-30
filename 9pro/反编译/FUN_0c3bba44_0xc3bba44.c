@@ -1,4 +1,4 @@
-//  @ 0xc3bba44  (thumb)
+// FUN_0c3bba44 @ 0xc3bba44  (thumb)
 
 undefined4 FUN_0c3bba44(int param_1)
 
@@ -17,9 +17,9 @@ undefined4 FUN_0c3bba44(int param_1)
     if (sVar1 < iVar3) {
       return 0;
     }
-    iVar2 = func_0x0c3bdcb2(param_1,iVar3);
+    iVar2 = FUN_0c3bdcb2(param_1,iVar3);
     if (iVar2 != 0) {
-      func_0x0c1ba580(&uStack_20,iVar2 + 0x14);
+      FUN_0c1ba580(&uStack_20,iVar2 + 0x14);
       if (((int)uStack_20._2_2_ - (int)*(short *)(param_1 + 0x16) <= (int)*(short *)(param_1 + 0xaa)
           ) && ((int)*(short *)(param_1 + 0xaa) <=
                 (int)uStack_1c._2_2_ - (int)*(short *)(param_1 + 0x16))) {

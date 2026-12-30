@@ -13,8 +13,7 @@ undefined8 renderOffsetBottom(undefined4 param_1)
   auStack_24[2] = uRam2c708570;
   auStack_24[1] = uRam2c70856c;
   auStack_24[0] = uRam2c708568;
-  iVar1 = func_0x0c15235c(param_1,uRam2c70856c,*in_stack_00000004,in_stack_00000004[1],uRam200d56c8)
-  ;
+  iVar1 = FUN_0c15235c(param_1,uRam2c70856c,*in_stack_00000004,in_stack_00000004[1],uRam200d56c8);
   if (iVar1 == 0) {
     uVar4 = 0x600000000;
   }
@@ -26,8 +25,8 @@ undefined8 renderOffsetBottom(undefined4 param_1)
     else {
       uVar2 = 0x2c7ac7c7;
     }
-    uVar4 = func_0x0c14ea7a(param_1,uVar2);
-    func_0x0c35e5e0(1,0x2c705f53,0x2c705f3f,0x153,*(undefined4 *)(iVar1 + 0x18));
+    uVar4 = FUN_0c14ea7a(param_1,uVar2);
+    FUN_0c35e5e0(1,0x2c705f53,0x2c705f3f,0x153,*(undefined4 *)(iVar1 + 0x18));
   }
   return uVar4;
 }

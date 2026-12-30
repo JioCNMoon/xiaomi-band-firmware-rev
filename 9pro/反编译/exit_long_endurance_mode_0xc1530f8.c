@@ -14,7 +14,7 @@ undefined4 exit_long_endurance_mode(void)
     unaff_r5 = 0xffffffff;
   }
   else if (1 < extraout_r1 - 2U) {
-    uVar2 = func_0x0c15e496();
+    uVar2 = sports_stats_stop();
     iVar1 = (int)((ulonglong)uVar2 >> 0x20);
     if (*(int *)(unaff_r7 + 0x30) == 0) {
       if (iVar1 == 6) {

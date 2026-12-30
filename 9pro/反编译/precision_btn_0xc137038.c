@@ -27,7 +27,7 @@ undefined4 precision_btn(undefined4 param_1,undefined4 param_2)
     }
   }
   else {
-    func_0x0c13bf3c(puStack_28);
+    FUN_0c13bf3c(puStack_28);
     uVar1 = 0;
   }
   return uVar1;

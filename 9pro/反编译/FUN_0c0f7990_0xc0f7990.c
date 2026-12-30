@@ -1,4 +1,4 @@
-//  @ 0xc0f7990  (thumb)
+// FUN_0c0f7990 @ 0xc0f7990  (thumb)
 
 undefined4 FUN_0c0f7990(uint *param_1,uint param_2)
 
@@ -12,7 +12,7 @@ undefined4 FUN_0c0f7990(uint *param_1,uint param_2)
     iVar3 = *(int *)param_1[0xe];
     *(int *)param_1[0xe] = iVar3 + -1;
     if (iVar3 == 0) {
-      uVar1 = func_0x0c10aa68(param_1[0xe]);
+      uVar1 = FUN_0c10aa68(param_1[0xe]);
     }
     else {
       pbVar4 = *(byte **)(param_1[0xe] + 4);

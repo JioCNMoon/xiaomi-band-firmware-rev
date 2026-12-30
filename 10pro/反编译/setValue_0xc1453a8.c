@@ -1,4 +1,4 @@
-// setValue @ 0xc1453a8  (FUN_0c3a2658)
+// setValue @ 0xc1453a8  (thumb)
 
 int setValue(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -12,9 +12,9 @@ int setValue(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param
   undefined4 uVar5;
   
   if (param_1 == (int *)0x0) {
-    uVar5 = func_0x0c124180(0x2cb2bddc,0xe4,0,param_4,param_4);
+    uVar5 = FUN_0c124180(0x2cb2bddc,0xe4,0,param_4,param_4);
 LAB_0c14541e:
-    func_0x0c124180(0x2cb2bddc,0x40,uVar5);
+    FUN_0c124180(0x2cb2bddc,0x40,uVar5);
     return 0xb;
   }
   if ((int)((uint)*(byte *)(param_1 + 1) << 0x1e) < 0) {
@@ -22,15 +22,15 @@ LAB_0c14541e:
   }
   else {
     piVar7 = param_1 + 2;
-    iVar6 = func_0x0c126a1c(piVar7);
+    iVar6 = FUN_0c126a1c(piVar7);
     if ((iVar6 != 0) && (*(char *)((int)param_1 + 5) != '\x02')) {
       return 0x10;
     }
-    iVar6 = func_0x0c126aec(piVar7);
+    iVar6 = FUN_0c126aec(piVar7);
     if (iVar6 < 0) {
       return -iVar6;
     }
-    iVar3 = func_0x0c126a30(piVar7);
+    iVar3 = FUN_0c126a30(piVar7);
     iVar2 = iRam200b24d4;
     if (iVar3 == 0) {
       uVar5 = 0;

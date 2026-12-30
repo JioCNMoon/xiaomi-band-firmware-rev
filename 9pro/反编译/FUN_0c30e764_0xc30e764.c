@@ -1,4 +1,4 @@
-//  @ 0xc30e764  (thumb)
+// FUN_0c30e764 @ 0xc30e764  (thumb)
 
 void FUN_0c30e764(undefined4 param_1,uint param_2)
 

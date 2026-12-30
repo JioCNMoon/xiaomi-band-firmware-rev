@@ -7,7 +7,7 @@ int part_procfs_open(uint param_1)
   int iVar2;
   uint uVar3;
   
-  uVar1 = func_0x0c00b14c();
+  uVar1 = LD2OS_writeFile();
   iVar2 = FUN_0c0067c8(2,param_1);
   if ((iVar2 == 0) && (bRam20082a58 == param_1)) {
     uVar3 = func_0x0c00b764(uRam20082d16);
@@ -19,7 +19,7 @@ int part_procfs_open(uint param_1)
       bRam20082a58 = 0;
     }
   }
-  func_0x0c00b15a(uVar1);
+  BreamHelper_EnableBlindGalSearch(uVar1);
   return iVar2;
 }
 

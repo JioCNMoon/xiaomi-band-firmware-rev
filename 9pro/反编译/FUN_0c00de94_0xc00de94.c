@@ -1,4 +1,4 @@
-//  @ 0xc00de94  (thumb)
+// FUN_0c00de94 @ 0xc00de94  (thumb)
 
 void FUN_0c00de94(void)
 
@@ -7,7 +7,7 @@ void FUN_0c00de94(void)
   ushort *unaff_r4;
   ushort uStack00000006;
   
-  func_0x0c009842();
+  FUN_0c009842();
   uRam40003008 = 0x82;
   uStack00000006 = extraout_r1 & 0xfff7;
   FUN_0c006504();

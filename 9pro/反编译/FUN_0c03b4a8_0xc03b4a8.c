@@ -1,4 +1,4 @@
-//  @ 0xc03b4a8  (thumb)
+// FUN_0c03b4a8 @ 0xc03b4a8  (thumb)
 
 undefined4 FUN_0c03b4a8(int param_1,undefined4 param_2,int *param_3,undefined4 param_4)
 
@@ -12,7 +12,7 @@ undefined4 FUN_0c03b4a8(int param_1,undefined4 param_2,int *param_3,undefined4 p
   
   uVar6 = CONCAT44(param_2,param_1);
   if (param_1 == 0) {
-    uVar6 = func_0x0c064b8a(0x2c5d8d41,0x8b,0,param_4,param_4);
+    uVar6 = FUN_0c064b8a(0x2c5d8d41,0x8b,0,param_4,param_4);
   }
   iVar2 = (int)((ulonglong)uVar6 >> 0x20);
   for (piVar5 = *(int **)((int)uVar6 + 0x2c); *param_3 = (int)piVar5, piVar5 != (int *)0x0;
@@ -29,7 +29,7 @@ LAB_0c03b52e:
   else {
     if ((-1 < *(short *)(iVar2 + 0x1e)) && ((*(ushort *)(iVar2 + 0x1e) & 3) == 1)) {
       if (*(char *)(iVar2 + 0xbc) != '\0') goto LAB_0c03b52e;
-      iVar1 = func_0x0c071140(0x28);
+      iVar1 = FUN_0c071140(0x28);
       *param_3 = iVar1;
       if (iVar1 != 0) {
         *(undefined4 *)(iVar1 + 8) = *(undefined4 *)(iVar2 + 0xc);

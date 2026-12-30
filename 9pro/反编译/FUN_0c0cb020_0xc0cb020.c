@@ -1,4 +1,4 @@
-//  @ 0xc0cb020  (thumb)
+// FUN_0c0cb020 @ 0xc0cb020  (thumb)
 
 int FUN_0c0cb020(uint param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 
@@ -54,7 +54,7 @@ int FUN_0c0cb020(uint param_1,uint param_2,undefined4 param_3,undefined4 param_4
   }
   uStack00000000 = 0;
   uStack00000004 = unaff_r7 + 0x14U;
-  pbVar13 = (byte *)func_0x0c44f778(**(undefined4 **)(unaff_r7 + 0xc),1,0,uVar12 * uVar9);
+  pbVar13 = (byte *)FUN_0c44f778(**(undefined4 **)(unaff_r7 + 0xc),1,0,uVar12 * uVar9);
   iVar3 = *(int *)(unaff_r7 + 0x14);
   if (iVar3 != 0) goto LAB_0c0cb0b4;
   pbVar11 = (byte *)unaff_r4[3];

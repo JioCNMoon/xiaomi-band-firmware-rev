@@ -1,4 +1,4 @@
-//  @ 0xc4bdf40  (thumb)
+// FUN_0c4bdf40 @ 0xc4bdf40  (thumb)
 
 ulonglong FUN_0c4bdf40(void)
 

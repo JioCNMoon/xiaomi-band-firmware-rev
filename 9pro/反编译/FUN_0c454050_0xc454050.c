@@ -1,4 +1,4 @@
-//  @ 0xc454050  (thumb)
+// FUN_0c454050 @ 0xc454050  (thumb)
 
 int FUN_0c454050(undefined4 *param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -20,13 +20,13 @@ int FUN_0c454050(undefined4 *param_1,int param_2,undefined4 param_3,undefined4 p
       if ((cRam200c9008 == '\t') || (cRam200c9008 == '\x11')) {
         uVar2 = 1;
       }
-      func_0x0c1c30aa(iVar1,uVar2);
-      func_0x0c3b48e0(iVar1);
+      FUN_0c1c30aa(iVar1,uVar2);
+      line_rounded(iVar1);
       return iVar1;
     }
     uVar2 = 0x2c69dac3;
   }
-  func_0x0c06b0e8(3,uVar2,0x2c6923b3,0x2c77e3d7);
+  FUN_0c06b0e8(3,uVar2,0x2c6923b3,0x2c77e3d7);
   return 0;
 }
 

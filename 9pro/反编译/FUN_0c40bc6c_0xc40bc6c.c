@@ -1,4 +1,4 @@
-//  @ 0xc40bc6c  (thumb)
+// FUN_0c40bc6c @ 0xc40bc6c  (thumb)
 
 uint FUN_0c40bc6c(void)
 
@@ -19,7 +19,7 @@ uint FUN_0c40bc6c(void)
     if (*(ushort *)(*(int *)(unaff_r4 + 0xe08) + 0x740) < unaff_r5) break;
     unaff_r8 = unaff_r5 - 1;
     uStack00000004 = unaff_r8;
-    func_0x0c18b3e0(4,0x2c75e582);
+    city_list_create(4,0x2c75e582);
   }
   iVar1 = *(int *)(unaff_r4 + 0xe08);
   if ((iVar1 == 0) || (*(byte *)(iVar1 + 0x748) == 0)) {
@@ -28,13 +28,13 @@ uint FUN_0c40bc6c(void)
   else {
     uVar3 = (uint)*(byte *)((*(byte *)(iVar1 + 0x748) - 1) * 0xc + iVar1 + 0x74c);
     uStack00000004 = uVar3;
-    func_0x0c18b3e0(4,0x2c75e582,0x2c763e69,0x45);
+    city_list_create(4,0x2c75e582,0x2c763e69,0x45);
   }
   uVar2 = (uint)*(ushort *)(*(int *)(unaff_r4 + 0xe08) + 0x740);
   if (uVar2 != 0) {
     uVar3 = (uint)*(byte *)(*(int *)(unaff_r4 + 0xe08) + uVar2 + 0x37);
     uStack00000004 = uVar3;
-    func_0x0c18b3e0(4,0x2c75e582,0x2c763e81,0x45);
+    city_list_create(4,0x2c75e582,0x2c763e81,0x45);
     if (uVar3 < 2) {
       uVar3 = 1;
       iVar1 = *(int *)(unaff_r4 + 0xe08);

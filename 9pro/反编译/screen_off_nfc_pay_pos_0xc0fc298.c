@@ -11,28 +11,28 @@ void screen_off_nfc_pay_pos(void)
   int unaff_r7;
   undefined4 uVar5;
   
-  func_0x0c100dfc(*(undefined4 *)(unaff_r4 + 0x34),0x2c64ac4a);
+  FUN_0c100dfc(*(undefined4 *)(unaff_r4 + 0x34),0x2c64ac4a);
   *(undefined4 *)(unaff_r4 + 0x10) = 0;
-  on_create();
+  FUN_0c0f91b0();
   iVar4 = *(int *)(unaff_r4 + 0x30);
   uVar5 = *(undefined4 *)(iVar4 + 0x10);
   *(undefined4 *)(iVar4 + 0x14) = uVar5;
   uVar2 = FUN_0c0f74d2(iVar4,unaff_r7 + 8,1);
   FUN_0c0f74d2(uVar2,unaff_r7 + 0x20,0);
   draw_bind_success();
-  func_0x0c0fc614();
+  FUN_0c0fc614();
   get_next_next_solar_festival();
-  uVar2 = func_0x0c0fd5c8();
+  uVar2 = FUN_0c0fd5c8();
   wxpay_send2bt(iVar4);
   if (*(char *)(unaff_r7 + 0x2d) != '\0') {
-    uVar3 = func_0x0c0ff6b0(iVar4);
-    func_0x0c0ff650(iVar4,uVar2);
+    uVar3 = FUN_0c0ff6b0(iVar4);
+    FUN_0c0ff650(iVar4,uVar2);
     uVar2 = FUN_0c0f745e(iVar4,*(undefined1 *)(unaff_r7 + 0x2c));
-    func_0x0c0ff6c0(iVar4,0x36,uVar2);
-    uVar2 = func_0x0c0ff6b0(iVar4);
-    func_0x0c0ff650(iVar4,uVar3);
+    FUN_0c0ff6c0(iVar4,0x36,uVar2);
+    uVar2 = FUN_0c0ff6b0(iVar4);
+    FUN_0c0ff650(iVar4,uVar3);
   }
-  func_0x0c0ff63e(iVar4,uVar2,uVar5);
+  FUN_0c0ff63e(iVar4,uVar2,uVar5);
   wxpay_send2bt(iVar4);
   iVar4 = *(int *)(unaff_r4 + 0x30);
   uVar1 = FUN_0c0f81c6(iVar4);

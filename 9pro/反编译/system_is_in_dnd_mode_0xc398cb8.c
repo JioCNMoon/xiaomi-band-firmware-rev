@@ -4,7 +4,7 @@ int * system_is_in_dnd_mode(int *param_1)
 
 {
   if (*param_1 != 0) {
-    func_0x0c03cc28();
+    FUN_0c03cc28();
   }
   return param_1;
 }

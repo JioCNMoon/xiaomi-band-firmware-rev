@@ -36,7 +36,7 @@ ulonglong audio_files_play_cb(undefined4 param_1)
   ulonglong uVar19;
   ulonglong uVar20;
   
-  iVar3 = lock_timeout_cb(param_1,(int)unaff_r7 + 0x16);
+  iVar3 = FUN_0c16a7a0(param_1,(int)unaff_r7 + 0x16);
   if (iVar3 != 0) {
     return 0x600000000;
   }
@@ -63,7 +63,7 @@ ulonglong audio_files_play_cb(undefined4 param_1)
     }
     return (ulonglong)(uint)unaff_r7[8];
   case '\x06':
-    iVar3 = on_destroy();
+    iVar3 = FUN_0c16a7c6();
     if (iVar3 != 0) {
       return 0x600000000;
     }
@@ -98,7 +98,7 @@ ulonglong audio_files_play_cb(undefined4 param_1)
           new_record_audio_play();
           if (extraout_r1 == 6) break;
           unaff_r7[3] = unaff_r7[8];
-          iVar11 = on_signal(iVar3,unaff_r7[8],(int)uVar17,(int)(uVar17 >> 0x20));
+          iVar11 = FUN_0c156150(iVar3,unaff_r7[8],(int)uVar17,(int)(uVar17 >> 0x20));
           FUN_0c14ae90(iVar3,unaff_r7[3]);
           iVar9 = extraout_r1_01;
           if (iVar11 < 0) goto code_r0x0c16b2f0;
@@ -125,7 +125,7 @@ ulonglong audio_files_play_cb(undefined4 param_1)
           new_record_audio_play();
           iVar9 = extraout_r1_03;
           if (extraout_r1_03 == 6) goto code_r0x0c16b2f0;
-          uVar18 = setting_page_item_state(iVar3,extraout_r1_03,uVar13,uVar7);
+          uVar18 = FUN_0c156694(iVar3,extraout_r1_03,uVar13,uVar7);
           iVar9 = (int)((ulonglong)uVar18 >> 0x20);
           if ((int)uVar18 < 0) goto code_r0x0c16b2f0;
         }
@@ -136,7 +136,7 @@ ulonglong audio_files_play_cb(undefined4 param_1)
         iVar9 = extraout_r1_02;
         if (extraout_r1_02 != 6) {
           if (extraout_r1_02 != 3) {
-            uVar18 = on_signal(iVar3,extraout_r1_02,uVar13,uVar7);
+            uVar18 = FUN_0c156150(iVar3,extraout_r1_02,uVar13,uVar7);
             iVar9 = (int)((ulonglong)uVar18 >> 0x20);
             if ((int)uVar18 < 0) goto code_r0x0c16b2f0;
           }
@@ -157,7 +157,7 @@ ulonglong audio_files_play_cb(undefined4 param_1)
         iVar9 = (int)((ulonglong)uVar18 >> 0x20);
         uVar5 = (uint)uVar18;
         if (uVar5 == 0) goto code_r0x0c16b074;
-code_r0x0c16b408:
+stroke_frequency_chart_set_attr:
         puVar4 = (undefined4 *)0x0;
         uVar13 = 3;
       }
@@ -170,38 +170,38 @@ code_r0x0c16b074:
         *(byte *)((int)unaff_r7 + 0x3a) =
              (byte)((uVar5 << 0x14) >> 0x1c) | (byte)((int)cVar1 << 4) & 0x10 |
              *(byte *)((int)unaff_r7 + 0x3a) & 0xe0;
-        uVar18 = lock_timeout_cb();
+        uVar18 = FUN_0c16a7a0();
         iVar9 = (int)((ulonglong)uVar18 >> 0x20);
-        if ((int)uVar18 != 0) goto code_r0x0c16b408;
+        if ((int)uVar18 != 0) goto stroke_frequency_chart_set_attr;
         *(undefined1 *)(unaff_r7 + 0xe) = *(undefined1 *)((int)unaff_r7 + 0x17);
         uVar18 = FUN_0c16a81c();
         iVar9 = (int)((ulonglong)uVar18 >> 0x20);
-        if ((int)uVar18 != 0) goto code_r0x0c16b408;
+        if ((int)uVar18 != 0) goto stroke_frequency_chart_set_attr;
         uVar18 = render_unlock_view();
         iVar9 = (int)((ulonglong)uVar18 >> 0x20);
-        if ((int)uVar18 != 0) goto code_r0x0c16b408;
+        if ((int)uVar18 != 0) goto stroke_frequency_chart_set_attr;
         uVar18 = render_unlock_view();
         iVar9 = (int)((ulonglong)uVar18 >> 0x20);
-        if ((int)uVar18 != 0) goto code_r0x0c16b408;
+        if ((int)uVar18 != 0) goto stroke_frequency_chart_set_attr;
         uVar18 = render_unlock_view();
         iVar9 = (int)((ulonglong)uVar18 >> 0x20);
-        if ((int)uVar18 != 0) goto code_r0x0c16b408;
+        if ((int)uVar18 != 0) goto stroke_frequency_chart_set_attr;
         uVar18 = render_unlock_view();
         iVar9 = (int)((ulonglong)uVar18 >> 0x20);
-        if ((int)uVar18 != 0) goto code_r0x0c16b408;
+        if ((int)uVar18 != 0) goto stroke_frequency_chart_set_attr;
         uVar18 = videography_bt_state();
         iVar9 = (int)((ulonglong)uVar18 >> 0x20);
-        if ((int)uVar18 != 0) goto code_r0x0c16b408;
+        if ((int)uVar18 != 0) goto stroke_frequency_chart_set_attr;
         uVar18 = videography_bt_state();
         iVar9 = (int)((ulonglong)uVar18 >> 0x20);
-        if ((int)uVar18 != 0) goto code_r0x0c16b408;
+        if ((int)uVar18 != 0) goto stroke_frequency_chart_set_attr;
         uVar18 = videography_bt_state();
         iVar9 = (int)((ulonglong)uVar18 >> 0x20);
-        if ((int)uVar18 != 0) goto code_r0x0c16b408;
+        if ((int)uVar18 != 0) goto stroke_frequency_chart_set_attr;
         uVar18 = videography_bt_state();
         iVar9 = (int)((ulonglong)uVar18 >> 0x20);
         unaff_r7[2] = (int)uVar18;
-        if ((int)uVar18 != 0) goto code_r0x0c16b408;
+        if ((int)uVar18 != 0) goto stroke_frequency_chart_set_attr;
         bVar2 = *(byte *)((int)unaff_r7 + 0x3a);
         if ((bVar2 & 4) == 0) {
           iVar3 = 0x48;
@@ -261,7 +261,7 @@ code_r0x0c16b074:
             iVar9 = (int)((ulonglong)uVar18 >> 0x20);
             if ((int)uVar18 != 0) goto code_r0x0c16b2ea;
             *(int *)(iVar15 + 8) = *(int *)(iVar15 + 8) + -1;
-            uVar18 = lock_timeout_cb();
+            uVar18 = FUN_0c16a7a0();
             iVar9 = (int)((ulonglong)uVar18 >> 0x20);
             if ((int)uVar18 != 0) goto code_r0x0c16b2ea;
             *(byte *)(iVar15 + 0xc) =
@@ -281,7 +281,7 @@ code_r0x0c16b074:
             iVar9 = (int)((ulonglong)uVar18 >> 0x20);
             if ((int)uVar18 != 0) goto code_r0x0c16b2ea;
             *(short *)(iVar11 + iVar3 * 8 + 2) = (short)unaff_r7[7];
-            uVar18 = lock_timeout_cb();
+            uVar18 = FUN_0c16a7a0();
             iVar9 = (int)((ulonglong)uVar18 >> 0x20);
             if ((int)uVar18 != 0) goto code_r0x0c16b2ea;
             *(undefined1 *)(iVar11 + *unaff_r7) = *(undefined1 *)((int)unaff_r7 + 0x17);
@@ -416,7 +416,7 @@ code_r0x0c16b2ea:
             if (iVar11 == 0) goto code_r0x0c16b46a;
             for (; iVar3 < piVar12[8]; iVar3 = iVar3 + 1) {
               iVar15 = piVar12[7];
-              iVar11 = lock_timeout_cb();
+              iVar11 = FUN_0c16a7a0();
               if (iVar11 != 0) goto code_r0x0c16b46a;
               iVar11 = unaff_r7[7];
               *(char *)(iVar3 * 0x14 + iVar15 + 8) = (char)iVar11;
@@ -476,7 +476,7 @@ code_r0x0c16b46a:
     break;
   case '\x10':
     iVar3 = *unaff_r4;
-    iVar9 = lock_timeout_cb();
+    iVar9 = FUN_0c16a7a0();
     if (iVar9 != 0) {
       return 0x600000000;
     }
@@ -500,7 +500,7 @@ code_r0x0c16b46a:
       if (iVar9 == 6) {
         return 0x600000000;
       }
-      uVar18 = func_0x0c17b7bc(iVar3,iVar9,(int)uVar17,iVar9);
+      uVar18 = FUN_0c17b7bc(iVar3,iVar9,(int)uVar17,iVar9);
       iVar9 = (int)((ulonglong)uVar18 >> 0x20);
       if ((int)uVar18 == 0) {
         unaff_r7[3] = 0;
@@ -510,7 +510,7 @@ code_r0x0c16b46a:
       *(ulonglong *)(unaff_r7 + 8) = uVar17;
       iVar14 = 0;
       if (iVar15 < 0) {
-        uVar18 = func_0x0c48607c(iVar15,0);
+        uVar18 = FUN_0c48607c(iVar15,0);
         uVar6 = (uint)((ulonglong)uVar18 >> 0x20);
         iVar15 = (int)uVar18;
         uVar5 = uVar6 & 0x7fffffff;
@@ -528,7 +528,7 @@ code_r0x0c16b46a:
       iVar14 = 0;
       iVar15 = unaff_r7[7];
       if (iVar15 < 0) {
-        uVar18 = func_0x0c48607c(iVar15,0);
+        uVar18 = FUN_0c48607c(iVar15,0);
         uVar6 = (uint)((ulonglong)uVar18 >> 0x20);
         iVar15 = (int)uVar18;
         uVar5 = uVar6 & 0x7fffffff;
@@ -543,7 +543,7 @@ code_r0x0c16b46a:
       }
       unaff_r7[0xc] = iVar15;
       unaff_r7[0xd] = iVar14;
-      uVar19 = func_0x0c17b1c0(iVar3,iVar9,0,3);
+      uVar19 = FUN_0c17b1c0(iVar3,iVar9,0,3);
       iVar14 = (int)(uVar19 >> 0x20);
       if (iVar14 != 6) {
         if (*(char *)((int)unaff_r4 + 0x23) != '\0') {
@@ -575,7 +575,7 @@ code_r0x0c16b844:
     }
     break;
   case '\x13':
-    uVar20 = func_0x0c16b95c();
+    uVar20 = get_btn_y();
     return uVar20;
   case '\x14':
     iVar3 = *unaff_r4;

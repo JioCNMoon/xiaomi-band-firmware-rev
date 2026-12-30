@@ -10,12 +10,12 @@ void lua_module_screen_close
   undefined4 *puVar3;
   uint uVar4;
   
-  iVar1 = func_0x0c3272b0(*param_1);
+  iVar1 = FUN_0c3272b0(*param_1);
   uVar4 = (uint)param_5;
   for (puVar3 = *(undefined4 **)(iVar1 + 0x18); puVar3 != (undefined4 *)0x0;
       puVar3 = (undefined4 *)puVar3[-1]) {
     if ((*(ushort *)(puVar3 + 1) <= param_3) && (param_3 <= *(ushort *)((int)puVar3 + 6))) {
-      puVar2 = (undefined2 *)func_0x0c071170(uVar4 + 7);
+      puVar2 = (undefined2 *)FUN_0c071170(uVar4 + 7);
       func_0x0c4349c0(puVar2,0,uVar4 + 7);
       *puVar2 = (short)param_3;
       puVar2[2] = 0;

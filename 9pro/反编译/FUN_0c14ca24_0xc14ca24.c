@@ -1,4 +1,4 @@
-//  @ 0xc14ca24  (thumb)
+// FUN_0c14ca24 @ 0xc14ca24  (thumb)
 
 void FUN_0c14ca24(int param_1)
 
@@ -52,7 +52,7 @@ void FUN_0c14ca24(int param_1)
       }
       uVar3 = 0x17fc;
 LAB_0c14ca86:
-      func_0x0c064b8a(0x2c65dea0,uVar3,0);
+      FUN_0c064b8a(0x2c65dea0,uVar3,0);
       iVar2 = extraout_r1;
     }
     else {

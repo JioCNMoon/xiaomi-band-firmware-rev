@@ -1,4 +1,4 @@
-//  @ 0xc32f6d6  (thumb)
+// FUN_0c32f6d6 @ 0xc32f6d6  (thumb)
 
 void FUN_0c32f6d6(void)
 
@@ -13,7 +13,7 @@ void FUN_0c32f6d6(void)
     do {
       unaff_r4 = FUN_0c32a860(unaff_r4);
       if (unaff_r4 == 0) {
-        func_0x0c070790();
+        FUN_0c070790();
         return;
       }
     } while (unaff_r6 != (*(byte *)(unaff_r4 + 10) & 0x80));

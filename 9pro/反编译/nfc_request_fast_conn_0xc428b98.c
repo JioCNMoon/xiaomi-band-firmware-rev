@@ -1,36 +1,42 @@
 // nfc_request_fast_conn @ 0xc428b98  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 uint nfc_request_fast_conn(undefined4 param_1,uint param_2)
 
 {
-  ushort uVar1;
+  ushort *puVar1;
   int iVar2;
+  ushort uVar3;
   
-  if (uRam200df628 == 0) {
-    iVar2 = func_0x0c064614(0x200df628,2);
+  puVar1 = _FUN_0c428c38;
+  if (*_FUN_0c428c38 == 0) {
+    iVar2 = FUN_0c064614(_FUN_0c428c38,2);
     if (iVar2 < 0) {
-      iVar2 = func_0x0c064614(0x200df628,2);
+      iVar2 = FUN_0c064614(puVar1,2);
     }
     if (iVar2 == 2) {
-      uRam200df628 = uRam200df628 % 32000;
+      uVar3 = *puVar1 % 32000;
     }
     else {
-      func_0x0c03a90a();
-      uVar1 = 32000;
-      func_0x0c486a24();
-      uRam200df628 = uVar1;
+      FUN_0c03a90a();
+      uVar3 = 32000;
+      FUN_0c486a24();
     }
-    if (uRam200df628 < 0x1389) {
-      uRam200df628 = uRam200df628 + 0x1389;
+    *puVar1 = uVar3;
+    if (uVar3 < 0x1389) {
+      *puVar1 = uVar3 + 0x1389;
     }
   }
   if (param_2 == 0) {
     do {
-      uRam200df628 = uRam200df628 + 1;
-      if (31999 < uRam200df628) {
-        uRam200df628 = 0x1389;
+      if ((ushort)(*puVar1 + 1) < 32000) {
+        *puVar1 = *puVar1 + 1;
       }
-      param_2 = (uRam200df628 & 0xff) << 8 | (uint)(uRam200df628 >> 8);
+      else {
+        *puVar1 = 0x1389;
+      }
+      param_2 = (*puVar1 & 0xff) << 8 | (uint)(*puVar1 >> 8);
       iVar2 = FUN_0c42854c(param_1,param_2);
     } while (iVar2 != 0);
   }

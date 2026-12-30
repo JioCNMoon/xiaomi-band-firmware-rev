@@ -1,4 +1,4 @@
-//  @ 0xc220e30  (thumb)
+// FUN_0c220e30 @ 0xc220e30  (thumb)
 
 void FUN_0c220e30(void)
 
@@ -21,7 +21,7 @@ void FUN_0c220e30(void)
     uVar2 = 0;
   }
   *(undefined1 *)(unaff_r7 + 2) = uVar2;
-  func_0x0c44f53e();
+  FUN_0c44f53e();
   return;
 }
 

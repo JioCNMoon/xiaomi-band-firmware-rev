@@ -1,4 +1,4 @@
-//  @ 0xc40453a  (thumb)
+// FUN_0c40453a @ 0xc40453a  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c404562) */
 
@@ -20,17 +20,17 @@ int FUN_0c40453a(void)
   float fVar11;
   undefined8 uVar12;
   
-  uVar12 = func_0x0c486028(0x3f800000);
+  uVar12 = FUN_0c486028(0x3f800000);
   *(undefined8 *)(unaff_r4 + 0x68) = uVar12;
   iVar9 = unaff_r5[3] - *(int *)(unaff_r4 + 0x14);
   if (iVar9 < 0) {
-    func_0x0c18b3e0(3,0x2c75e0ff,0x2c75e1d6,0x57);
+    city_list_create(3,0x2c75e0ff,0x2c75e1d6,0x57);
     iVar9 = 0;
   }
   iVar5 = unaff_r5[5] - *(int *)(unaff_r4 + 0x1c);
   *(int *)(unaff_r4 + 0x70) = iVar5;
   if (iVar5 < 0) {
-    func_0x0c18b3e0(3,0x2c75e0ff,0x2c75e1e9,0x57);
+    city_list_create(3,0x2c75e0ff,0x2c75e1e9,0x57);
     *(undefined4 *)(unaff_r4 + 0x70) = 0;
   }
   iVar6 = *(int *)(unaff_r4 + 0xc4);
@@ -77,10 +77,10 @@ int FUN_0c40453a(void)
     *(int *)(unaff_r4 + 0x2b0) = iVar9;
   }
   if (*(int *)(unaff_r4 + 0x40) < 5) {
-    uVar12 = func_0x0c485d6c((int)uVar12,(int)((ulonglong)uVar12 >> 0x20),
-                             *(undefined4 *)(unaff_r4 + 0x48),*(undefined4 *)(unaff_r4 + 0x4c));
+    uVar12 = FUN_0c485d6c((int)uVar12,(int)((ulonglong)uVar12 >> 0x20),
+                          *(undefined4 *)(unaff_r4 + 0x48),*(undefined4 *)(unaff_r4 + 0x4c));
     *(undefined8 *)(unaff_r4 + 0x48) = uVar12;
-    iVar9 = func_0x0c4865e4((int)uVar12,(int)((ulonglong)uVar12 >> 0x20),0,0x40140000);
+    iVar9 = FUN_0c4865e4((int)uVar12,(int)((ulonglong)uVar12 >> 0x20),0,0x40140000);
     if (iVar9 != 0) {
       *(undefined4 *)(unaff_r4 + 0x40) = 5;
     }
@@ -88,9 +88,9 @@ int FUN_0c40453a(void)
   iVar9 = (**(code **)(unaff_r4 + 0x2dc))(unaff_r4 + 0x30);
   uVar8 = *(undefined4 *)(unaff_r4 + 0x58);
   uVar10 = *(undefined4 *)(unaff_r4 + 0x5c);
-  iVar5 = func_0x0c4865f8(uVar8,uVar10,0,0);
+  iVar5 = FUN_0c4865f8(uVar8,uVar10,0,0);
   if (iVar5 == 0) {
-    iVar5 = func_0x0c4865d0(uVar8,uVar10,0,0);
+    iVar5 = FUN_0c4865d0(uVar8,uVar10,0,0);
     if ((iVar5 == 0) || (*(char *)(unaff_r4 + 0x2c4) == '\0')) goto LAB_0c4042c6;
   }
   else {
@@ -101,15 +101,15 @@ int FUN_0c40453a(void)
       *(undefined4 *)(unaff_r4 + 0x2cc) = uVar8;
       goto LAB_0c4042c6;
     }
-    iVar5 = func_0x0c4865a8(uVar8,uVar10,0,0);
+    iVar5 = FUN_0c4865a8(uVar8,uVar10,0,0);
     if (iVar5 == 0) goto LAB_0c4042c6;
   }
   *(undefined1 *)(unaff_r4 + 0x2c4) = 0;
 LAB_0c4042c6:
-  func_0x0c48632c(*(undefined4 *)(unaff_r4 + 0x58),*(undefined4 *)(unaff_r4 + 0x5c),0,0x404e0000);
-  iVar5 = func_0x0c486638();
-  func_0x0c48632c(*(undefined4 *)(unaff_r4 + 0x60),*(undefined4 *)(unaff_r4 + 100),0,0x404e0000);
-  iVar2 = func_0x0c486638();
+  FUN_0c48632c(*(undefined4 *)(unaff_r4 + 0x58),*(undefined4 *)(unaff_r4 + 0x5c),0,0x404e0000);
+  iVar5 = FUN_0c486638();
+  FUN_0c48632c(*(undefined4 *)(unaff_r4 + 0x60),*(undefined4 *)(unaff_r4 + 100),0,0x404e0000);
+  iVar2 = FUN_0c486638();
   if (iVar5 == *(int *)(unaff_r4 + 0x2b4)) {
     iVar6 = *(int *)(unaff_r4 + 0x2b8) - iVar2;
     if (iVar6 != 0) {
@@ -130,15 +130,15 @@ LAB_0c4042c6:
   if ((iVar3 % 0x1e == 0) || (iVar6 != 0 || bVar7 != 0)) {
     for (iVar6 = 0; iVar6 < *(int *)(unaff_r4 + 0x2b0); iVar6 = iVar6 + 1) {
     }
-    func_0x0c486028(*(undefined4 *)(unaff_r4 + 0x50));
-    func_0x0c486028(unaff_r5[7]);
-    func_0x0c18b3e0(2,0x2c75e0ff,0x2c75e1fa,0x49);
+    FUN_0c486028(*(undefined4 *)(unaff_r4 + 0x50));
+    FUN_0c486028(unaff_r5[7]);
+    city_list_create(2,0x2c75e0ff,0x2c75e1fa,0x49);
     *(int *)(unaff_r4 + 0x2b4) = iVar5;
     *(int *)(unaff_r4 + 0x2b8) = iVar2;
     if (bVar7 != 0) {
-      func_0x0c48632c((int)*(undefined8 *)(unaff_r4 + 0x58),
-                      (int)((ulonglong)*(undefined8 *)(unaff_r4 + 0x58) >> 0x20),0,0x404e0000);
-      func_0x0c18b3e0(2,0x2c75e0ff,0x2c75e24a,0x49);
+      FUN_0c48632c((int)*(undefined8 *)(unaff_r4 + 0x58),
+                   (int)((ulonglong)*(undefined8 *)(unaff_r4 + 0x58) >> 0x20),0,0x404e0000);
+      city_list_create(2,0x2c75e0ff,0x2c75e24a,0x49);
     }
   }
   *(char *)(unaff_r4 + 700) = (char)iVar9;

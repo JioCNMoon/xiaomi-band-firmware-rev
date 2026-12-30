@@ -15,8 +15,8 @@ undefined4 emitHide(undefined4 param_1,int param_2,int param_3,int *param_4)
     return 0xffffffff;
   }
   piVar6 = piVar1 + 2;
-  iVar2 = func_0x0c069dfc(piVar6);
-  if (iVar2 < 0) goto LAB_0c2fddec;
+  iVar2 = ftp_entry_path(piVar6);
+  if (iVar2 < 0) goto FUN_0c2fddec;
   piVar5 = (int *)piVar1[10];
   piVar4 = piVar1 + 9;
   if (param_2 == 2) {
@@ -57,7 +57,7 @@ undefined4 emitHide(undefined4 param_1,int param_2,int param_3,int *param_4)
   }
   piVar5 = piVar1 + 0xf;
   if ((int *)piVar1[0x10] == piVar5) {
-    piVar3 = (int *)func_0x0c071140(*piVar1 * 0x28 + 8);
+    piVar3 = (int *)FUN_0c071140(*piVar1 * 0x28 + 8);
     if (piVar3 == (int *)0x0) {
       iVar2 = -0xc;
       goto LAB_0c2fdde2;
@@ -76,7 +76,7 @@ undefined4 emitHide(undefined4 param_1,int param_2,int param_3,int *param_4)
     }
     *piVar1 = *piVar1 << 1;
   }
-  piVar3 = (int *)func_0x0c03aae4(piVar5);
+  piVar3 = (int *)FUN_0c03aae4(piVar5);
   iVar2 = param_4[3];
   piVar3[2] = param_4[2];
   piVar3[3] = iVar2;
@@ -99,9 +99,9 @@ undefined4 emitHide(undefined4 param_1,int param_2,int param_3,int *param_4)
   *(int **)(piVar1[0xf] + 4) = piVar3;
   piVar1[0xf] = (int)piVar3;
 LAB_0c2fdde2:
-  func_0x0c069e8c(piVar6);
-LAB_0c2fddec:
-  piVar1 = (int *)func_0x0c064120();
+  FUN_0c069e8c(piVar6);
+FUN_0c2fddec:
+  piVar1 = (int *)nfc_app_bridge_sem_timedwait();
   *piVar1 = -iVar2;
   return 0xffffffff;
 LAB_0c2fdea4:
@@ -123,7 +123,7 @@ LAB_0c2fde80:
   *(int **)(piVar1[0xf] + 4) = piVar4;
   piVar1[0xf] = (int)piVar4;
 LAB_0c2fde30:
-  func_0x0c069e8c(piVar6);
+  FUN_0c069e8c(piVar6);
   return 0;
 }
 

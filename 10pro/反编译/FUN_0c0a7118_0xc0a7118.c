@@ -1,9 +1,9 @@
-// FUN_0c0a7118 @ 0xc0a7118  (FUN_0c3a2658)
+// FUN_0c0a7118 @ 0xc0a7118  (thumb)
 
 void FUN_0c0a7118(int param_1)
 
 {
-  func_0x0c0ada24(param_1,0,0x58);
+  FUN_0c0ada24(param_1,0,0x58);
   *(undefined4 *)(param_1 + 0x2c) = 100;
   *(undefined4 *)(param_1 + 0x30) = 500;
   *(undefined4 *)(param_1 + 0x20) = 0x1c059859;

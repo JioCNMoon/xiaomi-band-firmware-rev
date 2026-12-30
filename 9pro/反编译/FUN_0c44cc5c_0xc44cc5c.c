@@ -1,4 +1,4 @@
-//  @ 0xc44cc5c  (thumb)
+// FUN_0c44cc5c @ 0xc44cc5c  (thumb)
 
 int FUN_0c44cc5c(undefined4 param_1,int param_2,int param_3,int param_4,char param_5,
                 undefined2 param_6)
@@ -11,8 +11,8 @@ int FUN_0c44cc5c(undefined4 param_1,int param_2,int param_3,int param_4,char par
   bool bVar5;
   
   if (*(char *)(param_2 + param_4) == '<') {
-    func_0x0c180da0(param_1,param_5);
-    func_0x0c14abd6(param_1,param_6);
+    load_slot_position_from_file(param_1,param_5);
+    FUN_0c14abd6(param_1,param_6);
     param_4 = param_4 + 1;
   }
   iVar4 = *(int *)(param_3 + 4);
@@ -20,7 +20,7 @@ int FUN_0c44cc5c(undefined4 param_1,int param_2,int param_3,int param_4,char par
   puVar1 = (undefined1 *)(param_2 + iVar3);
   if (*(char *)(param_2 + iVar3) != -0x4c) {
     iVar3 = 0;
-    puVar1 = (undefined1 *)func_0x0c064b8a(0x2c65dea0,0x753a);
+    puVar1 = (undefined1 *)FUN_0c064b8a(0x2c65dea0,0x753a);
   }
   iVar2 = iVar4 + 2;
   bVar5 = *(char *)(param_2 + iVar4) == '\x16';

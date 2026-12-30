@@ -1,4 +1,4 @@
-//  @ 0xc3e5a8c  (thumb)
+// FUN_0c3e5a8c @ 0xc3e5a8c  (thumb)
 
 void FUN_0c3e5a8c(int param_1,uint param_2,int param_3,int param_4)
 
@@ -14,14 +14,14 @@ void FUN_0c3e5a8c(int param_1,uint param_2,int param_3,int param_4)
     param_2 = (uint)*(byte *)(*(int *)(param_4 + 0xc) + in_r12 * param_3);
   }
   if (*(int *)(in_lr + 8) != -2) {
-    func_0x0c108fc0();
-    func_0x0c108804();
-    func_0x0c108f0e();
-    func_0x0c107540();
-    func_0x0c45d642();
+    FUN_0c108fc0();
+    FUN_0c108804();
+    create_compass_view();
+    FUN_0c107540();
+    FUN_0c45d642();
   }
 LAB_0c3e5a96:
-  func_0x0c0ffd16();
+  FUN_0c0ffd16();
   return;
 }
 

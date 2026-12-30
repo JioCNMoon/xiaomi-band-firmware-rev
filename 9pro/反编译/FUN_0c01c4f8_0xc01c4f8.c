@@ -1,4 +1,4 @@
-//  @ 0xc01c4f8  (thumb)
+// FUN_0c01c4f8 @ 0xc01c4f8  (thumb)
 
 void FUN_0c01c4f8(int *param_1,uint param_2,uint param_3)
 
@@ -90,7 +90,7 @@ void FUN_0c01c4f8(int *param_1,uint param_2,uint param_3)
   }
   uVar8 = 0x18 - iVar7;
   uVar5 = param_2 >> (uVar8 & 0xff);
-  piVar2 = (int *)bes_nand_bread(param_1,uVar5,uVar5 + 1,(param_3 - 1 >> (uVar8 & 0xff)) + 1);
+  piVar2 = (int *)FUN_0c01c18c(param_1,uVar5,uVar5 + 1,(param_3 - 1 >> (uVar8 & 0xff)) + 1);
   uVar3 = piVar2[3];
   uVar9 = piVar2[4];
   uVar6 = uVar8 + uVar9;

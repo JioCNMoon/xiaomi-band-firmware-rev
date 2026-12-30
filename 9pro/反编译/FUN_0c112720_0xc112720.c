@@ -1,4 +1,4 @@
-//  @ 0xc112720  (thumb)
+// FUN_0c112720 @ 0xc112720  (thumb)
 
 ushort FUN_0c112720(void)
 
@@ -9,7 +9,7 @@ ushort FUN_0c112720(void)
   undefined4 unaff_r5;
   int unaff_r7;
   
-  iVar2 = func_0x0c454bb0();
+  iVar2 = FUN_0c454bb0();
   iVar3 = iRam200bbd08;
   if (iVar2 != 0) {
     return 0xff;

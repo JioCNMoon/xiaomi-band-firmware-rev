@@ -1,4 +1,4 @@
-//  @ 0xc0cdea8  (thumb)
+// FUN_0c0cdea8 @ 0xc0cdea8  (thumb)
 
 undefined4 FUN_0c0cdea8(int *param_1)
 
@@ -154,7 +154,7 @@ LAB_0c0cded0:
       }
       piVar12 = param_1 + iVar5;
       if (*piVar12 == 0) {
-        iVar5 = func_0x0c0dea68(param_1);
+        iVar5 = FUN_0c0dea68(param_1);
         *piVar12 = iVar5;
       }
       func_0x0c4349f0(*piVar12,abStack_13c,0x11);

@@ -11,7 +11,7 @@ void reminder_on_unbound(int param_1,undefined4 param_2,undefined4 param_3,int p
   int iVar6;
   
   iVar6 = param_5;
-  func_0x0c38c7a4();
+  FUN_0c38c7a4();
   uVar2 = *(undefined4 *)(param_1 + 0x254);
   uVar3 = (((param_4 - *(int *)(param_1 + 0x90)) - *(int *)(param_1 + 0x94)) -
           *(int *)(param_1 + 0x80)) - *(int *)(param_1 + 0x84);
@@ -23,7 +23,7 @@ void reminder_on_unbound(int param_1,undefined4 param_2,undefined4 param_3,int p
     if ((int)uVar3 <= (int)uVar5) {
       uVar5 = uVar3;
     }
-    func_0x0c1baf58(uVar2,(int)(short)uVar5,(int)(short)uVar5,2,iVar6);
+    FUN_0c1baf58(uVar2,(int)(short)uVar5,(int)(short)uVar5,2,iVar6);
   }
   else if (*(char *)(param_1 + 0x24b) == '\x03') {
     iVar4 = (int)*(short *)(param_1 + 0x248);
@@ -35,18 +35,18 @@ void reminder_on_unbound(int param_1,undefined4 param_2,undefined4 param_3,int p
     else {
       uVar5 = iVar4 << 1;
     }
-    func_0x0c1baf58(uVar2,(int)(short)uVar5,(int)(short)uVar5,iVar4,iVar6);
+    FUN_0c1baf58(uVar2,(int)(short)uVar5,(int)(short)uVar5,iVar4,iVar6);
     if ((*(short *)(param_1 + 0x244) != 0x7fff) && (*(short *)(param_1 + 0x246) != 0x7fff)) {
       sVar1 = (short)((uVar5 - ((int)uVar5 >> 0x1f)) * 0x8000 >> 0x10);
-      func_0x0c1bafe2(uVar2,1,(int)(short)(*(short *)(param_1 + 0x244) - sVar1),
-                      (int)(short)(*(short *)(param_1 + 0x246) - sVar1));
+      FUN_0c1bafe2(uVar2,1,(int)(short)(*(short *)(param_1 + 0x244) - sVar1),
+                   (int)(short)(*(short *)(param_1 + 0x246) - sVar1));
       return;
     }
   }
   else {
-    func_0x0c1b913a(uVar2,(int)(short)uVar3);
+    FUN_0c1b913a(uVar2,(int)(short)uVar3);
   }
-  func_0x0c37db2e(uVar2);
+  remove_app_from_list(uVar2);
   return;
 }
 

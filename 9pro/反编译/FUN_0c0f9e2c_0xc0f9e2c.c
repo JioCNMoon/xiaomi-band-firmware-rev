@@ -1,4 +1,4 @@
-//  @ 0xc0f9e2c  (thumb)
+// FUN_0c0f9e2c @ 0xc0f9e2c  (thumb)
 
 void FUN_0c0f9e2c(int param_1,int param_2)
 
@@ -7,7 +7,7 @@ void FUN_0c0f9e2c(int param_1,int param_2)
   undefined4 uVar2;
   
   uVar2 = *(undefined4 *)(*(int *)(param_1 + 0x10) + 0x48);
-  iVar1 = alipay_start_adv(param_1,0x14,param_2 + 0x11);
+  iVar1 = FUN_0c0f9de2(param_1,0x14,param_2 + 0x11);
   *(undefined4 *)(iVar1 + 8) = uVar2;
   *(undefined1 *)(iVar1 + 6) = 0;
   *(undefined1 *)(iVar1 + param_2 + 0x10) = 0;

@@ -1,4 +1,4 @@
-//  @ 0xc1d9f40  (thumb)
+// FUN_0c1d9f40 @ 0xc1d9f40  (thumb)
 
 void FUN_0c1d9f40(short *param_1,int param_2,int param_3,undefined4 param_4,short param_5,
                  short param_6,byte param_7)
@@ -23,15 +23,15 @@ void FUN_0c1d9f40(short *param_1,int param_2,int param_3,undefined4 param_4,shor
     sVar3 = *(short *)(param_3 + 8);
     uVar1 = *(ushort *)(param_3 + 8);
     while (iVar6 = param_2 + iVar5, *(char *)(param_2 + iVar5) != '\0') {
-      iVar2 = func_0x0c1d880e(iVar6,param_3,param_4,iVar7,0,param_7);
+      iVar2 = shadow_btm(iVar6,param_3,param_4,iVar7,0,param_7);
       uVar4 = (int)param_1[1] + (uint)uVar1 + (int)param_5;
       iVar5 = iVar5 + iVar2;
       if (0x7fff < uVar4) {
-        func_0x0c1d97ec(2,0x2c683b8b,0x6f,0x2c683eb9,0x2c683ba4);
+        FUN_0c1d97ec(2,0x2c683b8b,0x6f,0x2c683eb9,0x2c683ba4);
         return;
       }
       param_1[1] = (short)uVar4;
-      iVar6 = func_0x0c1d8ab0(iVar6,iVar2,param_3,param_4,param_7);
+      iVar6 = FUN_0c1d8ab0(iVar6,iVar2,param_3,param_4,param_7);
       if (iVar6 < *param_1) {
         iVar6 = (int)*param_1;
       }

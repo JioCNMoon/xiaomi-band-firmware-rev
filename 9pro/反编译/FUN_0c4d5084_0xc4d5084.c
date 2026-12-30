@@ -1,4 +1,4 @@
-//  @ 0xc4d5084  (thumb)
+// FUN_0c4d5084 @ 0xc4d5084  (thumb)
 
 void FUN_0c4d5084(undefined4 *param_1)
 
@@ -8,7 +8,7 @@ void FUN_0c4d5084(undefined4 *param_1)
   undefined4 uVar3;
   
   if (param_1[0xd] != 0) {
-    func_0x0c0e9368();
+    FUN_0c0e9368();
     param_1[0xd] = 0;
   }
   uVar3 = param_1[0x1d];
@@ -24,7 +24,7 @@ void FUN_0c4d5084(undefined4 *param_1)
   if (uVar2 < 4) {
     return;
   }
-  func_0x0c06aeb8(6,0x2c7b62fc);
+  FUN_0c06aeb8(6,0x2c7b62fc);
   return;
 }
 

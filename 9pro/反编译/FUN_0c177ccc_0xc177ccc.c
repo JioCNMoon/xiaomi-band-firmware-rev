@@ -1,4 +1,4 @@
-//  @ 0xc177ccc  (thumb)
+// FUN_0c177ccc @ 0xc177ccc  (thumb)
 
 longlong FUN_0c177ccc(uint param_1,int param_2)
 
@@ -37,12 +37,12 @@ longlong FUN_0c177ccc(uint param_1,int param_2)
   iVar15 = param_2 - (uint)(param_1 < 0x76d);
   uVar2 = 100;
   iVar7 = 0;
-  func_0x0c486984(uVar6,iVar15);
+  FUN_0c486984(uVar6,iVar15);
   uVar14 = param_1 - 0x641;
   iVar16 = param_2 - (uint)(param_1 < 0x641);
   iVar8 = 0;
   uVar3 = 400;
-  func_0x0c486984(uVar14,iVar16);
+  FUN_0c486984(uVar14,iVar16);
   uVar9 = (int)uVar17 >> 0x1d & 4;
   uVar10 = uVar9 + uVar12;
   uVar13 = uVar4 - uVar10;
@@ -62,18 +62,18 @@ longlong FUN_0c177ccc(uint param_1,int param_2)
   else {
     uVar12 = 0;
   }
-  uVar19 = func_0x0c486984(uVar6 - (uVar12 + uVar2),
-                           (iVar15 - (iVar7 + (uint)CARRY4(uVar12,uVar2))) -
-                           (uint)(uVar6 < uVar12 + uVar2),100,0);
+  uVar19 = FUN_0c486984(uVar6 - (uVar12 + uVar2),
+                        (iVar15 - (iVar7 + (uint)CARRY4(uVar12,uVar2))) -
+                        (uint)(uVar6 < uVar12 + uVar2),100,0);
   if (iVar8 < 0) {
     uVar12 = 400;
   }
   else {
     uVar12 = 0;
   }
-  lVar20 = func_0x0c486984(uVar14 - (uVar12 + uVar3),
-                           (iVar16 - (iVar8 + (uint)CARRY4(uVar12,uVar3))) -
-                           (uint)(uVar14 < uVar12 + uVar3),400,0);
+  lVar20 = FUN_0c486984(uVar14 - (uVar12 + uVar3),
+                        (iVar16 - (iVar8 + (uint)CARRY4(uVar12,uVar3))) -
+                        (uint)(uVar14 < uVar12 + uVar3),400,0);
   return lVar20 + CONCAT44((((param_2 - (uint)(param_1 < 0x7b2)) * 0x16d +
                              (int)((ulonglong)lVar1 >> 0x20) +
                             (iVar11 >> 2) + (uint)CARRY4(uVar4,uVar17)) -

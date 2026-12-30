@@ -34,9 +34,9 @@ void dev_set_using(int param_1,int param_2,int param_3,int param_4)
       if (1 < in_lr) goto LAB_0c1cbf76;
       do {
         do {
-          func_0x0c1d97ec(3,0x2c681c78,0x148,0x2c68208c);
+          FUN_0c1d97ec(3,0x2c681c78,0x148,0x2c68208c);
           sVar7 = 0;
-          func_0x0c064b8a(0x2c681c78,0x148);
+          FUN_0c064b8a(0x2c681c78,0x148);
           param_2 = extraout_r1;
 LAB_0c1cbf76:
           iVar9 = (int)(short)(ushort)*(byte *)(unaff_r5 + 0x14) * (int)sVar7 >> 8;
@@ -177,14 +177,14 @@ LAB_0c1cbf76:
           }
         }
         if (unaff_r8 != 0) {
-          func_0x0c1d99dc();
+          FUN_0c1d99dc();
         }
         if (*(int *)(unaff_r7 + 0xc) != -1) {
           render_devices_list(*(int *)(unaff_r7 + 0xc));
           render_sport_list_item(unaff_r7 + 0x54);
         }
         if ((unaff_r4 != 0) && (*(char *)(unaff_r4 + 7) < '\0')) {
-          func_0x0c1d8498();
+          FUN_0c1d8498();
         }
         return;
       }

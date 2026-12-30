@@ -1,4 +1,4 @@
-//  @ 0xc317004  (thumb)
+// FUN_0c317004 @ 0xc317004  (thumb)
 
 void FUN_0c317004(undefined1 *param_1,int *param_2,int param_3,int param_4)
 

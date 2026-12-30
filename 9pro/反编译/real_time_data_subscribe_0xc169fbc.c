@@ -8,7 +8,7 @@ undefined8 real_time_data_subscribe(int param_1)
   
   if (param_1 == 0) {
     if ((*(int *)(unaff_r7 + 4) == 0) || (*(int *)(unaff_r7 + 4) - 2U < 0x23)) {
-      reset_setting();
+      FUN_0c1525ae();
       uVar1 = FUN_0c1544d8();
     }
     else {

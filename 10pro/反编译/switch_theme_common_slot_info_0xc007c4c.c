@@ -1,4 +1,4 @@
-// switch_theme_common_slot_info @ 0xc007c4c  (FUN_0c3a2658)
+// switch_theme_common_slot_info @ 0xc007c4c  (thumb)
 
 undefined4
 switch_theme_common_slot_info
@@ -39,10 +39,10 @@ switch_theme_common_slot_info
     if (iVar4 != 0) {
       *(undefined4 *)(iVar4 + 0x68) = *(undefined4 *)(iVar4 + 0x60);
       *(undefined4 *)(iVar4 + 0x6c) = *(undefined4 *)(iVar4 + 100);
-      func_0x0c0116b0(*(undefined4 *)(param_1 + 0xe40));
+      APPTHREAD(*(undefined4 *)(param_1 + 0xe40));
       func_0x0c0295c4(4,0x2009ef00,0x2009f48b,iVar5,0x2009ef00,uVar3,param_5,uVar1);
       iVar4 = *(int *)(param_1 + 0xe40);
-      func_0x0c01575c(*(undefined4 *)(iVar4 + 0x17d0),iVar4 + 0xd70,iVar4 + 0xe34);
+      FUN_0c01575c(*(undefined4 *)(iVar4 + 0x17d0),iVar4 + 0xd70,iVar4 + 0xe34);
       *(undefined1 *)(*(int *)(param_1 + 0xe44) + 0x138) = 2;
     }
     func_0x0c0295c4(4,0x2009ef00,0x2009f4ac,iVar5,0x2009ef00,uVar3,

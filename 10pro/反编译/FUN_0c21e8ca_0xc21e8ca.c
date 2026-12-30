@@ -1,4 +1,4 @@
-// FUN_0c21e8ca @ 0xc21e8ca  (FUN_0c3a2658)
+// FUN_0c21e8ca @ 0xc21e8ca  (thumb)
 
 undefined4 FUN_0c21e8ca(int param_1,int param_2,int param_3)
 
@@ -13,7 +13,7 @@ undefined4 FUN_0c21e8ca(int param_1,int param_2,int param_3)
     return 0xffffff8e;
   }
   if (iVar2 << 0x11 < 0) {
-    uVar1 = func_0x0c220a70();
+    uVar1 = FUN_0c220a70();
     return uVar1;
   }
   return 0xffffff95;

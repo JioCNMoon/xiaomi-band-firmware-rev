@@ -4,7 +4,7 @@ void category_on_create(int param_1)
 
 {
   if (param_1 != 0) {
-    func_0x0c480384();
+    FUN_0c480384();
   }
   return;
 }

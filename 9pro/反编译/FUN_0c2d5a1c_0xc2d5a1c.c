@@ -1,4 +1,4 @@
-//  @ 0xc2d5a1c  (thumb)
+// FUN_0c2d5a1c @ 0xc2d5a1c  (thumb)
 
 void FUN_0c2d5a1c(void)
 
@@ -34,7 +34,7 @@ void FUN_0c2d5a1c(void)
   uStack_3c = uRam200d05b8;
   uStack_38 = uRam200d05bc;
   uStack_34 = uRam200d05c0;
-  func_0x0c42e7f0(0x430002,auStack_70);
+  gnss_mq_send(0x430002,auStack_70);
   return;
 }
 

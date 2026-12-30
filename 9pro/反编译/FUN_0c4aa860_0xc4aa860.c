@@ -1,4 +1,4 @@
-//  @ 0xc4aa860  (thumb)
+// FUN_0c4aa860 @ 0xc4aa860  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c4aa2de) */
 
@@ -56,7 +56,7 @@ void FUN_0c4aa860(int param_1)
         }
         while (uVar4 < uVar5) {
           func_0x0c434630(0x13,0x2c7ab131,0x2c7ab811,uVar5,uVar4,param_1);
-          func_0x0c064b8a(0x2c7ab7b7,0x414,0x2c7ab155);
+          FUN_0c064b8a(0x2c7ab7b7,0x414,0x2c7ab155);
 LAB_0c4aa28e:
           uVar3 = 0x2000;
           uVar4 = 96000000;
@@ -100,7 +100,7 @@ LAB_0c4aa28e:
         }
         while (uVar5 < uVar3) {
           func_0x0c434630(0x13,0x2c7ab131,0x2c7ab7f9,uVar3,uVar5,uVar8,iVar1);
-          func_0x0c064b8a(0x2c7ab79f,0x470,0x2c7ab155);
+          FUN_0c064b8a(0x2c7ab79f,0x470,0x2c7ab155);
 LAB_0c4aa3f0:
           uVar4 = 0x200;
           uVar5 = 96000000;

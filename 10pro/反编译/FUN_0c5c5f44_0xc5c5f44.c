@@ -1,4 +1,4 @@
-// FUN_0c5c5f44 @ 0xc5c5f44  (FUN_0c3a2658)
+// FUN_0c5c5f44 @ 0xc5c5f44  (thumb)
 
 void FUN_0c5c5f44(int param_1,char *param_2)
 
@@ -20,7 +20,7 @@ void FUN_0c5c5f44(int param_1,char *param_2)
         else {
           uVar2 = (**(code **)(*piVar3 + 0x10))(piVar3,&UNK_0c68592d,uVar1);
         }
-        func_0x0c130d20(6,0x2cbf15ac,uVar1,uVar2);
+        FUN_0c130d20(6,0x2cbf15ac,uVar1,uVar2);
         if (piVar3 != (int *)piVar4[10]) {
           (**(code **)(*(int *)piVar4[10] + 0xc))();
           piVar4[10] = (int)piVar3;

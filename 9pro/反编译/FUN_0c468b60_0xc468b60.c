@@ -1,4 +1,4 @@
-//  @ 0xc468b60  (thumb)
+// FUN_0c468b60 @ 0xc468b60  (thumb)
 
 uint FUN_0c468b60(int param_1,int param_2,int param_3,undefined4 param_4,int param_5,
                  undefined4 param_6,short param_7,short param_8)

@@ -1,4 +1,6 @@
-//  @ 0xc3fc114  (thumb)
+// FUN_0c3fc114 @ 0xc3fc114  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined8
 FUN_0c3fc114(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
@@ -32,41 +34,42 @@ FUN_0c3fc114(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined
   undefined4 uStack_24;
   
   uVar6 = CONCAT44(param_4,param_3);
-  auStack_58[0] = uRam2c75ed10;
-  auStack_58[1] = uRam2c75ed14;
-  auStack_58[2] = uRam2c75ed18;
-  auStack_58[3] = uRam2c75ed1c;
-  auStack_58[4] = uRam2c75ed20;
-  uStack_44 = uRam2c75ed24;
-  uStack_40 = uRam2c75ed28;
-  uStack_3c = uRam2c75ed2c;
-  uStack_38 = uRam2c75ed30;
-  uStack_34 = uRam2c75ed34;
-  uStack_30 = uRam2c75ed38;
-  uStack_2c = uRam2c75ed3c;
-  uStack_28 = uRam2c75ed40;
-  uStack_24 = uRam2c75ed44;
-  uStack_90 = uRam2c75ed48;
-  uStack_8c = uRam2c75ed4c;
-  auStack_88[0] = uRam2c75ed50;
-  auStack_88[1] = uRam2c75ed54;
-  auStack_88[2] = uRam2c75ed58;
-  auStack_88[3] = uRam2c75ed5c;
-  auStack_88[4] = uRam2c75ed60;
-  uStack_74 = uRam2c75ed64;
-  uStack_70 = uRam2c75ed68;
-  uStack_6c = uRam2c75ed6c;
-  uStack_68 = uRam2c75ed70;
-  uStack_64 = uRam2c75ed74;
-  uStack_60 = uRam2c75ed78;
-  uStack_5c = uRam2c75ed7c;
+  auStack_58[0] = *_FUN_0c3fc1c0;
+  auStack_58[1] = _FUN_0c3fc1c0[1];
+  auStack_58[2] = _FUN_0c3fc1c0[2];
+  auStack_58[3] = _FUN_0c3fc1c0[3];
+  auStack_58[4] = _FUN_0c3fc1c0[4];
+  uStack_44 = _FUN_0c3fc1c0[5];
+  uStack_40 = _FUN_0c3fc1c0[6];
+  uStack_3c = _FUN_0c3fc1c0[7];
+  uStack_38 = _FUN_0c3fc1c0[8];
+  uStack_34 = _FUN_0c3fc1c0[9];
+  uStack_30 = _FUN_0c3fc1c0[10];
+  uStack_2c = _FUN_0c3fc1c0[0xb];
+  uStack_28 = _FUN_0c3fc1c0[0xc];
+  uStack_24 = _FUN_0c3fc1c0[0xd];
+  uStack_90 = _FUN_0c3fc1c0[0xe];
+  uStack_8c = _FUN_0c3fc1c0[0xf];
+  auStack_88[0] = _FUN_0c3fc1c0[0x10];
+  auStack_88[1] = _FUN_0c3fc1c0[0x11];
+  auStack_88[2] = _FUN_0c3fc1c0[0x12];
+  auStack_88[3] = _FUN_0c3fc1c0[0x13];
+  auStack_88[4] = _FUN_0c3fc1c0[0x14];
+  uStack_74 = _FUN_0c3fc1c0[0x15];
+  uStack_70 = _FUN_0c3fc1c0[0x16];
+  uStack_6c = _FUN_0c3fc1c0[0x17];
+  uStack_68 = _FUN_0c3fc1c0[0x18];
+  uStack_64 = _FUN_0c3fc1c0[0x19];
+  uStack_60 = _FUN_0c3fc1c0[0x1a];
+  uStack_5c = _FUN_0c3fc1c0[0x1b];
   puVar2 = param_1 + 0xc;
   puVar3 = &uStack_90;
   do {
     puVar1 = puVar2 + -2;
-    uVar5 = func_0x0c4860d8(puVar3[2],puVar3[3],*puVar1,puVar2[-1]);
-    uVar6 = func_0x0c485d68((int)uVar6,(int)((ulonglong)uVar6 >> 0x20),(int)uVar5,
-                            (int)((ulonglong)uVar5 >> 0x20));
+    uVar5 = FUN_0c4860d8(puVar3[2],puVar3[3],*puVar1,puVar2[-1]);
+    uVar6 = hal_codec_set_adc_hbf_bypass_cnt
+                      ((int)uVar6,(int)((ulonglong)uVar6 >> 0x20),(int)uVar5,
+                       (int)((ulonglong)uVar5 >> 0x20));
     puVar2 = puVar1;
     puVar3 = puVar3 + 2;
   } while (puVar1 != param_1);
@@ -76,9 +79,9 @@ FUN_0c3fc114(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined
   puVar2 = auStack_58;
   do {
     puVar1 = puVar3 + -2;
-    uVar5 = func_0x0c4860d8(*puVar2,puVar2[1],*puVar1,puVar3[-1]);
-    uVar6 = func_0x0c485d6c((int)uVar6,(int)((ulonglong)uVar6 >> 0x20),(int)uVar5,
-                            (int)((ulonglong)uVar5 >> 0x20));
+    uVar5 = FUN_0c4860d8(*puVar2,puVar2[1],*puVar1,puVar3[-1]);
+    uVar6 = FUN_0c485d6c((int)uVar6,(int)((ulonglong)uVar6 >> 0x20),(int)uVar5,
+                         (int)((ulonglong)uVar5 >> 0x20));
     puVar3 = puVar1;
     puVar2 = puVar2 + 2;
     puVar4 = param_1;

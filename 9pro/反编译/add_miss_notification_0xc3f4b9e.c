@@ -35,7 +35,7 @@ void add_miss_notification
   fVar7 = (float)unaff_d10;
   unaff_r4[2] = unaff_r5;
   unaff_r4[3] = unaff_r6;
-  fVar1 = (float)func_0x0c487eb0(param_1 + fVar5 * fVar5 + fVar6 * fVar6);
+  fVar1 = (float)FUN_0c487eb0(param_1 + fVar5 * fVar5 + fVar6 * fVar6);
   fVar2 = (float)unaff_r4[6];
   fVar3 = (float)unaff_r4[0xc] +
           fVar7 * ((float)unaff_d12 + param_6 * fVar8 + -in_s9 * fVar9 +
@@ -53,7 +53,7 @@ void add_miss_notification
   unaff_r4[0xc] = (int)fVar3;
   unaff_r4[0xd] = (int)fVar5;
   unaff_r4[0xe] = (int)fVar1;
-  fVar1 = (float)func_0x0c487eb0(fVar3 * fVar3 + fVar4 * fVar4 + fVar5 * fVar5 + fVar1 * fVar1);
+  fVar1 = (float)FUN_0c487eb0(fVar3 * fVar3 + fVar4 * fVar4 + fVar5 * fVar5 + fVar1 * fVar1);
   fVar3 = (float)unaff_r4[0xb];
   fVar4 = (float)unaff_r4[0xc];
   fVar5 = (float)unaff_r4[0xd];

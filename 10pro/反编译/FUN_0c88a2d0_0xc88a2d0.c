@@ -1,0 +1,10 @@
+// FUN_0c88a2d0 @ 0xc88a2d0  (thumb)
+
+void FUN_0c88a2d0(int param_1)
+
+{
+  FUN_0c688864(*(undefined4 *)(param_1 + 0x14),*(uint *)(param_1 + 0xc) & 0xfffffffe);
+  return;
+}
+
+

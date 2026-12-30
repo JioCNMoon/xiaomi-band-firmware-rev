@@ -1,4 +1,4 @@
-//  @ 0xc1babe0  (thumb)
+// FUN_0c1babe0 @ 0xc1babe0  (thumb)
 
 void FUN_0c1babe0(undefined4 param_1,undefined4 param_2,int param_3,short param_4)
 
@@ -10,7 +10,7 @@ void FUN_0c1babe0(undefined4 param_1,undefined4 param_2,int param_3,short param_
   int unaff_r6;
   
   *(short *)(unaff_r4 + 6) = (short)(param_4 + param_3 >> 1);
-  cVar1 = func_0x0c1c427c();
+  cVar1 = FUN_0c1c427c();
   *(char *)(unaff_r4 + 0xc) = cVar1;
   if (cVar1 != '\0') {
     uVar3 = FUN_0c1ba766();

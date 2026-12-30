@@ -1,4 +1,4 @@
-//  @ 0xc07f1e8  (thumb)
+// FUN_0c07f1e8 @ 0xc07f1e8  (thumb)
 
 undefined4 FUN_0c07f1e8(int param_1,undefined4 param_2,char *param_3,undefined4 param_4)
 
@@ -10,7 +10,7 @@ undefined4 FUN_0c07f1e8(int param_1,undefined4 param_2,char *param_3,undefined4 
     uVar2 = 0;
   }
   else {
-    iVar1 = setInt32(param_1,param_2,param_3 + 1,*param_3,param_4);
+    iVar1 = FUN_0c07bd0c(param_1,param_2,param_3 + 1,*param_3,param_4);
     if (iVar1 == 0) {
       uVar2 = 0xffffffff;
     }

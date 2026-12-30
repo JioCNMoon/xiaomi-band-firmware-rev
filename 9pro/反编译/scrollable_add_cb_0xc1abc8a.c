@@ -22,7 +22,7 @@ void scrollable_add_cb(undefined4 param_1,undefined4 param_2,undefined4 param_3,
   
   while( true ) {
     *(short *)(unaff_r11 + 0x2ea) = *(short *)(unaff_r11 + 0x2ea) + param_4;
-    func_0x0c06b0e8(6,param_2,param_3);
+    FUN_0c06b0e8(6,param_2,param_3);
     param_2 = 0x2c67960c;
     param_3 = 0x2c676d30;
     if (unaff_r10 == unaff_r5) break;
@@ -73,7 +73,7 @@ void scrollable_add_cb(undefined4 param_1,undefined4 param_2,undefined4 param_3,
   *(int *)(unaff_r11 + 0x318) = (int)((ulonglong)unaff_d9 >> 0x20);
   *(int *)(unaff_r11 + 0x31c) = (int)unaff_d9;
   (**(code **)(*piRam200be704 + 4))();
-  draw_point();
+  FUN_0c1a84f8();
   return;
 }
 

@@ -1,4 +1,4 @@
-// array_null_impl @ 0xc566998  (FUN_0c3a2658)
+// array_null_impl @ 0xc566998  (thumb)
 
 void array_null_impl(void)
 

@@ -1,4 +1,4 @@
-//  @ 0xc1bb6dc  (thumb)
+// FUN_0c1bb6dc @ 0xc1bb6dc  (thumb)
 
 void FUN_0c1bb6dc(int *param_1)
 
@@ -10,7 +10,7 @@ void FUN_0c1bb6dc(int *param_1)
   puVar2 = (undefined4 *)param_1[3];
   if (puVar2 != (undefined4 *)0x0) {
     uVar1 = FUN_0c1b9edc();
-    func_0x0c1c0ad4(*puVar2,0xf,uVar1);
+    FUN_0c1c0ad4(*puVar2,0xf,uVar1);
     FUN_0c1bb38a(*(undefined4 *)param_1[3]);
   }
   for (piVar3 = (int *)param_1[1]; puVar2 = puRam200bf2f4, piVar3 != (int *)0x0;
@@ -24,11 +24,11 @@ void FUN_0c1bb6dc(int *param_1)
        ((*(char *)*puVar2 == '\x02' || (*(char *)*puVar2 == '\x04')))) {
       puVar2[0x15] = 0;
     }
-    puVar2 = (undefined4 *)func_0x0c1d797c();
+    puVar2 = (undefined4 *)FUN_0c1d797c();
   }
-  func_0x0c1d84c4(param_1);
-  func_0x0c1d7ece(0x200bf2d8,param_1);
-  func_0x0c1d8498(param_1);
+  FUN_0c1d84c4(param_1);
+  FUN_0c1d7ece(0x200bf2d8,param_1);
+  FUN_0c1d8498(param_1);
   return;
 }
 

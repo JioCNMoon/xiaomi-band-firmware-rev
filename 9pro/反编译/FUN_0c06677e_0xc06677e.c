@@ -1,4 +1,4 @@
-//  @ 0xc06677e  (thumb)
+// FUN_0c06677e @ 0xc06677e  (thumb)
 
 undefined4 FUN_0c06677e(short *param_1,short *param_2,undefined4 param_3,undefined4 param_4)
 

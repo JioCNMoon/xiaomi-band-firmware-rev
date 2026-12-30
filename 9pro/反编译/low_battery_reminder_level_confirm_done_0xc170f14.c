@@ -17,14 +17,14 @@ LAB_0c170fb4:
   }
   else {
     while( true ) {
-      iVar1 = func_0x0c17078c();
+      iVar1 = binary_search_sports();
       if (iVar1 == 0) break;
       if (iVar2 == unaff_r11) goto LAB_0c170fb4;
       iVar2 = iVar2 + unaff_r10;
     }
   }
-  func_0x0c14c0d0();
-  func_0x0c14c0d0();
+  FUN_0c14c0d0();
+  FUN_0c14c0d0();
   return iVar2;
 }
 

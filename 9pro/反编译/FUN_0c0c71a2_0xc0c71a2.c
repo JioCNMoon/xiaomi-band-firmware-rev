@@ -1,4 +1,4 @@
-//  @ 0xc0c71a2  (thumb)
+// FUN_0c0c71a2 @ 0xc0c71a2  (thumb)
 
 short FUN_0c0c71a2(int param_1,uint *param_2)
 

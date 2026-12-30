@@ -12,14 +12,14 @@ void init_widget_list(int param_1)
   undefined4 uStack_20;
   undefined4 uStack_1c;
   
-  iVar1 = func_0x0c064ea8(*(undefined4 *)(param_1 + 4),0x2c65c1cc);
+  iVar1 = FUN_0c064ea8(*(undefined4 *)(param_1 + 4),0x2c65c1cc);
   if (iVar1 == 0) {
     uVar3 = 4;
     uVar5 = *(undefined4 *)(param_1 + 4);
     uVar4 = 0x2c6677c9;
   }
   else {
-    while (iVar2 = eventbus_handle_watch_only_mode_cb(&uStack_21,iVar1), -1 < iVar2) {
+    while (iVar2 = FUN_0c183340(&uStack_21,iVar1), -1 < iVar2) {
       switch(uStack_21) {
       case 1:
         iVar2 = init_cache_data(&uStack_1c,iVar1);
@@ -240,7 +240,7 @@ void init_widget_list(int param_1)
         }
         break;
       default:
-        func_0x0c06b0e8(3,0x2c6677de,0x2c667578);
+        FUN_0c06b0e8(3,0x2c6677de,0x2c667578);
         break;
       case 0x28:
         iVar2 = init_cache_data(&uStack_1c,iVar1);
@@ -406,15 +406,15 @@ void init_widget_list(int param_1)
       }
     }
     iVar2 = *(int *)(param_1 + 8);
-    func_0x0c06b0e8(6,0x2c667829,0x2c667578,0x2c683dc2,*(undefined4 *)(iVar2 + 0x70),
-                    *(undefined4 *)(iVar2 + 0x2c),*(undefined2 *)(iVar2 + 0x74),
-                    *(undefined2 *)(iVar2 + 0x30));
-    func_0x0c06a1e0(iVar1);
+    FUN_0c06b0e8(6,0x2c667829,0x2c667578,0x2c683dc2,*(undefined4 *)(iVar2 + 0x70),
+                 *(undefined4 *)(iVar2 + 0x2c),*(undefined2 *)(iVar2 + 0x74),
+                 *(undefined2 *)(iVar2 + 0x30));
+    FUN_0c06a1e0(iVar1);
     uVar3 = 6;
     uVar5 = *(undefined4 *)(param_1 + 4);
     uVar4 = 0x2c6677f8;
   }
-  func_0x0c06b0e8(uVar3,uVar4,0x2c667578,uVar5);
+  FUN_0c06b0e8(uVar3,uVar4,0x2c667578,uVar5);
   return;
 }
 

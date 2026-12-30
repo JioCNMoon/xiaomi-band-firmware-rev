@@ -1,0 +1,10 @@
+// GpK @ 0xc1a0108  (thumb)
+
+void GpK(undefined4 param_1,undefined4 param_2)
+
+{
+  func_0x0c4c8db0(param_1,param_2,0xd0);
+  return;
+}
+
+

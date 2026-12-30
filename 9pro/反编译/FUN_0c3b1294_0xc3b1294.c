@@ -1,4 +1,4 @@
-//  @ 0xc3b1294  (thumb)
+// FUN_0c3b1294 @ 0xc3b1294  (thumb)
 
 void FUN_0c3b1294(uint param_1,undefined4 param_2,uint param_3,uint param_4)
 
@@ -46,24 +46,24 @@ void FUN_0c3b1294(uint param_1,undefined4 param_2,uint param_3,uint param_4)
     *piVar3 = (int)unaff_r4;
   }
   unaff_r5[3] = unaff_r5[3] + 1;
-  func_0x0c422c70();
+  FUN_0c422c70();
   puVar13 = (uint *)(unaff_r7 + 0x38);
   puVar1 = (uint *)(unaff_r7 + 0x38);
 LAB_0c3b150a:
   puVar12 = puVar1;
   if (puVar13 == puVar12) {
-    func_0x0c0781a8(unaff_r7 + 0x28,0x2c746484,4);
+    FUN_0c0781a8(unaff_r7 + 0x28,0x2c746484,4);
     *(undefined1 *)(unaff_r7 + 0x34) = 0;
-    func_0x0c0781a8(puVar13,0x2c749382,9);
+    FUN_0c0781a8(puVar13,0x2c749382,9);
     *(undefined1 *)(unaff_r7 + 0x44) = 1;
-    func_0x0c0781a8(unaff_r7 + 0x48,0x2c74938c,0xc);
+    FUN_0c0781a8(unaff_r7 + 0x48,0x2c74938c,0xc);
     *(undefined1 *)(unaff_r7 + 0x54) = 2;
     FUN_0c3a2bb0(0x200d61c8,unaff_r7 + 0x28,unaff_r7 + 0x58);
-    func_0x0c0761d8(unaff_r7 + 0x48);
-    func_0x0c0761d8(puVar13);
-    func_0x0c0761d8(unaff_r7 + 0x28);
-    uVar2 = func_0x0c4916d8(0x18);
-    func_0x0c468d28();
+    FUN_0c0761d8(unaff_r7 + 0x48);
+    FUN_0c0761d8(puVar13);
+    FUN_0c0761d8(unaff_r7 + 0x28);
+    uVar2 = FUN_0c4916d8(0x18);
+    FUN_0c468d28();
     uRam200d619c = uVar2;
     flex_direction();
     FUN_0c392aa0();
@@ -104,7 +104,7 @@ LAB_0c3b14d6:
     }
   }
   *(uint **)(unaff_r7 + 0x14) = puVar12;
-  piVar3 = (int *)func_0x0c4916d8(0x18);
+  piVar3 = (int *)FUN_0c4916d8(0x18);
   if (piVar3 + 2 != (int *)0x0) {
     piVar6 = *(int **)(unaff_r7 + 0x14);
     iVar4 = piVar6[1];
@@ -131,12 +131,12 @@ LAB_0c3b14d6:
       uVar11 = 0;
     }
     uVar11 = (uVar11 ^ 1) + uVar10 * 2;
-    fVar14 = (float)func_0x0c488238(fVar14 / fVar15);
+    fVar14 = (float)FUN_0c488238(fVar14 / fVar15);
     uVar10 = (uint)(0.0 < fVar14) * (int)fVar14;
     if (uVar10 < uVar11) {
       uVar10 = uVar11;
     }
-    func_0x0c37ee90(0x200d62a4,uVar10);
+    FUN_0c37ee90(0x200d62a4,uVar10);
     uVar10 = unaff_r5[1];
     if ((uVar10 & uVar10 - 1) == 0) {
       uVar5 = uVar10 - 1 & uVar5;

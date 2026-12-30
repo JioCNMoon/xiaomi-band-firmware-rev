@@ -9,7 +9,7 @@ void paddingRight(int param_1)
   int unaff_r9;
   
   if ((param_1 != 0) && (*(byte *)(param_1 + 0x17) < *(byte *)(param_1 + 0x16))) {
-    iVar1 = func_0x0c329cf8();
+    iVar1 = FUN_0c329cf8();
     if (iVar1 != 0) {
       iVar2 = *(int *)(iVar1 + 0x10);
       *(char *)(param_1 + 0x17) = *(char *)(param_1 + 0x17) + '\x01';
@@ -19,13 +19,13 @@ void paddingRight(int param_1)
       *(undefined1 *)(iVar2 + 0x13) = 0x10;
       *(undefined2 *)(iVar1 + 4) = 4;
       (**(code **)(unaff_r9 + 0xf0))();
-      func_0x0c070790();
+      FUN_0c070790();
       goto LAB_0c3269dc;
     }
   }
-  func_0x0c3363e4();
+  FUN_0c3363e4();
 LAB_0c3269dc:
-  func_0x0c070790(0);
+  FUN_0c070790(0);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc02ea6e  (thumb)
+// FUN_0c02ea6e @ 0xc02ea6e  (thumb)
 
 /* WARNING: Possible PIC construction at 0x0c02f766: Changing call to branch */
 /* WARNING: Removing unreachable block (ram,0x0c02f76a) */
@@ -157,7 +157,7 @@ LAB_0c02eb22:
     puStack0000009c = (undefined1 *)(in_stack_000000dc + (iVar21 - in_stack_00000084));
     in_stack_00000088 = iVar21 + 0x10;
     piStack00000018 = in_stack_0000010c + iVar21;
-    if (in_stack_000000a0 == 2) goto LAB_0c02f102;
+    if (in_stack_000000a0 == 2) goto FUN_0c02f102;
 LAB_0c02eb7a:
     iStack0000002c = 0;
     if (in_stack_000000ac < 1) goto LAB_0c02f142;
@@ -540,7 +540,7 @@ LAB_0c02ef34:
       puStack0000009c = puVar12;
       in_stack_000000b8 = puVar5;
       if (in_stack_000000a0 != 2) goto LAB_0c02eb7a;
-LAB_0c02f102:
+FUN_0c02f102:
       piVar20 = in_stack_000000d4 + 1;
       iStack0000002c =
            (int)((uint6)((int6)in_stack_000000d4[-4] * (int6)in_stack_000000ec[4] +

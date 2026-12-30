@@ -1,22 +1,22 @@
-//  @ 0xc27b1a8  (thumb)
+// FUN_0c27b1a8 @ 0xc27b1a8  (thumb)
 
 void FUN_0c27b1a8(int param_1,int param_2)
 
 {
   undefined2 *puVar1;
   
-  func_0x0c06b0e8(6,0x2c6bd592,0x2c6bf31a,0x2c6bfd7e);
+  FUN_0c06b0e8(6,0x2c6bd592,0x2c6bf31a,0x2c6bfd7e);
   if (param_2 == 0) {
-    func_0x0c06b0e8(3,0x2c6ac8c7,0x2c6bf31a,0x2c6bfd7e);
+    FUN_0c06b0e8(3,0x2c6ac8c7,0x2c6bf31a,0x2c6bfd7e);
   }
   else {
     iRam200cde00 = param_2;
-    puVar1 = (undefined2 *)func_0x0c071170(0xc);
+    puVar1 = (undefined2 *)FUN_0c071170(0xc);
     if (puVar1 != (undefined2 *)0x0) {
       *puVar1 = 0xa00;
       *(undefined4 *)(puVar1 + 2) = 0;
       *(undefined2 **)(param_1 + 0x38) = puVar1;
-      func_0x0c481e18(param_2,puVar1,1);
+      FUN_0c481e18(param_2,puVar1,1);
     }
   }
   return;

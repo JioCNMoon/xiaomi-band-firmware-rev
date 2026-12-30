@@ -5,7 +5,7 @@ void pillar_img_go(int param_1)
 {
   undefined4 uVar1;
   
-  uVar1 = func_0x0c441070(0x2c673004);
+  uVar1 = get_audbits_by_samplebits(0x2c673004);
   *(undefined4 *)(param_1 + 0x11c) = uVar1;
   FUN_0c18795c(param_1,0x2c673034,0,0,0);
   FUN_0c18795c(param_1,0x2c67303c,0,0,0);

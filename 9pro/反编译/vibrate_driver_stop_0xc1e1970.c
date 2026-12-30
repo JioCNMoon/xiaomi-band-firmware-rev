@@ -10,15 +10,14 @@ uint vibrate_driver_stop(uint param_1,uint *param_2,int param_3)
   byte bVar3;
   
   bVar3 = (byte)param_2[2] & 0x7f;
-  if (((bVar3 == 0x16) || (bVar3 == 0x19)) || (param_1 = func_0x0c1c098c(0x2c6825bc), param_1 == 1))
-  {
+  if (((bVar3 == 0x16) || (bVar3 == 0x19)) || (param_1 = FUN_0c1c098c(0x2c6825bc), param_1 == 1)) {
     uVar1 = *param_2;
     if (bVar3 == 0x2c) {
       if ((*(byte *)(uVar1 + 0x38) & 3) == 2) {
         param_1 = ingore_call_or_msg(uVar1,*(undefined4 *)(uVar1 + 0x24));
       }
       else {
-        param_1 = func_0x0c1be980(uVar1);
+        param_1 = page_set_shown_state(uVar1);
       }
     }
     else if (bVar3 < 0x1a) {
@@ -31,10 +30,10 @@ uint vibrate_driver_stop(uint param_1,uint *param_2,int param_3)
         case 0x15:
         case 0x17:
         case 0x18:
-          func_0x0c2611a0();
-          func_0x0c070790(*(undefined4 *)(uVar1 + 0x38));
+          FUN_0c2611a0();
+          FUN_0c070790(*(undefined4 *)(uVar1 + 0x38));
           *(undefined4 *)(uVar1 + 0x38) = 0;
-          uVar1 = func_0x0c06b0e8(6,0x2c6b528f,0x2c6bf31a,0x2c6b69b4);
+          uVar1 = FUN_0c06b0e8(6,0x2c6b528f,0x2c6bf31a,0x2c6b69b4);
           return uVar1;
         case 0x13:
         case 0x16:
@@ -42,15 +41,15 @@ uint vibrate_driver_stop(uint param_1,uint *param_2,int param_3)
                     /* WARNING: Bad instruction - Truncating control flow here */
           halt_baddata();
         case 0x14:
-          func_0x0c3b5ca0();
+          dateMonthLow();
           *param_2 = 0;
           uRam200cd854 = 0;
           if (*(int *)(uVar1 + 0x38) != 0) {
-            func_0x0c2611a0(*(undefined4 *)(*(int *)(uVar1 + 0x38) + 4));
-            func_0x0c070790(*(undefined4 *)(uVar1 + 0x38));
+            FUN_0c2611a0(*(undefined4 *)(*(int *)(uVar1 + 0x38) + 4));
+            FUN_0c070790(*(undefined4 *)(uVar1 + 0x38));
           }
           *(undefined4 *)(uVar1 + 0x38) = 0;
-          uVar1 = func_0x0c06b0e8(6,0x2c6b52c6,0x2c6bf31a,0x2c6b6cb4);
+          uVar1 = FUN_0c06b0e8(6,0x2c6b52c6,0x2c6bf31a,0x2c6b6cb4);
           return uVar1;
         }
       }

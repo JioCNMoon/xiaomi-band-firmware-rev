@@ -1,4 +1,4 @@
-//  @ 0xc159fa4  (thumb)
+// FUN_0c159fa4 @ 0xc159fa4  (thumb)
 
 undefined8 FUN_0c159fa4(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -32,7 +32,7 @@ undefined8 FUN_0c159fa4(undefined4 param_1,undefined4 param_2,undefined4 param_3
       if (0xfffffff4 < (uint)puVar6[1]) {
         *(int *)*puVar6 = *(int *)*puVar6 + 1;
       }
-      uVar11 = setting_page_item_state();
+      uVar11 = FUN_0c156694();
       puVar6 = puVar6 + 2;
       iVar5 = iVar5 + 1;
     } while (-1 < (int)uVar11);

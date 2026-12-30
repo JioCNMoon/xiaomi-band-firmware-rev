@@ -4,7 +4,7 @@ int refresh_cur_watchface(void)
 
 {
   if (iRam200bdc64 == 0) {
-    on_destroy();
+    FUN_0c1812fc();
   }
   return iRam200bdc64;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc469bac  (thumb)
+// FUN_0c469bac @ 0xc469bac  (thumb)
 
 void FUN_0c469bac(int *param_1,int param_2)
 

@@ -1,4 +1,4 @@
-// start_next_alarm @ 0xc41b508  (FUN_0c3a2658)
+// start_next_alarm @ 0xc41b508  (thumb)
 
 void start_next_alarm(void)
 

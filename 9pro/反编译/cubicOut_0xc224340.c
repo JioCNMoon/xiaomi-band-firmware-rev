@@ -3,7 +3,7 @@
 void cubicOut(void)
 
 {
-  func_0x0c06b0e8(6);
+  FUN_0c06b0e8(6);
   return;
 }
 

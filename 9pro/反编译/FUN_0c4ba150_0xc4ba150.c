@@ -1,4 +1,4 @@
-//  @ 0xc4ba150  (thumb)
+// FUN_0c4ba150 @ 0xc4ba150  (thumb)
 
 void FUN_0c4ba150(int param_1,int param_2,undefined4 param_3,int param_4,int param_5,int param_6,
                  int param_7)
@@ -33,15 +33,15 @@ void FUN_0c4ba150(int param_1,int param_2,undefined4 param_3,int param_4,int par
       iVar2 = *(int *)(param_4 + (param_6 + -1) * 4);
       if ((param_2 - iVar2) + -1 <= iStack_40) goto LAB_0c4ba292;
       fVar8 = *(float *)(param_1 + iVar2 * 4) - afStack_3c[0];
-      uVar11 = func_0x0c486028(fVar8);
+      uVar11 = FUN_0c486028(fVar8);
       uVar3 = (undefined4)((ulonglong)uVar11 >> 0x20);
-      uVar12 = func_0x0c486028(fVar7);
+      uVar12 = FUN_0c486028(fVar7);
       uVar4 = (undefined4)((ulonglong)uVar12 >> 0x20);
-      uVar13 = func_0x0c4860d8((int)uVar12,uVar4,0x33333333,0x3feb3333);
-      iVar2 = func_0x0c4865bc((int)uVar11,uVar3,(int)uVar13,(int)((ulonglong)uVar13 >> 0x20));
+      uVar13 = FUN_0c4860d8((int)uVar12,uVar4,0x33333333,0x3feb3333);
+      iVar2 = FUN_0c4865bc((int)uVar11,uVar3,(int)uVar13,(int)((ulonglong)uVar13 >> 0x20));
       if (iVar2 == 0) {
-        uVar12 = func_0x0c4860d8((int)uVar12,uVar4,0x66666666,0x3ff26666);
-        iVar2 = func_0x0c4865f8((int)uVar11,uVar3,(int)uVar12,(int)((ulonglong)uVar12 >> 0x20));
+        uVar12 = FUN_0c4860d8((int)uVar12,uVar4,0x66666666,0x3ff26666);
+        iVar2 = FUN_0c4865f8((int)uVar11,uVar3,(int)uVar12,(int)((ulonglong)uVar12 >> 0x20));
         if (iVar2 == 0) goto LAB_0c4ba292;
       }
     }

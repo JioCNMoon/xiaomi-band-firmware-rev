@@ -1,4 +1,4 @@
-//  @ 0xc2947e0  (thumb)
+// FUN_0c2947e0 @ 0xc2947e0  (thumb)
 
 undefined4 FUN_0c2947e0(uint param_1)
 
@@ -7,7 +7,7 @@ undefined4 FUN_0c2947e0(uint param_1)
   undefined4 uVar2;
   undefined4 uVar3;
   
-  func_0x0c06b0e8(6,0x2c6c751e,0x2c6cd029,0x2c6c999e,param_1);
+  FUN_0c06b0e8(6,0x2c6c751e,0x2c6cd029,0x2c6c999e,param_1);
   if (99 < param_1) {
     if (param_1 != 0x12d) {
       return 0x2c6c71c3;

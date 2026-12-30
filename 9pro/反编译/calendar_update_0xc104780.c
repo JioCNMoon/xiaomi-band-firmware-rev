@@ -1,5 +1,7 @@
 // calendar_update @ 0xc104780  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 int calendar_update(int *param_1)
 
 {
@@ -23,7 +25,7 @@ int calendar_update(int *param_1)
   *unaff_r10 = iVar2;
   unaff_r10[1] = iVar2 >> 0x1f;
   *(undefined1 *)(unaff_r10 + 2) = 3;
-  uVar1 = func_0x0c0fabb0();
+  uVar1 = confirm_btn_click_handler();
   *(undefined4 *)(unaff_r5 + 0x30) = uVar1;
   for (; iVar4 < *(int *)(unaff_r5 + 0x10); iVar4 = iVar4 + 1) {
     *(undefined1 *)(*(int *)(unaff_r5 + 0x30) + iVar4 * 0x10 + 8) = 0;
@@ -37,7 +39,7 @@ int calendar_update(int *param_1)
   if ((((int)((uint)*(byte *)(unaff_r6 + 2) << 0x19) < 0) &&
       ((int)((uint)*(byte *)(unaff_r5 + 5) << 0x1a) < 0)) &&
      ((*(byte *)(*unaff_r6 + 5) & 0x18) != 0)) {
-    func_0x0c0f80b4();
+    FUN_0c0f80b4();
   }
   return iVar2;
 }

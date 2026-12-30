@@ -1,4 +1,4 @@
-//  @ 0xc18841c  (thumb)
+// FUN_0c18841c @ 0xc18841c  (thumb)
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
@@ -20,18 +20,18 @@ void FUN_0c18841c(undefined4 param_1,uint param_2)
   uRam00000038 = uRam00000044;
   bRam0000002e = bRam0000003a;
   uRam00000030 = uRam0000003c;
-  func_0x0c06b0e8(6,0x2c670fa6,0x2c670e35,*(undefined4 *)(uVar5 + 8));
+  FUN_0c06b0e8(6,0x2c670fa6,0x2c670e35,*(undefined4 *)(uVar5 + 8));
   uStack00000000 = (uint)uRam00000036;
-  func_0x0c06b0e8(6,0x2c670fbb,0x2c670e35,*(undefined4 *)(uVar5 + 8));
+  FUN_0c06b0e8(6,0x2c670fbb,0x2c670e35,*(undefined4 *)(uVar5 + 8));
   uStack00000000 = (uint)uRam00000038;
-  func_0x0c06b0e8(6,0x2c670fd2,0x2c670e35,*(undefined4 *)(uVar5 + 8));
+  FUN_0c06b0e8(6,0x2c670fd2,0x2c670e35,*(undefined4 *)(uVar5 + 8));
   uStack00000000 = (uint)bRam0000002e;
-  func_0x0c06b0e8(6,0x2c670fe9,0x2c670e35,*(undefined4 *)(uVar5 + 8));
+  FUN_0c06b0e8(6,0x2c670fe9,0x2c670e35,*(undefined4 *)(uVar5 + 8));
   uStack00000000 = uRam00000030 & 0xffff;
-  func_0x0c06b0e8(6,0x2c670ffe,0x2c670e35,*(undefined4 *)(uVar5 + 8));
+  FUN_0c06b0e8(6,0x2c670ffe,0x2c670e35,*(undefined4 *)(uVar5 + 8));
   uStack00000000 = uRam00000030 >> 0x10;
-  func_0x0c06b0e8(6,0x2c671015,0x2c670e35,*(undefined4 *)(uVar5 + 8));
-  func_0x0c06b0e8(6,0x2c67108f,_FUN_0c18841c,*(undefined4 *)(uVar5 + 8));
+  FUN_0c06b0e8(6,0x2c671015,0x2c670e35,*(undefined4 *)(uVar5 + 8));
+  FUN_0c06b0e8(6,0x2c67108f,_FUN_0c18841c,*(undefined4 *)(uVar5 + 8));
   *(undefined1 *)(param_2 + 200) = 0x2a;
   *(byte *)(param_2 + 0x70) = bRam00000008;
   *(undefined1 *)(param_2 + 0x68) = 7;

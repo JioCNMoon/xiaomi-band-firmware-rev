@@ -1,4 +1,4 @@
-//  @ 0xc1bb170  (thumb)
+// FUN_0c1bb170 @ 0xc1bb170  (thumb)
 
 void FUN_0c1bb170(undefined4 param_1,short *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -81,7 +81,7 @@ void FUN_0c1bb170(undefined4 param_1,short *param_2,undefined4 param_3,undefined
   param_2[1] = sVar5;
   param_2[3] = sVar7;
   if ((((sVar1 != sVar8) || (sVar4 != sVar6)) || (sVar2 != sVar5)) || (sVar3 != sVar7)) {
-    func_0x0c1d79fc(param_2,2);
+    FUN_0c1d79fc(param_2,2);
   }
   return;
 }

@@ -1,4 +1,4 @@
-// vg_init @ 0xc21e120  (FUN_0c3a2658)
+// vg_init @ 0xc21e120  (thumb)
 
 void vg_init(void)
 

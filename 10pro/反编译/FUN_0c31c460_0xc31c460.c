@@ -1,4 +1,4 @@
-// FUN_0c31c460 @ 0xc31c460  (FUN_0c3a2658)
+// FUN_0c31c460 @ 0xc31c460  (thumb)
 
 void FUN_0c31c460(int param_1)
 
@@ -9,18 +9,18 @@ void FUN_0c31c460(int param_1)
   uint uVar4;
   undefined8 uVar5;
   
-  func_0x0c12693c(0x200ca89c);
-  iVar1 = func_0x0c31bb54(4);
+  lv_cache_entry_dec_ref(0x200ca89c);
+  iVar1 = FUN_0c31bb54(4);
   if (iVar1 < 0) {
-    func_0x0c130d20(3,0x2cb5f7c4,iVar1);
-    func_0x0c130d20(3,0x2cb5f840);
+    FUN_0c130d20(3,0x2cb5f7c4,iVar1);
+    FUN_0c130d20(3,0x2cb5f840);
   }
-  func_0x0c12697c(0x200ca89c);
-  uVar5 = func_0x0c67ddd8(iVar1);
-  uVar5 = func_0x0c67deac((int)uVar5,(int)((ulonglong)uVar5 >> 0x20),0x9999999a,0x40139999);
-  func_0x0c67deac((int)uVar5,(int)((ulonglong)uVar5 >> 0x20),0,0x408f4000);
-  func_0x0c67e40c();
-  uRam20105154 = func_0x0c31c0c0();
+  FUN_0c12697c(0x200ca89c);
+  uVar5 = FUN_0c67ddd8(iVar1);
+  uVar5 = _fusion_async_cb((int)uVar5,(int)((ulonglong)uVar5 >> 0x20),0x9999999a,0x40139999);
+  _fusion_async_cb((int)uVar5,(int)((ulonglong)uVar5 >> 0x20),0,0x408f4000);
+  FUN_0c67e40c();
+  uRam20105154 = FUN_0c31c0c0();
   if (param_1 < 0xc) {
     uRam200ca8cc = 0;
     uVar4 = 0x356844;

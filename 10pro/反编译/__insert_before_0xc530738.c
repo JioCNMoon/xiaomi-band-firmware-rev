@@ -1,4 +1,4 @@
-// __insert_before @ 0xc530738  (FUN_0c3a2658)
+// __insert_before @ 0xc530738  (thumb)
 
 void __insert_before(void)
 
@@ -49,7 +49,7 @@ void __insert_before(void)
   uStack_4ab = uVar6;
   uStack_4a7 = uVar7;
   uStack_4a3 = uVar8;
-  func_0x0c9a8fc8(auStack_4d8);
+  FUN_0c9a8fc8(auStack_4d8);
   return;
 }
 

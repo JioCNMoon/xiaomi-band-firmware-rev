@@ -1,4 +1,4 @@
-// FUN_0c0eeb0c @ 0xc0eeb0c  (FUN_0c3a2658)
+// FUN_0c0eeb0c @ 0xc0eeb0c  (thumb)
 
 void FUN_0c0eeb0c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -28,7 +28,7 @@ void FUN_0c0eeb0c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
       return;
     }
     while (piVar2[1] == (param_1 - iVar3 >> 3) * -0x49249249 + -1) {
-      func_0x0c110b44(piVar2 + 2,2,4,piVar2[1],param_4);
+      FUN_0c110b44(piVar2 + 2,2,4,piVar2[1],param_4);
       piVar2 = (int *)*piVar2;
       if (piVar2 == (int *)0x0) {
         bVar1 = (bool)isCurrentModePrivileged();

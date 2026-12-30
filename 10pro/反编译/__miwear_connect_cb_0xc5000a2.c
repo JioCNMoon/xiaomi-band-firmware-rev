@@ -1,4 +1,4 @@
-// __miwear_connect_cb @ 0xc5000a2  (FUN_0c3a2658)
+// __miwear_connect_cb @ 0xc5000a2  (thumb)
 
 void __miwear_connect_cb(undefined4 param_1)
 

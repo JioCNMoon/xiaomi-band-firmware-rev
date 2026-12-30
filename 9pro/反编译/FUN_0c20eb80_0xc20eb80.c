@@ -1,4 +1,4 @@
-//  @ 0xc20eb80  (thumb)
+// FUN_0c20eb80 @ 0xc20eb80  (thumb)
 
 void FUN_0c20eb80(void)
 
@@ -9,8 +9,8 @@ void FUN_0c20eb80(void)
   
   if (((iRam200cabbc != 0) && (iVar1 = *(int *)(iRam200cabbc + 0x1c) << 0x1f, iVar1 < 0)) &&
      (iVar2 = *(int *)(iRam200caa84 + 0x1c) << 0x1f, -1 < iVar2)) {
-    func_0x0c1bbaba(iRam200cabbc,1,iVar1,iVar2,in_r3);
-    func_0x0c1bba44(iRam200caa84,1);
+    FUN_0c1bbaba(iRam200cabbc,1,iVar1,iVar2,in_r3);
+    FUN_0c1bba44(iRam200caa84,1);
   }
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc1e7d7a  (thumb)
+// FUN_0c1e7d7a @ 0xc1e7d7a  (thumb)
 
 int FUN_0c1e7d7a(short param_1,int param_2,int param_3)
 
@@ -20,7 +20,7 @@ int FUN_0c1e7d7a(short param_1,int param_2,int param_3)
     uVar1 = 0x20;
   }
   else {
-    uVar1 = func_0x0c1c13f8(param_3);
+    uVar1 = FUN_0c1c13f8(param_3);
   }
   uVar2 = (uint)(param_3 - 7U < 8);
   if (param_3 - 7U < 8) {

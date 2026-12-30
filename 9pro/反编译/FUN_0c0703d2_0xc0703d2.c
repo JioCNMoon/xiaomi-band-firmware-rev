@@ -1,4 +1,4 @@
-//  @ 0xc0703d2  (thumb)
+// FUN_0c0703d2 @ 0xc0703d2  (thumb)
 
 int FUN_0c0703d2(undefined4 param_1,undefined4 *param_2,char *param_3,char *param_4,int *param_5,
                 int param_6,int param_7,int *param_8)

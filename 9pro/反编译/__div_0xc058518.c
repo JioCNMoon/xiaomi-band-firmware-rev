@@ -27,9 +27,9 @@ void __div(int param_1)
     if ((uVar9 != 0) && (*(char *)(iVar7 + 0x35) != '\0')) {
       uVar10 = *(uint *)(param_1 + 0x150);
       iVar4 = *(int *)(param_1 + 0x154);
-      iVar1 = func_0x0c486a24(uVar10 - *(uint *)(param_1 + 0x158),
-                              (iVar4 - *(int *)(param_1 + 0x15c)) -
-                              (uint)(uVar10 < *(uint *)(param_1 + 0x158)),uVar9,0);
+      iVar1 = FUN_0c486a24(uVar10 - *(uint *)(param_1 + 0x158),
+                           (iVar4 - *(int *)(param_1 + 0x15c)) -
+                           (uint)(uVar10 < *(uint *)(param_1 + 0x158)),uVar9,0);
       bVar2 = 0;
       uStack_30 = iVar1 * (uVar9 - 1);
       iVar3 = iVar6;
@@ -44,7 +44,7 @@ void __div(int param_1)
       for (uVar9 = 0; uVar9 < *pbVar8; uVar9 = uVar9 + 1) {
         if ((char)(*pcStack_2c + '\x01') == '2') {
           *pcStack_2c = '\0';
-          func_0x0c06b0e8(1,0x2c5dd551,iVar5,*(undefined4 *)(iVar3 + 0x1b0));
+          FUN_0c06b0e8(1,0x2c5dd551,iVar5,*(undefined4 *)(iVar3 + 0x1b0));
         }
         else {
           *pcStack_2c = *pcStack_2c + '\x01';

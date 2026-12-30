@@ -1,4 +1,4 @@
-// FUN_0c042334 @ 0xc042334  (FUN_0c3a2658)
+// FUN_0c042334 @ 0xc042334  (thumb)
 
 undefined4 FUN_0c042334(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -13,7 +13,7 @@ undefined4 FUN_0c042334(undefined4 param_1,undefined4 param_2,int param_3)
   else {
     puVar1 = (undefined4 *)func_0x0c04cd94(0x20);
     if (puVar1 != (undefined4 *)0x0) {
-      func_0x0c0005d8((int)puVar1 + 9,0,0x17);
+      FUN_0c0005d8((int)puVar1 + 9,0,0x17);
       *puVar1 = param_1;
       puVar1[1] = param_2;
       *(undefined1 *)(puVar1 + 2) = 0;

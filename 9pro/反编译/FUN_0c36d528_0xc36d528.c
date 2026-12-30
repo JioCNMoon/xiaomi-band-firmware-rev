@@ -1,4 +1,4 @@
-//  @ 0xc36d528  (thumb)
+// FUN_0c36d528 @ 0xc36d528  (thumb)
 
 void FUN_0c36d528(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -25,7 +25,7 @@ void FUN_0c36d528(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   iVar2 = iVar2 + *(int *)(param_1 + 0x10);
   uVar5 = iVar4 - iVar2;
   if (0x1fff < uVar5) {
-    func_0x0c4908d4(*(undefined4 *)(iVar1 + -4),0x1000,iVar2,uVar5,param_4);
+    FUN_0c4908d4(*(undefined4 *)(iVar1 + -4),0x1000,iVar2,uVar5,param_4);
     iVar1 = *(int *)(param_1 + 8);
     while (iVar1 + -4 != *(int *)(param_1 + 8)) {
       *(int *)(param_1 + 8) = *(int *)(param_1 + 8) + -4;

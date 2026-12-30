@@ -1,4 +1,4 @@
-//  @ 0xc3761de  (thumb)
+// FUN_0c3761de @ 0xc3761de  (thumb)
 
 void FUN_0c3761de(int param_1,undefined4 param_2,int param_3,int *param_4,undefined4 param_5,
                  undefined4 param_6,int *param_7,int param_8,int param_9,int param_10,
@@ -58,7 +58,7 @@ void FUN_0c3761de(int param_1,undefined4 param_2,int param_3,int *param_4,undefi
     iStack_38 = param_3;
     piStack_34 = param_4;
     if (0x7ffffff < uVar1) {
-      uVar4 = func_0x0c064b80();
+      uVar4 = FUN_0c064b80();
     }
     uVar1 = (int)((ulonglong)uVar4 >> 0x20) - iVar3;
     if (uVar1 < 0x7fffffc1) {
@@ -70,7 +70,7 @@ void FUN_0c3761de(int param_1,undefined4 param_2,int param_3,int *param_4,undefi
     else {
       uVar1 = 0x7ffffff;
     }
-    func_0x0c471028(&iStack_50,uVar1);
+    FUN_0c471028(&iStack_50,uVar1);
     if (piStack_48 != (int *)0x0) {
       iStack_20 = CONCAT31(iStack_20._1_3_,param_11);
       *piStack_48 = iStack_38;
@@ -83,11 +83,11 @@ void FUN_0c3761de(int param_1,undefined4 param_2,int param_3,int *param_4,undefi
       piStack_48[7] = iStack_1c;
     }
     piStack_48 = piStack_48 + 8;
-    func_0x0c187582(param_1 + 4,&iStack_50);
+    FUN_0c187582(param_1 + 4,&iStack_50);
     for (; piStack_4c != piStack_48; piStack_48 = piStack_48 + -8) {
     }
     if (iStack_50 != 0) {
-      func_0x0c4908d4(iStack_50,iStack_44 - iStack_50);
+      FUN_0c4908d4(iStack_50,iStack_44 - iStack_50);
     }
   }
   return;

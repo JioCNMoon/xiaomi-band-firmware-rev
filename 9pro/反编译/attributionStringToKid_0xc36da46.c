@@ -8,7 +8,7 @@ int attributionStringToKid(int param_1,int param_2)
   int *piVar3;
   
   if (param_2 != 0) {
-    func_0x0c094f54(*(int *)(param_1 + 4) + 200);
+    FUN_0c094f54(*(int *)(param_1 + 4) + 200);
     iVar1 = *(int *)(param_1 + 4);
     piVar3 = *(int **)(iVar1 + 0x104);
     do {
@@ -21,7 +21,7 @@ int attributionStringToKid(int param_1,int param_2)
     } while (param_2 != iVar2);
     param_2 = 1;
 LAB_0c36da66:
-    func_0x0c094f70(iVar1 + 200);
+    FUN_0c094f70(iVar1 + 200);
   }
   return param_2;
 }

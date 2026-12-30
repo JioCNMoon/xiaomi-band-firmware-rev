@@ -1,4 +1,4 @@
-//  @ 0xc0aa058  (thumb)
+// FUN_0c0aa058 @ 0xc0aa058  (thumb)
 
 uint FUN_0c0aa058(int *param_1,uint param_2)
 
@@ -39,11 +39,11 @@ LAB_0c0aa0b0:
             goto LAB_0c0aa12e;
           }
         }
-        FUN_0c0a50c4(param_1,0);
+        ActSlpView(param_1,0);
         iVar1 = *param_1;
         if (param_1[1] == 0x1c) {
           if ((*(char *)(iVar1 + 4) == '\x01') && (param_1[2] == 3)) {
-            uVar2 = func_0x0c0b0630(param_1);
+            uVar2 = FUN_0c0b0630(param_1);
             goto LAB_0c0aa168;
           }
         }
@@ -64,7 +64,7 @@ LAB_0c0aa0b0:
               uVar2 = uVar4 << 1;
             }
             *(uint *)(param_1[0x10] + 0x284) = uVar2;
-            uVar2 = func_0x0c0a9e9c(param_1);
+            uVar2 = FUN_0c0a9e9c(param_1);
 LAB_0c0aa168:
             if (uVar2 == 0) {
               return 0xffff9700;

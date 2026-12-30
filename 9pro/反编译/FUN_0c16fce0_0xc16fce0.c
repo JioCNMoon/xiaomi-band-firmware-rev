@@ -1,4 +1,4 @@
-//  @ 0xc16fce0  (thumb)
+// FUN_0c16fce0 @ 0xc16fce0  (thumb)
 
 undefined4 FUN_0c16fce0(undefined4 param_1,undefined4 param_2,uint param_3,undefined4 param_4)
 
@@ -24,16 +24,16 @@ undefined4 FUN_0c16fce0(undefined4 param_1,undefined4 param_2,uint param_3,undef
     active_wxpay_page((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),
                       *(byte *)(unaff_r9 + unaff_r8 * 8) >> 4);
     if (*(int *)(unaff_r7 + 0x18) < 9) {
-      func_0x0c180da0();
+      load_slot_position_from_file();
       unaff_r8 = unaff_r8 + 1;
     }
     else {
       uVar3 = 0x88b9;
       while( true ) {
-        func_0x0c064b8a(0x2c65dea0,uVar3,0);
-        on_start();
-        func_0x0c180da0();
-        func_0x0c475160();
+        FUN_0c064b8a(0x2c65dea0,uVar3,0);
+        FUN_0c16a536();
+        load_slot_position_from_file();
+        FUN_0c475160();
         FUN_0c14bbce();
         FUN_0c14bbce();
         FUN_0c14bbce();
@@ -48,7 +48,7 @@ undefined4 FUN_0c16fce0(undefined4 param_1,undefined4 param_2,uint param_3,undef
           if ((int)((uint)*(ushort *)(unaff_r4 + 0x30) + (uint)*(ushort *)(unaff_r4 + 0x32)) <=
               iVar5) goto LAB_0c16fc00;
           iVar6 = *(int *)(unaff_r4 + 0x28) + iVar5 * 0x10;
-          func_0x0c475160();
+          FUN_0c475160();
           FUN_0c14bbce();
           FUN_0c14bbce();
           bVar1 = *(byte *)(iVar6 + 0xc);
@@ -60,7 +60,7 @@ undefined4 FUN_0c16fce0(undefined4 param_1,undefined4 param_2,uint param_3,undef
           active_wxpay_page((int)uVar8,(int)((ulonglong)uVar8 >> 0x20),
                             ((uint)*(byte *)(iVar6 + 0xc) << 0x1d) >> 0x1f,1);
           if (8 < *(int *)(unaff_r7 + 0x18)) break;
-          func_0x0c180da0();
+          load_slot_position_from_file();
           iVar5 = iVar5 + 1;
         }
         uVar3 = 0x88a8;
@@ -72,7 +72,7 @@ LAB_0c16fc00:
     }
     if (*(int *)(unaff_r4 + 0x44) <= unaff_r8) break;
     unaff_r9 = *(int *)(unaff_r4 + 0x2c);
-    func_0x0c475160();
+    FUN_0c475160();
     FUN_0c14bbce();
     uVar4 = (uint)*(byte *)(unaff_r9 + unaff_r8 * 8);
     *(uint *)(unaff_r7 + 0x14) = uVar4 & 1;
@@ -112,13 +112,13 @@ LAB_0c16fa22:
     if (*(char *)(unaff_r5 + 7) != '\0') {
       render_sports_realtime_view(iVar5,iVar6);
     }
-    func_0x0c180d66();
+    FUN_0c180d66();
     FUN_0c14ad84(*unaff_r5,iVar5);
     if ((int)((uint)*(byte *)(unaff_r4 + 0x1a) << 0x1d) < 0) {
-      func_0x0c475160();
+      FUN_0c475160();
       FUN_0c14bbce();
       FUN_0c14bbce();
-      func_0x0c180d66();
+      FUN_0c180d66();
     }
     for (iVar5 = 0; iVar5 < *(int *)(unaff_r4 + 0x40); iVar5 = iVar5 + 1) {
       iVar6 = click_btn_event_cb();

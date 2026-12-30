@@ -1,4 +1,4 @@
-//  @ 0xc26fc68  (thumb)
+// FUN_0c26fc68 @ 0xc26fc68  (thumb)
 
 void FUN_0c26fc68(void)
 

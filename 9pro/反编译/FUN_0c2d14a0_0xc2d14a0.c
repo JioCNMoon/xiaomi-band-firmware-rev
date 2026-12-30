@@ -1,4 +1,4 @@
-//  @ 0xc2d14a0  (thumb)
+// FUN_0c2d14a0 @ 0xc2d14a0  (thumb)
 
 void FUN_0c2d14a0(undefined4 *param_1)
 
@@ -21,7 +21,7 @@ void FUN_0c2d14a0(undefined4 *param_1)
   *(undefined2 *)(param_1 + 2) = 0;
   FUN_0c2cd9d0();
   if (*unaff_r4 == '\0') {
-    func_0x0c06b0e8();
+    FUN_0c06b0e8();
     func_0x0c4349c0(unaff_r7 + 0x24,0,0x9c);
     *(undefined4 *)(unaff_r7 + 0x20) = 0x2b0004;
     *(undefined1 *)(unaff_r7 + 0x2c) = 4;
@@ -29,10 +29,10 @@ void FUN_0c2d14a0(undefined4 *param_1)
     *(undefined4 *)(unaff_r7 + 0x3c) = 0x3c;
     *(undefined4 *)(unaff_r7 + 0x40) = 0x3c;
     *(byte *)(unaff_r7 + 0x45) = *(byte *)(unaff_r7 + 0x45) | 0xa0;
-    func_0x0c3e39b4(unaff_r7 + 0x20);
+    FUN_0c3e39b4(unaff_r7 + 0x20);
   }
-  func_0x0c070790();
-  func_0x0c06b0e8(6,0x2c648f93,0x2c6526b4,0x2c6e0d5b);
+  FUN_0c070790();
+  FUN_0c06b0e8(6,0x2c648f93,0x2c6526b4,0x2c6e0d5b);
   return;
 }
 

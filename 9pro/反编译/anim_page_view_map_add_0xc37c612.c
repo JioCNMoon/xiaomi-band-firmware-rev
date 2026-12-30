@@ -3,7 +3,7 @@
 void anim_page_view_map_add(void)
 
 {
-  func_0x0c3906c0();
+  sys_go_back_event();
   return;
 }
 

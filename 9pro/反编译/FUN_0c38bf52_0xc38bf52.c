@@ -1,4 +1,4 @@
-//  @ 0xc38bf52  (thumb)
+// FUN_0c38bf52 @ 0xc38bf52  (thumb)
 
 int FUN_0c38bf52(int *param_1,byte param_2)
 

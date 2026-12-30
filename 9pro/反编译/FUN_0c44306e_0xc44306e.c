@@ -1,4 +1,4 @@
-//  @ 0xc44306e  (thumb)
+// FUN_0c44306e @ 0xc44306e  (thumb)
 
 undefined4 FUN_0c44306e(int *param_1)
 
@@ -17,7 +17,7 @@ undefined4 FUN_0c44306e(int *param_1)
   switch(in_stack_00000004) {
   case 2:
     if (param_1[0x1a] != 0) goto code_r0x0c443102;
-    iVar2 = func_0x0c126278(0,0,0,1);
+    iVar2 = detail_label2(0,0,0,1);
     param_1[0x1a] = iVar2;
     break;
   case 3:
@@ -30,7 +30,7 @@ undefined4 FUN_0c44306e(int *param_1)
     param_1[0x1b] = iVar2;
     break;
   case 5:
-    iVar2 = func_0x0c134514();
+    iVar2 = share_device_start_searching();
     param_1[0x12] = iVar2;
     if (iVar2 == 0) {
       return 4;

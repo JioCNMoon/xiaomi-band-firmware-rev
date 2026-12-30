@@ -33,16 +33,16 @@ undefined4 sport_record_widget_data_change(undefined4 param_1)
         if (iVar5 == 6) break;
         if (iVar5 == 2) {
           uVar7 = 0;
-LAB_0c16c090:
+FUN_0c16c090:
           FUN_0c14c0d0(param_1,iVar5,iVar2,iVar5);
           FUN_0c14c0d0(param_1,extraout_r1_00,iVar1,iVar3);
           return uVar7;
         }
         if (iVar1 == iVar2) {
           uVar7 = 1;
-          goto LAB_0c16c090;
+          goto FUN_0c16c090;
         }
-        uVar9 = main_reflush(param_1);
+        uVar9 = FUN_0c150a38(param_1);
         iVar4 = (int)((ulonglong)uVar9 >> 0x20);
       } while ((int)uVar9 == 0);
       FUN_0c14c0d0(param_1,iVar4,iVar2,iVar5);

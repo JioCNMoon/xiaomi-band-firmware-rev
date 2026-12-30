@@ -1,4 +1,4 @@
-//  @ 0xc403e18  (thumb)
+// FUN_0c403e18 @ 0xc403e18  (thumb)
 
 void FUN_0c403e18(int param_1)
 
@@ -35,7 +35,7 @@ LAB_0c403e70:
         uVar2 = *(uint *)(param_1 + 0x980);
         uVar4 = uVar5;
       }
-      func_0x0c486a24(uVar2,uVar4,0xf8475800,0xd);
+      FUN_0c486a24(uVar2,uVar4,0xf8475800,0xd);
       return;
     }
   }

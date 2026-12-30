@@ -1,4 +1,4 @@
-//  @ 0xc003b08  (thumb)
+// FUN_0c003b08 @ 0xc003b08  (thumb)
 
 void FUN_0c003b08(int param_1,int param_2)
 
@@ -16,7 +16,7 @@ void FUN_0c003b08(int param_1,int param_2)
       uVar3 = 0xeb;
     }
     else {
-      if (-1 < iVar2 << 0x1c) goto SUB_0c0029fc;
+      if (-1 < iVar2 << 0x1c) goto FUN_0c0029fc;
       uVar3 = 0xbb;
     }
     if (param_1 == 0) {
@@ -26,7 +26,7 @@ void FUN_0c003b08(int param_1,int param_2)
       uVar1 = 2;
     }
     FUN_0c002b50(param_1);
-    func_0x0c002958(param_1,uVar1);
+    FUN_0c002958(param_1,uVar1);
     FUN_0c002a68(param_1,uVar3,0);
     FUN_0c002b50(param_1);
   }
@@ -35,7 +35,7 @@ void FUN_0c003b08(int param_1,int param_2)
     FUN_0c002a10(param_1,*(undefined1 *)
                           (*(int *)((uint)*(byte *)(param_1 + 0x200819c8) * 4 + 0x2007fe64) + 5));
   }
-SUB_0c0029fc:
+FUN_0c0029fc:
   do {
   } while (*(int *)(*(int *)(param_1 * 4 + 0x2007fa20) + 0xc) << 0x1f < 0);
   return;

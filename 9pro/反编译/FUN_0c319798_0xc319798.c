@@ -1,4 +1,4 @@
-//  @ 0xc319798  (thumb)
+// FUN_0c319798 @ 0xc319798  (thumb)
 
 void FUN_0c319798(int param_1,int param_2)
 
@@ -19,7 +19,7 @@ LAB_0c3197e2:
       puVar2 = (undefined4 *)FUN_0c316ef8(uVar5,5);
       if ((puVar2 != (undefined4 *)0x0) && ((int)((uint)*(byte *)((int)puVar2 + 7) << 0x1f) < 0)) {
         *(byte *)((int)puVar2 + 7) = *(byte *)((int)puVar2 + 7) & 0xfe;
-        puVar3 = (undefined4 *)func_0x0c071170(8);
+        puVar3 = (undefined4 *)FUN_0c071170(8);
         func_0x0c4349c0(puVar3,0,8);
         uVar4 = *(undefined4 *)(param_1 + 8);
         *(short *)(puVar3 + 1) = (short)uVar5;

@@ -1,4 +1,4 @@
-//  @ 0xc03b20c  (thumb)
+// FUN_0c03b20c @ 0xc03b20c  (thumb)
 
 void FUN_0c03b20c(int param_1)
 
@@ -10,11 +10,11 @@ void FUN_0c03b20c(int param_1)
   undefined4 *unaff_r4;
   
   if ((param_1 == 0) || (unaff_r4 = *(undefined4 **)(param_1 + 8), unaff_r4 == (undefined4 *)0x0)) {
-    func_0x0c064b8a(0x2c5d8c6c,0xf0,0);
+    FUN_0c064b8a(0x2c5d8c6c,0xf0,0);
   }
   unaff_r4[0x1b] = 0;
   unaff_r4[0x1c] = 0;
-  func_0x0c481b70(unaff_r4 + 0x1d);
+  FUN_0c481b70(unaff_r4 + 0x1d);
   uVar4 = *(undefined4 *)(param_1 + 0xc);
   *(undefined4 *)unaff_r4[4] = uVar4;
   unaff_r4[1] = uVar4;

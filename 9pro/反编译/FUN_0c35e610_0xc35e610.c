@@ -1,4 +1,4 @@
-//  @ 0xc35e610  (thumb)
+// FUN_0c35e610 @ 0xc35e610  (thumb)
 
 void FUN_0c35e610(int param_1,undefined4 param_2,undefined4 param_3,int param_4,int *param_5)
 
@@ -33,7 +33,7 @@ LAB_0c35e70a:
     if (param_5[6] == 0) {
       param_5[6] = 0x2c62996e;
     }
-    uVar6 = func_0x0c14ea7a(*(undefined4 *)*param_5,param_5[6]);
+    uVar6 = FUN_0c14ea7a(*(undefined4 *)*param_5,param_5[6]);
 code_r0x0c35e64e:
     puVar1 = (undefined1 *)((ulonglong)uVar6 >> 0x20);
     *(undefined8 *)(param_5 + 2) = uVar6;
@@ -43,22 +43,22 @@ code_r0x0c35e64e:
     switch(param_5[8]) {
     case 0:
       FUN_0c35e5e0(1,0x2c70c0b2,0x2c70c039,0xaa);
-      uVar6 = func_0x0c14e91c(*(undefined4 *)*param_5,param_3,param_4);
+      uVar6 = FUN_0c14e91c(*(undefined4 *)*param_5,param_3,param_4);
       goto code_r0x0c35e64e;
     case 1:
       FUN_0c35e5e0(1,0x2c70c084,0x2c70c039,0xa5);
-      func_0x0c4774d0(**(undefined4 **)(*param_5 + 8));
-      func_0x0c14ad84(*(undefined4 *)*param_5,param_5[6]);
+      FUN_0c4774d0(**(undefined4 **)(*param_5 + 8));
+      FUN_0c14ad84(*(undefined4 *)*param_5,param_5[6]);
       puVar1 = extraout_r1_00;
       break;
     case 3:
       FUN_0c35e5e0(1,0x2c70c053,0x2c70c039,0xa1);
-      func_0x0c4774d0(**(undefined4 **)(*param_5 + 8));
+      FUN_0c4774d0(**(undefined4 **)(*param_5 + 8));
       puVar1 = extraout_r1;
       break;
     case 4:
       FUN_0c35e5e0(1,0x2c70c0e0,0x2c70c039,0xae);
-      uVar6 = func_0x0c14ea7a(*(undefined4 *)*param_5,param_2);
+      uVar6 = FUN_0c14ea7a(*(undefined4 *)*param_5,param_2);
       puVar1 = (undefined1 *)((ulonglong)uVar6 >> 0x20);
       param_2 = 0;
       *(undefined8 *)(param_5 + 2) = uVar6;
@@ -79,10 +79,10 @@ LAB_0c35e73a:
   if (param_1 == 0) {
     uVar2 = 0x2c5e1d2c;
   }
-  uVar6 = func_0x0c14ea7a(uVar5,uVar2);
+  uVar6 = FUN_0c14ea7a(uVar5,uVar2);
   FUN_0c34c9e0(uVar5,(int)((ulonglong)uVar6 >> 0x20),iVar3,iVar4,uVar6);
-  func_0x0c14ad84(uVar5,param_2);
-  func_0x0c14ad84(uVar5,param_5);
+  FUN_0c14ad84(uVar5,param_2);
+  FUN_0c14ad84(uVar5,param_5);
   FUN_0c35e5e0(1,0x2c70c182,0x2c70c13f,0xdc);
   return;
 }

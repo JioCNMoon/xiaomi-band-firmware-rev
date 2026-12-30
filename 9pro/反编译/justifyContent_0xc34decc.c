@@ -14,7 +14,7 @@ void justifyContent(undefined4 param_1,undefined4 param_2,int param_3,undefined4
     if (param_3 == 0) {
       uVar3 = 0x2c70684b;
     }
-    func_0x0c06b0e8(7,0x2c706851,0x2c7095dd,uVar2,uVar3,param_4);
+    FUN_0c06b0e8(7,0x2c706851,0x2c7095dd,uVar2,uVar3,param_4);
   }
   return;
 }

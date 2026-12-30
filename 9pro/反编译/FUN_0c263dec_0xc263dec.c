@@ -1,4 +1,4 @@
-//  @ 0xc263dec  (thumb)
+// FUN_0c263dec @ 0xc263dec  (thumb)
 
 void FUN_0c263dec(int *param_1)
 
@@ -16,12 +16,12 @@ void FUN_0c263dec(int *param_1)
     else {
       uVar3 = *(undefined4 *)(iVar2 + 4);
     }
-    uVar1 = func_0x0c0645e0(0x2c6b58c1);
+    uVar1 = FUN_0c0645e0(0x2c6b58c1);
     FUN_0c2602d8(uVar3,uVar1,&UNK_0c2e3da1,iVar2);
   }
   else {
     FUN_0c263d18((*(int **)(iVar2 + 0x10))[1],0x27);
-    func_0x0c3c1ff2(*(undefined4 *)(iVar2 + 4));
+    is_group_def(*(undefined4 *)(iVar2 + 4));
   }
   return;
 }

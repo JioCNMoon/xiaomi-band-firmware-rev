@@ -1,4 +1,4 @@
-//  @ 0xc20f48e  (thumb)
+// FUN_0c20f48e @ 0xc20f48e  (thumb)
 
 void FUN_0c20f48e(undefined4 param_1)
 
@@ -8,7 +8,7 @@ void FUN_0c20f48e(undefined4 param_1)
   
   *unaff_r4 = param_1;
   if (unaff_r5 == 0) {
-    func_0x0c3b478a();
+    outline_width();
     *unaff_r4 = 0;
   }
   else {

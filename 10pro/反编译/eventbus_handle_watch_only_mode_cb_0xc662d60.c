@@ -1,4 +1,4 @@
-// eventbus_handle_watch_only_mode_cb @ 0xc662d60  (FUN_0c3a2658)
+// eventbus_handle_watch_only_mode_cb @ 0xc662d60  (thumb)
 
 void eventbus_handle_watch_only_mode_cb(undefined4 param_1,char *param_2)
 
@@ -9,7 +9,7 @@ void eventbus_handle_watch_only_mode_cb(undefined4 param_1,char *param_2)
   
   switch(param_1) {
   case 0:
-    func_0x0c662ac4();
+    FUN_0c662ac4();
     return;
   case 1:
     uVar1 = uRam20127c56 & 0xffdf;
@@ -31,22 +31,22 @@ void eventbus_handle_watch_only_mode_cb(undefined4 param_1,char *param_2)
         if ((int)((uint)uRam20127c56 << 0x1b) < 0) {
           acStack_c4[0] = *param_2;
           uRam20127c56 = uRam20127c56 & 0xffef;
-          func_0x0c661dc4(0x1e,acStack_c4);
+          FUN_0c661dc4(0x1e,acStack_c4);
         }
       }
       else {
         uRam20127c56 = uVar1 | 0x20;
-        func_0x0c66cf28();
+        FUN_0c66cf28();
       }
     }
     else {
       uRam20127c56 = uVar1 | 0x20;
-      func_0x0c66cf28(0);
+      FUN_0c66cf28(0);
     }
     break;
   case 5:
     uRam20127c56 = uRam20127c56 | 0x60;
-    func_0x0c66cf28(0);
+    FUN_0c66cf28(0);
     break;
   case 9:
     uRam20127c58 = 7;

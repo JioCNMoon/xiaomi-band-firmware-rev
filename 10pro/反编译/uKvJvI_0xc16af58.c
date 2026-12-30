@@ -1,4 +1,4 @@
-// uKvJvI @ 0xc16af58  (FUN_0c3a2658)
+// uKvJvI @ 0xc16af58  (thumb)
 
 void uKvJvI(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

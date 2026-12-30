@@ -1,4 +1,4 @@
-//  @ 0xc03f890  (thumb)
+// FUN_0c03f890 @ 0xc03f890  (thumb)
 
 undefined4 FUN_0c03f890(int param_1)
 
@@ -55,10 +55,10 @@ undefined4 FUN_0c03f890(int param_1)
       }
     }
     if (*(int *)(param_1 + 0x44) != 0) {
-      func_0x0c070866(param_1);
+      FUN_0c070866(param_1);
     }
     FUN_0c03f608(param_1);
-    func_0x0c0707a4(param_1);
+    FUN_0c0707a4(param_1);
   }
   return 0;
 }

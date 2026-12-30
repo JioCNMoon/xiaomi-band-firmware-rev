@@ -1,4 +1,4 @@
-//  @ 0xc230d04  (thumb)
+// FUN_0c230d04 @ 0xc230d04  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c230d2a) */
 /* WARNING: Removing unreachable block (ram,0x0c230d36) */
@@ -27,12 +27,12 @@
 void FUN_0c230d04(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
 {
-  func_0x0c06b0e8(6,0x46192200,param_3,0xdd);
+  FUN_0c06b0e8(6,0x46192200,param_3,0xdd);
   if ((uRam200a42dc == 0 && (5 < uRam200a42d8) <= uRam200a42dc) || (cRam0000003e != '\0')) {
     FUN_0c230c10();
   }
   else {
-    func_0x0c06b0e8(6,0x2c6a249b,0x2c6b6236,0x2c6a42d9);
+    FUN_0c06b0e8(6,0x2c6a249b,0x2c6b6236,0x2c6a42d9);
   }
   return;
 }

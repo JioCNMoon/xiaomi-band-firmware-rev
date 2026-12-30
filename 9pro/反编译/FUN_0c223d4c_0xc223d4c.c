@@ -1,4 +1,4 @@
-//  @ 0xc223d4c  (thumb)
+// FUN_0c223d4c @ 0xc223d4c  (thumb)
 
 int FUN_0c223d4c(uint param_1)
 
@@ -61,7 +61,7 @@ int FUN_0c223d4c(uint param_1)
     uVar3 = 0x2c69cfa7;
   }
 LAB_0c223d62:
-  func_0x0c06b0e8(3,uVar3,0x2c69cf80,0x2c69e40d,param_1);
+  FUN_0c06b0e8(3,uVar3,0x2c69cf80,0x2c69e40d,param_1);
   return 0;
 }
 

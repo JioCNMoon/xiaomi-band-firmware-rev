@@ -1,4 +1,6 @@
-// lazy_loading_sports_realtime_view @ 0xc89fb9c  (FUN_0c3a2658)
+// lazy_loading_sports_realtime_view @ 0xc89fb9c  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void lazy_loading_sports_realtime_view(undefined4 *param_1)
 
@@ -55,7 +57,7 @@ void lazy_loading_sports_realtime_view(undefined4 *param_1)
         while ((iVar12 = *(int *)(uVar14 - 8), *(char *)(uVar14 - 4) == '\0' &&
                (-1 < iVar12 << 0x1f))) {
 LAB_0c89fbe8:
-          uVar2 = func_0x0c124180(0x2cc8ebc0,0x1c0,0);
+          uVar2 = FUN_0c124180(0x2cc8ebc0,0x1c0,0);
 LAB_0c89fbf4:
           puVar3 = (undefined1 *)render_sport_end_anim_view(uVar2);
           *puVar3 = 0x2c;
@@ -64,10 +66,10 @@ LAB_0c89fbf4:
       *(int *)(uVar14 - 8) = iVar12 + 1;
       return;
     }
-    func_0x0c124180(0x2cc8eb74,0x90,0);
+    FUN_0c124180(_FUN_0c89fc28,0x90,0);
   }
   uVar11 = 0;
-  uVar18 = func_0x0c124180(0x2cc8ebc0,0x1c4);
+  uVar18 = FUN_0c124180(0x2cc8ebc0,0x1c4);
   pbVar6 = (byte *)((ulonglong)uVar18 >> 0x20);
   piVar4 = (int *)uVar18;
   pbVar16 = (byte *)((uVar14 + unaff_r8 * -0x800) - (uint)!(bool)uVar17);
@@ -79,7 +81,7 @@ LAB_0c89fbf4:
     iVar12 = piVar9[2];
     if (iVar12 == 0) {
       if (*piVar9 == 0) {
-        iVar12 = func_0x0c689664(1);
+        iVar12 = FUN_0c689664(1);
         *piVar9 = iVar12;
         piVar9[1] = iVar12;
         iVar12 = piVar9[2];
@@ -97,11 +99,11 @@ LAB_0c89fbf4:
       pbVar13 = pbVar7;
     }
     if (pbVar13 == (byte *)0x0) {
-      func_0x0c138ff8();
+      aod_alarm_cb();
       iVar12 = 0;
     }
     else {
-      iVar12 = func_0x0c139090(iVar12,pbVar13);
+      iVar12 = power_event_report_callback(iVar12,pbVar13);
     }
     pbVar15 = pbVar13 + iVar12;
     piVar9[3] = iVar12 + unaff_r9;
@@ -151,7 +153,7 @@ LAB_0c89fca0:
             do {
               pbVar7 = (byte *)0x0;
               uVar14 = 0xc89fcab;
-              uVar19 = func_0x0c124180(0x2cc8eb74,0x81);
+              uVar19 = FUN_0c124180(0x2cc8eb74,0x81);
 LAB_0c89fcaa:
             } while ((byte *)uVar19 < pbVar15);
             *(byte **)(pbVar13 + 0xc) = pbVar15;

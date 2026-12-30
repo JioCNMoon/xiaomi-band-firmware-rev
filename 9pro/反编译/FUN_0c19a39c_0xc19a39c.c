@@ -1,4 +1,4 @@
-//  @ 0xc19a39c  (thumb)
+// FUN_0c19a39c @ 0xc19a39c  (thumb)
 
 void FUN_0c19a39c(int *param_1,uint param_2)
 
@@ -7,10 +7,10 @@ void FUN_0c19a39c(int *param_1,uint param_2)
   uint extraout_r1;
   
   if (0x3fffffff < param_2) {
-    func_0x0c064b80();
+    FUN_0c064b80();
     param_2 = extraout_r1;
   }
-  iVar1 = func_0x0c4916d8(param_2 * 4);
+  iVar1 = FUN_0c4916d8(param_2 * 4);
   *param_1 = iVar1;
   param_1[1] = iVar1;
   param_1[2] = iVar1 + param_2 * 4;

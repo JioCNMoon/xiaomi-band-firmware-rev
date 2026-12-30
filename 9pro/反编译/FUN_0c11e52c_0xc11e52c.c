@@ -1,4 +1,4 @@
-//  @ 0xc11e52c  (thumb)
+// FUN_0c11e52c @ 0xc11e52c  (thumb)
 
 void FUN_0c11e52c(undefined1 param_1)
 
@@ -17,7 +17,7 @@ void FUN_0c11e52c(undefined1 param_1)
     }
     if (uRam200bd0b8 < 5) {
       uRam200bd0b8 = uRam200bd0b8 + 1;
-      iVar2 = parsing_protobuf(*(undefined2 *)(iRam200bcf08 + 2));
+      iVar2 = FUN_0c11e4e0(*(undefined2 *)(iRam200bcf08 + 2));
       if (iVar2 != 0) {
         func_0x0c4349f0(iVar2,iRam200bcf08,
                         (uint)*(ushort *)(iRam200bcf08 + 4) + (uint)*(ushort *)(iRam200bcf08 + 2) +

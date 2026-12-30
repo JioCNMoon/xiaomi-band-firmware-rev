@@ -26,7 +26,7 @@ int load_font_slot_from_file(int param_1,undefined4 param_2,undefined4 param_3,i
     else {
       uVar4 = *(uint *)(pbVar8 + 4);
     }
-    if ((uVar4 == uVar3) && (iVar2 = func_0x0c4593c0(pbVar8,param_3), iVar2 == 0)) {
+    if ((uVar4 == uVar3) && (iVar2 = FUN_0c4593c0(pbVar8,param_3), iVar2 == 0)) {
       pbVar7 = pbVar8;
     }
     piVar1 = (int *)piVar5[1];
@@ -56,7 +56,7 @@ LAB_0c181b26:
       *piVar5 = iVar2 + -1;
       if (0 < iVar2 + -1) goto LAB_0c181b26;
     }
-    iVar2 = func_0x0c187854(pbVar7 + 0x6c,&uStack_24);
+    iVar2 = FUN_0c187854(pbVar7 + 0x6c,&uStack_24);
     if (iVar2 != 0) {
       iVar2 = 1;
     }

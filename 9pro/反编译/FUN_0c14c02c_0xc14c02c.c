@@ -1,4 +1,4 @@
-//  @ 0xc14c02c  (thumb)
+// FUN_0c14c02c @ 0xc14c02c  (thumb)
 
 void FUN_0c14c02c(int param_1,undefined4 param_2,int param_3,undefined4 param_4)
 
@@ -20,9 +20,9 @@ void FUN_0c14c02c(int param_1,undefined4 param_2,int param_3,undefined4 param_4)
     }
     break;
   default:
-    func_0x0c06a09c(0x2c65ded8,param_4);
+    http_code(0x2c65ded8,param_4);
   case 0xfffffffd:
-    func_0x0c064b80();
+    FUN_0c064b80();
                     /* WARNING: Does not return */
     pcVar1 = (code *)software_udf(0xa0,0xc14c0c8);
     (*pcVar1)();
@@ -45,10 +45,10 @@ void FUN_0c14c02c(int param_1,undefined4 param_2,int param_3,undefined4 param_4)
     while (iVar4 = *(int *)(param_1 + 0x5c), param_1 + 0x58 != iVar4) {
       iVar2 = iVar4 + -8;
       if (*(int *)(iVar4 + -8) != 0) {
-        func_0x0c064b8a(0x2c65dea0,0x1652,0);
+        FUN_0c064b8a(0x2c65dea0,0x1652,0);
         iVar2 = extraout_r1;
       }
-      func_0x0c14c57c(param_1,iVar2);
+      FUN_0c14c57c(param_1,iVar2);
     }
     *(undefined1 *)(param_1 + 0x68) = 0;
     return;

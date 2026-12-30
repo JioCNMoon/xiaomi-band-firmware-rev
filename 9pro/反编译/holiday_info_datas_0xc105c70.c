@@ -10,7 +10,7 @@ void holiday_info_datas(undefined4 param_1,undefined4 param_2,int param_3,int *p
   *(byte *)(param_4 + 2) = bVar1;
   if (((int)((uint)bVar1 << 0x19) < 0) && ((int)((uint)*(byte *)(*unaff_r7 + 5) << 0x1a) < 0)) {
     if ((*(byte *)(*param_4 + 5) & 0x18) != 0) {
-      func_0x0c0f80b4();
+      FUN_0c0f80b4();
     }
   }
   return;

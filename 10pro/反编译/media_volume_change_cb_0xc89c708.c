@@ -1,4 +1,4 @@
-// media_volume_change_cb @ 0xc89c708  (FUN_0c3a2658)
+// media_volume_change_cb @ 0xc89c708  (thumb)
 
 undefined4
 media_volume_change_cb
@@ -10,8 +10,8 @@ media_volume_change_cb
   undefined4 uStack_1c;
   
   iVar1 = *(int *)(param_5 + 0x10);
-  uStack_20 = func_0x0c67e49c(param_1,param_2);
-  uStack_1c = func_0x0c67e49c(param_3,param_4);
+  uStack_20 = FUN_0c67e49c(param_1,param_2);
+  uStack_1c = FUN_0c67e49c(param_3,param_4);
   func_0x0c4c80c0(*(undefined4 *)(iVar1 + 0x18),&uStack_20);
   return 0;
 }

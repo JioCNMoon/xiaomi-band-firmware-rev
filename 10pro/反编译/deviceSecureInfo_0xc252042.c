@@ -1,4 +1,4 @@
-// deviceSecureInfo @ 0xc252042  (FUN_0c3a2658)
+// deviceSecureInfo @ 0xc252042  (thumb)
 
 undefined4 deviceSecureInfo(int param_1,int param_2)
 

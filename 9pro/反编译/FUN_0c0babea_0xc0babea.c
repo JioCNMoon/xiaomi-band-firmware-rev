@@ -1,4 +1,4 @@
-//  @ 0xc0babea  (thumb)
+// FUN_0c0babea @ 0xc0babea  (thumb)
 
 int FUN_0c0babea(int param_1,uint param_2,undefined4 *param_3)
 

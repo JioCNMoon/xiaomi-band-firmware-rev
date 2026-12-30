@@ -1,4 +1,4 @@
-// setMonth @ 0xc31439c  (FUN_0c3a2658)
+// setMonth @ 0xc31439c  (thumb)
 
 undefined4 setMonth(int param_1)
 
@@ -19,7 +19,7 @@ undefined4 setMonth(int param_1)
       if (iVar1 == 0) {
         return 0;
       }
-      func_0x0c22e2e8();
+      FUN_0c22e2e8();
       *(undefined4 *)(param_1 + 0x1f8) = 0;
       return 0;
     }
@@ -27,7 +27,7 @@ undefined4 setMonth(int param_1)
       return 0;
     }
   }
-  func_0x0c0f9e48();
+  FUN_0c0f9e48();
   *(undefined4 *)(param_1 + 0x1f8) = 0xffffffff;
   return 0;
 }

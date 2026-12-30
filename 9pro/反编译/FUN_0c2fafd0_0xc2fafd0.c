@@ -1,4 +1,4 @@
-//  @ 0xc2fafd0  (thumb)
+// FUN_0c2fafd0 @ 0xc2fafd0  (thumb)
 
 uint FUN_0c2fafd0(void)
 
@@ -53,7 +53,7 @@ code_r0x0c2fafd0:
       iVar12 = *(int *)(unaff_r4 + 0x98);
       if ((iVar12 == 0) || (uVar10 = (uint)*(ushort *)(iVar12 + 8), uVar10 == 0)) {
 LAB_0c2fb18a:
-        while (iVar12 = func_0x0c06486a(unaff_r4 + 0xa0), iVar12 != 0) {
+        while (iVar12 = FUN_0c06486a(unaff_r4 + 0xa0), iVar12 != 0) {
           uVar10 = (uint)*(ushort *)(iVar12 + 8);
           if (uVar10 < *(uint *)(unaff_r4 + 0x88)) {
             iVar6 = *(uint *)(unaff_r4 + 0x88) - uVar10;
@@ -80,7 +80,7 @@ LAB_0c2fb18a:
             *(short *)(unaff_r4 + 0xa8) = *(short *)(unaff_r4 + 0xa8) + 1;
           }
         }
-        goto LAB_0c2fafdc;
+        goto FUN_0c2fafdc;
       }
       if (uVar10 < *(uint *)(unaff_r4 + 0x88)) {
         iVar6 = *(uint *)(unaff_r4 + 0x88) - uVar10;
@@ -100,7 +100,7 @@ LAB_0c2fb18a:
       bVar5 = *(char *)(iVar12 + 10) + 1;
       *(byte *)(iVar12 + 10) = bVar5;
       if (bVar5 < 8) goto LAB_0c2fb18a;
-      iVar6 = func_0x0c064898(unaff_r4 + 0x98);
+      iVar6 = FUN_0c064898(unaff_r4 + 0x98);
       if (iVar12 == iVar6) {
         FUN_0c2fadbc();
         *(short *)(unaff_r4 + 0xa8) = *(short *)(unaff_r4 + 0xa8) + 1;
@@ -109,7 +109,7 @@ LAB_0c2fb18a:
       uVar3 = 0x386;
     }
     else {
-LAB_0c2fafdc:
+FUN_0c2fafdc:
       FUN_0c2fabc4();
       if (*(short *)(unaff_r9 + 0x3e) != 0) {
         return unaff_r6;
@@ -158,7 +158,7 @@ LAB_0c2fafdc:
       }
       *(uint *)(unaff_r4 + 0x88) = *(int *)(unaff_r4 + 0x88) + uVar10;
       *(uint *)(unaff_r4 + 0xac) = *(int *)(unaff_r4 + 0xac) + uVar10;
-      iVar6 = func_0x0c1e828c(unaff_r4 + 0x2c);
+      iVar6 = FUN_0c1e828c(unaff_r4 + 0x2c);
       if ((int)(*(int *)(unaff_r4 + 0xb4) - (iVar6 + uVar10)) < 0) {
         *(uint *)(unaff_r4 + 0xb4) = iVar6 + uVar10;
       }
@@ -174,7 +174,7 @@ LAB_0c2fafdc:
 LAB_0c2fb20a:
           return unaff_r6 & 0xffef;
         }
-        iVar6 = func_0x0c064898(unaff_r4 + 0x98);
+        iVar6 = FUN_0c064898(unaff_r4 + 0x98);
         if (iVar12 == iVar6) {
           FUN_0c2f65ec(iVar6,unaff_r4 + 0xa0);
           goto LAB_0c2fb20a;
@@ -186,7 +186,7 @@ LAB_0c2fae12:
     while( true ) {
       while( true ) {
         while( true ) {
-          uVar14 = func_0x0c064b8a(0x2c6ede42,uVar3,0);
+          uVar14 = FUN_0c064b8a(0x2c6ede42,uVar3,0);
           iVar12 = *(int *)((int)((ulonglong)uVar14 >> 0x20) + 0x90);
           if (iVar12 != 0) break;
           uVar3 = 0x1c2;
@@ -205,8 +205,8 @@ LAB_0c2fae12:
     if (*(int *)(unaff_r7 + 0x14) != 0) goto LAB_0c2faeb4;
   } while( true );
   unaff_r10 = 0;
-  iVar12 = func_0x0c1e828c(*(int *)(unaff_r9 + 0x30) +
-                           (uint)*(byte *)(*(int *)(unaff_r9 + 0x30) + 5) + 0x28);
+  iVar12 = FUN_0c1e828c(*(int *)(unaff_r9 + 0x30) + (uint)*(byte *)(*(int *)(unaff_r9 + 0x30) + 5) +
+                        0x28);
   piVar9 = *(int **)(unaff_r4 + 0xa0);
   *(uint *)(unaff_r7 + 0xc) = unaff_r6 & 2;
   while (piVar9 != (int *)0x0) {
@@ -220,7 +220,7 @@ LAB_0c2fae12:
           uVar8 = uVar10;
         }
         *(uint *)(unaff_r7 + 8) = uVar8;
-        iVar6 = func_0x0c07223c();
+        iVar6 = FUN_0c07223c();
         iVar7 = *(int *)(unaff_r7 + 8);
         piVar9[3] = iVar6;
         piVar9[1] = piVar9[1] + iVar7;
@@ -241,7 +241,7 @@ LAB_0c2fae12:
               if (piVar9 == (int *)*piVar2) {
                 *(int *)(unaff_r7 + 4) = iVar6;
                 *(int **)(unaff_r7 + 8) = piVar2;
-                func_0x0c478604();
+                FUN_0c478604();
                 iVar6 = *(int *)(unaff_r7 + 4);
                 piVar2 = *(int **)(unaff_r7 + 8);
               }
@@ -276,7 +276,7 @@ LAB_0c2fae12:
     if (uVar10 <= uVar8) {
       uVar8 = uVar10;
     }
-    uVar3 = func_0x0c07223c(*(undefined4 *)(iVar6 + 0xc),uVar8);
+    uVar3 = FUN_0c07223c(*(undefined4 *)(iVar6 + 0xc),uVar8);
     *(undefined4 *)(iVar6 + 0xc) = uVar3;
     *(uint *)(iVar6 + 4) = *(int *)(iVar6 + 4) + uVar8;
     *(short *)(iVar6 + 8) = *(short *)(iVar6 + 8) - (short)uVar8;

@@ -1,4 +1,4 @@
-// Scan_Response_Data @ 0xc51204c  (FUN_0c3a2658)
+// Scan_Response_Data @ 0xc51204c  (thumb)
 
 void Scan_Response_Data(undefined4 param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4
                        )
@@ -14,10 +14,10 @@ void Scan_Response_Data(undefined4 param_1,undefined4 *param_2,undefined4 param_
   func_0x0c4c9188(uVar1,2,0,0,param_4);
   func_0x0c4c8bf8(uVar1,3);
   func_0x0c4c8bf8(uVar2,3);
-  func_0x0c514edc(*param_2,param_2);
-  func_0x0c5157dc(param_2);
-  func_0x0c5157dc(uVar1);
-  func_0x0c5157dc(uVar2);
+  FUN_0c514edc(*param_2,param_2);
+  FUN_0c5157dc(param_2);
+  FUN_0c5157dc(uVar1);
+  FUN_0c5157dc(uVar2);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc3532e0  (thumb)
+// FUN_0c3532e0 @ 0xc3532e0  (thumb)
 
 undefined4
 FUN_0c3532e0(int param_1,undefined4 param_2,int param_3,int param_4,uint param_5,int param_6,
@@ -53,10 +53,10 @@ LAB_0c353324:
         iStack_28 = 0;
         uStack_24 = 3;
 LAB_0c353358:
-        func_0x0c15e46c(uVar6,param_8,puVar5[8],puVar5[9],0,3,4,&uStack_40);
+        sport_set_algo_stop_args(uVar6,param_8,puVar5[8],puVar5[9],0,3,4,&uStack_40);
         if (extraout_r1 == 6) {
-          func_0x0c35e5e0(3,0x2c709aa6,0x2c709a52,0x163);
-          func_0x0c35f0d4(uVar6);
+          FUN_0c35e5e0(3,0x2c709aa6,0x2c709a52,0x163);
+          FUN_0c35f0d4(uVar6);
         }
       }
     }
@@ -64,7 +64,7 @@ LAB_0c353358:
       if ((param_3 == 0 && param_4 == 0) &&
          (param_4 = param_8, param_5 = param_9, param_3 = param_7, param_6 = param_10,
          param_7 == 0 && param_8 == 0)) {
-        func_0x0c35e5e0(3,0x2c709a60,0x2c709a52,0x14d);
+        FUN_0c35e5e0(3,0x2c709a60,0x2c709a52,0x14d);
         goto LAB_0c353324;
       }
       if (param_5 == 0 && param_6 == 0) {
@@ -76,9 +76,9 @@ LAB_0c35339c:
       if (puVar5[0xf] != param_6 || puVar5[0xe] != param_5) {
         uStack_40 = 0;
         uStack_3c = 0;
-        uVar7 = func_0x0c486984((int)((ulonglong)param_5 * 100),
-                                param_6 * 100 + (int)((ulonglong)param_5 * 100 >> 0x20),param_3,
-                                param_4);
+        uVar7 = FUN_0c486984((int)((ulonglong)param_5 * 100),
+                             param_6 * 100 + (int)((ulonglong)param_5 * 100 >> 0x20),param_3,param_4
+                            );
         param_8 = (int)((ulonglong)uVar7 >> 0x20);
         uStack_38 = (undefined4)uVar7;
         puVar5[0xe] = param_5;

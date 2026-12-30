@@ -1,4 +1,4 @@
-//  @ 0xc08020c  (thumb)
+// FUN_0c08020c @ 0xc08020c  (thumb)
 
 undefined4 FUN_0c08020c(int param_1,int param_2,undefined4 *param_3)
 
@@ -27,7 +27,7 @@ undefined4 FUN_0c08020c(int param_1,int param_2,undefined4 *param_3)
     uVar2 = 0xf;
   }
   uVar4 = FUN_0c065a9c(pbVar3,auStack_1c,0);
-  iVar5 = func_0x0c03d308(uVar4,uVar2);
+  iVar5 = FUN_0c03d308(uVar4,uVar2);
   if (iVar5 == 0) {
     return 0;
   }

@@ -1,9 +1,9 @@
-//  @ 0xc2e6c60  (thumb)
+// FUN_0c2e6c60 @ 0xc2e6c60  (thumb)
 
 void FUN_0c2e6c60(void)
 
 {
-  func_0x0c1b9c18(uRam200b3750);
+  FUN_0c1b9c18(uRam200b3750);
   return;
 }
 

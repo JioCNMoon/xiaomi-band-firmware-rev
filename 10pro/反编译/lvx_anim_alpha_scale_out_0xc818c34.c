@@ -1,4 +1,4 @@
-// lvx_anim_alpha_scale_out @ 0xc818c34  (FUN_0c3a2658)
+// lvx_anim_alpha_scale_out @ 0xc818c34  (thumb)
 
 undefined4 * lvx_anim_alpha_scale_out(undefined4 *param_1)
 

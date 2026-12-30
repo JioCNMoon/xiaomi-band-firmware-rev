@@ -1,4 +1,6 @@
-//  @ 0xc402d90  (thumb)
+// FUN_0c402d90 @ 0xc402d90  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 float FUN_0c402d90(float param_1,float *param_2,undefined4 param_3,undefined4 param_4,float *param_5
                   )
@@ -10,7 +12,7 @@ float FUN_0c402d90(float param_1,float *param_2,undefined4 param_3,undefined4 pa
   float fVar4;
   float fVar5;
   
-  pfVar1 = (float *)0x2c75edc4;
+  pfVar1 = _FUN_0c402dcc;
   pfVar3 = param_5;
   do {
     pfVar2 = pfVar3;

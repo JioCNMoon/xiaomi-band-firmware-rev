@@ -1,4 +1,4 @@
-//  @ 0xc4a35cc  (thumb)
+// FUN_0c4a35cc @ 0xc4a35cc  (thumb)
 
 undefined4 FUN_0c4a35cc(int param_1,undefined4 param_2,undefined4 *param_3,undefined4 param_4)
 
@@ -14,7 +14,7 @@ undefined4 FUN_0c4a35cc(int param_1,undefined4 param_2,undefined4 *param_3,undef
   if ((param_1 == 0) || (uVar3 = 0x200ae3c0, param_1 != 0x200ae3c0)) {
     func_0x0c434630(0x11,0x2c64bb12,0x2c7a461a,uVar3,param_4);
     param_3 = (undefined4 *)0x2c7a4135;
-    lVar5 = func_0x0c064b8a(0x2c7a454c,0xfc2);
+    lVar5 = FUN_0c064b8a(0x2c7a454c,0xfc2);
   }
   if (lVar5 < 0x100000000) {
     iVar1 = (int)((ulonglong)lVar5 >> 0x20) * 0x30 + (int)lVar5;

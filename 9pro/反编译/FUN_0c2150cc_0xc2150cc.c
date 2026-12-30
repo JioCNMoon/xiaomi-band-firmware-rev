@@ -1,4 +1,4 @@
-//  @ 0xc2150cc  (thumb)
+// FUN_0c2150cc @ 0xc2150cc  (thumb)
 
 void FUN_0c2150cc(void)
 
@@ -16,7 +16,7 @@ void FUN_0c2150cc(void)
     *(undefined1 *)(unaff_r7 + 0x14) = 0;
     uVar2 = *(undefined4 *)(unaff_r4 + 0x24);
   }
-  iVar1 = func_0x0c2180f4();
+  iVar1 = FUN_0c2180f4();
   if (iVar1 != 0) {
     FUN_0c2131ac(uVar2);
   }

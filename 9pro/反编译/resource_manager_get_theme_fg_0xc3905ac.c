@@ -27,7 +27,7 @@ void resource_manager_get_theme_fg(int *param_1,uint param_2,undefined4 param_3,
     if ((uint)((iVar1 - iVar5 >> 2) * -0x49249249) < uVar4) {
       if (0x9249249 < param_2) {
         iVar7 = 0xc390625;
-        uVar8 = func_0x0c064b80();
+        uVar8 = FUN_0c064b80();
         param_2 = (uint)((ulonglong)uVar8 >> 0x20);
         iVar1 = (int)uVar8;
       }
@@ -40,18 +40,18 @@ void resource_manager_get_theme_fg(int *param_1,uint param_2,undefined4 param_3,
       else {
         param_2 = 0x9249249;
       }
-      func_0x0c47ea20(&iStack_2c,param_2);
+      bt_drv_reg_op_set_sleep_duration(&iStack_2c,param_2);
       for (iVar3 = iStack_24; iStack_24 + uVar4 * 0x1c != iVar3; iVar3 = iVar3 + 0x1c) {
         if (iVar3 != 0) {
           iVar3 = func_0x0c4349c0(iVar3,0,0x1c);
         }
       }
       iStack_24 = ((uVar4 * 0x1c >> 2) * 0x36db6db7 & 0x3fffffff) * 0x1c + iStack_24;
-      func_0x0c187582(param_1,&iStack_2c);
+      FUN_0c187582(param_1,&iStack_2c);
       for (; iStack_28 != iStack_24; iStack_24 = iStack_24 + -0x1c) {
       }
       if (iStack_2c != 0) {
-        func_0x0c4908d4(iStack_2c,iStack_20 - iStack_2c);
+        FUN_0c4908d4(iStack_2c,iStack_20 - iStack_2c);
       }
     }
     else {

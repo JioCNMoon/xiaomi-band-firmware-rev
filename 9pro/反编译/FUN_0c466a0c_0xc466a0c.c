@@ -1,4 +1,4 @@
-//  @ 0xc466a0c  (thumb)
+// FUN_0c466a0c @ 0xc466a0c  (thumb)
 
 void FUN_0c466a0c(int param_1,int param_2,uint param_3,int param_4,undefined4 param_5,
                  undefined4 param_6,uint param_7,undefined4 param_8,undefined4 param_9,int param_10,
@@ -64,11 +64,11 @@ void FUN_0c466a0c(int param_1,int param_2,uint param_3,int param_4,undefined4 pa
       fVar26 = (float)((ulonglong)unaff_d8 >> 0x20);
       if ((fVar26 == fVar24 || fVar26 < fVar24 != (NAN(fVar26) || NAN(fVar24))) ||
          (fVar26 == 200.0 || fVar26 < 200.0 != NAN(fVar26))) {
-        uVar34 = func_0x0c486028();
+        uVar34 = FUN_0c486028();
         uVar6 = (undefined4)((ulonglong)uVar34 >> 0x20);
-        iVar4 = func_0x0c4865d0((int)uVar34,uVar6,0x9999999a,0x3fe19999);
+        iVar4 = FUN_0c4865d0((int)uVar34,uVar6,0x9999999a,0x3fe19999);
         if ((((iVar4 == 0) ||
-             (iVar4 = func_0x0c4865e4((int)uVar34,uVar6,0xcccccccd,0x3fdccccc), iVar4 == 0)) &&
+             (iVar4 = FUN_0c4865e4((int)uVar34,uVar6,0xcccccccd,0x3fdccccc), iVar4 == 0)) &&
             (iVar4 = FUN_0c4401c2(), iVar4 == 0)) &&
            ((iVar4 = FUN_0c4401c2(), iVar4 == 0 &&
             ((iVar15 != 0 || (iVar15 = FUN_0c4401c2(uVar23,iVar16), iVar15 != 0))))))
@@ -138,7 +138,7 @@ LAB_0c466c88:
         if (iVar15 != 0) {
           iVar16 = unaff_r6 * 0x13c + unaff_r4;
           uVar6 = *(undefined4 *)(iVar16 + 0x48c);
-          iVar15 = func_0x0c401f18(param_9,uVar6);
+          iVar15 = FUN_0c401f18(param_9,uVar6);
           if (iVar15 != 0) {
             FUN_0c465e98(uVar6,fVar24,fVar27,*(undefined4 *)(iVar16 + 0x510));
             *(undefined1 *)(iVar16 + 0x42a) = 0;
@@ -156,7 +156,7 @@ LAB_0c466c88:
           if ((int)((uint)(*(float *)(iVar15 + 0x464) < fVar26) << 0x1f) < 0) {
             *(float *)(iVar15 + 0x464) = fVar26;
           }
-          gpu_memory_setup();
+          FUN_0c465f5c();
         }
         else if (unaff_r5 == 2) {
           FUN_0c4664da(iVar20,iVar4);
@@ -265,7 +265,7 @@ LAB_0c4672ac:
             iVar15 = FUN_0c4401c2(*(undefined4 *)(iVar16 + 0x460),uVar23);
             if (iVar15 != 0) {
               fVar25 = *(float *)(iVar16 + 0x48c);
-              iVar15 = func_0x0c401f18(fVar25,fVar26,1);
+              iVar15 = FUN_0c401f18(fVar25,fVar26,1);
               if (iVar15 != 0) {
                 *(undefined1 *)(iVar16 + 0x428) = 2;
                 fVar32 = *(float *)(iVar16 + 0x510);
@@ -296,7 +296,7 @@ LAB_0c4672ac:
     }
     else if (*(char *)(iVar15 + 0x42a) == '\0') {
       iVar15 = FUN_0c4401c2(param_10,uVar23);
-      if (((iVar15 == 0) || (iVar15 = func_0x0c401f18(param_9,fVar26), iVar15 == 0)) ||
+      if (((iVar15 == 0) || (iVar15 = FUN_0c401f18(param_9,fVar26), iVar15 == 0)) ||
          ((fVar25 = fVar26 * 0.5,
           fVar24 != fVar25 && fVar24 < fVar25 == (NAN(fVar24) || NAN(fVar25)) &&
           (fVar24 != 200.0 && fVar24 < 200.0 == NAN(fVar24))))) {
@@ -322,7 +322,7 @@ LAB_0c4672ac:
       fVar29 = fVar26 * 0.5;
       if (iVar16 != 0) {
         fVar33 = (fVar25 + fVar26) * 0.5;
-        iVar15 = func_0x0c401f18(param_9,fVar33);
+        iVar15 = FUN_0c401f18(param_9,fVar33);
         if ((iVar15 != 0) &&
            ((fVar24 == fVar29 || fVar24 < fVar29 != (NAN(fVar24) || NAN(fVar29)) ||
             (fVar24 == 200.0 || fVar24 < 200.0 != NAN(fVar24))))) {
@@ -335,11 +335,11 @@ LAB_0c4672ac:
         }
       }
       iVar15 = FUN_0c4401c2(param_10,uVar23);
-      if (((iVar15 == 0) || (iVar15 = func_0x0c401f18(param_9,fVar26), iVar15 == 0)) ||
+      if (((iVar15 == 0) || (iVar15 = FUN_0c401f18(param_9,fVar26), iVar15 == 0)) ||
          ((fVar24 != fVar29 && fVar24 < fVar29 == (NAN(fVar24) || NAN(fVar29)) &&
           (fVar24 != 200.0 && fVar24 < 200.0 == NAN(fVar24))))) {
         iVar15 = FUN_0c4401c2(iVar20,uVar23);
-        if ((iVar15 == 0) || (iVar15 = func_0x0c401f18(fVar25,fVar26), iVar15 == 0)) {
+        if ((iVar15 == 0) || (iVar15 = FUN_0c401f18(fVar25,fVar26), iVar15 == 0)) {
           if ((fVar24 != fVar29 && fVar24 < fVar29 == (NAN(fVar24) || NAN(fVar29))) &&
              (fVar24 != 200.0 && fVar24 < 200.0 == NAN(fVar24))) goto LAB_0c46717a;
           iVar15 = unaff_r6 * 0x13c + unaff_r4;
@@ -452,8 +452,8 @@ LAB_0c46738e:
     pbVar18 = pbVar18 + 1;
     uVar21 = uVar21 + *pbVar18;
   }
-  gpu_memory_setup();
-  gpu_memory_setup();
+  FUN_0c465f5c();
+  FUN_0c465f5c();
   iVar15 = FUN_0c4401c2(param_11,param_12);
   if (iVar15 == 0) {
     iVar15 = FUN_0c4401c2(param_11 >> 1,param_12);
@@ -465,12 +465,11 @@ LAB_0c46738e:
          ((0x14 < param_11 || (-1 < (int)((uint)(param_13 < 500.0) << 0x1f))))) {
         if (((int)((uint)((float)param_11 * param_13 < 20400.0) << 0x1f) < 0) &&
            ((int)((uint)(param_13 + param_14 < 1500.0) << 0x1f) < 0)) {
-          uVar34 = func_0x0c486028(fVar26 + fVar28 + fVar25);
-          uVar34 = func_0x0c4860d8((int)uVar34,(int)((ulonglong)uVar34 >> 0x20),0x9999999a,
-                                   0x3fd99999);
-          uVar35 = func_0x0c486028(*(undefined4 *)(unaff_r4 + uVar23 * 4 + 0x24));
-          iVar15 = func_0x0c4865e4((int)uVar34,(int)((ulonglong)uVar34 >> 0x20),(int)uVar35,
-                                   (int)((ulonglong)uVar35 >> 0x20));
+          uVar34 = FUN_0c486028(fVar26 + fVar28 + fVar25);
+          uVar34 = FUN_0c4860d8((int)uVar34,(int)((ulonglong)uVar34 >> 0x20),0x9999999a,0x3fd99999);
+          uVar35 = FUN_0c486028(*(undefined4 *)(unaff_r4 + uVar23 * 4 + 0x24));
+          iVar15 = FUN_0c4865e4((int)uVar34,(int)((ulonglong)uVar34 >> 0x20),(int)uVar35,
+                                (int)((ulonglong)uVar35 >> 0x20));
           if (iVar15 != 0) {
             if ((uVar23 == 2) && (param_13 != 500.0 && param_13 < 500.0 == NAN(param_13))) {
               sVar3 = *(short *)(unaff_r4 + 0x20);
@@ -490,12 +489,11 @@ LAB_0c46763a:
          ((param_12 < 0x15 && ((int)((uint)(param_14 < 500.0) << 0x1f) < 0)))) goto LAB_0c46763a;
       if (((int)((uint)((float)param_12 * param_14 < 20400.0) << 0x1f) < 0) &&
          ((int)((uint)(param_14 + param_13 < 1500.0) << 0x1f) < 0)) {
-        uVar34 = func_0x0c486028(fVar26 + fVar28 + fVar25);
-        uVar34 = func_0x0c4860d8((int)uVar34,(int)((ulonglong)uVar34 >> 0x20),0x9999999a,0x3fd99999)
-        ;
-        uVar35 = func_0x0c486028(*(undefined4 *)(unaff_r4 + uVar19 * 4 + 0x24));
-        iVar15 = func_0x0c4865e4((int)uVar34,(int)((ulonglong)uVar34 >> 0x20),(int)uVar35,
-                                 (int)((ulonglong)uVar35 >> 0x20));
+        uVar34 = FUN_0c486028(fVar26 + fVar28 + fVar25);
+        uVar34 = FUN_0c4860d8((int)uVar34,(int)((ulonglong)uVar34 >> 0x20),0x9999999a,0x3fd99999);
+        uVar35 = FUN_0c486028(*(undefined4 *)(unaff_r4 + uVar19 * 4 + 0x24));
+        iVar15 = FUN_0c4865e4((int)uVar34,(int)((ulonglong)uVar34 >> 0x20),(int)uVar35,
+                              (int)((ulonglong)uVar35 >> 0x20));
         if (iVar15 != 0) {
           if ((uVar19 == 2) && (param_14 != 500.0 && param_14 < 500.0 == NAN(param_14))) {
             sVar3 = *(short *)(unaff_r4 + 0x20);

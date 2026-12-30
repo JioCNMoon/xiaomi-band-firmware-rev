@@ -1,4 +1,4 @@
-//  @ 0xc441b80  (thumb)
+// FUN_0c441b80 @ 0xc441b80  (thumb)
 
 undefined8
 FUN_0c441b80(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
@@ -10,9 +10,9 @@ FUN_0c441b80(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4
   undefined4 uVar3;
   
   uVar3 = 0;
-  uVar2 = func_0x0c14f128(param_1,param_3,param_2,1,2,0);
+  uVar2 = FUN_0c14f128(param_1,param_3,param_2,1,2,0);
   uVar1 = (undefined4)((ulonglong)uVar2 >> 0x20);
-  func_0x0c16adfa(param_1,uVar1,(int)uVar2,uVar1,param_2,uVar3,param_5,param_6);
+  draw_recovetime_label(param_1,uVar1,(int)uVar2,uVar1,param_2,uVar3,param_5,param_6);
   return uVar2;
 }
 

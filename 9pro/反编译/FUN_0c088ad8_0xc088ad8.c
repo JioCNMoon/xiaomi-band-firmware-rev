@@ -1,4 +1,4 @@
-//  @ 0xc088ad8  (thumb)
+// FUN_0c088ad8 @ 0xc088ad8  (thumb)
 
 undefined4 ****** FUN_0c088ad8(undefined4 ******param_1)
 
@@ -26,7 +26,7 @@ undefined4 ****** FUN_0c088ad8(undefined4 ******param_1)
       uStack_24 = uRam200980d4;
       pppppuStack_34 = param_1;
       uStack_30 = iVar1 + 1U;
-      ppppppuVar2 = (undefined4 ******)func_0x0c477c7c();
+      ppppppuVar2 = (undefined4 ******)FUN_0c477c7c();
       if (ppppppuVar2 != (undefined4 ******)0x0) {
         ppppppuVar3 = (undefined4 ******)pppppuStack_34;
         if ((undefined4 ******)pppppuStack_34 != (undefined4 ******)0x0) {

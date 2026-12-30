@@ -1,4 +1,4 @@
-//  @ 0xc0903e2  (thumb)
+// FUN_0c0903e2 @ 0xc0903e2  (thumb)
 
 void FUN_0c0903e2(int param_1,int param_2,int param_3,int param_4)
 

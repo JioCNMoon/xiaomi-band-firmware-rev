@@ -1,4 +1,4 @@
-//  @ 0xc1d7aec  (thumb)
+// FUN_0c1d7aec @ 0xc1d7aec  (thumb)
 
 undefined4 FUN_0c1d7aec(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -64,7 +64,7 @@ undefined4 FUN_0c1d7aec(undefined4 param_1,undefined4 param_2,int param_3)
   else {
     *(short *)(unaff_r7 + 0x1c) = sVar4 + sVar3;
   }
-  uVar6 = func_0x0c474580(unaff_r7 + 0x18);
+  uVar6 = FUN_0c474580(unaff_r7 + 0x18);
   return uVar6;
 }
 

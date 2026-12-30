@@ -1,4 +1,4 @@
-//  @ 0xc35febc  (thumb)
+// FUN_0c35febc @ 0xc35febc  (thumb)
 
 undefined8 FUN_0c35febc(void)
 
@@ -7,7 +7,7 @@ undefined8 FUN_0c35febc(void)
   int iVar2;
   int unaff_r7;
   
-  func_0x0c469a90();
+  FUN_0c469a90();
   FUN_0c35baf8();
   FUN_0c35baf8();
   FUN_0c35ce5e();
@@ -17,7 +17,7 @@ undefined8 FUN_0c35febc(void)
   (**(code **)(iVar2 + 0xac))(*(undefined4 *)(unaff_r7 + 0xc),uVar1,0,1);
   FUN_0c35baf8();
   FUN_0c35baf8();
-  func_0x0c14c12c();
+  FUN_0c14c12c();
   return 0x300000000;
 }
 

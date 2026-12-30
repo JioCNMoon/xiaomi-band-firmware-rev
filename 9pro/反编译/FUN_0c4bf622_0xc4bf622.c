@@ -1,4 +1,4 @@
-//  @ 0xc4bf622  (thumb)
+// FUN_0c4bf622 @ 0xc4bf622  (thumb)
 
 void FUN_0c4bf622(ushort *param_1,int param_2,undefined4 param_3)
 
@@ -18,7 +18,7 @@ void FUN_0c4bf622(ushort *param_1,int param_2,undefined4 param_3)
   uStack_18 = param_3;
   do {
     uStack_1c = (uint3)*param_1;
-    uVar1 = func_0x0c0657ec(&uStack_1c,0,0x10,*(undefined1 *)((int)param_1 + 1),puVar4);
+    uVar1 = FUN_0c0657ec(&uStack_1c,0,0x10,*(undefined1 *)((int)param_1 + 1),puVar4);
     param_1 = (ushort *)((int)param_1 + 3);
     puVar2 = puVar2 + 1;
     *puVar2 = uVar1;

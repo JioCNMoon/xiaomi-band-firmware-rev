@@ -1,11 +1,11 @@
-//  @ 0xc1e6f24  (thumb)
+// FUN_0c1e6f24 @ 0xc1e6f24  (thumb)
 
 void FUN_0c1e6f24(undefined4 param_1,undefined1 *param_2)
 
 {
   undefined4 *puVar1;
   
-  func_0x0c1c41f0();
+  FUN_0c1c41f0();
   *param_2 = 4;
   *(undefined **)(param_2 + 0x24) = &UNK_0c25f859;
   *(undefined **)(param_2 + 0x14) = &UNK_0c25fd51;

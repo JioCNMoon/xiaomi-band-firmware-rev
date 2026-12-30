@@ -1,4 +1,4 @@
-//  @ 0xc245644  (thumb)
+// FUN_0c245644 @ 0xc245644  (thumb)
 
 void FUN_0c245644(undefined4 param_1,int param_2)
 
@@ -35,16 +35,16 @@ void FUN_0c245644(undefined4 param_1,int param_2)
     else {
       uVar1 = 2;
     }
-    func_0x0c1c2cf2();
-    func_0x0c3be6bc(iRam200cc190,1);
-    iRam200cbf0c = func_0x0c3be6a0(iRam200cc190);
-    iRam200cbf10 = func_0x0c3be6a0(iRam200cc190);
-    iRam200cbf14 = func_0x0c3be6a0(iRam200cc190);
-    iRam200cbf18 = func_0x0c3be6a0(iRam200cc190);
-    iRam200cbf1c = func_0x0c3be6a0(iRam200cc190);
-    iRam200cbf20 = func_0x0c3be6a0(iRam200cc190);
+    FUN_0c1c2cf2();
+    FUN_0c3be6bc(iRam200cc190,1);
+    iRam200cbf0c = FUN_0c3be6a0(iRam200cc190);
+    iRam200cbf10 = FUN_0c3be6a0(iRam200cc190);
+    iRam200cbf14 = FUN_0c3be6a0(iRam200cc190);
+    iRam200cbf18 = FUN_0c3be6a0(iRam200cc190);
+    iRam200cbf1c = FUN_0c3be6a0(iRam200cc190);
+    iRam200cbf20 = FUN_0c3be6a0(iRam200cc190);
     FUN_0c245458();
-    func_0x0c4341b0();
+    FUN_0c4341b0();
     FUN_0c24252c();
     switch(uVar1) {
     case 2:
@@ -57,7 +57,7 @@ void FUN_0c245644(undefined4 param_1,int param_2)
       FUN_0c23f2f8();
       break;
     case 5:
-      func_0x0c23f690();
+      FUN_0c23f690();
       break;
     case 6:
       FUN_0c240214();

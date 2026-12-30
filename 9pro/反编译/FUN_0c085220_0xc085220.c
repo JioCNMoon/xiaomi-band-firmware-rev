@@ -1,4 +1,4 @@
-//  @ 0xc085220  (thumb)
+// FUN_0c085220 @ 0xc085220  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c085722) */
 /* WARNING: Removing unreachable block (ram,0x0c085734) */
@@ -135,7 +135,7 @@ LAB_0c08539c:
             param_3 = (int *)(*(int *)(iVar12 + 0x10) + (int)piVar4);
             switch(*(undefined1 *)(iVar12 + 8)) {
             case 0:
-              iVar12 = func_0x0c085aa0(puVar16,param_3,param_2,1);
+              iVar12 = FUN_0c085aa0(puVar16,param_3,param_2,1);
               if (iVar12 == 0) goto LAB_0c08569a;
               break;
             case 1:
@@ -173,12 +173,12 @@ code_r0x0c0857f6:
                   }
                   func_0x0c4349c0(param_3,0,param_1);
                 }
-                iVar14 = func_0x0c085aa0(puVar16,param_3,param_2,1);
+                iVar14 = FUN_0c085aa0(puVar16,param_3,param_2,1);
                 if (iVar14 == 0) goto LAB_0c08569a;
                 *(undefined4 *)((int)piVar4 + iVar12) = *puVar16;
               }
               else {
-                iVar12 = func_0x0c085aa0(puVar16,param_3,param_2,1);
+                iVar12 = FUN_0c085aa0(puVar16,param_3,param_2,1);
                 if (iVar12 == 0) goto LAB_0c08569a;
                 if (*(int *)(puVar16[2] + 0xc) != 0) {
                   *(undefined4 *)((int)piVar4 + *(int *)(puVar16[2] + 0xc)) = 1;
@@ -191,8 +191,8 @@ code_r0x0c0857f6:
               if ((*(char *)(puVar16 + 1) != '\x02') ||
                  ((-1 < *(int *)(iVar12 + 0x1c) << 0x1f && (uVar9 - 0xe < 3)))) {
                 iVar12 = FUN_0c084ed8(uVar9);
-                iVar12 = func_0x0c085aa0(puVar16,*(int *)((int)piVar4 + (int)param_1) * iVar12 +
-                                                 *param_3,param_2,0);
+                iVar12 = FUN_0c085aa0(puVar16,*(int *)((int)piVar4 + (int)param_1) * iVar12 +
+                                              *param_3,param_2,0);
                 if (iVar12 != 0) {
                   *(int *)((int)piVar4 + (int)param_1) = *(int *)((int)piVar4 + (int)param_1) + 1;
                   break;
@@ -382,32 +382,32 @@ LAB_0c085428:
       }
       switch(uVar10) {
       case 0:
-        piVar4 = (int *)func_0x0c10543c(param_2);
+        piVar4 = (int *)calculate_whether_have_fes(param_2);
         return piVar4;
       case 1:
         param_2 = &UNK_0c085464;
-        param_3 = (int *)func_0x0c106e58();
+        param_3 = (int *)edit_cb();
         if (param_3 == (int *)0x0) {
           return (int *)0x0;
         }
-        piVar5 = (int *)func_0x0c1091b4(piVar4,uVar10);
+        piVar5 = (int *)draw_status_bar(piVar4,uVar10);
       case 2:
         if (piVar5 == (int *)0x0) {
           return (int *)0x0;
         }
-        func_0x0c10889c(piVar4,0xfff0b9d8,param_2);
-        iVar21 = func_0x0c104fc6(piVar4,0xffffffff,0xfffffffe);
+        FUN_0c10889c(piVar4,0xfff0b9d8,param_2);
+        iVar21 = FUN_0c104fc6(piVar4,0xffffffff,0xfffffffe);
         if (iVar21 == 0) {
           param_3 = (int *)0x0;
         }
-        func_0x0c0ffd16(piVar4,0xfffffffd);
+        FUN_0c0ffd16(piVar4,0xfffffffd);
         return param_3;
       case 3:
       case 4:
         do {
-          uVar6 = func_0x0c108702(piVar4,0x2c64b6b0);
-          func_0x0c105334(piVar4,param_2,uVar6);
-          uVar6 = func_0x0c0fff94();
+          uVar6 = FUN_0c108702(piVar4,0x2c64b6b0);
+          FUN_0c105334(piVar4,param_2,uVar6);
+          uVar6 = FUN_0c0fff94();
           for (piVar5 = (int *)0x0; param_1[(int)piVar5] != 0; piVar5 = (int *)((int)piVar5 + 1)) {
             iVar21 = func_0x0c434c78(param_1[(int)piVar5],uVar6);
             if (iVar21 == 0) {

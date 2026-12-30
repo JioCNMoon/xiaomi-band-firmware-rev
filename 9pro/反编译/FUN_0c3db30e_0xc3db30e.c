@@ -1,4 +1,4 @@
-//  @ 0xc3db30e  (thumb)
+// FUN_0c3db30e @ 0xc3db30e  (thumb)
 
 void FUN_0c3db30e(int param_1,undefined4 param_2,undefined1 param_3)
 
@@ -21,7 +21,7 @@ void FUN_0c3db30e(int param_1,undefined4 param_2,undefined1 param_3)
   unaff_r7[0xb] = *(undefined1 *)(param_1 + 0xf);
   unaff_r7[0xc] = *(undefined1 *)(param_1 + 0x11);
   unaff_r7[0xd] = *(undefined1 *)(param_1 + 0x12);
-  func_0x0c065cf0();
+  FUN_0c065cf0();
   return;
 }
 

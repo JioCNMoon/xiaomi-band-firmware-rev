@@ -1,4 +1,4 @@
-//  @ 0xc118098  (thumb)
+// FUN_0c118098 @ 0xc118098  (thumb)
 
 void FUN_0c118098(undefined2 *param_1)
 
@@ -10,7 +10,7 @@ void FUN_0c118098(undefined2 *param_1)
     }
     *param_1 = 0x4000;
     param_1[3] = 0;
-    func_0x0c11896c(param_1);
+    FUN_0c11896c(param_1);
   }
   return;
 }

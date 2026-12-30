@@ -1,4 +1,4 @@
-//  @ 0xc06b9b4  (thumb)
+// FUN_0c06b9b4 @ 0xc06b9b4  (thumb)
 
 void FUN_0c06b9b4(int *param_1,int param_2)
 
@@ -25,10 +25,10 @@ LAB_0c06b9ca:
     if (piVar2[5] == 0) {
       do {
         if (iRam200afb14 == 0) {
-          iVar3 = func_0x0c03bd08();
+          iVar3 = FUN_0c03bd08();
           iVar4 = param_2;
           if (iVar3 == 0) {
-            func_0x0c479154();
+            FUN_0c479154();
             if (piRam20097878 != (int *)0x0) {
               if (*(code **)*piRam20097878 == (code *)0x0) goto LAB_0c06ba06;
               (**(code **)*piRam20097878)(piRam20097878,param_2);
@@ -52,7 +52,7 @@ LAB_0c06ba5c:
           }
         }
         else {
-          iVar4 = func_0x0c043ccc(param_2);
+          iVar4 = FUN_0c043ccc(param_2);
         }
 LAB_0c06ba30:
         if (-1 < iVar4) {

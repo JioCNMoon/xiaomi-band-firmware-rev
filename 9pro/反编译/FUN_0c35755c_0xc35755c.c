@@ -1,4 +1,4 @@
-//  @ 0xc35755c  (thumb)
+// FUN_0c35755c @ 0xc35755c  (thumb)
 
 void FUN_0c35755c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,19 +11,19 @@ void FUN_0c35755c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   
   uStack00000000 = param_3;
   uStack00000004 = param_4;
-  func_0x0c15e46c();
+  sport_set_algo_stop_args();
   if (extraout_r1 == 6) {
-    func_0x0c35e5e0();
-    func_0x0c35f0d4();
+    FUN_0c35e5e0();
+    FUN_0c35f0d4();
   }
   iVar1 = 3;
   do {
-    func_0x0c35baf8();
+    FUN_0c35baf8();
     iVar1 = iVar1 + -1;
   } while (iVar1 != 0);
   FUN_0c3526b2(unaff_r9 + 0x40);
-  func_0x0c35baf8();
-  func_0x0c35baf8();
+  FUN_0c35baf8();
+  FUN_0c35baf8();
   return;
 }
 

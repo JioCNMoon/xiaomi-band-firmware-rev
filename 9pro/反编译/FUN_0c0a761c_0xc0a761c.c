@@ -1,4 +1,4 @@
-//  @ 0xc0a761c  (thumb)
+// FUN_0c0a761c @ 0xc0a761c  (thumb)
 
 int FUN_0c0a761c(undefined4 param_1,int *param_2,undefined1 *param_3,char *param_4,int *param_5)
 
@@ -27,7 +27,7 @@ int FUN_0c0a761c(undefined4 param_1,int *param_2,undefined1 *param_3,char *param
   if (*param_5 != 0) {
     return -0x2800;
   }
-  iVar2 = FUN_0c0a3130();
+  iVar2 = AlgoWristTilt();
   if (iVar2 == 0) {
     return -0x262e;
   }
@@ -43,7 +43,7 @@ int FUN_0c0a761c(undefined4 param_1,int *param_2,undefined1 *param_3,char *param
     }
     return 0;
   }
-  puVar3 = (undefined1 *)func_0x0c07110c(1,8);
+  puVar3 = (undefined1 *)FUN_0c07110c(1,8);
   if (puVar3 == (undefined1 *)0x0) {
     return -0x2880;
   }
@@ -68,7 +68,7 @@ LAB_0c0a76c0:
       iVar6 = iStack_54 + iStack_50;
       iVar4 = FUN_0c0a7096(&iStack_54,iVar6,auStack_44);
       if ((iVar4 != 0) && (iVar4 = iVar4 + -0x2300, iVar4 != 0)) goto LAB_0c0a7716;
-      iVar4 = FUN_0c0a30fc(auStack_44,param_3);
+      iVar4 = AlgoSleep(auStack_44,param_3);
       if (iVar4 != 0) goto LAB_0c0a76ba;
       if (iVar6 == iStack_54) goto LAB_0c0a76d8;
 LAB_0c0a76ce:
@@ -83,7 +83,7 @@ LAB_0c0a76d8:
         iVar6 = iStack_54 + iStack_50;
         iVar4 = FUN_0c0a0ee8(&iStack_54,iVar6,auStack_44,&iStack_38);
         if (iVar4 == 0) {
-          if ((iStack_40 == 9) && (iVar4 = func_0x0c06674e(0x2c62adf3,uStack_3c), iVar4 == 0)) {
+          if ((iStack_40 == 9) && (iVar4 = FUN_0c06674e(0x2c62adf3,uStack_3c), iVar4 == 0)) {
             if (iStack_38 != 0x30) goto LAB_0c0a7842;
             pbStack_4c = pbStack_30;
             pbVar7 = pbStack_30 + iStack_34;
@@ -97,7 +97,7 @@ LAB_0c0a76d8:
               pbStack_24 = pbStack_4c;
               pbVar5 = pbStack_4c + iStack_28;
               pbStack_4c = pbVar5;
-              iVar4 = FUN_0c0a30fc(&uStack_2c,puVar3);
+              iVar4 = AlgoSleep(&uStack_2c,puVar3);
               if (iVar4 != 0) goto LAB_0c0a7760;
               if (pbVar7 != pbVar5) {
                 iVar4 = FUN_0c0a6e2a(&pbStack_4c,pbVar7,&iStack_48,5);
@@ -153,7 +153,7 @@ LAB_0c0a76ba:
       }
     }
 LAB_0c0a7716:
-    func_0x0c070790(puVar3);
+    FUN_0c070790(puVar3);
   }
   return iVar4;
 }

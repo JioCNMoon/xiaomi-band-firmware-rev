@@ -14,7 +14,7 @@ int * apply_touchpad_gesture(int *param_1,int *param_2)
   
   iStack_28 = *param_2;
   iStack_24 = param_2[1];
-  uVar1 = func_0x0c452ae0(&iStack_28,8);
+  uVar1 = FUN_0c452ae0(&iStack_28,8);
   uVar4 = param_1[1];
   if (uVar4 == 0) {
     piVar2 = (int *)0x0;

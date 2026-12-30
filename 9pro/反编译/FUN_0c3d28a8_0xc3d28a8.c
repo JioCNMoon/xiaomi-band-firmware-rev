@@ -1,4 +1,4 @@
-//  @ 0xc3d28a8  (thumb)
+// FUN_0c3d28a8 @ 0xc3d28a8  (thumb)
 
 void FUN_0c3d28a8(void)
 
@@ -23,7 +23,7 @@ void FUN_0c3d28a8(void)
       }
       uVar1 = 0x2c751a9a;
     }
-    func_0x0c3eac90(*puVar2,uVar1);
+    FUN_0c3eac90(*puVar2,uVar1);
   }
   return;
 }

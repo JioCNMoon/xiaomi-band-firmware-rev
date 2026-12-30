@@ -1,4 +1,4 @@
-//  @ 0xc0b5428  (thumb)
+// FUN_0c0b5428 @ 0xc0b5428  (thumb)
 
 void FUN_0c0b5428(int param_1)
 
@@ -54,7 +54,7 @@ void FUN_0c0b5428(int param_1)
     *(short *)(param_1 + 0x48) = sVar6;
     *(short *)(param_1 + 0x50) = *(short *)(param_1 + 0x1e4) - *(short *)(param_1 + 0x1e6) / 2;
     *(short *)(param_1 + 0x52) = *(short *)(param_1 + 0x1e6);
-    func_0x0c45c89a(param_1 + 0x6c,&UNK_0c134965);
+    FUN_0c45c89a(param_1 + 0x6c,&UNK_0c134965);
   }
   return;
 }

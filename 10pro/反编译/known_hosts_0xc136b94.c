@@ -1,4 +1,4 @@
-// known_hosts @ 0xc136b94  (FUN_0c3a2658)
+// known_hosts @ 0xc136b94  (thumb)
 
 longlong known_hosts(int *param_1,undefined4 *param_2,undefined4 param_3,int *param_4)
 
@@ -18,7 +18,7 @@ longlong known_hosts(int *param_1,undefined4 *param_2,undefined4 param_3,int *pa
   iVar8 = *param_1;
   if (param_2 == (undefined4 *)0x0) {
     iVar8 = 0xc136c39;
-    param_1 = (int *)func_0x0c124180(0x2cb2a734,0x1ef,0);
+    param_1 = (int *)FUN_0c124180(0x2cb2a734,0x1ef,0);
     bVar2 = extraout_r1;
   }
   else {
@@ -73,7 +73,7 @@ longlong known_hosts(int *param_1,undefined4 *param_2,undefined4 param_3,int *pa
   }
   param_2[4] = iVar8;
   if (((char)param_1[4] != '\0') && (param_1[3] == 0)) {
-    func_0x0c12a2e8(param_1 + 0x12,aiStack_1c);
+    FUN_0c12a2e8(param_1 + 0x12,aiStack_1c);
     param_2[5] = -aiStack_1c[0];
     return (ulonglong)extraout_r1_00 << 0x20;
   }

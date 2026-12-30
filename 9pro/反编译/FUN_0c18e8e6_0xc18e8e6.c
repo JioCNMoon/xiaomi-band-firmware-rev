@@ -1,4 +1,4 @@
-//  @ 0xc18e8e6  (thumb)
+// FUN_0c18e8e6 @ 0xc18e8e6  (thumb)
 
 void FUN_0c18e8e6(void)
 
@@ -6,7 +6,7 @@ void FUN_0c18e8e6(void)
   int unaff_r4;
   int unaff_r7;
   
-  func_0x0c07813e();
+  FUN_0c07813e();
   *(int *)(unaff_r7 + 0x14) = unaff_r4 + 0xc;
   FUN_0c187908();
   FUN_0c1878e0(unaff_r7 + 0xc);

@@ -1,4 +1,4 @@
-//  @ 0xc32baac  (thumb)
+// FUN_0c32baac @ 0xc32baac  (thumb)
 
 void FUN_0c32baac(uint param_1,uint param_2,undefined4 param_3,uint param_4)
 

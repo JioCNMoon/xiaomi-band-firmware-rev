@@ -26,11 +26,11 @@ void app_widget_manager_view_is_bound
     return;
   }
   uVar8 = *(undefined4 *)(param_1 + 0x14);
-  iVar1 = func_0x0c418618(uVar8);
-  iVar2 = func_0x0c4335f8(uVar8);
+  iVar1 = FUN_0c418618(uVar8);
+  iVar2 = FUN_0c4335f8(uVar8);
   iVar6 = (int)(short)(iVar1 << 1);
   iVar2 = iVar2 - iVar6;
-  iVar1 = func_0x0c433608(uVar8);
+  iVar1 = FUN_0c433608(uVar8);
   iVar1 = iVar1 - iVar6;
   uVar3 = (iVar1 * 0x100) / iVar5 & 0xffff;
   uVar4 = (iVar2 * 0x100) / iVar7 & 0xffff;

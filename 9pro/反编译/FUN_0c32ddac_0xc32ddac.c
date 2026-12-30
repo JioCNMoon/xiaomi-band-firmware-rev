@@ -1,4 +1,6 @@
-//  @ 0xc32ddac  (thumb)
+// FUN_0c32ddac @ 0xc32ddac  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c32ddac(int param_1,undefined4 param_2,int param_3)
 
@@ -18,7 +20,7 @@ void FUN_0c32ddac(int param_1,undefined4 param_2,int param_3)
     }
   }
   else {
-    uVar2 = func_0x0c071170(0x30);
+    uVar2 = FUN_0c071170(0x30);
     func_0x0c4349c0(uVar2,0,0x30);
     if (*(int *)(param_3 + 0x18) != 0) {
       func_0x0c4349f0(uVar2,*(int *)(param_3 + 0x18),0x10);
@@ -31,13 +33,13 @@ void FUN_0c32ddac(int param_1,undefined4 param_2,int param_3)
     if (*(int *)(param_3 + 0x18) == 0) {
       iVar1 = FUN_0c32a3a4(&puStack_20,0x53);
       *(undefined4 *)(iVar1 + 0xc) = 0xffff0001;
-      func_0x0c316b88(uRam200d513c,&UNK_0c3af0f5,&UNK_0c3af0f5,iVar1,1);
+      pluginsInstalled(uRam200d513c,_FUN_0c32de5c,_FUN_0c32de5c,iVar1,1);
     }
     else {
       FUN_0c32dd6c(&puStack_20);
     }
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

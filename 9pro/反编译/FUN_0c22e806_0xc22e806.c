@@ -1,4 +1,4 @@
-//  @ 0xc22e806  (thumb)
+// FUN_0c22e806 @ 0xc22e806  (thumb)
 
 void FUN_0c22e806(int param_1,int *param_2)
 
@@ -13,7 +13,7 @@ void FUN_0c22e806(int param_1,int *param_2)
       }
     }
   }
-  bVar1 = func_0x0c24a85c(0);
+  bVar1 = FUN_0c24a85c(0);
   iVar2 = bVar1 - 1;
   if (iVar2 != 0) {
     iVar2 = 1;

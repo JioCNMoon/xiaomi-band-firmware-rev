@@ -1,4 +1,4 @@
-//  @ 0xc1d9250  (thumb)
+// FUN_0c1d9250 @ 0xc1d9250  (thumb)
 
 void FUN_0c1d9250(int param_1,int param_2)
 
@@ -62,14 +62,14 @@ void FUN_0c1d9250(int param_1,int param_2)
     else if (iVar11 == 0) {
       uVar16 = 0;
     }
-    func_0x0c066740(iVar11,uVar16 << 1);
+    FUN_0c066740(iVar11,uVar16 << 1);
     *(short *)(param_1 + 0x30) = (short)uVar16;
   }
   *(int *)(param_1 + 0x24) = param_2;
   iVar11 = watch_stress(param_1,0);
   sVar3 = FUN_0c1ba2b8(param_1,0);
   sVar4 = FUN_0c1ba18c(param_1,0);
-  sVar5 = func_0x0c434ef0(param_1);
+  sVar5 = FUN_0c434ef0(param_1);
   sVar6 = FUN_0c1c96b0(param_1,0);
   sVar7 = watch_sleep(param_1);
   uVar16 = 0;

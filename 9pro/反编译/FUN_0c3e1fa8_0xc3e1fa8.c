@@ -1,4 +1,4 @@
-//  @ 0xc3e1fa8  (thumb)
+// FUN_0c3e1fa8 @ 0xc3e1fa8  (thumb)
 
 void FUN_0c3e1fa8(char *param_1)
 
@@ -9,22 +9,21 @@ void FUN_0c3e1fa8(char *param_1)
   uint *puVar4;
   
   if (*param_1 != '\x01') {
-    func_0x0c06b0e8(3,0x2c69264e,0x2c6eeaad,0x2c758ed8,*param_1);
+    FUN_0c06b0e8(3,0x2c69264e,0x2c6eeaad,0x2c758ed8,*param_1);
     return;
   }
   puVar4 = *(uint **)(param_1 + 0x18);
   if ((*puVar4 & 0xffff00ff) != 0xf000d) {
-    func_0x0c06b0e8(3,0x2c7571a5,0x2c6eeaad,0x2c758ed8,(char)*puVar4,
-                    *(undefined2 *)((int)puVar4 + 2));
+    FUN_0c06b0e8(3,0x2c7571a5,0x2c6eeaad,0x2c758ed8,(char)*puVar4,*(undefined2 *)((int)puVar4 + 2));
     return;
   }
-  func_0x0c06b0e8(6,0x2c7571d7,0x2c6eeaad,0x2c758ed8,(char)puVar4[1]);
+  FUN_0c06b0e8(6,0x2c7571d7,0x2c6eeaad,0x2c758ed8,(char)puVar4[1]);
   if ((char)puVar4[1] == '\0') {
-    iVar1 = func_0x0c064a70(iRam200d2968 + 0x100);
+    iVar1 = FUN_0c064a70(iRam200d2968 + 0x100);
     iVar3 = iRam200d2968;
     if (iVar1 < 0) {
-      puVar2 = (undefined4 *)func_0x0c064120();
-      func_0x0c06b0e8(3,0x2c757207,0x2c6eeaad,0x2c758ed8,iVar3 + 0x100,*puVar2);
+      puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+      FUN_0c06b0e8(3,0x2c757207,0x2c6eeaad,0x2c758ed8,iVar3 + 0x100,*puVar2);
     }
     iVar3 = FUN_0c3e1e48();
     if (iVar3 != 0) {

@@ -1,4 +1,4 @@
-//  @ 0xc042794  (thumb)
+// FUN_0c042794 @ 0xc042794  (thumb)
 
 undefined4 FUN_0c042794(undefined4 param_1,char *param_2,undefined1 param_3,int param_4)
 
@@ -25,7 +25,7 @@ undefined4 FUN_0c042794(undefined4 param_1,char *param_2,undefined1 param_3,int 
   else if (cVar1 == '\x03') {
     *(undefined4 *)(param_4 + 0x20) = *(undefined4 *)(param_2 + 4);
     *(undefined4 *)(param_4 + 0x24) = *(undefined4 *)(param_2 + 8);
-    uVar2 = dots_sample(1,param_4,&UNK_0c0bc4dd,param_4,0,0);
+    uVar2 = FUN_0c0426ac(1,param_4,&UNK_0c0bc4dd,param_4,0,0);
   }
   else if (cVar1 == '\0') {
     uVar2 = 0;

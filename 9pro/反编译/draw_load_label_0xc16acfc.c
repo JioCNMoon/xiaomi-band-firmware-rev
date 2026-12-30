@@ -1,5 +1,7 @@
 // draw_load_label @ 0xc16acfc  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 undefined4 draw_load_label(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4)
 
 {
@@ -8,7 +10,7 @@ undefined4 draw_load_label(undefined4 param_1,undefined4 param_2,int param_3,und
   uint uVar3;
   undefined8 uVar4;
   
-  iVar1 = on_create();
+  iVar1 = FUN_0c16aa6c();
   if (iVar1 != 0) {
     return 0;
   }
@@ -32,7 +34,8 @@ LAB_0c16ad4c:
   if ((int)((ulonglong)uVar4 >> 0x20) == 3) {
     uVar4 = FUN_0c14eba8(param_1,0x31);
   }
-  uVar2 = FUN_0c150206(param_1,uVar2,(int)uVar4,(int)((ulonglong)uVar4 >> 0x20),0x2c663449);
+  uVar2 = FUN_0c150206(param_1,uVar2,(int)uVar4,(int)((ulonglong)uVar4 >> 0x20),
+                       _get_the_rest_recovery_time);
   return uVar2;
 }
 

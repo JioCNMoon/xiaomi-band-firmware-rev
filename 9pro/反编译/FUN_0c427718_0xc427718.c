@@ -1,4 +1,6 @@
-//  @ 0xc427718  (thumb)
+// FUN_0c427718 @ 0xc427718  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c427718(float param_1,int *param_2,int *param_3,char *param_4)
 
@@ -29,7 +31,7 @@ void FUN_0c427718(float param_1,int *param_2,int *param_3,char *param_4)
        (fVar7 = ABS(fVar6), fVar7 != 3.4028235e+38 && fVar7 < 3.4028235e+38 == NAN(fVar7))) ||
       (NAN(fVar8))) ||
      (fVar8 = ABS(fVar8), fVar8 != 3.4028235e+38 && fVar8 < 3.4028235e+38 == NAN(fVar8))) {
-    func_0x0c06b0e8(3,0x2c76b87e,0x2c76b868,0x2c73f60d);
+    FUN_0c06b0e8(3,0x2c76b87e,_FUN_0c427808,0x2c73f60d);
     puVar3 = (undefined4 *)(**(code **)(*param_3 + 0x18))(param_3);
     uVar4 = puVar3[1];
     uVar5 = puVar3[2];

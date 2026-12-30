@@ -1,4 +1,4 @@
-//  @ 0xc45b20c  (thumb)
+// FUN_0c45b20c @ 0xc45b20c  (thumb)
 
 void FUN_0c45b20c(int *param_1,undefined4 param_2,undefined4 param_3,int *param_4,undefined4 param_5
                  )
@@ -6,7 +6,7 @@ void FUN_0c45b20c(int *param_1,undefined4 param_2,undefined4 param_3,int *param_
 {
   int iVar1;
   
-  iVar1 = func_0x0c076c14(param_2,param_3,param_4,param_5,4);
+  iVar1 = FUN_0c076c14(param_2,param_3,param_4,param_5,4);
   if (-1 < *param_4 << 0x1d) {
     if (iVar1 < 0x45) {
       iVar1 = iVar1 + 2000;

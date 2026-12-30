@@ -1,4 +1,4 @@
-//  @ 0xc188570  (thumb)
+// FUN_0c188570 @ 0xc188570  (thumb)
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
@@ -21,8 +21,8 @@ void FUN_0c188570(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   uStack00000000 = param_4;
   uStack00000004 = param_3;
   uStack00000008 = param_2;
-  func_0x0c06b0e8(6,0x2c67102c,0x2c670e35,*(undefined4 *)(unaff_r6 + 8));
-  func_0x0c06b0e8(6,0x2c67108f,_FUN_0c18841c,*(undefined4 *)(unaff_r6 + 8));
+  FUN_0c06b0e8(6,0x2c67102c,0x2c670e35,*(undefined4 *)(unaff_r6 + 8));
+  FUN_0c06b0e8(6,0x2c67108f,_FUN_0c18841c,*(undefined4 *)(unaff_r6 + 8));
   *(undefined1 *)(unaff_r7 + 200) = 0x2a;
   *(undefined1 *)(unaff_r7 + 0x70) = *(undefined1 *)(unaff_r4 + 8);
   *(undefined1 *)(unaff_r7 + 0x68) = 7;

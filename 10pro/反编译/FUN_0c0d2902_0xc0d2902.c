@@ -1,4 +1,4 @@
-// FUN_0c0d2902 @ 0xc0d2902  (FUN_0c3a2658)
+// FUN_0c0d2902 @ 0xc0d2902  (thumb)
 
 float FUN_0c0d2902(float param_1,float param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5,
         undefined4 param_6)
@@ -39,9 +39,9 @@ float FUN_0c0d2902(float param_1,float param_2,undefined4 param_3,undefined4 par
           (*(float *)(&stack0x00000018 + iVar2 * 4) + *(float *)(&stack0x0000001c + iVar1 * 4)) *
           0.5;
   uStack00000000 = param_3;
-  fVar4 = (float)func_0x0c36f0d8(fVar10 * fVar10 + fVar9 * fVar9);
-  fVar5 = (float)func_0x0c36f0d8(fVar7 * fVar7 + fVar3 * fVar3);
-  uVar6 = func_0x0c36f174(fVar5 + -*(float *)(iRam200ec278 + 0x20) * 0.5);
+  fVar4 = (float)FUN_0c36f0d8(fVar10 * fVar10 + fVar9 * fVar9);
+  fVar5 = (float)FUN_0c36f0d8(fVar7 * fVar7 + fVar3 * fVar3);
+  uVar6 = FUN_0c36f174(fVar5 + -*(float *)(iRam200ec278 + 0x20) * 0.5);
   *in_stack_00000034 = uVar6;
   if (((int)((uint)(fVar4 < 1.0) << 0x1f) < 0) || ((int)((uint)(fVar5 < 1.0) << 0x1f) < 0)) {
     fVar3 = 0.0;
@@ -54,7 +54,7 @@ float FUN_0c0d2902(float param_1,float param_2,undefined4 param_3,undefined4 par
        (fVar8 = fVar3, (int)((uint)(fVar3 < -0.99999) << 0x1f) < 0)) {
       fVar8 = -0.99999;
     }
-    fVar3 = (float)func_0x0c36f19c(fVar8);
+    fVar3 = (float)bchlib_setup(fVar8);
     fVar3 = fVar4 * 0.5 * fVar3;
   }
   return fVar3;

@@ -1,4 +1,4 @@
-//  @ 0xc2efb94  (thumb)
+// FUN_0c2efb94 @ 0xc2efb94  (thumb)
 
 /* WARNING: Instruction at (ram,0x0c2efbee) overlaps instruction at (ram,0x0c2efbec)
     */
@@ -28,9 +28,9 @@ void FUN_0c2efb94(undefined2 *param_1,int param_2)
 code_r0x0c2efbd2:
     uVar2 = *(undefined4 *)(param_1 + 6);
     *unaff_r6 = (char)unaff_r8;
-    func_0x0c06b0e8(7,0x2c6eda45,uVar2);
+    FUN_0c06b0e8(7,0x2c6eda45,uVar2);
     *(undefined1 *)(unaff_r5 + 8) = 0x35;
-    func_0x0c3c870c(unaff_r5);
+    FUN_0c3c870c(unaff_r5);
     *(undefined4 *)(unaff_r5 + 4) = unaff_r8;
     *unaff_r6 = 1;
     FUN_0c2d67b4();
@@ -42,12 +42,12 @@ code_r0x0c2efbd2:
       if (cRam00000015 != 'O') {
         return;
       }
-      func_0x0c06b0e8(7,0x2c6eda60,iRam00000019);
+      FUN_0c06b0e8(7,0x2c6eda60,iRam00000019);
       if (cRam200d1a58 == '\0') {
         iRam200d22f8 = iRam00000011;
-        func_0x0c06b0e8(7,0x2c6eda82,iRam00000019);
+        FUN_0c06b0e8(7,0x2c6eda82,iRam00000019);
         uRam200d22fc = 0x35;
-        func_0x0c3c870c(0x200d22f4);
+        FUN_0c3c870c(0x200d22f4);
         iRam200d22f8 = 0;
         return;
       }
@@ -56,7 +56,7 @@ code_r0x0c2efbd2:
       }
       iRam200d22f8 = iRam00000011;
       uRam200d22fc = 0x36;
-      func_0x0c3c870c();
+      FUN_0c3c870c();
       return;
     }
     unaff_r5 = 0x200d22f4;

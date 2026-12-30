@@ -1,4 +1,4 @@
-// png_handle_zTXt @ 0xc16c624  (FUN_0c3a2658)
+// png_handle_zTXt @ 0xc16c624  (thumb)
 
 void png_handle_zTXt(uint param_1,uint param_2)
 
@@ -21,7 +21,7 @@ void png_handle_zTXt(uint param_1,uint param_2)
     uRam4030008c = uRam4030008c & 0xc00003ff | uVar1;
   }
   uRam403000b4 = uRam403000b4 & ~uVar2;
-  func_0x0c16c5e0();
+  FUN_0c16c5e0();
   uRam403000b4 = uRam403000b4 | uVar2;
   return;
 }

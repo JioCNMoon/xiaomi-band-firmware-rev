@@ -1,4 +1,4 @@
-// display_on_wrist_tilt_uorb @ 0xc89b06c  (FUN_0c3a2658)
+// display_on_wrist_tilt_uorb @ 0xc89b06c  (thumb)
 
 undefined4
 display_on_wrist_tilt_uorb
@@ -14,7 +14,7 @@ display_on_wrist_tilt_uorb
   iVar1 = *(int *)(param_9 + 8);
   iVar2 = *(int *)(param_9 + 0x10);
   piStack_38 = (int *)0x0;
-  piStack_38 = (int *)func_0x0c689664(0x30);
+  piStack_38 = (int *)FUN_0c689664(0x30);
   if (piStack_38 != (int *)0x0) {
     *(ulonglong *)(piStack_38 + 4) = CONCAT44(param_2,param_1);
     *(ulonglong *)(piStack_38 + 6) = CONCAT44(param_4,param_3);
@@ -23,7 +23,7 @@ display_on_wrist_tilt_uorb
     piStack_38[2] = iVar2;
     *piStack_38 = 0x2cdb2668;
   }
-  func_0x0c88e374(iVar1 + 0x4c,aiStack_48);
+  FUN_0c88e374(iVar1 + 0x4c,aiStack_48);
   if (piStack_38 != aiStack_48) {
     if (piStack_38 != (int *)0x0) {
       (**(code **)(*piStack_38 + 0x14))();

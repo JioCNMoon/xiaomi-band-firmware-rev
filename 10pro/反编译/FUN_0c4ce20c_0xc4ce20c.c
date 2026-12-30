@@ -1,4 +1,4 @@
-// FUN_0c4ce20c @ 0xc4ce20c  (FUN_0c3a2658)
+// FUN_0c4ce20c @ 0xc4ce20c  (thumb)
 
 void FUN_0c4ce20c(undefined4 param_1,uint param_2,uint param_3,int param_4,byte param_5)
 

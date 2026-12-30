@@ -53,7 +53,7 @@ undefined4 fr_FR(int param_1,int param_2,int param_3,uint param_4,int param_5)
         return 0;
       }
       if (-1 < (int)uVar11) {
-        func_0x0c066740(param_1,uVar11);
+        FUN_0c066740(param_1,uVar11);
       }
       uVar8 = (sStack_2c - param_2) + 1;
       if ((int)uVar8 < 1) {
@@ -134,7 +134,7 @@ undefined4 fr_FR(int param_1,int param_2,int param_3,uint param_4,int param_5)
       uVar8 = param_4;
     }
     uVar8 = uVar8 & ~((int)uVar8 >> 0x1f);
-    func_0x0c066740(param_1 + uVar8,param_4 - uVar8);
+    FUN_0c066740(param_1 + uVar8,param_4 - uVar8);
     uVar11 = (iVar10 - iVar16) + 1;
     if ((int)param_4 <= (int)uVar11) {
       uVar11 = param_4;
@@ -177,7 +177,7 @@ LAB_0c1c5222:
   }
   param_1 = param_1 + uVar12;
 LAB_0c1c5050:
-  func_0x0c066740(param_1,uVar11);
+  FUN_0c066740(param_1,uVar11);
   return 2;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc0656d4  (thumb)
+// FUN_0c0656d4 @ 0xc0656d4  (thumb)
 
 int FUN_0c0656d4(undefined4 param_1,int *param_2,code *param_3,int param_4)
 
@@ -41,11 +41,11 @@ int FUN_0c0656d4(undefined4 param_1,int *param_2,code *param_3,int param_4)
           else {
             iVar11 = iVar11 << 1;
           }
-          iVar6 = func_0x0c0710bc(iVar10,iVar11 << 2);
+          iVar6 = FUN_0c0710bc(iVar10,iVar11 << 2);
           if (iVar6 == 0) break;
         }
         iVar5 = func_0x0c434888(iVar3 + 1);
-        iVar7 = func_0x0c071170(iVar5 + 2);
+        iVar7 = FUN_0c071170(iVar5 + 2);
         iVar10 = iVar6;
         if (iVar7 == 0) break;
         func_0x0c4349f0(iVar7,iVar3,iVar5 + 2);
@@ -66,9 +66,9 @@ int FUN_0c0656d4(undefined4 param_1,int *param_2,code *param_3,int param_4)
     }
     else {
       for (iVar11 = 0; iVar9 != iVar11; iVar11 = iVar11 + 1) {
-        func_0x0c070790(*(undefined4 *)(iVar10 + iVar11 * 4));
+        FUN_0c070790(*(undefined4 *)(iVar10 + iVar11 * 4));
       }
-      func_0x0c070790(iVar10);
+      FUN_0c070790(iVar10);
       iVar9 = -1;
     }
     tms_cityConfig_update_data(iVar2);

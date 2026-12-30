@@ -1,4 +1,6 @@
-//  @ 0xc3bb368  (thumb)
+// FUN_0c3bb368 @ 0xc3bb368  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c3bb368(int param_1,undefined4 param_2,short *param_3)
 
@@ -37,7 +39,7 @@ void FUN_0c3bb368(int param_1,undefined4 param_2,short *param_3)
   uint uStack_48;
   int iStack_44;
   
-  iVar1 = func_0x0c1baf34(param_1,0);
+  iVar1 = watch_stress(param_1,0);
   iStack_cc = -0x150;
   if (iVar1 != 1) {
     iStack_cc = 0x150;
@@ -82,12 +84,12 @@ void FUN_0c3bb368(int param_1,undefined4 param_2,short *param_3)
     uVar5 = (ushort)iVar1;
     iVar1 = *(int *)(param_3 + 0xe);
   }
-  puVar2 = (undefined4 *)func_0x0c071170(0xc);
+  puVar2 = (undefined4 *)FUN_0c071170(0xc);
   if (puVar2 == (undefined4 *)0x0) {
-    func_0x0c06b0e8(3,0x2c6a911d,0x2c6d86f8,0x2c74c670);
+    FUN_0c06b0e8(3,0x2c6a911d,0x2c6d86f8,0x2c74c670);
     return;
   }
-  func_0x0c066740(puVar2,0xc);
+  FUN_0c066740(puVar2,0xc);
   if (param_1 == 0) {
     uVar3 = 0;
   }
@@ -95,7 +97,7 @@ void FUN_0c3bb368(int param_1,undefined4 param_2,short *param_3)
     uVar3 = *(undefined4 *)(param_1 + 4);
   }
   FUN_0c3baf4c(uVar3,param_1,puVar2,0);
-  func_0x0c1bba44(param_1,1);
+  FUN_0c1bba44(param_1,1);
   *puVar2 = param_2;
   puVar2[2] = 2;
   if (cVar6 != '\x03') {
@@ -103,11 +105,11 @@ void FUN_0c3bb368(int param_1,undefined4 param_2,short *param_3)
       puVar4 = (undefined *)0xc4335dd;
       goto LAB_0c3bb460;
     }
-    func_0x0c06b0e8(4,0x2c74c245,0x2c6d86f8,0x2c74c670,cVar6);
+    FUN_0c06b0e8(4,_FUN_0c3bb518,0x2c6d86f8,0x2c74c670,cVar6);
   }
   puVar4 = &UNK_0c4335b9;
 LAB_0c3bb460:
-  func_0x0c1d9218(&iStack_c0);
+  FUN_0c1d9218(&iStack_c0);
   iStack_a0 = iStack_cc;
   iStack_9c = iStack_cc;
   puStack_a4 = &UNK_0c258359;
@@ -120,7 +122,7 @@ LAB_0c3bb460:
   uStack_94 = (uint)uVar5;
   iStack_90 = -(uStack_c8 & 0xffff);
   healthStepCountDigit2(puVar4);
-  func_0x0c1d9218(&iStack_74);
+  FUN_0c1d9218(&iStack_74);
   uStack_68 = 0;
   puStack_64 = &UNK_0c4363a9;
   iStack_4c = iStack_c4;
@@ -134,12 +136,12 @@ LAB_0c3bb460:
   iStack_44 = -(uStack_c8 & 0xffff);
   healthStepCountDigit2();
   if (iVar1 == 0) {
-    func_0x0c1dbb58(&iStack_c0);
-    func_0x0c1dbb58(&iStack_74);
+    FUN_0c1dbb58(&iStack_c0);
+    FUN_0c1dbb58(&iStack_74);
   }
   else {
-    func_0x0c46e680(iVar1,&iStack_c0);
-    func_0x0c46e680(iVar1,&iStack_74);
+    FUN_0c46e680(iVar1,&iStack_c0);
+    FUN_0c46e680(iVar1,&iStack_74);
   }
   return;
 }

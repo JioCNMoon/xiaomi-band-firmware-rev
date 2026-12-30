@@ -1,4 +1,4 @@
-// dfx_uploader_upload_done_cleanup_work @ 0xc4315b0  (FUN_0c3a2658)
+// dfx_uploader_upload_done_cleanup_work @ 0xc4315b0  (thumb)
 
 int dfx_uploader_upload_done_cleanup_work(int param_1,int param_2,int param_3)
 

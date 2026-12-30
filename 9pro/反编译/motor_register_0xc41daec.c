@@ -12,21 +12,21 @@ int motor_register(int param_1,undefined4 *param_2)
 LAB_0c41dafe:
     iVar3 = -iVar1;
     if (iVar1 < 0) {
-      uVar2 = func_0x0c068494(iVar3);
-      func_0x0c06a09c(0x2c76a70d,uVar2);
+      uVar2 = CURL_SSLVERSION_TLSv1_3(iVar3);
+      http_code(0x2c76a70d,uVar2);
       return iVar3;
     }
   }
   else {
     if (param_1 == 2) {
       uVar2 = param_2[1];
-      iVar1 = func_0x0c066608(uVar2,0x2c5e7d59,3);
+      iVar1 = FUN_0c066608(uVar2,0x2c5e7d59,3);
       if (iVar1 != 0) {
         iVar1 = FUN_0c41d6f0(uVar2);
         goto LAB_0c41dafe;
       }
     }
-    func_0x0c06a09c(0x2c76a6f4,*param_2);
+    http_code(0x2c76a6f4,*param_2);
     iVar3 = 0;
   }
   widget_read_data();

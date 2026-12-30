@@ -1,4 +1,4 @@
-//  @ 0xc33bde4  (thumb)
+// FUN_0c33bde4 @ 0xc33bde4  (thumb)
 
 undefined4 FUN_0c33bde4(undefined4 param_1,int param_2,int param_3)
 
@@ -14,7 +14,7 @@ undefined4 FUN_0c33bde4(undefined4 param_1,int param_2,int param_3)
       iVar1 = FUN_0c329efc(param_2);
       uStack_1c = (undefined2)iVar1;
       if (iVar1 != 0xffff) {
-        iVar1 = func_0x0c071170(7);
+        iVar1 = FUN_0c071170(7);
         func_0x0c4349f0(iVar1,param_2,6);
         if (param_3 == 2) {
           uStack_1a = 4;
@@ -34,9 +34,9 @@ undefined4 FUN_0c33bde4(undefined4 param_1,int param_2,int param_3)
     else {
       uVar2 = 0x101;
     }
-    iVar1 = func_0x0c3413d0(3);
+    iVar1 = FUN_0c3413d0(3);
     if (iVar1 != 0) {
-      func_0x0c06b0e8(3,0x2c6f95c4,0x2c6fcbda,uVar2);
+      FUN_0c06b0e8(3,0x2c6f95c4,0x2c6fcbda,uVar2);
     }
   }
   return 0xffffffff;

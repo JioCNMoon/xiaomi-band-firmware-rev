@@ -1,9 +1,9 @@
-// charger_index @ 0xc378950  (FUN_0c3a2658)
+// charger_index @ 0xc378950  (thumb)
 
 void charger_index(void)
 
 {
-  func_0x0c3786d8();
+  FUN_0c3786d8();
   return;
 }
 

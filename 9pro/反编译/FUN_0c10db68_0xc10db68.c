@@ -1,4 +1,4 @@
-//  @ 0xc10db68  (thumb)
+// FUN_0c10db68 @ 0xc10db68  (thumb)
 
 undefined4 FUN_0c10db68(int param_1)
 
@@ -170,7 +170,7 @@ LAB_0c10dd32:
       return 0xff;
     }
   }
-  uVar5 = on_destroy(iVar12);
+  uVar5 = FUN_0c10cd74(iVar12);
   uVar6 = (short)extraout_r1 + 2;
   *(char *)(param_1 + extraout_r1 + 0x2e) = (char)((ushort)uVar5 >> 8);
   *(char *)(param_1 + extraout_r1 + 0x2f) = (char)uVar5;

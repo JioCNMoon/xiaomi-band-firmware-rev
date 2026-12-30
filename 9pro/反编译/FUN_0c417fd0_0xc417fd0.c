@@ -1,4 +1,4 @@
-//  @ 0xc417fd0  (thumb)
+// FUN_0c417fd0 @ 0xc417fd0  (thumb)
 
 void FUN_0c417fd0(void)
 
@@ -11,7 +11,7 @@ void FUN_0c417fd0(void)
   *(undefined1 *)(unaff_r7 + 2) = 0x42;
   unaff_r7[3] = 0xffffffff;
   unaff_r7[7] = unaff_r4[6];
-  func_0x0c472020(1);
+  FUN_0c472020(1);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc14ee80  (thumb)
+// FUN_0c14ee80 @ 0xc14ee80  (thumb)
 
 undefined4
 FUN_0c14ee80(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
@@ -23,15 +23,15 @@ FUN_0c14ee80(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4
       return 0xffffffff;
     }
     if (1 < iVar2 - 2U) {
-      uVar3 = func_0x0c15e496(param_1,1,(int)uVar3,iVar2,param_5,0xffffffff,1,&uStack_20);
+      uVar3 = sports_stats_stop(param_1,1,(int)uVar3,iVar2,param_5,0xffffffff,1,&uStack_20);
       uVar1 = (undefined4)((ulonglong)uVar3 >> 0x20);
-      uVar1 = func_0x0c152500(param_1,uVar1,(int)uVar3,uVar1);
+      uVar1 = FUN_0c152500(param_1,uVar1,(int)uVar3,uVar1);
       return uVar1;
     }
-    uVar3 = func_0x0c152312(param_1,iVar2 - 2U,param_5,0xffffffff);
+    uVar3 = FUN_0c152312(param_1,iVar2 - 2U,param_5,0xffffffff);
     if ((int)uVar3 != 0) {
-      uVar1 = func_0x0c17d730(param_1,(int)((ulonglong)uVar3 >> 0x20),uStack_20,uStack_1c,param_5,
-                              0xffffffff,uVar1,param_6,uVar4);
+      uVar1 = FUN_0c17d730(param_1,(int)((ulonglong)uVar3 >> 0x20),uStack_20,uStack_1c,param_5,
+                           0xffffffff,uVar1,param_6,uVar4);
       return uVar1;
     }
   }

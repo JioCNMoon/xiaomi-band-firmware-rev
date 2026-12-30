@@ -1,4 +1,4 @@
-// gattc_service_discovered_callback @ 0xc312ba4  (FUN_0c3a2658)
+// gattc_service_discovered_callback @ 0xc312ba4  (thumb)
 
 undefined4 gattc_service_discovered_callback(int param_1)
 

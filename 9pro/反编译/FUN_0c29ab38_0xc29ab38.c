@@ -1,4 +1,4 @@
-//  @ 0xc29ab38  (thumb)
+// FUN_0c29ab38 @ 0xc29ab38  (thumb)
 
 void FUN_0c29ab38(int param_1)
 
@@ -19,8 +19,8 @@ void FUN_0c29ab38(int param_1)
         }
         else if (iRam200c9380 != 0) {
           *(byte *)(iRam200c9380 + 0x14) = *(byte *)(iRam200c9380 + 0x14) & 0xfe;
-          func_0x0c1d86bc();
-          func_0x0c1da340(iRam200c9380);
+          FUN_0c1d86bc();
+          FUN_0c1da340(iRam200c9380);
         }
       }
     }

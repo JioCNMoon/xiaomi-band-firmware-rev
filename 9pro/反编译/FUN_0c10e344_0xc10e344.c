@@ -1,4 +1,4 @@
-//  @ 0xc10e344  (thumb)
+// FUN_0c10e344 @ 0xc10e344  (thumb)
 
 void FUN_0c10e344(undefined1 param_1,undefined1 param_2,undefined1 param_3)
 
@@ -19,9 +19,9 @@ void FUN_0c10e344(undefined1 param_1,undefined1 param_2,undefined1 param_3)
   uRam200bbd07 = param_2;
   iVar1 = FUN_0c10e2e4();
   if (iVar1 == 0) {
-    iVar1 = list_update_view(0x200a1988);
+    iVar1 = FUN_0c10e208(0x200a1988);
   }
-  func_0x0c476638(iVar1,auStack_18);
+  FUN_0c476638(iVar1,auStack_18);
   return;
 }
 

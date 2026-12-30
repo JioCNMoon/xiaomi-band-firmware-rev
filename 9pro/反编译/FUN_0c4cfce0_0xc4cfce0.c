@@ -1,4 +1,4 @@
-//  @ 0xc4cfce0  (thumb)
+// FUN_0c4cfce0 @ 0xc4cfce0  (thumb)
 
 int FUN_0c4cfce0(int param_1,short *param_2,int param_3)
 
@@ -16,7 +16,7 @@ int FUN_0c4cfce0(int param_1,short *param_2,int param_3)
       }
       iVar1 = FUN_0c4ca1c8(0x2c7b351c);
       if (iVar1 != 0) {
-        func_0x0c0ec318(0x2c7b35f4);
+        draw_alipay_select_list(0x2c7b35f4);
       }
       auStack_14[0] = 9;
       FUN_0c4c6878(*(undefined2 *)(*(int *)(param_1 + 0xcc) + 0xe),0x10,3,auStack_14);
@@ -26,7 +26,7 @@ int FUN_0c4cfce0(int param_1,short *param_2,int param_3)
     else {
       iVar2 = FUN_0c4ca1c8(0x2c7b351c);
       if (iVar2 != 0) {
-        func_0x0c0ec318(0x2c7b35b4);
+        draw_alipay_select_list(0x2c7b35b4);
       }
       iVar2 = 1;
       auStack_14[0] = 1;

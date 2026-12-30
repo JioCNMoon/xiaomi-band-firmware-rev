@@ -1,4 +1,4 @@
-//  @ 0xc107ba8  (thumb)
+// FUN_0c107ba8 @ 0xc107ba8  (thumb)
 
 undefined4 FUN_0c107ba8(undefined4 param_1)
 
@@ -37,9 +37,9 @@ undefined4 FUN_0c107ba8(undefined4 param_1)
     iVar3 = FUN_0c0fff38(param_1,1,aiStack_2c);
     uVar6 = (uint)(uVar12 - 2 >> 0x20);
     if (uVar6 != 0 || uVar6 < (0x22 < (uint)(uVar12 - 2))) {
-      on_destroy(param_1,2,0x2c64bd1d);
+      FUN_0c105334(param_1,2,0x2c64bd1d);
     }
-    iVar4 = func_0x0c06681c(iVar3,0x2c64bd2f);
+    iVar4 = FUN_0c06681c(iVar3,0x2c64bd2f);
     pbVar9 = (byte *)(iVar3 + iVar4);
     if (*(char *)(iVar3 + iVar4) == '-') {
       bVar11 = true;
@@ -51,7 +51,7 @@ undefined4 FUN_0c107ba8(undefined4 param_1)
         pbVar9 = pbVar9 + 1;
       }
     }
-    pbVar5 = (byte *)func_0x0c06401e(*pbVar9);
+    pbVar5 = (byte *)FUN_0c06401e(*pbVar9);
     pbVar7 = pbVar5;
     pbVar10 = pbVar5;
     if (pbVar5 != (byte *)0x0) {
@@ -60,7 +60,7 @@ undefined4 FUN_0c107ba8(undefined4 param_1)
       do {
         uVar6 = *pbVar9 - 0x30;
         if (9 < uVar6) {
-          iVar4 = func_0x0c06410e();
+          iVar4 = SeApi_Probesector_lower_layer();
           uVar6 = iVar4 - 0x37;
         }
         if (iVar2 <= (int)uVar6) {
@@ -76,9 +76,9 @@ undefined4 FUN_0c107ba8(undefined4 param_1)
         pbVar10 = (byte *)(iVar4 + iVar2 * (int)pbVar10 + (int)((ulonglong)lVar1 >> 0x20) +
                           ((int)uVar6 >> 0x1f) + (uint)CARRY4(uVar6,uVar8));
         pbVar9 = pbVar9 + 1;
-        iVar4 = func_0x0c06401e(*pbVar9);
+        iVar4 = FUN_0c06401e(*pbVar9);
       } while (iVar4 != 0);
-      iVar2 = func_0x0c06681c(pbVar9,0x2c64bd2f);
+      iVar2 = FUN_0c06681c(pbVar9,0x2c64bd2f);
       pbVar5 = pbVar9 + iVar2;
       if (bVar11) {
         bVar11 = pbVar7 != (byte *)0x0;

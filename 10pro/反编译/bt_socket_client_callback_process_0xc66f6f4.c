@@ -1,4 +1,4 @@
-// bt_socket_client_callback_process @ 0xc66f6f4  (FUN_0c3a2658)
+// bt_socket_client_callback_process @ 0xc66f6f4  (thumb)
 
 undefined4 bt_socket_client_callback_process(void)
 
@@ -24,10 +24,10 @@ undefined4 bt_socket_client_callback_process(void)
         iVar3 = iVar3 + 5;
         if (*pcVar1 == '\0') {
           uRam20128849 = 9;
-          iVar3 = func_0x0c66f468(((uint)*(byte *)(uVar4 * 5 + 0x20128919) +
-                                  (uint)*(ushort *)
-                                         ((uint)*(byte *)(uVar4 * 5 + 0x20128918) * 4 + 0x20128904))
-                                  * 0x10000 >> 0x12 & 0xfffffffc);
+          iVar3 = FUN_0c66f468(((uint)*(byte *)(uVar4 * 5 + 0x20128919) +
+                               (uint)*(ushort *)
+                                      ((uint)*(byte *)(uVar4 * 5 + 0x20128918) * 4 + 0x20128904)) *
+                               0x10000 >> 0x12 & 0xfffffffc);
           if (iVar3 == 0) {
             uVar2 = 0xe5;
             uVar6 = (uint)bRam201288ad;

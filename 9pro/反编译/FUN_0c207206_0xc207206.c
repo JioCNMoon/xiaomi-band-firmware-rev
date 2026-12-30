@@ -1,4 +1,4 @@
-//  @ 0xc207206  (thumb)
+// FUN_0c207206 @ 0xc207206  (thumb)
 
 int FUN_0c207206(int param_1,int param_2,int param_3)
 
@@ -27,14 +27,14 @@ int FUN_0c207206(int param_1,int param_2,int param_3)
       else if ((param_2 == 5) && (param_3 == 1)) {
         return 6;
       }
-      goto LAB_0c207244;
+      goto FUN_0c207244;
     }
     bVar2 = param_3 == 0xe;
   }
   if (bVar2) {
     return param_2;
   }
-LAB_0c207244:
+FUN_0c207244:
   iVar1 = param_1;
   if (param_1 < 0) {
     iVar1 = param_1 + 3;

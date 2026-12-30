@@ -1,4 +1,4 @@
-//  @ 0xc28af54  (thumb)
+// FUN_0c28af54 @ 0xc28af54  (thumb)
 
 void FUN_0c28af54(int param_1)
 
@@ -11,11 +11,11 @@ void FUN_0c28af54(int param_1)
   uRam200ce83c = 0;
   uStack_18 = 0;
   uStack_14 = 0x200ce838;
-  func_0x0c3b466c(0x20001,&uStack_18,1);
+  bg_img_opa(0x20001,&uStack_18,1);
   if (iRam200ce80c != 0) {
-    func_0x0c3c2c24();
+    ins_text();
   }
-  isInteger(0);
+  FUN_0c28a58c(0);
   return;
 }
 

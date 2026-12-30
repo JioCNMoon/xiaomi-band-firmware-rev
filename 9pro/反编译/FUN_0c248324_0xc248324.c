@@ -1,4 +1,6 @@
-//  @ 0xc248324  (thumb)
+// FUN_0c248324 @ 0xc248324  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c248324(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -29,15 +31,15 @@ void FUN_0c248324(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   puStack000000c4[2] = (uint)(puVar2 + 3) >> 0x10;
   puStack000001b4 = puStack000000c4 + 3;
   uVar1 = (uint)(puVar2 + 3) >> 0x10;
-  uRam200cc8ec = param_2;
+  *_FUN_0c248394 = param_2;
   puVar2 = puStack000001b4;
-  uRam200cc880 = func_0x0c071170(0x58);
+  uRam200cc880 = FUN_0c071170(0x58);
   func_0x0c4349c0(uRam200cc880,0,0x58,0x200cc880,puVar2,uVar1,uVar3);
-  uRam200cc518 = func_0x0c3be6a0(param_2);
-  uRam200cc51c = func_0x0c3be6a0(param_2);
-  uRam200cc9b4 = func_0x0c0645e0(0x2c6ac338);
-  func_0x0c42ae78();
-  func_0x0c3be6bc(param_2,1);
+  uRam200cc518 = FUN_0c3be6a0(param_2);
+  uRam200cc51c = FUN_0c3be6a0(param_2);
+  uRam200cc9b4 = FUN_0c0645e0(0x2c6ac338);
+  FUN_0c42ae78();
+  FUN_0c3be6bc(param_2,1);
   return;
 }
 

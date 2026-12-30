@@ -1,4 +1,4 @@
-//  @ 0xc302f8a  (thumb)
+// FUN_0c302f8a @ 0xc302f8a  (thumb)
 
 undefined4 FUN_0c302f8a(int param_1,undefined4 param_2,undefined4 param_3,uint param_4)
 
@@ -9,8 +9,8 @@ undefined4 FUN_0c302f8a(int param_1,undefined4 param_2,undefined4 param_3,uint p
   
   uVar3 = *(undefined4 *)(*(int *)(param_1 + 0x14) + 0x104);
   FUN_0c3029d4();
-  pbVar1 = (byte *)func_0x0c30771c(uVar3);
-  iVar2 = func_0x0c307754(uVar3);
+  pbVar1 = (byte *)FUN_0c30771c(uVar3);
+  iVar2 = setMode(uVar3);
   if ((pbVar1 == (byte *)0x0) || (iVar2 == 0)) {
     uVar3 = 0xfffffff7;
   }
@@ -21,7 +21,7 @@ undefined4 FUN_0c302f8a(int param_1,undefined4 param_2,undefined4 param_3,uint p
         goto LAB_0c302fb6;
       }
       if (param_4 < 8) {
-        iVar2 = func_0x0c30bfe8(iVar2,(uint)*pbVar1 << 0x1d,param_3,param_4);
+        iVar2 = FUN_0c30bfe8(iVar2,(uint)*pbVar1 << 0x1d,param_3,param_4);
         FUN_0c302580();
         if (iVar2 != 0) {
           return 0;

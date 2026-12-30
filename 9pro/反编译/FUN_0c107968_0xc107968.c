@@ -1,4 +1,4 @@
-//  @ 0xc107968  (thumb)
+// FUN_0c107968 @ 0xc107968  (thumb)
 
 undefined4 FUN_0c107968(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -12,7 +12,7 @@ undefined4 FUN_0c107968(undefined4 param_1,undefined4 param_2,undefined4 param_3
   puVar1 = (undefined8 *)edit_cb(param_1,0xfff0b9d7,param_3,param_4,param_4);
   iVar2 = FUN_0c0ffea4(param_1,1);
   if (iVar2 == -1) {
-    control_btn_click_handler(param_1,puVar1);
+    FUN_0c107918(param_1,puVar1);
   }
   else {
     uVar3 = calculate_whether_have_fes(param_1,1);

@@ -1,4 +1,4 @@
-// LE_Set_Connectionless_IQ_Sampling_Enable @ 0xc3a20ca  (FUN_0c3a2658)
+// LE_Set_Connectionless_IQ_Sampling_Enable @ 0xc3a20ca  (thumb)
 
 undefined4
 LE_Set_Connectionless_IQ_Sampling_Enable(int param_1,int param_2,undefined4 param_3,int param_4)
@@ -127,8 +127,8 @@ joined_r0x0c3a21ea:
          (uint)(fVar11 != 90.0 && bVar1) * 0x42b40000 +
          (uint)(fVar11 == 90.0 || !bVar1) * (int)fVar11;
     *(uint *)(iVar8 + 0x94) = uVar6;
-    func_0x0c130d20(6,0x2cb78a88,0x2cb78308,0x2cb78714,iVar9,
-                    *(undefined4 *)(*(int *)(param_1 + 4) + 0x6c));
+    FUN_0c130d20(6,0x2cb78a88,0x2cb78308,0x2cb78714,iVar9,
+                 *(undefined4 *)(*(int *)(param_1 + 4) + 0x6c));
   }
   return 1;
 }

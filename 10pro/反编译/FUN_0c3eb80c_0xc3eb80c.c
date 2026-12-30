@@ -1,4 +1,4 @@
-// FUN_0c3eb80c @ 0xc3eb80c  (FUN_0c3a2658)
+// FUN_0c3eb80c @ 0xc3eb80c  (thumb)
 
 undefined4 * FUN_0c3eb80c(undefined4 *param_1)
 
@@ -8,7 +8,7 @@ undefined4 * FUN_0c3eb80c(undefined4 *param_1)
   
   *param_1 = 0x2cd17fa0;
   if (param_1[0x21d] != -1) {
-    func_0x0c0f9e48();
+    FUN_0c0f9e48();
   }
   if (param_1[0x21c] != 0) {
     piVar2 = (int *)param_1[0x21b];
@@ -18,11 +18,11 @@ undefined4 * FUN_0c3eb80c(undefined4 *param_1)
     param_1[0x21c] = 0;
     while (piVar2 != param_1 + 0x21a) {
       piVar1 = (int *)piVar2[1];
-      func_0x0c688864(piVar2,0xc);
+      FUN_0c688864(piVar2,0xc);
       piVar2 = piVar1;
     }
   }
-  func_0x0c365f90(param_1);
+  heartrate_reminder(param_1);
   return param_1;
 }
 

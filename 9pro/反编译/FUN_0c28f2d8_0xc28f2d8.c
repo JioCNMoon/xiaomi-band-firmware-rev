@@ -1,4 +1,4 @@
-//  @ 0xc28f2d8  (thumb)
+// FUN_0c28f2d8 @ 0xc28f2d8  (thumb)
 
 undefined4 FUN_0c28f2d8(void)
 
@@ -14,9 +14,9 @@ undefined4 FUN_0c28f2d8(void)
   int *unaff_r6;
   int *unaff_r9;
   
-  piVar3 = (int *)func_0x0c07110c();
+  piVar3 = (int *)FUN_0c07110c();
   if (piVar3 == (int *)0x0) {
-    func_0x0c06b0e8(3,0x2c6c508d,0x2c6c4dc9,0x2c6c5f23);
+    FUN_0c06b0e8(3,0x2c6c508d,0x2c6c4dc9,0x2c6c5f23);
   }
   else {
     if (*(byte *)(unaff_r6 + 2) - 3 < 2) {
@@ -61,9 +61,9 @@ undefined4 FUN_0c28f2d8(void)
         *in_r3 = (int)piVar3;
         return 0;
       }
-      func_0x0c06b0e8(3,0x2c6c50b3,0x2c6c4dc9,0x2c6c5f23);
+      FUN_0c06b0e8(3,0x2c6c50b3,0x2c6c4dc9,0x2c6c5f23);
     }
-    func_0x0c070790(piVar3);
+    FUN_0c070790(piVar3);
   }
   return 0;
 }

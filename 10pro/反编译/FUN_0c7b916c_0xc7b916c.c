@@ -1,4 +1,4 @@
-// FUN_0c7b916c @ 0xc7b916c  (FUN_0c3a2658)
+// FUN_0c7b916c @ 0xc7b916c  (thumb)
 
 undefined4 * FUN_0c7b916c(undefined4 param_1)
 
@@ -20,13 +20,13 @@ undefined4 * FUN_0c7b916c(undefined4 param_1)
   uint uStack_20;
   uint uStack_1c;
   
-  piVar2 = (int *)func_0x0c7a1f1c(param_1,0x2cb99b74);
+  piVar2 = (int *)FUN_0c7a1f1c(param_1,0x2cb99b74);
   if (piVar2 == (int *)0x0) {
-    func_0x0c124180(0x2cc8eb18,0x162,0);
+    FUN_0c124180(0x2cc8eb18,0x162,0);
   }
   else if (*(code **)(*piVar2 + 0x3c) != (code *)&UNK_0c8780dd) {
     piVar2 = (int *)(**(code **)(*piVar2 + 0x3c))();
-    puVar3 = (undefined4 *)func_0x0c7d321c();
+    puVar3 = (undefined4 *)code128_encode_raw();
     uStack_24 = 0;
     uStack_20 = 0;
     uStack_30 = 0;
@@ -46,8 +46,8 @@ undefined4 * FUN_0c7b916c(undefined4 param_1)
       if (bVar9) {
         iVar4 = (int)&uStack_30 + 1;
       }
-      iVar5 = state_changed_cb(uVar6 + 1,0x36);
-      func_0x0c130bd8(iVar5,iVar4,uVar6);
+      iVar5 = charger_chg_proc_plot(uVar6 + 1,0x36);
+      FUN_0c130bd8(iVar5,iVar4,uVar6);
       *(undefined1 *)(iVar5 + uVar6) = 0;
       puVar3[1] = iVar5;
       bVar9 = -1 < (int)(uStack_24 << 0x1f);
@@ -60,8 +60,8 @@ undefined4 * FUN_0c7b916c(undefined4 param_1)
       if (bVar9) {
         uVar7 = (int)&uStack_24 + 1;
       }
-      iVar4 = state_changed_cb(uVar8 + 1,0x36);
-      func_0x0c130bd8(iVar4,uVar7,uVar8);
+      iVar4 = charger_chg_proc_plot(uVar8 + 1,0x36);
+      FUN_0c130bd8(iVar4,uVar7,uVar8);
       *(undefined1 *)(iVar4 + uVar8) = 0;
       puVar3[2] = iVar4;
     }
@@ -71,15 +71,15 @@ undefined4 * FUN_0c7b916c(undefined4 param_1)
       puVar3[2] = 0;
     }
     if ((int)(uStack_24 << 0x1f) < 0) {
-      func_0x0c688864(uStack_1c,uStack_24 & 0xfffffffe);
+      FUN_0c688864(uStack_1c,uStack_24 & 0xfffffffe);
     }
     if ((int)(uStack_30 << 0x1f) < 0) {
-      func_0x0c688864(iStack_28,uStack_30 & 0xfffffffe);
+      FUN_0c688864(iStack_28,uStack_30 & 0xfffffffe);
       return puVar3;
     }
     return puVar3;
   }
-  func_0x0c7d321c();
+  code128_encode_raw();
   uStack_2c = 0;
   iStack_28 = 0;
   uStack_20 = 0;

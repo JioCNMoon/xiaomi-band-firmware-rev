@@ -1,4 +1,4 @@
-// FUN_0c123fe4 @ 0xc123fe4  (FUN_0c3a2658)
+// FUN_0c123fe4 @ 0xc123fe4  (thumb)
 
 undefined4 FUN_0c123fe4(int param_1,undefined4 param_2)
 
@@ -14,8 +14,8 @@ undefined4 FUN_0c123fe4(int param_1,undefined4 param_2)
     }
   }
   decode_start_networking_frame();
-  uVar1 = func_0x0c1224fc(param_1,param_2);
-  decode_remove_device_info_frame();
+  uVar1 = FUN_0c1224fc(param_1,param_2);
+  FUN_0c1143b4();
   return uVar1;
 }
 

@@ -3,7 +3,7 @@
 void remove_app_from_list(undefined4 param_1)
 
 {
-  func_0x0c1bafe2(param_1,9,0);
+  FUN_0c1bafe2(param_1,9,0);
   return;
 }
 

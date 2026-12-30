@@ -1,4 +1,4 @@
-//  @ 0xc3f87f8  (thumb)
+// FUN_0c3f87f8 @ 0xc3f87f8  (thumb)
 
 void FUN_0c3f87f8(void)
 
@@ -11,7 +11,7 @@ void FUN_0c3f87f8(void)
   int iVar3;
   
   if (unaff_r5 == 0) {
-    iVar1 = func_0x0c18b3d0(0xc);
+    iVar1 = app_watchface_mass_data_handle(0xc);
     *(int *)(unaff_r4 + 0x2954) = iVar1;
     *(undefined4 *)(iVar1 + 4) = 0;
     *(undefined4 *)(iVar1 + 8) = 0;
@@ -24,7 +24,7 @@ void FUN_0c3f87f8(void)
         iVar2 = *(int *)(iVar1 + 4);
         while (iVar2 != 0) {
           iVar3 = *(int *)(iVar2 + 0x1c);
-          func_0x0c17fdac(iVar2);
+          FUN_0c17fdac(iVar2);
           iVar2 = iVar3;
         }
       }

@@ -1,4 +1,4 @@
-//  @ 0xc1d693e  (thumb)
+// FUN_0c1d693e @ 0xc1d693e  (thumb)
 
 void FUN_0c1d693e(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -28,7 +28,7 @@ void FUN_0c1d693e(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
     param_4 = -param_4;
   }
   if (param_3 < param_4) {
-    uVar6 = func_0x0c0e10b8();
+    uVar6 = FUN_0c0e10b8();
     *(short *)(unaff_r4 + 0x38) = unaff_r9;
     *(undefined4 *)(unaff_r4 + 0x34) = uVar6;
     *(short *)(unaff_r4 + 0x3a) = unaff_r10;
@@ -49,7 +49,7 @@ void FUN_0c1d693e(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
   if ((0x41 < iVar9) && (iVar9 = (int)(short)(sVar5 - (short)(iVar7 / 2)), iVar9 < 0x41)) {
     iVar9 = 0x41;
   }
-  uVar10 = func_0x0c1d967e(*(undefined4 *)(unaff_r4 + 0x34));
+  uVar10 = min_label(*(undefined4 *)(unaff_r4 + 0x34));
   if (iVar11 * iVar11 + iVar12 * iVar12 < iVar9 * iVar9) {
     if ((*(ushort *)(*unaff_r6 + 0x1c) < uVar10) &&
        (bVar8 = *(byte *)(unaff_r4 + 0x3c), -1 < (int)((uint)bVar8 << 0x1d))) {
@@ -60,7 +60,7 @@ void FUN_0c1d693e(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
     }
   }
   else {
-    uVar10 = func_0x0c1d81e6(iVar11,iVar12);
+    uVar10 = shadow_top(iVar11,iVar12);
     uVar10 = uVar10 % 0x168;
     *(undefined4 *)(unaff_r7 + 0x58) = *(undefined4 *)(unaff_r4 + 0x24);
     bVar8 = *(byte *)(unaff_r4 + 0x3c) & 3;

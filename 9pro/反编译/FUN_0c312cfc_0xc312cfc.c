@@ -1,4 +1,4 @@
-//  @ 0xc312cfc  (thumb)
+// FUN_0c312cfc @ 0xc312cfc  (thumb)
 
 void FUN_0c312cfc(int param_1)
 
@@ -18,13 +18,13 @@ void FUN_0c312cfc(int param_1)
       FUN_0c312b18();
     }
     else {
-      func_0x0c46a6f2(unaff_r5 + 0x1c,param_1);
+      FUN_0c46a6f2(unaff_r5 + 0x1c,param_1);
     }
-    func_0x0c070790(param_1 + -8);
+    FUN_0c070790(param_1 + -8);
   }
   *(undefined4 *)(unaff_r4 + 8) = 0;
   if (*(code **)(unaff_r4 + 8) == (code *)0x0) {
-    func_0x0c070790(unaff_r4 + -8);
+    FUN_0c070790(unaff_r4 + -8);
   }
   else {
     (**(code **)(unaff_r4 + 8))();

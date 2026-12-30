@@ -1,4 +1,4 @@
-//  @ 0xc4288b8  (thumb)
+// FUN_0c4288b8 @ 0xc4288b8  (thumb)
 
 void FUN_0c4288b8(void)
 
@@ -17,7 +17,7 @@ void FUN_0c4288b8(void)
   unaff_r4[2] = unaff_r8;
   *(undefined1 *)(unaff_r4 + 4) = unaff_r6;
   uStack00000000 = 1;
-  func_0x0c316b88(uRam200d513c,&UNK_0c3ae675);
+  pluginsInstalled(uRam200d513c,&UNK_0c3ae675);
   return;
 }
 

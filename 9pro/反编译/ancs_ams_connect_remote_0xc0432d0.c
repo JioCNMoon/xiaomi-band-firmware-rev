@@ -12,7 +12,7 @@ undefined4 ancs_ams_connect_remote(int *param_1,int param_2,int param_3,undefine
   piVar4 = *(int **)(param_1[4] + 0x1c);
   iVar5 = *piVar4;
   iVar3 = param_1[5];
-  func_0x0c069e40(piVar4 + 0x13);
+  FUN_0c069e40(piVar4 + 0x13);
   if (param_3 == 0) {
     *(undefined4 *)(iVar3 + 8) = 0;
     *(undefined4 *)(param_2 + 0x14) = 0;
@@ -22,7 +22,7 @@ undefined4 ancs_ams_connect_remote(int *param_1,int param_2,int param_3,undefine
     *(int *)(iVar3 + 8) = param_2;
     *(int **)(param_2 + 0x14) = param_1;
     if (*(int *)(*(int *)(iVar5 + 0xc) + 0x14) == 0) {
-      uVar1 = dots_sample(piVar4,iVar3);
+      uVar1 = FUN_0c042cb8(piVar4,iVar3);
     }
     else if (*param_1 << 0x19 < 0) {
       uVar1 = 1;
@@ -36,13 +36,13 @@ undefined4 ancs_ams_connect_remote(int *param_1,int param_2,int param_3,undefine
     if (*(char *)(iVar3 + 0xc) != '\0') {
       uVar1 = uVar1 | 2;
     }
-    func_0x0c2fa58c(iVar3 + 8,1,uVar1,*(char *)(iVar3 + 0xc),param_4);
+    FUN_0c2fa58c(iVar3 + 8,1,uVar1,*(char *)(iVar3 + 0xc),param_4);
     uVar2 = 0;
   }
   else {
     uVar2 = 0xffffffe4;
   }
-  func_0x0c069ed4(piVar4 + 0x13);
+  FUN_0c069ed4(piVar4 + 0x13);
   return uVar2;
 }
 

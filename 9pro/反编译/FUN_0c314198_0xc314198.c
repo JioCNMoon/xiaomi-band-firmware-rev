@@ -1,4 +1,4 @@
-//  @ 0xc314198  (thumb)
+// FUN_0c314198 @ 0xc314198  (thumb)
 
 void FUN_0c314198(int param_1,int param_2)
 
@@ -8,16 +8,16 @@ void FUN_0c314198(int param_1,int param_2)
   undefined4 uVar3;
   undefined1 uVar4;
   
-  func_0x0c4286b8(3);
+  FUN_0c4286b8(3);
   iVar1 = FUN_0c310bd4(0xc);
   if (iVar1 == 0) {
-    puVar2 = (undefined1 *)func_0x0c071170(2);
+    puVar2 = (undefined1 *)FUN_0c071170(2);
     puVar2[1] = 1;
     *puVar2 = (char)param_2;
     uVar3 = 0x8af200c;
   }
   else {
-    puVar2 = (undefined1 *)func_0x0c071170(6);
+    puVar2 = (undefined1 *)FUN_0c071170(6);
     *puVar2 = (char)param_2;
     puVar2[1] = *(undefined1 *)(param_1 + 0x134);
     *(undefined2 *)(puVar2 + 2) = *(undefined2 *)(param_1 + 0x136);

@@ -24,7 +24,7 @@ void start_find_cb(int *param_1,undefined4 param_2,undefined4 param_3,undefined4
   if (*(char *)((int)param_1 + 0x116) == '\0') {
     pillar_refresh(*(int *)(*param_1 + -0xc) + (int)param_1,0x5a);
   }
-  alarm_cb(*(int *)(*param_1 + -0xc) + (int)param_1);
+  FUN_0c194e00(*(int *)(*param_1 + -0xc) + (int)param_1);
   return;
 }
 

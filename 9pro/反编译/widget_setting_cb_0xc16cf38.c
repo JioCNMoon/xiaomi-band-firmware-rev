@@ -68,7 +68,7 @@ undefined8 widget_setting_cb(undefined4 param_1)
             uVar17 = FUN_0c152a68(param_1,3,piVar13,0xffffffff);
           }
           else {
-            uVar17 = on_language_changed(param_1,iVar7,(int)uVar17,iVar7);
+            uVar17 = FUN_0c152500(param_1,iVar7,(int)uVar17,iVar7);
           }
           uVar8 = (uint)((ulonglong)uVar17 >> 0x20);
           uVar18 = CONCAT44(uVar8,uVar4);
@@ -90,11 +90,11 @@ undefined8 widget_setting_cb(undefined4 param_1)
                 (SBORROW4(iStack_44,iVar7) != SBORROW4(iStack_44 - iVar7,(uint)(uVar11 < uVar2))))
             break;
             iVar19 = iStack_44;
-            uVar17 = heartrate_record(param_1,uVar8,piVar13,0xffffffff,uVar11,iStack_44,&uStack_38);
+            uVar17 = FUN_0c155034(param_1,uVar8,piVar13,0xffffffff,uVar11,iStack_44,&uStack_38);
             uVar18 = CONCAT44((int)((ulonglong)uVar17 >> 0x20),uVar4);
             if ((int)uVar17 < 0) goto LAB_0c16d0d0;
             if ((int)uVar17 != 0) {
-              uVar17 = func_0x0c441bc0(param_1,uVar8,uVar4,uVar12,uVar8,iVar10,uStack_38,uStack_34);
+              uVar17 = FUN_0c441bc0(param_1,uVar8,uVar4,uVar12,uVar8,iVar10,uStack_38,uStack_34);
               uVar18 = CONCAT44((int)((ulonglong)uVar17 >> 0x20),uVar4);
               iVar19 = iVar10;
               if ((int)uVar17 < 0) goto LAB_0c16d0d0;
@@ -118,7 +118,7 @@ LAB_0c16d046:
             *piVar13 = *piVar13 + 1;
           }
           iVar19 = iStack_50;
-          uVar17 = func_0x0c441bc0(param_1,uVar8,uVar4,uVar12,uVar9,iStack_50,uVar1);
+          uVar17 = FUN_0c441bc0(param_1,uVar8,uVar4,uVar12,uVar9,iStack_50,uVar1);
           uVar18 = CONCAT44((int)((ulonglong)uVar17 >> 0x20),uVar4);
           if ((int)uVar17 < 0) goto LAB_0c16d0d0;
           uVar8 = uVar9 + 1;
@@ -129,7 +129,7 @@ LAB_0c16d046:
         uVar9 = uVar8;
       }
       if (iStack_50 != (int)uVar9 >> 0x1f) {
-        uVar18 = func_0x0c48607c(uVar9,iStack_50);
+        uVar18 = FUN_0c48607c(uVar9,iStack_50);
         uVar8 = (uint)((ulonglong)uVar18 >> 0x20);
         uVar9 = (uint)uVar18;
         if ((uVar8 & 0x7fffffff) < 0x7ff00000 ||

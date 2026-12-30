@@ -1,2 +1,2 @@
-// FUN_0c02179c @ 0xc02179c  (FUN_0c3a2658)
+// FUN_0c02179c @ 0xc02179c  (thumb)
 // FAILED

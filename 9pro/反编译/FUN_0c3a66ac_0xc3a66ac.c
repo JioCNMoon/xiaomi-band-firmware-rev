@@ -1,4 +1,4 @@
-//  @ 0xc3a66ac  (thumb)
+// FUN_0c3a66ac @ 0xc3a66ac  (thumb)
 
 int FUN_0c3a66ac(int param_1,undefined4 param_2,undefined4 *param_3,undefined4 param_4)
 
@@ -6,7 +6,7 @@ int FUN_0c3a66ac(int param_1,undefined4 param_2,undefined4 *param_3,undefined4 p
   int iVar1;
   int iVar2;
   
-  iVar1 = func_0x0c37e178(param_2,param_3,param_3,param_4,param_4);
+  iVar1 = miwear_media_session_player_control(param_2,param_3,param_3,param_4,param_4);
   if (iVar1 == 0) {
     iVar2 = 1;
   }

@@ -10,7 +10,7 @@ void brightness_set_full_power(int *param_1,undefined4 *param_2)
   iVar1 = param_1[1];
   while (iVar2 != iVar1) {
     iVar1 = iVar1 + -0x18;
-    func_0x0c4691f6(param_2[1] + -0x18,iVar1);
+    lcd_irq_dpm(param_2[1] + -0x18,iVar1);
     param_2[1] = param_2[1] + -0x18;
   }
   iVar1 = *param_1;

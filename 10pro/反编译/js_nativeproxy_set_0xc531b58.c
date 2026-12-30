@@ -1,4 +1,4 @@
-// js_nativeproxy_set @ 0xc531b58  (FUN_0c3a2658)
+// js_nativeproxy_set @ 0xc531b58  (thumb)
 
 void js_nativeproxy_set(int param_1)
 
@@ -22,8 +22,8 @@ void js_nativeproxy_set(int param_1)
       uVar2 = func_0x0c4c8c50(iVar3);
       func_0x0c4c8b38(iVar3,iVar3,uVar2,1);
     }
-    func_0x0c531874(param_1);
-    func_0x0c5316d4(param_1);
+    FUN_0c531874(param_1);
+    FUN_0c5316d4(param_1);
     *(undefined1 *)(param_1 + 0x38) = 0;
   }
   return;

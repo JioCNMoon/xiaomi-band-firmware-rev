@@ -1,4 +1,4 @@
-//  @ 0xc0874b8  (thumb)
+// FUN_0c0874b8 @ 0xc0874b8  (thumb)
 
 undefined4 FUN_0c0874b8(void)
 
@@ -40,7 +40,7 @@ undefined4 FUN_0c0874b8(void)
     iVar7 = iStack_70;
     uStack_68 = uVar2;
     do {
-      iVar3 = func_0x0c2fe34c(&uStack_68,1,500);
+      iVar3 = FUN_0c2fe34c(&uStack_68,1,500);
       if (iStack_60 << 0x1f < 0) {
         FUN_0c083440(0x2c5eba7c,uVar2,aiStack_78);
         iVar4 = algo_manager();
@@ -87,7 +87,7 @@ undefined4 FUN_0c0874b8(void)
       fVar14 = fVar14 + fVar12 * fVar12;
     } while (iVar1 + 0xf9c != iVar7);
     http_code(0x2c5eae38,(uint)(0.0 < fVar13) * (int)fVar13);
-    fVar14 = (float)func_0x0c487eb0(fVar14 / 999.0);
+    fVar14 = (float)FUN_0c487eb0(fVar14 / 999.0);
     http_code(0x2c5eae48,(uint)(0.0 < fVar14) * (int)fVar14);
     http_code(0x2c5eae58,uVar11);
     http_code(0x2c5eae68,uVar10);

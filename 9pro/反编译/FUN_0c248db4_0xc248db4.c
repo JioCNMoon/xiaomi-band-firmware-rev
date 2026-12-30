@@ -1,4 +1,4 @@
-//  @ 0xc248db4  (thumb)
+// FUN_0c248db4 @ 0xc248db4  (thumb)
 
 void FUN_0c248db4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -23,9 +23,9 @@ void FUN_0c248db4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
     if (iVar1 != 2) goto LAB_0c248dda;
     uVar2 = 1;
   }
-  func_0x0c220dd0(uVar2,1,*(int *)(param_1 + 0xc),piVar3,param_4);
+  FUN_0c220dd0(uVar2,1,*(int *)(param_1 + 0xc),piVar3,param_4);
 LAB_0c248dda:
-  func_0x0c3b466c(0x160008,0,1);
+  bg_img_opa(0x160008,0,1);
   return;
 }
 

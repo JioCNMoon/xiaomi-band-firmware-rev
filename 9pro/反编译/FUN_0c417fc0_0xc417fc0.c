@@ -1,4 +1,4 @@
-//  @ 0xc417fc0  (thumb)
+// FUN_0c417fc0 @ 0xc417fc0  (thumb)
 
 void FUN_0c417fc0(undefined4 *param_1)
 
@@ -13,7 +13,7 @@ void FUN_0c417fc0(undefined4 *param_1)
   uStack_4a8 = 0x42;
   uStack_4a4 = 0xffffffff;
   uStack_494 = param_1[6];
-  func_0x0c472020(1,auStack_4b0,0x4a0);
+  FUN_0c472020(1,auStack_4b0,0x4a0);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc1e78d4  (thumb)
+// FUN_0c1e78d4 @ 0xc1e78d4  (thumb)
 
 undefined4 FUN_0c1e78d4(undefined4 param_1,byte *param_2,uint *param_3)
 
@@ -10,7 +10,7 @@ undefined4 FUN_0c1e78d4(undefined4 param_1,byte *param_2,uint *param_3)
   int iStack_28;
   undefined1 auStack_24 [12];
   
-  iVar1 = func_0x0c1c1780(param_2);
+  iVar1 = FUN_0c1c1780(param_2);
   if (iVar1 == 0) {
     if ((10 < (*param_2 & 0x1f) - 4) && ((*param_2 & 0x1d) != 0x10)) {
       return 0;
@@ -23,32 +23,32 @@ undefined4 FUN_0c1e78d4(undefined4 param_1,byte *param_2,uint *param_3)
     return 1;
   }
   if (iVar1 == 1) {
-    uVar2 = func_0x0c1d7dd4(param_2);
+    uVar2 = FUN_0c1d7dd4(param_2);
     iVar1 = func_0x0c434c78(uVar2,0x2c6be999);
     if (iVar1 != 0) {
-      uVar2 = func_0x0c1d7dd4(param_2);
+      uVar2 = FUN_0c1d7dd4(param_2);
       iVar1 = func_0x0c434c78(uVar2,0x2c6850b3);
       if (iVar1 != 0) {
-        uVar2 = func_0x0c1d7dd4(param_2);
+        uVar2 = FUN_0c1d7dd4(param_2);
         iVar1 = func_0x0c434c78(uVar2,0x2c6c4c43);
         if (iVar1 != 0) {
           return 0;
         }
       }
     }
-    iVar1 = func_0x0c1d98ac(auStack_24,param_2,2);
+    iVar1 = FUN_0c1d98ac(auStack_24,param_2,2);
     if (iVar1 != 0) {
       return 0;
     }
     iVar1 = FUN_0c1dbd46(auStack_24,param_3,4,&iStack_28);
-    func_0x0c4744c8(auStack_24);
+    FUN_0c4744c8(auStack_24);
     if ((iVar1 == 0) && (iStack_28 == 4)) {
       bVar3 = (byte)*param_3 & 0x1f;
       if ((bVar3 + 0x1c & 0x1f) < 0xb) {
         return 1;
       }
       if (((byte)*param_3 & 0x1d) != 0x10) {
-        func_0x0c1d97ec(2,0x2c6850b7,0x1d3,0x2c6893ed,0x2c685109,param_2,bVar3);
+        FUN_0c1d97ec(2,0x2c6850b7,0x1d3,0x2c6893ed,0x2c685109,param_2,bVar3);
         return 0;
       }
       return 1;
@@ -64,7 +64,7 @@ undefined4 FUN_0c1e78d4(undefined4 param_1,byte *param_2,uint *param_3)
     uVar2 = 0x1e7;
     uVar4 = 0x2c67db0a;
   }
-  func_0x0c1d97ec(2,0x2c6850b7,uVar2,0x2c6893ed,uVar4);
+  FUN_0c1d97ec(2,0x2c6850b7,uVar2,0x2c6893ed,uVar4);
   return 0;
 }
 

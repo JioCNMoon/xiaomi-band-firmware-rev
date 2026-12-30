@@ -3,7 +3,7 @@
 void loader_get_uid_type(int param_1)
 
 {
-  func_0x0c0761d8(param_1 + 0xc);
+  FUN_0c0761d8(param_1 + 0xc);
   return;
 }
 

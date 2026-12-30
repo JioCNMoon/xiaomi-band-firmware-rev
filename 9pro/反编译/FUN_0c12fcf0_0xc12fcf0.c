@@ -1,4 +1,4 @@
-//  @ 0xc12fcf0  (thumb)
+// FUN_0c12fcf0 @ 0xc12fcf0  (thumb)
 
 undefined4
 FUN_0c12fcf0(undefined4 param_1,int param_2,byte *param_3,uint param_4,undefined4 *param_5,
@@ -39,7 +39,7 @@ FUN_0c12fcf0(undefined4 param_1,int param_2,byte *param_3,uint param_4,undefined
   uStack_254 = 0;
   uStack_250 = 0;
   uStack_24c = 0;
-  iVar4 = func_0x0c12b840(&pbStack_25c,&uStack_254,10);
+  iVar4 = notification_reply_sms_add_new_item(&pbStack_25c,&uStack_254,10);
   if (iVar4 == 0) {
     puVar13 = *(undefined4 **)(param_2 + 4);
     while (puVar11 = puVar13, puVar11 != (undefined4 *)0x0) {
@@ -47,8 +47,8 @@ FUN_0c12fcf0(undefined4 param_1,int param_2,byte *param_3,uint param_4,undefined
       puVar13 = (undefined4 *)puVar11[2];
       if (((*(byte *)((int)puVar12 + 6) == param_4) && (*(ushort *)(puVar12 + 1) == uVar8)) &&
          (iVar4 = notice_button_event_cb(param_5,*puVar12), iVar4 != 0)) {
-        on_create((undefined4 *)(param_2 + 4),puVar11,0);
-        func_0x0c12c5d4(puVar12);
+        FUN_0c12d15a((undefined4 *)(param_2 + 4),puVar11,0);
+        btn_next_cb(puVar12);
       }
     }
     iVar4 = free_incoming_data(&uStack_254,0x2c63af81);
@@ -87,16 +87,16 @@ FUN_0c12fcf0(undefined4 param_1,int param_2,byte *param_3,uint param_4,undefined
             puVar13 = &uStack_228;
           }
           else {
-            on_create(param_1,0x2c655c53);
+            FUN_0c12d600(param_1,0x2c655c53);
             iVar4 = 0;
             puVar13 = (undefined4 *)0x2c62996e;
           }
         }
         if (*pbStack_25c == 0x3a) {
           pbVar16 = pbStack_25c + 1;
-          uVar5 = func_0x0c0657ec(pbVar16,&pbStack_258,10);
+          uVar5 = FUN_0c0657ec(pbVar16,&pbStack_258,10);
           if (((0xffff < uVar5) || (pbStack_258 == pbVar16)) || (*pbStack_258 != 0x22)) {
-            on_create(param_1,0x2c655c7a);
+            FUN_0c12d600(param_1,0x2c655c7a);
             iVar4 = 0;
           }
           uVar5 = uVar5 & 0xffff;
@@ -123,7 +123,7 @@ FUN_0c12fcf0(undefined4 param_1,int param_2,byte *param_3,uint param_4,undefined
           pbVar16 = pbStack_25c + 1;
           pbStack_25c = pbVar7;
           if ((*pbVar16 < 0xe) && (-1 < (-0x2402 >> (uint)*pbVar16) << 0x1f)) break;
-          iVar15 = func_0x0c12b840(&pbStack_25c,auStack_248,0x20);
+          iVar15 = notification_reply_sms_add_new_item(&pbStack_25c,auStack_248,0x20);
           if (iVar15 != 0) {
             auStack_248[0] = 0;
           }
@@ -181,7 +181,7 @@ LAB_0c12fe8a:
               pbStack_25c = pbVar7;
             }
           }
-          uVar6 = func_0x0c0657ec(pbVar16,&pbStack_258,10);
+          uVar6 = FUN_0c0657ec(pbVar16,&pbStack_258,10);
           if ((((pbStack_258 != pbVar16) && (uVar6 != 0xffffffff)) &&
               (iVar15 = free_incoming_data(0x2c5e9650,auStack_248), uVar9 = uVar6, iVar15 == 0)) &&
              ((iVar15 = free_incoming_data(0x2c655ca1,auStack_248), uVar9 = uStack_270, iVar15 != 0
@@ -190,12 +190,12 @@ LAB_0c12fe8a:
           }
         }
         if (iVar4 == 0) {
-          on_create(param_1,0x2c655cc6,&uStack_254);
+          FUN_0c12d600(param_1,0x2c655cc6,&uStack_254);
         }
         else {
-          iVar15 = func_0x0c12c5f4(param_5,puVar13,param_4,iVar4,uVar8,uVar5);
+          iVar15 = FUN_0c12c5f4(param_5,puVar13,param_4,iVar4,uVar8,uVar5);
           if (iVar15 != 0) {
-            lVar17 = func_0x0c06b470(0);
+            lVar17 = num_connects(0);
             *(undefined1 *)(iVar15 + 0x18) = uVar14;
             *(ulonglong *)(iVar15 + 0x10) = lVar17 + (ulonglong)uStack_270;
             draw_ring(param_2 + 4,*(undefined4 *)(param_2 + 8),iVar15);
@@ -206,12 +206,12 @@ LAB_0c12fe8a:
             else {
               uVar10 = 0x2c62996e;
             }
-            on_create(param_1,0x2c655ca9,puVar13,uVar5,uVar10);
+            FUN_0c12d600(param_1,0x2c655ca9,puVar13,uVar5,uVar10);
           }
         }
         if (*pbStack_25c == 0x2c) {
           pbStack_25c = pbStack_25c + 1;
-          iVar4 = func_0x0c12b840(&pbStack_25c,&uStack_254,10);
+          iVar4 = notification_reply_sms_add_new_item(&pbStack_25c,&uStack_254,10);
           if (iVar4 != 0) {
             return 0;
           }
@@ -229,7 +229,7 @@ LAB_0c12fe8a:
     }
   }
   else {
-    on_create(param_1,0x2c655c2f);
+    FUN_0c12d600(param_1,0x2c655c2f);
   }
   return 0;
 }

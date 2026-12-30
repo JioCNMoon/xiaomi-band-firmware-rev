@@ -1,4 +1,4 @@
-//  @ 0xc2fa58c  (thumb)
+// FUN_0c2fa58c @ 0xc2fa58c  (thumb)
 
 void FUN_0c2fa58c(int param_1,undefined4 param_2,uint param_3,undefined4 param_4)
 
@@ -11,7 +11,7 @@ void FUN_0c2fa58c(int param_1,undefined4 param_2,uint param_3,undefined4 param_4
   
   uVar5 = CONCAT44(param_2,param_1);
   if (param_1 == 0) {
-    uVar5 = func_0x0c064b8a(0x2c6f0502,0xfa,0,param_4,param_4);
+    uVar5 = FUN_0c064b8a(0x2c6f0502,0xfa,0,param_4,param_4);
   }
   piVar3 = (int *)uVar5;
   do {

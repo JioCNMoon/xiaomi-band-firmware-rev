@@ -1,4 +1,4 @@
-//  @ 0xc2f068c  (thumb)
+// FUN_0c2f068c @ 0xc2f068c  (thumb)
 
 void FUN_0c2f068c(void)
 
@@ -12,7 +12,7 @@ void FUN_0c2f068c(void)
   bool bVar4;
   
   while (*in_r3 == 0) {
-    func_0x0c064b8a(0x2c6eddc3,0x6d);
+    FUN_0c064b8a(0x2c6eddc3,0x6d);
     in_r3 = (int *)0x2c6eff6c;
   }
   *(int **)(unaff_r4 + 8) = in_r3;

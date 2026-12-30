@@ -1,18 +1,22 @@
-//  @ 0xc2ae778  (thumb)
+// FUN_0c2ae778 @ 0xc2ae778  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c2ae778(void)
 
 {
+  int *piVar1;
   undefined4 in_r3;
   
-  func_0x0c06b0e8(6,0x2c6d3496,0x2c6923b3,0x2c6d4f36,in_r3);
+  FUN_0c06b0e8(6,0x2c6d3496,0x2c6923b3,0x2c6d4f36,in_r3);
   if (iRam200cf474 != 0) {
-    func_0x0c1d8498();
+    FUN_0c1d8498();
     iRam200cf474 = 0;
   }
-  if (iRam200cf2e4 != 0) {
-    func_0x0c3b5ca0();
-    iRam200cf2e4 = 0;
+  piVar1 = _FUN_0c2ae7b8;
+  if (*_FUN_0c2ae7b8 != 0) {
+    dateMonthLow();
+    *piVar1 = 0;
   }
   return;
 }

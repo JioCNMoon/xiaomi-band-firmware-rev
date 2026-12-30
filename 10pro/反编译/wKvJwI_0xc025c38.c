@@ -1,4 +1,4 @@
-// wKvJwI @ 0xc025c38  (FUN_0c3a2658)
+// wKvJwI @ 0xc025c38  (thumb)
 
 int wKvJwI(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -7,7 +7,7 @@ int wKvJwI(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   uint uVar2;
   undefined8 uVar3;
   
-  uVar3 = func_0x0c025bf0(param_1,param_1,param_3,param_4,param_4);
+  uVar3 = FUN_0c025bf0(param_1,param_1,param_3,param_4,param_4);
   iVar1 = (int)uVar3;
   if (iVar1 != 0) {
     uVar2 = (uint)((ulonglong)uVar3 >> 0x20) & 0xfffffffe;

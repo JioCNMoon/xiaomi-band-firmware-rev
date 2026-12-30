@@ -1,4 +1,4 @@
-//  @ 0xc42840c  (thumb)
+// FUN_0c42840c @ 0xc42840c  (thumb)
 
 int FUN_0c42840c(int param_1,int param_2,int *param_3,undefined4 param_4)
 
@@ -21,10 +21,10 @@ int FUN_0c42840c(int param_1,int param_2,int *param_3,undefined4 param_4)
   undefined1 uStack_34;
   undefined1 uStack_30;
   
-  func_0x0c37546e(&piStack_60);
-  iVar2 = func_0x0c378b28(param_4,param_1,param_2,&piStack_60,0x1040);
+  FUN_0c37546e(&piStack_60);
+  iVar2 = FUN_0c378b28(param_4,param_1,param_2,&piStack_60,0x1040);
   iVar1 = iStack_48;
-  func_0x0c3769b4(param_3,(iStack_5c - (int)piStack_60 >> 2) * -0x55555555);
+  FUN_0c3769b4(param_3,(iStack_5c - (int)piStack_60 >> 2) * -0x55555555);
   for (uVar6 = 0; uVar6 < (uint)((param_3[1] - *param_3 >> 2) * -0x55555555); uVar6 = uVar6 + 1) {
     iVar3 = uVar6 * 0xc;
     uVar4 = (iStack_5c - (int)piStack_60 >> 2) * -0x55555555;
@@ -64,7 +64,7 @@ int FUN_0c42840c(int param_1,int param_2,int *param_3,undefined4 param_4)
   param_3[10] = param_1 + (iStack_38 - iVar1);
   *(undefined1 *)(param_3 + 0xb) = uStack_34;
   *(undefined1 *)(param_3 + 0xc) = uStack_30;
-  func_0x0c187518(&piStack_60);
+  FUN_0c187518(&piStack_60);
   if ((iVar2 != 0) && ((char)param_3[0xb] != '\0')) {
     iVar2 = 0;
     param_3[1] = *param_3;

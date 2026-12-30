@@ -1,4 +1,6 @@
-//  @ 0xc4380b4  (thumb)
+// FUN_0c4380b4 @ 0xc4380b4  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0c4380b4(undefined1 *param_1)
 
@@ -14,12 +16,12 @@ undefined4 FUN_0c4380b4(undefined1 *param_1)
     param_1[0x11] = unaff_r4;
     param_1[0x10] = 0xaa;
     iVar2 = *(int *)(unaff_r5 + 0x38);
-    iVar1 = func_0x0c17fd9c(0x3fc);
+    iVar1 = FUN_0c17fd9c(0x3fc);
     if (iVar1 != 0) {
       *(int *)(iVar2 + 0x16) = iVar1;
       if (*(int *)(*(int *)(unaff_r5 + 0x38) + 0x16) == 0) {
-        func_0x0c18b3e0(2,0x2c75c53c,0x2c76ef10,0x49);
-        func_0x0c17fdac(*(undefined4 *)(unaff_r5 + 0x38));
+        city_list_create(2,0x2c75c53c,0x2c76ef10,0x49);
+        FUN_0c17fdac(*(undefined4 *)(unaff_r5 + 0x38));
         *(undefined4 *)(unaff_r5 + 0x38) = 0;
         return 0;
       }
@@ -45,8 +47,8 @@ undefined4 FUN_0c4380b4(undefined1 *param_1)
       return 0;
     }
   }
-  func_0x0c18b3bc();
-  func_0x0c18b3e0(2,0x2c75c53c,0x2c75c544,0x49);
+  FUN_0c18b3bc();
+  city_list_create(2,_FUN_0c438280,0x2c75c544,0x49);
   return 0;
 }
 

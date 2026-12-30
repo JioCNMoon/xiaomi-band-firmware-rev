@@ -1,4 +1,4 @@
-//  @ 0xc0b4f3c  (thumb)
+// FUN_0c0b4f3c @ 0xc0b4f3c  (thumb)
 
 undefined4 FUN_0c0b4f3c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c0b4f3c(undefined4 param_1,undefined4 param_2,undefined4 param_3
     uVar2 = 1;
   }
   else {
-    uVar2 = func_0x0c45f82c(0x2807e000,0x200b8d5c);
+    uVar2 = FUN_0c45f82c(0x2807e000,0x200b8d5c);
   }
   return uVar2;
 }

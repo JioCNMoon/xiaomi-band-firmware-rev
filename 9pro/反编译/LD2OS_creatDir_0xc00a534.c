@@ -14,7 +14,7 @@ void LD2OS_creatDir(int param_1,undefined4 param_2,undefined4 param_3,undefined4
   }
   FUN_0c006504(0x30da);
   bRam20082bb4 = (byte)param_1 | bRam20082bb4;
-  func_0x0c00b4d0(0x10);
+  FUN_0c00b4d0(0x10);
   return;
 }
 

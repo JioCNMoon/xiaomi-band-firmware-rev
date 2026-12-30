@@ -1,4 +1,4 @@
-//  @ 0xc4c1380  (thumb)
+// FUN_0c4c1380 @ 0xc4c1380  (thumb)
 
 float FUN_0c4c1380(float param_1,float param_2,float param_3,undefined4 param_4,float param_5)
 
@@ -8,10 +8,10 @@ float FUN_0c4c1380(float param_1,float param_2,float param_3,undefined4 param_4,
   
   if (((param_1 < 0.0 != NAN(param_1)) || (param_1 != 0.0)) &&
      ((param_2 < 0.0 != NAN(param_2) || (param_2 != 0.0)))) {
-    uVar2 = func_0x0c486028(param_1);
-    uVar2 = func_0x0c4860d8((int)uVar2,(int)((ulonglong)uVar2 >> 0x20),0x54442d18,0x401921fb);
-    func_0x0c48632c(0,0x3ff00000,(int)uVar2,(int)((ulonglong)uVar2 >> 0x20));
-    fVar1 = (float)func_0x0c4866c8();
+    uVar2 = FUN_0c486028(param_1);
+    uVar2 = FUN_0c4860d8((int)uVar2,(int)((ulonglong)uVar2 >> 0x20),0x54442d18,0x401921fb);
+    FUN_0c48632c(0,0x3ff00000,(int)uVar2,(int)((ulonglong)uVar2 >> 0x20));
+    fVar1 = (float)FUN_0c4866c8();
     fVar1 = (1.0 / param_2) / (fVar1 + 1.0 / param_2);
     param_3 = fVar1 * param_3 + (1.0 - fVar1) * param_5;
   }

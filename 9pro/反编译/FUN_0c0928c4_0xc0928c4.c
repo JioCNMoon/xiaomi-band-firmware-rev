@@ -1,4 +1,4 @@
-//  @ 0xc0928c4  (thumb)
+// FUN_0c0928c4 @ 0xc0928c4  (thumb)
 
 void FUN_0c0928c4(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -9,7 +9,7 @@ void FUN_0c0928c4(undefined4 param_1,undefined4 param_2,int param_3)
   uVar2 = CONCAT44(param_2,param_1);
   if (param_3 + 1 < 0 != SCARRY4(param_3,1)) {
     param_3 = 0;
-    uVar2 = func_0x0c064b8a(0x2c62466a,0x372);
+    uVar2 = FUN_0c064b8a(0x2c62466a,0x372);
   }
   puVar1 = (undefined4 *)uVar2;
   puVar1[1] = puVar1 + 1;

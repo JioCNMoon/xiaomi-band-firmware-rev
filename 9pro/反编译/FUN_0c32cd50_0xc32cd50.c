@@ -1,4 +1,4 @@
-//  @ 0xc32cd50  (thumb)
+// FUN_0c32cd50 @ 0xc32cd50  (thumb)
 
 void FUN_0c32cd50(int param_1,undefined4 param_2,char *param_3)
 
@@ -20,7 +20,7 @@ void FUN_0c32cd50(int param_1,undefined4 param_2,char *param_3)
     iVar1 = iRam200d5150;
   }
   else {
-    iVar1 = func_0x0c06674e(param_3,0x200d52d8,10);
+    iVar1 = FUN_0c06674e(param_3,0x200d52d8,10);
     if (iVar1 == 0) goto LAB_0c32cd82;
     cVar2 = *param_3;
     if (cVar2 == '\0') {
@@ -41,11 +41,11 @@ void FUN_0c32cd50(int param_1,undefined4 param_2,char *param_3)
   }
   for (; iVar1 != 0; iVar1 = *(int *)(iVar1 + -8)) {
     if (*(short *)(iVar1 + 0x10c) != -1) {
-      func_0x0c3104a0(iVar1,pcVar3);
+      FUN_0c3104a0(iVar1,pcVar3);
     }
   }
 LAB_0c32cd82:
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

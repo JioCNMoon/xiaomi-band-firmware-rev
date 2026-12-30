@@ -1,4 +1,4 @@
-//  @ 0xc4513e4  (thumb)
+// FUN_0c4513e4 @ 0xc4513e4  (thumb)
 
 int FUN_0c4513e4(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 
@@ -26,7 +26,7 @@ int FUN_0c4513e4(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
   piVar1[0xe] = 0;
   *piVar1 = param_1;
   *(undefined2 *)(piVar1 + 1) = 0x3f34;
-  iVar2 = func_0x0c099eb4(param_1);
+  iVar2 = FUN_0c099eb4(param_1);
   if (iVar2 == 0) {
     if (-1 < (int)param_2) {
       iVar2 = (int)param_2 >> 4;
@@ -47,7 +47,7 @@ int FUN_0c4513e4(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
       }
       *(uint *)(iVar4 + 0x28) = uVar3;
       *(int *)(iVar4 + 0xc) = iVar2;
-      iVar2 = func_0x0c099ee2(param_1);
+      iVar2 = FUN_0c099ee2(param_1);
       if (iVar2 == 0) {
         return 0;
       }

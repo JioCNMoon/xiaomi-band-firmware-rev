@@ -1,4 +1,4 @@
-//  @ 0xc38e9d0  (thumb)
+// FUN_0c38e9d0 @ 0xc38e9d0  (thumb)
 
 void FUN_0c38e9d0(int param_1,int param_2)
 
@@ -12,10 +12,10 @@ void FUN_0c38e9d0(int param_1,int param_2)
     uVar1 = 0;
   }
   if (*(char *)(param_1 + 0xc0) == 'x') {
-    func_0x0c1bea34(*(undefined4 *)(param_1 + 0x14),uVar1);
+    FUN_0c1bea34(*(undefined4 *)(param_1 + 0x14),uVar1);
   }
   else if (*(char *)(param_1 + 0xc0) == 'y') {
-    func_0x0c1bea4c(*(undefined4 *)(param_1 + 0x14));
+    FUN_0c1bea4c(*(undefined4 *)(param_1 + 0x14));
   }
   return;
 }

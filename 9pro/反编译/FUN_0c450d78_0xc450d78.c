@@ -1,4 +1,4 @@
-//  @ 0xc450d78  (thumb)
+// FUN_0c450d78 @ 0xc450d78  (thumb)
 
 uint FUN_0c450d78(int param_1,byte *param_2,undefined4 param_3,uint param_4)
 

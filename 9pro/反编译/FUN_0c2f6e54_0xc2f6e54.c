@@ -1,4 +1,4 @@
-//  @ 0xc2f6e54  (thumb)
+// FUN_0c2f6e54 @ 0xc2f6e54  (thumb)
 
 uint FUN_0c2f6e54(int param_1,int param_2,int param_3)
 
@@ -14,10 +14,10 @@ uint FUN_0c2f6e54(int param_1,int param_2,int param_3)
   
   iVar2 = *(int *)(param_1 + 0x30);
   if (param_3 != 0) {
-    iVar2 = func_0x0c07223c(iVar2,param_3);
+    iVar2 = FUN_0c07223c(iVar2,param_3);
   }
   if ((uint)*(ushort *)(param_1 + 0x3c) < *(uint *)(iVar2 + 8)) {
-    iVar2 = func_0x0c072288(iVar2,*(uint *)(iVar2 + 8) - (uint)*(ushort *)(param_1 + 0x3c));
+    iVar2 = FUN_0c072288(iVar2,*(uint *)(iVar2 + 8) - (uint)*(ushort *)(param_1 + 0x3c));
   }
   uVar3 = *(uint *)(iVar2 + 8);
   piVar5 = *(int **)(param_2 + 0x94);
@@ -35,7 +35,7 @@ uint FUN_0c2f6e54(int param_1,int param_2,int param_3)
   }
   piVar5 = *(int **)(param_2 + 0x94);
   while ((piVar8 = piVar5, (char)piVar5[1] == '\0' && (*piVar5 != 0))) {
-    piVar5 = (int *)func_0x0c0720f4();
+    piVar5 = (int *)FUN_0c0720f4();
   }
   while (piVar7 = piVar8, piVar7 != (int *)0x0) {
     piVar8 = (int *)*piVar7;
@@ -58,7 +58,7 @@ uint FUN_0c2f6e54(int param_1,int param_2,int param_3)
       *(char *)((int)piVar8 + 5) = cVar1 + *(char *)((int)piVar8 + 5);
     }
     if ((char)piVar8[1] == '\0') {
-      piVar8 = (int *)func_0x0c0720f4(piVar8);
+      piVar8 = (int *)FUN_0c0720f4(piVar8);
       *piVar7 = (int)piVar8;
     }
   }

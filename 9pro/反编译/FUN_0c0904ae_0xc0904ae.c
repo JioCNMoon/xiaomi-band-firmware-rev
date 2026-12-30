@@ -1,4 +1,4 @@
-//  @ 0xc0904ae  (thumb)
+// FUN_0c0904ae @ 0xc0904ae  (thumb)
 
 int FUN_0c0904ae(int param_1,int param_2,uint param_3,int param_4,int *param_5)
 
@@ -31,7 +31,7 @@ int FUN_0c0904ae(int param_1,int param_2,uint param_3,int param_4,int *param_5)
   uStack_38 = param_3 / uVar5;
   for (uVar7 = 0; uVar7 != uStack_38; uVar7 = uVar7 + 1) {
     apiStack_40[0] = aiStack_2c;
-    iVar3 = func_0x0c0b08dc(iVar6,param_2,uVar5,param_4);
+    iVar3 = lv_freetype_drop_face_id(iVar6,param_2,uVar5,param_4);
     if (iVar3 != 0) {
       return iVar3;
     }
@@ -52,7 +52,7 @@ int FUN_0c0904ae(int param_1,int param_2,uint param_3,int param_4,int *param_5)
     param_2 = iVar8;
     uVar7 = uVar5;
 LAB_0c090530:
-    iVar3 = func_0x0c0b08dc(iVar6,param_2,uVar7,param_4);
+    iVar3 = lv_freetype_drop_face_id(iVar6,param_2,uVar7,param_4);
     if (iVar3 != 0) {
       return iVar3;
     }
@@ -64,7 +64,7 @@ LAB_0c090530:
   param_4 = param_4 + aiStack_2c[0];
   iVar4 = iVar4 + aiStack_2c[0];
 LAB_0c09056e:
-  iVar6 = func_0x0c0af5a4(iVar6,param_4,aiStack_2c);
+  iVar6 = FUN_0c0af5a4(iVar6,param_4,aiStack_2c);
   if (iVar6 == 0) {
     *param_5 = aiStack_2c[0] + iVar4;
   }

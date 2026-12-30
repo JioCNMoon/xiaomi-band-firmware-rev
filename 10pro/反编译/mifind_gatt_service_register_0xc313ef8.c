@@ -1,4 +1,4 @@
-// mifind_gatt_service_register @ 0xc313ef8  (FUN_0c3a2658)
+// mifind_gatt_service_register @ 0xc313ef8  (thumb)
 
 int mifind_gatt_service_register(int param_1,int param_2)
 
@@ -14,9 +14,9 @@ int mifind_gatt_service_register(int param_1,int param_2)
     uVar2 = *(undefined4 *)(param_1 + 0x164);
     uStack_a8 = 0xffffffffffffffff;
     uStack_a0 = 2;
-    iVar1 = func_0x0c313b54(uVar2,&uStack_a8);
+    iVar1 = FUN_0c313b54(uVar2,&uStack_a8);
     if (iVar1 < 0) {
-      func_0x0c130d20(3,0x2cb5bb98,0x2cd00c40,0x132,uVar2);
+      FUN_0c130d20(3,0x2cb5bb98,0x2cd00c40,0x132,uVar2);
       return iVar1;
     }
     if (uStack_a8._4_4_ != -1 || (int)uStack_a8 != -1) {

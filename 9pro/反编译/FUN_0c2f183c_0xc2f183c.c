@@ -1,4 +1,4 @@
-//  @ 0xc2f183c  (thumb)
+// FUN_0c2f183c @ 0xc2f183c  (thumb)
 
 undefined4 FUN_0c2f183c(int param_1)
 
@@ -19,7 +19,7 @@ undefined4 FUN_0c2f183c(int param_1)
   do {
     uVar5 = 0x2c6ede6d;
     while( true ) {
-      func_0x0c064b8a(uVar5,uVar6,0);
+      FUN_0c064b8a(uVar5,uVar6,0);
 LAB_0c2f1854:
       cVar1 = *(char *)((int)unaff_r4 + 0x22);
       if (cVar1 == '\0') break;
@@ -27,11 +27,11 @@ LAB_0c2f1854:
         *(char *)((int)unaff_r4 + 0x22) = cVar1 + -1;
         return 0;
       }
-      func_0x0c072194(unaff_r4 + 10);
+      FUN_0c072194(unaff_r4 + 10);
       *(undefined1 *)((int)unaff_r4 + 0x22) = 0;
       unaff_r4 = *(int **)(param_1 + 4);
       if (*(char *)((int)unaff_r4 + 0x22) == '\0') {
-        func_0x0c069dfc(0x200acce0);
+        ftp_entry_path(0x200acce0);
         if (*(byte *)((int)unaff_r4 + 0x22) < 2) {
           iVar8 = *unaff_r4;
           piVar7 = (int *)unaff_r4[1];
@@ -49,7 +49,7 @@ LAB_0c2f1854:
           unaff_r4[1] = 0;
           func_0x0c4349c0(unaff_r4,0,0x40);
           if ((unaff_r4 < (int *)0x200afb78) || ((int *)0x200afc77 < unaff_r4)) {
-            func_0x0c0707a4(unaff_r4);
+            FUN_0c0707a4(unaff_r4);
             piVar7 = piRam200afb18;
             piVar3 = piRam200afb1c;
           }
@@ -73,7 +73,7 @@ LAB_0c2f1854:
         }
         piRam200afb1c = piVar3;
         piRam200afb18 = piVar7;
-        func_0x0c069e8c(0x200acce0);
+        FUN_0c069e8c(0x200acce0);
         return 0;
       }
       uVar6 = 0xa3;

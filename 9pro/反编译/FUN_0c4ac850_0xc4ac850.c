@@ -1,4 +1,4 @@
-//  @ 0xc4ac850  (thumb)
+// FUN_0c4ac850 @ 0xc4ac850  (thumb)
 
 void FUN_0c4ac850(void)
 
@@ -13,11 +13,11 @@ void FUN_0c4ac850(void)
   uRam401f0008 = uRam401f0008 & 0xfffffffe;
   uRam401f1000 = uRam401f1000 & 0xfffffffe;
   if (-1 < (int)uRam200aed2c) {
-    func_0x0c4ad11c(uRam200aed2c & 0xff);
+    FUN_0c4ad11c(uRam200aed2c & 0xff);
     uRam200aed2c = 0xffffffff;
   }
   if (-1 < (int)uRam200aed24) {
-    func_0x0c4ad11c(uRam200aed24 & 0xff);
+    FUN_0c4ad11c(uRam200aed24 & 0xff);
     uRam200aed24 = 0xffffffff;
   }
   return;

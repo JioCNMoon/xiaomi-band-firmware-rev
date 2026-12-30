@@ -1,4 +1,4 @@
-//  @ 0xc1ca570  (thumb)
+// FUN_0c1ca570 @ 0xc1ca570  (thumb)
 
 undefined4 FUN_0c1ca570(int param_1,undefined4 param_2,uint param_3)
 
@@ -40,7 +40,7 @@ undefined4 FUN_0c1ca570(int param_1,undefined4 param_2,uint param_3)
   uint uStack_54;
   byte *pbStack_4c;
   
-  func_0x0c1d8e88(param_1,1,0xff);
+  FUN_0c1d8e88(param_1,1,0xff);
   if (param_3 < 0xf4f) {
     pbVar23 = (byte *)0x1;
     pbVar20 = (byte *)(param_3 << 3);
@@ -49,7 +49,7 @@ undefined4 FUN_0c1ca570(int param_1,undefined4 param_2,uint param_3)
     pbStack_4c = pbVar20;
     do {
       iVar5 = FUN_0c1ca0b8(pbVar23,1);
-      iVar6 = func_0x0c437348(abStack_58,1,pbVar23);
+      iVar6 = FUN_0c437348(abStack_58,1,pbVar23);
       if ((iVar6 != -1) &&
          (iVar6 == iVar5 * 8 || iVar6 + iVar5 * -8 < 0 != SBORROW4(iVar6,iVar5 * 8))) {
         uVar10 = (int)pbVar23 * 4 + 0x11;
@@ -65,21 +65,21 @@ undefined4 FUN_0c1ca570(int param_1,undefined4 param_2,uint param_3)
         }
         iVar5 = (int)pbVar23 * 4 + 0x11;
         iVar19 = (iVar5 * iVar5 + 7 >> 3) + 1;
-        pbVar8 = (byte *)func_0x0c1d78e8(iVar19);
-        iVar5 = func_0x0c1d78e8(iVar19);
+        pbVar8 = (byte *)FUN_0c1d78e8(iVar19);
+        iVar5 = FUN_0c1d78e8(iVar19);
         watch_breath(iVar5,param_2,param_3);
         auStack_68[0] = 4;
         uStack_64 = param_3;
         iStack_60 = iVar5;
         uStack_5c = pbVar20;
         iVar6 = FUN_0c1ca0b8(pbVar23,1);
-        pbVar9 = (byte *)func_0x0c437348(auStack_68,1,pbVar23);
+        pbVar9 = (byte *)FUN_0c437348(auStack_68,1,pbVar23);
         if ((pbVar9 == (byte *)0xffffffff) ||
            (pbVar9 != (byte *)(iVar6 * 8) &&
             (int)(pbVar9 + iVar6 * -8) < 0 == SBORROW4((int)pbVar9,iVar6 * 8))) {
           *pbVar8 = 0;
-          func_0x0c1d8498(pbVar8);
-          func_0x0c1d8498(iVar5);
+          FUN_0c1d8498(pbVar8);
+          FUN_0c1d8498(iVar5);
           return 0;
         }
         uVar10 = 1;
@@ -242,9 +242,9 @@ undefined4 FUN_0c1ca570(int param_1,undefined4 param_2,uint param_3)
                               uVar15 = uVar11;
                             }
                             if ((int)((0x14U >> (uVar15 & 0xff)) << 0x1f) < 0) {
-                              func_0x0c434e92(pbVar8,7 - iVar19,uVar10 + 3,0);
-                              func_0x0c434e92(pbVar8,uStack_78 - iVar19,uVar10 + 3,0);
-                              func_0x0c434e92(pbVar8,7 - iVar19,iVar6 + uVar10,0);
+                              nuttx_audio_close(pbVar8,7 - iVar19,uVar10 + 3,0);
+                              nuttx_audio_close(pbVar8,uStack_78 - iVar19,uVar10 + 3,0);
+                              nuttx_audio_close(pbVar8,7 - iVar19,iVar6 + uVar10,0);
                             }
                             bVar24 = iVar19 != 0;
                             iVar19 = iVar19 + -1;
@@ -445,8 +445,8 @@ LAB_0c1cab16:
                           pbVar14 = pbVar18;
                           do {
                             if ((int)(pbVar18 + (int)pbVar23 * iVar6) <= (int)pbVar14) {
-                              func_0x0c1d8498(pbVar8);
-                              func_0x0c1d8498(iVar5);
+                              FUN_0c1d8498(pbVar8);
+                              FUN_0c1d8498(iVar5);
                               return 1;
                             }
                             auStack_74[0] = uStack_78 * (int)pbVar14;
@@ -536,7 +536,7 @@ LAB_0c1cae08:
               uVar7 = 0xef;
             }
 LAB_0c1ca644:
-            func_0x0c064b8a(0x2c68194c,uVar7,0);
+            FUN_0c064b8a(0x2c68194c,uVar7,0);
           }
           accel_test((int)(uint)*(byte *)(iVar5 + ((int)pbVar18 >> 3)) >> (~(uint)pbVar18 & 7) & 1,1
                      ,pbVar8,&pbStack_6c);

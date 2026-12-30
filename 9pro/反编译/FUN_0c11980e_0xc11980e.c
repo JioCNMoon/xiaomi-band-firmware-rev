@@ -1,6 +1,6 @@
-//  @ 0xc11980e  (thumb)
+// FUN_0c11980e @ 0xc11980e  (thumb)
 
-void thunk_FUN_0c11987c(void)
+void FUN_0c11980e(void)
 
 {
   media_data_write_manage_file();

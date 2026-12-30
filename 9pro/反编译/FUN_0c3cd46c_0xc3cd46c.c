@@ -1,4 +1,4 @@
-//  @ 0xc3cd46c  (thumb)
+// FUN_0c3cd46c @ 0xc3cd46c  (thumb)
 
 undefined4 FUN_0c3cd46c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -12,7 +12,7 @@ undefined4 FUN_0c3cd46c(undefined4 param_1,undefined4 param_2,undefined4 param_3
   unaff_r7[1] = param_4;
   unaff_r7[2] = unaff_r4;
   unaff_r7[3] = unaff_r4;
-  func_0x0c41e3e8();
+  FUN_0c41e3e8();
   *unaff_r6 = unaff_r4;
   return 0;
 }

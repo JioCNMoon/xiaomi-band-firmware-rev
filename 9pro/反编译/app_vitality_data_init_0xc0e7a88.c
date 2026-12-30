@@ -25,7 +25,7 @@ undefined4 app_vitality_data_init(undefined4 param_1)
     uVar1 = 0x2c641972;
     break;
   default:
-    func_0x0c068350(0x200bb140,0x40,0x2c6419a3,param_1);
+    FUN_0c068350(0x200bb140,0x40,0x2c6419a3,param_1);
     uVar1 = 0x200bb140;
     break;
   case 8:

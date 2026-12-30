@@ -1,4 +1,4 @@
-//  @ 0xc2e279c  (thumb)
+// FUN_0c2e279c @ 0xc2e279c  (thumb)
 
 void FUN_0c2e279c(undefined4 param_1,undefined4 param_2,undefined4 param_3,char *param_4)
 
@@ -8,7 +8,7 @@ void FUN_0c2e279c(undefined4 param_1,undefined4 param_2,undefined4 param_3,char 
   }
   FUN_0c2dd6f0(3,param_2);
   FUN_0c2dd6ca(0xe);
-  func_0x0c06b0e8(6,0x2c6e696b,0x2c6e6851,0x2c6e8476);
+  FUN_0c06b0e8(6,0x2c6e696b,0x2c6e6851,0x2c6e8476);
   return;
 }
 

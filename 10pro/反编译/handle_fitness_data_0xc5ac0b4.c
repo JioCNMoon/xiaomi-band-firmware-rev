@@ -1,4 +1,4 @@
-// handle_fitness_data @ 0xc5ac0b4  (FUN_0c3a2658)
+// handle_fitness_data @ 0xc5ac0b4  (thumb)
 
 void handle_fitness_data(undefined4 param_1)
 

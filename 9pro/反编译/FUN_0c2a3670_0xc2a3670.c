@@ -1,4 +1,4 @@
-//  @ 0xc2a3670  (thumb)
+// FUN_0c2a3670 @ 0xc2a3670  (thumb)
 
 void FUN_0c2a3670(undefined4 *param_1)
 
@@ -15,7 +15,7 @@ void FUN_0c2a3670(undefined4 *param_1)
   if ((*(byte *)(param_1 + 2) & 0x7f) == uRam200c8b68) {
     uVar1 = *param_1;
     func_0x0c4349c0(&uStack_5c,0,0x4c);
-    func_0x0c1d9218(&uStack_5c);
+    FUN_0c1d9218(&uStack_5c);
     uStack_3c = 0xff;
     uStack_38 = 0xff;
     uStack_34 = 0;
@@ -23,7 +23,7 @@ void FUN_0c2a3670(undefined4 *param_1)
     puStack_58 = &UNK_0c3233db;
     puStack_40 = &UNK_0c2582bd;
     uStack_5c = uVar1;
-    func_0x0c1dbb58(&uStack_5c);
+    FUN_0c1dbb58(&uStack_5c);
   }
   return;
 }

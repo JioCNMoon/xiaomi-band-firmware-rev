@@ -1,4 +1,4 @@
-//  @ 0xc35b284  (thumb)
+// FUN_0c35b284 @ 0xc35b284  (thumb)
 
 char * FUN_0c35b284(uint param_1,char *param_2)
 

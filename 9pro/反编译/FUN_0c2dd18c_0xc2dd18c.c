@@ -1,4 +1,4 @@
-//  @ 0xc2dd18c  (thumb)
+// FUN_0c2dd18c @ 0xc2dd18c  (thumb)
 
 void FUN_0c2dd18c(int param_1)
 
@@ -10,7 +10,7 @@ void FUN_0c2dd18c(int param_1)
     iVar1 = FUN_0c2d8408(param_1 + 2);
     if (iVar1 == 0) {
       uVar2 = FUN_0c2d81d0(param_1 + 2);
-      func_0x0c06b0e8(4,0x2c6e3fcd,0x2c68b4ac,0x2c6e4b08,uVar2);
+      FUN_0c06b0e8(4,0x2c6e3fcd,0x2c68b4ac,0x2c6e4b08,uVar2);
     }
     else {
       cdp_warn(iVar1,0);

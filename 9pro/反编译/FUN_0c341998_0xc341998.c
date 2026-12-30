@@ -1,4 +1,4 @@
-//  @ 0xc341998  (thumb)
+// FUN_0c341998 @ 0xc341998  (thumb)
 
 void FUN_0c341998(undefined4 param_1,undefined4 param_2,undefined1 param_3)
 
@@ -9,7 +9,7 @@ void FUN_0c341998(undefined4 param_1,undefined4 param_2,undefined1 param_3)
   undefined1 uStack_1c;
   
   func_0x0c4349c0(&iStack_20,0,8);
-  iStack_20 = func_0x0c071170(0x20);
+  iStack_20 = FUN_0c071170(0x20);
   if (iStack_20 == 0) {
     iVar1 = FUN_0c3413d0(3);
     if (iVar1 == 0) {
@@ -25,14 +25,14 @@ void FUN_0c341998(undefined4 param_1,undefined4 param_2,undefined1 param_3)
       FUN_0c341220();
       return;
     }
-    func_0x0c070790(iStack_20);
+    FUN_0c070790(iStack_20);
     iVar1 = FUN_0c3413d0(3);
     if (iVar1 == 0) {
       return;
     }
     uVar2 = 0x2c6fdf2b;
   }
-  func_0x0c06b0e8(3,uVar2);
+  FUN_0c06b0e8(3,uVar2);
   return;
 }
 

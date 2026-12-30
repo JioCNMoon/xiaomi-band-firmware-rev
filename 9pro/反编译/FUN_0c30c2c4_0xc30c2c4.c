@@ -1,4 +1,4 @@
-//  @ 0xc30c2c4  (thumb)
+// FUN_0c30c2c4 @ 0xc30c2c4  (thumb)
 
 int FUN_0c30c2c4(void)
 
@@ -23,7 +23,7 @@ LAB_0c30c2ea:
     }
     if (iVar2 != 0) {
       uVar3 = *(undefined4 *)(unaff_r7 + 0xc);
-      iVar4 = func_0x0c066608(uVar3,0x2c62b00f,2);
+      iVar4 = FUN_0c066608(uVar3,0x2c62b00f,2);
       if (iVar4 == 0) {
         uVar3 = 0xffffffea;
         goto LAB_0c30c2ee;

@@ -14,9 +14,9 @@ void get_encoded_resource
   if (param_3 == 0) {
     FUN_0c3dbb4c(0x17);
   }
-  puVar1 = (undefined1 *)func_0x0c07110c(1,0xc);
+  puVar1 = (undefined1 *)FUN_0c07110c(1,0xc);
   if (puVar1 == (undefined1 *)0x0) {
-    func_0x0c06b0e8(3,0x2c7555af,param_1,0x2c7585bd);
+    FUN_0c06b0e8(3,0x2c7555af,param_1,0x2c7585bd);
   }
   else {
     bVar3 = param_5 == '\x01';
@@ -32,7 +32,7 @@ void get_encoded_resource
       puVar1[2] = (char)pbVar2;
     }
     puVar1[3] = param_5;
-    func_0x0c3b45dc(param_4,puVar1,0,&UNK_0c45ab91,pbVar4);
+    bg_img_src(param_4,puVar1,0,&UNK_0c45ab91,pbVar4);
   }
   return;
 }

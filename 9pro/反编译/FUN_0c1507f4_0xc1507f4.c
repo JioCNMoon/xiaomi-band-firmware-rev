@@ -1,4 +1,4 @@
-//  @ 0xc1507f4  (thumb)
+// FUN_0c1507f4 @ 0xc1507f4  (thumb)
 
 undefined8
 FUN_0c1507f4(int param_1,undefined4 param_2,undefined4 param_3,int param_4,undefined4 param_5,
@@ -25,7 +25,7 @@ FUN_0c1507f4(int param_1,undefined4 param_2,undefined4 param_3,int param_4,undef
   uVar13 = CONCAT44(param_6,param_5);
   uVar12 = CONCAT44(param_2,param_3);
   if (param_4 != -7) {
-    uVar12 = func_0x0c156776();
+    uVar12 = startup_upgrade_fail_cb();
     param_4 = (int)((ulonglong)uVar12 >> 0x20);
     if (param_4 == 6) {
       FUN_0c14c0d0(param_1,6,param_5,param_6);
@@ -36,7 +36,7 @@ FUN_0c1507f4(int param_1,undefined4 param_2,undefined4 param_3,int param_4,undef
   uVar2 = (uint)((ulonglong)uVar12 >> 0x20);
   piVar9 = (int *)uVar12;
   if (param_6 != -7) {
-    uVar13 = func_0x0c156776(param_1,uVar2,param_5,param_6);
+    uVar13 = startup_upgrade_fail_cb(param_1,uVar2,param_5,param_6);
     uVar2 = (uint)((ulonglong)uVar13 >> 0x20);
     if (uVar2 == 6) {
       FUN_0c14c0d0(param_1,6,piVar9,param_4);
@@ -92,8 +92,9 @@ LAB_0c1508cc:
           uVar4 = extraout_r1_00;
         }
         else {
-          func_0x0c442136(iVar7,piVar9,piVar9[1] & 0x7fffffff);
-          func_0x0c442136(iVar7 + piVar9[1] * 2,iVar8,*(uint *)(iVar8 + 4) & 0x7fffffff);
+          nuttx_audio_opus_decode_open(iVar7,piVar9,piVar9[1] & 0x7fffffff);
+          nuttx_audio_opus_decode_open
+                    (iVar7 + piVar9[1] * 2,iVar8,*(uint *)(iVar8 + 4) & 0x7fffffff);
           uVar4 = extraout_r1_01;
         }
         uVar12 = CONCAT44(uVar4,iVar3);

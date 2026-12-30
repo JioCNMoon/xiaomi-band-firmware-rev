@@ -1,4 +1,4 @@
-// removePromise @ 0xc4e8284  (FUN_0c3a2658)
+// removePromise @ 0xc4e8284  (thumb)
 
 void removePromise(void)
 

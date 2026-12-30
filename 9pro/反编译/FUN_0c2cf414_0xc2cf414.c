@@ -1,4 +1,4 @@
-//  @ 0xc2cf414  (thumb)
+// FUN_0c2cf414 @ 0xc2cf414  (thumb)
 
 void FUN_0c2cf414(int param_1,int param_2)
 
@@ -15,7 +15,7 @@ void FUN_0c2cf414(int param_1,int param_2)
     *(undefined8 *)(param_1 + 0x40) = uVar4;
   }
   if (*(int *)(param_1 + 0x40) != 0 || *(int *)(param_1 + 0x44) != 0) {
-    puVar1 = (undefined4 *)func_0x0c0712b4(param_1 + 0x40);
+    puVar1 = (undefined4 *)FUN_0c0712b4(param_1 + 0x40);
     *(short *)(param_1 + 0x4a) = (short)puVar1[5] + 0x76c;
     *(char *)(param_1 + 0x4c) = (char)puVar1[4] + '\x01';
     *(char *)(param_1 + 0x4d) = (char)puVar1[3];
@@ -29,7 +29,7 @@ void FUN_0c2cf414(int param_1,int param_2)
       iStack_18 = *(uint *)(param_1 + 0x40) - uVar3;
       iStack_14 = (*(int *)(param_1 + 0x44) - ((int)uVar3 >> 0x1f)) -
                   (uint)(*(uint *)(param_1 + 0x40) < uVar3);
-      iVar2 = func_0x0c0712b4(&iStack_18);
+      iVar2 = FUN_0c0712b4(&iStack_18);
       *(short *)(param_1 + 8) = (short)*(undefined4 *)(iVar2 + 0x14) + 0x76c;
       *(char *)(param_1 + 10) = (char)*(undefined4 *)(iVar2 + 0x10) + '\x01';
       *(char *)(param_1 + 0xb) = (char)*(undefined4 *)(iVar2 + 0xc);

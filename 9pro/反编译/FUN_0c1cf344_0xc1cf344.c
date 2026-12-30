@@ -1,4 +1,4 @@
-//  @ 0xc1cf344  (thumb)
+// FUN_0c1cf344 @ 0xc1cf344  (thumb)
 
 void FUN_0c1cf344(undefined4 param_1,undefined1 param_2,undefined4 *param_3,undefined4 *param_4,
                  undefined4 *param_5)
@@ -15,7 +15,7 @@ void FUN_0c1cf344(undefined4 param_1,undefined1 param_2,undefined4 *param_3,unde
   undefined4 uStack_24;
   
   uVar1 = uRam200bf36c;
-  func_0x0c066740(auStack_48,0x28);
+  FUN_0c066740(auStack_48,0x28);
   if (param_3 == (undefined4 *)0x0) {
     uStack_2c = 0;
     uStack_30 = 0;

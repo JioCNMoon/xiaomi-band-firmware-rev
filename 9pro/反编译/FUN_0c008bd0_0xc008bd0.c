@@ -1,4 +1,4 @@
-//  @ 0xc008bd0  (thumb)
+// FUN_0c008bd0 @ 0xc008bd0  (thumb)
 
 undefined4 FUN_0c008bd0(ushort *param_1)
 
@@ -16,7 +16,7 @@ undefined4 FUN_0c008bd0(ushort *param_1)
   ushort uVar11;
   ushort auStack_2a [3];
   
-  uVar4 = func_0x0c00b14c();
+  uVar4 = LD2OS_writeFile();
   FUN_0c0089f4(param_1);
   uVar8 = (uint)*param_1;
   uVar9 = (*(byte *)((int)param_1 + 5) / 10) % 10;
@@ -53,7 +53,7 @@ undefined4 FUN_0c008bd0(ushort *param_1)
   FUN_0c006454(0x310e,auStack_2a);
   auStack_2a[0] = auStack_2a[0] | 1;
   FUN_0c006504(0x310e);
-  func_0x0c00b15a(uVar4);
+  BreamHelper_EnableBlindGalSearch(uVar4);
   return 0;
 }
 

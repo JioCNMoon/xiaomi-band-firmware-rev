@@ -1,4 +1,4 @@
-//  @ 0xc17a902  (thumb)
+// FUN_0c17a902 @ 0xc17a902  (thumb)
 
 undefined8
 FUN_0c17a902(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 *param_4)
@@ -9,7 +9,7 @@ FUN_0c17a902(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4
   undefined4 uVar3;
   int unaff_r7;
   
-  iVar1 = func_0x0c15273c(param_1,unaff_r7 + 4,*param_4,param_4[1]);
+  iVar1 = create_timeout_wakelock(param_1,unaff_r7 + 4,*param_4,param_4[1]);
   if (iVar1 == 0) {
     if ((*(int *)(unaff_r7 + 4) - 1U < 2) || (*(int *)(unaff_r7 + 4) == 4)) {
       uVar2 = 1;

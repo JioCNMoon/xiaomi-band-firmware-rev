@@ -1,4 +1,4 @@
-// uiSlpE @ 0xc21a080  (FUN_0c3a2658)
+// uiSlpE @ 0xc21a080  (thumb)
 
 void uiSlpE(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 

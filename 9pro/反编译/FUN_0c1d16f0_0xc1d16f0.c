@@ -1,4 +1,4 @@
-//  @ 0xc1d16f0  (thumb)
+// FUN_0c1d16f0 @ 0xc1d16f0  (thumb)
 
 int FUN_0c1d16f0(int param_1,int param_2)
 
@@ -16,7 +16,7 @@ int FUN_0c1d16f0(int param_1,int param_2)
       iVar1 = *piVar2 + (*(uint *)(piVar2[1] + iVar1 * 8) & 0xfffff);
     }
     else {
-      func_0x0c1d97ec(2,0x2c68293c,0x83,0x2c682bf8,0x2c68295e);
+      FUN_0c1d97ec(2,0x2c68293c,0x83,0x2c682bf8,0x2c68295e);
       iVar1 = 0;
     }
   }

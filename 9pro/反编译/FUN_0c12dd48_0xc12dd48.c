@@ -1,4 +1,4 @@
-//  @ 0xc12dd48  (thumb)
+// FUN_0c12dd48 @ 0xc12dd48  (thumb)
 
 uint FUN_0c12dd48(int param_1,int param_2,int param_3,char *param_4)
 
@@ -45,7 +45,7 @@ LAB_0c12dde8:
             uVar5 = 0;
             break;
           case 5:
-            uVar5 = func_0x0c126206(iVar3 + 0x40,param_2,param_3,0x2c65575b,4,0x2c62996e,0);
+            uVar5 = FUN_0c126206(iVar3 + 0x40,param_2,param_3,0x2c65575b,4,0x2c62996e,0);
             if (uVar5 == 0) {
               uVar2 = 6;
 code_r0x0c12de0e:
@@ -64,7 +64,7 @@ code_r0x0c12de16:
               uVar8 = 2;
               uVar4 = 0x2c77f9e2;
             }
-            uVar5 = func_0x0c126206(iVar3 + 0x40,param_2,param_3,iVar3 + 0x10,0x28,uVar4,uVar8);
+            uVar5 = FUN_0c126206(iVar3 + 0x40,param_2,param_3,iVar3 + 0x10,0x28,uVar4,uVar8);
             if (uVar5 == 0) {
               uVar2 = 7;
               goto code_r0x0c12de0e;

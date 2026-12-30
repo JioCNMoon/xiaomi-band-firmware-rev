@@ -1,4 +1,4 @@
-// system_set_snap_mode @ 0xc42a298  (FUN_0c3a2658)
+// system_set_snap_mode @ 0xc42a298  (thumb)
 
 void system_set_snap_mode(void)
 

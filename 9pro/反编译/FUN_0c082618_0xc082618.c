@@ -1,4 +1,4 @@
-//  @ 0xc082618  (thumb)
+// FUN_0c082618 @ 0xc082618  (thumb)
 
 undefined4 FUN_0c082618(int param_1,int *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -89,7 +89,7 @@ LAB_0c0826d4:
       iVar4 = uVar9 + 0x91;
       break;
     case 6:
-      goto code_r0x0c102738;
+      goto FUN_0c102738;
     case 7:
       pbVar14 = pbVar12;
       goto code_r0x0c102744;
@@ -98,7 +98,7 @@ LAB_0c0826d4:
     }
     if (iVar4 < 0 == bVar15) {
       uVar10 = (int)pbVar12 >> 0x1f;
-code_r0x0c102738:
+FUN_0c102738:
       puVar3 = (undefined *)-uVar5;
       uVar5 = uVar10 << (uVar5 + 0x20 & 0xff);
       pbVar14 = puVar3 + -0x20;
@@ -114,7 +114,7 @@ code_r0x0c102744:
     unaff_r8[1] = uVar11;
     *(undefined1 *)(unaff_r8 + 2) = 3;
     if (param_2 != (int *)0x0) {
-      func_0x0c0fdb3c(param_1,puVar13,uVar5,3,param_4);
+      FUN_0c0fdb3c(param_1,puVar13,uVar5,3,param_4);
     }
     UNRECOVERED_JUMPTABLE = *(code **)((*puVar13 & 0x7f) * 4 + 0x2c64b71c);
 code_r0x0c1015aa:

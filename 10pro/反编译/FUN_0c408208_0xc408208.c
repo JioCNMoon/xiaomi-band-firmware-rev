@@ -1,4 +1,4 @@
-// FUN_0c408208 @ 0xc408208  (FUN_0c3a2658)
+// FUN_0c408208 @ 0xc408208  (thumb)
 
 void FUN_0c408208(int param_1,undefined4 param_2,int param_3)
 
@@ -13,16 +13,16 @@ void FUN_0c408208(int param_1,undefined4 param_2,int param_3)
   *(char *)(param_1 + 0x60) = (char)param_2;
   switch(param_2) {
   case 1:
-    iVar2 = func_0x0c99fee8();
+    iVar2 = FUN_0c99fee8();
     *(int *)(param_1 + 0x50) = iVar2;
     break;
   case 2:
-    uVar3 = func_0x0c99f4fc();
+    uVar3 = FUN_0c99f4fc();
     *(undefined4 *)(param_1 + 0x50) = uVar3;
     uStack_24 = CONCAT13(uStack_24._3_1_,0x400000);
     uStack_24 = CONCAT22(uStack_24._2_2_,0x4040);
     func_0x0c4c8cb8(uVar3,uStack_24,0);
-    func_0x0c99f518(*(undefined4 *)(param_1 + 0x50),0x2cb8b888);
+    FUN_0c99f518(*(undefined4 *)(param_1 + 0x50),0x2cb8b888);
     iVar2 = *(int *)(param_1 + 0x50);
     break;
   case 3:
@@ -40,12 +40,12 @@ LAB_0c40823a:
     iVar2 = *(int *)(param_1 + 0x50);
     break;
   case 6:
-    uVar3 = func_0x0c99f4fc();
+    uVar3 = FUN_0c99f4fc();
     uStack_1c = CONCAT13(uStack_1c._3_1_,0x400000);
     uStack_1c = CONCAT22(uStack_1c._2_2_,0x4040);
     *(undefined4 *)(param_1 + 0x50) = uVar3;
     func_0x0c4c8cb8(uVar3,uStack_1c,0);
-    func_0x0c99f518(*(undefined4 *)(param_1 + 0x50),0x2cb8b8b0);
+    FUN_0c99f518(*(undefined4 *)(param_1 + 0x50),0x2cb8b8b0);
     func_0x0c4c8628(*(undefined4 *)(param_1 + 0x50),0x30);
     iVar2 = *(int *)(param_1 + 0x50);
     break;
@@ -72,12 +72,12 @@ LAB_0c40823a:
     iVar2 = *(int *)(param_1 + 0x50);
     break;
   case 0xd:
-    uVar3 = func_0x0c40925c();
+    uVar3 = lineNumber();
     *(undefined4 *)(param_1 + 0x50) = uVar3;
     func_0x0c4c81b8(uVar3,0x99);
     goto LAB_0c40823a;
   case 0xe:
-    uVar3 = func_0x0c99f4fc();
+    uVar3 = FUN_0c99f4fc();
     uStack_20 = CONCAT13(uStack_20._3_1_,0x400000);
     *(undefined4 *)(param_1 + 0x50) = uVar3;
     uStack_20 = CONCAT22(uStack_20._2_2_,0x4040);

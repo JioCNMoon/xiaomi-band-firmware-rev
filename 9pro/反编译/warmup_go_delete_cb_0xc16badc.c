@@ -45,8 +45,7 @@ undefined8 warmup_go_delete_cb(undefined4 param_1,undefined4 param_2)
     iVar6 = -1;
   }
   uVar8 = (undefined4)uVar10;
-  iVar1 = on_language_changed(param_1,(int)(uVar10 >> 0x20),in_stack_00000004[2],
-                              in_stack_00000004[3]);
+  iVar1 = FUN_0c154e5c(param_1,(int)(uVar10 >> 0x20),in_stack_00000004[2],in_stack_00000004[3]);
   if (iVar1 == 0) goto LAB_0c16bc90;
   if (iVar6 == -1) {
     iVar2 = FUN_0c14d7a0(param_1,aiStack_48,uVar8,iVar1);
@@ -60,20 +59,20 @@ undefined8 warmup_go_delete_cb(undefined4 param_1,undefined4 param_2)
           if (0xfffffff4 < uStack_34) {
             *piStack_38 = *piStack_38 + 1;
           }
-          iVar4 = on_signal(param_1,uStack_34,uVar3,iVar2,0x43);
+          iVar4 = FUN_0c156150(param_1,uStack_34,uVar3,iVar2,0x43);
           if (-1 < iVar4) {
             if (0xfffffff4 < uStack_2c) {
               *piStack_30 = *piStack_30 + 1;
             }
             uVar5 = 0x44;
 LAB_0c16bbca:
-            uVar11 = on_signal(param_1,uStack_2c,uVar3,iVar2,uVar5);
+            uVar11 = FUN_0c156150(param_1,uStack_2c,uVar3,iVar2,uVar5);
             if (-1 < (int)uVar11) {
-              uVar11 = on_signal(param_1,(int)((ulonglong)uVar11 >> 0x20),uVar3,iVar2,0x41);
+              uVar11 = FUN_0c156150(param_1,(int)((ulonglong)uVar11 >> 0x20),uVar3,iVar2,0x41);
               if ((-1 < (int)uVar11) &&
-                 (iVar4 = on_signal(param_1,(int)((ulonglong)uVar11 >> 0x20),uVar3,iVar2,0x3f),
+                 (iVar4 = FUN_0c156150(param_1,(int)((ulonglong)uVar11 >> 0x20),uVar3,iVar2,0x3f),
                  -1 < iVar4)) {
-                on_language_changed(param_1,aiStack_48);
+                FUN_0c1521ee(param_1,aiStack_48);
                 goto LAB_0c16bb2c;
               }
             }
@@ -83,7 +82,7 @@ LAB_0c16bbca:
           if (0xfffffff4 < uStack_3c) {
             *piStack_40 = *piStack_40 + 1;
           }
-          iVar4 = on_signal(param_1,uStack_3c,uVar3,iVar2,0x42);
+          iVar4 = FUN_0c156150(param_1,uStack_3c,uVar3,iVar2,0x42);
           if (-1 < iVar4) {
             uStack_2c = 0x4007;
             uVar5 = 0x40;
@@ -91,7 +90,7 @@ LAB_0c16bbca:
           }
         }
       }
-      on_language_changed(param_1,aiStack_48);
+      FUN_0c1521ee(param_1,aiStack_48);
       FUN_0c14c0d0(param_1,extraout_r1_00,uVar3,iVar2);
 LAB_0c16bc90:
       FUN_0c14ae90(param_1,iVar1);

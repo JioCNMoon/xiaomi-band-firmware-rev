@@ -1,4 +1,4 @@
-//  @ 0xc1d37e0  (thumb)
+// FUN_0c1d37e0 @ 0xc1d37e0  (thumb)
 
 uint FUN_0c1d37e0(int param_1,uint param_2)
 
@@ -32,8 +32,8 @@ uint FUN_0c1d37e0(int param_1,uint param_2)
         if ((param_2 != 0) && (param_2 <= uVar6)) {
           return param_2;
         }
-        uVar3 = func_0x0c1d71dc(iStack_30,aiStack_2c);
-        uVar4 = func_0x0c1d71dc(aiStack_2c[0] + iVar5,0);
+        uVar3 = FUN_0c1d71dc(iStack_30,aiStack_2c);
+        uVar4 = FUN_0c1d71dc(aiStack_2c[0] + iVar5,0);
         iVar5 = FUN_0c1d2984(uVar1,uVar3,uVar4);
         uVar6 = uVar6 + iVar5 + iVar2;
       }

@@ -1,4 +1,4 @@
-//  @ 0xc310e10  (thumb)
+// FUN_0c310e10 @ 0xc310e10  (thumb)
 
 void FUN_0c310e10(undefined4 param_1,undefined4 param_2,uint param_3)
 

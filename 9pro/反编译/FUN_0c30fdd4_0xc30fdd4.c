@@ -1,4 +1,4 @@
-//  @ 0xc30fdd4  (thumb)
+// FUN_0c30fdd4 @ 0xc30fdd4  (thumb)
 
 void FUN_0c30fdd4(int param_1,undefined4 param_2,undefined4 *param_3,undefined4 param_4)
 
@@ -9,7 +9,7 @@ void FUN_0c30fdd4(int param_1,undefined4 param_2,undefined4 *param_3,undefined4 
   
   if (param_1 == 0) {
     if (param_3 != (undefined4 *)0x0) {
-      func_0x0c070790(param_3 + -2);
+      FUN_0c070790(param_3 + -2);
     }
   }
   else {
@@ -28,7 +28,7 @@ void FUN_0c30fdd4(int param_1,undefined4 param_2,undefined4 *param_3,undefined4 
       uVar2 = 0;
     }
     else {
-      func_0x0c070790(param_3 + -2);
+      FUN_0c070790(param_3 + -2);
       uVar2 = 1;
       param_3 = (undefined4 *)0x0;
     }

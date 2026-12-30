@@ -23,11 +23,11 @@ void is_group_def(int param_1)
           if (*(code **)(param_1 + 0x58) != (code *)0x0) {
             (**(code **)(param_1 + 0x58))(param_1,iVar2,*(undefined4 *)(param_1 + 0x48));
           }
-          func_0x0c1c2784(*(undefined4 *)(*(int *)(param_1 + 0x94) + iVar3 * 0x14 + 8));
+          FUN_0c1c2784(*(undefined4 *)(*(int *)(param_1 + 0x94) + iVar3 * 0x14 + 8));
         }
         iVar3 = iVar3 + 1;
       }
-      func_0x0c1d8498();
+      FUN_0c1d8498();
       *(undefined4 *)(param_1 + 0x94) = 0;
       *(undefined2 *)(param_1 + 0x98) = 0;
     }
@@ -40,7 +40,7 @@ void is_group_def(int param_1)
       }
       *(short *)(param_1 + 0x84) = (short)iVar3;
       for (; (int)sVar4 < (int)(short)iVar2; sVar4 = sVar4 + 1) {
-        func_0x0c4721a8(param_1,(int)sVar4,1);
+        FUN_0c4721a8(param_1,(int)sVar4,1);
         *(short *)(param_1 + 0x82) = *(short *)(param_1 + 0x82) + 1;
       }
       *(short *)(param_1 + 0x82) = *(short *)(param_1 + 0x82) + -1;
@@ -50,7 +50,7 @@ void is_group_def(int param_1)
         *(undefined2 *)(param_1 + 0xb6) = 0x80;
         *(undefined2 *)(param_1 + 0xb8) = *(undefined2 *)(param_1 + 0xa2);
         FUN_0c3be0e4(param_1);
-        func_0x0c1bc880(param_1);
+        FUN_0c1bc880(param_1);
         uVar1 = FUN_0c3bc63c(*(int *)(param_1 + 0x94) + *(char *)(param_1 + 0xb5) * 0x14);
         *(undefined2 *)(param_1 + 0x2cc) = uVar1;
       }

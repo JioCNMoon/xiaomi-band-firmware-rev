@@ -1,4 +1,4 @@
-//  @ 0xc1cfc00  (thumb)
+// FUN_0c1cfc00 @ 0xc1cfc00  (thumb)
 
 void FUN_0c1cfc00(int param_1,undefined4 param_2,int param_3,undefined4 param_4)
 
@@ -9,7 +9,7 @@ void FUN_0c1cfc00(int param_1,undefined4 param_2,int param_3,undefined4 param_4)
     *(int *)(param_1 + 0x14) = *(int *)(param_1 + 0x14) + param_3;
   }
   else {
-    func_0x0c1dbd46();
+    FUN_0c1dbd46();
   }
   return;
 }

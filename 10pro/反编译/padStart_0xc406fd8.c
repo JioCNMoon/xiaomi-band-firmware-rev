@@ -1,4 +1,4 @@
-// padStart @ 0xc406fd8  (FUN_0c3a2658)
+// padStart @ 0xc406fd8  (thumb)
 
 undefined4 padStart(void)
 
@@ -12,10 +12,10 @@ undefined4 padStart(void)
   undefined4 uStack_38;
   undefined2 uStack_24;
   
-  uVar1 = func_0x0c988bb4();
+  uVar1 = FUN_0c988bb4();
   func_0x0c4c88c8(uVar1,&UNK_0c4c6f81);
-  func_0x0c130d20(6,0x2cb8b2f0,0x2cb8a020,0x2cd1a970);
-  func_0x0c988bd0(uVar1,0x2cb8b310);
+  FUN_0c130d20(6,0x2cb8b2f0,0x2cb8a020,0x2cd1a970);
+  FUN_0c988bd0(uVar1,0x2cb8b310);
   func_0x0c4c8930(&uStack_68);
   uStack_44 = 0;
   uStack_38 = 2000;

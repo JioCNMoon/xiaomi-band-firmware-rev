@@ -18,7 +18,7 @@ undefined4 layout_get_line_model_value(void)
       return 0;
     }
     if ((uRam200bbe24 & 0x8400) == 0) break;
-    iVar1 = func_0x0c44e2bc();
+    iVar1 = FUN_0c44e2bc();
     bVar2 = true;
     if (iVar1 != 0) {
       return 3;

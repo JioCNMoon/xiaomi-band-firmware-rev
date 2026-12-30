@@ -9,7 +9,7 @@ void executive_event_know_cd(undefined4 param_1,undefined4 param_2,int param_3)
   if (puVar1 != (undefined2 *)0x0) {
     *puVar1 = 0x513;
     *(undefined1 *)(puVar1 + 4) = *(undefined1 *)(param_3 + 3);
-    func_0x0c1166b8();
+    FUN_0c1166b8();
   }
   return;
 }

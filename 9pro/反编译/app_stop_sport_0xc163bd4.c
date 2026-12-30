@@ -21,7 +21,7 @@ undefined4 app_stop_sport(int param_1)
     *unaff_r7 = param_1;
     FUN_0c1584be();
     repeat_end_tc_alarm_callback();
-    update_row_from_list();
+    FUN_0c15849e();
     iVar2 = ship_mode_timer_refresh();
     if (iVar2 < 0) goto LAB_0c163c4c;
     iVar2 = get_interval_train_item_id();
@@ -35,7 +35,7 @@ LAB_0c163c74:
       if (unaff_r4[4] != 0x2c) {
         return 0;
       }
-      iVar2 = on_create();
+      iVar2 = FUN_0c157794();
       if (iVar2 != 0) {
         return 0xffffffff;
       }
@@ -60,7 +60,7 @@ LAB_0c163b98:
       common_ecb();
       goto LAB_0c163c4c;
     }
-    iVar2 = on_create();
+    iVar2 = FUN_0c157794();
     if ((iVar2 != 0) ||
        ((iVar2 = FUN_0c1595d0(), iVar2 != 0 ||
         ((unaff_r7[1] != 0 && (iVar2 = handle_gym_wear_pb(*unaff_r4), iVar2 == 0))))))
@@ -72,11 +72,11 @@ LAB_0c163b98:
 LAB_0c163cb4:
         FUN_0c1584be();
         repeat_end_tc_alarm_callback();
-        update_row_from_list();
+        FUN_0c15849e();
       }
       goto LAB_0c163c74;
     }
-    param_1 = on_create();
+    param_1 = FUN_0c157794();
     if (param_1 != 0) goto LAB_0c163c4c;
   }
   FUN_0c14ae90();

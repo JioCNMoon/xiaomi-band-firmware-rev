@@ -1,4 +1,4 @@
-//  @ 0xc33ca60  (thumb)
+// FUN_0c33ca60 @ 0xc33ca60  (thumb)
 
 void FUN_0c33ca60(undefined4 param_1)
 
@@ -19,15 +19,15 @@ void FUN_0c33ca60(undefined4 param_1)
     uStack00000008 = (uint)*(byte *)(unaff_r4 + 0x20);
     uStack00000004 = (uint)*(byte *)(unaff_r4 + 0x1f);
     uStack00000000 = (uint)*(byte *)(unaff_r4 + 0x1e);
-    func_0x0c06b0e8(param_1);
+    FUN_0c06b0e8(param_1);
     do {
       unaff_r5 = unaff_r5 + 1;
       unaff_r4 = unaff_r4 + 0x50;
       if ((int)(uint)*(ushort *)(unaff_r6 + 10) <= unaff_r5) {
         return;
       }
-      iVar1 = func_0x0c41d874();
-    } while ((iVar1 == 0) || (iVar1 = func_0x0c3413d0(7), iVar1 == 0));
+      iVar1 = FUN_0c41d874();
+    } while ((iVar1 == 0) || (iVar1 = FUN_0c3413d0(7), iVar1 == 0));
     param_1 = 7;
   } while( true );
 }

@@ -1,4 +1,4 @@
-//  @ 0xc2b6600  (thumb)
+// FUN_0c2b6600 @ 0xc2b6600  (thumb)
 
 void FUN_0c2b6600(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
@@ -8,25 +8,25 @@ void FUN_0c2b6600(undefined4 param_1,undefined4 param_2,undefined4 param_3)
   int unaff_r7;
   int iVar1;
   
-  func_0x0c068350(unaff_r7 + 0x30,param_2,param_3,*(undefined4 *)(unaff_r7 + 0x18));
-  func_0x0c1e3e08();
-  func_0x0c1bc8b8();
+  FUN_0c068350(unaff_r7 + 0x30,param_2,param_3,*(undefined4 *)(unaff_r7 + 0x18));
+  vibrate_custom_timer_cb();
+  watch_sport_swim_outdoor();
   iVar1 = *(int *)(unaff_r7 + 0x24);
   if ((unaff_r6 == 0) || (unaff_r5 == 0)) {
     if (iVar1 == 0) goto LAB_0c2b6662;
   }
   else {
     if ((*(int *)(unaff_r7 + 0x1c) == 1) || (*(char *)(iVar1 + 0x11) == *(char *)(iVar1 + 0x12))) {
-      func_0x0c1e4450();
+      check_support_language();
     }
     else {
-      func_0x0c1e4450();
+      check_support_language();
     }
-    func_0x0c1e4450();
+    check_support_language();
   }
-  func_0x0c07bbb2(iVar1);
+  FUN_0c07bbb2(iVar1);
 LAB_0c2b6662:
-  func_0x0c1f0008();
+  FUN_0c1f0008();
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc2d9a90  (thumb)
+// FUN_0c2d9a90 @ 0xc2d9a90  (thumb)
 
 void FUN_0c2d9a90(int *param_1)
 
@@ -9,7 +9,7 @@ void FUN_0c2d9a90(int *param_1)
   
   iVar3 = **(int **)(*param_1 + 0xc);
   if (iVar3 != 0) {
-    func_0x0c06b0e8(7,0x2c6e35bf);
+    FUN_0c06b0e8(7,0x2c6e35bf);
     iVar2 = func_0x0c434888(iVar3);
     cVar1 = cRam200d05dc;
     if (iVar2 != 0) {

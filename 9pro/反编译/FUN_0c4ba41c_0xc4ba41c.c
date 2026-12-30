@@ -1,4 +1,4 @@
-//  @ 0xc4ba41c  (thumb)
+// FUN_0c4ba41c @ 0xc4ba41c  (thumb)
 
 undefined4 FUN_0c4ba41c(int param_1,int param_2,uint *param_3,undefined4 param_4,int param_5)
 
@@ -27,7 +27,7 @@ undefined4 FUN_0c4ba41c(int param_1,int param_2,uint *param_3,undefined4 param_4
     iVar6 = *(int *)(param_1 + 0x94) + (*(ushort *)(param_1 + 0x98) + 0x3fffff83) * 4;
     link_update_timeout(iVar6,0x7d,iVar2,iVar3,auStack_34[0],param_3,iVar4);
     FUN_0c4b74ec(param_1 + 100,iVar4 + 4);
-    func_0x0c4b796c(iVar2);
+    FUN_0c4b796c(iVar2);
     fVar8 = (float)FUN_0c4ba37c(iVar6,iVar7,0x7d);
     param_2 = param_2 + 0x18;
     *(char *)(iVar4 + 0x28) = (char)(int)(fVar8 * 100.0);

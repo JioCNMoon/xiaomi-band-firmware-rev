@@ -1,4 +1,4 @@
-//  @ 0xc32d404  (thumb)
+// FUN_0c32d404 @ 0xc32d404  (thumb)
 
 void FUN_0c32d404(int param_1,undefined4 param_2,int param_3)
 
@@ -17,7 +17,7 @@ void FUN_0c32d404(int param_1,undefined4 param_2,int param_3)
     if (pcRam200d5274 != (code *)0x0) {
       (*pcRam200d5274)(param_3,puVar3,0,0,1);
     }
-    func_0x0c070790(*(undefined4 *)(param_3 + 0xc));
+    FUN_0c070790(*(undefined4 *)(param_3 + 0xc));
   }
   else {
     iVar2 = FUN_0c32893c(iVar1,4,puVar3);
@@ -27,7 +27,7 @@ void FUN_0c32d404(int param_1,undefined4 param_2,int param_3)
     uStack_19 = 0;
     FUN_0c32a53c(&puStack_20,*puVar3);
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

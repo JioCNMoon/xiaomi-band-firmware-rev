@@ -1,4 +1,4 @@
-// lockscreen_manager_init @ 0xc818832  (FUN_0c3a2658)
+// lockscreen_manager_init @ 0xc818832  (thumb)
 
 void lockscreen_manager_init(int *param_1)
 

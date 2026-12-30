@@ -1,4 +1,4 @@
-//  @ 0xc4548bc  (thumb)
+// FUN_0c4548bc @ 0xc4548bc  (thumb)
 
 int FUN_0c4548bc(int param_1)
 
@@ -8,7 +8,7 @@ int FUN_0c4548bc(int param_1)
   
   if ((param_1 != 0) || (unaff_r5 = FUN_0c45465c(), unaff_r5 != 0)) {
     unaff_r4 = unaff_r5;
-    func_0x0c09284c();
+    FUN_0c09284c();
   }
   return unaff_r4;
 }

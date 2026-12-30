@@ -1,11 +1,11 @@
-//  @ 0xc0f2818  (thumb)
+// FUN_0c0f2818 @ 0xc0f2818  (thumb)
 
 void FUN_0c0f2818(undefined4 param_1,int param_2)
 
 {
   int iVar1;
   
-  func_0x0c06b0e8(6,0x2c647bec,0x2c7439c5,0x2c64971e,param_2);
+  FUN_0c06b0e8(6,0x2c647bec,0x2c7439c5,0x2c64971e,param_2);
   if (param_2 == 0) {
     uRam200bada4 = 0;
   }

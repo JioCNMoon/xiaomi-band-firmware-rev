@@ -1,4 +1,4 @@
-//  @ 0xc092e20  (thumb)
+// FUN_0c092e20 @ 0xc092e20  (thumb)
 
 bool FUN_0c092e20(int param_1,uint param_2)
 

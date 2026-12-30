@@ -1,4 +1,4 @@
-// dnd_rule_condition_dump @ 0xc42826c  (FUN_0c3a2658)
+// dnd_rule_condition_dump @ 0xc42826c  (thumb)
 
 void dnd_rule_condition_dump(int param_1,int param_2)
 
@@ -22,7 +22,7 @@ void dnd_rule_condition_dump(int param_1,int param_2)
       func_0x0c4c8de8(iVar1);
       *(undefined4 *)(param_1 + 0x40) = 0;
     }
-    func_0x0c4282fc(param_1,param_2);
+    dnd_rule_set_condition(param_1,param_2);
     return;
   }
   if (*(int *)(param_1 + 0x44) != 0) {

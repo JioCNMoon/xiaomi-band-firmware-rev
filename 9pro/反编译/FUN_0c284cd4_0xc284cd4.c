@@ -1,4 +1,4 @@
-//  @ 0xc284cd4  (thumb)
+// FUN_0c284cd4 @ 0xc284cd4  (thumb)
 
 void FUN_0c284cd4(void)
 
@@ -9,7 +9,7 @@ void FUN_0c284cd4(void)
   undefined4 uStack00000000;
   
   uStack00000000 = in_r3;
-  func_0x0c1bc8b8(*unaff_r5,*unaff_r4,0xe,0);
+  watch_sport_swim_outdoor(*unaff_r5,*unaff_r4,0xe,0);
   return;
 }
 

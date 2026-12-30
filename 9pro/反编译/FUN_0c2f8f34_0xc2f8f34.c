@@ -1,4 +1,4 @@
-//  @ 0xc2f8f34  (thumb)
+// FUN_0c2f8f34 @ 0xc2f8f34  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c2f8fc0) */
 /* WARNING: Removing unreachable block (ram,0x0c2f91ec) */
@@ -53,7 +53,7 @@ undefined4 FUN_0c2f8f34(undefined4 param_1,undefined4 param_2)
   iVar2 = 0;
   uStack0000000c = param_2;
   uStack000000b4 = param_2;
-  func_0x0c46a920();
+  FUN_0c46a920();
   for (piVar1 = (int *)iRam200b39d8; piVar1 != (int *)0x0; piVar1 = (int *)*piVar1) {
     iVar2 = iVar2 + 1;
   }

@@ -1,4 +1,4 @@
-//  @ 0xc066682  (thumb)
+// FUN_0c066682 @ 0xc066682  (thumb)
 
 byte * FUN_0c066682(byte *param_1,uint param_2)
 

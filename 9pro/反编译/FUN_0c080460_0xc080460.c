@@ -1,4 +1,4 @@
-//  @ 0xc080460  (thumb)
+// FUN_0c080460 @ 0xc080460  (thumb)
 
 int FUN_0c080460(int param_1,int param_2,undefined4 *param_3)
 
@@ -61,7 +61,7 @@ LAB_0c0804c8:
 LAB_0c0804f0:
     if (param_2 - 3U < 2) {
       uVar4 = FUN_0c07c1fc(param_3[iVar10 + 1]);
-      iVar10 = func_0x0c45f08c(param_3[iVar10],uVar4);
+      iVar10 = FUN_0c45f08c(param_3[iVar10],uVar4);
       if (iVar10 < 0) {
         uVar4 = *param_3;
         pcVar9 = *(code **)(param_1 + 0x14);

@@ -6,7 +6,7 @@ void cdp_connected(void)
   int iVar1;
   char cVar2;
   
-  func_0x0c06b0e8(7,0x2c6e3594);
+  FUN_0c06b0e8(7,0x2c6e3594);
   uRam200d05de = 0;
   uRam200d05dc = 0;
   if (cRam200d0688 == '\0') {
@@ -14,7 +14,7 @@ void cdp_connected(void)
     cVar2 = '\0';
   }
   else {
-    iVar1 = func_0x0c2e6b90();
+    iVar1 = FUN_0c2e6b90();
     if (iVar1 != 2) {
       return;
     }

@@ -1,4 +1,4 @@
-//  @ 0xc07c1fc  (thumb)
+// FUN_0c07c1fc @ 0xc07c1fc  (thumb)
 
 char * FUN_0c07c1fc(char *param_1)
 

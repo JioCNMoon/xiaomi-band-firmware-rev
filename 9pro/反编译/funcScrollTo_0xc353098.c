@@ -12,13 +12,13 @@ undefined8 funcScrollTo(undefined4 param_1,undefined4 param_2,int *param_3,uint 
   bool bVar7;
   undefined8 uVar8;
   
-  uVar8 = func_0x0c14dd54(param_1,uRam200d59c4);
+  uVar8 = FUN_0c14dd54(param_1,uRam200d59c4);
   iVar3 = (int)((ulonglong)uVar8 >> 0x20);
   iVar1 = (int)uVar8;
   if (0xfffffff4 < param_4) {
     *param_3 = *param_3 + 1;
   }
-  piVar2 = (int *)func_0x0c4916d8(0x18);
+  piVar2 = (int *)FUN_0c4916d8(0x18);
   if (param_4 == 3) {
     param_3 = (int *)0x0;
   }

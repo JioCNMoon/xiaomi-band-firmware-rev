@@ -1,4 +1,4 @@
-//  @ 0xc2b5818  (thumb)
+// FUN_0c2b5818 @ 0xc2b5818  (thumb)
 
 void FUN_0c2b5818(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -16,17 +16,17 @@ void FUN_0c2b5818(undefined4 param_1,int param_2,undefined4 param_3,undefined4 p
         if (iVar1 == 0) {
           return;
         }
-        uVar2 = func_0x0c0645e0(0x2c6d57fa);
-        func_0x0c1f01be(iVar1,uVar2);
+        uVar2 = FUN_0c0645e0(0x2c6d57fa);
+        FUN_0c1f01be(iVar1,uVar2);
         return;
       }
       uVar2 = 0x2c6d57d2;
     }
-    func_0x0c06b0e8(3,uVar2,0x2c6d9425,0x2c6d6f95,param_4);
+    FUN_0c06b0e8(3,uVar2,0x2c6d9425,0x2c6d6f95,param_4);
   }
-  else if (((param_2 == 0x15) && (iVar1 = func_0x0c0e5e0c(0x200cf5f4), cRam200cf6a0 == '\0')) &&
+  else if (((param_2 == 0x15) && (iVar1 = motion_handle_game(0x200cf5f4), cRam200cf6a0 == '\0')) &&
           (2 < iVar1)) {
-    func_0x0c1e0d98(&UNK_0c335669);
+    reduce_brightness(&UNK_0c335669);
   }
   return;
 }

@@ -23,10 +23,10 @@ void wdt_feed(int param_1,uint param_2,int param_3,uint param_4)
     if ((param_1 < param_3) || (unaff_r6 = param_4 & 0xffff, param_2 <= unaff_r6)) break;
     unaff_r5 = *(int *)(unaff_r4 + 0x30);
   }
-  sVar5 = func_0x0c1bbd02();
+  sVar5 = FUN_0c1bbd02();
   sVar1 = *(short *)(unaff_r4 + 0x16);
   sVar2 = *(short *)(unaff_r7 + 0x3e);
-  sVar6 = func_0x0c1ba18c();
+  sVar6 = FUN_0c1ba18c();
   sVar7 = 0;
   uVar4 = 0;
   do {
@@ -39,7 +39,7 @@ void wdt_feed(int param_1,uint param_2,int param_3,uint param_4)
      ((uint)*(ushort *)(unaff_r4 + 0x36) != (uVar8 & 0xffff))) {
     *(short *)(unaff_r4 + 0x34) = (short)unaff_r6;
     *(short *)(unaff_r4 + 0x36) = (short)uVar8;
-    func_0x0c1bb38a();
+    FUN_0c1bb38a();
   }
   return;
 }

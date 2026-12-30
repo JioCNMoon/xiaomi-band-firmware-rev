@@ -21,7 +21,7 @@ int click_anim_ready_out_cb(undefined4 param_1,int param_2,int param_3)
   iVar2 = FUN_0c0ffd04();
   *(byte *)(param_2 + 0x6e) = *(byte *)(param_2 + 0x6e) & 0xc;
   if (iVar2 == 1) {
-    iVar3 = update_language(param_1,param_2,1);
+    iVar3 = FUN_0c106262(param_1,param_2,1);
     iVar7 = param_3 + 1;
   }
   else {
@@ -33,8 +33,8 @@ int click_anim_ready_out_cb(undefined4 param_1,int param_2,int param_3)
       if (iVar3 == 3) {
         iVar3 = calculate_whether_have_fes(param_1,iVar7);
         if (iVar3 == 0) {
-          iVar3 = func_0x0c069f52(param_2);
-          func_0x0c064b4c(iVar3,param_2);
+          iVar3 = FUN_0c069f52(param_2);
+          FUN_0c064b4c(iVar3,param_2);
           update_bar_color(param_1,0x2c62996e);
           iVar3 = iVar3 + 1;
           if (iVar3 != 0) {
@@ -54,7 +54,7 @@ int click_anim_ready_out_cb(undefined4 param_1,int param_2,int param_3)
         if (bVar1 == 0x6c) {
           uVar6 = 1;
 LAB_0c108246:
-          iVar3 = update_language(param_1,param_2,uVar6);
+          iVar3 = FUN_0c106262(param_1,param_2,uVar6);
         }
         else {
           if (bVar1 < 0x6d) {
@@ -68,7 +68,7 @@ LAB_0c108246:
           else {
             if (bVar1 != 0x6e) {
 LAB_0c108148:
-              iVar2 = on_destroy(param_1,iVar7,0x2c64bde8);
+              iVar2 = FUN_0c105334(param_1,iVar7,0x2c64bde8);
               return iVar2;
             }
             iStack_f8 = 0;
@@ -76,8 +76,8 @@ LAB_0c108148:
             uStack_103 = 0x2e;
             iStack_100 = param_2;
             do {
-              uStack_fc = func_0x0c069f52(iStack_100);
-              iVar3 = func_0x0c06403c();
+              uStack_fc = FUN_0c069f52(iStack_100);
+              iVar3 = SeApi_WiredEnable_lower_layer();
             } while (iVar3 != 0);
             FUN_0c1061e0(&iStack_100,0x2c64a9b4);
             iVar3 = FUN_0c1061e0(&iStack_100,0x2c5e427d);
@@ -114,7 +114,7 @@ LAB_0c108148:
                 FUN_0c106218(&iStack_100,0);
               }
             }
-            func_0x0c064b4c(uStack_fc,iStack_100);
+            FUN_0c064b4c(uStack_fc,iStack_100);
             auStack_f4[iStack_f8] = 0;
             iVar3 = FUN_0c1007cc(param_1,auStack_f4);
             if (iVar3 == 0) {

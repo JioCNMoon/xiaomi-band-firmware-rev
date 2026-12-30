@@ -9,7 +9,7 @@ void flashlight_judge_battery(int param_1,undefined1 param_2,undefined4 param_3,
   bool bVar4;
   
   iVar2 = 0x20;
-  iVar1 = func_0x0c0f9de2(param_1,9);
+  iVar1 = FUN_0c0f9de2(param_1,9);
   iVar3 = *param_4;
   *(undefined4 *)(iVar1 + 8) = param_3;
   *(int *)(iVar1 + 0x10) = iVar3;

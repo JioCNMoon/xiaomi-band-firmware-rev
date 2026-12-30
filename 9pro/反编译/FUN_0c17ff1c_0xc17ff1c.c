@@ -1,4 +1,4 @@
-//  @ 0xc17ff1c  (thumb)
+// FUN_0c17ff1c @ 0xc17ff1c  (thumb)
 
 int FUN_0c17ff1c(int param_1,undefined4 *param_2,int param_3)
 
@@ -42,7 +42,7 @@ LAB_0c17ffa8:
           *param_2 = 1;
           if (param_3 != 0) {
             pcStack_a4 = pcStack_a4 + 3;
-            iVar3 = func_0x0c441d3c(auStack_a0,&pcStack_a4,*(undefined4 *)(param_1 + 0x28));
+            iVar3 = FUN_0c441d3c(auStack_a0,&pcStack_a4,*(undefined4 *)(param_1 + 0x28));
             if ((iVar3 == 0) && (iVar3 = func_0x0c434c78(auStack_a0,param_3), iVar3 == 0)) {
               return iVar5;
             }

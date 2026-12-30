@@ -1,4 +1,4 @@
-//  @ 0xc106a88  (thumb)
+// FUN_0c106a88 @ 0xc106a88  (thumb)
 
 undefined4 FUN_0c106a88(undefined4 param_1)
 
@@ -21,7 +21,7 @@ undefined4 FUN_0c106a88(undefined4 param_1)
   uStack_21c = param_1;
   iVar3 = FUN_0c100a80(&puStack_228,uStack_22c,0xffffffff);
   for (uVar4 = 0; uVar4 < uStack_22c; uVar4 = uVar4 + 1) {
-    uVar1 = func_0x0c0640fe(*(undefined1 *)(iVar2 + uVar4));
+    uVar1 = FUN_0c0640fe(*(undefined1 *)(iVar2 + uVar4));
     *(undefined1 *)(iVar3 + uVar4) = uVar1;
   }
   iStack_220 = iStack_220 + uStack_22c;

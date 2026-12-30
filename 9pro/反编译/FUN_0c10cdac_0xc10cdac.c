@@ -1,4 +1,4 @@
-//  @ 0xc10cdac  (thumb)
+// FUN_0c10cdac @ 0xc10cdac  (thumb)
 
 void FUN_0c10cdac(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 

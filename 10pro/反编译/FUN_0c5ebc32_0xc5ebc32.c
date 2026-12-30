@@ -1,4 +1,4 @@
-// FUN_0c5ebc32 @ 0xc5ebc32  (FUN_0c3a2658)
+// FUN_0c5ebc32 @ 0xc5ebc32  (thumb)
 
 void FUN_0c5ebc32(int param_1)
 
@@ -15,13 +15,13 @@ void FUN_0c5ebc32(int param_1)
   iVar3 = *(int *)(param_1 + 4);
   if ((iVar3 != 0) && (puVar2 = *(undefined1 **)(param_1 + 8), puVar2 != (undefined1 *)0x0)) {
     auStack_440[0] = 3;
-    uVar1 = func_0x0c9ae6a8();
+    uVar1 = FUN_0c9ae6a8();
     *(undefined4 *)(puVar2 + 4) = uVar1;
     uStack_438 = (undefined2)uVar1;
     uStack_436 = 0;
     uStack_434 = 0;
     uStack_432 = *puVar2;
-    func_0x0c3f3478(iVar3,auStack_440);
+    PRESS_LOCK(iVar3,auStack_440);
   }
   return;
 }

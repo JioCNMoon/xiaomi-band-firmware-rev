@@ -12,10 +12,10 @@ undefined4 update_time_cache(int param_1)
     else {
       uVar1 = *(undefined4 *)(*(int *)(param_1 + 0x34) + 0x14);
     }
-    uVar1 = func_0x0c1bf09c(uVar1);
+    uVar1 = FUN_0c1bf09c(uVar1);
     *(undefined4 *)(param_1 + 0x14) = uVar1;
-    func_0x0c1b913a(uVar1,100);
-    func_0x0c1b916c(*(undefined4 *)(param_1 + 0x14),0x50);
+    FUN_0c1b913a(uVar1,100);
+    FUN_0c1b916c(*(undefined4 *)(param_1 + 0x14),0x50);
     uVar1 = FUN_0c382d38(param_1);
   }
   else {

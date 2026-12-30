@@ -1,9 +1,9 @@
-//  @ 0xc14ac8e  (thumb)
+// FUN_0c14ac8e @ 0xc14ac8e  (thumb)
 
 void FUN_0c14ac8e(void)
 
 {
-  func_0x0c155c18();
+  win_state_event_handler();
   return;
 }
 

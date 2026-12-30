@@ -1,10 +1,10 @@
-// lvx_reminder_notify_procedural_tasks_start_specified_level @ 0xc41ff5c  (FUN_0c3a2658)
+// lvx_reminder_notify_procedural_tasks_start_specified_level @ 0xc41ff5c  (thumb)
 
 void lvx_reminder_notify_procedural_tasks_start_specified_level(void)
 
 {
   if (iRam2010e7d8 != 0) {
-    func_0x0c9b2acc();
+    FUN_0c9b2acc();
     iRam2010e7d8 = 0;
   }
   if (iRam2010e87c != 0) {
@@ -27,14 +27,14 @@ void lvx_reminder_notify_procedural_tasks_start_specified_level(void)
   uRam2010e884 = 0;
   uRam2010e86c = 0;
   if (iRam2010e7d4 != 0) {
-    func_0x0c138ff8();
+    aod_alarm_cb();
     iRam2010e7d4 = 0;
   }
   if (iRam2010e88c != 0) {
     func_0x0c4c8a30();
   }
   if (iRam2010e7cc != 0) {
-    func_0x0c99fb74();
+    FUN_0c99fb74();
     iRam2010e7cc = 0;
   }
   return;

@@ -8,7 +8,7 @@ int sync_data_timeout_cb(undefined4 param_1,int param_2)
   char acStack_20 [4];
   undefined4 uStack_1c;
   
-  iVar1 = func_0x0c1d7bd4(param_1,param_2 + 0x14,0);
+  iVar1 = FUN_0c1d7bd4(param_1,param_2 + 0x14,0);
   if (iVar1 == 0) {
     return 0;
   }

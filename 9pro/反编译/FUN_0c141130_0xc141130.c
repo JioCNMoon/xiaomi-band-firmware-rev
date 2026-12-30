@@ -1,4 +1,4 @@
-//  @ 0xc141130  (thumb)
+// FUN_0c141130 @ 0xc141130  (thumb)
 
 undefined4
 FUN_0c141130(undefined4 param_1,undefined4 *param_2,int param_3,uint param_4,char param_5)
@@ -58,10 +58,10 @@ LAB_0c141194:
     pcStack_20 = pcVar3;
     if (param_5 != '\0') {
       FUN_0c1386ec(param_1,0x2c6574fa,*param_2);
-      func_0x0c143b8c(param_1,pcStack_20,0);
+      FUN_0c143b8c(param_1,pcStack_20,0);
       return 1;
     }
-    func_0x0c06b98e(pcStack_20,param_1);
+    FUN_0c06b98e(pcStack_20,param_1);
     return 1;
   }
 LAB_0c141168:

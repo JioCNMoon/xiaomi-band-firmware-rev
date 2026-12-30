@@ -56,9 +56,9 @@ undefined4 * easeInOut(undefined4 *param_1)
   else {
     *(undefined4 **)(param_1[0xf] + 8) = puVar5;
   }
-  func_0x0c474e56(&piStack_24);
-  func_0x0c474e56(param_1 + 0xe);
-  func_0x0c187518(param_1 + 0xb);
+  FUN_0c474e56(&piStack_24);
+  FUN_0c474e56(param_1 + 0xe);
+  FUN_0c187518(param_1 + 0xb);
   return param_1;
 }
 

@@ -59,7 +59,7 @@ int create_encoder_thread(int param_1)
     puVar16 = puVar16 + 4;
     iVar13 = iVar12;
     if (iVar15 == 0x9f) {
-      func_0x0c06b0e8(6,0x2c76e0fa,0x2c6bf31a,0x2c770007,iVar12,iVar11);
+      FUN_0c06b0e8(6,0x2c76e0fa,0x2c6bf31a,0x2c770007,iVar12,iVar11);
       if (iVar11 != 0) {
         iVar11 = 1;
       }

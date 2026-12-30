@@ -1,4 +1,4 @@
-//  @ 0xc0f1fa4  (thumb)
+// FUN_0c0f1fa4 @ 0xc0f1fa4  (thumb)
 
 void FUN_0c0f1fa4(int param_1)
 
@@ -13,7 +13,7 @@ void FUN_0c0f1fa4(int param_1)
     iVar3 = iRam200a1610;
     if (*(char *)(param_1 + 0x10) == '\0') {
       for (; piVar2 != (int *)0x200a1604; piVar2 = (int *)piVar2[1]) {
-        iVar3 = func_0x0c06674e(param_1,piVar2 + 3,6);
+        iVar3 = FUN_0c06674e(param_1,piVar2 + 3,6);
         if (((iVar3 == 0) && ((undefined4 *)piVar2[5] != (undefined4 *)0x0)) &&
            (pcVar1 = *(code **)piVar2[5], pcVar1 != (code *)0x0)) {
           (*pcVar1)(*(undefined4 *)(param_1 + 8),param_1,*(undefined1 *)(param_1 + 0x11));
@@ -23,14 +23,14 @@ void FUN_0c0f1fa4(int param_1)
       piVar2 = piRam200a1608;
       if (*(char *)(param_1 + 0x11) == '\0') {
         for (; piVar2 != (int *)0x200a1604; piVar2 = (int *)piVar2[1]) {
-          iVar3 = func_0x0c06674e(param_1,piVar2 + 3,6);
+          iVar3 = FUN_0c06674e(param_1,piVar2 + 3,6);
           if (iVar3 == 0) {
             iVar3 = *piVar2;
             *(int *)piVar2[1] = iVar3;
             *(int *)(iVar3 + 4) = piVar2[1];
             *piVar2 = 0;
             piVar2[1] = 0;
-            func_0x0c070790(piVar2);
+            FUN_0c070790(piVar2);
             return;
           }
         }
@@ -53,7 +53,7 @@ void FUN_0c0f1fa4(int param_1)
     iVar3 = iRam200a1610;
     if (*(char *)(param_1 + 0x10) == '\0') {
       for (; piVar2 != (int *)0x200a1604; piVar2 = (int *)piVar2[1]) {
-        iVar3 = func_0x0c06674e(param_1,piVar2 + 3,6);
+        iVar3 = FUN_0c06674e(param_1,piVar2 + 3,6);
         if (((iVar3 == 0) && (piVar2[5] != 0)) &&
            (pcVar1 = *(code **)(piVar2[5] + 0x20), pcVar1 != (code *)0x0)) {
           (*pcVar1)(*(undefined4 *)(param_1 + 8),param_1,*(undefined4 *)(param_1 + 0x14));
@@ -108,7 +108,7 @@ void FUN_0c0f1fa4(int param_1)
     break;
   case 6:
     for (piVar2 = piRam200a1608; piVar2 != (int *)0x200a1604; piVar2 = (int *)piVar2[1]) {
-      iVar3 = func_0x0c06674e(param_1,piVar2 + 3,6);
+      iVar3 = FUN_0c06674e(param_1,piVar2 + 3,6);
       if (((iVar3 == 0) && (piVar2[5] != 0)) &&
          (pcVar1 = *(code **)(piVar2[5] + 8), pcVar1 != (code *)0x0)) {
         (*pcVar1)(*(undefined4 *)(param_1 + 8),param_1,param_1 + 0x10,param_1 + 0x34,
@@ -119,7 +119,7 @@ void FUN_0c0f1fa4(int param_1)
     break;
   case 7:
     for (piVar2 = piRam200a1608; piVar2 != (int *)0x200a1604; piVar2 = (int *)piVar2[1]) {
-      iVar3 = func_0x0c06674e(param_1,piVar2 + 3,6);
+      iVar3 = FUN_0c06674e(param_1,piVar2 + 3,6);
       if (((iVar3 == 0) && (piVar2[5] != 0)) &&
          (pcVar1 = *(code **)(piVar2[5] + 0xc), pcVar1 != (code *)0x0)) {
         (*pcVar1)(*(undefined4 *)(param_1 + 8),param_1,param_1 + 0x10,
@@ -130,7 +130,7 @@ void FUN_0c0f1fa4(int param_1)
     break;
   case 8:
     for (piVar2 = piRam200a1608; piVar2 != (int *)0x200a1604; piVar2 = (int *)piVar2[1]) {
-      iVar3 = func_0x0c06674e(param_1,piVar2 + 3,6);
+      iVar3 = FUN_0c06674e(param_1,piVar2 + 3,6);
       if (((iVar3 == 0) && (piVar2[5] != 0)) &&
          (pcVar1 = *(code **)(piVar2[5] + 4), pcVar1 != (code *)0x0)) {
         (*pcVar1)(*(undefined4 *)(param_1 + 8),param_1,param_1 + 0x14,
@@ -142,7 +142,7 @@ void FUN_0c0f1fa4(int param_1)
   case 9:
     FUN_0c0f09a0(param_1,1);
     for (piVar2 = piRam200a1608; piVar2 != (int *)0x200a1604; piVar2 = (int *)piVar2[1]) {
-      iVar3 = func_0x0c06674e(param_1,piVar2 + 3,6);
+      iVar3 = FUN_0c06674e(param_1,piVar2 + 3,6);
       if (((iVar3 == 0) && (piVar2[5] != 0)) &&
          (pcVar1 = *(code **)(piVar2[5] + 0x10), pcVar1 != (code *)0x0)) {
         (*pcVar1)(*(undefined4 *)(param_1 + 8),param_1,param_1 + 0x10,param_1 + 0x32,

@@ -1,4 +1,4 @@
-// FUN_0c114270 @ 0xc114270  (FUN_0c3a2658)
+// FUN_0c114270 @ 0xc114270  (thumb)
 
 uint FUN_0c114270(int param_1,int param_2,uint param_3,uint param_4,int param_5,int param_6)
 
@@ -23,7 +23,7 @@ uint FUN_0c114270(int param_1,int param_2,uint param_3,uint param_4,int param_5,
     }
   }
   if ((param_5 != 0) && (0 < param_6)) {
-    func_0x0c130d20(3,0x2cb2747c,0x2ccbfebc);
+    FUN_0c130d20(3,0x2cb2747c,0x2ccbfebc);
     return param_3;
   }
   return param_3;

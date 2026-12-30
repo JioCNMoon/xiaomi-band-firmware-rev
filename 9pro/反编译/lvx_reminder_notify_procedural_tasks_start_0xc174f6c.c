@@ -32,9 +32,9 @@ undefined8 lvx_reminder_notify_procedural_tasks_start(void)
     unaff_r7[4] = iVar3;
     *unaff_r7 = iVar3 >> 0x1f;
     if (iVar3 >> 0x1f < 0) break;
-    func_0x0c14ef0c();
+    FUN_0c14ef0c();
     if (extraout_r1 == 6) goto LAB_0c174f44;
-    iVar3 = func_0x0c1566f8();
+    iVar3 = version_click_cb();
     if (iVar3 < 0) goto LAB_0c174f44;
     bVar6 = 0xfffffffe < uVar1;
     uVar1 = uVar1 + 1;
@@ -43,20 +43,20 @@ undefined8 lvx_reminder_notify_procedural_tasks_start(void)
     unaff_r7[7] = unaff_r7[5] + unaff_r7[4];
     uVar4 = *unaff_r7 + (uint)CARRY4(unaff_r7[5],unaff_r7[4]);
   }
-  func_0x0c14ef0c();
+  FUN_0c14ef0c();
   if (extraout_r1_00 != 6) {
-    iVar3 = func_0x0c1566f8();
+    iVar3 = version_click_cb();
     if (-1 < iVar3) {
 LAB_0c174e46:
-      func_0x0c14c0d0();
-      func_0x0c14c0d0();
+      FUN_0c14c0d0();
+      FUN_0c14c0d0();
       goto LAB_0c174d8c;
     }
   }
 LAB_0c174f44:
-  func_0x0c14c0d0();
-  func_0x0c14c0d0();
-  func_0x0c14c0d0();
+  FUN_0c14c0d0();
+  FUN_0c14c0d0();
+  FUN_0c14c0d0();
   unaff_r10 = 0;
   unaff_r5 = 6;
 LAB_0c174d8c:

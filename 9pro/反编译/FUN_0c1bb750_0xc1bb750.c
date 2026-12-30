@@ -1,4 +1,4 @@
-//  @ 0xc1bb750  (thumb)
+// FUN_0c1bb750 @ 0xc1bb750  (thumb)
 
 void FUN_0c1bb750(int param_1,uint param_2)
 
@@ -13,7 +13,7 @@ void FUN_0c1bb750(int param_1,uint param_2)
       iVar1 = FUN_0c1b9eb4();
       if (iVar1 != 0) {
         uVar2 = FUN_0c1b9edc(param_1);
-        iVar3 = func_0x0c1c0ad4(**(undefined4 **)(param_1 + 0xc),0xe,uVar2);
+        iVar3 = FUN_0c1c0ad4(**(undefined4 **)(param_1 + 0xc),0xe,uVar2);
         if (iVar3 == 1) {
           FUN_0c1bb38a(iVar1);
         }

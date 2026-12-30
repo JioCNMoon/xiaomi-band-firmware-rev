@@ -1,4 +1,4 @@
-// sport_control_record_img_state_show @ 0xc8a78c0  (FUN_0c3a2658)
+// sport_control_record_img_state_show @ 0xc8a78c0  (thumb)
 
 undefined4
 sport_control_record_img_state_show
@@ -59,7 +59,7 @@ LAB_0c8a7914:
     }
   }
 LAB_0c8a7952:
-  uVar1 = func_0x0c8c8480(param_1,param_2,param_3,piVar3,param_4);
+  uVar1 = FUN_0c8c8480(param_1,param_2,param_3,piVar3,param_4);
   return uVar1;
 }
 

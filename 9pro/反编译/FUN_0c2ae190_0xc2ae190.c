@@ -1,4 +1,4 @@
-//  @ 0xc2ae190  (thumb)
+// FUN_0c2ae190 @ 0xc2ae190  (thumb)
 
 /* WARNING: Instruction at (ram,0x0c32e200) overlaps instruction at (ram,0x0c32e1fe)
     */
@@ -38,7 +38,7 @@ void FUN_0c2ae190(undefined4 *param_1,undefined4 param_2,undefined4 param_3,unde
   case 4:
     break;
   case 5:
-code_r0x0c32e1ec:
+FUN_0c32e1ec:
     puVar5 = param_1;
     *puVar5 = uVar3;
     if ((*unaff_r6 & 0x4000) == 0) {
@@ -53,11 +53,11 @@ code_r0x0c32e1ec:
                     /* WARNING: Bad instruction - Truncating control flow here */
     halt_baddata();
   case 7:
-    goto code_r0x0c32e1e8;
+    goto FUN_0c32e1e8;
   case 8:
   case 9:
     unaff_r6 = (ushort *)&UNK_0c2ae1b8;
-    puVar5 = (undefined4 *)func_0x0c30e954(0x10);
+    puVar5 = (undefined4 *)FUN_0c30e954(0x10);
     *(ushort *)((int)puVar5 + 10) = (ushort)bVar1;
     *(undefined2 *)(puVar5 + 1) = 0xc32;
     *(undefined1 *)(puVar5 + 3) = param_4;
@@ -76,16 +76,16 @@ code_r0x0c32e1ec:
     *(ushort *)(puVar5 + 2) = (ushort)bVar1;
     param_1 = puVar5;
     if (bVar1 != 0) {
-code_r0x0c32e1e8:
-      uVar3 = func_0x0c071170();
-      goto code_r0x0c32e1ec;
+FUN_0c32e1e8:
+      uVar3 = FUN_0c071170();
+      goto FUN_0c32e1ec;
     }
     break;
   default:
-    func_0x0c1e3e08(*(undefined4 *)(iRam200cf5d8 + 0x10),0);
+    vibrate_custom_timer_cb(*(undefined4 *)(iRam200cf5d8 + 0x10),0);
     return;
   }
-  func_0x0c32de64((int)uVar2,(int)((ulonglong)uVar2 >> 0x20),puVar5);
+  FUN_0c32de64((int)uVar2,(int)((ulonglong)uVar2 >> 0x20),puVar5);
   return;
 }
 

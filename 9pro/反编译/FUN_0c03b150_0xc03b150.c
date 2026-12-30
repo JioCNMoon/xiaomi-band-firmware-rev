@@ -1,4 +1,4 @@
-//  @ 0xc03b150  (thumb)
+// FUN_0c03b150 @ 0xc03b150  (thumb)
 
 void FUN_0c03b150(undefined4 param_1,uint *param_2,undefined4 *param_3)
 
@@ -32,7 +32,7 @@ void FUN_0c03b150(undefined4 param_1,uint *param_2,undefined4 *param_3)
         iStack_34 = iStack_34 + -1 + (uint)bVar4;
         iStack_30 = iStack_30 + 1000000000;
       }
-      func_0x0c0648d0(&iStack_38,param_3);
+      FUN_0c0648d0(&iStack_38,param_3);
     }
     else {
       *param_3 = 0xffffffff;

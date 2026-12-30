@@ -1,4 +1,4 @@
-// dnd_rule_set_condition @ 0xc4282fc  (FUN_0c3a2658)
+// dnd_rule_set_condition @ 0xc4282fc  (thumb)
 
 void dnd_rule_set_condition(int param_1,undefined4 param_2)
 
@@ -15,7 +15,7 @@ void dnd_rule_set_condition(int param_1,undefined4 param_2)
   func_0x0c4c8ef0(*(undefined4 *)(param_1 + 0x44),*(undefined4 *)(param_1 + 0x3c));
   uVar2 = func_0x0c4c8f30(param_1);
   *(undefined4 *)(param_1 + 0x40) = uVar2;
-  func_0x0c3ff898(uVar2,0x2010ce5c,0x66,0,uVar3);
+  FUN_0c3ff898(uVar2,0x2010ce5c,0x66,0,uVar3);
   func_0x0c4c8bf8(*(undefined4 *)(param_1 + 0x40),1);
   func_0x0c4c8628(*(undefined4 *)(param_1 + 0x40),0x105,0x25);
   cVar1 = func_0x0c4c9448(uRam2010ed48,0,0x27);

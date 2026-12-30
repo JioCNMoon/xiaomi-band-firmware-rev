@@ -1,4 +1,4 @@
-//  @ 0xc064c4c  (thumb)
+// FUN_0c064c4c @ 0xc064c4c  (thumb)
 
 undefined4 FUN_0c064c4c(void)
 

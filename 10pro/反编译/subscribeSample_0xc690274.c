@@ -1,4 +1,4 @@
-// subscribeSample @ 0xc690274  (FUN_0c3a2658)
+// subscribeSample @ 0xc690274  (thumb)
 
 undefined4 subscribeSample(int param_1)
 

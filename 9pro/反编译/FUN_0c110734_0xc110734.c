@@ -1,4 +1,4 @@
-//  @ 0xc110734  (thumb)
+// FUN_0c110734 @ 0xc110734  (thumb)
 
 int FUN_0c110734(int param_1,undefined4 param_2)
 
@@ -36,7 +36,7 @@ LAB_0c110778:
       _uStack_2c = CONCAT13((char)param_1,(int3)uRam2c64d5d1);
       cVar1 = FUN_0c1106c4(8,&uStack_30,&sStack_32,&uStack_28);
       if ((sStack_32 != 5) || (cVar1 != '\0' || (uStack_24 & 0xff) != 0)) goto LAB_0c11075e;
-      func_0x0c4763a8(param_1,param_2);
+      FUN_0c4763a8(param_1,param_2);
       cRam200bbc1e = (char)param_1;
     }
     iVar2 = 1;

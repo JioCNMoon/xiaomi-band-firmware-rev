@@ -7,7 +7,7 @@ void nfc_tap_repay_btn_cb(int param_1,undefined4 param_2,undefined4 param_3,unde
   int iVar2;
   int iVar3;
   
-  uVar1 = all_list_get_len(param_2,0x280,0,param_4,param_4);
+  uVar1 = FUN_0c0f9d40(param_2,0x280,0,param_4,param_4);
   *(undefined4 *)(param_1 + 100) = 0x28;
   iVar3 = 0;
   *(undefined4 *)(param_1 + 0x20) = uVar1;

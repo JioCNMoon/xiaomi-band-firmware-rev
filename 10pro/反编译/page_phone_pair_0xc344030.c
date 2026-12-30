@@ -1,4 +1,4 @@
-// page_phone_pair @ 0xc344030  (FUN_0c3a2658)
+// page_phone_pair @ 0xc344030  (thumb)
 
 int page_phone_pair(undefined4 param_1,int *param_2)
 
@@ -9,9 +9,9 @@ int page_phone_pair(undefined4 param_1,int *param_2)
   
   *param_2 = 0;
   abStack_19[0] = 0;
-  iVar1 = func_0x0c63d9a0();
+  iVar1 = FUN_0c63d9a0();
   if (iVar1 == 0) {
-    iVar2 = func_0x0c343d0c(8,abStack_19);
+    iVar2 = FUN_0c343d0c(8,abStack_19);
     iVar1 = 0;
     if (-1 < iVar2) {
       if ((abStack_19[0] & 0x38) != 0x10) {

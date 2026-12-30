@@ -1,4 +1,4 @@
-//  @ 0xc32dd6c  (thumb)
+// FUN_0c32dd6c @ 0xc32dd6c  (thumb)
 
 void FUN_0c32dd6c(undefined4 param_1,undefined4 param_2)
 
@@ -10,7 +10,7 @@ void FUN_0c32dd6c(undefined4 param_1,undefined4 param_2)
   *(undefined4 *)(iVar1 + 0xc) = 0xffff0001;
   uVar2 = FUN_0c32dd1c(param_2);
   *(undefined4 *)(iVar1 + 0x10) = uVar2;
-  func_0x0c316b88(uRam200d513c,&UNK_0c3af0f5,&UNK_0c3af0f5,iVar1,1);
+  pluginsInstalled(uRam200d513c,&UNK_0c3af0f5,&UNK_0c3af0f5,iVar1,1);
   return;
 }
 

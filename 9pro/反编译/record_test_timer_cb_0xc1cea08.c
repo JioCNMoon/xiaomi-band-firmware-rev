@@ -14,8 +14,8 @@ void record_test_timer_cb(int param_1,int param_2,uint param_3,undefined4 param_
     *(byte *)(iVar2 + 0x10) = *(byte *)(iVar2 + 0x10) & 0xbf;
   }
   else {
-    func_0x0c066740(*(undefined4 *)(param_2 + 0x14),*(uint *)(param_2 + 0x28) & 0x7fffffff,
-                    param_3 & 1,0x200bf4a4,param_4);
+    FUN_0c066740(*(undefined4 *)(param_2 + 0x14),*(uint *)(param_2 + 0x28) & 0x7fffffff,param_3 & 1,
+                 0x200bf4a4,param_4);
     *(byte *)(param_2 + 0x2b) = *(byte *)(param_2 + 0x2b) | 0x80;
     iVar2 = *piVar1;
     *(byte *)(iVar2 + 0x10) = *(byte *)(iVar2 + 0x10) | 0x40;

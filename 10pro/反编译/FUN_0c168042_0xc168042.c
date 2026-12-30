@@ -1,4 +1,4 @@
-// FUN_0c168042 @ 0xc168042  (FUN_0c3a2658)
+// FUN_0c168042 @ 0xc168042  (thumb)
 
 void FUN_0c168042(int param_1,uint param_2,uint param_3,undefined4 param_4)
 
@@ -14,7 +14,7 @@ void FUN_0c168042(int param_1,uint param_2,uint param_3,undefined4 param_4)
     if (param_1 != 4) {
       if (param_1 != 1) {
         func_0x0c4c83c0(0x10,0x2cccde51);
-        func_0x0c124180(0x2ccd9635,0x49f,0x2cccc99a);
+        FUN_0c124180(0x2ccd9635,0x49f,0x2cccc99a);
                     /* WARNING: Does not return */
         pcVar1 = (code *)software_udf(0x51,0xc16810c);
         (*pcVar1)();

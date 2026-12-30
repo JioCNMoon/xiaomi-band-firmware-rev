@@ -53,7 +53,7 @@ byte * lvx_tileview_add_page
         return param_2;
       }
       param_2 = param_2 + 1;
-      pbVar7 = (byte *)func_0x0c427348(param_2,param_3,&uStack_30);
+      pbVar7 = (byte *)FUN_0c427348(param_2,param_3,&uStack_30);
       if ((param_2 != pbVar7) && (param_3 != pbVar7)) {
         param_2 = pbVar7 + 1;
         if (*pbVar7 == 0x2c) {
@@ -67,7 +67,7 @@ byte * lvx_tileview_add_page
               goto LAB_0c375ba6;
             }
             auStack_2c[0] = 0xffffffff;
-            pbVar7 = (byte *)func_0x0c427348(param_2,param_3,auStack_2c);
+            pbVar7 = (byte *)FUN_0c427348(param_2,param_3,auStack_2c);
             if (((param_2 != pbVar7) && (param_3 != pbVar7)) &&
                ((*pbVar7 == 0x7d && (param_2 = pbVar7 + 1, (int)uStack_30 <= (int)auStack_2c[0]))))
             {
@@ -87,7 +87,7 @@ byte * lvx_tileview_add_page
           goto LAB_0c375ba6;
         }
       }
-      uVar8 = func_0x0c064b80();
+      uVar8 = FUN_0c064b80();
     }
     iVar3 = (int)((ulonglong)uVar8 >> 0x20);
     pbVar7 = (byte *)(iVar3 + 1);

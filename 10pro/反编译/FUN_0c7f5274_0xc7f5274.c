@@ -1,4 +1,4 @@
-// FUN_0c7f5274 @ 0xc7f5274  (FUN_0c3a2658)
+// FUN_0c7f5274 @ 0xc7f5274  (thumb)
 
 undefined8 FUN_0c7f5274(undefined4 param_1)
 
@@ -12,8 +12,8 @@ undefined8 FUN_0c7f5274(undefined4 param_1)
   int *piStack_18;
   
   uVar4 = uRam2013ceb4;
-  uVar1 = set_flex_grow();
-  piVar2 = (int *)func_0x0c851a40(param_1);
+  uVar1 = execute_scene();
+  piVar2 = (int *)FUN_0c851a40(param_1);
   pcVar3 = *(code **)(*piVar2 + 0x54);
   iStack_28 = 0x2cda7078;
   uStack_24 = uVar1;

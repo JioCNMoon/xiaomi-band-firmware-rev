@@ -38,7 +38,7 @@ undefined8 step_line_swolf_chart_set_attr(undefined4 param_1)
   uVar17 = sport_record_notify_handler(param_1,&uStack_48,uVar13,uVar14);
   uVar7 = (undefined4)((ulonglong)uVar17 >> 0x20);
   if ((int)uVar17 == 0) {
-    iVar3 = func_0x0c442bbe(uVar13,uVar14,&iStack_4c,&uStack_50);
+    iVar3 = nuttx_audio_open(uVar13,uVar14,&iStack_4c,&uStack_50);
     if ((iVar3 == 0) || (iStack_44 != 0 || uStack_50 != uStack_48)) {
       iVar3 = 0;
       uVar10 = 1;
@@ -49,34 +49,33 @@ undefined8 step_line_swolf_chart_set_attr(undefined4 param_1)
         iVar11 = (iStack_44 - iVar3) - (uint)(uStack_48 < uVar10);
         if ((int)((iVar6 - iVar11) - (uint)(uVar9 < uVar12)) < 0 ==
             (SBORROW4(iVar6,iVar11) != SBORROW4(iVar6 - iVar11,(uint)(uVar9 < uVar12)))) break;
-        uVar17 = heartrate_record(param_1,iVar6,uVar13,uVar14,uVar9,iVar6,&uStack_38);
+        uVar17 = FUN_0c155034(param_1,iVar6,uVar13,uVar14,uVar9,iVar6,&uStack_38);
         uVar7 = (undefined4)((ulonglong)uVar17 >> 0x20);
         iVar4 = (int)uVar17;
         if (iVar4 < 0) goto LAB_0c16e520;
-        uVar17 = heartrate_record(param_1,uVar7,uVar13,uVar14,uVar12,iVar11,&uStack_40);
+        uVar17 = FUN_0c155034(param_1,uVar7,uVar13,uVar14,uVar12,iVar11,&uStack_40);
         uVar7 = (undefined4)((ulonglong)uVar17 >> 0x20);
         if ((int)uVar17 < 0) goto LAB_0c16e520;
         if ((int)uVar17 == 0) {
           if (iVar4 != 0) {
-            uVar17 = func_0x0c441c2c(param_1,iVar6,uVar13,uVar14,uVar9,iVar6);
+            uVar17 = FUN_0c441c2c(param_1,iVar6,uVar13,uVar14,uVar9,iVar6);
             uVar7 = (undefined4)((ulonglong)uVar17 >> 0x20);
             if (-1 < (int)uVar17) goto LAB_0c16e502;
             goto LAB_0c16e520;
           }
         }
         else {
-          uVar17 = on_language_changed(param_1,iVar6,uVar13,uVar14,uVar9,iVar6,uStack_40,uStack_3c);
+          uVar17 = FUN_0c155398(param_1,iVar6,uVar13,uVar14,uVar9,iVar6,uStack_40,uStack_3c);
           uVar7 = (undefined4)((ulonglong)uVar17 >> 0x20);
           if ((int)uVar17 < 0) goto LAB_0c16e520;
           if (iVar4 == 0) {
-            uVar17 = func_0x0c441c2c(param_1,uVar7,uVar13,uVar14,uVar12,iVar11);
+            uVar17 = FUN_0c441c2c(param_1,uVar7,uVar13,uVar14,uVar12,iVar11);
             uVar7 = (undefined4)((ulonglong)uVar17 >> 0x20);
             if ((int)uVar17 < 0) goto LAB_0c16e520;
           }
           else {
 LAB_0c16e502:
-            uVar17 = on_language_changed(param_1,uVar7,uVar13,uVar14,uVar12,iVar11,uStack_38,
-                                         uStack_34);
+            uVar17 = FUN_0c155398(param_1,uVar7,uVar13,uVar14,uVar12,iVar11,uStack_38,uStack_34);
             uVar7 = (undefined4)((ulonglong)uVar17 >> 0x20);
             if ((int)uVar17 < 0) {
               uStack_38 = 0;

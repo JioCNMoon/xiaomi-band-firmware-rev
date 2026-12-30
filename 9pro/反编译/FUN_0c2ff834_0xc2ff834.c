@@ -1,4 +1,4 @@
-//  @ 0xc2ff834  (thumb)
+// FUN_0c2ff834 @ 0xc2ff834  (thumb)
 
 int FUN_0c2ff834(int param_1,int param_2,int param_3,int param_4,int *param_5)
 
@@ -32,9 +32,9 @@ int FUN_0c2ff834(int param_1,int param_2,int param_3,int param_4,int *param_5)
     iVar1 = 0;
   }
   else {
-    iVar1 = func_0x0c071140(iVar9 * 0x18);
+    iVar1 = FUN_0c071140(iVar9 * 0x18);
     if (iVar1 == 0) {
-      puVar2 = (undefined4 *)func_0x0c064120();
+      puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
       *puVar2 = 0xc;
       return -1;
     }
@@ -88,10 +88,10 @@ int FUN_0c2ff834(int param_1,int param_2,int param_3,int param_4,int *param_5)
             iVar3 = iVar3 + 0x18;
           }
         }
-        func_0x0c0707a4(iVar1);
+        FUN_0c0707a4(iVar1);
         return iVar4;
       }
-      uVar12 = func_0x0c064b8a(0x2c6f0b88,0xaa,0);
+      uVar12 = FUN_0c064b8a(0x2c6f0b88,0xaa,0);
     }
     iVar5 = (int)((ulonglong)uVar12 >> 0x20);
     iVar3 = (int)uVar12;

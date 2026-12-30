@@ -1,4 +1,4 @@
-//  @ 0xc310fe8  (thumb)
+// FUN_0c310fe8 @ 0xc310fe8  (thumb)
 
 void FUN_0c310fe8(int param_1,int param_2)
 
@@ -22,13 +22,13 @@ LAB_0c311028:
       if (cVar3 != '\0') {
         iVar4 = FUN_0c310bd4(0xc);
         if (iVar4 == 0) {
-          uVar1 = func_0x0c071170(2);
-          puVar2 = (undefined1 *)func_0x0c071170(2);
+          uVar1 = FUN_0c071170(2);
+          puVar2 = (undefined1 *)FUN_0c071170(2);
           uVar5 = 0x8af200c;
         }
         else {
-          uVar1 = func_0x0c071170(6);
-          puVar2 = (undefined1 *)func_0x0c071170(6);
+          uVar1 = FUN_0c071170(6);
+          puVar2 = (undefined1 *)FUN_0c071170(6);
           func_0x0c4349c0(uVar1,0,6);
           func_0x0c4349c0(puVar2,0,6);
           uVar5 = 0x89aa042;

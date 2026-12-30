@@ -1,0 +1,32 @@
+// FUN_0c96d150 @ 0xc96d150  (thumb)
+
+undefined4 FUN_0c96d150(void)
+
+{
+  undefined4 uVar1;
+  undefined4 *in_r3;
+  uint uVar2;
+  uint unaff_r5;
+  uint in_r12;
+  uint in_lr;
+  
+  for (; in_r3 != (undefined4 *)0x0; in_r3 = (undefined4 *)*in_r3) {
+    uVar2 = in_r3[1];
+    if (in_r12 == uVar2) {
+      if (in_r3[2] == in_r12) {
+        (*(code *)in_r3[4])();
+        return 0;
+      }
+    }
+    else {
+      if (unaff_r5 <= uVar2) {
+        uVar2 = uVar2 - unaff_r5 * (uVar2 / unaff_r5);
+      }
+      if (in_lr != uVar2) break;
+    }
+  }
+  uVar1 = FUN_0c8c8480();
+  return uVar1;
+}
+
+

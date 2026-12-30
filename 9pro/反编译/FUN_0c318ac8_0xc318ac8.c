@@ -1,4 +1,4 @@
-//  @ 0xc318ac8  (thumb)
+// FUN_0c318ac8 @ 0xc318ac8  (thumb)
 
 void FUN_0c318ac8(int param_1,int param_2)
 
@@ -13,12 +13,12 @@ void FUN_0c318ac8(int param_1,int param_2)
      (uVar3 = *(ushort *)(param_1 + 0x5a) &
               (*(short *)(param_1 + 0x50) + *(ushort *)(param_1 + 0x5a) + 1) -
               *(short *)(param_1 + 0x56), uVar3 != 0)) {
-    uVar4 = func_0x0c486004(uVar3);
+    uVar4 = FUN_0c486004(uVar3);
     uVar1 = *(ushort *)(param_1 + 0x34);
-    uVar5 = func_0x0c486004(uVar1);
-    uVar5 = func_0x0c4860d8((int)uVar5,(int)((ulonglong)uVar5 >> 0x20),0xcccccccd,0x3feccccc);
-    iVar2 = func_0x0c4865e4((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),(int)uVar5,
-                            (int)((ulonglong)uVar5 >> 0x20));
+    uVar5 = FUN_0c486004(uVar1);
+    uVar5 = FUN_0c4860d8((int)uVar5,(int)((ulonglong)uVar5 >> 0x20),0xcccccccd,0x3feccccc);
+    iVar2 = FUN_0c4865e4((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),(int)uVar5,
+                         (int)((ulonglong)uVar5 >> 0x20));
     if ((iVar2 != 0) && (uVar3 != 1)) {
       param_2 = 0x91;
     }

@@ -1,4 +1,4 @@
-//  @ 0xc315700  (thumb)
+// FUN_0c315700 @ 0xc315700  (thumb)
 
 void FUN_0c315700(void)
 
@@ -7,7 +7,7 @@ void FUN_0c315700(void)
   int unaff_r4;
   undefined1 unaff_r6;
   
-  iVar1 = func_0x0c06674e();
+  iVar1 = FUN_0c06674e();
   if (iVar1 != 0) {
     *(undefined1 *)(unaff_r4 + 0x7a) = unaff_r6;
     func_0x0c4349f0();

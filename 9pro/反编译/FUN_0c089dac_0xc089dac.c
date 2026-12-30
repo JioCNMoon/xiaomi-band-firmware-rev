@@ -1,4 +1,4 @@
-//  @ 0xc089dac  (thumb)
+// FUN_0c089dac @ 0xc089dac  (thumb)
 
 void FUN_0c089dac(uint *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -48,12 +48,12 @@ void FUN_0c089dac(uint *param_1,undefined4 param_2,undefined4 param_3,undefined4
   }
   piVar3[9] = iVar4 + -1;
   if (iVar4 + -1 == 0) {
-    func_0x0c47784c(*piVar3 + 4,piVar3[6],uVar1,puVar2,param_4);
+    FUN_0c47784c(*piVar3 + 4,piVar3[6],uVar1,puVar2,param_4);
     piVar3[6] = 0;
     piVar3[10] = 0;
   }
-  func_0x0c477a4c(param_1 + 0xd);
-  func_0x0c477752(*piVar3 + 4,param_1);
+  FUN_0c477a4c(param_1 + 0xd);
+  FUN_0c477752(*piVar3 + 4,param_1);
   return;
 }
 

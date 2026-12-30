@@ -1,4 +1,4 @@
-//  @ 0xc29b8a0  (thumb)
+// FUN_0c29b8a0 @ 0xc29b8a0  (thumb)
 
 void FUN_0c29b8a0(uint param_1,int param_2)
 
@@ -23,7 +23,7 @@ void FUN_0c29b8a0(uint param_1,int param_2)
       if ((int)(uint)(*(uint *)(iVar8 + 0xc) < param_1) <= -param_2) {
         uVar1 = *(uint *)(iVar8 + 8);
         uVar7 = (*(uint *)(iVar8 + 0xc) - uVar1) / 0x15180;
-        iVar2 = func_0x0c486984(uVar1 - param_1,-param_2 - (uint)(uVar1 < param_1),0x15180,0);
+        iVar2 = FUN_0c486984(uVar1 - param_1,-param_2 - (uint)(uVar1 < param_1),0x15180,0);
         iVar5 = 0;
         iVar4 = iVar6 + iVar2 * 2;
         do {

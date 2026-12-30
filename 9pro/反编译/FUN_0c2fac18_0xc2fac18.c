@@ -1,4 +1,4 @@
-//  @ 0xc2fac18  (thumb)
+// FUN_0c2fac18 @ 0xc2fac18  (thumb)
 
 ushort FUN_0c2fac18(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -35,15 +35,15 @@ ushort FUN_0c2fac18(undefined4 param_1,undefined4 param_2,int param_3,int param_
   if (*(ushort *)(unaff_r6 + 0x3c) <= uVar3) {
     uVar3 = (uint)*(ushort *)(unaff_r6 + 0x3c);
   }
-  uVar4 = func_0x0c06e8c0(*puVar1,iVar2,uVar3,
-                          (*(int *)(unaff_r6 + 0x38) - (iVar2 + 0xc)) - (uint)*(byte *)(iVar2 + 5));
+  uVar4 = FUN_0c06e8c0(*puVar1,iVar2,uVar3,
+                       (*(int *)(unaff_r6 + 0x38) - (iVar2 + 0xc)) - (uint)*(byte *)(iVar2 + 5));
   *(undefined4 *)(unaff_r4 + 0x18) = uVar4;
   *(undefined2 *)(unaff_r6 + 0x3c) = 0;
   *(undefined2 *)(*(int *)(unaff_r4 + 4) + 0x14) = 0;
   *(undefined4 *)(*(int *)(unaff_r4 + 4) + 0x10) = 0;
   *(undefined4 *)(*(int *)(unaff_r4 + 4) + 0xc) = 0;
   *(undefined4 *)(unaff_r4 + 0x1c) = 0;
-  func_0x0c03caf8(unaff_r4 + 0xc);
+  FUN_0c03caf8(unaff_r4 + 0xc);
   FUN_0c2f7010();
   return unaff_r5 & 0xfffd;
 }

@@ -1,4 +1,4 @@
-// StartKernPairs1 @ 0xc743908  (FUN_0c3a2658)
+// StartKernPairs1 @ 0xc743908  (thumb)
 
 void StartKernPairs1(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -13,7 +13,7 @@ void StartKernPairs1(undefined4 param_1,undefined4 param_2,int param_3)
   do {
     if (puVar2 == (undefined4 *)0x0) {
 LAB_0c743936:
-      func_0x0c780c60(param_3);
+      status_init(param_3);
       return;
     }
     if (*(short *)(puVar2 + 0x1d) == *(short *)(param_3 + 6)) {
@@ -33,10 +33,10 @@ LAB_0c743936:
             puVar3 = (undefined4 *)puVar3[-2];
           }
         } while (puVar3 != (undefined4 *)0x0);
-        func_0x0c7436ec(*puVar2,puVar2,param_3 + 6,*(undefined1 *)(param_3 + 0x10),
-                        *(undefined1 *)((int)puVar2 + 0x79),*(undefined2 *)(param_3 + 2),
-                        *(undefined2 *)(param_3 + 4));
-        func_0x0c780c60(param_3);
+        FUN_0c7436ec(*puVar2,puVar2,param_3 + 6,*(undefined1 *)(param_3 + 0x10),
+                     *(undefined1 *)((int)puVar2 + 0x79),*(undefined2 *)(param_3 + 2),
+                     *(undefined2 *)(param_3 + 4));
+        status_init(param_3);
         return;
       }
       goto LAB_0c743936;

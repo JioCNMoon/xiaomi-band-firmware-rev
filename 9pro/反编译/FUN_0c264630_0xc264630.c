@@ -1,4 +1,4 @@
-//  @ 0xc264630  (thumb)
+// FUN_0c264630 @ 0xc264630  (thumb)
 
 void FUN_0c264630(int param_1)
 
@@ -15,9 +15,9 @@ void FUN_0c264630(int param_1)
     if ((piVar2 != (int *)0x0) && (*piVar2 == 0x2c68da78)) {
       piVar3 = piVar2;
     }
-    func_0x0c263e30(piVar3[4]);
-    func_0x0c2644b0(iVar4);
-    func_0x0c23673c(param_1);
+    FUN_0c263e30(piVar3[4]);
+    FUN_0c2644b0(iVar4);
+    FUN_0c23673c(param_1);
     return;
   }
                     /* WARNING: Does not return */

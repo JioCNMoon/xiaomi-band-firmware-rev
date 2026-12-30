@@ -14,7 +14,7 @@ float weather_read_data(undefined4 param_1,undefined4 param_2,undefined4 param_3
   
   do {
     uStack00000008 = in_r12;
-    func_0x0c18b3e0(param_1,param_2,param_3,param_4);
+    city_list_create(param_1,param_2,param_3,param_4);
     fVar2 = (float)((ulonglong)unaff_d8 >> 0x20);
     unaff_d8 = CONCAT44(fVar2,(float)unaff_d8 + fVar2);
     while( true ) {

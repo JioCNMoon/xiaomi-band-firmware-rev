@@ -1,4 +1,4 @@
-//  @ 0xc154828  (thumb)
+// FUN_0c154828 @ 0xc154828  (thumb)
 
 /* WARNING: Heritage AFTER dead removal. Example location: s1 : 0x0c1547e2 */
 /* WARNING: Restarted to delay deadcode elimination for space: register */
@@ -39,7 +39,7 @@ undefined8 FUN_0c154828(void)
     cVar1 = *pcVar11;
     if (cVar1 == '\0') break;
     *(uint *)(unaff_r7 + 4) = in_r3;
-    uVar12 = on_language_changed(cVar1,uVar7);
+    uVar12 = FUN_0c151f40(cVar1,uVar7);
     uVar7 = (uint)((ulonglong)uVar12 >> 0x20);
     uVar6 = (uint)uVar12;
     if ((int)unaff_r4 <= (int)uVar6) break;
@@ -56,22 +56,22 @@ undefined8 FUN_0c154828(void)
       unaff_r6 = unaff_r6 + 1;
     }
   }
-  uVar12 = func_0x0c48606c(uVar8);
+  uVar12 = FUN_0c48606c(uVar8);
   if (unaff_r6 != 0) {
-    uVar13 = func_0x0c486004(unaff_r6);
-    uVar3 = func_0x0c486004();
-    uVar13 = func_0x0c48f2f8(uVar3,(int)((ulonglong)in_d0 >> 0x20),(int)uVar13,
-                             (int)((ulonglong)uVar13 >> 0x20));
-    uVar12 = func_0x0c4860d8((int)uVar12,(int)((ulonglong)uVar12 >> 0x20),(int)uVar13,
-                             (int)((ulonglong)uVar13 >> 0x20));
+    uVar13 = FUN_0c486004(unaff_r6);
+    uVar3 = FUN_0c486004();
+    uVar13 = FUN_0c48f2f8(uVar3,(int)((ulonglong)in_d0 >> 0x20),(int)uVar13,
+                          (int)((ulonglong)uVar13 >> 0x20));
+    uVar12 = FUN_0c4860d8((int)uVar12,(int)((ulonglong)uVar12 >> 0x20),(int)uVar13,
+                          (int)((ulonglong)uVar13 >> 0x20));
   }
   uVar7 = (uint)((ulonglong)uVar12 >> 0x20);
   iVar4 = (int)uVar12;
   if (*(int *)(unaff_r7 + 0x10) != 0) {
     uVar7 = uVar7 + 0x80000000;
   }
-  iVar5 = func_0x0c486638(iVar4,uVar7);
-  lVar14 = func_0x0c486004();
+  iVar5 = FUN_0c486638(iVar4,uVar7);
+  lVar14 = FUN_0c486004();
   iVar10 = 0;
   if (lVar14 != CONCAT44(uVar7,iVar4)) {
     if ((uVar7 & 0x7fffffff) < 0x7ff00000 || 0x7ff00000 - (uVar7 & 0x7fffffff) < (uint)(iVar4 == 0))

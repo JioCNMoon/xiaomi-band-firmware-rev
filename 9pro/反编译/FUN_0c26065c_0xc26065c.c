@@ -1,4 +1,4 @@
-//  @ 0xc26065c  (thumb)
+// FUN_0c26065c @ 0xc26065c  (thumb)
 
 byte * FUN_0c26065c(undefined4 param_1)
 

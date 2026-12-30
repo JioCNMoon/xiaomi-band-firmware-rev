@@ -1,4 +1,4 @@
-// dnd_rule_complete_condition_time @ 0xc429564  (FUN_0c3a2658)
+// dnd_rule_complete_condition_time @ 0xc429564  (thumb)
 
 int dnd_rule_complete_condition_time(void)
 
@@ -10,7 +10,7 @@ int dnd_rule_complete_condition_time(void)
   iVar2 = 0;
   iVar3 = 0;
   do {
-    iVar1 = func_0x0c4235d8(iVar2);
+    iVar1 = FUN_0c4235d8(iVar2);
     if (iVar1 != 0) {
       if (iRam2010ed38 == iVar3) {
         return iVar2;

@@ -1,4 +1,4 @@
-//  @ 0xc44f778  (thumb)
+// FUN_0c44f778 @ 0xc44f778  (thumb)
 
 int FUN_0c44f778(int param_1,uint param_2,uint param_3,uint param_4,int param_5,int *param_6)
 
@@ -11,7 +11,7 @@ int FUN_0c44f778(int param_1,uint param_2,uint param_3,uint param_4,int param_5,
     iVar1 = 6;
   }
   else if ((param_4 == 0) || (param_2 == 0)) {
-    func_0x0c0b66ba(param_1,param_5);
+    FUN_0c0b66ba(param_1,param_5);
     iVar1 = 0;
     iVar2 = 0;
   }

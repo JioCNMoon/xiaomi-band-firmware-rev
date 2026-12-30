@@ -1,4 +1,4 @@
-//  @ 0xc1d7122  (thumb)
+// FUN_0c1d7122 @ 0xc1d7122  (thumb)
 
 char FUN_0c1d7122(byte *param_1)
 

@@ -1,4 +1,4 @@
-//  @ 0xc33624c  (thumb)
+// FUN_0c33624c @ 0xc33624c  (thumb)
 
 void FUN_0c33624c(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -41,7 +41,7 @@ void FUN_0c33624c(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 LAB_0c3362e4:
   *(ushort *)(aiStack_1c[0] + 0xc) = *(ushort *)(aiStack_1c[0] + 0xc) & 0xefff;
 LAB_0c336290:
-  func_0x0c070790(param_4);
+  FUN_0c070790(param_4);
   return;
 }
 

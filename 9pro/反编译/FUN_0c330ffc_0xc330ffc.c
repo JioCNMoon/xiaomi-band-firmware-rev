@@ -1,4 +1,4 @@
-//  @ 0xc330ffc  (thumb)
+// FUN_0c330ffc @ 0xc330ffc  (thumb)
 
 void FUN_0c330ffc(code *param_1,undefined4 param_2,undefined1 param_3,undefined1 param_4)
 

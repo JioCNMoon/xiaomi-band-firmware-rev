@@ -1,4 +1,4 @@
-// Write_Inquiry_Mode @ 0xc3926b0  (FUN_0c3a2658)
+// Write_Inquiry_Mode @ 0xc3926b0  (thumb)
 
 void Write_Inquiry_Mode(int *param_1)
 
@@ -12,7 +12,7 @@ void Write_Inquiry_Mode(int *param_1)
   }
   if (cVar1 != '\x02') {
     if (cVar1 == '\0') {
-      func_0x0c38e6a4((int)param_1 + *(int *)(*param_1 + -0xc));
+      FUN_0c38e6a4((int)param_1 + *(int *)(*param_1 + -0xc));
     }
     return;
   }

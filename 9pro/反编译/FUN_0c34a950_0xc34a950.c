@@ -1,4 +1,4 @@
-//  @ 0xc34a950  (thumb)
+// FUN_0c34a950 @ 0xc34a950  (thumb)
 
 int * FUN_0c34a950(void)
 
@@ -6,10 +6,10 @@ int * FUN_0c34a950(void)
   int *piVar1;
   int *piVar2;
   
-  piVar1 = (int *)func_0x0c15235c();
+  piVar1 = (int *)FUN_0c15235c();
   piVar2 = piVar1;
   if (piVar1 != (int *)0x0) {
-    piVar2 = (int *)func_0x0c071170(0x28);
+    piVar2 = (int *)FUN_0c071170(0x28);
     *piVar2 = *piVar1;
     piVar2[1] = (int)piVar1;
     *(int **)(*piVar1 + 4) = piVar2;

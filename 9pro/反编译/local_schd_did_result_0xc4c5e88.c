@@ -74,7 +74,7 @@ LAB_0c4c5f4a:
   uRam2006e3ec = 0;
   uRam2006e3ed = 0;
   uRam2006e3f0 = 0;
-  func_0x0c4c655c();
+  FUN_0c4c655c();
   return uVar1;
 }
 

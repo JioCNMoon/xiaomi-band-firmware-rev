@@ -1,4 +1,4 @@
-// FUN_0c27e252 @ 0xc27e252  (FUN_0c3a2658)
+// FUN_0c27e252 @ 0xc27e252  (thumb)
 
 void FUN_0c27e252(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 

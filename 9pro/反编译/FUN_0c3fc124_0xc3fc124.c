@@ -1,4 +1,4 @@
-//  @ 0xc3fc124  (thumb)
+// FUN_0c3fc124 @ 0xc3fc124  (thumb)
 
 undefined8 FUN_0c3fc124(void)
 
@@ -75,9 +75,10 @@ undefined8 FUN_0c3fc124(void)
   puVar6 = &stack0x00000008;
   do {
     puVar1 = puVar5 + -2;
-    uVar8 = func_0x0c4860d8(*puVar6,puVar6[1],*puVar1,puVar5[-1]);
-    uVar9 = func_0x0c485d68((int)uVar9,(int)((ulonglong)uVar9 >> 0x20),(int)uVar8,
-                            (int)((ulonglong)uVar8 >> 0x20));
+    uVar8 = FUN_0c4860d8(*puVar6,puVar6[1],*puVar1,puVar5[-1]);
+    uVar9 = hal_codec_set_adc_hbf_bypass_cnt
+                      ((int)uVar9,(int)((ulonglong)uVar9 >> 0x20),(int)uVar8,
+                       (int)((ulonglong)uVar8 >> 0x20));
     puVar5 = puVar1;
     puVar6 = puVar6 + 2;
   } while (puVar1 != unaff_r8);
@@ -87,9 +88,9 @@ undefined8 FUN_0c3fc124(void)
   puVar6 = (undefined4 *)&stack0x00000038;
   do {
     puVar1 = puVar5 + -2;
-    uVar8 = func_0x0c4860d8(*puVar6,puVar6[1],*puVar1,puVar5[-1]);
-    uVar9 = func_0x0c485d6c((int)uVar9,(int)((ulonglong)uVar9 >> 0x20),(int)uVar8,
-                            (int)((ulonglong)uVar8 >> 0x20));
+    uVar8 = FUN_0c4860d8(*puVar6,puVar6[1],*puVar1,puVar5[-1]);
+    uVar9 = FUN_0c485d6c((int)uVar9,(int)((ulonglong)uVar9 >> 0x20),(int)uVar8,
+                         (int)((ulonglong)uVar8 >> 0x20));
     puVar5 = puVar1;
     puVar6 = puVar6 + 2;
     puVar7 = unaff_r8;

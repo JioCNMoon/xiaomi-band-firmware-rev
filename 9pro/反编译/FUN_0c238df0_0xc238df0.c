@@ -1,4 +1,4 @@
-//  @ 0xc238df0  (thumb)
+// FUN_0c238df0 @ 0xc238df0  (thumb)
 
 void FUN_0c238df0(void)
 
@@ -6,13 +6,13 @@ void FUN_0c238df0(void)
   int unaff_r4;
   int unaff_r5;
   
-  func_0x0c3be218(*(undefined4 *)(unaff_r5 + 0xc));
-  func_0x0c1c2f3a();
+  FUN_0c3be218(*(undefined4 *)(unaff_r5 + 0xc));
+  FUN_0c1c2f3a();
   if (*(int *)(unaff_r4 + 0x50) != 0) {
-    func_0x0c44f0b8();
+    close_audio_opus();
   }
   if (*(int *)(unaff_r4 + 0x54) != 0) {
-    func_0x0c4336dc();
+    FUN_0c4336dc();
   }
   return;
 }

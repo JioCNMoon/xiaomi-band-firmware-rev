@@ -1,4 +1,4 @@
-//  @ 0xc03b1c8  (thumb)
+// FUN_0c03b1c8 @ 0xc03b1c8  (thumb)
 
 int FUN_0c03b1c8(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -12,7 +12,7 @@ int FUN_0c03b1c8(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
   
   uVar6 = CONCAT44(param_2,param_1);
   if ((param_1 == 0) || (param_2 == 0)) {
-    uVar6 = func_0x0c064b8a(0x2c5d8c56,0x5c,0,param_4,param_4);
+    uVar6 = FUN_0c064b8a(0x2c5d8c56,0x5c,0,param_4,param_4);
   }
   iVar5 = *(int *)((int)uVar6 + 0x48);
   if (iVar5 != 0) {

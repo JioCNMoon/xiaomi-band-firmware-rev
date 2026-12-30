@@ -69,7 +69,7 @@ void start_btn(int param_1,undefined4 param_2,int param_3,int param_4)
           unaff_r10 = (int)(short)((short)unaff_r9 + (short)unaff_r10);
           if (unaff_r7[0xf] <= unaff_r10) {
             if (unaff_r7[0x12] != 0) {
-              func_0x0c1d99dc(unaff_r7[0x12]);
+              FUN_0c1d99dc(unaff_r7[0x12]);
             }
             iVar2 = *unaff_r11;
             if (((iVar2 != 0) && (unaff_r11[1] != 0)) &&
@@ -134,7 +134,7 @@ void start_btn(int param_1,undefined4 param_2,int param_3,int param_4)
           unaff_r9 = unaff_r7[0x13];
         }
         if (unaff_r7[0x12] == 0) {
-          iVar2 = func_0x0c1d9a5c(0x2800);
+          iVar2 = FUN_0c1d9a5c(0x2800);
           unaff_r7[0x12] = iVar2;
         }
         unaff_r7[9] = *(byte *)(unaff_r8 + 8) & 0x30;

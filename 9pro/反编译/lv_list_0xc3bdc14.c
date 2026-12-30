@@ -15,19 +15,19 @@ int lv_list(int param_1,int param_2)
       iVar5 = 0;
     }
     else {
-      sVar2 = func_0x0c1c08d0();
+      sVar2 = FUN_0c1c08d0();
       iVar5 = (int)sVar2;
     }
     sVar2 = *(short *)(param_1 + 0x80);
     sVar1 = *(short *)(param_1 + 0x82);
     while (((int)sVar2 <= (int)sVar1 && (iVar3 != 0))) {
-      iVar4 = func_0x0c468b4c(*(undefined4 *)(iVar3 + 0x1c));
+      iVar4 = FUN_0c468b4c(*(undefined4 *)(iVar3 + 0x1c));
       if (iVar4 == 0) {
         if (param_2 == iVar3) {
           return (int)sVar2;
         }
         iVar5 = (int)(short)((short)iVar5 + 1);
-        iVar3 = func_0x0c1c073c(param_1,iVar5);
+        iVar3 = FUN_0c1c073c(param_1,iVar5);
       }
       else {
         sVar2 = sVar2 + -1;

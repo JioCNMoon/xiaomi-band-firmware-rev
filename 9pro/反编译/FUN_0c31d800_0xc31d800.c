@@ -1,4 +1,4 @@
-//  @ 0xc31d800  (thumb)
+// FUN_0c31d800 @ 0xc31d800  (thumb)
 
 int FUN_0c31d800(int *param_1,uint *param_2,char *param_3,int param_4)
 
@@ -9,7 +9,7 @@ int FUN_0c31d800(int *param_1,uint *param_2,char *param_3,int param_4)
   uint uVar4;
   int iVar5;
   
-  iVar2 = func_0x0c317636(param_2,param_3);
+  iVar2 = FUN_0c317636(param_2,param_3);
   if (iVar2 == 0) {
     uVar4 = *param_2;
     param_2[1] = uVar4;
@@ -25,12 +25,12 @@ int FUN_0c31d800(int *param_1,uint *param_2,char *param_3,int param_4)
     }
     uVar4 = iVar5 + param_4;
     if (uVar4 < 0x2ee1) {
-      uVar3 = func_0x0c071170(uVar4);
+      uVar3 = FUN_0c071170(uVar4);
       if (iVar5 != 0) {
         func_0x0c4349f0(uVar3,param_1[3],iVar5);
       }
       func_0x0c4349f0(uVar3 + iVar5,*param_2,param_4);
-      func_0x0c070790(param_1[3]);
+      FUN_0c070790(param_1[3]);
       *param_2 = uVar3;
       param_1[3] = uVar3;
       param_2[1] = uVar3 + uVar4;
@@ -52,7 +52,7 @@ int FUN_0c31d800(int *param_1,uint *param_2,char *param_3,int param_4)
         }
         func_0x0c4349f0(iVar2,param_3,0x11);
         if (*param_1 != 0) {
-          func_0x0c30ec40(param_1);
+          FUN_0c30ec40(param_1);
         }
         refreshPage(param_1);
         iVar2 = 0xcccc;

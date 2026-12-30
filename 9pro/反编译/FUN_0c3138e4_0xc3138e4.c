@@ -1,4 +1,4 @@
-//  @ 0xc3138e4  (thumb)
+// FUN_0c3138e4 @ 0xc3138e4  (thumb)
 
 void FUN_0c3138e4(int param_1,char *param_2)
 

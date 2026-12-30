@@ -1,4 +1,4 @@
-//  @ 0xc33687c  (thumb)
+// FUN_0c33687c @ 0xc33687c  (thumb)
 
 void FUN_0c33687c(undefined4 *param_1)
 
@@ -55,7 +55,7 @@ void FUN_0c33687c(undefined4 *param_1)
   if (unaff_r8 != 0) {
     FUN_0c331f98();
   }
-  func_0x0c070790();
+  FUN_0c070790();
   return;
 }
 

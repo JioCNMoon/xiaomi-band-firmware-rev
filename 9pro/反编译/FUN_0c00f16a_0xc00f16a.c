@@ -1,4 +1,4 @@
-//  @ 0xc00f16a  (thumb)
+// FUN_0c00f16a @ 0xc00f16a  (thumb)
 
 uint FUN_0c00f16a(void)
 

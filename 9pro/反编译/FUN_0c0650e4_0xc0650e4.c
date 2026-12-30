@@ -1,4 +1,4 @@
-//  @ 0xc0650e4  (thumb)
+// FUN_0c0650e4 @ 0xc0650e4  (thumb)
 
 int FUN_0c0650e4(int *param_1,undefined4 param_2,int param_3)
 

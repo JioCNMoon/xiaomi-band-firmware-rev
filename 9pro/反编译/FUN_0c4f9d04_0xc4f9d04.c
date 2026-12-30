@@ -1,4 +1,4 @@
-//  @ 0xc4f9d04  (thumb)
+// FUN_0c4f9d04 @ 0xc4f9d04  (thumb)
 
 /* WARNING: Type propagation algorithm not settling */
 
@@ -123,7 +123,7 @@ undefined4 FUN_0c4f9d04(int param_1,undefined4 *param_2)
             auStack_390[1] = 0;
             func_0x0c4349c0(auStack_388,0,0x7c);
             auStack_390[0] = 0;
-            func_0x0c0674b4(puStack_14,0x2c7c2338,&uStack_30c,auStack_390 + 1,auStack_390);
+            CURL_SSLVERSION_TLSv1_2(puStack_14,0x2c7c2338,&uStack_30c,auStack_390 + 1,auStack_390);
             puVar5 = auStack_390 + 1;
             uVar4 = auStack_390[0];
             FUN_0c4e4dc0(0x2c7c2354,0x2c7c2040,0x2c7c2032,0x2c7c25d8,0x30,&uStack_30c,puVar5,
@@ -136,7 +136,7 @@ undefined4 FUN_0c4f9d04(int param_1,undefined4 *param_2)
               uVar3 = 99;
             }
             else {
-              uVar2 = func_0x0c1ff862();
+              uVar2 = FUN_0c1ff862();
               uStack_20 = uVar2;
               FUN_0c4e4dc0(0x2c7c23a0,0x2c7c2040,0x2c7c2032,0x2c7c25d8,0x37,uVar2,puVar5,uVar4);
               uVar4 = uStack_20 / auStack_390[0];

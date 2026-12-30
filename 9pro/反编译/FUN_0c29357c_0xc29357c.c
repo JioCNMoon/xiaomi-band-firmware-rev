@@ -1,4 +1,4 @@
-//  @ 0xc29357c  (thumb)
+// FUN_0c29357c @ 0xc29357c  (thumb)
 
 void FUN_0c29357c(uint param_1)
 
@@ -25,15 +25,15 @@ void FUN_0c29357c(uint param_1)
         uVar2 = 0x2c6c68f5;
         uVar1 = 0x2c6c690c;
       }
-      uVar2 = func_0x0c0645fa(uVar1,uVar2,iVar3);
-      func_0x0c068350(auStack_30,0x20,uVar2,iVar3);
-      func_0x0c1e3e08(*(undefined4 *)(iRam200cec7c + 0x10),auStack_30);
-      func_0x0c1bafe2(*(undefined4 *)(iRam200cec7c + 0x10),2,0,0x35);
+      uVar2 = FUN_0c0645fa(uVar1,uVar2,iVar3);
+      FUN_0c068350(auStack_30,0x20,uVar2,iVar3);
+      vibrate_custom_timer_cb(*(undefined4 *)(iRam200cec7c + 0x10),auStack_30);
+      FUN_0c1bafe2(*(undefined4 *)(iRam200cec7c + 0x10),2,0,0x35);
       return;
     }
     uVar2 = 0x2c6c68df;
   }
-  func_0x0c06b0e8(3,0x2c63b1de,0x2c6c66a1,0x2c6c9fab,uVar2);
+  FUN_0c06b0e8(3,0x2c63b1de,0x2c6c66a1,0x2c6c9fab,uVar2);
   return;
 }
 

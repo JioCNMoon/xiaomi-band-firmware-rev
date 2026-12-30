@@ -1,4 +1,4 @@
-// FUN_0c03faec @ 0xc03faec  (FUN_0c3a2658)
+// FUN_0c03faec @ 0xc03faec  (thumb)
 
 void FUN_0c03faec(float *param_1,float *param_2)
 

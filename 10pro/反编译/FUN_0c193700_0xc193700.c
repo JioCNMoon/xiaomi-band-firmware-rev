@@ -1,4 +1,4 @@
-// FUN_0c193700 @ 0xc193700  (FUN_0c3a2658)
+// FUN_0c193700 @ 0xc193700  (thumb)
 
 void FUN_0c193700(undefined4 param_1)
 

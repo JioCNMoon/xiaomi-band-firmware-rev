@@ -1,4 +1,4 @@
-//  @ 0xc007092  (thumb)
+// FUN_0c007092 @ 0xc007092  (thumb)
 
 int FUN_0c007092(int param_1,int param_2,undefined4 param_3,int param_4)
 
@@ -20,18 +20,18 @@ int FUN_0c007092(int param_1,int param_2,undefined4 param_3,int param_4)
   }
   iStack_24 = param_4;
   uStack_20 = param_3;
-  uVar3 = func_0x0c00b4a0();
-  uVar4 = func_0x0c00b4a0();
+  uVar3 = FUN_0c00b4a0();
+  uVar4 = FUN_0c00b4a0();
   uVar9 = ((uVar3 >> 2) * param_1) / 1000;
-  uVar5 = func_0x0c00b14c();
+  uVar5 = LD2OS_writeFile();
   if (param_2 == 0) {
     piVar8 = (int *)0x0;
   }
   else {
     piVar8 = &iStack_24;
   }
-  iVar6 = func_0x0c00f958((param_1 * (uVar4 >> 2)) / 1000,piVar8);
-  func_0x0c00b15a(uVar5);
+  iVar6 = Gh3x2xDemoFunctionSampleRateSet((param_1 * (uVar4 >> 2)) / 1000,piVar8);
+  BreamHelper_EnableBlindGalSearch(uVar5);
   lVar1 = (ulonglong)uVar4 * (ulonglong)uVar9;
   iVar7 = func_0x0c00b7ac((int)lVar1,(int)((ulonglong)lVar1 >> 0x20),iVar6,0);
   if (param_2 == 0) {

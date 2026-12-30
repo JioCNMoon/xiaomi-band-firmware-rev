@@ -1,4 +1,4 @@
-// bt_log_module_disable @ 0xc5b7094  (FUN_0c3a2658)
+// bt_log_module_disable @ 0xc5b7094  (thumb)
 
 void bt_log_module_disable(int *param_1)
 
@@ -304,7 +304,7 @@ void bt_log_module_disable(int *param_1)
                   if (iVar1 != 0) {
                     if (cRam2012017c == '\0') {
                       cRam2012017c = '\x01';
-                      func_0x0c313058(0x39393991,0x2cbedd90,iVar3);
+                      YUV_TILED_INPUT(0x39393991,0x2cbedd90,iVar3);
                     }
                     param_1[9] = 0x54;
                     return;
@@ -330,7 +330,7 @@ void bt_log_module_disable(int *param_1)
     }
     uVar2 = 0x2cbebee4;
   }
-  func_0x0c130d20(3,0x2cb88760,0x2cbe9948,0x2cd40294,uVar2);
+  FUN_0c130d20(3,0x2cb88760,0x2cbe9948,0x2cd40294,uVar2);
   return;
 }
 

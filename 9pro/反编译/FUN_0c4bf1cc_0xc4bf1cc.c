@@ -1,4 +1,4 @@
-//  @ 0xc4bf1cc  (thumb)
+// FUN_0c4bf1cc @ 0xc4bf1cc  (thumb)
 
 code * FUN_0c4bf1cc(undefined4 param_1)
 
@@ -6,18 +6,18 @@ code * FUN_0c4bf1cc(undefined4 param_1)
   int iVar1;
   code *pcVar2;
   
-  iVar1 = func_0x0c4bf0bc();
+  iVar1 = FUN_0c4bf0bc();
   pcVar2 = *(code **)(iVar1 + 8);
   if (pcVar2 != (code *)0x0) {
     pcVar2 = (code *)(*pcVar2)(param_1);
     if (pcVar2 == (code *)0x0) {
       FUN_0c4bf18c(0x2c7af08c,param_1);
     }
-    iVar1 = func_0x0c4bf294(1);
+    iVar1 = FUN_0c4bf294(1);
     if (iVar1 != 0) {
       FUN_0c4bf18c(0x2c7af0a4,pcVar2,param_1);
     }
-    iVar1 = func_0x0c4bf280(1);
+    iVar1 = FUN_0c4bf280(1);
     if (iVar1 != 0) {
       if (piRam200edb4c == (int *)0x0) {
         FUN_0c4bf130();

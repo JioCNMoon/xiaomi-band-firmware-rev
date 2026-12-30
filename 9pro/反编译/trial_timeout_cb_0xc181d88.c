@@ -18,7 +18,7 @@ undefined4 trial_timeout_cb(undefined4 *param_1,undefined4 param_2,undefined4 pa
   *param_1 = 0;
   param_1[1] = 0;
   param_1[2] = 0;
-  uVar1 = get_watchface_resource(param_1,uStack_24,uStack_2c,param_2,param_3,0);
+  uVar1 = FUN_0c181cfc(param_1,uStack_24,uStack_2c,param_2,param_3,0);
   sleep_mode_reminder_lvx_event_cb(&uStack_2c);
   return uVar1;
 }

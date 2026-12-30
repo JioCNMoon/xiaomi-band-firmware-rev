@@ -1,4 +1,4 @@
-//  @ 0xc08b380  (thumb)
+// FUN_0c08b380 @ 0xc08b380  (thumb)
 
 void FUN_0c08b380(byte *param_1,short *param_2)
 

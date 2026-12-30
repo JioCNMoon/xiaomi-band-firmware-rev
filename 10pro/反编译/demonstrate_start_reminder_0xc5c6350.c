@@ -1,4 +1,4 @@
-// demonstrate_start_reminder @ 0xc5c6350  (FUN_0c3a2658)
+// demonstrate_start_reminder @ 0xc5c6350  (thumb)
 
 void demonstrate_start_reminder
                (int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
@@ -9,14 +9,14 @@ void demonstrate_start_reminder
   int iVar3;
   int *piVar4;
   
-  func_0x0c130d20(6,0x2cbf1814,param_3,param_4,param_4);
+  FUN_0c130d20(6,0x2cbf1814,param_3,param_4,param_4);
   piVar4 = *(int **)(param_1 + 0xc);
   if (*(code **)(*piVar4 + 0x24) != (code *)0xc6861c9) {
     (**(code **)(*piVar4 + 0x24))(piVar4,0xe);
     return;
   }
   uVar1 = (**(code **)(*(int *)piVar4[10] + 0x10))();
-  func_0x0c130d20(7,0x2cbf17ec,uVar1,0xe,param_4);
+  FUN_0c130d20(7,0x2cbf17ec,uVar1,0xe,param_4);
   piVar2 = (int *)piVar4[9];
   *(undefined1 *)((int)piVar4 + 0x2d) = 0xe;
   if ((int *)piVar4[10] != piVar2) {

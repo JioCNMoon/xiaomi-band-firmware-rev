@@ -1,4 +1,4 @@
-//  @ 0xc3907c0  (thumb)
+// FUN_0c3907c0 @ 0xc3907c0  (thumb)
 
 undefined4 FUN_0c3907c0(void)
 
@@ -70,7 +70,7 @@ undefined4 FUN_0c3907c0(void)
   renderer_hide_slot(unaff_r7 + 0x1f,unaff_r7 + 7);
   renderer_hide_slot(unaff_r7 + 0x22);
   unaff_r7[0x14] = 0;
-  puVar1 = (undefined4 *)func_0x0c4916d8(0x38);
+  puVar1 = (undefined4 *)FUN_0c4916d8(0x38);
   *puVar1 = 0x2c74493c;
   unaff_r7[0x14] = (int)puVar1;
   puVar1[2] = unaff_r7[0x1a];
@@ -94,11 +94,11 @@ undefined4 FUN_0c3907c0(void)
   unaff_r7[0x23] = 0;
   unaff_r7[0x24] = 0;
   puVar1[0xc] = iVar2;
-  func_0x0c3a6cb4();
+  FUN_0c3a6cb4();
   stay_normal(unaff_r7 + 0x10);
   watchface_set_fake_time(unaff_r7 + 0x1a);
-  func_0x0c187518();
-  func_0x0c187518(unaff_r7 + 7);
+  FUN_0c187518();
+  FUN_0c187518(unaff_r7 + 7);
   return 0;
 }
 

@@ -1,4 +1,4 @@
-// get_unhidden_child_count @ 0xc89cd58  (FUN_0c3a2658)
+// get_unhidden_child_count @ 0xc89cd58  (thumb)
 
 undefined4 get_unhidden_child_count(int param_1)
 
@@ -30,16 +30,16 @@ undefined4 get_unhidden_child_count(int param_1)
   uStack_40 = CONCAT22(CONCAT11(uStack_40._3_1_,*(undefined1 *)((int)puVar5 + 0x3a)),
                        *(undefined2 *)(puVar5 + 0xe));
   func_0x0c4c8758(uVar1,uStack_40);
-  uVar2 = func_0x0c67e49c(puVar5[0x10],puVar5[0x11]);
+  uVar2 = FUN_0c67e49c(puVar5[0x10],puVar5[0x11]);
   func_0x0c4c9080(uVar2,uVar1);
   func_0x0c4c8d68(uVar1,0xff);
   func_0x0c4c83b8(uVar1,0);
-  uStack_3c = func_0x0c67e49c(*puVar5,puVar5[1]);
-  uStack_38 = func_0x0c67e49c(puVar5[2],puVar5[3]);
-  uStack_34 = func_0x0c67e49c(puVar5[8],puVar5[9]);
-  uStack_30 = func_0x0c67e49c(puVar5[4],puVar5[5]);
-  uStack_2c = func_0x0c67e49c(puVar5[6],puVar5[7]);
-  uStack_28 = func_0x0c67e49c(puVar5[10],puVar5[0xb]);
+  uStack_3c = FUN_0c67e49c(*puVar5,puVar5[1]);
+  uStack_38 = FUN_0c67e49c(puVar5[2],puVar5[3]);
+  uStack_34 = FUN_0c67e49c(puVar5[8],puVar5[9]);
+  uStack_30 = FUN_0c67e49c(puVar5[4],puVar5[5]);
+  uStack_2c = FUN_0c67e49c(puVar5[6],puVar5[7]);
+  uStack_28 = FUN_0c67e49c(puVar5[10],puVar5[0xb]);
   uStack_24 = 0;
   uStack_20 = 0;
   uStack_1c = 0x3f800000;

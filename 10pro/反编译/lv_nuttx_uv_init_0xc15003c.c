@@ -1,4 +1,4 @@
-// lv_nuttx_uv_init @ 0xc15003c  (FUN_0c3a2658)
+// lv_nuttx_uv_init @ 0xc15003c  (thumb)
 
 undefined4
 lv_nuttx_uv_init(undefined4 param_1,undefined4 param_2,uint *param_3,uint *param_4,uint *param_5,

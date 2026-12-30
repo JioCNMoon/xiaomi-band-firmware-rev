@@ -50,13 +50,13 @@ void set_widget_v3_group_list(undefined2 *param_1)
     }
     iVar3 = FUN_0c116488();
     if (iVar3 == 0) {
-      iVar3 = on_create(0xff);
+      iVar3 = FUN_0c114e18(0xff);
       if (iVar3 == 0) goto LAB_0c1170b6;
     }
     else if (-1 < *(char *)(iVar3 + 0x2f)) {
       if ((*(byte *)(iVar3 + 0x1a) == 0) || ((*(byte *)(iVar3 + 0x1a) & 0xf0) == 0x90)) {
-        func_0x0c47628c(*(undefined1 *)(iVar3 + 0x18),3);
-        func_0x0c11cfd0(*(undefined1 *)(iVar3 + 0x18),1);
+        FUN_0c47628c(*(undefined1 *)(iVar3 + 0x18),3);
+        FUN_0c11cfd0(*(undefined1 *)(iVar3 + 0x18),1);
       }
       cVar6 = '\0';
       bVar7 = false;

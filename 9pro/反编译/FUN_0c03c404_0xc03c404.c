@@ -1,4 +1,4 @@
-//  @ 0xc03c404  (thumb)
+// FUN_0c03c404 @ 0xc03c404  (thumb)
 
 undefined4 FUN_0c03c404(int param_1,uint *param_2,undefined4 *param_3)
 
@@ -40,7 +40,7 @@ undefined4 FUN_0c03c404(int param_1,uint *param_2,undefined4 *param_3)
     if (bVar1) {
       setBasePriority(uVar4 & 0xff);
     }
-    func_0x0c47dea0((int)uVar6,uVar3,uVar4,uVar4 & 0xff);
+    FUN_0c47dea0((int)uVar6,uVar3,uVar4,uVar4 & 0xff);
   }
   FUN_0c03b900();
   return 0;

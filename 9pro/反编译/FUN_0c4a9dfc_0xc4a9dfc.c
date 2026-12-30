@@ -1,4 +1,4 @@
-//  @ 0xc4a9dfc  (thumb)
+// FUN_0c4a9dfc @ 0xc4a9dfc  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c4a95d8) */
 /* WARNING: Removing unreachable block (ram,0x0c4a962e) */
@@ -16,7 +16,7 @@ void FUN_0c4a9dfc(void)
   
   uRam200e9e2a = 0;
   FUN_0c4a9808();
-  func_0x0c4980c4(1);
+  FUN_0c4980c4(1);
   FUN_0c4a95d8();
   uStack_14 = 0;
   func_0x0c4349d0();

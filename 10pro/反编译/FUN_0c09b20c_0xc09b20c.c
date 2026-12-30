@@ -1,4 +1,4 @@
-// FUN_0c09b20c @ 0xc09b20c  (FUN_0c3a2658)
+// FUN_0c09b20c @ 0xc09b20c  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
@@ -33,7 +33,7 @@ uint FUN_0c09b20c(uint param_1)
     case 1:
     case 2:
     case 0x1b:
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
       halt_baddata();
     case 3:
     case 4:
@@ -57,13 +57,13 @@ uint FUN_0c09b20c(uint param_1)
     case 0x18:
     case 0x19:
     case 0x1a:
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
       halt_baddata();
     case 0x10:
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
       halt_baddata();
     case 0x11:
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
       halt_baddata();
     }
   }

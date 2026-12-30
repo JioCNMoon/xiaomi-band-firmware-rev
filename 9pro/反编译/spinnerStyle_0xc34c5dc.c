@@ -19,14 +19,14 @@ void spinnerStyle(void)
     if (in_ZR != '\0') {
       return;
     }
-    iVar1 = func_0x0c426170(unaff_r9[1],*unaff_r9);
+    iVar1 = close_blockdriver(unaff_r9[1],*unaff_r9);
     if (iVar1 != 0) {
       uVar3 = *puVar2;
       do {
         puVar4 = unaff_r9;
         *unaff_r10 = *puVar4;
         if (unaff_r4 == puVar4) break;
-        iVar1 = func_0x0c426170(uVar3,puVar4[-1]);
+        iVar1 = close_blockdriver(uVar3,puVar4[-1]);
         unaff_r9 = puVar4 + -1;
         unaff_r10 = puVar4;
       } while (iVar1 != 0);

@@ -1,4 +1,4 @@
-//  @ 0xc03b75c  (thumb)
+// FUN_0c03b75c @ 0xc03b75c  (thumb)
 
 uint FUN_0c03b75c(int *param_1,undefined4 param_2)
 
@@ -23,7 +23,7 @@ uint FUN_0c03b75c(int *param_1,undefined4 param_2)
     uVar6 = bVar1 & 4;
     if ((bVar1 & 4) != 0) {
       if (iVar4 == 0) {
-        uVar8 = func_0x0c064b8a(0x2c5d8dc8,0x54);
+        uVar8 = FUN_0c064b8a(0x2c5d8dc8,0x54);
       }
       uVar6 = 1;
       *(undefined1 *)(iVar4 + 0x1c) = 3;

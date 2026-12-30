@@ -1,4 +1,4 @@
-//  @ 0xc1ec9e4  (thumb)
+// FUN_0c1ec9e4 @ 0xc1ec9e4  (thumb)
 
 void FUN_0c1ec9e4(undefined1 param_1,short param_2,int param_3,undefined1 param_4)
 
@@ -31,7 +31,7 @@ void FUN_0c1ec9e4(undefined1 param_1,short param_2,int param_3,undefined1 param_
   *(undefined4 *)(unaff_r7 + 0x24) = uVar4;
   uVar2 = unaff_r4[3];
   *(undefined2 *)(unaff_r7 + 0x52) = 0x100;
-  if ((uVar2 != 0) && (iVar3 = func_0x0c1c1c78(uVar2,*unaff_r4 & 0xffffff), iVar3 != 0)) {
+  if ((uVar2 != 0) && (iVar3 = FUN_0c1c1c78(uVar2,*unaff_r4 & 0xffffff), iVar3 != 0)) {
     *(undefined4 *)(unaff_r7 + 0x10) = *(undefined4 *)(iVar3 + 0x14);
     *(undefined4 *)(unaff_r7 + 0x18) = *(undefined4 *)(iVar3 + 0x18);
     *(undefined1 *)(unaff_r7 + 0x3c) = 1;

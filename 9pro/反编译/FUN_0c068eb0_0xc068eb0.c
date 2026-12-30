@@ -1,4 +1,4 @@
-//  @ 0xc068eb0  (thumb)
+// FUN_0c068eb0 @ 0xc068eb0  (thumb)
 
 undefined4 FUN_0c068eb0(char *param_1,int *param_2,int *param_3)
 
@@ -64,7 +64,7 @@ undefined4 FUN_0c068eb0(char *param_1,int *param_2,int *param_3)
   if (((iVar12 != 0) && (pcVar11 = (char *)FUN_0c063c16(pcVar11,&iStack_68), pcVar11 != (char *)0x0)
       ) && (uStack_8c = iVar12 + 1, uStack_8c < 0x201)) {
     if (param_3 == (int *)0x0) {
-      iVar13 = func_0x0c069498(0x2c5e4267,param_2,0);
+      iVar13 = FUN_0c069498(0x2c5e4267,param_2,0);
       if (iVar13 != 0) {
         *param_2 = 0;
       }

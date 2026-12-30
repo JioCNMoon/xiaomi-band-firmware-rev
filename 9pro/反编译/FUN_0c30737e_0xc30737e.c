@@ -1,4 +1,4 @@
-//  @ 0xc30737e  (thumb)
+// FUN_0c30737e @ 0xc30737e  (thumb)
 
 uint FUN_0c30737e(int param_1)
 

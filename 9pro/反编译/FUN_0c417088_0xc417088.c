@@ -1,4 +1,4 @@
-//  @ 0xc417088  (thumb)
+// FUN_0c417088 @ 0xc417088  (thumb)
 
 void FUN_0c417088(void)
 
@@ -32,8 +32,8 @@ void FUN_0c417088(void)
     *(undefined4 *)(unaff_r4 + 0x54) = *(undefined4 *)(unaff_r4 + 0x5c);
     *(undefined4 *)(unaff_r4 + 0x56) = *(undefined4 *)(unaff_r4 + 0x5e);
     unaff_r4[0x59] = uVar7;
-    fVar2 = (float)func_0x0c4868f8(*(undefined4 *)(unaff_r4 + 4),*(undefined4 *)(unaff_r4 + 6));
-    uVar8 = func_0x0c486ad4(fVar2 - 120.0);
+    fVar2 = (float)FUN_0c4868f8(*(undefined4 *)(unaff_r4 + 4),*(undefined4 *)(unaff_r4 + 6));
+    uVar8 = FUN_0c486ad4(fVar2 - 120.0);
     uVar3 = (uint)((ulonglong)uVar8 >> 0x20);
     uVar6 = *(uint *)(unaff_r4 + 0x5c) + 0x9c4;
     uVar4 = *(int *)(unaff_r4 + 0x5e) + (uint)(0xfffff63b < *(uint *)(unaff_r4 + 0x5c));

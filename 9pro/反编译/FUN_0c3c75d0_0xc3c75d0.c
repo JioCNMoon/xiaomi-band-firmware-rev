@@ -1,4 +1,4 @@
-//  @ 0xc3c75d0  (thumb)
+// FUN_0c3c75d0 @ 0xc3c75d0  (thumb)
 
 void FUN_0c3c75d0(int param_1,int param_2,uint param_3)
 
@@ -23,7 +23,7 @@ void FUN_0c3c75d0(int param_1,int param_2,uint param_3)
   }
   puVar7 = *(ushort **)(iVar2 + 0x30);
   if (puVar7 == (ushort *)0x0) {
-    iVar3 = func_0x0c071170(param_3 * 4 + 8);
+    iVar3 = FUN_0c071170(param_3 * 4 + 8);
     *(int *)(iVar2 + 0x30) = iVar3;
     if (iVar3 == 0) {
       return;
@@ -31,7 +31,7 @@ void FUN_0c3c75d0(int param_1,int param_2,uint param_3)
     uVar4 = weatherCurrentSunRise(0x14);
     *(undefined4 *)(iVar3 + 4) = uVar4;
     if (*(int *)(*(undefined2 **)(iVar2 + 0x30) + 2) == 0) {
-      func_0x0c070790();
+      FUN_0c070790();
       return;
     }
     **(undefined2 **)(iVar2 + 0x30) = 0;
@@ -39,7 +39,7 @@ void FUN_0c3c75d0(int param_1,int param_2,uint param_3)
   }
   else {
     uVar6 = *puVar7 + param_3 & 0xffff;
-    iVar3 = func_0x0c0710bc(puVar7,uVar6 * 4 + 8);
+    iVar3 = FUN_0c0710bc(puVar7,uVar6 * 4 + 8);
     if (iVar3 == 0) {
       return;
     }

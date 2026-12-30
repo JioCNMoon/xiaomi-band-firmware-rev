@@ -1,4 +1,4 @@
-//  @ 0xc302ef4  (thumb)
+// FUN_0c302ef4 @ 0xc302ef4  (thumb)
 
 undefined4 FUN_0c302ef4(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -23,13 +23,13 @@ undefined4 FUN_0c302ef4(undefined4 param_1,undefined4 param_2,undefined4 param_3
   unaff_r7[2] = uVar2;
   unaff_r7[3] = uVar3;
   FUN_0c3029d4();
-  iVar1 = func_0x0c307754();
+  iVar1 = setMode();
   if (iVar1 == 0) {
     FUN_0c2ff1ae(0xfffffff7);
     FUN_0c302580();
   }
   else {
-    iVar1 = func_0x0c30b1ce();
+    iVar1 = FUN_0c30b1ce();
     FUN_0c302580();
     if (-1 < iVar1) {
       return 0;

@@ -569,11 +569,11 @@ void gap_ssp_request_callback(void)
   *(undefined4 *)(unaff_r7 + 0xc3c) = 0x3e99999a;
   *(undefined4 *)(unaff_r7 + 0xc40) = 0x3e19999a;
   *(undefined1 *)(unaff_r7 + 0xc44) = 3;
-  uVar1 = func_0x0c4c5e78();
-  func_0x0c06b0e8(6,0x2c5dbbfd,uVar1);
-  uVar1 = func_0x0c4c5e80();
-  func_0x0c06b0e8(6,0x2c5dbc1d,uVar1);
-  func_0x0c4c5e88(unaff_r7 + 0x484);
+  uVar1 = FUN_0c4c5e78();
+  FUN_0c06b0e8(6,0x2c5dbbfd,uVar1);
+  uVar1 = FUN_0c4c5e80();
+  FUN_0c06b0e8(6,0x2c5dbc1d,uVar1);
+  local_schd_did_result(unaff_r7 + 0x484);
   return;
 }
 

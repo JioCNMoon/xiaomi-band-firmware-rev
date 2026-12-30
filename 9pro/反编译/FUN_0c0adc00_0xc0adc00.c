@@ -1,4 +1,4 @@
-//  @ 0xc0adc00  (thumb)
+// FUN_0c0adc00 @ 0xc0adc00  (thumb)
 
 int FUN_0c0adc00(int param_1)
 
@@ -28,23 +28,23 @@ int FUN_0c0adc00(int param_1)
       for (uVar2 = 0xe; uVar2 < *(uint *)(param_1 + 4); uVar2 = uVar2 + 1) {
         *(undefined4 *)(*(int *)(param_1 + 8) + uVar2 * 4) = 0;
       }
-      iVar1 = func_0x0c484cf4(param_1,param_1,&uStack_98);
+      iVar1 = FUN_0c484cf4(param_1,param_1,&uStack_98);
       if (iVar1 == 0) {
         uStack_a4 = uStack_98;
         uStack_a0 = uStack_94;
         puStack_9c = auStack_8c;
         func_0x0c4349f0(puStack_9c,auStack_54,0x38);
-        iVar1 = func_0x0c484a22(&uStack_a4,0xe0);
-        if ((iVar1 == 0) && (iVar1 = func_0x0c484cf4(param_1,param_1,&uStack_a4), iVar1 == 0)) {
+        iVar1 = codec_int_stream_restore_chan_vol(&uStack_a4,0xe0);
+        if ((iVar1 == 0) && (iVar1 = FUN_0c484cf4(param_1,param_1,&uStack_a4), iVar1 == 0)) {
           for (uVar2 = 7; uVar2 < uStack_94; uVar2 = uVar2 + 1) {
             auStack_38[uVar2 - 7] = 0;
           }
-          iVar1 = func_0x0c484cf4(&uStack_98,&uStack_98,&uStack_a4);
+          iVar1 = FUN_0c484cf4(&uStack_98,&uStack_98,&uStack_a4);
           if (iVar1 == 0) {
             uStack_94 = 0xf;
-            iVar1 = func_0x0c48496c(&uStack_98,0xe0);
+            iVar1 = FUN_0c48496c(&uStack_98,0xe0);
             if (iVar1 == 0) {
-              iVar1 = func_0x0c484cf4(param_1,param_1,&uStack_98);
+              iVar1 = FUN_0c484cf4(param_1,param_1,&uStack_98);
             }
           }
         }

@@ -1,9 +1,9 @@
-// FUN_0c147906 @ 0xc147906  (FUN_0c3a2658)
+// FUN_0c147906 @ 0xc147906  (thumb)
 
 void FUN_0c147906(void)
 
 {
-  ssh();
+  aod_alarm_cb();
   return;
 }
 

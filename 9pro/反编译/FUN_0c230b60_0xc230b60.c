@@ -1,4 +1,4 @@
-//  @ 0xc230b60  (thumb)
+// FUN_0c230b60 @ 0xc230b60  (thumb)
 
 char FUN_0c230b60(void)
 
@@ -12,7 +12,7 @@ char FUN_0c230b60(void)
   else {
     uVar1 = 0x2c6a22c9;
   }
-  func_0x0c06b0e8(6,uVar1,0x2c6b6236,0x2c6a488a,in_r3);
+  FUN_0c06b0e8(6,uVar1,0x2c6b6236,0x2c6a488a,in_r3);
   return cRam200cb981;
 }
 

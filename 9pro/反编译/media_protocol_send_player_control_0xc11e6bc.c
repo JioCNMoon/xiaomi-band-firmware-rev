@@ -11,9 +11,9 @@ int media_protocol_send_player_control(undefined4 param_1)
   int unaff_r7;
   int *unaff_r9;
   
-  iVar1 = func_0x0c12d4ee();
+  iVar1 = enter_home_cb();
   if (iVar1 == 0) {
-    func_0x0c12d58c(param_1,2);
+    start_message_toast(param_1,2);
   }
   iVar2 = *(int *)(unaff_r7 + 4);
   if (iVar2 == unaff_r4) {
@@ -21,7 +21,7 @@ int media_protocol_send_player_control(undefined4 param_1)
     unaff_r9[1] = 0;
   }
   else {
-    iVar3 = func_0x0c124590(iVar2 + unaff_r6,unaff_r4 - iVar2);
+    iVar3 = FUN_0c124590(iVar2 + unaff_r6,unaff_r4 - iVar2);
     if (iVar3 == 0) {
       iVar1 = 0x1b;
     }

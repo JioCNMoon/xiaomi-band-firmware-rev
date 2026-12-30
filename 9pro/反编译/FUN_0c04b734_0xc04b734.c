@@ -1,4 +1,4 @@
-//  @ 0xc04b734  (thumb)
+// FUN_0c04b734 @ 0xc04b734  (thumb)
 
 int FUN_0c04b734(void)
 
@@ -10,7 +10,7 @@ int FUN_0c04b734(void)
   int iStack_1c;
   int iStack_18;
   
-  func_0x0c46169c(&uStack_20);
+  FUN_0c46169c(&uStack_20);
   uVar1 = (uint)((ulonglong)uStack_20 * 1000);
   uVar3 = iStack_18 / 1000;
   iVar2 = uVar1 + uVar3;

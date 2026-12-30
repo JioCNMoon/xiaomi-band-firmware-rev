@@ -1,4 +1,4 @@
-// app_launcher_update @ 0xc00442c  (FUN_0c3a2658)
+// app_launcher_update @ 0xc00442c  (thumb)
 
 void app_launcher_update(void)
 
@@ -7,7 +7,7 @@ void app_launcher_update(void)
   uint uVar2;
   undefined8 uVar3;
   
-  uVar3 = func_0x0c004250();
+  uVar3 = FUN_0c004250();
   iVar1 = *(int *)((int)uVar3 * 4 + 0x2009d8f0);
   uVar2 = *(uint *)(iVar1 + 0x14);
   if ((int)((ulonglong)uVar3 >> 0x20) == 0) {

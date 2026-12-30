@@ -1,4 +1,4 @@
-//  @ 0xc1804a0  (thumb)
+// FUN_0c1804a0 @ 0xc1804a0  (thumb)
 
 void FUN_0c1804a0(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -8,7 +8,7 @@ void FUN_0c1804a0(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 
   int *piVar3;
   bool bVar4;
   
-  func_0x0c18d704(param_1 + 0x20,param_1[7],param_1 + 8,param_4,param_4);
+  widget_light11_enable(param_1 + 0x20,param_1[7],param_1 + 8,param_4,param_4);
   piVar2 = (int *)param_1[0x20];
   while (piVar2 != param_1 + 0x21) {
     if (*(int *)(piVar2[4] + 0x14) == 0) {

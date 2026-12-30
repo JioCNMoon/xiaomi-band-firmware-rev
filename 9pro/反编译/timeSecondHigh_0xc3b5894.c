@@ -17,7 +17,7 @@ void timeSecondHigh(void)
   puVar5 = *(uint **)(unaff_r4 + 0x70);
   if (puVar5 == (uint *)0x0) {
     if (iRam200adad4 != unaff_r8 || iRam200adad0 != unaff_r6) {
-      func_0x0c06b0e8(3,0x2c74aed5,0x2c6eea2e,0x2c74c4eb);
+      FUN_0c06b0e8(3,0x2c74aed5,0x2c6eea2e,0x2c74c4eb);
       return;
     }
   }
@@ -70,7 +70,7 @@ void timeSecondHigh(void)
     }
     *(undefined1 *)(unaff_r4 + 0x89) = 1;
     uRam200d6a5a = 1;
-    func_0x0c3b2b38();
+    FUN_0c3b2b38();
     uRam200d6a5a = 0;
   }
   isShown();

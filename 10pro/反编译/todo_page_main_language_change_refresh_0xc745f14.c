@@ -1,4 +1,4 @@
-// todo_page_main_language_change_refresh @ 0xc745f14  (FUN_0c3a2658)
+// todo_page_main_language_change_refresh @ 0xc745f14  (thumb)
 
 void todo_page_main_language_change_refresh
                (int *param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4)
@@ -37,7 +37,7 @@ void todo_page_main_language_change_refresh
     } while (psVar7 != (short *)0x0);
   }
 LAB_0c745f3e:
-  iVar3 = func_0x0c746fb4(iVar8,6,sVar9,psVar7,param_4);
+  iVar3 = FUN_0c746fb4(iVar8,6,sVar9,psVar7,param_4);
   psVar7 = (short *)*param_2;
   puVar5 = (undefined1 *)(iVar8 + iVar3);
   do {

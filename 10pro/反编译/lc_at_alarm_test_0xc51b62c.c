@@ -1,9 +1,9 @@
-// lc_at_alarm_test @ 0xc51b62c  (FUN_0c3a2658)
+// lc_at_alarm_test @ 0xc51b62c  (thumb)
 
 void lc_at_alarm_test(void)
 
 {
-  func_0x0c9d9860(0x220001);
+  FUN_0c9d9860(0x220001);
   return;
 }
 

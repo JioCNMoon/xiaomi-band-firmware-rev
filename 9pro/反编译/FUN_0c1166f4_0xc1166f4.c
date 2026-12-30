@@ -1,4 +1,4 @@
-//  @ 0xc1166f4  (thumb)
+// FUN_0c1166f4 @ 0xc1166f4  (thumb)
 
 void FUN_0c1166f4(int param_1,int param_2,char *param_3)
 
@@ -15,7 +15,7 @@ void FUN_0c1166f4(int param_1,int param_2,char *param_3)
         func_0x0c4349c0(0x200bcef0,0,0x1c4);
         puRam200bd0b4 = &UNK_0c19945d;
         uRam200bd0bc = 5;
-        fetch_data_to_item_ll(&UNK_0c19d0f9);
+        FUN_0c115f44(&UNK_0c19d0f9);
         uRam200bcef0 = 1;
         uRam200bcef2 = 0x20;
         uRam200bcf24 = 0xf;
@@ -23,7 +23,7 @@ void FUN_0c1166f4(int param_1,int param_2,char *param_3)
         uRam200bc664 = 3;
       }
       else {
-        func_0x0c4760aa();
+        FUN_0c4760aa();
         trans_view_type_first();
       }
       goto LAB_0c116714;

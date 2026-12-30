@@ -1,4 +1,4 @@
-//  @ 0xc2fa740  (thumb)
+// FUN_0c2fa740 @ 0xc2fa740  (thumb)
 
 uint FUN_0c2fa740(int param_1,undefined4 *param_2,int param_3)
 
@@ -23,7 +23,7 @@ uint FUN_0c2fa740(int param_1,undefined4 *param_2,int param_3)
     }
     cVar1 = *(char *)(iVar10 + 0x23);
     if ((cVar1 == '\x02') || (cVar1 == '\x04')) {
-      func_0x0c46a920();
+      FUN_0c46a920();
       if ((undefined4 *)param_2[5] == (undefined4 *)0x0) {
         uVar9 = 0xfffffffb;
       }
@@ -84,7 +84,7 @@ LAB_0c2fa8da:
   cVar1 = *(char *)(iVar10 + 0x23);
   puStack_24 = param_2;
   if ((cVar1 == '\x02') || (cVar1 == '\x04')) {
-    func_0x0c46a920();
+    FUN_0c46a920();
     iVar6 = *(int *)(iVar10 + 0xf4);
     if (iVar6 != 0) {
       if (*(int *)(iVar10 + 0xf8) != 0) {
@@ -121,7 +121,7 @@ LAB_0c2fa784:
     }
     else if (uVar9 == 5) {
       if ((*(int *)(iVar10 + 0x38) != 0) && (*(int *)(iVar10 + 0x50) != 0)) {
-        func_0x0c46a920();
+        FUN_0c46a920();
         if (*(int *)(iVar10 + 0xfc) == 0) {
           puVar11 = (undefined4 *)(iVar10 + 0xfc);
         }

@@ -1,4 +1,4 @@
-//  @ 0xc121298  (thumb)
+// FUN_0c121298 @ 0xc121298  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c12129e) */
 /* WARNING: Removing unreachable block (ram,0x0c1211f0) */
@@ -33,20 +33,20 @@ undefined4 FUN_0c121298(void)
   int unaff_r8;
   int unaff_r10;
   
-  func_0x0c06b0e8(3,0x2c651dbb,0x2c6539d2);
+  FUN_0c06b0e8(3,0x2c651dbb,0x2c6539d2);
   if (unaff_r8 != 0) {
-    func_0x0c070790();
+    FUN_0c070790();
   }
-  func_0x0c070790();
+  FUN_0c070790();
   if (unaff_r6 != 0) {
-    func_0x0c070790();
+    FUN_0c070790();
   }
   if ((unaff_r10 == 0) && (iVar1 = FUN_0c110544(0x4c0), iVar1 != 0)) {
-    func_0x0c06b0e8(3,0x2c65181d,0x2c6539d2,0x2c651852);
+    FUN_0c06b0e8(3,0x2c65181d,0x2c6539d2,0x2c651852);
     unaff_r4 = 0xffffffff;
   }
   else {
-    func_0x0c06b0e8(4,0x2c651240,0x2c6539d2);
+    FUN_0c06b0e8(4,0x2c651240,0x2c6539d2);
   }
   return unaff_r4;
 }

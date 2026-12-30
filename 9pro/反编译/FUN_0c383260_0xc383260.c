@@ -1,4 +1,4 @@
-//  @ 0xc383260  (thumb)
+// FUN_0c383260 @ 0xc383260  (thumb)
 
 undefined4 FUN_0c383260(void)
 
@@ -15,7 +15,7 @@ undefined4 FUN_0c383260(void)
   }
   *(undefined4 *)(unaff_r4 + 0x244) = *(undefined4 *)(unaff_r4 + 0x240);
   if (*(int *)(unaff_r4 + 0x14) != 0) {
-    func_0x0c1c2784();
+    FUN_0c1c2784();
     *(undefined4 *)(unaff_r4 + 0x14) = 0;
   }
   return 0;

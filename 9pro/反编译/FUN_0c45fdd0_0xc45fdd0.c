@@ -1,4 +1,4 @@
-//  @ 0xc45fdd0  (thumb)
+// FUN_0c45fdd0 @ 0xc45fdd0  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 

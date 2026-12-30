@@ -1,4 +1,4 @@
-// FUN_0c16bed2 @ 0xc16bed2  (FUN_0c3a2658)
+// FUN_0c16bed2 @ 0xc16bed2  (thumb)
 
 void FUN_0c16bed2(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

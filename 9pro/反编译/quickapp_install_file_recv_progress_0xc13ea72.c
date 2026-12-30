@@ -23,13 +23,13 @@ LAB_0c13ea9c:
   }
   else {
     do {
-      iVar1 = func_0x0c069f94(auStack_110,0x100,param_2);
+      iVar1 = FUN_0c069f94(auStack_110,0x100,param_2);
       if (iVar1 == 0) goto LAB_0c13ea9c;
-      puVar3 = (undefined1 *)func_0x0c0667a4(auStack_110,0xd);
+      puVar3 = (undefined1 *)FUN_0c0667a4(auStack_110,0xd);
       if (puVar3 != (undefined1 *)0x0) {
         *puVar3 = 0;
       }
-      puVar3 = (undefined1 *)func_0x0c0667a4(auStack_110,10);
+      puVar3 = (undefined1 *)FUN_0c0667a4(auStack_110,10);
       if (puVar3 != (undefined1 *)0x0) {
         *puVar3 = 0;
       }

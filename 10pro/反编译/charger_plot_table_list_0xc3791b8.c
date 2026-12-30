@@ -1,11 +1,11 @@
-// charger_plot_table_list @ 0xc3791b8  (FUN_0c3a2658)
+// charger_plot_table_list @ 0xc3791b8  (thumb)
 
 undefined4 *
 charger_plot_table_list
           (undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  func_0x0c371dd4(param_1,0x2cb7325c,param_3,param_4,param_4);
+  FUN_0c371dd4(param_1,0x2cb7325c,param_3,param_4,param_4);
   *param_1 = 0x2cd117b8;
   param_1[5] = 0;
   param_1[6] = 0;

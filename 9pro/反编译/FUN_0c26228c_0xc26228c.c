@@ -1,4 +1,4 @@
-//  @ 0xc26228c  (thumb)
+// FUN_0c26228c @ 0xc26228c  (thumb)
 
 int * FUN_0c26228c(int *param_1)
 
@@ -16,7 +16,7 @@ int * FUN_0c26228c(int *param_1)
       piVar2 = (int *)((int)piVar2 + 0x12);
     } while (piVar2 != (int *)((int)param_1 + 5 + *param_1 * 0x12));
   }
-  func_0x0c06b0e8(4,0x2c6b54c0,0x2c6bf31a,0x2c6b6f98);
+  FUN_0c06b0e8(4,0x2c6b54c0,0x2c6bf31a,0x2c6b6f98);
   return (int *)0x0;
 }
 

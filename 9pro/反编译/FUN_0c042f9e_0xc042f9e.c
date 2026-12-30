@@ -1,4 +1,4 @@
-//  @ 0xc042f9e  (thumb)
+// FUN_0c042f9e @ 0xc042f9e  (thumb)
 
 uint FUN_0c042f9e(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,uint param_5,
                  undefined4 param_6)
@@ -8,8 +8,8 @@ uint FUN_0c042f9e(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   uint uVar2;
   char in_CY;
   
-  uVar1 = func_0x0c06ec18(param_3);
-  uVar2 = func_0x0c072a40(uVar1,param_6,param_5 << *(sbyte *)(param_1 + 0x21));
+  uVar1 = FUN_0c06ec18(param_3);
+  uVar2 = FUN_0c072a40(uVar1,param_6,param_5 << *(sbyte *)(param_1 + 0x21));
   uVar2 = uVar2 & (int)uVar2 >> 0x20;
   if (in_CY == '\0') {
     uVar2 = param_5;

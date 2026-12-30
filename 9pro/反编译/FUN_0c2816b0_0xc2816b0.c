@@ -1,4 +1,4 @@
-//  @ 0xc2816b0  (thumb)
+// FUN_0c2816b0 @ 0xc2816b0  (thumb)
 
 void FUN_0c2816b0(void)
 
@@ -18,10 +18,10 @@ void FUN_0c2816b0(void)
     cStack_10 = '\x01';
     uVar2 = 0x2c6bf69d;
   }
-  func_0x0c06b0e8(6,uVar2,0x2c6becdc,0x2c6c0330);
-  iVar1 = func_0x0c08345c(0x2c6418b0,uRam200a9d88,&uStack_18);
+  FUN_0c06b0e8(6,uVar2,0x2c6becdc,0x2c6c0330);
+  iVar1 = app_data_update(0x2c6418b0,uRam200a9d88,&uStack_18);
   if (iVar1 != 0) {
-    func_0x0c06b0e8(3,0x2c6bf6f0,0x2c6becdc,0x2c6c0330);
+    FUN_0c06b0e8(3,0x2c6bf6f0,0x2c6becdc,0x2c6c0330);
   }
   return;
 }

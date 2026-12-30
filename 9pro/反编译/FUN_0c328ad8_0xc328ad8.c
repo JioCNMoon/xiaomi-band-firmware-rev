@@ -1,4 +1,4 @@
-//  @ 0xc328ad8  (thumb)
+// FUN_0c328ad8 @ 0xc328ad8  (thumb)
 
 void FUN_0c328ad8(int param_1,undefined4 *param_2,uint param_3)
 
@@ -9,7 +9,7 @@ void FUN_0c328ad8(int param_1,undefined4 *param_2,uint param_3)
   code *pcVar4;
   int iVar5;
   
-  func_0x0c30ea04(0x200d52f8);
+  FUN_0c30ea04(0x200d52f8);
   if (param_2[3] != param_1) goto LAB_0c328b52;
   if (param_3 < 0x10) {
     uVar3 = *(undefined1 *)(param_3 + 0x2c6f80e2);
@@ -29,14 +29,14 @@ void FUN_0c328ad8(int param_1,undefined4 *param_2,uint param_3)
     }
     iVar5 = param_2[2];
     if (*(int *)(iVar5 + 0x2c) != 0) {
-      func_0x0c30e9e6();
-      func_0x0c070790(*(int *)(iVar5 + 0x2c) + -4);
+      FUN_0c30e9e6();
+      FUN_0c070790(*(int *)(iVar5 + 0x2c) + -4);
     }
     if (*(int *)(iVar5 + 0x1c) != 0) {
-      func_0x0c070790(*(int *)(iVar5 + 0x1c) + -4);
+      FUN_0c070790(*(int *)(iVar5 + 0x1c) + -4);
     }
-    while (iVar1 = func_0x0c30e9ca(iVar5 + 0x14), iVar1 != 0) {
-      func_0x0c070790(iVar1 + -4);
+    while (iVar1 = FUN_0c30e9ca(iVar5 + 0x14), iVar1 != 0) {
+      FUN_0c070790(iVar1 + -4);
     }
     break;
   case 4:
@@ -45,7 +45,7 @@ void FUN_0c328ad8(int param_1,undefined4 *param_2,uint param_3)
       (*pcRam200d5274)(param_1,iVar5,*(undefined4 *)(iVar5 + 0x24),*(undefined2 *)(iVar5 + 0x20),
                        uVar3);
     }
-    func_0x0c070790(*(undefined4 *)(iVar5 + 0x24));
+    FUN_0c070790(*(undefined4 *)(iVar5 + 0x24));
     break;
   case 5:
     uVar2 = param_2[2];
@@ -55,8 +55,8 @@ code_r0x0c328b16:
     (*pcVar4)(param_1,uVar2);
   }
 LAB_0c328b52:
-  func_0x0c070790(param_2[2]);
-  func_0x0c070790(param_2 + -1);
+  FUN_0c070790(param_2[2]);
+  FUN_0c070790(param_2 + -1);
   return;
 }
 

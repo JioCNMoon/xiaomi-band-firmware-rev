@@ -1,4 +1,4 @@
-//  @ 0xc455414  (thumb)
+// FUN_0c455414 @ 0xc455414  (thumb)
 
 char * FUN_0c455414(int param_1,undefined4 *param_2,undefined4 *param_3)
 
@@ -18,7 +18,7 @@ char * FUN_0c455414(int param_1,undefined4 *param_2,undefined4 *param_3)
     if (cVar1 == '\0') {
       return (char *)0x0;
     }
-    iVar2 = func_0x0c0667a4(0x2c5ea489,cVar1);
+    iVar2 = FUN_0c0667a4(0x2c5ea489,cVar1);
   } while (iVar2 != 0);
   if (cVar1 == '>') {
     if (pcVar3[1] == '>') {
@@ -47,7 +47,7 @@ char * FUN_0c455414(int param_1,undefined4 *param_2,undefined4 *param_3)
     do {
       pcVar4 = pcVar5;
       if (*pcVar4 == '\0') goto LAB_0c45549c;
-      iVar2 = func_0x0c0667a4(uVar6);
+      iVar2 = FUN_0c0667a4(uVar6);
       pcVar5 = pcVar4 + 1;
     } while (iVar2 == 0);
     *pcVar4 = '\0';
@@ -66,7 +66,7 @@ LAB_0c45549c:
         }
       }
       else {
-        pcVar5 = (char *)func_0x0c03e244(pcVar3 + 1);
+        pcVar5 = (char *)lc_at_alarm_test(pcVar3 + 1);
         pcVar3 = (char *)0x2c77e6be;
         if (pcVar5 != (char *)0x0) {
           pcVar3 = pcVar5;

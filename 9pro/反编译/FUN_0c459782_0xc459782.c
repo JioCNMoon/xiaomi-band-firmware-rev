@@ -1,4 +1,4 @@
-//  @ 0xc459782  (thumb)
+// FUN_0c459782 @ 0xc459782  (thumb)
 
 undefined4 FUN_0c459782(int param_1)
 
@@ -17,7 +17,7 @@ undefined4 FUN_0c459782(int param_1)
     break;
     uVar3 = uVar3 + 1;
   }
-  uVar1 = func_0x0c1ba59e(*puVar2);
+  uVar1 = FUN_0c1ba59e(*puVar2);
   return uVar1;
 }
 

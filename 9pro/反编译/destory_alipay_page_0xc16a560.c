@@ -10,7 +10,7 @@ void destory_alipay_page(undefined4 param_1,undefined4 param_2,undefined4 param_
   
   uVar1 = FUN_0c14abca(param_1,param_4);
   *unaff_r7 = uVar1;
-  func_0x0c180d66(unaff_r4 + 4);
+  FUN_0c180d66(unaff_r4 + 4);
   return;
 }
 

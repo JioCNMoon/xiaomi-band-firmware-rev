@@ -1,4 +1,4 @@
-//  @ 0xc40a790  (thumb)
+// FUN_0c40a790 @ 0xc40a790  (thumb)
 
 void FUN_0c40a790(undefined4 *param_1)
 

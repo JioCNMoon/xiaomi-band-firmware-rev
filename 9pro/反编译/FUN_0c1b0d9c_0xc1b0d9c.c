@@ -1,4 +1,4 @@
-//  @ 0xc1b0d9c  (thumb)
+// FUN_0c1b0d9c @ 0xc1b0d9c  (thumb)
 
 void FUN_0c1b0d9c(int param_1,char *param_2)
 
@@ -8,21 +8,21 @@ void FUN_0c1b0d9c(int param_1,char *param_2)
   if (*param_2 == '\a') {
     if (param_2[8] == '\x17') {
       if (cRam200be43f == '\0') {
-        func_0x0c1879f6(param_1,0x2c6763d0,1);
-        func_0x0c1879f6(param_1,0x2c6763d0,0);
+        FUN_0c1879f6(param_1,0x2c6763d0,1);
+        FUN_0c1879f6(param_1,0x2c6763d0,0);
         uRam200a1b4c = 0xffffffff;
         uRam200a1b44 = 0xffffffff;
         uRam200bef30 = 1;
-        func_0x0c1879ac(param_1,0x2c5eba9c,0x19,0);
-        func_0x0c1879ac(param_1,0x2c5ebb84,0x19,1);
-        func_0x0c1879ac(param_1,0x2c5ebb84,0x19,2);
+        FUN_0c1879ac(param_1,0x2c5eba9c,0x19,0);
+        FUN_0c1879ac(param_1,0x2c5ebb84,0x19,1);
+        FUN_0c1879ac(param_1,0x2c5ebb84,0x19,2);
       }
       else {
         if (cRam200be43f != '\x01') {
           return;
         }
-        uRam200a1b4c = func_0x0c1879d0(param_1,0x2c6763d0,1,3);
-        uRam200a1b44 = func_0x0c1879d0(param_1,0x2c6763d0,0,3);
+        uRam200a1b4c = FUN_0c1879d0(param_1,0x2c6763d0,1,3);
+        uRam200a1b44 = FUN_0c1879d0(param_1,0x2c6763d0,0,3);
         uRam200bef30 = 0;
       }
     }
@@ -31,14 +31,14 @@ void FUN_0c1b0d9c(int param_1,char *param_2)
       *(char *)(param_1 + 0xd) = cVar1;
       if (*(char *)(param_1 + 0x91) != '\0') {
         if (cVar1 == '\0') {
-          func_0x0c18795c(param_1,0x2c5eba9c,0x19,200000,0);
-          func_0x0c18795c(param_1,0x2c5ebb84,0x19,400000,1);
-          func_0x0c18795c(param_1,0x2c5ebb84,0x19,400000,2);
+          FUN_0c18795c(param_1,0x2c5eba9c,0x19,200000,0);
+          FUN_0c18795c(param_1,0x2c5ebb84,0x19,400000,1);
+          FUN_0c18795c(param_1,0x2c5ebb84,0x19,400000,2);
         }
         else {
-          func_0x0c1879ac(param_1,0x2c5eba9c,0x19,0);
-          func_0x0c1879ac(param_1,0x2c5ebb84,0x19,1);
-          func_0x0c1879ac(param_1,0x2c5ebb84,0x19,2);
+          FUN_0c1879ac(param_1,0x2c5eba9c,0x19,0);
+          FUN_0c1879ac(param_1,0x2c5ebb84,0x19,1);
+          FUN_0c1879ac(param_1,0x2c5ebb84,0x19,2);
         }
       }
     }

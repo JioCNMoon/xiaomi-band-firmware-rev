@@ -40,7 +40,7 @@ int dataMap(uint *param_1,char *param_2,uint param_3,undefined4 param_4,int para
     cVar1 = *param_2;
     param_2 = param_2 + 1;
   } while (cVar1 == '/');
-  func_0x0c068350(auStack_68,0x40,0x2c6f0bf8);
+  FUN_0c068350(auStack_68,0x40,0x2c6f0bf8);
   bVar8 = 0;
   bVar2 = (bool)isCurrentModePrivileged();
   if (bVar2) {
@@ -66,7 +66,7 @@ int dataMap(uint *param_1,char *param_2,uint param_3,undefined4 param_4,int para
     }
     iVar3 = FUN_0c2f8378();
     if (iVar3 < 0) goto LAB_0c300180;
-    iVar3 = func_0x0c47032c(auStack_68,&puStack_88);
+    iVar3 = FUN_0c47032c(auStack_68,&puStack_88);
     FUN_0c2f9cf0();
     if (iVar3 < 0) goto LAB_0c300180;
     if ((puVar7 != (undefined4 *)0x0) && (0x20 < (uint)puVar7[1])) {
@@ -74,7 +74,7 @@ int dataMap(uint *param_1,char *param_2,uint param_3,undefined4 param_4,int para
       uVar9 = 0x2c6f0c18;
       goto LAB_0c300080;
     }
-    puVar4 = (undefined4 *)func_0x0c071140(0x78);
+    puVar4 = (undefined4 *)FUN_0c071140(0x78);
     if (puVar4 != (undefined4 *)0x0) {
       puVar4[6] = puVar4 + 6;
       puVar4[7] = puVar4 + 6;
@@ -114,7 +114,7 @@ int dataMap(uint *param_1,char *param_2,uint param_3,undefined4 param_4,int para
       uVar5 = 0xea;
       uVar9 = 0x2c6f0c07;
 LAB_0c300080:
-      func_0x0c064b8a(uVar9,uVar5,0);
+      FUN_0c064b8a(uVar9,uVar5,0);
     }
     if ((*(ushort *)((int)puVar7 + 0xe) & 0xf) == 5) {
       if ((param_3 & 0xc) != 0xc) {
@@ -126,7 +126,7 @@ LAB_0c300080:
         }
 LAB_0c3000b2:
         if (iStack_70 != 0) {
-          func_0x0c0707a4();
+          FUN_0c0707a4();
         }
         bVar2 = (bool)isCurrentModePrivileged();
         if (bVar2) {
@@ -143,7 +143,7 @@ LAB_0c3000b2:
   FUN_0c2f9d84(puStack_88);
 LAB_0c300180:
   if (iStack_70 != 0) {
-    func_0x0c0707a4();
+    FUN_0c0707a4();
   }
   bVar2 = (bool)isCurrentModePrivileged();
   if (bVar2) {

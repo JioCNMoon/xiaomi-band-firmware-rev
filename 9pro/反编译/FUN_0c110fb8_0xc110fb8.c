@@ -1,4 +1,4 @@
-//  @ 0xc110fb8  (thumb)
+// FUN_0c110fb8 @ 0xc110fb8  (thumb)
 
 ushort FUN_0c110fb8(ushort param_1)
 

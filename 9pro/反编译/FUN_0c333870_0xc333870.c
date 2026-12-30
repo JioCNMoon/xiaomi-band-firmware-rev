@@ -1,4 +1,4 @@
-//  @ 0xc333870  (thumb)
+// FUN_0c333870 @ 0xc333870  (thumb)
 
 void FUN_0c333870(undefined2 *param_1,int param_2)
 
@@ -23,7 +23,7 @@ void FUN_0c333870(undefined2 *param_1,int param_2)
       FUN_0c32a5fc(&UNK_0c3b1295,*param_1,param_1[6]);
     }
     else {
-      func_0x0c4267c0();
+      FUN_0c4267c0();
     }
   }
   return;

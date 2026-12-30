@@ -1,4 +1,4 @@
-//  @ 0xc02ca08  (thumb)
+// FUN_0c02ca08 @ 0xc02ca08  (thumb)
 
 void FUN_0c02ca08(short *param_1,int *param_2,int param_3)
 

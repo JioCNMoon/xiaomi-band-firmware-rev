@@ -1,4 +1,4 @@
-//  @ 0xc44f5a0  (thumb)
+// FUN_0c44f5a0 @ 0xc44f5a0  (thumb)
 
 void FUN_0c44f5a0(void)
 
@@ -7,8 +7,8 @@ void FUN_0c44f5a0(void)
   int unaff_r7;
   
   (*in_r3)();
-  func_0x0c0e0bdc(unaff_r7 + 0xc);
-  func_0x0c068350();
+  FUN_0c0e0bdc(unaff_r7 + 0xc);
+  FUN_0c068350();
   return;
 }
 

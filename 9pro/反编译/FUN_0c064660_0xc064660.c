@@ -1,4 +1,4 @@
-//  @ 0xc064660  (thumb)
+// FUN_0c064660 @ 0xc064660  (thumb)
 
 uint FUN_0c064660(byte *param_1,int param_2,uint param_3)
 

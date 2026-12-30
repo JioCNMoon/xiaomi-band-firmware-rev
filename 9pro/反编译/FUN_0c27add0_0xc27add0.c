@@ -1,4 +1,4 @@
-//  @ 0xc27add0  (thumb)
+// FUN_0c27add0 @ 0xc27add0  (thumb)
 
 void FUN_0c27add0(int param_1)
 
@@ -13,7 +13,7 @@ void FUN_0c27add0(int param_1)
   puVar4 = auStack_140;
   func_0x0c4349c0(auStack_140,0,0x130);
   iStack_80 = param_1;
-  iVar1 = func_0x0c0e2724(0xa00000,1);
+  iVar1 = FUN_0c0e2724(0xa00000,1);
   if (iVar1 == 0) {
     uVar2 = 0x1e;
     uVar3 = 0;
@@ -28,7 +28,7 @@ void FUN_0c27add0(int param_1)
     uVar3 = 1;
     uVar2 = 0x35;
   }
-  func_0x0c42e904(uVar2,0,uVar3,puVar4);
+  bt_event_setupwizard_status_update(uVar2,0,uVar3,puVar4);
   return;
 }
 

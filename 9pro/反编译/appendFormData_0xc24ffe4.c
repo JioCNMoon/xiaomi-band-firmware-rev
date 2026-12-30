@@ -4,7 +4,7 @@ void appendFormData(void)
 
 {
   if (iRam200cd064 != 0) {
-    func_0x0c1d8498();
+    FUN_0c1d8498();
     iRam200cd064 = 0;
   }
   uRam200cd210 = 0;

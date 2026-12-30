@@ -1,4 +1,4 @@
-//  @ 0xc3dc49c  (thumb)
+// FUN_0c3dc49c @ 0xc3dc49c  (thumb)
 
 uint FUN_0c3dc49c(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -14,12 +14,12 @@ uint FUN_0c3dc49c(undefined4 param_1,int param_2,undefined4 param_3,undefined4 p
     iVar2 = FUN_0c3dc41c();
     if (iVar2 != 0) {
       bVar1 = *(byte *)(iVar2 + 1);
-      func_0x0c070790();
+      FUN_0c070790();
       return (uint)bVar1;
     }
     uVar3 = 0x2c754f1a;
   }
-  func_0x0c06b0e8(3,uVar3,0x2c69dc67,0x2c7584b7,param_4);
+  FUN_0c06b0e8(3,uVar3,0x2c69dc67,0x2c7584b7,param_4);
   return 0xffffffff;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc3ca8ec  (thumb)
+// FUN_0c3ca8ec @ 0xc3ca8ec  (thumb)
 
 void FUN_0c3ca8ec(void)
 
@@ -14,7 +14,7 @@ void FUN_0c3ca8ec(void)
   if (unaff_r5 == 0) {
     iVar1 = unaff_r4[4];
     if (iVar1 == 0) {
-      func_0x0c06b0e8(3,0x2c74ef38,0x2c64c861,0x2c750b48);
+      FUN_0c06b0e8(3,0x2c74ef38,0x2c64c861,0x2c750b48);
       return;
     }
     uVar2 = unaff_r4[1];
@@ -43,7 +43,7 @@ void FUN_0c3ca8ec(void)
     iVar1 = FUN_0c3c8748();
   }
   if (iVar1 != 0) {
-    func_0x0c41e274();
+    lcd_recover_error_pin_init();
     FUN_0c3c6a58();
     FUN_0c3c6a58();
   }

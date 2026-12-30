@@ -1,4 +1,4 @@
-//  @ 0xc451f24  (thumb)
+// FUN_0c451f24 @ 0xc451f24  (thumb)
 
 undefined4 FUN_0c451f24(undefined1 *param_1,int param_2)
 
@@ -30,12 +30,12 @@ undefined4 FUN_0c451f24(undefined1 *param_1,int param_2)
         }
         uVar1 = *puVar4;
         uStack_29 = uVar1;
-        iVar2 = func_0x0c1337cc(uVar1);
+        iVar2 = FUN_0c1337cc(uVar1);
         if (iVar2 == 0) {
-          iVar2 = func_0x0c13c7d0(&uStack_28,0x2c77c9b6,uVar1);
+          iVar2 = reinstall_app(&uStack_28,0x2c77c9b6,uVar1);
         }
         else {
-          iVar2 = func_0x0c13bfb4(&uStack_28,&uStack_29,1);
+          iVar2 = FUN_0c13bfb4(&uStack_28,&uStack_29,1);
         }
         puVar4 = puVar4 + 1;
       } while (iVar2 == 0);

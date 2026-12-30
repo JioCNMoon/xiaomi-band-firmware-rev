@@ -1,4 +1,4 @@
-//  @ 0xc380ba0  (thumb)
+// FUN_0c380ba0 @ 0xc380ba0  (thumb)
 
 int * FUN_0c380ba0(int *param_1,int param_2,int *param_3,undefined4 *param_4)
 
@@ -29,9 +29,9 @@ int * FUN_0c380ba0(int *param_1,int param_2,int *param_3,undefined4 *param_4)
   iVar5 = *piVar3;
   bVar1 = iVar5 == 0;
   if (bVar1) {
-    iVar5 = func_0x0c4916d8(0x14);
+    iVar5 = FUN_0c4916d8(0x14);
     *(undefined4 *)(iVar5 + 0x10) = *param_4;
-    func_0x0c1815ca(param_2,piVar4,piVar3,iVar5);
+    trial_restore_last_wf(param_2,piVar4,piVar3,iVar5);
   }
   *param_1 = iVar5;
   *(bool *)(param_1 + 1) = bVar1;

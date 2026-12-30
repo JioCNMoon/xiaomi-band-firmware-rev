@@ -1,9 +1,9 @@
-// FUN_0c04884a @ 0xc04884a  (FUN_0c3a2658)
+// FUN_0c04884a @ 0xc04884a  (thumb)
 
 void FUN_0c04884a(undefined4 param_1)
 
 {
-  func_0x0c047790(param_1,0x2d);
+  FUN_0c047790(param_1,0x2d);
   return;
 }
 

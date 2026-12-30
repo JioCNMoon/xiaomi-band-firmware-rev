@@ -31,7 +31,7 @@ int * init_arc_bar(undefined4 param_1,int param_2,uint param_3,undefined4 *param
       if (unaff_r9 == piVar4[2]) goto LAB_0c38e0c8;
     }
   }
-  piVar4 = (int *)func_0x0c4916d8(0x14);
+  piVar4 = (int *)FUN_0c4916d8(0x14);
   if (piVar4 != (int *)0xfffffff8) {
     piVar4[2] = *unaff_r10;
     *(undefined1 *)(piVar4 + 3) = 0;
@@ -43,7 +43,7 @@ int * init_arc_bar(undefined4 param_1,int param_2,uint param_3,undefined4 *param
   fVar7 = (float)unaff_r4 * fVar6;
   piVar4[1] = unaff_r9;
   if ((fVar5 != fVar7 && fVar5 < fVar7 == (NAN(fVar5) || NAN(fVar7))) || (unaff_r4 == 0)) {
-    func_0x0c488238(fVar5 / fVar6);
+    FUN_0c488238(fVar5 / fVar6);
     FUN_0c37ee90();
     unaff_r4 = unaff_r8[1];
     if ((unaff_r4 & unaff_r4 - 1) == 0) {

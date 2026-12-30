@@ -1,4 +1,4 @@
-// FUN_0c1d225c @ 0xc1d225c  (FUN_0c3a2658)
+// FUN_0c1d225c @ 0xc1d225c  (thumb)
 
 undefined4 FUN_0c1d225c(int param_1,undefined4 param_2)
 
@@ -7,7 +7,7 @@ undefined4 FUN_0c1d225c(int param_1,undefined4 param_2)
   
   iVar1 = *(int *)(param_1 + 8);
   if (*(int *)(param_1 + 0xc) <= iVar1) {
-    iVar1 = func_0x0c1d20bc(param_1,iVar1 + 1,param_2);
+    iVar1 = FUN_0c1d20bc(param_1,iVar1 + 1,param_2);
     if (iVar1 != 0) {
       return 0xffffffff;
     }

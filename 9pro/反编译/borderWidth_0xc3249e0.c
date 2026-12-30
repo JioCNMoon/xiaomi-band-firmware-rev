@@ -7,9 +7,9 @@ undefined4 borderWidth(void)
   undefined4 uVar2;
   undefined4 *unaff_r4;
   
-  iVar1 = func_0x0c329cf8();
+  iVar1 = FUN_0c329cf8();
   if (iVar1 == 0) {
-    func_0x0c3355ec(*unaff_r4);
+    FUN_0c3355ec(*unaff_r4);
     FUN_0c324928();
     uVar2 = 2;
   }

@@ -1,4 +1,4 @@
-//  @ 0xc3d4864  (thumb)
+// FUN_0c3d4864 @ 0xc3d4864  (thumb)
 
 void FUN_0c3d4864(int param_1)
 
@@ -22,7 +22,7 @@ void FUN_0c3d4864(int param_1)
     }
     uVar1 = 0x2c752183;
   }
-  func_0x0c06b0e8(3,uVar1,0x2c69dc67,0x2c7541e9);
+  FUN_0c06b0e8(3,uVar1,0x2c69dc67,0x2c7541e9);
   return;
 }
 

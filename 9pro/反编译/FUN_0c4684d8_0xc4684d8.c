@@ -1,4 +1,4 @@
-//  @ 0xc4684d8  (thumb)
+// FUN_0c4684d8 @ 0xc4684d8  (thumb)
 
 void FUN_0c4684d8(float param_1,float param_2,float param_3,char *param_4,undefined4 param_5,
                  int param_6,int param_7)
@@ -22,7 +22,7 @@ void FUN_0c4684d8(float param_1,float param_2,float param_3,char *param_4,undefi
     uVar2 = (uint)*(ushort *)((int)piVar6 + 0x12);
     puVar7 = *(undefined2 **)((int)piVar6 + 0x16);
     if (*(ushort *)(piVar6 + 4) <= uVar2) {
-      func_0x0c3f4cf8(param_4,4);
+      FUN_0c3f4cf8(param_4,4);
       uVar2 = (uint)*(ushort *)((int)piVar6 + 0x12);
     }
     if (uVar2 == 0) {

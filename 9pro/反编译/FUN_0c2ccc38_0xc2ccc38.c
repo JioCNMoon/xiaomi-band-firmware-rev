@@ -1,4 +1,4 @@
-//  @ 0xc2ccc38  (thumb)
+// FUN_0c2ccc38 @ 0xc2ccc38  (thumb)
 
 void FUN_0c2ccc38(void)
 
@@ -7,10 +7,10 @@ void FUN_0c2ccc38(void)
   char in_ZR;
   
   if (in_ZR == '\0') {
-    func_0x0c1d8498();
+    FUN_0c1d8498();
     *(undefined4 *)(unaff_r4 + 0x34) = 0;
   }
-  func_0x0c1d8498();
+  FUN_0c1d8498();
   return;
 }
 

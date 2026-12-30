@@ -1,4 +1,4 @@
-//  @ 0xc2643b8  (thumb)
+// FUN_0c2643b8 @ 0xc2643b8  (thumb)
 
 void FUN_0c2643b8(int param_1)
 
@@ -38,12 +38,12 @@ void FUN_0c2643b8(int param_1)
     iVar2 = FUN_0c25f96a(uVar7,iVar6);
     if (iVar2 != 0) {
       uVar7 = (**(code **)(iRam200a1d40 + 0xc))(0x200a7070);
-      uVar3 = func_0x0c0645e0(0x2c6b59f7);
+      uVar3 = FUN_0c0645e0(0x2c6b59f7);
       FUN_0c2602d8(uVar7,uVar3,&UNK_0c2e448d,piVar10);
-      func_0x0c1bef78(piVar5,1);
+      FUN_0c1bef78(piVar5,1);
       return;
     }
-    func_0x0c1bef54(piVar5,1);
+    start_sport_cb(piVar5,1);
   }
   FUN_0c263e88(*puVar8,uVar7,iVar6,uVar9);
   if (iVar6 == 0x1e) {

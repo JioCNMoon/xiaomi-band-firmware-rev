@@ -1,4 +1,4 @@
-// processItemValue @ 0xc284ec4  (FUN_0c3a2658)
+// processItemValue @ 0xc284ec4  (thumb)
 
 void processItemValue(undefined4 param_1,undefined4 param_2,short *param_3)
 

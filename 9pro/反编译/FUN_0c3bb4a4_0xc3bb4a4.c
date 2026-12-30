@@ -1,4 +1,4 @@
-//  @ 0xc3bb4a4  (thumb)
+// FUN_0c3bb4a4 @ 0xc3bb4a4  (thumb)
 
 void FUN_0c3bb4a4(void)
 
@@ -14,7 +14,7 @@ void FUN_0c3bb4a4(void)
   
   *(undefined4 *)(unaff_r7 + 0x28) = unaff_r6;
   healthStepCountDigit2();
-  func_0x0c1d9218(unaff_r7 + 0x5c);
+  FUN_0c1d9218(unaff_r7 + 0x5c);
   *(undefined4 *)(unaff_r7 + 0x7c) = unaff_r10;
   *(undefined4 *)(unaff_r7 + 0x80) = unaff_r10;
   *(undefined4 *)(unaff_r7 + 0x88) = *(undefined4 *)(unaff_r7 + 4);
@@ -28,12 +28,12 @@ void FUN_0c3bb4a4(void)
   *(undefined4 *)(unaff_r7 + 0x74) = unaff_r6;
   healthStepCountDigit2();
   if (unaff_r4 == 0) {
-    func_0x0c1dbb58(unaff_r7 + 0x10);
-    func_0x0c1dbb58(unaff_r7 + 0x5c);
+    FUN_0c1dbb58(unaff_r7 + 0x10);
+    FUN_0c1dbb58(unaff_r7 + 0x5c);
   }
   else {
-    func_0x0c46e680();
-    func_0x0c46e680();
+    FUN_0c46e680();
+    FUN_0c46e680();
   }
   return;
 }

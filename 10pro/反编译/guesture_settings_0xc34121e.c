@@ -1,4 +1,4 @@
-// guesture_settings @ 0xc34121e  (FUN_0c3a2658)
+// guesture_settings @ 0xc34121e  (thumb)
 
 undefined4 guesture_settings(int param_1,byte *param_2,undefined4 param_3,uint param_4)
 
@@ -20,7 +20,7 @@ undefined4 guesture_settings(int param_1,byte *param_2,undefined4 param_3,uint p
   uStack_20 = param_4;
   auStack_1c[0] = param_4;
   if ((param_1 == 0) || (unaff_r5 = param_2, param_2 == (byte *)0x0)) {
-    func_0x0c124180(0x2cb6946c,0x452,0);
+    FUN_0c124180(0x2cb6946c,0x452,0);
     param_2 = extraout_r1;
   }
   else {
@@ -34,14 +34,14 @@ undefined4 guesture_settings(int param_1,byte *param_2,undefined4 param_3,uint p
       goto LAB_0c34124a;
     }
   }
-  func_0x0c12ab90(param_2,0x2cb62748,&uStack_24,&uStack_20,auStack_1c);
+  xcE(param_2,0x2cb62748,&uStack_24,&uStack_20,auStack_1c);
   bVar1 = unaff_r5[1];
   uVar5 = (uint)*unaff_r5;
   bVar2 = unaff_r5[2];
   uVar6 = uStack_24 & 0xff;
   uVar4 = (auStack_1c[0] | uStack_20 << 8) & 0xffff;
 LAB_0c34124a:
-  func_0x0c130d20(6,0x2cb694b4,0x2cd07db0,0x460,uVar5,bVar1,bVar2,uVar6,uVar4);
+  FUN_0c130d20(6,0x2cb694b4,0x2cd07db0,0x460,uVar5,bVar1,bVar2,uVar6,uVar4);
   if (uVar4 < 0x898) {
     uVar5 = 0x898;
   }

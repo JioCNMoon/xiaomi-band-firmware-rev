@@ -1,4 +1,4 @@
-// FUN_0c059442 @ 0xc059442  (FUN_0c3a2658)
+// FUN_0c059442 @ 0xc059442  (thumb)
 
 void FUN_0c059442(short *param_1,int param_2,short param_3)
 
@@ -22,11 +22,11 @@ void FUN_0c059442(short *param_1,int param_2,short param_3)
     iVar3 = iVar3 + 1;
     iVar1 = 0x1f - LZCOUNT(iVar3) >> 1;
     if (0x1f - LZCOUNT(iVar3) < 0x10) {
-      sVar2 = func_0x0c05aa80(iVar3 << ((7 - iVar1) * 2 & 0xffU));
+      sVar2 = FUN_0c05aa80(iVar3 << ((7 - iVar1) * 2 & 0xffU));
       sVar2 = (short)((uint)(((int)sVar2 * (int)param_3 + 0x4000) * 2) >> 0x10);
     }
     else {
-      sVar2 = func_0x0c05aa80(iVar3 >> ((iVar1 + -7) * 2 & 0xffU));
+      sVar2 = FUN_0c05aa80(iVar3 >> ((iVar1 + -7) * 2 & 0xffU));
       sVar2 = (short)((uint)(((int)sVar2 * (int)param_3 + 0x4000) * 2) >> 0x10);
     }
     psVar4 = param_1;
@@ -38,7 +38,7 @@ void FUN_0c059442(short *param_1,int param_2,short param_3)
     } while (psVar5 != param_1 + param_2);
     return;
   }
-  func_0x0c05aa80(0x4000);
+  FUN_0c05aa80(0x4000);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc40279a  (thumb)
+// FUN_0c40279a @ 0xc40279a  (thumb)
 
 float FUN_0c40279a(uint param_1,undefined4 param_2,uint param_3,int param_4)
 

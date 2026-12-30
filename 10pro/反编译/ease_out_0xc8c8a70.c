@@ -1,4 +1,4 @@
-// ease_out @ 0xc8c8a70  (FUN_0c3a2658)
+// ease_out @ 0xc8c8a70  (thumb)
 
 void ease_out(int param_1,int *param_2)
 
@@ -13,7 +13,7 @@ void ease_out(int param_1,int *param_2)
     uVar1 = func_0x0ca00b18();
   }
   else {
-    uVar1 = func_0x0c8aad48();
+    uVar1 = FUN_0c8aad48();
   }
   func_0x0ca00748(iVar2,uVar1);
   pcVar3 = *(code **)(*param_2 + 0xd8);

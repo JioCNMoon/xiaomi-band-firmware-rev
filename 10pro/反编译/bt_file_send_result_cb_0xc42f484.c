@@ -1,4 +1,4 @@
-// bt_file_send_result_cb @ 0xc42f484  (FUN_0c3a2658)
+// bt_file_send_result_cb @ 0xc42f484  (thumb)
 
 void bt_file_send_result_cb(int param_1,undefined2 param_2,undefined4 param_3,undefined4 param_4)
 

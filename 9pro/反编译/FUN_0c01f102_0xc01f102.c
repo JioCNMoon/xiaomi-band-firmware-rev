@@ -1,4 +1,4 @@
-//  @ 0xc01f102  (thumb)
+// FUN_0c01f102 @ 0xc01f102  (thumb)
 
 void FUN_0c01f102(undefined1 *param_1,int param_2,undefined4 param_3,int param_4)
 
@@ -64,10 +64,10 @@ void FUN_0c01f102(undefined1 *param_1,int param_2,undefined4 param_3,int param_4
   
 code_r0x0c01f102:
   iStack0000008c = param_4;
-  uVar2 = disk_info(param_1,param_2,unaff_r6);
+  uVar2 = FUN_0c01e174(param_1,param_2,unaff_r6);
 LAB_0c01f112:
   do {
-    uVar3 = disk_info(&stack0x00000138,in_stack_00000034,unaff_r6,iStack0000008c);
+    uVar3 = FUN_0c01e174(&stack0x00000138,in_stack_00000034,unaff_r6,iStack0000008c);
     psVar11 = unaff_r11;
 LAB_0c01f136:
     while( true ) {
@@ -168,7 +168,7 @@ LAB_0c01f136:
         if (in_stack_00000738 != in_stack_0000006c) {
           if (in_stack_0000002c != in_stack_0000006c) {
             iStack0000008c = param_4;
-            uVar2 = disk_info(&stack0x00000138,param_2,unaff_r6);
+            uVar2 = FUN_0c01e174(&stack0x00000138,param_2,unaff_r6);
             in_stack_0000006c = iVar8;
             goto LAB_0c01f112;
           }
@@ -234,7 +234,7 @@ LAB_0c01f4a0:
     if (in_stack_00000734 == 0) {
       if (in_stack_00000034 != 0) goto LAB_0c01f4a0;
 code_r0x0c01fc02:
-      uVar2 = disk_info(&stack0x00000138,param_2,unaff_r6,in_stack_00000044);
+      uVar2 = FUN_0c01e174(&stack0x00000138,param_2,unaff_r6,in_stack_00000044);
       in_stack_00000734 = 0;
       psVar11 = unaff_r11;
       in_stack_0000006c = iVar8;
@@ -244,12 +244,12 @@ code_r0x0c01fc02:
     if (in_stack_00000738 == in_stack_0000006c) goto joined_r0x0c01fc10;
     if (in_stack_0000002c == in_stack_0000006c) {
       iStack0000008c = param_4;
-      uVar2 = disk_info(&stack0x00000138,param_2,unaff_r6);
+      uVar2 = FUN_0c01e174(&stack0x00000138,param_2,unaff_r6);
       in_stack_0000006c = iVar8;
     }
     else {
       iStack0000008c = param_4;
-      uVar2 = disk_info(&stack0x00000138,param_2,unaff_r6);
+      uVar2 = FUN_0c01e174(&stack0x00000138,param_2,unaff_r6);
       in_stack_0000006c = iVar8;
     }
   } while( true );

@@ -1,4 +1,4 @@
-//  @ 0xc00e0f4  (thumb)
+// FUN_0c00e0f4 @ 0xc00e0f4  (thumb)
 
 void FUN_0c00e0f4(uint param_1,undefined4 param_2,undefined4 param_3,uint *param_4,
                  undefined4 param_5,undefined4 param_6)
@@ -24,7 +24,7 @@ void FUN_0c00e0f4(uint param_1,undefined4 param_2,undefined4 param_3,uint *param
   uRam20082c64 = 0;
   *unaff_r10 = 0;
   *unaff_r8 = param_6;
-  func_0x0c009584();
+  FUN_0c009584();
   return;
 }
 

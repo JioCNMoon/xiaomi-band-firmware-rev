@@ -1,4 +1,4 @@
-// FUN_0c1c6078 @ 0xc1c6078  (FUN_0c3a2658)
+// FUN_0c1c6078 @ 0xc1c6078  (thumb)
 
 undefined8 FUN_0c1c6078(undefined4 param_1)
 
@@ -20,19 +20,19 @@ undefined8 FUN_0c1c6078(undefined4 param_1)
 LAB_0c1c60ac:
       uVar3 = (undefined4)lVar1;
       iVar5 = (int)((ulonglong)lVar1 >> 0x20) + 0x7ff8000c;
-      iVar2 = func_0x0c67e3e0(uVar3,iVar5,uVar3,iVar5);
+      iVar2 = FUN_0c67e3e0(uVar3,iVar5,uVar3,iVar5);
       if (iVar2 != 0) {
         return 0x100000000;
       }
-      iVar2 = func_0x0c67e390(uVar3,iVar5,0,0xc1e00000);
+      iVar2 = FUN_0c67e390(uVar3,iVar5,0,0xc1e00000);
       if (iVar2 != 0) {
         return 0x100000000;
       }
-      iVar2 = func_0x0c67e3cc(uVar3,iVar5,0xffc00000,0x41dfffff);
+      iVar2 = FUN_0c67e3cc(uVar3,iVar5,0xffc00000,0x41dfffff);
       if (iVar2 != 0) {
         return 0x100000000;
       }
-      iVar2 = func_0x0c67e40c(uVar3,iVar5);
+      iVar2 = FUN_0c67e40c(uVar3,iVar5);
       goto LAB_0c1c6094;
     }
     if (3 < (int)uVar4) {
@@ -47,7 +47,7 @@ LAB_0c1c60ac:
   while (iVar2 = (int)lVar6, lVar6 < 0) {
 LAB_0c1c60f8:
     do {
-      lVar6 = func_0x0c1c4fdc(param_1);
+      lVar6 = FUN_0c1c4fdc(param_1);
       iVar2 = (int)((ulonglong)lVar6 >> 0x20);
       if (iVar2 == 6) {
         return 0x600000000;

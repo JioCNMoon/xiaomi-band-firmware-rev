@@ -1,57 +1,56 @@
-//  @ 0xc0d222a  (thumb)
+// FUN_0c0d222a @ 0xc0d222a  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c0d222a(void)
 
 {
   int iVar1;
-  code *pcVar2;
-  uint uVar3;
+  int iVar2;
+  code *pcVar3;
+  uint uVar4;
   undefined4 in_stack_00000000;
   
-  iVar1 = func_0x0c06860c(0x2009ff84,0x200,in_stack_00000000);
-  if (iVar1 < 1) {
+  iVar2 = FUN_0c06860c(0x2009ff84,0x200,in_stack_00000000);
+  iVar1 = _FUN_0c0d22d4;
+  if (iVar2 < 1) {
     return;
   }
-  switch(uRam2009ff6c) {
+  switch(*(undefined1 *)(_FUN_0c0d22d4 + 0x28)) {
   case 0:
-    uVar3 = 1;
+    uVar4 = 1;
     do {
-      if (((1 << (uVar3 & 0xff) & uRam2009ff68) != 0) &&
-         (pcVar2 = *(code **)(uVar3 * 4 + 0x2009ff70), pcVar2 != (code *)0x0)) {
-        (*pcVar2)(0x2009ff84);
+      if (((1 << (uVar4 & 0xff) & *(uint *)(iVar1 + 0x24)) != 0) &&
+         (pcVar3 = *(code **)(uVar4 * 4 + 0x2009ff70), pcVar3 != (code *)0x0)) {
+        (*pcVar3)(0x2009ff84);
       }
-      uVar3 = uVar3 + 1;
-    } while (uVar3 != 5);
+      uVar4 = uVar4 + 1;
+    } while (uVar4 != 5);
     goto LAB_0c0d2286;
   case 1:
-    iVar1 = uRam2009ff68 << 0x1e;
-    pcVar2 = pcRam2009ff74;
+    if (-1 < *(int *)(_FUN_0c0d22d4 + 0x24) << 0x1e) goto LAB_0c0d2286;
+    pcVar3 = *(code **)(_FUN_0c0d22d4 + 0x30);
     break;
   case 2:
-    iVar1 = uRam2009ff68 << 0x1d;
-    pcVar2 = pcRam2009ff78;
+    if (-1 < *(int *)(_FUN_0c0d22d4 + 0x24) << 0x1d) goto LAB_0c0d2286;
+    pcVar3 = *(code **)(_FUN_0c0d22d4 + 0x34);
     break;
   case 3:
-    iVar1 = uRam2009ff68 << 0x1c;
-    pcVar2 = pcRam2009ff7c;
-    goto joined_r0x0c0d22c8;
+    if (-1 < *(int *)(_FUN_0c0d22d4 + 0x24) << 0x1c) goto LAB_0c0d2286;
+    pcVar3 = *(code **)(_FUN_0c0d22d4 + 0x38);
+    break;
   case 4:
-    iVar1 = uRam2009ff68 << 0x1b;
-    pcVar2 = pcRam2009ff80;
-joined_r0x0c0d22c8:
-    if (-1 < iVar1) goto LAB_0c0d2286;
-    goto code_r0x0c0d22a6;
+    if (-1 < *(int *)(_FUN_0c0d22d4 + 0x24) << 0x1b) goto LAB_0c0d2286;
+    pcVar3 = *(code **)(_FUN_0c0d22d4 + 0x3c);
+    break;
   default:
     goto LAB_0c0d2286;
   }
-  if (iVar1 < 0) {
-code_r0x0c0d22a6:
-    if (pcVar2 != (code *)0x0) {
-      (*pcVar2)(0x2009ff84);
-    }
+  if (pcVar3 != (code *)0x0) {
+    (*pcVar3)(0x2009ff84);
   }
 LAB_0c0d2286:
-  func_0x0c06b0e8(6,0x2c5e6514,0x2c74f275,0x2009ff84);
+  FUN_0c06b0e8(6,0x2c5e6514,0x2c74f275,0x2009ff84);
   return;
 }
 

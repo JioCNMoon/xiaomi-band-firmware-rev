@@ -1,4 +1,4 @@
-//  @ 0xc1241b8  (thumb)
+// FUN_0c1241b8 @ 0xc1241b8  (thumb)
 
 void FUN_0c1241b8(int param_1)
 
@@ -39,7 +39,7 @@ void FUN_0c1241b8(int param_1)
   if (*(char *)(param_1 + 0x2d) == '\0') {
     uVar6 = 0x2c653dfa;
   }
-  func_0x0c137094(0x2c653e00,uVar1,uVar2,pcVar3,uVar5,iVar4,uVar6);
+  FUN_0c137094(0x2c653e00,uVar1,uVar2,pcVar3,uVar5,iVar4,uVar6);
   return;
 }
 

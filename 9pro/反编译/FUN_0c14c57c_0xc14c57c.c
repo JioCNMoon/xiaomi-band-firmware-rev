@@ -1,4 +1,4 @@
-//  @ 0xc14c57c  (thumb)
+// FUN_0c14c57c @ 0xc14c57c  (thumb)
 
 void FUN_0c14c57c(int param_1,int *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -24,7 +24,7 @@ void FUN_0c14c57c(int param_1,int *param_2,undefined4 param_3,undefined4 param_4
   piVar1 = param_2;
   if ((*(byte *)(param_2 + 1) & 0xf) != 0) {
     if (uVar5 == 1) {
-      func_0x0c162114(param_1,param_2[7],param_2[8],1,param_4);
+      FUN_0c162114(param_1,param_2[7],param_2[8],1,param_4);
       uVar3 = extraout_r1_04;
       if (param_2[10] != 0) {
         for (iVar7 = 0;
@@ -53,7 +53,7 @@ void FUN_0c14c57c(int param_1,int *param_2,undefined4 param_3,undefined4 param_4
       }
       goto LAB_0c14c63c;
     }
-    func_0x0c064b80();
+    FUN_0c064b80();
     piVar1 = extraout_r1;
   }
   iVar7 = piVar1[6];
@@ -92,7 +92,7 @@ void FUN_0c14c57c(int param_1,int *param_2,undefined4 param_3,undefined4 param_4
       }
       uVar3 = 0xb55c;
 LAB_0c14c5d4:
-      func_0x0c064b8a(0x2c65dea0,uVar3,0);
+      FUN_0c064b8a(0x2c65dea0,uVar3,0);
       iVar2 = extraout_r1_00;
     }
     FUN_0c14c434(param_1,iVar2 + uVar5 * 8,*(byte *)(iVar8 + 3) >> 2);

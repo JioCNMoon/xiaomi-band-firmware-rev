@@ -1,10 +1,10 @@
-//  @ 0xc3cbd10  (thumb)
+// FUN_0c3cbd10 @ 0xc3cbd10  (thumb)
 
 void FUN_0c3cbd10(int param_1,uint param_2)
 
 {
-  func_0x0c06b0e8(6,0x2c74f812,0x2c6eee02,0x2c750c98,*(undefined4 *)(param_1 + 8),param_1,
-                  *(undefined4 *)(param_2 * 4 + 0x2c751980));
+  FUN_0c06b0e8(6,0x2c74f812,0x2c6eee02,0x2c750c98,*(undefined4 *)(param_1 + 8),param_1,
+               *(undefined4 *)(param_2 * 4 + 0x2c751980));
   if (*(byte *)(param_1 + 0x11) != param_2) {
     *(char *)(param_1 + 0x11) = (char)param_2;
     if (*(char *)(param_1 + 0x1d) != '\0') {

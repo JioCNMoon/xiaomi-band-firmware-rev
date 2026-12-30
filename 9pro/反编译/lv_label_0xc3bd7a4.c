@@ -34,7 +34,7 @@ LAB_0c3bd7a8:
   }
   unaff_r10 = sVar7 + unaff_r10;
 LAB_0c3bd7b0:
-  func_0x0c1c4020();
+  FUN_0c1c4020();
   uVar1 = *(ushort *)((int)unaff_r7 + 0x16);
   sVar7 = *(short *)(unaff_r4 + 0x16);
   sVar2 = *(short *)(unaff_r4 + 0x14);
@@ -50,16 +50,17 @@ LAB_0c3bd7b0:
   *(ushort *)((int)unaff_r7 + 0x1a) = uVar1 >> 6;
   *(short *)(unaff_r7 + 6) = ((unaff_r8 - sVar2) - (short)unaff_r7[1]) - sVar6;
   *(ushort *)((int)unaff_r7 + 0x2a) = sVar7 + ((uVar1 >> 5) - 1);
-  func_0x0c1c1b86(unaff_r7 + 7,(uint)(unaff_r7[5] << 0xb) >> 0x15,((uint)uVar1 << 0x10) >> 0x15,
-                  (int)(short)(unaff_r10 * 10));
+  app_timer_create_new
+            (unaff_r7 + 7,(uint)(unaff_r7[5] << 0xb) >> 0x15,((uint)uVar1 << 0x10) >> 0x15,
+             (int)(short)(unaff_r10 * 10));
   sVar7 = *(short *)(unaff_r7 + 7);
   sVar6 = sVar6 + *(short *)(unaff_r4 + 0x14);
   sVar2 = *(short *)(unaff_r7 + 8);
   sVar3 = *(short *)((int)unaff_r7 + 0x1e);
   sVar8 = sVar8 + *(short *)(unaff_r4 + 0x16);
   sVar4 = *(short *)((int)unaff_r7 + 0x22);
-  func_0x0c1c3df4(unaff_r7 + 0x18);
-  func_0x0c1bab84();
+  FUN_0c1c3df4(unaff_r7 + 0x18);
+  FUN_0c1bab84();
   unaff_r7[0x19] = unaff_r7[6];
   uVar5 = *(undefined4 *)(unaff_s16 + 0xc);
   *(short *)(unaff_r7 + 0x18) = unaff_r10 * 10;
@@ -67,8 +68,8 @@ LAB_0c3bd7b0:
   *(short *)((int)unaff_r7 + 0x2e) = sVar3 + sVar8;
   *(short *)(unaff_r7 + 0xc) = sVar2 + sVar6;
   *(short *)((int)unaff_r7 + 0x32) = sVar4 + sVar8;
-  func_0x0c1d7a44(unaff_r7 + 0xb,uVar5);
-  func_0x0c1c6378();
+  FUN_0c1d7a44(unaff_r7 + 0xb,uVar5);
+  FUN_0c1c6378();
   return;
 }
 

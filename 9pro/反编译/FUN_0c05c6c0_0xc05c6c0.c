@@ -1,4 +1,4 @@
-//  @ 0xc05c6c0  (thumb)
+// FUN_0c05c6c0 @ 0xc05c6c0  (thumb)
 
 undefined4 FUN_0c05c6c0(undefined1 param_1,undefined2 param_2,undefined4 *param_3)
 
@@ -38,7 +38,7 @@ undefined4 FUN_0c05c6c0(undefined1 param_1,undefined2 param_2,undefined4 *param_
             }
           }
           else {
-            func_0x0c049d4c(2000);
+            wzpgUPdkovAeDCtl(2000);
           }
           cVar2 = cVar2 + -1;
         } while (cVar2 != '\0');

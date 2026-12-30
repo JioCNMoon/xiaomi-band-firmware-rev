@@ -1,4 +1,4 @@
-//  @ 0xc358880  (thumb)
+// FUN_0c358880 @ 0xc358880  (thumb)
 
 undefined4
 FUN_0c358880(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
@@ -9,9 +9,9 @@ FUN_0c358880(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4
   int *piVar2;
   undefined4 uVar3;
   
-  iVar1 = func_0x0c35c2f8(param_1,param_2,*param_6,param_6[1],param_4);
-  if ((iVar1 != 0) && (iVar1 = func_0x0c03e2a0(), iVar1 != 0)) {
-    piVar2 = (int *)func_0x0c064120();
+  iVar1 = FUN_0c35c2f8(param_1,param_2,*param_6,param_6[1],param_4);
+  if ((iVar1 != 0) && (iVar1 = FUN_0c03e2a0(), iVar1 != 0)) {
+    piVar2 = (int *)nfc_app_bridge_sem_timedwait();
     if (*piVar2 != 0) {
       uVar3 = FUN_0c354ae4(param_1,-*piVar2);
       return uVar3;

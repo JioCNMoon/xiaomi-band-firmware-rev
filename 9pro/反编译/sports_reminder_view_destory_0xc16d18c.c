@@ -54,7 +54,7 @@ LAB_0c16d1c2:
   if (0xfffffff4 < param_4) {
     *param_3 = *param_3 + 1;
   }
-  uVar17 = func_0x0c17be18();
+  uVar17 = FUN_0c17be18();
   uVar1 = (uint)((ulonglong)uVar17 >> 0x20);
   iVar5 = (int)uVar17 >> 0x1f;
   *(int *)(unaff_r7 + 0x28) = (int)uVar17;
@@ -65,18 +65,18 @@ LAB_0c16d1e4:
   uVar12 = (undefined4)uVar18;
   uVar6 = (undefined4)((ulonglong)*puVar10 >> 0x20);
   uVar16 = (undefined4)*puVar10;
-  uVar17 = on_create(param_1,uVar1,uVar16,uVar6);
+  uVar17 = FUN_0c16aa6c(param_1,uVar1,uVar16,uVar6);
   uVar1 = (uint)((ulonglong)uVar17 >> 0x20);
   if ((int)uVar17 != 0) goto LAB_0c16d1c2;
   switch(*(undefined4 *)(unaff_r7 + 0x98)) {
   case 0:
   case 8:
     uVar14 = 1;
-    goto code_r0x0c16d22a;
+    goto LAB_0c16d22a;
   case 1:
   case 9:
     uVar14 = 0;
-code_r0x0c16d22a:
+LAB_0c16d22a:
     lVar19 = CONCAT44(uVar1,uVar14);
     iVar5 = 1;
     goto LAB_0c16d22c;
@@ -87,19 +87,19 @@ code_r0x0c16d22a:
   case 3:
     uVar1 = *(uint *)(unaff_r7 + 0x2c);
     if (uVar1 != *(int *)(unaff_r7 + 0x28) >> 0x1f) {
-      uVar17 = func_0x0c48607c();
+      uVar17 = FUN_0c48607c();
       uVar1 = (uint)((ulonglong)uVar17 >> 0x20);
     }
-    goto code_r0x0c16d2ea;
+    goto LAB_0c16d2ea;
   case 4:
-code_r0x0c16d2ea:
+LAB_0c16d2ea:
     lVar19 = render_real_time_data_view(param_1,uVar1,uVar12,uVar13);
     break;
   case 0xb:
     *(undefined4 *)(unaff_r7 + 0x40) = *(undefined4 *)(unaff_r7 + 0x28);
     *(undefined8 *)(unaff_r7 + 0x38) = uVar18;
     *(undefined4 *)(unaff_r7 + 0x44) = 0;
-    lVar19 = func_0x0c441744(param_1,2,unaff_r7 + 0x38);
+    lVar19 = nuttx_audio_malloc(param_1,2,unaff_r7 + 0x38);
     break;
   case 0xc:
     lVar19 = FUN_0c14dd98(param_1);
@@ -120,7 +120,7 @@ LAB_0c16d22c:
       if ((int)((iVar11 - iVar7) - (uint)bVar15) < 0 ==
           (SBORROW4(iVar11,iVar7) != SBORROW4(iVar11 - iVar7,(uint)bVar15))) break;
       if (*(int *)(unaff_r7 + 8) == 0) {
-        uVar17 = heartrate_record(param_1,iVar2,uVar12,uVar13);
+        uVar17 = FUN_0c155034(param_1,iVar2,uVar12,uVar13);
         iVar2 = (int)((ulonglong)uVar17 >> 0x20);
         lVar19 = CONCAT44(iVar2,uVar14);
         if (-1 < (int)uVar17) {
@@ -129,7 +129,7 @@ LAB_0c16d22c:
         }
         goto LAB_0c16d2fc;
       }
-      uVar17 = on_language_changed(param_1,iVar2,uVar12,uVar13);
+      uVar17 = FUN_0c1550e8(param_1,iVar2,uVar12,uVar13);
       iVar2 = (int)((ulonglong)uVar17 >> 0x20);
       lVar19 = CONCAT44(iVar2,uVar14);
       *(undefined8 *)(unaff_r7 + 0x30) = uVar17;
@@ -142,7 +142,7 @@ LAB_0c16d46a:
         *(undefined4 *)(unaff_r7 + 0x18) = uVar8;
       }
       else {
-        uVar17 = func_0x0c48607c(uVar1,*(undefined4 *)(unaff_r7 + 0x24));
+        uVar17 = FUN_0c48607c(uVar1,*(undefined4 *)(unaff_r7 + 0x24));
         uVar9 = (uint)((ulonglong)uVar17 >> 0x20);
         uVar4 = uVar9 & 0x7fffffff;
         iVar2 = 0x7ff00000;
@@ -175,7 +175,7 @@ LAB_0c16d46a:
       switch(*(undefined4 *)(unaff_r7 + 0x98)) {
       case 0:
       case 8:
-        uVar17 = on_language_changed(param_1,iVar2,uVar8,iVar2);
+        uVar17 = FUN_0c152500(param_1,iVar2,uVar8,iVar2);
         iVar2 = (int)((ulonglong)uVar17 >> 0x20);
         if ((int)uVar17 == 0) {
           iVar11 = 1;
@@ -185,7 +185,7 @@ LAB_0c16d46a:
         break;
       case 1:
       case 9:
-        uVar17 = on_language_changed(param_1,iVar2,uVar8,iVar2);
+        uVar17 = FUN_0c152500(param_1,iVar2,uVar8,iVar2);
         iVar2 = (int)((ulonglong)uVar17 >> 0x20);
         if ((int)uVar17 != 0) {
           uVar14 = 1;
@@ -198,11 +198,11 @@ LAB_0c16d46a:
         iVar2 = extraout_r1_05;
         break;
       case 3:
-        uVar17 = func_0x0c441bc0(param_1,iVar2,uVar14,iVar5);
-        goto code_r0x0c16d4c6;
+        uVar17 = FUN_0c441bc0(param_1,iVar2,uVar14,iVar5);
+        goto LAB_0c16d4c6;
       case 4:
       case 0xc:
-        uVar17 = on_language_changed(param_1,iVar2,uVar8,iVar2);
+        uVar17 = FUN_0c152500(param_1,iVar2,uVar8,iVar2);
         iVar2 = (int)((ulonglong)uVar17 >> 0x20);
         if ((int)uVar17 != 0) {
           uVar9 = *(uint *)(unaff_r7 + 0x20);
@@ -212,7 +212,7 @@ LAB_0c16d46a:
             **(int **)(unaff_r7 + 0x1c) = **(int **)(unaff_r7 + 0x1c) + 1;
           }
           *(int *)(unaff_r7 + 0x18) = iVar2;
-          uVar17 = func_0x0c441bc0(param_1,iVar2,uVar14,iVar5);
+          uVar17 = FUN_0c441bc0(param_1,iVar2,uVar14,iVar5);
           lVar19 = CONCAT44((int)((ulonglong)uVar17 >> 0x20),uVar14);
           if ((int)uVar17 < 0) goto LAB_0c16d2fc;
           iVar2 = *(int *)(unaff_r7 + 0x18);
@@ -221,8 +221,8 @@ LAB_0c16d46a:
         }
         break;
       case 0xb:
-        uVar17 = on_language_changed(param_1,iVar2,uVar14,iVar5);
-code_r0x0c16d4c6:
+        uVar17 = FUN_0c155150(param_1,iVar2,uVar14,iVar5);
+LAB_0c16d4c6:
         iVar2 = (int)((ulonglong)uVar17 >> 0x20);
         lVar19 = CONCAT44(iVar2,uVar14);
         if ((int)uVar17 < 0) goto LAB_0c16d2fc;
@@ -245,7 +245,7 @@ LAB_0c16d2b0:
     *(undefined4 *)(unaff_r7 + 0x40) = *(undefined4 *)(unaff_r7 + 0x20);
     *(undefined8 *)(unaff_r7 + 0x38) = uVar18;
     *(undefined4 *)(unaff_r7 + 0x44) = 0;
-    uVar17 = func_0x0c441744(param_1,2,unaff_r7 + 0x38);
+    uVar17 = nuttx_audio_malloc(param_1,2,unaff_r7 + 0x38);
     iVar11 = (int)((ulonglong)uVar17 >> 0x20);
     lVar19 = CONCAT44(iVar11,uVar14);
     *(int *)(unaff_r7 + 0x24) = (int)uVar17;

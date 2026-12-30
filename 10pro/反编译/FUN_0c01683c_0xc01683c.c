@@ -1,4 +1,4 @@
-// FUN_0c01683c @ 0xc01683c  (FUN_0c3a2658)
+// FUN_0c01683c @ 0xc01683c  (thumb)
 
 char FUN_0c01683c(byte *param_1,short *param_2)
 

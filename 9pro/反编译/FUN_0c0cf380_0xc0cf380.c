@@ -1,4 +1,4 @@
-//  @ 0xc0cf380  (thumb)
+// FUN_0c0cf380 @ 0xc0cf380  (thumb)
 
 void FUN_0c0cf380(int param_1)
 
@@ -23,8 +23,8 @@ void FUN_0c0cf380(int param_1)
   }
   iVar1 = FUN_0c0bc8dc(&uStack_20);
   if (iVar1 == 0) {
-    puVar2 = (undefined4 *)func_0x0c064120();
-    func_0x0c06b0e8(4,0x2c6393a5,*puVar2,param_1);
+    puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    FUN_0c06b0e8(4,0x2c6393a5,*puVar2,param_1);
   }
   return;
 }

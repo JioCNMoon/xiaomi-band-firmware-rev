@@ -1,4 +1,4 @@
-//  @ 0xc226f68  (thumb)
+// FUN_0c226f68 @ 0xc226f68  (thumb)
 
 void FUN_0c226f68(int param_1)
 
@@ -12,7 +12,7 @@ void FUN_0c226f68(int param_1)
     if ((iVar1 != 0) && (*(char *)(iVar1 + 0xc) == '\0')) {
       *(undefined1 *)(iVar1 + 0xc) = 1;
     }
-    func_0x0c46d8b0(*puVar2,puVar2[1],puVar2[2]);
+    FUN_0c46d8b0(*puVar2,puVar2[1],puVar2[2]);
   }
   return;
 }

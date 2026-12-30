@@ -1,4 +1,4 @@
-//  @ 0xc3a4ef8  (thumb)
+// FUN_0c3a4ef8 @ 0xc3a4ef8  (thumb)
 
 void FUN_0c3a4ef8(undefined4 param_1,int param_2,uint param_3)
 
@@ -31,7 +31,7 @@ LAB_0c3a4efc:
         if (unaff_r8 == iVar7 + 0xc) {
           do {
             iVar7 = unaff_r8 + -0x10;
-            func_0x0c0761d8(unaff_r8 + -0xc);
+            FUN_0c0761d8(unaff_r8 + -0xc);
             unaff_r8 = iVar7;
           } while (iVar7 != unaff_r7 + 0x30);
           return;
@@ -72,10 +72,10 @@ LAB_0c3a4dce:
         }
       }
 LAB_0c3a4e44:
-      unaff_r5 = (int *)func_0x0c4916d8(0x18);
+      unaff_r5 = (int *)FUN_0c4916d8(0x18);
       if (unaff_r5 != (int *)0xfffffff8) {
         *(undefined1 *)(unaff_r5 + 2) = *(undefined1 *)(iVar7 + 0xc);
-        func_0x0c07813e(unaff_r5 + 3,unaff_r9);
+        FUN_0c07813e(unaff_r5 + 3,unaff_r9);
       }
       *unaff_r5 = 0;
       fVar10 = (float)unaff_r4[4];
@@ -83,8 +83,8 @@ LAB_0c3a4e44:
       fVar11 = (float)uVar6 * fVar10;
       unaff_r5[1] = uVar8;
       if ((fVar9 != fVar11 && fVar9 < fVar11 == (NAN(fVar9) || NAN(fVar11))) || (uVar6 == 0)) {
-        func_0x0c488238(fVar9 / fVar10);
-        func_0x0c38675c();
+        FUN_0c488238(fVar9 / fVar10);
+        FUN_0c38675c();
         uVar6 = unaff_r4[1];
         if ((uVar6 & uVar6 - 1) == 0) {
           uVar8 = uVar8 & uVar6 - 1;

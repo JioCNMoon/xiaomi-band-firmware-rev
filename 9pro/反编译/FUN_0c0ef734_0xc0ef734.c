@@ -1,4 +1,4 @@
-//  @ 0xc0ef734  (thumb)
+// FUN_0c0ef734 @ 0xc0ef734  (thumb)
 
 void FUN_0c0ef734(undefined4 param_1)
 
@@ -6,7 +6,7 @@ void FUN_0c0ef734(undefined4 param_1)
   undefined4 *puVar1;
   undefined4 *puVar2;
   
-  puVar2 = (undefined4 *)func_0x0c071170(0xc);
+  puVar2 = (undefined4 *)FUN_0c071170(0xc);
   if (puVar2 != (undefined4 *)0x0) {
     puVar2[2] = param_1;
     *puVar2 = puRam200a160c;

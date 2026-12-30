@@ -1,4 +1,4 @@
-// uorb_unit_test @ 0xc70f1d4  (FUN_0c3a2658)
+// uorb_unit_test @ 0xc70f1d4  (thumb)
 
 undefined4 uorb_unit_test(undefined4 *param_1,int param_2,uint *param_3)
 
@@ -34,7 +34,7 @@ undefined4 uorb_unit_test(undefined4 *param_1,int param_2,uint *param_3)
     pcVar8 = (code *)*param_1;
     uVar3 = (int)uVar5 >> 0x1f;
     uVar7 = param_1[3];
-    if (-1 < (int)uVar5 && (0x7f < uVar5) <= uVar3) goto LAB_0c70f2f2;
+    if (-1 < (int)uVar5 && (0x7f < uVar5) <= uVar3) goto code_r0x0c70f2f2;
     goto code_r0x0c70f212;
   case 8:
     uVar5 = *param_3;
@@ -43,12 +43,12 @@ undefined4 uorb_unit_test(undefined4 *param_1,int param_2,uint *param_3)
   pcVar8 = (code *)*param_1;
   uVar7 = param_1[3];
   if (uVar3 == 0 && (0x7f < uVar5) <= uVar3) {
-LAB_0c70f2f2:
+code_r0x0c70f2f2:
     abStack_24[0] = (byte)uVar5;
     if (pcVar8 != (code *)0x0) {
-      if ((uVar7 == 0xffffffff) || ((uint)param_1[2] < uVar7 + 1)) goto LAB_0c70f328;
+      if ((uVar7 == 0xffffffff) || ((uint)param_1[2] < uVar7 + 1)) goto code_r0x0c70f328;
       iVar4 = (*pcVar8)(param_1,abStack_24,1);
-      if (iVar4 == 0) goto LAB_0c70f344;
+      if (iVar4 == 0) goto code_r0x0c70f344;
       uVar7 = param_1[3];
     }
     uVar1 = 1;
@@ -128,12 +128,12 @@ code_r0x0c70f212:
     }
     abStack_24[iVar4] = bVar2;
     if (pcVar8 == (code *)0x0) {
-LAB_0c70f2d8:
+code_r0x0c70f2d8:
       param_1[3] = uVar7 + uVar3;
       return 1;
     }
     if ((CARRY4(uVar7,uVar3)) || ((uint)param_1[2] < uVar7 + uVar3)) {
-LAB_0c70f328:
+code_r0x0c70f328:
       iVar4 = param_1[4];
       if (iVar4 == 0) {
         iVar4 = 0x2cc20790;
@@ -143,9 +143,9 @@ LAB_0c70f328:
       iVar4 = (*pcVar8)(param_1,abStack_24,uVar3);
       if (iVar4 != 0) {
         uVar7 = param_1[3];
-        goto LAB_0c70f2d8;
+        goto code_r0x0c70f2d8;
       }
-LAB_0c70f344:
+code_r0x0c70f344:
       iVar4 = param_1[4];
       if (iVar4 == 0) {
         iVar4 = 0x2cc205e4;

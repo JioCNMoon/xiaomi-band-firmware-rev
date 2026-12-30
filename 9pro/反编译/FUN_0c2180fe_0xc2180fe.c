@@ -1,4 +1,4 @@
-//  @ 0xc2180fe  (thumb)
+// FUN_0c2180fe @ 0xc2180fe  (thumb)
 
 int FUN_0c2180fe(int param_1,undefined4 param_2,undefined4 param_3)
 
@@ -31,7 +31,7 @@ int FUN_0c2180fe(int param_1,undefined4 param_2,undefined4 param_3)
     uVar4 = *unaff_r7;
     uVar5 = unaff_r7[1];
 LAB_0c21813a:
-    iVar2 = func_0x0c2eb050(uVar3,uVar4,uVar5);
+    iVar2 = FUN_0c2eb050(uVar3,uVar4,uVar5);
   }
   else {
     if (param_1 != 7) {
@@ -41,9 +41,9 @@ LAB_0c21813a:
       uVar3 = 8;
       goto LAB_0c21813a;
     }
-    iVar2 = func_0x0c2eb050(6,*unaff_r7,unaff_r7[1]);
+    iVar2 = FUN_0c2eb050(6,*unaff_r7,unaff_r7[1]);
     if ((iRam200cac80 != 0) && (0 < *(int *)(iRam200cac80 + 0x14))) {
-      func_0x0c3ce970();
+      FUN_0c3ce970();
     }
   }
   if (iVar2 != 0) {

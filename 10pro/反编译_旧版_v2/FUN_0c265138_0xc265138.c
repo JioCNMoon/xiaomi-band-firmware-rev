@@ -1,0 +1,24 @@
+// FUN_0c265138 @ 0xc265138  (FUN_0c3a2658)
+
+void FUN_0c265138(undefined4 param_1,int param_2)
+
+{
+  undefined4 uVar1;
+  
+  if ((int)((uint)*(byte *)(param_2 + 0x1c0) << 0x1e) < 0) {
+    uVar1 = *(undefined4 *)(param_2 + 0x7c);
+  }
+  else if ((int)((uint)*(byte *)(param_2 + 0x1c0) << 0x1f) < 0) {
+    uVar1 = *(undefined4 *)(param_2 + 0x9c);
+  }
+  else if ((int)((uint)*(byte *)(param_2 + 0x1c1) << 0x1e) < 0) {
+    uVar1 = *(undefined4 *)(param_2 + 0x6c);
+  }
+  else {
+    uVar1 = *(undefined4 *)(param_2 + 0x54);
+  }
+  func_0x0c23f820(param_1,0x2cb469f4,uVar1,param_2 + 0xb0,*(undefined4 *)(param_2 + 0x2fc));
+  return;
+}
+
+

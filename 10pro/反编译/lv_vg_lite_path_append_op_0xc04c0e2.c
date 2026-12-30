@@ -1,4 +1,4 @@
-// lv_vg_lite_path_append_op @ 0xc04c0e2  (FUN_0c3a2658)
+// lv_vg_lite_path_append_op @ 0xc04c0e2  (thumb)
 
 void lv_vg_lite_path_append_op(void)
 

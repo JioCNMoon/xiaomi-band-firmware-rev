@@ -1,4 +1,4 @@
-//  @ 0xc4a9948  (thumb)
+// FUN_0c4a9948 @ 0xc4a9948  (thumb)
 
 void FUN_0c4a9948(uint param_1,uint param_2,undefined4 param_3)
 
@@ -53,8 +53,8 @@ void FUN_0c4a9948(uint param_1,uint param_2,undefined4 param_3)
       else {
         uVar6 = uVar6 << 0x19;
       }
-      uVar7 = func_0x0c486a24(uVar6 + (uVar1 >> 1),uVar4 + CARRY4(uVar6,uVar1 >> 1),uVar1,0,uVar8,
-                              uVar1,param_3);
+      uVar7 = FUN_0c486a24(uVar6 + (uVar1 >> 1),uVar4 + CARRY4(uVar6,uVar1 >> 1),uVar1,0,uVar8,uVar1
+                           ,param_3);
       iVar5 = uRam200e9e34 * 0x10;
       iVar3 = uRam200e9e34 * 0x10;
       uVar6 = iVar3 + 0x200e9e08;
@@ -69,7 +69,7 @@ void FUN_0c4a9948(uint param_1,uint param_2,undefined4 param_3)
   uVar7 = *(undefined8 *)(uVar6 * 0x10 + 0x200e9e10);
   uRam200e9e34 = uVar6;
 LAB_0c434970:
-  func_0x0c000c3e((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),1,uVar6,uVar8,uVar2);
+  FUN_0c000c3e((int)uVar7,(int)((ulonglong)uVar7 >> 0x20),1,uVar6,uVar8,uVar2);
   (*(code *)0x27d103)(param_2);
   return;
 }

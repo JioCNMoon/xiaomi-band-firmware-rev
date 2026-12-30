@@ -1,4 +1,4 @@
-//  @ 0xc3296dc  (thumb)
+// FUN_0c3296dc @ 0xc3296dc  (thumb)
 
 void FUN_0c3296dc(void)
 
@@ -17,7 +17,7 @@ void FUN_0c3296dc(void)
   *(int *)(unaff_r5 + 0x18) = *(int *)(unaff_r5 + 0x18) + 1;
   if (!in_ZR && in_NG == in_OV) {
     uStack00000000 = 8;
-    func_0x0c3346cc(unaff_r7 + 0x10);
+    FUN_0c3346cc(unaff_r7 + 0x10);
   }
   return;
 }

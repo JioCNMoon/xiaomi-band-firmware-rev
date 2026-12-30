@@ -1,4 +1,4 @@
-// FUN_0c001972 @ 0xc001972  (FUN_0c3a2658)
+// FUN_0c001972 @ 0xc001972  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c001894) */
 /* WARNING: Removing unreachable block (ram,0x0c0018a6) */
@@ -24,7 +24,7 @@ void FUN_0c001972(undefined4 param_1)
   uRam400850b0 = param_1;
   uRam400850b4 = param_1;
   func_0x0c0021c0(param_1,1);
-  func_0x0c00194c();
+  FUN_0c00194c();
   func_0x0c002230();
   uRam40085028 = 0xcafe03ff;
   (*(code *)0x29cf13)();

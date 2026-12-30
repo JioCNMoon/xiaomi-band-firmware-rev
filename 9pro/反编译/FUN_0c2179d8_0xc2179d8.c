@@ -1,4 +1,4 @@
-//  @ 0xc2179d8  (thumb)
+// FUN_0c2179d8 @ 0xc2179d8  (thumb)
 
 void FUN_0c2179d8(void)
 
@@ -19,7 +19,7 @@ void FUN_0c2179d8(void)
     *(undefined4 *)(unaff_r7 + 0x14) = *(undefined4 *)(*unaff_r4 + 4);
   }
   *(int *)(unaff_r7 + 8) = unaff_r4[1];
-  func_0x0c1c0ad4();
+  FUN_0c1c0ad4();
   FUN_0c21792c(*(undefined4 *)(*unaff_r4 + 4));
   (*pcRam200a1d54)(*(undefined4 *)(*(int *)(unaff_r5 + 0x10) + 0x14));
   return;

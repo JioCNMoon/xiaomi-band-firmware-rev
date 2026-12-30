@@ -1,11 +1,11 @@
-//  @ 0xc1d28d0  (thumb)
+// FUN_0c1d28d0 @ 0xc1d28d0  (thumb)
 
 int FUN_0c1d28d0(undefined4 param_1,int param_2)
 
 {
   int iVar1;
   
-  iVar1 = func_0x0c1d7944();
+  iVar1 = FUN_0c1d7944();
   if (iVar1 * param_2 < 0xf0) {
     iVar1 = 1;
   }

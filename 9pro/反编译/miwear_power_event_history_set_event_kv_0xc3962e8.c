@@ -3,7 +3,7 @@
 void miwear_power_event_history_set_event_kv(int param_1)
 
 {
-  func_0x0c0761d8(param_1 + 8);
+  FUN_0c0761d8(param_1 + 8);
   return;
 }
 

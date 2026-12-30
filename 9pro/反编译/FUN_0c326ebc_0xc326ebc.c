@@ -1,4 +1,4 @@
-//  @ 0xc326ebc  (thumb)
+// FUN_0c326ebc @ 0xc326ebc  (thumb)
 
 undefined4 FUN_0c326ebc(int param_1,uint param_2,int param_3)
 
@@ -20,7 +20,7 @@ LAB_0c326ed0:
     }
     else {
       if (5 < param_2) {
-        piVar2 = (int *)func_0x0c312630(0x200d5320,0,4,aiStack_1c);
+        piVar2 = (int *)FUN_0c312630(0x200d5320,0,4,aiStack_1c);
         if (piVar2 != (int *)0x0) goto LAB_0c326ef8;
         goto LAB_0c326ed0;
       }
@@ -35,7 +35,7 @@ LAB_0c326ed0:
           if (param_2 == 5) goto LAB_0c326ed0;
 LAB_0c326f2c:
           if (aiStack_1c[0] == -1) goto LAB_0c326ed0;
-          piVar2 = (int *)func_0x0c30e73e(0x10);
+          piVar2 = (int *)FUN_0c30e73e(0x10);
         }
       }
 LAB_0c326ef8:

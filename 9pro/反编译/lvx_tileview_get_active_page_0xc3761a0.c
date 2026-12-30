@@ -9,7 +9,7 @@ void lvx_tileview_get_active_page(void)
   
   iVar1 = (**(code **)(in_r3 + 0xc))();
   if (iVar1 != 0) {
-    func_0x0c3644e8(*(undefined4 *)(*(int *)(unaff_r4 + 0x20) + 0x9c));
+    FUN_0c3644e8(*(undefined4 *)(*(int *)(unaff_r4 + 0x20) + 0x9c));
   }
   return;
 }

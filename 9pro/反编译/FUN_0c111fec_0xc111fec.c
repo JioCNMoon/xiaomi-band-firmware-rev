@@ -1,4 +1,4 @@
-//  @ 0xc111fec  (thumb)
+// FUN_0c111fec @ 0xc111fec  (thumb)
 
 undefined4 FUN_0c111fec(undefined4 param_1,undefined4 param_2)
 
@@ -15,13 +15,13 @@ undefined4 FUN_0c111fec(undefined4 param_1,undefined4 param_2)
   uRam200bc991 = 1;
   func_0x0c4349f0(0x200bc9a2,param_2,param_1);
   sVar3 = sRam200bc9a0;
-  iVar5 = func_0x0c454bb0(0x200bc994);
+  iVar5 = FUN_0c454bb0(0x200bc994);
   if (iVar5 != 0) {
     uRam200bc991 = 0;
     return 0xff;
   }
   sRam200bc998 = 0;
-  sVar4 = func_0x0c454c10(sVar3);
+  sVar4 = FUN_0c454c10(sVar3);
   if ((sVar3 == sVar4) && (iVar5 = FUN_0c111e88(uRam200a1998,0x9c4,&UNK_0c19149d,0), iVar5 == 0)) {
     iVar5 = FUN_0c10fcfc(uRam200bc994);
     if (iVar5 != 0) {

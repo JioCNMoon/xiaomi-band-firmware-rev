@@ -1,4 +1,4 @@
-//  @ 0xc281cc0  (thumb)
+// FUN_0c281cc0 @ 0xc281cc0  (thumb)
 
 void FUN_0c281cc0(void)
 
@@ -27,7 +27,7 @@ void FUN_0c281cc0(void)
       goto LAB_0c281ce2;
     }
   }
-  func_0x0c1e17d8(*puVar1,0x2c6adf4f);
+  ingore_call_or_msg(*puVar1,0x2c6adf4f);
 LAB_0c281ce2:
   return;
 }

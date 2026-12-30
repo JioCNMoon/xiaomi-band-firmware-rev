@@ -1,4 +1,4 @@
-// sedentary_send_sensor @ 0xc218d20  (FUN_0c3a2658)
+// sedentary_send_sensor @ 0xc218d20  (thumb)
 
 void sedentary_send_sensor(undefined4 param_1)
 

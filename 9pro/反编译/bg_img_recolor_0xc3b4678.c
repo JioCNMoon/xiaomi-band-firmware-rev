@@ -6,8 +6,8 @@ void bg_img_recolor(undefined4 param_1,undefined4 param_2,undefined4 param_3,und
   undefined4 *puVar1;
   undefined4 *puVar2;
   
-  func_0x0c3b2b84(1,0xc,param_3,param_4,param_4);
-  puVar2 = (undefined4 *)func_0x0c07110c();
+  FUN_0c3b2b84(1,0xc,param_3,param_4,param_4);
+  puVar2 = (undefined4 *)FUN_0c07110c();
   if (puVar2 != (undefined4 *)0x0) {
     puVar2[2] = param_1;
     *puVar2 = puRam200d6808;

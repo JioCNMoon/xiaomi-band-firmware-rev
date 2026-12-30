@@ -22,10 +22,10 @@ worldclock_add_new_item_by_id
   uStack_4 = param_4;
   func_0x0c4349f0(&uStack_24,param_2,2);
   func_0x0c4349f0((int)&uStack_24 + 2,&uStack_8,9);
-  iVar1 = func_0x0c2ff0fc(param_1,&uStack_24,0xc);
+  iVar1 = FUN_0c2ff0fc(param_1,&uStack_24,0xc);
   if (iVar1 != 0xc) {
-    puVar2 = (undefined4 *)func_0x0c064120();
-    func_0x0c06b0e8(3,0x2c671659,0x2c671623,*puVar2);
+    puVar2 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    FUN_0c06b0e8(3,0x2c671659,0x2c671623,*puVar2);
     uVar3 = 0xffffffff;
   }
   return uVar3;

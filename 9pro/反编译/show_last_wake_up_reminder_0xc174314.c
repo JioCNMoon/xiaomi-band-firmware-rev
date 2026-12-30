@@ -15,17 +15,17 @@ show_last_wake_up_reminder
         param_5 = 0;
       }
       else {
-        uVar2 = func_0x0c156764(param_1,param_5,*param_6);
+        uVar2 = FUN_0c156764(param_1,param_5,*param_6);
         param_5 = (int)uVar2;
         if ((int)((ulonglong)uVar2 >> 0x20) == 6) {
           return 0;
         }
       }
     }
-    uVar1 = func_0x0c1509b4(param_1,param_5,3);
+    uVar1 = FUN_0c1509b4(param_1,param_5,3);
   }
   else {
-    uVar1 = func_0x0c14d222(param_1,0x2c661eb4);
+    uVar1 = FUN_0c14d222(param_1,0x2c661eb4);
   }
   return uVar1;
 }

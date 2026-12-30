@@ -1,4 +1,4 @@
-//  @ 0xc02b908  (thumb)
+// FUN_0c02b908 @ 0xc02b908  (thumb)
 
 void FUN_0c02b908(int param_1,short *param_2,int param_3)
 
@@ -16,12 +16,12 @@ void FUN_0c02b908(int param_1,short *param_2,int param_3)
   int aiStack_1c [2];
   
   if (*(int *)(param_1 + 0x1040) != 0) {
-    func_0x0c02fe90(param_1 + 0x1088,param_1 + 0x108c,param_2,param_3);
+    FUN_0c02fe90(param_1 + 0x1088,param_1 + 0x108c,param_2,param_3);
     *(undefined4 *)(param_1 + 0x107c) = 1;
     return;
   }
   if (*(int *)(param_1 + 0x107c) != 0) {
-    func_0x0c02fe90(aiStack_1c,&iStack_20,param_2,param_3);
+    FUN_0c02fe90(aiStack_1c,&iStack_20,param_2,param_3);
     iVar4 = *(int *)(param_1 + 0x108c);
     if (iVar4 < iStack_20) {
       iVar4 = *(int *)(param_1 + 0x1088) >> (iStack_20 - iVar4 & 0xffU);

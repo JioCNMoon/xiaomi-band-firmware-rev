@@ -1,4 +1,4 @@
-// print_stress_history_item @ 0xc14f7f4  (FUN_0c3a2658)
+// print_stress_history_item @ 0xc14f7f4  (thumb)
 
 void print_stress_history_item(void)
 
@@ -11,7 +11,7 @@ void print_stress_history_item(void)
     while( true ) {
       puVar1 = puVar2 + -3;
       if (-1 < (int)((uint)(byte)*puVar1 << 0x1f)) break;
-      func_0x0c688864(puVar2[-1],*puVar1 & 0xfffffffe);
+      FUN_0c688864(puVar2[-1],*puVar1 & 0xfffffffe);
       puVar2 = puVar1;
       if (puVar1 == (uint *)0x200f6f70) {
         return;

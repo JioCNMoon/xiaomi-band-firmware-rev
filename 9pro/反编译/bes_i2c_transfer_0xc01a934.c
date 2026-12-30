@@ -58,12 +58,12 @@ int bes_i2c_transfer(int param_1,int param_2,int param_3,int param_4)
       } while ((short *)(param_1 + param_4 * 2 + -2) != psVar8);
     }
   }
-  sVar4 = func_0x0c01bf44(iVar5);
+  sVar4 = FUN_0c01bf44(iVar5);
   iVar5 = (int)sVar4;
-  sVar4 = func_0x0c01bf44(iVar7);
+  sVar4 = FUN_0c01bf44(iVar7);
   iVar7 = (int)sVar4;
   if (iVar7 < iVar5) {
-    iVar5 = func_0x0c01c0dc(iVar5);
+    iVar5 = up_progmem_write(iVar5);
     lVar2 = (longlong)(iVar7 << 0xf) * (longlong)iVar5;
     uVar6 = (uint)lVar2 >> 0x1f | (int)((ulonglong)lVar2 >> 0x20) << 1;
     if (0x7ffe < (int)uVar6) {
@@ -80,7 +80,7 @@ int bes_i2c_transfer(int param_1,int param_2,int param_3,int param_4)
                     * 2 >> 0x11);
   }
   else {
-    iVar7 = func_0x0c01c0dc(iVar7);
+    iVar7 = up_progmem_write(iVar7);
     lVar2 = (longlong)(iVar5 << 0xf) * (longlong)iVar7;
     uVar6 = (uint)lVar2 >> 0x1f | (int)((ulonglong)lVar2 >> 0x20) << 1;
     if (0x7ffe < (int)uVar6) {

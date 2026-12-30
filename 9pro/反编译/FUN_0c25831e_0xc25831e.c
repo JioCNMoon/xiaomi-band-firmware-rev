@@ -1,4 +1,4 @@
-//  @ 0xc25831e  (thumb)
+// FUN_0c25831e @ 0xc25831e  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c25832a) */
 /* WARNING: Removing unreachable block (ram,0x0c258348) */
@@ -17,12 +17,12 @@ void FUN_0c25831e(void)
   undefined8 in_d26;
   
   VectorSub(in_d26,unaff_d12,4,1);
-  uVar1 = func_0x0c1f1d6c(*unaff_r5,*in_r3);
+  uVar1 = FUN_0c1f1d6c(*unaff_r5,*in_r3);
   func_0x0c4349c0(unaff_r7 + 1,unaff_r4,0x24);
   *unaff_r7 = &UNK_0c2d9131;
   unaff_r7[5] = &UNK_0c2d8be5;
-  uVar2 = func_0x0c0645e0(0x2c6b08de);
-  func_0x0c1f4f60(uVar1,5,unaff_r4,uVar2);
+  uVar2 = FUN_0c0645e0(0x2c6b08de);
+  wrist_wear_status_init(uVar1,5,unaff_r4,uVar2);
   FUN_0c25813c(uRam200cd134);
   return;
 }

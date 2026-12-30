@@ -1,4 +1,4 @@
-//  @ 0xc2321d4  (thumb)
+// FUN_0c2321d4 @ 0xc2321d4  (thumb)
 
 void FUN_0c2321d4(int *param_1)
 
@@ -13,7 +13,7 @@ void FUN_0c2321d4(int *param_1)
   if (piRam200cbb60 == (int *)0x0) {
     uVar2 = 0x2c6a2e0e;
 LAB_0c2321e2:
-    func_0x0c06b0e8(6,0x2c63b1de,0x2c6a5183,0x2c6a4631,uVar2);
+    FUN_0c06b0e8(6,0x2c63b1de,0x2c6a5183,0x2c6a4631,uVar2);
     return;
   }
   if (piRam200cbb60[3] == 0) {
@@ -43,17 +43,17 @@ LAB_0c2321e2:
   uStack_1c = 2;
   switch(*(byte *)(param_1 + 2) & 0x7f) {
   case 8:
-    func_0x0c3ddc68(&uStack_1c);
+    FUN_0c3ddc68(&uStack_1c);
     break;
   case 9:
     if (*piRam200cbb60 == iVar1) {
-      uVar2 = func_0x0c0645e0(0x2c6a2e7f);
-      func_0x0c1e3e08(iVar3,uVar2);
+      uVar2 = FUN_0c0645e0(0x2c6a2e7f);
+      vibrate_custom_timer_cb(iVar3,uVar2);
       cRam200cb9bc = '\x01';
     }
     else {
-      uVar2 = func_0x0c0645e0(0x2c6a2e8f);
-      func_0x0c1e3e08(iVar3,uVar2);
+      uVar2 = FUN_0c0645e0(0x2c6a2e8f);
+      vibrate_custom_timer_cb(iVar3,uVar2);
       cRam200cb9bc = '\x02';
     }
     iVar3 = piRam200cbb60[4];
@@ -61,12 +61,12 @@ LAB_0c2321e2:
   case 10:
     if (((*piRam200cbb60 == iVar1) && (cRam200cb9bc == '\x01')) ||
        ((piRam200cbb60[1] == iVar1 && (cRam200cb9bc == '\x02')))) {
-      func_0x0c1bba44(iVar3,1);
+      FUN_0c1bba44(iVar3,1);
     }
     break;
   case 0xb:
 code_r0x0c23225e:
-    func_0x0c1bbaba(iVar3,1);
+    FUN_0c1bbaba(iVar3,1);
   }
   return;
 }

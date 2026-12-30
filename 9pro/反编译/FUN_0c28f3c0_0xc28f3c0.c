@@ -1,4 +1,4 @@
-//  @ 0xc28f3c0  (thumb)
+// FUN_0c28f3c0 @ 0xc28f3c0  (thumb)
 
 undefined4 FUN_0c28f3c0(undefined4 param_1,int *param_2,int *param_3,int *param_4)
 
@@ -11,9 +11,9 @@ undefined4 FUN_0c28f3c0(undefined4 param_1,int *param_2,int *param_3,int *param_
   int iVar6;
   int iVar7;
   
-  piVar2 = (int *)func_0x0c07110c(1,0x50);
+  piVar2 = (int *)FUN_0c07110c(1,0x50);
   if (piVar2 == (int *)0x0) {
-    func_0x0c06b0e8(3,0x2c6c508d,0x2c6c4dc9,0x2c6c5eee);
+    FUN_0c06b0e8(3,0x2c6c508d,0x2c6c4dc9,0x2c6c5eee);
 LAB_0c28f3e6:
     uVar3 = 0xffffffff;
   }
@@ -21,8 +21,8 @@ LAB_0c28f3e6:
     if ((char)param_3[2] == '\x05') {
       iVar4 = FUN_0c28e4b8(param_1,*param_3);
       if (iVar4 == 0) {
-        func_0x0c06b0e8(3,0x2c6c50dc,0x2c6c4dc9,0x2c6c5eee);
-        func_0x0c070790(piVar2);
+        FUN_0c06b0e8(3,0x2c6c50dc,0x2c6c4dc9,0x2c6c5eee);
+        FUN_0c070790(piVar2);
         goto LAB_0c28f3e6;
       }
       piVar2[10] = iVar4;

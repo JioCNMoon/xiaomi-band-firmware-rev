@@ -1,4 +1,4 @@
-//  @ 0xc21f38a  (thumb)
+// FUN_0c21f38a @ 0xc21f38a  (thumb)
 
 void FUN_0c21f38a(void)
 
@@ -17,7 +17,7 @@ void FUN_0c21f38a(void)
       in_r3 = *(int **)((int)in_r3 + *unaff_r6 + 4);
       if (in_r3 == (int *)0x0) {
         if ((unaff_r5 == *(int *)unaff_r6[3]) || (unaff_r4 == *(int *)unaff_r6[3])) {
-          func_0x0c1bb78e();
+          FUN_0c1bb78e();
         }
         return;
       }

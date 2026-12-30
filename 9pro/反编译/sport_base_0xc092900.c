@@ -18,20 +18,20 @@ int sport_base(int param_1,int param_2,uint param_3)
   auStack_38[1] = 1;
   auStack_38[0] = param_3;
   do {
-    iVar1 = func_0x0c2fe34c(auStack_38,1,0);
+    iVar1 = FUN_0c2fe34c(auStack_38,1,0);
     if (iVar1 != -1) {
       if ((int)(auStack_38[2] << 0x1a) < 0) {
         return -0x16;
       }
       goto LAB_0c09295a;
     }
-    piVar2 = (int *)func_0x0c064120();
-  } while ((*piVar2 == 4) || (piVar2 = (int *)func_0x0c064120(), *piVar2 == 0xb));
-  piVar2 = (int *)func_0x0c064120();
+    piVar2 = (int *)nfc_app_bridge_sem_timedwait();
+  } while ((*piVar2 == 4) || (piVar2 = (int *)nfc_app_bridge_sem_timedwait(), *piVar2 == 0xb));
+  piVar2 = (int *)nfc_app_bridge_sem_timedwait();
   iVar1 = -*piVar2;
   if (*piVar2 == 0) {
 LAB_0c09295a:
-    iVar1 = func_0x0c45482a(param_3);
+    iVar1 = FUN_0c45482a(param_3);
     if (iVar1 == 0) {
       *(undefined1 *)(param_2 + 8) = 8;
       *(undefined4 *)(param_2 + 0x2c) = 8;

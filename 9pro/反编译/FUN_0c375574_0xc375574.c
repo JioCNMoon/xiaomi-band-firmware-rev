@@ -1,4 +1,4 @@
-//  @ 0xc375574  (thumb)
+// FUN_0c375574 @ 0xc375574  (thumb)
 
 void FUN_0c375574(uint *param_1,char *param_2,char *param_3)
 
@@ -12,7 +12,7 @@ void FUN_0c375574(uint *param_1,char *param_2,char *param_3)
   uVar4 = (int)param_3 - (int)param_2;
   puVar1 = param_1;
   if (0xffffffef < uVar4) {
-    puVar1 = (uint *)func_0x0c064b80();
+    puVar1 = (uint *)FUN_0c064b80();
   }
   if (uVar4 < 0xb) {
     pcVar2 = (char *)((int)puVar1 + 1);
@@ -21,7 +21,7 @@ void FUN_0c375574(uint *param_1,char *param_2,char *param_3)
   }
   else {
     uVar5 = uVar4 + 0x10 & 0xfffffff0;
-    pcVar2 = (char *)func_0x0c4916d8(uVar5);
+    pcVar2 = (char *)FUN_0c4916d8(uVar5);
     *param_1 = uVar5 | 1;
     param_1[1] = uVar4;
     param_1[2] = (uint)pcVar2;

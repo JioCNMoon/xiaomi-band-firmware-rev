@@ -1,4 +1,4 @@
-//  @ 0xc3bb6f4  (thumb)
+// FUN_0c3bb6f4 @ 0xc3bb6f4  (thumb)
 
 int FUN_0c3bb6f4(int param_1,undefined4 param_2)
 
@@ -13,17 +13,17 @@ int FUN_0c3bb6f4(int param_1,undefined4 param_2)
   int iVar8;
   int iVar9;
   
-  func_0x0c1bc880();
+  FUN_0c1bc880();
   sVar4 = *(short *)(param_1 + 0x18);
   sVar1 = *(short *)(param_1 + 0x14);
   sVar2 = *(short *)(param_1 + 0x1a);
   sVar3 = *(short *)(param_1 + 0x16);
-  iVar6 = func_0x0c474806(*(undefined4 *)(param_1 + 8));
+  iVar6 = FUN_0c474806(*(undefined4 *)(param_1 + 8));
   sVar5 = (short)(iVar6 << 1);
-  iVar6 = func_0x0c1ea974((int)(short)(sVar5 + ((sVar4 + 1) - sVar1)),
-                          (int)(short)(((sVar2 + 1) - sVar3) + sVar5),param_2);
+  iVar6 = support_dark_mode((int)(short)(sVar5 + ((sVar4 + 1) - sVar1)),
+                            (int)(short)(((sVar2 + 1) - sVar3) + sVar5),param_2);
   if (iVar6 != 0) {
-    func_0x0c1e9be0();
+    FUN_0c1e9be0();
     piVar7 = *(int **)(iVar6 + 8);
     if (*piVar7 == 0x7615600d) {
       iVar9 = piVar7[6];
@@ -35,7 +35,7 @@ int FUN_0c3bb6f4(int param_1,undefined4 param_2)
     }
     iVar9 = FUN_0c3bad90(param_1,param_2,iVar6,iVar9,iVar8);
     if (iVar9 == 0) {
-      func_0x0c1e8ad0(iVar6);
+      FUN_0c1e8ad0(iVar6);
       iVar6 = 0;
     }
   }

@@ -1,4 +1,4 @@
-// Read_Local_OOB_Data @ 0xc392ea4  (FUN_0c3a2658)
+// Read_Local_OOB_Data @ 0xc392ea4  (thumb)
 
 void Read_Local_OOB_Data(int param_1)
 
@@ -12,7 +12,7 @@ void Read_Local_OOB_Data(int param_1)
   }
   if (cVar1 != '\x02') {
     if (cVar1 == '\0') {
-      func_0x0c38e6a4(*(int *)(*(int *)(param_1 + -0x248) + -0xc) + -0x248 + param_1);
+      FUN_0c38e6a4(*(int *)(*(int *)(param_1 + -0x248) + -0xc) + -0x248 + param_1);
     }
     return;
   }

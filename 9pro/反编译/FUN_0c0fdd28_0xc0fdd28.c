@@ -1,4 +1,4 @@
-//  @ 0xc0fdd28  (thumb)
+// FUN_0c0fdd28 @ 0xc0fdd28  (thumb)
 
 void FUN_0c0fdd28(undefined4 param_1,undefined4 *param_2)
 
@@ -34,7 +34,7 @@ void FUN_0c0fdd28(undefined4 param_1,undefined4 *param_2)
           iVar4 = unaff_r6;
         }
         iVar3 = *(int *)(unaff_r4 + 0x20);
-        func_0x0c10ab7c();
+        app_widget_on_pause();
         param_2 = (undefined4 *)((int)param_2 + (*(int *)(unaff_r4 + 0x20) - iVar3));
       }
       puVar2 = param_2;

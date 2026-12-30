@@ -1,4 +1,4 @@
-// FUN_0c12d450 @ 0xc12d450  (FUN_0c3a2658)
+// FUN_0c12d450 @ 0xc12d450  (thumb)
 
 uint FUN_0c12d450(uint *param_1,undefined4 param_2,uint param_3,undefined4 param_4)
 
@@ -9,7 +9,7 @@ uint FUN_0c12d450(uint *param_1,undefined4 param_2,uint param_3,undefined4 param
   uint uVar4;
   
   if (param_1 == (uint *)0x0) {
-    func_0x0c124180(0x2cb2a1a0,0x47,0,0,param_4);
+    FUN_0c124180(0x2cb2a1a0,0x47,0,0,param_4);
   }
   else {
     uVar3 = *param_1;

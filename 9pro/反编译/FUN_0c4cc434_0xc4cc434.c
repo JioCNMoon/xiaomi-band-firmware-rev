@@ -1,4 +1,4 @@
-//  @ 0xc4cc434  (thumb)
+// FUN_0c4cc434 @ 0xc4cc434  (thumb)
 
 undefined4 FUN_0c4cc434(int param_1,short param_2)
 
@@ -14,7 +14,7 @@ undefined4 FUN_0c4cc434(int param_1,short param_2)
     sVar1 = *(short *)(param_1 + 0xe);
   }
   else {
-    func_0x0c0ec318(0x2c7b1f7c);
+    draw_alipay_select_list(0x2c7b1f7c);
     sVar1 = *(short *)(param_1 + 0xe);
   }
   iVar4 = *(int *)(iRam200aef44 + 4);

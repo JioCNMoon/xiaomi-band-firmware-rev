@@ -1,4 +1,4 @@
-// invisible_reminder_insert @ 0xc4210cc  (FUN_0c3a2658)
+// invisible_reminder_insert @ 0xc4210cc  (thumb)
 
 void invisible_reminder_insert(void)
 

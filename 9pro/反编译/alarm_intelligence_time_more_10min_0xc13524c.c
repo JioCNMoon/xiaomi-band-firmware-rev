@@ -7,7 +7,7 @@ undefined4 alarm_intelligence_time_more_10min(undefined4 param_1,int param_2,int
   int iVar2;
   
   if ((param_2 == 0) || (param_3 == 0)) {
-    uVar1 = func_0x0c12bffc(param_1);
+    uVar1 = destroy_message_result(param_1);
   }
   else {
     iVar2 = (*pcRam200a19d0)(param_3 + 1);
@@ -17,7 +17,7 @@ undefined4 alarm_intelligence_time_more_10min(undefined4 param_1,int param_2,int
     else {
       func_0x0c4349f0(iVar2,param_2,param_3);
       *(undefined1 *)(iVar2 + param_3) = 0;
-      uVar1 = func_0x0c12bffc(param_1,iVar2);
+      uVar1 = destroy_message_result(param_1,iVar2);
       (*pcRam200a19cc)(iVar2);
     }
   }

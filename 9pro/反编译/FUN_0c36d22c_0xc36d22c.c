@@ -1,4 +1,4 @@
-//  @ 0xc36d22c  (thumb)
+// FUN_0c36d22c @ 0xc36d22c  (thumb)
 
 undefined4 * FUN_0c36d22c(int param_1,int *param_2,byte *param_3)
 
@@ -30,7 +30,7 @@ undefined4 * FUN_0c36d22c(int param_1,int *param_2,byte *param_3)
         pbVar2 = (byte *)puVar5[6];
       }
       pbStack_28 = pbVar2;
-      iVar1 = func_0x0c354ea6(param_3,&pbStack_28);
+      iVar1 = FUN_0c354ea6(param_3,&pbStack_28);
       if (iVar1 < 0) {
         puVar3 = (undefined4 *)*puVar5;
         puVar4 = puVar5;
@@ -45,7 +45,7 @@ undefined4 * FUN_0c36d22c(int param_1,int *param_2,byte *param_3)
           pbVar2 = param_3 + 1;
         }
         pbStack_28 = pbVar2;
-        iVar1 = func_0x0c354ea6(puVar5 + 4,&pbStack_28);
+        iVar1 = FUN_0c354ea6(puVar5 + 4,&pbStack_28);
         if (-1 < iVar1) break;
         puVar4 = puVar5 + 1;
         puVar3 = (undefined4 *)*puVar4;

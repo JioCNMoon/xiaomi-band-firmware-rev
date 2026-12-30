@@ -1,4 +1,4 @@
-//  @ 0xc4609ca  (thumb)
+// FUN_0c4609ca @ 0xc4609ca  (thumb)
 
 void FUN_0c4609ca(void)
 
@@ -9,7 +9,7 @@ void FUN_0c4609ca(void)
   
   pcVar1 = pcRam20097ba4;
   if (pcRam20097ba4 != (code *)0x0) {
-    iVar2 = func_0x0c06860c(auStack_110,0xff,0x2c5dcabb);
+    iVar2 = FUN_0c06860c(auStack_110,0xff,0x2c5dcabb);
     if (0 < iVar2) {
       (*pcVar1)(auStack_110);
     }

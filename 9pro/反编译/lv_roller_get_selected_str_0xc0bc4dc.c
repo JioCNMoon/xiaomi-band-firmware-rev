@@ -29,7 +29,7 @@ uint lv_roller_get_selected_str(void)
   bool bVar15;
   undefined8 uVar16;
   
-  iVar3 = func_0x0c06683a(in_r3,0x2c636239);
+  iVar3 = FUN_0c06683a(in_r3,0x2c636239);
   if (((((iVar3 == 0) || (unaff_r10[7] != 1)) && (unaff_r9 == 1)) &&
       (-1 < *(int *)*unaff_r10 << 0x14)) ||
      (((*(int *)(unaff_r8 + 8) << 0x1c < 0 && (*(int *)(unaff_r8 + 0x2f8) != 0)) &&
@@ -201,7 +201,7 @@ LAB_0c0bc320:
     if ((((uVar1 < *(uint *)(unaff_r7[1] + 0x10)) && (*(int *)(unaff_r7[1] + 8) << 0x1c < 0)) &&
         (pcVar11 = *(code **)(*(int *)(unaff_r7[1] + 0x21c) + 0x84), pcVar11 != (code *)0x0)) &&
        (iVar4 = (*pcVar11)(unaff_r7[1],uVar1,unaff_r7 + 3,unaff_r7 + 4), iVar4 != 0)) {
-      iVar4 = func_0x0c44f7e2(unaff_r7[1]);
+      iVar4 = FUN_0c44f7e2(unaff_r7[1]);
       if (iVar4 == 0) {
         iVar4 = *(int *)(unaff_r7[1] + 0x21c);
         do {

@@ -1,4 +1,4 @@
-//  @ 0xc32a984  (thumb)
+// FUN_0c32a984 @ 0xc32a984  (thumb)
 
 void FUN_0c32a984(void)
 
@@ -27,7 +27,7 @@ void FUN_0c32a984(void)
       }
     } while (*(char *)(unaff_r10 + 1) != '\0');
     *unaff_r7 = 0;
-    uVar1 = func_0x0c071170(0x12);
+    uVar1 = FUN_0c071170(0x12);
     unaff_r7[1] = uVar1;
     func_0x0c4349c0(uVar1,*unaff_r7,0x12);
     func_0x0c4349f0(unaff_r7[1]);

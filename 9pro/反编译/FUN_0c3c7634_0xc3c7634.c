@@ -1,4 +1,4 @@
-//  @ 0xc3c7634  (thumb)
+// FUN_0c3c7634 @ 0xc3c7634  (thumb)
 
 void FUN_0c3c7634(short *param_1)
 

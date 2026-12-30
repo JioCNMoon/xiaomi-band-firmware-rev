@@ -1,4 +1,4 @@
-//  @ 0xc3e4438  (thumb)
+// FUN_0c3e4438 @ 0xc3e4438  (thumb)
 
 void FUN_0c3e4438(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -13,10 +13,10 @@ void FUN_0c3e4438(undefined4 *param_1,undefined4 param_2,undefined4 param_3,unde
       if (pcVar1 != (code *)0x0) {
         (*pcVar1)(0x2c75939c,*puVar2,pcVar1,puVar2,param_4);
       }
-      func_0x0c070790(*param_1);
+      FUN_0c070790(*param_1);
       *param_1 = 0;
     }
-    func_0x0c070790(param_1);
+    FUN_0c070790(param_1);
   }
   return;
 }

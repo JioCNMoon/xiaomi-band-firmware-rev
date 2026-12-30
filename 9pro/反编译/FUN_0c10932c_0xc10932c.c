@@ -1,4 +1,4 @@
-//  @ 0xc10932c  (thumb)
+// FUN_0c10932c @ 0xc10932c  (thumb)
 
 undefined4 FUN_0c10932c(undefined4 param_1)
 
@@ -26,7 +26,7 @@ undefined4 FUN_0c10932c(undefined4 param_1)
     uVar6 = (uint)((ulonglong)(lVar10 + -1) >> 0x20);
     bVar8 = (uint)(lVar10 + -1) <= uVar2;
     if (uVar4 <= uVar6 && (uint)bVar8 <= uVar4 - uVar6) {
-      on_destroy(param_1,1,0x2c64c05a,(uVar4 - uVar6) - (uint)!bVar8);
+      FUN_0c105334(param_1,1,0x2c64c05a,(uVar4 - uVar6) - (uint)!bVar8);
     }
   }
   FUN_0c108b08(param_1,1,uVar3,iVar5);

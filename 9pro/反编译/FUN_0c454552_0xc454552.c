@@ -1,4 +1,4 @@
-//  @ 0xc454552  (thumb)
+// FUN_0c454552 @ 0xc454552  (thumb)
 
 int FUN_0c454552(void)
 
@@ -27,7 +27,7 @@ int FUN_0c454552(void)
     iVar2 = in_r3 + iVar1;
     puStack_20 = &UNK_0c18cd5d;
     iStack_24 = iVar2;
-    func_0x0c03afc4(0,auStack_28,iVar1 + 8 + in_r3);
+    FUN_0c03afc4(0,auStack_28,iVar1 + 8 + in_r3);
     if (*(int *)(iVar2 + 8) != 0) {
       *(int *)(iVar2 + 4) = iVar3 + 100;
       *(undefined1 *)(iVar2 + 0x14) = 0;

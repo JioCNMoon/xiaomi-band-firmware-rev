@@ -1,4 +1,4 @@
-// nfc_stop_card_emulation @ 0xc9b5f9c  (FUN_0c3a2658)
+// nfc_stop_card_emulation @ 0xc9b5f9c  (thumb)
 
 undefined4 nfc_stop_card_emulation(int *param_1)
 

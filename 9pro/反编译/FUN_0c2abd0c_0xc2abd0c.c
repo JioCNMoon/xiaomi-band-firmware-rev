@@ -1,4 +1,4 @@
-//  @ 0xc2abd0c  (thumb)
+// FUN_0c2abd0c @ 0xc2abd0c  (thumb)
 
 void FUN_0c2abd0c(void)
 
@@ -23,9 +23,9 @@ void FUN_0c2abd0c(void)
     } while (iVar2 != iRam200cf5c4);
     fStack_18 = (float)(longlong)((iVar3 / 0x24 + 5) / 10) / 10.0;
   }
-  func_0x0c1f1f64();
+  FUN_0c1f1f64();
   uStack_14 = CONCAT22(uStack_14._2_2_,CONCAT11(uRam200ba463,uRam200ba462));
-  func_0x0c3b466c(0x2d,&fStack_18,1);
+  bg_img_opa(0x2d,&fStack_18,1);
   return;
 }
 

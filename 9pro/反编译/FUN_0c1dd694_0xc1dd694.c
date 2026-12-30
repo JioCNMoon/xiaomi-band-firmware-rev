@@ -1,4 +1,4 @@
-//  @ 0xc1dd694  (thumb)
+// FUN_0c1dd694 @ 0xc1dd694  (thumb)
 
 void FUN_0c1dd694(int *param_1)
 
@@ -52,22 +52,22 @@ void FUN_0c1dd694(int *param_1)
   
   iVar15 = *param_1;
   if (*(short *)(iVar15 + 0x30) != 0) {
-    uVar4 = func_0x0c1c12d0();
+    uVar4 = sort_devices();
     *(byte *)(iVar15 + 0x22) = *(byte *)(iVar15 + 0x22) | 4;
-    func_0x0c1ba580(&sStack_170,iVar15 + 0x14);
+    FUN_0c1ba580(&sStack_170,iVar15 + 0x14);
     uVar1 = *(ushort *)(iVar15 + 0x20);
     *(uint *)(iVar15 + 0x20) = *(uint *)(iVar15 + 0x20) & 0xfffb0000 | 0x40000;
-    func_0x0c1c3e7c(auStack_c8);
-    func_0x0c1c3e1c(auStack_168);
-    func_0x0c1ba83a(iVar15,0x50000,auStack_c8);
-    func_0x0c1baae4(iVar15,0x50000,auStack_168);
+    long_label(auStack_c8);
+    FUN_0c1c3e1c(auStack_168);
+    FUN_0c1ba83a(iVar15,0x50000,auStack_c8);
+    FUN_0c1baae4(iVar15,0x50000,auStack_168);
     *(byte *)(iVar15 + 0x22) = *(byte *)(iVar15 + 0x22) & 0xfb;
     *(ushort *)(iVar15 + 0x20) = uVar1;
-    iVar5 = func_0x0c1ba18c(iVar15,0);
-    iVar6 = func_0x0c1ba19a(iVar15,0);
-    iVar7 = func_0x0c1ba2b8(iVar15,0);
-    iVar8 = func_0x0c1ba2c6(iVar15,0);
-    func_0x0c1bf0b8(auStack_110,uVar4);
+    iVar5 = FUN_0c1ba18c(iVar15,0);
+    iVar6 = FUN_0c1ba19a(iVar15,0);
+    iVar7 = FUN_0c1ba2b8(iVar15,0);
+    iVar8 = FUN_0c1ba2c6(iVar15,0);
+    FUN_0c1bf0b8(auStack_110,uVar4);
     uStack_dc = 0x50000;
     puStack_100 = auStack_78;
     uStack_10c = 0x2c683350;
@@ -102,22 +102,22 @@ void FUN_0c1dd694(int *param_1)
             uVar16 = uVar16 | 8;
           }
         }
-        func_0x0c1ba580(&sStack_178,*(int *)(iVar15 + 0x28) + uVar18 * 8);
+        FUN_0c1ba580(&sStack_178,*(int *)(iVar15 + 0x28) + uVar18 * 8);
         sStack_178 = sStack_178 + sStack_170;
         uStack_176 = uStack_176 + sStack_16e;
         sStack_174 = sStack_170 + sStack_174;
         sStack_172 = sStack_16e + sStack_172;
         if (uVar16 == 0) {
-          func_0x0c1ba740(auStack_78,auStack_c8,0x50);
-          func_0x0c1ba740(auStack_13c,auStack_168,0x2c);
+          watch_breath(auStack_78,auStack_c8,0x50);
+          watch_breath(auStack_13c,auStack_168,0x2c);
         }
         else {
           *(byte *)(iVar15 + 0x22) = *(byte *)(iVar15 + 0x22) | 4;
           *(short *)(iVar15 + 0x20) = (short)uVar16;
-          func_0x0c1c3e7c(auStack_78);
-          func_0x0c1c3e1c(auStack_13c);
-          func_0x0c1ba83a(iVar15,0x50000,auStack_78);
-          func_0x0c1baae4(iVar15,0x50000,auStack_13c);
+          long_label(auStack_78);
+          FUN_0c1c3e1c(auStack_13c);
+          FUN_0c1ba83a(iVar15,0x50000,auStack_78);
+          FUN_0c1baae4(iVar15,0x50000,auStack_13c);
           *(ushort *)(iVar15 + 0x20) = uVar1;
           *(byte *)(iVar15 + 0x22) = *(byte *)(iVar15 + 0x22) & 0xfb;
         }
@@ -129,7 +129,7 @@ void FUN_0c1dd694(int *param_1)
         }
         psStack_104 = &sStack_178;
         uStack_d8 = uVar18;
-        func_0x0c1c0ad4(iVar15,0x1b,auStack_110);
+        FUN_0c1c0ad4(iVar15,0x1b,auStack_110);
         if ((int)((uint)bStack_45 << 0x1a) < 0) {
           bVar2 = bStack_45 & 0xc1;
           if ((int)sStack_178 == *(short *)(iVar15 + 0x14) + iVar7) {
@@ -162,7 +162,7 @@ void FUN_0c1dd694(int *param_1)
             uStack_176 = uVar11 * 2 - uVar17;
           }
         }
-        func_0x0c1c1a90(uVar4,auStack_78,&sStack_178);
+        inquire_list_num(uVar4,auStack_78,&sStack_178);
         uVar10 = *(undefined4 *)(*(int *)(iVar15 + 0x24) + iVar13);
         FUN_0c1d9f40(&sStack_17c,uVar10,uStack_138,(int)sStack_11e,(int)sStack_120,
                      (int)(short)((sStack_16c + 1) - sStack_170),bStack_115);
@@ -179,8 +179,8 @@ void FUN_0c1dd694(int *param_1)
           uStack_176 = uStack_176 - sVar3;
           sStack_172 = sStack_172 - sVar3;
         }
-        func_0x0c1c5d14(uVar4,auStack_13c,&sStack_178,uVar10,0);
-        func_0x0c1c0ad4(iVar15,0x1c,auStack_110);
+        FUN_0c1c5d14(uVar4,auStack_13c,&sStack_178,uVar10,0);
+        FUN_0c1c0ad4(iVar15,0x1c,auStack_110);
       }
     }
     *(byte *)(iVar15 + 0x22) = *(byte *)(iVar15 + 0x22) & 0xfb;

@@ -1,4 +1,4 @@
-//  @ 0xc272110  (thumb)
+// FUN_0c272110 @ 0xc272110  (thumb)
 
 byte * FUN_0c272110(uint param_1)
 
@@ -15,7 +15,7 @@ byte * FUN_0c272110(uint param_1)
     iVar1 = iVar1 + 1;
     pbVar2 = pbVar2 + 0x10;
   } while (iVar1 != 0xd);
-  func_0x0c06b0e8(4,0x2c6b9b7f,0x2c6bf31a,0x2c6bc5db,param_1);
+  FUN_0c06b0e8(4,0x2c6b9b7f,0x2c6bf31a,0x2c6bc5db,param_1);
   return (byte *)0x0;
 }
 

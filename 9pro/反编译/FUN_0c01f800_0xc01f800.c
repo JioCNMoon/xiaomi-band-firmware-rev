@@ -1,4 +1,4 @@
-//  @ 0xc01f800  (thumb)
+// FUN_0c01f800 @ 0xc01f800  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c01f0ca) */
 /* WARNING: Removing unreachable block (ram,0x0c01f9d2) */
@@ -428,7 +428,7 @@ LAB_0c01f4fc:
     }
     if (in_stack_00000034 == 0) {
 LAB_0c01fa82:
-      uVar4 = disk_info(&stack0x00000138,unaff_r8,unaff_r6,in_stack_00000044);
+      uVar4 = FUN_0c01e174(&stack0x00000138,unaff_r8,unaff_r6,in_stack_00000044);
       psVar12 = unaff_r10;
       goto LAB_0c01ef5c;
     }
@@ -666,7 +666,7 @@ LAB_0c01f4a0:
     }
     if (in_stack_00000034 != 0) goto LAB_0c01f4a0;
 LAB_0c01fa0e:
-    uVar4 = disk_info(&stack0x00000138,iVar13,iVar11,in_stack_00000044);
+    uVar4 = FUN_0c01e174(&stack0x00000138,iVar13,iVar11,in_stack_00000044);
   }
   *(undefined1 *)((in_stack_00000064 - iVar8) + iVar9) = uVar4;
   *(undefined1 *)(in_stack_00000064 + -1) = uVar4;

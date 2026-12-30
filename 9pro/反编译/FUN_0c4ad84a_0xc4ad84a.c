@@ -1,4 +1,4 @@
-//  @ 0xc4ad84a  (thumb)
+// FUN_0c4ad84a @ 0xc4ad84a  (thumb)
 
 void FUN_0c4ad84a(undefined4 param_1,undefined4 param_2,uint param_3,undefined4 param_4)
 
@@ -13,7 +13,7 @@ void FUN_0c4ad84a(undefined4 param_1,undefined4 param_2,uint param_3,undefined4 
   if (in_ZR != '\0') {
     func_0x0c434630(0x11,0x2c7ac17c,0x2c7ac249,param_4,param_4);
     param_3 = 0x2c7ac18f;
-    uVar4 = func_0x0c064b8a(0x2c7ac211,0x456);
+    uVar4 = FUN_0c064b8a(0x2c7ac211,0x456);
   }
   uVar2 = uRam40200194;
   if ((int)uVar4 == 0) {

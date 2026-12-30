@@ -1,4 +1,4 @@
-//  @ 0xc1c30ba  (thumb)
+// FUN_0c1c30ba @ 0xc1c30ba  (thumb)
 
 int FUN_0c1c30ba(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 
@@ -21,7 +21,7 @@ int FUN_0c1c30ba(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
     uVar5 = uVar5 + 1 & 0x3f;
     uVar4 = *(ushort *)(param_1 + 0x22) & 0xfffffe07 | uVar5 << 3;
     *(short *)(param_1 + 0x22) = (short)uVar4;
-    uVar2 = func_0x0c1d998c(iVar1,uVar5 << 3,uVar4,uVar5,param_4);
+    uVar2 = FUN_0c1d998c(iVar1,uVar5 << 3,uVar4,uVar5,param_4);
     *(undefined4 *)(param_1 + 0xc) = uVar2;
     uVar4 = ((uint)*(ushort *)(param_1 + 0x22) << 0x17) >> 0x1a;
     while( true ) {
@@ -31,11 +31,11 @@ int FUN_0c1c30ba(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
       *puVar6 = puVar6[-2];
       puVar6[1] = puVar6[-1];
     }
-    func_0x0c066740(*(int *)(param_1 + 0xc),8);
+    FUN_0c066740(*(int *)(param_1 + 0xc),8);
     puVar6 = *(undefined4 **)(param_1 + 0xc);
-    uVar2 = func_0x0c071170(8);
+    uVar2 = FUN_0c071170(8);
     *puVar6 = uVar2;
-    func_0x0c1d920c(**(undefined4 **)(param_1 + 0xc));
+    FUN_0c1d920c(**(undefined4 **)(param_1 + 0xc));
     *(byte *)(*(int *)(param_1 + 0xc) + 7) = *(byte *)(*(int *)(param_1 + 0xc) + 7) | 2;
     *(uint *)(*(int *)(param_1 + 0xc) + 4) =
          *(uint *)(*(int *)(param_1 + 0xc) + 4) & 0xff000000 | param_2 & 0xffffff;

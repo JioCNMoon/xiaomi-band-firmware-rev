@@ -16,7 +16,7 @@ void marginLeft(char param_1,undefined4 param_2,undefined4 param_3,code *param_4
     (*param_4)();
   }
   (*unaff_r9)();
-  uVar1 = func_0x0c46a190(31000,&UNK_0c3a8255);
+  uVar1 = FUN_0c46a190(31000,&UNK_0c3a8255);
   *(undefined4 *)(unaff_r5 + 4) = uVar1;
   return;
 }

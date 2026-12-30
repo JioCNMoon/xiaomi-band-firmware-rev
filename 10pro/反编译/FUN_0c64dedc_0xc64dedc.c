@@ -1,0 +1,25 @@
+// FUN_0c64dedc @ 0xc64dedc  (thumb)
+
+undefined4 FUN_0c64dedc(undefined4 param_1,undefined1 param_2)
+
+{
+  int *piVar1;
+  int iVar2;
+  int iVar3;
+  
+  iVar3 = iRam200df4f0;
+  if (iRam200df4f0 != 0x200df4ec) {
+    do {
+      iVar2 = FUN_0c2e8f5c(*(undefined4 *)(iVar3 + 0x30),param_1);
+      if (iVar2 == 0) {
+        *(undefined1 *)(*(int *)(iVar3 + 0x30) + 0x3c) = param_2;
+        return 0;
+      }
+      piVar1 = (int *)(iVar3 + 4);
+      iVar3 = *piVar1;
+    } while (*piVar1 != 0x200df4ec);
+  }
+  return 0xffffffff;
+}
+
+

@@ -1,4 +1,4 @@
-//  @ 0xc324e78  (thumb)
+// FUN_0c324e78 @ 0xc324e78  (thumb)
 
 void FUN_0c324e78(void)
 
@@ -12,7 +12,7 @@ void FUN_0c324e78(void)
     bVar1 = true;
     for (iVar3 = iRam200d5150; iVar3 != 0; iVar3 = *(int *)(iVar3 + -8)) {
       if (*(int *)(iVar3 + 0x108) << 0x1d < 0) {
-        func_0x0c46a160(iVar3);
+        FUN_0c46a160(iVar3);
         bVar1 = false;
       }
     }
@@ -28,10 +28,10 @@ void FUN_0c324e78(void)
     }
   }
   if (bVar1) {
-    func_0x0c42695c();
+    FUN_0c42695c();
   }
   else {
-    uRam200d5330 = func_0x0c4288ec(uRam200d5138,3000,1,&UNK_0c3a7e11,0,0);
+    uRam200d5330 = FUN_0c4288ec(uRam200d5138,3000,1,&UNK_0c3a7e11,0,0);
   }
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc0feefc  (thumb)
+// FUN_0c0feefc @ 0xc0feefc  (thumb)
 
 int FUN_0c0feefc(uint *param_1,uint *param_2)
 
@@ -32,7 +32,7 @@ LAB_0c0fef1c:
     }
     uVar2 = uVar5 + 0x200000;
     if (uVar2 < 0x400000 || 0x400000 - uVar2 < (uint)(uVar6 == 0)) {
-      uVar9 = func_0x0c48607c(uVar6,uVar5,uVar2,(0x400000 - uVar2) - (uint)(uVar6 != 0));
+      uVar9 = FUN_0c48607c(uVar6,uVar5,uVar2,(0x400000 - uVar2) - (uint)(uVar6 != 0));
     }
     else {
       iVar1 = FUN_0c0feca0(uVar3,uVar4,&uStack_28,2);
@@ -43,7 +43,7 @@ LAB_0c0fef1c:
       }
       uVar9 = 0;
     }
-    iVar1 = func_0x0c4865f8(uVar3,uVar4,(int)uVar9,(int)((ulonglong)uVar9 >> 0x20));
+    iVar1 = FUN_0c4865f8(uVar3,uVar4,(int)uVar9,(int)((ulonglong)uVar9 >> 0x20));
   }
   else {
     uVar5 = *param_1;
@@ -51,7 +51,7 @@ LAB_0c0fef1c:
     if ((char)param_2[2] != '\x13') {
       uVar2 = uVar4 + 0x200000;
       if (uVar2 < 0x400000 || 0x400000 - uVar2 < (uint)(uVar3 == 0)) {
-        uVar9 = func_0x0c48607c(uVar3,uVar4,uVar2,(0x400000 - uVar2) - (uint)(uVar3 != 0));
+        uVar9 = FUN_0c48607c(uVar3,uVar4,uVar2,(0x400000 - uVar2) - (uint)(uVar3 != 0));
       }
       else {
         iVar1 = FUN_0c0feca0(uVar5,uVar6,&uStack_28,1);
@@ -64,7 +64,7 @@ LAB_0c0fef1c:
         uVar9 = 0;
       }
     }
-    iVar1 = func_0x0c4865bc(uVar5,uVar6,(int)uVar9,(int)((ulonglong)uVar9 >> 0x20));
+    iVar1 = FUN_0c4865bc(uVar5,uVar6,(int)uVar9,(int)((ulonglong)uVar9 >> 0x20));
   }
   if (iVar1 != 0) {
     iVar1 = 1;

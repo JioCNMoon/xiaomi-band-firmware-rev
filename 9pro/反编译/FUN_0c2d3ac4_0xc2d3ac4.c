@@ -1,4 +1,4 @@
-//  @ 0xc2d3ac4  (thumb)
+// FUN_0c2d3ac4 @ 0xc2d3ac4  (thumb)
 
 void FUN_0c2d3ac4(void)
 
@@ -24,7 +24,7 @@ void FUN_0c2d3ac4(void)
         uStack_38 = 0x3c0001;
         uStack_30 = uVar3;
       }
-      func_0x0c3ca7b4(auStack_3c);
+      FUN_0c3ca7b4(auStack_3c);
     }
     else {
       iRam200d02b0 = iVar1 + 8;

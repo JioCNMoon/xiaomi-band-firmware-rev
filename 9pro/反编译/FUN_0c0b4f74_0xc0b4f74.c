@@ -1,4 +1,4 @@
-//  @ 0xc0b4f74  (thumb)
+// FUN_0c0b4f74 @ 0xc0b4f74  (thumb)
 
 void FUN_0c0b4f74(int param_1)
 
@@ -17,7 +17,7 @@ void FUN_0c0b4f74(int param_1)
   byte abStack_130 [132];
   byte abStack_ac [136];
   
-  pbVar2 = (byte *)func_0x0c03e244(0x2c6361ac);
+  pbVar2 = (byte *)lc_at_alarm_test(0x2c6361ac);
   if (pbVar2 != (byte *)0x0) {
     for (; bVar1 = *pbVar2, bVar1 != 0; pbVar2 = pbVar2 + 1) {
       if ((bVar1 != 0x20) && (bVar1 != 9)) {

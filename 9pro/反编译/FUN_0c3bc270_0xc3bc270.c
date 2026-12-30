@@ -1,4 +1,4 @@
-//  @ 0xc3bc270  (thumb)
+// FUN_0c3bc270 @ 0xc3bc270  (thumb)
 
 void FUN_0c3bc270(void)
 
@@ -11,7 +11,7 @@ void FUN_0c3bc270(void)
   do {
     uVar1 = 0x7f;
     while( true ) {
-      func_0x0c1c304a(unaff_r5,uVar1,0);
+      FUN_0c1c304a(unaff_r5,uVar1,0);
       do {
         unaff_r6 = *(int **)((int)unaff_r6 + *(int *)(unaff_r4 + 0x38) + 4);
         if (unaff_r6 == (int *)0x0) {

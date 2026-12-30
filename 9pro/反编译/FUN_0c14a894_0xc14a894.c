@@ -1,4 +1,4 @@
-//  @ 0xc14a894  (thumb)
+// FUN_0c14a894 @ 0xc14a894  (thumb)
 
 int FUN_0c14a894(int param_1,undefined4 param_2,undefined4 param_3,undefined1 *param_4,
                 undefined1 *param_5)
@@ -26,7 +26,7 @@ int FUN_0c14a894(int param_1,undefined4 param_2,undefined4 param_3,undefined1 *p
       auStack_29[0] = 0;
       if (*(char *)((int)piVar3 + 0x10d) == '\0') {
         if (piVar3[0x44] != 0 || piVar3[0x45] != 0) {
-          uVar6 = func_0x0c06b470();
+          uVar6 = num_connects();
           iVar2 = (int)((ulonglong)uVar6 >> 0x20);
           iVar1 = piVar3[0x45];
           bVar5 = (uint)uVar6 < (uint)piVar3[0x44];
@@ -41,7 +41,7 @@ int FUN_0c14a894(int param_1,undefined4 param_2,undefined4 param_3,undefined1 *p
           return iVar2;
         }
         iVar2 = piVar3[0x52];
-        if ((iVar2 == 0) && (iVar2 = func_0x0c071170(0x100), iVar2 == 0)) {
+        if ((iVar2 == 0) && (iVar2 = FUN_0c071170(0x100), iVar2 == 0)) {
           return 0x1b;
         }
         FUN_0c138714(piVar3[3],0xed,*(byte *)(param_1 + 0x34) ^ 1);
@@ -50,14 +50,14 @@ int FUN_0c14a894(int param_1,undefined4 param_2,undefined4 param_3,undefined1 *p
         FUN_0c138714(piVar3[3],0x2749,piVar3);
         FUN_0c138714(piVar3[3],0x2b,0);
         FUN_0c138714(piVar3[3],0x271a,iVar2);
-        iVar1 = func_0x0c12533c(param_2,piVar3[3]);
+        iVar1 = FUN_0c12533c(param_2,piVar3[3]);
         if (iVar1 != 0) {
-          func_0x0c070790(iVar2);
+          FUN_0c070790(iVar2);
           return 0x1b;
         }
         iVar1 = FUN_0c147c70(param_1,param_3,auStack_29);
         if (iVar1 != 0) {
-          func_0x0c070790(iVar2);
+          FUN_0c070790(iVar2);
           return iVar1;
         }
         piVar3[0x52] = iVar2;

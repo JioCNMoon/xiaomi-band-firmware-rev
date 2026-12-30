@@ -1,4 +1,4 @@
-//  @ 0xc082efe  (thumb)
+// FUN_0c082efe @ 0xc082efe  (thumb)
 
 int FUN_0c082efe(uint param_1,int param_2,int param_3)
 

@@ -1,4 +1,4 @@
-//  @ 0xc317a1c  (thumb)
+// FUN_0c317a1c @ 0xc317a1c  (thumb)
 
 undefined4 FUN_0c317a1c(undefined4 param_1,byte *param_2,uint param_3)
 
@@ -26,10 +26,10 @@ undefined4 FUN_0c317a1c(undefined4 param_1,byte *param_2,uint param_3)
       } while (*pbVar1 == 0);
       param_2[2] = (char)param_3 - 3;
     }
-    puVar2 = (undefined4 *)func_0x0c071170(0xc);
+    puVar2 = (undefined4 *)FUN_0c071170(0xc);
     iVar8 = param_3 - 1;
     *puVar2 = param_1;
-    uVar3 = func_0x0c071170(iVar8);
+    uVar3 = FUN_0c071170(iVar8);
     puVar2[1] = uVar3;
     func_0x0c4349f0(uVar3,param_2 + 1,iVar8);
     puVar5 = &UNK_0c3977d1;

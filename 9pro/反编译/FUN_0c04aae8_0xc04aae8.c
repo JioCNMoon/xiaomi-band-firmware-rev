@@ -1,4 +1,4 @@
-//  @ 0xc04aae8  (thumb)
+// FUN_0c04aae8 @ 0xc04aae8  (thumb)
 
 uint FUN_0c04aae8(uint *param_1,byte *param_2,uint param_3)
 
@@ -18,7 +18,7 @@ uint FUN_0c04aae8(uint *param_1,byte *param_2,uint param_3)
   undefined4 uVar11;
   
   iVar13 = *(int *)(param_1[4] + 0x1c);
-  uVar4 = func_0x0c069dfc(iVar13 + 0x68);
+  uVar4 = ftp_entry_path(iVar13 + 0x68);
   if (-1 < (int)uVar4) {
     bVar2 = false;
     uVar9 = 0;
@@ -172,7 +172,7 @@ LAB_0c04ab16:
       setBasePriority((uint)bVar10);
     }
     (**(code **)(*(int *)(iVar13 + 0xac) + 0x18))(iVar13,1);
-    func_0x0c069e8c(iVar13 + 0x68);
+    FUN_0c069e8c(iVar13 + 0x68);
   }
   return uVar4;
 }

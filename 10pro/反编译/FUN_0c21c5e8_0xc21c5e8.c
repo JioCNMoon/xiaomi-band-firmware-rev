@@ -1,4 +1,4 @@
-// FUN_0c21c5e8 @ 0xc21c5e8  (FUN_0c3a2658)
+// FUN_0c21c5e8 @ 0xc21c5e8  (thumb)
 
 int FUN_0c21c5e8(int param_1,code *param_2,undefined4 param_3,undefined4 *param_4)
 
@@ -25,7 +25,7 @@ int FUN_0c21c5e8(int param_1,code *param_2,undefined4 param_3,undefined4 *param_
     uStack_14 = *param_4;
     iVar1 = (*param_2)(iVar1,param_3,&uStack_14);
     if (iVar1 != 0) {
-      piVar2 = (int *)func_0x0c1245bc();
+      piVar2 = (int *)FUN_0c1245bc();
       return -*piVar2;
     }
     *param_4 = uStack_14;

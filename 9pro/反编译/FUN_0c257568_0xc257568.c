@@ -1,4 +1,4 @@
-//  @ 0xc257568  (thumb)
+// FUN_0c257568 @ 0xc257568  (thumb)
 
 void FUN_0c257568(uint param_1,int param_2)
 
@@ -13,7 +13,7 @@ void FUN_0c257568(uint param_1,int param_2)
   else {
     FUN_0c2573bc(auStack_14);
   }
-  uVar1 = func_0x0c0645e0(0x2c6b031b);
+  uVar1 = FUN_0c0645e0(0x2c6b031b);
   *(undefined4 *)(param_2 + 0x18) = uVar1;
   return;
 }

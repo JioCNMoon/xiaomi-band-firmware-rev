@@ -1,4 +1,4 @@
-//  @ 0xc314450  (thumb)
+// FUN_0c314450 @ 0xc314450  (thumb)
 
 void FUN_0c314450(int param_1)
 
@@ -35,7 +35,7 @@ void FUN_0c314450(int param_1)
        (*piVar13 == param_1)) {
       if (uVar16 != 0) goto LAB_0c3146e2;
       *(undefined1 *)((int)piVar13 + 0x29) = 0x41;
-      iVar3 = func_0x0c3186b4(param_1,0x2043);
+      iVar3 = FUN_0c3186b4(param_1,0x2043);
       iVar18 = piVar13[1];
       if (iVar3 != 0) {
         pbVar14 = *(byte **)(param_1 + 0x13c);
@@ -43,7 +43,7 @@ void FUN_0c314450(int param_1)
           *(undefined4 *)(param_1 + 0x13c) = 0;
           goto LAB_0c3147aa;
         }
-        pbVar14 = (byte *)func_0x0c071170(0x1b);
+        pbVar14 = (byte *)FUN_0c071170(0x1b);
         func_0x0c4349c0(pbVar14,0,0x1b);
         pbVar12 = pbVar14 + 0xb;
         pbVar14[9] = 1;
@@ -64,7 +64,7 @@ void FUN_0c314450(int param_1)
         uVar4 = 1;
         goto LAB_0c31451c;
       }
-      pbVar14 = (byte *)func_0x0c071170(0x1a);
+      pbVar14 = (byte *)FUN_0c071170(0x1a);
       func_0x0c4349c0(pbVar14,0,0x1a);
       pbVar12 = *(byte **)(param_1 + 0x13c);
       if ((pbVar12 == (byte *)0x0) || (-1 < (int)((uint)pbVar12[9] << 0x1f))) {
@@ -130,7 +130,7 @@ void FUN_0c314450(int param_1)
 LAB_0c314708:
     uVar2 = 0;
 LAB_0c3146ec:
-    func_0x0c4286b8(1,uVar2);
+    FUN_0c4286b8(1,uVar2);
 LAB_0c3146f2:
     if ((bVar15 & 0x80) == 0) {
       if ((uVar16 == 2) || (uVar16 == 4)) {
@@ -142,7 +142,7 @@ LAB_0c314756:
 LAB_0c314752:
       uVar2 = 4;
 LAB_0c3146ca:
-      func_0x0c4286b8(uVar2,uVar5);
+      FUN_0c4286b8(uVar2,uVar5);
       return;
     }
     switch(uVar16) {

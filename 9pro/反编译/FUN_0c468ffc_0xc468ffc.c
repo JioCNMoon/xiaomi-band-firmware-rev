@@ -1,4 +1,4 @@
-//  @ 0xc468ffc  (thumb)
+// FUN_0c468ffc @ 0xc468ffc  (thumb)
 
 void FUN_0c468ffc(int param_1)
 
@@ -16,16 +16,16 @@ void FUN_0c468ffc(int param_1)
         for (piVar2 = *(int **)(iVar1 + 0x34); piVar2 != (int *)0x0;
             piVar2 = *(int **)((int)piVar2 + *(int *)(iVar1 + 0x30) + 4)) {
           if (*(int **)(param_1 + 0x240) == piVar2) {
-            func_0x0c1d7ece(iVar1 + 0x30,piVar2);
+            FUN_0c1d7ece(iVar1 + 0x30,piVar2);
             if ((*piVar2 != 0) && (-1 < (int)((uint)*(byte *)(piVar2 + 4) << 0x1f))) {
-              func_0x0c1d8498();
+              FUN_0c1d8498();
             }
-            func_0x0c1d9b8c(piVar2 + 2);
-            func_0x0c1d8498(piVar2);
+            FUN_0c1d9b8c(piVar2 + 2);
+            FUN_0c1d8498(piVar2);
             break;
           }
         }
-        func_0x0c1d1e32(iVar1);
+        FUN_0c1d1e32(iVar1);
         *(undefined4 *)(param_1 + 0x244) = 0;
       }
       *(undefined4 *)(param_1 + 0x240) = 0;

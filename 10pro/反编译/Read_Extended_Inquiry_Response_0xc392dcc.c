@@ -1,4 +1,4 @@
-// Read_Extended_Inquiry_Response @ 0xc392dcc  (FUN_0c3a2658)
+// Read_Extended_Inquiry_Response @ 0xc392dcc  (thumb)
 
 void Read_Extended_Inquiry_Response(int *param_1)
 
@@ -12,7 +12,7 @@ void Read_Extended_Inquiry_Response(int *param_1)
     Write_Voice_Setting();
     return;
   }
-  func_0x0c38f034((int)param_1 + *(int *)(*(int *)((int)param_1 + iVar2) + -0xc) + iVar2);
+  FUN_0c38f034((int)param_1 + *(int *)(*(int *)((int)param_1 + iVar2) + -0xc) + iVar2);
   return;
 }
 

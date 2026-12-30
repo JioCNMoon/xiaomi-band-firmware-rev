@@ -1,4 +1,4 @@
-//  @ 0xc14cde6  (thumb)
+// FUN_0c14cde6 @ 0xc14cde6  (thumb)
 
 int FUN_0c14cde6(int param_1,int param_2,int param_3,undefined4 param_4)
 
@@ -48,7 +48,7 @@ int FUN_0c14cde6(int param_1,int param_2,int param_3,undefined4 param_4)
     iVar2 = -iVar2;
   }
   else {
-    iVar2 = func_0x0c06674e(param_1 + 0x10,param_2 + 0x10,param_3,param_2,param_4);
+    iVar2 = FUN_0c06674e(param_1 + 0x10,param_2 + 0x10,param_3,param_2,param_4);
   }
   return iVar2;
 }

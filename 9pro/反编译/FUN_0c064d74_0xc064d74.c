@@ -1,4 +1,4 @@
-//  @ 0xc064d74  (thumb)
+// FUN_0c064d74 @ 0xc064d74  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c0e50bc) */
 /* WARNING: Removing unreachable block (ram,0x0c0e4c24) */
@@ -74,7 +74,7 @@ LAB_0c064da6:
     bVar16 = puVar5 == (undefined4 *)0x6;
     switch(puVar5) {
     case (undefined4 *)0x0:
-      goto code_r0x0c0e4e02;
+      goto FUN_0c0e4e02;
     case (undefined4 *)0x1:
     case (undefined4 *)0x3:
     case (undefined4 *)0x4:
@@ -91,7 +91,7 @@ LAB_0c064da6:
         iVar9 = *(int *)(unaff_r6 + 4);
         pbVar3 = (byte *)(uint)*(ushort *)(unaff_r6 + 0x18);
         in_stack_00000018 = pbVar14;
-        goto code_r0x0c0e4e02;
+        goto FUN_0c0e4e02;
       }
       cVar1 = *(char *)(unaff_r6 + 0x1b);
       uVar13 = (uint)*(ushort *)(unaff_r6 + 10);
@@ -103,12 +103,12 @@ LAB_0c064da6:
             uVar4 = in_stack_00000010 & 0xffff;
             iVar15 = iVar9 + (uVar13 * unaff_r9 + uVar4) * 4;
             if (uVar4 != 0x6c) {
-              func_0x0c0ce960(iVar15,pbVar14,(int)puVar5 - unaff_r8,uVar4,uVar8);
+              FUN_0c0ce960(iVar15,pbVar14,(int)puVar5 - unaff_r8,uVar4,uVar8);
             }
             func_0x0c4349f0(iVar15,pbVar14,iVar11);
             pbVar14 = pbVar14 + iVar11;
           }
-          goto code_r0x0c0e4e5a;
+          goto FUN_0c0e4e5a;
         }
         if (cVar1 == '\x10') {
           iVar9 = *(int *)(unaff_r6 + 4);
@@ -118,7 +118,7 @@ LAB_0c064da6:
                             iVar11);
             pbVar14 = pbVar14 + iVar11;
           }
-          goto code_r0x0c0e4e5a;
+          goto FUN_0c0e4e5a;
         }
         goto code_r0x0c0e4f66;
       }
@@ -138,13 +138,13 @@ LAB_0c064da6:
         }
         pbVar14 = pbVar14 + ((int)puVar5 - unaff_r8) * 4;
       }
-      goto code_r0x0c0e4e5a;
+      goto FUN_0c0e4e5a;
     case (undefined4 *)0x2:
-      goto code_r0x0c0e4e64;
+      goto FUN_0c0e4e64;
     case (undefined4 *)0x5:
-      goto code_r0x0c0e4e0e;
+      goto FUN_0c0e4e0e;
     case (undefined4 *)0x6:
-      goto code_r0x0c0e4e5a;
+      goto FUN_0c0e4e5a;
     default:
       goto LAB_0c064dbc;
     }
@@ -184,12 +184,12 @@ LAB_0c064dbc:
   puVar5 = (undefined4 *)nfc_app_bridge_sem_timedwait(uVar4);
   *puVar5 = 0x16;
   return 0xffffffff;
-code_r0x0c0e4e02:
+FUN_0c0e4e02:
   puVar5 = (undefined4 *)((int)puVar5 - unaff_r8);
   iVar9 = unaff_r9 * (int)pbVar3 + iVar9;
   pbVar3 = (byte *)(uint)*(byte *)(unaff_r6 + 0x1b);
   bVar16 = pbVar3 == (byte *)0x18;
-code_r0x0c0e4e0e:
+FUN_0c0e4e0e:
   uVar8 = (int)puVar5 >> 0x1f;
   if (bVar16) {
     iVar11 = 0;
@@ -224,7 +224,7 @@ code_r0x0c0e4e0e:
   else {
     if (pbVar3 != (byte *)0x10) {
 code_r0x0c0e4f66:
-      func_0x0c06b0e8(3,0x2c63fdde);
+      FUN_0c06b0e8(3,0x2c63fdde);
       goto code_r0x0c0e4cdc;
     }
     iVar15 = 0;
@@ -240,19 +240,19 @@ code_r0x0c0e4f66:
       iVar9 = iVar9 + (uint)*(ushort *)(in_stack_00000008 + 6);
     }
   }
-code_r0x0c0e4e5a:
+FUN_0c0e4e5a:
   iVar9 = 0x2816;
   in_stack_00000008[10] = 0;
   puVar5 = in_stack_00000008;
-code_r0x0c0e4e64:
-  func_0x0c2fe1b4(*puVar5,iVar9,puVar5 + 4);
+FUN_0c0e4e64:
+  FUN_0c2fe1b4(*puVar5,iVar9,puVar5 + 4);
 code_r0x0c0e4cdc:
-  (*(code *)&UNK_0c0e4dbd)(&UNK_0c064dd8,0x4dbd,1);
+  FUN_0c0e4dbc(&UNK_0c064dd8,0x4dbd,1);
                     /* WARNING (jumptable): Read-only address (ram,0x0c064de8) is written */
                     /* WARNING: Read-only address (ram,0x0c064de8) is written */
                     /* WARNING: Read-only address (ram,0x0c064de4) is written */
   _UNK_0c064de8 = 0xfb;
-  func_0x0c03b094(1,&stack0x00000008);
+  FUN_0c03b094(1,&stack0x00000008);
   if ((int)in_stack_00000010 < in_stack_00000000) {
     lVar2 = (ulonglong)(uint)((int)in_stack_00000008 - (int)unaff_r7) * 1000000000;
     uVar8 = (uint)lVar2;
@@ -266,15 +266,15 @@ code_r0x0c0e4cdc:
     in_stack_00000000 = in_stack_00000010 - in_stack_00000000;
     iVar9 = in_stack_00000000 >> 0x1f;
   }
-  uVar18 = func_0x0c486a24(in_stack_00000000,iVar9,1000000,0);
+  uVar18 = FUN_0c486a24(in_stack_00000000,iVar9,1000000,0);
   uVar8 = (uint)((ulonglong)uVar18 >> 0x20);
   puVar6 = (undefined1 *)uVar18;
   if (uVar8 == 0 && (puVar17 <= puVar6) <= uVar8) {
-    func_0x0c06e82c(((int)puVar17 - (int)puVar6) * 1000,uVar8 - (puVar17 > puVar6));
+    FUN_0c06e82c(((int)puVar17 - (int)puVar6) * 1000,uVar8 - (puVar17 > puVar6));
   }
   do {
-    func_0x0c06b0e8(6,0x2c63fe00);
-    func_0x0c06e7ec(1);
+    FUN_0c06b0e8(6,_FUN_0c0e5104);
+    FUN_0c06e7ec(1);
   } while( true );
 }
 

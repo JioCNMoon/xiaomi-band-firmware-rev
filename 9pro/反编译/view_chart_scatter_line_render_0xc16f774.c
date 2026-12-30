@@ -63,13 +63,13 @@ void view_chart_scatter_line_render(void)
   *(uint *)(unaff_r7 + 0x5c) = (uint)(unaff_r8 != (int *)0x0);
   *(int **)(unaff_r4 + 0x194) = unaff_r8;
   *(uint *)(unaff_r7 + 0x60) = (uint)(unaff_r8 == (int *)0x0);
-  on_create(unaff_r7 + 0x18);
+  FUN_0c1588d8(unaff_r7 + 0x18);
   *(undefined4 *)(unaff_r4 + 0xf0) = *(undefined4 *)(unaff_r4 + 0xbc);
   iVar8 = *(int *)(unaff_r7 + 0x58);
-  iVar9 = on_create(unaff_r7 + 0x18);
+  iVar9 = FUN_0c157794(unaff_r7 + 0x18);
   if ((iVar9 == 0) &&
-     ((*(int *)(unaff_r7 + 0x28) != -0x7f || (iVar9 = func_0x0c17d4c0(unaff_r7 + 0x18), iVar9 == 0))
-     )) {
+     ((*(int *)(unaff_r7 + 0x28) != -0x7f || (iVar9 = FUN_0c17d4c0(unaff_r7 + 0x18), iVar9 == 0))))
+  {
     if (*(uint *)(iVar8 + 0x24) < 2) {
       iVar9 = 1;
     }
@@ -86,7 +86,7 @@ void view_chart_scatter_line_render(void)
       if (*(int *)(unaff_r7 + 0x28) == -0x56) {
         if (*(int *)(unaff_r7 + 0x5c) == 0) {
           FUN_0c1584be(unaff_r7 + 0x18,0x58);
-          update_row_from_list(unaff_r7 + 0x18,*(undefined2 *)(iVar8 + 0xa4));
+          FUN_0c15849e(unaff_r7 + 0x18,*(undefined2 *)(iVar8 + 0xa4));
           uVar5 = 0x28;
         }
         else {
@@ -111,8 +111,8 @@ void view_chart_scatter_line_render(void)
     } while (iVar9 == 0);
   }
 LAB_0c16f5ee:
-  creat_row_to_list(unaff_r7 + 0x18,unaff_r7 + 0x28);
-  on_signal();
+  FUN_0c157294(unaff_r7 + 0x18,unaff_r7 + 0x28);
+  FUN_0c162168();
 LAB_0c16f602:
   if (unaff_r8 != (int *)0x0) {
 LAB_0c16f8fe:

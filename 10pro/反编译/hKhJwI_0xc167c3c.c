@@ -1,4 +1,4 @@
-// hKhJwI @ 0xc167c3c  (FUN_0c3a2658)
+// hKhJwI @ 0xc167c3c  (thumb)
 
 /* WARNING: Possible PIC construction at 0x0c16a5ec: Changing call to branch */
 /* WARNING: Possible PIC construction at 0x0c16a666: Changing call to branch */
@@ -21,7 +21,7 @@
 void hKhJwI(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  func_0x0c16a4f0();
+  FUN_0c16a4f0();
   func_0x0c4c8818(0x2ccd47a4,0x1e,param_3,param_4);
   (*(code *)0x29cf13)();
   return;

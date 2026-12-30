@@ -1,4 +1,4 @@
-// FUN_0c31ba28 @ 0xc31ba28  (FUN_0c3a2658)
+// FUN_0c31ba28 @ 0xc31ba28  (thumb)
 
 void FUN_0c31ba28(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -9,7 +9,7 @@ void FUN_0c31ba28(undefined4 param_1,undefined4 param_2,undefined4 param_3,int p
   
   uStack_88 = (undefined1)param_4;
   uStack_84 = param_3;
-  FUN_unresolved(auStack_90 + param_4);
+  FUN_0c31b82c(auStack_90 + param_4);
   return;
 }
 

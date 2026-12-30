@@ -1,4 +1,4 @@
-//  @ 0xc1d2b70  (thumb)
+// FUN_0c1d2b70 @ 0xc1d2b70  (thumb)
 
 undefined4 FUN_0c1d2b70(undefined4 param_1)
 
@@ -15,7 +15,7 @@ undefined4 FUN_0c1d2b70(undefined4 param_1)
   uStack_658 = 0;
   uStack_660 = 0;
   uStack_65c = 1;
-  iVar1 = func_0x0c1d98ac(auStack_66c,param_1,2);
+  iVar1 = FUN_0c1d98ac(auStack_66c,param_1,2);
   if (iVar1 == 0) {
     uVar2 = FUN_0c1d29b4(auStack_66c);
   }

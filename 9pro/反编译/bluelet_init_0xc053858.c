@@ -8,7 +8,7 @@ undefined4 bluelet_init(int param_1,undefined4 param_2,int param_3)
   undefined1 auStack_118 [260];
   
   if ((param_1 == 0) || (param_3 == 0)) {
-    func_0x0c064b8a(0x2c5dc410,0x1eb,0);
+    FUN_0c064b8a(0x2c5dc410,0x1eb,0);
   }
   func_0x0c4349c0(param_3,0,0x40);
   FUN_0c04b348(param_1,param_2);

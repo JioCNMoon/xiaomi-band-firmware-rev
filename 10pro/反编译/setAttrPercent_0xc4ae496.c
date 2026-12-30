@@ -1,4 +1,4 @@
-// setAttrPercent @ 0xc4ae496  (FUN_0c3a2658)
+// setAttrPercent @ 0xc4ae496  (thumb)
 
 void setAttrPercent(void)
 

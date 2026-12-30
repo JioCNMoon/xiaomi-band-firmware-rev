@@ -18,7 +18,7 @@ undefined4 switch_theme_common_slot_info(undefined4 param_1)
     else {
       iVar3 = *(int *)((uVar1 - 0x1e) * 4 + 0x2c66e7ac);
     }
-    uVar2 = list_get_view_type(param_1,iVar3);
+    uVar2 = FUN_0c1807ec(param_1,iVar3);
   }
   return uVar2;
 }

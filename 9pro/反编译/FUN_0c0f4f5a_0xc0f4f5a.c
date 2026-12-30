@@ -1,4 +1,4 @@
-//  @ 0xc0f4f5a  (thumb)
+// FUN_0c0f4f5a @ 0xc0f4f5a  (thumb)
 
 void FUN_0c0f4f5a(undefined4 param_1,undefined1 *param_2,int param_3,int param_4)
 
@@ -17,10 +17,10 @@ void FUN_0c0f4f5a(undefined4 param_1,undefined1 *param_2,int param_3,int param_4
   uRam200ba4c8 = 0xb;
   uStack_20 = 0;
   uStack_1c = 0;
-  subscribe_all_uorb(0xb,&uStack_20);
-  iVar1 = func_0x0c34137c(&uStack_20);
+  FUN_0c0e8fe4(0xb,&uStack_20);
+  iVar1 = FUN_0c34137c(&uStack_20);
   if (iVar1 == 0) {
-    func_0x0c3413a6(0x200ba4bc,&uStack_20);
+    FUN_0c3413a6(0x200ba4bc,&uStack_20);
   }
   switch(*param_2) {
   case 1:
@@ -42,7 +42,7 @@ void FUN_0c0f4f5a(undefined4 param_1,undefined1 *param_2,int param_3,int param_4
     uVar2 = 0x1d;
     break;
   case 7:
-    func_0x0c4769f8(0xb,(int)(char)param_2[4]);
+    FUN_0c4769f8(0xb,(int)(char)param_2[4]);
     FUN_0c0ea0cc(0x1e,param_2);
     FUN_0c0f4b34(1,1,param_2 + 4);
     if (-1 < iRam200ba4c4 << 0x15) {
@@ -57,7 +57,7 @@ void FUN_0c0f4f5a(undefined4 param_1,undefined1 *param_2,int param_3,int param_4
     uVar2 = 0x20;
     break;
   case 10:
-    func_0x0c4769f8(0xb,(int)(char)param_2[4]);
+    FUN_0c4769f8(0xb,(int)(char)param_2[4]);
     FUN_0c0ea0cc(0x23,param_2);
     FUN_0c0f4b34(1,0,param_2 + 4);
     if (-1 < iRam200ba4c4 << 0x15) {
@@ -65,7 +65,7 @@ void FUN_0c0f4f5a(undefined4 param_1,undefined1 *param_2,int param_3,int param_4
     }
     uVar2 = 0;
 code_r0x0c0f5010:
-    widget_update(0xb,uVar2);
+    FUN_0c0ed5a4(0xb,uVar2);
     return;
   case 0xb:
     uVar2 = 0x21;

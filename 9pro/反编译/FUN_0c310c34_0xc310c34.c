@@ -1,11 +1,11 @@
-//  @ 0xc310c34  (thumb)
+// FUN_0c310c34 @ 0xc310c34  (thumb)
 
 void FUN_0c310c34(undefined1 param_1,undefined1 param_2,undefined1 param_3,undefined1 param_4)
 
 {
   undefined1 *puVar1;
   
-  puVar1 = (undefined1 *)func_0x0c071170(5);
+  puVar1 = (undefined1 *)FUN_0c071170(5);
   func_0x0c4349c0(puVar1,0,5);
   *puVar1 = param_1;
   puVar1[1] = param_2;

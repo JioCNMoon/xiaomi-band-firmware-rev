@@ -1,4 +1,4 @@
-//  @ 0xc2f90c0  (thumb)
+// FUN_0c2f90c0 @ 0xc2f90c0  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c2f8fc0) */
 /* WARNING: Removing unreachable block (ram,0x0c2f91ec) */
@@ -48,7 +48,7 @@ undefined4 FUN_0c2f90c0(void)
   int unaff_r6;
   
   *(undefined4 *)(unaff_r6 + 0x24) = *(undefined4 *)(unaff_r5 + 0x18);
-  func_0x0c42dfb4();
+  FUN_0c42dfb4();
   FUN_0c2f76e4();
   return 0;
 }

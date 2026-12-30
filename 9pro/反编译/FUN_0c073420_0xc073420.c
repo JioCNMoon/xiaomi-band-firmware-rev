@@ -1,4 +1,4 @@
-//  @ 0xc073420  (thumb)
+// FUN_0c073420 @ 0xc073420  (thumb)
 
 undefined4 FUN_0c073420(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4)
 
@@ -69,10 +69,10 @@ LAB_0c07356a:
 LAB_0c0734aa:
   puVar1 = puStack_9c;
   uStack_98 = *(undefined4 *)(param_3 + 0x1c);
-  func_0x0c076d6a();
-  func_0x0c07638c(puVar1,uVar3,puVar7,puVar4,&uStack_a0,&uStack_a4,&uStack_98);
+  FUN_0c076d6a();
+  FUN_0c07638c(puVar1,uVar3,puVar7,puVar4,&uStack_a0,&uStack_a4,&uStack_98);
   FUN_0c06f082(&uStack_98);
-  uVar3 = func_0x0c0772c2(param_2,puVar4,uStack_a0,uStack_a4,param_3,param_4);
+  uVar3 = getOwnPropertyNames(param_2,puVar4,uStack_a0,uStack_a4,param_3,param_4);
   if (puVar6 != (undefined1 *)0x0) {
     FUN_0c070790(puVar6);
   }

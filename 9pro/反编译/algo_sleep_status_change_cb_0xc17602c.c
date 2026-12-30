@@ -8,13 +8,13 @@ int algo_sleep_status_change_cb
   int iVar2;
   undefined8 uVar3;
   
-  iVar1 = func_0x0c152346(param_3,param_4,0x29);
+  iVar1 = FUN_0c152346(param_3,param_4,0x29);
   if (&stack0xffffffe8 < *(undefined1 **)(*(int *)(param_1 + 0x18) + 0x78)) {
-    func_0x0c1509d8(param_1);
+    FUN_0c1509d8(param_1);
   }
   else {
     if (*(char *)(iVar1 + 0x11) == '\0') {
-      uVar3 = func_0x0c14ec14(param_1);
+      uVar3 = FUN_0c14ec14(param_1);
       iVar2 = (int)((ulonglong)uVar3 >> 0x20);
       if (iVar2 != 6) {
         if (iVar2 == 2) {
@@ -25,7 +25,7 @@ int algo_sleep_status_change_cb
       }
       return 0;
     }
-    func_0x0c4751e4(param_1);
+    FUN_0c4751e4(param_1);
   }
   return 0;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc01b368  (thumb)
+// FUN_0c01b368 @ 0xc01b368  (thumb)
 
 void FUN_0c01b368(int param_1,int param_2,int param_3,int param_4,int param_5,int param_6,
                  uint param_7,undefined4 param_8,int *param_9,int param_10,int param_11,int param_12

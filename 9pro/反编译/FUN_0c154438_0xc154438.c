@@ -1,4 +1,4 @@
-//  @ 0xc154438  (thumb)
+// FUN_0c154438 @ 0xc154438  (thumb)
 
 undefined4 FUN_0c154438(undefined4 param_1,int param_2,uint param_3)
 
@@ -11,10 +11,10 @@ undefined4 FUN_0c154438(undefined4 param_1,int param_2,uint param_3)
   
   uVar2 = *(undefined4 *)(param_2 + -8);
   uVar3 = *(undefined4 *)(param_2 + -4);
-  iVar1 = on_destroy(param_1,auStack_24,*(undefined4 *)(param_2 + -0x10),
-                     *(undefined4 *)(param_2 + -0xc));
+  iVar1 = FUN_0c1527ca(param_1,auStack_24,*(undefined4 *)(param_2 + -0x10),
+                       *(undefined4 *)(param_2 + -0xc));
   if (iVar1 == 0) {
-    iVar1 = on_destroy(param_1,&uStack_28,uVar2,uVar3);
+    iVar1 = FUN_0c1527ca(param_1,&uStack_28,uVar2,uVar3);
     if (iVar1 == 0) {
       uVar2 = 0;
       if (param_3 == 0xad) {
@@ -30,7 +30,7 @@ undefined4 FUN_0c154438(undefined4 param_1,int param_2,uint param_3)
         }
         else {
           do {
-            uVar2 = func_0x0c064b80();
+            uVar2 = FUN_0c064b80();
 LAB_0c154490:
             if (param_3 == 0xae) {
               auStack_24[0] = auStack_24[0] ^ uStack_28;

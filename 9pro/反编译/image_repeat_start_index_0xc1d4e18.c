@@ -39,14 +39,13 @@ void image_repeat_start_index(void)
     iVar3 = *piVar8;
     *(int **)(unaff_r7 + 0x174) = piVar8;
     if ((char)piVar8[1] == '\x01') {
-      uVar5 = func_0x0c1d8286(piVar8[3],*(undefined4 *)(iVar3 + 0x1c),*(undefined4 *)(iVar3 + 0x20))
-      ;
+      uVar5 = FUN_0c1d8286(piVar8[3],*(undefined4 *)(iVar3 + 0x1c),*(undefined4 *)(iVar3 + 0x20));
       *(undefined4 *)(unaff_r7 + 0x34) = uVar5;
-      iVar4 = func_0x0c1d8000((int)(short)uVar5);
+      iVar4 = FUN_0c1d8000((int)(short)uVar5);
       iVar9 = (int)(short)(*(short *)((int)piVar8 + 0x12) + (short)*(undefined4 *)(unaff_r7 + 0x24)
                           + *(short *)(iVar3 + 0x24));
       *(short *)(unaff_r7 + 0xc2) = (short)((iVar9 * iVar4) / 0x7fff) + *(short *)(unaff_r7 + 0x92);
-      iVar3 = func_0x0c1d8000((int)(short)((short)*(undefined4 *)(unaff_r7 + 0x34) + 0x5a));
+      iVar3 = FUN_0c1d8000((int)(short)((short)*(undefined4 *)(unaff_r7 + 0x34) + 0x5a));
       *(short *)(unaff_r7 + 0xc0) = (short)((iVar3 * iVar9) / 0x7fff) + *(short *)(unaff_r7 + 0x90);
       *(int *)(unaff_r7 + 0xd8) = piVar8[5];
       *(short *)(unaff_r7 + 0xdc) = (short)piVar8[4];
@@ -65,8 +64,7 @@ LAB_0c1d5398:
       FUN_0c1c0ad4();
     }
     else if (((char)piVar8[1] == '\0') && (iVar4 = piVar8[4], iVar4 != 0)) {
-      iVar9 = func_0x0c1d8286(piVar8[3],*(undefined4 *)(iVar3 + 0x1c),*(undefined4 *)(iVar3 + 0x20))
-      ;
+      iVar9 = FUN_0c1d8286(piVar8[3],*(undefined4 *)(iVar3 + 0x1c),*(undefined4 *)(iVar3 + 0x20));
       FUN_0c1c4020(iVar4,unaff_r7 + 0xa8);
       iVar3 = piVar8[5];
       sVar6 = *(short *)(unaff_r7 + 0x90) - (short)iVar3;

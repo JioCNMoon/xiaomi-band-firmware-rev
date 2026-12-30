@@ -1,4 +1,4 @@
-//  @ 0xc2b7074  (thumb)
+// FUN_0c2b7074 @ 0xc2b7074  (thumb)
 
 void FUN_0c2b7074(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
@@ -9,7 +9,7 @@ void FUN_0c2b7074(undefined4 param_1,undefined4 param_2,undefined4 param_3)
   
   iStack00000004 = unaff_r7 + 4;
   uStack00000000 = param_3;
-  func_0x0c3e23c4(param_1,param_2,uRam200cf7a8,uRam200cf7ac);
+  loadBinaryValue(param_1,param_2,uRam200cf7a8,uRam200cf7ac);
   return;
 }
 

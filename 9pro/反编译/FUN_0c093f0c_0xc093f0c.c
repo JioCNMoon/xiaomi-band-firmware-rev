@@ -1,4 +1,4 @@
-//  @ 0xc093f0c  (thumb)
+// FUN_0c093f0c @ 0xc093f0c  (thumb)
 
 void FUN_0c093f0c(int *param_1,int param_2)
 
@@ -34,7 +34,7 @@ void FUN_0c093f0c(int *param_1,int param_2)
       (**(code **)(iVar2 + 4))(iVar2,param_2,auStack_34,iVar1 + 0x9c);
     }
   }
-  func_0x0c070790(param_1);
+  FUN_0c070790(param_1);
   return;
 }
 

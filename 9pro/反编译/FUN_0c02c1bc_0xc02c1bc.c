@@ -1,4 +1,4 @@
-//  @ 0xc02c1bc  (thumb)
+// FUN_0c02c1bc @ 0xc02c1bc  (thumb)
 
 void FUN_0c02c1bc(undefined2 *param_1,int param_2,char *param_3,int *param_4,int *param_5,
                  int param_6,int param_7,undefined4 param_8,int param_9)
@@ -55,8 +55,8 @@ void FUN_0c02c1bc(undefined2 *param_1,int param_2,char *param_3,int *param_4,int
       do {
         while( true ) {
           iVar3 = brainpoolP256r1(0x1855 - iVar9);
-          func_0x0c02c840(puVar11,&iStack_34,&iStack_30,aiStack_2c,iVar13,iVar12,uVar6,uVar7,uVar5,
-                          param_8,iVar3 + -0x33,(int)cVar1);
+          FUN_0c02c840(puVar11,&iStack_34,&iStack_30,aiStack_2c,iVar13,iVar12,uVar6,uVar7,uVar5,
+                       param_8,iVar3 + -0x33,(int)cVar1);
           iVar14 = iVar14 + iStack_34;
           if (iVar14 < 0) {
             iVar14 = 0x7fffffff;
@@ -65,10 +65,10 @@ void FUN_0c02c1bc(undefined2 *param_1,int param_2,char *param_3,int *param_4,int
           if (iVar8 < 0) {
             iVar8 = 0x7fffffff;
           }
-          iVar3 = func_0x0c02c55c(aiStack_2c[0] + 0x33);
+          iVar3 = FUN_0c02c55c(aiStack_2c[0] + 0x33);
           if (iVar3 + iVar9 < 0x380) break;
           puVar11 = puVar11 + 1;
-          iVar3 = func_0x0c02c55c(aiStack_2c[0] + 0x33);
+          iVar3 = FUN_0c02c55c(aiStack_2c[0] + 0x33);
           iVar9 = iVar3 + iVar9 + -0x380;
           iVar13 = iVar13 + 100;
           iVar12 = iVar12 + 0x14;
@@ -114,7 +114,7 @@ LAB_0c02c2c6:
   iVar14 = iVar14 >> 2;
 LAB_0c02c36a:
   *param_4 = iStack_48;
-  sVar2 = func_0x0c02c55c(iVar14);
+  sVar2 = FUN_0c02c55c(iVar14);
   *param_5 = (short)(sVar2 + -0x780) * -3;
   return;
 }

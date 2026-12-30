@@ -12,10 +12,10 @@ void max_width(int *param_1)
     iVar2 = param_1[1] + -1;
     param_1[1] = iVar2;
     iVar2 = iVar2 * 0xc;
-    func_0x0c070790(*(undefined4 *)(iVar1 + iVar2));
-    func_0x0c070790(*(undefined4 *)(iVar1 + iVar2 + 4));
+    FUN_0c070790(*(undefined4 *)(iVar1 + iVar2));
+    FUN_0c070790(*(undefined4 *)(iVar1 + iVar2 + 4));
   }
-  func_0x0c070790();
+  FUN_0c070790();
   *param_1 = 0;
   param_1[2] = 0;
   return;

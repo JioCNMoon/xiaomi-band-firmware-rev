@@ -1,4 +1,4 @@
-//  @ 0xc070d58  (thumb)
+// FUN_0c070d58 @ 0xc070d58  (thumb)
 
 uint FUN_0c070d58(undefined4 param_1,uint param_2,uint param_3)
 
@@ -41,7 +41,7 @@ LAB_0c070d8a:
         uVar6 = uVar1 + param_2 * 2;
         if (((uVar1 < param_3) || (CARRY4(uVar1,param_2 * 2))) ||
            (uVar2 = FUN_0c070bb0(), uVar2 == 0)) goto LAB_0c070d6e;
-        iVar3 = FUN_unresolved(param_1);
+        iVar3 = FUN_0c07053c(param_1);
         if (-1 < iVar3) break;
         uVar5 = 0x8e;
       }
@@ -83,7 +83,7 @@ LAB_0c070e22:
       uVar5 = 0xce;
     }
     if ((param_3 + 0xb & 0xfffffff8) < uVar6) {
-      FUN_unresolved(param_1,puVar9);
+      FUN_0c06f5ac(param_1,puVar9);
     }
     FUN_0c070584(param_1);
     if (uVar1 != param_2 * (uVar1 / param_2)) {

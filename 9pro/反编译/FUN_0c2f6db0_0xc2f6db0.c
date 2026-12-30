@@ -1,4 +1,4 @@
-//  @ 0xc2f6db0  (thumb)
+// FUN_0c2f6db0 @ 0xc2f6db0  (thumb)
 
 int FUN_0c2f6db0(int param_1,int param_2)
 
@@ -11,7 +11,7 @@ int FUN_0c2f6db0(int param_1,int param_2)
   undefined4 uVar6;
   
   uVar5 = *(uint *)(param_1 + 0x14);
-  iVar2 = func_0x0c071140(0x38);
+  iVar2 = FUN_0c071140(0x38);
   if (iVar2 != 0) {
     *(undefined4 *)(iVar2 + 4) = 0x34;
     if ((uVar5 & 2) == 0) {
@@ -59,10 +59,10 @@ int FUN_0c2f6db0(int param_1,int param_2)
     *(uint *)(iVar2 + 0x18) = (uint)*(byte *)(param_1 + 0x1a);
     *(undefined4 *)(iVar2 + 0x1c) = *(undefined4 *)(param_1 + 0x14);
     *(undefined4 *)(iVar2 + 0x20) = 0xffffffff;
-    sVar1 = func_0x0c0675e6(param_1 + 4,0x10);
+    sVar1 = FUN_0c0675e6(param_1 + 4,0x10);
     *(short *)(iVar2 + 0x24) = sVar1 + 4;
     *(undefined2 *)(iVar2 + 0x26) = 1;
-    func_0x0c0669c8(iVar2 + 0x28,param_1 + 4,0x10);
+    FUN_0c0669c8(iVar2 + 0x28,param_1 + 4,0x10);
   }
   return iVar2;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc06ea68  (thumb)
+// FUN_0c06ea68 @ 0xc06ea68  (thumb)
 
 int FUN_0c06ea68(undefined4 param_1)
 
@@ -40,7 +40,7 @@ int FUN_0c06ea68(undefined4 param_1)
   iVar2 = *(int *)(iVar3 + 0xc);
   *(int *)(iVar3 + 0xc) = iVar2 + 1;
   if (iVar2 == 0) {
-    func_0x0c45ba94(iVar3 + 0x10,1);
+    FUN_0c45ba94(iVar3 + 0x10,1);
     *(undefined4 *)(*(int *)(iVar3 + 4) + 8) = 100000;
     iVar2 = FUN_0c06ea0c(iVar3);
     if (iVar2 != 0) {

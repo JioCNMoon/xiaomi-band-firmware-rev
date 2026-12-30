@@ -1,4 +1,4 @@
-// FUN_0c21a42c @ 0xc21a42c  (FUN_0c3a2658)
+// FUN_0c21a42c @ 0xc21a42c  (thumb)
 
 uint FUN_0c21a42c(byte *param_1,int param_2,undefined4 *param_3)
 

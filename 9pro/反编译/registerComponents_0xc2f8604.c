@@ -15,7 +15,7 @@ LAB_0c2f8624:
         uVar2 = *(uint *)(param_1 + 4);
         if (uVar2 == 0) {
           param_3 = uVar2;
-          func_0x0c064b8a(0x2c6f0234,0x38,0,bVar1,param_4);
+          FUN_0c064b8a(0x2c6f0234,0x38,0,bVar1,param_4);
           param_2 = extraout_r1;
         }
         if (3 < param_3) {
@@ -29,7 +29,7 @@ LAB_0c2f8624:
             *(undefined1 *)(uVar2 + 0x22) = 1;
             param_2 = param_2 + 1;
           }
-          func_0x0c0669c8(uVar2 + 0x58,param_2,0x6c);
+          FUN_0c0669c8(uVar2 + 0x58,param_2,0x6c);
           *(undefined1 *)(uVar2 + 0x23) = 1;
           return 0;
         }

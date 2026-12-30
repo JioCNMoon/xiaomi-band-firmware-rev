@@ -1,4 +1,4 @@
-//  @ 0xc2c57ac  (thumb)
+// FUN_0c2c57ac @ 0xc2c57ac  (thumb)
 
 void FUN_0c2c57ac(int param_1)
 
@@ -79,8 +79,8 @@ LAB_0c2c57dc:
 LAB_0c2c57ec:
   bVar3 = cRam200c931e == '\x01';
   *(bool *)(param_1 + 0x1e) = bVar3;
-  func_0x0c06b0e8(6,0x2c6da2ac,0x2c6da298,0x2c6dc88c,(int)*(char *)(param_1 + 0x19),bVar3,
-                  (int)*(short *)(param_1 + 0x1c),(int)*(char *)(param_1 + 0x1a));
+  FUN_0c06b0e8(6,0x2c6da2ac,0x2c6da298,0x2c6dc88c,(int)*(char *)(param_1 + 0x19),bVar3,
+               (int)*(short *)(param_1 + 0x1c),(int)*(char *)(param_1 + 0x1a));
   return;
 }
 

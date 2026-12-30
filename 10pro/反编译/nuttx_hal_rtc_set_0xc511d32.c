@@ -1,4 +1,4 @@
-// nuttx_hal_rtc_set @ 0xc511d32  (FUN_0c3a2658)
+// nuttx_hal_rtc_set @ 0xc511d32  (thumb)
 
 void nuttx_hal_rtc_set(void)
 
@@ -12,10 +12,10 @@ void nuttx_hal_rtc_set(void)
     uRam2011791c = 0;
     uRam20117914 = 0;
     uRam20117904 = 0;
-    func_0x0c511650(iRam20117900,uRam201178fc);
+    FUN_0c511650(iRam20117900,uRam201178fc);
     return;
   }
-  func_0x0c130d20(3,0x2cbc34d0,0x2cbc34c8,0x2cd2c994,in_r3);
+  FUN_0c130d20(3,0x2cbc34d0,0x2cbc34c8,0x2cd2c994,in_r3);
   return;
 }
 

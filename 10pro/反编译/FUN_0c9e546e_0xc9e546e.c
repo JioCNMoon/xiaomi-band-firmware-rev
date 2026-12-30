@@ -1,4 +1,4 @@
-// FUN_0c9e546e @ 0xc9e546e  (FUN_0c3a2658)
+// FUN_0c9e546e @ 0xc9e546e  (thumb)
 
 int FUN_0c9e546e(undefined4 param_1,int param_2)
 
@@ -21,7 +21,7 @@ int FUN_0c9e546e(undefined4 param_1,int param_2)
     uStack_24 = 1;
     uStack_20 = param_1;
     iStack_1c = param_2;
-    iVar1 = func_0x0c9e4d60(&uStack_28);
+    iVar1 = FUN_0c9e4d60(&uStack_28);
     iVar1 = -(uint)(iVar1 == 0);
   }
   return iVar1;

@@ -42,7 +42,7 @@ int indev_pointer_proc(int param_1,int param_2,uint param_3,uint param_4)
     }
     if (uVar3 < 0x181) {
       func_0x0c4349c0(auStack_1c0,0,0x1a0);
-      func_0x0c0ae7e4(auStack_458);
+      FUN_0c0ae7e4(auStack_458);
       uVar2 = FUN_0c09f98c(uVar3);
       _lv_indev_read_core(auStack_1b0,uVar2);
       uStack_1a9 = 0x30;
@@ -55,7 +55,7 @@ int indev_pointer_proc(int param_1,int param_2,uint param_3,uint param_4)
         iVar1 = iVar1 + 1;
         puVar6 = puVar6 + 1;
       } while (iVar1 != 0x20);
-      iVar1 = func_0x0c0b115c(auStack_458,auStack_4a8,0x100);
+      iVar1 = fs_seek(auStack_458,auStack_4a8,0x100);
       if (iVar1 == 0) {
         iVar5 = 0;
         do {
@@ -70,7 +70,7 @@ int indev_pointer_proc(int param_1,int param_2,uint param_3,uint param_4)
             else {
               uVar4 = uVar4 - 0x10;
             }
-            iVar1 = func_0x0c0b1498(auStack_458,auStack_4b8,auStack_4b8);
+            iVar1 = FUN_0c0b1498(auStack_458,auStack_4b8,auStack_4b8);
             puVar6 = puVar6 + 0x10;
             if (iVar1 != 0) goto LAB_0c0a7e40;
           } while (uVar4 != 0);
@@ -78,12 +78,12 @@ int indev_pointer_proc(int param_1,int param_2,uint param_3,uint param_4)
           iVar5 = iVar5 + 0x10;
           cStack_1bd = cStack_1bd + '\x01';
         } while (iVar5 != 0x30);
-        iVar1 = func_0x0c0b115c(auStack_458,auStack_488,0x100);
+        iVar1 = fs_seek(auStack_458,auStack_488,0x100);
         iVar5 = 0;
         if (iVar1 == 0) {
           do {
             puVar6 = auStack_340 + iVar5;
-            iVar1 = func_0x0c0b1498(auStack_458,auStack_468);
+            iVar1 = FUN_0c0b1498(auStack_458,auStack_468);
             if (iVar1 != 0) break;
             iVar5 = iVar5 + 0x10;
             func_0x0c4349f0(puVar6,auStack_468,0x10);
@@ -91,7 +91,7 @@ int indev_pointer_proc(int param_1,int param_2,uint param_3,uint param_4)
         }
       }
 LAB_0c0a7e40:
-      func_0x0c0ae7f4(auStack_458);
+      FUN_0c0ae7f4(auStack_458);
       FUN_0c0a64b0(auStack_1c0,0x1a0);
       FUN_0c0a64b0(auStack_488);
       FUN_0c0a64b0(auStack_4a8,0x20);

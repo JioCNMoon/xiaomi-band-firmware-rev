@@ -1,4 +1,4 @@
-//  @ 0xc1f5944  (thumb)
+// FUN_0c1f5944 @ 0xc1f5944  (thumb)
 
 void FUN_0c1f5944(int *param_1)
 
@@ -42,17 +42,17 @@ void FUN_0c1f5944(int *param_1)
     }
     iVar15 = *(int *)(iVar14 + 4);
     if (*(char *)(iVar15 + 0x2a) == '\x02') {
-      uVar8 = func_0x0c1c12d0();
-      func_0x0c1bb046(iVar14,asStack_64);
-      iVar9 = func_0x0c1baf34(iVar15,0);
+      uVar8 = sort_devices();
+      FUN_0c1bb046(iVar14,asStack_64);
+      iVar9 = watch_stress(iVar15,0);
       if (iVar9 == 1) {
         iVar9 = -1;
       }
       else {
         iVar9 = 1;
       }
-      iVar10 = func_0x0c1ba64c(iVar15,0);
-      sVar3 = func_0x0c1c96b0(iVar14,0);
+      iVar10 = FUN_0c1ba64c(iVar15,0);
+      sVar3 = FUN_0c1c96b0(iVar14,0);
       sVar4 = watchface_config_init(iVar15);
       sVar5 = miwear_init_steps(iVar15);
       uVar16 = 0;
@@ -76,25 +76,25 @@ LAB_0c1f59ec:
         }
         iVar14 = AlexaResultType_ALEXA_ERROR_AUTH(iVar15,uVar16 & 0xff);
         uVar17 = *(undefined4 *)(iVar14 + 0x24);
-        iVar11 = func_0x0c1ba7f6(iVar14,0);
-        uVar12 = func_0x0c1ba802(iVar14,0);
+        iVar11 = FUN_0c1ba7f6(iVar14,0);
+        uVar12 = FUN_0c1ba802(iVar14,0);
         uVar13 = func_0x0c434888(uVar17);
-        sVar6 = func_0x0c1d8ab0(uVar17,uVar13,iVar11,uVar12,0);
-        func_0x0c1c3e1c(auStack_5c);
+        sVar6 = FUN_0c1d8ab0(uVar17,uVar13,iVar11,uVar12,0);
+        FUN_0c1c3e1c(auStack_5c);
         iStack_58 = iVar11;
-        uStack_4c = func_0x0c1d1dec(iVar14,0);
+        uStack_4c = FUN_0c1d1dec(iVar14,0);
         sVar2 = sStack_5e;
         uStack_3e = (undefined2)uVar12;
         sStack_3c = (short)iVar9 * sVar4;
-        sVar7 = func_0x0c1ba19a(iVar14,0);
+        sVar7 = FUN_0c1ba19a(iVar14,0);
         sStack_3a = ((sVar2 + 1) - sVar7) - *(short *)(iVar11 + 8);
-        uStack_38 = func_0x0c1ba7e8(iVar14,0);
-        cStack_36 = func_0x0c1ba81e(iVar14,0);
-        uStack_37 = func_0x0c1baf34(iVar14,0);
+        uStack_38 = FUN_0c1ba7e8(iVar14,0);
+        cStack_36 = watch_spo2(iVar14,0);
+        uStack_37 = watch_stress(iVar14,0);
         if (cStack_36 == '\0') {
           cStack_36 = '\x01';
         }
-        func_0x0c1c5d14(uVar8,auStack_5c,asStack_64,uVar17,0);
+        FUN_0c1c5d14(uVar8,auStack_5c,asStack_64,uVar17,0);
         uVar16 = uVar16 + 1;
         sVar4 = sVar4 + sVar3 + sVar6;
       }

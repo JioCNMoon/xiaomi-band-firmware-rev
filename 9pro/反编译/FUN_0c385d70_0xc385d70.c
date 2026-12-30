@@ -1,4 +1,4 @@
-//  @ 0xc385d70  (thumb)
+// FUN_0c385d70 @ 0xc385d70  (thumb)
 
 char FUN_0c385d70(int *param_1,undefined4 param_2)
 
@@ -9,8 +9,8 @@ char FUN_0c385d70(int *param_1,undefined4 param_2)
   undefined1 auStack_1c [12];
   
   uVar1 = func_0x0c434888(param_2);
-  func_0x0c0781a8(auStack_1c,param_2,uVar1);
-  iVar2 = func_0x0c34ccd2(0x200d5db4,auStack_1c);
+  FUN_0c0781a8(auStack_1c,param_2,uVar1);
+  iVar2 = FUN_0c34ccd2(0x200d5db4,auStack_1c);
   if (iVar2 == 0) {
     cVar3 = '\x01';
   }
@@ -22,7 +22,7 @@ char FUN_0c385d70(int *param_1,undefined4 param_2)
       cVar3 = '\0';
     }
   }
-  func_0x0c0761d8(auStack_1c);
+  FUN_0c0761d8(auStack_1c);
   return cVar3;
 }
 

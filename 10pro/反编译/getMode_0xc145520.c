@@ -1,4 +1,4 @@
-// getMode @ 0xc145520  (FUN_0c3a2658)
+// getMode @ 0xc145520  (thumb)
 
 int getMode(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -10,10 +10,10 @@ int getMode(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_
   undefined4 uVar5;
   
   if (param_1 == (int *)0x0) {
-    func_0x0c124180(0x2cb2bddc,0x14f,0,param_4,param_4);
+    FUN_0c124180(0x2cb2bddc,0x14f,0,param_4,param_4);
   }
   else {
-    iVar3 = func_0x0c126c80(param_1 + 2);
+    iVar3 = FUN_0c126c80(param_1 + 2);
     iVar2 = iRam200b24d4;
     if (iVar3 != 0) {
       return -iVar3;
@@ -38,7 +38,7 @@ int getMode(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_
       return -iVar3;
     }
   }
-  func_0x0c124180(0x2cb2bddc,0x40);
+  FUN_0c124180(0x2cb2bddc,0x40);
   return 0xb;
 }
 

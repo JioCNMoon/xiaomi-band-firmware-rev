@@ -1,4 +1,4 @@
-// FUN_0c6b3ec8 @ 0xc6b3ec8  (FUN_0c3a2658)
+// FUN_0c6b3ec8 @ 0xc6b3ec8  (thumb)
 
 float FUN_0c6b3ec8(byte *param_1,float *param_2,uint param_3)
 
@@ -35,7 +35,7 @@ float FUN_0c6b3ec8(byte *param_1,float *param_2,uint param_3)
     fVar9 = fVar9 + fVar8 * fVar5;
     fVar6 = fVar6 + fVar8 * fVar8;
   }
-  fVar4 = (float)func_0x0c36f0d8(fVar6 * fVar7);
+  fVar4 = (float)FUN_0c36f0d8(fVar6 * fVar7);
   return fVar9 / fVar4;
 }
 

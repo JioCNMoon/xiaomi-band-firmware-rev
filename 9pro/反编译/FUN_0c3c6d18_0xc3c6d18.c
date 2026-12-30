@@ -1,4 +1,4 @@
-//  @ 0xc3c6d18  (thumb)
+// FUN_0c3c6d18 @ 0xc3c6d18  (thumb)
 
 void FUN_0c3c6d18(int param_1,undefined4 param_2,undefined1 param_3,int param_4)
 
@@ -32,13 +32,13 @@ void FUN_0c3c6d18(int param_1,undefined4 param_2,undefined1 param_3,int param_4)
       param_1 = param_1 + 1;
       if (param_1 == 4) {
         if (param_4 == 2) {
-          func_0x0c1e4450();
+          check_support_language();
         }
         else if (param_4 == 3) {
-          func_0x0c1e4450();
+          check_support_language();
         }
         else if (param_4 == 1) {
-          func_0x0c1e4450();
+          check_support_language();
         }
         return;
       }

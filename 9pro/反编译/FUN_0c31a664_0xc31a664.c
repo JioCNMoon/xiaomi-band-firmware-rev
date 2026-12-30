@@ -1,4 +1,4 @@
-//  @ 0xc31a664  (thumb)
+// FUN_0c31a664 @ 0xc31a664  (thumb)
 
 void FUN_0c31a664(int param_1)
 
@@ -23,7 +23,7 @@ void FUN_0c31a664(int param_1)
   puVar2[1] = unaff_r5;
   puVar2[3] = (char)((uint)unaff_r6 >> 8);
   puVar2[4] = (char)unaff_r6;
-  func_0x0c426aee();
+  FUN_0c426aee();
   return;
 }
 

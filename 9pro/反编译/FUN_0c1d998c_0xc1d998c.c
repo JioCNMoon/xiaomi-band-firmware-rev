@@ -1,4 +1,4 @@
-//  @ 0xc1d998c  (thumb)
+// FUN_0c1d998c @ 0xc1d998c  (thumb)
 
 int FUN_0c1d998c(int param_1,int param_2)
 
@@ -13,7 +13,7 @@ int FUN_0c1d998c(int param_1,int param_2)
     iVar1 = FUN_0c1d78e8(param_2);
   }
   else {
-    iVar1 = func_0x0c0710bc();
+    iVar1 = FUN_0c0710bc();
     if (iVar1 == 0) {
       FUN_0c1d97ec(3,0x2c683983,0xdd,0x2c683f74,0x2c68399c);
     }

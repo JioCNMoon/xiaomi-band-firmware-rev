@@ -1,4 +1,4 @@
-//  @ 0xc409e10  (thumb)
+// FUN_0c409e10 @ 0xc409e10  (thumb)
 
 void FUN_0c409e10(int param_1,int param_2,undefined4 param_3,undefined4 param_4,undefined1 param_5)
 

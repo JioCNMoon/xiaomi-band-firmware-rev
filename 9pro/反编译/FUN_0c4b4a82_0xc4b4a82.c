@@ -1,4 +1,4 @@
-//  @ 0xc4b4a82  (thumb)
+// FUN_0c4b4a82 @ 0xc4b4a82  (thumb)
 
 undefined4 FUN_0c4b4a82(undefined4 param_1,int *param_2,undefined4 param_3,int param_4)
 
@@ -33,7 +33,7 @@ undefined4 FUN_0c4b4a82(undefined4 param_1,int *param_2,undefined4 param_3,int p
     pfVar6 = pfVar6 + 1;
     fVar8 = 1.6516363e+38;
     if ((int)((uint)(fVar7 - fVar9 < 88.0) << 0x1f) < 0) {
-      fVar8 = (float)func_0x0c48c028();
+      fVar8 = (float)FUN_0c48c028();
     }
     *pfVar2 = fVar8;
     pfVar2 = pfVar2 + 1;

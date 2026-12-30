@@ -1,6 +1,6 @@
-//  @ 0xc35de28  (thumb)
+// FUN_0c35de28 @ 0xc35de28  (thumb)
 
-undefined4 thunk_FUN_0c35de16(int param_1,uint param_2,undefined4 param_3,uint param_4)
+undefined4 FUN_0c35de28(int param_1,uint param_2,undefined4 param_3,uint param_4)
 
 {
   ulonglong uVar1;
@@ -25,7 +25,7 @@ undefined4 thunk_FUN_0c35de16(int param_1,uint param_2,undefined4 param_3,uint p
   uint uVar12;
   bool bVar13;
   
-FUN_0c35de16:
+LAB_0c35de16:
   uVar6 = param_4 / unaff_r5;
 LAB_0c35dcfc:
   iVar8 = param_1;
@@ -111,25 +111,25 @@ LAB_0c35dcfc:
     switch(iVar8) {
     case 3:
       unaff_r5 = 10;
-      goto FUN_0c35de16;
+      goto LAB_0c35de16;
     case 4:
       unaff_r5 = 100;
-      goto FUN_0c35de16;
+      goto LAB_0c35de16;
     case 5:
       unaff_r5 = 1000;
-      goto FUN_0c35de16;
+      goto LAB_0c35de16;
     case 6:
       unaff_r5 = 10000;
-      goto FUN_0c35de16;
+      goto LAB_0c35de16;
     case 7:
       unaff_r5 = 100000;
-      goto FUN_0c35de16;
+      goto LAB_0c35de16;
     case 8:
       unaff_r5 = 1000000;
-      goto FUN_0c35de16;
+      goto LAB_0c35de16;
     case 9:
       unaff_r5 = 10000000;
-      goto FUN_0c35de16;
+      goto LAB_0c35de16;
     case 10:
       goto code_r0x0c35dcf4;
     default:

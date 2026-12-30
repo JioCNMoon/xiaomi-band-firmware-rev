@@ -1,4 +1,4 @@
-//  @ 0xc0ca510  (thumb)
+// FUN_0c0ca510 @ 0xc0ca510  (thumb)
 
 void FUN_0c0ca510(int param_1,int param_2,uint param_3,short *param_4,ushort *param_5)
 

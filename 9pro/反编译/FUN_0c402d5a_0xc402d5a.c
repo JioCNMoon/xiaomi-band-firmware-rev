@@ -1,4 +1,4 @@
-//  @ 0xc402d5a  (thumb)
+// FUN_0c402d5a @ 0xc402d5a  (thumb)
 
 void FUN_0c402d5a(void)
 

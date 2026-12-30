@@ -28,7 +28,7 @@ undefined4 * long_cont_content_create(undefined4 *param_1)
       } while ((undefined4 *)*puVar2 != (undefined4 *)0x0);
     }
   }
-  func_0x0c474e56(param_1 + 0x13);
+  FUN_0c474e56(param_1 + 0x13);
   FUN_0c187518(param_1 + 0x10);
   return param_1;
 }

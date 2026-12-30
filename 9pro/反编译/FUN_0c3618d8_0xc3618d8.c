@@ -1,4 +1,4 @@
-//  @ 0xc3618d8  (thumb)
+// FUN_0c3618d8 @ 0xc3618d8  (thumb)
 
 int FUN_0c3618d8(int param_1,undefined4 param_2,int param_3)
 
@@ -20,7 +20,7 @@ int FUN_0c3618d8(int param_1,undefined4 param_2,int param_3)
     iVar3 = 0;
   }
   else {
-    iVar3 = func_0x0c4916d8(0x28);
+    iVar3 = FUN_0c4916d8(0x28);
     *(undefined4 *)(iVar3 + 8) = unaff_r6;
     *(undefined4 *)(iVar3 + 0xc) = unaff_r8;
     *(undefined4 *)(iVar3 + 0x10) = 0;
@@ -50,8 +50,8 @@ int FUN_0c3618d8(int param_1,undefined4 param_2,int param_3)
     else if (cVar1 == '\x05') {
       if (*(int *)(unaff_r5 + 0x18) == 0) {
         FUN_0c35e5e0(3,0x2c70d4a0,0x2c70d46e,0xb5);
-        func_0x0c469912(iVar3);
-        func_0x0c4908d4(iVar3,0x28);
+        FUN_0c469912(iVar3);
+        FUN_0c4908d4(iVar3,0x28);
         iVar3 = 0;
       }
       else {

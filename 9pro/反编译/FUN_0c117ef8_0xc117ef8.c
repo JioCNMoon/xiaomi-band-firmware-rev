@@ -1,4 +1,4 @@
-//  @ 0xc117ef8  (thumb)
+// FUN_0c117ef8 @ 0xc117ef8  (thumb)
 
 void FUN_0c117ef8(void)
 
@@ -17,7 +17,7 @@ void FUN_0c117ef8(void)
   
   FUN_0c1174d2(0x200bc8dc);
   cVar8 = cRam200bc884 + '\'';
-  puVar2 = (undefined1 *)func_0x0c071170(cVar8);
+  puVar2 = (undefined1 *)FUN_0c071170(cVar8);
   if (puVar2 == (undefined1 *)0x0) {
     return;
   }
@@ -89,15 +89,16 @@ LAB_0c117f94:
       FUN_0c1166b8();
     }
   }
-  if (((cRam200a19a5 != -1) && (iVar5 = func_0x0c11ce28(), iVar5 != 0)) &&
-     (iVar5 = func_0x0c11ce28(*(undefined1 *)(iVar5 + 0x1f)), iVar5 != 0)) {
-    while (iVar6 = fetch_scene_list(iVar5 + 4), iVar6 != 0) {
+  if (((cRam200a19a5 != -1) && (iVar5 = lvx_notification_remove_all_normal_message(), iVar5 != 0))
+     && (iVar5 = lvx_notification_remove_all_normal_message(*(undefined1 *)(iVar5 + 0x1f)),
+        iVar5 != 0)) {
+    while (iVar6 = FUN_0c10e6cc(iVar5 + 4), iVar6 != 0) {
       FUN_0c10e620();
     }
   }
   func_0x0c4349c0(auStack_11c,0,0x104);
   (*pcRam200bc7f0)(10,auStack_11c);
-  func_0x0c07bbb2(puVar2);
+  FUN_0c07bbb2(puVar2);
   return;
 }
 

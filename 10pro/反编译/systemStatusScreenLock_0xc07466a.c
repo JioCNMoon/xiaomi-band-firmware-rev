@@ -1,4 +1,4 @@
-// systemStatusScreenLock @ 0xc07466a  (FUN_0c3a2658)
+// systemStatusScreenLock @ 0xc07466a  (thumb)
 
 undefined4 systemStatusScreenLock(int param_1,undefined4 param_2,undefined4 param_3)
 

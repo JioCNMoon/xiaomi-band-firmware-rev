@@ -18,7 +18,7 @@ void get_recolor(void)
     iVar3 = (**(code **)(unaff_r4 + 0x50))();
   }
   else {
-    func_0x0c1d8498();
+    FUN_0c1d8498();
     if (unaff_r6 != 0) {
       FUN_0c3bdd6c(iVar3);
       (**(code **)(unaff_r4 + 0x54))();
@@ -27,9 +27,9 @@ void get_recolor(void)
     FUN_0c3bdd6c(iVar3);
     (**(code **)(unaff_r4 + 0x54))();
   }
-  func_0x0c1c0ed0(iVar3,0);
-  sVar1 = func_0x0c1ba65a(iVar3,0);
-  sVar2 = func_0x0c434ef0();
+  FUN_0c1c0ed0(iVar3,0);
+  sVar1 = FUN_0c1ba65a(iVar3,0);
+  sVar2 = FUN_0c434ef0();
   *(short *)(*(int *)(unaff_r4 + 8) + 0x12) =
        *(short *)(*(int *)(unaff_r4 + 8) + 0x12) - (sVar2 + sVar1);
 LAB_0c3c2a40:

@@ -21,7 +21,7 @@ ulonglong get_course_icon_url(undefined4 param_1,undefined4 param_2,int param_3)
     *unaff_r4 = 0;
     if (*(char *)(unaff_r10 + 2) == '\0') {
       if ((int)uVar3 < 0) {
-        uVar5 = func_0x0c485fe4(uVar3);
+        uVar5 = FUN_0c485fe4(uVar3);
         uVar3 = (uint)((ulonglong)uVar5 >> 0x20);
         uVar1 = uVar3 & 0x7fffffff;
         if (uVar1 < 0x7ff00000 || 0x7ff00000 - uVar1 < (uint)((int)uVar5 == 0)) {
@@ -36,13 +36,13 @@ ulonglong get_course_icon_url(undefined4 param_1,undefined4 param_2,int param_3)
       }
     }
     else {
-      uVar6 = on_language_changed();
+      uVar6 = FUN_0c154fe0();
       if ((int)(uVar6 >> 0x20) == 6) {
         uVar6 = 0x600000000;
       }
       else if (*(char *)(unaff_r10 + 2) != '\x01') {
         if ((int)uVar3 < 0) {
-          uVar5 = func_0x0c485fe4(uVar3);
+          uVar5 = FUN_0c485fe4(uVar3);
           uVar1 = (uint)((ulonglong)uVar5 >> 0x20);
           uVar3 = (uint)uVar5;
           uVar2 = uVar1 & 0x7fffffff;

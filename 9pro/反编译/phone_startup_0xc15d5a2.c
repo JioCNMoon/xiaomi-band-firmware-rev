@@ -20,7 +20,7 @@ undefined8 phone_startup(int param_1,int param_2,undefined4 param_3,undefined4 p
   undefined8 uVar10;
   
   if (param_1 + 0xbU < 0x12) {
-    uVar10 = on_create();
+    uVar10 = FUN_0c154344();
     pbVar3 = (byte *)((ulonglong)uVar10 >> 0x20);
     if ((int)uVar10 != 0) {
       iVar5 = *(int *)(*(int *)(unaff_r7 + 0x88) + 0x80);
@@ -94,8 +94,8 @@ LAB_0c159bb6:
     *(int *)(unaff_r7 + 0x1c) = param_1 + 0x7ff8000c;
     *(undefined4 *)(unaff_r7 + 0x10) = param_4;
     *(int *)(unaff_r7 + 0x14) = param_2 + 0x7ff8000c;
-    uVar10 = func_0x0c4860d8(*(undefined4 *)(unaff_r7 + 0x18),*(undefined4 *)(unaff_r7 + 0x1c),
-                             *(undefined4 *)(unaff_r7 + 0x10),*(undefined4 *)(unaff_r7 + 0x14));
+    uVar10 = FUN_0c4860d8(*(undefined4 *)(unaff_r7 + 0x18),*(undefined4 *)(unaff_r7 + 0x1c),
+                          *(undefined4 *)(unaff_r7 + 0x10),*(undefined4 *)(unaff_r7 + 0x14));
     uVar6 = (uint)((ulonglong)uVar10 >> 0x20);
     iVar5 = (int)uVar10;
     uVar7 = uVar6 & 0x7fffffff;

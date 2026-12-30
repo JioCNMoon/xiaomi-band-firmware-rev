@@ -1,4 +1,4 @@
-// scan_slow_interval2 @ 0xc4d887c  (FUN_0c3a2658)
+// scan_slow_interval2 @ 0xc4d887c  (thumb)
 
 void scan_slow_interval2(void)
 
@@ -9,7 +9,7 @@ void scan_slow_interval2(void)
   }
   uRam200d55c5 = 0;
   uRam20114b7e = 0;
-  func_0x0c4bbb60();
+  FUN_0c4bbb60();
   return;
 }
 

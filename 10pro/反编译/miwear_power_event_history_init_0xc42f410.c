@@ -1,4 +1,4 @@
-// miwear_power_event_history_init @ 0xc42f410  (FUN_0c3a2658)
+// miwear_power_event_history_init @ 0xc42f410  (thumb)
 
 void miwear_power_event_history_init(int param_1,undefined4 *param_2)
 
@@ -32,7 +32,7 @@ void miwear_power_event_history_init(int param_1,undefined4 *param_2)
   *(undefined4 *)(param_1 + 100) = uVar2;
   do {
     func_0x0c4c7db8(*(undefined4 *)(param_1 + 0x34),iVar3);
-    iVar1 = func_0x0c12bcd8();
+    iVar1 = FUN_0c12bcd8();
     if (iVar1 == 1) {
       *(char *)(param_1 + 0x1f0) = (char)iVar3;
       func_0x0c4c7ab8(param_1);

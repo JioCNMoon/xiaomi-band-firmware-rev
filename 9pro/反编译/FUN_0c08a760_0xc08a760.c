@@ -1,4 +1,4 @@
-//  @ 0xc08a760  (thumb)
+// FUN_0c08a760 @ 0xc08a760  (thumb)
 
 int FUN_0c08a760(byte *param_1,byte *param_2,int param_3)
 

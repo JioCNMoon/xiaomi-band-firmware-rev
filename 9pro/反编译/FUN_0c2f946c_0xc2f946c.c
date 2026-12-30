@@ -1,4 +1,4 @@
-//  @ 0xc2f946c  (thumb)
+// FUN_0c2f946c @ 0xc2f946c  (thumb)
 
 undefined4 FUN_0c2f946c(int param_1)
 
@@ -10,14 +10,14 @@ undefined4 FUN_0c2f946c(int param_1)
   int unaff_r4;
   
   if ((param_1 == 0) || (unaff_r4 = *(int *)(param_1 + 4), unaff_r4 == 0)) {
-    func_0x0c064b8a(0x2c6f02de,0xfb,0);
+    FUN_0c064b8a(0x2c6f02de,0xfb,0);
   }
-  func_0x0c46a920();
+  FUN_0c46a920();
   cVar1 = *(char *)(unaff_r4 + 0x34);
   if (cVar1 == '\x03') {
     if (-1 < (int)((uint)*(byte *)(unaff_r4 + 0x1d) << 0x1c)) {
 LAB_0c2f9492:
-      func_0x0c45e964(unaff_r4);
+      FUN_0c45e964(unaff_r4);
       if ((*(char *)(unaff_r4 + 0x34) != '\0') && (*(char *)(unaff_r4 + 0x34) != '\t')) {
         FUN_0c2f76e4();
         return 0xffffff95;

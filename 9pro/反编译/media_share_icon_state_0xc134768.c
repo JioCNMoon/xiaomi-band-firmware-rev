@@ -23,10 +23,10 @@ undefined4 media_share_icon_state(int param_1)
       puVar1[3] = 0;
       puVar1[5] = 0;
       puVar1[4] = &UNK_0c1b303d;
-      func_0x0c4519c0(iVar4,auStack_a0);
+      FUN_0c4519c0(iVar4,auStack_a0);
       uVar6 = *(undefined4 *)(param_1 + 0x808);
       uVar2 = func_0x0c434888(auStack_a0);
-      iVar3 = reminder_pop_from_tray(uVar6,auStack_a0,uVar2,puVar1);
+      iVar3 = FUN_0c12d1a8(uVar6,auStack_a0,uVar2,puVar1);
       if (iVar3 != 0) goto LAB_0c1347de;
       alarm_list_data_init(puVar1);
     }

@@ -1,4 +1,4 @@
-//  @ 0xc404aa8  (thumb)
+// FUN_0c404aa8 @ 0xc404aa8  (thumb)
 
 undefined4 FUN_0c404aa8(void)
 
@@ -28,16 +28,16 @@ undefined4 FUN_0c404aa8(void)
   undefined8 unaff_d8;
   uint in_stack_0000001c;
   
-  func_0x0c440398();
-  func_0x0c3fb028(0x200adcd0);
-  func_0x0c3faf38(0x2c75ee80,0x2c75ee00);
-  func_0x0c3fafcc();
-  func_0x0c440398();
-  func_0x0c3fb028(0x200adca0);
-  func_0x0c3faf38(0x2c761800,0x2c761780);
-  func_0x0c3fafcc();
-  func_0x0c440398();
-  func_0x0c440338();
+  FUN_0c440398();
+  FUN_0c3fb028(0x200adcd0);
+  FUN_0c3faf38(0x2c75ee80,0x2c75ee00);
+  screen_user_activity_ms();
+  FUN_0c440398();
+  FUN_0c3fb028(0x200adca0);
+  FUN_0c3faf38(0x2c761800,0x2c761780);
+  screen_user_activity_ms();
+  FUN_0c440398();
+  FUN_0c440338();
   pfVar10 = (float *)0x2c761b40;
   pfVar16 = (float *)(unaff_r6 + 0x2da0);
   pfVar13 = unaff_r7;
@@ -84,7 +84,7 @@ undefined4 FUN_0c404aa8(void)
     unaff_r7 = pfVar13;
   } while (pfVar13 != (float *)(unaff_r5 + 0x1a1c));
   uVar15 = 0;
-  func_0x0c3f0cf0(pfVar16,7,pfVar16);
+  FUN_0c3f0cf0(pfVar16,7,pfVar16);
   uVar14 = 0;
   pfVar13 = pfVar16;
   do {
@@ -98,18 +98,18 @@ undefined4 FUN_0c404aa8(void)
     uVar14 = uVar14 + 1;
   } while (uVar14 != 7);
   if ((1 < uVar15) && ((int)((uint)(pfVar16[uVar15] < 0.5) << 0x1f) < 0)) {
-    func_0x0c486028(pfVar16[uVar15]);
-    func_0x0c18b3e0(2,0x2c75e2ec,0x2c75e2f1,0x49);
+    FUN_0c486028(pfVar16[uVar15]);
+    city_list_create(2,0x2c75e2ec,0x2c75e2f1,0x49);
     uVar15 = 0;
   }
   fVar4 = pfVar16[uVar15];
   *(char *)(unaff_r4 + 0xdbc) = (char)uVar15;
   if ((uVar15 == 1) && ((int)((uint)((float)unaff_d8 < 1.48) << 0x1f) < 0)) {
-    func_0x0c18b3e0(2,0x2c75e2ec,0x2c75e303,0x49);
+    city_list_create(2,0x2c75e2ec,0x2c75e303,0x49);
     *(undefined1 *)(unaff_r4 + 0xdbc) = 0;
   }
-  func_0x0c486028(fVar4);
-  func_0x0c18b3e0(2,0x2c75e2ec,0x2c75e310,0x49);
+  FUN_0c486028(fVar4);
+  city_list_create(2,0x2c75e2ec,0x2c75e310,0x49);
   iVar17 = 2;
   uVar3 = *(undefined1 *)(unaff_r4 + 0xdbc);
   *(undefined4 *)(unaff_r4 + 0xdc0) = 0;
@@ -166,7 +166,7 @@ undefined4 FUN_0c404aa8(void)
   }
   bVar8 = *(byte *)(unaff_r4 + 0xddd);
   if ((uint)bVar8 != (int)*(char *)(unaff_r4 + 0xdec)) {
-    func_0x0c18b3e0(2,0x2c75e2b1,0x2c75e325,0x49);
+    city_list_create(2,0x2c75e2b1,0x2c75e325,0x49);
     *(byte *)(unaff_r4 + 0xdec) = bVar8;
   }
   return 1;

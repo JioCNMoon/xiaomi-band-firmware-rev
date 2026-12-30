@@ -1,11 +1,11 @@
-//  @ 0xc10ac98  (thumb)
+// FUN_0c10ac98 @ 0xc10ac98  (thumb)
 
 void FUN_0c10ac98(undefined4 param_1)
 
 {
   int iVar1;
   
-  iVar1 = func_0x0c0f9de2(param_1,10,0x54);
+  iVar1 = FUN_0c0f9de2(param_1,10,0x54);
   *(undefined4 *)(iVar1 + 0x28) = 0;
   *(undefined4 *)(iVar1 + 0x2c) = 0;
   *(undefined4 *)(iVar1 + 0x30) = 0;

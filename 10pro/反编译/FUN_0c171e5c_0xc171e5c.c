@@ -1,4 +1,4 @@
-// FUN_0c171e5c @ 0xc171e5c  (FUN_0c3a2658)
+// FUN_0c171e5c @ 0xc171e5c  (thumb)
 
 void FUN_0c171e5c(int param_1,uint param_2,uint param_3)
 

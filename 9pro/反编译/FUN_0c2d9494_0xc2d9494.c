@@ -1,4 +1,4 @@
-//  @ 0xc2d9494  (thumb)
+// FUN_0c2d9494 @ 0xc2d9494  (thumb)
 
 void FUN_0c2d9494(void)
 
@@ -7,13 +7,13 @@ void FUN_0c2d9494(void)
   short *unaff_r6;
   undefined4 *unaff_r8;
   
-  func_0x0c1c308a();
-  func_0x0c1e3e08();
-  func_0x0c1bc8b8();
+  FUN_0c1c308a();
+  vibrate_custom_timer_cb();
+  watch_sport_swim_outdoor();
   FUN_0c2d85e8(*unaff_r8);
   switch(*unaff_r6) {
   case 0x112:
-    func_0x0c3c95d8(2,0);
+    FUN_0c3c95d8(2,0);
     goto LAB_0c2d94e0;
   case 0x113:
   case 0x117:
@@ -31,12 +31,12 @@ void FUN_0c2d9494(void)
   default:
     goto LAB_0c2d94e0;
   }
-  func_0x0c47b924(uVar1);
+  FUN_0c47b924(uVar1);
 LAB_0c2d94e0:
   if (*unaff_r6 == 0x113) {
     uRam200d0648 = 0x15;
     uRam200d064c = 0;
-    func_0x0c428df0();
+    FUN_0c428df0();
   }
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc08ae70  (thumb)
+// FUN_0c08ae70 @ 0xc08ae70  (thumb)
 
 undefined4 FUN_0c08ae70(int param_1,int *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -22,7 +22,7 @@ undefined4 FUN_0c08ae70(int param_1,int *param_2,undefined4 param_3,undefined4 p
     }
     puVar2 = (undefined4 *)FUN_0c08ace4(param_1,iVar4,param_3,iVar3,param_4);
     if (puVar2 == (undefined4 *)0x0) {
-      func_0x0c477564(param_1);
+      FUN_0c477564(param_1);
       uVar1 = 0xffffffff;
     }
     else {

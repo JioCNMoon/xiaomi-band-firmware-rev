@@ -1,4 +1,4 @@
-//  @ 0xc318cc4  (thumb)
+// FUN_0c318cc4 @ 0xc318cc4  (thumb)
 
 int FUN_0c318cc4(undefined4 param_1,int param_2,int param_3,undefined4 param_4,undefined2 param_5,
                 undefined1 param_6,byte param_7,int param_8)

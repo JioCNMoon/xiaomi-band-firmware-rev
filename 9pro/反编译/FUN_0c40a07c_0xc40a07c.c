@@ -1,4 +1,4 @@
-//  @ 0xc40a07c  (thumb)
+// FUN_0c40a07c @ 0xc40a07c  (thumb)
 
 void FUN_0c40a07c(float *param_1,float *param_2,float *param_3,float *param_4)
 

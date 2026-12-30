@@ -1,4 +1,4 @@
-// FUN_0c9e50a0 @ 0xc9e50a0  (FUN_0c3a2658)
+// FUN_0c9e50a0 @ 0xc9e50a0  (thumb)
 
 void FUN_0c9e50a0(undefined4 param_1,undefined4 param_2,ushort param_3,undefined4 param_4,undefined4 param_5
          )
@@ -17,7 +17,7 @@ void FUN_0c9e50a0(undefined4 param_1,undefined4 param_2,ushort param_3,undefined
   iStack_1c = (uint)param_3 << 0x10;
   uStack_24 = param_1;
   uStack_20 = param_2;
-  func_0x0c9e4d60(&uStack_28,0,param_4,param_5);
+  FUN_0c9e4d60(&uStack_28,0,param_4,param_5);
   return;
 }
 

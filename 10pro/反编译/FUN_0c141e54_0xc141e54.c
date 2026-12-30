@@ -1,4 +1,4 @@
-// FUN_0c141e54 @ 0xc141e54  (FUN_0c3a2658)
+// FUN_0c141e54 @ 0xc141e54  (thumb)
 
 undefined4 FUN_0c141e54(int param_1,uint *param_2)
 
@@ -22,7 +22,7 @@ undefined4 FUN_0c141e54(int param_1,uint *param_2)
     if (bVar4) {
       setBasePriority(0x80);
     }
-    func_0x0c142194(&uStack_28,param_2,param_2[2],0x80);
+    FUN_0c142194(&uStack_28,param_2,param_2[2],0x80);
     iRam200f5870 = *param_2 - uStack_28;
     iRam200f5874 = (param_2[1] - iStack_24) - (uint)(*param_2 < uStack_28);
     iRam200f5878 = param_2[2] - iStack_20;
@@ -37,17 +37,17 @@ undefined4 FUN_0c141e54(int param_1,uint *param_2)
       iRam200f5870 = 0;
       iRam200f5874 = 0;
     }
-    func_0x0c141e18(0,param_2);
+    FUN_0c141e18(0,param_2);
     bVar4 = (bool)isCurrentModePrivileged();
     if (bVar4) {
       setBasePriority((uint)bVar2);
     }
     if (cRam200eef14 != '\0') {
-      func_0x0c0ee87c(param_2);
+      FUN_0c0ee87c(param_2);
     }
     return 0;
   }
-  puVar1 = (undefined4 *)func_0x0c1245bc();
+  puVar1 = (undefined4 *)FUN_0c1245bc();
   *puVar1 = 0x16;
   return 0xffffffff;
 }

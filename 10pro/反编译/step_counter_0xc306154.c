@@ -1,4 +1,4 @@
-// step_counter @ 0xc306154  (FUN_0c3a2658)
+// step_counter @ 0xc306154  (thumb)
 
 void step_counter(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -14,8 +14,8 @@ void step_counter(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   uStack_2c = 0;
   uStack_20 = 0;
   uStack_1c = 0;
-  func_0x0c2e8f68(param_2,&uStack_2c);
-  func_0x0c12a810(0x2cb597c8,&uStack_2c,param_3,param_4);
+  FUN_0c2e8f68(param_2,&uStack_2c);
+  FUN_0c12a810(0x2cb597c8,&uStack_2c,param_3,param_4);
   return;
 }
 

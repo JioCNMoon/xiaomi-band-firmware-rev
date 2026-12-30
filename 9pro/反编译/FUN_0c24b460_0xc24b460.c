@@ -1,4 +1,6 @@
-//  @ 0xc24b460  (thumb)
+// FUN_0c24b460 @ 0xc24b460  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c24b460(undefined4 param_1,int param_2,undefined4 param_3)
 
@@ -26,14 +28,14 @@ void FUN_0c24b460(undefined4 param_1,int param_2,undefined4 param_3)
     unaff_r6[4] = uVar1;
     unaff_r6[5] = unaff_r5;
     unaff_r6[6] = uVar2;
-    func_0x0c06b0e8(6,0x2c6ac9aa,0x2c6923b3,0x2c6adb04,uVar1);
+    FUN_0c06b0e8(6,_FUN_0c24b4a8,0x2c6923b3,0x2c6adb04,uVar1);
     if (iRam200cc6c4 != 0) {
       FUN_0c247fc8();
       FUN_0c247f48(iRam200cc6c4);
     }
     return;
   }
-  func_0x0c1bc8b8();
+  watch_sport_swim_outdoor();
   return;
 }
 

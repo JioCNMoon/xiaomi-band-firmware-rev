@@ -1,4 +1,4 @@
-//  @ 0xc140804  (thumb)
+// FUN_0c140804 @ 0xc140804  (thumb)
 
 undefined4 FUN_0c140804(byte *param_1,undefined4 param_2,undefined4 param_3,byte *param_4)
 
@@ -54,7 +54,7 @@ LAB_0c14074e:
   *param_4 = 0;
   do {
     pbStack00000000 = unaff_r8;
-    iVar2 = func_0x0c144410(unaff_r11,unaff_r6,unaff_r7 + 0x16);
+    iVar2 = FUN_0c144410(unaff_r11,unaff_r6,unaff_r7 + 0x16);
     unaff_r8 = *(byte **)(unaff_r10 + 0x44);
     if (iVar2 == 0) {
       if (((unaff_r6 == (byte *)0x0) || (*unaff_r6 == 0)) || (*(char *)(unaff_r7 + 0x16) != '\0'))
@@ -74,13 +74,13 @@ LAB_0c140792:
     else {
       if (iVar2 != 0xf) goto LAB_0c140792;
       if ((*(int *)(unaff_r8 + 0x110) != 0) && (*(int *)(*(int *)(unaff_r8 + 0x110) + 4) != 0)) {
-        iVar2 = func_0x0c071170(0x300);
+        iVar2 = FUN_0c071170(0x300);
         *(int *)(unaff_r8 + 0x2cc) = iVar2;
         if (iVar2 == 0) {
           iVar2 = 0xe;
           goto LAB_0c140792;
         }
-        func_0x0c14350c();
+        FUN_0c14350c();
         *(int *)(*(int *)(unaff_r8 + 0x2cc) + 0x2c4) = unaff_r10;
         iVar2 = *(int *)(unaff_r8 + 0x2cc);
         *(int *)(unaff_r10 + 0x44) = iVar2;
@@ -90,7 +90,7 @@ LAB_0c140792:
     }
 LAB_0c1408ca:
     if (*(int *)(unaff_r7 + 0xc) != 0) {
-      func_0x0c070790(unaff_r6);
+      FUN_0c070790(unaff_r6);
     }
 LAB_0c140664:
     do {
@@ -169,20 +169,20 @@ LAB_0c14085e:
   } while( true );
   *(byte **)(unaff_r7 + 4) = unaff_r6 + 1;
   iVar2 = func_0x0c434888(unaff_r6 + 1);
-  unaff_r6 = (byte *)func_0x0c071170(iVar2 + 1);
+  unaff_r6 = (byte *)FUN_0c071170(iVar2 + 1);
   if (unaff_r6 == (byte *)0x0) {
 LAB_0c140686:
     uVar7 = 1;
 LAB_0c140688:
     FUN_0c13bf3c(unaff_r7 + 0x18);
-    iVar2 = func_0x0c06f4ac();
+    iVar2 = FUN_0c06f4ac();
     if (unaff_r5 != iVar2 + 0xc4) {
-      func_0x0c06a1e0();
+      FUN_0c06a1e0();
     }
     if (*(char *)(unaff_r7 + 0x17) != '\0') {
       uVar7 = 1;
     }
-    func_0x0c070790(*(undefined4 *)(unaff_r7 + 8));
+    FUN_0c070790(*(undefined4 *)(unaff_r7 + 8));
     return uVar7;
   }
   param_1 = *(byte **)(unaff_r7 + 4);

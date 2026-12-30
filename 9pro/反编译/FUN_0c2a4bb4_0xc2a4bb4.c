@@ -1,4 +1,4 @@
-//  @ 0xc2a4bb4  (thumb)
+// FUN_0c2a4bb4 @ 0xc2a4bb4  (thumb)
 
 void FUN_0c2a4bb4(int *param_1)
 
@@ -23,9 +23,9 @@ void FUN_0c2a4bb4(int *param_1)
   
   if ((*(byte *)(param_1 + 2) & 0x7f) == uRam200c8b68) {
     iVar3 = *param_1;
-    uVar2 = func_0x0c1bae32(iVar3,0);
+    uVar2 = FUN_0c1bae32(iVar3,0);
     func_0x0c4349c0(&iStack_b0,0,0x4c);
-    func_0x0c1d9218(&iStack_b0);
+    FUN_0c1d9218(&iStack_b0);
     uStack_88 = 0xfffffff0;
     uStack_84 = 300;
     puStack_ac = &UNK_0c3237a1;
@@ -33,10 +33,10 @@ void FUN_0c2a4bb4(int *param_1)
     iStack_b0 = iVar3;
     uStack_90 = uVar2;
     uStack_8c = uVar2;
-    func_0x0c1dbb58(&iStack_b0);
+    FUN_0c1dbb58(&iStack_b0);
     uVar1 = *(ushort *)(iVar3 + 0x36);
     func_0x0c4349c0(&iStack_64,0);
-    func_0x0c1d9218(&iStack_64);
+    FUN_0c1d9218(&iStack_64);
     uStack_3c = 0x80;
     uStack_38 = 300;
     puStack_60 = &UNK_0c32343d;
@@ -44,7 +44,7 @@ void FUN_0c2a4bb4(int *param_1)
     iStack_64 = iVar3;
     uStack_44 = (uint)uVar1;
     uStack_40 = (uint)uVar1;
-    func_0x0c1dbb58(&iStack_64);
+    FUN_0c1dbb58(&iStack_64);
   }
   return;
 }

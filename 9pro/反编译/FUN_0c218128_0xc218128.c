@@ -1,4 +1,4 @@
-//  @ 0xc218128  (thumb)
+// FUN_0c218128 @ 0xc218128  (thumb)
 
 int FUN_0c218128(void)
 
@@ -11,14 +11,14 @@ int FUN_0c218128(void)
   int unaff_r8;
   
   if (unaff_r8 == 7) {
-    iVar1 = func_0x0c2eb050(6,*unaff_r7,unaff_r7[1]);
+    iVar1 = FUN_0c2eb050(6,*unaff_r7,unaff_r7[1]);
     if ((iRam200cac80 != 0) && (0 < *(int *)(iRam200cac80 + 0x14))) {
-      func_0x0c3ce970();
+      FUN_0c3ce970();
     }
   }
   else {
     if (unaff_r8 != 0) goto LAB_0c218142;
-    iVar1 = func_0x0c2eb050(8,*unaff_r7,unaff_r7[1]);
+    iVar1 = FUN_0c2eb050(8,*unaff_r7,unaff_r7[1]);
   }
   if (iVar1 != 0) {
     return iVar1;

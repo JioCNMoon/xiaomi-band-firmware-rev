@@ -1,4 +1,4 @@
-//  @ 0xc092c30  (thumb)
+// FUN_0c092c30 @ 0xc092c30  (thumb)
 
 void FUN_0c092c30(int param_1,int param_2,uint param_3)
 
@@ -17,7 +17,7 @@ void FUN_0c092c30(int param_1,int param_2,uint param_3)
   do {
     while( true ) {
       while( true ) {
-        func_0x0c064b8a(0x2c62468a,uVar3);
+        FUN_0c064b8a(0x2c62468a,uVar3);
         iVar4 = extraout_r1;
 LAB_0c092c54:
         if (*(int *)(iVar4 + 0x40) == -1) break;
@@ -51,7 +51,7 @@ LAB_0c092c54:
                   FUN_0c09284c();
                 }
               } while (iVar1 == -4);
-              iVar2 = func_0x0c4517e4(0x2c65f041);
+              iVar2 = FUN_0c4517e4(0x2c65f041);
               if (-1 < iVar2) {
                 *(int *)(param_1 + 0x1c8) = iVar2;
               }
@@ -73,7 +73,7 @@ LAB_0c092c54:
         if ((*(char *)(param_2 + -0x3c) == '\f') && (*(int *)(param_2 + -0x18) << 5 < 0)) {
           uStack_40 = 0;
           uStack_38 = 1;
-          func_0x0c45f23c(&uStack_40,0);
+          FUN_0c45f23c(&uStack_40,0);
         }
       }
     }

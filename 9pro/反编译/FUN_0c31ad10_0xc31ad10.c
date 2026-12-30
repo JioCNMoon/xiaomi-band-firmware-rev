@@ -1,4 +1,4 @@
-//  @ 0xc31ad10  (thumb)
+// FUN_0c31ad10 @ 0xc31ad10  (thumb)
 
 uint FUN_0c31ad10(int param_1,undefined1 *param_2,int param_3,uint param_4)
 
@@ -13,7 +13,7 @@ uint FUN_0c31ad10(int param_1,undefined1 *param_2,int param_3,uint param_4)
   case 2:
   case 3:
     unaff_r4 = 1 << (param_4 & 0xff);
-    goto LAB_0c31ad26;
+    goto code_r0x0c31ad26;
   case 4:
     iVar1 = 2;
     unaff_r4 = (uint)*(byte *)(param_1 + 1);
@@ -31,7 +31,7 @@ uint FUN_0c31ad10(int param_1,undefined1 *param_2,int param_3,uint param_4)
     if (unaff_r4 != 0) {
       unaff_r4 = 1;
     }
-LAB_0c31ad26:
+code_r0x0c31ad26:
     iVar1 = 1;
   }
   if (param_3 != 0) {

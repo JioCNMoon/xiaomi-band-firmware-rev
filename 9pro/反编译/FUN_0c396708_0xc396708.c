@@ -1,4 +1,4 @@
-//  @ 0xc396708  (thumb)
+// FUN_0c396708 @ 0xc396708  (thumb)
 
 void FUN_0c396708(int param_1)
 
@@ -14,16 +14,16 @@ void FUN_0c396708(int param_1)
   if (iVar1 != 0) {
     if (*(byte *)(param_1 + 0x24b) - 2 < 2) {
       if ((*(byte *)(param_1 + 0x25a) & 1) != 0) {
-        func_0x0c1c301a(iVar1,*(undefined4 *)(param_1 + 0x24c),0x20000);
-        func_0x0c1c302a(iVar1,*(undefined1 *)(param_1 + 0x24f),0x20000);
+        FUN_0c1c301a(iVar1,*(undefined4 *)(param_1 + 0x24c),0x20000);
+        FUN_0c1c302a(iVar1,*(undefined1 *)(param_1 + 0x24f),0x20000);
       }
       if ((int)((uint)*(byte *)(param_1 + 0x25a) << 0x1e) < 0) {
-        func_0x0c1c301a(iVar1,*(undefined4 *)(param_1 + 0x250),0);
-        func_0x0c1c302a(iVar1,*(undefined1 *)(param_1 + 0x253),0);
+        FUN_0c1c301a(iVar1,*(undefined4 *)(param_1 + 0x250),0);
+        FUN_0c1c302a(iVar1,*(undefined1 *)(param_1 + 0x253),0);
       }
       if ((int)((uint)*(byte *)(param_1 + 0x25a) << 0x1d) < 0) {
-        func_0x0c1c300a(iVar1,(int)*(short *)(param_1 + 600),0);
-        func_0x0c1c300a(iVar1,(int)*(short *)(param_1 + 600),0x20000);
+        FUN_0c1c300a(iVar1,(int)*(short *)(param_1 + 600),0);
+        FUN_0c1c300a(iVar1,(int)*(short *)(param_1 + 600),0x20000);
       }
       if (((int)((uint)*(byte *)(param_1 + 0x25a) << 0x1c) < 0) &&
          (*(char *)(param_1 + 0x24b) == '\x03')) {
@@ -52,20 +52,20 @@ void FUN_0c396708(int param_1)
           uVar4 = uVar5;
           uVar2 = (int)(short)iVar3;
         }
-        func_0x0c1dc944(iVar1,uVar2 & 0xffff,uVar4 & 0xffff);
+        de_DE(iVar1,uVar2 & 0xffff,uVar4 & 0xffff);
       }
     }
     else {
       if ((*(byte *)(param_1 + 0x25a) & 1) != 0) {
-        func_0x0c1c2f3a(iVar1,*(undefined4 *)(param_1 + 0x24c),0x20000);
-        func_0x0c1c2f4a(iVar1,*(undefined1 *)(param_1 + 0x24f),0x20000);
+        FUN_0c1c2f3a(iVar1,*(undefined4 *)(param_1 + 0x24c),0x20000);
+        FUN_0c1c2f4a(iVar1,*(undefined1 *)(param_1 + 0x24f),0x20000);
       }
       if ((int)((uint)*(byte *)(param_1 + 0x25a) << 0x1e) < 0) {
-        func_0x0c1c2f3a(iVar1,*(undefined4 *)(param_1 + 0x250),0);
-        func_0x0c1c2f4a(iVar1,*(undefined1 *)(param_1 + 0x253),0);
+        FUN_0c1c2f3a(iVar1,*(undefined4 *)(param_1 + 0x250),0);
+        FUN_0c1c2f4a(iVar1,*(undefined1 *)(param_1 + 0x253),0);
       }
       if ((int)((uint)*(byte *)(param_1 + 0x25a) << 0x1d) < 0) {
-        func_0x0c1b916c(iVar1,(int)*(short *)(param_1 + 600));
+        FUN_0c1b916c(iVar1,(int)*(short *)(param_1 + 600));
       }
     }
     *(undefined1 *)(param_1 + 0x25a) = 0;

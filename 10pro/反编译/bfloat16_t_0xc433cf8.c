@@ -1,4 +1,4 @@
-// bfloat16_t @ 0xc433cf8  (FUN_0c3a2658)
+// bfloat16_t @ 0xc433cf8  (thumb)
 
 void bfloat16_t(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

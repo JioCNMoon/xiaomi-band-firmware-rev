@@ -12,18 +12,18 @@ undefined4 healthStandProgress(undefined4 param_1,undefined4 param_2,uint *param
   uint uStack_28;
   undefined1 auStack_24 [12];
   
-  iVar2 = func_0x0c1c1780(param_2);
+  iVar2 = FUN_0c1c1780(param_2);
   if (iVar2 == 1) {
-    uStack_30 = func_0x0c1d98ac(auStack_24,param_2,2);
+    uStack_30 = FUN_0c1d98ac(auStack_24,param_2,2);
     if (uStack_30 == 0) {
-      func_0x0c1dbd46(auStack_24,&uStack_30,4,&uStack_2c);
-      func_0x0c4744c8(auStack_24);
+      FUN_0c1dbd46(auStack_24,&uStack_30,4,&uStack_2c);
+      FUN_0c4744c8(auStack_24);
       if (uStack_2c == 4) {
-        uVar3 = func_0x0c1d7dd4(param_2);
+        uVar3 = FUN_0c1d7dd4(param_2);
         iVar2 = func_0x0c434c78(uVar3,0x2c6564eb);
         bVar1 = true;
         if (iVar2 != 0) {
-          uVar3 = func_0x0c1d7dd4(param_2);
+          uVar3 = FUN_0c1d7dd4(param_2);
           iVar2 = func_0x0c434c78(uVar3,0x2c6564fb);
           bVar1 = iVar2 == 0;
         }
@@ -31,7 +31,7 @@ undefined4 healthStandProgress(undefined4 param_1,undefined4 param_2,uint *param
           uStack_28 = 0;
           iVar2 = healthStandCount(param_2,&uStack_28);
           if (iVar2 == 0) {
-            func_0x0c1d97ec(3,0x2c6eb004,0xfc,0x2c74ca07,0x2c74b3dc);
+            FUN_0c1d97ec(3,0x2c6eb004,0xfc,0x2c74ca07,0x2c74b3dc);
             return 0;
           }
           *param_3 = ((uStack_28 & 0xffff) + 0xf & 0x7f0) << 10 | 0x1b |
@@ -49,10 +49,10 @@ undefined4 healthStandProgress(undefined4 param_1,undefined4 param_2,uint *param
         uVar3 = 0xe9;
         uVar4 = 0x2c6853de;
       }
-      func_0x0c1d97ec(3,0x2c6eb004,uVar3,0x2c74ca07,uVar4,param_2,uStack_2c);
+      FUN_0c1d97ec(3,0x2c6eb004,uVar3,0x2c74ca07,uVar4,param_2,uStack_2c);
       return 0;
     }
-    func_0x0c1d97ec(3,0x2c6eb004,0xdf,0x2c74ca07,0x2c6853ca,param_2);
+    FUN_0c1d97ec(3,0x2c6eb004,0xdf,0x2c74ca07,0x2c6853ca,param_2);
   }
   return 0;
 }

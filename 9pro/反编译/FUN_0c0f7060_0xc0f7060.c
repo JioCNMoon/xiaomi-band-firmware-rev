@@ -1,4 +1,4 @@
-//  @ 0xc0f7060  (thumb)
+// FUN_0c0f7060 @ 0xc0f7060  (thumb)
 
 int FUN_0c0f7060(undefined4 param_1,undefined2 param_2)
 
@@ -7,7 +7,7 @@ int FUN_0c0f7060(undefined4 param_1,undefined2 param_2)
   int unaff_r4;
   
   *(undefined2 *)(unaff_r4 + 0x1a) = param_2;
-  iVar1 = func_0x0c083420();
+  iVar1 = FUN_0c083420();
   if (iVar1 == 0) {
     iVar1 = 0;
   }

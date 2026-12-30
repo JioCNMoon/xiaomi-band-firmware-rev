@@ -1,4 +1,4 @@
-// share_devices_update_headset_info @ 0xc51c8c8  (FUN_0c3a2658)
+// share_devices_update_headset_info @ 0xc51c8c8  (thumb)
 
 void share_devices_update_headset_info(int param_1)
 

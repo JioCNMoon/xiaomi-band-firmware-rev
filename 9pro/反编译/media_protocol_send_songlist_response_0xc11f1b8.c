@@ -50,43 +50,43 @@ undefined4 * media_protocol_send_songlist_response(undefined4 *param_1,byte *par
       uVar8 = (uint)pbVar6[1];
       switch(*pbVar6) {
       case 0xc0:
-        func_0x0c06b0e8(4,0x2c65064f,0x2c653aed,pbVar6[2]);
+        FUN_0c06b0e8(4,0x2c65064f,0x2c653aed,pbVar6[2]);
         uVar5 = 0x41;
         bVar12 = pbVar6[2];
         uVar2 = 0x2c650672;
         goto code_r0x0c11f272;
       case 0xc1:
-        func_0x0c06b0e8(4,0x2c650730,0x2c653aed,auStack_44[pbVar6[2]]);
+        FUN_0c06b0e8(4,0x2c650730,0x2c653aed,auStack_44[pbVar6[2]]);
         uVar5 = auStack_44[pbVar6[3]];
         uVar2 = 0x2c650730;
         goto code_r0x0c11f272;
       case 0xc2:
         bVar9 = pbVar6[2];
         bVar7 = pbVar6[3];
-        func_0x0c06b0e8(4,0x2c650692,0x2c653aed,
-                        (*(ushort *)(pbVar6 + 2) & 0xff) << 8 | (uint)(*(ushort *)(pbVar6 + 2) >> 8)
-                        ,bVar9,bVar7);
+        FUN_0c06b0e8(4,0x2c650692,0x2c653aed,
+                     (*(ushort *)(pbVar6 + 2) & 0xff) << 8 | (uint)(*(ushort *)(pbVar6 + 2) >> 8),
+                     bVar9,bVar7);
         break;
       case 0xc3:
-        func_0x0c06b0e8(4,0x2c6506c4,0x2c653aed);
+        FUN_0c06b0e8(4,0x2c6506c4,0x2c653aed);
         pbStack_60 = pbVar6 + 1;
         pbStack_64 = abStack_54;
         for (bVar10 = 0; uVar11 = uVar8, bVar10 < uVar8; bVar10 = bVar10 + 1) {
           pbStack_60 = pbStack_60 + 1;
           pbStack_64 = pbStack_64 + 1;
           *pbStack_64 = *pbStack_60;
-          func_0x0c06b0e8(4,0x2c6506dd,0x2c653aed);
+          FUN_0c06b0e8(4,0x2c6506dd,0x2c653aed);
         }
         break;
       case 0xc4:
-        func_0x0c06b0e8(4,0x2c6506f6,0x2c653aed,pbVar6[2]);
+        FUN_0c06b0e8(4,0x2c6506f6,0x2c653aed,pbVar6[2]);
         bVar13 = pbVar6[2];
         break;
       case 0xc5:
         uVar2 = 0x2c650715;
         uVar5 = (*(ushort *)(pbVar6 + 2) & 0xff) << 8 | (uint)(*(ushort *)(pbVar6 + 2) >> 8);
 code_r0x0c11f272:
-        func_0x0c06b0e8(4,uVar2,0x2c653aed,uVar5);
+        FUN_0c06b0e8(4,uVar2,0x2c653aed,uVar5);
       }
       pbVar6 = pbVar6 + uVar8 + 2;
     }

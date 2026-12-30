@@ -1,4 +1,4 @@
-//  @ 0xc111134  (thumb)
+// FUN_0c111134 @ 0xc111134  (thumb)
 
 undefined4 FUN_0c111134(int *param_1)
 
@@ -11,14 +11,14 @@ undefined4 FUN_0c111134(int *param_1)
     uVar3 = 1;
   }
   else {
-    iVar1 = func_0x0c071170(0xc);
+    iVar1 = FUN_0c071170(0xc);
     if (iVar1 != 0) {
-      iVar2 = func_0x0c0649a4(iVar1,0,1);
+      iVar2 = FUN_0c0649a4(iVar1,0,1);
       if (iVar2 == 0) {
         *param_1 = iVar1;
         return 0;
       }
-      func_0x0c07bbb2(iVar1);
+      FUN_0c07bbb2(iVar1);
     }
     uVar3 = 0xf0;
   }

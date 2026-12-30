@@ -1,4 +1,4 @@
-// draw_vector_path @ 0xc44c11a  (FUN_0c3a2658)
+// draw_vector_path @ 0xc44c11a  (thumb)
 
 void draw_vector_path(void)
 

@@ -1,4 +1,6 @@
-//  @ 0xc432218  (thumb)
+// FUN_0c432218 @ 0xc432218  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c432218(void)
 
@@ -12,11 +14,11 @@ void FUN_0c432218(void)
   int unaff_r6;
   int unaff_r7;
   
-  func_0x0c1baf58();
-  func_0x0c1bc8b8();
-  uVar3 = func_0x0c1deba0();
+  FUN_0c1baf58();
+  watch_sport_swim_outdoor();
+  uVar3 = FUN_0c1deba0();
   uVar1 = *(ushort *)(unaff_r6 + 2);
-  func_0x0c06b0e8(6,0x2c76d0bd,0x2c6cd029,0x2c76d58f);
+  FUN_0c06b0e8(6,0x2c76d0bd,0x2c6cd029,_FUN_0c4323ac);
   if (99 < uVar1) {
     uVar4 = 0x2c76cd3a;
     if (uVar1 == 0x12d) {
@@ -27,16 +29,16 @@ void FUN_0c432218(void)
   switch(uVar1) {
   case 0:
   case 99:
-    iVar5 = func_0x0c2929d4();
+    iVar5 = FUN_0c2929d4();
     uVar4 = 0x2c76cd69;
     if (iVar5 != 0) {
       uVar4 = 0x2c76cd3a;
     }
     break;
   case 1:
-    iVar5 = func_0x0c2929d4();
-    uVar6 = 0x2c76cd99;
+    iVar5 = FUN_0c2929d4();
     uVar4 = 0x2c76cdcb;
+    uVar6 = _BreamHelper_SetPowerModePreset;
     goto code_r0x0c432360;
   case 2:
     uVar4 = 0x2c76d08d;
@@ -89,9 +91,9 @@ void FUN_0c432218(void)
   case 0x31:
   case 0x39:
   case 0x3a:
-    iVar5 = func_0x0c2929d4();
+    iVar5 = FUN_0c2929d4();
+    uVar4 = _media_data_auto_change_song;
     uVar6 = 0x2c76d05f;
-    uVar4 = 0x2c76cdfc;
 code_r0x0c432360:
     if (iVar5 == 0) {
       uVar4 = uVar6;
@@ -115,19 +117,19 @@ code_r0x0c432360:
     uVar4 = 0x2c76d031;
   }
 LAB_0c4322d2:
-  func_0x0c1e17d8(uVar3,uVar4);
-  uVar3 = func_0x0c1debbc();
-  func_0x0c2eee14(uVar3,0x200ceb60,0xff,0);
+  ingore_call_or_msg(uVar3,uVar4);
+  uVar3 = FUN_0c1debbc();
+  FUN_0c2eee14(uVar3,0x200ceb60,0xff,0);
   sVar2 = *(short *)(unaff_r6 + 4);
   *(undefined4 *)(unaff_r7 + 8) = 0;
   *(undefined4 *)(unaff_r7 + 0xc) = 0;
   *(undefined4 *)(unaff_r7 + 0x10) = 0;
   *(undefined4 *)(unaff_r7 + 0x14) = 0;
-  uVar4 = func_0x0c29b6d0((int)sVar2);
-  func_0x0c068350(unaff_r7 + 8,0xf,0x2c6c1e55,uVar4);
-  func_0x0c1e3e08(uVar3,unaff_r7 + 8);
-  func_0x0c1c308a(uVar3,2,0);
-  func_0x0c1bc8b8(uVar3);
+  uVar4 = FUN_0c29b6d0((int)sVar2);
+  FUN_0c068350(unaff_r7 + 8,0xf,0x2c6c1e55,uVar4);
+  vibrate_custom_timer_cb(uVar3,unaff_r7 + 8);
+  FUN_0c1c308a(uVar3,2,0);
+  watch_sport_swim_outdoor(uVar3);
   return;
 }
 

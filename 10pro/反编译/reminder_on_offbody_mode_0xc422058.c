@@ -1,4 +1,4 @@
-// reminder_on_offbody_mode @ 0xc422058  (FUN_0c3a2658)
+// reminder_on_offbody_mode @ 0xc422058  (thumb)
 
 void reminder_on_offbody_mode(void)
 
@@ -12,14 +12,14 @@ void reminder_on_offbody_mode(void)
   if (iVar1 != 7) {
     return;
   }
-  iVar1 = func_0x0c984678();
+  iVar1 = FUN_0c984678();
   if (iVar1 == 0) {
     func_0x0c4c8980(auStack_34,0,0x2c);
     uStack_30 = 0x250001;
     uStack_28 = 0x200eb708;
     (*pcRam200eb6e0)(auStack_34);
   }
-  reminder_life_pause();
+  FUN_0c421fe4();
   reminder_password_close();
   return;
 }

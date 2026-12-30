@@ -1,4 +1,4 @@
-// FUN_0c2be8fc @ 0xc2be8fc  (FUN_0c3a2658)
+// FUN_0c2be8fc @ 0xc2be8fc  (thumb)
 
 undefined4 FUN_0c2be8fc(int param_1,int param_2)
 
@@ -24,7 +24,7 @@ undefined4 FUN_0c2be8fc(int param_1,int param_2)
       return uVar2;
     }
   }
-  uVar4 = func_0x0c2be4d4(param_1,0x2cb38174);
+  uVar4 = FUN_0c2be4d4(param_1,0x2cb38174);
   iVar1 = (int)((ulonglong)uVar4 >> 0x20);
   *(short *)(unaff_r6 + 10) = (short)param_2;
   if (iVar1 == 0) {

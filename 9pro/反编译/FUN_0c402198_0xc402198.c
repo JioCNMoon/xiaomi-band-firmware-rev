@@ -1,4 +1,4 @@
-//  @ 0xc402198  (thumb)
+// FUN_0c402198 @ 0xc402198  (thumb)
 
 void FUN_0c402198(float param_1,int param_2,undefined4 param_3,undefined4 param_4,int param_5)
 

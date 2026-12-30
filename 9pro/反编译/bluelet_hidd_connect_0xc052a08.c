@@ -10,7 +10,7 @@ undefined4 bluelet_hidd_connect(int param_1,undefined4 param_2,uint *param_3,int
   if (((param_1 == 0) || (param_4 = *(int *)(param_1 + 0x24), param_4 == 0)) ||
      (param_3 == (uint *)0x0)) {
     param_3 = (uint *)0x0;
-    param_1 = func_0x0c064b8a(0x2c5dc1d0,0x5a4);
+    param_1 = FUN_0c064b8a(0x2c5dc1d0,0x5a4);
   }
   if (*(char *)(param_4 + 0x1077) == '\0') {
     fVar2 = 1e+06 / (float)*param_3;

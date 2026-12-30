@@ -1,4 +1,4 @@
-//  @ 0xc2cebd0  (thumb)
+// FUN_0c2cebd0 @ 0xc2cebd0  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c2cebee) */
 /* WARNING: Removing unreachable block (ram,0x0c2cec10) */
@@ -29,7 +29,7 @@ void FUN_0c2cebd0(undefined4 param_1,undefined4 param_2,int param_3)
     uVar2 = 0x2c6de032;
     uRam200d02bc = param_2;
   }
-  func_0x0c06b0e8(uVar1,uVar2,uVar3,0x2c6e11ab);
+  FUN_0c06b0e8(uVar1,uVar2,uVar3,0x2c6e11ab);
   FUN_0c2ce950();
   return;
 }

@@ -15,13 +15,13 @@ void getPages(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
   iVar3 = param_4;
   if (param_4 == 0) {
     iVar1 = param_4;
-    uVar5 = func_0x0c064b8a(0x2c6a6091,0xc5);
+    uVar5 = FUN_0c064b8a(0x2c6a6091,0xc5);
   }
   pcVar4 = *(code **)(iVar3 + 0x10);
   if (pcVar4 != (code *)0x0) {
     if (iVar1 == 0) {
       if ((int)((ulonglong)uVar5 >> 0x20) == 0) {
-        func_0x0c06b0e8(3,0x2c6edcd8,0x2c6a600e,0x2c6edcbc);
+        FUN_0c06b0e8(3,0x2c6edcd8,0x2c6a600e,0x2c6edcbc);
         return;
       }
       FUN_0c2f01ec(param_2,auStack_3c);

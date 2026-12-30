@@ -1,4 +1,4 @@
-// gnss_push_last_satellite @ 0xc0dde08  (FUN_0c3a2658)
+// gnss_push_last_satellite @ 0xc0dde08  (thumb)
 
 void gnss_push_last_satellite(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

@@ -31,7 +31,7 @@ undefined8 real_time_screen_algo_data_one(undefined4 param_1)
         uVar4 = (uint)((ulonglong)uVar8 >> 0x20);
         if ((int)uVar8 == 0) {
           if (iStack_24 < 0) {
-            uVar8 = func_0x0c485fe4();
+            uVar8 = FUN_0c485fe4();
             uVar4 = (uint)((ulonglong)uVar8 >> 0x20) & 0x7fffffff;
           }
           uVar8 = FUN_0c14ac8a(param_1,uVar4,uVar1,iVar3,0x32);
@@ -52,7 +52,7 @@ LAB_0c1698a2:
       if (0xfffffff4 < uVar4) {
         *piVar6 = *piVar6 + 1;
       }
-      uVar8 = on_language_changed(param_1,uVar4,uVar1,iVar3,iVar2);
+      uVar8 = FUN_0c155330(param_1,uVar4,uVar1,iVar3,iVar2);
       uVar4 = (uint)((ulonglong)uVar8 >> 0x20);
       if ((int)uVar8 < 0) goto LAB_0c1698a2;
       puVar5 = puVar5 + 2;

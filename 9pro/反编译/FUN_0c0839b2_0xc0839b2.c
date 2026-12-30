@@ -1,4 +1,4 @@
-//  @ 0xc0839b2  (thumb)
+// FUN_0c0839b2 @ 0xc0839b2  (thumb)
 
 int FUN_0c0839b2(int param_1,undefined4 *param_2)
 
@@ -20,19 +20,19 @@ int FUN_0c0839b2(int param_1,undefined4 *param_2)
   func_0x0c4349c0(auStack_198,0,0x80);
   uStack_194 = *param_2;
   auStack_198[0] = 2;
-  if ((param_1 == 0) || (iVar1 = func_0x0c2ff13c(2,6,0), iVar1 < 0)) {
+  if ((param_1 == 0) || (iVar1 = FUN_0c2ff13c(2,6,0), iVar1 < 0)) {
     iVar2 = -1;
   }
   else {
     FUN_0c0669c8(auStack_1c0,param_1,0x10);
     uStack_1ac = 2;
     func_0x0c4349f0(auStack_1a8,param_2,4);
-    iVar2 = func_0x0c2fe1b4(iVar1,0x704,auStack_1c0);
+    iVar2 = FUN_0c2fe1b4(iVar1,0x704,auStack_1c0);
     if (iVar2 == 0) {
-      nfc_print_hex(iVar1,auStack_98,auStack_118);
+      FUN_0c064702(iVar1,auStack_98,auStack_118);
       iVar2 = FUN_0c0646b0(iVar1,auStack_98,auStack_118,auStack_198);
     }
-    func_0x0c2fdba4(iVar1);
+    FUN_0c2fdba4(iVar1);
   }
   return iVar2;
 }

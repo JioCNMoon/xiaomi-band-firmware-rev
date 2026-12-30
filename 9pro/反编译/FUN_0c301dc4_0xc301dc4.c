@@ -1,9 +1,9 @@
-//  @ 0xc301dc4  (thumb)
+// FUN_0c301dc4 @ 0xc301dc4  (thumb)
 
-void thunk_FUN_0c301dd2(void)
+void FUN_0c301dc4(void)
 
 {
-  func_0x0c069ed4();
+  FUN_0c069ed4();
   return;
 }
 

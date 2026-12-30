@@ -13,7 +13,7 @@ void _img_list_info_get(undefined4 param_1,int param_2,undefined4 param_3,undefi
   *(undefined4 *)(param_2 + 0x24) = 0;
   *(undefined4 *)(param_2 + 0x28) = 0;
   *(undefined4 *)(param_2 + 0x4c) = 0;
-  func_0x0c1bbaba(param_2,2);
+  FUN_0c1bbaba(param_2,2);
   get_connect_state(param_2,0);
   vibrate_custom_timer_cb(param_2,0x2c684620);
   return;

@@ -11,7 +11,7 @@ void userinfo_add_sleep_config(int param_1,undefined4 param_2,undefined4 param_3
   uRam200be450 = param_3;
   *(undefined4 *)(param_1 + 0x388) = 0;
   *(undefined4 *)(param_1 + 0x38c) = 0;
-  func_0x0c06b0e8(6,0x2c674fe7,0x2c674d55);
+  FUN_0c06b0e8(6,0x2c674fe7,0x2c674d55);
   uVar2 = widget_day22_enable();
   pcVar3 = *(char **)(param_1 + 0x3a0);
   *(undefined4 *)(param_1 + 0x3a4) = uVar2;

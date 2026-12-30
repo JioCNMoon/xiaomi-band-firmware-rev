@@ -1,4 +1,4 @@
-//  @ 0xc022e34  (thumb)
+// FUN_0c022e34 @ 0xc022e34  (thumb)
 
 uint FUN_0c022e34(int param_1,int param_2,int param_3,int param_4,int *param_5,int param_6,
                  short param_7,undefined4 param_8,int param_9)

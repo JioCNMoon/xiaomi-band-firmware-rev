@@ -1,4 +1,4 @@
-//  @ 0xc2f70f8  (thumb)
+// FUN_0c2f70f8 @ 0xc2f70f8  (thumb)
 
 void FUN_0c2f70f8(int param_1)
 
@@ -7,7 +7,7 @@ void FUN_0c2f70f8(int param_1)
   undefined2 uVar2;
   undefined4 uVar3;
   
-  iVar1 = func_0x0c071140(0x14);
+  iVar1 = FUN_0c071140(0x14);
   if (iVar1 != 0) {
     *(undefined4 *)(iVar1 + 4) = 0x10;
     *(undefined2 *)(iVar1 + 8) = 3;

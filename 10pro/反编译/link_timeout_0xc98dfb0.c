@@ -1,4 +1,4 @@
-// link_timeout @ 0xc98dfb0  (FUN_0c3a2658)
+// link_timeout @ 0xc98dfb0  (thumb)
 
 void link_timeout(int param_1)
 

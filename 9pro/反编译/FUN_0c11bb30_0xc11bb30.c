@@ -1,4 +1,4 @@
-//  @ 0xc11bb30  (thumb)
+// FUN_0c11bb30 @ 0xc11bb30  (thumb)
 
 void FUN_0c11bb30(void)
 
@@ -10,8 +10,8 @@ void FUN_0c11bb30(void)
   undefined2 *puVar5;
   
   iVar4 = 0;
-  on_pause();
-  func_0x0c44e55c(0x8000,0);
+  FUN_0c10e5b0();
+  FUN_0c44e55c(0x8000,0);
   app_flashlight_show_warning();
   FUN_0c110ddc(0x200bbc38);
   iVar2 = 0x200bbc38;
@@ -21,7 +21,7 @@ void FUN_0c11bb30(void)
   do {
     piVar1 = piVar3 + 1;
     if (*piVar1 != 0) {
-      func_0x0c07bbb2();
+      FUN_0c07bbb2();
     }
     iVar4 = iVar4 + 1;
     *piVar1 = 0;

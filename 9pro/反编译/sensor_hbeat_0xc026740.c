@@ -19,7 +19,7 @@ void sensor_hbeat(int param_1,int param_2,char *param_3,int param_4,int param_5)
     pcVar8 = pcVar9 + param_5;
     do {
       puVar7 = puVar7 + 1;
-      sVar1 = func_0x0c02c55c(*puVar7);
+      sVar1 = FUN_0c02c55c(*puVar7);
       cVar3 = (char)((ulonglong)((longlong)(short)(sVar1 + -0x82a) * 0x8cb) >> 0x10);
       iVar4 = (int)cVar3;
       pcVar5 = pcVar9 + (1 - param_1);
@@ -80,7 +80,7 @@ void sensor_hbeat(int param_1,int param_2,char *param_3,int param_4,int param_5)
       if (iVar6 < 0xf80) {
         iVar4 = iVar6;
       }
-      uVar2 = func_0x0c02bb78(iVar4);
+      uVar2 = brainpoolP256r1(iVar4);
       *puVar7 = uVar2;
     } while (pcVar8 != pcVar9);
   }

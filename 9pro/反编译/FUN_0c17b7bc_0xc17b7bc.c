@@ -1,4 +1,4 @@
-//  @ 0xc17b7bc  (thumb)
+// FUN_0c17b7bc @ 0xc17b7bc  (thumb)
 
 undefined4 FUN_0c17b7bc(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -9,7 +9,7 @@ undefined4 FUN_0c17b7bc(undefined4 param_1,undefined4 param_2,int param_3,int pa
     uVar1 = *(undefined4 *)(param_3 + 0x28);
   }
   else {
-    func_0x0c14d2a8(param_1,0x13);
+    FUN_0c14d2a8(param_1,0x13);
     uVar1 = 0;
   }
   return uVar1;

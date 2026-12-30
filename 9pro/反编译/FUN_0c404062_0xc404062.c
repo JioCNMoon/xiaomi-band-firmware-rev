@@ -1,4 +1,4 @@
-//  @ 0xc404062  (thumb)
+// FUN_0c404062 @ 0xc404062  (thumb)
 
 void FUN_0c404062(void)
 
@@ -32,7 +32,7 @@ LAB_0c404068:
 LAB_0c404074:
   *(uint *)(unaff_r4 + 0x30) = (uint)(byte)unaff_r4[1];
   *(undefined4 *)(unaff_r4 + 0x40) = 5;
-  func_0x0c46c4a0(unaff_r4 + 0x34,0x68);
+  FUN_0c46c4a0(unaff_r4 + 0x34,0x68);
   uVar4 = uRam2c763ce4;
   uVar2 = uRam2c763ce0;
   *(undefined4 *)(unaff_r4 + 0x2d8) = uRam2c763cdc;
@@ -47,7 +47,7 @@ LAB_0c404074:
       *(undefined4 *)(unaff_r4 + 0x2d8) = *(undefined4 *)(iVar1 + 0x2c763cdc);
       *(undefined4 *)(unaff_r4 + 0x2dc) = uVar2;
       *(undefined4 *)(unaff_r4 + 0x2e0) = uVar4;
-      func_0x0c18b3e0(2,0x2c75e0ff,0x2c75e13c,0x49);
+      city_list_create(2,0x2c75e0ff,0x2c75e13c,0x49);
       break;
     }
     iVar3 = iVar3 + 1;

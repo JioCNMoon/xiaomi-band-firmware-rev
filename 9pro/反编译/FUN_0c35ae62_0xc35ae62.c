@@ -1,4 +1,4 @@
-//  @ 0xc35ae62  (thumb)
+// FUN_0c35ae62 @ 0xc35ae62  (thumb)
 
 char * FUN_0c35ae62(uint param_1,uint param_2,char *param_3,uint param_4)
 
@@ -64,7 +64,7 @@ LAB_0c35aebe:
   if (0x2386f1 < param_2 && (uint)(param_1 < 0x6fc10000) <= 0x2386f2 - param_2) {
     uVar2 = 0x6fc10000;
     uVar4 = 0x2386f2;
-    uVar1 = func_0x0c486a24(param_1,param_2,0x6fc10000,0x2386f2);
+    uVar1 = FUN_0c486a24(param_1,param_2,0x6fc10000,0x2386f2);
     if (uVar1 < 10) {
       pcVar5 = param_3 + 1;
       *param_3 = (char)uVar1 + '0';
@@ -92,7 +92,7 @@ LAB_0c35aebe:
       }
     }
     uVar6 = 100000000;
-    uVar1 = func_0x0c486a24(uVar2,uVar4,100000000,0);
+    uVar1 = FUN_0c486a24(uVar2,uVar4,100000000,0);
     uVar11 = (uVar1 % 10000) / 100;
     uVar10 = (uVar6 / 10000) / 100;
     uVar7 = (uVar6 % 10000) / 100;
@@ -120,7 +120,7 @@ LAB_0c35aebe:
     return pcVar5 + 0x10;
   }
   uVar6 = 100000000;
-  uVar1 = func_0x0c486a24();
+  uVar1 = FUN_0c486a24();
   uVar7 = (uVar1 / 10000) / 100;
   uVar11 = (uVar1 % 10000) / 100;
   uVar3 = (uVar1 / 10000) % 100;

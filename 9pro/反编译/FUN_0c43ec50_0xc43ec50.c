@@ -1,4 +1,6 @@
-//  @ 0xc43ec50  (thumb)
+// FUN_0c43ec50 @ 0xc43ec50  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 float FUN_0c43ec50(float param_1,int param_2,int param_3)
 
@@ -51,7 +53,7 @@ LAB_0c43ecb8:
     }
     if (((cVar3 == '\0') || (fVar8 < 37.0 != NAN(fVar8))) || ((float)(longlong)iVar4 < fVar8))
     goto LAB_0c43ecb8;
-    if (-1 < (int)((uint)(fVar8 < 55.0) << 0x1f)) {
+    if (-1 < (int)((uint)(fVar8 < _FUN_0c43ef5c) << 0x1f)) {
       return fVar8;
     }
     cVar3 = *(char *)(param_2 + 0xb2);

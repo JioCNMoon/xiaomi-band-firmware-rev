@@ -1,4 +1,4 @@
-//  @ 0xc268588  (thumb)
+// FUN_0c268588 @ 0xc268588  (thumb)
 
 void FUN_0c268588(int param_1)
 
@@ -7,7 +7,7 @@ void FUN_0c268588(int param_1)
   undefined4 uVar2;
   
   uVar2 = *(undefined4 *)(param_1 + 4);
-  cVar1 = func_0x0c2606ac(0);
+  cVar1 = FUN_0c2606ac(0);
   if (cVar1 == '\x02') {
     FUN_0c26856c(uVar2);
   }

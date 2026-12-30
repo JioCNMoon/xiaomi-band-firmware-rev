@@ -1,4 +1,4 @@
-// reminder_update_tray @ 0xc4204bc  (FUN_0c3a2658)
+// reminder_update_tray @ 0xc4204bc  (thumb)
 
 void reminder_update_tray(int param_1)
 
@@ -6,7 +6,7 @@ void reminder_update_tray(int param_1)
   undefined4 uVar1;
   uint uStack_20;
   
-  func_0x0c130d20(4,0x2cb92168,0x2cb91c34,0x2cd1d4e8);
+  FUN_0c130d20(4,0x2cb92168,0x2cb91c34,0x2cd1d4e8);
   if (param_1 != 0) {
     uRam2010e9a4 = func_0x0c4c81e0(param_1,0);
     func_0x0c4c8cb8(uRam2010e9a4,0xffffff,0);
@@ -29,7 +29,7 @@ void reminder_update_tray(int param_1)
     func_0x0c4c8770(uVar1,0,0);
     return;
   }
-  func_0x0c130d20(3,0x2cb88760,0x2cb8629c,0x2cd1d4e8,0x2cb37f3c);
+  FUN_0c130d20(3,0x2cb88760,0x2cb8629c,0x2cd1d4e8,0x2cb37f3c);
   return;
 }
 

@@ -26,7 +26,7 @@ void release_cache_data(int param_1,int param_2,int param_3,int param_4,undefine
   puVar8 = *(undefined2 **)(param_1 + 300);
   *(uint *)(param_1 + 0x8c) = uVar2;
   if (puVar8 == (undefined2 *)0x0) {
-    puVar8 = (undefined2 *)func_0x0c071170(0x10);
+    puVar8 = (undefined2 *)FUN_0c071170(0x10);
     func_0x0c4349c0(puVar8,0,0x10);
     if (param_4 == 1) {
       uVar6 = 0x640;
@@ -79,11 +79,11 @@ void release_cache_data(int param_1,int param_2,int param_3,int param_4,undefine
     *(undefined4 *)(param_1 + 300) = 0;
   }
 LAB_0c4285dc:
-  uVar1 = func_0x0c314288(param_1,4,0);
+  uVar1 = FUN_0c314288(param_1,4,0);
   *(undefined1 *)((int)puVar8 + 5) = uVar1;
-  func_0x0c314230(param_1);
-  uVar3 = func_0x0c310e10(puVar8,0,0x8a62006);
-  func_0x0c312aa4(param_1,uVar3);
+  FUN_0c314230(param_1);
+  uVar3 = FUN_0c310e10(puVar8,0,0x8a62006);
+  FUN_0c312aa4(param_1,uVar3);
   return;
 }
 

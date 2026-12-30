@@ -1,4 +1,4 @@
-//  @ 0xc17bf20  (thumb)
+// FUN_0c17bf20 @ 0xc17bf20  (thumb)
 
 longlong FUN_0c17bf20(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
                      int param_5,undefined8 *param_6,int param_7)
@@ -27,7 +27,7 @@ longlong FUN_0c17bf20(undefined4 param_1,undefined4 param_2,undefined4 param_3,u
   uVar6 = (uint)((ulonglong)uVar10 >> 0x20);
   if (-1 < (int)uVar10) {
     uVar1 = *param_6;
-    uVar11 = func_0x0c16aa6c(param_1);
+    uVar11 = FUN_0c16aa6c(param_1);
     uVar6 = (uint)((ulonglong)uVar11 >> 0x20);
     if ((int)uVar11 == 0) {
       iVar9 = 0;
@@ -47,7 +47,7 @@ longlong FUN_0c17bf20(undefined4 param_1,undefined4 param_2,undefined4 param_3,u
           }
           return 0xffffffff;
         }
-        lVar12 = func_0x0c154eb4(param_1,uVar6,param_3,param_4,uVar8,iVar9);
+        lVar12 = FUN_0c154eb4(param_1,uVar6,param_3,param_4,uVar8,iVar9);
         iVar7 = (int)((ulonglong)lVar12 >> 0x20);
         uVar4 = (undefined4)lVar12;
         lVar2 = lVar12;
@@ -57,22 +57,23 @@ longlong FUN_0c17bf20(undefined4 param_1,undefined4 param_2,undefined4 param_3,u
         uStack_40 = param_3;
         uStack_3c = param_4;
         uStack_50 = lVar12;
-        uVar13 = func_0x0c15e46c(param_1,iVar7,(int)uVar1,(int)((ulonglong)uVar1 >> 0x20),uVar11,3,
-                                 &uStack_50);
+        uVar13 = sport_set_algo_stop_args
+                           (param_1,iVar7,(int)uVar1,(int)((ulonglong)uVar1 >> 0x20),uVar11,3,
+                            &uStack_50);
         iVar5 = (int)((ulonglong)uVar13 >> 0x20);
         lVar2 = CONCAT44(iVar5,uVar4);
         if (iVar5 == 6) break;
-        iVar5 = func_0x0c152500(param_1,iVar5,(int)uVar13,iVar5);
+        iVar5 = FUN_0c152500(param_1,iVar5,(int)uVar13,iVar5);
         uVar6 = uVar8 + 1;
         iVar9 = iVar9 + (uint)(0xfffffffe < uVar8);
         if (iVar5 != 0) {
           if (param_7 == 0) {
             return lVar12;
           }
-          func_0x0c14c0d0(param_1,uVar6,uVar4,iVar7);
+          FUN_0c14c0d0(param_1,uVar6,uVar4,iVar7);
           return lVar3;
         }
-        func_0x0c14c0d0(param_1,uVar6,uVar4,iVar7);
+        FUN_0c14c0d0(param_1,uVar6,uVar4,iVar7);
         uVar8 = uVar6;
       }
       goto LAB_0c17c00c;
@@ -81,7 +82,7 @@ longlong FUN_0c17bf20(undefined4 param_1,undefined4 param_2,undefined4 param_3,u
   lVar2 = (ulonglong)uVar6 << 0x20;
   iVar7 = 3;
 LAB_0c17c00c:
-  func_0x0c14c0d0(param_1,(int)((ulonglong)lVar2 >> 0x20),(int)lVar2,iVar7);
+  FUN_0c14c0d0(param_1,(int)((ulonglong)lVar2 >> 0x20),(int)lVar2,iVar7);
   return 0x600000000;
 }
 

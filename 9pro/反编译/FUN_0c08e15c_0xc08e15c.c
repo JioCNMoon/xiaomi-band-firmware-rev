@@ -1,4 +1,4 @@
-//  @ 0xc08e15c  (thumb)
+// FUN_0c08e15c @ 0xc08e15c  (thumb)
 
 int FUN_0c08e15c(int param_1)
 
@@ -8,7 +8,7 @@ int FUN_0c08e15c(int param_1)
   byte abStack_14 [4];
   
   if (param_1 - 1U < 2) {
-    iVar1 = func_0x0c071170(0x1c);
+    iVar1 = FUN_0c071170(0x1c);
     if (iVar1 == 0) {
       return 0;
     }
@@ -19,7 +19,7 @@ int FUN_0c08e15c(int param_1)
     else {
       pbVar2 = (byte *)0x0;
     }
-    func_0x0c03ab40(iVar1,pbVar2);
+    FUN_0c03ab40(iVar1,pbVar2);
   }
   else {
     if (7 < param_1) {

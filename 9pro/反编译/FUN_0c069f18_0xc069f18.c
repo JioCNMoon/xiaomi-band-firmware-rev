@@ -1,4 +1,4 @@
-//  @ 0xc069f18  (thumb)
+// FUN_0c069f18 @ 0xc069f18  (thumb)
 
 uint FUN_0c069f18(undefined4 param_1,uint param_2,int param_3,int param_4)
 

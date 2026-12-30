@@ -1,4 +1,4 @@
-//  @ 0xc189054  (thumb)
+// FUN_0c189054 @ 0xc189054  (thumb)
 
 void FUN_0c189054(int param_1,int param_2)
 
@@ -11,10 +11,10 @@ void FUN_0c189054(int param_1,int param_2)
   bool bVar6;
   uint auStack_48 [9];
   
-  func_0x0c06b0e8(3,0x2c671376,0x2c671285);
+  FUN_0c06b0e8(3,0x2c671376,0x2c671285);
   if (*(char *)(param_2 + 0xd) != '\0') {
     iVar2 = 0;
-    func_0x0c06b0e8(3,0x2c67138a,0x2c671285);
+    FUN_0c06b0e8(3,0x2c67138a,0x2c671285);
     do {
       puVar5 = (uint *)(param_2 + 0x20 + iVar2 * 0x20);
       auStack_48[0] = *puVar5;
@@ -53,7 +53,7 @@ void FUN_0c189054(int param_1,int param_2)
       } while (uVar3 != 8);
       iVar2 = iVar2 + 1;
     } while (iVar2 != 10);
-    func_0x0c06b0e8(3,0x2c6713a4,0x2c671285);
+    FUN_0c06b0e8(3,0x2c6713a4,0x2c671285);
   }
   return;
 }

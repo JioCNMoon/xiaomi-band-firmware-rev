@@ -1,4 +1,4 @@
-//  @ 0xc0c0eb8  (thumb)
+// FUN_0c0c0eb8 @ 0xc0c0eb8  (thumb)
 
 /* WARNING: Type propagation algorithm not settling */
 
@@ -391,7 +391,7 @@ LAB_0c0c12a6:
           puVar7[0xb] = (char)iVar19;
         }
         puStack_214 = (undefined1 *)lv_uv_start(puVar7,0xc);
-        func_0x0c065434(piStack_1c4,uStack_164,4,&UNK_0c13e76b);
+        FUN_0c065434(piStack_1c4,uStack_164,4,&UNK_0c13e76b);
         piVar10 = piStack_1c4;
         for (iVar19 = 1; iVar19 < (int)(uint)uStack_164; iVar19 = iVar19 + 1) {
           iVar6 = *piVar10;

@@ -1,4 +1,4 @@
-//  @ 0xc2b67e4  (thumb)
+// FUN_0c2b67e4 @ 0xc2b67e4  (thumb)
 
 void FUN_0c2b67e4(undefined4 param_1,int param_2)
 
@@ -68,8 +68,8 @@ void FUN_0c2b67e4(undefined4 param_1,int param_2)
     uStack_70 = 9;
     uVar1 = 0x2c6d5bc0;
   }
-  func_0x0c06b0e8(6,uVar1,0x2c6d592c,0x2c6d7203);
-  func_0x0c2f40fc(auStack_78);
+  FUN_0c06b0e8(6,uVar1,0x2c6d592c,0x2c6d7203);
+  FUN_0c2f40fc(auStack_78);
   return;
 }
 

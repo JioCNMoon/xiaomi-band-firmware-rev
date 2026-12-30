@@ -1,4 +1,4 @@
-//  @ 0xc35866c  (thumb)
+// FUN_0c35866c @ 0xc35866c  (thumb)
 
 int FUN_0c35866c(undefined4 param_1)
 
@@ -15,9 +15,9 @@ int FUN_0c35866c(undefined4 param_1)
   int iStack_24;
   int iStack_20;
   
-  iVar1 = func_0x0c46169c(&uStack_28);
+  iVar1 = FUN_0c46169c(&uStack_28);
   if (iVar1 != 0) {
-    piVar2 = (int *)func_0x0c064120();
+    piVar2 = (int *)nfc_app_bridge_sem_timedwait();
     uStack_28 = unaff_r4;
     iStack_20 = unaff_r6;
     iStack_24 = unaff_r8;
@@ -31,7 +31,7 @@ int FUN_0c35866c(undefined4 param_1)
   iVar1 = uVar3 + uVar4;
   if (iStack_24 * 1000 + (int)((ulonglong)uStack_28 * 1000 >> 0x20) +
       ((int)uVar4 >> 0x1f) + (uint)CARRY4(uVar3,uVar4) != iVar1 >> 0x1f) {
-    uVar5 = func_0x0c48607c();
+    uVar5 = FUN_0c48607c();
     iVar1 = (int)uVar5;
     uVar3 = (uint)((ulonglong)uVar5 >> 0x20) & 0x7fffffff;
     if (0x7fefffff < uVar3 && (uint)(iVar1 == 0) <= 0x7ff00000 - uVar3) {

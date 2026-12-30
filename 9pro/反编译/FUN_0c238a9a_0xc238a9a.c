@@ -1,4 +1,4 @@
-//  @ 0xc238a9a  (thumb)
+// FUN_0c238a9a @ 0xc238a9a  (thumb)
 
 void FUN_0c238a9a(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -7,7 +7,7 @@ void FUN_0c238a9a(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   
   iVar1 = *(int *)(param_1 + 0xc);
   FUN_0c2389f4(iVar1,1,param_3,param_4,param_4);
-  func_0x0c3c2c24(*(undefined4 *)(iVar1 + 4));
+  ins_text(*(undefined4 *)(iVar1 + 4));
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc30bb0c  (thumb)
+// FUN_0c30bb0c @ 0xc30bb0c  (thumb)
 
 undefined4 FUN_0c30bb0c(int param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -31,7 +31,7 @@ LAB_0c30bbe0:
       FUN_0c307c18(uVar4,param_3,0,auStack_b8);
       iVar2 = setKeepScreenOn(param_1,param_2,auStack_70);
       if (iVar2 < 1) {
-        func_0x0c06b0e8(6,0x2c6f3984);
+        FUN_0c06b0e8(6,0x2c6f3984);
       }
       else if ((iStack_54 + 1U & 3) != uStack_9c) goto LAB_0c30bbe0;
       FUN_0c30b790(uVar4,iVar2,1,0x4cc);
@@ -43,7 +43,7 @@ LAB_0c30bbe0:
   }
   else {
     if (param_4 == 0) {
-      func_0x0c06b0e8(6,0x2c6f3944);
+      FUN_0c06b0e8(6,0x2c6f3944);
       FUN_0c30241c(0x2c6f156c,0x477);
     }
     uVar3 = 0x47a;

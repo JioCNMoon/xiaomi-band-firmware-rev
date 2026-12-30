@@ -1,4 +1,4 @@
-//  @ 0xc326664  (thumb)
+// FUN_0c326664 @ 0xc326664  (thumb)
 
 void FUN_0c326664(undefined4 param_1,undefined4 param_2,undefined1 param_3,undefined4 param_4)
 
@@ -71,9 +71,9 @@ LAB_0c3265e4:
       puVar13 = (undefined4 *)0x0;
       break;
     }
-    iVar7 = func_0x0c06674e(puVar4 + 9,0x2c6f7ffc,0xc);
+    iVar7 = FUN_0c06674e(puVar4 + 9,0x2c6f7ffc,0xc);
   } while ((iVar7 != 0) ||
-          ((iVar7 = func_0x0c06674e((int)puVar4 + 0x32,0x2c6f800a,2), iVar7 != 0 ||
+          ((iVar7 = FUN_0c06674e((int)puVar4 + 0x32,0x2c6f800a,2), iVar7 != 0 ||
            (*(short *)(puVar4 + 0xc) != 0x2902))));
   unaff_r8 = uVar8 + 2 & 0xff;
   if (puVar13 != (undefined4 *)0x0) {
@@ -98,8 +98,8 @@ LAB_0c3266e6:
   unaff_r7[5] = puVar10;
   if (*(undefined4 **)(unaff_r7[6] + 4) <= unaff_r9) {
     *(ushort *)(unaff_r7[7] + 0xe) = *(ushort *)(unaff_r7[7] + 0xe) | 0x40;
-    func_0x0c426814(unaff_r7[1]);
-    func_0x0c070790(unaff_r7[6]);
+    trial_stop(unaff_r7[1]);
+    FUN_0c070790(unaff_r7[6]);
     return;
   }
   bVar12 = *(byte *)(puVar11 + 0xd);
@@ -125,10 +125,10 @@ LAB_0c3266e6:
     unaff_r6 = 1;
   }
   *unaff_r7 = puVar11 + 9;
-  iVar7 = func_0x0c06674e(puVar11 + 9,0x2c6f7ffc,0xc);
+  iVar7 = FUN_0c06674e(puVar11 + 9,0x2c6f7ffc,0xc);
   param_2 = *unaff_r7;
   if (iVar7 == 0) {
-    iVar7 = func_0x0c06674e((int)puVar11 + 0x32,0x2c6f800a,2);
+    iVar7 = FUN_0c06674e((int)puVar11 + 0x32,0x2c6f800a,2);
     param_2 = *unaff_r7;
     unaff_r5 = 0;
     if (iVar7 == 0) {
@@ -163,7 +163,7 @@ LAB_0c3266e6:
       uVar14 = (uint)((ulonglong)uVar16 >> 0x20);
       uVar5 = *unaff_r7;
       if ((uint)uVar16 < 0x80) {
-        iVar7 = func_0x0c30e954(0x14);
+        iVar7 = FUN_0c30e954(0x14);
         *(char *)(iVar7 + 0x10) = (char)uVar16;
         FUN_0c321220();
         uVar5 = *unaff_r7;
@@ -244,13 +244,13 @@ code_r0x0c3265ac:
   unaff_r4[4] = 3;
   unaff_r4[6] = 3;
   unaff_r4[7] = (char)puVar11[0xe];
-  if (unaff_r5 == 0) goto code_r0x0c326660;
+  if (unaff_r5 == 0) goto LAB_0c326660;
   unaff_r4[6] = 5;
   unaff_r4[0xb] = uVar3;
   unaff_r4[10] = uVar2;
   puVar10 = unaff_r4 + 0xc;
   goto LAB_0c3265e4;
-code_r0x0c326660:
+LAB_0c326660:
   param_3 = 0x13;
   param_4 = param_2;
   goto code_r0x0c326664;

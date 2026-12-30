@@ -1,4 +1,4 @@
-//  @ 0xc099a74  (thumb)
+// FUN_0c099a74 @ 0xc099a74  (thumb)
 
 undefined4
 FUN_0c099a74(int param_1,int param_2,uint param_3,uint param_4,undefined4 param_5,undefined4 param_6

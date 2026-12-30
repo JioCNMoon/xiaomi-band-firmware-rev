@@ -1,4 +1,4 @@
-//  @ 0xc12dfd4  (thumb)
+// FUN_0c12dfd4 @ 0xc12dfd4  (thumb)
 
 undefined4 FUN_0c12dfd4(void)
 
@@ -38,7 +38,7 @@ undefined4 FUN_0c12dfd4(void)
         }
         else {
           *unaff_r7 = (int)pcVar5;
-          iVar3 = func_0x0c0667a4(0x2c6566b9);
+          iVar3 = FUN_0c0667a4(0x2c6566b9);
           pcVar5 = (char *)*unaff_r7;
           if (iVar3 == 0) goto LAB_0c12dfbc;
           iVar7 = iVar3 + -0x2c6566b9 + iVar7 * 0x40;

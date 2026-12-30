@@ -1,4 +1,4 @@
-//  @ 0xc4c0bfe  (thumb)
+// FUN_0c4c0bfe @ 0xc4c0bfe  (thumb)
 
 undefined4 FUN_0c4c0bfe(int param_1,undefined4 *param_2)
 
@@ -28,7 +28,7 @@ undefined4 FUN_0c4c0bfe(int param_1,undefined4 *param_2)
     else {
       if (param_1 != 4) {
         if (param_1 == 6) {
-          uVar3 = func_0x0c4c0b1c();
+          uVar3 = FUN_0c4c0b1c();
           *(undefined4 *)((ulonglong)uVar3 >> 0x20) = (int)uVar3;
           return 1;
         }

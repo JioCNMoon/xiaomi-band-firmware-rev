@@ -1,4 +1,4 @@
-//  @ 0xc25e6ba  (thumb)
+// FUN_0c25e6ba @ 0xc25e6ba  (thumb)
 
 void FUN_0c25e6ba(uint param_1)
 
@@ -29,13 +29,13 @@ void FUN_0c25e6ba(uint param_1)
       puVar1 = auStack_1c + -(iVar2 + 7U & 0xfffffff8);
       func_0x0c4349c0(puVar1,0,iVar2);
       puStack_18 = &stack0x00000004;
-      func_0x0c06860c(puVar1,iVar2,iVar5);
-      func_0x0c2752d0(0x2c6b2c46,0x2c6b2c46,puVar1,0);
+      FUN_0c06860c(puVar1,iVar2,iVar5);
+      FUN_0c2752d0(0x2c6b2c46,0x2c6b2c46,puVar1,0);
       return;
     }
   }
 LAB_0c25e6f6:
-  func_0x0c06b0e8(3,0x2c6b2c1c,0x2c6bf31a,0x2c6b3856,param_1);
+  FUN_0c06b0e8(3,0x2c6b2c1c,0x2c6bf31a,0x2c6b3856,param_1);
   return;
 }
 

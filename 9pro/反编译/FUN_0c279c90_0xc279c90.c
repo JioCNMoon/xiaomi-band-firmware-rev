@@ -1,4 +1,4 @@
-//  @ 0xc279c90  (thumb)
+// FUN_0c279c90 @ 0xc279c90  (thumb)
 
 void FUN_0c279c90(int param_1)
 
@@ -8,7 +8,7 @@ void FUN_0c279c90(int param_1)
   int iVar3;
   byte *pbVar4;
   
-  if ((((*(char *)(param_1 + 8) == '\x1b') && (iVar2 = func_0x0c1c1298(), iVar2 != 0)) &&
+  if ((((*(char *)(param_1 + 8) == '\x1b') && (iVar2 = FUN_0c1c1298(), iVar2 != 0)) &&
       (*(int *)(iVar2 + 0x34) == 0x50000)) &&
      ((pbVar4 = *(byte **)(param_1 + 0xc), pbVar4 != (byte *)0x0 && (*(int *)(iVar2 + 0x10) != 0))))
   {

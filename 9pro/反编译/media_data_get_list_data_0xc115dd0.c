@@ -3,7 +3,7 @@
 void media_data_get_list_data(void)
 
 {
-  func_0x0c480408();
+  btdrv_regop_temperature_calib_get_initial_val();
   return;
 }
 

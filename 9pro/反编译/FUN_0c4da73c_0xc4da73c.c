@@ -1,4 +1,4 @@
-//  @ 0xc4da73c  (thumb)
+// FUN_0c4da73c @ 0xc4da73c  (thumb)
 
 undefined4 FUN_0c4da73c(int param_1)
 
@@ -11,8 +11,9 @@ undefined4 FUN_0c4da73c(int param_1)
   if (iVar2 == 0) {
     return 0;
   }
-  func_0x0c0ec318(0x2c7b98c8,0x2c7bade4,uVar1,*(undefined1 *)(param_1 + 10),
-                  *(undefined1 *)(param_1 + 0xe));
+  draw_alipay_select_list
+            (0x2c7b98c8,0x2c7bade4,uVar1,*(undefined1 *)(param_1 + 10),
+             *(undefined1 *)(param_1 + 0xe));
   return 0;
 }
 

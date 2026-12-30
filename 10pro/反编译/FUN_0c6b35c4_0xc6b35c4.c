@@ -1,8 +1,8 @@
-// FUN_0c6b35c4 @ 0xc6b35c4  (FUN_0c3a2658)
+// FUN_0c6b35c4 @ 0xc6b35c4  (thumb)
 
 undefined4
 FUN_0c6b35c4(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
-        undefined1 param_5)
+            undefined1 param_5)
 
 {
   undefined1 uVar1;
@@ -12,7 +12,7 @@ FUN_0c6b35c4(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined
   }
   switch(param_5) {
   case 1:
-    func_0x0c6b3398();
+    FUN_0c6b3398();
     break;
   case 2:
     *param_1 = param_3;
@@ -27,7 +27,7 @@ code_r0x0c6b35e8:
     *(undefined1 *)((int)param_1 + 0x3a) = uVar1;
     break;
   case 4:
-    FUN_unresolved();
+    FUN_0c6b359c();
   }
   return 0;
 }

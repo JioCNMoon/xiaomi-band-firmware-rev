@@ -1,4 +1,4 @@
-//  @ 0xc17c4c4  (thumb)
+// FUN_0c17c4c4 @ 0xc17c4c4  (thumb)
 
 longlong FUN_0c17c4c4(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
                      undefined4 param_5,undefined4 *param_6)
@@ -28,12 +28,12 @@ longlong FUN_0c17c4c4(undefined4 param_1,undefined4 param_2,undefined4 param_3,u
   uVar6 = (uint)((ulonglong)uVar12 >> 0x20);
   iVar2 = (int)uVar12;
   if (-1 < iVar2) {
-    uVar12 = func_0x0c441d04(param_1,&iStack_44,*param_6,param_6[1],iVar2,iVar2);
+    uVar12 = nuttx_audio_encode_close(param_1,&iStack_44,*param_6,param_6[1],iVar2,iVar2);
     uVar6 = (uint)((ulonglong)uVar12 >> 0x20);
     if ((int)uVar12 == 0) {
       iStack_48 = iVar2;
       if (param_6[3] != 3) {
-        uVar12 = func_0x0c441d04(param_1,&iStack_48,param_6[2],param_6[3],iVar2,iVar2);
+        uVar12 = nuttx_audio_encode_close(param_1,&iStack_48,param_6[2],param_6[3],iVar2,iVar2);
         uVar6 = (uint)((ulonglong)uVar12 >> 0x20);
         if ((int)uVar12 != 0) goto LAB_0c17c520;
       }
@@ -48,7 +48,7 @@ longlong FUN_0c17c4c4(undefined4 param_1,undefined4 param_2,undefined4 param_3,u
         uStack_40 = param_3;
         uStack_3c = param_4;
         uStack_38 = uVar10;
-        lVar13 = func_0x0c441744(param_1,2,&uStack_40);
+        lVar13 = nuttx_audio_malloc(param_1,2,&uStack_40);
         iVar9 = (int)((ulonglong)lVar13 >> 0x20);
         uVar3 = (undefined4)lVar13;
         lVar1 = lVar13;
@@ -81,11 +81,11 @@ longlong FUN_0c17c4c4(undefined4 param_1,undefined4 param_2,undefined4 param_3,u
                 if ((int)uVar10 <= (int)uVar8) {
                   return lVar13;
                 }
-                uVar12 = func_0x0c154eb4(param_1,uVar7,param_3,param_4,iStack_44 + uVar8,0);
+                uVar12 = FUN_0c154eb4(param_1,uVar7,param_3,param_4,iStack_44 + uVar8,0);
                 iVar2 = (int)((ulonglong)uVar12 >> 0x20);
                 lVar1 = CONCAT44(iVar2,uVar3);
                 if (iVar2 == 6) break;
-                uVar12 = func_0x0c155150(param_1,iVar2,uVar3,iVar9,uVar8,uVar6,uVar12,0x4000);
+                uVar12 = FUN_0c155150(param_1,iVar2,uVar3,iVar9,uVar8,uVar6,uVar12,0x4000);
                 uVar7 = (uint)((ulonglong)uVar12 >> 0x20);
                 lVar1 = CONCAT44(uVar7,uVar3);
                 bVar11 = 0xfffffffe < uVar8;
@@ -103,7 +103,7 @@ LAB_0c17c520:
   iVar9 = 3;
   lVar1 = (ulonglong)uVar6 << 0x20;
 LAB_0c17c636:
-  func_0x0c14c0d0(param_1,(int)((ulonglong)lVar1 >> 0x20),(int)lVar1,iVar9);
+  FUN_0c14c0d0(param_1,(int)((ulonglong)lVar1 >> 0x20),(int)lVar1,iVar9);
   return 0x600000000;
 }
 

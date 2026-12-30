@@ -1,4 +1,4 @@
-//  @ 0xc3a153c  (thumb)
+// FUN_0c3a153c @ 0xc3a153c  (thumb)
 
 void FUN_0c3a153c(void)
 
@@ -8,7 +8,7 @@ void FUN_0c3a153c(void)
   
   *(ushort *)(unaff_r7 + 0x16) = in_r3 | 2;
   FUN_0c39f5fe();
-  func_0x0c0761d8(unaff_r7 + 8);
+  FUN_0c0761d8(unaff_r7 + 8);
   return;
 }
 

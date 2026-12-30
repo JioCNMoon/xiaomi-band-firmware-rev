@@ -1,4 +1,4 @@
-//  @ 0xc0ba9d4  (thumb)
+// FUN_0c0ba9d4 @ 0xc0ba9d4  (thumb)
 
 int FUN_0c0ba9d4(int param_1,uint param_2,int param_3)
 
@@ -83,7 +83,7 @@ LAB_0c0baace:
       if (*(char *)(*(int *)(param_1 + 0x2e0) + 0x18) == '\0') {
         FUN_0c0b6fc8(param_1);
       }
-      func_0x0c476cc6(*(undefined4 *)(param_1 + 0x2e0),uVar6,*(undefined4 *)(iVar9 + 4),uVar2);
+      FUN_0c476cc6(*(undefined4 *)(param_1 + 0x2e0),uVar6,*(undefined4 *)(iVar9 + 4),uVar2);
       aiStack_2c[0] = value_update(param_1,*puVar8,uVar2,0);
       if (aiStack_2c[0] == 0) {
         if (uVar6 == 0) {

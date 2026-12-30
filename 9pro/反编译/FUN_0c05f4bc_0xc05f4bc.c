@@ -1,4 +1,4 @@
-//  @ 0xc05f4bc  (thumb)
+// FUN_0c05f4bc @ 0xc05f4bc  (thumb)
 
 undefined1 FUN_0c05f4bc(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -37,7 +37,7 @@ LAB_0c05f4f0:
     cVar3 = cVar3 + -0x20;
   }
   *(char *)(param_1 + 0x2d) = cVar3;
-  func_0x0c06b0e8(6,0x2c5e1a2a,cVar3,iVar6,param_4);
+  FUN_0c06b0e8(6,0x2c5e1a2a,cVar3,iVar6,param_4);
   return *(undefined1 *)(param_1 + 0x2d);
 }
 

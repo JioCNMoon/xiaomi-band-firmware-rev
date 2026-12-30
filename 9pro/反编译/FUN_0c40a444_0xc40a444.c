@@ -1,4 +1,4 @@
-//  @ 0xc40a444  (thumb)
+// FUN_0c40a444 @ 0xc40a444  (thumb)
 
 undefined1 FUN_0c40a444(int param_1,ushort param_2,int param_3)
 

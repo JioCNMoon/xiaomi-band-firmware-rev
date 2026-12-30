@@ -1,4 +1,4 @@
-// auto_forcast_init @ 0xc5f6e18  (FUN_0c3a2658)
+// auto_forcast_init @ 0xc5f6e18  (thumb)
 
 void auto_forcast_init(undefined4 param_1,undefined4 param_2,int param_3,undefined4 param_4)
 
@@ -26,14 +26,14 @@ void auto_forcast_init(undefined4 param_1,undefined4 param_2,int param_3,undefin
     bVar4 = *(byte *)(iVar2 + 0x960) | 0xf;
     *(byte *)(iVar2 + 0x960) = bVar4;
     bRam20124ee0 = 0;
-    func_0x0c130d20(1,0x2cbffa90,bVar4,0,param_4);
+    FUN_0c130d20(1,0x2cbffa90,bVar4,0,param_4);
     cVar1 = *(char *)(iRam201252e4 + 0x960);
   }
   if (cVar1 != '\x0f') {
     return;
   }
-  func_0x0c2239dc(uRam201252dc);
-  func_0x0c21e6b4(uRam201252e0);
+  FUN_0c2239dc(uRam201252dc);
+  FUN_0c21e6b4(uRam201252e0);
   return;
 }
 

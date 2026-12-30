@@ -1,4 +1,4 @@
-// touch_double_click @ 0xc5c6074  (FUN_0c3a2658)
+// touch_double_click @ 0xc5c6074  (thumb)
 
 void touch_double_click(int param_1,undefined4 param_2)
 

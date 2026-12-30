@@ -1,4 +1,4 @@
-// FUN_0c2ebe7c @ 0xc2ebe7c  (FUN_0c3a2658)
+// FUN_0c2ebe7c @ 0xc2ebe7c  (thumb)
 
 void FUN_0c2ebe7c(undefined4 *param_1,undefined1 param_2,int param_3)
 
@@ -14,11 +14,11 @@ void FUN_0c2ebe7c(undefined4 *param_1,undefined1 param_2,int param_3)
   uStack_29c = param_1[3];
   uStack_297 = (undefined1)param_3;
   uStack_298 = param_2;
-  func_0x0c2eea54(*param_1,auStack_2dc,0x117);
+  FUN_0c2eea54(*param_1,auStack_2dc,0x117);
   if (param_3 == 0) {
     return;
   }
-  ssh(param_1);
+  aod_alarm_cb(param_1);
   return;
 }
 

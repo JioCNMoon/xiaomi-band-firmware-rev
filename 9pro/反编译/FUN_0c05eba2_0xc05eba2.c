@@ -1,4 +1,4 @@
-//  @ 0xc05eba2  (thumb)
+// FUN_0c05eba2 @ 0xc05eba2  (thumb)
 
 int FUN_0c05eba2(undefined4 param_1,uint param_2,uint param_3)
 
@@ -22,18 +22,17 @@ int FUN_0c05eba2(undefined4 param_1,uint param_2,uint param_3)
     uStack00000018 = (ushort)*(byte *)(iRam200b3a28 + 0x24);
     uStack0000001a = 7;
     in_stack_0000000c._3_1_ = (byte)param_3;
-    func_0x0c4785a4(param_3,&stack0x0000001c,2);
-    func_0x0c06b0e8(6,0x2c5e1476,param_1,param_3);
+    FUN_0c4785a4(param_3,&stack0x0000001c,2);
+    FUN_0c06b0e8(6,0x2c5e1476,param_1,param_3);
     uStack00000010 = (undefined1)param_1;
     bStack00000011 = (byte)param_3;
-    iVar1 = func_0x0c03ae20(*(undefined4 *)(iRam200b3a28 + 0x20),&stack0x00000014,&stack0x00000010,2
-                           );
+    iVar1 = FUN_0c03ae20(*(undefined4 *)(iRam200b3a28 + 0x20),&stack0x00000014,&stack0x00000010,2);
     if (-1 < iVar1) {
       return iVar1;
     }
     uVar2 = 0x2c5e14a9;
   }
-  func_0x0c06b0e8(1,uVar2,iVar1);
+  FUN_0c06b0e8(1,uVar2,iVar1);
   return iVar1;
 }
 

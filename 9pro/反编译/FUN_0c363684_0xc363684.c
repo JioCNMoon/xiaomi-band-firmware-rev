@@ -1,4 +1,4 @@
-//  @ 0xc363684  (thumb)
+// FUN_0c363684 @ 0xc363684  (thumb)
 
 void FUN_0c363684(int param_1,int param_2)
 
@@ -11,7 +11,7 @@ void FUN_0c363684(int param_1,int param_2)
   
   uVar3 = *(undefined4 *)(*(int *)(param_1 + 0x128) + 0x14);
   if (param_2 == 0) {
-    func_0x0c14d6fe(uVar3,0x2c7112fd);
+    FUN_0c14d6fe(uVar3,0x2c7112fd);
     uVar4 = 0x600000000;
   }
   else {
@@ -20,16 +20,16 @@ void FUN_0c363684(int param_1,int param_2)
       uVar4 = 0x300000000;
       goto LAB_0c363714;
     }
-    iVar2 = func_0x0c469aaa(param_2);
+    iVar2 = FUN_0c469aaa(param_2);
     if (iVar2 == 0) {
-      uVar4 = func_0x0c16f950(uVar3,param_2,iVar1,0x2c711318,0);
+      uVar4 = FUN_0c16f950(uVar3,param_2,iVar1,0x2c711318,0);
     }
     else {
-      uVar4 = func_0x0c16f950(uVar3,param_2,iVar1,0x2c711318,0x21);
+      uVar4 = FUN_0c16f950(uVar3,param_2,iVar1,0x2c711318,0x21);
       iVar1 = (int)((ulonglong)uVar4 >> 0x20);
       if (iVar1 == 6) goto LAB_0c3636aa;
-      func_0x0c4713a8(uVar3,iVar1,(int)uVar4,iVar1,1,0);
-      uVar4 = func_0x0c16a18c(uVar3,extraout_r1,(int)uVar4,iVar1);
+      FUN_0c4713a8(uVar3,iVar1,(int)uVar4,iVar1,1,0);
+      uVar4 = sp_count_down_del_timer(uVar3,extraout_r1,(int)uVar4,iVar1);
     }
     if ((int)((ulonglong)uVar4 >> 0x20) != 6) goto LAB_0c363714;
   }

@@ -1,4 +1,4 @@
-//  @ 0xc4d3694  (thumb)
+// FUN_0c4d3694 @ 0xc4d3694  (thumb)
 
 uint FUN_0c4d3694(undefined4 param_1,undefined4 param_2,undefined1 param_3,int param_4,
                  undefined2 param_5,undefined4 param_6,undefined4 param_7)
@@ -27,7 +27,7 @@ uint FUN_0c4d3694(undefined4 param_1,undefined4 param_2,undefined1 param_3,int p
       uVar9 = 0;
     }
     else {
-      func_0x0c0ec318(0x2c7b50cc,uVar9,5);
+      draw_alipay_select_list(0x2c7b50cc,uVar9,5);
       piVar7 = (int *)0x200ee910;
       uVar9 = 0;
     }
@@ -35,13 +35,13 @@ uint FUN_0c4d3694(undefined4 param_1,undefined4 param_2,undefined1 param_3,int p
   piVar11 = *(int **)(uVar9 * 8 + 0x200ee914);
   if (piVar7 != piVar11) {
     do {
-      iVar2 = func_0x0c06674e(piVar11 + 2,param_1,6);
+      iVar2 = FUN_0c06674e(piVar11 + 2,param_1,6);
       if (iVar2 == 0) {
         *(undefined1 *)((int)piVar11 + 0x16) = param_3;
         *(undefined2 *)(piVar11 + 5) = param_5;
         piVar11[4] = param_4;
-        func_0x0c0669b4((int)piVar11 + 0x17,param_2);
-        func_0x0c0669b4((int)piVar11 + 0x36,param_6);
+        FUN_0c0669b4((int)piVar11 + 0x17,param_2);
+        FUN_0c0669b4((int)piVar11 + 0x36,param_6);
         func_0x0c4349f0((int)piVar11 + 0x57,param_7,0x10);
         piVar5 = *(int **)(uVar9 * 8 + 0x200ee910);
         if (piVar5 == piVar7) {
@@ -134,12 +134,12 @@ uint FUN_0c4d3694(undefined4 param_1,undefined4 param_2,undefined1 param_3,int p
       *(int *)(iVar2 + 4) = piVar11[1];
       *piVar11 = 0;
       piVar11[1] = 0;
-      func_0x0c0e0aa0(piVar11);
-      puVar4 = (undefined4 *)func_0x0c0e0aaa(1,0x68);
+      FUN_0c0e0aa0(piVar11);
+      puVar4 = (undefined4 *)FUN_0c0e0aaa(1,0x68);
       goto joined_r0x0c4d3a84;
     }
   }
-  puVar4 = (undefined4 *)func_0x0c0e0aaa(1,0x68);
+  puVar4 = (undefined4 *)FUN_0c0e0aaa(1,0x68);
 joined_r0x0c4d3a84:
   if (puVar4 == (undefined4 *)0x0) {
     return 4;
@@ -148,8 +148,8 @@ joined_r0x0c4d3a84:
   *(undefined1 *)((int)puVar4 + 0x16) = param_3;
   puVar4[4] = param_4;
   *(undefined2 *)(puVar4 + 5) = param_5;
-  func_0x0c0669b4((int)puVar4 + 0x17,param_2);
-  func_0x0c0669b4((int)puVar4 + 0x36,param_6);
+  FUN_0c0669b4((int)puVar4 + 0x17,param_2);
+  FUN_0c0669b4((int)puVar4 + 0x36,param_6);
   func_0x0c4349f0((int)puVar4 + 0x57,param_7,0x10);
   *puVar4 = *(undefined4 *)(uVar9 * 8 + 0x200ee910);
   puVar4[1] = piVar7;
@@ -215,15 +215,15 @@ joined_r0x0c4d3a84:
 joined_r0x0c4d3882:
   if (iVar3 != 0) {
     uVar6 = iVar3 * 0x60 & 0xffff;
-    uVar9 = func_0x0c3b7478(0x2c75a10d,0x2c7b1370,0x200ee550,uVar6);
+    uVar9 = weatherCurrentWindSpeed(0x2c75a10d,0x2c7b1370,0x200ee550,uVar6);
     if (uVar6 != uVar9) {
-      func_0x0c06b0e8(3,0x2c641aa3,0x2c640109,0x2c645da6,0x2c7b1370);
+      FUN_0c06b0e8(3,0x2c641aa3,0x2c640109,0x2c645da6,0x2c7b1370);
     }
     return (uint)(uVar6 != uVar9);
   }
-  uVar9 = func_0x0c3b75b8(0x2c75a10d,0x2c7b1370);
+  uVar9 = weatherCurrentDressIndex(0x2c75a10d,0x2c7b1370);
   if (uVar9 != 0) {
-    func_0x0c06b0e8(3,0x2c641a63,0x2c640109,0x2c645e9b,0x2c7b1370);
+    FUN_0c06b0e8(3,0x2c641a63,0x2c640109,0x2c645e9b,0x2c7b1370);
     uVar9 = 2;
   }
   return uVar9;

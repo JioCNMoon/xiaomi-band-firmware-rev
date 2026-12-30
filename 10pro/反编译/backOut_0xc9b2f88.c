@@ -1,4 +1,4 @@
-// backOut @ 0xc9b2f88  (FUN_0c3a2658)
+// backOut @ 0xc9b2f88  (thumb)
 
 void backOut(int param_1)
 
@@ -21,7 +21,7 @@ void backOut(int param_1)
         iVar2 = *piVar4;
         *piVar3 = iVar2;
         *(int *)(iVar2 + 4) = piVar4[1];
-        func_0x0c138ff8(piVar4);
+        aod_alarm_cb(piVar4);
         return;
       }
       piVar1 = (int *)piVar3[1];

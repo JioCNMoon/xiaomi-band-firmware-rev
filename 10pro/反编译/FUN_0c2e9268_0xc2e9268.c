@@ -1,4 +1,4 @@
-// FUN_0c2e9268 @ 0xc2e9268  (FUN_0c3a2658)
+// FUN_0c2e9268 @ 0xc2e9268  (thumb)
 
 void FUN_0c2e9268(int *param_1,int param_2)
 
@@ -9,7 +9,7 @@ void FUN_0c2e9268(int *param_1,int param_2)
   undefined8 uVar4;
   
   if (param_1 == (int *)0x0) {
-    piVar1 = (int *)func_0x0c124180(0x2cb52814,0x84,0);
+    piVar1 = (int *)FUN_0c124180(0x2cb52814,0x84,0);
   }
   else {
     piVar1 = (int *)report_screen_on_count_power_event(0xc);
@@ -24,7 +24,7 @@ void FUN_0c2e9268(int *param_1,int param_2)
       return;
     }
   }
-  uVar4 = func_0x0c124180(0x2cb52814,0x86,piVar1);
+  uVar4 = FUN_0c124180(0x2cb52814,0x86,piVar1);
   piVar1 = (int *)((ulonglong)uVar4 >> 0x20);
   iVar3 = (int)uVar4;
   iVar2 = *piVar1;
@@ -36,7 +36,7 @@ void FUN_0c2e9268(int *param_1,int param_2)
   if (*(code **)(iVar3 + 0xc) != (code *)0x0) {
     (**(code **)(iVar3 + 0xc))(piVar1[2]);
   }
-  ssh(piVar1);
+  aod_alarm_cb(piVar1);
   return;
 }
 

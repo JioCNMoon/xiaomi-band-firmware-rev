@@ -1,4 +1,4 @@
-// curr_limit_level @ 0xc3762ac  (FUN_0c3a2658)
+// curr_limit_level @ 0xc3762ac  (thumb)
 
 void curr_limit_level(int param_1,char *param_2)
 
@@ -14,7 +14,7 @@ void curr_limit_level(int param_1,char *param_2)
     uStack_20 = 0xe;
     acStack_e0[0] = cVar1;
     func_0x0c4c8db0(auStack_d8,param_2 + 8,0xb8);
-    func_0x0c2297a0(*(undefined4 *)(param_1 + 0x30),acStack_e0,uRam2cd11308);
+    FUN_0c2297a0(*(undefined4 *)(param_1 + 0x30),acStack_e0,uRam2cd11308);
   }
   return;
 }

@@ -1,9 +1,11 @@
-//  @ 0xc2c520c  (thumb)
+// FUN_0c2c520c @ 0xc2c520c  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c2c520c(void)
 
 {
-  func_0x0c3dceac(0x2c6dd00c);
+  FUN_0c3dceac(_FUN_0c2c5218);
   return;
 }
 

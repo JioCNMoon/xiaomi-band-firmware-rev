@@ -1,4 +1,4 @@
-//  @ 0xc1c1410  (thumb)
+// FUN_0c1c1410 @ 0xc1c1410  (thumb)
 
 byte * FUN_0c1c1410(undefined4 param_1,int param_2,uint param_3,int param_4,short param_5,
                    int param_6)
@@ -31,17 +31,16 @@ byte * FUN_0c1c1410(undefined4 param_1,int param_2,uint param_3,int param_4,shor
     if (*(char *)(param_2 + 0x10) != '\x01') {
       return (byte *)0x0;
     }
-    iVar1 = update_row_from_list(uVar4 & 0x1f);
+    iVar1 = FUN_0c1c13f8(uVar4 & 0x1f);
     uVar12 = *(undefined4 *)(param_2 + 0x24);
-    iVar2 = func_0x0c1d7cfe(uVar12,((int)(iVar1 * ((int)sVar7 *
-                                                   (int)(short)(ushort)((uint)(*(int *)(param_2 +
-                                                                                       0x14) << 0xb)
-                                                                       >> 0x15) + param_3)) >> 3) +
-                                   4,0);
+    iVar2 = min_picker(uVar12,((int)(iVar1 * ((int)sVar7 *
+                                              (int)(short)(ushort)((uint)(*(int *)(param_2 + 0x14)
+                                                                         << 0xb) >> 0x15) + param_3)
+                                    ) >> 3) + 4,0);
     if (iVar2 == 0) {
       iVar14 = (int)(short)(ushort)(byte)((uint)(iVar1 << 0x15) >> 0x18) * (int)param_5;
       aiStack_38[0] = iVar2;
-      iVar1 = func_0x0c1dbd46(uVar12,param_6,iVar14,aiStack_38);
+      iVar1 = FUN_0c1dbd46(uVar12,param_6,iVar14,aiStack_38);
       if ((iVar1 == 0) && (iVar14 - aiStack_38[0] == 0)) {
         return (byte *)0x1;
       }
@@ -55,7 +54,7 @@ byte * FUN_0c1c1410(undefined4 param_1,int param_2,uint param_3,int param_4,shor
       uVar10 = 0x2c67e026;
     }
 LAB_0c1c1474:
-    func_0x0c1d97ec(2,0x2c67ccea,uVar12,uVar10,uVar17);
+    FUN_0c1d97ec(2,0x2c67ccea,uVar12,uVar10,uVar17);
     return (byte *)0x0;
   }
   if (3 < uVar9 - 0xb) {
@@ -65,7 +64,7 @@ LAB_0c1c1474:
       uVar10 = 0x2c67e0c1;
       goto LAB_0c1c1474;
     }
-    uVar16 = update_row_from_list(uVar4 & 0x1f);
+    uVar16 = FUN_0c1c13f8(uVar4 & 0x1f);
     switch((int)((ulonglong)uVar16 >> 0x20)) {
     case 7:
       uVar9 = (int)(((uint)(*(int *)(param_2 + 0x14) << 0xb) >> 0x15) + 7) >> 3;
@@ -94,7 +93,7 @@ LAB_0c1c1474:
       uVar9 = uVar5;
     }
     iVar1 = *(int *)(param_2 + 0x24);
-    pbVar3 = (byte *)func_0x0c1d9b80(uVar9);
+    pbVar3 = (byte *)FUN_0c1d9b80(uVar9);
     if (pbVar3 == (byte *)0x0) {
       return (byte *)0x0;
     }
@@ -102,8 +101,8 @@ LAB_0c1c1474:
       pbVar8 = (byte *)(*(int *)(*(int *)(param_2 + 4) + 8) + uVar5);
     }
     else {
-      func_0x0c1d7cfe(iVar1,uVar5 + 4,0);
-      func_0x0c1dbd46(iVar1,pbVar3,uVar9,0);
+      min_picker(iVar1,uVar5 + 4,0);
+      FUN_0c1dbd46(iVar1,pbVar3,uVar9,0);
       pbVar8 = pbVar3;
     }
     sVar7 = 0;
@@ -143,7 +142,7 @@ LAB_0c1c1474:
   for (iVar1 = 0; (short)iVar1 < param_5; iVar1 = iVar1 + 1) {
     *(undefined4 *)(param_6 + iVar1 * 4) = uVar12;
   }
-  uVar16 = update_row_from_list(*(byte *)(param_2 + 0x14) & 0x1f);
+  uVar16 = FUN_0c1c13f8(*(byte *)(param_2 + 0x14) & 0x1f);
   switch((int)((ulonglong)uVar16 >> 0x20)) {
   case 0xb:
     uVar4 = (int)(((uint)(*(int *)(param_2 + 0x14) << 0xb) >> 0x15) + 7) >> 3;
@@ -175,14 +174,14 @@ LAB_0c1c15b6:
     piVar15 = piVar13;
   }
   uVar12 = *(undefined4 *)(param_2 + 0x24);
-  pbVar3 = (byte *)func_0x0c1d9b80(uVar4);
+  pbVar3 = (byte *)FUN_0c1d9b80(uVar4);
   if (pbVar3 != (byte *)0x0) {
     if (*(char *)(param_2 + 0x10) == '\0') {
       pbVar8 = (byte *)(*(int *)(*(int *)(param_2 + 4) + 8) + uVar9);
     }
     else {
-      func_0x0c1d7cfe(uVar12,uVar9 + 4,0);
-      func_0x0c1dbd46(uVar12,pbVar3,uVar4,0);
+      min_picker(uVar12,uVar9 + 4,0);
+      FUN_0c1dbd46(uVar12,pbVar3,uVar4,0);
       pbVar8 = pbVar3;
     }
     for (iVar1 = 0; (short)iVar1 < param_5; iVar1 = iVar1 + 1) {
@@ -202,7 +201,7 @@ LAB_0c1c15b6:
       }
     }
 LAB_0c1c1618:
-    func_0x0c1d99dc(pbVar3);
+    FUN_0c1d99dc(pbVar3);
     pbVar3 = (byte *)0x1;
   }
   return pbVar3;

@@ -1,4 +1,4 @@
-//  @ 0xc1f041c  (thumb)
+// FUN_0c1f041c @ 0xc1f041c  (thumb)
 
 void FUN_0c1f041c(undefined4 param_1)
 
@@ -11,10 +11,10 @@ void FUN_0c1f041c(undefined4 param_1)
   undefined4 uStack_30;
   undefined2 uStack_1c;
   
-  func_0x0c1d8710(param_1,&UNK_0c26f575);
+  FUN_0c1d8710(param_1,&UNK_0c26f575);
   ingore_call_or_msg(param_1,0x2c689976);
-  func_0x0c44f140(param_1,0xff999999);
-  func_0x0c1d9218(&uStack_5c);
+  FUN_0c44f140(param_1,0xff999999);
+  FUN_0c1d9218(&uStack_5c);
   uStack_3c = 0;
   uStack_38 = 0;
   uStack_34 = 0xe10;

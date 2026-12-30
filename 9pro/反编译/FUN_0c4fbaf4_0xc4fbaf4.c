@@ -1,8 +1,6 @@
-//  @ 0xc4fbaf4  (thumb)
+// FUN_0c4fbaf4 @ 0xc4fbaf4  (thumb)
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
-undefined4 thunk_FUN_0c5014cc(int *param_1,char *param_2,uint param_3,uint param_4)
+undefined4 FUN_0c4fbaf4(int *param_1,char *param_2,uint param_3,uint param_4)
 
 {
   char cVar1;
@@ -49,14 +47,14 @@ undefined4 thunk_FUN_0c5014cc(int *param_1,char *param_2,uint param_3,uint param
   if (iVar5 != 0) {
     func_0x0c434888(pcVar7);
     iVar9 = 0;
-    iVar5 = (*(code *)*_DAT_0c501650)();
+    iVar5 = (*pcRam200af780)();
     pbVar8 = (byte *)(pcVar7 + -1);
     while( true ) {
       do {
         pbVar8 = pbVar8 + 1;
         if (*pbVar8 == 0) {
           if (iVar9 == 0) {
-            (*(code *)*_DAT_0c501654)(iVar5,0);
+            (*pcRam200af784)(iVar5,0);
             param_1[1] = 0;
             return 0xffffffff;
           }
@@ -69,12 +67,12 @@ undefined4 thunk_FUN_0c5014cc(int *param_1,char *param_2,uint param_3,uint param
               uStack_28 = uStack_28 + 1;
             }
             if (*param_1 < (int)((iVar9 + -1 + uStack_28) / uStack_28)) {
-              iVar2 = func_0x0c4ff7c0(param_1);
+              iVar2 = alipay_HOTP(param_1);
             }
             else {
               iVar2 = param_1[2];
             }
-            iVar9 = func_0x0c4ffcc0(iVar2,iVar5,iVar9,param_3,&uStack_28);
+            iVar9 = FUN_0c4ffcc0(iVar2,iVar5,iVar9,param_3,&uStack_28);
             if (*(int *)(iVar2 + (iVar9 + 0x3fffffff) * 4) == 0) {
               iVar9 = iVar9 + -1;
             }
@@ -82,14 +80,14 @@ undefined4 thunk_FUN_0c5014cc(int *param_1,char *param_2,uint param_3,uint param
           else {
             uVar6 = iVar2 * iVar9 + 0x1f;
             if (*param_1 < (int)(uVar6 >> 5)) {
-              iVar3 = func_0x0c4ff7c0(param_1,uVar6 >> 5);
+              iVar3 = alipay_HOTP(param_1,uVar6 >> 5);
             }
             else {
               iVar3 = param_1[2];
             }
-            iVar9 = func_0x0c4ff75a(iVar3,iVar5,iVar9,iVar2);
+            iVar9 = FUN_0c4ff75a(iVar3,iVar5,iVar9,iVar2);
           }
-          (*(code *)*_DAT_0c501654)(iVar5,0);
+          (*pcRam200af784)(iVar5,0);
           if (cVar1 == '-') {
             iVar9 = -iVar9;
           }
@@ -116,7 +114,7 @@ LAB_0c50157e:
       goto LAB_0c50157e;
     }
 LAB_0c501582:
-    (*(code *)*_DAT_0c501654)(iVar5,0);
+    (*pcRam200af784)(iVar5,0);
     iVar5 = 0;
   }
   param_1[1] = iVar5;

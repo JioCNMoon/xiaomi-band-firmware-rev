@@ -1,4 +1,4 @@
-// lv_freetype_context_t @ 0xc077710  (FUN_0c3a2658)
+// lv_freetype_context_t @ 0xc077710  (thumb)
 
 void lv_freetype_context_t(undefined4 param_1,int param_2,int param_3)
 

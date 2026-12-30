@@ -1,4 +1,4 @@
-//  @ 0xc3cdf18  (thumb)
+// FUN_0c3cdf18 @ 0xc3cdf18  (thumb)
 
 void FUN_0c3cdf18(undefined4 param_1,undefined4 param_2,uint param_3)
 
@@ -32,7 +32,7 @@ void FUN_0c3cdf18(undefined4 param_1,undefined4 param_2,uint param_3)
     }
     else {
       *unaff_r7 = uVar4;
-      func_0x0c0665b6();
+      FUN_0c0665b6();
       iVar3 = func_0x0c434888();
       uVar4 = *unaff_r7 + iVar3;
     }
@@ -43,7 +43,7 @@ void FUN_0c3cdf18(undefined4 param_1,undefined4 param_2,uint param_3)
     in_CY = uVar4 <= param_3;
   }
   if (*(int *)(unaff_r9 + 0x54) != 0) {
-    func_0x0c1d8498();
+    FUN_0c1d8498();
   }
   *(int *)(unaff_r9 + 0x54) = unaff_r10;
   FUN_0c3c6cac();

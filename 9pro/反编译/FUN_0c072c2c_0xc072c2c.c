@@ -1,4 +1,4 @@
-//  @ 0xc072c2c  (thumb)
+// FUN_0c072c2c @ 0xc072c2c  (thumb)
 
 uint FUN_0c072c2c(int *param_1,uint param_2,char *param_3,uint param_4)
 
@@ -12,10 +12,10 @@ uint FUN_0c072c2c(int *param_1,uint param_2,char *param_3,uint param_4)
   iVar5 = *param_1;
   if ((char)param_1[0xb] == '\0') goto LAB_0c072c72;
   if (*(char *)((int)param_1 + 0x2d) != '\0') goto LAB_0c072c72;
-  iVar1 = func_0x0c03d59c(param_1 + 0xc,100000);
+  iVar1 = FUN_0c03d59c(param_1 + 0xc,100000);
   if (iVar1 != -0x6e) goto LAB_0c072c72;
   FUN_0c06b0e8(3,0x2c5e66e5,0x2c5e6f6f);
-  func_0x0c4a7224();
+  FUN_0c4a7224();
   uVar3 = 0xb0;
   while( true ) {
     FUN_0c064b8a(0x2c5e66ce,uVar3,0);
@@ -40,12 +40,13 @@ LAB_0c072c72:
     if (((*param_3 == '\x01') && (param_3[1] == '\x03')) && (param_3[2] == '\f')) {
       *(undefined2 *)(param_1 + 0xb) = 1;
     }
-    param_2 = func_0x0c4af960((char)param_1[7],*(undefined1 *)((int)param_1 + 0x1d),param_3,
-                              *param_1 + param_4);
-    uVar2 = func_0x0c03d59c(param_1 + 8,10000);
+    param_2 = file_upload_send_start
+                        ((char)param_1[7],*(undefined1 *)((int)param_1 + 0x1d),param_3,
+                         *param_1 + param_4);
+    uVar2 = FUN_0c03d59c(param_1 + 8,10000);
     if (uVar2 != 0xffffff92) break;
     local_port(0x2c5e6709,param_3,*param_1 + param_4);
-    func_0x0c4a7224();
+    FUN_0c4a7224();
     uVar3 = 0xda;
   }
   uVar4 = param_2 & (int)param_2 >> 0x20;

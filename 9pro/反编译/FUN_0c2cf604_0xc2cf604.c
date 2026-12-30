@@ -1,4 +1,6 @@
-//  @ 0xc2cf604  (thumb)
+// FUN_0c2cf604 @ 0xc2cf604  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c2cf604(int param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -25,8 +27,8 @@ void FUN_0c2cf604(int param_1,undefined4 param_2,int param_3,int param_4)
   
   iStack_48 = param_3;
   iStack_44 = param_4;
-  func_0x0c06b470(&iStack_48);
-  piVar1 = (int *)func_0x0c1d7e94(0x200a28ac);
+  num_connects(&iStack_48);
+  piVar1 = (int *)FUN_0c1d7e94(_FUN_0c2cf77c);
   *(undefined1 *)(piVar1 + 0x12) = 1;
   iVar2 = iRam200ab940 + 1;
   *piVar1 = iRam200ab940;
@@ -34,7 +36,7 @@ void FUN_0c2cf604(int param_1,undefined4 param_2,int param_3,int param_4)
   FUN_0c2cef50(piVar1 + 2,param_1 + 8);
   uStack_40 = *(undefined4 *)(param_1 + 0x40);
   uStack_3c = *(undefined4 *)(param_1 + 0x44);
-  func_0x0c06b0e8(6,0x2c6de2a8,0x2c6e4987,0x2c6e1012);
+  FUN_0c06b0e8(6,0x2c6de2a8,0x2c6e4987,0x2c6e1012);
   bVar7 = *(byte *)(piVar1 + 5);
   uVar11 = (uint)bVar7;
   *(undefined1 *)((int)piVar1 + 0x21) = 1;
@@ -62,7 +64,7 @@ void FUN_0c2cf604(int param_1,undefined4 param_2,int param_3,int param_4)
       }
       else {
         func_0x0c4349c0(auStack_34,0,0x1c);
-        iVar3 = func_0x0c0712b4(&uStack_40);
+        iVar3 = FUN_0c0712b4(&uStack_40);
         iVar5 = 0;
         iVar6 = *(int *)(iVar3 + 0x18);
         uVar11 = 0;
@@ -134,7 +136,7 @@ LAB_0c2cf74c:
   piVar1[10] = iStack_48;
   piVar1[0xb] = iStack_44;
   FUN_0c2cf414(piVar1,0);
-  func_0x0c46e9f0(piVar1);
+  FUN_0c46e9f0(piVar1);
   return;
 }
 

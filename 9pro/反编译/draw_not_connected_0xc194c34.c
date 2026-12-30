@@ -17,13 +17,13 @@ void draw_not_connected(int param_1,int *param_2)
   int aiStack_5c [2];
   undefined1 auStack_54 [84];
   
-  on_destroy();
-  iVar1 = func_0x0c2fe30c(param_1 + 0x10c,1);
+  FUN_0c194bb4();
+  iVar1 = clearExcept(param_1 + 0x10c,1);
   if (iVar1 < 0) {
-    piVar2 = (int *)func_0x0c064120();
+    piVar2 = (int *)nfc_app_bridge_sem_timedwait();
     iVar1 = *piVar2;
-    puVar3 = (undefined4 *)func_0x0c064120();
-    iVar4 = func_0x0c068494(*puVar3);
+    puVar3 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+    iVar4 = CURL_SSLVERSION_TLSv1_3(*puVar3);
     uVar5 = 3;
     uVar10 = 0x2c6737dd;
   }
@@ -31,20 +31,20 @@ void draw_not_connected(int param_1,int *param_2)
     iVar4 = 0;
     aiStack_5c[0] = 0;
     aiStack_5c[1] = 0;
-    iVar6 = func_0x0c2ff458(iVar1,aiStack_5c,8);
+    iVar6 = FUN_0c2ff458(iVar1,aiStack_5c,8);
     if (iVar6 != 8) {
-      puVar3 = (undefined4 *)func_0x0c064120();
+      puVar3 = (undefined4 *)nfc_app_bridge_sem_timedwait();
       uVar10 = *puVar3;
-      puVar3 = (undefined4 *)func_0x0c064120();
-      uVar5 = func_0x0c068494(*puVar3);
-      func_0x0c06b0e8(3,0x2c6737f4,0x2c670e35,uVar10,uVar5);
-      func_0x0c2fdba4(iVar1);
+      puVar3 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+      uVar5 = CURL_SSLVERSION_TLSv1_3(*puVar3);
+      FUN_0c06b0e8(3,0x2c6737f4,0x2c670e35,uVar10,uVar5);
+      FUN_0c2fdba4(iVar1);
       return;
     }
     puVar7 = (undefined1 *)FUN_0c17fd9c(800);
     func_0x0c4349f0(auStack_54,param_2 + 0x158,0x50);
     iVar6 = 0;
-    while (uVar8 = func_0x0c2ff458(iVar1,puVar7,800), 0 < (int)uVar8) {
+    while (uVar8 = FUN_0c2ff458(iVar1,puVar7,800), 0 < (int)uVar8) {
       puVar9 = auStack_54;
       for (puVar11 = puVar7; puVar7 + (uVar8 / 0x50) * 0x50 != puVar11; puVar11 = puVar11 + 0x50) {
         (**(code **)(*param_2 + 0x38))(param_2,puVar11,puVar9);
@@ -57,9 +57,9 @@ void draw_not_connected(int param_1,int *param_2)
       iVar6 = iVar6 + uVar8;
     }
     FUN_0c17fdac(puVar7);
-    func_0x0c2fdba4(iVar1);
+    FUN_0c2fdba4(iVar1);
     if (aiStack_5c[0] * 0x50 - iVar6 != 0) {
-      func_0x0c06b0e8(4,0x2c67380c,0x2c670e35);
+      FUN_0c06b0e8(4,0x2c67380c,0x2c670e35);
     }
     if (aiStack_5c[0] == iVar4) {
       return;
@@ -68,7 +68,7 @@ void draw_not_connected(int param_1,int *param_2)
     uVar10 = 0x2c67381e;
     iVar1 = aiStack_5c[0];
   }
-  func_0x0c06b0e8(uVar5,uVar10,0x2c670e35,iVar1,iVar4);
+  FUN_0c06b0e8(uVar5,uVar10,0x2c670e35,iVar1,iVar4);
   return;
 }
 

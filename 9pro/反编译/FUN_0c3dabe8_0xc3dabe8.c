@@ -1,4 +1,4 @@
-//  @ 0xc3dabe8  (thumb)
+// FUN_0c3dabe8 @ 0xc3dabe8  (thumb)
 
 void FUN_0c3dabe8(int param_1)
 
@@ -16,11 +16,11 @@ void FUN_0c3dabe8(int param_1)
   ushort uVar10;
   ushort uVar11;
   
-  iVar4 = func_0x0c468a44();
+  iVar4 = FUN_0c468a44();
   if (iVar4 != 0) {
     return;
   }
-  iVar4 = func_0x0c1c073c(param_1,0);
+  iVar4 = FUN_0c1c073c(param_1,0);
   iVar9 = *(int *)(param_1 + 0x38);
   switch(*(byte *)(iVar9 + 0xb) >> 4) {
   case 1:
@@ -80,18 +80,18 @@ code_r0x0c3dac46:
         uVar11 = *(ushort *)(iVar8 + iVar1 + 2);
       }
       FUN_0c3d5384(iVar4);
-      func_0x0c1b90c2(iVar4,(int)(short)(uVar10 + *(short *)(iVar4 + 0x48)));
-      func_0x0c1b90fe(iVar4,(int)(short)(uVar11 + *(short *)(iVar4 + 0x4a)));
+      nfccard_add_more_byd_key_success(iVar4,(int)(short)(uVar10 + *(short *)(iVar4 + 0x48)));
+      nfc_nfcid_crack_sector_callback(iVar4,(int)(short)(uVar11 + *(short *)(iVar4 + 0x4a)));
       if (*(short *)(iVar9 + 0x16) != 0) {
-        func_0x0c1e067c(iVar4,0);
-        func_0x0c1dee00(iVar4,(int)(short)(*(short *)(iVar9 + 0x16) * 10));
+        ar_EG(iVar4,0);
+        pl_PL(iVar4,(int)(short)(*(short *)(iVar9 + 0x16) * 10));
       }
-      func_0x0c1c1c88(iVar4 + 0x3c);
+      FUN_0c1c1c88(iVar4 + 0x3c);
     }
     break;
   case 3:
     *(int *)(iVar4 + 0x48) = unaff_r6;
-    func_0x0c3d2d52();
+    FUN_0c3d2d52();
     break;
   case 4:
     FUN_0c3d5488(iVar4,iVar9);

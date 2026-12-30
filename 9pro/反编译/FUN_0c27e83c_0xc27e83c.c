@@ -1,9 +1,9 @@
-//  @ 0xc27e83c  (thumb)
+// FUN_0c27e83c @ 0xc27e83c  (thumb)
 
 void FUN_0c27e83c(int param_1)
 
 {
-  func_0x0c06b0e8(6,0x2c6be875,0x2c6be865,0x2c6c0137,param_1);
+  FUN_0c06b0e8(6,0x2c6be875,0x2c6be865,0x2c6c0137,param_1);
   if (param_1 - 0xbU < 10) {
     cRam200cdeac = '\x01';
   }

@@ -1,4 +1,4 @@
-// Read_Inquiry_Response_Transmit_Power_Level @ 0xc392ee0  (FUN_0c3a2658)
+// Read_Inquiry_Response_Transmit_Power_Level @ 0xc392ee0  (thumb)
 
 void Read_Inquiry_Response_Transmit_Power_Level(int *param_1)
 
@@ -14,11 +14,11 @@ void Read_Inquiry_Response_Transmit_Power_Level(int *param_1)
   }
   if (cVar1 != '\x02') {
     if (cVar1 == '\0') {
-      func_0x0c391c24();
+      FUN_0c391c24();
     }
     return;
   }
-  func_0x0c387848((int)param_1 + iVar2 + 0x248);
+  FUN_0c387848((int)param_1 + iVar2 + 0x248);
   return;
 }
 

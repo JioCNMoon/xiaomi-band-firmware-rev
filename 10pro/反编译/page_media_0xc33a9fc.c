@@ -1,4 +1,4 @@
-// page_media @ 0xc33a9fc  (FUN_0c3a2658)
+// page_media @ 0xc33a9fc  (thumb)
 
 int page_media(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 

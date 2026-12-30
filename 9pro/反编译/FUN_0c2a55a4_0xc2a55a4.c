@@ -1,4 +1,4 @@
-//  @ 0xc2a55a4  (thumb)
+// FUN_0c2a55a4 @ 0xc2a55a4  (thumb)
 
 void FUN_0c2a55a4(int param_1)
 
@@ -15,7 +15,7 @@ void FUN_0c2a55a4(int param_1)
   
   iVar6 = *(int *)(param_1 + 0x10);
   uStack_20 = FUN_0c2a5580();
-  iVar1 = func_0x0c0712b4(&uStack_20);
+  iVar1 = FUN_0c0712b4(&uStack_20);
   if (iVar6 == 0) {
     return;
   }
@@ -41,10 +41,10 @@ LAB_0c2a55f8:
     bVar8 = (uint)uStack_20 < 0x263b80;
     uStack_20._0_4_ = (uint)uStack_20 - 0x263b80;
     uStack_20._4_4_ = uStack_20._4_4_ - (uint)bVar8;
-    func_0x0c0712b4(&uStack_20);
+    FUN_0c0712b4(&uStack_20);
     uVar7 = *(undefined4 *)(iVar6 + 0x2c);
-    uVar2 = func_0x0c0645e0(0x2c6d0141);
-    func_0x0c068350(uVar7,0x10,uVar2,*(int *)(iVar1 + 0x10) + 1,*(undefined4 *)(iVar1 + 0xc));
+    uVar2 = FUN_0c0645e0(0x2c6d0141);
+    FUN_0c068350(uVar7,0x10,uVar2,*(int *)(iVar1 + 0x10) + 1,*(undefined4 *)(iVar1 + 0xc));
     uVar3 = 4;
     iVar1 = *(int *)(iVar6 + 0x14);
   }
@@ -58,19 +58,19 @@ LAB_0c2a55f8:
           bVar8 = (uint)uStack_20 < 0x127500;
           uStack_20._0_4_ = (uint)uStack_20 - 0x127500;
           uStack_20._4_4_ = uStack_20._4_4_ - (uint)bVar8;
-          func_0x0c0712b4(&uStack_20);
+          FUN_0c0712b4(&uStack_20);
           uVar7 = *(undefined4 *)(iVar6 + 0x2c);
-          uVar2 = func_0x0c0645e0(0x2c6d0141);
-          func_0x0c068350(uVar7,0x10,uVar2,*(int *)(iVar1 + 0x10) + 1,*(undefined4 *)(iVar1 + 0xc));
+          uVar2 = FUN_0c0645e0(0x2c6d0141);
+          FUN_0c068350(uVar7,0x10,uVar2,*(int *)(iVar1 + 0x10) + 1,*(undefined4 *)(iVar1 + 0xc));
         }
         goto LAB_0c2a55ea;
       }
       goto LAB_0c2a55f8;
     }
-    func_0x0c0712b4(&uStack_20);
+    FUN_0c0712b4(&uStack_20);
     uVar7 = *(undefined4 *)(iVar6 + 0x2c);
-    uVar2 = func_0x0c0645e0(0x2c6d0141);
-    func_0x0c068350(uVar7,0x10,uVar2,*(int *)(iVar1 + 0x10) + 1,*(undefined4 *)(iVar1 + 0xc));
+    uVar2 = FUN_0c0645e0(0x2c6d0141);
+    FUN_0c068350(uVar7,0x10,uVar2,*(int *)(iVar1 + 0x10) + 1,*(undefined4 *)(iVar1 + 0xc));
     iVar1 = *(int *)(iVar6 + 0x14);
     if (iVar1 == 0) goto LAB_0c2a55ea;
     uVar3 = 0xfffe;

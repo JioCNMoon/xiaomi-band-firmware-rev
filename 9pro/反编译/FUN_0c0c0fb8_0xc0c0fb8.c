@@ -1,4 +1,4 @@
-//  @ 0xc0c0fb8  (thumb)
+// FUN_0c0c0fb8 @ 0xc0c0fb8  (thumb)
 
 uint FUN_0c0c0fb8(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -201,7 +201,7 @@ LAB_0c0c12a6:
                 }
                 uVar18 = lv_uv_start(puVar3,0xc);
                 unaff_r7[0xd] = uVar18;
-                func_0x0c065434(unaff_r7[0x21],(short)unaff_r7[0x39],4,&UNK_0c13e76b);
+                FUN_0c065434(unaff_r7[0x21],(short)unaff_r7[0x39],4,&UNK_0c13e76b);
                 piVar6 = (int *)unaff_r7[0x21];
                 for (iVar8 = 1; iVar8 < (int)(uint)(ushort)unaff_r7[0x39]; iVar8 = iVar8 + 1) {
                   iVar21 = *piVar6;

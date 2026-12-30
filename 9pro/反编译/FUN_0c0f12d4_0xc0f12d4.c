@@ -1,4 +1,4 @@
-//  @ 0xc0f12d4  (thumb)
+// FUN_0c0f12d4 @ 0xc0f12d4  (thumb)
 
 void FUN_0c0f12d4(undefined4 param_1,int param_2,undefined4 param_3,undefined1 param_4)
 
@@ -16,7 +16,7 @@ void FUN_0c0f12d4(undefined4 param_1,int param_2,undefined4 param_3,undefined1 p
   
   *(char *)(param_2 + 0x1f) = (char)param_1;
   *(undefined1 *)(unaff_r7 + 0x1f) = param_4;
-  func_0x0c06b0e8(6,0x2c647822,0x2c7439c5,0x2c649c16,param_1,param_2);
+  FUN_0c06b0e8(6,0x2c647822,0x2c7439c5,0x2c649c16,param_1,param_2);
   func_0x0c4349c0(&uStack_114,0,0xfc);
   uStack_118 = 0xa5a5;
   uStack_113 = 0x5a;

@@ -1,4 +1,4 @@
-//  @ 0xc0e0a6c  (thumb)
+// FUN_0c0e0a6c @ 0xc0e0a6c  (thumb)
 
 void FUN_0c0e0a6c(void)
 
@@ -14,7 +14,7 @@ void FUN_0c0e0a6c(void)
     }
     uVar1 = 0x40;
   }
-  func_0x0c47d210(uVar1);
+  bt_drv_reg_op_init_rssi_setting(uVar1);
   return;
 }
 

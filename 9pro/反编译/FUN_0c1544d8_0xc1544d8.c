@@ -1,4 +1,4 @@
-//  @ 0xc1544d8  (thumb)
+// FUN_0c1544d8 @ 0xc1544d8  (thumb)
 
 /* WARNING: Heritage AFTER dead removal. Example location: s1 : 0x0c1547e2 */
 /* WARNING: Restarted to delay deadcode elimination for space: register */
@@ -54,14 +54,14 @@ LAB_0c154624:
       do {
         bVar2 = *pbVar14;
         if (bVar2 == 0) {
-          uVar21 = func_0x0c48632c(0,0x3ff00000,0,0);
+          uVar21 = FUN_0c48632c(0,0x3ff00000,0,0);
           uVar11 = (uint)((ulonglong)uVar21 >> 0x20);
           iVar6 = (int)uVar21;
           if (uVar18 != 0) {
             uVar11 = uVar11 + 0x80000000;
           }
-          uVar18 = func_0x0c486638();
-          lVar20 = func_0x0c486004();
+          uVar18 = FUN_0c486638();
+          lVar20 = FUN_0c486004();
           uVar22 = (ulonglong)uVar18;
           if (lVar20 == CONCAT44(uVar11,iVar6)) goto LAB_0c15467a;
           if (0x7fefffff < (uVar11 & 0x7fffffff) &&
@@ -91,7 +91,7 @@ LAB_0c154524:
         param_4 = 0x10;
         pbVar15 = param_2 + 2;
 LAB_0c154546:
-        iVar6 = on_language_changed(*pbVar15);
+        iVar6 = FUN_0c151f40(*pbVar15);
         param_2 = pbVar15;
         if (iVar6 < (int)param_4) goto LAB_0c154554;
         goto LAB_0c154712;
@@ -109,7 +109,7 @@ LAB_0c15460a:
         goto LAB_0c154546;
       }
       if (uVar10 != 0x42) goto LAB_0c1548a2;
-LAB_0c154618:
+FUN_0c154618:
       if ((int)(param_5 << 0x1d) < 0) {
         param_4 = 2;
         pbVar15 = param_2 + 2;
@@ -122,7 +122,7 @@ LAB_0c154618:
       }
       else if (uVar10 == 0x42) {
         if (param_4 != 0) goto LAB_0c154554;
-        goto LAB_0c154618;
+        goto FUN_0c154618;
       }
 LAB_0c1548a2:
       if (9 < uVar13 - 0x30) goto LAB_0c154698;
@@ -146,12 +146,12 @@ LAB_0c1548a2:
 LAB_0c154554:
   pbVar15 = param_2;
   do {
-    uVar21 = on_language_changed(*pbVar15);
+    uVar21 = FUN_0c151f40(*pbVar15);
     uVar10 = (uint)((ulonglong)uVar21 >> 0x20);
     if ((int)param_4 <= (int)uVar21) {
       if ((uVar10 != uVar11) ||
          (((param_4 == 10 && (pbVar15 == param_2 + 1)) && (pbVar15[-1] == 0x30)))) break;
-      uVar21 = on_language_changed(pbVar15[1]);
+      uVar21 = FUN_0c151f40(pbVar15[1]);
       uVar10 = (uint)((ulonglong)uVar21 >> 0x20);
       if ((int)param_4 <= (int)uVar21) break;
     }
@@ -162,7 +162,7 @@ LAB_0c154554:
     if (uVar10 == 0x2e) {
       uVar10 = (uint)pbVar15[1];
       if (pbVar15 <= param_2) {
-        uVar21 = on_language_changed(uVar10);
+        uVar21 = FUN_0c151f40(uVar10);
         uVar10 = (uint)((ulonglong)uVar21 >> 0x20);
         if ((int)param_4 <= (int)uVar21) goto LAB_0c15470e;
       }
@@ -173,11 +173,11 @@ LAB_0c154554:
           do {
             pbVar15 = pbVar14;
             bVar2 = *pbVar15;
-            uVar21 = on_language_changed((uint)bVar2,pbVar15 + 1);
+            uVar21 = FUN_0c151f40((uint)bVar2,pbVar15 + 1);
             pbVar14 = (byte *)((ulonglong)uVar21 >> 0x20);
           } while ((int)uVar21 < (int)param_4);
           if (bVar2 != uVar11) break;
-          uVar21 = on_language_changed(*pbVar14);
+          uVar21 = FUN_0c151f40(*pbVar14);
           pbVar14 = (byte *)((ulonglong)uVar21 >> 0x20);
         } while ((int)uVar21 < (int)param_4);
         bVar16 = true;
@@ -249,7 +249,7 @@ LAB_0c154712:
   *pbVar14 = 0;
   if (bVar16) {
     if (param_4 == 10) {
-      lVar20 = func_0x0c066578(pcVar7);
+      lVar20 = FUN_0c066578(pcVar7);
       goto LAB_0c154800;
     }
 LAB_0c154744:
@@ -273,7 +273,7 @@ LAB_0c154744:
       uVar21 = 0x1999999999999998;
     }
     else {
-      uVar21 = func_0x0c486a24(-param_4,(int)-param_4 >> 0x1f,param_4,(int)param_4 >> 0x1f);
+      uVar21 = FUN_0c486a24(-param_4,(int)-param_4 >> 0x1f,param_4,(int)param_4 >> 0x1f);
     }
     uVar10 = (uint)((ulonglong)uVar21 >> 0x20);
     uVar18 = 0;
@@ -283,7 +283,7 @@ LAB_0c154744:
     while( true ) {
       pcVar19 = pcVar19 + 1;
       if (*pcVar19 == '\0') break;
-      uVar24 = on_language_changed(*pcVar19,uVar11);
+      uVar24 = FUN_0c151f40(*pcVar19,uVar11);
       uVar11 = (uint)((ulonglong)uVar24 >> 0x20);
       uVar13 = (uint)uVar24;
       if ((int)param_4 <= (int)uVar13) break;
@@ -299,14 +299,14 @@ LAB_0c154744:
         iVar6 = iVar6 + 1;
       }
     }
-    lVar20 = func_0x0c48606c(uVar18);
+    lVar20 = FUN_0c48606c(uVar18);
     if (iVar6 != 0) {
-      uVar21 = func_0x0c486004(iVar6);
-      uVar8 = func_0x0c486004(param_4);
-      uVar21 = func_0x0c48f2f8(uVar8,(int)((ulonglong)in_d0 >> 0x20),(int)uVar21,
-                               (int)((ulonglong)uVar21 >> 0x20));
-      lVar20 = func_0x0c4860d8((int)lVar20,(int)((ulonglong)lVar20 >> 0x20),(int)uVar21,
-                               (int)((ulonglong)uVar21 >> 0x20));
+      uVar21 = FUN_0c486004(iVar6);
+      uVar8 = FUN_0c486004(param_4);
+      uVar21 = FUN_0c48f2f8(uVar8,(int)((ulonglong)in_d0 >> 0x20),(int)uVar21,
+                            (int)((ulonglong)uVar21 >> 0x20));
+      lVar20 = FUN_0c4860d8((int)lVar20,(int)((ulonglong)lVar20 >> 0x20),(int)uVar21,
+                            (int)((ulonglong)uVar21 >> 0x20));
     }
     if (bVar16) {
       lVar20 = CONCAT44((int)((ulonglong)lVar20 >> 0x20) + -0x80000000,(int)lVar20);
@@ -314,8 +314,8 @@ LAB_0c154744:
 LAB_0c154800:
     uVar11 = (uint)((ulonglong)lVar20 >> 0x20);
     iVar17 = (int)lVar20;
-    iVar9 = func_0x0c486638(iVar17,uVar11);
-    lVar23 = func_0x0c486004();
+    iVar9 = FUN_0c486638(iVar17,uVar11);
+    lVar23 = FUN_0c486004();
     iVar6 = 0;
     if (lVar20 != lVar23) {
       if (0x7fefffff < (uVar11 & 0x7fffffff) &&

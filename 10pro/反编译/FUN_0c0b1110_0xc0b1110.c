@@ -1,4 +1,4 @@
-// FUN_0c0b1110 @ 0xc0b1110  (FUN_0c3a2658)
+// FUN_0c0b1110 @ 0xc0b1110  (thumb)
 
 void FUN_0c0b1110(void)
 
@@ -17,7 +17,7 @@ void FUN_0c0b1110(void)
         iVar1 = iVar2;
       } while (iVar2 != iVar3);
     }
-    func_0x0c0adae4(iRam2010332c);
+    FUN_0c0adae4(iRam2010332c);
     iRam2010332c = 0;
   }
   return;

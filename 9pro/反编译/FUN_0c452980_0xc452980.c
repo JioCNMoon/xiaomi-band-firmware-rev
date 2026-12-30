@@ -1,4 +1,4 @@
-//  @ 0xc452980  (thumb)
+// FUN_0c452980 @ 0xc452980  (thumb)
 
 int FUN_0c452980(int *param_1)
 
@@ -20,7 +20,7 @@ int FUN_0c452980(int *param_1)
       }
       param_1 = (int *)FUN_0c452904(unaff_r6);
       if (param_1 == (int *)0x0) {
-        func_0x0c0834a4();
+        FUN_0c0834a4();
         return 0;
       }
       if (unaff_r5 != (int *)0x0) break;

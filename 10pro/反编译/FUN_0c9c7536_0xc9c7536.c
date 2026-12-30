@@ -1,4 +1,4 @@
-// FUN_0c9c7536 @ 0xc9c7536  (FUN_0c3a2658)
+// FUN_0c9c7536 @ 0xc9c7536  (thumb)
 
 undefined4 FUN_0c9c7536(undefined4 param_1,undefined4 param_2)
 

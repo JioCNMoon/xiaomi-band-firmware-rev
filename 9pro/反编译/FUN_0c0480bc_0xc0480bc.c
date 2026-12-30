@@ -1,4 +1,4 @@
-//  @ 0xc0480bc  (thumb)
+// FUN_0c0480bc @ 0xc0480bc  (thumb)
 
 int FUN_0c0480bc(int param_1,int param_2,undefined4 param_3)
 
@@ -17,7 +17,7 @@ int FUN_0c0480bc(int param_1,int param_2,undefined4 param_3)
   uVar3 = 0x15a;
   while( true ) {
     while( true ) {
-      uVar8 = func_0x0c064b8a(0x2c5d9d69,uVar3,0);
+      uVar8 = FUN_0c064b8a(0x2c5d9d69,uVar3,0);
 LAB_0c0480d6:
       iVar4 = *(int *)((int)uVar8 + 0x10);
       if ((iVar4 != 0) && (piVar7 = *(int **)(iVar4 + 0x1c), piVar7 != (int *)0x0)) break;
@@ -26,7 +26,7 @@ LAB_0c0480d6:
     if (((int *)*piVar7 != (int *)0x0) && (*(int *)*piVar7 != 0)) break;
     uVar3 = 0x15e;
   }
-  iVar4 = func_0x0c069dfc(piVar7 + 1);
+  iVar4 = ftp_entry_path(piVar7 + 1);
   if (-1 < iVar4) {
     puVar5 = *(undefined4 **)*piVar7;
     if (param_2 == 0x1902) {
@@ -41,7 +41,7 @@ LAB_0c0480d6:
         if (bVar1) {
           setBasePriority(0x80);
         }
-        func_0x0c45b9ac();
+        FUN_0c45b9ac();
         bVar1 = (bool)isCurrentModePrivileged();
         if (bVar1) {
           setBasePriority((uint)bVar6);
@@ -63,7 +63,7 @@ LAB_0c0480d6:
     else {
       iVar4 = -0x19;
     }
-    func_0x0c069e8c(piVar7 + 1);
+    FUN_0c069e8c(piVar7 + 1);
   }
   return iVar4;
 }

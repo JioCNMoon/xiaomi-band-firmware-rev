@@ -1,4 +1,4 @@
-// bloodPressure @ 0xc1ab598  (FUN_0c3a2658)
+// bloodPressure @ 0xc1ab598  (thumb)
 
 int bloodPressure(uint *param_1,int param_2,uint *param_3)
 
@@ -13,7 +13,7 @@ int bloodPressure(uint *param_1,int param_2,uint *param_3)
   }
   else {
     bVar1 = *(byte *)*param_1;
-    iVar2 = FUN_0c18383c(param_1,param_2,auStack_1c);
+    iVar2 = ALIPAY_QZCRD(param_1,param_2,auStack_1c);
     if (iVar2 != 0) {
       return iVar2 + -0x2480;
     }

@@ -1,4 +1,4 @@
-//  @ 0xc36dae2  (thumb)
+// FUN_0c36dae2 @ 0xc36dae2  (thumb)
 
 uint * FUN_0c36dae2(int param_1,byte *param_2)
 
@@ -22,7 +22,7 @@ uint * FUN_0c36dae2(int param_1,byte *param_2)
       uStack_24 = (uint)(*param_2 >> 1);
       pbStack_28 = param_2 + 1;
     }
-    iVar2 = func_0x0c354ea6(puVar4 + 4,&pbStack_28);
+    iVar2 = FUN_0c354ea6(puVar4 + 4,&pbStack_28);
     if (iVar2 < 0) {
       puVar4 = (uint *)puVar4[1];
     }
@@ -40,7 +40,7 @@ uint * FUN_0c36dae2(int param_1,byte *param_2)
       pbStack_28 = (byte *)((int)puVar3 + 0x11);
       uStack_24 = (uint)(*(byte *)(puVar3 + 4) >> 1);
     }
-    iVar2 = func_0x0c354ea6(param_2,&pbStack_28);
+    iVar2 = FUN_0c354ea6(param_2,&pbStack_28);
     puVar3 = (uint *)((uint)puVar3 & ~(iVar2 >> 0x20));
     if (iVar2 < 0) {
       puVar3 = puVar1;

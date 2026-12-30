@@ -1,4 +1,4 @@
-// weatherCurrentSunSet @ 0xc060e36  (FUN_0c3a2658)
+// weatherCurrentSunSet @ 0xc060e36  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
@@ -14,10 +14,10 @@ undefined4 weatherCurrentSunSet(int *param_1)
     if (0xfba < in_stack_00000000) {
       switch(in_stack_00000000) {
       case 0xfbb:
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
         halt_baddata();
       case 0xfbc:
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
         halt_baddata();
       case 0xfbd:
       case 0xfbe:
@@ -34,19 +34,19 @@ undefined4 weatherCurrentSunSet(int *param_1)
       case 0xfcb:
       case 0xfcc:
       case 0xfcd:
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
         halt_baddata();
       case 0xfbf:
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
         halt_baddata();
       case 0xfc1:
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
         halt_baddata();
       case 0xfce:
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
         halt_baddata();
       case 0xfcf:
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
         halt_baddata();
       }
     }

@@ -1,4 +1,4 @@
-//  @ 0xc1164dc  (thumb)
+// FUN_0c1164dc @ 0xc1164dc  (thumb)
 
 void FUN_0c1164dc(int param_1)
 
@@ -25,7 +25,7 @@ void FUN_0c1164dc(int param_1)
     uVar4 = *(undefined1 *)(iVar7 + (uVar5 & 0xff) * 4 + 3);
     uVar8 = FUN_0c116488(uVar4);
     if ((int)uVar8 == 0) {
-      uVar8 = on_create(0xff);
+      uVar8 = FUN_0c114e18(0xff);
       iVar2 = (int)uVar8;
       if (iVar2 != 0) {
         *(undefined1 *)(iVar2 + 0x18) = uVar4;

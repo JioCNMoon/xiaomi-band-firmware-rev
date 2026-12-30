@@ -1,4 +1,4 @@
-//  @ 0xc1eda2c  (thumb)
+// FUN_0c1eda2c @ 0xc1eda2c  (thumb)
 
 int FUN_0c1eda2c(void)
 
@@ -193,7 +193,7 @@ LAB_0c1edb08:
         *(undefined4 *)(iVar7 + 0x14) = 0x7b;
         (**(code **)(iVar7 + 4))(unaff_r7 + 0x4c,0xffffffff);
       }
-      func_0x0c1ba740(iVar11,*puVar6,unaff_r7[0x68] << 2);
+      watch_breath(iVar11,*puVar6,unaff_r7[0x68] << 2);
       iVar11 = iVar11 + (short)iVar10 * 4;
     }
   }
@@ -223,12 +223,12 @@ LAB_0c1edb78:
   do {
     if (((undefined4 *)unaff_r7[0xb9])[5] != 0) {
       (**(code **)(unaff_r7[0x52] + 0x18))(unaff_r7 + 0x4c);
-      func_0x0c0dea2c(unaff_r7 + 0x4c);
+      FUN_0c0dea2c(unaff_r7 + 0x4c);
       break;
     }
     iVar10 = (**(code **)unaff_r7[0xb9])(unaff_r7 + 0x4c);
   } while (iVar10 != 0);
-  func_0x0c0dea52(unaff_r7 + 0x4c);
+  FUN_0c0dea52(unaff_r7 + 0x4c);
   FUN_0c1e8abc(unaff_r7[6]);
   return iVar5;
 }

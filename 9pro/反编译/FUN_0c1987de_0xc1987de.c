@@ -1,4 +1,4 @@
-//  @ 0xc1987de  (thumb)
+// FUN_0c1987de @ 0xc1987de  (thumb)
 
 void FUN_0c1987de(undefined4 *param_1,byte *param_2)
 
@@ -56,15 +56,14 @@ void FUN_0c1987de(undefined4 *param_1,byte *param_2)
         }
       }
       else {
-        iVar4 = func_0x0c06ee02();
+        iVar4 = FUN_0c06ee02();
         if (iVar4 == 0) {
 LAB_0c19884e:
           pbVar9 = pbVar9 + 0x18;
           while( true ) {
             if (pbVar10 == pbVar9 + -0xc) break;
             if ((int)((uint)pbVar9[-0x18] << 0x1f) < 0) {
-              func_0x0c4908d4(*(undefined4 *)(pbVar9 + -0x10),*(uint *)(pbVar9 + -0x18) & 0xfffffffe
-                             );
+              FUN_0c4908d4(*(undefined4 *)(pbVar9 + -0x10),*(uint *)(pbVar9 + -0x18) & 0xfffffffe);
             }
             *(undefined4 *)(pbVar9 + -0x18) = *(undefined4 *)(pbVar9 + -0xc);
             *(undefined4 *)(pbVar9 + -0x14) = *(undefined4 *)(pbVar9 + -8);
@@ -76,7 +75,7 @@ LAB_0c19884e:
           pbVar10 = (byte *)param_1[1];
           while (pbVar10 != pbVar9 + -0x18) {
             pbVar10 = pbVar10 + -0xc;
-            func_0x0c0761d8(pbVar10);
+            FUN_0c0761d8(pbVar10);
           }
           param_1[1] = pbVar10;
           return;

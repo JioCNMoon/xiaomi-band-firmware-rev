@@ -20,7 +20,7 @@ undefined4 close_req_cb(int param_1)
     setBasePriority(0x80);
   }
   if ((*pcVar2 != '\0') && (*(int *)(pcVar2 + 0x20) == 0)) {
-    dots_sample(1,pcVar2 + 8,&UNK_0c0c6fff,pcVar2,0,0);
+    FUN_0c0426ac(1,pcVar2 + 8,&UNK_0c0c6fff,pcVar2,0,0);
   }
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {

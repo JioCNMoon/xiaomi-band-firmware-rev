@@ -1,4 +1,4 @@
-//  @ 0xc1ca1b4  (thumb)
+// FUN_0c1ca1b4 @ 0xc1ca1b4  (thumb)
 
 void FUN_0c1ca1b4(undefined4 param_1,uint param_2,undefined4 param_3)
 
@@ -16,7 +16,7 @@ void FUN_0c1ca1b4(undefined4 param_1,uint param_2,undefined4 param_3)
   if ((param_2 & 0xff) < 8) goto LAB_0c1ca1ce;
   uVar1 = 0x201;
   while( true ) {
-    uVar8 = func_0x0c064b8a(0x2c68194c,uVar1,0);
+    uVar8 = FUN_0c064b8a(0x2c68194c,uVar1,0);
 LAB_0c1ca1ce:
     iVar4 = 10;
     uVar2 = (uint)((ulonglong)uVar8 >> 0x20) | *(int *)((int)uVar8 * 4 + 0x2c6825fc) << 3;

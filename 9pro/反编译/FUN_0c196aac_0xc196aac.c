@@ -1,4 +1,4 @@
-//  @ 0xc196aac  (thumb)
+// FUN_0c196aac @ 0xc196aac  (thumb)
 
 void FUN_0c196aac(int param_1,char *param_2)
 
@@ -36,7 +36,7 @@ void FUN_0c196aac(int param_1,char *param_2)
     uStack_6e = 0x109;
     abStack_78[0] = bVar2;
     uStack_68 = 2;
-    on_language_changed(param_1,abStack_78);
+    FUN_0c1966fc(param_1,abStack_78);
     return;
   }
   bVar1 = param_2[0xb];
@@ -45,15 +45,15 @@ void FUN_0c196aac(int param_1,char *param_2)
     case 0:
     case 3:
     case 4:
-      func_0x0c06b0e8(6,0x2c673e35,0x2c670e35,0x2c6730f8);
+      FUN_0c06b0e8(6,0x2c673e35,0x2c670e35,0x2c6730f8);
       puVar5 = &UNK_0c215d2d;
       break;
     case 1:
-      func_0x0c06b0e8(6,0x2c673e46,0x2c670e35,0x2c6730f8);
+      FUN_0c06b0e8(6,0x2c673e46,0x2c670e35,0x2c6730f8);
       puVar5 = &UNK_0c2166fd;
       break;
     case 2:
-      func_0x0c06b0e8(6,0x2c673e57,0x2c670e35,0x2c6730f8);
+      FUN_0c06b0e8(6,0x2c673e57,0x2c670e35,0x2c6730f8);
       puVar5 = &UNK_0c216469;
       break;
     default:
@@ -63,13 +63,13 @@ void FUN_0c196aac(int param_1,char *param_2)
   else {
     if (bRam200a1a95 == bVar1) goto LAB_0c196ae8;
     if ((bVar1 & 0xfd) != 0) {
-      func_0x0c06b0e8(4,0x2c673e85,0x2c670e35,0x2c6730f8,bRam200a1a95,bVar1);
+      FUN_0c06b0e8(4,0x2c673e85,0x2c670e35,0x2c6730f8,bRam200a1a95,bVar1);
       goto LAB_0c196ae8;
     }
     func_0x0c4349f0(abStack_78,param_2,0x60);
     uStack_6e = CONCAT11(uStack_6e._1_1_,9);
     uStack_68 = 4;
-    func_0x0c06b0e8(6,0x2c673e68,0x2c670e35,0x2c6730f8,bVar2);
+    FUN_0c06b0e8(6,0x2c673e68,0x2c670e35,0x2c6730f8,bVar2);
     pcVar4 = *(code **)(param_1 + 0x14);
     iVar3 = (int)*(uint *)(param_1 + 0x18) >> 1;
     if ((*(uint *)(param_1 + 0x18) & 1) != 0) {

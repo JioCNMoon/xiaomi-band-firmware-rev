@@ -1,4 +1,4 @@
-//  @ 0xc110fb4  (thumb)
+// FUN_0c110fb4 @ 0xc110fb4  (thumb)
 
 ushort FUN_0c110fb4(void)
 

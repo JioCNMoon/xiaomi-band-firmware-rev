@@ -1,4 +1,4 @@
-//  @ 0xc03c4f8  (thumb)
+// FUN_0c03c4f8 @ 0xc03c4f8  (thumb)
 
 undefined4 FUN_0c03c4f8(int *param_1,byte param_2,int param_3,int param_4,byte param_5)
 
@@ -35,7 +35,7 @@ LAB_0c03c524:
   while( true ) {
     uVar10 = uVar10 + 1;
     if (iRam200b0e68 <= iVar3) {
-      iVar3 = func_0x0c071140(iRam200b0e68 << 3);
+      iVar3 = FUN_0c071140(iRam200b0e68 << 3);
       if (iVar3 == 0) {
         bVar1 = (bool)isCurrentModePrivileged();
         if (bVar1) {
@@ -107,7 +107,7 @@ LAB_0c03c644:
 LAB_0c03c658:
           param_1[0x14] = *(int *)(iVar2 + 0x50);
           *(undefined1 *)(param_1 + 7) = 0;
-          func_0x0c06ed1c(param_1);
+          FUN_0c06ed1c(param_1);
           FUN_0c03bacc();
           param_1[1] = 0;
           *param_1 = (int)piRam200afd30;
@@ -122,7 +122,7 @@ LAB_0c03c658:
           FUN_0c03b900();
           return 0;
         }
-        puVar5 = (undefined4 *)func_0x0c071140(0x10,0x200afa0c,param_2);
+        puVar5 = (undefined4 *)FUN_0c071140(0x10,0x200afa0c,param_2);
         if (puVar5 != (undefined4 *)0x0) goto LAB_0c03c644;
         bVar8 = 0;
         uVar7 = 0x114;
@@ -136,14 +136,14 @@ LAB_0c03c658:
   }
   do {
     uVar13 = 0xc03c5f5;
-    uVar14 = func_0x0c064b8a(0x2c5d8fc3,uVar7,bVar8);
+    uVar14 = FUN_0c064b8a(0x2c5d8fc3,uVar7,bVar8);
     do {
       *(undefined4 **)(iVar3 + uVar13 * 4) = puVar12;
       uVar10 = uVar10 + 1;
 LAB_0c03c5bc:
       piVar6 = (int *)((ulonglong)uVar14 >> 0x20);
       if (*piVar6 / 2 <= (int)uVar10) {
-        func_0x0c0707a4();
+        FUN_0c0707a4();
         iRam200b0e7c = iVar3;
         goto LAB_0c03c524;
       }

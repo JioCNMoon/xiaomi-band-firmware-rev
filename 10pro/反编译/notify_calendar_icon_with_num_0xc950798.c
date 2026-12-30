@@ -1,4 +1,4 @@
-// notify_calendar_icon_with_num @ 0xc950798  (FUN_0c3a2658)
+// notify_calendar_icon_with_num @ 0xc950798  (thumb)
 
 void notify_calendar_icon_with_num(int param_1,undefined4 param_2)
 
@@ -6,7 +6,7 @@ void notify_calendar_icon_with_num(int param_1,undefined4 param_2)
   int iVar1;
   undefined4 uVar2;
   
-  iVar1 = func_0x0c96fdd0(param_2);
+  iVar1 = FUN_0c96fdd0(param_2);
   if (iVar1 == 0) {
     uVar2 = 3;
   }

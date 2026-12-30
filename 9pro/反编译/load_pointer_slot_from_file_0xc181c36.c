@@ -3,7 +3,7 @@
 void load_pointer_slot_from_file(void)
 
 {
-  func_0x0c2fdba4();
+  FUN_0c2fdba4();
   return;
 }
 

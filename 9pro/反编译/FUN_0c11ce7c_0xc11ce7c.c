@@ -1,4 +1,4 @@
-//  @ 0xc11ce7c  (thumb)
+// FUN_0c11ce7c @ 0xc11ce7c  (thumb)
 
 void FUN_0c11ce7c(byte *param_1,int param_2)
 
@@ -35,10 +35,10 @@ void FUN_0c11ce7c(byte *param_1,int param_2)
       if (iVar2 != 1) {
         iVar2 = lvx_notification_remove_all_normal_message(0);
         if (iVar2 != 0) {
-          while (iVar4 = fetch_scene_list(iVar2 + 0x10), iVar4 != 0) {
+          while (iVar4 = FUN_0c10e6cc(iVar2 + 0x10), iVar4 != 0) {
             FUN_0c10e620();
           }
-          while (iVar4 = fetch_scene_list(iVar2 + 4), iVar4 != 0) {
+          while (iVar4 = FUN_0c10e6cc(iVar2 + 4), iVar4 != 0) {
             FUN_0c10e620();
           }
         }
@@ -67,7 +67,7 @@ LAB_0c11cf46:
     else {
       uVar3 = 0x20;
     }
-    func_0x0c476320(uVar3);
+    FUN_0c476320(uVar3);
   }
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc06b6d0  (thumb)
+// FUN_0c06b6d0 @ 0xc06b6d0  (thumb)
 
 int FUN_0c06b6d0(int param_1,uint param_2,int param_3,undefined4 param_4)
 
@@ -17,7 +17,7 @@ int FUN_0c06b6d0(int param_1,uint param_2,int param_3,undefined4 param_4)
   }
   if ((int)((uint)*(ushort *)(param_3 + 0x6c) << 0x1e) < 0) {
     if (*(int *)(param_3 + 0x1c) == 0) {
-      iVar2 = func_0x0c2ff0fc(*(undefined4 *)(param_3 + 0x18),param_1,param_2,0,param_4);
+      iVar2 = FUN_0c2ff0fc(*(undefined4 *)(param_3 + 0x18),param_1,param_2,0,param_4);
       if (-1 < iVar2) {
         return iVar2;
       }
@@ -28,7 +28,7 @@ int FUN_0c06b6d0(int param_1,uint param_2,int param_3,undefined4 param_4)
         uVar5 = *(int *)(param_3 + 0x20) - *(int *)(param_3 + 0x24);
         if ((uVar5 == 0x40) && (iVar2 = param_1, uVar6 = param_2, 0x3f < param_2)) {
 LAB_0c06b764:
-          iVar3 = func_0x0c2ff0fc(*(undefined4 *)(param_3 + 0x18),iVar2,uVar6);
+          iVar3 = FUN_0c2ff0fc(*(undefined4 *)(param_3 + 0x18),iVar2,uVar6);
           if (-1 < iVar3) {
             iVar2 = iVar2 + iVar3;
 LAB_0c06b774:

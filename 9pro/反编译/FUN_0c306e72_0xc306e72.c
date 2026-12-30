@@ -1,4 +1,4 @@
-//  @ 0xc306e72  (thumb)
+// FUN_0c306e72 @ 0xc306e72  (thumb)
 
 uint FUN_0c306e72(uint param_1,byte *param_2,undefined4 param_3,uint param_4)
 

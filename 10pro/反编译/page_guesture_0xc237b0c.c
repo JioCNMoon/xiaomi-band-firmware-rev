@@ -1,4 +1,4 @@
-// page_guesture @ 0xc237b0c  (FUN_0c3a2658)
+// page_guesture @ 0xc237b0c  (thumb)
 
 void page_guesture(int param_1,int param_2)
 
@@ -18,19 +18,19 @@ void page_guesture(int param_1,int param_2)
     func_0x0c4c8980(auStack_198);
     iVar4 = postalAddress(*(undefined4 *)(iVar4 + 0x94),auStack_198,&uStack_1a0);
     if (iVar4 != 0) {
-      puVar1 = (undefined4 *)func_0x0c1245bc();
+      puVar1 = (undefined4 *)FUN_0c1245bc();
       uVar3 = *puVar1;
-      uVar2 = func_0x0c2613d4(uVar3,auStack_118,0x100);
-      func_0x0c23f74c(param_2,0x2cb40c70,uVar3,uVar2);
+      uVar2 = FUN_0c2613d4(uVar3,auStack_118,0x100);
+      FUN_0c23f74c(param_2,0x2cb40c70,uVar3,uVar2);
       return;
     }
-    iVar4 = func_0x0c23ba18(auStack_198,uStack_1a0,*(int *)(param_1 + 0xc) + 0xb0,auStack_19c);
+    iVar4 = khZF(auStack_198,uStack_1a0,*(int *)(param_1 + 0xc) + 0xb0,auStack_19c);
     if (iVar4 == 0) {
-      puVar1 = (undefined4 *)func_0x0c1245bc();
+      puVar1 = (undefined4 *)FUN_0c1245bc();
       uVar3 = *puVar1;
-      puVar1 = (undefined4 *)func_0x0c1245bc();
-      uVar2 = func_0x0c2613d4(*puVar1,auStack_118,0x100);
-      func_0x0c23f74c(param_2,0x2cb40c98,uVar3,uVar2);
+      puVar1 = (undefined4 *)FUN_0c1245bc();
+      uVar2 = FUN_0c2613d4(*puVar1,auStack_118,0x100);
+      FUN_0c23f74c(param_2,0x2cb40c98,uVar3,uVar2);
     }
   }
   return;

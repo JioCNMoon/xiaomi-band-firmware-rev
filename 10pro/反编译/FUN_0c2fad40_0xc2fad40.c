@@ -1,4 +1,4 @@
-// FUN_0c2fad40 @ 0xc2fad40  (FUN_0c3a2658)
+// FUN_0c2fad40 @ 0xc2fad40  (thumb)
 
 void FUN_0c2fad40(undefined4 *param_1)
 
@@ -16,7 +16,7 @@ void FUN_0c2fad40(undefined4 *param_1)
   uStack_11 = *(undefined1 *)((int)param_1 + 7);
   uStack_10 = *(undefined2 *)(param_1 + 2);
   uStack_e = *(undefined1 *)((int)param_1 + 10);
-  func_0x0c2fa3a8(&uStack_18,(int)param_1 + 0xb);
+  FUN_0c2fa3a8(&uStack_18,(int)param_1 + 0xb);
   return;
 }
 

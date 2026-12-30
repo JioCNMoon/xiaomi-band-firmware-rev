@@ -1,4 +1,4 @@
-//  @ 0xc4f9360  (thumb)
+// FUN_0c4f9360 @ 0xc4f9360  (thumb)
 
 undefined4 FUN_0c4f9360(undefined4 param_1)
 
@@ -18,8 +18,8 @@ undefined4 FUN_0c4f9360(undefined4 param_1)
     uStack_cc = 0;
     func_0x0c4349c0(auStack_c8,0,0x7d);
     FUN_0c4e4598(&uStack_48,&uStack_cc,0x40);
-    uVar2 = func_0x0c4de5b4(&uStack_cc);
-    func_0x0c4de4c8(param_1,0x2c7c1bbc,uVar2);
+    uVar2 = FUN_0c4de5b4(&uStack_cc);
+    miwear_sar_fsm_recv_cb(param_1,0x2c7c1bbc,uVar2);
     uVar2 = 0;
   }
   else {

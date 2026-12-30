@@ -1,4 +1,4 @@
-//  @ 0xc005088  (thumb)
+// FUN_0c005088 @ 0xc005088  (thumb)
 
 /* WARNING: Restarted to delay deadcode elimination for space: ram */
 
@@ -8,7 +8,7 @@ bool FUN_0c005088(int param_1,undefined4 param_2,int param_3,uint param_4)
   bool bVar1;
   bool bVar2;
   
-  func_0x0c00b14c();
+  LD2OS_writeFile();
   if (param_1 == 0) {
     uRam400000a8 = uRam400000a8 & 0xffe3ffff;
     bVar1 = false;
@@ -24,7 +24,7 @@ bool FUN_0c005088(int param_1,undefined4 param_2,int param_3,uint param_4)
       *(uint *)(param_3 + 0xa8) = param_4;
     }
   }
-  func_0x0c00b15a();
+  BreamHelper_EnableBlindGalSearch();
   return bVar1;
 }
 

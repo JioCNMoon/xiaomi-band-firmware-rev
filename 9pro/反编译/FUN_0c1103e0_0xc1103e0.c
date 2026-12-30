@@ -1,4 +1,4 @@
-//  @ 0xc1103e0  (thumb)
+// FUN_0c1103e0 @ 0xc1103e0  (thumb)
 
 char FUN_0c1103e0(void)
 
@@ -17,7 +17,7 @@ char FUN_0c1103e0(void)
   else {
     cVar2 = '\x03';
   }
-  func_0x0c06b0e8(3,0x2c64d3c2,cVar2);
+  FUN_0c06b0e8(3,0x2c64d3c2,cVar2);
   return cVar2;
 }
 

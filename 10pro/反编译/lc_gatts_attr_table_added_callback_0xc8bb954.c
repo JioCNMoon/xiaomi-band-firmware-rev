@@ -1,4 +1,4 @@
-// lc_gatts_attr_table_added_callback @ 0xc8bb954  (FUN_0c3a2658)
+// lc_gatts_attr_table_added_callback @ 0xc8bb954  (thumb)
 
 undefined4 *
 lc_gatts_attr_table_added_callback
@@ -23,16 +23,16 @@ lc_gatts_attr_table_added_callback
           puVar3 = puVar1;
           if (puVar4 == puVar1) goto LAB_0c8bb978;
         }
-        func_0x0c688864(puVar3[-5],*puVar1 & 0xfffffffe,param_3,iVar2,param_4);
+        FUN_0c688864(puVar3[-5],*puVar1 & 0xfffffffe,param_3,iVar2,param_4);
         puVar3 = puVar1;
       } while (puVar4 != puVar1);
 LAB_0c8bb978:
       puVar3 = (uint *)param_1[0x9c];
     }
     param_1[0x9d] = puVar4;
-    func_0x0c688864(puVar3,param_1[0x9e] - (int)puVar3);
+    FUN_0c688864(puVar3,param_1[0x9e] - (int)puVar3);
   }
-  func_0x0c8dd85c(param_1);
+  nfc_nfcid_capability_set_callback(param_1);
   return param_1;
 }
 

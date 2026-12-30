@@ -18,7 +18,7 @@ healthStepCountDigit3(undefined4 param_1,code *param_2,undefined4 param_3,undefi
   undefined4 uStack_2c;
   
   if (!in_CY || in_ZR) {
-    uVar1 = func_0x0c06b0e8(3,0x2c6eb37e,0x2c6d86f8,0x2c74c69e);
+    uVar1 = FUN_0c06b0e8(3,0x2c6eb37e,0x2c6d86f8,uRam0c3b6474);
     return uVar1;
   }
   *unaff_r6 = param_2;
@@ -28,7 +28,7 @@ healthStepCountDigit3(undefined4 param_1,code *param_2,undefined4 param_3,undefi
   unaff_r6[4] = unaff_r7;
   *(undefined2 *)(unaff_r7 + 0x36) = 10;
   if (unaff_r6 != (undefined4 *)0xffffffec) {
-    func_0x0c1d9218(&uStack_5c);
+    FUN_0c1d9218(&uStack_5c);
     uStack_30 = 0;
     uStack_2c = 0;
     uStack_5c = 10;
@@ -41,8 +41,8 @@ healthStepCountDigit3(undefined4 param_1,code *param_2,undefined4 param_3,undefi
     }
     return uVar1;
   }
-  uVar1 = func_0x0c1bef90(0x2c74d2dc);
-  func_0x0c1be908();
+  uVar1 = FUN_0c1bef90(0x2c74d2dc);
+  pag_main_anim_state_changed_cb();
   return uVar1;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc342298  (thumb)
+// FUN_0c342298 @ 0xc342298  (thumb)
 
 void FUN_0c342298(void)
 
@@ -22,7 +22,7 @@ void FUN_0c342298(void)
   if (iVar2 == 0) {
     return;
   }
-  func_0x0c06b0e8(3,0x2c6fe484);
+  FUN_0c06b0e8(3,0x2c6fe484);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc34d780  (thumb)
+// FUN_0c34d780 @ 0xc34d780  (thumb)
 
 void FUN_0c34d780(int param_1,int param_2)
 
@@ -8,7 +8,7 @@ void FUN_0c34d780(int param_1,int param_2)
   flexWrap();
   uVar1 = param_2 + *(int *)(param_1 + 0xc);
   if (*(uint *)(param_1 + 0x10) < uVar1) {
-    func_0x0c3550a0();
+    FUN_0c3550a0();
   }
   *(uint *)(param_1 + 0xc) = uVar1;
   return;

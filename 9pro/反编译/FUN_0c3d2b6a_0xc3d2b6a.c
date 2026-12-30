@@ -1,4 +1,4 @@
-//  @ 0xc3d2b6a  (thumb)
+// FUN_0c3d2b6a @ 0xc3d2b6a  (thumb)
 
 void FUN_0c3d2b6a(int param_1)
 
@@ -12,7 +12,7 @@ void FUN_0c3d2b6a(int param_1)
       dateMonthLow(*(undefined4 *)(*(int *)(param_1 + 0x54) + sVar1 * 4));
       sVar1 = sVar1 + 1;
     }
-    func_0x0c1d8498();
+    FUN_0c1d8498();
     *(undefined4 *)(param_1 + 0x54) = 0;
     *(undefined2 *)(param_1 + 0x58) = 0;
   }

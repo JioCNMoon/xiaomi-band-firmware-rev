@@ -15,24 +15,24 @@ void BreamHelper_SetBaudrate(byte *param_1,undefined4 param_2,int param_3)
   if (param_3 != 0) {
     func_0x0c4349c0(auStack_218,0,0x100);
     func_0x0c4349c0(auStack_118,0);
-    func_0x0c0651ec(param_2,auStack_218);
+    FUN_0c0651ec(param_2,auStack_218);
     iVar1 = func_0x0c434888(auStack_218);
     if (iVar1 == 0) {
-      func_0x0c0669b4(auStack_218,param_2);
+      FUN_0c0669b4(auStack_218,param_2);
     }
-    func_0x0c0651ec(param_3,auStack_118);
+    FUN_0c0651ec(param_3,auStack_118);
     iVar1 = func_0x0c434888(param_3);
     if (iVar1 == 0) {
-      func_0x0c0669b4(auStack_118,param_3);
+      FUN_0c0669b4(auStack_118,param_3);
     }
-    iVar1 = func_0x0c06683a(auStack_218,auStack_118);
+    iVar1 = FUN_0c06683a(auStack_218,auStack_118);
     if (iVar1 != 0) {
       iVar2 = func_0x0c434888(auStack_118);
       iVar5 = iVar1 + iVar2;
       if (*(char *)(iVar1 + iVar2) == '/') {
         iVar5 = iVar5 + 1;
       }
-      iVar1 = func_0x0c066682(iVar5,0x2f);
+      iVar1 = FUN_0c066682(iVar5,0x2f);
       if ((iVar1 != 0) && (iVar1 = iVar1 - iVar5, iVar1 != 0)) {
         func_0x0c4349f0(param_1,iVar5,iVar1);
         pbVar4 = param_1;

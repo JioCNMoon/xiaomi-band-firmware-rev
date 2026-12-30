@@ -1,4 +1,4 @@
-// LE_Set_Connection_CTE_Receive_Parameters @ 0xc3a22ec  (FUN_0c3a2658)
+// LE_Set_Connection_CTE_Receive_Parameters @ 0xc3a22ec  (thumb)
 
 undefined4 LE_Set_Connection_CTE_Receive_Parameters(int param_1)
 
@@ -39,10 +39,10 @@ undefined4 LE_Set_Connection_CTE_Receive_Parameters(int param_1)
       if (*(uint *)(iVar2 + 0xa8) < 1000) {
         return 1;
       }
-      func_0x0c130d20(6,0x2cb78ae4,0x2cb78308,0x2cb78714,*(uint *)(iVar2 + 0xa8));
+      FUN_0c130d20(6,0x2cb78ae4,0x2cb78308,0x2cb78714,*(uint *)(iVar2 + 0xa8));
     }
     else {
-      func_0x0c130d20(6,0x2cb78ab8,0x2cb78308,0x2cb78714,uVar5,iVar3);
+      FUN_0c130d20(6,0x2cb78ab8,0x2cb78308,0x2cb78714,uVar5,iVar3);
     }
   }
   return 0;

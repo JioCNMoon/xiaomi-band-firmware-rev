@@ -1,4 +1,4 @@
-// FUN_0c7be218 @ 0xc7be218  (FUN_0c3a2658)
+// FUN_0c7be218 @ 0xc7be218  (thumb)
 
 void FUN_0c7be218(void)
 
@@ -12,7 +12,7 @@ void FUN_0c7be218(void)
   iVar2 = (**(code **)(*piVar1 + 0x78))();
   if (iVar2 != 0) {
     uVar3 = (**(code **)(*piVar1 + 0x40))(piVar1);
-    func_0x0c7bdde0(1,0x2cc8eda4,0x2cc8eddc,0x57,0x2cc8eddc,uVar3);
+    FUN_0c7bdde0(1,0x2cc8eda4,0x2cc8eddc,0x57,0x2cc8eddc,uVar3);
     return;
   }
   pcVar4 = *(code **)(*piVar1 + 0x80);

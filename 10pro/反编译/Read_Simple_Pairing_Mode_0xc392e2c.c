@@ -1,4 +1,4 @@
-// Read_Simple_Pairing_Mode @ 0xc392e2c  (FUN_0c3a2658)
+// Read_Simple_Pairing_Mode @ 0xc392e2c  (thumb)
 
 void Read_Simple_Pairing_Mode(int param_1)
 
@@ -12,7 +12,7 @@ void Read_Simple_Pairing_Mode(int param_1)
   }
   if (cVar1 != '\x02') {
     if (cVar1 == '\0') {
-      func_0x0c38e6a4(*(int *)(*(int *)(param_1 + -0x180) + -0xc) + -0x180 + param_1);
+      FUN_0c38e6a4(*(int *)(*(int *)(param_1 + -0x180) + -0xc) + -0x180 + param_1);
     }
     return;
   }

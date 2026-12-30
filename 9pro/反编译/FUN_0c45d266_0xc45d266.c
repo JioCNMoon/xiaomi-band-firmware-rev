@@ -1,4 +1,4 @@
-//  @ 0xc45d266  (thumb)
+// FUN_0c45d266 @ 0xc45d266  (thumb)
 
 void FUN_0c45d266(int param_1,undefined4 param_2,undefined4 param_3,uint param_4)
 
@@ -14,7 +14,7 @@ void FUN_0c45d266(int param_1,undefined4 param_2,undefined4 param_3,uint param_4
   }
   if (param_4 != uVar2) {
 LAB_0c45d28c:
-    func_0x0c4743cc(*(undefined4 *)(*(int *)(param_1 + 0xc) + param_4 * 8));
+    co_mod(*(undefined4 *)(*(int *)(param_1 + 0xc) + param_4 * 8));
   }
   return;
 }

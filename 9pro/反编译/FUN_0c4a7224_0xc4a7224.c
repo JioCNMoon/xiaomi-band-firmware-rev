@@ -1,4 +1,4 @@
-//  @ 0xc4a7224  (thumb)
+// FUN_0c4a7224 @ 0xc4a7224  (thumb)
 
 /* WARNING: Possible PIC construction at 0x0c4a7230: Changing call to branch */
 /* WARNING: Possible PIC construction at 0x0c4a729a: Changing call to branch */

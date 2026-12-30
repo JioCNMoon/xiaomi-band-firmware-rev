@@ -1,4 +1,4 @@
-//  @ 0xc2b63d4  (thumb)
+// FUN_0c2b63d4 @ 0xc2b63d4  (thumb)
 
 void FUN_0c2b63d4(void)
 
@@ -14,16 +14,16 @@ void FUN_0c2b63d4(void)
   else {
     if ((*(int *)(unaff_r7 + 0x1c) == 1) ||
        (*(char *)(unaff_r8 + 0x11) == *(char *)(unaff_r8 + 0x12))) {
-      func_0x0c1e4450();
+      check_support_language();
     }
     else {
-      func_0x0c1e4450();
+      check_support_language();
     }
-    func_0x0c1e4450();
+    check_support_language();
   }
-  func_0x0c07bbb2();
+  FUN_0c07bbb2();
 LAB_0c2b6662:
-  func_0x0c1f0008();
+  FUN_0c1f0008();
   return;
 }
 

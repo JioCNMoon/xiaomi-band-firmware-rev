@@ -1,4 +1,4 @@
-//  @ 0xc3618cc  (thumb)
+// FUN_0c3618cc @ 0xc3618cc  (thumb)
 
 int FUN_0c3618cc(int param_1,undefined4 param_2,int param_3)
 
@@ -17,7 +17,7 @@ int FUN_0c3618cc(int param_1,undefined4 param_2,int param_3)
     iVar3 = 0;
   }
   else {
-    iVar3 = func_0x0c4916d8(0x28);
+    iVar3 = FUN_0c4916d8(0x28);
     *(int *)(iVar3 + 8) = param_1;
     *(undefined4 *)(iVar3 + 0xc) = param_2;
     *(undefined4 *)(iVar3 + 0x10) = 0;
@@ -47,8 +47,8 @@ int FUN_0c3618cc(int param_1,undefined4 param_2,int param_3)
     else if (cVar1 == '\x05') {
       if (*(int *)(param_3 + 0x18) == 0) {
         FUN_0c35e5e0(3,0x2c70d4a0,0x2c70d46e,0xb5,param_1);
-        func_0x0c469912(iVar3);
-        func_0x0c4908d4(iVar3,0x28);
+        FUN_0c469912(iVar3);
+        FUN_0c4908d4(iVar3,0x28);
         iVar3 = 0;
       }
       else {

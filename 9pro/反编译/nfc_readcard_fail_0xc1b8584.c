@@ -30,7 +30,7 @@ undefined4 nfc_readcard_fail(int param_1,undefined4 param_2,int param_3)
         iVar4 = *(int *)(param_1 + 0x148);
         *(undefined1 *)(param_1 + 0xa1) = 1;
         if (iVar4 != 0) {
-          func_0x0c187a16(param_1);
+          FUN_0c187a16(param_1);
           *(undefined4 *)(param_1 + 0x148) = 0;
           iVar4 = extraout_r1;
         }
@@ -40,7 +40,7 @@ undefined4 nfc_readcard_fail(int param_1,undefined4 param_2,int param_3)
         else {
           uVar2 = 180000;
         }
-        uVar2 = func_0x0c187a54(param_1,iVar4,uVar2,0,0,0,1,0);
+        uVar2 = FUN_0c187a54(param_1,iVar4,uVar2,0,0,0,1,0);
         *(undefined4 *)(param_1 + 0x148) = uVar2;
       }
     }

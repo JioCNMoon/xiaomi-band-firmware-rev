@@ -1,4 +1,4 @@
-//  @ 0xc4ff37c  (thumb)
+// FUN_0c4ff37c @ 0xc4ff37c  (thumb)
 
 byte FUN_0c4ff37c(int param_1,int param_2,int param_3)
 

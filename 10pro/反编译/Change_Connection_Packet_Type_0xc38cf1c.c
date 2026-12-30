@@ -1,4 +1,4 @@
-// Change_Connection_Packet_Type @ 0xc38cf1c  (FUN_0c3a2658)
+// Change_Connection_Packet_Type @ 0xc38cf1c  (thumb)
 
 void Change_Connection_Packet_Type(int *param_1)
 
@@ -35,11 +35,11 @@ void Change_Connection_Packet_Type(int *param_1)
   }
   *(short *)((int)param_1 + 0x19) = (short)uVar3;
   iVar4 = *(int *)(iVar4 + -0xc) + (int)param_1;
-  iVar4 = func_0x0c1110fc(*(undefined4 *)(iVar4 + 0xc),param_1 + 1,0x1a,iVar4,
-                          *(undefined8 *)(iVar4 + 0x660));
+  iVar4 = FUN_0c1110fc(*(undefined4 *)(iVar4 + 0xc),param_1 + 1,0x1a,iVar4,
+                       *(undefined8 *)(iVar4 + 0x660));
   if (iVar4 != 0x1a) {
-    puVar1 = (undefined4 *)func_0x0c1245bc();
-    func_0x0c130d20(6,0x2cb75570,0x2cb71b50,*puVar1);
+    puVar1 = (undefined4 *)FUN_0c1245bc();
+    FUN_0c130d20(6,0x2cb75570,0x2cb71b50,*puVar1);
   }
   return;
 }

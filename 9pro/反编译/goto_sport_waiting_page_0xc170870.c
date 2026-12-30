@@ -21,8 +21,9 @@ goto_sport_waiting_page(int param_1,undefined4 param_2,undefined4 param_3,undefi
   *(uint *)(param_1 + 0xd8) = uVar5;
   *(uint *)(param_1 + 0xdc) = uVar4;
   uVar3 = uVar4 * 0x4f6cdd1d + uVar5 * 0x2545f491 + (int)((ulonglong)uVar5 * 0x4f6cdd1d >> 0x20);
-  uVar6 = func_0x0c485d68((uint)((ulonglong)uVar5 * 0x4f6cdd1d) >> 0xc | uVar3 * 0x100000,
-                          uVar3 >> 0xc | 0x3ff00000,0,0x3ff00000,param_4);
+  uVar6 = hal_codec_set_adc_hbf_bypass_cnt
+                    ((uint)((ulonglong)uVar5 * 0x4f6cdd1d) >> 0xc | uVar3 * 0x100000,
+                     uVar3 >> 0xc | 0x3ff00000,0,0x3ff00000,param_4);
   uVar3 = (uint)((ulonglong)uVar6 >> 0x20);
   iVar1 = (int)uVar6;
   uVar4 = uVar3 & 0x7fffffff;

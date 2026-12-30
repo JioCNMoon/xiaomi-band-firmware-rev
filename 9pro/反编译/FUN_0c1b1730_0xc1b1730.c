@@ -1,4 +1,4 @@
-//  @ 0xc1b1730  (thumb)
+// FUN_0c1b1730 @ 0xc1b1730  (thumb)
 
 int FUN_0c1b1730(int param_1,uint *param_2,uint *param_3,undefined4 param_4)
 
@@ -51,7 +51,7 @@ int FUN_0c1b1730(int param_1,uint *param_2,uint *param_3,undefined4 param_4)
   }
   iVar5 = *piVar1;
   if (iVar5 == 0) {
-    iVar5 = func_0x0c4916d8(0x1c);
+    iVar5 = FUN_0c4916d8(0x1c);
     puVar4 = (uint *)(iVar5 + 0x10);
     if (puVar4 != (uint *)0x0) {
       uVar3 = param_2[1];
@@ -62,7 +62,7 @@ int FUN_0c1b1730(int param_1,uint *param_2,uint *param_3,undefined4 param_4)
     if (puVar4 != (uint *)0x0) {
       *(uint **)(iVar5 + 0x18) = param_3;
     }
-    func_0x0c1815ca(param_1,piVar6,piVar1,iVar5,param_4);
+    trial_restore_last_wf(param_1,piVar6,piVar1,iVar5,param_4);
   }
   return iVar5 + 0x18;
 }

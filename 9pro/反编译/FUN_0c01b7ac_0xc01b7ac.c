@@ -1,4 +1,4 @@
-//  @ 0xc01b7ac  (thumb)
+// FUN_0c01b7ac @ 0xc01b7ac  (thumb)
 
 void FUN_0c01b7ac(int param_1,int param_2,int param_3,int param_4,int param_5,int param_6,
                  int param_7,int param_8,undefined4 param_9,int param_10)
@@ -24,7 +24,7 @@ void FUN_0c01b7ac(int param_1,int param_2,int param_3,int param_4,int param_5,in
           do {
             iVar5 = (int)(~(uint)*(ushort *)(param_5 + (*(int *)(param_1 + 8) * iVar6 + iVar3) * 2)
                          << 0x10) >> 0x1f;
-            func_0x0c01c5b8(param_9,-iVar5,1);
+            FUN_0c01c5b8(param_9,-iVar5,1);
             iVar4 = *(int *)(param_1 + 8) * iVar6 + iVar3;
             sVar2 = (short)(iVar5 * -0x400 + -0x200 >> (*piVar1 + 1U & 0xff));
             *(short *)(param_4 + iVar4 * 2) = *(short *)(param_4 + iVar4 * 2) + sVar2;

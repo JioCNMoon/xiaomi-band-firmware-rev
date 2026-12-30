@@ -1,4 +1,4 @@
-//  @ 0xc251a0a  (thumb)
+// FUN_0c251a0a @ 0xc251a0a  (thumb)
 
 void FUN_0c251a0a(int param_1,undefined4 param_2,undefined4 param_3)
 
@@ -16,20 +16,20 @@ void FUN_0c251a0a(int param_1,undefined4 param_2,undefined4 param_3)
   uStack_14 = param_3;
   switch(*(byte *)(param_1 + 8) & 0x7f) {
   case 8:
-    func_0x0c3ddc68(&uStack_1c);
+    FUN_0c3ddc68(&uStack_1c);
     return;
   case 9:
     if (iRam200ccc60 != 0) {
-      uVar2 = func_0x0c0645e0(0x2c6ac269);
-      func_0x0c1e3e08(iVar1,uVar2);
+      uVar2 = FUN_0c0645e0(0x2c6ac269);
+      vibrate_custom_timer_cb(iVar1,uVar2);
 code_r0x0c251a5c:
-      func_0x0c1bbaba(iRam200ccc60,1);
+      FUN_0c1bbaba(iRam200ccc60,1);
       return;
     }
     break;
   case 10:
     if (iRam200ccc60 != 0) {
-      func_0x0c1bba44(iRam200ccc60,1);
+      FUN_0c1bba44(iRam200ccc60,1);
       return;
     }
     break;
@@ -39,7 +39,7 @@ code_r0x0c251a5c:
   default:
     goto LAB_0c251a44;
   }
-  func_0x0c06b0e8(3,0x2c69f2c0,0x2c6b1b91,0x2c6afb35,0x2c6a9ad4);
+  FUN_0c06b0e8(3,0x2c69f2c0,0x2c6b1b91,0x2c6afb35,0x2c6a9ad4);
 LAB_0c251a44:
   return;
 }

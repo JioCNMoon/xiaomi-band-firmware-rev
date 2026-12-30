@@ -1,4 +1,4 @@
-//  @ 0xc4af4d4  (thumb)
+// FUN_0c4af4d4 @ 0xc4af4d4  (thumb)
 
 void FUN_0c4af4d4(void)
 
@@ -29,7 +29,7 @@ void FUN_0c4af4d4(void)
         if (1 < uVar3) {
           func_0x0c434630(0x11,0x2c7ace00,uVar3,iVar4,in_r3);
           uVar3 = 0x2c6af372;
-          func_0x0c064b8a(0x2c7acea2,0x228);
+          FUN_0c064b8a(0x2c7acea2,0x228);
         }
         pcVar5 = *(code **)((uVar3 + iVar7 * 2) * 4 + 0x200eaea4);
         if (pcVar5 != (code *)0x0) {

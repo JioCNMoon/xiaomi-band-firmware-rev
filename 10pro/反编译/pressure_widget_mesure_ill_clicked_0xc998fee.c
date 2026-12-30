@@ -1,4 +1,4 @@
-// pressure_widget_mesure_ill_clicked @ 0xc998fee  (FUN_0c3a2658)
+// pressure_widget_mesure_ill_clicked @ 0xc998fee  (thumb)
 
 void pressure_widget_mesure_ill_clicked(int *param_1,undefined4 param_2,undefined4 param_3)
 

@@ -1,4 +1,4 @@
-// FUN_0c2d1160 @ 0xc2d1160  (FUN_0c3a2658)
+// FUN_0c2d1160 @ 0xc2d1160  (thumb)
 
 undefined4 FUN_0c2d1160(undefined4 param_1,undefined4 *param_2)
 
@@ -7,8 +7,8 @@ undefined4 FUN_0c2d1160(undefined4 param_1,undefined4 *param_2)
   undefined4 uVar2;
   undefined1 auStack_18 [12];
   
-  func_0x0c131664(auStack_18);
-  puVar1 = (undefined4 *)func_0x0c1349c4(auStack_18);
+  FUN_0c131664(auStack_18);
+  puVar1 = (undefined4 *)FUN_0c1349c4(auStack_18);
   if (puVar1 != (undefined4 *)0x0) {
     param_2[2] = puVar1[2];
     param_2[1] = puVar1[1];

@@ -1,4 +1,4 @@
-//  @ 0xc454c12  (thumb)
+// FUN_0c454c12 @ 0xc454c12  (thumb)
 
 undefined2 FUN_0c454c12(undefined4 param_1,undefined4 param_2,undefined4 param_3,ushort param_4)
 
@@ -21,15 +21,15 @@ undefined2 FUN_0c454c12(undefined4 param_1,undefined4 param_2,undefined4 param_3
     uRam200bc9a0 = (undefined2)param_1;
     while( true ) {
       uVar2 = uRam200bc9a0;
-      iVar1 = func_0x0c11e5d0(0x200bc9a2,uRam200bc9a0,&UNK_0c18db1d,&uStack_2c);
-      if ((iVar1 != 0xd) || (iVar1 = func_0x0c10fcfc(uStack_2c), iVar1 != 0)) goto LAB_0c454c3e;
+      iVar1 = media_protocol_subscribe_protobuf(0x200bc9a2,uRam200bc9a0,&UNK_0c18db1d,&uStack_2c);
+      if ((iVar1 != 0xd) || (iVar1 = FUN_0c10fcfc(uStack_2c), iVar1 != 0)) goto LAB_0c454c3e;
       if (sStack_28 == 0) goto LAB_0c454c40;
       if (4 < uRam200bcbfc) break;
       uRam200bcbfc = uRam200bcbfc + 1;
-      func_0x0c06e82c(5000);
+      FUN_0c06e82c(5000);
     }
     uRam200bcbfc = uRam200bcbfc + 1;
-    func_0x0c11ee84(0x8001);
+    FUN_0c11ee84(0x8001);
     if ((pcRam200bc988 != (code *)0x0) && (cRam200bc990 == '\x01')) {
       if (iRam200bc97c == 0) {
         uVar2 = 0;
@@ -49,7 +49,7 @@ undefined2 FUN_0c454c12(undefined4 param_1,undefined4 param_2,undefined4 param_3
 LAB_0c454c3e:
   uVar2 = 0;
 LAB_0c454c40:
-  func_0x0c110ea4(&uStack_2c);
+  FUN_0c110ea4(&uStack_2c);
   return uVar2;
 }
 

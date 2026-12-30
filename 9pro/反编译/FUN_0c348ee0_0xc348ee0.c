@@ -1,4 +1,4 @@
-//  @ 0xc348ee0  (thumb)
+// FUN_0c348ee0 @ 0xc348ee0  (thumb)
 
 undefined4 FUN_0c348ee0(undefined4 param_1,int param_2,undefined4 *param_3)
 
@@ -11,8 +11,8 @@ undefined4 FUN_0c348ee0(undefined4 param_1,int param_2,undefined4 *param_3)
     uVar3 = 0xffffffff;
   }
   else {
-    sVar1 = func_0x0c065b16(*param_3);
-    sVar2 = func_0x0c065b16(param_3[1]);
+    sVar1 = FUN_0c065b16(*param_3);
+    sVar2 = FUN_0c065b16(param_3[1]);
     if (sVar2 != 0) {
       sVar2 = 1;
     }

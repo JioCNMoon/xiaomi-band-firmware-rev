@@ -1,4 +1,4 @@
-// tag_list @ 0xc249560  (FUN_0c3a2658)
+// tag_list @ 0xc249560  (thumb)
 
 undefined4 tag_list(void)
 
@@ -12,7 +12,7 @@ undefined4 tag_list(void)
     uVar1 = 0xfffffffe;
   }
   else {
-    uVar1 = func_0x0c249290();
+    uVar1 = FUN_0c249290();
   }
   return uVar1;
 }

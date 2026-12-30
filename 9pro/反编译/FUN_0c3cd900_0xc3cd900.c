@@ -1,4 +1,4 @@
-//  @ 0xc3cd900  (thumb)
+// FUN_0c3cd900 @ 0xc3cd900  (thumb)
 
 undefined4 FUN_0c3cd900(undefined4 param_1,char *param_2)
 
@@ -16,10 +16,10 @@ undefined4 FUN_0c3cd900(undefined4 param_1,char *param_2)
       return 0;
     }
     if (*(int *)(param_2 + 4) == 2) {
-      func_0x0c468b24(*(undefined4 *)(param_2 + 0xc));
+      FUN_0c468b24(*(undefined4 *)(param_2 + 0xc));
     }
     else if (*(int *)(param_2 + 4) == 3) {
-      func_0x0c41e344();
+      FUN_0c41e344();
     }
   }
   return 1;

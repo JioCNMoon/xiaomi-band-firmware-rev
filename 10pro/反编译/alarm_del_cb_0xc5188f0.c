@@ -1,4 +1,4 @@
-// alarm_del_cb @ 0xc5188f0  (FUN_0c3a2658)
+// alarm_del_cb @ 0xc5188f0  (thumb)
 
 void alarm_del_cb(int param_1)
 
@@ -21,7 +21,7 @@ void alarm_del_cb(int param_1)
     uRam201181a0 = puVar3[6];
     uRam201181a4 = puVar3[7];
     iRam20118190 = iVar2;
-    iVar1 = func_0x0c31ae94(0x2cb72514,1);
+    iVar1 = FUN_0c31ae94(0x2cb72514,1);
     if ((iVar1 != 0) && ((iVar2 == 1 && (cRam20118140 == '\0')))) {
       if (iRam201181c0 < 99) {
         uVar4 = 2;
@@ -29,13 +29,13 @@ void alarm_del_cb(int param_1)
       else {
         uVar4 = 3;
       }
-      func_0x0c130d20(6,0x2cbc4550,0x2cb8858c,0x2cd2d2fc,uVar4,1);
+      FUN_0c130d20(6,0x2cbc4550,0x2cb8858c,0x2cd2d2fc,uVar4,1);
       uStack_20 = 0;
       uStack_1c = 0;
-      func_0x0c131664(&uStack_20);
-      func_0x0c31af80(0x2cb8696c,uStack_20);
-      func_0x0c31af80(0x2cb86954,uVar4);
-      func_0x0c31ae44(0x2cb86988,1);
+      FUN_0c131664(&uStack_20);
+      FUN_0c31af80(0x2cb8696c,uStack_20);
+      FUN_0c31af80(0x2cb86954,uVar4);
+      FUN_0c31ae44(0x2cb86988,1);
       cRam20118140 = '\x01';
     }
   }

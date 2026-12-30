@@ -8,7 +8,7 @@ void renderPage(undefined4 *param_1,undefined2 param_2,int param_3)
   
   uStack_12 = param_2;
   if (param_3 != 0) {
-    func_0x0c46a6f2(*piRam200d4eac + 0x50,param_1);
+    FUN_0c46a6f2(*piRam200d4eac + 0x50,param_1);
   }
   if ((code *)*param_1 != (code *)0x0) {
     switch(*(undefined1 *)((int)param_1 + 5)) {

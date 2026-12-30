@@ -1,4 +1,4 @@
-//  @ 0xc009434  (thumb)
+// FUN_0c009434 @ 0xc009434  (thumb)
 
 uint FUN_0c009434(int param_1)
 
@@ -11,7 +11,7 @@ uint FUN_0c009434(int param_1)
   uint uVar6;
   ushort auStack_1a [3];
   
-  uVar2 = func_0x0c00b14c();
+  uVar2 = LD2OS_writeFile();
   if (bRam2008123a - 2 < 2) {
     FUN_0c006454(0x312e,auStack_1a);
     uVar4 = (uint)auStack_1a[0];
@@ -25,7 +25,7 @@ uint FUN_0c009434(int param_1)
         FUN_0c008b1c(uVar6);
         uVar4 = uVar6;
       }
-      func_0x0c00b4e4(10);
+      w11xx_check_dataready(10);
     }
     else if ((iVar5 != 0x8a) || ((auStack_1a[0] & 0x1ff) - (int)cRam20082c82 != 0x8a))
     goto LAB_0c009494;
@@ -46,7 +46,7 @@ LAB_0c009494:
       FUN_0c006454(0x312d,auStack_1a);
       auStack_1a[0] = auStack_1a[0] | 3;
       FUN_0c006504(0x312d);
-      func_0x0c00b4e4(100);
+      w11xx_check_dataready(100);
       uVar3 = 0;
 LAB_0c009572:
       BreamHandler_Uninit(uVar3,1,0,1,0);
@@ -54,7 +54,7 @@ LAB_0c009572:
       goto LAB_0c00957c;
     }
     BreamHandler_Uninit(1,1,1,1,1);
-    func_0x0c00b4e4(0x708);
+    w11xx_check_dataready(0x708);
   }
   else {
     if (param_1 == 3) {
@@ -76,7 +76,7 @@ LAB_0c009572:
       FUN_0c006454(0x3131,auStack_1a);
       auStack_1a[0] = auStack_1a[0] | 3;
       FUN_0c006504(0x3131);
-      func_0x0c00b4e4(100);
+      w11xx_check_dataready(100);
       BreamHandler_Uninit(0,1,0,1,0);
       uVar3 = 1;
       goto LAB_0c009572;
@@ -84,7 +84,7 @@ LAB_0c009572:
     if (param_1 != 1) goto LAB_0c00957c;
     BreamHandler_Uninit(0,1,1,1,1);
     BreamHandler_Uninit(1,1,1,1,1);
-    func_0x0c00b4e4(0x708);
+    w11xx_check_dataready(0x708);
     FUN_0c00882c(1);
     FUN_0c006454(0x312d,auStack_1a);
     auStack_1a[0] = auStack_1a[0] & 0xfffc | 2;

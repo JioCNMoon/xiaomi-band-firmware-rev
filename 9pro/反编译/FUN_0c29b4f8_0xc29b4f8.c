@@ -1,11 +1,11 @@
-//  @ 0xc29b4f8  (thumb)
+// FUN_0c29b4f8 @ 0xc29b4f8  (thumb)
 
 void FUN_0c29b4f8(uint param_1)
 
 {
   undefined4 uVar1;
   
-  func_0x0c0645e0(0x2c6cc24a);
+  FUN_0c0645e0(0x2c6cc24a);
   if (param_1 < 100) {
     switch(param_1) {
     case 0:
@@ -93,7 +93,7 @@ void FUN_0c29b4f8(uint param_1)
 LAB_0c29b58e:
     uVar1 = 0x2c6cc2a4;
   }
-  func_0x0c0645e0(uVar1);
+  FUN_0c0645e0(uVar1);
 LAB_0c29b57c:
   return;
 }

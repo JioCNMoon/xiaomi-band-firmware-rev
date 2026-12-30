@@ -1,4 +1,4 @@
-//  @ 0xc05f678  (thumb)
+// FUN_0c05f678 @ 0xc05f678  (thumb)
 
 void FUN_0c05f678(undefined4 param_1,int param_2)
 
@@ -29,13 +29,13 @@ void FUN_0c05f678(undefined4 param_1,int param_2)
     }
     uVar3 = *pbVar5 & 0xf | uVar3 & 0xff;
     uStack_24 = CONCAT11((char)uVar3,(char)uVar2);
-    func_0x0c06b0e8(6,0x2c5e1a8e,iVar4,uVar2,uVar3);
+    FUN_0c06b0e8(6,0x2c5e1a8e,iVar4,uVar2,uVar3);
     iVar1 = FUN_0c05f590(param_1,iVar4 * 2 - 0x70U & 0xfe,&uStack_24,2);
     if (iVar1 < 0) break;
     iVar4 = iVar4 + 1;
     if (iVar4 == 8) {
       uStack_24 = 0;
-      func_0x0c06b0e8(6,0x2c5e1a8e,8,0,0);
+      FUN_0c06b0e8(6,0x2c5e1a8e,8,0,0);
       FUN_0c05f590(param_1,0xa0,&uStack_24,2);
       iVar4 = FUN_0c05f612(param_1,0xb5,0xf0,*(undefined1 *)(param_2 + 0x10));
       if (-1 < iVar4) {

@@ -1,4 +1,4 @@
-//  @ 0xc440014  (thumb)
+// FUN_0c440014 @ 0xc440014  (thumb)
 
 undefined4 FUN_0c440014(byte *param_1,float *param_2,int param_3,float *param_4)
 
@@ -23,10 +23,10 @@ undefined4 FUN_0c440014(byte *param_1,float *param_2,int param_3,float *param_4)
   bVar1 = *param_1;
   uVar6 = (uint)bVar1;
   if (param_3 == -1) {
-    func_0x0c18788a(*(undefined4 *)(param_1 + 0xc),param_2,uVar6 * 4);
+    FUN_0c18788a(*(undefined4 *)(param_1 + 0xc),param_2,uVar6 * 4);
     *(float *)(param_1 + 4) = param_2[uVar6 - 1];
     *(float *)(param_1 + 8) = *param_2;
-    func_0x0c40068c(*(undefined4 *)(param_1 + 0xc),0,uVar6 - 1);
+    FUN_0c40068c(*(undefined4 *)(param_1 + 0xc),0,uVar6 - 1);
     in_s14 = extraout_s14;
   }
   else {

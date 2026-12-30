@@ -1,4 +1,4 @@
-// sport_target_list_get @ 0xc5ad4c8  (FUN_0c3a2658)
+// sport_target_list_get @ 0xc5ad4c8  (thumb)
 
 void sport_target_list_get(void)
 

@@ -32,7 +32,7 @@ void on_hidd_register_changed_callback(int param_1)
   }
   uVar2 = 3;
 LAB_0c2110a2:
-  func_0x0c06b0e8(uVar2,uVar3,0x2c697b8a,0x2c699155);
+  FUN_0c06b0e8(uVar2,uVar3,0x2c697b8a,0x2c699155);
   return;
 }
 

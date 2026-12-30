@@ -77,7 +77,7 @@ undefined4 oxygen_btn(int *param_1,undefined4 param_2,uint *param_3,uint param_4
         return 0xf;
       }
     }
-    goto LAB_0c137158;
+    goto code_r0x0c137158;
   case 7:
     puVar7 = (undefined1 *)param_1[7];
     if (puVar7 == (undefined1 *)0x0) {
@@ -88,7 +88,7 @@ undefined4 oxygen_btn(int *param_1,undefined4 param_2,uint *param_3,uint param_4
       }
     }
     uVar3 = 0;
-    goto LAB_0c137158;
+    goto code_r0x0c137158;
   case 8:
     uVar8 = 0x10;
     puVar7 = (undefined1 *)param_1[8];
@@ -131,13 +131,13 @@ undefined4 oxygen_btn(int *param_1,undefined4 param_2,uint *param_3,uint param_4
         uStack_34 = 0;
         uStack_30 = 0;
         uStack_2c = 8000000;
-        uVar3 = func_0x0c13c7d0(&uStack_38,0x2c656b18,iVar5 + -1,param_1[4],param_1[5]);
+        uVar3 = reinstall_app(&uStack_38,0x2c656b18,iVar5 + -1,param_1[4],param_1[5]);
         uVar10 = uStack_38;
         goto joined_r0x0c1372ec;
       }
     }
     else if ((int)(param_4 << 0x18) < 0) {
-      uVar10 = func_0x0c451f24(pcVar4,0);
+      uVar10 = FUN_0c451f24(pcVar4,0);
       uVar3 = uVar10;
 joined_r0x0c1372ec:
       if (uVar3 != 0) {
@@ -161,7 +161,7 @@ joined_r0x0c1372ec:
         if (*pcVar4 == '%') {
           pcVar4 = (char *)0x2c656b24;
         }
-        iVar5 = func_0x0c13bfb4(&uStack_38,pcVar4);
+        iVar5 = FUN_0c13bfb4(&uStack_38,pcVar4);
         pcVar4 = pcVar11;
         if (iVar5 != 0) {
           return 7;
@@ -184,7 +184,7 @@ LAB_0c137230:
   if (puVar7 == (undefined1 *)0x0) {
     return uVar8;
   }
-LAB_0c137158:
+code_r0x0c137158:
   uVar1 = (*pcRam200a1a04)(puVar7);
   *param_3 = uVar1;
   if (uVar1 != 0) {
@@ -199,7 +199,7 @@ LAB_0c137158:
       }
     }
     if (uVar10 != 0) {
-      iVar5 = func_0x0c4578ac(*param_3,&uStack_38,auStack_44,3);
+      iVar5 = FUN_0c4578ac(*param_3,&uStack_38,auStack_44,3);
       (*pcRam200a19cc)(*param_3);
       if (iVar5 != 0) {
         *param_3 = 0;
@@ -214,7 +214,7 @@ LAB_0c137158:
     uStack_34 = 0;
     uStack_30 = 0;
     uStack_2c = 8000000;
-    iVar5 = list_update_item_content(&uStack_38,*param_3,1);
+    iVar5 = FUN_0c132ee0(&uStack_38,*param_3,1);
     if (iVar5 == 0) {
       (*pcRam200a19cc)(*param_3);
       *param_3 = uStack_38;

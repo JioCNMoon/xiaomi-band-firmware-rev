@@ -1,4 +1,4 @@
-//  @ 0xc39ca40  (thumb)
+// FUN_0c39ca40 @ 0xc39ca40  (thumb)
 
 undefined4 FUN_0c39ca40(int *param_1)
 
@@ -22,8 +22,8 @@ undefined4 FUN_0c39ca40(int *param_1)
       iStack_34 = param_1[0x90];
       uStack_38 = 0x2c745e8c;
       puStack_28 = &uStack_38;
-      func_0x0c3a09c8(param_1[1] + 4,&uStack_38);
-      func_0x0c37de68(&uStack_38);
+      FUN_0c3a09c8(param_1[1] + 4,&uStack_38);
+      stay_normal(&uStack_38);
     }
     lVar5 = (**(code **)(*(int *)param_1[0x90] + 0xa8))();
     if (lVar5 != -1) {
@@ -31,13 +31,13 @@ undefined4 FUN_0c39ca40(int *param_1)
       uVar6 = (**(code **)(*(int *)param_1[0x90] + 0xa8))();
       uVar4 = (undefined4)((ulonglong)uVar6 >> 0x20);
       if (iVar1 == 0) {
-        func_0x0c06b0e8(4,0x2c684359,0x2c744cc8,0x2c7400dd);
+        FUN_0c06b0e8(4,0x2c684359,0x2c744cc8,0x2c7400dd);
         uVar4 = 0;
       }
       else {
-        piVar3 = (int *)func_0x0c34cc9c(iVar1,uVar4,(int)uVar6,uVar4);
+        piVar3 = (int *)borderLeftColor(iVar1,uVar4,(int)uVar6,uVar4);
         if (piVar3 == (int *)0x0) {
-          func_0x0c06b0e8(4,0x2c706971,0x2c744cdf,0x2c744cdb,uVar6);
+          FUN_0c06b0e8(4,0x2c706971,0x2c744cdf,0x2c744cdb,uVar6);
           uVar4 = 0;
         }
         else {
@@ -55,7 +55,7 @@ undefined4 FUN_0c39ca40(int *param_1)
       }
       uVar6 = (**(code **)(*(int *)param_1[0x90] + 0xa8))();
       uVar4 = (undefined4)((ulonglong)uVar6 >> 0x20);
-      func_0x0c34e298(iVar1,uVar4,(int)uVar6,uVar4,0,0,0);
+      maskColor(iVar1,uVar4,(int)uVar6,uVar4,0,0,0);
     }
     (**(code **)(*(int *)param_1[0x90] + 0x38))((int *)param_1[0x90],0);
   }

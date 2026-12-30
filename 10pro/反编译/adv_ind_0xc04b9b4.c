@@ -1,4 +1,4 @@
-// adv_ind @ 0xc04b9b4  (FUN_0c3a2658)
+// adv_ind @ 0xc04b9b4  (thumb)
 
 void adv_ind(void)
 
@@ -17,7 +17,7 @@ void adv_ind(void)
     disableIRQinterrupts();
     uRam200b2764 = in_lr;
   }
-  func_0x0c04b5b8(1);
+  FUN_0c04b5b8(1);
   if ((uVar2 & 1) == 0) {
     uRam200b2760 = 0xffffffff;
     enableIRQinterrupts();

@@ -15,8 +15,8 @@ void widget_12_allday_label_tick_zero_hour_update(int param_1,undefined4 param_2
   sVar3 = 0;
   uStack_11 = 0;
   uStack_12 = 0;
-  func_0x0c449914(param_1,param_1 + 0x34,&uStack_11,0x40240000,param_3,0x40240000);
-  func_0x0c449914(param_1,param_1 + 0x38,&uStack_12,0x3ff00000,0,0x3ff00000);
+  FUN_0c449914(param_1,param_1 + 0x34,&uStack_11,0x40240000,param_3,0x40240000);
+  FUN_0c449914(param_1,param_1 + 0x38,&uStack_12,0x3ff00000,0,0x3ff00000);
   if (*(int *)(param_1 + 0x20) << 0x1f < 0) {
     *(undefined1 *)(*(int *)(param_1 + 8) + 0x1b) = uStack_12;
     *(undefined1 *)(*(int *)(param_1 + 8) + 0x1a) = uStack_11;

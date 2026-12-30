@@ -1,4 +1,4 @@
-//  @ 0xc3f7304  (thumb)
+// FUN_0c3f7304 @ 0xc3f7304  (thumb)
 
 void FUN_0c3f7304(void)
 
@@ -74,7 +74,7 @@ void FUN_0c3f7304(void)
       sVar5 = 0x1a;
     }
     else {
-      func_0x0c440484(&stack0x000000e4,0,iVar6);
+      FUN_0c440484(&stack0x000000e4,0,iVar6);
       iVar3 = iVar6 >> 1;
       if (-1 < iVar6 << 0x1f) {
         iVar3 = (int)(char)((char)iVar3 + -1);
@@ -120,7 +120,7 @@ void FUN_0c3f7304(void)
       unaff_r4[0x2f5] = '\0';
     }
     else {
-      func_0x0c440484(&stack0x000000e4,0,iVar6);
+      FUN_0c440484(&stack0x000000e4,0,iVar6);
       iVar3 = iVar6 >> 1;
       if (iVar6 << 0x1f < 0) {
         sVar5 = *(short *)(&stack0x000000e4 + iVar3 * 2);
@@ -175,7 +175,7 @@ LAB_0c3f76ae:
                 unaff_r4[0x318] == '\x01')))) {
               *(int *)(unaff_r4 + 0x324) = *(int *)(unaff_r4 + 0x324) + 1;
             }
-            func_0x0c440514();
+            FUN_0c440514();
           }
           goto LAB_0c3f5e58;
         }
@@ -202,7 +202,7 @@ LAB_0c3f7764:
         if (cVar4 != '\0') {
           if (((cVar4 == '\x01') && (0x3b < in_stack_00000028)) &&
              (in_stack_00000038 + 0x32 < 0 != SCARRY4(in_stack_00000038,0x32))) {
-            func_0x0c440514();
+            FUN_0c440514();
             unaff_r4[0x2f0] = '\x01';
             goto LAB_0c3f5e58;
           }
@@ -215,11 +215,11 @@ LAB_0c3f77e6:
         if ((((in_stack_0000002c != 1) || (9 < in_stack_00000064)) ||
             (0x1d < in_stack_00000044 - *(int *)(unaff_r4 + 0x14c))) ||
            (in_stack_0000003c - in_stack_00000038 < 0x1a)) goto LAB_0c3f77e6;
-        func_0x0c440514();
+        FUN_0c440514();
       }
       else {
 LAB_0c3f7728:
-        func_0x0c440514();
+        FUN_0c440514();
       }
       unaff_r4[0x2f0] = '\x01';
       goto LAB_0c3f5e58;

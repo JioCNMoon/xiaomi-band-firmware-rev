@@ -73,7 +73,7 @@ LAB_0c3b4488:
     iStack00000000 = unaff_r7 + 0x20;
     *(undefined8 **)(unaff_r7 + 4) = puVar3;
     *(int *)(unaff_r7 + 8) = param_2;
-    iVar2 = func_0x0c44f250();
+    iVar2 = FUN_0c44f250();
     iVar5 = *(int *)(unaff_r7 + 4);
     param_2 = *(int *)(unaff_r7 + 8);
     if (-1 < iVar2) {

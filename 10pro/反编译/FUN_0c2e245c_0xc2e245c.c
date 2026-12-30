@@ -1,4 +1,4 @@
-// FUN_0c2e245c @ 0xc2e245c  (FUN_0c3a2658)
+// FUN_0c2e245c @ 0xc2e245c  (thumb)
 
 void FUN_0c2e245c(float param_1,int param_2)
 
@@ -30,11 +30,11 @@ LAB_0c2e249c:
     uVar2 = (int)param_1 + 0xe0000000U | 0x40000000;
   }
 LAB_0c2e24be:
-  iVar1 = func_0x0c2df394(param_2 + 0x18);
+  iVar1 = FUN_0c2df394(param_2 + 0x18);
   if (uVar2 != *(uint *)(iVar1 + 0xa8)) {
-    iVar1 = func_0x0c2df394(param_2 + 0x18);
+    iVar1 = FUN_0c2df394(param_2 + 0x18);
     *(uint *)(iVar1 + 0xa8) = uVar2;
-    func_0x0c2de3e4(param_2);
+    FUN_0c2de3e4(param_2);
     return;
   }
   return;

@@ -12,7 +12,7 @@ int battery_state(int param_1)
   else {
     iVar1 = FUN_0c03bfe0();
     if (iVar1 < 0) {
-      piVar2 = (int *)func_0x0c064120();
+      piVar2 = (int *)nfc_app_bridge_sem_timedwait();
       *piVar2 = -iVar1;
       iVar1 = -1;
     }

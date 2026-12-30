@@ -14,9 +14,9 @@ void get_reminder_label_text(void)
     if ((int)((uint)*(byte *)(iVar2 + -1) << 0x1f) < 0) {
       iVar1 = *(int *)(iVar2 + 7);
     }
-    func_0x0c064a70(iVar1);
+    FUN_0c064a70(iVar1);
   }
-  parse_uorb();
+  FUN_0c1952b8();
   recover_dnd_mode(unaff_r7 + 4);
   return;
 }

@@ -1,4 +1,4 @@
-// deviceId @ 0xc89b434  (FUN_0c3a2658)
+// deviceId @ 0xc89b434  (thumb)
 
 undefined4 deviceId(int param_1,undefined8 *param_2)
 
@@ -16,7 +16,7 @@ undefined4 deviceId(int param_1,undefined8 *param_2)
   iVar2 = *(int *)(param_1 + 8);
   iStack_48 = (int)*param_2;
   iStack_44 = (int)((ulonglong)*param_2 >> 0x20);
-  piStack_20 = (int *)func_0x0c689664(0x18);
+  piStack_20 = (int *)FUN_0c689664(0x18);
   if (piStack_20 != (int *)0x0) {
     *piStack_20 = 0x2cdb27ac;
     piStack_20[2] = iVar1;
@@ -24,7 +24,7 @@ undefined4 deviceId(int param_1,undefined8 *param_2)
     piStack_20[4] = iStack_48;
     piStack_20[5] = iStack_44;
   }
-  func_0x0c88e374(iVar2 + 0x4c,aiStack_30);
+  FUN_0c88e374(iVar2 + 0x4c,aiStack_30);
   if (piStack_20 != aiStack_30) {
     if (piStack_20 != (int *)0x0) {
       (**(code **)(*piStack_20 + 0x14))();

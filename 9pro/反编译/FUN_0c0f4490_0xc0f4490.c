@@ -1,4 +1,4 @@
-//  @ 0xc0f4490  (thumb)
+// FUN_0c0f4490 @ 0xc0f4490  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */

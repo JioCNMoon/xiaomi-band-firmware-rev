@@ -1,39 +1,47 @@
-//  @ 0xc4340d0  (thumb)
+// FUN_0c4340d0 @ 0xc4340d0  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c4340d0(void)
 
 {
-  int iVar1;
+  undefined4 *puVar1;
   undefined4 uVar2;
-  undefined4 uVar3;
+  int iVar3;
+  undefined4 uVar4;
   
-  func_0x0c1bbaba(uRam200cc170,1);
-  func_0x0c1bba44(uRam200cc158,1);
-  func_0x0c1bba44(uRam200cc128,1);
-  uVar3 = uRam200cc170;
-  if (iRam200cc174 == 0) {
-    uVar2 = func_0x0c0645e0(0x2c76dded);
-    iRam200cc174 = FUN_0c4340b0(uVar3,uVar2,1,0);
+  puVar1 = _FUN_0c43419c;
+  FUN_0c1bbaba(*_FUN_0c43419c,1);
+  FUN_0c1bba44(uRam200cc158,1);
+  FUN_0c1bba44(uRam200cc128,1);
+  if (puVar1[1] == 0) {
+    uVar4 = *puVar1;
+    uVar2 = FUN_0c0645e0(0x2c76dded);
+    uVar2 = FUN_0c4340b0(uVar4,uVar2,1,0);
+    puVar1[1] = uVar2;
   }
-  if (iRam200cc178 == 0) {
-    iRam200cc178 = func_0x0c1f0478(uRam200cc170);
+  if (puVar1[2] == 0) {
+    uVar2 = FUN_0c1f0478(*puVar1);
+    puVar1[2] = uVar2;
   }
-  func_0x0c1bc8b8(iRam200cc178,uRam200cc170,2,0,0xb5);
-  if (*(short *)(iRam200cc178 + 0x2c) != 0) {
-    func_0x0c1def2c(iRam200cc178,0x3c00 / (int)*(short *)(iRam200cc178 + 0x2c) & 0xffff);
+  watch_sport_swim_outdoor(puVar1[2],*puVar1,2,0,0xb5);
+  iVar3 = (int)*(short *)(puVar1[2] + 0x2c);
+  if (iVar3 != 0) {
+    FUN_0c1def2c(puVar1[2],0x3c00 / iVar3 & 0xffff);
   }
-  func_0x0c1efff6(iRam200cc178);
-  if (iRam200cc17c == 0) {
-    iRam200cc17c = func_0x0c1debbc(uRam200cc170);
+  FUN_0c1efff6(puVar1[2]);
+  if (puVar1[3] == 0) {
+    uVar2 = FUN_0c1debbc(*puVar1);
+    puVar1[3] = uVar2;
   }
-  osMessageQueueNew(iRam200cc17c);
-  func_0x0c1baf58(iRam200cc17c,0x27d1);
-  func_0x0c1c308a(iRam200cc17c,2,0);
-  iVar1 = iRam200cc17c;
-  uVar3 = func_0x0c0645e0(0x2c6b8643);
-  func_0x0c1e3e08(iVar1,uVar3);
-  func_0x0c1e44d8(iRam200cc17c,0);
-  func_0x0c1bc8b8(iRam200cc17c,iRam200cc178,0xe,0,10);
+  osMessageQueueNew(puVar1[3]);
+  FUN_0c1baf58(puVar1[3],0x27d1);
+  FUN_0c1c308a(puVar1[3],2,0);
+  uVar4 = puVar1[3];
+  uVar2 = FUN_0c0645e0(0x2c6b8643);
+  vibrate_custom_timer_cb(uVar4,uVar2);
+  get_connect_state(puVar1[3],0);
+  watch_sport_swim_outdoor(puVar1[3],puVar1[2],0xe,0,10);
   return;
 }
 

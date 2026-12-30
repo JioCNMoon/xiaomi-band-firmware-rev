@@ -1,4 +1,4 @@
-//  @ 0xc220778  (thumb)
+// FUN_0c220778 @ 0xc220778  (thumb)
 
 void FUN_0c220778(undefined4 param_1,undefined4 param_2,undefined4 *param_3,undefined4 *param_4)
 
@@ -66,9 +66,9 @@ void FUN_0c220778(undefined4 param_1,undefined4 param_2,undefined4 *param_3,unde
     unaff_r8 = unaff_r8 + 1;
     in_ZR = unaff_r6 == 7;
   }
-  func_0x0c1be9ee();
-  func_0x0c1bbaba();
-  func_0x0c1bbaba();
+  render_categories_list_item();
+  FUN_0c1bbaba();
+  FUN_0c1bbaba();
   return;
 }
 

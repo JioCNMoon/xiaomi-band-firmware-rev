@@ -1,4 +1,4 @@
-//  @ 0xc3d69b4  (thumb)
+// FUN_0c3d69b4 @ 0xc3d69b4  (thumb)
 
 void FUN_0c3d69b4(int param_1)
 
@@ -35,7 +35,7 @@ void FUN_0c3d69b4(int param_1)
   *(uint *)(unaff_r4 + 0x1c) = uVar2;
 LAB_0c3d69ca:
   FUN_0c3d68c4();
-  func_0x0c3d2ba2();
+  FUN_0c3d2ba2();
   return;
 }
 

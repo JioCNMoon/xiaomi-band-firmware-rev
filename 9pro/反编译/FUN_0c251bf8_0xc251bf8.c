@@ -1,4 +1,4 @@
-//  @ 0xc251bf8  (thumb)
+// FUN_0c251bf8 @ 0xc251bf8  (thumb)
 
 void FUN_0c251bf8(undefined1 *param_1)
 
@@ -35,8 +35,8 @@ void FUN_0c251bf8(undefined1 *param_1)
     pcVar3 = pcVar3 + 2;
   } while (pbVar6 != param_1 + 0x5f);
   uStack_58 = 0;
-  func_0x0c45f308(0x2c6ae5cb);
-  func_0x0c06b0e8(6,0x2c6ae5f3,0x2c6ad471,0x2c6aff2d,*param_1);
+  FUN_0c45f308(0x2c6ae5cb);
+  FUN_0c06b0e8(6,0x2c6ae5f3,0x2c6ad471,0x2c6aff2d,*param_1);
   return;
 }
 

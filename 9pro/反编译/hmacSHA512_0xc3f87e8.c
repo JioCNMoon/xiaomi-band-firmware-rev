@@ -9,11 +9,11 @@ void hmacSHA512(void)
   int iVar2;
   int iVar3;
   
-  func_0x0c18b3e0();
+  city_list_create();
   unaff_r4[0x11] = '\x01';
   FUN_0c3f8614();
   if (*unaff_r4 == '\0') {
-    iVar1 = func_0x0c18b3d0(0xc);
+    iVar1 = app_watchface_mass_data_handle(0xc);
     *(int *)(unaff_r4 + 0x2954) = iVar1;
     *(undefined4 *)(iVar1 + 4) = 0;
     *(undefined4 *)(iVar1 + 8) = 0;
@@ -26,7 +26,7 @@ void hmacSHA512(void)
         iVar2 = *(int *)(iVar1 + 4);
         while (iVar2 != 0) {
           iVar3 = *(int *)(iVar2 + 0x1c);
-          func_0x0c17fdac(iVar2);
+          FUN_0c17fdac(iVar2);
           iVar2 = iVar3;
         }
       }

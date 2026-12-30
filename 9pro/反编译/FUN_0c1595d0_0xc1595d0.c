@@ -1,4 +1,4 @@
-//  @ 0xc1595d0  (thumb)
+// FUN_0c1595d0 @ 0xc1595d0  (thumb)
 
 int FUN_0c1595d0(int param_1,int param_2,int param_3)
 
@@ -46,7 +46,7 @@ LAB_0c159626:
     if (param_3 + 0x34 < 0 != SCARRY4(param_3,0x34)) goto LAB_0c159626;
   }
   do {
-    func_0x0c064b80();
+    FUN_0c064b80();
     param_2 = extraout_r1;
 LAB_0c159634:
     param_3 = param_3 + 0x2d;

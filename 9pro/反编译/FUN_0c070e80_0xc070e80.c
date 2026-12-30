@@ -1,4 +1,4 @@
-//  @ 0xc070e80  (thumb)
+// FUN_0c070e80 @ 0xc070e80  (thumb)
 
 undefined4 FUN_0c070e80(uint param_1,undefined4 param_2,undefined4 param_3,uint param_4)
 

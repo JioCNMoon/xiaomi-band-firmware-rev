@@ -1,4 +1,4 @@
-//  @ 0xc16942e  (thumb)
+// FUN_0c16942e @ 0xc16942e  (thumb)
 
 undefined8
 FUN_0c16942e(int param_1,undefined4 param_2,undefined4 param_3,int param_4,undefined4 param_5,
@@ -83,17 +83,17 @@ FUN_0c16942e(int param_1,undefined4 param_2,undefined4 param_3,int param_4,undef
   }
   uVar14 = extraout_r1;
   if (iVar4 != 3) {
-    update_row_from_list(param_1);
+    FUN_0c156764(param_1);
     iVar4 = extraout_r1_00;
     if (extraout_r1_00 == 6) goto LAB_0c1695fa;
     uVar13 = 3;
     param_4 = extraout_r1_00;
-    on_signal(param_1,extraout_r1_00,uVar1,iVar3,0x35);
+    FUN_0c156150(param_1,extraout_r1_00,uVar1,iVar3,0x35);
     uVar14 = extraout_r1_01;
   }
   if (param_7 == 7) {
     uVar6 = 0;
-    uVar8 = reset_setting(param_1,uVar14,*param_6,param_6[1],0);
+    uVar8 = FUN_0c152eb4(param_1,uVar14,*param_6,param_6[1],0);
     iVar4 = (int)((ulonglong)uVar8 >> 0x20);
     uVar13 = (undefined4)uVar8;
     if (iVar4 == 6) {
@@ -116,12 +116,12 @@ FUN_0c16942e(int param_1,undefined4 param_2,undefined4 param_3,int param_4,undef
           iStack_44 = 0;
           iVar2 = param_4;
           while( true ) {
-            uVar11 = func_0x0c441f5c(param_1,iVar2,uVar13,iVar4,uVar8,aiStack_34,iVar12,uVar14);
+            uVar11 = FUN_0c441f5c(param_1,iVar2,uVar13,iVar4,uVar8,aiStack_34,iVar12,uVar14);
             iVar2 = (int)((ulonglong)uVar11 >> 0x20);
             if (iVar2 == 6) break;
             if (aiStack_34[0] != 0) goto LAB_0c1695de;
             iVar12 = iVar2;
-            uVar11 = func_0x0c441bc0(param_1,iVar2,(int)uVar10,param_4,uVar6,iStack_44,(int)uVar11);
+            uVar11 = FUN_0c441bc0(param_1,iVar2,(int)uVar10,param_4,uVar6,iStack_44,(int)uVar11);
             iVar2 = (int)((ulonglong)uVar11 >> 0x20);
             if ((int)uVar11 < 0) break;
             bVar7 = 0xfffffffe < uVar6;
@@ -148,7 +148,7 @@ LAB_0c1695fa:
       return 0x600000000;
     }
     uVar13 = 3;
-    on_signal(param_1,extraout_r1_05,uVar1,iVar3,0x36);
+    FUN_0c156150(param_1,extraout_r1_05,uVar1,iVar3,0x36);
     uVar14 = extraout_r1_06;
   }
   FUN_0c1504b0(param_1,uVar14,uVar1,iVar3,0,0,1,param_4,uVar13);

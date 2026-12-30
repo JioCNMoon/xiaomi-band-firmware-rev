@@ -1,4 +1,4 @@
-//  @ 0xc3f0d58  (thumb)
+// FUN_0c3f0d58 @ 0xc3f0d58  (thumb)
 
 float FUN_0c3f0d58(float *param_1,int param_2)
 

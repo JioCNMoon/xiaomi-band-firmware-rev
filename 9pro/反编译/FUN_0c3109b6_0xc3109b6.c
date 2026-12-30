@@ -1,4 +1,4 @@
-//  @ 0xc3109b6  (thumb)
+// FUN_0c3109b6 @ 0xc3109b6  (thumb)
 
 void FUN_0c3109b6(int param_1,char *param_2)
 
@@ -13,7 +13,7 @@ void FUN_0c3109b6(int param_1,char *param_2)
         pcVar4 = *(char **)(pcVar4 + -8)) {
       cVar1 = param_2[1];
       if (cVar1 == *pcVar4) {
-        puVar2 = (undefined1 *)func_0x0c071170(2);
+        puVar2 = (undefined1 *)FUN_0c071170(2);
         *puVar2 = 7;
         puVar2[1] = cVar1;
         FUN_0c30fba8(0,0,puVar2,2,0x7c);

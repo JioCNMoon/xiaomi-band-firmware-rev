@@ -1,4 +1,4 @@
-// eventbus_handle_cb @ 0xc69ec30  (FUN_0c3a2658)
+// eventbus_handle_cb @ 0xc69ec30  (thumb)
 
 undefined4 eventbus_handle_cb(int param_1,undefined4 param_2,undefined4 param_3)
 
@@ -11,7 +11,7 @@ undefined4 eventbus_handle_cb(int param_1,undefined4 param_2,undefined4 param_3)
     uVar1 = 0;
   }
   else {
-    func_0x0c36f218(2,0x2ccd0b29,0x2ccd0bed,(int)cRam2cd5489a,0x2ccd0b29,param_2,param_3);
+    FUN_0c36f218(2,0x2ccd0b29,0x2ccd0bed,(int)cRam2cd5489a,0x2ccd0b29,param_2,param_3);
     uVar1 = 1;
   }
   return uVar1;

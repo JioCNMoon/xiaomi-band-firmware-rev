@@ -1,4 +1,4 @@
-//  @ 0xc339e42  (thumb)
+// FUN_0c339e42 @ 0xc339e42  (thumb)
 
 void FUN_0c339e42(undefined4 param_1,undefined2 param_2,undefined4 param_3,int param_4)
 
@@ -7,7 +7,7 @@ void FUN_0c339e42(undefined4 param_1,undefined2 param_2,undefined4 param_3,int p
   undefined4 uVar2;
   
   if ((param_4 != 0) && (iVar1 = FUN_0c339260(0x22), iVar1 != 0)) {
-    uVar2 = func_0x0c071170(param_4);
+    uVar2 = FUN_0c071170(param_4);
     func_0x0c4349f0(uVar2,param_3,param_4);
     func_0x0c4349f0(iVar1 + 0xc,param_1,6);
     *(undefined4 *)(iVar1 + 0x20) = uVar2;

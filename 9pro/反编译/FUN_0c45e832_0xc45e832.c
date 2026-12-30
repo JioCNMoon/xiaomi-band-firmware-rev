@@ -1,4 +1,4 @@
-//  @ 0xc45e832  (thumb)
+// FUN_0c45e832 @ 0xc45e832  (thumb)
 
 void FUN_0c45e832(undefined4 param_1,byte *param_2,uint param_3,uint param_4)
 
@@ -14,7 +14,7 @@ void FUN_0c45e832(undefined4 param_1,byte *param_2,uint param_3,uint param_4)
   uVar3 = *(uint *)(param_2 + 4);
   if (uVar3 < param_3) {
     do {
-      uVar4 = func_0x0c064b80();
+      uVar4 = FUN_0c064b80();
 LAB_0c45e84a:
       uVar3 = uVar2 >> 1;
     } while (uVar2 >> 1 < (uint)((ulonglong)uVar4 >> 0x20));
@@ -28,7 +28,7 @@ LAB_0c45e84a:
   if (param_4 <= uVar3) {
     uVar3 = param_4;
   }
-  func_0x0c0781a8((int)uVar4,param_2 + iVar1,uVar3);
+  FUN_0c0781a8((int)uVar4,param_2 + iVar1,uVar3);
   return;
 }
 

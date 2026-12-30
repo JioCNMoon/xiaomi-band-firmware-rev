@@ -1,4 +1,4 @@
-// lvx_anim_array_alloc @ 0xc8188fc  (FUN_0c3a2658)
+// lvx_anim_array_alloc @ 0xc8188fc  (thumb)
 
 undefined4 * lvx_anim_array_alloc(undefined4 *param_1)
 

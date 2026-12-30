@@ -389,7 +389,7 @@ LAB_0c02dcaa:
     do {
       piVar10 = piVar10 + 1;
       if (0 < *piVar10) {
-        func_0x0c025c94(param_1,puVar15);
+        FUN_0c025c94(param_1,puVar15);
       }
       puVar15 = puVar15 + 0x10;
     } while (piVar17 + iStack_6c + -1 != piVar10);
@@ -413,12 +413,12 @@ LAB_0c02dcaa:
           up_progmem_eraseblock(param_1,uVar20 & 1,0x3c02a2ec,8);
         } while (pbVar24 != pbVar16);
         pbVar24 = pbVar24 + 0x10;
-        if (puVar23 == puVar21) goto LAB_0c027dd0;
+        if (puVar23 == puVar21) goto FUN_0c027dd0;
       }
       pbVar24 = pbVar24 + 0x10;
     } while (puVar23 != puVar21);
   }
-LAB_0c027dd0:
+FUN_0c027dd0:
   iVar25 = (int)(param_5 + 8) >> 4;
   if (iVar25 < 1) {
     return;

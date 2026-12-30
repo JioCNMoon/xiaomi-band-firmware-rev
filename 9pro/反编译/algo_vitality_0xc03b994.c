@@ -46,14 +46,14 @@ undefined4 algo_vitality(int *param_1,int param_2,undefined4 param_3,undefined4 
         uVar10 = 0xf8;
       }
 LAB_0c03b9be:
-      func_0x0c064b8a(0x2c5d8e17,uVar10);
+      FUN_0c064b8a(0x2c5d8e17,uVar10);
       param_2 = extraout_r1;
       goto LAB_0c03b9c4;
     }
     iVar3 = FUN_0c03b960();
 joined_r0x0c03b9fe:
     if (iVar3 != 0) {
-      func_0x0c06ec7c(iRam200b11d0,iVar7);
+      FUN_0c06ec7c(iRam200b11d0,iVar7);
     }
   }
   else {

@@ -1,4 +1,4 @@
-//  @ 0xc09dbe4  (thumb)
+// FUN_0c09dbe4 @ 0xc09dbe4  (thumb)
 
 void FUN_0c09dbe4(undefined4 param_1)
 
@@ -8,9 +8,9 @@ void FUN_0c09dbe4(undefined4 param_1)
   undefined4 extraout_r1;
   undefined1 auStack_4028 [16388];
   
-  iVar1 = func_0x0c06f4ac();
-  func_0x0c06a0ec(iVar1 + 0x1ac,0x2c6fbaf6,uRam200b8cb8,param_1);
-  func_0x0c06a344(1);
+  iVar1 = FUN_0c06f4ac();
+  FUN_0c06a0ec(iVar1 + 0x1ac,0x2c6fbaf6,uRam200b8cb8,param_1);
+  FUN_0c06a344(1);
   do {
     iVar1 = FUN_0c09c0dc(0xb,auStack_4028,0x4000);
     if (iVar1 < 0) {
@@ -27,7 +27,7 @@ void FUN_0c09dbe4(undefined4 param_1)
       goto LAB_0c09dc54;
     }
     if (iVar1 == 0) {
-      iVar1 = func_0x0c06a1e0(extraout_r1);
+      iVar1 = FUN_0c06a1e0(extraout_r1);
       if (iVar1 == 0) {
         iVar1 = FUN_0c09cdcc(0xb);
         if (iVar1 == 0) {
@@ -40,7 +40,7 @@ void FUN_0c09dbe4(undefined4 param_1)
       }
       goto LAB_0c09dc54;
     }
-    iVar2 = func_0x0c06b7aa(auStack_4028,1,iVar1,extraout_r1);
+    iVar2 = num_redirects(auStack_4028,1,iVar1,extraout_r1);
   } while (iVar2 == iVar1);
   iVar1 = 0x2c6264a5;
 LAB_0c09dc54:

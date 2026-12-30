@@ -1,4 +1,4 @@
-//  @ 0xc0d5670  (thumb)
+// FUN_0c0d5670 @ 0xc0d5670  (thumb)
 
 void FUN_0c0d5670(int param_1,int param_2,int param_3,int param_4)
 

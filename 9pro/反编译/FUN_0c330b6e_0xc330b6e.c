@@ -1,4 +1,4 @@
-//  @ 0xc330b6e  (thumb)
+// FUN_0c330b6e @ 0xc330b6e  (thumb)
 
 void FUN_0c330b6e(void)
 
@@ -17,13 +17,13 @@ code_r0x0c330b6e:
       *(undefined4 *)(unaff_r7 + 8) = 0;
       *(undefined2 *)(unaff_r7 + 0xc) = unaff_r5;
       *(undefined2 *)(unaff_r7 + 0xe) = 1;
-      psVar1 = (short *)func_0x0c30e954(5);
+      psVar1 = (short *)FUN_0c30e954(5);
       psVar1[1] = 1;
       *psVar1 = unaff_r9;
       *(undefined1 *)(psVar1 + 2) = 7;
       FUN_0c32a5a0(unaff_r7 + 8,psVar1);
 LAB_0c330c3e:
-      func_0x0c070790();
+      FUN_0c070790();
       return;
     }
     do {
@@ -36,8 +36,8 @@ LAB_0c330c3e:
         in_r3 = (uint)*(ushort *)(iVar3 + 7);
         goto code_r0x0c330b6e;
       }
-      iVar2 = func_0x0c06674e(iVar3 + 7);
-    } while ((iVar2 != 0) || (iVar2 = func_0x0c06674e(iVar3 + 0x15), iVar2 != 0));
+      iVar2 = FUN_0c06674e(iVar3 + 7);
+    } while ((iVar2 != 0) || (iVar2 = FUN_0c06674e(iVar3 + 0x15), iVar2 != 0));
     in_r3 = (uint)*(ushort *)(iVar3 + 0x13);
   } while( true );
 }

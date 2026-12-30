@@ -1,4 +1,4 @@
-//  @ 0xc00693c  (thumb)
+// FUN_0c00693c @ 0xc00693c  (thumb)
 
 undefined4 FUN_0c00693c(int param_1,int param_2,int param_3,int param_4,uint param_5)
 
@@ -13,7 +13,7 @@ undefined4 FUN_0c00693c(int param_1,int param_2,int param_3,int param_4,uint par
   undefined8 uVar7;
   
   if ((*(byte *)(param_2 + 0xb) & 3) != 0) {
-    func_0x0c00b0ac(0x11,0x200804b2,param_1,param_4,param_4);
+    BreamLtoData_Init(0x11,0x200804b2,param_1,param_4,param_4);
     param_3 = 0x200804d1;
     func_0x0c00b744(0x20080888,0x2c1);
     param_2 = extraout_r1;
@@ -77,7 +77,7 @@ LAB_0c00699a:
       uVar2 = 0;
 LAB_0c0069ee:
       do {
-        uVar7 = func_0x0c0065d4(param_1,uVar2);
+        uVar7 = FUN_0c0065d4(param_1,uVar2);
         uVar2 = (undefined4)((ulonglong)uVar7 >> 0x20);
       } while ((int)uVar7 != 0);
     }

@@ -1,4 +1,4 @@
-//  @ 0xc3b9748  (thumb)
+// FUN_0c3b9748 @ 0xc3b9748  (thumb)
 
 void FUN_0c3b9748(undefined4 *param_1)
 
@@ -17,7 +17,7 @@ void FUN_0c3b9748(undefined4 *param_1)
   bool bVar12;
   uint auStack_2c [2];
   
-  while ((iVar3 = func_0x0c2ff458(*param_1,auStack_2c,4), 0 < iVar3 &&
+  while ((iVar3 = FUN_0c2ff458(*param_1,auStack_2c,4), 0 < iVar3 &&
          (uVar6 = uRam200d6590 ^ auStack_2c[0], uRam200d6590 != auStack_2c[0]))) {
     uVar9 = 0;
     iVar3 = 0x200d6598;
@@ -26,7 +26,7 @@ void FUN_0c3b9748(undefined4 *param_1)
       if ((*puVar11 & uVar6) != 0) {
         bVar1 = *(byte *)(iVar3 + 0x34);
         uVar10 = *puVar11 & auStack_2c[0];
-        uVar4 = func_0x0c0e10b8();
+        uVar4 = FUN_0c0e10b8();
         iVar5 = (uVar9 * 0x13 + (uint)bVar1) * 8;
         *(bool *)(iVar5 + 0x200d659c) = uVar10 != 0;
         *(undefined4 *)(iVar5 + 0x200d65a0) = uVar4;
@@ -35,7 +35,7 @@ void FUN_0c3b9748(undefined4 *param_1)
         if (*(char *)((uVar9 * 0x13 + uVar10) * 8 + 0x200d659c) == '\0') {
           if (*(char *)(iVar3 + 0x35) != '\0') {
             *(undefined1 *)(iVar3 + 0x35) = 0;
-            func_0x0c09996e(iVar3 + 0x38);
+            FUN_0c09996e(iVar3 + 0x38);
           }
           bRam200d67f8 = bRam200d67f8 & ~(byte)(1 << (uVar9 & 0xff));
           healthBloodDiastolicPressureKpa(uVar9,2,0);
@@ -71,8 +71,8 @@ void FUN_0c3b9748(undefined4 *param_1)
           healthBloodDiastolicPressureKpa(uVar9,1,0);
           *(undefined1 *)(iVar3 + 0x35) = 1;
           *(byte *)(iVar3 + 0x94) = bVar2;
-          func_0x0c094de8(uRam200d67fc);
-          func_0x0c099a74(iVar3 + 0x38,&UNK_0c4371d9,100,0,100,0);
+          FUN_0c094de8(uRam200d67fc);
+          FUN_0c099a74(iVar3 + 0x38,&UNK_0c4371d9,100,0,100,0);
         }
         uVar10 = bVar1 + 1;
         *(char *)(iVar3 + 0x34) = (char)uVar10 + (char)(uVar10 / 6) * -6;

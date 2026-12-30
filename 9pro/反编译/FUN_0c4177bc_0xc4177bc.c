@@ -1,4 +1,4 @@
-//  @ 0xc4177bc  (thumb)
+// FUN_0c4177bc @ 0xc4177bc  (thumb)
 
 void FUN_0c4177bc(int param_1,uint param_2,int param_3,uint param_4)
 

@@ -1,4 +1,4 @@
-//  @ 0xc4bafb8  (thumb)
+// FUN_0c4bafb8 @ 0xc4bafb8  (thumb)
 
 void FUN_0c4bafb8(float *param_1,int param_2,int param_3,uint param_4,undefined4 *param_5,
                  float *param_6)
@@ -35,7 +35,7 @@ void FUN_0c4bafb8(float *param_1,int param_2,int param_3,uint param_4,undefined4
     *param_6 = 0.0;
   }
   else {
-    uVar4 = func_0x0c487eb0(fVar7 / (float)uVar2);
+    uVar4 = FUN_0c487eb0(fVar7 / (float)uVar2);
     fVar5 = fVar5 / (float)uVar2;
     bVar1 = fVar5 < 0.5 == NAN(fVar5);
     fVar5 = (float)((uint)(fVar5 != 0.5 && bVar1) * 0x3f000000 +

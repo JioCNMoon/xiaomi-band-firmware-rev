@@ -1,4 +1,4 @@
-//  @ 0xc004dcc  (thumb)
+// FUN_0c004dcc @ 0xc004dcc  (thumb)
 
 undefined4 FUN_0c004dcc(uint param_1)
 
@@ -40,11 +40,11 @@ undefined4 FUN_0c004dcc(uint param_1)
         uVar2 = uVar2 & 0xffffefdf | 0x20;
       }
       else {
-        func_0x0c00b14c();
+        LD2OS_writeFile();
         uRam400000a8 = uVar4 - 2 & 3 | uRam400000a8 & 0xfffffffc;
         uVar3 = uVar3 & 0xffffefdf | 0x20;
         uVar2 = uVar2 & 0xffffefdf | 0x1000;
-        func_0x0c00b15a();
+        BreamHelper_EnableBlindGalSearch();
       }
     }
     uRam40000060 = uVar3;

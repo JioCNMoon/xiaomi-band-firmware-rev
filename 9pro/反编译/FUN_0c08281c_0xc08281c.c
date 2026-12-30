@@ -1,4 +1,4 @@
-//  @ 0xc08281c  (thumb)
+// FUN_0c08281c @ 0xc08281c  (thumb)
 
 int * FUN_0c08281c(int *param_1)
 

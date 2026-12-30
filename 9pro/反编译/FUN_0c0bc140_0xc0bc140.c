@@ -1,4 +1,4 @@
-//  @ 0xc0bc140  (thumb)
+// FUN_0c0bc140 @ 0xc0bc140  (thumb)
 
 uint FUN_0c0bc140(int param_1,undefined4 param_2,uint param_3)
 
@@ -79,7 +79,7 @@ LAB_0c0bc256:
       else {
         uVar10 = (*pcVar14)(puVar16,0x2c63622d);
       }
-      iVar8 = func_0x0c06683a(uVar10,0x2c636239);
+      iVar8 = FUN_0c06683a(uVar10,0x2c636239);
       if (((((iVar8 != 0) && (puVar16[7] == 1)) || ((param_3 << 0xc) >> 0x1c != 1)) ||
           (*(int *)*puVar16 << 0x14 < 0)) &&
          (((-1 < *(int *)(param_1 + 8) << 0x1c || (*(int *)(param_1 + 0x2f8) == 0)) ||
@@ -258,7 +258,7 @@ LAB_0c0bc320:
     if ((((uVar4 < *(uint *)(iVar7 + 0x10)) && (*(int *)(iVar7 + 8) << 0x1c < 0)) &&
         (pcVar14 = *(code **)(*(int *)(iVar7 + 0x21c) + 0x84), pcVar14 != (code *)0x0)) &&
        (iVar3 = (*pcVar14)(iVar7,uVar4,&uStack_44,&uStack_40,auStack_3c), iVar3 != 0)) {
-      iVar3 = func_0x0c44f7e2(iVar7);
+      iVar3 = FUN_0c44f7e2(iVar7);
       if (iVar3 == 0) {
         iVar3 = *(int *)(iVar7 + 0x21c);
         do {

@@ -1,9 +1,9 @@
-// FUN_0c404c80 @ 0xc404c80  (FUN_0c3a2658)
+// FUN_0c404c80 @ 0xc404c80  (thumb)
 
 void FUN_0c404c80(void)
 
 {
-  FUN_0c3f6aa4();
+  OUT_LEFT_BOTTOM();
   return;
 }
 

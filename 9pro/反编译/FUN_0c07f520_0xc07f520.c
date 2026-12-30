@@ -1,4 +1,4 @@
-//  @ 0xc07f520  (thumb)
+// FUN_0c07f520 @ 0xc07f520  (thumb)
 
 int FUN_0c07f520(int param_1,undefined4 param_2,undefined4 param_3,code *param_4,undefined4 param_5)
 

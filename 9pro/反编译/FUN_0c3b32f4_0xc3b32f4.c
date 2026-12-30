@@ -1,4 +1,4 @@
-//  @ 0xc3b32f4  (thumb)
+// FUN_0c3b32f4 @ 0xc3b32f4  (thumb)
 
 undefined4 FUN_0c3b32f4(undefined4 *param_1)
 
@@ -13,7 +13,7 @@ undefined4 FUN_0c3b32f4(undefined4 *param_1)
   undefined4 uStack_28;
   undefined4 uStack_24;
   
-  iVar2 = func_0x0c44f550(*param_1);
+  iVar2 = FUN_0c44f550(*param_1);
   if (iVar2 == 0) {
     uVar4 = 0xffffffff;
   }
@@ -43,7 +43,7 @@ undefined4 FUN_0c3b32f4(undefined4 *param_1)
       if (*pcVar1 != '\0') {
         FUN_0c3b31d0();
       }
-      iVar3 = func_0x0c44f550(*param_1);
+      iVar3 = FUN_0c44f550(*param_1);
     } while (iVar3 != 0);
     uVar4 = 0;
   }

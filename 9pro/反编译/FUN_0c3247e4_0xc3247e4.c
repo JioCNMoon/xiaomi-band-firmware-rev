@@ -1,4 +1,4 @@
-//  @ 0xc3247e4  (thumb)
+// FUN_0c3247e4 @ 0xc3247e4  (thumb)
 
 int FUN_0c3247e4(int param_1)
 
@@ -8,7 +8,7 @@ int FUN_0c3247e4(int param_1)
   uint uVar3;
   int iVar4;
   
-  iVar2 = func_0x0c329990();
+  iVar2 = FUN_0c329990();
   if ((iVar2 == 0) || ((*(uint *)(iVar2 + 8) & 0x8005) == 0)) {
     uVar3 = 0;
     iVar4 = iRam200d5160;

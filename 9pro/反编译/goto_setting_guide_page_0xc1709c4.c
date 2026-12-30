@@ -9,10 +9,10 @@ undefined8 goto_setting_guide_page(undefined4 param_1)
   int iStack_18;
   int iStack_14;
   
-  iVar1 = func_0x0c15285e(param_1,&iStack_14,*in_stack_00000004,in_stack_00000004[1]);
+  iVar1 = FUN_0c15285e(param_1,&iStack_14,*in_stack_00000004,in_stack_00000004[1]);
   if ((iVar1 == 0) &&
-     (iVar1 = func_0x0c15285e(param_1,&iStack_18,in_stack_00000004[2],in_stack_00000004[3]),
-     iVar1 == 0)) {
+     (iVar1 = FUN_0c15285e(param_1,&iStack_18,in_stack_00000004[2],in_stack_00000004[3]), iVar1 == 0
+     )) {
     iStack_18 = iStack_18 * iStack_14;
     uVar2 = 0;
   }

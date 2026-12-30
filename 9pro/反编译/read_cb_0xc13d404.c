@@ -6,7 +6,7 @@ undefined4 read_cb(int *param_1)
   int iVar1;
   undefined4 uVar2;
   
-  iVar1 = func_0x0c12428c(*param_1);
+  iVar1 = FUN_0c12428c(*param_1);
   if (iVar1 == 0) {
     uVar2 = 0xe;
   }

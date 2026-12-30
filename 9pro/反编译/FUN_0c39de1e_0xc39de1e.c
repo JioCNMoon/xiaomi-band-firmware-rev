@@ -1,9 +1,9 @@
-//  @ 0xc39de1e  (thumb)
+// FUN_0c39de1e @ 0xc39de1e  (thumb)
 
 void FUN_0c39de1e(void)
 
 {
-  func_0x0c385dcc();
+  pos_table_index();
   return;
 }
 

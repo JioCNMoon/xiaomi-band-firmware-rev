@@ -1,4 +1,6 @@
-//  @ 0xc0f4f02  (thumb)
+// FUN_0c0f4f02 @ 0xc0f4f02  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 int FUN_0c0f4f02(void)
 
@@ -16,10 +18,10 @@ int FUN_0c0f4f02(void)
   if (unaff_r6 != 0) {
     uVar2 = 0x2c68ec59;
   }
-  iVar1 = func_0x0c090670(*unaff_r11,0x2c648662,uVar2,&UNK_0c1700e9);
+  iVar1 = algo_run_gesture(*unaff_r11,0x2c648662,uVar2,&UNK_0c1700e9);
   if (iVar1 != 0) {
-    func_0x0c06b0e8(3,0x2c64854a,0x2c7439c5,0x2c64a055);
-    func_0x0c070790();
+    FUN_0c06b0e8(3,0x2c64854a,0x2c7439c5,_FUN_0c0f4f54);
+    FUN_0c070790();
     iVar1 = -1;
   }
   return iVar1;

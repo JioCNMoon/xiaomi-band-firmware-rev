@@ -1,0 +1,201 @@
+// FUN_0c2b4aec @ 0xc2b4aec  (thumb)
+
+void FUN_0c2b4aec(int param_1,int param_2,short *param_3,int *param_4,int param_5)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  int iVar7;
+  int iVar8;
+  int *piVar9;
+  int iVar10;
+  int iVar11;
+  int iVar12;
+  int iVar13;
+  int iVar14;
+  int iVar15;
+  int iVar16;
+  int iVar17;
+  int iVar18;
+  int iVar19;
+  int iVar20;
+  int iVar21;
+  int iVar22;
+  int iVar23;
+  int iVar24;
+  int iVar25;
+  int iVar26;
+  int iVar27;
+  int iVar28;
+  int iVar29;
+  int iVar30;
+  int iVar31;
+  int iVar32;
+  int iVar33;
+  int iVar34;
+  
+  piVar9 = *(int **)(param_2 + 0x50);
+  iVar17 = *piVar9 * (int)*param_3 * 0x2000 + 0x400;
+  iVar31 = *(int *)(param_1 + 0x144) + 0x80;
+  iVar2 = piVar9[1] * (int)param_3[1] * 0x2000 + 0x400;
+  iVar32 = piVar9[2] * (int)param_3[2] * 0x2000 + 0x400;
+  iVar6 = piVar9[3] * (int)param_3[3] * 0x2000 + 0x400;
+  iVar10 = (piVar9[0xb] * (int)param_3[0xb] + piVar9[0x1b] * (int)param_3[0x1b]) * 0x1a9a;
+  iVar1 = piVar9[0xb] * (int)param_3[0xb] * 0x1071 + iVar10;
+  iVar10 = piVar9[0x1b] * (int)param_3[0x1b] * -0x45a4 + iVar10;
+  iVar8 = (int)param_3[4] * piVar9[4] * 0x2000 + 0x400;
+  iVar11 = (piVar9[9] * (int)param_3[9] + piVar9[0x19] * (int)param_3[0x19]) * 0x1a9a;
+  iVar18 = piVar9[9] * (int)param_3[9] * 0x1071 + iVar11;
+  iVar11 = piVar9[0x19] * (int)param_3[0x19] * -0x45a4 + iVar11;
+  iVar12 = piVar9[0x13] * (int)param_3[0x13] - piVar9[0x23] * (int)param_3[0x23];
+  iVar3 = piVar9[0x13] * (int)param_3[0x13] + piVar9[0x23] * (int)param_3[0x23];
+  iVar13 = (piVar9[0xc] * (int)param_3[0xc] + piVar9[0x1c] * (int)param_3[0x1c]) * 0x1a9a;
+  iVar20 = piVar9[0xc] * (int)param_3[0xc] * 0x1071 + iVar13;
+  iVar13 = piVar9[0x1c] * (int)param_3[0x1c] * -0x45a4 + iVar13;
+  iVar21 = piVar9[0x11] * (int)param_3[0x11] + piVar9[0x21] * (int)param_3[0x21];
+  iVar23 = piVar9[0x11] * (int)param_3[0x11] - piVar9[0x21] * (int)param_3[0x21];
+  iVar14 = (piVar9[10] * (int)param_3[10] + piVar9[0x1a] * (int)param_3[0x1a]) * 0x1a9a;
+  iVar27 = piVar9[10] * (int)param_3[10] * 0x1071 + iVar14;
+  iVar14 = piVar9[0x1a] * (int)param_3[0x1a] * -0x45a4 + iVar14;
+  iVar15 = piVar9[0x14] * (int)param_3[0x14] - piVar9[0x24] * (int)param_3[0x24];
+  iVar26 = piVar9[0x14] * (int)param_3[0x14] + piVar9[0x24] * (int)param_3[0x24];
+  iVar19 = piVar9[0x12] * (int)param_3[0x12] - piVar9[0x22] * (int)param_3[0x22];
+  iVar16 = piVar9[0x12] * (int)param_3[0x12] + piVar9[0x22] * (int)param_3[0x22];
+  iVar28 = (piVar9[8] * (int)param_3[8] + piVar9[0x18] * (int)param_3[0x18]) * 0x1a9a;
+  iVar4 = piVar9[8] * (int)param_3[8] * 0x1071 + iVar28;
+  iVar28 = piVar9[0x18] * (int)param_3[0x18] * -0x45a4 + iVar28;
+  iVar29 = iVar6 + iVar12 * 0xb50;
+  iVar5 = iVar6 + iVar12 * -0x2d40 >> 0xb;
+  iVar33 = iVar2 + iVar23 * 0xb50;
+  iVar6 = iVar3 * 0x194c + iVar29;
+  iVar29 = iVar29 + iVar3 * -0x194c;
+  iVar12 = piVar9[0x10] * (int)param_3[0x10] - piVar9[0x20] * (int)param_3[0x20];
+  iVar7 = piVar9[0x10] * (int)param_3[0x10] + piVar9[0x20] * (int)param_3[0x20];
+  iVar30 = iVar21 * 0x194c + iVar33;
+  iVar33 = iVar33 + iVar21 * -0x194c;
+  iVar22 = iVar8 + iVar15 * 0xb50;
+  iVar21 = iVar8 + iVar15 * -0x2d40 >> 0xb;
+  iVar3 = iVar6 + iVar1 >> 0xb;
+  iVar1 = iVar6 - iVar1 >> 0xb;
+  iVar34 = iVar32 + iVar19 * 0xb50;
+  iVar8 = iVar26 * 0x194c + iVar22;
+  iVar24 = iVar16 * 0x194c + iVar34;
+  iVar34 = iVar34 + iVar16 * -0x194c;
+  iVar22 = iVar22 + iVar26 * -0x194c;
+  iVar15 = iVar8 - iVar20 >> 0xb;
+  iVar6 = iVar30 + iVar18 >> 0xb;
+  iVar26 = (iVar3 + iVar6) * 0x1a9a;
+  iVar6 = iVar6 * 0x1071 + iVar26;
+  iVar26 = iVar3 * -0x45a4 + iVar26;
+  iVar25 = iVar17 + iVar12 * 0xb50;
+  iVar17 = (iVar17 + iVar12 * -0x2d40 >> 0xb) + 0x10;
+  iVar12 = iVar8 + iVar20 >> 0xb;
+  iVar3 = iVar24 + iVar27 >> 0xb;
+  iVar8 = iVar3 - iVar12;
+  iVar12 = iVar12 + iVar3;
+  iVar3 = iVar7 * 0x194c + iVar25;
+  iVar25 = iVar25 + iVar7 * -0x194c;
+  iVar7 = (iVar3 + iVar4 >> 0xb) + 0x10;
+  iVar20 = (iVar3 - iVar4 >> 0xb) + 0x10;
+  iVar3 = iVar8 * 0xb50 + iVar7 * 0x2000;
+  iVar4 = iVar12 * 0x194c + iVar3;
+  iVar3 = iVar3 + iVar12 * -0x194c;
+  iVar16 = *param_4;
+  *(undefined1 *)(iVar16 + param_5) =
+       *(undefined1 *)(iVar31 + ((uint)((iVar4 + iVar6) * 0x10) >> 0x16));
+  iVar16 = iVar16 + param_5;
+  *(undefined1 *)(iVar16 + 4) = *(undefined1 *)(iVar31 + ((uint)((iVar4 - iVar6) * 0x10) >> 0x16));
+  iVar4 = iVar29 - iVar10 >> 0xb;
+  iVar12 = iVar22 - iVar13 >> 0xb;
+  *(undefined1 *)(iVar16 + 1) = *(undefined1 *)(iVar31 + ((uint)((iVar3 + iVar26) * 0x10) >> 0x16));
+  *(undefined1 *)(iVar16 + 3) = *(undefined1 *)(iVar31 + ((uint)((iVar3 - iVar26) * 0x10) >> 0x16));
+  *(undefined1 *)(iVar16 + 2) =
+       *(undefined1 *)(iVar31 + ((uint)((iVar7 * 0x2000 + iVar8 * -0x2d40) * 0x10) >> 0x16));
+  iVar3 = iVar29 + iVar10 >> 0xb;
+  iVar6 = iVar33 + iVar11 >> 0xb;
+  iVar8 = (iVar3 + iVar6) * 0x1a9a;
+  iVar10 = iVar6 * 0x1071 + iVar8;
+  iVar8 = iVar3 * -0x45a4 + iVar8;
+  iVar6 = iVar13 + iVar22 >> 0xb;
+  iVar3 = iVar34 + iVar14 >> 0xb;
+  iVar7 = iVar3 - iVar6;
+  iVar6 = iVar6 + iVar3;
+  iVar13 = (iVar25 + iVar28 >> 0xb) + 0x10;
+  iVar3 = iVar7 * 0xb50 + iVar13 * 0x2000;
+  iVar16 = iVar3 + iVar6 * 0x194c;
+  iVar3 = iVar3 + iVar6 * -0x194c;
+  iVar6 = param_4[1];
+  *(undefined1 *)(iVar6 + param_5) =
+       *(undefined1 *)(iVar31 + ((uint)((iVar10 + iVar16) * 0x10) >> 0x16));
+  iVar6 = iVar6 + param_5;
+  *(undefined1 *)(iVar6 + 4) = *(undefined1 *)(iVar31 + ((uint)((iVar16 - iVar10) * 0x10) >> 0x16));
+  *(undefined1 *)(iVar6 + 1) = *(undefined1 *)(iVar31 + ((uint)((iVar8 + iVar3) * 0x10) >> 0x16));
+  *(undefined1 *)(iVar6 + 3) = *(undefined1 *)(iVar31 + ((uint)((iVar3 - iVar8) * 0x10) >> 0x16));
+  iVar3 = iVar2 + iVar23 * -0x2d40 >> 0xb;
+  iVar10 = (iVar5 + iVar3) * 0x1a9a;
+  *(undefined1 *)(iVar6 + 2) =
+       *(undefined1 *)(iVar31 + ((uint)((iVar13 * 0x2000 + iVar7 * -0x2d40) * 0x10) >> 0x16));
+  iVar7 = iVar3 * 0x1071 + iVar10;
+  iVar10 = iVar5 * -0x45a4 + iVar10;
+  iVar3 = iVar32 + iVar19 * -0x2d40 >> 0xb;
+  iVar8 = iVar3 - iVar21;
+  iVar21 = iVar21 + iVar3;
+  iVar2 = param_4[2];
+  iVar3 = iVar33 - iVar11 >> 0xb;
+  iVar5 = (iVar4 + iVar3) * 0x1a9a;
+  iVar6 = iVar4 * -0x45a4 + iVar5;
+  iVar5 = iVar3 * 0x1071 + iVar5;
+  iVar3 = iVar8 * 0xb50 + iVar17 * 0x2000;
+  iVar4 = iVar3 + iVar21 * 0x194c;
+  iVar3 = iVar3 + iVar21 * -0x194c;
+  *(undefined1 *)(iVar2 + param_5) =
+       *(undefined1 *)(iVar31 + ((uint)((iVar7 + iVar4) * 0x10) >> 0x16));
+  iVar2 = iVar2 + param_5;
+  *(undefined1 *)(iVar2 + 4) = *(undefined1 *)(iVar31 + ((uint)((iVar4 - iVar7) * 0x10) >> 0x16));
+  *(undefined1 *)(iVar2 + 1) = *(undefined1 *)(iVar31 + ((uint)((iVar10 + iVar3) * 0x10) >> 0x16));
+  *(undefined1 *)(iVar2 + 3) = *(undefined1 *)(iVar31 + ((uint)((iVar3 - iVar10) * 0x10) >> 0x16));
+  *(undefined1 *)(iVar2 + 2) =
+       *(undefined1 *)(iVar31 + ((uint)((iVar17 * 0x2000 + iVar8 * -0x2d40) * 0x10) >> 0x16));
+  iVar3 = iVar34 - iVar14 >> 0xb;
+  iVar2 = iVar3 - iVar12;
+  iVar12 = iVar12 + iVar3;
+  iVar3 = iVar30 - iVar18 >> 0xb;
+  iVar4 = (iVar1 + iVar3) * 0x1a9a;
+  iVar8 = iVar1 * -0x45a4 + iVar4;
+  iVar7 = (iVar25 - iVar28 >> 0xb) + 0x10;
+  iVar4 = iVar3 * 0x1071 + iVar4;
+  iVar1 = iVar2 * 0xb50 + iVar7 * 0x2000;
+  iVar21 = iVar12 * 0x194c + iVar1;
+  iVar1 = iVar1 + iVar12 * -0x194c;
+  iVar3 = param_4[3];
+  *(undefined1 *)(iVar3 + param_5) =
+       *(undefined1 *)(iVar31 + ((uint)((iVar21 + iVar5) * 0x10) >> 0x16));
+  iVar3 = iVar3 + param_5;
+  *(undefined1 *)(iVar3 + 4) = *(undefined1 *)(iVar31 + ((uint)((iVar21 - iVar5) * 0x10) >> 0x16));
+  *(undefined1 *)(iVar3 + 1) = *(undefined1 *)(iVar31 + ((uint)((iVar1 + iVar6) * 0x10) >> 0x16));
+  *(undefined1 *)(iVar3 + 3) = *(undefined1 *)(iVar31 + ((uint)((iVar1 - iVar6) * 0x10) >> 0x16));
+  *(undefined1 *)(iVar3 + 2) =
+       *(undefined1 *)(iVar31 + ((uint)((iVar7 * 0x2000 + iVar2 * -0x2d40) * 0x10) >> 0x16));
+  iVar1 = param_4[4];
+  iVar3 = iVar24 - iVar27 >> 0xb;
+  iVar6 = iVar3 - iVar15;
+  iVar15 = iVar15 + iVar3;
+  iVar3 = iVar6 * 0xb50 + iVar20 * 0x2000;
+  iVar12 = iVar15 * 0x194c + iVar3;
+  iVar3 = iVar3 + iVar15 * -0x194c;
+  *(undefined1 *)(iVar1 + param_5) =
+       *(undefined1 *)(iVar31 + ((uint)((iVar12 + iVar4) * 0x10) >> 0x16));
+  iVar1 = iVar1 + param_5;
+  *(undefined1 *)(iVar1 + 4) = *(undefined1 *)(iVar31 + ((uint)((iVar12 - iVar4) * 0x10) >> 0x16));
+  *(undefined1 *)(iVar1 + 1) = *(undefined1 *)(iVar31 + ((uint)((iVar3 + iVar8) * 0x10) >> 0x16));
+  *(undefined1 *)(iVar1 + 3) = *(undefined1 *)(iVar31 + ((uint)((iVar3 - iVar8) * 0x10) >> 0x16));
+  *(undefined1 *)(iVar1 + 2) =
+       *(undefined1 *)(iVar31 + ((uint)((iVar20 * 0x2000 + iVar6 * -0x2d40) * 0x10) >> 0x16));
+  return;
+}
+
+

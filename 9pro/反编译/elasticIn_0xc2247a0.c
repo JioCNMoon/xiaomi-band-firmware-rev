@@ -12,7 +12,7 @@ void elasticIn(void)
     FUN_0c221cbc();
     FUN_0c223334(iVar2);
     FUN_0c2246d4();
-    func_0x0c06b0e8(6,0x2c69d45d,0x2c69c996,0x2c69e761,*(undefined4 *)(iVar1 + 0xc));
+    FUN_0c06b0e8(6,0x2c69d45d,0x2c69c996,0x2c69e761,*(undefined4 *)(iVar1 + 0xc));
   }
   return;
 }

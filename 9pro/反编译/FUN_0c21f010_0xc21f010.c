@@ -1,4 +1,6 @@
-//  @ 0xc21f010  (thumb)
+// FUN_0c21f010 @ 0xc21f010  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c21f010(void)
 
@@ -10,7 +12,7 @@ void FUN_0c21f010(void)
   undefined3 uStack_147;
   
   func_0x0c4349c0(auStack_158,0,0x150);
-  auStack_158[0] = 0x41f02;
+  auStack_158[0] = _FUN_0c21f050;
   uStack_150 = 0x12;
   cVar1 = cRam200cb4c4;
   if (cRam200cb4c4 != '\x01') {
@@ -22,7 +24,7 @@ void FUN_0c21f010(void)
     }
   }
   _cStack_148 = CONCAT31(0x701,cVar1);
-  func_0x0c44f53e(auStack_158);
+  FUN_0c44f53e(auStack_158);
   return;
 }
 

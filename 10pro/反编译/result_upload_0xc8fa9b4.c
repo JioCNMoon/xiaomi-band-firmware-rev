@@ -1,4 +1,4 @@
-// result_upload @ 0xc8fa9b4  (FUN_0c3a2658)
+// result_upload @ 0xc8fa9b4  (thumb)
 
 undefined4 result_upload(int *param_1,int *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -28,7 +28,7 @@ undefined4 result_upload(int *param_1,int *param_2,undefined4 param_3,undefined4
   param_1[0x98] = (int)piVar2 + iVar5;
   (**(code **)(*param_2 + 0xd0))(param_2,0);
   iVar5 = param_2[5];
-  uVar1 = func_0x0c8cdfd0(param_1);
+  uVar1 = FUN_0c8cdfd0(param_1);
   func_0x0ca00748(iVar5,uVar1);
   (**(code **)(*param_1 + 0xdc))(param_1,0x10);
   return 0;

@@ -1,11 +1,11 @@
-// FUN_0c4cee4a @ 0xc4cee4a  (FUN_0c3a2658)
+// FUN_0c4cee4a @ 0xc4cee4a  (thumb)
 
 void FUN_0c4cee4a(void)
 
 {
   int in_r3;
   
-  gnss_geofence_event(2,*(undefined4 *)(in_r3 + 0xc));
+  CURLOPT_TIMEOUT_MS(2,*(undefined4 *)(in_r3 + 0xc));
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc4b7098  (thumb)
+// FUN_0c4b7098 @ 0xc4b7098  (thumb)
 
 undefined4 FUN_0c4b7098(float *param_1,int param_2,uint param_3)
 
@@ -29,9 +29,9 @@ undefined4 FUN_0c4b7098(float *param_1,int param_2,uint param_3)
     fVar6 = fVar6 + (-fVar6 + (fVar5 - fVar7) * (fVar5 - fVar7)) / (float)uVar2;
   }
   fVar6 = ((float)uVar2 / (float)(uVar2 - 1)) * fVar6;
-  uVar4 = func_0x0c48cbac();
+  uVar4 = FUN_0c48cbac();
   if ((!NAN(fVar6)) && ((int)((uint)(fVar6 < 0.0) << 0x1f) < 0)) {
-    puVar1 = (undefined4 *)func_0x0c064120();
+    puVar1 = (undefined4 *)nfc_app_bridge_sem_timedwait();
     *puVar1 = 0x21;
     return 0xffc00000;
   }

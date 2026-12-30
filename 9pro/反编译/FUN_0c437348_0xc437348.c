@@ -1,4 +1,4 @@
-//  @ 0xc437348  (thumb)
+// FUN_0c437348 @ 0xc437348  (thumb)
 
 int FUN_0c437348(int param_1,undefined4 param_2,undefined4 param_3)
 
@@ -17,12 +17,12 @@ int FUN_0c437348(int param_1,undefined4 param_2,undefined4 param_3)
   uVar3 = 0x3d6;
   while( true ) {
     while( true ) {
-      uVar6 = func_0x0c064b8a(0x2c68194c,uVar3,0);
+      uVar6 = FUN_0c064b8a(0x2c68194c,uVar3,0);
 LAB_0c437364:
       if (uVar4 < 0x8000) break;
       uVar3 = 0x3d7;
     }
-    uVar1 = func_0x0c1ca50c(*(undefined1 *)uVar6,(int)((ulonglong)uVar6 >> 0x20));
+    uVar1 = FUN_0c1ca50c(*(undefined1 *)uVar6,(int)((ulonglong)uVar6 >> 0x20));
     if (uVar1 < 0x11) break;
     uVar3 = 0x3d9;
   }

@@ -1,4 +1,4 @@
-//  @ 0xc03d228  (thumb)
+// FUN_0c03d228 @ 0xc03d228  (thumb)
 
 int FUN_0c03d228(int param_1,undefined4 param_2)
 
@@ -13,7 +13,7 @@ int FUN_0c03d228(int param_1,undefined4 param_2)
   
   uStack_24 = param_2;
   if (param_1 == 0) {
-    func_0x0c064b8a(0x2c5d90dc,0xcd,0);
+    FUN_0c064b8a(0x2c5d90dc,0xcd,0);
     uStack_24 = extraout_r1;
   }
   iStack_20 = 0;

@@ -1,4 +1,4 @@
-//  @ 0xc4bfd34  (thumb)
+// FUN_0c4bfd34 @ 0xc4bfd34  (thumb)
 
 void FUN_0c4bfd34(void)
 
@@ -14,7 +14,7 @@ void FUN_0c4bfd34(void)
   iVar4 = 0x2c7af34c;
   do {
     uVar2 = *(undefined4 *)(iVar4 + 4);
-    iVar1 = func_0x0c4bfb70(uVar2);
+    iVar1 = FUN_0c4bfb70(uVar2);
     if (iVar1 < 1) {
       FUN_0c4bfd20(uVar2);
     }

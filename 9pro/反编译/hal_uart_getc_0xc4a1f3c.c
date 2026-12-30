@@ -11,7 +11,7 @@ void hal_uart_getc(int param_1)
     auStack_18[0] = uVar1 / 1000000;
     auStack_18[1] = 0;
     auStack_18[2] = ((int)((ulonglong)auStack_18[0] * 0xfff0bdc0) + uVar1) * 1000;
-    func_0x0c45f23c(auStack_18,0,(int)((ulonglong)auStack_18[0] * 0xfff0bdc0 >> 0x20));
+    FUN_0c45f23c(auStack_18,0,(int)((ulonglong)auStack_18[0] * 0xfff0bdc0 >> 0x20));
   }
   return;
 }

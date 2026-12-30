@@ -34,7 +34,7 @@ LAB_0c161b76:
         FUN_0c14d1fa(param_1,param_5,0x2c662707,0x2c62996e);
       }
       else {
-        uVar1 = func_0x0c44cc20(param_1,auStack_60,param_5);
+        uVar1 = FUN_0c44cc20(param_1,auStack_60,param_5);
         common_ecb(param_2,0x2c662707,uVar1);
       }
       goto LAB_0c161b76;

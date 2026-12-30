@@ -9,7 +9,7 @@ void init_ctrl_center_is_limit(int param_1,undefined4 param_2,int param_3,undefi
   int iVar4;
   
   iVar4 = (param_3 + 1) * 0x10;
-  iVar1 = func_0x0c0f9de2(param_1,0x26,iVar4,param_4,param_4);
+  iVar1 = FUN_0c0f9de2(param_1,0x26,iVar4,param_4,param_4);
   *(char *)(iVar1 + 6) = (char)param_3;
   *(undefined4 *)(iVar1 + 0xc) = param_2;
   *(int *)(param_1 + 0xc) = *(int *)(param_1 + 0xc) + (param_3 + 1) * -0x10 + 0x10;
@@ -29,7 +29,7 @@ void init_ctrl_center_is_limit(int param_1,undefined4 param_2,int param_3,undefi
   *(undefined1 *)(piVar2 + 2) = 0x66;
   *(int *)(param_1 + 0xc) = *(int *)(param_1 + 0xc) + 0x10;
   if (0 < *(int *)(*(int *)(param_1 + 0x10) + 0xc)) {
-    func_0x0c0f9e4e(param_1);
+    FUN_0c0f9e4e(param_1);
   }
   return;
 }

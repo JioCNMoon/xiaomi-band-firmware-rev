@@ -7,7 +7,7 @@ void redraw_barcode(int param_1,undefined4 *param_2)
   undefined4 *puVar2;
   undefined4 uVar3;
   
-  puVar1 = (undefined4 *)func_0x0c0fe956(param_1,param_2,0x17);
+  puVar1 = (undefined4 *)FUN_0c0fe956(param_1,param_2,0x17);
   if ((*(byte *)(puVar1 + 2) & 0xf) == 0) {
     puVar1 = (undefined4 *)nfc_tap_pay_success(param_1,param_2,0x2c77a397);
   }

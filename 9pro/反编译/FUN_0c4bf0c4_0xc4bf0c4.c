@@ -1,4 +1,4 @@
-//  @ 0xc4bf0c4  (thumb)
+// FUN_0c4bf0c4 @ 0xc4bf0c4  (thumb)
 
 void FUN_0c4bf0c4(short *param_1)
 
@@ -12,7 +12,7 @@ void FUN_0c4bf0c4(short *param_1)
   int iVar7;
   int iVar8;
   
-  iVar1 = func_0x0c4bf0bc();
+  iVar1 = FUN_0c4bf0bc();
   iVar2 = (**(code **)(iVar1 + 8))(4);
   uVar3 = (**(code **)(iVar1 + 8))(4);
   iVar6 = uVar3 - iVar2;

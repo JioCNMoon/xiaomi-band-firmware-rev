@@ -1,4 +1,4 @@
-//  @ 0xc0f9154  (thumb)
+// FUN_0c0f9154 @ 0xc0f9154  (thumb)
 
 void FUN_0c0f9154(int param_1,undefined4 param_2,int param_3)
 
@@ -13,10 +13,10 @@ void FUN_0c0f9154(int param_1,undefined4 param_2,int param_3)
   unaff_r8 = *(undefined4 *)(param_1 + 0x34);
   if (3 < param_3 - 0x122U) goto LAB_0c0f919e;
   alipay_log_ext(param_1,0);
-  uVar2 = func_0x0c100dfc(*(undefined4 *)(param_1 + 0x34),0x2c654e8e,
-                          **(undefined4 **)(param_1 + 0x3c));
+  uVar2 = FUN_0c100dfc(*(undefined4 *)(param_1 + 0x34),0x2c654e8e,**(undefined4 **)(param_1 + 0x3c))
+  ;
   do {
-    func_0x0c100dfc(unaff_r8,0x2c64a939,uVar1,uVar2);
+    FUN_0c100dfc(unaff_r8,0x2c64a939,uVar1,uVar2);
 LAB_0c0f9196:
     FUN_0c0f896c(*(undefined4 *)(param_1 + 0x34),3);
 LAB_0c0f919e:

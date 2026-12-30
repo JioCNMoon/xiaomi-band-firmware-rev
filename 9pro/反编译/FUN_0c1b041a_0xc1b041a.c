@@ -1,4 +1,4 @@
-//  @ 0xc1b041a  (thumb)
+// FUN_0c1b041a @ 0xc1b041a  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c1b0506) */
 /* WARNING: Removing unreachable block (ram,0x0c1b0446) */
@@ -12,10 +12,10 @@ void FUN_0c1b041a(undefined4 param_1,undefined4 param_2,undefined4 param_3)
   
   *(undefined4 *)(unaff_r5 + 0x40) = param_1;
   software_hlt(0x1c);
-  func_0x0c40e850(unaff_r5 + 0x90,param_2,param_3,0xc1b04c4);
-  func_0x0c18c7c4();
-  func_0x0c18b4c8();
-  func_0x0c19a874(0xc1b047c,0,0x2c67a3a2);
+  FUN_0c40e850(unaff_r5 + 0x90,param_2,param_3,0xc1b04c4);
+  city_list_destory();
+  add_list_refresh();
+  sleep_setting_topic_push(0xc1b047c,0,0x2c67a3a2);
   return;
 }
 

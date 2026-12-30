@@ -1,4 +1,4 @@
-//  @ 0xc27ea0c  (thumb)
+// FUN_0c27ea0c @ 0xc27ea0c  (thumb)
 
 void FUN_0c27ea0c(void)
 
@@ -19,9 +19,9 @@ void FUN_0c27ea0c(void)
     uRam200cdeac = 1;
     uStack_60 = 0;
     uStack_5c = 0x11;
-    uStack_50 = func_0x0c0645e0(0x2c6bd24c);
-    uStack_54 = func_0x0c0645e0(0x2c6bcfde);
-    uStack_4c = func_0x0c0645e0(0x2c6be99d);
+    uStack_50 = FUN_0c0645e0(0x2c6bd24c);
+    uStack_54 = FUN_0c0645e0(0x2c6bcfde);
+    uStack_4c = FUN_0c0645e0(0x2c6be99d);
     uStack_44 = 0x2c6bd222;
     uStack_40 = 0x2c6be941;
   }
@@ -32,24 +32,24 @@ void FUN_0c27ea0c(void)
       }
       uStack_60 = 2;
       uStack_5c = 0x11;
-      uStack_50 = func_0x0c0645e0(0x2c6be9b5);
-      uStack_54 = func_0x0c0645e0(0x2c6bcfde);
-      func_0x0c0645e0(0x2c6be99d);
+      uStack_50 = FUN_0c0645e0(0x2c6be9b5);
+      uStack_54 = FUN_0c0645e0(0x2c6bcfde);
+      FUN_0c0645e0(0x2c6be99d);
       return;
     }
     uStack_60 = 1;
     uStack_5c = 0x11;
-    uStack_50 = func_0x0c0645e0(0x2c6bd28a);
-    uStack_54 = func_0x0c0645e0(0x2c6bcfde);
-    uStack_4c = func_0x0c0645e0(0x2c6be99d);
+    uStack_50 = FUN_0c0645e0(0x2c6bd28a);
+    uStack_54 = FUN_0c0645e0(0x2c6bcfde);
+    uStack_4c = FUN_0c0645e0(0x2c6be99d);
     uStack_44 = 0x2c6bd260;
     uStack_40 = 0x2c6be96f;
   }
-  func_0x0c06b0e8(6,0x2c6be9c8,0x2c6be865,0x2c6c04e6);
+  FUN_0c06b0e8(6,0x2c6be9c8,0x2c6be865,0x2c6c04e6);
   puStack_18 = &UNK_0c2fa3f1;
   puStack_14 = &UNK_0c30194d;
   uStack_28 = 0;
-  func_0x0c471f28(&uStack_60);
+  FUN_0c471f28(&uStack_60);
   return;
 }
 

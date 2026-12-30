@@ -1,4 +1,4 @@
-//  @ 0xc3cd608  (thumb)
+// FUN_0c3cd608 @ 0xc3cd608  (thumb)
 
 void FUN_0c3cd608(int param_1)
 
@@ -8,7 +8,7 @@ void FUN_0c3cd608(int param_1)
   
   FUN_0c3c6a58();
   if ((param_1 == 0) || (uRam200d120e == 0)) {
-    func_0x0c06b0e8(4,0x2c74fe94,0x2c74ea2c,0x2c750ecd);
+    FUN_0c06b0e8(4,0x2c74fe94,0x2c74ea2c,0x2c750ecd);
   }
   else {
     iVar1 = FUN_0c3ca5ac(0xffffffff);
@@ -25,7 +25,7 @@ void FUN_0c3cd608(int param_1)
       FUN_0c3c9ec8(uVar2);
     }
     else {
-      func_0x0c468aec(param_1);
+      FUN_0c468aec(param_1);
       FUN_0c3c9ec8(param_1);
       FUN_0c3c6a58();
     }

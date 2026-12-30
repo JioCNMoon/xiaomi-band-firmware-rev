@@ -1,4 +1,4 @@
-// Data_Buffer_Overflow @ 0xc38960c  (FUN_0c3a2658)
+// Data_Buffer_Overflow @ 0xc38960c  (thumb)
 
 void Data_Buffer_Overflow(int *param_1,undefined4 param_2,int param_3)
 
@@ -30,8 +30,8 @@ void Data_Buffer_Overflow(int *param_1,undefined4 param_2,int param_3)
   }
   iVar2 = iVar2 + (int)param_1;
   if (param_3 == 0) {
-    func_0x0c130d20(6,0x2cb75ba0,0x2cb71b50,*(undefined1 *)(iVar2 + 0x67d),
-                    *(undefined4 *)((int)param_1 + 0x15),param_1[0xd1]);
+    FUN_0c130d20(6,0x2cb75ba0,0x2cb71b50,*(undefined1 *)(iVar2 + 0x67d),
+                 *(undefined4 *)((int)param_1 + 0x15),param_1[0xd1]);
     iVar3 = *param_1;
     iVar2 = *(int *)(iVar3 + -0xc) + (int)param_1;
     if (*(char *)(iVar2 + 0x67d) == '\0') {

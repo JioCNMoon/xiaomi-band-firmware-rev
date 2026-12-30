@@ -1,4 +1,4 @@
-//  @ 0xc3db2f2  (thumb)
+// FUN_0c3db2f2 @ 0xc3db2f2  (thumb)
 
 void FUN_0c3db2f2(int param_1,char param_2)
 
@@ -38,7 +38,7 @@ void FUN_0c3db2f2(int param_1,char param_2)
   uStack_9 = *(undefined1 *)(iVar1 + 0xf);
   uStack_8 = *(undefined1 *)(iVar1 + 0x11);
   uStack_7 = *(undefined1 *)(iVar1 + 0x12);
-  func_0x0c065cf0(&uStack_14,0,10);
+  FUN_0c065cf0(&uStack_14,0,10);
   return;
 }
 

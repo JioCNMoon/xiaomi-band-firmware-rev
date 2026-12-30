@@ -1,4 +1,4 @@
-//  @ 0xc0646b0  (thumb)
+// FUN_0c0646b0 @ 0xc0646b0  (thumb)
 
 void FUN_0c0646b0(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,7 +11,7 @@ void FUN_0c0646b0(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   func_0x0c4349f0(auStack_1a0,param_2,0x80);
   func_0x0c4349f0(auStack_a0,param_3,0x80);
   func_0x0c4349f0(auStack_120,param_4);
-  func_0x0c2fe1b4(param_1,0x721,auStack_1a0);
+  FUN_0c2fe1b4(param_1,0x721,auStack_1a0);
   return;
 }
 

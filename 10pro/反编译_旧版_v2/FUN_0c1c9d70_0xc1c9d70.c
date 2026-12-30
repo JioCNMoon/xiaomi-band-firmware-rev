@@ -1,0 +1,16 @@
+// FUN_0c1c9d70 @ 0xc1c9d70  (FUN_0c3a2658)
+
+uint FUN_0c1c9d70(int param_1,uint param_2,undefined4 param_3)
+
+{
+  if (((int)(param_2 << 0x11) < 0) ||
+     (((param_2 = param_2 & 0x8000, param_2 != 0 &&
+       (param_2 = *(uint *)(*(int *)(param_1 + 0x10) + 0x8c), param_2 != 0)) &&
+      (param_2 = *(uint *)(param_2 + 0x28) & 1, param_2 != 0)))) {
+    func_0x0c1c9b20(param_1,4,param_3);
+    param_2 = 0xffffffff;
+  }
+  return param_2;
+}
+
+

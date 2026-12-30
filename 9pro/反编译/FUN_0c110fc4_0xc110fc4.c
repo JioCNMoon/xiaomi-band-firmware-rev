@@ -1,6 +1,6 @@
-//  @ 0xc110fc4  (thumb)
+// FUN_0c110fc4 @ 0xc110fc4  (thumb)
 
-void thunk_FUN_0c110fa4(void)
+void FUN_0c110fc4(void)
 
 {
   int unaff_r7;

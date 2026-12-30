@@ -8,9 +8,9 @@ void is_visible(int param_1,int param_2)
   int unaff_r7;
   
   *(undefined1 *)(param_1 + param_2) = unaff_r4;
-  func_0x0c1bba44(param_1,0x40);
+  FUN_0c1bba44(param_1,0x40);
   *(undefined4 *)(unaff_r7 + 4) = unaff_r6;
-  func_0x0c3c1de0();
+  scroll_by_raw();
   return;
 }
 

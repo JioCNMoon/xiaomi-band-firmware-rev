@@ -1,4 +1,4 @@
-//  @ 0xc3074a4  (thumb)
+// FUN_0c3074a4 @ 0xc3074a4  (thumb)
 
 int FUN_0c3074a4(int param_1,int param_2,int param_3,int param_4)
 

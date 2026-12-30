@@ -1,4 +1,4 @@
-//  @ 0xc317ae4  (thumb)
+// FUN_0c317ae4 @ 0xc317ae4  (thumb)
 
 void FUN_0c317ae4(int param_1,int *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -13,13 +13,13 @@ void FUN_0c317ae4(int param_1,int *param_2,undefined4 param_3,undefined4 param_4
   if (uVar1 == 0) {
     if (puVar2 == (ushort *)0x0) goto LAB_0c317b9e;
 LAB_0c317bae:
-    func_0x0c070790(puVar2);
+    FUN_0c070790(puVar2);
   }
   else {
     iVar3 = *param_2 + 4 + (uint)*(ushort *)(*param_2 + 2) + (uint)*(byte *)(param_1 + 0x48);
     if (*(byte *)((int)param_2 + 0xd) < 2) {
       if (puVar2 != (ushort *)0x0) {
-        func_0x0c070790(puVar2);
+        FUN_0c070790(puVar2);
       }
       if (*(char *)((int)param_2 + 0xd) == '\0') {
         iVar4 = 1;

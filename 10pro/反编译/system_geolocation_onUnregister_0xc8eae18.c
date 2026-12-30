@@ -1,4 +1,4 @@
-// system_geolocation_onUnregister @ 0xc8eae18  (FUN_0c3a2658)
+// system_geolocation_onUnregister @ 0xc8eae18  (thumb)
 
 undefined8
 system_geolocation_onUnregister
@@ -11,7 +11,7 @@ system_geolocation_onUnregister
   
   iStack_20 = param_1;
   aiStack_1c[0] = param_2;
-  piVar1 = (int *)func_0x0c2e0cc8();
+  piVar1 = (int *)FUN_0c2e0cc8();
   (**(code **)(*piVar1 + 0x184))(piVar1,&iStack_20,param_4,aiStack_1c,param_5);
   return CONCAT44((float)(longlong)aiStack_1c[0],(float)(longlong)iStack_20);
 }

@@ -1,4 +1,4 @@
-//  @ 0xc4bfdf4  (thumb)
+// FUN_0c4bfdf4 @ 0xc4bfdf4  (thumb)
 
 undefined4 FUN_0c4bfdf4(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -13,7 +13,7 @@ undefined4 FUN_0c4bfdf4(undefined4 param_1,int param_2,undefined4 param_3,undefi
     }
     uStack_c = (uint)(param_2 == 1);
     uStack_8 = param_3;
-    func_0x0c4c1158(3,&uStack_c,param_3,param_4,param_1);
+    FUN_0c4c1158(3,&uStack_c,param_3,param_4,param_1);
   }
   return 0;
 }

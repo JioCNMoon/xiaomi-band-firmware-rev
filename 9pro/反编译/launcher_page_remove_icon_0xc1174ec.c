@@ -44,7 +44,7 @@ void launcher_page_remove_icon(void)
           if (*(code **)(iVar4 + 4) != (code *)0x0) {
             (**(code **)(iVar4 + 4))(*(char *)(iVar4 + 0x23),0x6002,&uStack_1c);
           }
-          func_0x0c11cfc4(iVar4 + 4);
+          update_clear_btn_item(iVar4 + 4);
         }
         iVar3 = iVar3 + -1;
         iVar4 = iVar4 + 0x24;
@@ -59,7 +59,7 @@ void launcher_page_remove_icon(void)
       }
       uRam200bc917 = 1;
       FUN_0c1174d2(0x200bc8dc);
-      while (iVar3 = fetch_scene_list(0x200bc88c), iVar3 != 0) {
+      while (iVar3 = FUN_0c10e6cc(0x200bc88c), iVar3 != 0) {
         FUN_0c10e620();
       }
       if (iRam200bc880 != 0) {

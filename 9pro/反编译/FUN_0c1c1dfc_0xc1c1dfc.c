@@ -1,4 +1,4 @@
-//  @ 0xc1c1dfc  (thumb)
+// FUN_0c1c1dfc @ 0xc1c1dfc  (thumb)
 
 void FUN_0c1c1dfc(int param_1,short *param_2,short *param_3)
 
@@ -64,14 +64,14 @@ void FUN_0c1c1dfc(int param_1,short *param_2,short *param_3)
         }
         iVar7 = FUN_0c1b9f7a(iVar20);
         if (param_1 == iVar7) break;
-        iVar20 = func_0x0c1d797c(iVar20);
+        iVar20 = FUN_0c1d797c(iVar20);
       }
     }
   }
   iVar7 = FUN_0c1bbd02(param_1);
-  iVar8 = delay_btn_event_cb(param_1);
+  iVar8 = FUN_0c1c1d68(param_1);
   iVar9 = interconnect_state_set(param_1);
-  iVar10 = func_0x0c1c0824(param_1);
+  iVar10 = FUN_0c1c0824(param_1);
   if (*(int *)(param_1 + 8) == 0) {
     bVar26 = 0xf;
 LAB_0c1c1e68:
@@ -162,7 +162,7 @@ LAB_0c1c1f20:
           param_3[2] = sVar23;
           *param_3 = (sVar23 - sStack_40) + 1;
         }
-        iVar7 = func_0x0c1d7944(0);
+        iVar7 = FUN_0c1d7944(0);
         sVar23 = (short)(((int)sVar4 * (((sVar4 - iVar12) - iVar13) - iVar21)) / (int)sVar24);
         if (iVar7 * 10 < 0xf0) {
           if (sVar23 < 1) {
@@ -192,7 +192,7 @@ LAB_0c1c1f20:
           if ((int)sVar27 < iVar12 + *(short *)(param_1 + 0x16)) {
             sVar18 = sVar18 + *(short *)(param_1 + 0x16);
             param_3[1] = sVar18;
-            iVar7 = func_0x0c1d7944(0);
+            iVar7 = FUN_0c1d7944(0);
             uVar17 = iVar7 * 10;
             if ((int)uVar17 < 0xf0) {
               uVar22 = 1;
@@ -215,7 +215,7 @@ LAB_0c1c1f20:
           if ((*(short *)(param_1 + 0x1a) - iVar21) - iVar13 < (int)param_3[3]) {
             sStack_50 = (*(short *)(param_1 + 0x1a) - sStack_3c) - sStack_50;
             param_3[3] = sStack_50;
-            iVar7 = func_0x0c1d7944(0);
+            iVar7 = FUN_0c1d7944(0);
             uVar17 = iVar7 * 10;
             if ((int)uVar17 < 0xf0) {
               uVar22 = 1;
@@ -248,7 +248,7 @@ LAB_0c1c1f20:
         param_2[1] = (sStack_3c - sStack_40) + 1;
         *param_2 = *(short *)(param_1 + 0x14);
         param_2[2] = *(short *)(param_1 + 0x18);
-        iVar7 = func_0x0c1d7944(0);
+        iVar7 = FUN_0c1d7944(0);
         sVar24 = (short)(((int)sVar18 * (((sVar18 - iVar14) - iVar15) - iVar20)) / (int)sVar27);
         if (iVar7 * 10 < 0xf0) {
           if (sVar24 < 1) {
@@ -286,7 +286,7 @@ LAB_0c1c1f20:
             if ((int)sVar2 < iVar14 + *(short *)(param_1 + 0x14) + iVar20) {
               sStack_44 = sStack_44 + *(short *)(param_1 + 0x14) + sVar3;
               *param_2 = sStack_44;
-              iVar20 = func_0x0c1d7944(0);
+              iVar20 = FUN_0c1d7944(0);
               uVar17 = iVar20 * 10;
               if ((int)uVar17 < 0xf0) {
                 uVar22 = 1;
@@ -319,7 +319,7 @@ LAB_0c1c1f20:
             if ((int)sVar2 < iVar14 + *(short *)(param_1 + 0x14)) {
               sVar3 = sVar3 + *(short *)(param_1 + 0x14);
               *param_2 = sVar3;
-              iVar7 = func_0x0c1d7944(0);
+              iVar7 = FUN_0c1d7944(0);
               uVar17 = iVar7 * 10;
               if ((int)uVar17 < 0xf0) {
                 uVar22 = 1;
@@ -345,7 +345,7 @@ LAB_0c1c1f20:
             sVar19 = (*(short *)(param_1 + 0x18) - sVar19) - sStack_44;
           }
           param_2[2] = sVar19;
-          iVar20 = func_0x0c1d7944(0);
+          iVar20 = FUN_0c1d7944(0);
           uVar17 = iVar20 * 10;
           if ((int)uVar17 < 0xf0) {
             uVar22 = 1;

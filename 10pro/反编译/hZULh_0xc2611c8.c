@@ -1,4 +1,4 @@
-// hZULh @ 0xc2611c8  (FUN_0c3a2658)
+// hZULh @ 0xc2611c8  (thumb)
 
 uint hZULh(byte *param_1,byte *param_2,undefined4 param_3,uint param_4)
 

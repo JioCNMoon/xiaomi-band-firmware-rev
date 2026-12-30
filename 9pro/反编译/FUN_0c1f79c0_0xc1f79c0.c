@@ -1,4 +1,4 @@
-//  @ 0xc1f79c0  (thumb)
+// FUN_0c1f79c0 @ 0xc1f79c0  (thumb)
 
 void FUN_0c1f79c0(int param_1)
 
@@ -29,8 +29,8 @@ void FUN_0c1f79c0(int param_1)
     puVar9 = (undefined4 *)(param_1 + 0x44);
     do {
       puVar2 = puVar9 + 1;
-      func_0x0c1bba44(*puVar2,1);
-      func_0x0c1bba44(puVar9[4],1);
+      FUN_0c1bba44(*puVar2,1);
+      FUN_0c1bba44(puVar9[4],1);
       puVar9 = puVar2;
     } while (puVar2 != (undefined4 *)(param_1 + 0x50));
   }
@@ -49,7 +49,7 @@ void FUN_0c1f79c0(int param_1)
   aiStack_64[0] = iRam2c6909d0;
   aiStack_64[1] = uRam2c6909d4;
   aiStack_64[2] = uRam2c6909d8;
-  func_0x0c066740(asStack_6c,6);
+  FUN_0c066740(asStack_6c,6);
   puVar5 = (uint *)(aiStack_64 + 0xc);
   pcVar16 = (char *)(param_1 + 0x78);
   psVar8 = asStack_6c;
@@ -113,7 +113,7 @@ LAB_0c1f7a3e:
           pl_PL(piVar11[6],(int)(short)((short)iVar7 + (-0x708 - (short)aiStack_64[iVar6 + 6])));
           iVar7 = piVar11[6];
 LAB_0c1f7b46:
-          func_0x0c1bbaba(iVar7,1);
+          FUN_0c1bbaba(iVar7,1);
         }
       }
       else if ((1 < *pbVar12) && (0x707 < iVar7 - aiStack_64[iVar6 + 3])) {
@@ -125,7 +125,7 @@ LAB_0c1f7b46:
     iVar6 = iVar6 + 1;
     piVar11 = piVar11 + 1;
     if (iVar6 == 3) {
-      func_0x0c1bb38a(param_1);
+      FUN_0c1bb38a(param_1);
       return;
     }
   } while( true );

@@ -1,4 +1,4 @@
-//  @ 0xc1e6e74  (thumb)
+// FUN_0c1e6e74 @ 0xc1e6e74  (thumb)
 
 undefined4 FUN_0c1e6e74(uint param_1)
 
@@ -13,7 +13,7 @@ undefined4 FUN_0c1e6e74(uint param_1)
 LAB_0c1e6e8a:
     uVar1 = *(undefined4 *)(param_1 * 4 + 0x2c688cf0);
 LAB_0c1e6e90:
-    func_0x0c1d97ec(2,0x2c685058,0x244,0x2c6893d1,0x2c685081,param_1,uVar1);
+    FUN_0c1d97ec(2,0x2c685058,0x244,0x2c6893d1,0x2c685081,param_1,uVar1);
     return 0;
   }
   if (param_1 < 100) {

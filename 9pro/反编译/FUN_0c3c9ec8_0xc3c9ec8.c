@@ -1,4 +1,4 @@
-//  @ 0xc3c9ec8  (thumb)
+// FUN_0c3c9ec8 @ 0xc3c9ec8  (thumb)
 
 void FUN_0c3c9ec8(int *param_1)
 
@@ -6,11 +6,11 @@ void FUN_0c3c9ec8(int *param_1)
   int *piVar1;
   
   if (param_1 == (int *)0x0) {
-    func_0x0c06b0e8(3,0x2c74ecb2,0x2c74ea2c,0x2c750d43);
+    FUN_0c06b0e8(3,0x2c74ecb2,0x2c74ea2c,0x2c750d43);
   }
   else {
-    func_0x0c06b0e8(6,0x2c74ecc6,0x2c74ea2c,0x2c750d43,*(undefined2 *)((int)param_1 + 0x16),
-                    (short)param_1[5],*(undefined1 *)((int)param_1 + 0x25));
+    FUN_0c06b0e8(6,0x2c74ecc6,0x2c74ea2c,0x2c750d43,*(undefined2 *)((int)param_1 + 0x16),
+                 (short)param_1[5],*(undefined1 *)((int)param_1 + 0x25));
     piVar1 = param_1;
     if (*(char *)((int)param_1 + 0x25) == '\a') {
       do {

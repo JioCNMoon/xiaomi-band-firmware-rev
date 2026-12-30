@@ -1,4 +1,4 @@
-//  @ 0xc2f7080  (thumb)
+// FUN_0c2f7080 @ 0xc2f7080  (thumb)
 
 int FUN_0c2f7080(int param_1,int param_2,undefined2 param_3,int param_4)
 
@@ -11,7 +11,7 @@ int FUN_0c2f7080(int param_1,int param_2,undefined2 param_3,int param_4)
   int iVar6;
   
   iVar6 = param_4;
-  iVar1 = func_0x0c071140(0x24);
+  iVar1 = FUN_0c071140(0x24);
   if (iVar1 != 0) {
     *(undefined2 *)(iVar1 + 8) = param_3;
     *(undefined4 *)(iVar1 + 4) = 0x20;

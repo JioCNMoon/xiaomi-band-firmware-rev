@@ -1,4 +1,4 @@
-// FUN_0c54866c @ 0xc54866c  (FUN_0c3a2658)
+// FUN_0c54866c @ 0xc54866c  (thumb)
 
 void FUN_0c54866c(int param_1)
 
@@ -8,27 +8,27 @@ void FUN_0c54866c(int param_1)
   
   uVar2 = (uint)*(ushort *)(param_1 + 0xd0);
   if (uVar2 - 0x17 < 0x2d) {
-    func_0x0c125c38(0x2cbd13a8);
+    FUN_0c125c38(0x2cbd13a8);
     return;
   }
   if (uVar2 - 0x44 < 0x2d) {
-    func_0x0c125c38(0x2cbd13c0);
+    FUN_0c125c38(0x2cbd13c0);
     return;
   }
   if (uVar2 - 0x71 < 0x2d) {
-    func_0x0c125c38(0x2cbd13d4);
+    FUN_0c125c38(0x2cbd13d4);
     return;
   }
   if (uVar2 - 0x9e < 0x2d) {
-    func_0x0c125c38(0x2cbd13ec);
+    FUN_0c125c38(0x2cbd13ec);
     return;
   }
   if (uVar2 - 0xcb < 0x2d) {
-    func_0x0c125c38(0x2cbd1400);
+    FUN_0c125c38(0x2cbd1400);
     return;
   }
   if (uVar2 - 0xf8 < 0x2d) {
-    func_0x0c125c38(0x2cbd1418);
+    FUN_0c125c38(0x2cbd1418);
     return;
   }
   if (uVar2 - 0x125 < 0x2d) {
@@ -37,7 +37,7 @@ void FUN_0c54866c(int param_1)
   else {
     uVar1 = 0x2cbd1444;
   }
-  func_0x0c125c38(uVar1);
+  FUN_0c125c38(uVar1);
   return;
 }
 

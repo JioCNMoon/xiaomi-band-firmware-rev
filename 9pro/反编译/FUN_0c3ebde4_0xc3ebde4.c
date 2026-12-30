@@ -1,4 +1,4 @@
-//  @ 0xc3ebde4  (thumb)
+// FUN_0c3ebde4 @ 0xc3ebde4  (thumb)
 
 void FUN_0c3ebde4(undefined4 param_1,undefined4 param_2)
 
@@ -17,7 +17,7 @@ void FUN_0c3ebde4(undefined4 param_1,undefined4 param_2)
     if (iVar1 != 0) {
       puVar2 = &UNK_0c46677d;
     }
-    func_0x0c3eb8d8(param_1,puVar2,&uStack_18);
+    FUN_0c3eb8d8(param_1,puVar2,&uStack_18);
   }
   return;
 }

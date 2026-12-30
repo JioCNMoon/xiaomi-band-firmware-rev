@@ -1,4 +1,6 @@
-//  @ 0xc0fb390  (thumb)
+// FUN_0c0fb390 @ 0xc0fb390  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c0fb390(uint *param_1,undefined4 *param_2,int param_3)
 
@@ -14,7 +16,7 @@ void FUN_0c0fb390(uint *param_1,undefined4 *param_2,int param_3)
   iVar3 = *(int *)param_1[0xe];
   *(int *)param_1[0xe] = iVar3 + -1;
   if (iVar3 == 0) {
-    uVar1 = func_0x0c10aa68(param_1[0xe]);
+    uVar1 = FUN_0c10aa68(param_1[0xe]);
   }
   else {
     pbVar4 = *(byte **)(param_1[0xe] + 4);
@@ -23,14 +25,14 @@ void FUN_0c0fb390(uint *param_1,undefined4 *param_2,int param_3)
   }
   *param_1 = uVar1;
   if ((uVar1 == 10) || (uVar1 == 0xd)) {
-    on_create(param_1);
+    FUN_0c0f9234(param_1);
   }
 LAB_0c0fb3c8:
   do {
     while (uVar1 = *param_1, uVar1 == 0xd) {
 LAB_0c0fb45c:
       alipay_log_ext(param_1,10);
-      on_create(param_1);
+      FUN_0c0f9234(param_1);
       if (param_2 == (undefined4 *)0x0) {
         *(undefined4 *)(param_1[0xf] + 4) = 0;
       }
@@ -41,7 +43,7 @@ LAB_0c0fb45c:
         if (param_2 != (undefined4 *)0x0) {
           uVar2 = 0x2c6618f6;
         }
-        uVar2 = func_0x0c100dfc(param_1[0xd],0x2c64ab46,uVar2,uVar5);
+        uVar2 = FUN_0c100dfc(param_1[0xd],_alipay_reboot_deactive_cb,uVar2,uVar5);
         FUN_0c0f9154(param_1,uVar2,0x121);
         goto LAB_0c0fb454;
       }
@@ -53,7 +55,7 @@ LAB_0c0fb3d8:
       iVar3 = *(int *)param_1[0xe];
       *(int *)param_1[0xe] = iVar3 + -1;
       if (iVar3 == 0) {
-        uVar1 = func_0x0c10aa68(param_1[0xe]);
+        uVar1 = FUN_0c10aa68(param_1[0xe]);
       }
       else {
         pbVar4 = *(byte **)(param_1[0xe] + 4);
@@ -71,7 +73,7 @@ LAB_0c0fb3d8:
       *(int *)param_1[0xe] = iVar3 + -1;
       if (iVar3 == 0) {
 LAB_0c0fb454:
-        uVar5 = func_0x0c10aa68(param_1[0xe]);
+        uVar5 = FUN_0c10aa68(param_1[0xe]);
       }
       else {
         pbVar4 = *(byte **)(param_1[0xe] + 4);

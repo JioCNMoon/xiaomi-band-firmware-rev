@@ -1,4 +1,4 @@
-//  @ 0xc4be8dc  (thumb)
+// FUN_0c4be8dc @ 0xc4be8dc  (thumb)
 
 undefined4 FUN_0c4be8dc(float *param_1,int param_2,int param_3,int param_4)
 
@@ -19,11 +19,11 @@ undefined4 FUN_0c4be8dc(float *param_1,int param_2,int param_3,int param_4)
           for (iVar3 = 0; iVar3 < param_4; iVar3 = iVar3 + 1) {
             fVar6 = *param_1;
             fVar4 = param_1[1];
-            iVar2 = func_0x0c4865f8(fVar6,fVar4,0,0,iVar7);
+            iVar2 = FUN_0c4865f8(fVar6,fVar4,0,0,iVar7);
             if (iVar2 != 0) {
               return 0;
             }
-            iVar2 = func_0x0c4865bc(fVar6,fVar4,0,0);
+            iVar2 = FUN_0c4865bc(fVar6,fVar4,0,0);
             if (iVar2 != 0) {
               return 0;
             }

@@ -1,12 +1,12 @@
-//  @ 0xc254984  (thumb)
+// FUN_0c254984 @ 0xc254984  (thumb)
 
 void FUN_0c254984(undefined4 param_1,int param_2)
 
 {
   if (param_2 == 0x12) {
-    func_0x0c3dbbd0(0x200a6370);
+    FUN_0c3dbbd0(0x200a6370);
     FUN_0c24f02c();
-    func_0x0c42d758();
+    AlgoGoMore();
     FUN_0c25478c();
     if (-1 < *(int *)(iRam200cd044 + 0x1c) << 0x1f) {
       FUN_0c24fa34();

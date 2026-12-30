@@ -1,4 +1,4 @@
-//  @ 0xc3da984  (thumb)
+// FUN_0c3da984 @ 0xc3da984  (thumb)
 
 void FUN_0c3da984(int param_1,int param_2)
 
@@ -24,7 +24,7 @@ void FUN_0c3da984(int param_1,int param_2)
             ((short)((*(short *)(iVar3 + 0x18) + 1) - *(short *)(iVar3 + 0x14)) >> 1);
     sVar2 = *(short *)(iVar3 + 0x16) +
             ((short)((*(short *)(iVar3 + 0x1a) + 1) - *(short *)(iVar3 + 0x16)) >> 1);
-    func_0x0c3ba874(auStack_64);
+    FUN_0c3ba874(auStack_64);
     uStack_60 = 0x33;
     sStack_56 = sVar1;
     sStack_54 = sVar2;
@@ -34,7 +34,7 @@ void FUN_0c3da984(int param_1,int param_2)
     puStack_24 = &UNK_0c43b1dd;
     uStack_3c = 2;
     puStack_2c = auStack_64;
-    func_0x0c3ca850(auStack_44);
+    FUN_0c3ca850(auStack_44);
     uStack_68 = CONCAT22(sVar2,sVar1);
     (**(code **)(iRam200a1d40 + 0x2c))(0x100000,uStack_68);
   }

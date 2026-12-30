@@ -1,4 +1,4 @@
-//  @ 0xc06fe0c  (thumb)
+// FUN_0c06fe0c @ 0xc06fe0c  (thumb)
 
 undefined4 FUN_0c06fe0c(int param_1,int *param_2)
 
@@ -28,7 +28,7 @@ undefined4 FUN_0c06fe0c(int param_1,int *param_2)
     if (bVar1) {
       setBasePriority(0x80);
     }
-    uVar3 = func_0x0c497d3c();
+    uVar3 = FUN_0c497d3c();
     if (uVar3 < uRam200b36ec) {
       uRam200b1ac0 = uRam200b1ac0 + 1;
     }
@@ -41,7 +41,7 @@ undefined4 FUN_0c06fe0c(int param_1,int *param_2)
                      (int)((ulonglong)uRam200b1ac0 * 0x8ffffc2));
     iVar5 = (int)lVar2;
     uRam200b36ec = uVar3;
-    iVar4 = func_0x0c486a24(iVar5,(int)((ulonglong)lVar2 >> 0x20),1000000,0);
+    iVar4 = FUN_0c486a24(iVar5,(int)((ulonglong)lVar2 >> 0x20),1000000,0);
     *param_2 = iVar4;
     param_2[1] = 0;
     uVar7 = 0;

@@ -125,8 +125,8 @@ code_r0x0c1563a2:
     lVar16 = (*pcVar11)(aiStack_60[0],(int)((ulonglong)in_d0 >> 0x20),(undefined4)uStack_68);
 code_r0x0c1563ae:
     uVar10 = (uint)lVar16;
-    uVar13 = func_0x0c486638(uVar10);
-    lVar17 = func_0x0c486004();
+    uVar13 = FUN_0c486638(uVar10);
+    lVar17 = FUN_0c486004();
     if ((lVar17 != lVar16) &&
        (uVar8 = (uint)((ulonglong)lVar16 >> 0x20) & 0x7fffffff, uVar13 = uVar10,
        0x7fefffff < uVar8 && (uint)(uVar10 == 0) <= 0x7ff00000 - uVar8)) {
@@ -168,7 +168,7 @@ code_r0x0c1563ae:
     break;
   default:
     uVar13 = 0xc156453;
-    func_0x0c064b80(puVar5,param_3,param_5,param_6);
+    FUN_0c064b80(puVar5,param_3,param_5,param_6);
     piVar7 = (int *)((int)puVar9 >> 0x1d);
     cVar2 = pcVar11[0x1f];
     vrev(extraout_d7,2);
@@ -187,7 +187,7 @@ code_r0x0c1563ae:
       puVar15[-10] = (uint)piVar7;
       puVar15[-0xc] = 0x3e;
       *(undefined8 *)(puVar15 + -6) = uVar18;
-      iVar12 = on_signal(cVar2);
+      iVar12 = FUN_0c156150(cVar2);
       uVar13 = puVar15[-6];
       if (iVar12 < 0) {
         FUN_0c14c0d0(cVar2);

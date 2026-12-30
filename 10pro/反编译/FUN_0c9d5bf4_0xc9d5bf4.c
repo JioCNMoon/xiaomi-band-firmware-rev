@@ -1,9 +1,9 @@
-// FUN_0c9d5bf4 @ 0xc9d5bf4  (FUN_0c3a2658)
+// FUN_0c9d5bf4 @ 0xc9d5bf4  (thumb)
 
 void FUN_0c9d5bf4(void)
 
 {
-  lineHeight();
+  FUN_0c9d52f0();
   return;
 }
 

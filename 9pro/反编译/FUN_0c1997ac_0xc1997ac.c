@@ -1,4 +1,4 @@
-//  @ 0xc1997ac  (thumb)
+// FUN_0c1997ac @ 0xc1997ac  (thumb)
 
 void FUN_0c1997ac(undefined4 param_1,uint param_2,undefined4 param_3,int param_4)
 
@@ -82,7 +82,7 @@ void FUN_0c1997ac(undefined4 param_1,uint param_2,undefined4 param_3,int param_4
   cVar1 = *(char *)(unaff_r5 + 8);
   *(char *)(unaff_r4 + 0x1c) = cVar1;
   if (cVar1 != '\0') {
-    func_0x0c06b0e8(6,0x2c674fa0,0x2c674d55);
+    FUN_0c06b0e8(6,0x2c674fa0,0x2c674d55);
   }
   return;
 }

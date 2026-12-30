@@ -1,4 +1,4 @@
-//  @ 0xc2dd318  (thumb)
+// FUN_0c2dd318 @ 0xc2dd318  (thumb)
 
 void FUN_0c2dd318(int param_1)
 
@@ -23,7 +23,7 @@ void FUN_0c2dd318(int param_1)
   undefined4 uStack_34;
   
   if (((bRam200d05cc & 0x1c) == 4) || ((bRam200d05cc & 0x60) == 0x20)) {
-    func_0x0c06b0e8(6,0x2c6e4086,0x2c68b4ac,0x2c6e4c6d);
+    FUN_0c06b0e8(6,0x2c6e4086,0x2c68b4ac,0x2c6e4c6d);
   }
   else {
     puVar2 = *(undefined4 **)(param_1 + 0xc);
@@ -45,7 +45,7 @@ void FUN_0c2dd318(int param_1)
       uStack_3c = puVar2[0xb];
       uStack_38 = puVar2[0xc];
       uStack_34 = puVar2[0xd];
-      func_0x0c42e7f0(0x430005,auStack_70);
+      gnss_mq_send(0x430005,auStack_70);
     }
   }
   return;

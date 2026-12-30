@@ -1,4 +1,4 @@
-// FUN_0c9c7000 @ 0xc9c7000  (FUN_0c3a2658)
+// FUN_0c9c7000 @ 0xc9c7000  (thumb)
 
 void FUN_0c9c7000(undefined4 param_1,short param_2,float param_3,undefined4 param_4,int param_5)
 
@@ -14,7 +14,7 @@ void FUN_0c9c7000(undefined4 param_1,short param_2,float param_3,undefined4 para
   
   cStack_14 = (char)param_4;
   if (cStack_14 == '\x01') {
-    func_0x0c130d20(3,0x2ccb239c,0x2cb8991c,0x2cdbd808);
+    FUN_0c130d20(3,0x2ccb239c,0x2cb8991c,0x2cdbd808);
     return;
   }
   sVar1 = *(short *)(param_5 + 0x30);
@@ -41,7 +41,7 @@ void FUN_0c9c7000(undefined4 param_1,short param_2,float param_3,undefined4 para
            (*(char *)(iVar3 + 0x13) == cStack_12)) {
           return;
         }
-        func_0x0c9c6c90();
+        FUN_0c9c6c90();
         return;
       }
       iVar3 = iVar3 + 0x14;

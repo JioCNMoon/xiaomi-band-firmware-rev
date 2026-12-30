@@ -1,4 +1,4 @@
-//  @ 0xc043398  (thumb)
+// FUN_0c043398 @ 0xc043398  (thumb)
 
 code * FUN_0c043398(undefined4 param_1,int *param_2,code *param_3,uint param_4)
 
@@ -85,7 +85,7 @@ code * FUN_0c043398(undefined4 param_1,int *param_2,code *param_3,uint param_4)
   }
   param_2[4] = auStack_2c[0];
   *(uint *)(param_3 + 0x28) = param_4;
-  func_0x0c45b670(param_2);
+  FUN_0c45b670(param_2);
   return pcVar5;
 }
 

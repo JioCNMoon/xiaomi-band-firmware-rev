@@ -1,7 +1,7 @@
-// FUN_0c0e1b88 @ 0xc0e1b88  (FUN_0c3a2658)
+// FUN_0c0e1b88 @ 0xc0e1b88  (thumb)
 
 uint FUN_0c0e1b88(undefined4 *param_1,undefined4 *param_2,undefined4 param_3,undefined4 param_4,
-            undefined4 param_5,int param_6)
+                 undefined4 param_5,int param_6)
 
 {
   uint uVar1;
@@ -24,7 +24,7 @@ uint FUN_0c0e1b88(undefined4 *param_1,undefined4 *param_2,undefined4 param_3,und
   }
   else {
     if (*(char *)((int)param_2 + 6) != '\a') {
-      func_0x0c124180(0x2cb24098,0x46,0);
+      FUN_0c124180(0x2cb24098,0x46,0);
       return 0;
     }
     uVar2 = 0x80;

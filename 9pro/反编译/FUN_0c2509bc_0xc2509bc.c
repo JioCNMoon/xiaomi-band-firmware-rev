@@ -1,4 +1,4 @@
-//  @ 0xc2509bc  (thumb)
+// FUN_0c2509bc @ 0xc2509bc  (thumb)
 
 void FUN_0c2509bc(int param_1)
 
@@ -11,18 +11,18 @@ void FUN_0c2509bc(int param_1)
   undefined *puStack_28;
   undefined *puStack_1c;
   
-  func_0x0c23673c();
+  FUN_0c23673c();
   if ((*(byte *)(param_1 + 8) & 0x7f) == 7) {
     func_0x0c4349c0(auStack_3c,0,0x2c);
     uStack_38 = 0x160014;
-    func_0x0c3cd6a8(auStack_3c);
+    FUN_0c3cd6a8(auStack_3c);
     uStack_3d = 1;
     uStack_38 = 0x110000;
     uStack_34 = 8;
     puStack_30 = &uStack_3d;
     puStack_28 = &UNK_0c436481;
     puStack_1c = &UNK_0c4364bd;
-    func_0x0c3ca7b4(auStack_3c);
+    FUN_0c3ca7b4(auStack_3c);
   }
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc3286ac  (thumb)
+// FUN_0c3286ac @ 0xc3286ac  (thumb)
 
 void FUN_0c3286ac(void)
 
@@ -10,11 +10,11 @@ void FUN_0c3286ac(void)
   func_0x0c4349f0(unaff_r4 + 100);
   *(undefined1 *)(unaff_r4 + 0x6a) = 1;
   if (pcRam200d51f8 != (code *)0x0) {
-    func_0x0c310b84(*piRam200d5350 + 0x1c);
-    func_0x0c334dcc();
+    FUN_0c310b84(*piRam200d5350 + 0x1c);
+    FUN_0c334dcc();
     (*pcRam200d51f8)();
   }
-  func_0x0c070790();
+  FUN_0c070790();
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc31bc08  (thumb)
+// FUN_0c31bc08 @ 0xc31bc08  (thumb)
 
 void FUN_0c31bc08(void)
 
@@ -16,10 +16,10 @@ void FUN_0c31bc08(void)
   func_0x0c4349f0();
   *(char *)(unaff_r6 + 8) = (char)unaff_r4;
   if (unaff_r4 == 0) {
-    func_0x0c46a6f2(*piRam200d4eac + 8);
-    func_0x0c070790(unaff_r5 + -8);
+    FUN_0c46a6f2(*piRam200d4eac + 8);
+    FUN_0c070790(unaff_r5 + -8);
   }
-  func_0x0c316b88(uRam200d4e84,&UNK_0c39689f);
+  pluginsInstalled(uRam200d4e84,&UNK_0c39689f);
   return;
 }
 

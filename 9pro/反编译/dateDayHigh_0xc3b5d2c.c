@@ -19,12 +19,12 @@ void dateDayHigh(int param_1,undefined2 *param_2)
   short sStack_26;
   
   puVar7 = *(undefined2 **)(param_1 + 0xc);
-  iVar3 = func_0x0c3c8910();
+  iVar3 = FUN_0c3c8910();
   if (iVar3 == 2) {
-    iVar3 = func_0x0c2ff458(uRam200acccc,auStack_38,0x20);
+    iVar3 = FUN_0c2ff458(uRam200acccc,auStack_38,0x20);
     if (iVar3 != 0x20) goto LAB_0c3b5dec;
-    func_0x0c3b2ba4(0);
-    func_0x0c3ce6b8(0x2c74b11d,0);
+    FUN_0c3b2ba4(0);
+    FUN_0c3ce6b8(0x2c74b11d,0);
     if ((bRam200cde9f == 0) && (cRam200c9ab5 != '\0')) {
       if ((bStack_2f & 0x80) == 0) {
         if ((bStack_2f & 3) == 0) {
@@ -42,7 +42,7 @@ LAB_0c3b5e5a:
           uStack_3a = uStack_2c;
           if (bRam200d6a64 == 0) {
             bRam200d6a64 = 1;
-            uVar4 = func_0x0c3b352c(&uStack_3c);
+            uVar4 = FUN_0c3b352c(&uStack_3c);
             bRam200d6a65 = (byte)uVar4;
             goto LAB_0c3b5e5a;
           }
@@ -50,7 +50,7 @@ LAB_0c3b5e5a:
             uVar4 = 1;
           }
           else {
-            uVar4 = func_0x0c3b352c(&uStack_3c);
+            uVar4 = FUN_0c3b352c(&uStack_3c);
             uVar4 = (uVar4 ^ 1) & 0xff;
           }
           uVar4 = uVar4 & 1;
@@ -67,13 +67,13 @@ LAB_0c3b5e5a:
       }
     }
     if ((((char)bStack_2f < '\0') && (sStack_26 == 5)) && (cRam200b5ca2 != '\0')) {
-      if ((cRam200b5d86 != '\0') && (iVar3 = func_0x0c3c892c(), iVar3 != 0)) {
+      if ((cRam200b5d86 != '\0') && (iVar3 = FUN_0c3c892c(), iVar3 != 0)) {
         uRam200b5e39 = 6;
-        func_0x0c3cc990(0x2c6eed80);
+        FUN_0c3cc990(0x2c6eed80);
         uRam200b5e39 = 0;
         bg_img_opa(0x14,5);
       }
-      func_0x0c1b9fb8(uRam200bf388);
+      FUN_0c1b9fb8(uRam200bf388);
       goto LAB_0c3b5d40;
     }
     if ((bStack_2f & 3) == 0) {
@@ -103,15 +103,15 @@ LAB_0c3b5dec:
       uVar5 = 0x2c74b114;
     }
     cRam200d6a58 = cVar1;
-    func_0x0c06b0e8(6,0x2c649110,0x2c6be56b,0x2c74c3bb,uVar5);
+    FUN_0c06b0e8(6,0x2c649110,0x2c6be56b,0x2c74c3bb,uVar5);
     cVar1 = *(char *)(puVar7 + 2);
     if (cVar1 == '\x01') {
       cRam200ca479 = cVar1;
-      func_0x0c09996e(0x200ca480);
+      FUN_0c09996e(0x200ca480);
     }
     else if (cVar1 == '\0') {
-      func_0x0c09996e(0x200ca480);
-      func_0x0c099a74(0x200ca480,&UNK_0c4477e5,500,0,500,0);
+      FUN_0c09996e(0x200ca480);
+      FUN_0c099a74(0x200ca480,&UNK_0c4477e5,500,0,500,0);
     }
   }
   return;

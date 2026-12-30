@@ -1,4 +1,4 @@
-//  @ 0xc3c07bc  (thumb)
+// FUN_0c3c07bc @ 0xc3c07bc  (thumb)
 
 void FUN_0c3c07bc(undefined4 param_1,short param_2,int param_3,short param_4)
 
@@ -39,7 +39,7 @@ void FUN_0c3c07bc(undefined4 param_1,short param_2,int param_3,short param_4)
     bVar1 = *(byte *)(unaff_r4 + 0x69);
   }
   *(byte *)(unaff_r4 + 0x69) = bVar1 & 0xfb;
-  func_0x0c3ddc68(unaff_r7 + 0x1c);
+  FUN_0c3ddc68(unaff_r7 + 0x1c);
 LAB_0c3c0704:
   iVar3 = *(int *)(unaff_r6 + 0x10);
   if (iVar3 != 0) {

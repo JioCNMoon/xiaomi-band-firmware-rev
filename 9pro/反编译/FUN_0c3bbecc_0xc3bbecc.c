@@ -1,12 +1,12 @@
-//  @ 0xc3bbecc  (thumb)
+// FUN_0c3bbecc @ 0xc3bbecc  (thumb)
 
 undefined4 FUN_0c3bbecc(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
   undefined4 uVar1;
   
-  uVar1 = func_0x0c1bef90(0x2c74e5f0,param_1,param_3,param_4,param_4);
-  func_0x0c1be908();
+  uVar1 = FUN_0c1bef90(0x2c74e5f0,param_1,param_3,param_4,param_4);
+  pag_main_anim_state_changed_cb();
   return uVar1;
 }
 

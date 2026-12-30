@@ -1,9 +1,9 @@
-//  @ 0xc2fecec  (thumb)
+// FUN_0c2fecec @ 0xc2fecec  (thumb)
 
 undefined4 FUN_0c2fecec(void)
 
 {
-  func_0x0c070790();
+  FUN_0c070790();
   return 0xfffffff4;
 }
 

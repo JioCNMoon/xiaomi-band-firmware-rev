@@ -3,8 +3,8 @@
 void delay_timer_handler(void)
 
 {
-  func_0x0c03cc94(iRam200bfc68 + 0x1e8);
-  func_0x0c03cc94(iRam200bfc68 + 500);
+  FUN_0c03cc94(iRam200bfc68 + 0x1e8);
+  FUN_0c03cc94(iRam200bfc68 + 500);
   return;
 }
 

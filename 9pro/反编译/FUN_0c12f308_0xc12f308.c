@@ -1,4 +1,4 @@
-//  @ 0xc12f308  (thumb)
+// FUN_0c12f308 @ 0xc12f308  (thumb)
 
 undefined4 FUN_0c12f308(int *param_1,int *param_2,int param_3,undefined4 param_4)
 
@@ -15,7 +15,7 @@ LAB_0c12f314:
   }
   else {
     if ((((char)param_1[3] != '\x04') || ((int *)param_1[9] != param_2)) &&
-       (func_0x0c12be48(param_1), param_2 != (int *)0x0)) {
+       (is_continuous_focus_message(param_1), param_2 != (int *)0x0)) {
       iVar2 = *param_1;
       if ((((iVar2 != 0) && (*param_2 != 0)) && (iVar2 != *param_2)) || (param_2[1] != 0))
       goto LAB_0c12f314;

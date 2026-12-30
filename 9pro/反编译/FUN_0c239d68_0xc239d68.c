@@ -1,13 +1,13 @@
-//  @ 0xc239d68  (thumb)
+// FUN_0c239d68 @ 0xc239d68  (thumb)
 
 void FUN_0c239d68(int param_1,int param_2,undefined4 param_3)
 
 {
   if (iRam200cbd04 == 0) {
-    iRam200cbd04 = func_0x0c3b4534(0x310001,&UNK_0c2b97b5,param_2);
+    iRam200cbd04 = bg_grad_stop(0x310001,&UNK_0c2b97b5,param_2);
   }
   if (iRam200cbd20 == 0) {
-    iRam200cbd20 = func_0x0c3b4534(0x220002,&UNK_0c2b6977,param_2);
+    iRam200cbd20 = bg_grad_stop(0x220002,&UNK_0c2b6977,param_2);
   }
   uRam200cbd44 = 1;
   uRam200cbd4c = 0;

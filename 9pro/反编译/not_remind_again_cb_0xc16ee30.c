@@ -69,7 +69,7 @@ LAB_0c16ee68:
           uVar8 = uVar8 + uStack_54 / 0x18;
         }
         puVar3 = puVar5 + uStack_60 * 6;
-        uVar12 = heartrate_record(param_1,puVar3,uVar1,uVar2,uVar6,iVar9,puVar3);
+        uVar12 = FUN_0c155034(param_1,puVar3,uVar1,uVar2,uVar6,iVar9,puVar3);
         param_2 = (undefined4)((ulonglong)uVar12 >> 0x20);
         puVar7 = puVar5;
         if ((int)uVar12 < 0) goto LAB_0c16ef3e;
@@ -89,7 +89,7 @@ LAB_0c16ee68:
         bVar10 = 0xfffffffe < uVar6;
         uVar6 = uVar6 + 1;
       }
-      func_0x0c180ee4(puVar7,uStack_60,0x18,&UNK_0c1f01c1,&uStack_48);
+      FUN_0c180ee4(puVar7,uStack_60,0x18,&UNK_0c1f01c1,&uStack_48);
       param_2 = extraout_r1;
       if (iStack_44 == 0) {
         iVar9 = 0;
@@ -103,7 +103,7 @@ LAB_0c16ee68:
             param_2 = extraout_r1_01;
           }
           else {
-            uVar12 = on_language_changed(param_1,puVar5[5],uVar1,uVar2,uVar6,iVar9,*puVar5);
+            uVar12 = FUN_0c155398(param_1,puVar5[5],uVar1,uVar2,uVar6,iVar9,*puVar5);
             param_2 = (undefined4)((ulonglong)uVar12 >> 0x20);
             if ((int)uVar12 < 0) {
               uVar6 = uVar6 + 1;
@@ -120,7 +120,7 @@ LAB_0c16ee68:
           uStack_5c = uStack_5c - 1;
           iStack_64 = iStack_64 - (uint)bVar10;
           if (iStack_64 == -1 && uStack_5c == 0xffffffff) break;
-          uVar12 = on_language_changed(param_1,uVar4,uVar1,uVar2,uVar6,iVar9,0x300000000);
+          uVar12 = FUN_0c155398(param_1,uVar4,uVar1,uVar2,uVar6,iVar9,0x300000000);
           uVar4 = (undefined4)((ulonglong)uVar12 >> 0x20);
           if ((int)uVar12 < 0) goto LAB_0c16f064;
           bVar10 = 0xfffffffe < uVar6;
@@ -133,7 +133,7 @@ LAB_0c16ee68:
           {
             return uVar11;
           }
-          uVar12 = func_0x0c441c2c(param_1,uVar4,uVar1,uVar2,uVar6,iVar9);
+          uVar12 = FUN_0c441c2c(param_1,uVar4,uVar1,uVar2,uVar6,iVar9);
           uVar4 = (undefined4)((ulonglong)uVar12 >> 0x20);
           if ((int)uVar12 < 0) break;
           bVar10 = 0xfffffffe < uVar6;
@@ -152,7 +152,7 @@ LAB_0c16ef3e:
     }
   }
   else {
-    uVar11 = on_create();
+    uVar11 = FUN_0c16aa6c();
     param_2 = (undefined4)((ulonglong)uVar11 >> 0x20);
     if ((int)uVar11 == 0) {
       uStack_40 = 1;

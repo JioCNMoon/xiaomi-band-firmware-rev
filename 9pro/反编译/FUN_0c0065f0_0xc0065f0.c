@@ -1,4 +1,4 @@
-//  @ 0xc0065f0  (thumb)
+// FUN_0c0065f0 @ 0xc0065f0  (thumb)
 
 /* WARNING: Restarted to delay deadcode elimination for space: ram */
 
@@ -34,7 +34,7 @@ uint FUN_0c0065f0(void)
      (*(char *)(uVar5 + 0x20082d44) = cVar1, cVar1 != '\x03')) {
     uVar3 = (uint)(cVar1 == '\x02');
     if (uVar5 == 0) {
-      func_0x0c00b14c();
+      LD2OS_writeFile();
       if (uVar3 == 0) {
         uRam400000a8 = uRam400000a8 & 0xffdfffff;
         uVar5 = 0;
@@ -50,11 +50,11 @@ uint FUN_0c0065f0(void)
           *(uint *)(iVar4 + 0xa8) = in_r3;
         }
       }
-      func_0x0c00b15a();
+      BreamHelper_EnableBlindGalSearch();
       return uVar5;
     }
     if (uVar5 == 1) {
-      func_0x0c00b14c();
+      LD2OS_writeFile();
       if (uVar3 == 0) {
         uRam400000a8 = uRam400000a8 & 0xffe3ffff;
         uVar5 = 0;
@@ -70,11 +70,11 @@ uint FUN_0c0065f0(void)
           *(uint *)(iVar4 + 0xa8) = in_r3;
         }
       }
-      func_0x0c00b15a();
+      BreamHelper_EnableBlindGalSearch();
       return uVar5;
     }
     if (uVar5 == 2) {
-      func_0x0c00b14c();
+      LD2OS_writeFile();
       if (uVar3 == 0) {
         uRam40000180 = uRam40000180 & 0xffffffe3;
         uVar5 = 0;
@@ -90,7 +90,7 @@ uint FUN_0c0065f0(void)
           *(uint *)(iVar4 + 0x180) = in_r3;
         }
       }
-      func_0x0c00b15a();
+      BreamHelper_EnableBlindGalSearch();
       return uVar5;
     }
   }

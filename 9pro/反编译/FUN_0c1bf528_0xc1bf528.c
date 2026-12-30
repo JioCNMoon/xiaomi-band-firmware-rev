@@ -1,4 +1,4 @@
-//  @ 0xc1bf528  (thumb)
+// FUN_0c1bf528 @ 0xc1bf528  (thumb)
 
 void FUN_0c1bf528(undefined4 param_1,int param_2)
 
@@ -43,14 +43,14 @@ code_r0x0c1bf540:
 code_r0x0c1bf5c6:
       start_sport_cb(puVar8,1);
     }
-    goto code_r0x0c1bf5d0;
+    goto LAB_0c1bf5d0;
   case 9:
     uVar6 = 0x40;
     goto code_r0x0c1bf540;
   case 10:
     FUN_0c1bef78(puVar8,0x40);
     if ((puVar8[2] != 0) && ((*(byte *)(puVar8[2] + 0x18) & 3) == 2)) {
-      func_0x0c1c1dfc(puVar8,auStack_20,auStack_28);
+      FUN_0c1c1dfc(puVar8,auStack_20,auStack_28);
       FUN_0c1bb34e(puVar8,auStack_20);
       FUN_0c1bb34e(puVar8,auStack_28);
     }
@@ -60,12 +60,12 @@ code_r0x0c1bf5c6:
       if ((puVar8[7] & 0x810) != 0x810) {
         return;
       }
-      iVar3 = func_0x0c47482c(*puVar8);
+      iVar3 = FUN_0c47482c(*puVar8);
       if (iVar3 != 0) {
         return;
       }
-      iVar3 = func_0x0c1c076c(puVar8);
-      iVar9 = func_0x0c1c0824(puVar8);
+      iVar3 = interconnect_state_set(puVar8);
+      iVar9 = FUN_0c1c0824(puVar8);
       cVar1 = **(char **)(param_2 + 0x10);
       if (cVar1 == '\x12') {
 code_r0x0c1bf664:
@@ -103,7 +103,7 @@ code_r0x0c1bf664:
             }
             sVar2 = sVar2 - (short)(iVar3 >> 2);
 code_r0x0c1bf6da:
-            func_0x0c1c26b4(puVar8,(int)sVar2,0);
+            FUN_0c1c26b4(puVar8,(int)sVar2,0);
             return;
           }
         }
@@ -114,7 +114,7 @@ code_r0x0c1bf6da:
         }
         sVar2 = sVar2 - (short)(iVar3 >> 2);
       }
-      func_0x0c1c2ca0(puVar8,(int)sVar2,0);
+      FUN_0c1c2ca0(puVar8,(int)sVar2,0);
       return;
     }
     bVar7 = **(byte **)(param_2 + 0x10);
@@ -125,17 +125,17 @@ code_r0x0c1bf6da:
     if (bVar7 == 10) {
       return;
     }
-code_r0x0c1bf5d0:
-    func_0x0c1c0ad4(puVar8,0x1d,0);
+LAB_0c1bf5d0:
+    FUN_0c1c0ad4(puVar8,0x1d,0);
     break;
   case 0xe:
     if ((int)(puVar8[7] << 0x15) < 0) {
-      func_0x0c1c2c68(puVar8,1);
+      FUN_0c1c2c68(puVar8,1);
     }
-    func_0x0c47485a(puVar8[2]);
+    FUN_0c47485a(puVar8[2]);
     iVar3 = FUN_0c1b9ec2();
     if (iRam200bf388 == 0) {
-      func_0x0c1c1260(param_2);
+      move_device_to_index(param_2);
     }
     iVar9 = watch_nfc();
     if (iVar9 == 2) {
@@ -170,30 +170,30 @@ code_r0x0c1bf5de:
     break;
   case 0x14:
     uVar5 = FUN_0c1bad46(puVar8,0);
-    func_0x0c1c1308(param_2,uVar5);
+    FUN_0c1c1308(param_2,uVar5);
     break;
   case 0x24:
     iVar3 = FUN_0c1ba64c(puVar8,0);
     iVar9 = FUN_0c1ba65a(puVar8,0);
-    iVar4 = func_0x0c44f210(puVar8);
-    sVar2 = func_0x0c1c427c(puVar8,0,10);
+    iVar4 = mcu_opus_evt_handler(puVar8);
+    sVar2 = FUN_0c1c427c(puVar8,0,10);
     if ((((sVar2 != 0) || (iVar4 != 0)) || (iVar3 == 0x27d1)) || (iVar9 == 0x27d1)) {
       FUN_0c1baf98(puVar8);
     }
     break;
   case 0x2b:
-    iVar3 = func_0x0c44f210(puVar8);
-    sVar2 = func_0x0c1c427c(puVar8,0,10);
+    iVar3 = mcu_opus_evt_handler(puVar8);
+    sVar2 = FUN_0c1c427c(puVar8,0,10);
     if ((sVar2 != 0) || (iVar3 != 0)) {
       FUN_0c1baf98(puVar8);
     }
-    iVar3 = func_0x0c1c075e(puVar8);
+    iVar3 = interconnect_state_clear(puVar8);
     for (iVar9 = 0; iVar9 != iVar3; iVar9 = iVar9 + 1) {
       FUN_0c1baf98(*(undefined4 *)(*(int *)puVar8[2] + iVar9 * 4));
     }
     break;
   case 0x2c:
-    iVar3 = func_0x0c1c075e(puVar8);
+    iVar3 = interconnect_state_clear(puVar8);
     for (iVar9 = 0; iVar9 != iVar3; iVar9 = iVar9 + 1) {
       FUN_0c1baf98(*(undefined4 *)(*(int *)puVar8[2] + iVar9 * 4));
     }

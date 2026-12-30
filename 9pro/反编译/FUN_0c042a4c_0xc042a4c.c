@@ -1,4 +1,4 @@
-//  @ 0xc042a4c  (thumb)
+// FUN_0c042a4c @ 0xc042a4c  (thumb)
 
 void FUN_0c042a4c(undefined4 param_1,undefined4 *param_2)
 
@@ -18,7 +18,7 @@ void FUN_0c042a4c(undefined4 param_1,undefined4 *param_2)
   while( true ) {
     while( true ) {
       while( true ) {
-        func_0x0c064b8a(0x2c5d9172,uVar3,0);
+        FUN_0c064b8a(0x2c5d9172,uVar3,0);
         puVar5 = extraout_r1;
 LAB_0c042a60:
         puVar5 = (undefined4 *)*puVar5;
@@ -39,7 +39,7 @@ LAB_0c042a60:
   for (piVar6 = (int *)param_2[2]; piVar6 != (int *)0x0; piVar6 = (int *)*piVar6) {
     *(undefined1 *)(piVar6 + 0x14) = 1;
     if (((uVar7 & piVar6[0x12]) != 0) || ((uVar2 & piVar6[0x13]) != 0)) {
-      func_0x0c2fa58c(piVar6 + 0x15,2,1);
+      FUN_0c2fa58c(piVar6 + 0x15,2,1);
     }
     if (((uVar7 & piVar6[2]) != 0) || ((uVar2 & piVar6[3]) != 0)) {
       piVar6[5] = uVar1;

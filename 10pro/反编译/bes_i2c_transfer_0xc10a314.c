@@ -1,4 +1,4 @@
-// bes_i2c_transfer @ 0xc10a314  (FUN_0c3a2658)
+// bes_i2c_transfer @ 0xc10a314  (thumb)
 
 int bes_i2c_transfer(int *param_1,undefined4 param_2,int param_3,int param_4)
 

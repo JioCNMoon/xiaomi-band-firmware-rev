@@ -1,4 +1,4 @@
-// SeApi_Crackkey_lower_layer @ 0xc2f152c  (FUN_0c3a2658)
+// SeApi_Crackkey_lower_layer @ 0xc2f152c  (thumb)
 
 char SeApi_Crackkey_lower_layer
                (int param_1,undefined4 param_2,undefined2 param_3,undefined4 *param_4,
@@ -24,7 +24,7 @@ char SeApi_Crackkey_lower_layer
     uStack_284 = param_4[4];
     uStack_27e = param_5;
     uStack_280 = param_3;
-    cVar1 = func_0x0c2ec47c(param_1,auStack_2d4,0xf4);
+    cVar1 = FUN_0c2ec47c(param_1,auStack_2d4,0xf4);
     if (cVar1 == '\0' && cStack_2c8 == '\0') {
       cStack_2c8 = '\0';
     }

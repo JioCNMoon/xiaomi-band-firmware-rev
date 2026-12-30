@@ -18,7 +18,7 @@ int miwear_ancs_data_source_receive(uint param_1,int param_2)
         if (*(char *)(iVar4 + 0x2d) == '\0') {
           iVar4 = FUN_0c4ca1c8(0x2c7b13ec);
           if (iVar4 != 0) {
-            func_0x0c0ec318(0x2c7b1b90);
+            draw_alipay_select_list(0x2c7b1b90);
             return 0;
           }
         }
@@ -33,7 +33,7 @@ int miwear_ancs_data_source_receive(uint param_1,int param_2)
         else {
           uVar1 = FUN_0c4ca1c8(0x2c7b13ec);
           if (2 < uVar1) {
-            func_0x0c0ec318(0x2c7b1bc0,param_2);
+            draw_alipay_select_list(0x2c7b1bc0,param_2);
           }
           FUN_0c4cae8c(iVar4);
           iVar4 = 0;

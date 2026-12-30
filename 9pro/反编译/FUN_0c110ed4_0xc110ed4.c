@@ -1,4 +1,4 @@
-//  @ 0xc110ed4  (thumb)
+// FUN_0c110ed4 @ 0xc110ed4  (thumb)
 
 void FUN_0c110ed4(int *param_1,undefined4 param_2,undefined4 param_3,int *param_4)
 
@@ -14,9 +14,9 @@ void FUN_0c110ed4(int *param_1,undefined4 param_2,undefined4 param_3,int *param_
     param_4 = param_1;
   } while (unaff_r5 != *param_1);
   piVar1[1] = param_1[1];
-  func_0x0c07bbb2();
+  FUN_0c07bbb2();
 LAB_0c110eda:
-  func_0x0c480378(*(undefined4 *)(unaff_r4 + 0xc));
+  FUN_0c480378(*(undefined4 *)(unaff_r4 + 0xc));
   return;
 }
 

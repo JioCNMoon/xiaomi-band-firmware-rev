@@ -1,4 +1,4 @@
-//  @ 0xc3191c6  (thumb)
+// FUN_0c3191c6 @ 0xc3191c6  (thumb)
 
 void FUN_0c3191c6(int *param_1)
 
@@ -21,7 +21,7 @@ void FUN_0c3191c6(int *param_1)
   puVar1[3] = (char)((ushort)(short)param_1[0x1d] >> 8);
   puVar1[2] = (char)(short)param_1[0x1d];
   FUN_0c3180b8(iVar3,(short)param_1[0x1d],puVar1 + -3);
-  func_0x0c426e28(uStack_14,*(undefined2 *)(iVar3 + 0x26),(short)param_1[0x1d]);
+  FUN_0c426e28(uStack_14,*(undefined2 *)(iVar3 + 0x26),(short)param_1[0x1d]);
   *(undefined1 *)(param_1 + 0x1e) = 10;
   return;
 }

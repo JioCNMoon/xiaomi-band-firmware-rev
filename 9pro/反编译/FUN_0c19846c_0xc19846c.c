@@ -1,4 +1,4 @@
-//  @ 0xc19846c  (thumb)
+// FUN_0c19846c @ 0xc19846c  (thumb)
 
 void FUN_0c19846c(void)
 
@@ -12,8 +12,8 @@ void FUN_0c19846c(void)
   float fVar4;
   int iVar5;
   
-  func_0x0c449914();
-  func_0x0c449914();
+  FUN_0c449914();
+  FUN_0c449914();
   if (*(int *)(unaff_r4 + 0x20) << 0x1f < 0) {
     *(undefined1 *)(*(int *)(unaff_r4 + 8) + 0x1b) = *(undefined1 *)(unaff_r7 + 6);
     *(undefined1 *)(*(int *)(unaff_r4 + 8) + 0x1a) = *(undefined1 *)(unaff_r7 + 7);

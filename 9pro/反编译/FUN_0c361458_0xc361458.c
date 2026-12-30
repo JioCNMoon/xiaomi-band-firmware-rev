@@ -1,4 +1,6 @@
-//  @ 0xc361458  (thumb)
+// FUN_0c361458 @ 0xc361458  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c361458(int param_1)
 
@@ -17,9 +19,9 @@ void FUN_0c361458(int param_1)
       FUN_0c35e5e0(3,0x2c6aaf8d,0x2c70d161,0x26e,0x2c70d1e5,0x2c70d1af,0x2c5e8ede,0x2c70d171);
       uVar2 = 0x26e;
       while( true ) {
-        param_1 = func_0x0c064b8a(0x2c70cf71,uVar2,0);
+        param_1 = FUN_0c064b8a(_FUN_0c361530,uVar2,0);
 LAB_0c3614e4:
-        iVar5 = func_0x0c09119a(param_1 + 0x234);
+        iVar5 = FUN_0c09119a(param_1 + 0x234);
         if (iVar5 == 0) break;
         FUN_0c35e5e0(3,0x2c6aaf8d,0x2c70d161,0x270,0x2c70d21f,0x2c70d1af,0x2c5e8ede,0x2c70d1f8);
         uVar2 = 0x270;

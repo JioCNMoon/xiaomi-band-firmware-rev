@@ -1,4 +1,4 @@
-//  @ 0xc42ca78  (thumb)
+// FUN_0c42ca78 @ 0xc42ca78  (thumb)
 
 void FUN_0c42ca78(void)
 
@@ -13,9 +13,9 @@ void FUN_0c42ca78(void)
   undefined1 uStack_178;
   undefined1 uStack_176;
   
-  uVar1 = func_0x0c0e4bc4(auStack_184);
+  uVar1 = FUN_0c0e4bc4(auStack_184);
   if ((uVar1 & 0xfb) == 0) {
-    func_0x0c06b470();
+    num_connects();
     uRam200cfe84 = uStack_182;
     uRam200cfe85 = auStack_184[0];
     uRam200cfe87 = uStack_180;
@@ -26,7 +26,7 @@ void FUN_0c42ca78(void)
     uRam200cfe8a = uStack_176;
   }
   else {
-    func_0x0c06b0e8(3,0x2c76c0f5,0x2c76c0e7,0x2c76d5d9,uVar1);
+    FUN_0c06b0e8(3,0x2c76c0f5,0x2c76c0e7,0x2c76d5d9,uVar1);
   }
   return;
 }

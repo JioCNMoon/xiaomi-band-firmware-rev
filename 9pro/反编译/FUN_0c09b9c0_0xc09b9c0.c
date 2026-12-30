@@ -1,4 +1,4 @@
-//  @ 0xc09b9c0  (thumb)
+// FUN_0c09b9c0 @ 0xc09b9c0  (thumb)
 
 void FUN_0c09b9c0(int param_1,int param_2)
 
@@ -15,7 +15,7 @@ void FUN_0c09b9c0(int param_1,int param_2)
   if (iVar3 != 0) goto LAB_0c09b9da;
   uVar2 = 0x6b8;
   while( true ) {
-    uVar5 = func_0x0c064b8a(0x2c626395,uVar2);
+    uVar5 = FUN_0c064b8a(0x2c626395,uVar2);
     param_2 = (int)((ulonglong)uVar5 >> 0x20);
     iVar1 = (int)uVar5;
 LAB_0c09b9da:

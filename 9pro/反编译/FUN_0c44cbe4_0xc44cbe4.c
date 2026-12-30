@@ -1,4 +1,4 @@
-//  @ 0xc44cbe4  (thumb)
+// FUN_0c44cbe4 @ 0xc44cbe4  (thumb)
 
 void FUN_0c44cbe4(undefined4 param_1,ushort param_2)
 
@@ -30,7 +30,7 @@ LAB_0c44cbf6:
     if (0x39 < (int)puVar2 - unaff_r5) goto LAB_0c44cbf6;
     unaff_r4 = puVar2;
     if (param_2 < 0x80) goto code_r0x0c44cbe4;
-    iVar1 = func_0x0c180dd4(puVar2);
+    iVar1 = app_watchface_take_snapshot(puVar2);
     puVar2 = puVar2 + iVar1;
   } while( true );
 }

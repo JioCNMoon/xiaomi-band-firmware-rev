@@ -3,7 +3,7 @@
 void fi_FI(void)
 
 {
-  func_0x0c1bba44();
+  FUN_0c1bba44();
   return;
 }
 

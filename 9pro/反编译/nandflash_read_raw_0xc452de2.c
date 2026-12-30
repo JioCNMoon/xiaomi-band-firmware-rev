@@ -20,7 +20,7 @@ undefined4 nandflash_read_raw(void)
     uStack00000004 = 0x32;
     iStack00000000 = unaff_r7 + 6;
     *(undefined1 *)(unaff_r7 + 4) = unaff_r10;
-    iVar1 = func_0x0c110260(unaff_r7 + 4,2,0x10,unaff_r7 + 8);
+    iVar1 = FUN_0c110260(unaff_r7 + 4,2,0x10,unaff_r7 + 8);
     if ((iVar1 != 0) || (*(short *)(unaff_r7 + 6) != 0x10)) {
       return 0xffffffff;
     }

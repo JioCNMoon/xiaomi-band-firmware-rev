@@ -1,4 +1,4 @@
-//  @ 0xc030480  (thumb)
+// FUN_0c030480 @ 0xc030480  (thumb)
 
 void FUN_0c030480(int param_1,int param_2,undefined4 param_3,int param_4,undefined4 param_5,
                  uint param_6)
@@ -115,15 +115,15 @@ LAB_0c030550:
     iVar5 = (-iVar14 & 3U) + iVar14;
     iVar8 = (-iVar6 & 3U) + iVar6;
     iVar14 = iVar6 + iVar10 * 100 + (-iVar6 & 3U);
-    func_0x0c034a2c(iVar8,iVar5,param_3,param_2 + 0x7c,*(undefined4 *)(param_1 + 0x11e8),iVar10,
-                    *(undefined4 *)(param_1 + 0x13e0));
+    MingLiU(iVar8,iVar5,param_3,param_2 + 0x7c,*(undefined4 *)(param_1 + 0x11e8),iVar10,
+            *(undefined4 *)(param_1 + 0x13e0));
     FUN_0c02c1bc(param_2 + 0x50,param_1 + 0x1280,param_1 + 0x129c,param_1 + 0x122c,param_2 + 0x18c,
                  iVar8,iVar5,*(undefined4 *)(param_1 + 0x11e8),*(undefined4 *)(param_1 + 0x11e0),
                  *(undefined4 *)(param_1 + 0x13e0));
     FUN_0c03041c(param_1,param_2,param_5);
-    func_0x0c030820(iVar16,param_4 + *(int *)(param_1 + 0x121c) * -2,param_2 + 0x50,param_2 + 0x7c,
-                    auStack_68,*(undefined4 *)(param_1 + 0x11e8),*(undefined4 *)(param_1 + 0x11e0),
-                    *(int *)(param_1 + 0x121c));
+    FUN_0c030820(iVar16,param_4 + *(int *)(param_1 + 0x121c) * -2,param_2 + 0x50,param_2 + 0x7c,
+                 auStack_68,*(undefined4 *)(param_1 + 0x11e8),*(undefined4 *)(param_1 + 0x11e0),
+                 *(int *)(param_1 + 0x121c));
   }
   else {
     param_4 = param_4 + iVar6 * -2;
@@ -132,7 +132,7 @@ LAB_0c030550:
       iVar6 = iVar6 + *(int *)(param_1 + 0x11e8);
       iVar5 = iVar16;
       do {
-        func_0x0c031b20(iVar5,param_4,auStack_68[iVar8],iVar6);
+        FUN_0c031b20(iVar5,param_4,auStack_68[iVar8],iVar6);
         iVar10 = *(int *)(param_1 + 0x11e0);
         iVar8 = iVar8 + 1;
         param_4 = param_4 + *(int *)(param_1 + 0x11e8) * 2;
@@ -190,11 +190,11 @@ LAB_0c030550:
   else {
     iVar8 = 0xa3d70a;
   }
-  func_0x0c033134(param_1,&uStack_48,iVar16,iVar8,iVar14);
+  FUN_0c033134(param_1,&uStack_48,iVar16,iVar8,iVar14);
   orb_multitest(param_1,param_2 + 0x10,&uStack_48,param_1 + 0x1190,iVar14);
-  func_0x0c0332cc(param_2 + 400,param_2 + 0x1a0,iVar16,param_2 + 0x10,puStack_70,
-                  *(undefined4 *)(param_1 + 0x11e8),*(undefined4 *)(param_1 + 0x11e0),
-                  *(undefined4 *)(param_1 + 0x121c),*(undefined4 *)(param_1 + 0x13e0),iVar14);
+  FUN_0c0332cc(param_2 + 400,param_2 + 0x1a0,iVar16,param_2 + 0x10,puStack_70,
+               *(undefined4 *)(param_1 + 0x11e8),*(undefined4 *)(param_1 + 0x11e0),
+               *(undefined4 *)(param_1 + 0x121c),*(undefined4 *)(param_1 + 0x13e0),iVar14);
   *(undefined4 *)(param_1 + 0x1190) = uStack_48;
   *(undefined4 *)(param_1 + 0x1194) = uStack_44;
   *(undefined4 *)(param_1 + 0x1198) = uStack_40;

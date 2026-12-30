@@ -26,8 +26,8 @@ ulonglong pair_timer_timeout_handler
   int iStack_8;
   int iStack_4;
   
-  iVar1 = switch_event(param_3,param_4);
-  uVar8 = func_0x0c17724e(param_1,&iStack_10);
+  iVar1 = FUN_0c152346(param_3,param_4);
+  uVar8 = load_sleeptime_data(param_1,&iStack_10);
   iVar6 = (int)(uVar8 >> 0x20);
   piVar2 = (int *)uVar8;
   if (iVar6 == 6) {
@@ -35,7 +35,7 @@ ulonglong pair_timer_timeout_handler
   }
   else if (iVar1 == 0) {
     FUN_0c14d222(param_1,0x2c661ef8);
-    uStack_18 = func_0x0c4751f4(*(undefined4 *)(param_1 + 0x18));
+    uStack_18 = FUN_0c4751f4(*(undefined4 *)(param_1 + 0x18));
     uVar9 = sport_set_algo_stop_args
                       (param_1,(int)((ulonglong)uStack_18 >> 0x20),iStack_8,iStack_4,0,3,1,
                        &uStack_18);

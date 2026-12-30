@@ -1,4 +1,4 @@
-//  @ 0xc10e1ac  (thumb)
+// FUN_0c10e1ac @ 0xc10e1ac  (thumb)
 
 void FUN_0c10e1ac(void)
 
@@ -13,12 +13,12 @@ void FUN_0c10e1ac(void)
   uVar3 = 0;
   bStack_4d = 2;
   bVar2 = false;
-  func_0x0c1165ac(&bStack_4d,acStack_4c);
+  FUN_0c1165ac(&bStack_4d,acStack_4c);
   while (((uVar3 & 0xff) < (uint)bStack_4d && (!bVar2))) {
     iVar1 = (uVar3 & 0xff) * 0x1a;
     if (acStack_4c[iVar1 + 4] == '\x01') {
       if (acStack_4c[iVar1 + 2] == '\x01') {
-        func_0x0c11cfd0(acStack_4c[iVar1],1);
+        FUN_0c11cfd0(acStack_4c[iVar1],1);
         bVar2 = true;
       }
       else {

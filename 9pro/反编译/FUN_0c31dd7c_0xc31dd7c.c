@@ -1,4 +1,4 @@
-//  @ 0xc31dd7c  (thumb)
+// FUN_0c31dd7c @ 0xc31dd7c  (thumb)
 
 void FUN_0c31dd7c(int *param_1,undefined4 param_2,uint param_3)
 
@@ -28,18 +28,18 @@ void FUN_0c31dd7c(int *param_1,undefined4 param_2,uint param_3)
     for (iVar6 = *param_1; iVar7 = iVar1, iVar6 != 0; iVar6 = *(int *)(iVar6 + -8)) {
       while( true ) {
         if (iVar7 == 0) goto LAB_0c31ddd2;
-        iVar4 = func_0x0c06674e(iVar7,iVar6,0x10);
+        iVar4 = FUN_0c06674e(iVar7,iVar6,0x10);
         if (iVar4 == 0) break;
         iVar7 = *(int *)(iVar7 + -8);
       }
     }
-    puVar2 = (undefined4 *)func_0x0c30e73e(4);
-    func_0x0c30e788(param_2,puVar2);
-    uVar3 = func_0x0c46a320(*piVar5);
+    puVar2 = (undefined4 *)FUN_0c30e73e(4);
+    FUN_0c30e788(param_2,puVar2);
+    uVar3 = FUN_0c46a320(*piVar5);
     *puVar2 = uVar3;
     param_3 = param_3 - 1 & 0xffff;
 LAB_0c31ddd2:
-    func_0x0c30e936(aiStack_38);
+    FUN_0c30e936(aiStack_38);
     piVar5 = (int *)piVar5[-1];
   } while( true );
 }

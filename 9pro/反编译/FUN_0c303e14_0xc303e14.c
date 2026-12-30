@@ -1,4 +1,4 @@
-//  @ 0xc303e14  (thumb)
+// FUN_0c303e14 @ 0xc303e14  (thumb)
 
 int FUN_0c303e14(char *param_1)
 
@@ -27,7 +27,7 @@ code_r0x0c303e14:
       }
       if (unaff_r8 != (int *)0x0) {
 LAB_0c303dcc:
-        iVar2 = func_0x0c069e40(iVar1);
+        iVar2 = FUN_0c069e40(iVar1);
         if (iVar2 < 0) {
           return iVar2;
         }
@@ -37,7 +37,7 @@ LAB_0c303de2:
         goto LAB_0c303de6;
       }
 LAB_0c303dee:
-      iVar1 = func_0x0c069e40(unaff_r9);
+      iVar1 = FUN_0c069e40(unaff_r9);
       if (iVar1 < 0) {
         return iVar1;
       }

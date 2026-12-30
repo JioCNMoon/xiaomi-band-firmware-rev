@@ -1,4 +1,4 @@
-//  @ 0xc402e8c  (thumb)
+// FUN_0c402e8c @ 0xc402e8c  (thumb)
 
 undefined4 FUN_0c402e8c(void)
 
@@ -8,7 +8,7 @@ undefined4 FUN_0c402e8c(void)
   undefined2 unaff_r7;
   
   *in_r3 = unaff_r7;
-  uVar1 = func_0x0c4866c8();
+  uVar1 = FUN_0c4866c8();
   return uVar1;
 }
 

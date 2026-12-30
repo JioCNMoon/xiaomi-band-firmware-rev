@@ -1,6 +1,6 @@
-//  @ 0xc4fbb26  (thumb)
+// FUN_0c4fbb26 @ 0xc4fbb26  (thumb)
 
-undefined4 thunk_FUN_0c5003b6(int param_1,int param_2)
+undefined4 FUN_0c4fbb26(int param_1,int param_2)
 
 {
   int iVar1;

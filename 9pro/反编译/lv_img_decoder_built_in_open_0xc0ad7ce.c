@@ -16,7 +16,7 @@ int lv_img_decoder_built_in_open
   undefined4 auStack_1c [2];
   
   cStack_1d = param_4;
-  iVar1 = func_0x0c48468a(param_1,0x19);
+  iVar1 = FUN_0c48468a(param_1,0x19);
   if (iVar1 == 0) {
     puVar7 = (undefined4 *)param_1[2];
     auStack_1c[0] = *puVar7;

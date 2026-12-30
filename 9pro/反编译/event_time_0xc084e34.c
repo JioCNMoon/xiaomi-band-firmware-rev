@@ -19,7 +19,7 @@ uint event_time(int param_1)
     piVar1 = (int *)nfc_app_bridge_sem_timedwait();
     if (*piVar1 != 4) break;
 LAB_0c084e54:
-    iVar2 = func_0x0c2ff458(*(undefined4 *)(param_1 + 0xc),abStack_11,1);
+    iVar2 = FUN_0c2ff458(*(undefined4 *)(param_1 + 0xc),abStack_11,1);
     in_OV = '\0';
     cVar3 = iVar2 < 0;
     if (iVar2 == 0) {

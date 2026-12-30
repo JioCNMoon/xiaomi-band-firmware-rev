@@ -1,4 +1,4 @@
-//  @ 0xc4ac854  (thumb)
+// FUN_0c4ac854 @ 0xc4ac854  (thumb)
 
 void FUN_0c4ac854(undefined4 param_1,undefined4 param_2,undefined1 *param_3,undefined4 param_4)
 
@@ -13,11 +13,11 @@ void FUN_0c4ac854(undefined4 param_1,undefined4 param_2,undefined1 *param_3,unde
   uRam401f1000 = uRam401f1000 & 0xfffffffe;
   uRam200ea200 = param_4;
   if (-1 < (int)uRam200aed2c) {
-    func_0x0c4ad11c(uRam200aed2c & 0xff);
+    FUN_0c4ad11c(uRam200aed2c & 0xff);
     uRam200aed2c = 0xffffffff;
   }
   if (-1 < (int)uRam200aed24) {
-    func_0x0c4ad11c(uRam200aed24 & 0xff);
+    FUN_0c4ad11c(uRam200aed24 & 0xff);
     uRam200aed24 = 0xffffffff;
   }
   return;

@@ -1,4 +1,4 @@
-// need_update @ 0xc4548dc  (FUN_0c3a2658)
+// need_update @ 0xc4548dc  (thumb)
 
 void need_update(undefined4 *param_1)
 

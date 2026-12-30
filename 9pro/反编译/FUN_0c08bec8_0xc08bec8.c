@@ -1,4 +1,4 @@
-//  @ 0xc08bec8  (thumb)
+// FUN_0c08bec8 @ 0xc08bec8  (thumb)
 
 int * FUN_0c08bec8(int param_1,int param_2,int *param_3)
 
@@ -6,9 +6,9 @@ int * FUN_0c08bec8(int param_1,int param_2,int *param_3)
   int *piVar1;
   int *piVar2;
   
-  piVar1 = (int *)func_0x0c08ace4(param_1 + 4,0x40);
+  piVar1 = (int *)FUN_0c08ace4(param_1 + 4,0x40);
   if (piVar1 != (int *)0x0) {
-    func_0x0c08a8ca(piVar1,0x40);
+    FUN_0c08a8ca(piVar1,0x40);
     piVar2 = param_3;
     if (param_3 == (int *)0x0) {
       piVar2 = piVar1;

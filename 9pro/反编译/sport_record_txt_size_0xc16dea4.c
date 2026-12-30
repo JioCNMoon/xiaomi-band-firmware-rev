@@ -35,7 +35,7 @@ undefined4 sport_record_txt_size(undefined4 param_1)
   iVar6 = (int)((ulonglong)uVar11 >> 0x20);
   if ((int)uVar11 == 0) {
     if (((in_stack_00000008 == 0) && (0 < in_stack_00000000)) && (in_stack_00000004[1] != 3)) {
-      uVar11 = update_row_from_list(param_1,iVar6,*in_stack_00000004);
+      uVar11 = FUN_0c156764(param_1,iVar6,*in_stack_00000004);
       iVar6 = (int)((ulonglong)uVar11 >> 0x20);
       if (iVar6 == 6) goto LAB_0c16dfda;
       if (*(int *)((int)uVar11 + 4) == 1) {
@@ -68,7 +68,7 @@ undefined4 sport_record_txt_size(undefined4 param_1)
           uVar4 = extraout_r1_01;
         }
       }
-      uVar11 = on_language_changed(param_1,uVar4,uVar1,uVar2,uStack_4c);
+      uVar11 = FUN_0c154fe0(param_1,uVar4,uVar1,uVar2,uStack_4c);
       iVar3 = (int)((ulonglong)uVar11 >> 0x20);
       if (iVar3 == 6) {
 LAB_0c16dfc8:

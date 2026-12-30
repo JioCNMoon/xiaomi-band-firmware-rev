@@ -1,4 +1,4 @@
-//  @ 0xc316600  (thumb)
+// FUN_0c316600 @ 0xc316600  (thumb)
 
 void FUN_0c316600(undefined4 param_1,char *param_2)
 
@@ -25,7 +25,7 @@ void FUN_0c316600(undefined4 param_1,char *param_2)
     }
     auStack_2c[0] = 0x280018;
     if ((*pbVar3 & 0x60) == 0) {
-      func_0x0c426d34(pbVar3 + 0x18,pbVar3 + pbVar3[0x17] + 0x18,&uStack_2d,auStack_2c);
+      FUN_0c426d34(pbVar3 + 0x18,pbVar3 + pbVar3[0x17] + 0x18,&uStack_2d,auStack_2c);
     }
     iVar2 = FUN_0c315f9c(pbVar3 + 3,pbVar3[2],uStack_2d);
     FUN_0c30fe54(uVar5,iVar2,0,pbVar3[0xd],0,0);

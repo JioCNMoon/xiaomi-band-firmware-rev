@@ -48,12 +48,12 @@ int * TAI_open(uint *param_1,int param_2,int *param_3,int *param_4)
   }
 LAB_0c064288:
   iVar4 = 0x15180;
-  func_0x0c486984(uVar5,uVar3,0x15180,0);
+  FUN_0c486984(uVar5,uVar3,0x15180,0);
   uVar5 = iVar4 + (param_2 % 0x15180 - iVar7 % 0x15180) + 0x3f480;
   iVar4 = param_2 / 0x15180 + iVar7 / -0x15180 + uVar5 / 0x15180;
   uVar5 = uVar5 % 0x15180;
   iVar7 = 0x23ab1;
-  uVar12 = func_0x0c486984();
+  uVar12 = FUN_0c486984();
   iVar11 = iVar4 + -3 + iVar7;
   uVar8 = iVar11 / 0x23ab1 + 1 + (iVar11 % 0x23ab1 >> 0x1f);
   lVar1 = (ulonglong)(uVar8 + (uint)uVar12) * 400;
@@ -67,11 +67,11 @@ LAB_0c064288:
     if ((uVar3 & 3) == 0) {
       iVar4 = 100;
       iVar11 = 0;
-      func_0x0c486984(uVar3,iVar7);
+      FUN_0c486984(uVar3,iVar7);
       if (iVar11 == 0 && iVar4 == 0) {
         iVar4 = 400;
         iVar11 = 0;
-        func_0x0c486984(uVar3,iVar7);
+        FUN_0c486984(uVar3,iVar7);
         if (iVar11 == 0 && iVar4 == 0) {
           iVar4 = 1;
         }
@@ -116,11 +116,11 @@ LAB_0c064288:
     if ((uVar3 & 3) == 0) {
       iVar10 = 100;
       iVar4 = 0;
-      func_0x0c486984(uVar3,iVar7);
+      FUN_0c486984(uVar3,iVar7);
       if (iVar4 == 0 && iVar10 == 0) {
         iVar10 = 400;
         iVar4 = 0;
-        func_0x0c486984(uVar3,iVar7);
+        FUN_0c486984(uVar3,iVar7);
         if (iVar4 == 0 && iVar10 == 0) {
           iVar10 = 1;
         }

@@ -14,9 +14,9 @@ void toJsObj(void)
     for (iVar3 = *(int *)(iVar4 + 4); iVar3 != iVar4; iVar3 = *(int *)(iVar3 + 4)) {
       if ((*(int *)(iVar3 + 0xc) == 0) ||
          (pcVar2 = *(code **)(*(int *)(iVar3 + 0xc) + 0x58), pcVar2 == (code *)0x0)) {
-        iVar1 = func_0x0c3413d0(3);
+        iVar1 = FUN_0c3413d0(3);
         if (iVar1 != 0) {
-          func_0x0c06b0e8(3,0x2c6f8de6,0x2c6fc9f5);
+          FUN_0c06b0e8(3,0x2c6f8de6,0x2c6fc9f5);
         }
       }
       else {

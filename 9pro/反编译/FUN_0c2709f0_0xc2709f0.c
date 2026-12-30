@@ -1,4 +1,4 @@
-//  @ 0xc2709f0  (thumb)
+// FUN_0c2709f0 @ 0xc2709f0  (thumb)
 
 void FUN_0c2709f0(undefined4 param_1,undefined2 param_2)
 
@@ -18,7 +18,7 @@ void FUN_0c2709f0(undefined4 param_1,undefined2 param_2)
   puStack_1c = &UNK_0c43b1dd;
   uStack_38 = param_2;
   uStack_30 = param_1;
-  func_0x0c3ca7b4(auStack_3c);
+  FUN_0c3ca7b4(auStack_3c);
   return;
 }
 

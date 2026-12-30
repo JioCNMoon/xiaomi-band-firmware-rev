@@ -1,4 +1,4 @@
-//  @ 0xc235580  (thumb)
+// FUN_0c235580 @ 0xc235580  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c2355d2) */
 /* WARNING: Removing unreachable block (ram,0x0c2355c6) */
@@ -45,22 +45,22 @@ LAB_0c235626:
       *(undefined4 *)(unaff_r7 + 4) = 1;
       *(undefined4 *)(unaff_r7 + 8) = 0x2c6a3aaa;
       *(undefined **)(unaff_r7 + 0x10) = &UNK_0c373b3d;
-      iVar2 = func_0x0c3db6d4();
+      iVar2 = FUN_0c3db6d4();
       if (iVar2 != 0) {
         if (cRam200bd3aa == '\0') {
-          func_0x0c46aa64(unaff_r7 + 4);
+          FUN_0c46aa64(unaff_r7 + 4);
         }
         else {
-          func_0x0c2eeeb0(1);
+          FUN_0c2eeeb0(1);
         }
       }
       FUN_0c22af84(unaff_r4);
       return;
     }
     FUN_0c22e4f4();
-    iVar2 = func_0x0c3db6d4();
+    iVar2 = FUN_0c3db6d4();
     if (iVar2 == 0) {
-      func_0x0c2eeeb0(1);
+      FUN_0c2eeeb0(1);
     }
     FUN_0c22af84(unaff_r4);
     bVar1 = *unaff_r4;
@@ -102,7 +102,7 @@ LAB_0c235714:
       cRam200a405d = '\x01';
     }
     else {
-      func_0x0c3e39a8(0x140000);
+      FUN_0c3e39a8(0x140000);
     }
   }
   return;

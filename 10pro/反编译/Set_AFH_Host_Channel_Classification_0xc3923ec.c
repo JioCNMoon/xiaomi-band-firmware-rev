@@ -1,4 +1,4 @@
-// Set_AFH_Host_Channel_Classification @ 0xc3923ec  (FUN_0c3a2658)
+// Set_AFH_Host_Channel_Classification @ 0xc3923ec  (thumb)
 
 void Set_AFH_Host_Channel_Classification(int param_1)
 
@@ -12,11 +12,11 @@ void Set_AFH_Host_Channel_Classification(int param_1)
   }
   if (cVar1 != '\x02') {
     if (cVar1 == '\0') {
-      func_0x0c391c24();
+      FUN_0c391c24();
     }
     return;
   }
-  func_0x0c387848(param_1 + 0x248);
+  FUN_0c387848(param_1 + 0x248);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc0f5088  (thumb)
+// FUN_0c0f5088 @ 0xc0f5088  (thumb)
 
 void FUN_0c0f5088(undefined4 param_1,int param_2)
 
@@ -7,7 +7,7 @@ void FUN_0c0f5088(undefined4 param_1,int param_2)
     param_2 = 1;
   }
   iRam200bb2e8 = -param_2;
-  func_0x0c03cc94();
+  FUN_0c03cc94();
   return;
 }
 

@@ -1,4 +1,4 @@
-// deepcopy_video @ 0xc97d9c0  (FUN_0c3a2658)
+// deepcopy_video @ 0xc97d9c0  (thumb)
 
 void deepcopy_video(undefined4 param_1)
 

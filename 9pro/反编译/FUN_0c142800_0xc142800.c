@@ -1,4 +1,6 @@
-//  @ 0xc142800  (thumb)
+// FUN_0c142800 @ 0xc142800  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 int FUN_0c142800(int param_1,int param_2,int param_3,int param_4,undefined1 *param_5)
 
@@ -35,7 +37,7 @@ int FUN_0c142800(int param_1,int param_2,int param_3,int param_4,undefined1 *par
     return 0;
   }
   if (*(char *)(iVar8 + 0x159) == '\0') {
-    func_0x0c1242f4(param_1,0,1);
+    FUN_0c1242f4(param_1,0,1);
     if (extraout_r1 < 0) {
 LAB_0c1429a2:
       FUN_0c12f298(param_1,0x2c6587ba);
@@ -48,7 +50,7 @@ LAB_0c1429a2:
   }
   iVar8 = param_3 * 0xc + param_2;
   while (uVar9 = (uint)*(byte *)(iVar8 + 0x159), uVar9 - 1 < 3) {
-    lVar17 = func_0x0c1242f4(param_1,0,1);
+    lVar17 = FUN_0c1242f4(param_1,0,1);
     if (lVar17 < 0) goto LAB_0c1429a2;
     if (*(byte *)(iVar8 + 0x159) - 2 < 2) {
       if (*(byte *)(iVar8 + 0x159) == 3) {
@@ -62,9 +64,9 @@ LAB_0c1429a2:
       if (param_4 != 0) {
         lVar17 = 0;
       }
-      iVar13 = func_0x0c451e08(uVar4,uVar2,(int)lVar17,(int)((ulonglong)lVar17 >> 0x20));
+      iVar13 = FUN_0c451e08(uVar4,uVar2,(int)lVar17,(int)((ulonglong)lVar17 >> 0x20));
       if (iVar13 < 0) {
-        piVar14 = (int *)func_0x0c064120();
+        piVar14 = (int *)nfc_app_bridge_sem_timedwait();
         uVar15 = 0x2c6587d1;
         iVar8 = *piVar14;
         goto LAB_0c142a06;
@@ -77,7 +79,7 @@ LAB_0c1429a2:
         goto LAB_0c1429a2;
       }
     }
-    iVar13 = on_signal(param_1,param_2,param_3);
+    iVar13 = FUN_0c13ec4c(param_1,param_2,param_3);
     if (iVar13 != 0) {
       return iVar13;
     }
@@ -116,11 +118,11 @@ LAB_0c142a46:
       if (iVar3 == 0) {
         return 0x1b;
       }
-      func_0x0c0afa9c();
+      lv_gradient_get();
       if ((*(int *)(iVar13 + 0x428) == 0) || (*(char *)(*(int *)(iVar13 + 0x3f0) + 4) != '\0')) {
         iVar8 = -0x7100;
 LAB_0c142a52:
-        func_0x0c0afb62(iVar3);
+        FUN_0c0afb62(iVar3);
 LAB_0c142a58:
         (*pcRam200a19cc)(iVar3);
         uVar15 = 0x2c6587f6;
@@ -133,18 +135,18 @@ LAB_0c142a06:
         iVar8 = -0x7080;
         goto LAB_0c142a52;
       }
-      iVar8 = func_0x0c0afb70(iVar3);
+      iVar8 = lv_barcode_update(iVar3);
       if (iVar8 != 0) {
         if (iVar8 != -0x7f00) goto LAB_0c142a52;
         goto LAB_0c142a58;
       }
       *(undefined1 *)(*(int *)(iVar13 + 0x428) + 1) = 1;
       bt_connection_state_change_callback(param_1);
-      iVar8 = func_0x0c442e50(param_1,param_2,iVar10,aiStack_2c);
+      iVar8 = nuttx_audio_encode_open(param_1,param_2,iVar10,aiStack_2c);
       if (iVar8 == 0) {
         for (iVar8 = 0; iVar8 != *(int *)(param_1 + 0x484); iVar8 = iVar8 + 1) {
           if (aiStack_2c[0] == *(int *)(iVar8 * 0x5c + *(int *)(param_1 + 0x858) + 0xc)) {
-            setting_page_item_state();
+            FUN_0c13d250();
             break;
           }
         }
@@ -196,7 +198,7 @@ LAB_0c142a06:
               }
             }
             if (uVar9 == *(uint *)(param_1 + 0x484)) {
-              setting_page_item_state(piVar14);
+              FUN_0c13d250(piVar14);
             }
             else {
 LAB_0c142abe:
@@ -216,7 +218,7 @@ LAB_0c142abe:
             }
             piVar14[6] = *piVar16;
             piVar14[2] = **(int **)(param_2 + 0x230);
-            iStack_38 = settings_item_get_by_index(iStack_4c);
+            iStack_38 = FUN_0c13d088(iStack_4c);
             if (iStack_38 != 0) goto LAB_0c142b70;
             FUN_0c13d1e0(piVar14 + 8);
             piVar14[3] = 0;
@@ -233,7 +235,7 @@ LAB_0c142abe:
 LAB_0c142b70:
       create_item(param_1);
       if (iStack_38 == 0) {
-        func_0x0c0afb62(iVar3);
+        FUN_0c0afb62(iVar3);
         (*pcRam200a19cc)(iVar3);
       }
       if (iVar8 != 0) {
@@ -247,8 +249,8 @@ LAB_0c142b70:
     goto LAB_0c142be2;
   }
   *(undefined1 *)(param_3 * 0xc + param_2 + 0x158) = 2;
-  *(undefined **)(iVar7 + 0x148) = &UNK_0c1bb5a1;
-  *(undefined **)(iVar7 + 0x150) = &UNK_0c1bb5e1;
+  *(undefined4 *)(iVar7 + 0x148) = _FUN_0c142bfc;
+  *(undefined4 *)(iVar7 + 0x150) = _FUN_0c142c00;
   uVar6 = 1;
 LAB_0c142be2:
   *param_5 = uVar6;

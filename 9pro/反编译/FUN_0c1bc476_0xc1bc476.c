@@ -1,4 +1,4 @@
-//  @ 0xc1bc476  (thumb)
+// FUN_0c1bc476 @ 0xc1bc476  (thumb)
 
 void FUN_0c1bc476(int param_1,short param_2,short param_3)
 
@@ -24,9 +24,9 @@ void FUN_0c1bc476(int param_1,short param_2,short param_3)
       sVar3 = FUN_0c1bbd02(iVar6);
       sVar3 = *(short *)(iVar6 + 0x16) - sVar3;
     }
-    sVar1 = func_0x0c4597b6(iVar6);
+    sVar1 = FUN_0c4597b6(iVar6);
     param_2 = sVar1 + param_2 + sVar2;
-    sVar2 = func_0x0c45980e(iVar6);
+    sVar2 = merge_adjacent(iVar6);
     param_3 = sVar2 + sVar3 + param_3;
   }
   param_2 = param_2 - *(short *)(param_1 + 0x14);
@@ -39,9 +39,9 @@ void FUN_0c1bc476(int param_1,short param_2,short param_3)
     }
     else {
       FUN_0c1bb046(iVar6,auStack_40);
-      iVar4 = func_0x0c1d7bd4(auStack_38,auStack_40,0);
+      iVar4 = FUN_0c1d7bd4(auStack_38,auStack_40,0);
       if (iVar4 == 0) {
-        func_0x0c1c241c(iVar6);
+        name_label(iVar6);
       }
     }
     *(short *)(param_1 + 0x14) = *(short *)(param_1 + 0x14) + param_2;
@@ -50,12 +50,12 @@ void FUN_0c1bc476(int param_1,short param_2,short param_3)
     *(short *)(param_1 + 0x1a) = param_3 + *(short *)(param_1 + 0x1a);
     watch_sport_result(param_1,(int)param_2,(int)param_3,0);
     if (iVar6 != 0) {
-      func_0x0c1c0ad4(iVar6,0x24,param_1);
+      FUN_0c1c0ad4(iVar6,0x24,param_1);
     }
     FUN_0c1bb38a(param_1);
     if ((iVar6 != 0) &&
-       ((iVar5 = func_0x0c1d7bd4(param_1 + 0x14,auStack_40,0), iVar4 != 0 || (iVar5 != 0)))) {
-      func_0x0c1c241c(iVar6);
+       ((iVar5 = FUN_0c1d7bd4(param_1 + 0x14,auStack_40,0), iVar4 != 0 || (iVar5 != 0)))) {
+      name_label(iVar6);
     }
   }
   return;

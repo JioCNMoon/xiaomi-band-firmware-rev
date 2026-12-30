@@ -1,4 +1,4 @@
-//  @ 0xc4275e0  (thumb)
+// FUN_0c4275e0 @ 0xc4275e0  (thumb)
 
 void FUN_0c4275e0(void)
 
@@ -9,7 +9,7 @@ void FUN_0c4275e0(void)
   int unaff_r5;
   int unaff_r7;
   
-  func_0x0c375574();
+  FUN_0c375574();
   (**(code **)(**(int **)(unaff_r5 + 8) + 0x10))();
   bVar1 = (byte)*unaff_r4;
   if ((bVar1 & 1) == 0) {
@@ -32,7 +32,7 @@ void FUN_0c4275e0(void)
   }
   pbVar2[0xb] = pbVar2[3];
 LAB_0c427626:
-  func_0x0c0761d8(unaff_r7 + 4);
+  FUN_0c0761d8(unaff_r7 + 4);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc2fd564  (thumb)
+// FUN_0c2fd564 @ 0xc2fd564  (thumb)
 
 undefined4 FUN_0c2fd564(undefined4 param_1,int param_2,int param_3)
 
@@ -19,26 +19,26 @@ undefined4 FUN_0c2fd564(undefined4 param_1,int param_2,int param_3)
   if (bVar1) {
     setBasePriority(0x80);
   }
-  func_0x0c03bacc();
+  FUN_0c03bacc();
   iVar2 = FUN_0c2fbfa4(auStack_24);
   if (param_3 == -1) {
     if (param_2 == 0) {
-      uVar4 = func_0x0c03c134(param_1);
+      uVar4 = FUN_0c03c134(param_1);
     }
     else {
-      uVar4 = func_0x0c03c074();
+      uVar4 = FUN_0c03c074();
     }
   }
   else if (param_2 == 0) {
-    uVar4 = func_0x0c03d59c(param_1,(param_3 * 1000 + 99U) / 100);
+    uVar4 = FUN_0c03d59c(param_1,(param_3 * 1000 + 99U) / 100);
   }
   else {
-    uVar4 = func_0x0c03d518();
+    uVar4 = at_activities_dispatch();
   }
   if (-1 < iVar2) {
-    func_0x0c471968(auStack_24[0]);
+    FUN_0c471968(auStack_24[0]);
   }
-  func_0x0c03b900();
+  FUN_0c03b900();
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {
     setBasePriority((uint)bVar3);

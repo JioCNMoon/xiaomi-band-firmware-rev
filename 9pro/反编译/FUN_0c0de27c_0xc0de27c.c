@@ -1,4 +1,4 @@
-//  @ 0xc0de27c  (thumb)
+// FUN_0c0de27c @ 0xc0de27c  (thumb)
 
 int FUN_0c0de27c(void)
 
@@ -44,7 +44,7 @@ LAB_0c0de2ee:
       iVar2 = unaff_r4[6];
       iVar1 = unaff_r4[2];
       for (uVar3 = uVar3 - iVar2; uVar3 < unaff_r8 - iVar2; uVar3 = uVar3 + 1) {
-        func_0x0c066740(*(undefined4 *)(*unaff_r4 + uVar3 * 4),iVar1 << 7);
+        FUN_0c066740(*(undefined4 *)(*unaff_r4 + uVar3 * 4),iVar1 << 7);
       }
       goto LAB_0c0de312;
     }

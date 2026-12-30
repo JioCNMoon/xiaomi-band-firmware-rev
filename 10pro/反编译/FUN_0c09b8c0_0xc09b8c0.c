@@ -1,4 +1,4 @@
-// FUN_0c09b8c0 @ 0xc09b8c0  (FUN_0c3a2658)
+// FUN_0c09b8c0 @ 0xc09b8c0  (thumb)
 
 uint FUN_0c09b8c0(int param_1,int param_2)
 
@@ -49,7 +49,7 @@ uint FUN_0c09b8c0(int param_1,int param_2)
   }
   if (*(char *)(param_2 + 0x4c) != -1) {
     *(undefined2 *)(param_1 + 0x50) = 0x1f01;
-    func_0x0c0ada24(&uStack_c,*(undefined1 *)(param_2 + 0x4c));
+    FUN_0c0ada24(&uStack_c,*(undefined1 *)(param_2 + 0x4c));
     return uStack_c;
   }
   return 0;

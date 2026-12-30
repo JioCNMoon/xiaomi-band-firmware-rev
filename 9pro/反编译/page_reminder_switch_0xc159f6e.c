@@ -34,7 +34,7 @@ LAB_0c159f80:
     uVar10 = 0x600000000;
   }
   else {
-    uVar10 = func_0x0c161f32();
+    uVar10 = sports_control();
   }
   *unaff_r4 = uVar10;
   if ((int)((ulonglong)uVar10 >> 0x20) != 6) {

@@ -1,4 +1,4 @@
-//  @ 0xc142d50  (thumb)
+// FUN_0c142d50 @ 0xc142d50  (thumb)
 
 void FUN_0c142d50(char *param_1)
 
@@ -15,10 +15,10 @@ void FUN_0c142d50(char *param_1)
         while( true ) {
           iVar2 = iVar2 + -1;
           if (iVar2 < 0) break;
-          func_0x0c070790(*(undefined4 *)(*(int *)(pcVar1 + 8) + iVar2 * 4));
+          FUN_0c070790(*(undefined4 *)(*(int *)(pcVar1 + 8) + iVar2 * 4));
           *(undefined4 *)(*(int *)(pcVar1 + 8) + iVar2 * 4) = 0;
         }
-        func_0x0c070790();
+        FUN_0c070790();
         pcVar1[8] = '\0';
         pcVar1[9] = '\0';
         pcVar1[10] = '\0';
@@ -26,12 +26,12 @@ void FUN_0c142d50(char *param_1)
       }
       pcVar1 = pcVar1 + 0x1c;
     }
-    func_0x0c070790(*(undefined4 *)(param_1 + 0xaf8));
+    FUN_0c070790(*(undefined4 *)(param_1 + 0xaf8));
     param_1[0xaf8] = '\0';
     param_1[0xaf9] = '\0';
     param_1[0xafa] = '\0';
     param_1[0xafb] = '\0';
-    func_0x0c070790(param_1);
+    FUN_0c070790(param_1);
   }
   return;
 }

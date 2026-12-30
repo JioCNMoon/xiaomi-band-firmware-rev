@@ -6,7 +6,7 @@ undefined4 media_data_get_link_init(void)
   undefined4 uVar1;
   
   if ((cRam200bc688 == '\x04') && (cRam200bcef0 == '\x01')) {
-    uVar1 = func_0x0c11d57c();
+    uVar1 = apply_icon_manager();
   }
   else {
     uVar1 = 3;

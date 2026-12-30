@@ -1,4 +1,4 @@
-//  @ 0xc007c30  (thumb)
+// FUN_0c007c30 @ 0xc007c30  (thumb)
 
 undefined4 FUN_0c007c30(uint param_1,uint param_2,undefined4 param_3,undefined4 *param_4)
 
@@ -29,9 +29,9 @@ undefined4 FUN_0c007c30(uint param_1,uint param_2,undefined4 param_3,undefined4 
   } while (uVar4 != 0x100);
   uStack_20 = param_1;
   uStack_1c = param_2;
-  func_0x0c0077d4();
+  FUN_0c0077d4();
   iVar6 = 0x38000000;
-  func_0x0c0077c4();
+  FUN_0c0077c4();
   uVar4 = 0;
   while( true ) {
     uVar5 = uVar4 << 8 | uVar4 << 0x10 | uVar4 | uVar4 << 0x18;

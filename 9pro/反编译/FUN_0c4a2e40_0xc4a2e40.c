@@ -1,4 +1,4 @@
-//  @ 0xc4a2e40  (thumb)
+// FUN_0c4a2e40 @ 0xc4a2e40  (thumb)
 
 undefined4 FUN_0c4a2e40(undefined4 param_1,undefined4 param_2)
 
@@ -23,15 +23,15 @@ undefined4 FUN_0c4a2e40(undefined4 param_1,undefined4 param_2)
   do {
     iVar2 = iVar3 + 0x200e93f0;
     iVar3 = iVar3 + 0x1c;
-    func_0x0c064c60(iVar2,0);
+    FUN_0c064c60(iVar2,0);
   } while (iVar3 != 0x700);
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {
     setBasePriority((uint)bVar4);
   }
-  func_0x0c064c60(0x200e9afc,0);
-  func_0x0c064c60(0x200e9b14,0,1);
-  iVar3 = func_0x0c0400a2(0x2c7a4032,0xff,0x1000,0xc522b8d,0,param_2);
+  FUN_0c064c60(0x200e9afc,0);
+  FUN_0c064c60(0x200e9b14,0,1);
+  iVar3 = FUN_0c0400a2(0x2c7a4032,0xff,0x1000,&UNK_0c522b8d,0,param_2);
   if (iVar3 < 0) {
     func_0x0c434630(0x40,0x2c7a403d);
   }

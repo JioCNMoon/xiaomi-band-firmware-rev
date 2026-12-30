@@ -19,11 +19,11 @@ undefined4 nandflash_get_size(undefined4 param_1,undefined4 param_2,undefined4 *
   
   while( true ) {
     *(undefined4 **)(unaff_r7 + 0xc) = param_3;
-    iVar1 = func_0x0c08c190(unaff_r5);
+    iVar1 = FUN_0c08c190(unaff_r5);
     if (iVar1 != 0) {
-      func_0x0c477a4c(*(undefined4 *)(unaff_r7 + 0xc));
+      FUN_0c477a4c(*(undefined4 *)(unaff_r7 + 0xc));
     }
-    iVar1 = func_0x0c08bde4(unaff_r5);
+    iVar1 = FUN_0c08bde4(unaff_r5);
     if (iVar1 != 0) goto LAB_0c4528a2;
     if (*(ushort *)(unaff_r5 + 4) == 0) {
       if (unaff_r4[4] != 0 || unaff_r4[5] != 0) {
@@ -40,16 +40,16 @@ undefined4 nandflash_get_size(undefined4 param_1,undefined4 param_2,undefined4 *
     iVar1 = *(int *)unaff_r4[1];
     *(uint *)(unaff_r7 + 0xc) = uVar7 - iVar1 & 0xffff;
     *(int *)(unaff_r7 + 8) = iVar1;
-    func_0x0c08b364(uVar7,unaff_r7 + 0x18);
-    func_0x0c08b364(uVar7 + 4,unaff_r7 + 0x1c);
-    func_0x0c08b62c(uVar7 + 8,unaff_r7 + 0x20);
-    func_0x0c08b380(uVar7 + 0x10,unaff_r7 + 0x12);
+    FUN_0c08b364(uVar7,unaff_r7 + 0x18);
+    FUN_0c08b364(uVar7 + 4,unaff_r7 + 0x1c);
+    FUN_0c08b62c(uVar7 + 8,unaff_r7 + 0x20);
+    FUN_0c08b380(uVar7 + 0x10,unaff_r7 + 0x12);
     uVar5 = (uint)*(ushort *)(unaff_r7 + 0x12);
     if ((uVar5 != 0) && (unaff_r10 <= *(int *)(unaff_r7 + 8) + uVar5)) break;
     uVar2 = *unaff_r4;
     *(uint *)(unaff_r7 + 8) = uVar5;
     *(uint *)(unaff_r7 + 4) = uVar7 + 0x12;
-    unaff_r5 = (undefined4 *)func_0x0c08bdb8(uVar2);
+    unaff_r5 = (undefined4 *)algo_ack(uVar2);
     if (unaff_r5 == (undefined4 *)0x0) {
       iVar1 = -1;
 LAB_0c4528a2:
@@ -68,7 +68,7 @@ LAB_0c4528a2:
     unaff_r5[3] = uVar2;
     *(undefined4 *)(unaff_r7 + 8) = uVar6;
     *unaff_r5 = *(undefined4 *)(unaff_r7 + 0x18);
-    func_0x0c08b62c(uVar3,unaff_r5 + 6);
+    FUN_0c08b62c(uVar3,unaff_r5 + 6);
     param_3 = unaff_r5 + 0xd;
     *(short *)(unaff_r5 + 9) = (short)*(undefined4 *)(unaff_r7 + 0xc);
   }

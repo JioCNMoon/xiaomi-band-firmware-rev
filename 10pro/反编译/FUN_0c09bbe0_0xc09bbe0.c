@@ -1,4 +1,4 @@
-// FUN_0c09bbe0 @ 0xc09bbe0  (FUN_0c3a2658)
+// FUN_0c09bbe0 @ 0xc09bbe0  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
@@ -12,16 +12,16 @@ undefined2 FUN_0c09bbe0(uint param_1,int param_2)
     if (iVar1 == 0) {
       switch(param_1) {
       case 0:
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
         halt_baddata();
       case 1:
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
         halt_baddata();
       case 2:
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
         halt_baddata();
       case 3:
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+                    /* WARNING: Bad instruction - Truncating control flow here */
         halt_baddata();
       }
     }

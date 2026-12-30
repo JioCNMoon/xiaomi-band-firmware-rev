@@ -1,4 +1,4 @@
-// buildVDom @ 0xc023d54  (FUN_0c3a2658)
+// buildVDom @ 0xc023d54  (thumb)
 
 void buildVDom(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

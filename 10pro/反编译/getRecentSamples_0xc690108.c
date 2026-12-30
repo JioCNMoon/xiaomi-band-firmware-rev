@@ -1,4 +1,4 @@
-// getRecentSamples @ 0xc690108  (FUN_0c3a2658)
+// getRecentSamples @ 0xc690108  (thumb)
 
 undefined4 getRecentSamples(undefined4 *param_1,undefined4 *param_2)
 

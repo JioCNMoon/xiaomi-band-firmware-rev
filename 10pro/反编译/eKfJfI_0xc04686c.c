@@ -1,4 +1,4 @@
-// eKfJfI @ 0xc04686c  (FUN_0c3a2658)
+// eKfJfI @ 0xc04686c  (thumb)
 
 void eKfJfI(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

@@ -49,9 +49,9 @@ void alarm_data_module_refresh_data(void)
   *(undefined4 *)(unaff_r4 + 100) = *(undefined4 *)(unaff_r5 + 100);
   *(undefined4 *)(unaff_r5 + 100) = 0;
   if (*(char *)(unaff_r4 + 0x2dd) == '\x03') {
-    func_0x0c126984();
+    FUN_0c126984();
   }
-  func_0x0c12447c();
+  FUN_0c12447c();
   *(byte *)(unaff_r4 + 0x208) = *(byte *)(unaff_r4 + 0x208) | 0x80;
   miwear_pb_msg_get_installed_list();
   return;

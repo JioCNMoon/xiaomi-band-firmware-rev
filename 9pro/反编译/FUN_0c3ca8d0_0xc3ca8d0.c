@@ -1,4 +1,4 @@
-//  @ 0xc3ca8d0  (thumb)
+// FUN_0c3ca8d0 @ 0xc3ca8d0  (thumb)
 
 /* WARNING: Instruction at (ram,0x0c3ca904) overlaps instruction at (ram,0x0c3ca902)
     */
@@ -38,7 +38,7 @@ int FUN_0c3ca8d0(int param_1)
     if (param_1 != 0) {
       if (iRam0000000e == 0) {
         if (iRam0000001a == 0) {
-          func_0x0c06b0e8(3,0x2c74ef38,0x2c64c861,0x2c750b48);
+          FUN_0c06b0e8(3,0x2c74ef38,0x2c64c861,0x2c750b48);
           return param_1;
         }
         uStack_44 = uRam0000000a;
@@ -71,7 +71,7 @@ int FUN_0c3ca8d0(int param_1)
         puVar4 = (undefined4 *)0x1e;
         uVar3 = uRam00000016;
       }
-      func_0x0c41e274(iVar2,uVar3,puVar4,puVar5);
+      lcd_recover_error_pin_init(iVar2,uVar3,puVar4,puVar5);
       FUN_0c3c6a58();
       FUN_0c3c6a58();
     }

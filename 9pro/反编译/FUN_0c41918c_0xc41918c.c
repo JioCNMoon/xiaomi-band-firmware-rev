@@ -1,9 +1,9 @@
-//  @ 0xc41918c  (thumb)
+// FUN_0c41918c @ 0xc41918c  (thumb)
 
 void FUN_0c41918c(int param_1,undefined4 param_2)
 
 {
-  func_0x0c18b3e0(2,0x2c769edc,0x2c769ecf,0x49,0x2c769edc,param_2);
+  city_list_create(2,0x2c769edc,0x2c769ecf,0x49,0x2c769edc,param_2);
   if (param_1 != 0) {
     *(undefined4 *)(param_1 + 0x228) = 0xbf800000;
     *(undefined4 *)(param_1 + 0x38) = 0;

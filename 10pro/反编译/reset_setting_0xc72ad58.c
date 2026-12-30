@@ -1,4 +1,4 @@
-// reset_setting @ 0xc72ad58  (FUN_0c3a2658)
+// reset_setting @ 0xc72ad58  (thumb)
 
 void reset_setting(int *param_1)
 
@@ -9,7 +9,7 @@ void reset_setting(int *param_1)
   iVar1 = *param_1;
   while (iVar1 != 0) {
     iVar2 = *(int *)(iVar1 + -8);
-    func_0x0c780c60(iVar1 + -8);
+    status_init(iVar1 + -8);
     iVar1 = iVar2;
   }
   *param_1 = 0;

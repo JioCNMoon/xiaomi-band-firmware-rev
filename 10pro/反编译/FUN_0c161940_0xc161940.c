@@ -1,4 +1,4 @@
-// FUN_0c161940 @ 0xc161940  (FUN_0c3a2658)
+// FUN_0c161940 @ 0xc161940  (thumb)
 
 void FUN_0c161940(undefined4 param_1,uint param_2)
 

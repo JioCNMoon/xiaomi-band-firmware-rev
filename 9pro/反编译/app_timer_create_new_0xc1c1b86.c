@@ -28,10 +28,10 @@ void app_timer_create_new
     sStack_1e = param_3;
     sStack_1c = param_2;
     sStack_1a = param_3;
-    func_0x0c1d8058(&uStack_28,param_4,param_5,param_6);
-    func_0x0c1d8058(&sStack_24,param_4,param_5,param_6);
-    func_0x0c1d8058(&sStack_20,param_4,param_5,param_6);
-    func_0x0c1d8058(&sStack_1c,param_4,param_5,param_6);
+    FUN_0c1d8058(&uStack_28,param_4,param_5,param_6);
+    FUN_0c1d8058(&sStack_24,param_4,param_5,param_6);
+    FUN_0c1d8058(&sStack_20,param_4,param_5,param_6);
+    FUN_0c1d8058(&sStack_1c,param_4,param_5,param_6);
     sVar1 = sStack_1c;
     if (sStack_20 <= sStack_1c) {
       sVar1 = sStack_20;

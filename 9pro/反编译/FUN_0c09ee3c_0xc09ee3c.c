@@ -1,4 +1,4 @@
-//  @ 0xc09ee3c  (thumb)
+// FUN_0c09ee3c @ 0xc09ee3c  (thumb)
 
 int FUN_0c09ee3c(int param_1,int param_2,int param_3)
 
@@ -12,53 +12,53 @@ int FUN_0c09ee3c(int param_1,int param_2,int param_3)
   int iStack_28;
   undefined1 auStack_24 [16];
   
-  func_0x0c484654(auStack_24);
+  FUN_0c484654(auStack_24);
   iStack_30 = param_2;
-  iVar1 = func_0x0c0a6e2a(&iStack_30,param_2 + param_3,&iStack_2c,0x30);
+  iVar1 = FUN_0c0a6e2a(&iStack_30,param_2 + param_3,&iStack_2c,0x30);
   if (iVar1 == 0) {
     iVar4 = iStack_30 + iStack_2c;
-    iVar1 = func_0x0c0a6edc(&iStack_30,iVar4,&iStack_28);
+    iVar1 = lv_disp_get_layer_sys(&iStack_30,iVar4,&iStack_28);
     if (iVar1 == 0) {
       if (iStack_28 != 0) {
         return -0x3d80;
       }
-      uVar2 = func_0x0c09e46c(&iStack_30,iVar4,auStack_24);
+      uVar2 = FUN_0c09e46c(&iStack_30,iVar4,auStack_24);
       if (uVar2 == 0) {
-        iVar1 = func_0x0c484776(param_1 + 8,auStack_24);
+        iVar1 = FUN_0c484776(param_1 + 8,auStack_24);
         if (iVar1 == 0) {
-          uVar3 = func_0x0c4848e6(param_1 + 8);
+          uVar3 = FUN_0c4848e6(param_1 + 8);
           *(undefined4 *)(param_1 + 4) = uVar3;
         }
         else {
           uVar2 = iVar1 - 0x4080;
           if (uVar2 != 0) goto LAB_0c09efd2;
         }
-        uVar2 = func_0x0c09e46c(&iStack_30,iVar4,auStack_24);
+        uVar2 = FUN_0c09e46c(&iStack_30,iVar4,auStack_24);
         if (((((uVar2 == 0) &&
-              ((((iVar1 = func_0x0c484776(param_1 + 0x14,auStack_24), iVar1 == 0 ||
+              ((((iVar1 = FUN_0c484776(param_1 + 0x14,auStack_24), iVar1 == 0 ||
                  (uVar2 = iVar1 - 0x4080, uVar2 == 0)) &&
-                (uVar2 = func_0x0c09e46c(&iStack_30,iVar4,auStack_24), uVar2 == 0)) &&
-               ((iVar1 = func_0x0c484776(param_1 + 0x20,auStack_24), iVar1 == 0 ||
+                (uVar2 = FUN_0c09e46c(&iStack_30,iVar4,auStack_24), uVar2 == 0)) &&
+               ((iVar1 = FUN_0c484776(param_1 + 0x20,auStack_24), iVar1 == 0 ||
                 (uVar2 = iVar1 - 0x4080, uVar2 == 0)))))) &&
-             ((uVar2 = func_0x0c09e46c(&iStack_30,iVar4,auStack_24), uVar2 == 0 &&
-              ((((iVar1 = func_0x0c484776(param_1 + 0x2c,auStack_24), iVar1 == 0 ||
+             ((uVar2 = FUN_0c09e46c(&iStack_30,iVar4,auStack_24), uVar2 == 0 &&
+              ((((iVar1 = FUN_0c484776(param_1 + 0x2c,auStack_24), iVar1 == 0 ||
                  (uVar2 = iVar1 - 0x4080, uVar2 == 0)) &&
-                ((uVar2 = func_0x0c09e46c(&iStack_30,iVar4,auStack_24), uVar2 == 0 &&
-                 (((iVar1 = func_0x0c484776(param_1 + 0x38,auStack_24), iVar1 == 0 ||
+                ((uVar2 = FUN_0c09e46c(&iStack_30,iVar4,auStack_24), uVar2 == 0 &&
+                 (((iVar1 = FUN_0c484776(param_1 + 0x38,auStack_24), iVar1 == 0 ||
                    (uVar2 = iVar1 - 0x4080, uVar2 == 0)) &&
-                  (uVar2 = func_0x0c09e46c(&iStack_30,iVar4,auStack_24), uVar2 == 0)))))) &&
-               ((uVar2 = func_0x0c484776(param_1 + 0x44,auStack_24), uVar2 == 0 &&
-                (uVar2 = func_0x0c09e46c(&iStack_30,iVar4,auStack_24), uVar2 == 0)))))))) &&
-            (uVar2 = func_0x0c484776(param_1 + 0x50,auStack_24), uVar2 == 0)) &&
-           (((uVar2 = func_0x0c09e46c(&iStack_30,iVar4,auStack_24), uVar2 == 0 &&
-             (uVar2 = func_0x0c484776(param_1 + 0x5c,auStack_24), uVar2 == 0)) &&
-            ((uVar2 = func_0x0c0a5410(param_1), uVar2 == 0 &&
-             ((uVar2 = func_0x0c0a58fc(param_1), uVar2 == 0 && (iStack_30 != iVar4)))))))) {
+                  (uVar2 = FUN_0c09e46c(&iStack_30,iVar4,auStack_24), uVar2 == 0)))))) &&
+               ((uVar2 = FUN_0c484776(param_1 + 0x44,auStack_24), uVar2 == 0 &&
+                (uVar2 = FUN_0c09e46c(&iStack_30,iVar4,auStack_24), uVar2 == 0)))))))) &&
+            (uVar2 = FUN_0c484776(param_1 + 0x50,auStack_24), uVar2 == 0)) &&
+           (((uVar2 = FUN_0c09e46c(&iStack_30,iVar4,auStack_24), uVar2 == 0 &&
+             (uVar2 = FUN_0c484776(param_1 + 0x5c,auStack_24), uVar2 == 0)) &&
+            ((uVar2 = CaptureEventProcessor(param_1), uVar2 == 0 &&
+             ((uVar2 = FUN_0c0a58fc(param_1), uVar2 == 0 && (iStack_30 != iVar4)))))))) {
           uVar2 = 0xffffc29a;
         }
       }
 LAB_0c09efd2:
-      func_0x0c484664(auStack_24);
+      FUN_0c484664(auStack_24);
       if (uVar2 == 0) {
         return 0;
       }
@@ -71,7 +71,7 @@ LAB_0c09efd2:
       if (param_1 == 0) {
         return iVar1;
       }
-      func_0x0c0a60d0(param_1);
+      FUN_0c0a60d0(param_1);
       return iVar1;
     }
   }

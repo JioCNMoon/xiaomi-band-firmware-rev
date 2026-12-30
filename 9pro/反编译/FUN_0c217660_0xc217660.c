@@ -1,4 +1,4 @@
-//  @ 0xc217660  (thumb)
+// FUN_0c217660 @ 0xc217660  (thumb)
 
 int FUN_0c217660(short param_1)
 

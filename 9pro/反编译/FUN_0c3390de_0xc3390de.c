@@ -1,4 +1,4 @@
-//  @ 0xc3390de  (thumb)
+// FUN_0c3390de @ 0xc3390de  (thumb)
 
 void FUN_0c3390de(undefined4 param_1)
 

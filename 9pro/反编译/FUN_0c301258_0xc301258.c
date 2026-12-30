@@ -1,4 +1,4 @@
-//  @ 0xc301258  (thumb)
+// FUN_0c301258 @ 0xc301258  (thumb)
 
 undefined4 FUN_0c301258(int param_1,int param_2)
 
@@ -8,7 +8,7 @@ undefined4 FUN_0c301258(int param_1,int param_2)
   
   piVar2 = *(int **)(param_1 + 0x14);
   if (piVar2 == (int *)0x0) {
-    func_0x0c064b8a(0x2c6f0da3,0x21b,0);
+    FUN_0c064b8a(0x2c6f0da3,0x21b,0);
   }
   func_0x0c4349c0(param_2,0,0x60);
   *(undefined4 *)(param_2 + 8) = 0x8124;

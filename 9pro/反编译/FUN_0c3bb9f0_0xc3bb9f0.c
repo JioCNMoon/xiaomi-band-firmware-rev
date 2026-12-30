@@ -1,4 +1,4 @@
-//  @ 0xc3bb9f0  (thumb)
+// FUN_0c3bb9f0 @ 0xc3bb9f0  (thumb)
 
 void FUN_0c3bb9f0(void)
 
@@ -21,8 +21,8 @@ void FUN_0c3bb9f0(void)
     *(short *)(unaff_r7 + 0x12) = (short)in_r3;
   }
   *(undefined2 *)(unaff_r7 + 0x14) = unaff_r8;
-  func_0x0c1c1a90();
-  func_0x0c1c19b0();
+  inquire_list_num();
+  render_devices_list();
   return;
 }
 

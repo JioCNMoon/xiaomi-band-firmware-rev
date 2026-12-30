@@ -1,4 +1,4 @@
-//  @ 0xc0072f0  (thumb)
+// FUN_0c0072f0 @ 0xc0072f0  (thumb)
 
 uint FUN_0c0072f0(int param_1)
 
@@ -7,8 +7,8 @@ uint FUN_0c0072f0(int param_1)
   uint uVar2;
   undefined4 uVar3;
   
-  uVar2 = func_0x0c00b14c();
-  uVar3 = func_0x0c0072a4();
+  uVar2 = LD2OS_writeFile();
+  uVar3 = FUN_0c0072a4();
   if (bRam20081244 < 0x2b) {
     FUN_0c0071ac(bRam20081244,6);
   }
@@ -17,14 +17,14 @@ uint FUN_0c0072f0(int param_1)
   }
   if (param_1 == 0) {
     FUN_0c005494(1);
-    func_0x0c007a48(200000000);
-    func_0x0c00565c(1);
+    FUN_0c007a48(200000000);
+    FUN_0c00565c(1);
     FUN_0c005674(200);
   }
   else {
     FUN_0c005494(1);
-    func_0x0c007a48(52000000);
-    func_0x0c00565c(0);
+    FUN_0c007a48(52000000);
+    FUN_0c00565c(0);
     FUN_0c005674(0x60);
     FUN_0c0053e0(1);
   }

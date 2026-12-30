@@ -1,4 +1,4 @@
-//  @ 0xc1d9a5c  (thumb)
+// FUN_0c1d9a5c @ 0xc1d9a5c  (thumb)
 
 int FUN_0c1d9a5c(uint param_1)
 
@@ -48,7 +48,7 @@ int FUN_0c1d9a5c(uint param_1)
     FUN_0c1d97ec(3,0x2c683983,0x169,0x2c683f04,0x2c67dd5c,0x2c6af372,0x2c683a75);
     uVar3 = 0x169;
 LAB_0c1d9b04:
-    iVar2 = func_0x0c064b8a(0x2c683983,uVar3,0);
+    iVar2 = FUN_0c064b8a(0x2c683983,uVar3,0);
 LAB_0c1d9b0a:
     *(short *)(iVar5 + 0x200bf4b4) = (short)param_1;
     *(byte *)(iVar5 + 0x200bf4b6) = *(byte *)(iVar5 + 0x200bf4b6) | 1;

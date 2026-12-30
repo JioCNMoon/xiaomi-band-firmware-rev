@@ -1,4 +1,4 @@
-// indoor_football @ 0xc350296  (FUN_0c3a2658)
+// indoor_football @ 0xc350296  (thumb)
 
 void indoor_football(void)
 
@@ -24,8 +24,8 @@ void indoor_football(void)
   if (iRam2cd0b434 != 0) {
     *(undefined1 *)(*(int *)(iRam2cd0b434 + 4) + 8) = 0;
   }
-  func_0x0c353eb0();
-  func_0x0c3504c0(0);
+  FUN_0c353eb0();
+  FUN_0c3504c0(0);
   uRam20107162 = 0;
   return;
 }

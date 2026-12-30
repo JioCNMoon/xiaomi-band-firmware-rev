@@ -1,4 +1,4 @@
-// create_average_view @ 0xc8f8828  (FUN_0c3a2658)
+// create_average_view @ 0xc8f8828  (thumb)
 
 void create_average_view(int param_1,undefined4 param_2,int param_3)
 
@@ -27,8 +27,8 @@ void create_average_view(int param_1,undefined4 param_2,int param_3)
   else {
     fVar4 = NAN;
   }
-  uVar1 = func_0x0c2e1558(uVar2);
-  func_0x0c2e8be0(fVar3,fVar4,uVar2,uVar1);
+  uVar1 = FUN_0c2e1558(uVar2);
+  FUN_0c2e8be0(fVar3,fVar4,uVar2,uVar1);
   return;
 }
 

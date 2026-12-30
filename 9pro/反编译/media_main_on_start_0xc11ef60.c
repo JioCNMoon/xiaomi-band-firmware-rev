@@ -10,16 +10,16 @@ media_main_on_start(undefined4 param_1,undefined4 param_2,undefined4 param_3,und
   ushort uVar4;
   short sVar5;
   
-  func_0x0c06b0e8(7,0x2c650567,param_3,param_4,param_4);
+  FUN_0c06b0e8(7,0x2c650567,param_3,param_4,param_4);
   do {
     while( true ) {
       if (*(char *)(iRam200bcd7c + 8) == '\0') {
-        func_0x0c06b0e8(7,0x2c650598,iRam200bcd7c,0,param_4);
+        FUN_0c06b0e8(7,0x2c650598,iRam200bcd7c,0,param_4);
         return 0;
       }
       FUN_0c10fcfc(*(undefined4 *)(iRam200bcd7c + 0x48));
       if (*(char *)(iRam200bcd7c + 0x24) == '\x01') break;
-      func_0x0c06e82c(10000);
+      FUN_0c06e82c(10000);
     }
     if (*(int *)(iRam200bcd7c + 0x38) != 0) {
       do {
@@ -28,7 +28,7 @@ media_main_on_start(undefined4 param_1,undefined4 param_2,undefined4 param_3,und
         *(undefined1 *)(iRam200bcd7c + 0x24) = 0;
         *(undefined1 *)(iVar3 + 0x51) = 0;
         if ((uVar4 < 0xa01) &&
-           (iVar3 = func_0x0c2ff0fc(*(undefined4 *)(iVar3 + 0x38),*(undefined4 *)(iVar3 + 0x30)),
+           (iVar3 = FUN_0c2ff0fc(*(undefined4 *)(iVar3 + 0x38),*(undefined4 *)(iVar3 + 0x30)),
            iVar3 == 0)) {
           uVar4 = *(ushort *)(iRam200bcd7c + 0x34);
           if (0xff < uVar4) {
@@ -54,20 +54,20 @@ LAB_0c11efe2:
       sRam200bd5d8 = sVar5;
       if ((*(char *)(iRam200bcd7c + 9) == '\0') && ((*pbRam200bd5dc & 0xe0) != 0)) {
         if ((*(char *)(iRam200bcd7c + 0xb) == '\0') && ((sVar5 == 0 || (cRam200a19d4 == '\0')))) {
-          func_0x0c44e7b0(0x200bd5c0);
+          FUN_0c44e7b0(0x200bd5c0);
           *(undefined1 *)(iRam200bcd7c + 0xb) = 1;
         }
       }
       else {
-        func_0x0c44e7b0(0x200bd5c0);
+        FUN_0c44e7b0(0x200bd5c0);
         iVar3 = iRam200bcd7c;
         if ((sVar5 == 0) &&
            (*(undefined1 *)(iRam200bcd7c + 0x51) = 1, *(char *)(iVar3 + 0x50) == '\x01')) {
-          func_0x0c476708(*(undefined4 *)(iVar3 + 0x58));
+          FUN_0c476708(*(undefined4 *)(iVar3 + 0x58));
           puVar2 = (undefined4 *)(iRam200bcd7c + 0x58);
           *(undefined1 *)(iRam200bcd7c + 0x50) = 0;
-          func_0x0c480378(*puVar2);
-          func_0x0c480384(*(undefined4 *)(iRam200bcd7c + 0x54));
+          FUN_0c480378(*puVar2);
+          FUN_0c480384(*(undefined4 *)(iRam200bcd7c + 0x54));
         }
       }
     }

@@ -56,7 +56,7 @@ LAB_0c142fbc:
       pcVar7 = pcVar7 + 0x1c;
       pcVar9 = pcVar8;
     }
-    iVar6 = func_0x0c06756c(*(undefined4 *)(param_2 + 0xaf8));
+    iVar6 = FUN_0c06756c(*(undefined4 *)(param_2 + 0xaf8));
     *param_1 = iVar6;
     if (iVar6 == 0) {
       return 0x1b;

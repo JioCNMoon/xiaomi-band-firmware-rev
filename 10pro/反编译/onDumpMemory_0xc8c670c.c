@@ -1,4 +1,4 @@
-// onDumpMemory @ 0xc8c670c  (FUN_0c3a2658)
+// onDumpMemory @ 0xc8c670c  (thumb)
 
 void onDumpMemory(int param_1,int *param_2)
 
@@ -7,9 +7,9 @@ void onDumpMemory(int param_1,int *param_2)
   undefined4 uStack_20;
   undefined4 uStack_1c;
   
-  func_0x0c878748(&uStack_24,param_1 + 0xdc);
+  FUN_0c878748(&uStack_24,param_1 + 0xdc);
   if ((int)((uint)*(byte *)(param_1 + 0xd0) << 0x1f) < 0) {
-    func_0x0c688864(*(undefined4 *)(param_1 + 0xd8),*(uint *)(param_1 + 0xd0) & 0xfffffffe);
+    FUN_0c688864(*(undefined4 *)(param_1 + 0xd8),*(uint *)(param_1 + 0xd0) & 0xfffffffe);
   }
   *(undefined4 *)(param_1 + 0xd0) = uStack_24;
   *(undefined4 *)(param_1 + 0xd4) = uStack_20;

@@ -1,4 +1,4 @@
-//  @ 0xc3cd310  (thumb)
+// FUN_0c3cd310 @ 0xc3cd310  (thumb)
 
 void FUN_0c3cd310(void)
 
@@ -8,8 +8,8 @@ void FUN_0c3cd310(void)
   
   uVar1 = (uint)bRam200b62b2;
   uVar2 = (uint)bRam200b62b1;
-  func_0x0c06b0e8(6,0x2c74f380,0x2c6eee02,0x2c75088e,*(undefined4 *)(uVar2 * 4 + 0x2c751814),
-                  *(undefined4 *)(uVar1 * 4 + 0x2c751814));
+  FUN_0c06b0e8(6,0x2c74f380,0x2c6eee02,0x2c75088e,*(undefined4 *)(uVar2 * 4 + 0x2c751814),
+               *(undefined4 *)(uVar1 * 4 + 0x2c751814));
   if ((uVar1 == 1) && (uVar2 == 0)) {
     FUN_0c3cd23c(1,0);
     FUN_0c3c893c(0,0);

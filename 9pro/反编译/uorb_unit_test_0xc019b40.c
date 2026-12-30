@@ -33,7 +33,7 @@ undefined4 uorb_unit_test(int *param_1,undefined4 param_2,uint param_3,int param
       param_1[0xb] = 0;
       param_1[3] = 0;
       miwear_algo_service(param_1,0xfbc);
-      iVar1 = func_0x0c01aa90(param_2);
+      iVar1 = FUN_0c01aa90(param_2);
       param_1[7] = iVar1;
     }
   }

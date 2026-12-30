@@ -1,4 +1,4 @@
-//  @ 0xc45fc88  (thumb)
+// FUN_0c45fc88 @ 0xc45fc88  (thumb)
 
 void FUN_0c45fc88(void)
 
@@ -9,7 +9,7 @@ void FUN_0c45fc88(void)
   if (cRam200bbc2a == '\0') {
     uVar1 = 0x2c77f091;
 LAB_0c45fcac:
-    func_0x0c06b0e8(3,uVar1);
+    FUN_0c06b0e8(3,uVar1);
   }
   else {
     iVar2 = iRam200bc7f8;

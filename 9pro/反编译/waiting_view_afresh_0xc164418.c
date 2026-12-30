@@ -20,12 +20,12 @@ undefined4 waiting_view_afresh(undefined4 param_1)
   if (iVar2 != 0) goto LAB_0c163e30;
   sport_stats_control_behavior();
   *(undefined4 *)(unaff_r7 + 0x1c) = 0;
-  data_cb();
+  FUN_0c1585b8();
   *(undefined4 *)(unaff_r7 + 4) = *(undefined4 *)(*(int *)(unaff_r4 + 0x40) + 0x104);
-  main_list_item_click_cb();
+  FUN_0c15857e();
   iVar2 = *(int *)(unaff_r7 + 0x1c);
   if (*(int *)(unaff_r4 + 0x10) == 0x3d) {
-    iVar1 = on_create();
+    iVar1 = FUN_0c157794();
     if ((iVar1 != 0) || (iVar1 = get_interval_train_item_id(), iVar1 != 0)) {
       FUN_0c14ae90();
       goto LAB_0c163e30;
@@ -33,12 +33,12 @@ undefined4 waiting_view_afresh(undefined4 param_1)
     if (iVar2 != 0) {
       FUN_0c1584be();
       repeat_end_tc_alarm_callback();
-      update_row_from_list();
+      FUN_0c15849e();
     }
     unaff_r10 = 1;
   }
   FUN_0c14ae90();
-  iVar2 = create_row_to_list();
+  iVar2 = FUN_0c15761c();
   if (iVar2 == 0) {
     if ((*(int *)(unaff_r4 + 0x10) != -0x49) || (unaff_r11 != 0)) {
       iVar2 = common_ecb();
@@ -63,7 +63,7 @@ LAB_0c163f40:
     }
     unaff_r10 = 1;
   }
-  iVar2 = on_create();
+  iVar2 = FUN_0c157794();
   if (iVar2 != 0) {
 LAB_0c163e30:
     FUN_0c14ae90();
@@ -78,17 +78,17 @@ LAB_0c163e30:
   if (iVar2 != 0) goto LAB_0c163e30;
   disturb_repeate_alarm_change();
   FUN_0c1584be();
-  data_cb();
-  iVar2 = on_create();
+  FUN_0c1585b8();
+  iVar2 = FUN_0c157f00();
   if (iVar2 != 0) goto LAB_0c163e30;
   iVar5 = *(int *)(unaff_r4 + 0x40);
   iVar3 = *(int *)(unaff_r7 + 0x10);
   iVar2 = *(int *)(iVar5 + 0x104);
   iVar1 = *(int *)(unaff_r7 + 4) - *(int *)(unaff_r7 + 0x10);
   *(int *)(unaff_r7 + 0xc) = iVar1;
-  func_0x0c180d28(iVar5 + 0x100,iVar2 + iVar1);
-  func_0x0c180d66(iVar5 + 0x100,*(int *)(iVar5 + 0x100) + *(int *)(unaff_r7 + 0x10),
-                  *(undefined4 *)(unaff_r7 + 0xc));
+  FUN_0c180d28(iVar5 + 0x100,iVar2 + iVar1);
+  FUN_0c180d66(iVar5 + 0x100,*(int *)(iVar5 + 0x100) + *(int *)(unaff_r7 + 0x10),
+               *(undefined4 *)(unaff_r7 + 0xc));
   func_0x0c4349c0(*(int *)(iVar5 + 0x100) + *(int *)(unaff_r7 + 0x10),0xb1,
                   *(undefined4 *)(unaff_r7 + 0xc));
   *(int *)(*(int *)(unaff_r4 + 0x40) + 0x118) = *(int *)(iVar5 + 0x104) + -5;
@@ -105,11 +105,11 @@ LAB_0c163e30:
       }
     }
   }
-  main_list_item_click_cb();
+  FUN_0c15857e();
   iVar2 = sport_target_init();
   if (iVar2 != 0) goto LAB_0c163e30;
   disturb_repeate_alarm_change();
-  main_list_item_click_cb();
+  FUN_0c15857e();
   if (unaff_r10 == 0) {
 LAB_0c164614:
     FUN_0c1584be();
@@ -119,16 +119,16 @@ LAB_0c164614:
       FUN_0c1584be();
       FUN_0c1584be();
       FUN_0c1584be();
-      update_row_from_list();
+      FUN_0c15849e();
       FUN_0c1584be();
       goto LAB_0c164614;
     }
     FUN_0c1584be();
-    setting_page_item_state();
+    FUN_0c15848e();
   }
-  data_cb();
+  FUN_0c1585b8();
   FUN_0c1584be();
-  main_list_item_click_cb();
+  FUN_0c15857e();
   FUN_0c1584be();
   *(undefined4 *)(*(int *)(unaff_r4 + 0x40) + 0x130) =
        **(undefined4 **)(*(int *)(unaff_r4 + 0x40) + 0x130);

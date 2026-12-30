@@ -1,4 +1,4 @@
-// log_async_cb @ 0xc434df0  (FUN_0c3a2658)
+// log_async_cb @ 0xc434df0  (thumb)
 
 void log_async_cb(void)
 
@@ -7,7 +7,7 @@ void log_async_cb(void)
   
   iVar1 = func_0x0c4c8210();
   if ((iVar1 == 7) && (iRam2010f2b8 != 0)) {
-    func_0x0c9a31d0(iRam2010f2b8,0,1);
+    FUN_0c9a31d0(iRam2010f2b8,0,1);
     func_0x0c4c8090(iRam2010f2b8);
     return;
   }

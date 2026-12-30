@@ -1,0 +1,236 @@
+// FUN_0ca5dcc0 @ 0xca5dcc0  (thumb)
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_0ca5dcc0(undefined4 param_1,int param_2,int param_3,int param_4)
+
+{
+  byte bVar1;
+  undefined1 uVar2;
+  undefined2 uVar3;
+  short sVar4;
+  undefined2 uVar5;
+  ushort *puVar6;
+  ushort *puVar7;
+  int iVar8;
+  int iVar9;
+  int *piVar10;
+  int unaff_r5;
+  int *piVar11;
+  int unaff_r6;
+  int *piVar12;
+  undefined2 unaff_r7;
+  undefined4 *puVar13;
+  uint uVar14;
+  int iVar15;
+  int unaff_r8;
+  undefined4 in_cr0;
+  undefined4 in_cr7;
+  undefined4 in_cr12;
+  int in_stack_00000090;
+  int in_stack_00000120;
+  
+  *(undefined2 *)(param_3 + 4) = unaff_r7;
+  sVar4 = (short)(unaff_r5 >> 2);
+  *(short *)(param_3 + 4) = sVar4;
+  *(short *)(param_3 + 4) = sVar4;
+  *(ushort *)(param_2 + 0x13c) = (ushort)*(byte *)(unaff_r6 + 0x1f);
+  *(short *)(param_3 + 0xb8) = sVar4;
+  iVar8 = param_3 + 0x17c;
+  *(ushort *)(param_2 + 0x13c) = (ushort)*(byte *)(unaff_r6 + 0x1f);
+  *(short *)(param_3 + 0x180) = sVar4;
+  iVar9 = param_4 + 0xd0;
+  *(short *)(param_3 + 0x180) = sVar4;
+  piVar11 = (int *)(unaff_r5 + 0x88);
+  *(short *)(param_3 + 0x180) = sVar4;
+  *(ushort *)(param_2 + 0x13c) = (ushort)*(byte *)(unaff_r6 + 0x147);
+  *(short *)(param_3 + 0x180) = sVar4;
+  *(ushort *)(param_2 + 0x13c) = (ushort)*(byte *)(unaff_r6 + 0x323);
+  *(short *)(param_3 + 0x180) = sVar4;
+  *(ushort *)(param_2 + 0x11c) = (ushort)*(byte *)(unaff_r6 + 0x41b);
+  *(short *)(param_3 + 0x180) = sVar4;
+  *(short *)(param_3 + 0x180) = sVar4 + 0x284;
+  puVar6 = (ushort *)(param_2 + 0x5c);
+  bVar1 = *(byte *)(unaff_r6 + 0x41b);
+  puVar13 = (undefined4 *)((int)piVar11 >> 2);
+  uVar5 = SUB42(puVar13,0);
+  *(undefined2 *)(param_3 + 0x180) = uVar5;
+  *(uint *)((int)piVar11 + iVar9) = (uint)bVar1;
+  bVar1 = *(byte *)(unaff_r6 + 0x41b);
+  *(undefined2 *)(param_3 + 0x180) = uVar5;
+  *(ushort *)(iVar8 * 2) = (ushort)bVar1;
+  *(ushort *)(iVar8 + (int)piVar11) = (ushort)*(byte *)((int)puVar13 + 0x1f);
+  uVar2 = *(undefined1 *)((int)puVar13 + 0x1f);
+  *(byte *)(iVar9 + (uint)*(byte *)(unaff_r6 + 0x41b)) = *(byte *)(unaff_r6 + 0x41b);
+  bVar1 = *(byte *)(unaff_r6 + 0x41b);
+  *(ushort *)(param_2 + 0x7c) = (ushort)bVar1;
+  *(undefined2 *)(param_3 + 0x180) = uVar5;
+  *(undefined1 *)((int)piVar11 + (uint)bVar1) = uVar2;
+  *(undefined1 *)(iVar8 * 2) = *(undefined1 *)(unaff_r6 + 0x41b);
+  *(undefined1 *)(unaff_r6 + 0x3fc + iVar8) = *(undefined1 *)((int)puVar13 + 0x1f);
+  bVar1 = *(byte *)(unaff_r6 + 0x41b);
+  *(ushort *)(param_2 + 0x7c) = (ushort)bVar1;
+  *(undefined2 *)(param_3 + 0x180) = uVar5;
+  *(byte *)((int)puVar13 + iVar8) = bVar1;
+  *(undefined2 *)(param_3 + 0x180) = uVar5;
+  *(char *)(unaff_r6 + 0x3fc + (int)piVar11) = (char)&stack0x000002c0;
+  *(undefined2 *)(param_3 + 0x180) = uVar5;
+  *(ushort *)(param_2 + 0x7c) = (ushort)*(byte *)(unaff_r6 + 0x41b);
+  *(undefined2 *)(param_3 + 0x180) = uVar5;
+  *(ushort *)(param_2 + 0x7c) = (ushort)*(byte *)(unaff_r6 + 0x41b);
+  *(undefined2 *)(param_3 + 0x180) = uVar5;
+  *puVar6 = (ushort)*(byte *)(unaff_r6 + 0x41b);
+  *(undefined2 *)(param_3 + 0x180) = uVar5;
+  *(undefined2 *)(param_3 + 0x180) = uVar5;
+  uVar3 = *(undefined2 *)((int)puVar6 + iVar9);
+  *(undefined2 *)(param_3 + 0x180) = uVar5;
+  *(char *)(param_2 + 0x65) = (char)uVar3;
+  *(undefined2 *)(param_3 + 0x180) = uVar5;
+  *(undefined1 *)(unaff_r6 + 0x40b) = 0;
+  *(undefined1 *)((int)puVar13 + 0x12) = *(undefined1 *)(unaff_r6 + 0x41b);
+  *(undefined1 *)((int)puVar13 + 0x15) = *(undefined1 *)((int)puVar13 + 0x1f);
+  bVar1 = *(byte *)(unaff_r6 + 0x41b);
+  *(ushort *)(param_2 + 0x7c) = (ushort)bVar1;
+  *(undefined2 *)(param_3 + 0x180) = uVar5;
+  *(byte *)(param_3 + 0x192) = bVar1;
+  *(undefined1 *)(unaff_r6 + 0x413) = *(undefined1 *)((int)puVar13 + 0x1f);
+  uVar2 = *(undefined1 *)((int)puVar13 + 0x1f);
+  *(undefined1 *)(param_4 + 0xe8) = *(undefined1 *)(unaff_r6 + 0x41b);
+  *(ushort *)(param_2 + 0x7c) = (ushort)*(byte *)(unaff_r6 + 0x41b);
+  *(undefined2 *)(param_3 + 0x180) = uVar5;
+  *(undefined1 *)(param_4 + 0xe8) = uVar2;
+  uVar2 = *(undefined1 *)(unaff_r6 + 0x41b);
+  *(undefined2 *)(param_3 + 0x180) = uVar5;
+  *(undefined1 *)(param_4 + 0xeb) = uVar2;
+  *(undefined1 *)(unaff_r6 + 0x41a) = *(undefined1 *)(unaff_r6 + 0x41b);
+  *(undefined2 *)(param_3 + 0x180) = uVar5;
+  *(ushort *)(param_2 + 0x7c) = (ushort)*(byte *)(unaff_r6 + 0x41b);
+  *(undefined2 *)(param_3 + 0x180) = uVar5;
+  *(ushort *)(param_2 + 0x7c) = (ushort)*(byte *)(unaff_r6 + 0x41b);
+  *(undefined2 *)(param_3 + 0x180) = uVar5;
+  *(ushort *)(param_2 + 0x7c) = (ushort)*(byte *)(unaff_r6 + 0x41b);
+  *(undefined2 *)(param_3 + 0x180) = uVar5;
+  *(undefined2 *)(param_3 + 0x180) = uVar5;
+  *(ushort *)(param_2 + 0x7c) = (ushort)*(byte *)(unaff_r6 + 0x41b);
+  *(undefined2 *)(param_3 + 0x180) = uVar5;
+  bVar1 = *(byte *)(unaff_r6 + 0x41b);
+  uVar14 = (uint)piVar11 >> 10;
+  uVar3 = (undefined2)uVar14;
+  *(undefined2 *)(param_3 + 0x180) = uVar3;
+  *(ushort *)(param_2 + 0x84) = (ushort)bVar1;
+  bVar1 = *(byte *)(uVar14 + 0x1f);
+  *(ushort *)(unaff_r6 + 0x428) = (ushort)*(byte *)(unaff_r6 + 0x41b);
+  *puVar6 = (ushort)*(byte *)(unaff_r6 + 0x41b);
+  *(undefined2 *)(param_3 + 0x180) = uVar3;
+  *(ushort *)(param_2 + 0x8a) = (ushort)bVar1;
+  *(ushort *)(*(byte *)(uVar14 + 0x1f) + 0x30) = (ushort)*(byte *)(unaff_r6 + 0x41b);
+  *(ushort *)(*(byte *)(unaff_r6 + 0x41b) + 0x32) = (ushort)*(byte *)(uVar14 + 0x1f);
+  bVar1 = *(byte *)(uVar14 + 0x1f);
+  *(ushort *)(param_3 + 0x1ae) = (ushort)bVar1;
+  *(undefined2 *)(param_3 + 0x180) = uVar3;
+  *(ushort *)(bVar1 + 0x34) = (ushort)bVar1;
+  *(ushort *)(unaff_r6 + 0x430) = (ushort)*(byte *)(unaff_r6 + 0x41b);
+  *(ushort *)(*(byte *)(unaff_r6 + 0x41b) + 0x36) = (ushort)*(byte *)(uVar14 + 0x1f);
+  bVar1 = *(byte *)(unaff_r6 + 0x41b);
+  *(undefined2 *)(param_3 + 0x180) = uVar3;
+  *(ushort *)((int)piVar11 * 0x40000 + 0x38) = (ushort)bVar1;
+  bVar1 = *(byte *)(uVar14 + 0x1f);
+  *(ushort *)(param_2 + 0x96) = (ushort)bVar1;
+  *(undefined2 *)(param_2 + 0x7c) = 0;
+  *(undefined2 *)(param_3 + 0x180) = uVar3;
+  *(ushort *)(bVar1 + 0x3c) = (ushort)bVar1;
+  *(undefined2 *)(param_3 + 0x180) = uVar3;
+  *(undefined2 *)(param_3 + 0x180) = uVar3;
+  *(undefined2 *)(param_3 + 0x180) = 0;
+  *(undefined2 *)(param_2 + 0x7c) = 0;
+  *(undefined2 *)(param_3 + 0x180) = 0;
+  uVar3 = (undefined2)((uint)piVar11 >> 2);
+  *(undefined2 *)(param_3 + 0x180) = uVar3;
+  *(undefined2 *)(param_3 + 0x180) = uVar3;
+  *(undefined2 *)(param_3 + 0x180) = uVar3;
+  uVar3 = (undefined2)((int)piVar11 >> 10);
+  *(undefined2 *)(param_3 + 0x180) = uVar3;
+  *(undefined2 *)(in_stack_00000120 + 4) = uVar3;
+  *(undefined2 *)(in_stack_00000120 + 4) = uVar5;
+  piVar12 = (int *)&UNK_0ca5e368;
+  bVar1 = *(byte *)((int)puVar13 + 0x1f);
+  *(int *)(uint)bVar1 = in_stack_00000090;
+  ((int *)(uint)bVar1)[1] = (int)piVar11;
+  piVar10 = (int *)(uint)*(byte *)((int)puVar13 + 0x1f);
+  *piVar10 = in_stack_00000120;
+  piVar10[1] = in_stack_00000090;
+  piVar10[2] = (int)piVar11;
+  piVar10[3] = (int)&UNK_0ca5e368;
+  piVar10[4] = (int)puVar13;
+  piVar10 = piVar10 + 5;
+  bVar1 = 0x7f;
+LAB_0ca5dff8:
+  puVar6[0x10] = (ushort)bVar1;
+  *(short *)(in_stack_00000120 + 4) = (short)puVar13;
+  *(short *)(in_stack_00000120 + 4) = (short)puVar13;
+  *piVar11 = in_stack_00000090;
+  piVar11[1] = (int)piVar10;
+  piVar11[2] = (int)piVar11;
+  piVar11[3] = (int)piVar12;
+  piVar11[4] = (int)puVar13;
+  bVar1 = *(byte *)((int)puVar13 + 0x1f);
+  *piVar12 = in_stack_00000120;
+  piVar12[1] = in_stack_00000090;
+  piVar12[2] = (uint)bVar1;
+  piVar12[3] = (int)piVar12;
+  *puVar13 = piVar11;
+  puVar13[1] = in_stack_00000090;
+  puVar13[2] = piVar12;
+  puVar7 = puVar6;
+  do {
+    *(short *)(in_stack_00000120 + 4) =
+         (short)*(undefined4 *)(*(byte *)((int)piVar12 + 0x1f) + 0x10);
+    piVar10 = *(int **)(puVar7 + 2);
+    puVar6 = puVar7 + 8;
+    *(short *)(in_stack_00000120 + 4) = (short)*(undefined4 *)(puVar7 + 6);
+    iVar9 = *piVar10;
+    iVar15 = piVar10[1];
+    sVar4 = (short)iVar15;
+    *(short *)(in_stack_00000120 + 4) = sVar4;
+    iVar8 = *(int *)(iVar9 + 4);
+    puVar7[0x18] = (ushort)*(byte *)(iVar9 + 0x2f);
+    *(short *)(iVar8 + 4) = sVar4;
+    iVar8 = **(int **)(iVar9 + 0x14);
+    puVar7[0x18] = (ushort)*(undefined4 *)(*(int **)(iVar9 + 0x14))[2];
+    *(short *)(iVar8 + 4) = sVar4 + 8;
+    *puVar6 = (ushort)*(byte *)(*(int *)(iVar15 + 0xc) + 0x1f);
+    *(short *)(iVar8 + 4) = sVar4 + 0x10;
+    in_stack_00000120 = *(int *)(iVar15 + 0x18);
+    piVar10 = *(int **)(iVar15 + 0x20);
+    in_stack_00000090 = *piVar10;
+    piVar11 = (int *)piVar10[2];
+    piVar12 = (int *)piVar10[3];
+    puVar13 = (undefined4 *)piVar10[4];
+    if (piVar12 != (int *)0x0) {
+      uVar3 = SUB42(puVar13,0);
+      if (puVar13 == (undefined4 *)0x0) {
+        coprocessor_store(0xf,in_cr7,bRam0000001f - 0x3c0);
+        puVar7[0x18] = 0;
+        *(undefined2 *)(in_stack_00000120 + 4) = uVar3;
+        coprocessor_store(0xf,in_cr7,unaff_r8 + -0x3c0);
+        *(undefined2 *)(in_stack_00000120 + 4) = uVar3;
+        coprocessor_storelong(0xf,in_cr7,&stack0x00000680);
+        coprocessor_movefromRt(0xf,4,7,in_cr12,in_cr0);
+                    /* WARNING: Bad instruction - Truncating control flow here */
+        halt_baddata();
+      }
+      bVar1 = *(byte *)((int)piVar12 + 0x1f);
+      piVar10 = (int *)&stack0x000002c0;
+      *(undefined2 *)(in_stack_00000120 + 4) = uVar3;
+      if (puVar13 != (undefined4 *)0x0) goto LAB_0ca5dff8;
+    }
+    puVar7 = puVar6;
+    if (piVar12 == (int *)0x0) {
+      *(short *)(in_stack_00000120 + 4) = (short)((int)piVar11 >> 2);
+                    /* WARNING: Bad instruction - Truncating control flow here */
+      halt_baddata();
+    }
+  } while( true );
+}
+
+

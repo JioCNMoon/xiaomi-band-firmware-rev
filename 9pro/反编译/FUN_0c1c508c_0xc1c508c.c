@@ -1,4 +1,4 @@
-//  @ 0xc1c508c  (thumb)
+// FUN_0c1c508c @ 0xc1c508c  (thumb)
 
 undefined4 FUN_0c1c508c(int param_1,int param_2)
 
@@ -13,7 +13,7 @@ undefined4 FUN_0c1c508c(int param_1,int param_2)
     param_2 = unaff_r5 - param_1;
   }
   if (-1 < param_2) {
-    func_0x0c066740(param_1 + unaff_r6);
+    FUN_0c066740(param_1 + unaff_r6);
   }
   return 2;
 }

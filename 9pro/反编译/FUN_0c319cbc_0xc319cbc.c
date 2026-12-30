@@ -1,4 +1,4 @@
-//  @ 0xc319cbc  (thumb)
+// FUN_0c319cbc @ 0xc319cbc  (thumb)
 
 void FUN_0c319cbc(int *param_1)
 
@@ -35,7 +35,7 @@ void FUN_0c319cbc(int *param_1)
         if (uVar4 < 5) {
           if (2 < uVar4) {
             uVar1 = *(undefined2 *)(*param_1 + 0x26);
-            iVar5 = func_0x0c071170(0x68);
+            iVar5 = FUN_0c071170(0x68);
             func_0x0c4349c0(iVar5,0,0x68);
             FUN_0c316d04(iVar5,param_1);
             *(int **)(iVar5 + 0x18) = param_1;
@@ -45,7 +45,7 @@ void FUN_0c319cbc(int *param_1)
           }
         }
         else if ((uVar4 + 0x12 & 0xff) < 2) {
-          iVar5 = func_0x0c071170(0x10);
+          iVar5 = FUN_0c071170(0x10);
           func_0x0c4349c0(iVar5,0,0x10);
           *(short *)(iVar5 + 0xc) = (short)param_1[0xf];
           *(short *)(iVar5 + 0xe) = (short)param_1[0x1a];
@@ -56,7 +56,7 @@ void FUN_0c319cbc(int *param_1)
     *(undefined1 *)(param_1 + 0x1e) = 9;
     while (puVar2 = (undefined4 *)FUN_0c30e8ce(param_1 + 3), puVar2 != (undefined4 *)0x0) {
       intervalHandlers(uRam200d4e88,1,*puVar2);
-      func_0x0c070790(puVar2 + -2);
+      FUN_0c070790(puVar2 + -2);
     }
   }
   return;

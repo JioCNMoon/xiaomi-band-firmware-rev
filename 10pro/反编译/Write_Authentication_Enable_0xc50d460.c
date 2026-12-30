@@ -1,14 +1,14 @@
-// Write_Authentication_Enable @ 0xc50d460  (FUN_0c3a2658)
+// Write_Authentication_Enable @ 0xc50d460  (thumb)
 
 void Write_Authentication_Enable(void)
 
 {
   if (iRam20117770 != 0) {
-    func_0x0c98151c();
+    FUN_0c98151c();
     iRam20117770 = 0;
   }
   if (iRam2011776c != 0) {
-    func_0x0c98151c();
+    FUN_0c98151c();
     iRam2011776c = 0;
   }
   uRam20117750 = 0;

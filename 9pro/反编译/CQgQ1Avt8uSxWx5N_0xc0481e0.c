@@ -11,13 +11,13 @@ int CQgQ1Avt8uSxWx5N(int param_1,undefined4 param_2,undefined4 param_3,int param
   uVar2 = 0xb0;
   while( true ) {
     while( true ) {
-      func_0x0c064b8a(0x2c5da11d,uVar2,0);
+      FUN_0c064b8a(0x2c5da11d,uVar2,0);
 LAB_0c0481f4:
       piVar3 = *(int **)(param_4 + 0x1c);
       if (*piVar3 != 0) break;
       uVar2 = 0xb4;
     }
-    iVar1 = func_0x0c069dfc(piVar3 + 0x11);
+    iVar1 = ftp_entry_path(piVar3 + 0x11);
     if (iVar1 < 0) {
       return iVar1;
     }
@@ -29,7 +29,7 @@ LAB_0c0481f4:
   }
   *(short *)(piVar3 + 0x15) = (short)piVar3[0x15] + -1;
 LAB_0c048234:
-  func_0x0c069e8c(piVar3 + 0x11);
+  FUN_0c069e8c(piVar3 + 0x11);
   return iVar1;
 }
 

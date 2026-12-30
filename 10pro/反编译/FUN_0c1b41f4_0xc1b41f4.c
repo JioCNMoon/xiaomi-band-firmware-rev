@@ -1,4 +1,4 @@
-// FUN_0c1b41f4 @ 0xc1b41f4  (FUN_0c3a2658)
+// FUN_0c1b41f4 @ 0xc1b41f4  (thumb)
 
 uint FUN_0c1b41f4(void)
 
@@ -18,7 +18,7 @@ uint FUN_0c1b41f4(void)
   undefined8 uVar11;
   
   uVar5 = 0;
-  uVar11 = func_0x0c124180(0x2cb3a3ec,0xb02);
+  uVar11 = FUN_0c124180(0x2cb3a3ec,0xb02);
   puVar4 = (uint *)((ulonglong)uVar11 >> 0x20);
   if ((int)uVar5 < 0) {
     *puVar4 = uVar5 & 0x7fffffff;
@@ -237,7 +237,7 @@ LAB_0c1b43f2:
     }
   }
   else {
-    func_0x0c124180(0x2cb3a3ec,0xccd,0);
+    FUN_0c124180(0x2cb3a3ec,0xccd,0);
     puVar4 = extraout_r1;
 LAB_0c1b440c:
     uVar6 = 0;

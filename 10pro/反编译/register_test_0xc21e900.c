@@ -1,4 +1,4 @@
-// register_test @ 0xc21e900  (FUN_0c3a2658)
+// register_test @ 0xc21e900  (thumb)
 
 void register_test(void)
 
@@ -7,7 +7,7 @@ void register_test(void)
   int iVar2;
   int *piVar3;
   
-  iVar2 = func_0x0c21ea38();
+  iVar2 = FUN_0c21ea38();
   piVar3 = (int *)(iVar2 + 0x84);
   do {
     ExclusiveAccess(piVar3);
@@ -16,9 +16,9 @@ void register_test(void)
   } while (!bVar1);
   *piVar3 = 1;
   if (iVar2 == 0) {
-    func_0x0c21ea2c();
-    func_0x0c21fac8();
-    func_0x0c221090();
+    FUN_0c21ea2c();
+    FUN_0c21fac8();
+    FUN_0c221090();
   }
   return;
 }

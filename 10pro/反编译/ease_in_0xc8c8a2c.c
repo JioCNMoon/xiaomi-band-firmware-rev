@@ -1,4 +1,4 @@
-// ease_in @ 0xc8c8a2c  (FUN_0c3a2658)
+// ease_in @ 0xc8c8a2c  (thumb)
 
 void ease_in(int param_1,int *param_2,undefined4 param_3,undefined4 param_4)
 

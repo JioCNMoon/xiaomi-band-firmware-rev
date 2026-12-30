@@ -1,4 +1,4 @@
-// focus_next @ 0xc7ef1e0  (FUN_0c3a2658)
+// focus_next @ 0xc7ef1e0  (thumb)
 
 undefined4 * focus_next(undefined4 *param_1)
 
@@ -17,7 +17,7 @@ undefined4 * focus_next(undefined4 *param_1)
   if (piVar1 != (int *)0x0) {
     (**(code **)(*piVar1 + 4))();
   }
-  func_0x0c7e2184(param_1);
+  FUN_0c7e2184(param_1);
   return param_1;
 }
 

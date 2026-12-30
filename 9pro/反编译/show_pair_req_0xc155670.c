@@ -8,7 +8,7 @@ undefined4 show_pair_req(void)
   int unaff_r4;
   undefined4 unaff_r8;
   
-  func_0x0c442d48();
+  FUN_0c442d48();
   *(undefined4 *)(unaff_r4 + 4) = unaff_r8;
   iVar1 = go_to_alwayson_minute_confirm_ecb();
   if (iVar1 == 0) {

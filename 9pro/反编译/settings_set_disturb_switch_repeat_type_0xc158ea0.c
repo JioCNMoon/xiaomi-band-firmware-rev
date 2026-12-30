@@ -15,26 +15,26 @@ LAB_0c158eb4:
     uVar3 = 0;
     goto LAB_0c158eb8;
   }
-  iVar2 = create_row_to_list(param_1,0x43,param_3,param_4,param_4);
-  if ((iVar2 == 0) && (iVar2 = create_row_to_list(param_1,0x44), iVar2 == 0)) {
+  iVar2 = FUN_0c15761c(param_1,0x43,param_3,param_4,param_4);
+  if ((iVar2 == 0) && (iVar2 = FUN_0c15761c(param_1,0x44), iVar2 == 0)) {
     if (param_1[4] == 0x2a) {
-      iVar2 = on_create(param_1);
+      iVar2 = FUN_0c157794(param_1);
       if (iVar2 == 0) {
         uVar3 = 4;
         goto LAB_0c158eb8;
       }
     }
     else {
-      iVar2 = create_row_to_list(param_1,0x87);
-      if ((iVar2 == 0) || (iVar2 = on_create(param_1,1), iVar2 == 10)) goto LAB_0c158eb4;
+      iVar2 = FUN_0c15761c(param_1,0x87);
+      if ((iVar2 == 0) || (iVar2 = FUN_0c15841c(param_1,1), iVar2 == 10)) goto LAB_0c158eb4;
       iVar2 = FUN_0c14ae6c(*param_1,param_1[8]);
-      iVar1 = on_create(param_1);
+      iVar1 = FUN_0c157794(param_1);
       if (iVar1 != 0) goto LAB_0c15900c;
       uVar3 = param_1[4];
       if (((uVar3 == 0x3a) || (uVar3 == 0x7d)) || ((uVar3 & 0xfffffffb) == 0x28)) goto LAB_0c158efc;
       FUN_0c14ae90(*param_1,iVar2);
       if (param_1[4] == 0x2a) {
-        iVar2 = on_create(param_1);
+        iVar2 = FUN_0c157794(param_1);
         if (iVar2 != 0) goto LAB_0c158f7e;
         uVar3 = 6;
       }
@@ -46,24 +46,23 @@ LAB_0c158eb8:
       uVar5 = system_settings_data_write(iVar2);
       if ((int)uVar5 == 0) {
         if ((iVar2 == -0x7f) || (iVar2 == -0x80)) {
-          iVar2 = on_language_changed(*param_1,(int)((ulonglong)uVar5 >> 0x20),param_1[8],param_1[9]
-                                     );
+          iVar2 = FUN_0c154e5c(*param_1,(int)((ulonglong)uVar5 >> 0x20),param_1[8],param_1[9]);
           if (iVar2 == 0) goto LAB_0c158f7e;
-          param_5 = on_create(param_1);
+          param_5 = FUN_0c157794(param_1);
           if (param_5 != 0) goto LAB_0c15900c;
           goto LAB_0c159044;
         }
         if (iVar2 == 0x5b) {
-          iVar2 = on_create(param_1);
-          if (((iVar2 != 0) || (iVar2 = func_0x0c162954(param_1), iVar2 != 0)) ||
-             (iVar2 = on_create(param_1,0x5d), iVar2 != 0)) goto LAB_0c158f7e;
+          iVar2 = FUN_0c157794(param_1);
+          if (((iVar2 != 0) || (iVar2 = sport_setting_get_item(param_1), iVar2 != 0)) ||
+             (iVar2 = FUN_0c157f00(param_1,0x5d), iVar2 != 0)) goto LAB_0c158f7e;
           iVar2 = 0;
           param_5 = 0;
           goto LAB_0c159044;
         }
         if ((iVar2 == -0x57) && (param_5 != 0)) {
           iVar2 = FUN_0c14ae6c(*param_1,param_1[8]);
-          iVar1 = on_create(param_1);
+          iVar1 = FUN_0c157794(param_1);
           if (iVar1 != 0) goto LAB_0c15900c;
           param_5 = 0x10;
           goto LAB_0c159044;
@@ -84,7 +83,7 @@ LAB_0c158eb8:
           param_5 = 0;
         }
         iVar2 = FUN_0c14ae6c(*param_1,param_1[8]);
-        iVar1 = on_create(param_1);
+        iVar1 = FUN_0c157794(param_1);
         if (iVar1 != 0) goto LAB_0c15900c;
         if (param_5 != 0) {
           if (uVar3 == 0) goto LAB_0c158efc;
@@ -102,7 +101,7 @@ LAB_0c158f7e:
   }
   else {
     iVar2 = FUN_0c14ae6c(*param_1,param_1[8]);
-    iVar1 = on_create(param_1);
+    iVar1 = FUN_0c157794(param_1);
     if (iVar1 != 0) {
 LAB_0c15900c:
       FUN_0c14ae90(*param_1,iVar2);

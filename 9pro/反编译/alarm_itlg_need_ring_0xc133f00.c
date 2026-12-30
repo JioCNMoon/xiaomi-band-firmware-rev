@@ -113,7 +113,7 @@ int alarm_itlg_need_ring(int param_1)
         iVar3 = (*pcRam200a1a04)();
         *(int *)(iVar2 + 0x2b8) = iVar3;
         if (iVar3 == 0) {
-          insert_message(iVar2 + 0x250,0);
+          FUN_0c12d300(iVar2 + 0x250,0);
           (*pcRam200a19cc)(*(undefined4 *)(iVar2 + 0x2b8));
           (*pcRam200a19cc)(*(undefined4 *)(iVar2 + 0x188));
           (*pcRam200a19cc)(iVar2);

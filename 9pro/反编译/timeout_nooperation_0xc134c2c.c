@@ -329,7 +329,7 @@ LAB_0c135120:
       else {
         iVar3 = piVar18[2];
       }
-      iVar3 = on_create(iVar3);
+      iVar3 = FUN_0c12c7d0(iVar3);
       if ((iVar3 == 0) && (iVar3 = 0x2c656a4c, iVar22 != 0)) {
         iVar3 = iVar22;
       }
@@ -363,7 +363,7 @@ LAB_0c134fd0:
           iVar3 = func_0x0c434888(pcVar20);
           iVar3 = iVar3 + 1;
         }
-        iVar3 = func_0x0c124590(pcVar20,iVar3);
+        iVar3 = FUN_0c124590(pcVar20,iVar3);
         *piVar18 = iVar3;
         if (iVar3 != 0) {
           *(undefined1 *)(piVar18 + 0xe) = 1;
@@ -379,7 +379,7 @@ LAB_0c135024:
         iVar3 = func_0x0c434888();
         iVar3 = iVar3 + 1;
       }
-      iVar3 = func_0x0c124590(piVar18[2],iVar3);
+      iVar3 = FUN_0c124590(piVar18[2],iVar3);
       piVar18[2] = iVar3;
       if (iVar3 == 0) goto LAB_0c13518a;
       *(undefined1 *)((int)piVar18 + 0x39) = 1;

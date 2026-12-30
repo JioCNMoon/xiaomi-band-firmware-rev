@@ -1,4 +1,4 @@
-// miwear_schd_psk_hmac_result @ 0xc797ef0  (FUN_0c3a2658)
+// miwear_schd_psk_hmac_result @ 0xc797ef0  (thumb)
 
 undefined4 *
 miwear_schd_psk_hmac_result
@@ -14,7 +14,7 @@ miwear_schd_psk_hmac_result
       (**(code **)(*piVar1 + 4))();
       return param_1;
     }
-    func_0x0c688864(piVar1,0x18,&UNK_0c857ee1,&UNK_0c857ee1,param_4);
+    FUN_0c688864(piVar1,0x18,&UNK_0c857ee1,&UNK_0c857ee1,param_4);
   }
   return param_1;
 }

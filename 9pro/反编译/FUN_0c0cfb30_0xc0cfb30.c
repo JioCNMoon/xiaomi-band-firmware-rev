@@ -1,4 +1,4 @@
-//  @ 0xc0cfb30  (thumb)
+// FUN_0c0cfb30 @ 0xc0cfb30  (thumb)
 
 void FUN_0c0cfb30(undefined4 param_1,uint param_2)
 
@@ -30,11 +30,11 @@ void FUN_0c0cfb30(undefined4 param_1,uint param_2)
     uRam200b967c = 9;
 code_r0x0c0cfba2:
     uRam200b9678 = uRam200ba2b4;
-    func_0x0c06e7ec(2);
+    FUN_0c06e7ec(2);
     goto LAB_0c0cfbae;
   }
-  puVar1 = (undefined4 *)func_0x0c064120();
-  func_0x0c06b0e8(4,0x2c639c3d,*puVar1,param_2);
+  puVar1 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+  FUN_0c06b0e8(4,0x2c639c3d,*puVar1,param_2);
   if (uRam200ba2b4 != param_2) {
     uRam200b967c = (undefined1)param_1;
     uRam200b9678 = param_2;

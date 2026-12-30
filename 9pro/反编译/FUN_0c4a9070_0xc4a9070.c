@@ -1,4 +1,4 @@
-//  @ 0xc4a9070  (thumb)
+// FUN_0c4a9070 @ 0xc4a9070  (thumb)
 
 void FUN_0c4a9070(void)
 
@@ -70,11 +70,11 @@ void FUN_0c4a9070(void)
     FUN_0c4a8f3c(10,0);
     iVar2 = func_0x0c434708();
     if (iVar2 == 1) {
-      *(undefined4 *)(iRame000ed08 + 0x168) = 0xc528e49;
+      *(undefined **)(iRame000ed08 + 0x168) = &UNK_0c528e49;
       DataSynchronizationBarrier(0xf);
     }
     else {
-      func_0x0c498a40(0x4a,0xc518a25,0xc528e49);
+      FUN_0c498a40(0x4a,&UNK_0c518a25,&UNK_0c528e49);
     }
     uRame000e44a = 0xa0;
     uRame000e288 = 0x400;

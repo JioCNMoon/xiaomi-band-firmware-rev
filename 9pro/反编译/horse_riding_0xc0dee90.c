@@ -134,12 +134,12 @@ LAB_0c0deee2:
             puVar5 = puVar10 + 1;
             uVar14 = *puStack_44;
             puStack_44 = puStack_44 + 1;
-            uVar15 = func_0x0c485fe4(*puVar10);
-            uVar15 = func_0x0c4860d8((int)uVar15,(int)((ulonglong)uVar15 >> 0x20),(int)uVar13,
-                                     (int)((ulonglong)uVar13 >> 0x20));
-            func_0x0c4860d8((int)uVar15,(int)((ulonglong)uVar15 >> 0x20),(int)uVar14,
-                            (int)((ulonglong)uVar14 >> 0x20));
-            uVar2 = func_0x0c4866c8();
+            uVar15 = FUN_0c485fe4(*puVar10);
+            uVar15 = FUN_0c4860d8((int)uVar15,(int)((ulonglong)uVar15 >> 0x20),(int)uVar13,
+                                  (int)((ulonglong)uVar13 >> 0x20));
+            FUN_0c4860d8((int)uVar15,(int)((ulonglong)uVar15 >> 0x20),(int)uVar14,
+                         (int)((ulonglong)uVar14 >> 0x20));
+            uVar2 = FUN_0c4866c8();
             *puStack_40 = uVar2;
             puVar10 = puVar5;
             puStack_40 = puStack_40 + 1;

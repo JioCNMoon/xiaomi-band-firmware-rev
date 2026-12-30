@@ -1,4 +1,4 @@
-//  @ 0xc312aa4  (thumb)
+// FUN_0c312aa4 @ 0xc312aa4  (thumb)
 
 void FUN_0c312aa4(int param_1)
 
@@ -33,7 +33,7 @@ void FUN_0c312aa4(int param_1)
   }
   uVar4 = 0x70;
 LAB_0c312afa:
-  func_0x0c3134ac(param_1,extraout_r1,0,0,uVar3,uVar4);
+  FUN_0c3134ac(param_1,extraout_r1,0,0,uVar3,uVar4);
   return;
 }
 

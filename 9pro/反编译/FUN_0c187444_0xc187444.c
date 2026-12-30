@@ -1,4 +1,4 @@
-//  @ 0xc187444  (thumb)
+// FUN_0c187444 @ 0xc187444  (thumb)
 
 void FUN_0c187444(int *param_1)
 
@@ -16,7 +16,7 @@ void FUN_0c187444(int *param_1)
     uStack_12 = 0;
     uStack_14 = (undefined1)uRam200be260;
     uStack_13 = (**(code **)(*param_1 + 0x28))(param_1);
-    func_0x0c0e0e6c(&iStack_18,param_1 + 2,0x40);
+    FUN_0c0e0e6c(&iStack_18,param_1 + 2,0x40);
     *(undefined1 *)((int)param_1 + 0x51) = 1;
   }
   return;

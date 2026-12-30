@@ -9,8 +9,8 @@ void get_next_solar_festival(undefined4 param_1,undefined4 param_2,undefined1 pa
   int unaff_r5;
   
   *(undefined1 *)(unaff_r5 + 0x36) = param_3;
-  func_0x0c0ff77c();
-  func_0x0c0fd634();
+  FUN_0c0ff77c();
+  cal_reminder();
   get_next_next_solar_festival();
   wxpay_send2bt();
   iVar2 = *(int *)(unaff_r4 + 0x30);

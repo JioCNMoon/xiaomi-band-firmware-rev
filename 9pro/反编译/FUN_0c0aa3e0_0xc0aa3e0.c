@@ -1,4 +1,4 @@
-//  @ 0xc0aa3e0  (thumb)
+// FUN_0c0aa3e0 @ 0xc0aa3e0  (thumb)
 
 undefined4 FUN_0c0aa3e0(int *param_1,int *param_2,int param_3)
 
@@ -39,7 +39,7 @@ undefined4 FUN_0c0aa3e0(int *param_1,int *param_2,int param_3)
     return 0;
   }
 LAB_0c0aa430:
-  func_0x0c0aa374(param_1,2,0x73);
+  FUN_0c0aa374(param_1,2,0x73);
   return 0xffff9380;
 }
 

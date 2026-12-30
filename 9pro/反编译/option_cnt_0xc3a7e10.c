@@ -4,7 +4,7 @@ void option_cnt(void)
 
 {
   FUN_0c3a7dec();
-  func_0x0c4908d4();
+  FUN_0c4908d4();
   return;
 }
 

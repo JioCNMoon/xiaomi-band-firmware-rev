@@ -1,4 +1,4 @@
-//  @ 0xc4ca810  (thumb)
+// FUN_0c4ca810 @ 0xc4ca810  (thumb)
 
 void FUN_0c4ca810(int *param_1)
 
@@ -20,14 +20,14 @@ void FUN_0c4ca810(int *param_1)
     if (iVar5 == iVar6) goto LAB_0c4ca862;
   }
   else {
-    func_0x0c0ec354();
+    FUN_0c0ec354();
     iVar6 = param_1[9];
     iVar1 = *param_1;
     iVar5 = *(int *)(iVar6 + 4);
     iVar3 = *(int *)(iVar5 + 4);
     if (iVar6 == iVar5) {
       if (iVar1 != 0) {
-        func_0x0c0ec37c();
+        activity_widget_create();
       }
       goto LAB_0c4ca862;
     }
@@ -42,7 +42,7 @@ void FUN_0c4ca810(int *param_1)
     iVar5 = iVar4;
   } while (iVar4 != iVar6);
   if (iVar1 != 0) {
-    func_0x0c0ec37c();
+    activity_widget_create();
   }
   if (0xfff < iVar7) {
     return;
@@ -55,7 +55,7 @@ LAB_0c4ca862:
       uVar2 = 0;
     }
     else {
-      func_0x0c0e9410();
+      FUN_0c0e9410();
       UNRECOVERED_JUMPTABLE = (code *)param_1[4];
       uVar2 = (undefined1)param_1[1];
     }

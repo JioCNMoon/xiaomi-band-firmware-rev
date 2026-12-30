@@ -1,4 +1,4 @@
-//  @ 0xc0f8828  (thumb)
+// FUN_0c0f8828 @ 0xc0f8828  (thumb)
 
 int FUN_0c0f8828(undefined4 param_1,int *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -32,8 +32,8 @@ int FUN_0c0f8828(undefined4 param_1,int *param_2,undefined4 param_3,undefined4 p
       }
       break;
     case 0x13:
-      uVar4 = func_0x0c4865a8(*param_2,param_2[1],*(undefined4 *)(iVar2 + 0x10),
-                              *(undefined4 *)(iVar2 + 0x14));
+      uVar4 = FUN_0c4865a8(*param_2,param_2[1],*(undefined4 *)(iVar2 + 0x10),
+                           *(undefined4 *)(iVar2 + 0x14));
       if (uVar4 != 0) {
         uVar4 = 1;
       }
@@ -45,7 +45,7 @@ int FUN_0c0f8828(undefined4 param_1,int *param_2,undefined4 param_3,undefined4 p
         return iVar2;
       }
       if (*(int *)(iVar3 + 0xc) == *(int *)(iVar5 + 0xc)) {
-        uVar4 = func_0x0c06674e(iVar3 + 0x10,iVar5 + 0x10);
+        uVar4 = FUN_0c06674e(iVar3 + 0x10,iVar5 + 0x10);
         break;
       }
       goto LAB_0c0f88be;

@@ -66,7 +66,7 @@ int borderRightColor(void)
           }
         }
         else {
-          iVar4 = func_0x0c06ee02();
+          iVar4 = FUN_0c06ee02();
           if (iVar4 == 0) {
             return (int)unaff_r4;
           }

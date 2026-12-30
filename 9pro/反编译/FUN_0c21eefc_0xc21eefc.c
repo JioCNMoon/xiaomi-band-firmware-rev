@@ -1,4 +1,4 @@
-//  @ 0xc21eefc  (thumb)
+// FUN_0c21eefc @ 0xc21eefc  (thumb)
 
 void FUN_0c21eefc(int param_1)
 
@@ -8,7 +8,7 @@ void FUN_0c21eefc(int param_1)
   undefined2 uVar3;
   undefined4 uVar4;
   
-  uVar2 = func_0x0c1c075e();
+  uVar2 = interconnect_state_clear();
   sVar1 = *(short *)(param_1 + 0x880);
   if (sVar1 == 2) {
     uVar3 = 1;
@@ -50,7 +50,7 @@ LAB_0c21ef20:
   }
   *(undefined2 *)(param_1 + 0x5c) = uVar3;
 LAB_0c21ef28:
-  func_0x0c3be6bc(param_1,1);
+  FUN_0c3be6bc(param_1,1);
   return;
 }
 

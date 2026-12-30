@@ -35,9 +35,9 @@ void hmacSHA256(undefined4 param_1,undefined4 param_2,ushort param_3,undefined4 
   param_4[6] = unaff_s20;
   *param_4 = unaff_r11;
   *(undefined2 *)(param_4 + 4) = unaff_r9;
-  func_0x0c486028();
-  func_0x0c486028();
-  func_0x0c18b3e0(2,0x2c75c820,0x2c75c87e,0x49);
+  FUN_0c486028();
+  FUN_0c486028();
+  city_list_create(2,0x2c75c820,0x2c75c87e,0x49);
   uVar2 = FUN_0c3ed730(unaff_r5 + 0x2910);
   **(undefined1 **)(unaff_r4 + 0x954) = uVar2;
   *(undefined4 *)(unaff_r4 + 0x964) = *(undefined4 *)(unaff_r4 + 0x948);
@@ -49,9 +49,9 @@ void hmacSHA256(undefined4 param_1,undefined4 param_2,ushort param_3,undefined4 
   *(float *)(unaff_r4 + 0x960) = *(float *)(unaff_r4 + 0x960) + (float)((ulonglong)unaff_d8 >> 0x20)
   ;
   if (*(int *)(unaff_r5 + 0x48) != 0) {
-    func_0x0c486028();
-    func_0x0c486028(*unaff_r10);
-    func_0x0c18b3e0(2,0x2c75c820,0x2c75c8c0,0x49);
+    FUN_0c486028();
+    FUN_0c486028(*unaff_r10);
+    city_list_create(2,0x2c75c820,0x2c75c8c0,0x49);
                     /* WARNING: Could not recover jumptable at 0x0c3f80f8. Too many branches */
                     /* WARNING: Treating indirect jump as call */
     (**(code **)(unaff_r5 + 0x48))(0,unaff_r5 + 0x2958,*(undefined4 *)(unaff_r5 + 0x4c));

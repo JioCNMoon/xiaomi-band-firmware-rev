@@ -22,7 +22,7 @@ undefined4 compass_test_page_init(int param_1,uint *param_2,undefined4 param_3,u
       for (iVar3 = param_1; iVar3 != iVar1; iVar3 = iVar3 + *(short *)(iVar3 + 0xc) * 4 + 0x10) {
         *(int *)(iVar3 + 8) = *(int *)(iVar3 + 8) + iVar4;
       }
-      func_0x0c066740(param_1 + iVar6,iVar5);
+      FUN_0c066740(param_1 + iVar6,iVar5);
     }
     uVar2 = 1;
   }

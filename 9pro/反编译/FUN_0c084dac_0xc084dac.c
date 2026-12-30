@@ -1,4 +1,4 @@
-//  @ 0xc084dac  (thumb)
+// FUN_0c084dac @ 0xc084dac  (thumb)
 
 undefined4 FUN_0c084dac(int param_1)
 
@@ -22,9 +22,9 @@ undefined4 FUN_0c084dac(int param_1)
     uStack_1c = 0x2c5e8d7e;
     iStack_18 = param_1;
     iStack_14 = iVar1;
-    iVar1 = func_0x0c45b88e(0x2c624167,&UNK_0c1014ed,0,auStack_30,&uStack_1c,0);
+    iVar1 = FUN_0c45b88e(0x2c624167,&UNK_0c1014ed,0,auStack_30,&uStack_1c,0);
     if (-1 < iVar1) {
-      iVar1 = func_0x0c03db90(iVar1,&uStack_34,0);
+      iVar1 = FUN_0c03db90(iVar1,&uStack_34,0);
       if (-1 < iVar1) {
         return uStack_34;
       }

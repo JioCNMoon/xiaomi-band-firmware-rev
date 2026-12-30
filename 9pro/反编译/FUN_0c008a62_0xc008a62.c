@@ -1,4 +1,4 @@
-//  @ 0xc008a62  (thumb)
+// FUN_0c008a62 @ 0xc008a62  (thumb)
 
 void FUN_0c008a62(uint param_1,uint param_2,uint param_3,uint param_4)
 
@@ -20,13 +20,13 @@ LAB_0c008a74:
       return;
     }
     do {
-      func_0x0c00b0ac(0x12,0x20080d02);
+      BreamLtoData_Init(0x12,0x20080d02);
       uVar1 = 0x307;
       while( true ) {
         func_0x0c00b744(0x20080fb8,uVar1,0x200804fd);
         if (((*(byte *)((int)unaff_r4 + 5) < 0x18) && ((byte)unaff_r4[3] < 0x3c)) &&
            (*(byte *)((int)unaff_r4 + 7) < 0x3c)) break;
-        func_0x0c00b0ac(0x13,0x20080cde);
+        BreamLtoData_Init(0x13,0x20080cde);
         uVar1 = 0x2fb;
       }
       param_3 = (uint)(byte)unaff_r4[1];

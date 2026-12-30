@@ -1,4 +1,4 @@
-// system_device_wrap_getAvailableStorage @ 0xc54a534  (FUN_0c3a2658)
+// system_device_wrap_getAvailableStorage @ 0xc54a534  (thumb)
 
 void system_device_wrap_getAvailableStorage(void)
 
@@ -12,8 +12,8 @@ void system_device_wrap_getAvailableStorage(void)
   if (iVar1 != 7) {
     return;
   }
-  func_0x0c130d20(6,0x2cbd1b80,0x2cb2d08c,0x2cd35b60);
-  func_0x0c549568(0);
+  FUN_0c130d20(6,0x2cbd1b80,0x2cb2d08c,0x2cd35b60);
+  FUN_0c549568(0);
   func_0x0c4c8980(auStack_34,0,0x2c);
   uStack_30 = 0x210003;
   uStack_28 = 0x200eb708;

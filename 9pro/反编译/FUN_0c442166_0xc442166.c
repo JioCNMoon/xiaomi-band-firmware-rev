@@ -1,4 +1,4 @@
-//  @ 0xc442166  (thumb)
+// FUN_0c442166 @ 0xc442166  (thumb)
 
 int FUN_0c442166(int param_1,int param_2,int param_3,int param_4)
 
@@ -9,7 +9,7 @@ int FUN_0c442166(int param_1,int param_2,int param_3,int param_4)
   do {
     if (param_3 < 0) {
       if (((*(int *)(param_1 + 0x20) == 0) || (*(int *)(param_1 + 0x24) != 0)) ||
-         (iVar1 = func_0x0c1588b2(), iVar1 == 0)) {
+         (iVar1 = FUN_0c1588b2(), iVar1 == 0)) {
         iVar1 = -1;
       }
       else if ((*(byte *)(iVar1 + 4) & 2) == 0) {

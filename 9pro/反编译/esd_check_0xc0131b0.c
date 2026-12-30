@@ -15,10 +15,10 @@ int esd_check(int param_1,int param_2,undefined4 param_3,int *param_4)
     *param_4 = -1;
     return 0;
   }
-  iVar1 = func_0x0c0249b0(&uStack_1c);
+  iVar1 = sensor_pm1p0(&uStack_1c);
   if (iVar1 == 0) {
     uStack_1c = uStack_1c + 3 & 0xfffffffc;
-    iVar1 = func_0x0c020be4(param_2);
+    iVar1 = FUN_0c020be4(param_2);
     iVar1 = iVar1 + uStack_1c + 0x58;
   }
   else {

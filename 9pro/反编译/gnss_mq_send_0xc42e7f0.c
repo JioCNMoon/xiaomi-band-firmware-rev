@@ -20,9 +20,9 @@ void gnss_mq_send(int param_1,undefined4 param_2)
   undefined4 uStack_4c;
   
   func_0x0c4349c0(aiStack_b8,0,0xa0);
-  piVar1 = (int *)func_0x0c07112c(0x70);
+  piVar1 = (int *)FUN_0c07112c(0x70);
   if (piVar1 == (int *)0x0) {
-    func_0x0c06b0e8(3,0x2c76c643,0x2c68b4ac,0x2c76d706);
+    FUN_0c06b0e8(3,0x2c76c643,0x2c68b4ac,0x2c76d706);
     return;
   }
   *(byte *)(piVar1 + 0x1b) = *(byte *)(piVar1 + 0x1b) & 0xfe;
@@ -55,16 +55,16 @@ LAB_0c42e87e:
   piStack_b0 = piVar1;
   if (*piVar1 == 0x430004) {
     uStack_9c = 10;
-    lVar4 = func_0x0c2606ac(1);
+    lVar4 = FUN_0c2606ac(1);
     if (lVar4 == 3) {
       uStack_9c = 0xffffffff;
     }
   }
   bStack_93 = bStack_93 | 0x80;
-  iVar3 = func_0x0c3e39b4(aiStack_b8);
+  iVar3 = FUN_0c3e39b4(aiStack_b8);
   if (iVar3 == 0) {
-    func_0x0c06b0e8(4,0x2c76c676,0x2c68b4ac,0x2c76d5f2,*piVar1);
-    func_0x0c271760(piVar1);
+    FUN_0c06b0e8(4,0x2c76c676,0x2c68b4ac,0x2c76d5f2,*piVar1);
+    FUN_0c271760(piVar1);
   }
   return;
 }

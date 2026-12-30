@@ -98,7 +98,7 @@ LAB_0c02707c:
     } while (bVar13);
   }
   puStack_d4 = auStack_c8;
-  func_0x0c028030(param_1,param_2,param_5,param_3,param_4,puStack_d4);
+  FUN_0c028030(param_1,param_2,param_5,param_3,param_4,puStack_d4);
   return;
 }
 

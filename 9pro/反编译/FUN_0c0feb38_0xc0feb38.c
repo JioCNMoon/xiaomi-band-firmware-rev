@@ -1,4 +1,4 @@
-//  @ 0xc0feb38  (thumb)
+// FUN_0c0feb38 @ 0xc0feb38  (thumb)
 
 void FUN_0c0feb38(undefined4 param_1,int *param_2,int param_3,int param_4,int param_5,
                  undefined1 param_6)
@@ -17,7 +17,7 @@ void FUN_0c0feb38(undefined4 param_1,int *param_2,int param_3,int param_4,int pa
     iStack_28 = param_3;
   }
   else {
-    uVar2 = func_0x0c486004(param_3);
+    uVar2 = FUN_0c486004(param_3);
     iStack_24 = (int)((ulonglong)uVar2 >> 0x20);
     iStack_28 = (int)uVar2;
     uStack_20 = 0x13;

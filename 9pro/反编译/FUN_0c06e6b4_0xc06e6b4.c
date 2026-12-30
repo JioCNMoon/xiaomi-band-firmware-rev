@@ -1,4 +1,4 @@
-//  @ 0xc06e6b4  (thumb)
+// FUN_0c06e6b4 @ 0xc06e6b4  (thumb)
 
 void FUN_0c06e6b4(void)
 
@@ -8,7 +8,7 @@ void FUN_0c06e6b4(void)
   
   iVar1 = 0xd;
   do {
-    func_0x0c076980(iVar1 * 0xc + 0x200b7bd0);
+    FUN_0c076980(iVar1 * 0xc + 0x200b7bd0);
     bVar2 = iVar1 != 0;
     iVar1 = iVar1 + -1;
   } while (bVar2);

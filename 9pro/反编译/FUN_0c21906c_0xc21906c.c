@@ -1,4 +1,4 @@
-//  @ 0xc21906c  (thumb)
+// FUN_0c21906c @ 0xc21906c  (thumb)
 
 void FUN_0c21906c(void)
 
@@ -8,11 +8,11 @@ void FUN_0c21906c(void)
   
   iRam200cad44 = unaff_r4;
   if (*unaff_r5 != 0) {
-    func_0x0c3b5ca0();
+    dateMonthLow();
     *unaff_r5 = unaff_r4;
   }
   FUN_0c218054();
-  func_0x0c06b0e8(6,0x2c69a3fd,0x2c69b104,0x2c69bedd);
+  FUN_0c06b0e8(6,0x2c69a3fd,0x2c69b104,0x2c69bedd);
   return;
 }
 

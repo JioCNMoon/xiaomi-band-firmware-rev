@@ -1,4 +1,6 @@
-//  @ 0xc1525f4  (thumb)
+// FUN_0c1525f4 @ 0xc1525f4  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0c1525f4(undefined4 param_1,longlong *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -15,17 +17,17 @@ undefined4 FUN_0c1525f4(undefined4 param_1,longlong *param_2,undefined4 param_3,
     iVar3 = (int)lVar5;
     if (0x11 < iVar4 + 0xbU) {
       iVar4 = iVar4 + 0x7ff8000c;
-      iVar2 = func_0x0c48660c(iVar3,iVar4,iVar3,iVar4,param_4);
+      iVar2 = hal_codec_set_dac_hbf_bypass_cnt(iVar3,iVar4,iVar3,iVar4,param_4);
       if (iVar2 == 0) {
-        iVar2 = func_0x0c4865bc(iVar3,iVar4,0,0xc3e00000);
+        iVar2 = FUN_0c4865bc(iVar3,iVar4,0,_get_setting_switch_from_kv);
         if (iVar2 == 0) {
-          iVar2 = func_0x0c4865f8(iVar3,iVar4,0,0x43e00000);
+          iVar2 = FUN_0c4865f8(iVar3,iVar4,0,0x43e00000);
           if (iVar2 != 0) {
             lVar5 = 0x7fffffffffffffff;
             uVar1 = 0;
             goto LAB_0c152612;
           }
-          lVar5 = func_0x0c486aa4(iVar3,iVar4);
+          lVar5 = FUN_0c486aa4(iVar3,iVar4);
         }
         else {
           lVar5 = -0x8000000000000000;
@@ -45,7 +47,7 @@ LAB_0c152610:
       }
     }
     else if (iVar4 == 6) break;
-    lVar5 = on_create(param_1);
+    lVar5 = FUN_0c1525ea(param_1);
   } while ((int)((ulonglong)lVar5 >> 0x20) != 6);
   lVar5 = 0;
   uVar1 = 0xffffffff;

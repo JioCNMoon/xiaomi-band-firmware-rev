@@ -1,4 +1,4 @@
-//  @ 0xc31a66a  (thumb)
+// FUN_0c31a66a @ 0xc31a66a  (thumb)
 
 void FUN_0c31a66a(void)
 
@@ -21,7 +21,7 @@ void FUN_0c31a66a(void)
   puVar1[1] = unaff_r5;
   puVar1[3] = (char)((uint)unaff_r6 >> 8);
   puVar1[4] = (char)unaff_r6;
-  func_0x0c426aee();
+  FUN_0c426aee();
   return;
 }
 

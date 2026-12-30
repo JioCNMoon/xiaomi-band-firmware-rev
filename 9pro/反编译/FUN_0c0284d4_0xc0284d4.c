@@ -1,4 +1,4 @@
-//  @ 0xc0284d4  (thumb)
+// FUN_0c0284d4 @ 0xc0284d4  (thumb)
 
 void FUN_0c0284d4(int param_1,int param_2,undefined4 param_3,int param_4)
 
@@ -20,9 +20,8 @@ void FUN_0c0284d4(int param_1,int param_2,undefined4 param_3,int param_4)
   sensor_gyro_uncal(param_2 + 0x10,param_1 + 0xab0,param_1 + 0x908,param_4 == 0,
                     *(undefined4 *)(param_1 + 0x914));
   iVar8 = param_2 + 0x40;
-  func_0x0c02d65c(asStack_60,param_1 + 0xab8,*(undefined4 *)(param_1 + 0xaac));
-  func_0x0c02f968(iVar8,asStack_60,*(undefined4 *)(param_1 + 0x924),
-                  *(undefined4 *)(param_1 + 0x1048));
+  FUN_0c02d65c(asStack_60,param_1 + 0xab8,*(undefined4 *)(param_1 + 0xaac));
+  FUN_0c02f968(iVar8,asStack_60,*(undefined4 *)(param_1 + 0x924),*(undefined4 *)(param_1 + 0x1048));
   if (*(int *)(param_1 + 0x948) == 1) {
     *(undefined1 *)(param_1 + 0xacf) = 4;
   }
@@ -42,7 +41,7 @@ void FUN_0c0284d4(int param_1,int param_2,undefined4 param_3,int param_4)
           psVar11 = psVar11 + 1;
         } while (psVar10 != psVar3);
       }
-      func_0x0c02f968(param_2 + 0x20,asStack_40,iVar4,*(undefined4 *)(param_1 + 0x1048));
+      FUN_0c02f968(param_2 + 0x20,asStack_40,iVar4,*(undefined4 *)(param_1 + 0x1048));
       goto LAB_0c028570;
     }
   }
@@ -51,8 +50,8 @@ LAB_0c028570:
   iVar4 = *(int *)(param_1 + 0x924);
   func_0x0c034bec(param_1 + 0x928,asStack_60,iVar4 << 1);
   if (*(int *)(param_1 + 0x1040) != 0) {
-    func_0x0c02c9b4(param_2 + 0x20,iVar4,0xf852);
-    func_0x0c02c9b4(iVar8,*(undefined4 *)(param_1 + 0x924),0xf852);
+    FUN_0c02c9b4(param_2 + 0x20,iVar4,0xf852);
+    FUN_0c02c9b4(iVar8,*(undefined4 *)(param_1 + 0x924),0xf852);
   }
   if (*(char *)(param_1 + 0xacd) != '\x02') {
     func_0x0c034bd4(param_2,0,*(int *)(param_1 + 0x914) << 2);
@@ -61,8 +60,8 @@ LAB_0c028570:
     *(undefined4 *)(param_2 + 0x88) = 0;
     return;
   }
-  func_0x0c02ddfc((int)*(short *)(param_1 + 0xaca),(int)*(char *)(param_1 + 0xacc),param_2,
-                  *(undefined4 *)(param_1 + 0x90c),*(undefined4 *)(param_1 + 0x914));
+  FUN_0c02ddfc((int)*(short *)(param_1 + 0xaca),(int)*(char *)(param_1 + 0xacc),param_2,
+               *(undefined4 *)(param_1 + 0x90c),*(undefined4 *)(param_1 + 0x914));
   iVar8 = *(int *)(*(char *)(param_1 + 0xad0) * 4 + 0x3c02b4d8);
   if (0 < *(int *)(param_1 + 0x914)) {
     iVar4 = param_2;

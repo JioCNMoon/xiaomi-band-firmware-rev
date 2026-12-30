@@ -1,4 +1,4 @@
-// childNodes @ 0xc789268  (FUN_0c3a2658)
+// childNodes @ 0xc789268  (thumb)
 
 void childNodes(undefined4 param_1)
 
@@ -7,12 +7,12 @@ void childNodes(undefined4 param_1)
   
   iVar1 = iRam2013c4f0;
   if (iRam2013c4f0 == 0) {
-    iRam2013c4f0 = func_0x0c138fcc(1,0x1858);
+    iRam2013c4f0 = async_complete_screen_state_change(1,0x1858);
     if (iRam2013c4f0 == 0) {
       return;
     }
-    func_0x0c21cde0(iRam2013c4f0 + 0x1810);
-    iVar1 = func_0x0c788a30();
+    appendChild(iRam2013c4f0 + 0x1810);
+    iVar1 = FUN_0c788a30();
     if (iVar1 == 0) {
       return;
     }

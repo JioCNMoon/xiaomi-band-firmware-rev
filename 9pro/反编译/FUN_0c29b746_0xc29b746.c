@@ -1,4 +1,4 @@
-//  @ 0xc29b746  (thumb)
+// FUN_0c29b746 @ 0xc29b746  (thumb)
 
 int FUN_0c29b746(int param_1)
 
@@ -15,7 +15,7 @@ int FUN_0c29b746(int param_1)
       iVar2 = (int)*(short *)(param_1 + 0x182);
     }
   }
-  sVar1 = setUTCMilliseconds(iVar2);
+  sVar1 = FUN_0c29b6d0(iVar2);
   return (int)sVar1;
 }
 

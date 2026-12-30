@@ -1,4 +1,4 @@
-// miwear_lyra_send_data @ 0xc793c60  (FUN_0c3a2658)
+// miwear_lyra_send_data @ 0xc793c60  (thumb)
 
 int miwear_lyra_send_data(int param_1)
 
@@ -15,17 +15,17 @@ int miwear_lyra_send_data(int param_1)
         break;
       }
       iVar1 = *(int *)(iVar1 + 8);
-      func_0x0c138ff8();
+      aod_alarm_cb();
       *piVar2 = iVar1;
     }
     if (piVar2[4] != 0) {
-      func_0x0c688864(piVar2[4],1);
+      FUN_0c688864(piVar2[4],1);
     }
-    func_0x0c688864(piVar2,0x14);
+    FUN_0c688864(piVar2,0x14);
   }
-  func_0x0c138ff8(*(undefined4 *)(param_1 + 0x20));
+  aod_alarm_cb(*(undefined4 *)(param_1 + 0x20));
   if (*(int *)(param_1 + 0x1c) != 0) {
-    func_0x0c688864(*(int *)(param_1 + 0x1c),1);
+    FUN_0c688864(*(int *)(param_1 + 0x1c),1);
   }
   return param_1;
 }

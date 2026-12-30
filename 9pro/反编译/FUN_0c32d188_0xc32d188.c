@@ -1,4 +1,4 @@
-//  @ 0xc32d188  (thumb)
+// FUN_0c32d188 @ 0xc32d188  (thumb)
 
 void FUN_0c32d188(undefined4 param_1,undefined4 param_2,int param_3,uint param_4)
 
@@ -53,7 +53,7 @@ void FUN_0c32d188(undefined4 param_1,undefined4 param_2,int param_3,uint param_4
     (*pcVar4)(param_3,iVar3);
   }
 LAB_0c32d1c6:
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

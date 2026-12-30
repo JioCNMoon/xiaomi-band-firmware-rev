@@ -1,4 +1,4 @@
-//  @ 0xc04a274  (thumb)
+// FUN_0c04a274 @ 0xc04a274  (thumb)
 
 uint FUN_0c04a274(int param_1,int param_2,uint param_3)
 
@@ -30,8 +30,8 @@ uint FUN_0c04a274(int param_1,int param_2,uint param_3)
   uStack_40 = *(undefined4 *)(param_1 + 8);
   uStack_3c = *(undefined4 *)(param_1 + 0xc);
   iVar5 = iVar4 + 4;
-  uVar1 = func_0x0c068350(iVar5,0x80,0x2c5db44c,iVar12);
-  uVar2 = func_0x0c2fef38(iVar5,uVar1,param_2,param_3,&uStack_40);
+  uVar1 = FUN_0c068350(iVar5,0x80,0x2c5db44c,iVar12);
+  uVar2 = FUN_0c2fef38(iVar5,uVar1,param_2,param_3,&uStack_40);
   uVar1 = FUN_0c049e40(*(int *)(iVar4 + 0x84) * 0x100 + 0x20096784);
   iVar6 = 0;
   iVar14 = iVar12 * 0x100 + 0x20096678;
@@ -57,17 +57,17 @@ uint FUN_0c04a274(int param_1,int param_2,uint param_3)
     iVar10 = iVar12 + iVar6 + (uint)CARRY4(uVar7,uVar8);
     puVar11 = puStack_4c + 1;
     uVar3 = *puStack_4c;
-    uVar15 = func_0x0c486984((int)((ulonglong)uVar9 * 100),
-                             iVar10 * 100 + (int)((ulonglong)uVar9 * 100 >> 0x20),iVar13,0);
-    uVar16 = func_0x0c486984((int)((ulonglong)uVar8 * 100),
-                             iVar6 * 100 + (int)((ulonglong)uVar8 * 100 >> 0x20),iVar13,0);
-    uVar17 = func_0x0c486984((int)((ulonglong)uVar7 * 100),
-                             iVar12 * 100 + (int)((ulonglong)uVar7 * 100 >> 0x20),iVar13,0);
-    uVar3 = func_0x0c068350(iVar5,0x80,0x2c5db481,uVar3,uVar7,iVar12,uVar17,uVar8,iVar6,uVar16,uVar9
-                            ,iVar10,uVar15);
+    uVar15 = FUN_0c486984((int)((ulonglong)uVar9 * 100),
+                          iVar10 * 100 + (int)((ulonglong)uVar9 * 100 >> 0x20),iVar13,0);
+    uVar16 = FUN_0c486984((int)((ulonglong)uVar8 * 100),
+                          iVar6 * 100 + (int)((ulonglong)uVar8 * 100 >> 0x20),iVar13,0);
+    uVar17 = FUN_0c486984((int)((ulonglong)uVar7 * 100),
+                          iVar12 * 100 + (int)((ulonglong)uVar7 * 100 >> 0x20),iVar13,0);
+    uVar3 = FUN_0c068350(iVar5,0x80,0x2c5db481,uVar3,uVar7,iVar12,uVar17,uVar8,iVar6,uVar16,uVar9,
+                         iVar10,uVar15);
     param_2 = param_2 + uStack_44;
     param_3 = param_3 - uStack_44;
-    uStack_44 = func_0x0c2fef38(iVar5,uVar3,param_2,param_3,&uStack_40);
+    uStack_44 = FUN_0c2fef38(iVar5,uVar3,param_2,param_3,&uStack_40);
     uVar2 = uVar2 + uStack_44;
     iVar14 = iVar14 + 0x10;
     puStack_4c = puVar11;

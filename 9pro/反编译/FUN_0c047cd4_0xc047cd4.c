@@ -1,4 +1,4 @@
-//  @ 0xc047cd4  (thumb)
+// FUN_0c047cd4 @ 0xc047cd4  (thumb)
 
 int FUN_0c047cd4(int param_1,int param_2,int param_3)
 
@@ -14,12 +14,12 @@ int FUN_0c047cd4(int param_1,int param_2,int param_3)
   goto LAB_0c047cf2;
   uVar3 = 0x1ca;
   while( true ) {
-    func_0x0c064b8a(0x2c5dad54,uVar3,0);
+    FUN_0c064b8a(0x2c5dad54,uVar3,0);
 LAB_0c047cf2:
     if (iRam200afb14 == 0) break;
     uVar3 = 0x1d1;
   }
-  iVar2 = func_0x0c069dfc(unaff_r4 + 2);
+  iVar2 = ftp_entry_path(unaff_r4 + 2);
   if (-1 < iVar2) {
     iVar2 = 0;
     while ((param_3 != iVar2 && (*unaff_r4 != unaff_r4[1]))) {
@@ -33,7 +33,7 @@ LAB_0c047cf2:
       *(undefined1 *)(param_2 + iVar2) = uVar1;
       iVar2 = iVar2 + 1;
     }
-    func_0x0c069e8c(unaff_r4 + 2);
+    FUN_0c069e8c(unaff_r4 + 2);
     if (iVar2 != 0) {
       analyze_vigor_by_path(unaff_r4,4);
     }

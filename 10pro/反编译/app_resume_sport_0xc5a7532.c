@@ -1,4 +1,4 @@
-// app_resume_sport @ 0xc5a7532  (FUN_0c3a2658)
+// app_resume_sport @ 0xc5a7532  (thumb)
 
 void app_resume_sport(void)
 

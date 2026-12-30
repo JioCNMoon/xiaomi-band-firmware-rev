@@ -1,4 +1,4 @@
-//  @ 0xc3972a8  (thumb)
+// FUN_0c3972a8 @ 0xc3972a8  (thumb)
 
 undefined4 FUN_0c3972a8(int *param_1,undefined4 param_2)
 
@@ -14,9 +14,9 @@ undefined4 FUN_0c3972a8(int *param_1,undefined4 param_2)
   }
   else {
     uVar1 = func_0x0c434888(param_2);
-    func_0x0c0781a8(auStack_24,param_2,uVar1);
-    uVar1 = func_0x0c3a6044(iVar2,auStack_24,param_1 + 0x9f);
-    func_0x0c0761d8(auStack_24);
+    FUN_0c0781a8(auStack_24,param_2,uVar1);
+    uVar1 = FUN_0c3a6044(iVar2,auStack_24,param_1 + 0x9f);
+    FUN_0c0761d8(auStack_24);
     if ((char)param_1[0x9f] != '\0') {
       for (piVar3 = (int *)param_1[0x9c]; piVar3 != (int *)0x0; piVar3 = (int *)*piVar3) {
         if ((int)((uint)*(byte *)(piVar3 + 3) << 0x1f) < 0) {

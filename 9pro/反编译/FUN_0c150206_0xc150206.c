@@ -1,4 +1,4 @@
-//  @ 0xc150206  (thumb)
+// FUN_0c150206 @ 0xc150206  (thumb)
 
 undefined4
 FUN_0c150206(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4,undefined4 param_5
@@ -17,7 +17,7 @@ FUN_0c150206(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_
   
   uVar6 = CONCAT44(param_4,param_3);
   if (param_4 != -7) {
-    uVar6 = func_0x0c156776();
+    uVar6 = startup_upgrade_fail_cb();
     iVar5 = (int)((ulonglong)uVar6 >> 0x20);
     if (iVar5 == 6) goto LAB_0c15028c;
   }

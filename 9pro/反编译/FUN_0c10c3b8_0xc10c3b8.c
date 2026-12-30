@@ -1,4 +1,4 @@
-//  @ 0xc10c3b8  (thumb)
+// FUN_0c10c3b8 @ 0xc10c3b8  (thumb)
 
 undefined4 FUN_0c10c3b8(int param_1)
 
@@ -13,7 +13,7 @@ undefined4 FUN_0c10c3b8(int param_1)
   undefined8 uVar2;
   
   while( true ) {
-    iVar1 = func_0x0c06674e(param_1);
+    iVar1 = FUN_0c06674e(param_1);
     if (iVar1 == 0) {
       uVar2 = FUN_0c107540();
       FUN_0c107540((int)uVar2,(int)((ulonglong)uVar2 >> 0x20),

@@ -1,4 +1,4 @@
-//  @ 0xc3bedd4  (thumb)
+// FUN_0c3bedd4 @ 0xc3bedd4  (thumb)
 
 void FUN_0c3bedd4(int param_1)
 
@@ -9,7 +9,7 @@ void FUN_0c3bedd4(int param_1)
   for (iVar2 = 0; iVar2 < *(short *)(param_1 + 0x5c); iVar2 = iVar2 + 1) {
     iVar1 = FUN_0c3bed7c(param_1,iVar2);
     if (iVar1 == 0) {
-      func_0x0c1d97ec(3,0x2c6c54a5,0x2c0,0x2c74e4ea,0x2c75542e);
+      FUN_0c1d97ec(3,0x2c6c54a5,0x2c0,0x2c74e4ea,0x2c75542e);
     }
     else {
       iVar1 = *(int *)(iVar1 + 0x24);

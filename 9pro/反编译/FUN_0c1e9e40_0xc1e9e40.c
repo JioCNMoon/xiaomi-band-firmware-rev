@@ -1,4 +1,4 @@
-//  @ 0xc1e9e40  (thumb)
+// FUN_0c1e9e40 @ 0xc1e9e40  (thumb)
 
 /* WARNING: Heritage AFTER dead removal. Example location: s1 : 0x0c1ea374 */
 /* WARNING: Restarted to delay deadcode elimination for space: register */
@@ -47,23 +47,23 @@ uint FUN_0c1e9e40(undefined4 param_1,short *param_2,int param_3)
   fVar20 = *(float *)(param_3 + 0x18);
   fVar21 = *(float *)(param_3 + 0x1c);
   fVar19 = *(float *)(param_3 + 0x14);
-  func_0x0c066740(&uRam200c031c,0x24);
+  FUN_0c066740(&uRam200c031c,0x24);
   fVar21 = fVar21 - fVar20;
-  uVar3 = func_0x0c486028(fVar21);
-  uVar10 = func_0x0c48a3a4(uVar3);
+  uVar3 = FUN_0c486028(fVar21);
+  uVar10 = FUN_0c48a3a4(uVar3);
   fVar18 = (float)uVar10;
-  iVar4 = func_0x0c4865bc(fVar18,(int)((ulonglong)uVar10 >> 0x20),0x40000000,0x3f847ae1);
+  iVar4 = FUN_0c4865bc(fVar18,(int)((ulonglong)uVar10 >> 0x20),0x40000000,0x3f847ae1);
   if (iVar4 == 0) {
-    uVar22 = func_0x0c486028(fVar20);
-    func_0x0c4860d8((int)uVar22,(int)((ulonglong)uVar22 >> 0x20),0xa2529d39,0x3f91df46);
-    uVar3 = func_0x0c4866c8();
-    func_0x0c48c478(uVar3);
-    func_0x0c48c24c(uVar3);
-    uVar22 = func_0x0c486028();
-    func_0x0c4860d8((int)uVar22,(int)((ulonglong)uVar22 >> 0x20),0xa2529d39,0x3f91df46);
-    uVar3 = func_0x0c4866c8();
-    func_0x0c48c478(uVar3);
-    fVar5 = (float)func_0x0c48c24c(uVar3);
+    uVar22 = FUN_0c486028(fVar20);
+    FUN_0c4860d8((int)uVar22,(int)((ulonglong)uVar22 >> 0x20),0xa2529d39,0x3f91df46);
+    uVar3 = FUN_0c4866c8();
+    FUN_0c48c478(uVar3);
+    FUN_0c48c24c(uVar3);
+    uVar22 = FUN_0c486028();
+    FUN_0c4860d8((int)uVar22,(int)((ulonglong)uVar22 >> 0x20),0xa2529d39,0x3f91df46);
+    uVar3 = FUN_0c4866c8();
+    FUN_0c48c478(uVar3);
+    fVar5 = (float)FUN_0c48c24c(uVar3);
     fVar20 = (float)(longlong)(int)*(short *)(param_3 + 4);
     uVar9 = in_fpscr & 0xfffffff | (uint)(fVar20 < fVar19) << 0x1f |
             (uint)(fVar20 == fVar19) << 0x1e | (uint)(fVar19 <= fVar20) << 0x1d;

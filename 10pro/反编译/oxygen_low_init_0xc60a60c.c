@@ -1,4 +1,4 @@
-// oxygen_low_init @ 0xc60a60c  (FUN_0c3a2658)
+// oxygen_low_init @ 0xc60a60c  (thumb)
 
 void oxygen_low_init(int param_1,int param_2)
 
@@ -38,7 +38,7 @@ LAB_0c60a62c:
 LAB_0c60a626:
     if ((char)piVar4[2] != 'E') goto LAB_0c60a62c;
 LAB_0c60a668:
-    piVar2 = (int *)func_0x0c61ddc0(*piVar4,piVar1 + -8);
+    piVar2 = (int *)FUN_0c61ddc0(*piVar4,piVar1 + -8);
     piVar1 = *(int **)(param_1 + 0xc);
     if ((*(byte *)(piVar2 + 2) & 0xf) != 0) {
       iVar3 = piVar1[-3];
@@ -49,13 +49,13 @@ LAB_0c60a668:
       if ((((int)((uint)*(byte *)(iVar3 + -8) << 0x19) < 0) &&
           ((int)((uint)*(byte *)(*piVar4 + 5) << 0x1a) < 0)) &&
          ((*(byte *)(*(int *)(iVar3 + -0x10) + 5) & 0x18) != 0)) {
-        func_0x0c61632c(param_1);
+        FUN_0c61632c(param_1);
         iVar3 = *(int *)(param_1 + 0xc);
       }
       goto LAB_0c60a640;
     }
   }
-  func_0x0c6202f8(param_1,piVar4,piVar1 + -8,piVar1 + -4,piVar2);
+  FUN_0c6202f8(param_1,piVar4,piVar1 + -8,piVar1 + -4,piVar2);
   iVar3 = *(int *)(param_1 + 0xc);
 LAB_0c60a640:
   *(int *)(param_1 + 0xc) = iVar3 + -0x20;

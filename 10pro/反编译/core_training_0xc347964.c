@@ -1,4 +1,4 @@
-// core_training @ 0xc347964  (FUN_0c3a2658)
+// core_training @ 0xc347964  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
@@ -31,13 +31,13 @@ void core_training(int param_1)
   float fStack_34;
   
   if (param_1 != 0) {
-    func_0x0c346f0c(param_1,1);
+    FUN_0c346f0c(param_1,1);
     return;
   }
-  iVar4 = func_0x0c124180(0x2cb6c8f0,0x131a,0);
+  iVar4 = FUN_0c124180(0x2cb6c8f0,0x131a,0);
   iVar11 = iVar4 + 0x10;
   if (iVar11 != 0) {
-    func_0x0c142194(&uStack_48);
+    FUN_0c142194(&uStack_48);
     uVar1 = uStack_48 * 0x3e01;
     iVar7 = iStack_44 +
             ((((iStack_44 << 5 | uStack_48 >> 0x1b) - iStack_44) -
@@ -52,7 +52,7 @@ void core_training(int param_1)
                 (((iVar7 * 0x40 | uVar1 >> 0x1a) - iVar7) - (uint)(uVar8 < uVar1)) + (uint)bVar10 +
                 ((int)uVar2 >> 0x1f) + (uint)CARRY4(uVar3,uVar2);
     if (*(char *)(iVar4 + 0x71) != '\0') {
-      func_0x0c14a59c(0,iVar4 + 0x38,&UNK_0c407985,iVar11,*(uint *)(iVar4 + 0x60) / 100,0);
+      FUN_0c14a59c(0,iVar4 + 0x38,&UNK_0c407985,iVar11,*(uint *)(iVar4 + 0x60) / 100,0);
     }
     puVar5 = *(undefined4 **)(*(int *)(iVar4 + 0x160) + 0xc);
     (**(code **)*puVar5)(puVar5,1);
@@ -65,8 +65,8 @@ void core_training(int param_1)
     }
     uStack_50 = 0;
     sStack_4c = 0;
-    func_0x0c3469dc(iVar11,0xc,&uStack_50,6);
-    func_0x0c346c5c(&uStack_50,&uStack_50);
+    FUN_0c3469dc(iVar11,0xc,&uStack_50,6);
+    FUN_0c346c5c(&uStack_50,&uStack_50);
     iVar7 = uRam201070d0 + 1;
     fVar12 = *(float *)(iVar4 + 0x6c);
     fStack_40 = *(float *)(iVar4 + 0x74) +
@@ -81,24 +81,24 @@ void core_training(int param_1)
     fStack_3c = fVar13;
     fStack_38 = fVar12;
     if (bVar10 && iRam201070d4 == 0) {
-      uVar14 = func_0x0c67ddfc(fStack_40);
-      uVar15 = func_0x0c67ddfc(fVar12);
-      uVar16 = func_0x0c67ddfc(fVar13);
-      func_0x0c130d20(6,0x2cb6cc64,(int)uVar14,(int)((ulonglong)uVar14 >> 0x20),uVar16,uVar15);
+      uVar14 = FUN_0c67ddfc(fStack_40);
+      uVar15 = FUN_0c67ddfc(fVar12);
+      uVar16 = FUN_0c67ddfc(fVar13);
+      FUN_0c130d20(6,0x2cb6cc64,(int)uVar14,(int)((ulonglong)uVar14 >> 0x20),uVar16,uVar15);
       uRam201070d0 = 0;
       iRam201070d4 = 0;
     }
     uStack_50 = 0;
     sStack_4c = 0;
-    func_0x0c3469dc(iVar11,0x22,&uStack_50,2);
+    FUN_0c3469dc(iVar11,0x22,&uStack_50,2);
     fStack_34 = (float)(longlong)(int)(short)uStack_50 * 0.001953125 + 23.0;
     puVar5 = *(undefined4 **)(*(int *)(iVar4 + 0x160) + 0xc);
     (**(code **)*puVar5)(puVar5,0);
     (**(code **)(iVar4 + 0x20))(*(undefined4 *)(iVar4 + 0x2c),&uStack_48,0x18);
     return;
   }
-  uRam00000003 = func_0x0c124180(0x2cb6c8f0,0x908,0);
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  uRam00000003 = FUN_0c124180(0x2cb6c8f0,0x908,0);
+                    /* WARNING: Bad instruction - Truncating control flow here */
   halt_baddata();
 }
 

@@ -1,4 +1,4 @@
-// clear_realtime_tw_hidden @ 0xc72a0b0  (FUN_0c3a2658)
+// clear_realtime_tw_hidden @ 0xc72a0b0  (thumb)
 
 void clear_realtime_tw_hidden(void)
 

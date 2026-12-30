@@ -1,4 +1,4 @@
-//  @ 0xc2cd9d0  (thumb)
+// FUN_0c2cd9d0 @ 0xc2cd9d0  (thumb)
 
 void FUN_0c2cd9d0(uint *param_1)
 
@@ -22,7 +22,7 @@ void FUN_0c2cd9d0(uint *param_1)
   uStack_1b8 = uVar3 << 0x18 | (uVar3 >> 8 & 0xff) << 0x10 | (uVar3 >> 0x10 & 0xff) << 8 |
                uVar3 >> 0x18;
   auStack_1bc[0] = (ushort)((uVar1 & 0xff) << 8) | uVar1 >> 8;
-  psVar2 = (short *)func_0x0c07110c(1,uVar1 + 8);
+  psVar2 = (short *)FUN_0c07110c(1,uVar1 + 8);
   func_0x0c4349f0(psVar2 + 1,&uStack_1b8,4);
   func_0x0c4349f0(psVar2 + 3,auStack_1bc,2);
   if ((short)param_1[2] != 0) {
@@ -55,13 +55,13 @@ void FUN_0c2cd9d0(uint *param_1)
   auStack_1b4[0] = 1;
   psStack_1b0 = psVar2;
   func_0x0c4349f0(auStack_160,auStack_1b4,0x4c);
-  func_0x0c44f53e(&uStack_168);
+  FUN_0c44f53e(&uStack_168);
   if (param_1[1] != 0) {
-    func_0x0c070790();
+    FUN_0c070790();
     param_1[1] = 0;
   }
-  func_0x0c070790(param_1);
-  func_0x0c070790(psVar2);
+  FUN_0c070790(param_1);
+  FUN_0c070790(psVar2);
   return;
 }
 

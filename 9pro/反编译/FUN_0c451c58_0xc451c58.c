@@ -1,4 +1,4 @@
-//  @ 0xc451c58  (thumb)
+// FUN_0c451c58 @ 0xc451c58  (thumb)
 
 int FUN_0c451c58(int *param_1,int param_2,uint *param_3,undefined4 param_4,uint param_5,int param_6)
 
@@ -36,9 +36,9 @@ int FUN_0c451c58(int *param_1,int param_2,uint *param_3,undefined4 param_4,uint 
         (SBORROW4(iVar3,param_6) != SBORROW4(iVar3 - param_6,(uint)(uVar2 < param_5))))) {
       uVar4 = uVar7 - (param_5 - uVar2);
     }
-    iVar1 = func_0x0c125efc(param_2);
+    iVar1 = FUN_0c125efc(param_2);
     if (iVar1 != 0) {
-      func_0x0c13bf3c(param_1);
+      FUN_0c13bf3c(param_1);
       return iVar1;
     }
     if (*(uint *)(param_2 + 0x490) <= uVar4) {
@@ -47,7 +47,7 @@ int FUN_0c451c58(int *param_1,int param_2,uint *param_3,undefined4 param_4,uint 
     func_0x0c4349f0(*(undefined4 *)(param_2 + 0x838),iVar8,uVar4);
     iVar8 = *(int *)(param_2 + 0x838);
   }
-  iVar1 = func_0x0c12d4ee(param_2,uVar9,iVar8,uVar4,auStack_2c);
+  iVar1 = enter_home_cb(param_2,uVar9,iVar8,uVar4,auStack_2c);
   if (iVar1 == 0) {
     param_5 = uVar7 - param_5;
     uVar4 = param_5;
@@ -55,9 +55,9 @@ int FUN_0c451c58(int *param_1,int param_2,uint *param_3,undefined4 param_4,uint 
       uVar4 = auStack_2c[0];
     }
     uVar2 = auStack_2c[0] - uVar4;
-    func_0x0c12d58c(param_2,2,iVar8,uVar4);
+    start_message_toast(param_2,2,iVar8,uVar4);
     if (uVar2 != 0) {
-      func_0x0c12d58c(param_2,4,iVar8 + uVar4);
+      start_message_toast(param_2,4,iVar8 + uVar4);
     }
     uVar5 = *param_3;
     *param_3 = uVar5 + auStack_2c[0];
@@ -101,7 +101,7 @@ int FUN_0c451c58(int *param_1,int param_2,uint *param_3,undefined4 param_4,uint 
       *(undefined1 *)(iVar6 + 0x1a0) = 2;
     }
   }
-  func_0x0c13bf3c(param_1);
+  FUN_0c13bf3c(param_1);
   *(undefined4 *)(param_2 + 0xa8) = 0;
   *(undefined4 *)(param_2 + 0xac) = 0;
   return iVar1;

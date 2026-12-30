@@ -1,0 +1,24 @@
+// FUN_0c4e00ae @ 0xc4e00ae  (thumb)
+
+void FUN_0c4e00ae(char *param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined1 *puVar1;
+  char *pcVar2;
+  
+  puVar1 = *(undefined1 **)(param_2 + 0xb00);
+  if ((puVar1 != (undefined1 *)0x0) && (*param_1 == '\x04')) {
+    pcVar2 = param_1 + 0x4c;
+    FUN_0c4e54c0(pcVar2,*puVar1,param_3,4,param_4);
+    FUN_0c4e54b0(pcVar2,1);
+    FUN_0c4e5490(pcVar2,puVar1);
+    FUN_0c4e54a0(pcVar2,puVar1 + 1);
+    FUN_0c4e5458(pcVar2,*(undefined4 *)(puVar1 + 0x40));
+    FUN_0c4e54d0(pcVar2,0);
+    param_1[0x60] = puVar1[0x44];
+    return;
+  }
+  return;
+}
+
+

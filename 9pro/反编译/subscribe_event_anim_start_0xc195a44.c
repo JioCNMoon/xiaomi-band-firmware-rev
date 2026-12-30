@@ -26,24 +26,24 @@ void subscribe_event_anim_start(void)
   *(undefined8 *)(unaff_r7 + 0xe0) = uVar14;
   FUN_0c187aaa(0x2c674c98,unaff_r4[8],unaff_r7 + 0xe0);
   unaff_r7[0x1d8] = unaff_r5;
-  func_0x0c06b0e8(6,0x2c673b01,0x2c670e35,0x2c6730f8);
+  FUN_0c06b0e8(6,0x2c673b01,0x2c670e35,0x2c6730f8);
   (**(code **)(*unaff_r4 + 0x24))();
   do {
     while( true ) {
       do {
         piVar12 = unaff_r4 + 0xb2;
-        iVar2 = tv_weather_create(piVar12);
+        iVar2 = FUN_0c1903a4(piVar12);
         if (iVar2 != 0) {
           return;
         }
         piVar10 = unaff_r4 + 0xb6;
-        iVar2 = tv_weather_create(piVar10);
+        iVar2 = FUN_0c1903a4(piVar10);
         if (iVar2 != 0) {
           return;
         }
-        widget_update();
+        FUN_0c1903b4();
         puVar11 = *(uint **)(unaff_r7 + 4);
-        widget_update(unaff_r7 + 0xe0,piVar10);
+        FUN_0c1903b4(unaff_r7 + 0xe0,piVar10);
         iVar2 = iRam200be448;
         puVar3 = *(uint **)(unaff_r7 + 0xe4);
       } while ((*unaff_r7 == '\0') || (unaff_r7[0xe0] == '\0'));
@@ -69,8 +69,8 @@ LAB_0c195b20:
         unaff_r4[iVar2 * 6 + 0x76] = puVar3[4];
         *(short *)(unaff_r4 + 0x33) = sVar1;
         unaff_r4[0x34] = (int)(unaff_r4 + 0x72);
-        widget_update(piVar12);
-        widget_update(piVar10);
+        FUN_0c1903e8(piVar12);
+        FUN_0c1903e8(piVar10);
         if (8 < iVar2) {
           func_0x0c4349c0(unaff_r7 + 0x1c8,0,0x150);
           unaff_r7[0x1c8] = '\b';
@@ -97,16 +97,16 @@ LAB_0c195b20:
         }
       }
       else {
-        func_0x0c06b0e8(7,0x2c673b58,0x2c670e35,0x2c6730f8);
-        widget_update(piVar10);
+        FUN_0c06b0e8(7,0x2c673b58,0x2c670e35,0x2c6730f8);
+        FUN_0c1903e8(piVar10);
       }
     }
     if (uVar8 < uVar13 || uVar13 - uVar8 < (uint)(uVar5 <= uVar4)) goto LAB_0c195b20;
     uVar6 = uVar5 - uVar4;
     uVar5 = (uVar8 - uVar13) - (uint)(uVar5 < uVar4);
     if (uVar5 == 0 && (99 < uVar6) <= uVar5) goto LAB_0c195b20;
-    widget_update(piVar12,uVar4,uVar6,uVar5 - (99 >= uVar6));
-    func_0x0c06b0e8(7,0x2c673b6f,0x2c670e35,0x2c6730f8);
+    FUN_0c1903e8(piVar12,uVar4,uVar6,uVar5 - (99 >= uVar6));
+    FUN_0c06b0e8(7,0x2c673b6f,0x2c670e35,0x2c6730f8);
   } while( true );
 }
 

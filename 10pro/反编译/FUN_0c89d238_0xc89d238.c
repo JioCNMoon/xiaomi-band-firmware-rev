@@ -1,0 +1,27 @@
+// FUN_0c89d238 @ 0xc89d238  (thumb)
+
+undefined4 FUN_0c89d238(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  undefined4 uVar2;
+  int unaff_r4;
+  int unaff_r7;
+  undefined4 unaff_s16;
+  
+  uVar1 = *(undefined4 *)(unaff_r4 + 0x28);
+  uVar2 = *(undefined4 *)(unaff_r4 + 0x2c);
+  *(undefined4 *)(unaff_r7 + 0x34) = param_1;
+  uVar1 = FUN_0c67e49c(uVar1,uVar2);
+  *(undefined4 *)(unaff_r7 + 0x38) = uVar1;
+  *(undefined4 *)(unaff_r7 + 0x44) = 0x3f800000;
+  *(undefined4 *)(unaff_r7 + 0x3c) = unaff_s16;
+  *(undefined4 *)(unaff_r7 + 0x40) = unaff_s16;
+  func_0x0c4c8a00();
+  func_0x0c4c8b50();
+  func_0x0c4c8a88();
+  func_0x0c4c8ab0();
+  return 1;
+}
+
+

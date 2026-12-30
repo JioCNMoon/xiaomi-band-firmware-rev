@@ -18,7 +18,7 @@ void gnss_dev_power_ctl(int param_1,code *param_2,uint param_3,int param_4)
     pcVar4 = *(code **)(param_2 + *(int *)(iVar5 + iVar1));
   }
   (*pcVar4)(&puStack_28);
-  iVar2 = func_0x0c3efdc0(&puStack_28);
+  iVar2 = FUN_0c3efdc0(&puStack_28);
   if (param_4 != iVar2) {
     if ((param_3 & 1) != 0) {
       param_2 = *(code **)(param_2 + *(int *)(iVar5 + iVar1));
@@ -26,7 +26,7 @@ void gnss_dev_power_ctl(int param_1,code *param_2,uint param_3,int param_4)
     (*param_2)(&puStack_28,iVar5 + iVar1);
     uVar3 = 3 << (uStack_24 & 0xff);
     *puStack_28 = *puStack_28 & ~uVar3 | param_4 << (uStack_24 & 0xff) & uVar3;
-    func_0x0c3ef840(param_1);
+    FUN_0c3ef840(param_1);
   }
   return;
 }

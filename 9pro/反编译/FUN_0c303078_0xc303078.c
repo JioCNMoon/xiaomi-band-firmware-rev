@@ -1,6 +1,6 @@
-//  @ 0xc303078  (thumb)
+// FUN_0c303078 @ 0xc303078  (thumb)
 
-void thunk_FUN_0c30311c(void)
+void FUN_0c303078(void)
 
 {
   return;

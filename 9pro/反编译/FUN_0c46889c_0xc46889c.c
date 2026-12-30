@@ -1,4 +1,4 @@
-//  @ 0xc46889c  (thumb)
+// FUN_0c46889c @ 0xc46889c  (thumb)
 
 void FUN_0c46889c(void)
 
@@ -6,26 +6,26 @@ void FUN_0c46889c(void)
   int iVar1;
   int unaff_r6;
   
-  func_0x0c0ffd16();
-  func_0x0c109120();
-  func_0x0c107ff0();
-  func_0x0c1097be();
-  func_0x0c107ff0();
-  func_0x0c1097be();
-  func_0x0c108804();
-  func_0x0c0ffe22();
-  func_0x0c109c44();
-  func_0x0c109120();
-  func_0x0c1009cc();
+  FUN_0c0ffd16();
+  FUN_0c109120();
+  update_bar_color();
+  FUN_0c1097be();
+  update_bar_color();
+  FUN_0c1097be();
+  FUN_0c108804();
+  FUN_0c0ffe22();
+  update_status_bar();
+  FUN_0c109120();
+  FUN_0c1009cc();
   if (unaff_r6 != 0x2c67d8ac) {
-    iVar1 = func_0x0c3e742c();
+    iVar1 = FUN_0c3e742c();
     if (iVar1 == 0) {
-      func_0x0c100968();
+      FUN_0c100968();
       return;
     }
-    func_0x0c476750();
+    FUN_0c476750();
   }
-  func_0x0c1097be();
+  FUN_0c1097be();
   return;
 }
 

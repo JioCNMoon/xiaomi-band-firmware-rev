@@ -1,15 +1,15 @@
-//  @ 0xc34d2f4  (thumb)
+// FUN_0c34d2f4 @ 0xc34d2f4  (thumb)
 
 int * FUN_0c34d2f4(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
   int iVar1;
   
-  func_0x0c434d1e(param_1[2]);
+  FUN_0c434d1e(param_1[2]);
   iVar1 = *param_1;
   *param_1 = 0;
   if (iVar1 != 0) {
-    func_0x0c4908d4(iVar1,param_1[1] << 2,param_3,0,param_4);
+    FUN_0c4908d4(iVar1,param_1[1] << 2,param_3,0,param_4);
   }
   return param_1;
 }

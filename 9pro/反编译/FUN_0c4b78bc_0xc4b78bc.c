@@ -1,4 +1,4 @@
-//  @ 0xc4b78bc  (thumb)
+// FUN_0c4b78bc @ 0xc4b78bc  (thumb)
 
 undefined1 * FUN_0c4b78bc(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -16,7 +16,7 @@ undefined1 * FUN_0c4b78bc(uint param_1,undefined4 param_2,undefined4 param_3,und
   puVar1 = puRam200ec1f4;
   if (puRam200ec1f4 == (uint *)0x0) {
 LAB_0c4b78c4:
-    func_0x0c181260();
+    switch_watchface_pointer();
     return (undefined1 *)0x0;
   }
   if (param_1 < 8) {

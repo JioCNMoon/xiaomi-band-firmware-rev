@@ -1,4 +1,4 @@
-//  @ 0xc3cdf90  (thumb)
+// FUN_0c3cdf90 @ 0xc3cdf90  (thumb)
 
 void FUN_0c3cdf90(undefined1 *param_1,undefined4 param_2,uint param_3,uint param_4)
 
@@ -27,7 +27,7 @@ code_r0x0c3cdf90:
     if (uVar2 <= param_3) {
 LAB_0c3cdf22:
       if (*(int *)(unaff_r9 + 0x54) != 0) {
-        func_0x0c1d8498();
+        FUN_0c1d8498();
       }
       *(int *)(unaff_r9 + 0x54) = unaff_r10;
       FUN_0c3c6cac();
@@ -42,7 +42,7 @@ LAB_0c3cdf22:
        (((unaff_r5 == (undefined1 *)0x0 || (param_1 < unaff_r5)) ||
         ((undefined1 *)unaff_r7[1] <= param_1)))) goto code_r0x0c3cdf90;
     *unaff_r7 = param_4;
-    func_0x0c0665b6();
+    FUN_0c0665b6();
     iVar3 = func_0x0c434888();
     param_4 = *unaff_r7 + iVar3;
   } while( true );

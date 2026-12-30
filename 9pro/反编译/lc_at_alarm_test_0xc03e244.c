@@ -19,7 +19,7 @@ int lc_at_alarm_test(int param_1)
     else {
       iVar1 = FUN_0c03b1c8(iVar3,param_1);
       if (-1 < iVar1) {
-        iVar1 = func_0x0c0667a4(*(undefined4 *)(*(int *)(iVar3 + 0x48) + iVar1 * 4),0x3d);
+        iVar1 = FUN_0c0667a4(*(undefined4 *)(*(int *)(iVar3 + 0x48) + iVar1 * 4),0x3d);
         if (iVar1 != 0) {
           FUN_0c03b900();
           return iVar1 + 1;
@@ -29,7 +29,7 @@ int lc_at_alarm_test(int param_1)
     }
     FUN_0c03b900();
   }
-  piVar2 = (int *)func_0x0c064120();
+  piVar2 = (int *)nfc_app_bridge_sem_timedwait();
   *piVar2 = -iVar1;
   return 0;
 }

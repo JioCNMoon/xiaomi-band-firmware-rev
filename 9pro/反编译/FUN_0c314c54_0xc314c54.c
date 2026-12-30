@@ -1,4 +1,4 @@
-//  @ 0xc314c54  (thumb)
+// FUN_0c314c54 @ 0xc314c54  (thumb)
 
 void FUN_0c314c54(undefined4 param_1)
 
@@ -19,7 +19,7 @@ void FUN_0c314c54(undefined4 param_1)
       bVar2 = **(byte **)(iVar1 + 0x30) >> 1;
     }
     *(byte *)(iVar1 + 0x2e) = bVar2;
-    func_0x0c46a630();
+    FUN_0c46a630();
   }
   return;
 }

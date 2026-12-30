@@ -1,4 +1,4 @@
-//  @ 0xc1114bc  (thumb)
+// FUN_0c1114bc @ 0xc1114bc  (thumb)
 
 void FUN_0c1114bc(uint param_1)
 
@@ -34,9 +34,9 @@ void FUN_0c1114bc(uint param_1)
         return;
       }
       if (bRam200bc24a < 4) {
-        func_0x0c06e82c(50000);
+        FUN_0c06e82c(50000);
       }
-      iVar4 = func_0x0c1167ae(8,&uStack_30,&UNK_0c18e09d);
+      iVar4 = app_launcher_del(8,&uStack_30,&UNK_0c18e09d);
       if (iVar4 == 0) {
         return;
       }
@@ -44,7 +44,7 @@ void FUN_0c1114bc(uint param_1)
       if (puVar6 != (undefined2 *)0x0) {
         *puVar6 = 0x50f;
         puVar6[4] = 0xf2;
-        func_0x0c1166b8();
+        FUN_0c1166b8();
         return;
       }
     }
@@ -60,12 +60,12 @@ void FUN_0c1114bc(uint param_1)
       if (cRam200bbe98 != '\x01') {
         return;
       }
-      cRam200bc508 = func_0x0c115618(0);
+      cRam200bc508 = create_content(0);
       return;
     }
     bRam200bc1f8 = 9;
     uRam200bc4fe = uVar2;
-    iVar4 = func_0x0c111708();
+    iVar4 = FUN_0c111708();
     if (iVar4 == 0) {
       return;
     }
@@ -73,7 +73,7 @@ void FUN_0c1114bc(uint param_1)
   else {
     if (param_1 == 0xf2) {
       uRam200bc4fe = uVar2;
-      func_0x0c4764b0();
+      FUN_0c4764b0();
       return;
     }
     if (param_1 == 0xf3) {
@@ -89,7 +89,7 @@ void FUN_0c1114bc(uint param_1)
              (uVar8 = (uint)uRam200bc504, cVar1 == (char)uRam200bc504)) ||
             (uVar8 = (uint)uRam200bc506, (char)uRam200bc506 == cVar1)) &&
            (-1 < (int)(uVar8 << 0x16))) {
-          func_0x0c111748();
+          FUN_0c111748();
           break;
         }
       }
@@ -105,7 +105,7 @@ void FUN_0c1114bc(uint param_1)
   }
 LAB_0c111500:
   if (cRam200bc508 == '\x01') {
-    func_0x0c119174(0);
+    FUN_0c119174(0);
   }
   bVar3 = bRam200bc1fa;
   uRam200bc4fe = 0xf9;
@@ -123,19 +123,19 @@ LAB_0c111500:
         if (puVar6 != (undefined2 *)0x0) {
           *puVar6 = 0x50f;
           puVar6[4] = 0xf2;
-          func_0x0c1166b8();
+          FUN_0c1166b8();
         }
         goto LAB_0c111696;
       }
       iVar4 = iVar4 + 0x1a;
     }
     cRam200bc509 = '\0';
-    func_0x0c116bd8(5);
+    load_app_info(5);
   }
 LAB_0c111696:
-  iVar4 = on_resume();
+  iVar4 = FUN_0c10ce70();
   if (iVar4 != 0) {
-    func_0x0c11184c();
+    FUN_0c11184c();
   }
   return;
 }

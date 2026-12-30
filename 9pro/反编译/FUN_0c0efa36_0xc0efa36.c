@@ -1,4 +1,4 @@
-//  @ 0xc0efa36  (thumb)
+// FUN_0c0efa36 @ 0xc0efa36  (thumb)
 
 undefined4 FUN_0c0efa36(undefined1 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -16,9 +16,9 @@ undefined4 FUN_0c0efa36(undefined1 param_1,undefined4 param_2,undefined4 param_3
   auStack_33._1_2_ = (undefined2)((uint)param_4 >> 0x10);
   _uStack_34 = CONCAT11(param_1,1);
   uStack_38 = param_4;
-  iVar1 = func_0x0c3b5020(0xb,0xd,&uStack_3c,0xc,auStack_30,0x20);
+  iVar1 = bg_grad(0xb,0xd,&uStack_3c,0xc,auStack_30,0x20);
   if (iVar1 != 0) {
-    func_0x0c454e8c(auStack_30,iVar1);
+    FUN_0c454e8c(auStack_30,iVar1);
   }
   return 0;
 }

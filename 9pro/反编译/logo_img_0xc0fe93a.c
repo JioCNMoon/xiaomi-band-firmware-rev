@@ -8,7 +8,7 @@ uint logo_img(void)
   int unaff_r4;
   uint unaff_r5;
   
-  uVar2 = func_0x0c0f7c34();
+  uVar2 = FUN_0c0f7c34();
   bVar1 = *(byte *)(uVar2 + 8);
   if ((bVar1 & 0xf) == 0) {
     *(byte *)(unaff_r4 + 6) = (byte)(1 << (unaff_r5 & 0xff)) | *(byte *)(unaff_r4 + 6);

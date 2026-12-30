@@ -1,4 +1,4 @@
-//  @ 0xc3caa44  (thumb)
+// FUN_0c3caa44 @ 0xc3caa44  (thumb)
 
 void FUN_0c3caa44(void)
 
@@ -8,10 +8,10 @@ void FUN_0c3caa44(void)
   longlong lVar3;
   
   if ((int)uRam200bd310 < 2) {
-    func_0x0c09996e(0x200bd3b0);
+    FUN_0c09996e(0x200bd3b0);
   }
   else {
-    lVar3 = func_0x0c3e1a9c();
+    lVar3 = FUN_0c3e1a9c();
     lVar3 = (lVar3 - CONCAT44(uRam200bd40c,uRam200bd408)) * 1000;
     uVar2 = (uint)lVar3;
     iVar1 = (int)((ulonglong)lVar3 >> 0x20);

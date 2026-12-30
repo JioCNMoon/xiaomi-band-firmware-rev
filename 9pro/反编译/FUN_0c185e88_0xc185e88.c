@@ -1,4 +1,4 @@
-//  @ 0xc185e88  (thumb)
+// FUN_0c185e88 @ 0xc185e88  (thumb)
 
 undefined4 FUN_0c185e88(undefined4 param_1,uint *param_2,uint param_3,undefined4 param_4)
 
@@ -30,23 +30,23 @@ undefined4 FUN_0c185e88(undefined4 param_1,uint *param_2,uint param_3,undefined4
       }
       if (uVar5 < 0x10000) {
         load_slot_position_from_file(param_1,0x15,uVar3,uVar5,param_4);
-        func_0x0c14abd6(param_1,uVar7);
+        FUN_0c14abd6(param_1,uVar7);
         for (iVar8 = 0; iVar8 < (int)*param_2; iVar8 = iVar8 + 2) {
-          func_0x0c14abd6(param_1,*(undefined2 *)(param_2[2] + iVar8 * 4));
+          FUN_0c14abd6(param_1,*(undefined2 *)(param_2[2] + iVar8 * 4));
           iVar6 = *(int *)(param_2[2] + iVar8 * 4 + 4);
           sVar2 = (short)iVar6 + -1;
           if (iVar6 == -1) {
             sVar2 = -1;
           }
-          func_0x0c14abd6(param_1,sVar2);
+          FUN_0c14abd6(param_1,sVar2);
         }
       }
       else {
         load_slot_position_from_file(param_1,0x16,uVar3,uVar5,param_4);
-        func_0x0c14abd6(param_1,uVar7);
+        FUN_0c14abd6(param_1,uVar7);
         for (iVar8 = 0; iVar8 < (int)*param_2; iVar8 = iVar8 + 2) {
-          func_0x0c14abec(param_1,*(undefined4 *)(param_2[2] + iVar8 * 4));
-          func_0x0c14abec(param_1,*(int *)(param_2[2] + iVar8 * 4 + 4) + -1);
+          FUN_0c14abec(param_1,*(undefined4 *)(param_2[2] + iVar8 * 4));
+          FUN_0c14abec(param_1,*(int *)(param_2[2] + iVar8 * 4 + 4) + -1);
         }
       }
     }

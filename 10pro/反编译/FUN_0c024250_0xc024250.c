@@ -1,4 +1,4 @@
-// FUN_0c024250 @ 0xc024250  (FUN_0c3a2658)
+// FUN_0c024250 @ 0xc024250  (thumb)
 
 undefined4 FUN_0c024250(int param_1,uint param_2)
 
@@ -20,14 +20,14 @@ undefined4 FUN_0c024250(int param_1,uint param_2)
         fas_for();
       }
       if (*(char *)(param_1 + 0x200b27d0) != -1) {
-        FUN_0c024208(param_1);
+        SlpSR(param_1);
       }
       uVar1 = *(undefined1 *)(param_1 * 2 + 0x200b05b5);
-      func_0x0c022688(uVar1);
+      FUN_0c022688(uVar1);
       uVar2 = *(undefined1 *)(param_1 * 2 + 0x200b05b4);
-      func_0x0c022688(uVar2);
-      func_0x0c022578(uVar1);
-      func_0x0c022578(uVar2);
+      FUN_0c022688(uVar2);
+      FUN_0c022578(uVar1);
+      FUN_0c022578(uVar2);
     }
     uVar4 = 0;
   }

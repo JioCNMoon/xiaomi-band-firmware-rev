@@ -1,9 +1,4 @@
-//  @ 0xc4b6fe0  (thumb)
-
-/* WARNING: Possible PIC construction at 0x0c4b6fec: Changing call to branch */
-/* WARNING: Possible PIC construction at 0x0c4b6ffc: Changing call to branch */
-/* WARNING: Removing unreachable block (ram,0x0c4b6ff0) */
-/* WARNING: Removing unreachable block (ram,0x0c4b7000) */
+// FUN_0c4b6fe0 @ 0xc4b6fe0  (thumb)
 
 undefined4 * FUN_0c4b6fe0(undefined4 *param_1)
 
@@ -13,8 +8,11 @@ undefined4 * FUN_0c4b6fe0(undefined4 *param_1)
   char *pcVar3;
   
   *param_1 = uRam2c6f1ad2;
+  FUN_0c0665b6(param_1,0x2c7ae822);
+  FUN_0c0665b6(param_1,0x2c7ae826);
+  FUN_0c0665b6(param_1,0x2c5e42d2);
   iVar1 = func_0x0c434888();
-  pcVar2 = (char *)0x2c7ae821;
+  pcVar2 = (char *)0x2c7ae836;
   pcVar3 = (char *)((int)param_1 + iVar1);
   while( true ) {
     pcVar2 = pcVar2 + 1;

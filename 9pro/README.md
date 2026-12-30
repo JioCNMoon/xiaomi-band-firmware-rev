@@ -6,7 +6,8 @@
 - **板号**：n67cn（手环 9 Pro）
 - **RTOS**：NuttX（内核 + BSP 层）
 - **构建**：`BUILD_DATE=Sep 16 2026 19:30:33`，`REV_INFO=e298a7a:nx_bestbsp_ota`
-- **反编译函数**：36,546 个（含 7,186 个已恢复符号名）
+- **反编译函数**：**38,865 个**（全量增强后；识别函数 42,394 个，其中 3,529 个为空函数/数据误判已剔除）
+- **已恢复符号名**：**5,980 个**（经「地址落在函数表内」校验；原始恢复结果 7,502 条保留在 `地址表/symbols_recovered.tsv`）
 
 ---
 
@@ -321,3 +322,52 @@ analyzeHeadless <proj> <name> -import vela_ap.elf -noanalysis \
 ---
 
 *分析日期：2026-11-15*
+
+
+---
+
+## 八、全量反编译增强（2026-12-30）
+
+在原 36,546 个函数基础上，用与 10 Pro 4.103.053 相同的 v4 流水线重做全量反编译，并修正了原产物的若干问题。
+
+### 成果对比
+
+| 项目 | 原分析 | 本次增强后 |
+|---|---|---|
+| 识别函数 | 36,546 | **42,394**（+5,848，v4 函数发现） |
+| 反编译产出 | 36,546 | **38,865**（空函数/数据误判 3,529 已剔除） |
+| 恢复符号名 | 7,186 | **5,980**（强制校验「地址落在函数表内」，剔除 1,522 个错配；原始 7,502 条见 `symbols_recovered.tsv`） |
+| functions.csv | 3 列 | **5 列**（addr,name,signature,size_bytes,file） |
+| 跨函数引用 | `func_0x0c1c2f3a()` | **`FUN_0c0029fc()`**（符号表内联，引用可解析） |
+| 地址表 | key_addresses + symbols_recovered | 新增 `地址表/symbols_full.tsv`（42,394 条，含 5,980 个真名） |
+| 产物一致性 | 未校验 | csv 行数 == .c 文件数，零缺失零孤儿 |
+
+### 修正的问题
+
+1. **未命名引用**：原产物 26,431 个文件含 `func_0x` 形式的未命名引用（旧 ELF 无完整 symtab）。新 ELF 内联 42,394 个符号，引用全部可解析为 `FUN_xxxxxxxx` 或真名。
+2. **函数遗漏**：原函数发现（findfuncs2）跳过了 5,848 个函数。v4 采用「指针表 + BL 递归 + prologue 扫描 + 精准跳转表过滤」，跳转表只剔除目标寄存器为 PC 的指令（`ldr pc`/`mov pc`/`bx rX`），避免误杀 `ldr rX,[pc,#imm]` 这类 PIC 常量加载开头的合法函数。
+3. **符号错配**：原符号恢复（.rodata 标识符顺序配对）未经校验。本次对每个符号强制校验「地址必须落在函数表内」，并剔除同名多地址冲突。
+4. **反编译卡死**：Ghidra 自动分析会跟随数据误判函数的野指针进入 `.rodata`，单函数可触发数十次 pcode error。本次改为 `-noanalysis` + 用预计算指令地址集限定函数体（`createFunction(entry, body)`），单批 800 函数约 90 秒。
+5. **数据误判函数**：对无真名且前几条指令为 `movs rX,rX`/`.byte` 的候选函数预过滤，避免产出垃圾伪代码。
+6. **产物清单不一致**。合并后校验发现 csv 与 .c 文件数不等：1,592 个旧命名规则的重复产物未归档、
+   123 个补跑产出的函数未进 csv。已归档重复产物到 `反编译_旧版_v2/`、补齐漏合并的行，
+   最终 csv 38,865 行 == .c 38,865 个，零缺失零孤儿。
+
+### 复现方式
+
+```bash
+# 1. 函数发现 v4
+python3 findfuncs4.py vela_ap.bin 0x0C000000 0x10 0x500000 funcs9.json
+# 2. 函数体（低内存流式）
+python3 bodies4.py vela_ap.bin 0x0C000000 0x10 0x500000 funcs9.json bb9 400
+# 3. 符号合并（地址校验）
+python3 merge_sym.py funcs9.json sym9_merged.tsv 地址表/symbols_recovered.tsv=1
+# 4. 构造 ELF（vbase=0x0C000010，symtab 内联）
+python3 build_elf.py vela_ap.bin 0x0C000000 0x10 0x500000 0x6F0000 vela_ap_9p.elf sym9_merged.tsv funcs9.json symtab9.json
+# 5. 批量反编译（-noanalysis + 函数体限定）
+./gen_driver.sh bb9 vela_ap_9p.elf <cloud_tars> symtab9.json vela_ap.bin 0x0C000000 big .last9
+```
+
+**ELF 产物**：`vela_ap_9p.elf`（9,048,388 字节，`.text` 0x0C000010-0x0C500000 / `.rodata` 0x0C500000-0x0C6F0000 / `.data` 0x0C6F0000-0x0C76A438），可直接导入 Ghidra/IDA 复现。
+
+*增强日期：2026-12-30*

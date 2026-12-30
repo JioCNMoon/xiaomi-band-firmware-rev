@@ -1,4 +1,4 @@
-//  @ 0xc38de00  (thumb)
+// FUN_0c38de00 @ 0xc38de00  (thumb)
 
 void FUN_0c38de00(int *param_1,undefined4 ****param_2)
 
@@ -55,7 +55,7 @@ LAB_0c38de32:
     if (iVar3 != 0) {
       pppppuVar5 = (undefined4 *****)apppuStack_2c;
       do {
-        func_0x0c19f738(param_1,pppppuVar5);
+        create_zoon_view(param_1,pppppuVar5);
         do {
           pppppuVar4 = (undefined4 *****)pppppuVar4[1];
           if (pppppuVar4 == pppppuVar2) goto LAB_0c38de46;
@@ -64,16 +64,16 @@ LAB_0c38de32:
         pppppuVar5 = pppppuVar4 + 2;
       } while( true );
     }
-    func_0x0c19f738(param_1,pppppuVar4 + 2);
+    create_zoon_view(param_1,pppppuVar4 + 2);
   }
-  func_0x0c19f738(param_1,apppuStack_2c);
+  create_zoon_view(param_1,apppuStack_2c);
   pppppuVar2 = pppppuVar4;
 LAB_0c38de46:
-  func_0x0c19fa88(pppppuVar2);
+  retry_btn_cb(pppppuVar2);
   return;
 LAB_0c38de84:
   do {
-    func_0x0c19f738(param_1,pppppuVar4 + 2);
+    create_zoon_view(param_1,pppppuVar4 + 2);
     pppppuVar4 = (undefined4 *****)pppppuVar4[1];
   } while (pppppuVar4 != pppppuVar2);
   goto LAB_0c38de46;

@@ -1,4 +1,4 @@
-// fillColor @ 0xc50c7c8  (FUN_0c3a2658)
+// fillColor @ 0xc50c7c8  (thumb)
 
 int fillColor(void)
 
@@ -9,7 +9,7 @@ int fillColor(void)
   if (iRam20117728 != 0) {
     if (iRam2011772c != 0) {
       if ((iRam20117710 == 0x32b) && (iRam2011770c != 0)) {
-        func_0x0c50d4dc(iRam2011770c);
+        FUN_0c50d4dc(iRam2011770c);
         iRam20117710 = 0;
       }
       func_0x0c4c8de8(iRam2011772c);

@@ -1,4 +1,4 @@
-//  @ 0xc0f7688  (thumb)
+// FUN_0c0f7688 @ 0xc0f7688  (thumb)
 
 undefined4 FUN_0c0f7688(int param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -8,7 +8,7 @@ undefined4 FUN_0c0f7688(int param_1,undefined4 param_2,int param_3,int param_4)
   undefined4 uStack_14;
   
   if (param_4 == 0) {
-    func_0x0c0f76d4();
+    FUN_0c0f76d4();
   }
   else {
     iVar2 = *(int *)(*(int *)(param_1 + 0x3c) + ((uint)(param_3 << 8) >> 0x18) * 8);

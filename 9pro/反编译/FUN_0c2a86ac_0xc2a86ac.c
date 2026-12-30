@@ -1,4 +1,4 @@
-//  @ 0xc2a86ac  (thumb)
+// FUN_0c2a86ac @ 0xc2a86ac  (thumb)
 
 void FUN_0c2a86ac(int param_1)
 
@@ -7,8 +7,8 @@ void FUN_0c2a86ac(int param_1)
   
   uVar1 = (uint)*(byte *)(*(int *)(param_1 + 0x18) + 0xd);
   if (uVar1 - 2 < 2) {
-    func_0x0c06b0e8(6,0x2c6d0d07,0x2c6d0cfb,0x2c6d22c3,uVar1);
-    func_0x0c3dceac(0x2c6d2658);
+    FUN_0c06b0e8(6,0x2c6d0d07,0x2c6d0cfb,0x2c6d22c3,uVar1);
+    FUN_0c3dceac(0x2c6d2658);
   }
   return;
 }

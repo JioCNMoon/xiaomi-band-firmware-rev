@@ -1,4 +1,4 @@
-//  @ 0xc218a50  (thumb)
+// FUN_0c218a50 @ 0xc218a50  (thumb)
 
 void FUN_0c218a50(void)
 
@@ -13,7 +13,7 @@ void FUN_0c218a50(void)
   char unaff_r9;
   int unaff_r10;
   
-  func_0x0c1c1158();
+  close_sync_timer();
   if (unaff_r10 == unaff_r8) {
     uVar2 = 0xff;
   }
@@ -24,11 +24,11 @@ void FUN_0c218a50(void)
   uVar3 = *(undefined4 *)(unaff_r4 + 0x60);
   uVar1 = *(undefined4 *)(unaff_r4 + 0x50);
   *(undefined4 *)(unaff_r7 + 4) = uVar2;
-  func_0x0c1c304a(uVar1);
-  func_0x0c1c2fca(uVar4,*(undefined4 *)(unaff_r7 + 4));
-  func_0x0c44f140(uVar3,0xffffffff);
-  func_0x0c44f130(uVar3,0xff);
-  func_0x0c1c2fca(uVar3,-unaff_r9);
+  FUN_0c1c304a(uVar1);
+  FUN_0c1c2fca(uVar4,*(undefined4 *)(unaff_r7 + 4));
+  FUN_0c44f140(uVar3,0xffffffff);
+  FUN_0c44f130(uVar3,0xff);
+  FUN_0c1c2fca(uVar3,-unaff_r9);
   return;
 }
 

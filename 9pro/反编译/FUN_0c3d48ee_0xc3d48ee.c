@@ -1,4 +1,4 @@
-//  @ 0xc3d48ee  (thumb)
+// FUN_0c3d48ee @ 0xc3d48ee  (thumb)
 
 void FUN_0c3d48ee(undefined4 param_1,undefined2 *param_2,uint param_3,undefined2 param_4)
 
@@ -17,7 +17,7 @@ void FUN_0c3d48ee(undefined4 param_1,undefined2 *param_2,uint param_3,undefined2
   *(uint *)(unaff_r7 + 4) = param_3;
   *(uint *)(unaff_r7 + 8) = param_3;
   *(uint *)(unaff_r7 + 0xc) = param_3;
-  uVar2 = func_0x0c3d1574();
+  uVar2 = FUN_0c3d1574();
   *(undefined1 *)(unaff_r7 + 0xd) = uVar2;
   if (*unaff_r5 == '\0') {
     if (unaff_r6 == 0x3130) {

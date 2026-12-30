@@ -56,10 +56,10 @@ undefined4 set_tray_text(byte *param_1,uint param_2,undefined4 *param_3,int *par
         uVar5 = (uint)*(byte *)(uVar5 + 0x2c6566b9);
         uVar1 = 0x2c640eea;
       }
-      iVar7 = func_0x0c13665c(puVar8,5,uVar1,*(undefined1 *)((abStack_2c[0] >> 2) + 0x2c6566b9),
-                              *(undefined1 *)
-                               (((abStack_2c[0] & 3) << 4 | (uint)(abStack_2c[1] >> 4)) + 0x2c6566b9
-                               ),uVar5,uVar3);
+      iVar7 = FUN_0c13665c(puVar8,5,uVar1,*(undefined1 *)((abStack_2c[0] >> 2) + 0x2c6566b9),
+                           *(undefined1 *)
+                            (((abStack_2c[0] & 3) << 4 | (uint)(abStack_2c[1] >> 4)) + 0x2c6566b9),
+                           uVar5,uVar3);
       puVar8 = puVar8 + iVar7;
     }
     *puVar8 = 0;

@@ -1,4 +1,4 @@
-//  @ 0xc0effec  (thumb)
+// FUN_0c0effec @ 0xc0effec  (thumb)
 
 void FUN_0c0effec(void)
 
@@ -13,12 +13,12 @@ void FUN_0c0effec(void)
   *(undefined1 *)(unaff_r7 + 0x9e) = 1;
   *(undefined4 *)(unaff_r7 + 0xa4) = unaff_r4;
   *(undefined2 *)(unaff_r7 + 0xa0) = unaff_r8;
-  iVar1 = func_0x0c3b5020(9,0xb,unaff_r7 + 0x14,0xc4);
+  iVar1 = bg_grad(9,0xb,unaff_r7 + 0x14,0xc4);
   if (iVar1 != 0) {
-    func_0x0c454e8c();
+    FUN_0c454e8c();
   }
-  func_0x0c070790();
-  func_0x0c070790();
+  FUN_0c070790();
+  FUN_0c070790();
   return;
 }
 

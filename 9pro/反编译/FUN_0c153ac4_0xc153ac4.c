@@ -1,4 +1,6 @@
-//  @ 0xc153ac4  (thumb)
+// FUN_0c153ac4 @ 0xc153ac4  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4
 FUN_0c153ac4(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5
@@ -40,7 +42,7 @@ FUN_0c153ac4(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_
         }
         puVar7 = *(uint **)(param_2 + 0x1c);
         if ((int)auStack_2c[0] < 0) {
-          uVar13 = func_0x0c485fe4(auStack_2c[0]);
+          uVar13 = FUN_0c485fe4(auStack_2c[0]);
           uVar9 = (uint)((ulonglong)uVar13 >> 0x20);
           auStack_2c[0] = (uint)uVar13;
           uVar2 = uVar9 & 0x7fffffff;
@@ -105,7 +107,7 @@ FUN_0c153ac4(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_
         uVar2 = uStack_34;
         uVar1 = *(undefined4 *)(param_2 + 0x1c);
         if ((int)uStack_34 < 0) {
-          uVar13 = func_0x0c485fe4(uStack_34);
+          uVar13 = FUN_0c485fe4(uStack_34);
           uVar4 = (uint)((ulonglong)uVar13 >> 0x20);
           uVar9 = (uint)uVar13;
           uVar12 = uVar4 & 0x7fffffff;
@@ -123,7 +125,7 @@ FUN_0c153ac4(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_
         }
         FUN_0c14c0ec(param_1,uVar1,uVar9,iVar11);
         if (auStack_2c[0] < uVar2) {
-          uVar1 = FUN_0c14d6c0(param_1,param_5,0x2c661661);
+          uVar1 = FUN_0c14d6c0(param_1,param_5,_get_battery_endurance_day);
           return uVar1;
         }
       }

@@ -1,4 +1,4 @@
-//  @ 0xc325948  (thumb)
+// FUN_0c325948 @ 0xc325948  (thumb)
 
 void FUN_0c325948(undefined4 param_1,char param_2,int param_3)
 
@@ -17,9 +17,9 @@ void FUN_0c325948(undefined4 param_1,char param_2,int param_3)
     else {
       puVar2 = &UNK_0c3b29a5;
     }
-    func_0x0c316b88(uRam200d5140,puVar2,puVar2,*puVar1,param_2 + '\x1a');
+    pluginsInstalled(uRam200d5140,puVar2,puVar2,*puVar1,param_2 + '\x1a');
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

@@ -1,0 +1,49 @@
+// FUN_0c401af8 @ 0xc401af8  (thumb)
+
+void FUN_0c401af8(undefined4 param_1,int param_2)
+
+{
+  *(undefined4 *)(param_2 + 0x40) = 0x1e;
+  *(undefined4 *)(param_2 + 0x44) = 0;
+  *(undefined4 *)(param_2 + 0x34) = 0;
+  *(ushort *)(param_2 + 0x5c) = *(ushort *)(param_2 + 0x5c) & 0xf000 | 0x4c;
+  *(undefined4 *)(param_2 + 0x50) = 0xd82d28ff;
+  *(undefined4 *)(param_2 + 0x54) = 0xe0bc00ff;
+  *(undefined4 *)(param_2 + 0x48) = 0xffffff64;
+  *(undefined4 *)(param_2 + 0x4c) = 0xa945ff;
+  *(undefined4 *)(param_2 + 0x58) = 0xffffffff;
+  func_0x0c4c91b0(param_2,8);
+  func_0x0c4c91b0(param_2,0x10);
+  if (cRam2010d354 == '\0') {
+    cRam2010d354 = '\x01';
+    func_0x0c4c9398(0x2010d348);
+    func_0x0c4c90b8(0x2010d348,0);
+    func_0x0c4c8d40(0x2010d348,0xff);
+    func_0x0c4c9028(0x2010d348,4);
+    func_0x0c4c7a70(0x2010d348,0xffffff);
+    func_0x0c4c8c60(0x2010d348,0xf);
+    func_0x0c4c8bd8(0x2010d348,8);
+    func_0x0c4c7cc0(0x2010d348,3);
+    func_0x0c4c79d0(0x2010d348,3);
+    func_0x0c4c8ca0(0x2010d348,3);
+    func_0x0c4c7a80(0x2010d348,3);
+    func_0x0c4c9398(0x2010d33c);
+    func_0x0c4c7e40(0x2010d33c,0xffffff);
+    func_0x0c4c90b8(0x2010d33c,0x4c);
+    func_0x0c4c91b8(0x2010d33c,0xffffff);
+    func_0x0c4c8bd8(0x2010d33c,2);
+    func_0x0c4c9398(0x2010d330);
+    func_0x0c4c7e40(0x2010d330,0xffffff);
+    func_0x0c4c9028(0x2010d330,0);
+    func_0x0c4c7cc0(0x2010d330,1);
+    func_0x0c4c90b8(0x2010d330,0xff);
+    func_0x0c4c8bd8(0x2010d330,0x7fff);
+  }
+  func_0x0c4c89f0(param_2,0x2010d348,0);
+  func_0x0c4c89f0(param_2,0x2010d33c,0x20000);
+  func_0x0c4c89f0(param_2,0x2010d330,0x30000);
+  PanelModel(param_2,0x20000);
+  return;
+}
+
+

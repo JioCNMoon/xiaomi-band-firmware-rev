@@ -9,7 +9,7 @@ void set_osahs_triggered_status(void)
   if (*(short *)(unaff_r4 + 0x619) == 0) {
     pillar_refresh();
   }
-  alarm_cb();
+  FUN_0c194e00();
   return;
 }
 

@@ -25,8 +25,8 @@ ulonglong sports_data_src_subscribe
   int iStack_28;
   int iStack_24;
   
-  iVar1 = switch_event(param_3,param_4);
-  uVar8 = func_0x0c17724e(param_1,&iStack_30);
+  iVar1 = FUN_0c152346(param_3,param_4);
+  uVar8 = load_sleeptime_data(param_1,&iStack_30);
   iVar6 = (int)(uVar8 >> 0x20);
   piVar2 = (int *)uVar8;
   if (iVar6 == 6) {
@@ -34,7 +34,7 @@ ulonglong sports_data_src_subscribe
   }
   else if (iVar1 == 0) {
     FUN_0c14d222(param_1,0x2c661ef8);
-    uStack_38 = func_0x0c4751f4(*(undefined4 *)(param_1 + 0x18));
+    uStack_38 = FUN_0c4751f4(*(undefined4 *)(param_1 + 0x18));
     uVar9 = sport_set_algo_stop_args
                       (param_1,(int)((ulonglong)uStack_38 >> 0x20),iStack_28,iStack_24,0,3,1,
                        &uStack_38);

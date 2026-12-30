@@ -45,7 +45,7 @@ LAB_0c12d1fe:
     }
     iVar1 = (*(code *)unaff_r4[2])(*piVar3 + 0x14,*(undefined4 *)(*piVar3 + 0x10));
     if (iVar1 != 0) {
-      on_create(iVar2,piVar3);
+      FUN_0c12d15a(iVar2,piVar3);
       unaff_r4[5] = unaff_r4[5] + -1;
       goto LAB_0c12d1fe;
     }

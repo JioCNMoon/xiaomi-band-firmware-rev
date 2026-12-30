@@ -14,7 +14,7 @@ void home_to_notify_stats_event(void)
   if (cRam200bcf4c == '\0') {
     uVar6 = (uint)bRam200bcf03;
     if (6 < uVar6) {
-      iVar2 = func_0x0c44e05c(uRam200bcef5);
+      iVar2 = FUN_0c44e05c(uRam200bcef5);
       if (iVar2 == 0) {
         uVar4 = 8;
       }

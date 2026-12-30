@@ -4,7 +4,7 @@ void tv_setting_create(int param_1,int param_2,undefined4 param_3,undefined4 par
 
 {
   if (*(int *)(param_1 + 0x48) != 0) {
-    func_0x0c19f34c(*(undefined4 *)(param_1 + 4));
+    on_notification_oxygen_create(*(undefined4 *)(param_1 + 4));
     *(undefined4 *)(param_1 + 0x48) = 0;
     if (*(char *)(param_1 + 0x44) != '\0') {
       heartrate_health_reminder

@@ -7,7 +7,7 @@ void watch_sport_result(int param_1,undefined4 param_2,undefined4 param_3,int pa
   int iVar2;
   int iVar3;
   
-  iVar1 = func_0x0c1c075e();
+  iVar1 = interconnect_state_clear();
   for (iVar3 = 0; iVar3 != iVar1; iVar3 = iVar3 + 1) {
     iVar2 = *(int *)(**(int **)(param_1 + 8) + iVar3 * 4);
     if ((param_4 == 0) || (-1 < *(int *)(iVar2 + 0x1c) << 0xd)) {

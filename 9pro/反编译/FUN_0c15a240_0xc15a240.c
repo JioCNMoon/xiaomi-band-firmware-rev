@@ -1,4 +1,4 @@
-//  @ 0xc15a240  (thumb)
+// FUN_0c15a240 @ 0xc15a240  (thumb)
 
 void FUN_0c15a240(undefined4 param_1,undefined4 param_2,byte *param_3,int param_4)
 

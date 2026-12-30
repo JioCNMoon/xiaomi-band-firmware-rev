@@ -1,4 +1,4 @@
-//  @ 0xc40b470  (thumb)
+// FUN_0c40b470 @ 0xc40b470  (thumb)
 
 void FUN_0c40b470(float *param_1,float *param_2,float *param_3,uint param_4)
 
@@ -28,7 +28,7 @@ void FUN_0c40b470(float *param_1,float *param_2,float *param_3,uint param_4)
   for (; pfVar2 != pfVar4; pfVar2 = pfVar2 + 1) {
     fVar7 = fVar7 + (*pfVar2 - fVar5) * (*pfVar2 - fVar5);
   }
-  fVar7 = (float)func_0x0c487eb0(fVar7 / (float)(longlong)(int)param_4 + 1e-05);
+  fVar7 = (float)FUN_0c487eb0(fVar7 / (float)(longlong)(int)param_4 + 1e-05);
   pfVar2 = param_1 + param_4;
   do {
     fVar6 = *param_2;

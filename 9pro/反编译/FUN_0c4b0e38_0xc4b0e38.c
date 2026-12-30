@@ -1,4 +1,4 @@
-//  @ 0xc4b0e38  (thumb)
+// FUN_0c4b0e38 @ 0xc4b0e38  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c4b0548) */
 
@@ -68,7 +68,7 @@ undefined4 FUN_0c4b0e38(void)
     }
     if (puVar9[1] == '\x01') {
       uVar8 = uVar8 | 8;
-code_r0x0c4b05de:
+LAB_0c4b05de:
       switch(puVar9[2]) {
       case 0:
         break;
@@ -89,7 +89,7 @@ code_r0x0c4b05de:
       switch(puVar9[3]) {
       case 0:
         uVar5 = 0x301;
-code_r0x0c4b065c:
+LAB_0c4b065c:
         uVar6 = (uint)(byte)puVar9[0xc];
         uVar10 = uVar6 & 1;
         if ((puVar9[0xc] & 1) != 0) {
@@ -119,11 +119,11 @@ code_r0x0c4b065c:
         if (bVar1 != 0x4e) {
           iVar4 = func_0x0c434708();
           if (iVar4 == 1) {
-            *(undefined4 *)(iRame000ed08 + ((char)bVar1 + 0x10) * 4) = 0xc52fde9;
+            *(undefined **)(iRame000ed08 + ((char)bVar1 + 0x10) * 4) = &UNK_0c52fde9;
             DataSynchronizationBarrier(0xf);
           }
           else {
-            func_0x0c498a40((int)(char)bVar1,0xc518a25,0xc52fde9);
+            FUN_0c498a40((int)(char)bVar1,&UNK_0c518a25,&UNK_0c52fde9);
           }
           if ((char)bRam2c7ad3d0 < 0) {
             *(undefined1 *)((bRam2c7ad3d0 & 0xf) + 0xe000ed14) = 0xa0;
@@ -141,25 +141,25 @@ code_r0x0c4b065c:
         return 0;
       case 1:
         uVar5 = 0x4301;
-        goto code_r0x0c4b065c;
+        goto LAB_0c4b065c;
       case 2:
         uVar5 = 0x8301;
-        goto code_r0x0c4b065c;
+        goto LAB_0c4b065c;
       case 3:
         uVar5 = 0xc301;
-        goto code_r0x0c4b065c;
+        goto LAB_0c4b065c;
       default:
         func_0x0c434630(0x11,0x2c7ad0f9);
         uVar5 = 0x174;
       }
     }
     else {
-      if (puVar9[1] == '\0') goto code_r0x0c4b05de;
+      if (puVar9[1] == '\0') goto LAB_0c4b05de;
       func_0x0c434630(0x11,0x2c7ad131);
       uVar5 = 0x14f;
     }
 LAB_0c4b0558:
-    func_0x0c064b8a(0x2c7ad30b,uVar5,0x2c6af372);
+    FUN_0c064b8a(0x2c7ad30b,uVar5,0x2c6af372);
   } while( true );
 }
 

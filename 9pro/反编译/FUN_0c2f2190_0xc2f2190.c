@@ -1,4 +1,4 @@
-//  @ 0xc2f2190  (thumb)
+// FUN_0c2f2190 @ 0xc2f2190  (thumb)
 
 int FUN_0c2f2190(int param_1,undefined4 *param_2,uint param_3)
 
@@ -33,7 +33,7 @@ int FUN_0c2f2190(int param_1,undefined4 *param_2,uint param_3)
 LAB_0c2f21b4:
   do {
     piVar3 = (int *)0x0;
-    func_0x0c064b8a(0x2c6edf25,uVar2);
+    FUN_0c064b8a(0x2c6edf25,uVar2);
     param_2 = extraout_r1;
 LAB_0c2f21ba:
     uVar8 = piVar3[1];
@@ -41,7 +41,7 @@ LAB_0c2f21ba:
     if ((uVar8 < 8) || ((puVar7 != (undefined4 *)0x0 && ((uint)param_2[1] < 0x10)))) {
       return -0x16;
     }
-    func_0x0c46a920();
+    FUN_0c46a920();
     cVar1 = *(char *)(param_1 + 1);
     iVar4 = *(int *)(param_1 + 4);
     if (cVar1 == '\x03') {
@@ -69,7 +69,7 @@ LAB_0c2f21ba:
       uStack_3c = param_3;
       uStack_38 = param_3;
       iStack_30 = unaff_r10;
-      iStack_48 = func_0x0c2f7a88(iVar5,iVar4 + 8,iVar4 + 0xc);
+      iStack_48 = FUN_0c2f7a88(iVar5,iVar4 + 8,iVar4 + 0xc);
       if (iStack_48 != 0) {
         *(undefined2 *)(iStack_48 + 0x14) = 0x1002;
         *(int **)(iStack_48 + 0x10) = &iStack_48;
@@ -80,13 +80,13 @@ LAB_0c2f21ba:
         else {
           iVar6 = (uint)*(ushort *)(iVar4 + 0x18) * 100;
         }
-        iVar6 = func_0x0c2fd564(&uStack_40,1,iVar6);
+        iVar6 = FUN_0c2fd564(&uStack_40,1,iVar6);
         if (iVar6 < 0) {
           sStack_2a = (short)iVar6;
         }
-        func_0x0c2f95c8(iVar5,iStack_48,iVar4 + 8,iVar4 + 0xc);
+        FUN_0c2f95c8(iVar5,iStack_48,iVar4 + 8,iVar4 + 0xc);
       }
-      func_0x0c03bfe0(&uStack_40);
+      FUN_0c03bfe0(&uStack_40);
       if (-1 < sStack_2a) {
         if (puVar7 != (undefined4 *)0x0) {
           *puVar7 = 2;
@@ -98,7 +98,7 @@ LAB_0c2f21ba:
       iVar5 = (int)sStack_2a;
       *(undefined2 *)(iVar4 + 0x20) = 0;
       *(undefined4 *)(iVar4 + 0x24) = 0;
-      func_0x0c072194(iVar4 + 0x28);
+      FUN_0c072194(iVar4 + 0x28);
       goto LAB_0c2f2250;
     }
     iVar6 = *(int *)(*(int *)(iVar4 + 0x28) + 4);
@@ -116,11 +116,11 @@ LAB_0c2f21ba:
       else {
         iVar5 = (*(byte *)((uint)*(byte *)(iVar6 + 5) + iVar6 + 0xc) & 0xf) << 2;
       }
-      iVar5 = func_0x0c06e8c0(unaff_r10,iVar6,uVar8,iVar5);
-      func_0x0c06e920(iVar4 + 0x28);
-      func_0x0c072184(iVar6);
+      iVar5 = FUN_0c06e8c0(unaff_r10,iVar6,uVar8,iVar5);
+      FUN_0c06e920(iVar4 + 0x28);
+      FUN_0c072184(iVar6);
 LAB_0c2f2250:
-      func_0x0c2f76e4();
+      FUN_0c2f76e4();
       return iVar5;
     }
     uVar2 = 0xd5;

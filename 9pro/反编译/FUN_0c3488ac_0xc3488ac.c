@@ -1,4 +1,4 @@
-//  @ 0xc3488ac  (thumb)
+// FUN_0c3488ac @ 0xc3488ac  (thumb)
 
 undefined4 FUN_0c3488ac(undefined4 param_1,int param_2,undefined4 *param_3)
 
@@ -11,20 +11,20 @@ LAB_0c348908:
     uVar2 = 0xffffffff;
   }
   else {
-    cVar1 = func_0x0c065b16(*param_3);
+    cVar1 = FUN_0c065b16(*param_3);
     if (cVar1 == '\x01') {
       uRam200d54ec = uRam200d54ec | 1;
-      func_0x0c417d64(0x2c6fc2d9);
+      FUN_0c417d64(0x2c6fc2d9);
     }
     else if (cVar1 == '\x02') {
       uRam200d54e8 = 1;
     }
     else {
       if (cVar1 != '\0') goto LAB_0c348908;
-      func_0x0c417d44(0x2c6fc2f5,1);
+      FUN_0c417d44(0x2c6fc2f5,1);
     }
-    func_0x0c41d788();
-    func_0x0c06b0e8(7,0x2c703038);
+    widget_read_data();
+    FUN_0c06b0e8(7,0x2c703038);
     uVar2 = 0;
   }
   return uVar2;

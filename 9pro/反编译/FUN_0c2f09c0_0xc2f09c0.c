@@ -1,4 +1,4 @@
-//  @ 0xc2f09c0  (thumb)
+// FUN_0c2f09c0 @ 0xc2f09c0  (thumb)
 
 void FUN_0c2f09c0(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -16,7 +16,7 @@ void FUN_0c2f09c0(undefined4 param_1,undefined4 param_2,int param_3)
     uVar1 = *(uint *)(unaff_r5 + 0x14) | uVar1;
   }
   *(uint *)(unaff_r5 + 0x14) = uVar1;
-  func_0x0c2f76e4();
+  FUN_0c2f76e4();
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc218160  (thumb)
+// FUN_0c218160 @ 0xc218160  (thumb)
 
 int FUN_0c218160(undefined4 param_1)
 
@@ -9,9 +9,9 @@ int FUN_0c218160(undefined4 param_1)
   undefined4 *unaff_r6;
   undefined4 *unaff_r7;
   
-  iVar1 = func_0x0c2eb050(param_1,*unaff_r7,unaff_r7[1]);
+  iVar1 = FUN_0c2eb050(param_1,*unaff_r7,unaff_r7[1]);
   if ((iRam200cac80 != 0) && (0 < *(int *)(iRam200cac80 + 0x14))) {
-    func_0x0c3ce970();
+    FUN_0c3ce970();
   }
   if (iVar1 == 0) {
     uVar2 = unaff_r6[1];

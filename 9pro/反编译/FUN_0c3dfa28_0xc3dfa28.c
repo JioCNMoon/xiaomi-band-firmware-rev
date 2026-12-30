@@ -1,4 +1,4 @@
-//  @ 0xc3dfa28  (thumb)
+// FUN_0c3dfa28 @ 0xc3dfa28  (thumb)
 
 int FUN_0c3dfa28(int param_1)
 
@@ -20,15 +20,15 @@ int FUN_0c3dfa28(int param_1)
   if (param_1 == 0) {
     uVar9 = 0x2c7563bc;
 LAB_0c3dfa32:
-    func_0x0c06b0e8(3,uVar9,0x2c69dc67,0x2c758bc4);
-    func_0x0c070790();
+    FUN_0c06b0e8(3,uVar9,0x2c69dc67,0x2c758bc4);
+    FUN_0c070790();
     if (param_1 != 0) {
-      func_0x0c070790(param_1);
+      FUN_0c070790(param_1);
     }
     return 0;
   }
   func_0x0c4349f0(param_1,unaff_r5 + 0xa8);
-  iVar6 = func_0x0c07112c(0xac);
+  iVar6 = FUN_0c07112c(0xac);
   if (iVar6 == 0) {
     uVar9 = 0x2c756631;
     goto LAB_0c3dfa32;
@@ -36,11 +36,11 @@ LAB_0c3dfa32:
   func_0x0c4349c0(iVar6,0,0xac);
   if (*(int *)(unaff_r5 + 0x68) == -1) {
     if ((*(byte *)(unaff_r5 + 0x6f) & 0xf) == 6) {
-      iVar10 = func_0x0c2e95b4();
+      iVar10 = FUN_0c2e95b4();
       if (iVar10 != 0) {
         uVar9 = FUN_0c3df8c8();
         *(undefined4 *)(iVar6 + 0xa8) = uVar9;
-        func_0x0c070790(iVar10);
+        FUN_0c070790(iVar10);
       }
       goto LAB_0c3dfa9c;
     }
@@ -49,9 +49,9 @@ LAB_0c3dfa32:
   else {
     iVar10 = unaff_r5 + 0x68;
   }
-  func_0x0c068350(iVar6,0x40,0x2c64bb12,iVar10);
+  FUN_0c068350(iVar6,0x40,0x2c64bb12,iVar10);
 LAB_0c3dfa9c:
-  func_0x0c068350(iVar6 + 0x40,0x40,0x2c64bb12,unaff_r5 + 0x28);
+  FUN_0c068350(iVar6 + 0x40,0x40,0x2c64bb12,unaff_r5 + 0x28);
   *(undefined4 *)(iVar6 + 0x80) = *(undefined4 *)(unaff_r5 + 4);
   *(undefined4 *)(iVar6 + 0x84) = *(undefined4 *)(unaff_r5 + 8);
   *(undefined4 *)(iVar6 + 0x88) = *(undefined4 *)(unaff_r5 + 0xc);
@@ -84,7 +84,7 @@ LAB_0c3dfa9c:
   else {
     *(int *)(iVar6 + 0xa4) = param_1;
   }
-  iVar7 = func_0x0c07112c((uint)bVar1 * 0x41);
+  iVar7 = FUN_0c07112c((uint)bVar1 * 0x41);
   iVar10 = iVar7;
   for (iVar11 = 0; iVar11 < (int)(uint)*(byte *)(iVar6 + 0x96); iVar11 = iVar11 + 1) {
     puVar8 = (uint *)FUN_0c3df370();
@@ -103,14 +103,14 @@ LAB_0c3dfa9c:
     }
     *(char *)(iVar10 + 0x40) = cVar12;
     if (puVar8[0x2b] != 0) {
-      func_0x0c070790();
+      FUN_0c070790();
       puVar8[0x2b] = 0;
     }
-    func_0x0c070790(puVar8);
+    FUN_0c070790(puVar8);
     iVar10 = iVar10 + 0x41;
   }
   *(int *)(iVar6 + 0x98) = iVar7;
-  func_0x0c070790();
+  FUN_0c070790();
   return iVar6;
 }
 

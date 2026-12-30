@@ -40,7 +40,7 @@ LAB_0c0860fc:
     (*pcVar6)(param_1,uVar4,uVar5);
     return 0xffffffff;
   }
-  iVar2 = func_0x0c2ff13c(2,6,0);
+  iVar2 = FUN_0c2ff13c(2,6,0);
   if (iVar2 < 0) {
     uVar4 = *param_3;
     pcVar6 = *(code **)(param_1 + 0x14);
@@ -68,9 +68,9 @@ LAB_0c086178:
   func_0x0c4349c0(auStack_118,0,0x80);
   auStack_118[0] = 2;
   uStack_114 = uStack_11c;
-  iVar1 = nfc_print_hex(iVar2,auStack_98,auStack_118);
+  iVar1 = FUN_0c064702(iVar2,auStack_98,auStack_118);
   if (-1 < iVar1) {
-    func_0x0c2fdba4(iVar2);
+    FUN_0c2fdba4(iVar2);
     return 0;
   }
   uVar4 = *param_3;
@@ -78,7 +78,7 @@ LAB_0c086178:
   puVar3 = (undefined4 *)nfc_app_bridge_sem_timedwait();
   (*pcVar6)(param_1,0x2c5ea2c5,uVar4,0x2c5e915d,*puVar3);
 LAB_0c086182:
-  func_0x0c2fdba4(iVar2);
+  FUN_0c2fdba4(iVar2);
   return 0xffffffff;
 }
 

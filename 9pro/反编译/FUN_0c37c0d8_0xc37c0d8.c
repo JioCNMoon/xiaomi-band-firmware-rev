@@ -1,13 +1,16 @@
-//  @ 0xc37c0d8  (thumb)
+// FUN_0c37c0d8 @ 0xc37c0d8  (thumb)
 
-undefined1 FUN_0c37c0d8(int param_1,undefined4 *param_2)
+void FUN_0c37c0d8(int param_1,undefined4 *param_2)
 
 {
-  undefined1 uVar1;
+  undefined4 uVar1;
   
-  uVar1 = *(undefined1 *)(param_1 + 0x240);
-  *param_2 = 0x2c65bfc6;
-  return uVar1;
+  uVar1 = 0x2c70b8f3;
+  if (*(char *)(param_1 + 0x240) != '\x02') {
+    uVar1 = 0x2c65bfc6;
+  }
+  *param_2 = uVar1;
+  return;
 }
 
 

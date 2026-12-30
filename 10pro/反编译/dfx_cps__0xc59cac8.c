@@ -1,4 +1,4 @@
-// dfx_cps_ @ 0xc59cac8  (FUN_0c3a2658)
+// dfx_cps_ @ 0xc59cac8  (thumb)
 
 void dfx_cps_(int param_1)
 

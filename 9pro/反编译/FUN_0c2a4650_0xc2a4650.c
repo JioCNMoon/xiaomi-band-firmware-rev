@@ -1,4 +1,4 @@
-//  @ 0xc2a4650  (thumb)
+// FUN_0c2a4650 @ 0xc2a4650  (thumb)
 
 void FUN_0c2a4650(int param_1)
 
@@ -31,10 +31,10 @@ void FUN_0c2a4650(int param_1)
     _sStack_c0 = CONCAT22(sVar2,sVar1);
     _sStack_bc = CONCAT22(sVar2 + 9,sVar1 + 9);
     func_0x0c4349c0(auStack_68,0,0x50);
-    func_0x0c1c3e7c(auStack_68);
+    long_label(auStack_68);
     auStack_68[0] = 0x7fff;
     uStack_64 = 0xff00dcc7;
-    func_0x0c1c1a90(*puVar5,auStack_68,&sStack_c0);
+    inquire_list_num(*puVar5,auStack_68,&sStack_c0);
     puVar3 = (ushort *)puVar5[3];
     iVar4 = (puVar3[2] + 1) - (uint)*puVar3;
     sVar1 = (*puVar3 - 2) + (short)((int)(short)iVar4 - (iVar4 * 0x10000 >> 0x1f) >> 1);
@@ -43,10 +43,10 @@ void FUN_0c2a4650(int param_1)
     _sStack_c8 = CONCAT22(sVar2,sVar1);
     _sStack_c4 = CONCAT22(sVar2 + 3,sVar1 + 3);
     func_0x0c4349c0(auStack_b8,0,0x50);
-    func_0x0c1c3e7c(auStack_b8);
+    long_label(auStack_b8);
     auStack_b8[0] = 0x7fff;
     uStack_b4 = 0xff1f1f1f;
-    func_0x0c1c1a90(*puVar5,auStack_b8,&sStack_c8);
+    inquire_list_num(*puVar5,auStack_b8,&sStack_c8);
   }
   return;
 }

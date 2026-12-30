@@ -1,4 +1,4 @@
-// FUN_0c10fe08 @ 0xc10fe08  (FUN_0c3a2658)
+// FUN_0c10fe08 @ 0xc10fe08  (thumb)
 
 undefined4 FUN_0c10fe08(int param_1,int param_2)
 
@@ -19,9 +19,9 @@ undefined4 FUN_0c10fe08(int param_1,int param_2)
   short sStack_80;
   
   if (param_1 == 0) {
-    func_0x0c124180(0x2cb27098,0xab,0);
+    FUN_0c124180(0x2cb27098,0xab,0);
 LAB_0c10ff08:
-    uVar5 = func_0x0c111be4(unaff_r5,unaff_r6,0);
+    uVar5 = FUN_0c111be4(unaff_r5,unaff_r6,0);
     return uVar5;
   }
   unaff_r5 = *(int *)(param_1 + 0x10);
@@ -38,8 +38,8 @@ LAB_0c10ff08:
     return 0xffffffda;
   }
   if (uVar3 == 9) {
-    uVar5 = func_0x0c10acc8();
-    uVar5 = func_0x0c13da54(uVar5,param_2);
+    uVar5 = FUN_0c10acc8();
+    uVar5 = FUN_0c13da54(uVar5,param_2);
     return uVar5;
   }
   unaff_r6 = param_2;

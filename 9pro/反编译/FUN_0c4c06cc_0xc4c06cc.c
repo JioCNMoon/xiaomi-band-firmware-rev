@@ -1,4 +1,4 @@
-//  @ 0xc4c06cc  (thumb)
+// FUN_0c4c06cc @ 0xc4c06cc  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c4c06c0) */
 
@@ -13,7 +13,7 @@ int FUN_0c4c06cc(void)
   for (uVar2 = 0; uVar2 < uRam200edda8; uVar2 = uVar2 + 1) {
     iVar1 = *(int *)(iRam200edda4 + uVar2 * 8);
     if (((iVar1 != 0) && (*(int *)(iVar1 + 0x14) != 0)) &&
-       (iVar1 = (*(code *)0xc53fbb1)(), iVar1 == 1)) {
+       (iVar1 = (*(code *)&UNK_0c53fbb1)(), iVar1 == 1)) {
       iVar3 = iVar3 + 1;
     }
   }

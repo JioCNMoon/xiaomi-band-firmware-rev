@@ -1,4 +1,4 @@
-// trial_timeout_cb @ 0xc010a70  (FUN_0c3a2658)
+// trial_timeout_cb @ 0xc010a70  (thumb)
 
 undefined4 trial_timeout_cb(char *param_1)
 
@@ -17,7 +17,7 @@ undefined4 trial_timeout_cb(char *param_1)
     else if ((in_stack_00000000 == '\x01') && (*param_1 != in_stack_00000004)) {
       if (*param_1 == '\x02') {
         trial_restore_last_wf();
-        func_0x0c0101f4(param_1);
+        FUN_0c0101f4(param_1);
       }
       *param_1 = in_stack_00000004;
     }

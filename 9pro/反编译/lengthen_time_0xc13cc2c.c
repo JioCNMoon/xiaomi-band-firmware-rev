@@ -147,7 +147,7 @@ LAB_0c13cea8:
         if (iVar4 == 0) {
           return 0x1b;
         }
-        pcVar5 = (char *)func_0x0c066952(iVar4,0x2c62afc6,unaff_r7 + 5);
+        pcVar5 = (char *)FUN_0c066952(iVar4,0x2c62afc6,unaff_r7 + 5);
         while (pcVar5 != (char *)0x0) {
           do {
             pcVar7 = pcVar5;
@@ -168,7 +168,7 @@ LAB_0c13cea8:
           else {
             unaff_r7[2] = 1;
           }
-          pcVar5 = (char *)func_0x0c066952(0,0x2c62afc6,unaff_r7 + 5);
+          pcVar5 = (char *)FUN_0c066952(0,0x2c62afc6,unaff_r7 + 5);
         }
         (*pcRam200a19cc)(iVar4);
         if (unaff_r7[2] == 0) {

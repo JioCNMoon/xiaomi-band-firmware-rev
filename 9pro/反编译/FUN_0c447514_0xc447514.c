@@ -1,4 +1,4 @@
-//  @ 0xc447514  (thumb)
+// FUN_0c447514 @ 0xc447514  (thumb)
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
@@ -28,7 +28,7 @@ void FUN_0c447514(void)
     if ((in_NG == '\0') || (in_s13 == 26.0 || in_s13 < 26.0 != NAN(in_s13))) {
       if (((int)((uint)(in_s13 < 26.0) << 0x1f) < 0) &&
          (in_s13 != 19.5 && in_s13 < 19.5 == NAN(in_s13))) {
-        *unaff_r8 = fVar7 * 0.83;
+        *unaff_r8 = fVar7 * fRam0c4474c8;
         fVar7 = 0.782;
       }
       else {
@@ -37,7 +37,7 @@ void FUN_0c447514(void)
       }
     }
     else {
-      *unaff_r8 = fVar7 * 0.8;
+      *unaff_r8 = fVar7 * _FUN_0c4474c4;
       fVar7 = 0.75;
     }
   }

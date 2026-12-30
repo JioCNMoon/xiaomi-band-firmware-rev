@@ -12,13 +12,13 @@ int charger_hiz_enable(uint param_1)
     iVar2 = 1;
   }
   else {
-    uVar1 = func_0x0c00b14c();
+    uVar1 = LD2OS_writeFile();
     if (bRam20080a50 < 4) {
       if (param_1 == bRam20080a50) {
         iVar2 = 0;
       }
       else {
-        func_0x0c008094();
+        FUN_0c008094();
         bRam20080a50 = 4;
         iVar2 = FUN_0c008074(param_1);
         if (iVar2 == 0) {
@@ -29,7 +29,7 @@ int charger_hiz_enable(uint param_1)
     else {
       iVar2 = 1;
     }
-    func_0x0c00b15a(uVar1);
+    BreamHelper_EnableBlindGalSearch(uVar1);
   }
   return iVar2;
 }

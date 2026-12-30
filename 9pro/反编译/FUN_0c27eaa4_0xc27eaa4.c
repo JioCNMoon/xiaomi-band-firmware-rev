@@ -1,4 +1,4 @@
-//  @ 0xc27eaa4  (thumb)
+// FUN_0c27eaa4 @ 0xc27eaa4  (thumb)
 
 void FUN_0c27eaa4(void)
 
@@ -11,11 +11,11 @@ void FUN_0c27eaa4(void)
   if (!in_CY || in_ZR) {
     *unaff_r7 = 2;
     unaff_r7[1] = 0x11;
-    uVar1 = func_0x0c0645e0(0x2c6be9b5);
+    uVar1 = FUN_0c0645e0(0x2c6be9b5);
     unaff_r7[4] = uVar1;
-    uVar1 = func_0x0c0645e0(0x2c6bcfde);
+    uVar1 = FUN_0c0645e0(0x2c6bcfde);
     unaff_r7[3] = uVar1;
-    func_0x0c0645e0(0x2c6be99d);
+    FUN_0c0645e0(0x2c6be99d);
   }
   return;
 }

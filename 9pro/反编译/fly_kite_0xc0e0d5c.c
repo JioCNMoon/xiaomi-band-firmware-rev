@@ -16,8 +16,8 @@ int fly_kite(int param_1)
   else if (*(uint *)(param_1 + 0xc) - uVar3 < 0x15181) {
     func_0x0c4349c0(auStack_44,0);
     func_0x0c4349c0(auStack_70,0,0x2c);
-    func_0x0c476a64(uVar3 + 0x5460,0,(int)*(char *)(param_1 + 0x13),auStack_44);
-    func_0x0c476a64(*(int *)(param_1 + 0xc) + 0x5460,0,(int)*(char *)(param_1 + 0x13),auStack_70);
+    FUN_0c476a64(uVar3 + 0x5460,0,(int)*(char *)(param_1 + 0x13),auStack_44);
+    FUN_0c476a64(*(int *)(param_1 + 0xc) + 0x5460,0,(int)*(char *)(param_1 + 0x13),auStack_70);
     iVar1 = FUN_0c0e0bdc(auStack_44);
     iVar2 = FUN_0c0e0bdc(auStack_70);
     iVar1 = iVar1 - iVar2;

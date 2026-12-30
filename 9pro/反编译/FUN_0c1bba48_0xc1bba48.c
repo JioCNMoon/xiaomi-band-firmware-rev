@@ -1,4 +1,4 @@
-//  @ 0xc1bba48  (thumb)
+// FUN_0c1bba48 @ 0xc1bba48  (thumb)
 
 void FUN_0c1bba48(int param_1,uint param_2)
 
@@ -22,7 +22,7 @@ void FUN_0c1bba48(int param_1,uint param_2)
     FUN_0c1baf98(param_1);
   }
   if ((int)(param_2 << 0x1b) < 0) {
-    func_0x0c1c1dfc(param_1,auStack_8,auStack_10);
+    FUN_0c1c1dfc(param_1,auStack_8,auStack_10);
     FUN_0c1bb34e(param_1,auStack_8);
     FUN_0c1bb34e(param_1,auStack_10);
   }

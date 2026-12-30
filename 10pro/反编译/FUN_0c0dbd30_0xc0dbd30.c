@@ -1,4 +1,4 @@
-// FUN_0c0dbd30 @ 0xc0dbd30  (FUN_0c3a2658)
+// FUN_0c0dbd30 @ 0xc0dbd30  (thumb)
 
 void FUN_0c0dbd30(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -31,7 +31,7 @@ void FUN_0c0dbd30(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   iVar2 = iRam200b0230 + -0xc00;
   *(int *)(param_1 + 100) = iVar2;
   *(int *)(param_1 + 0x68) = iVar2;
-  func_0x0c0e01b8();
+  FUN_0c0e01b8();
   return;
 }
 

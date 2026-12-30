@@ -1,11 +1,11 @@
-// deepcopy_literal @ 0xc97d770  (FUN_0c3a2658)
+// deepcopy_literal @ 0xc97d770  (thumb)
 
 void deepcopy_literal(undefined4 param_1,undefined4 param_2)
 
 {
   undefined *puStack_1c;
-  undefined4 uStack_18;
-  undefined4 uStack_14;
+  undefined *puStack_18;
+  undefined *puStack_14;
   
   watchface_config_peek_watchface_config(param_1,param_2,0x24,4,5);
   watchface_config_peek_watchface_base_info(0,1);
@@ -53,8 +53,8 @@ void deepcopy_literal(undefined4 param_1,undefined4 param_2)
   watchface_config_peek_watchface_base_info(1,9,2);
   watchface_config_peek_watchface_base_info(1,9,3);
   watchface_config_peek_watchface_base_info(1,9,4);
-  uStack_18 = 0xca3d681;
-  uStack_14 = 0xca3d70d;
+  puStack_18 = &UNK_0ca3d681;
+  puStack_14 = &UNK_0ca3d70d;
   puStack_1c = &UNK_0c69ed7d;
   update_sku_watchface_config(&puStack_1c);
   return;

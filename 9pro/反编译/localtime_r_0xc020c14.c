@@ -160,8 +160,8 @@ int localtime_r(int *param_1,int param_2,uint param_3,int param_4,int param_5,in
         if (iVar46 == 0) {
           iVar11 = param_1[9];
           iVar10 = (param_8 & 1) + param_8;
-          func_0x0c02268c(aiStack_c4 + 4,iVar10,0x800,iVar3,iVar11,iVar10 + 0x800);
-          func_0x0c022b7c(iVar10 + 0x2d0,iVar10,0x530,0x26c,aiStack_c4 + 8,iVar11,iVar10 + 0x800);
+          FUN_0c02268c(aiStack_c4 + 4,iVar10,0x800,iVar3,iVar11,iVar10 + 0x800);
+          FUN_0c022b7c(iVar10 + 0x2d0,iVar10,0x530,0x26c,aiStack_c4 + 8,iVar11,iVar10 + 0x800);
           iVar10 = 0x2d0 - aiStack_c4[8];
           param_1[0xc] = iVar10;
           uStack_134._0_2_ = 0x7fff;
@@ -200,7 +200,7 @@ int localtime_r(int *param_1,int param_2,uint param_3,int param_4,int param_5,in
             *puVar8 = (short)(*piVar32 + 0x800 >> 0xc);
           } while (piVar44 != piVar32);
           if (iVar46 == 0) {
-            func_0x0c0143c4(iVar14,piStack_164,iVar17,iVar9,0x18,0x400,param_1[9],iVar55);
+            FUN_0c0143c4(iVar14,piStack_164,iVar17,iVar9,0x18,0x400,param_1[9],iVar55);
             iVar18 = 1;
             aiStack_c4[8] = aiStack_c4[8] + (aiStack_c4[8] >> 0xd);
             piVar32 = piStack_164;
@@ -533,7 +533,7 @@ LAB_0c021d20:
             if (0 < iVar34) {
               psVar29 = (short *)(iVar14 + iVar27 * 2);
               do {
-                iVar10 = func_0x0c01d6d8(iVar10);
+                iVar10 = FUN_0c01d6d8(iVar10);
                 psVar50 = psVar29 + 1;
                 *psVar29 = (short)(iVar10 >> 0x14);
                 psVar29 = psVar50;

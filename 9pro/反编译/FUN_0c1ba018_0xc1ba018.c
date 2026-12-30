@@ -1,4 +1,4 @@
-//  @ 0xc1ba018  (thumb)
+// FUN_0c1ba018 @ 0xc1ba018  (thumb)
 
 void FUN_0c1ba018(int *param_1)
 
@@ -19,7 +19,7 @@ void FUN_0c1ba018(int *param_1)
   
   piVar3 = param_1 + 1;
   if ((int)((uint)*(byte *)((int)param_1 + 5) << 0x1c) < 0) {
-    func_0x0c1c0ad4(param_1[9],3,uRam200bf388);
+    FUN_0c1c0ad4(param_1[9],3,uRam200bf388);
     iVar1 = watch_autowater(piVar3);
     if (iVar1 != 0) {
       if (*(char *)(*param_1 + 1) != '\x01') {
@@ -45,20 +45,20 @@ void FUN_0c1ba018(int *param_1)
     *(byte *)(iVar2 + 0x14) = *(byte *)(iVar2 + 0x14) | 1;
   }
   if (iVar1 != 0) {
-    func_0x0c1c0ad4(iVar1,8,uRam200bf388);
+    FUN_0c1c0ad4(iVar1,8,uRam200bf388);
     iVar1 = watch_autowater(piVar3);
     if (iVar1 != 0) {
       return;
     }
     if (iVar4 == 0) {
       if (-1 < (int)((uint)*(byte *)((int)param_1 + 5) << 0x1f)) {
-        func_0x0c1c0ad4(iRam200bf38c,4,uRam200bf388);
+        FUN_0c1c0ad4(iRam200bf38c,4,uRam200bf388);
         iVar1 = watch_autowater(piVar3);
         if (iVar1 != 0) {
           return;
         }
       }
-      func_0x0c1c0ad4(iRam200bf38c,7,uRam200bf388);
+      FUN_0c1c0ad4(iRam200bf38c,7,uRam200bf388);
       iVar1 = watch_autowater(piVar3);
       if (iVar1 != 0) {
         return;
@@ -71,7 +71,7 @@ void FUN_0c1ba018(int *param_1)
   if (iVar4 != 0) {
     iVar1 = param_1[0x17];
     if ((iVar1 == 0) && ((*(byte *)(param_1 + 0x10) & 0xf) != 0)) {
-      func_0x0c1d9218(&piStack_6c);
+      FUN_0c1d9218(&piStack_6c);
       uStack_40 = 0x400;
       uStack_44 = 0x400;
       puStack_68 = &UNK_0c23c3a5;
@@ -82,7 +82,7 @@ void FUN_0c1ba018(int *param_1)
       piStack_6c = param_1;
       iStack_4c = iVar1;
       iStack_48 = iVar1;
-      iVar1 = func_0x0c1dbb58(&piStack_6c);
+      iVar1 = FUN_0c1dbb58(&piStack_6c);
       param_1[0x17] = iVar1;
     }
     watch_autowater(piVar3);

@@ -10,7 +10,7 @@ int crack_key_out_print(int param_1,undefined4 *param_2,undefined4 param_3,undef
   if (param_1 == 0) {
     if (*pcVar2 == '0') {
       if (((pcVar2[1] & 0xdfU) == 0x58) &&
-         (iVar1 = SeApi_Set_DefaulCard_lower_layer(pcVar2[2],0x10,0,0x58,param_4), iVar1 != 0)) {
+         (iVar1 = FUN_0c063ac0(pcVar2[2],0x10,0,0x58,param_4), iVar1 != 0)) {
         param_1 = 0x10;
         pcVar2 = pcVar2 + 2;
       }

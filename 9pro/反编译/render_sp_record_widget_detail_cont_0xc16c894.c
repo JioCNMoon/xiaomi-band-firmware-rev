@@ -16,7 +16,7 @@ undefined8 render_sp_record_widget_detail_cont(void)
   while( true ) {
     iVar1 = FUN_0c14d7a0();
     if (iVar1 < 0) break;
-    if ((iVar1 != 0) && (on_language_changed(), unaff_r7[6] << 0x1d < 0)) goto LAB_0c16c8c2;
+    if ((iVar1 != 0) && (FUN_0c1521ee(), unaff_r7[6] << 0x1d < 0)) goto LAB_0c16c8c2;
     iVar1 = unaff_r7[2];
     while( true ) {
       unaff_r7[1] = unaff_r7[1] + 1;
@@ -39,8 +39,8 @@ LAB_0c16c8d4:
         FUN_0c14dd98();
         if (extraout_r1_01 == 6) goto LAB_0c16c8dc;
         FUN_0c14eb9c();
-        if ((((extraout_r1_02 == 6) || (iVar1 = reset_setting(), iVar1 < 0)) ||
-            (FUN_0c14ec14(), extraout_r1_03 == 6)) || (iVar1 = reset_setting(), iVar1 < 0)) {
+        if ((((extraout_r1_02 == 6) || (iVar1 = FUN_0c156630(), iVar1 < 0)) ||
+            (FUN_0c14ec14(), extraout_r1_03 == 6)) || (iVar1 = FUN_0c156630(), iVar1 < 0)) {
           FUN_0c14c0d0();
           goto LAB_0c16c8dc;
         }

@@ -1,4 +1,4 @@
-//  @ 0xc2c48ec  (thumb)
+// FUN_0c2c48ec @ 0xc2c48ec  (thumb)
 
 void FUN_0c2c48ec(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -24,7 +24,7 @@ void FUN_0c2c48ec(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
   uStack_36 = 5;
   uStack_38 = uVar2;
   uStack_30 = uVar1;
-  func_0x0c3ca7b4(auStack_3c);
+  FUN_0c3ca7b4(auStack_3c);
   return;
 }
 

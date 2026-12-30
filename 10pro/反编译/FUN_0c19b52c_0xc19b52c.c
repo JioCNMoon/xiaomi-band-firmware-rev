@@ -1,4 +1,4 @@
-// FUN_0c19b52c @ 0xc19b52c  (FUN_0c3a2658)
+// FUN_0c19b52c @ 0xc19b52c  (thumb)
 
 void FUN_0c19b52c(uint *param_1,uint *param_2)
 
@@ -18,8 +18,8 @@ void FUN_0c19b52c(uint *param_1,uint *param_2)
   else {
     iVar2 = 0x78 - uVar1;
   }
-  iVar2 = func_0x0c19b494(param_1,0x2ccdefdc,iVar2);
-  if ((iVar2 == 0) && (iVar2 = func_0x0c19b494(param_1,&iStack_18,8), iVar2 == 0)) {
+  iVar2 = FUN_0c19b494(param_1,0x2ccdefdc,iVar2);
+  if ((iVar2 == 0) && (iVar2 = FUN_0c19b494(param_1,&iStack_18,8), iVar2 == 0)) {
     *param_2 = param_1[2];
     param_2[1] = param_1[3];
     param_2[2] = param_1[4];

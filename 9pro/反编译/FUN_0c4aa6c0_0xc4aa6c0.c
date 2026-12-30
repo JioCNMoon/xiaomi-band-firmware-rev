@@ -1,9 +1,9 @@
-//  @ 0xc4aa6c0  (thumb)
+// FUN_0c4aa6c0 @ 0xc4aa6c0  (thumb)
 
 void FUN_0c4aa6c0(void)
 
 {
-  func_0x0c4a9dc4(0);
+  FUN_0c4a9dc4(0);
   uRam403000b0 = uRam403000b0 & 0xfffffffd;
   uRam403000bc = uRam403000bc & 0xfffffffe;
   uRam40300148 = uRam40300148 & 0xfffffffd;

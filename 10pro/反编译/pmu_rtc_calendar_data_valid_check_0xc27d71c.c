@@ -1,4 +1,4 @@
-// pmu_rtc_calendar_data_valid_check @ 0xc27d71c  (FUN_0c3a2658)
+// pmu_rtc_calendar_data_valid_check @ 0xc27d71c  (thumb)
 
 uint pmu_rtc_calendar_data_valid_check(uint param_1,uint param_2,uint param_3)
 

@@ -1,4 +1,4 @@
-//  @ 0xc1e7888  (thumb)
+// FUN_0c1e7888 @ 0xc1e7888  (thumb)
 
 void FUN_0c1e7888(undefined4 param_1,undefined4 param_2,undefined1 param_3,int param_4)
 
@@ -11,7 +11,7 @@ void FUN_0c1e7888(undefined4 param_1,undefined4 param_2,undefined1 param_3,int p
   *(undefined1 *)(param_4 + 0x6144) = param_3;
   *(undefined1 *)(param_4 + 0x7184) = param_3;
   *(undefined1 *)(param_4 + 0x81c4) = param_3;
-  func_0x0c49f168();
+  FUN_0c49f168();
   return;
 }
 

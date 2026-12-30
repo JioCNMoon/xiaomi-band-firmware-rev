@@ -1,4 +1,4 @@
-// js_computed_set_as_object @ 0xc7ff51c  (FUN_0c3a2658)
+// js_computed_set_as_object @ 0xc7ff51c  (thumb)
 
 undefined4 *
 js_computed_set_as_object
@@ -7,11 +7,11 @@ js_computed_set_as_object
 {
   *param_1 = 0x2cda770c;
   if ((uint)param_1[5] < 0xfffffff5) {
-    func_0x0c688864(param_1,0x28);
+    FUN_0c688864(param_1,0x28);
     return param_1;
   }
-  func_0x0c7d63f8(param_1[6],param_2,param_1[4],param_1[5],param_4);
-  func_0x0c688864(param_1,0x28);
+  FUN_0c7d63f8(param_1[6],param_2,param_1[4],param_1[5],param_4);
+  FUN_0c688864(param_1,0x28);
   return param_1;
 }
 

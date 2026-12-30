@@ -1,16 +1,16 @@
-//  @ 0xc247750  (thumb)
+// FUN_0c247750 @ 0xc247750  (thumb)
 
 undefined4 FUN_0c247750(undefined4 param_1,int param_2,undefined4 param_3)
 
 {
   undefined4 uVar1;
   
-  uVar1 = func_0x0c1f02b4();
-  func_0x0c1f5ad4(uVar1,0,*(undefined4 *)(param_2 * 4 + 0x200ccb9c),param_3,0,0,3);
-  func_0x0c1c1158(uVar1,&UNK_0c2c9f35,7,param_2);
-  func_0x0c1baf58(uVar1,0x148,0x70);
-  func_0x0c1c2f3a(uVar1,0xff222222,0);
-  func_0x0c1f67f8(uVar1,2);
+  uVar1 = FUN_0c1f02b4();
+  system_network_init(uVar1,0,*(undefined4 *)(param_2 * 4 + 0x200ccb9c),param_3,0,0,3);
+  close_sync_timer(uVar1,&UNK_0c2c9f35,7,param_2);
+  FUN_0c1baf58(uVar1,0x148,0x70);
+  FUN_0c1c2f3a(uVar1,0xff222222,0);
+  FUN_0c1f67f8(uVar1,2);
   return uVar1;
 }
 

@@ -1,10 +1,10 @@
-//  @ 0xc26827c  (thumb)
+// FUN_0c26827c @ 0xc26827c  (thumb)
 
 void FUN_0c26827c(void)
 
 {
   if (iRam200cd9cc != 0) {
-    func_0x0c1c2784();
+    FUN_0c1c2784();
     iRam200cd9cc = 0;
   }
   uRam200a83c5 = 0;

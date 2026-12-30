@@ -6,7 +6,7 @@ uint keyboard_register(undefined4 param_1,undefined4 param_2,undefined4 param_3,
   uint uVar1;
   
   func_0x0c002320(0x3000,&stack0xfffffff6,param_3,param_4,param_1,param_2);
-  uVar1 = func_0x0c001d10();
+  uVar1 = FUN_0c001d10();
   uVar1 = uVar1 & 0xf;
   if (uVar1 == 4) {
     uVar1 = 1;

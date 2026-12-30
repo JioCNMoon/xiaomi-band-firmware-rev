@@ -1,4 +1,4 @@
-// render_other_data @ 0xc89ca88  (FUN_0c3a2658)
+// render_other_data @ 0xc89ca88  (thumb)
 
 undefined4 render_other_data(int param_1)
 
@@ -24,7 +24,7 @@ undefined4 render_other_data(int param_1)
   uVar2 = (*(int *)(iVar1 + 0x14) + *(int *)(iVar1 + 0x10)) - 1;
   puVar3 = (undefined4 *)
            (*(int *)(*(int *)(iVar1 + 4) + (uVar2 / 0x38) * 4) + (uVar2 % 0x38) * 0x48);
-  func_0x0c894388(&uStack_70,puVar3,auStack_40);
+  FUN_0c894388(&uStack_70,puVar3,auStack_40);
   *puVar3 = uStack_70;
   puVar3[1] = uStack_6c;
   puVar3[2] = uStack_68;

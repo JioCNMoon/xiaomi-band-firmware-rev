@@ -1,4 +1,4 @@
-//  @ 0xc199ad8  (thumb)
+// FUN_0c199ad8 @ 0xc199ad8  (thumb)
 
 void FUN_0c199ad8(int param_1)
 
@@ -12,7 +12,7 @@ void FUN_0c199ad8(int param_1)
   undefined2 auStack_1c [2];
   
   auStack_1c[0] = 0;
-  topic_off_body_handler(param_1,auStack_1c);
+  FUN_0c1999fc(param_1,auStack_1c);
   iVar5 = *(int *)(param_1 + 0x14);
   piVar3 = *(int **)(iVar5 + 0x4c);
   while ((int *)(iVar5 + 0x50) != piVar3) {
@@ -73,7 +73,7 @@ void FUN_0c199ad8(int param_1)
   }
   iVar5 = *(int *)(param_1 + 0x18);
   if (iVar5 != 0) {
-    func_0x0c474a9c();
+    FUN_0c474a9c();
     FUN_0c17fdac(iVar5);
   }
   *(undefined4 *)(param_1 + 0x14) = 0;

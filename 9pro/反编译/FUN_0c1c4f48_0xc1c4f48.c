@@ -1,4 +1,4 @@
-//  @ 0xc1c4f48  (thumb)
+// FUN_0c1c4f48 @ 0xc1c4f48  (thumb)
 
 void FUN_0c1c4f48(int param_1,int param_2,int param_3,uint param_4)
 
@@ -51,7 +51,7 @@ void FUN_0c1c4f48(int param_1,int param_2,int param_3,uint param_4)
     }
     unaff_r9 = unaff_r9 + 1;
   }
-  func_0x0c1d99dc();
+  FUN_0c1d99dc();
   return;
 }
 

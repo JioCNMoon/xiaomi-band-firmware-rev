@@ -1,4 +1,6 @@
-// loadEntry @ 0xc4fd060  (FUN_0c3a2658)
+// loadEntry @ 0xc4fd060  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void loadEntry(int param_1)
 
@@ -15,14 +17,14 @@ void loadEntry(int param_1)
   }
   if (iVar1 != *(int *)(iVar4 + 4)) goto LAB_0c4fd07a;
   if ((iVar1 == 0) || (*(int *)(iVar4 + 8) == 0)) {
-    func_0x0c130d20(3,0x2cbbf118,0x2cb7aa24,0x2cd2bd54);
+    FUN_0c130d20(3,0x2cbbf118,_FUN_0c4fd130,0x2cd2bd54);
   }
   else {
-    func_0x0c4fc12c(iVar4,0);
+    FUN_0c4fc12c(iVar4,0);
   }
   if ((*(byte *)(iVar4 + 0x2a) & 3) == 2) {
     if (iRam201171ac == 0) {
-      func_0x0c130d20(6,0x2cbbefe4,0x2cb7aa24,0x2cd2bdcc);
+      FUN_0c130d20(6,0x2cbbefe4,_FUN_0c4fd130,0x2cd2bdcc);
     }
     else {
       iVar2 = *(int *)(iRam201171ac + 8);
@@ -35,7 +37,7 @@ void loadEntry(int param_1)
                ((*(uint *)(iVar3 + 0x2c) & 1) == 0)))) {
         iVar2 = iVar3;
       }
-      func_0x0c4fcf08(iVar2,0x277af7,1);
+      FUN_0c4fcf08(iVar2,0x277af7,1);
     }
   }
 LAB_0c4fd0b2:

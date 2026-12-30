@@ -1,4 +1,4 @@
-//  @ 0xc35ea64  (thumb)
+// FUN_0c35ea64 @ 0xc35ea64  (thumb)
 
 undefined8 FUN_0c35ea64(void)
 
@@ -13,7 +13,7 @@ undefined8 FUN_0c35ea64(void)
   undefined4 unaff_r11;
   
   uVar1 = (*in_r3)();
-  puVar2 = (undefined4 *)func_0x0c4916d8(0x24);
+  puVar2 = (undefined4 *)FUN_0c4916d8(0x24);
   *puVar2 = 0x2c70f664;
   puVar2[7] = 0;
   puVar2[8] = 0;
@@ -24,7 +24,7 @@ undefined8 FUN_0c35ea64(void)
   puVar2[4] = uVar1;
   puVar2[5] = unaff_r4;
   *(undefined4 **)(unaff_r7 + 0xc) = puVar2;
-  func_0x0c19f738(unaff_r8 + 4,unaff_r7 + 0xc);
+  create_zoon_view(unaff_r8 + 4,unaff_r7 + 0xc);
   (**(code **)(*unaff_r4 + 0x38))();
   (**(code **)(*unaff_r4 + 0x70))();
   (**(code **)(*unaff_r4 + 0x70))();
@@ -33,8 +33,8 @@ undefined8 FUN_0c35ea64(void)
   (**(code **)(*unaff_r4 + 0x9c))();
   piVar3 = (int *)FUN_0c35e80c();
   (**(code **)(*piVar3 + 0x48))();
-  func_0x0c3a9504();
-  func_0x0c14c12c();
+  FUN_0c3a9504();
+  FUN_0c14c12c();
   return 0x100000001;
 }
 

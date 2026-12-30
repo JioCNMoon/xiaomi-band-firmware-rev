@@ -1,4 +1,4 @@
-//  @ 0xc339438  (thumb)
+// FUN_0c339438 @ 0xc339438  (thumb)
 
 undefined4 FUN_0c339438(undefined4 param_1,int param_2)
 
@@ -12,7 +12,7 @@ undefined4 FUN_0c339438(undefined4 param_1,int param_2)
   }
   else {
     if ((uRam200d52d4 & 0x300) == 0x300) {
-      uVar2 = func_0x0c071170(0xc);
+      uVar2 = FUN_0c071170(0xc);
       func_0x0c4349f0(uVar2,param_2,0xc);
       FUN_0c323de0(&UNK_0c3a766d,uVar2);
     }

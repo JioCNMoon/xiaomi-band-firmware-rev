@@ -1,4 +1,4 @@
-// epoll_setup @ 0xc5e2e70  (FUN_0c3a2658)
+// epoll_setup @ 0xc5e2e70  (thumb)
 
 void epoll_setup(undefined4 param_1,undefined4 param_2)
 

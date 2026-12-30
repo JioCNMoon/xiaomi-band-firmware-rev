@@ -1,4 +1,4 @@
-//  @ 0xc3d2d52  (thumb)
+// FUN_0c3d2d52 @ 0xc3d2d52  (thumb)
 
 void FUN_0c3d2d52(int param_1)
 
@@ -60,7 +60,7 @@ LAB_0c3d2d9c:
   }
   if (*(short *)(param_1 + 0x74) != iVar1) {
     *(short *)(param_1 + 0x74) = (short)iVar1;
-    func_0x0c1dee00();
+    pl_PL();
   }
   return;
 }

@@ -11,8 +11,7 @@ int get_alipay_bind_status_flag(int param_1,undefined4 param_2,uint param_3,uint
   iVar1 = (*(code *)*puVar3)(puVar3[1]);
   iVar2 = iVar1;
   if (((iVar1 != 0) || (param_4 == 0)) ||
-     ((param_3 < param_4 && (iVar2 = widget_click_cb_1(param_1,param_2,param_3,param_4), iVar2 != 0)
-      ))) {
+     ((param_3 < param_4 && (iVar2 = FUN_0c0f9060(param_1,param_2,param_3,param_4), iVar2 != 0)))) {
     puVar3[3] = puVar3[3] + (param_4 - param_3);
     iVar1 = iVar2;
   }

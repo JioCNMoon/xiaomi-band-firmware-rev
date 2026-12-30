@@ -1,4 +1,4 @@
-//  @ 0xc2fed26  (thumb)
+// FUN_0c2fed26 @ 0xc2fed26  (thumb)
 
 undefined4 FUN_0c2fed26(int param_1,int param_2)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c2fed26(int param_1,int param_2)
   undefined4 *puVar6;
   
   if (*(int *)(*(int *)(param_1 + 0x1c) + param_2 * 8 + 4) != 0) {
-    func_0x0c070790();
+    FUN_0c070790();
   }
   iVar3 = *(int *)(param_1 + 0x1c);
   iVar2 = *(ushort *)(param_1 + 0x1a) - 1;
@@ -34,9 +34,9 @@ undefined4 FUN_0c2fed26(int param_1,int param_2)
   else {
     uVar1 = *(undefined4 *)(iVar5 + 0x1c);
   }
-  func_0x0c070790(uVar1);
-  func_0x0c481b5c(iVar5);
-  func_0x0c070790(iVar5);
+  FUN_0c070790(uVar1);
+  codec_hw_close(iVar5);
+  FUN_0c070790(iVar5);
   return 2;
 }
 

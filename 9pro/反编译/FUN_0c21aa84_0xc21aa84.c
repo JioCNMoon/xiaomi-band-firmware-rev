@@ -1,4 +1,4 @@
-//  @ 0xc21aa84  (thumb)
+// FUN_0c21aa84 @ 0xc21aa84  (thumb)
 
 void FUN_0c21aa84(void)
 
@@ -10,7 +10,7 @@ void FUN_0c21aa84(void)
   int *unaff_r10;
   
   do {
-    puVar1 = (undefined4 *)func_0x0c1d7e94();
+    puVar1 = (undefined4 *)FUN_0c1d7e94();
     if (unaff_r4 < *unaff_r8) {
       iVar2 = *unaff_r10 + unaff_r4 * 8;
     }
@@ -20,8 +20,8 @@ void FUN_0c21aa84(void)
     func_0x0c4349f0(puVar1,iVar2,8);
     iVar2 = (**(code **)(iRam200a1de8 + 0x70))(*puVar1);
     if (iVar2 == 0) {
-      func_0x0c1d7ece();
-      func_0x0c070790(puVar1);
+      FUN_0c1d7ece();
+      FUN_0c070790(puVar1);
     }
     unaff_r4 = unaff_r4 + 1;
   } while ((unaff_r4 < *unaff_r8) && (unaff_r4 != 8));

@@ -1,4 +1,4 @@
-//  @ 0xc2eddb2  (thumb)
+// FUN_0c2eddb2 @ 0xc2eddb2  (thumb)
 
 void FUN_0c2eddb2(int param_1)
 

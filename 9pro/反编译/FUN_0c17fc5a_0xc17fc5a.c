@@ -1,4 +1,4 @@
-//  @ 0xc17fc5a  (thumb)
+// FUN_0c17fc5a @ 0xc17fc5a  (thumb)
 
 void FUN_0c17fc5a(undefined4 *param_1,undefined4 *param_2)
 

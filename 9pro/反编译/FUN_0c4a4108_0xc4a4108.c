@@ -1,4 +1,4 @@
-//  @ 0xc4a4108  (thumb)
+// FUN_0c4a4108 @ 0xc4a4108  (thumb)
 
 undefined4 FUN_0c4a4108(uint param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -25,11 +25,11 @@ undefined4 FUN_0c4a4108(uint param_1,int param_2,undefined4 param_3,undefined4 p
       *(undefined4 *)(iVar6 + 0x200e9b8c) = *(undefined4 *)(param_2 + 0x10);
       if (bVar1 == 0) {
         func_0x0c434818(3);
-        func_0x0c434a70(0x3e000000,0xc524065);
-        func_0x0c4b1ac0(0,0x28318d,0xc596481,0);
-        func_0x0c4b1ac0(1,0x2831b9,0,0);
-        func_0x0c4b1d70(0);
-        func_0x0c4b1d70(1);
+        func_0x0c434a70(0x3e000000,&UNK_0c524065);
+        miwear_bind_key(0,0x28318d,&UNK_0c596481,0);
+        miwear_bind_key(1,0x2831b9,0,0);
+        FUN_0c4b1d70(0);
+        FUN_0c4b1d70(1);
       }
       *(undefined1 *)(param_1 * 0x14 + 0x200e9b7c) = 2;
       uVar5 = 0;

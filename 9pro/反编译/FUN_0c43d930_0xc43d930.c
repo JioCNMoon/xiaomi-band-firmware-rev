@@ -1,4 +1,4 @@
-//  @ 0xc43d930  (thumb)
+// FUN_0c43d930 @ 0xc43d930  (thumb)
 
 undefined4 FUN_0c43d930(void)
 
@@ -34,13 +34,13 @@ undefined4 FUN_0c43d930(void)
   do {
     if (unaff_r9 == *(int *)(unaff_r7 + 0x20)) {
       if (*(char *)(unaff_r7 + 0x210) == '\x03') {
-        func_0x0c1e922a(unaff_r7 + 0x154);
+        FUN_0c1e922a(unaff_r7 + 0x154);
       }
       *(undefined4 *)(unaff_r7 + 0x314) = *(undefined4 *)(unaff_r7 + 0x28);
-      func_0x0c1e8abc();
+      FUN_0c1e8abc();
       *(undefined4 *)(unaff_r7 + 0x28) = *(undefined4 *)(unaff_r7 + 0x314);
-      func_0x0c1e9164(unaff_r7 + 0x210);
-      func_0x0c1e917a(unaff_r7 + 0x230);
+      FUN_0c1e9164(unaff_r7 + 0x210);
+      FUN_0c1e917a(unaff_r7 + 0x230);
       return *(undefined4 *)(unaff_r7 + 0x28);
     }
     cVar1 = *(char *)(unaff_r7 + 0x23c);

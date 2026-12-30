@@ -1,4 +1,4 @@
-//  @ 0xc4ab670  (thumb)
+// FUN_0c4ab670 @ 0xc4ab670  (thumb)
 
 uint FUN_0c4ab670(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -10,7 +10,7 @@ uint FUN_0c4ab670(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 
      (uVar1 = param_1 - 0x40, 0x1f < uVar1)) {
     func_0x0c434630(0x12,0x2c7aba14,0x2c7abbd9,param_1,param_4);
     uVar1 = 0x2c6af372;
-    func_0x0c064b8a(0x2c7abb39,0x98,0x2c6af372);
+    FUN_0c064b8a(0x2c7abb39,0x98,0x2c6af372);
   }
   return uVar1;
 }

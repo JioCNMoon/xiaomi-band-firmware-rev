@@ -1,4 +1,4 @@
-//  @ 0xc1dbd46  (thumb)
+// FUN_0c1dbd46 @ 0xc1dbd46  (thumb)
 
 int FUN_0c1dbd46(undefined4 *param_1,int param_2,uint param_3,uint *param_4)
 
@@ -41,7 +41,7 @@ int FUN_0c1dbd46(undefined4 *param_1,int param_2,uint param_3,uint *param_4)
     else {
       if (uVar6 == 0) {
         iVar1 = param_1[2];
-        uVar2 = func_0x0c1d78e8(uVar7);
+        uVar2 = FUN_0c1d78e8(uVar7);
         *(undefined4 *)(iVar1 + 0xc) = uVar2;
         uVar6 = *(uint *)(param_1[2] + 0xc);
       }
@@ -53,7 +53,7 @@ int FUN_0c1dbd46(undefined4 *param_1,int param_2,uint param_3,uint *param_4)
         uStack_38 = param_3;
       }
       ((int *)param_1[2])[1] = *(int *)param_1[2] + (auStack_34[0] - 1);
-      func_0x0c1ba740(param_2,uVar6);
+      watch_breath(param_2,uVar6);
     }
 LAB_0c1dbe24:
     if (iVar1 != 0) goto LAB_0c1dbe2a;
@@ -63,7 +63,7 @@ LAB_0c1dbe24:
     uVar8 = iVar4 - uVar5;
     iVar1 = uVar6 + (uVar5 - *puVar3 & 0xffff);
     if (uVar8 < param_3) {
-      func_0x0c1ba740(param_2,iVar1,uVar8);
+      watch_breath(param_2,iVar1,uVar8);
       (**(code **)(param_1[1] + 0x18))(param_1[1],*param_1,*(int *)(param_1[2] + 4) + 1,0);
       auStack_34[0] = 0;
       uVar5 = (uVar5 + param_3) - iVar4;
@@ -79,7 +79,7 @@ LAB_0c1dbe24:
         if (uVar5 <= auStack_34[0]) {
           uVar7 = uVar5;
         }
-        func_0x0c1ba740(param_2 + uVar8,uVar6,uVar7);
+        watch_breath(param_2 + uVar8,uVar6,uVar7);
       }
       uStack_38 = auStack_34[0] + uVar8;
       if (param_3 < uStack_38) {
@@ -87,7 +87,7 @@ LAB_0c1dbe24:
       }
       goto LAB_0c1dbe24;
     }
-    func_0x0c1ba740(param_2,iVar1,param_3);
+    watch_breath(param_2,iVar1,param_3);
     uStack_38 = param_3;
   }
   iVar1 = 0;

@@ -1,4 +1,4 @@
-// register_phone_usage @ 0xc023882  (FUN_0c3a2658)
+// register_phone_usage @ 0xc023882  (thumb)
 
 undefined4 register_phone_usage(uint param_1,uint param_2)
 
@@ -12,7 +12,7 @@ undefined4 register_phone_usage(uint param_1,uint param_2)
     uVar2 = 1;
   }
   else if (param_2 < 4) {
-    uVar1 = func_0x0c029184();
+    uVar1 = FUN_0c029184();
     if ((5 < uVar1) && (param_2 < 2)) {
       param_2 = 2;
     }

@@ -1,4 +1,4 @@
-//  @ 0xc0f8bec  (thumb)
+// FUN_0c0f8bec @ 0xc0f8bec  (thumb)
 
 void FUN_0c0f8bec(int param_1)
 
@@ -27,7 +27,7 @@ void FUN_0c0f8bec(int param_1)
   }
   bVar1 = *(byte *)(puStack_38 + 1);
   bStack_30 = bVar1 | 0x40;
-  puVar4 = (undefined4 *)func_0x0c0fe956(param_1,&puStack_38,2);
+  puVar4 = (undefined4 *)FUN_0c0fe956(param_1,&puStack_38,2);
   if ((*(byte *)(puVar4 + 2) & 0xf) != 0) {
     uVar2 = *(undefined1 *)(iVar7 + 0x51);
     uVar3 = *(undefined1 *)(param_1 + 7);

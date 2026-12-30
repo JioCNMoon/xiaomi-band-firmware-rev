@@ -1,4 +1,4 @@
-//  @ 0xc350da0  (thumb)
+// FUN_0c350da0 @ 0xc350da0  (thumb)
 
 void FUN_0c350da0(int param_1,undefined4 param_2,int *param_3,undefined4 param_4)
 
@@ -23,11 +23,11 @@ void FUN_0c350da0(int param_1,undefined4 param_2,int *param_3,undefined4 param_4
   do {
     textAlign(aiStack_3c,param_2);
     if (iStack_4c == aiStack_3c[0]) {
-      func_0x0c0761d8(&uStack_48);
+      FUN_0c0761d8(&uStack_48);
       return;
     }
     uVar2 = FUN_0c34f43c();
-    func_0x0c0783be(&uStack_48,uVar2);
+    FUN_0c0783be(&uStack_48,uVar2);
     pcVar7 = *(code **)(*param_3 + 0x24);
     iVar4 = iStack_40;
     if (-1 < uStack_48 << 0x1f) {
@@ -47,7 +47,7 @@ void FUN_0c350da0(int param_1,undefined4 param_2,int *param_3,undefined4 param_4
     iVar4 = transitionTimingFunction(param_2,iVar4);
     uVar1 = *(ushort *)(iVar4 + 0xe);
     if (uVar1 == 3) {
-      puVar5 = (undefined4 *)func_0x0c4916d8(0x38);
+      puVar5 = (undefined4 *)FUN_0c4916d8(0x38);
       *puVar5 = 0x2c7087b8;
       puVar5[6] = 5000;
       puVar5[7] = 0;
@@ -65,8 +65,8 @@ void FUN_0c350da0(int param_1,undefined4 param_2,int *param_3,undefined4 param_4
       if (iVar6 != 0) {
         iVar4 = transitionTimingFunction(iVar4,0x2c6549c4);
 LAB_0c350eae:
-        func_0x0c427ca4(iVar4,aiStack_3c);
-        func_0x0c42627c(piVar3,aiStack_3c,param_4);
+        FUN_0c427ca4(iVar4,aiStack_3c);
+        lvx_anim_array_add(piVar3,aiStack_3c,param_4);
       }
     }
     else {

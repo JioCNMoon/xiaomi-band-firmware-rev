@@ -1,4 +1,4 @@
-//  @ 0xc343fcc  (thumb)
+// FUN_0c343fcc @ 0xc343fcc  (thumb)
 
 undefined4 FUN_0c343fcc(void)
 
@@ -9,7 +9,7 @@ undefined4 FUN_0c343fcc(void)
   uVar2 = (**(code **)(iRam200d5604 + 8))(uRam200d55fc);
   if (((int)uVar2 != 0) &&
      (iVar1 = FUN_0c3413d0(7,(int)((ulonglong)uVar2 >> 0x20),(int)uVar2), iVar1 != 0)) {
-    func_0x0c06b0e8(7,0x2c6ffc93);
+    FUN_0c06b0e8(7,0x2c6ffc93);
   }
   return 0;
 }

@@ -1,4 +1,4 @@
-// active_alipay_page @ 0xc8a8250  (FUN_0c3a2658)
+// active_alipay_page @ 0xc8a8250  (thumb)
 
 int active_alipay_page(undefined4 param_1,undefined4 *param_2)
 
@@ -7,9 +7,9 @@ int active_alipay_page(undefined4 param_1,undefined4 *param_2)
   undefined4 uVar2;
   
   uVar2 = *param_2;
-  iVar1 = func_0x0c689664(0x280);
+  iVar1 = FUN_0c689664(0x280);
   if (iVar1 != 0) {
-    func_0x0c939ca4(iVar1,uVar2,0);
+    FUN_0c939ca4(iVar1,uVar2,0);
   }
   return iVar1;
 }

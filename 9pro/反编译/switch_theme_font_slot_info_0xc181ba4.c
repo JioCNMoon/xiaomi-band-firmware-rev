@@ -21,7 +21,7 @@ LAB_0c181bb8:
       *piVar2 = iVar3 + -1;
       if (0 < iVar3 + -1) goto LAB_0c181bb8;
     }
-    iVar1 = func_0x0c187854(iVar1 + 0xc,&uStack_14);
+    iVar1 = FUN_0c187854(iVar1 + 0xc,&uStack_14);
     if (iVar1 != 0) {
       iVar1 = 1;
     }

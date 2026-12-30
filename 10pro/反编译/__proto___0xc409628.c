@@ -1,4 +1,4 @@
-// __proto__ @ 0xc409628  (FUN_0c3a2658)
+// __proto__ @ 0xc409628  (thumb)
 
 void __proto__(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

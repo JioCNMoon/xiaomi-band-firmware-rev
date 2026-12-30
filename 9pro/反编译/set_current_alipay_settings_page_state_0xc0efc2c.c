@@ -31,9 +31,9 @@ void set_current_alipay_settings_page_state
     uStack_60 = (undefined2)param_4;
     uStack_61 = 1;
   }
-  iVar1 = func_0x0c3b5020(9,0xb,auStack_e4,0xc4,auStack_124,0x40);
+  iVar1 = bg_grad(9,0xb,auStack_e4,0xc4,auStack_124,0x40);
   if (iVar1 != 0) {
-    func_0x0c454e8c(auStack_124,iVar1);
+    FUN_0c454e8c(auStack_124,iVar1);
   }
   return;
 }

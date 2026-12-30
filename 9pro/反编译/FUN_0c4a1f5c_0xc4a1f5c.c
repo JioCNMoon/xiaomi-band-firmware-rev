@@ -1,4 +1,4 @@
-//  @ 0xc4a1f5c  (thumb)
+// FUN_0c4a1f5c @ 0xc4a1f5c  (thumb)
 
 void FUN_0c4a1f5c(undefined1 param_1,int param_2,undefined1 *param_3,undefined4 *param_4)
 
@@ -39,7 +39,7 @@ void FUN_0c4a1f5c(undefined1 param_1,int param_2,undefined1 *param_3,undefined4 
     param_4[9] = 0x200e5388;
     param_4[6] = param_4[3];
     param_4[7] = param_4[3];
-    puVar5 = (undefined4 *)func_0x0c4a27ec(0x18);
+    puVar5 = (undefined4 *)FUN_0c4a27ec(0x18);
     puVar4 = puRam200e53b4;
     if (puVar5 != (undefined4 *)0x0) {
       puVar5[2] = 0;

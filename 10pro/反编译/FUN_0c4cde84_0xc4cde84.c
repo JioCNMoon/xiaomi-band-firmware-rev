@@ -1,4 +1,4 @@
-// FUN_0c4cde84 @ 0xc4cde84  (FUN_0c3a2658)
+// FUN_0c4cde84 @ 0xc4cde84  (thumb)
 
 int FUN_0c4cde84(int param_1)
 
@@ -17,7 +17,7 @@ int FUN_0c4cde84(int param_1)
     }
     iVar2 = iVar2 + 1;
   } while (iVar2 != 0xa3);
-  func_0x0c130d20(3,0x2cbb5554,0x2cb7aa24,0x2cd2830c,param_1);
+  FUN_0c130d20(3,0x2cbb5554,0x2cb7aa24,0x2cd2830c,param_1);
   return 0;
 }
 

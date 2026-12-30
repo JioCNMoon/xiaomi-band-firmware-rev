@@ -1,4 +1,4 @@
-//  @ 0xc249288  (thumb)
+// FUN_0c249288 @ 0xc249288  (thumb)
 
 void FUN_0c249288(int param_1)
 
@@ -24,12 +24,12 @@ void FUN_0c249288(int param_1)
     uStack_64 = 0x20001;
     uStack_60 = 8;
     uStack_5c = 2;
-    func_0x0c3ca7b4(auStack_68);
+    FUN_0c3ca7b4(auStack_68);
     func_0x0c4349c0(auStack_3c,0);
     uStack_36 = 0x16;
     uStack_30 = 0x200a0204;
-    func_0x0c3cd6a8(auStack_3c);
-    func_0x0c20ffb8();
+    FUN_0c3cd6a8(auStack_3c);
+    FUN_0c20ffb8();
   }
   return;
 }

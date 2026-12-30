@@ -1,0 +1,21 @@
+// FUN_0c172224 @ 0xc172224  (thumb)
+
+undefined4 FUN_0c172224(int param_1)
+
+{
+  uint uVar1;
+  uint uVar2;
+  
+  if (cRam200ff4d0 == '\0') {
+    uVar1 = 0xffdfffff;
+    uVar2 = -param_1 & 0x200000;
+  }
+  else {
+    uVar1 = 0xffbfffff;
+    uVar2 = -param_1 & 0x400000;
+  }
+  uRam402001c0 = uRam402001c0 & uVar1 | uVar2;
+  return 0;
+}
+
+

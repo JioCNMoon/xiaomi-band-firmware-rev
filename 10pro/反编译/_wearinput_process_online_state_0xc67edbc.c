@@ -1,4 +1,4 @@
-// _wearinput_process_online_state @ 0xc67edbc  (FUN_0c3a2658)
+// _wearinput_process_online_state @ 0xc67edbc  (thumb)
 
 int _wearinput_process_online_state(int param_1,int param_2,int param_3)
 
@@ -21,19 +21,19 @@ int _wearinput_process_online_state(int param_1,int param_2,int param_3)
   undefined8 uVar12;
   
   do {
-    iVar2 = func_0x0c67ecbc(param_1,*(undefined4 *)(param_2 + 0x40));
+    iVar2 = FUN_0c67ecbc(param_1,*(undefined4 *)(param_2 + 0x40));
     if (iVar2 != 0) goto LAB_0c67edf6;
     *(undefined4 *)(param_1 + 0x14) = *(undefined4 *)(param_2 + 0x40);
     param_3 = param_2;
     iVar3 = (**(code **)(param_1 + 0x10))(1,param_1);
   } while (iVar3 == 8);
   if (iVar3 == 7) {
-    func_0x0c67edb8(0,*(undefined4 *)(param_2 + 0x40));
-    func_0x0c67f674(param_2 + 4);
+    FUN_0c67edb8(0,*(undefined4 *)(param_2 + 0x40));
+    FUN_0c67f674(param_2 + 4);
   }
 LAB_0c67edf6:
   uVar10 = 0xc67edfb;
-  uVar11 = func_0x0c12bcb8();
+  uVar11 = heapcheck();
   puVar9 = &stack0xfffffff0;
   while( true ) {
     iVar4 = (int)((ulonglong)uVar11 >> 0x20);
@@ -79,7 +79,7 @@ LAB_0c67edf6:
     *(undefined4 *)(puVar9 + -0x3b0) = uVar7;
     *puVar1 = 0;
     do {
-      iVar2 = func_0x0c67ecbc(iVar3,*(undefined4 *)(puVar9 + -0x3b0));
+      iVar2 = FUN_0c67ecbc(iVar3,*(undefined4 *)(puVar9 + -0x3b0));
       unaff_r10 = param_3 + 9U & 0xff;
       if (iVar2 != 0) {
         *(undefined4 *)(puVar9 + -0x3a8) = *(undefined4 *)(puVar9 + -0x3b8);
@@ -108,9 +108,9 @@ LAB_0c67edf6:
     if (iVar2 != 7) {
       return 9;
     }
-    func_0x0c67edb8(0,*(undefined4 *)(puVar9 + -0x3b0));
+    FUN_0c67edb8(0,*(undefined4 *)(puVar9 + -0x3b0));
     uVar10 = 0xc67eee1;
-    uVar11 = func_0x0c67f674(puVar9 + -0x3ec);
+    uVar11 = FUN_0c67f674(puVar9 + -0x3ec);
     param_2 = (int)((ulonglong)uVar11 >> 0x20);
     iVar2 = (int)uVar11;
     *(undefined4 *)(puVar9 + -0x404) = uVar10;
@@ -150,7 +150,7 @@ LAB_0c67edf6:
     *(undefined4 *)(puVar9 + -0x5c0) = uVar7;
     *(undefined4 *)(puVar9 + -0x600) = 0xffffffff;
     do {
-      iVar3 = func_0x0c67ecbc(iVar2,*(undefined4 *)(puVar9 + -0x5c0));
+      iVar3 = FUN_0c67ecbc(iVar2,*(undefined4 *)(puVar9 + -0x5c0));
       if (iVar3 != 0) {
         return 9;
       }
@@ -158,7 +158,7 @@ LAB_0c67edf6:
       puVar6 = puVar9 + -0x600;
       iVar3 = (*pcVar8)(0,iVar2);
     } while (iVar3 == 8);
-    func_0x0c67ed54(puVar9 + -0x600);
+    FUN_0c67ed54(puVar9 + -0x600);
     if (iVar3 != 6) break;
     uVar10 = 0xc67ef47;
     uVar12 = _wearinput_process_online_state(iVar2,param_2);

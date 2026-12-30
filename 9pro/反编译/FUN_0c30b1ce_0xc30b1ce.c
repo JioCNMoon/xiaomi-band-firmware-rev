@@ -1,4 +1,4 @@
-//  @ 0xc30b1ce  (thumb)
+// FUN_0c30b1ce @ 0xc30b1ce  (thumb)
 
 undefined4 FUN_0c30b1ce(undefined4 param_1,undefined4 *param_2)
 
@@ -19,7 +19,7 @@ undefined4 FUN_0c30b1ce(undefined4 param_1,undefined4 *param_2)
       *pbVar1 = *pbVar1 | 0x40;
       *(undefined4 *)(pbVar1 + 0x60) = uVar4;
       *(undefined4 *)(pbVar1 + 100) = uVar3;
-      iVar2 = func_0x0c42efdc(pbVar1,0);
+      iVar2 = setting_render_sub_page_title(pbVar1,0);
       if (iVar2 == 1) {
         return 0;
       }

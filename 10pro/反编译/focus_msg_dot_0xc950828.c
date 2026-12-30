@@ -1,4 +1,4 @@
-// focus_msg_dot @ 0xc950828  (FUN_0c3a2658)
+// focus_msg_dot @ 0xc950828  (thumb)
 
 undefined4 focus_msg_dot(int *param_1,int *param_2,undefined4 param_3)
 

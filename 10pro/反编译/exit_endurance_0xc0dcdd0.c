@@ -1,4 +1,4 @@
-// exit_endurance @ 0xc0dcdd0  (FUN_0c3a2658)
+// exit_endurance @ 0xc0dcdd0  (thumb)
 
 void exit_endurance(void)
 
@@ -12,7 +12,7 @@ void exit_endurance(void)
     *puVar1 = uVar2;
   }
   uRam200c7aeb = 1;
-  func_0x0c0dcbf8(0x200c7ae8);
+  FUN_0c0dcbf8(0x200c7ae8);
   return;
 }
 

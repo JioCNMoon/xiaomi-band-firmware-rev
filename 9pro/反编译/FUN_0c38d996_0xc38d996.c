@@ -1,4 +1,4 @@
-//  @ 0xc38d996  (thumb)
+// FUN_0c38d996 @ 0xc38d996  (thumb)
 
 undefined4 FUN_0c38d996(int param_1)
 
@@ -15,8 +15,8 @@ undefined4 FUN_0c38d996(int param_1)
   puVar6 = *(undefined4 **)(param_1 + 0x250);
   for (puVar3 = *(undefined4 **)(param_1 + 0x24c); puVar3 != puVar6; puVar3 = puVar3 + 1) {
     uVar1 = *puVar3;
-    func_0x0c1d9b8c();
-    func_0x0c070790(uVar1);
+    FUN_0c1d9b8c();
+    FUN_0c070790(uVar1);
   }
   piVar7 = *(int **)(param_1 + 0x244);
   *(undefined4 *)(param_1 + 0x250) = *(undefined4 *)(param_1 + 0x24c);

@@ -1,4 +1,4 @@
-//  @ 0xc3b3082  (thumb)
+// FUN_0c3b3082 @ 0xc3b3082  (thumb)
 
 void FUN_0c3b3082(int param_1,int param_2)
 
@@ -7,10 +7,10 @@ void FUN_0c3b3082(int param_1,int param_2)
   
   uVar1 = *(undefined4 *)(*(int *)(param_1 + 4) + 0x14);
   if (param_2 == 0) {
-    func_0x0c1bef78(uVar1,1);
+    FUN_0c1bef78(uVar1,1);
   }
   else {
-    func_0x0c1bef54(uVar1,1);
+    start_sport_cb(uVar1,1);
   }
   return;
 }

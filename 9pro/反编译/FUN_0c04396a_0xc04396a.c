@@ -1,4 +1,4 @@
-//  @ 0xc04396a  (thumb)
+// FUN_0c04396a @ 0xc04396a  (thumb)
 
 void FUN_0c04396a(int *param_1,undefined4 param_2,undefined4 param_3)
 
@@ -22,8 +22,8 @@ void FUN_0c04396a(int *param_1,undefined4 param_2,undefined4 param_3)
     setBasePriority(0x80);
   }
   iVar6 = iVar3 + 4;
-  while ((iVar2 = func_0x0c06f940(iVar6,param_2,param_3), iVar2 == 0 && (-1 < *param_1 << 0x19))) {
-    while (iVar2 = func_0x0c06f898(iVar6), iVar2 == 0) {
+  while ((iVar2 = FUN_0c06f940(iVar6,param_2,param_3), iVar2 == 0 && (-1 < *param_1 << 0x19))) {
+    while (iVar2 = FUN_0c06f898(iVar6), iVar2 == 0) {
       FUN_0c03c134(iVar3 + 0x18);
     }
   }

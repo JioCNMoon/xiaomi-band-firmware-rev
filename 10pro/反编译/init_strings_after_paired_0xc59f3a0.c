@@ -1,4 +1,4 @@
-// init_strings_after_paired @ 0xc59f3a0  (FUN_0c3a2658)
+// init_strings_after_paired @ 0xc59f3a0  (thumb)
 
 void init_strings_after_paired(int param_1,undefined4 param_2)
 
@@ -8,7 +8,7 @@ void init_strings_after_paired(int param_1,undefined4 param_2)
   int iStack_1c;
   
   if (iRam2011f884 == 0) {
-    func_0x0c130d20(4,0x2cbd83ec,0x2cbd83d4,0x2cd3d940);
+    FUN_0c130d20(4,0x2cbd83ec,0x2cbd83d4,0x2cd3d940);
   }
   else if (cRam2011f87c != '\0') {
     iStack_24 = 2 - param_1;
@@ -16,7 +16,7 @@ void init_strings_after_paired(int param_1,undefined4 param_2)
     cRam2011f87c = '\0';
     uStack_20 = param_2;
     iStack_1c = iRam2011f878;
-    func_0x0c406ab0(iRam2011f884,&iStack_24,3);
+    FUN_0c406ab0(iRam2011f884,&iStack_24,3);
   }
   return;
 }

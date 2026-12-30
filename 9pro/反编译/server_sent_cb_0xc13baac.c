@@ -16,7 +16,7 @@ undefined4 server_sent_cb(uint param_1,int param_2,undefined4 param_3)
     }
     else {
       if (param_2 < (int)(uint)(param_1 < 0x6400000)) {
-        func_0x0c486984(param_1 & 0xfffff,0,0x19999,0);
+        FUN_0c486984(param_1 & 0xfffff,0,0x19999,0);
         uVar1 = 0x2c657532;
 LAB_0c13bb16:
         FUN_0c13665c(param_3,6,uVar1);
@@ -32,7 +32,7 @@ LAB_0c13bb16:
       else {
         iVar2 = -1;
         if (param_2 < 0x19) {
-          func_0x0c486984(param_1 & 0x3fffffff,0,0x6666666,0);
+          FUN_0c486984(param_1 & 0x3fffffff,0,0x6666666,0);
           uVar1 = 0x2c657546;
           goto LAB_0c13bb16;
         }

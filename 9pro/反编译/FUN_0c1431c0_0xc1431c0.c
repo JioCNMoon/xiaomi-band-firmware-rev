@@ -1,4 +1,4 @@
-//  @ 0xc1431c0  (thumb)
+// FUN_0c1431c0 @ 0xc1431c0  (thumb)
 
 int FUN_0c1431c0(int *param_1)
 
@@ -20,7 +20,7 @@ int FUN_0c1431c0(int *param_1)
     piVar2 = piRam200bdc2c;
   }
   piRam200bdc2c = piVar2;
-  func_0x0c070790();
+  FUN_0c070790();
   iRam200bdb14 = iRam200bdb14 + -1;
   return iVar3;
 }

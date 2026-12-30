@@ -1,4 +1,4 @@
-//  @ 0xc0704dc  (thumb)
+// FUN_0c0704dc @ 0xc0704dc  (thumb)
 
 int FUN_0c0704dc(undefined4 param_1,undefined4 param_2,int param_3,int param_4,int param_5)
 

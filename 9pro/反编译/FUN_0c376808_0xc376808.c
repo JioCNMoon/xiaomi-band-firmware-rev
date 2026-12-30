@@ -1,4 +1,4 @@
-//  @ 0xc376808  (thumb)
+// FUN_0c376808 @ 0xc376808  (thumb)
 
 void FUN_0c376808(int *param_1,uint param_2)
 
@@ -21,7 +21,7 @@ void FUN_0c376808(int *param_1,uint param_2)
     uVar2 = param_2 - uVar2;
     if ((uint)(iVar5 - (int)puVar3 >> 3) < uVar2) {
       if (0x1fffffff < param_2) {
-        uVar7 = func_0x0c064b80();
+        uVar7 = FUN_0c064b80();
         param_2 = (uint)((ulonglong)uVar7 >> 0x20);
         iVar1 = (int)uVar7;
       }
@@ -35,7 +35,7 @@ void FUN_0c376808(int *param_1,uint param_2)
       else {
         param_2 = 0x1fffffff;
       }
-      func_0x0c471180(auStack_2c,param_2);
+      bt_e_scocurrenttxptr_pack(auStack_2c,param_2);
       puVar3 = puStack_24 + uVar2 * 2;
       for (; puStack_24 != puVar3; puStack_24 = puStack_24 + 2) {
         if (puStack_24 != (undefined4 *)0x0) {
@@ -43,8 +43,8 @@ void FUN_0c376808(int *param_1,uint param_2)
           puStack_24[1] = 0;
         }
       }
-      func_0x0c187582(param_1,auStack_2c);
-      func_0x0c469b2e(auStack_2c);
+      FUN_0c187582(param_1,auStack_2c);
+      FUN_0c469b2e(auStack_2c);
     }
     else {
       puVar4 = puVar3 + uVar2 * 2;

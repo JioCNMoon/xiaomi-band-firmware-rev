@@ -1,4 +1,4 @@
-//  @ 0xc31f620  (thumb)
+// FUN_0c31f620 @ 0xc31f620  (thumb)
 
 void FUN_0c31f620(undefined4 param_1,undefined4 param_2,int param_3)
 
@@ -9,7 +9,7 @@ void FUN_0c31f620(undefined4 param_1,undefined4 param_2,int param_3)
   do {
     if (iVar1 == 0) {
 LAB_0c31f686:
-      func_0x0c070790(param_3);
+      FUN_0c070790(param_3);
       return;
     }
     if (*(short *)(iVar1 + 0xc) == *(short *)(param_3 + 2)) {

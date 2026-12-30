@@ -1,4 +1,4 @@
-//  @ 0xc0bcae0  (thumb)
+// FUN_0c0bcae0 @ 0xc0bcae0  (thumb)
 
 undefined4 FUN_0c0bcae0(undefined2 *param_1)
 
@@ -11,11 +11,11 @@ undefined4 FUN_0c0bcae0(undefined2 *param_1)
   func_0x0c4349c0(auStack_110,0,0x100);
   iVar1 = FUN_0c0bc814(auStack_110);
   if (iVar1 == 0) {
-    func_0x0c06b0e8(1,0x2c63634e);
+    FUN_0c06b0e8(1,0x2c63634e);
     uVar2 = 0xffffffff;
   }
   else {
-    func_0x0c06b0e8(1,0x2c63635f,uStack_a8);
+    FUN_0c06b0e8(1,0x2c63635f,uStack_a8);
     uVar2 = 0;
     *param_1 = (short)uStack_a8;
   }

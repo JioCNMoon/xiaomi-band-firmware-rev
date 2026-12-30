@@ -1,4 +1,4 @@
-//  @ 0xc07ae30  (thumb)
+// FUN_0c07ae30 @ 0xc07ae30  (thumb)
 
 undefined4
 FUN_0c07ae30(undefined4 param_1,undefined4 param_2,int param_3,int param_4,undefined4 param_5,
@@ -122,7 +122,7 @@ LAB_0c07af46:
   }
   FUN_0c076980(&uStack_1e4);
   FUN_0c076980(&uStack_1d8);
-  encodeURI(&uStack_1cc);
+  FUN_0c0761d8(&uStack_1cc);
   FUN_0c06f082(&uStack_1e8);
   return uVar6;
 }

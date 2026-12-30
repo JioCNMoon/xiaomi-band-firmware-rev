@@ -1,4 +1,4 @@
-//  @ 0xc428918  (thumb)
+// FUN_0c428918 @ 0xc428918  (thumb)
 
 undefined4 FUN_0c428918(void)
 
@@ -17,9 +17,9 @@ undefined4 FUN_0c428918(void)
   unaff_r4[2] = unaff_r8;
   unaff_r4[3] = uVar1;
   *(undefined1 *)(unaff_r4 + 5) = unaff_r6;
-  uVar1 = func_0x0c338b3c();
+  uVar1 = FUN_0c338b3c();
   unaff_r4[4] = uVar1;
-  func_0x0c338b00(*unaff_r10);
+  FUN_0c338b00(*unaff_r10);
   return unaff_r4[4];
 }
 

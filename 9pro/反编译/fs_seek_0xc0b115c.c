@@ -29,7 +29,7 @@ undefined4 fs_seek(uint *param_1,int param_2,uint param_3)
   *puVar3 = 0;
   iVar7 = param_2 + (param_3 >> 5) * 4;
   for (; iVar7 != param_2; param_2 = param_2 + 4) {
-    uVar5 = func_0x0c083a68(param_2);
+    uVar5 = algo_osahs_mem(param_2);
     puVar3 = puVar3 + 1;
     *puVar3 = uVar5;
   }

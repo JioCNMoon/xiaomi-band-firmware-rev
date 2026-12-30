@@ -1,4 +1,4 @@
-//  @ 0xc115fdc  (thumb)
+// FUN_0c115fdc @ 0xc115fdc  (thumb)
 
 int FUN_0c115fdc(undefined4 param_1,short *param_2)
 
@@ -20,7 +20,7 @@ int FUN_0c115fdc(undefined4 param_1,short *param_2)
       return -1;
     }
     func_0x0c4349f0(param_2,iRam200bbd1c,0x6c);
-    func_0x0c07bbb2(iRam200bbd1c);
+    FUN_0c07bbb2(iRam200bbd1c);
     iRam200bbd1c = 0;
     return 0;
   case 4:
@@ -47,7 +47,7 @@ int FUN_0c115fdc(undefined4 param_1,short *param_2)
     }
     break;
   case 5:
-    iVar4 = on_resume(0);
+    iVar4 = FUN_0c10e3bc(0);
     *param_2 = (short)iVar4;
     break;
   case 6:
@@ -67,19 +67,19 @@ int FUN_0c115fdc(undefined4 param_1,short *param_2)
     return iVar4;
   case 8:
     uRam200bbb5f = 1;
-    iVar4 = on_resume();
+    iVar4 = FUN_0c10e3bc();
     *param_2 = (short)iVar4;
     if (iVar4 != 0) {
       iVar4 = 1;
     }
     uRam200bbb5f = 0;
-    goto code_r0x0c1160a8;
+    goto LAB_0c1160a8;
   case 9:
     *(bool *)param_2 = cRam200bcd3a == '\x01';
     return 0;
   case 10:
     create_preview_widget();
-    iVar4 = func_0x0c11ee84(0x8002);
+    iVar4 = FUN_0c11ee84(0x8002);
     if (iVar4 == 0) {
       scroll_end_handle();
       uRam200bbce6 = 0;
@@ -93,16 +93,16 @@ int FUN_0c115fdc(undefined4 param_1,short *param_2)
       uRam200bbd06 = uRam200bcc0d;
       uRam200bbd07 = uRam200bcc0e;
       iVar4 = unsubscribe_all_protobuf();
-      if (iVar4 != 0) goto code_r0x0c1160d4;
-      iVar4 = list_update_view(0x200a19bc);
+      if (iVar4 != 0) goto LAB_0c1160d4;
+      iVar4 = FUN_0c10e208(0x200a19bc);
       cVar2 = cRam200a1914;
-      if (iVar4 != 0) goto code_r0x0c1160d8;
+      if (iVar4 != 0) goto LAB_0c1160d8;
     }
     else {
-code_r0x0c1160d4:
+LAB_0c1160d4:
       iVar4 = 0xff;
       cVar2 = '\x01';
-code_r0x0c1160d8:
+LAB_0c1160d8:
       cache_data_remove();
     }
     param_2[1] = (short)iVar4;
@@ -120,14 +120,14 @@ code_r0x0c1160d8:
       iVar4 = FUN_0c110eec(0,0);
       if ((char)sVar3 == '\x04') {
         if (iVar4 == 0) {
-          iVar4 = list_update_view(0x200a19ac);
+          iVar4 = FUN_0c10e208(0x200a19ac);
         }
       }
-      else if (iVar4 == 0) goto code_r0x0c11616a;
-      func_0x0c476638(iVar4,0);
+      else if (iVar4 == 0) goto LAB_0c11616a;
+      FUN_0c476638(iVar4,0);
       cache_data_remove();
     }
-code_r0x0c11616a:
+LAB_0c11616a:
     *param_2 = (short)iVar4;
     break;
   default:
@@ -136,7 +136,7 @@ code_r0x0c11616a:
   if (iVar4 != 0) {
     iVar4 = 1;
   }
-code_r0x0c1160a8:
+LAB_0c1160a8:
   return -iVar4;
 }
 

@@ -1,4 +1,4 @@
-// FUN_0c03dc20 @ 0xc03dc20  (FUN_0c3a2658)
+// FUN_0c03dc20 @ 0xc03dc20  (thumb)
 
 undefined4 FUN_0c03dc20(uint param_1)
 

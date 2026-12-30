@@ -1,4 +1,4 @@
-//  @ 0xc3a6baa  (thumb)
+// FUN_0c3a6baa @ 0xc3a6baa  (thumb)
 
 void FUN_0c3a6baa(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,7 +11,7 @@ void FUN_0c3a6baa(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
     FUN_0c3a6b18(param_1,*puVar1,*(int *)(param_1 + 0x24c),*(int *)(param_1 + 0x24c) + 0x24,param_4)
     ;
   }
-  func_0x0c1d3a50(*(undefined4 *)(param_1 + 0x240));
+  FUN_0c1d3a50(*(undefined4 *)(param_1 + 0x240));
   FUN_0c39f14e(param_1);
   return;
 }

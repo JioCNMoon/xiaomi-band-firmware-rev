@@ -13,7 +13,7 @@ void test_ble_connection_updated_callback
   int *piVar7;
   
   if (((param_1 == 0) || (param_2 == 0)) || (uVar4 = (uint)*(byte *)(param_2 + 6), 10 < uVar4)) {
-    func_0x0c06b0e8(3,0x2c69edd0,0x2c69cf80,0x2c6a0eb5);
+    FUN_0c06b0e8(3,0x2c69edd0,0x2c69cf80,0x2c6a0eb5);
   }
   else {
     piVar7 = (int *)(param_2 + 4);

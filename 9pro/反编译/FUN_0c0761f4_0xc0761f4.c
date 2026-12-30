@@ -1,4 +1,4 @@
-//  @ 0xc0761f4  (thumb)
+// FUN_0c0761f4 @ 0xc0761f4  (thumb)
 
 void FUN_0c0761f4(char *param_1,char *param_2,char *param_3,int param_4,undefined4 *param_5,
                  int *param_6,undefined4 param_7)
@@ -110,7 +110,7 @@ void FUN_0c0761f4(char *param_1,char *param_2,char *param_3,int param_4,undefine
     param_2 = param_2 + (param_4 - (int)param_1);
   }
   *param_5 = param_2;
-  encodeURI(&bStack_34);
+  FUN_0c0761d8(&bStack_34);
   return;
 }
 

@@ -24,13 +24,13 @@ void scroll_by(void)
         if (*(ushort *)(unaff_r4 + 0x98) < 2) break;
         if ((int)*(short *)(unaff_r4 + 0x82) != unaff_r8 + -1) {
           *(short *)(unaff_r4 + 0x80) = *(short *)(unaff_r4 + 0x80) + 1;
-          iVar5 = func_0x0c1d78e8((*(ushort *)(unaff_r4 + 0x98) - 1) * 0x14);
+          iVar5 = FUN_0c1d78e8((*(ushort *)(unaff_r4 + 0x98) - 1) * 0x14);
           *(int *)(unaff_r7 + 4) = iVar5;
           if (iVar5 != 0) {
-            func_0x0c1ba740(iVar5,*(int *)(unaff_r4 + 0x94) + 0x14,
-                            (*(ushort *)(unaff_r4 + 0x98) - 1) * 0x14);
+            watch_breath(iVar5,*(int *)(unaff_r4 + 0x94) + 0x14,
+                         (*(ushort *)(unaff_r4 + 0x98) - 1) * 0x14);
             FUN_0c3bde8c();
-            func_0x0c1d8498(*(undefined4 *)(unaff_r4 + 0x94));
+            FUN_0c1d8498(*(undefined4 *)(unaff_r4 + 0x94));
             *(undefined4 *)(unaff_r4 + 0x94) = *(undefined4 *)(unaff_r7 + 4);
             if (*(char *)(unaff_r4 + 0xb5) < '\x01') {
               cVar2 = '\0';
@@ -54,7 +54,7 @@ void scroll_by(void)
     do {
       if (*(short *)(unaff_r4 + 0x80) != 0) {
         *(short *)(unaff_r4 + 0x80) = *(short *)(unaff_r4 + 0x80) + -1;
-        func_0x0c4721a8();
+        FUN_0c4721a8();
       }
       unaff_r6 = (int)(short)((short)unaff_r6 + 1);
     } while (unaff_r6 < *(short *)(unaff_r4 + 0xb0));
@@ -64,7 +64,7 @@ void scroll_by(void)
     do {
       if ((int)*(short *)(unaff_r4 + 0x82) < unaff_r8 + -1) {
         *(short *)(unaff_r4 + 0x82) = *(short *)(unaff_r4 + 0x82) + 1;
-        func_0x0c4721a8();
+        FUN_0c4721a8();
       }
       unaff_r5 = (int)(short)((short)unaff_r5 + 1);
     } while (unaff_r5 < *(short *)(unaff_r4 + 0xb0));
@@ -75,8 +75,8 @@ void scroll_by(void)
         return;
       }
       FUN_0c3bde8c();
-      iVar1 = func_0x0c1d998c(*(undefined4 *)(unaff_r4 + 0x94),
-                              (*(ushort *)(unaff_r4 + 0x98) - 1) * 0x14);
+      iVar1 = FUN_0c1d998c(*(undefined4 *)(unaff_r4 + 0x94),
+                           (*(ushort *)(unaff_r4 + 0x98) - 1) * 0x14);
       if (iVar1 != 0) {
         uVar4 = (uint)*(ushort *)(unaff_r4 + 0x98);
         *(int *)(unaff_r4 + 0x94) = iVar1;

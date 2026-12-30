@@ -1,4 +1,4 @@
-// batteryInfo @ 0xc15fc64  (FUN_0c3a2658)
+// batteryInfo @ 0xc15fc64  (thumb)
 
 uint batteryInfo(undefined4 param_1,uint *param_2)
 
@@ -14,13 +14,13 @@ uint batteryInfo(undefined4 param_1,uint *param_2)
   if (uVar1 < 0x10000) {
     psVar5 = *(short **)(iVar2 + 0xc);
     uVar4 = *(undefined4 *)(iVar2 + 0x10);
-    func_0x0c129b1c(uVar4);
+    FUN_0c129b1c(uVar4);
     uVar3 = (uint)*(ushort *)(iVar2 + 0x14);
     *(ushort *)(iVar2 + 0x14) = *(ushort *)(iVar2 + 0x14) & ~(ushort)uVar1;
     if (0 < *psVar5) {
-      func_0x0c12a358(psVar5);
+      callback(psVar5);
     }
-    O7N(uVar4);
+    FUN_0c144f08(uVar4);
   }
   else {
     uVar3 = 0x80000000;

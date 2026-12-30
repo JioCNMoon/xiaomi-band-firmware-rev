@@ -1,4 +1,4 @@
-//  @ 0xc4551b0  (thumb)
+// FUN_0c4551b0 @ 0xc4551b0  (thumb)
 
 int FUN_0c4551b0(void)
 
@@ -17,21 +17,21 @@ code_r0x0c4551b0:
   if (0 < in_r3) goto LAB_0c4551be;
   uVar2 = 0xf2;
   do {
-    func_0x0c064b8a(0x2c77d224,uVar2,0);
+    FUN_0c064b8a(0x2c77d224,uVar2,0);
 LAB_0c4551be:
     if (in_r3 != 4) {
       pcVar3 = *(code **)(unaff_r6 + 0x14);
-      func_0x0c064120();
+      nfc_app_bridge_sem_timedwait();
       (*pcVar3)();
       iVar4 = -1;
 LAB_0c4551da:
-      func_0x0c2fdba4();
+      FUN_0c2fdba4();
       return iVar4;
     }
     while( true ) {
-      iVar4 = func_0x0c2ff458();
+      iVar4 = FUN_0c2ff458();
       if (iVar4 < 0) {
-        piVar1 = (int *)func_0x0c064120();
+        piVar1 = (int *)nfc_app_bridge_sem_timedwait();
         in_r3 = *piVar1;
         goto code_r0x0c4551b0;
       }

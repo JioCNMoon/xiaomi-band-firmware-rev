@@ -1,4 +1,4 @@
-//  @ 0xc25d5e4  (thumb)
+// FUN_0c25d5e4 @ 0xc25d5e4  (thumb)
 
 void FUN_0c25d5e4(void)
 
@@ -16,7 +16,7 @@ void FUN_0c25d5e4(void)
   func_0x0c4349f0(unaff_r7 + 0x70,unaff_r7 + 8,0x58);
   FUN_0c25a2cc(0x1a,0x15);
   if ((unaff_r5 == 1) && (*(char *)(unaff_r4 + 0x22) == '\0')) {
-    func_0x0c3b466c(0x430003);
+    bg_img_opa(0x430003);
     FUN_0c25bc88(0);
   }
   *unaff_r10 = 1;

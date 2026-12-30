@@ -1,4 +1,4 @@
-// __uv_stop @ 0xc5bc5ae  (FUN_0c3a2658)
+// __uv_stop @ 0xc5bc5ae  (thumb)
 
 void __uv_stop(undefined4 param_1,byte *param_2)
 

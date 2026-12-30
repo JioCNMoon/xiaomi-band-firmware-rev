@@ -1,4 +1,4 @@
-// FUN_0c5eee84 @ 0xc5eee84  (FUN_0c3a2658)
+// FUN_0c5eee84 @ 0xc5eee84  (thumb)
 
 undefined4 FUN_0c5eee84(undefined4 param_1)
 
@@ -17,15 +17,15 @@ undefined4 FUN_0c5eee84(undefined4 param_1)
   uStack_1c = 0;
   uStack_18 = 0;
   uStack_14 = 0;
-  uStack_24 = func_0x0c131664(0);
-  uStack_20 = func_0x0c12bcd8(param_1);
+  uStack_24 = FUN_0c131664(0);
+  uStack_20 = FUN_0c12bcd8(param_1);
   uStack_20 = uStack_20 & 0xff;
   uStack_1c = CONCAT22(uStack_1c._2_2_,2);
-  iVar1 = func_0x0c2296fc(0x2cd4647c,&uStack_24,&uStack_28,1,0);
+  iVar1 = FUN_0c2296fc(0x2cd4647c,&uStack_24,&uStack_28,1,0);
   if (-1 < iVar1) {
-    func_0x0c229650();
+    FUN_0c229650();
   }
-  func_0x0c5ed29c(0x2cbfdd78);
+  FUN_0c5ed29c(0x2cbfdd78);
   return 1;
 }
 

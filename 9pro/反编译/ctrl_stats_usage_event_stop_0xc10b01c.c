@@ -11,7 +11,7 @@ undefined4 ctrl_stats_usage_event_stop(undefined4 param_1)
   undefined1 auStack_24 [4];
   undefined1 auStack_20 [12];
   
-  iVar1 = on_create(param_1,auStack_24);
+  iVar1 = FUN_0c10ae4e(param_1,auStack_24);
   uVar4 = *(uint *)(iVar1 + 0x70);
   if (*(undefined **)(iVar1 + 0x58) == (undefined *)0x0) {
     FUN_0c106ea8(param_1);
@@ -20,7 +20,7 @@ undefined4 ctrl_stats_usage_event_stop(undefined4 param_1)
   else {
     if (*(undefined **)(iVar1 + 0x58) == &UNK_0c188f5d) {
       FUN_0c10889c(param_1,0xfff0b9d8,0x2c64c007);
-      parse_uorb(param_1,iVar1,1);
+      FUN_0c106984(param_1,iVar1,1);
       set_btn_click_handler(iVar1);
       FUN_0c0ffc58(iVar1,param_1,1);
       create_compass_view(param_1,0xfffffffe);

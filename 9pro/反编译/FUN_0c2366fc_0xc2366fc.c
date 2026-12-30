@@ -1,4 +1,4 @@
-//  @ 0xc2366fc  (thumb)
+// FUN_0c2366fc @ 0xc2366fc  (thumb)
 
 void FUN_0c2366fc(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -19,8 +19,8 @@ void FUN_0c2366fc(undefined4 param_1,int param_2,undefined4 param_3,undefined4 p
     if (*piVar2 == param_2) break;
     piVar2 = *(int **)((int)piVar2 + iRam200a4698 + 4);
   }
-  func_0x0c1d7ece(0x200a4698,piVar2,*piVar2,iRam200a4698 + 4,param_4);
-  func_0x0c1d8498(piVar2);
+  FUN_0c1d7ece(0x200a4698,piVar2,*piVar2,iRam200a4698 + 4,param_4);
+  FUN_0c1d8498(piVar2);
   return;
 }
 

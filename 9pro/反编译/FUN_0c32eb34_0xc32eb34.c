@@ -1,4 +1,4 @@
-//  @ 0xc32eb34  (thumb)
+// FUN_0c32eb34 @ 0xc32eb34  (thumb)
 
 uint FUN_0c32eb34(char *param_1,uint param_2,ushort *param_3,ushort *param_4,char *param_5)
 
@@ -37,15 +37,15 @@ uint FUN_0c32eb34(char *param_1,uint param_2,ushort *param_3,ushort *param_4,cha
         else {
           if (param_2 != 0x15) goto LAB_0c32eb8c;
           if (cVar4 == '\x10') {
-            iVar2 = func_0x0c06674e(param_1 + 5,0x2c6f7ffc,0xc);
+            iVar2 = FUN_0c06674e(param_1 + 5,0x2c6f7ffc,0xc);
             if (iVar2 != 0) {
 LAB_0c32ebe6:
               uVar1 = 0;
               goto LAB_0c32eb4a;
             }
-            iVar2 = func_0x0c06674e(param_1 + 0x13,0x2c6f800a,2);
+            iVar2 = FUN_0c06674e(param_1 + 0x13,0x2c6f800a,2);
             if ((iVar2 != 0) || (*(short *)(param_1 + 0x11) != 0x2800)) {
-              iVar2 = func_0x0c06674e(param_1 + 0x13,0x2c6f800a,2);
+              iVar2 = FUN_0c06674e(param_1 + 0x13,0x2c6f800a,2);
               if (iVar2 != 0) goto LAB_0c32ebe6;
               uVar1 = 0;
               if (*(short *)(param_1 + 0x11) != 0x2801) goto LAB_0c32eb4a;

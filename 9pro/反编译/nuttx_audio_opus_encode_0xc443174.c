@@ -15,7 +15,7 @@ int nuttx_audio_opus_encode(undefined4 *param_1,int param_2,int param_3)
   undefined4 uVar10;
   undefined4 uStack_2c;
   
-  func_0x0c1242c4(param_1[0xb]);
+  FUN_0c1242c4(param_1[0xb]);
   param_1[0xb] = 0;
   if (*(char *)(param_1 + 0x12) == '\x01') {
     *(undefined1 *)(param_1 + 0x12) = 1;
@@ -26,13 +26,13 @@ int nuttx_audio_opus_encode(undefined4 *param_1,int param_2,int param_3)
   iVar6 = param_1[0xd];
   iVar1 = iVar6;
   if (((iVar6 == 0) &&
-      (iVar6 = func_0x0c1261e2(param_1[0xc],0x2c655648,0xc), iVar1 = iVar6, iVar6 == 0)) &&
+      (iVar6 = FUN_0c1261e2(param_1[0xc],0x2c655648,0xc), iVar1 = iVar6, iVar6 == 0)) &&
      (iVar1 = param_2, param_2 == 0)) {
     iVar6 = 0;
     if (*(char *)(param_1 + 3) == '\x02') {
-      iVar8 = func_0x0c12c7d0(param_1[0xe]);
+      iVar8 = FUN_0c12c7d0(param_1[0xe]);
       iVar1 = iVar8;
-      if (((iVar8 == 0) && (iVar1 = func_0x0c12c7d0(param_1[5]), iVar1 == 0)) &&
+      if (((iVar8 == 0) && (iVar1 = FUN_0c12c7d0(param_1[5]), iVar1 == 0)) &&
          (iVar6 = param_1[0xe], iVar1 = iVar8, iVar6 != 0)) {
         iVar6 = 0;
         iVar1 = 0x2c656a4c;
@@ -42,7 +42,7 @@ int nuttx_audio_opus_encode(undefined4 *param_1,int param_2,int param_3)
       iVar1 = 0x2c770269;
     }
     else {
-      iVar1 = func_0x0c12c7d0(param_1[0xe]);
+      iVar1 = FUN_0c12c7d0(param_1[0xe]);
     }
   }
   if (*(char *)(param_1 + 3) == '\x04') {
@@ -60,7 +60,7 @@ int nuttx_audio_opus_encode(undefined4 *param_1,int param_2,int param_3)
   }
   else {
     if (iVar6 == 0) {
-      iVar8 = func_0x0c12c910(iVar1,0x2c656522,10);
+      iVar8 = ota_file_rename(iVar1,0x2c656522,10);
       iVar6 = 0;
       if ((iVar8 != 0) && (param_1[0xe] == 0)) {
         iVar1 = 0;
@@ -72,11 +72,11 @@ int nuttx_audio_opus_encode(undefined4 *param_1,int param_2,int param_3)
     iVar8 = iVar6;
   }
 LAB_0c443200:
-  iVar2 = func_0x0c1261e2(param_1[0xc],0x2c7702a6,0x13);
+  iVar2 = FUN_0c1261e2(param_1[0xc],0x2c7702a6,0x13);
   if (iVar2 == 0) {
     if (param_3 != 0) {
 LAB_0c443382:
-      iVar2 = func_0x0c12c798(param_3,0x2c77029b);
+      iVar2 = free_incoming_data(param_3,0x2c77029b);
       iVar5 = param_1[0xf];
       if (((iVar2 != 0) && (iVar5 == 0)) && (param_1[0xe] == 0)) goto LAB_0c44320e;
       if ((iVar5 == 0) || (iVar5 = FUN_0c43ea08(*param_1,iVar5), iVar5 != 0)) {
@@ -102,8 +102,8 @@ LAB_0c443382:
           uVar10 = 0x2c707c9e;
           iVar4 = iVar2;
         }
-        iVar3 = func_0x0c12c204(param_1 + 0xb,0x2c7702df,param_3,uVar7,iVar3,uStack_2c,uVar9,iVar4,
-                                uVar10);
+        iVar3 = anim_exec_cb(param_1 + 0xb,0x2c7702df,param_3,uVar7,iVar3,uStack_2c,uVar9,iVar4,
+                             uVar10);
       }
       else {
         iVar2 = 0;
@@ -123,7 +123,7 @@ LAB_0c44337e:
       goto LAB_0c443382;
     }
     if (iVar1 == 0) goto LAB_0c443212;
-    iVar2 = func_0x0c12c8cc(iVar1,0x2c7702d4,10);
+    iVar2 = alarm_del_cb(iVar1,0x2c7702d4,10);
     if (iVar2 == 0) goto LAB_0c44337e;
   }
   else {
@@ -137,15 +137,15 @@ LAB_0c44320e:
   else {
     iVar2 = 0x2c77028f;
   }
-  iVar6 = func_0x0c12c204(param_1 + 0xb,0x2c770303,iVar1,iVar2,iVar6);
+  iVar6 = anim_exec_cb(param_1 + 0xb,0x2c770303,iVar1,iVar2,iVar6);
   if (iVar6 != 0) {
     return iVar6;
   }
 LAB_0c443212:
-  iVar6 = func_0x0c1261e2(param_1[0xc],0x2c7702ba,0x19);
+  iVar6 = FUN_0c1261e2(param_1[0xc],0x2c7702ba,0x19);
   if (((iVar6 != 0) || ((int *)param_1[0x16] == (int *)0x0)) ||
-     ((*(int *)param_1[0x16] == 0 || (iVar6 = func_0x0c12c204(param_1 + 0xb,0x2c770318), iVar6 == 0)
-      ))) {
+     ((*(int *)param_1[0x16] == 0 || (iVar6 = anim_exec_cb(param_1 + 0xb,0x2c770318), iVar6 == 0))))
+  {
     if (*(char *)(param_1 + 0x12) == '\x01') {
       *(undefined1 *)(param_1 + 0x12) = 1;
       param_1[0x13] = param_1[0xb];
@@ -153,7 +153,7 @@ LAB_0c443212:
       param_1[0x15] = 0;
     }
     if ((*(char *)(param_1 + 3) == '\x04') && (iVar8 != 0)) {
-      iVar1 = func_0x0c12c910(iVar1,0x2c656042,0x13);
+      iVar1 = ota_file_rename(iVar1,0x2c656042,0x13);
       uVar7 = 0x2c65604c;
       if (iVar1 == 0) {
         uVar7 = 0;

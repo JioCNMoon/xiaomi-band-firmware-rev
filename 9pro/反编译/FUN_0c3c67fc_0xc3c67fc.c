@@ -1,4 +1,4 @@
-//  @ 0xc3c67fc  (thumb)
+// FUN_0c3c67fc @ 0xc3c67fc  (thumb)
 
 short * FUN_0c3c67fc(void)
 

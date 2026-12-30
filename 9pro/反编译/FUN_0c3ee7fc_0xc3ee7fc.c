@@ -1,4 +1,4 @@
-//  @ 0xc3ee7fc  (thumb)
+// FUN_0c3ee7fc @ 0xc3ee7fc  (thumb)
 
 void FUN_0c3ee7fc(int param_1,short *param_2,uint param_3,int param_4)
 
@@ -52,22 +52,22 @@ void FUN_0c3ee7fc(int param_1,short *param_2,uint param_3,int param_4)
         iVar11 = (int)sVar2 * (int)sVar1 + iVar11;
         unaff_r11 = unaff_r11 + 1;
       } while (param_3 != 0);
-      uVar4 = func_0x0c486028((float)(longlong)iVar8 * (float)(longlong)iVar5);
-      uVar13 = func_0x0c489214(uVar4);
-      uVar4 = func_0x0c486028((float)(longlong)iVar7 * (float)(longlong)iVar5);
-      uVar14 = func_0x0c489214(uVar4);
+      uVar4 = FUN_0c486028((float)(longlong)iVar8 * (float)(longlong)iVar5);
+      uVar13 = FUN_0c489214(uVar4);
+      uVar4 = FUN_0c486028((float)(longlong)iVar7 * (float)(longlong)iVar5);
+      uVar14 = FUN_0c489214(uVar4);
       iVar5 = unaff_r10 * 0x28 + unaff_r9;
-      uVar15 = func_0x0c486004(iStack00000004);
-      uVar13 = func_0x0c48632c((int)uVar15,(int)((ulonglong)uVar15 >> 0x20),(int)uVar13,
-                               (int)((ulonglong)uVar13 >> 0x20));
-      func_0x0c4860d8((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),0,0x40590000);
-      uVar3 = func_0x0c486638();
+      uVar15 = FUN_0c486004(iStack00000004);
+      uVar13 = FUN_0c48632c((int)uVar15,(int)((ulonglong)uVar15 >> 0x20),(int)uVar13,
+                            (int)((ulonglong)uVar13 >> 0x20));
+      FUN_0c4860d8((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),0,0x40590000);
+      uVar3 = FUN_0c486638();
       *(undefined1 *)(iVar5 + 0xab) = uVar3;
-      uVar13 = func_0x0c486004(iVar11);
-      uVar13 = func_0x0c48632c((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),(int)uVar14,
-                               (int)((ulonglong)uVar14 >> 0x20));
-      func_0x0c4860d8((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),0,0x40590000);
-      uVar3 = func_0x0c486638();
+      uVar13 = FUN_0c486004(iVar11);
+      uVar13 = FUN_0c48632c((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),(int)uVar14,
+                            (int)((ulonglong)uVar14 >> 0x20));
+      FUN_0c4860d8((int)uVar13,(int)((ulonglong)uVar13 >> 0x20),0,0x40590000);
+      uVar3 = FUN_0c486638();
       *(undefined1 *)(iVar5 + 0xac) = uVar3;
       return;
     }

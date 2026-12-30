@@ -1,4 +1,4 @@
-//  @ 0xc2ddb9c  (thumb)
+// FUN_0c2ddb9c @ 0xc2ddb9c  (thumb)
 
 void FUN_0c2ddb9c(char param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,7 +11,7 @@ void FUN_0c2ddb9c(char param_1,undefined4 param_2,undefined4 param_3,undefined4 
   _cStack_14 = CONCAT31((int3)((uint)param_4 >> 8),'\x05' - param_1);
   uStack_10 = param_4;
   uStack_c = param_4;
-  func_0x0c3ddc68(&cStack_14);
+  FUN_0c3ddc68(&cStack_14);
   return;
 }
 

@@ -3,7 +3,7 @@
 void app_widget_manager_update_widget(void)
 
 {
-  func_0x0c38dfd0();
+  FUN_0c38dfd0();
   return;
 }
 

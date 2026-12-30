@@ -1,4 +1,4 @@
-//  @ 0xc0a6c00  (thumb)
+// FUN_0c0a6c00 @ 0xc0a6c00  (thumb)
 
 undefined4 FUN_0c0a6c00(int *param_1,int param_2,int param_3,undefined4 param_4)
 
@@ -17,7 +17,7 @@ LAB_0c0a6c9a:
     iVar2 = *(byte *)(param_2 + 4) - 3;
     switch(*(byte *)(param_2 + 4)) {
     case 3:
-      iVar2 = func_0x0c07110c(1,0x58,param_3,iVar2,param_4);
+      iVar2 = FUN_0c07110c(1,0x58,param_3,iVar2,param_4);
       param_1[1] = iVar2;
       if (iVar2 != 0) {
         uVar1 = 0x58;
@@ -27,7 +27,7 @@ code_r0x0c0a6c44:
         if (param_3 == 0) {
           return 0;
         }
-        iVar2 = func_0x0c07110c(2,*(undefined1 *)(param_2 + 6));
+        iVar2 = FUN_0c07110c(2,*(undefined1 *)(param_2 + 6));
         param_1[2] = iVar2;
         if (iVar2 != 0) {
           return 0;
@@ -36,7 +36,7 @@ code_r0x0c0a6c44:
       }
       break;
     case 4:
-      iVar2 = func_0x0c07110c(1,0x5c,param_3,iVar2,param_4);
+      iVar2 = FUN_0c07110c(1,0x5c,param_3,iVar2,param_4);
       param_1[1] = iVar2;
       if (iVar2 != 0) {
         uVar1 = 0x5c;
@@ -45,7 +45,7 @@ code_r0x0c0a6c44:
       break;
     case 5:
     case 6:
-      iVar2 = func_0x0c07110c(1,0x6c,param_3,iVar2,param_4);
+      iVar2 = FUN_0c07110c(1,0x6c,param_3,iVar2,param_4);
       param_1[1] = iVar2;
       if (iVar2 != 0) {
         FUN_0c0a6b54();
@@ -54,10 +54,10 @@ code_r0x0c0a6c44:
       break;
     case 7:
     case 8:
-      iVar2 = func_0x0c07110c(1,0xd8,param_3,iVar2,param_4);
+      iVar2 = FUN_0c07110c(1,0xd8,param_3,iVar2,param_4);
       param_1[1] = iVar2;
       if (iVar2 != 0) {
-        func_0x0c0aee88();
+        map_blended();
         goto code_r0x0c0a6c44;
       }
       break;

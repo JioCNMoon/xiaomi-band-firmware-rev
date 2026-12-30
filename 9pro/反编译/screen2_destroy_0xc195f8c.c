@@ -9,7 +9,7 @@ int screen2_destroy(int param_1)
   
   param_1 = param_1 + 4;
   if (unaff_r6 == 1) {
-    func_0x0c06b0e8(6,0x2c673c66,0x2c670e35,0x2c6730f8);
+    FUN_0c06b0e8(6,0x2c673c66,0x2c670e35,0x2c6730f8);
     iVar1 = (**(code **)(*piRam46296969 + 0x1c))();
     if (iVar1 != 0) {
       FUN_0c18795c(0x4629694d,0x2c66bf40,0);

@@ -1,4 +1,4 @@
-//  @ 0xc1e4f4a  (thumb)
+// FUN_0c1e4f4a @ 0xc1e4f4a  (thumb)
 
 void FUN_0c1e4f4a(uint param_1)
 
@@ -29,7 +29,7 @@ void FUN_0c1e4f4a(uint param_1)
   while( true ) {
     if (unaff_r8 - 1U <= uVar3) {
       uStack00000000 = 0x2c683c60;
-      func_0x0c1d97ec(2,0x2c684625,0xfa,0x2c684c87);
+      FUN_0c1d97ec(2,0x2c684625,0xfa,0x2c684c87);
       break;
     }
     *(char *)(unaff_r6 + uVar3) = *pcVar2;

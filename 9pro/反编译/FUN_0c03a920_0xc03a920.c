@@ -1,4 +1,4 @@
-//  @ 0xc03a920  (thumb)
+// FUN_0c03a920 @ 0xc03a920  (thumb)
 
 void FUN_0c03a920(undefined4 param_1,int param_2,int param_3,undefined4 param_4)
 
@@ -20,11 +20,11 @@ void FUN_0c03a920(undefined4 param_1,int param_2,int param_3,undefined4 param_4)
       uVar1 = (uint)((ulonglong)lRam200b1228 >> 0x20);
       lVar4 = lRam200b1228;
       if (uVar1 != 0 || uVar1 < (9 < (uint)lRam200b1228)) {
-        func_0x0c486a24((uint)lRam200b1228,uVar1,10,0,param_4);
+        FUN_0c486a24((uint)lRam200b1228,uVar1,10,0,param_4);
         FUN_0c03a540();
         uVar2 = 10;
         uVar3 = 0;
-        func_0x0c486a24((uint)lRam200b1228,lRam200b1228._4_4_);
+        FUN_0c486a24((uint)lRam200b1228,lRam200b1228._4_4_);
         lVar4 = CONCAT44(uVar3,uVar2);
       }
       lRam200b1228 = lVar4;

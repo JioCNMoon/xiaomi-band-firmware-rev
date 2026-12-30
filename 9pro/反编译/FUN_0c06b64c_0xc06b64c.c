@@ -1,4 +1,4 @@
-//  @ 0xc06b64c  (thumb)
+// FUN_0c06b64c @ 0xc06b64c  (thumb)
 
 undefined4
 FUN_0c06b64c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,undefined4 param_5
@@ -22,7 +22,7 @@ FUN_0c06b64c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_
     if ((-1 < iVar2) && (iVar2 = CURL_SSLVERSION_SSLv2(param_1), -1 < iVar2)) {
       FUN_0c069ed4(iVar3);
       *(undefined1 *)(param_1 + 0x6f) = 0;
-      lVar4 = func_0x0c2fe1f4(*(undefined4 *)(param_1 + 0x18),extraout_r1,param_3,param_4,param_5);
+      lVar4 = FUN_0c2fe1f4(*(undefined4 *)(param_1 + 0x18),extraout_r1,param_3,param_4,param_5);
       if (lVar4 == -1) {
         return 0xffffffff;
       }

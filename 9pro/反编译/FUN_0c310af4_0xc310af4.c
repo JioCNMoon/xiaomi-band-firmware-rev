@@ -1,4 +1,4 @@
-//  @ 0xc310af4  (thumb)
+// FUN_0c310af4 @ 0xc310af4  (thumb)
 
 void FUN_0c310af4(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
@@ -26,10 +26,10 @@ void FUN_0c310af4(undefined4 param_1,undefined4 param_2,undefined4 param_3)
         uVar2 = 0x6d;
       }
       FUN_0c30ef08(uRam200d4e88,&UNK_0c39cbb1,&UNK_0c38e351,*puVar3,uVar2);
-      func_0x0c070790(puVar3 + -2);
+      FUN_0c070790(puVar3 + -2);
     }
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

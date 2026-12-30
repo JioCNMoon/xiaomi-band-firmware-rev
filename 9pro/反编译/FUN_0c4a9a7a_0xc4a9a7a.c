@@ -1,4 +1,4 @@
-//  @ 0xc4a9a7a  (thumb)
+// FUN_0c4a9a7a @ 0xc4a9a7a  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c4a9a56) */
 /* WARNING: Removing unreachable block (ram,0x0c4a9a5c) */
@@ -31,7 +31,7 @@ void FUN_0c4a9a7a(uint param_1)
     }
     if (bRam200e9e04 == 0) {
       func_0x0c434a08(1);
-      func_0x0c001b68(0,1);
+      FUN_0c001b68(0,1);
     }
     bRam200e9e04 = (byte)param_1 | bRam200e9e04;
   }

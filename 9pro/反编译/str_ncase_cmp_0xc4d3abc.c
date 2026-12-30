@@ -19,7 +19,7 @@ uint str_ncase_cmp(undefined4 param_1)
   piVar8 = (int *)0x200ee910;
   do {
     for (piVar7 = (int *)piVar8[1]; piVar8 != piVar7; piVar7 = (int *)piVar7[1]) {
-      iVar4 = func_0x0c06674e(piVar7 + 2,param_1,6);
+      iVar4 = FUN_0c06674e(piVar7 + 2,param_1,6);
       if (iVar4 == 0) {
         iVar4 = *piVar7;
         *(int *)piVar7[1] = iVar4;
@@ -27,7 +27,7 @@ uint str_ncase_cmp(undefined4 param_1)
         *piVar7 = 0;
         piVar7[1] = 0;
         bVar2 = true;
-        func_0x0c0e0aa0(piVar7);
+        FUN_0c0e0aa0(piVar7);
         break;
       }
     }
@@ -93,17 +93,17 @@ uint str_ncase_cmp(undefined4 param_1)
         iVar4 = iVar5;
       } while (iVar9 != 0x200ee938);
       if (iVar5 == 0) {
-        uVar3 = func_0x0c3b75b8(0x2c75a10d,0x2c7b1370);
+        uVar3 = weatherCurrentDressIndex(0x2c75a10d,0x2c7b1370);
         if (uVar3 != 0) {
-          func_0x0c06b0e8(3,0x2c641a63,0x2c640109,0x2c645e9b,0x2c7b1370);
+          FUN_0c06b0e8(3,0x2c641a63,0x2c640109,0x2c645e9b,0x2c7b1370);
           uVar3 = 2;
         }
         return uVar3;
       }
       uVar6 = iVar5 * 0x60 & 0xffff;
-      uVar3 = func_0x0c3b7478(0x2c75a10d,0x2c7b1370,0x200ee550,uVar6);
+      uVar3 = weatherCurrentWindSpeed(0x2c75a10d,0x2c7b1370,0x200ee550,uVar6);
       if (uVar6 != uVar3) {
-        func_0x0c06b0e8(3,0x2c641aa3,0x2c640109,0x2c645da6,0x2c7b1370);
+        FUN_0c06b0e8(3,0x2c641aa3,0x2c640109,0x2c645da6,0x2c7b1370);
       }
       return (uint)(uVar6 != uVar3);
     }

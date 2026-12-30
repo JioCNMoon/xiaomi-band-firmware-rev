@@ -1,4 +1,4 @@
-//  @ 0xc428c88  (thumb)
+// FUN_0c428c88 @ 0xc428c88  (thumb)
 
 void FUN_0c428c88(void)
 
@@ -15,8 +15,8 @@ void FUN_0c428c88(void)
   uStack_d2 = 2;
   uStack_d0 = uRam200d19d2;
   uStack_d4 = 0;
-  func_0x0c2d7fb8(1,0);
-  func_0x0c433d4c(auStack_d8,0);
+  FUN_0c2d7fb8(1,0);
+  FUN_0c433d4c(auStack_d8,0);
   return;
 }
 

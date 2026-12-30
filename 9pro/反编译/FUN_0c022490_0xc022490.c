@@ -1,4 +1,4 @@
-//  @ 0xc022490  (thumb)
+// FUN_0c022490 @ 0xc022490  (thumb)
 
 int FUN_0c022490(int *param_1,undefined4 param_2,uint param_3,undefined4 param_4)
 

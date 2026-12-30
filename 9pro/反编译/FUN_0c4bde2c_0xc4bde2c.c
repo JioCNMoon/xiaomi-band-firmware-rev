@@ -1,4 +1,4 @@
-//  @ 0xc4bde2c  (thumb)
+// FUN_0c4bde2c @ 0xc4bde2c  (thumb)
 
 undefined4 FUN_0c4bde2c(undefined2 *param_1,undefined2 *param_2,int *param_3,int param_4)
 
@@ -66,10 +66,10 @@ undefined4 FUN_0c4bde2c(undefined2 *param_1,undefined2 *param_2,int *param_3,int
   FUN_0c4bdc98(abStack_78,uVar1,&uStack_58);
   func_0x0c4349f0(param_2 + 2,&uStack_58,iVar10);
   uVar1 = FUN_0c4bdad8(param_2,iVar10 + 4,0);
-  func_0x0c068300(&uStack_58,0x2c63f367,uVar1);
+  FUN_0c068300(&uStack_58,0x2c63f367,uVar1);
   *puVar5 = uStack_58;
   puVar5[1] = uStack_54;
-  func_0x0c068300(&uStack_58,0x2c6954a7,iVar8 + -3,auStack_50);
+  FUN_0c068300(&uStack_58,0x2c6954a7,iVar8 + -3,auStack_50);
   *puVar11 = (undefined2)uStack_58;
   if (param_3 != (int *)0x0) {
     *param_3 = iVar8;

@@ -1,4 +1,4 @@
-//  @ 0xc4681ec  (thumb)
+// FUN_0c4681ec @ 0xc4681ec  (thumb)
 
 void FUN_0c4681ec(void)
 
@@ -19,7 +19,7 @@ void FUN_0c4681ec(void)
   *(undefined2 *)(unaff_r5 + (uint)*(ushort *)(unaff_r4 + 0x12) * 0x10 + 8) = 0xffff;
   uVar6 = unaff_r7 + 0xf0;
   *(undefined2 *)(unaff_r5 + (uint)*(ushort *)(unaff_r4 + 0x12) * 0x10 + 6) = 0xffff;
-  lVar8 = func_0x0c486a7c((unaff_s16 / 1000.0) * 6.871948e+10);
+  lVar8 = FUN_0c486a7c((unaff_s16 / 1000.0) * 6.871948e+10);
   iVar3 = (int)((ulonglong)lVar8 >> 0x20);
   if (lVar8 < 0x1000000000) {
     lVar2 = lVar8;

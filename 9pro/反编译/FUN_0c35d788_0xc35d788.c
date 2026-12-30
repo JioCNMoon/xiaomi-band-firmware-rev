@@ -1,4 +1,4 @@
-//  @ 0xc35d788  (thumb)
+// FUN_0c35d788 @ 0xc35d788  (thumb)
 
 int * FUN_0c35d788(int *param_1)
 
@@ -7,8 +7,8 @@ int * FUN_0c35d788(int *param_1)
   
   iVar1 = param_1[4];
   if (iVar1 != 0) {
-    func_0x0c0761d8(iVar1 + 0xc);
-    func_0x0c4908d4(iVar1,0x18);
+    FUN_0c0761d8(iVar1 + 0xc);
+    FUN_0c4908d4(iVar1,0x18);
   }
   iVar1 = *param_1;
   if (iVar1 != 0) {
@@ -19,7 +19,7 @@ int * FUN_0c35d788(int *param_1)
     FUN_0c35d594(iVar1 + 0x18);
     FUN_0c35d594(iVar1 + 0xc);
     FUN_0c35d594(iVar1);
-    func_0x0c4908d4(iVar1,0x4c);
+    FUN_0c4908d4(iVar1,0x4c);
   }
   return param_1;
 }

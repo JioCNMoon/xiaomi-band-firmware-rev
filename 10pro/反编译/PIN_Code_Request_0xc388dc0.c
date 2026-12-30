@@ -1,4 +1,4 @@
-// PIN_Code_Request @ 0xc388dc0  (FUN_0c3a2658)
+// PIN_Code_Request @ 0xc388dc0  (thumb)
 
 void PIN_Code_Request(int *param_1)
 
@@ -35,11 +35,11 @@ void PIN_Code_Request(int *param_1)
   }
   *(short *)((int)param_1 + 0x1d) = (short)uVar4;
   iVar3 = *(int *)(iVar3 + -0xc) + (int)param_1;
-  iVar3 = func_0x0c1110fc(*(undefined4 *)(iVar3 + 0xc),param_1 + 1,0x1b,iVar3,
-                          *(undefined8 *)(iVar3 + 0x660));
+  iVar3 = FUN_0c1110fc(*(undefined4 *)(iVar3 + 0xc),param_1 + 1,0x1b,iVar3,
+                       *(undefined8 *)(iVar3 + 0x660));
   if (iVar3 != 0x1b) {
-    puVar2 = (undefined4 *)func_0x0c1245bc();
-    func_0x0c130d20(6,0x2cb75570,0x2cb71b50,*puVar2);
+    puVar2 = (undefined4 *)FUN_0c1245bc();
+    FUN_0c130d20(6,0x2cb75570,0x2cb71b50,*puVar2);
   }
   return;
 }

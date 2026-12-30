@@ -1,4 +1,4 @@
-//  @ 0xc090836  (thumb)
+// FUN_0c090836 @ 0xc090836  (thumb)
 
 void FUN_0c090836(int param_1,int param_2,int *param_3)
 
@@ -10,7 +10,7 @@ void FUN_0c090836(int param_1,int param_2,int *param_3)
   char cVar5;
   int iVar6;
   
-  iVar2 = func_0x0c071170(param_2 * 2 + 1);
+  iVar2 = FUN_0c071170(param_2 * 2 + 1);
   *param_3 = iVar2;
   param_3[1] = param_2 * 2;
   *(undefined1 *)(iVar2 + param_2 * 2) = 0;

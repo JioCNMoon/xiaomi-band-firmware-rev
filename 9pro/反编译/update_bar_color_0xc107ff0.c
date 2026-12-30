@@ -20,7 +20,7 @@ int update_bar_color(int param_1,int param_2)
   }
   *(int *)(param_1 + 0xc) = *(int *)(param_1 + 0xc) + 0x10;
   if (0 < *(int *)(*(int *)(param_1 + 0x10) + 0xc)) {
-    func_0x0c0f9e4e(param_1);
+    FUN_0c0f9e4e(param_1);
   }
   return iVar3;
 }

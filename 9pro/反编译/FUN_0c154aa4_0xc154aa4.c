@@ -1,4 +1,4 @@
-//  @ 0xc154aa4  (thumb)
+// FUN_0c154aa4 @ 0xc154aa4  (thumb)
 
 void FUN_0c154aa4(void)
 
@@ -12,7 +12,7 @@ void FUN_0c154aa4(void)
   else {
     uStack00000004 = 0x400000;
   }
-  func_0x0c44caec();
+  FUN_0c44caec();
   return;
 }
 

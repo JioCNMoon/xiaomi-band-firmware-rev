@@ -1,4 +1,4 @@
-// weatherCondition @ 0xc8656f8  (FUN_0c3a2658)
+// weatherCondition @ 0xc8656f8  (thumb)
 
 void weatherCondition(int param_1)
 
@@ -13,7 +13,7 @@ void weatherCondition(int param_1)
   iVar1 = *(int *)(iVar5 + 0xc);
   if (iVar1 != 0) {
     pcVar3 = *(code **)(**(int **)(iVar1 + 0x25c) + 0x14);
-    if (pcVar3 != (code *)0xc9256dd) {
+    if (pcVar3 != (code *)&UNK_0c9256dd) {
       iVar1 = (*pcVar3)(*(int **)(iVar1 + 0x25c),100);
       if (iVar1 == 0) {
         if (*(int *)(iVar5 + 0xc) != 0) goto LAB_0c865750;
@@ -21,7 +21,7 @@ void weatherCondition(int param_1)
       }
       iVar1 = *(int *)(iVar5 + 0xc);
     }
-    func_0x0c9238e4(iVar1);
+    reminder_rtc_alarm_cb(iVar1);
     *(undefined4 *)(iVar5 + 0xc) = 0;
   }
 LAB_0c865718:
@@ -32,12 +32,12 @@ LAB_0c865718:
     *(int **)(*piVar2 + 4) = piVar4;
     *piVar4 = *piVar2;
     *(int *)(iVar5 + 0x18) = *(int *)(iVar5 + 0x18) + -1;
-    func_0x0c688864(piVar2,0xc);
+    FUN_0c688864(piVar2,0xc);
     *(int *)(iVar5 + 0xc) = iVar1;
     if (iVar1 != 0) {
-      func_0x0c923838(iVar1);
+      FUN_0c923838(iVar1);
       pcVar3 = *(code **)(**(int **)(*(int *)(iVar5 + 0xc) + 0x25c) + 0x18);
-      if (pcVar3 != (code *)0xc9256ed) {
+      if (pcVar3 != (code *)&UNK_0c9256ed) {
         (*pcVar3)();
       }
     }
@@ -50,11 +50,11 @@ LAB_0c865750:
     *(int **)(*piVar2 + 4) = piVar4;
     *piVar4 = *piVar2;
     *(int *)(iVar5 + 0x24) = *(int *)(iVar5 + 0x24) + -1;
-    func_0x0c688864(piVar2,0xc);
+    FUN_0c688864(piVar2,0xc);
     if (iVar1 != 0) {
-      func_0x0c923838(iVar1);
+      FUN_0c923838(iVar1);
       pcVar3 = *(code **)(**(int **)(iVar1 + 0x25c) + 0x18);
-      if (pcVar3 != (code *)0xc9256ed) {
+      if (pcVar3 != (code *)&UNK_0c9256ed) {
         (*pcVar3)();
         return;
       }

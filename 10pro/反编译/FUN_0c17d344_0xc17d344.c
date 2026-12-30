@@ -1,4 +1,4 @@
-// FUN_0c17d344 @ 0xc17d344  (FUN_0c3a2658)
+// FUN_0c17d344 @ 0xc17d344  (thumb)
 
 undefined4 FUN_0c17d344(int param_1)
 
@@ -7,7 +7,7 @@ undefined4 FUN_0c17d344(int param_1)
   code *pcVar2;
   
   pcVar2 = *(code **)(param_1 + 0x1c);
-  iVar1 = FUN_0c1425b4(0x2ccdb830);
+  iVar1 = NMkh(0x2ccdb830);
   if (iVar1 == 0) {
     iVar1 = 0x2ccdb824;
   }

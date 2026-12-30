@@ -1,4 +1,4 @@
-//  @ 0xc0b70fc  (thumb)
+// FUN_0c0b70fc @ 0xc0b70fc  (thumb)
 
 uint FUN_0c0b70fc(int param_1,int param_2,uint *param_3)
 

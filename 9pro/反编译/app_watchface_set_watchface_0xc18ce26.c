@@ -6,7 +6,7 @@ void app_watchface_set_watchface
 {
   undefined4 uVar1;
   
-  uVar1 = func_0x0c084b84(0x2c67307c,param_3,param_3,1,param_4);
+  uVar1 = screen_status(0x2c67307c,param_3,param_3,1,param_4);
   *(undefined4 *)(param_1 + 0x10) = uVar1;
   event_bt(param_1);
   return;

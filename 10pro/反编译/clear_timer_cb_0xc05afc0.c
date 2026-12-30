@@ -1,4 +1,4 @@
-// clear_timer_cb @ 0xc05afc0  (FUN_0c3a2658)
+// clear_timer_cb @ 0xc05afc0  (thumb)
 
 void clear_timer_cb(int *param_1,int param_2,int param_3,uint param_4)
 

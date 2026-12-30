@@ -1,4 +1,6 @@
-//  @ 0xc4e0b94  (thumb)
+// FUN_0c4e0b94 @ 0xc4e0b94  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 int FUN_0c4e0b94(undefined4 param_1,undefined4 param_2,undefined4 *param_3)
 
@@ -45,7 +47,7 @@ int FUN_0c4e0b94(undefined4 param_1,undefined4 param_2,undefined4 *param_3)
   abStack_2c[0x10] = 0;
   abStack_2c[0x11] = 0;
   uStack_30 = 0x12;
-  iStack_10 = func_0x0c4e47ac(abStack_2c,&uStack_30);
+  iStack_10 = FUN_0c4e47ac(abStack_2c,&uStack_30);
   if (iStack_10 == 0) {
     for (uStack_c = 0; uStack_c < 0x12; uStack_c = uStack_c + 1) {
       if ((0x60 < abStack_2c[uStack_c]) && (abStack_2c[uStack_c] < 0x7b)) {
@@ -55,7 +57,7 @@ int FUN_0c4e0b94(undefined4 param_1,undefined4 param_2,undefined4 *param_3)
     uStack_b0 = 0;
     func_0x0c4349c0(auStack_ac,0,0x7c);
     uStack_b4 = 0x80;
-    func_0x0c4e4c10(&uStack_b0,&uStack_b4);
+    FUN_0c4e4c10(&uStack_b0,&uStack_b4);
     uStack_c4 = 0;
     uStack_c0 = 0;
     uStack_bc = 0;
@@ -72,19 +74,19 @@ int FUN_0c4e0b94(undefined4 param_1,undefined4 param_2,undefined4 *param_3)
       uStack_cc = 0;
       uStack_c8 = 0;
       uStack_18 = 0x20;
-      func_0x0c4e09e0(param_1,&uStack_e4,0x20);
-      func_0x0c068350(param_2,*param_3,0x2c7bb614,&uStack_c4,uStack_14,abStack_2c,&uStack_b0,
-                      &uStack_e4);
+      miwear_sar_fsm_send_confirm_cb(param_1,&uStack_e4,0x20);
+      FUN_0c068350(param_2,*param_3,0x2c7bb614,&uStack_c4,uStack_14,abStack_2c,&uStack_b0,&uStack_e4
+                  );
       uVar1 = func_0x0c434888(param_2);
       *param_3 = uVar1;
       iStack_10 = 0;
     }
     else {
-      func_0x0c4e4dc0(0x2c7bb588,0x2c7bb550,0x2c7bb49d,0x2c7bc368,0x55,0x2c7bb5e4);
+      FUN_0c4e4dc0(_FUN_0c4e0ce4,_miwear_sar_fsm_execute,0x2c7bb49d,0x2c7bc368,0x55,_FUN_0c4e0ce8);
     }
   }
   else {
-    func_0x0c4e4dc0(0x2c7bb588,0x2c7bb550,0x2c7bb49d,0x2c7bc368,0x4a,0x2c7bb5b0);
+    FUN_0c4e4dc0(_FUN_0c4e0ce4,_miwear_sar_fsm_execute,0x2c7bb49d,0x2c7bc368,0x4a,_FUN_0c4e0cd8);
   }
   return iStack_10;
 }

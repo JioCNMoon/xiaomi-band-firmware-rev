@@ -1,4 +1,4 @@
-//  @ 0xc364414  (thumb)
+// FUN_0c364414 @ 0xc364414  (thumb)
 
 void FUN_0c364414(int *param_1)
 
@@ -7,7 +7,7 @@ void FUN_0c364414(int *param_1)
   int iVar2;
   
   if (param_1[3] != 0) {
-    func_0x0c42572c(param_1[2]);
+    FUN_0c42572c(param_1[2]);
     iVar1 = param_1[1];
     param_1[2] = 0;
     for (iVar2 = 0; iVar1 != iVar2; iVar2 = iVar2 + 1) {

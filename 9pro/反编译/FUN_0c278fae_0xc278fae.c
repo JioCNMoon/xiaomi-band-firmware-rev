@@ -1,4 +1,4 @@
-//  @ 0xc278fae  (thumb)
+// FUN_0c278fae @ 0xc278fae  (thumb)
 
 bool FUN_0c278fae(uint param_1,int param_2,char *param_3)
 

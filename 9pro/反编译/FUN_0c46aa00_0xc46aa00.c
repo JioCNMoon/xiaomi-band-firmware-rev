@@ -1,4 +1,4 @@
-//  @ 0xc46aa00  (thumb)
+// FUN_0c46aa00 @ 0xc46aa00  (thumb)
 
 void FUN_0c46aa00(int param_1)
 
@@ -17,7 +17,7 @@ void FUN_0c46aa00(int param_1)
     iVar2 = iVar2 + 1;
     piVar1 = piVar1 + 1;
   } while (iVar2 != 0x14);
-  func_0x0c2f76e4();
+  FUN_0c2f76e4();
   return;
 }
 

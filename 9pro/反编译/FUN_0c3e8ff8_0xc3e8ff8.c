@@ -1,0 +1,20 @@
+// FUN_0c3e8ff8 @ 0xc3e8ff8  (thumb)
+
+undefined4 FUN_0c3e8ff8(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  
+  uVar1 = FUN_0c3e7720(param_1,1);
+  iVar2 = FUN_0c0ffea4(param_1,0xffffffff);
+  if (iVar2 == 5) {
+    inter_reminder_start(param_1,0xffffffff,&UNK_0c46bea9,uVar1);
+  }
+  else {
+    FUN_0c100968(param_1,0x2c759ae2);
+  }
+  return 0;
+}
+
+

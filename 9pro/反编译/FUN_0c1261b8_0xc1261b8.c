@@ -1,4 +1,4 @@
-//  @ 0xc1261b8  (thumb)
+// FUN_0c1261b8 @ 0xc1261b8  (thumb)
 
 char * FUN_0c1261b8(int *param_1,undefined4 param_2,int param_3)
 
@@ -8,7 +8,7 @@ char * FUN_0c1261b8(int *param_1,undefined4 param_2,int param_3)
   int iVar3;
   
   iVar3 = *param_1;
-  pcVar2 = (char *)func_0x0c12c8cc(iVar3);
+  pcVar2 = (char *)alarm_del_cb(iVar3);
   if (pcVar2 != (char *)0x0) {
     if (*(char *)(iVar3 + param_3) == ':') {
       pcVar1 = (char *)(iVar3 + param_3 + 1);

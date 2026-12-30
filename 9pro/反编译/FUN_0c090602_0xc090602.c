@@ -1,4 +1,4 @@
-//  @ 0xc090602  (thumb)
+// FUN_0c090602 @ 0xc090602  (thumb)
 
 void FUN_0c090602(void)
 
@@ -16,7 +16,7 @@ void FUN_0c090602(void)
       *unaff_r6 = 0;
     }
     else {
-      func_0x0c0b4dbc();
+      FUN_0c0b4dbc();
     }
   }
   return;

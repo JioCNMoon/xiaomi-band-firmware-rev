@@ -36,7 +36,7 @@ LAB_0c318f04:
       *(char *)((int)param_3 + uVar3 + 3) = (char)((ushort)uVar13 >> 8);
       param_3[1] = param_3[1] - 4;
       *(undefined1 *)(param_3 + 5) = 0x81;
-      func_0x0c426e28(param_3,*(undefined2 *)(iVar4 + 0x26),uVar14);
+      FUN_0c426e28(param_3,*(undefined2 *)(iVar4 + 0x26),uVar14);
       return;
     }
   }
@@ -118,11 +118,11 @@ LAB_0c3190b6:
               iVar8 = iVar8 + 2;
             }
             func_0x0c4349f0(iVar8,(int)param_3 + param_3[1] + 4,uVar15);
-            func_0x0c46a684(param_3,(int)(short)uVar15);
+            FUN_0c46a684(param_3,(int)(short)uVar15);
             uVar14 = uVar14 & 0xfe;
             uVar3 = uVar11;
           }
-          func_0x0c070790(param_3);
+          FUN_0c070790(param_3);
           FUN_0c317e6e(iVar4,piVar5);
           return;
         }
@@ -130,7 +130,7 @@ LAB_0c3190b6:
       else if (iVar4 != 0) goto LAB_0c3190b6;
     }
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

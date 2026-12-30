@@ -1,4 +1,4 @@
-//  @ 0xc1537d0  (thumb)
+// FUN_0c1537d0 @ 0xc1537d0  (thumb)
 
 uint FUN_0c1537d0(int param_1,int param_2,uint param_3)
 
@@ -48,7 +48,7 @@ uint FUN_0c1537d0(int param_1,int param_2,uint param_3)
           iVar8 = (int)puVar9 - iVar8 >> 3;
         }
         puStack_30 = unaff_r9;
-        iVar3 = on_language_changed(param_1,param_2,&puStack_30);
+        iVar3 = FUN_0c152278(param_1,param_2,&puStack_30);
         puVar19 = puStack_30;
         if (iVar3 == 0) {
           iVar3 = *(int *)(param_2 + 0x18);
@@ -81,7 +81,7 @@ uint FUN_0c1537d0(int param_1,int param_2,uint param_3)
           uVar4 = 0x1290;
           while( true ) {
             while( true ) {
-              func_0x0c064b8a(0x2c65dea0,uVar4,uVar14);
+              FUN_0c064b8a(0x2c65dea0,uVar4,uVar14);
 LAB_0c153936:
               uVar14 = uVar11;
               uVar16 = *(int *)(iVar7 + 0x28) - *(int *)(iVar7 + 0x2c);
@@ -188,7 +188,7 @@ LAB_0c153936:
       *(uint *)(param_2 + 0x30) = auStack_2c[0];
       return 1;
     }
-    iVar7 = on_create(param_1,param_2);
+    iVar7 = FUN_0c1534f8(param_1,param_2);
     if (iVar7 != 0) {
       return 0xffffffff;
     }

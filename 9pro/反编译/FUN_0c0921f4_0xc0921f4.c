@@ -1,4 +1,4 @@
-//  @ 0xc0921f4  (thumb)
+// FUN_0c0921f4 @ 0xc0921f4  (thumb)
 
 void FUN_0c0921f4(int *param_1,undefined4 param_2,uint param_3)
 
@@ -12,7 +12,7 @@ void FUN_0c0921f4(int *param_1,undefined4 param_2,uint param_3)
   if ((int)(param_3 << 0x1e) < 0) {
     uVar1 = uVar1 | 2;
   }
-  func_0x0c475f38(*(undefined4 *)(iVar2 + 0x10),*(undefined4 *)(*param_1 + 0x5c),uVar1,auStack_14);
+  FUN_0c475f38(*(undefined4 *)(iVar2 + 0x10),*(undefined4 *)(*param_1 + 0x5c),uVar1,auStack_14);
   FUN_0c092094(*(undefined4 *)(iVar2 + 0x10));
   return;
 }

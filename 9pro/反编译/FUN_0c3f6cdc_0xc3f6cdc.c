@@ -1,4 +1,4 @@
-//  @ 0xc3f6cdc  (thumb)
+// FUN_0c3f6cdc @ 0xc3f6cdc  (thumb)
 
 void FUN_0c3f6cdc(int param_1,int param_2,int param_3,int param_4)
 
@@ -104,18 +104,18 @@ code_r0x0c3f6e4a:
     if (unaff_r4[2] == '\0') {
       iVar4 = FUN_0c3ed01c();
       if (0 < iVar4) {
-        func_0x0c18b3e0(2,0x2c6768b5,0x2c75c6fe,0x49);
+        city_list_create(2,0x2c6768b5,0x2c75c6fe,0x49);
         goto LAB_0c3f5e58;
       }
       if (*unaff_r4 == '\0') {
         if (('\x03' < unaff_r4[5]) && ((unaff_r11 < 0x438 || ('\x06' < unaff_r4[5])))) {
-          func_0x0c18b3e0(2,0x2c6768b5,0x2c75c713,0x49);
+          city_list_create(2,0x2c6768b5,0x2c75c713,0x49);
           goto LAB_0c3f5e58;
         }
         if ((((0 < *(int *)(unaff_r4 + 0x154)) &&
              (*(int *)(unaff_r4 + 0x13c) - *(int *)(unaff_r4 + 0x154) < 0x32)) &&
             ('\x03' < unaff_r4[0xbe])) || (unaff_r4[1] != '\0')) {
-          func_0x0c18b3e0(2,0x2c6768b5,0x2c75c727,0x49);
+          city_list_create(2,0x2c6768b5,0x2c75c727,0x49);
           goto LAB_0c3f5e58;
         }
       }
@@ -123,12 +123,12 @@ code_r0x0c3f6e4a:
     if (*(int *)(unaff_r4 + 0x2f8) == 0) {
       *(int *)(unaff_r4 + 0x2f8) = in_stack_00000034 + -10;
     }
-    func_0x0c4404b8(1,in_stack_00000070 + 10,6,0);
-    func_0x0c4404b8(1,(int)*(short *)(unaff_r4 + in_stack_00000054 * 0x28 + 0x16a),5,0);
-    func_0x0c4404b8(1,(int)*(short *)(unaff_r4 + in_stack_00000058 * 0x28 + 0x16a),4,0);
-    func_0x0c4404b8(1,(int)*(short *)(unaff_r4 + in_stack_0000005c * 0x28 + 0x16a),3,0);
-    func_0x0c4404b8(1,(int)*(short *)(unaff_r4 + in_stack_00000064 * 0x28 + 0x16a),2,0);
-    func_0x0c4404b8(1);
+    FUN_0c4404b8(1,in_stack_00000070 + 10,6,0);
+    FUN_0c4404b8(1,(int)*(short *)(unaff_r4 + in_stack_00000054 * 0x28 + 0x16a),5,0);
+    FUN_0c4404b8(1,(int)*(short *)(unaff_r4 + in_stack_00000058 * 0x28 + 0x16a),4,0);
+    FUN_0c4404b8(1,(int)*(short *)(unaff_r4 + in_stack_0000005c * 0x28 + 0x16a),3,0);
+    FUN_0c4404b8(1,(int)*(short *)(unaff_r4 + in_stack_00000064 * 0x28 + 0x16a),2,0);
+    FUN_0c4404b8(1);
     in_stack_00000020 = '\x02';
   }
 LAB_0c3f5e58:

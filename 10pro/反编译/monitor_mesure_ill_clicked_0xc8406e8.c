@@ -1,4 +1,4 @@
-// monitor_mesure_ill_clicked @ 0xc8406e8  (FUN_0c3a2658)
+// monitor_mesure_ill_clicked @ 0xc8406e8  (thumb)
 
 uint monitor_mesure_ill_clicked(ushort *param_1,int *param_2)
 
@@ -18,8 +18,8 @@ uint monitor_mesure_ill_clicked(ushort *param_1,int *param_2)
     iVar1 = *piVar4;
     if (iVar1 == 0) {
       uVar7 = 0x60;
-      func_0x0c85475c(3,0x2cc960e0,0x2cc967bc,0x60,0x2cc9c53c,0x2cc98148,0x2cb343d8,0x2cc967c4);
-      uVar9 = func_0x0c124180(0x2cc9c574,0x60);
+      FUN_0c85475c(3,0x2cc960e0,0x2cc967bc,0x60,0x2cc9c53c,0x2cc98148,0x2cb343d8,0x2cc967c4);
+      uVar9 = FUN_0c124180(0x2cc9c574,0x60);
       uVar3 = (uint)((ulonglong)uVar9 >> 0x20);
       *(undefined4 *)((int)uVar9 + 0x7c) = 0x2cc9c53c;
       piVar4 = (int *)~uVar7;
@@ -59,7 +59,7 @@ uint monitor_mesure_ill_clicked(ushort *param_1,int *param_2)
     }
     *piVar4 = iVar1 + -1;
     if (iVar1 + -1 < 1) {
-      func_0x0c138ff8();
+      aod_alarm_cb();
       uVar6 = *param_1;
       param_1[2] = 0;
       param_1[3] = 0;
@@ -70,7 +70,7 @@ uint monitor_mesure_ill_clicked(ushort *param_1,int *param_2)
   }
   *param_1 = uVar6 & 0xfff | 0x5000;
   iVar1 = func_0x0c4c85b0(param_2);
-  puVar2 = (undefined4 *)func_0x0c13903c(iVar1 + 5);
+  puVar2 = (undefined4 *)report_screen_on_count_power_event(iVar1 + 5);
   *puVar2 = 1;
   uVar3 = func_0x0c4c8db0(puVar2 + 1,param_2,iVar1 + 1);
   *(undefined4 **)(param_1 + 2) = puVar2;

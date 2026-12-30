@@ -1,4 +1,4 @@
-// handle_remove_world_clock_cb @ 0xc012810  (FUN_0c3a2658)
+// handle_remove_world_clock_cb @ 0xc012810  (thumb)
 
 int handle_remove_world_clock_cb(int param_1,char *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -16,7 +16,7 @@ int handle_remove_world_clock_cb(int param_1,char *param_2,undefined4 param_3,un
     if (param_1 < 2) {
       iVar1 = 0;
     }
-    func_0x0c0025fc(param_2 + 0xc,param_2 + 0x18,iVar1,*(undefined4 *)(param_2 + 0x14),param_4);
+    FUN_0c0025fc(param_2 + 0xc,param_2 + 0x18,iVar1,*(undefined4 *)(param_2 + 0x14),param_4);
   }
   iVar1 = iVar3 * 0xc;
   if (param_2[iVar1 + -0x18] == '\x01') {

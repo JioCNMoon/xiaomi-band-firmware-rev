@@ -1,4 +1,4 @@
-//  @ 0xc2fd120  (thumb)
+// FUN_0c2fd120 @ 0xc2fd120  (thumb)
 
 int FUN_0c2fd120(int *param_1)
 
@@ -10,12 +10,12 @@ int FUN_0c2fd120(int *param_1)
   int iVar5;
   
   iVar4 = *(int *)(*param_1 + 4);
-  func_0x0c068350(iVar4 + 0x58,0x6c,0x2c6f0812);
+  FUN_0c068350(iVar4 + 0x58,0x6c,0x2c6f0812);
   uVar1 = *(undefined1 *)(*param_1 + 1);
   *(undefined2 *)(iVar4 + 0x22) = 0x101;
   *(undefined1 *)(iVar4 + 0x21) = uVar1;
   iVar5 = *(int *)(param_1[1] + 4);
-  func_0x0c068350(iVar5 + 0x58,0x6c,0x2c6f0812,*param_1);
+  FUN_0c068350(iVar5 + 0x58,0x6c,0x2c6f0812,*param_1);
   uVar1 = *(undefined1 *)(param_1[1] + 1);
   *(undefined2 *)(iVar5 + 0x22) = 0x101;
   *(undefined1 *)(iVar5 + 0x21) = uVar1;

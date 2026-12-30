@@ -1,4 +1,4 @@
-//  @ 0xc10a53c  (thumb)
+// FUN_0c10a53c @ 0xc10a53c  (thumb)
 
 void FUN_0c10a53c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -12,7 +12,7 @@ void FUN_0c10a53c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
     FUN_0c0ffd16(param_1,0xfffffffe);
     update_bar_color(param_1,0x2c64c171);
     FUN_0c0ffd16(param_1,1);
-    root_pos_change_cb(param_1);
+    FUN_0c10a4f4(param_1);
   }
   FUN_0c0ffd04(param_1);
   return;

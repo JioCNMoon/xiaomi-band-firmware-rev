@@ -1,10 +1,10 @@
-// FUN_0c3f00f4 @ 0xc3f00f4  (FUN_0c3a2658)
+// FUN_0c3f00f4 @ 0xc3f00f4  (thumb)
 
 undefined4 * FUN_0c3f00f4(undefined4 *param_1)
 
 {
   *param_1 = 0x2cd18254;
-  func_0x0c3f0484();
+  FUN_0c3f0484();
   return param_1;
 }
 

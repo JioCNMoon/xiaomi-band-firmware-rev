@@ -1,4 +1,4 @@
-//  @ 0xc31916e  (thumb)
+// FUN_0c31916e @ 0xc31916e  (thumb)
 
 void FUN_0c31916e(int param_1,undefined4 param_2,int param_3,undefined2 *param_4)
 
@@ -25,7 +25,7 @@ void FUN_0c31916e(int param_1,undefined4 param_2,int param_3,undefined2 *param_4
     puVar2[5] = (char)((ushort)uVar1 >> 8);
     puVar2[4] = (char)uVar1;
   }
-  func_0x0c426dfc(auStack_1c[0],*(ushort *)(param_1 + 0x26) | 0x10000);
+  FUN_0c426dfc(auStack_1c[0],*(ushort *)(param_1 + 0x26) | 0x10000);
   return;
 }
 

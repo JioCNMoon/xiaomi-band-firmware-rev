@@ -12,38 +12,38 @@ int watchface_manager_deal_edit_request_slot(void)
   int unaff_r7;
   int unaff_r9;
   
-  uVar1 = func_0x0c2fe1f4();
+  uVar1 = FUN_0c2fe1f4();
   if (uVar1 < 5) {
-    puVar3 = (undefined4 *)func_0x0c064120();
+    puVar3 = (undefined4 *)nfc_app_bridge_sem_timedwait();
     uVar6 = *puVar3;
     uVar5 = 0x2c671850;
   }
   else {
     *(undefined4 *)(unaff_r9 + 4) = *(undefined4 *)(unaff_r7 + 4);
     *(short *)(unaff_r9 + 2) = (short)uVar1 + -4;
-    func_0x0c06b0e8(6,0x2c671860,0x2c671623);
-    iVar2 = func_0x0c2ff0fc();
+    FUN_0c06b0e8(6,0x2c671860,0x2c671623);
+    iVar2 = FUN_0c2ff0fc();
     if (iVar2 == 8) {
       iVar2 = 0;
-      iVar4 = on_destroy();
+      iVar4 = FUN_0c18a2d0();
       if (iVar4 < 0) {
-        puVar3 = (undefined4 *)func_0x0c064120();
-        func_0x0c06b0e8(3,0x2c67188f,0x2c671623,*puVar3);
+        puVar3 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+        FUN_0c06b0e8(3,0x2c67188f,0x2c671623,*puVar3);
         iVar2 = iVar4;
       }
       else {
-        func_0x0c2ffe20();
+        FUN_0c2ffe20();
       }
       goto LAB_0c18a60e;
     }
-    puVar3 = (undefined4 *)func_0x0c064120();
+    puVar3 = (undefined4 *)nfc_app_bridge_sem_timedwait();
     uVar6 = *puVar3;
     uVar5 = 0x2c671877;
   }
-  func_0x0c06b0e8(3,uVar5,0x2c671623,uVar6);
+  FUN_0c06b0e8(3,uVar5,0x2c671623,uVar6);
   iVar2 = -1;
 LAB_0c18a60e:
-  func_0x0c2fdba4();
+  FUN_0c2fdba4();
   return iVar2;
 }
 

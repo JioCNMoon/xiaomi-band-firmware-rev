@@ -1,4 +1,4 @@
-//  @ 0xc22f80c  (thumb)
+// FUN_0c22f80c @ 0xc22f80c  (thumb)
 
 void FUN_0c22f80c(int param_1,int param_2)
 
@@ -25,15 +25,15 @@ void FUN_0c22f80c(int param_1,int param_2)
         uRam200a1e50 = 4;
         uVar2 = 0x2c6a1c47;
       }
-      func_0x0c06b0e8(6,uVar2,0x2c6b1b91,0x2c6a4657);
+      FUN_0c06b0e8(6,uVar2,0x2c6b1b91,0x2c6a4657);
       if ((param_2 != 0) && (uStack_20 = (uint)bRam200cbb6d, uStack_20 == 0)) {
         uStack_24 = 9;
         uStack_1c = uStack_20;
-        func_0x0c3ddc68(&uStack_24);
+        FUN_0c3ddc68(&uStack_24);
       }
     }
     else {
-      func_0x0c06b0e8(6,0x2c6a1bbe,0x2c6b1b91,0x2c6a4657);
+      FUN_0c06b0e8(6,0x2c6a1bbe,0x2c6b1b91,0x2c6a4657);
     }
   }
   return;

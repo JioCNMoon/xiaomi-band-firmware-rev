@@ -1,4 +1,4 @@
-//  @ 0xc34ccd2  (thumb)
+// FUN_0c34ccd2 @ 0xc34ccd2  (thumb)
 
 undefined4 * FUN_0c34ccd2(int *param_1,byte *param_2)
 
@@ -17,7 +17,7 @@ undefined4 * FUN_0c34ccd2(int *param_1,byte *param_2)
   uint uVar12;
   uint uVar13;
   
-  uVar3 = func_0x0c434d3e(param_2);
+  uVar3 = FUN_0c434d3e(param_2);
   uVar11 = param_1[1];
   if (uVar11 == 0) {
     puVar10 = (undefined4 *)0x0;
@@ -77,7 +77,7 @@ undefined4 * FUN_0c34ccd2(int *param_1,byte *param_2)
               }
             }
             else {
-              iVar5 = func_0x0c06ee02();
+              iVar5 = FUN_0c06ee02();
               if (iVar5 == 0) {
                 return puVar10;
               }

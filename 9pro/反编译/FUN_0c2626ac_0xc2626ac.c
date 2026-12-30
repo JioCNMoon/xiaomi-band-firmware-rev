@@ -1,4 +1,4 @@
-//  @ 0xc2626ac  (thumb)
+// FUN_0c2626ac @ 0xc2626ac  (thumb)
 
 void FUN_0c2626ac(int param_1)
 
@@ -21,13 +21,13 @@ void FUN_0c2626ac(int param_1)
     }
     iVar4 = piVar3[1];
   }
-  cVar1 = func_0x0c1c075e(iVar4);
+  cVar1 = interconnect_state_clear(iVar4);
   do {
     if (cVar1 == '\0') goto LAB_0c2626f6;
     cVar1 = cVar1 + -1;
-    piVar2 = (int *)func_0x0c1c073c(iVar4,cVar1);
+    piVar2 = (int *)FUN_0c1c073c(iVar4,cVar1);
   } while ((piVar2 == (int *)0x0) || (*piVar2 != 0x2c6917c8));
-  func_0x0c1c2784();
+  FUN_0c1c2784();
 LAB_0c2626f6:
   FUN_0c262488(iVar4,piVar3,*(undefined4 *)(param_1 + 0xc));
   return;

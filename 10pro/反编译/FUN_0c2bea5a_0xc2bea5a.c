@@ -1,0 +1,23 @@
+// FUN_0c2bea5a @ 0xc2bea5a  (thumb)
+
+int FUN_0c2bea5a(int param_1,int param_2)
+
+{
+  int iVar1;
+  
+  if (param_2 != 0) {
+    if (*(code **)(param_1 + 0x28c) == (code *)0x0) {
+      iVar1 = report_screen_on_count_power_event(param_2);
+    }
+    else {
+      iVar1 = (**(code **)(param_1 + 0x28c))();
+    }
+    if (iVar1 != 0) {
+      return iVar1;
+    }
+  }
+  FUN_0c2be274(param_1,0x2cb38174);
+  return 0;
+}
+
+

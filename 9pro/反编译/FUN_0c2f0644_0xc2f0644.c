@@ -1,4 +1,4 @@
-//  @ 0xc2f0644  (thumb)
+// FUN_0c2f0644 @ 0xc2f0644  (thumb)
 
 int FUN_0c2f0644(uint param_1,uint param_2,char param_3,undefined1 *param_4)
 
@@ -24,7 +24,7 @@ int FUN_0c2f0644(uint param_1,uint param_2,char param_3,undefined1 *param_4)
     else {
       iVar1 = *(int *)(param_1 + 8);
       if (iVar1 == 0) {
-        func_0x0c064b8a(0x2c6edd9e,100);
+        FUN_0c064b8a(0x2c6edd9e,100);
       }
       if (*(code **)(iVar1 + 0x14) == (code *)0x0) {
         iVar1 = -0x5f;
@@ -36,7 +36,7 @@ int FUN_0c2f0644(uint param_1,uint param_2,char param_3,undefined1 *param_4)
         }
       }
     }
-    piVar3 = (int *)func_0x0c064120();
+    piVar3 = (int *)nfc_app_bridge_sem_timedwait();
     *piVar3 = -iVar1;
     return -1;
   }
@@ -65,7 +65,7 @@ int FUN_0c2f0644(uint param_1,uint param_2,char param_3,undefined1 *param_4)
       piVar3 = (int *)0x2c6eff24;
     }
     while (*piVar3 == 0) {
-      func_0x0c064b8a(0x2c6eddc3,0x6d);
+      FUN_0c064b8a(0x2c6eddc3,0x6d);
 LAB_0c2f0698:
       piVar3 = (int *)0x2c6eff6c;
     }

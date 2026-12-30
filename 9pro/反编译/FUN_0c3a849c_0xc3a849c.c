@@ -1,4 +1,4 @@
-//  @ 0xc3a849c  (thumb)
+// FUN_0c3a849c @ 0xc3a849c  (thumb)
 
 void FUN_0c3a849c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -22,7 +22,7 @@ void FUN_0c3a849c(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   }
   if ((*(int *)(iVar2 + 0x28c) == -1) || (*(int *)(iVar2 + 0x290) < *(int *)(iVar2 + 0x28c))) {
     FUN_0c3a844e(iVar2);
-    func_0x0c1dbb58(iVar2 + 0x240);
+    FUN_0c1dbb58(iVar2 + 0x240);
   }
   return;
 }

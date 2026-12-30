@@ -1,4 +1,4 @@
-//  @ 0xc468a44  (thumb)
+// FUN_0c468a44 @ 0xc468a44  (thumb)
 
 uint FUN_0c468a44(int param_1,int param_2,uint param_3,undefined4 param_4)
 
@@ -8,7 +8,7 @@ uint FUN_0c468a44(int param_1,int param_2,uint param_3,undefined4 param_4)
   int iVar3;
   int iVar4;
   
-  iVar2 = func_0x0c1c073c(param_1,0,param_3,param_4,param_4);
+  iVar2 = FUN_0c1c073c(param_1,0,param_3,param_4,param_4);
   uVar1 = *(ushort *)(*(int *)(param_1 + 0x38) + 0xc);
   if ((uVar1 & 2) == 0) {
     param_3 = 0;
@@ -36,12 +36,12 @@ uint FUN_0c468a44(int param_1,int param_2,uint param_3,undefined4 param_4)
   }
   if ((*(uint *)(param_1 + 0x1c) & 1) != param_3) {
     if (param_3 == 0) {
-      func_0x0c1bbaba(param_1,1);
+      FUN_0c1bbaba(param_1,1);
     }
     else {
-      func_0x0c1bba44();
+      FUN_0c1bba44();
     }
-    func_0x0c1bb38a(*(undefined4 *)(param_1 + 4));
+    FUN_0c1bb38a(*(undefined4 *)(param_1 + 4));
   }
   return param_3;
 }

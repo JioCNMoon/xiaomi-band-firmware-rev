@@ -1,4 +1,4 @@
-//  @ 0xc23761a  (thumb)
+// FUN_0c23761a @ 0xc23761a  (thumb)
 
 void FUN_0c23761a(void)
 
@@ -12,7 +12,7 @@ void FUN_0c23761a(void)
   uRam200cb69c = 0;
   uRam200cb689 = in_r3;
   if (iRam200cb698 != 0) {
-    func_0x0c070790();
+    FUN_0c070790();
   }
   iRam200cb698 = 0;
   uRam200cb688 = 1;

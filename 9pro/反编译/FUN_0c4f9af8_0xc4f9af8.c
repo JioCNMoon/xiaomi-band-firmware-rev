@@ -1,4 +1,4 @@
-//  @ 0xc4f9af8  (thumb)
+// FUN_0c4f9af8 @ 0xc4f9af8  (thumb)
 
 undefined4
 FUN_0c4f9af8(undefined4 param_1,int param_2,uint param_3,uint param_4,int param_5,undefined4 param_6
@@ -100,8 +100,8 @@ FUN_0c4f9af8(undefined4 param_1,int param_2,uint param_3,uint param_4,int param_
     uStack_9c = 0;
     uStack_98 = 0;
     uStack_94 = 0;
-    func_0x0c068350(&uStack_9c,10,0x2c7c1f7c,param_5);
-    func_0x0c068300(param_6,&uStack_9c,aiStack_54[9]);
+    FUN_0c068350(&uStack_9c,10,0x2c7c1f7c,param_5);
+    FUN_0c068300(param_6,&uStack_9c,aiStack_54[9]);
     uVar1 = 0;
   }
   return uVar1;

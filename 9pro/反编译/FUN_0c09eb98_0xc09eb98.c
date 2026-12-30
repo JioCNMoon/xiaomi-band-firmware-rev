@@ -1,9 +1,9 @@
-//  @ 0xc09eb98  (thumb)
+// FUN_0c09eb98 @ 0xc09eb98  (thumb)
 
 void FUN_0c09eb98(void)
 
 {
-  func_0x0c0bd980();
+  decode_from_variable();
   return;
 }
 

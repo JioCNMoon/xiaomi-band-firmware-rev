@@ -1,4 +1,4 @@
-//  @ 0xc0ff44c  (thumb)
+// FUN_0c0ff44c @ 0xc0ff44c  (thumb)
 
 void FUN_0c0ff44c(int *param_1)
 
@@ -9,7 +9,7 @@ void FUN_0c0ff44c(int *param_1)
   
   iVar2 = *param_1;
   piVar3 = *(int **)(iVar2 + 0xc);
-  iVar1 = func_0x0c0fb308(iVar2);
+  iVar1 = start_nfc_reminder(iVar2);
   *piVar3 = iVar1;
   *(byte *)(piVar3 + 2) = *(byte *)(iVar1 + 4) | 0x40;
   *(int *)(iVar2 + 0xc) = *(int *)(iVar2 + 0xc) + 0x10;

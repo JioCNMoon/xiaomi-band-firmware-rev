@@ -1,4 +1,4 @@
-//  @ 0xc02a154  (thumb)
+// FUN_0c02a154 @ 0xc02a154  (thumb)
 
 void FUN_0c02a154(uint *param_1,uint *param_2,int param_3,int param_4,undefined4 param_5,
                  uint param_6)

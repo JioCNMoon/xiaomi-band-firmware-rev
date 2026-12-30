@@ -1,11 +1,11 @@
-//  @ 0xc34b160  (thumb)
+// FUN_0c34b160 @ 0xc34b160  (thumb)
 
 undefined8 FUN_0c34b160(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 
 {
   undefined4 *puVar1;
   
-  puVar1 = (undefined4 *)func_0x0c07110c(1,0x128,param_3,param_4,param_4);
+  puVar1 = (undefined4 *)FUN_0c07110c(1,0x128,param_3,param_4,param_4);
   puVar1[0x1e] = 0;
   puVar1[0x1f] = 3;
   puVar1[0x42] = 0;

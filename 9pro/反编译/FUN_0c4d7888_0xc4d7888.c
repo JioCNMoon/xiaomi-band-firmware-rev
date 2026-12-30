@@ -1,4 +1,4 @@
-//  @ 0xc4d7888  (thumb)
+// FUN_0c4d7888 @ 0xc4d7888  (thumb)
 
 void FUN_0c4d7888(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
@@ -9,7 +9,7 @@ void FUN_0c4d7888(undefined4 param_1,undefined4 param_2,undefined4 param_3)
   if (uVar1 < 4) {
     return;
   }
-  func_0x0c0ec318(0x2c7b7598,0x2c7b7d94,param_1,param_2,param_3);
+  draw_alipay_select_list(0x2c7b7598,0x2c7b7d94,param_1,param_2,param_3);
   return;
 }
 

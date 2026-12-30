@@ -1,4 +1,4 @@
-//  @ 0xc2e448c  (thumb)
+// FUN_0c2e448c @ 0xc2e448c  (thumb)
 
 void FUN_0c2e448c(undefined4 param_1,undefined2 param_2,int param_3,int param_4)
 
@@ -18,7 +18,7 @@ void FUN_0c2e448c(undefined4 param_1,undefined2 param_2,int param_3,int param_4)
   *(undefined2 *)(((uint)unaff_r6 >> 0x10) + 4) = 0;
   uRam0000000f = SUB41(unaff_r6,0);
   FUN_0c2d7c2c(uRam200d05cc & 0xfffffffc | 2,0x6000000);
-  func_0x0c3b466c(0x430004,0x6000000,0x6000000);
+  bg_img_opa(0x430004,0x6000000,0x6000000);
   return;
 }
 

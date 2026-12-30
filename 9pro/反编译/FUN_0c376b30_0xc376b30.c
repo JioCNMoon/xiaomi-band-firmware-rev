@@ -1,4 +1,4 @@
-//  @ 0xc376b30  (thumb)
+// FUN_0c376b30 @ 0xc376b30  (thumb)
 
 void FUN_0c376b30(void)
 
@@ -11,7 +11,7 @@ void FUN_0c376b30(void)
   int unaff_r7;
   undefined4 *puVar4;
   
-  func_0x0c187e34();
+  FUN_0c187e34();
   puVar4 = *(undefined4 **)(unaff_r7 + 0xc);
   for (puVar3 = puVar4; puVar4 + unaff_r4 * 3 != puVar3; puVar3 = puVar3 + 3) {
     if (puVar3 != (undefined4 *)0x0) {
@@ -24,8 +24,8 @@ void FUN_0c376b30(void)
   }
   *(undefined4 **)(unaff_r7 + 0xc) =
        puVar4 + (((uint)(unaff_r4 * 0xc) >> 2) * 0x2aaaaaab & 0x3fffffff) * 3;
-  func_0x0c187582();
-  func_0x0c34d42e(unaff_r7 + 4);
+  FUN_0c187582();
+  columnSpan(unaff_r7 + 4);
   return;
 }
 

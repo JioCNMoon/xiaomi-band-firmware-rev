@@ -1,4 +1,4 @@
-//  @ 0xc25fa2c  (thumb)
+// FUN_0c25fa2c @ 0xc25fa2c  (thumb)
 
 short FUN_0c25fa2c(int *param_1,code *param_2,undefined4 param_3)
 

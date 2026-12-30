@@ -1,4 +1,4 @@
-// FUN_0c12d4d8 @ 0xc12d4d8  (FUN_0c3a2658)
+// FUN_0c12d4d8 @ 0xc12d4d8  (thumb)
 
 undefined8 * FUN_0c12d4d8(uint *param_1,undefined4 param_2,undefined8 *param_3)
 
@@ -11,17 +11,17 @@ undefined8 * FUN_0c12d4d8(uint *param_1,undefined4 param_2,undefined8 *param_3)
   undefined1 uStack_21;
   
   if (param_1 == (uint *)0x0) {
-    puVar2 = (uint *)func_0x0c124180(0x2cb2a1d0,0x2e,0);
+    puVar2 = (uint *)FUN_0c124180(0x2cb2a1d0,0x2e,0);
     uStack_21 = 0x70;
     if (puVar2 == (uint *)0x0) {
-      puVar4 = (undefined8 *)func_0x0c124180(0x2cb2a1d0,0x2e);
+      puVar4 = (undefined8 *)FUN_0c124180(0x2cb2a1d0,0x2e);
       *puVar4 = 0;
       *(undefined **)((int)puVar4 + 0xc) = &UNK_0c1ed4d9;
       *(undefined **)(puVar4 + 2) = &UNK_0c1ed71d;
       *(undefined1 **)(puVar4 + 3) = &LAB_0c12d8d0;
       *(int *)((int)puVar4 + 0x1c) = (int)puVar2 + -1;
       *(undefined **)(puVar4 + 1) = &UNK_0c1ed531;
-                    /* WARNING: Read-only address (ram,0x0c12d8d0) is FUN_0c506d60 */
+                    /* WARNING: Read-only address (ram,0x0c12d8d0) is written */
       LAB_0c12d8d0 = 0;
       return puVar4;
     }

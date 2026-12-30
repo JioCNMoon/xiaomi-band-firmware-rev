@@ -1,4 +1,4 @@
-//  @ 0xc31622c  (thumb)
+// FUN_0c31622c @ 0xc31622c  (thumb)
 
 void FUN_0c31622c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,
                  undefined1 param_5,undefined1 param_6,ushort param_7)

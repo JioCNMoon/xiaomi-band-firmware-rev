@@ -64,7 +64,7 @@ void battery_endurance_test_init(int param_1,int param_2,short *param_3,uint par
   undefined1 uStack_44;
   undefined1 uStack_34;
   
-  iVar2 = func_0x0c1d28f4(*(undefined4 *)(param_2 + 4),&iStack_90,param_4,0);
+  iVar2 = FUN_0c1d28f4(*(undefined4 *)(param_2 + 4),&iStack_90,param_4,0);
   if (iVar2 == 0) {
     if (param_4 < 0x20) {
       return;
@@ -131,7 +131,7 @@ void battery_endurance_test_init(int param_1,int param_2,short *param_3,uint par
     uVar29 = 0x2c681d3c;
     uVar17 = 0x2c682206;
 LAB_0c1cc824:
-    func_0x0c1d97ec(2,0x2c681d15,uVar13,uVar17,uVar29);
+    FUN_0c1d97ec(2,0x2c681d15,uVar13,uVar17,uVar29);
     return;
   }
   if ((*(byte *)(iStack_90 + 0xc) & 3) != 0) {
@@ -250,16 +250,16 @@ LAB_0c1cca80:
     uStack_bc = iVar5 + 1;
   }
   pbVar25 = (byte *)(iVar3 + (uVar19 >> 3));
-  func_0x0c066740(&uStack_80,0x1c);
+  FUN_0c066740(&uStack_80,0x1c);
   uStack_78 = *(undefined4 *)(param_2 + 0x10);
   uStack_68 = 0xff;
   bStack_67 = (byte)(((uint)*(byte *)(param_2 + 0x28) << 0x1a) >> 0x1d);
-  uVar6 = func_0x0c1d78fc(uRam200bf4a4);
+  uVar6 = FUN_0c1d78fc(uRam200bf4a4);
   uVar18 = uVar14 * uVar12;
   if ((int)uVar6 <= (int)(uVar14 * uVar12)) {
     uVar18 = uVar6;
   }
-  iVar24 = func_0x0c1d9b80(uVar18);
+  iVar24 = FUN_0c1d9b80(uVar18);
   sStack_a0 = sVar26 + (short)iVar15;
   sStack_9c = sVar26 + -1 + (short)uStack_b0;
   sStack_9e = sVar11 + (short)iStack_ac;
@@ -309,7 +309,7 @@ LAB_0c1cca80:
       iVar8 = FUN_0c1c196c(puVar23,(int)sStack_a0,(int)sStack_9a,iVar4);
       uStack_70 = (undefined1)iVar8;
       if (iVar8 == 0) {
-        func_0x0c066740(puVar23,iVar4);
+        FUN_0c066740(puVar23,iVar4);
       }
     }
     if (iVar5 + (uStack_b0 - iVar15) + iVar2 < uVar18) {
@@ -331,7 +331,7 @@ LAB_0c1cca80:
     uStack_70 = 2;
     FUN_0c1c1d38(param_1,&uStack_80);
   }
-  func_0x0c1d99dc(iVar24);
+  FUN_0c1d99dc(iVar24);
   return;
 }
 

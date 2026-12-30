@@ -1,4 +1,4 @@
-//  @ 0xc031b40  (thumb)
+// FUN_0c031b40 @ 0xc031b40  (thumb)
 
 int FUN_0c031b40(int param_1,int param_2,int param_3)
 

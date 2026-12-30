@@ -1,4 +1,4 @@
-//  @ 0xc2e91e8  (thumb)
+// FUN_0c2e91e8 @ 0xc2e91e8  (thumb)
 
 void FUN_0c2e91e8(uint param_1)
 
@@ -11,7 +11,7 @@ void FUN_0c2e91e8(uint param_1)
   auStack_1c[2] = 0;
   iVar1 = FUN_0c2e8f48(auStack_1c);
   if (iVar1 == 0) {
-    func_0x0c06b0e8(6,0x2c6e9c45,0x2c68b4f3,0x2c6ec1e8,param_1);
+    FUN_0c06b0e8(6,0x2c6e9c45,0x2c68b4f3,0x2c6ec1e8,param_1);
   }
   return;
 }

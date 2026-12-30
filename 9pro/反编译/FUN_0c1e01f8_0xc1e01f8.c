@@ -1,4 +1,4 @@
-//  @ 0xc1e01f8  (thumb)
+// FUN_0c1e01f8 @ 0xc1e01f8  (thumb)
 
 void FUN_0c1e01f8(int param_1,short *param_2,int param_3,int param_4)
 
@@ -28,12 +28,12 @@ void FUN_0c1e01f8(int param_1,short *param_2,int param_3,int param_4)
     sVar1 = *(short *)(param_1 + 0x1a);
     param_2[3] = sVar1;
   }
-  sVar1 = func_0x0c1ba2b8(param_1,0x30000,param_3 - 1U & 0xffff,(int)sVar1,param_4);
-  sVar2 = func_0x0c1ba2c6(param_1,0x30000);
-  sVar3 = func_0x0c1ba18c(param_1,0x30000);
-  sVar4 = func_0x0c1ba19a(param_1,0x30000);
-  sVar5 = func_0x0c1ba668(param_1,0x30000);
-  sVar6 = func_0x0c1ba676(param_1,0x30000);
+  sVar1 = FUN_0c1ba2b8(param_1,0x30000,param_3 - 1U & 0xffff,(int)sVar1,param_4);
+  sVar2 = FUN_0c1ba2c6(param_1,0x30000);
+  sVar3 = FUN_0c1ba18c(param_1,0x30000);
+  sVar4 = FUN_0c1ba19a(param_1,0x30000);
+  sVar5 = FUN_0c1ba668(param_1,0x30000);
+  sVar6 = FUN_0c1ba676(param_1,0x30000);
   *param_2 = *param_2 - (sVar1 + sVar5);
   param_2[2] = sVar2 + sVar5 + param_2[2];
   param_2[1] = param_2[1] - (sVar3 + sVar6);

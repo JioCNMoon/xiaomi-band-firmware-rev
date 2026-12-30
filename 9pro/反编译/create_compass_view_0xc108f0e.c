@@ -8,7 +8,7 @@ void create_compass_view(int param_1,undefined4 param_2,undefined4 param_3,undef
   int iVar3;
   
   puVar1 = (undefined4 *)FUN_0c0ffbb0();
-  uVar2 = func_0x0c0f890c(*puVar1,*(int *)(param_1 + 0xc) + -0x10);
+  uVar2 = wxpay_bind_token(*puVar1,*(int *)(param_1 + 0xc) + -0x10);
   iVar3 = *(int *)(param_1 + 0xc) + -0x10;
   *(int *)(param_1 + 0xc) = iVar3;
   details_refresh(param_1,uVar2,param_3,iVar3,param_4);

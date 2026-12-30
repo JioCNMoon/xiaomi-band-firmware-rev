@@ -1,6 +1,6 @@
-// font_utils_json_get_font_family_config @ 0xc21d034  (FUN_0c3a2658)
+// font_utils_json_get_font_family_config @ 0xc21d034  (thumb)
 
-/* WARNING: FUN_0c3fd070 at (ram,0x0c21d054) overlaps instruction at (ram,0x0c21d052)
+/* WARNING: Instruction at (ram,0x0c21d054) overlaps instruction at (ram,0x0c21d052)
     */
 
 int font_utils_json_get_font_family_config(void)
@@ -46,13 +46,13 @@ code_r0x0c21d034:
   *(int **)((int)register0x00000054 + -0xc) = unaff_r4;
   piVar3 = (int *)((int)register0x00000054 + -0x20);
 LAB_0c21d038:
-  iVar2 = _z(1,piVar3);
+  iVar2 = FUN_0c141fe0(1,piVar3);
   if (iVar2 == 0) {
 code_r0x0c21d044:
     return *piVar3 * 1000000000 + piVar3[2];
   }
   uVar14 = 0xc21d06b;
-  uVar21 = func_0x0c124180(0x2cb3dd84,0x21,0);
+  uVar21 = FUN_0c124180(0x2cb3dd84,0x21,0);
   cVar18 = SBORROW4(in_r3,0x9a);
   in_r3 = in_r3 + -0x9a;
   cVar16 = in_r3 < 0;
@@ -102,21 +102,21 @@ LAB_0c21d110:
     bVar17 = true;
     cVar16 = '\0';
     uVar14 = 0xc21cf8d;
-    func_0x0c124180(0x2cb3dd54,0x318);
+    FUN_0c124180(0x2cb3dd54,0x318);
     piVar3 = puVar13;
     if (bVar17 || cVar16 != cVar18) goto LAB_0c21d038;
     cVar16 = SBORROW4((int)unaff_r4,0xb3);
     puVar13[-1] = uVar14;
     piVar3 = puVar13 + -2;
     *piVar3 = (int)puVar13;
-    iVar2 = func_0x0c144fa0();
+    iVar2 = FUN_0c144fa0();
     if (iVar2 == 0) {
       return 0;
     }
     bVar17 = true;
     cVar18 = '\0';
     uVar14 = 0xc21cfa9;
-    func_0x0c124180(0x2cb3dd54,0x31d);
+    FUN_0c124180(0x2cb3dd54,0x31d);
     if (bVar17 || cVar18 != cVar16) goto code_r0x0c21d044;
     cVar18 = SBORROW4((int)unaff_r4,0xb3);
     puVar13[-3] = uVar14;
@@ -130,7 +130,7 @@ LAB_0c21d110:
     bVar17 = true;
     cVar16 = '\0';
     uVar14 = 0xc21cfc5;
-    uVar21 = func_0x0c124180(0x2cb3dd54,0x327);
+    uVar21 = FUN_0c124180(0x2cb3dd54,0x327);
     uVar4 = (undefined4)((ulonglong)uVar21 >> 0x20);
     piVar11 = (int *)uVar21;
     if (!bVar17 && cVar16 == cVar18) {
@@ -144,18 +144,18 @@ LAB_0c21d110:
       lVar19 = font_utils_json_get_font_family_config(0);
       puVar9 = (undefined4 *)0x3b9aca00;
       lVar19 = lVar19 + CONCAT44(in_r3,piVar10);
-      uVar20 = func_0x0c67e7f8((int)lVar19,(int)((ulonglong)lVar19 >> 0x20),1000000000,0);
+      uVar20 = FUN_0c67e7f8((int)lVar19,(int)((ulonglong)lVar19 >> 0x20),1000000000,0);
       iVar12 = (int)uVar20;
       *(undefined8 *)(puVar13 + -0x10) = uVar20;
       puVar13[-0xe] = puVar9;
-      iVar2 = func_0x0c1299e4(piVar11,uVar4,puVar13 + -0x10);
+      iVar2 = FUN_0c1299e4(piVar11,uVar4,puVar13 + -0x10);
       if (iVar2 != 0) {
         cVar18 = SBORROW4(iVar2,0x6e);
         if (iVar2 != 0x6e) {
           cVar16 = true;
           cVar15 = '\0';
           in_lr = (int *)0xc21d025;
-          func_0x0c124180(0x2cb3dd54,0x34a);
+          FUN_0c124180(0x2cb3dd54,0x34a);
           uVar1 = CONCAT44(in_r12,uVar4);
           if ((bool)cVar16 || cVar15 != cVar18) goto LAB_0c21d0d4;
           in_r3 = (int)puVar9 + -0x9a;
@@ -430,8 +430,8 @@ LAB_0c21d15e:
     piVar11[3] = 0;
   }
 LAB_0c21d0f6:
-  func_0x0c21eaec(*(undefined4 *)(iVar2 + 0x268),*(undefined4 *)((int)uVar21 + 0x20));
-  iVar2 = func_0x0c21e0fc((int)uVar21);
+  FUN_0c21eaec(*(undefined4 *)(iVar2 + 0x268),*(undefined4 *)((int)uVar21 + 0x20));
+  iVar2 = cardBag((int)uVar21);
   return iVar2;
 }
 

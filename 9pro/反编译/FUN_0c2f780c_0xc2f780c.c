@@ -1,4 +1,4 @@
-//  @ 0xc2f780c  (thumb)
+// FUN_0c2f780c @ 0xc2f780c  (thumb)
 
 undefined4 FUN_0c2f780c(int param_1,code *param_2)
 
@@ -23,7 +23,7 @@ undefined4 FUN_0c2f780c(int param_1,code *param_2)
           if ((*(byte *)(*(int *)(param_1 + 0x30) + (uint)*(byte *)(*(int *)(param_1 + 0x30) + 5) +
                         0xc) & 0x70) == 0x40) {
             *(int *)(param_1 + 0x4c) = *(int *)(param_1 + 0x4c) + 1;
-            func_0x0c46a930(param_1);
+            FUN_0c46a930(param_1);
           }
           else {
             *(undefined2 *)(param_1 + 0x3c) = 0;

@@ -14,7 +14,7 @@ int nfc_app_bridge_alipay_sem_post(int *param_1,int param_2,int param_3,int para
   do {
     while( true ) {
       if (iVar3 == param_3) goto LAB_0c0641f0;
-      iVar2 = func_0x0c2ff0fc(param_1[4],param_2 + iVar3,param_3 - iVar3,param_4,iVar4);
+      iVar2 = FUN_0c2ff0fc(param_1[4],param_2 + iVar3,param_3 - iVar3,param_4,iVar4);
       if (iVar2 < 1) break;
       iVar3 = iVar3 + iVar2;
       param_4 = *param_1 + iVar2;

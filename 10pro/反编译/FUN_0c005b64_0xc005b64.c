@@ -1,4 +1,4 @@
-// FUN_0c005b64 @ 0xc005b64  (FUN_0c3a2658)
+// FUN_0c005b64 @ 0xc005b64  (thumb)
 
 void FUN_0c005b64(int param_1,undefined4 param_2,undefined4 param_3)
 
@@ -25,7 +25,7 @@ void FUN_0c005b64(int param_1,undefined4 param_2,undefined4 param_3)
   *(undefined2 *)(param_1 + 0xe28) = 0;
   *(undefined4 *)(param_1 + 0xe08) = 0;
   *(undefined4 *)(param_1 + 0xe0c) = 0;
-  (*(code *)&UNK_0c42f0c1)(param_1 + 0xdd8,0,0x20);
+  FUN_0c42f0c0(param_1 + 0xdd8,0,0x20);
   return;
 }
 

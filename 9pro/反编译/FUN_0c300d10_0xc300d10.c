@@ -1,4 +1,4 @@
-//  @ 0xc300d10  (thumb)
+// FUN_0c300d10 @ 0xc300d10  (thumb)
 
 uint FUN_0c300d10(int param_1,undefined4 param_2,uint param_3,undefined4 param_4,int param_5)
 
@@ -14,7 +14,7 @@ uint FUN_0c300d10(int param_1,undefined4 param_2,uint param_3,undefined4 param_4
   iVar4 = *(int *)(param_1 + 0x14);
   if ((iVar4 == 0) || (*(int *)(param_1 + 0x10) == 0)) {
     param_3 = 0;
-    uVar6 = func_0x0c064b8a(0x2c6f0d92,0x648);
+    uVar6 = FUN_0c064b8a(0x2c6f0d92,0x648);
   }
   iVar2 = (int)((ulonglong)uVar6 >> 0x20);
   iVar1 = (int)uVar6;

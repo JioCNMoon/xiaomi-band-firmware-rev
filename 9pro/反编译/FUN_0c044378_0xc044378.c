@@ -1,4 +1,4 @@
-//  @ 0xc044378  (thumb)
+// FUN_0c044378 @ 0xc044378  (thumb)
 
 int FUN_0c044378(int *param_1,undefined4 *param_2)
 
@@ -10,7 +10,7 @@ int FUN_0c044378(int *param_1,undefined4 *param_2)
   
   if (((param_1 == (int *)0x0) || (param_2 == (undefined4 *)0x0)) ||
      (piVar1 = param_1, param_2[3] == 0)) {
-    piVar1 = (int *)func_0x0c064b8a(0x2c5da980,0x41,0);
+    piVar1 = (int *)FUN_0c064b8a(0x2c5da980,0x41,0);
   }
   (**(code **)*piVar1)(piVar1,1);
   (**(code **)(*param_1 + 8))(param_1,param_2[2]);
@@ -35,7 +35,7 @@ int FUN_0c044378(int *param_1,undefined4 *param_2)
       (**(code **)(*param_1 + 4))(param_1,*param_2,0);
     }
     if (*(int *)(pcVar2 + 4) != 0) {
-      func_0x0c4791d0();
+      FUN_0c4791d0();
     }
     iVar4 = iVar4 + 1;
     pcVar2 = pcVar2 + 0x14;

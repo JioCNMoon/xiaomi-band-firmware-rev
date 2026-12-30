@@ -1,4 +1,4 @@
-//  @ 0xc14c3ec  (thumb)
+// FUN_0c14c3ec @ 0xc14c3ec  (thumb)
 
 void FUN_0c14c3ec(undefined4 param_1,int *param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,7 +11,7 @@ void FUN_0c14c3ec(undefined4 param_1,int *param_2,undefined4 param_3,undefined4 
   if (param_2 != (int *)0x0) {
     iVar2 = *param_2;
     if (iVar2 < 1) {
-      uVar3 = func_0x0c064b8a(0x2c65dea0,0x155a,0,iVar2,param_4);
+      uVar3 = FUN_0c064b8a(0x2c65dea0,0x155a,0,iVar2,param_4);
     }
     piVar1 = (int *)((ulonglong)uVar3 >> 0x20);
     *piVar1 = iVar2 + -1;

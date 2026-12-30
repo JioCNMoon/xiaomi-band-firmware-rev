@@ -18,18 +18,18 @@ void screenShape(byte *param_1)
     iVar5 = *(int *)(param_1 + 0x18);
     uStack_4c = (uint)*(ushort *)(iVar5 + 8);
     if (uStack_4c == 0x10) {
-      func_0x0c06b0e8(6,0x2c6a6a01,0x2c6a544b,0x2c6a82d2,*(undefined1 *)(iVar5 + 0x10));
+      FUN_0c06b0e8(6,0x2c6a6a01,0x2c6a544b,0x2c6a82d2,*(undefined1 *)(iVar5 + 0x10));
       if (*(char *)(iVar5 + 0x10) != '\0') {
         if (*(char *)(iVar5 + 0x10) == '\x02') {
-          func_0x0c239028();
+          FUN_0c239028();
           return;
         }
-        func_0x0c239000();
+        FUN_0c239000();
         return;
       }
-      uVar6 = func_0x0c06b470(0);
+      uVar6 = num_connects(0);
       iVar3 = (int)((ulonglong)uVar6 >> 0x20);
-      func_0x0c06b0e8(6,0x2c6a6a2b,0x2c6a5183,0x2c6a82d2,*(undefined4 *)(iVar5 + 0x1c));
+      FUN_0c06b0e8(6,0x2c6a6a2b,0x2c6a5183,0x2c6a82d2,*(undefined4 *)(iVar5 + 0x1c));
       uStack_4c = *(uint *)(iVar5 + 0x1c);
       if (((int)(uint)(uStack_4c + 0x3c < (uint)uVar6) <= -iVar3) &&
          ((int)(uint)((uint)uVar6 < uStack_4c - 0x3c) <= iVar3)) {
@@ -51,7 +51,7 @@ void screenShape(byte *param_1)
   uVar4 = 0x2c6a544b;
   uVar1 = 3;
 LAB_0c23b5be:
-  func_0x0c06b0e8(uVar1,uVar2,uVar4,0x2c6a82d2,uStack_4c);
+  FUN_0c06b0e8(uVar1,uVar2,uVar4,0x2c6a82d2,uStack_4c);
   return;
 }
 

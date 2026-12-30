@@ -1,4 +1,4 @@
-// mid_idle_timeout @ 0xc790a78  (FUN_0c3a2658)
+// mid_idle_timeout @ 0xc790a78  (thumb)
 
 int mid_idle_timeout(int param_1)
 
@@ -29,9 +29,9 @@ int mid_idle_timeout(int param_1)
   *(undefined4 *)(param_1 + 0x74) = 0x3f800000;
   *(undefined4 *)(param_1 + 0x88) = 0x3f800000;
   *(int *)(param_1 + 0x24) = param_1 + 0x28;
-  func_0x0c793934(param_1 + 0x8c);
+  miwear_ble_net_fast_req(param_1 + 0x8c);
   if (*(int *)(param_1 + 0x48) == 0) {
-    func_0x0c78c244(param_1);
+    FUN_0c78c244(param_1);
   }
   func_0x0c4c8980(param_1,0,0x24);
   *(int *)(param_1 + 0x14) = param_1;

@@ -20,7 +20,7 @@ int render_settings_key_set(void)
     if (0xfffffff4 < unaff_r9) {
       *unaff_r5 = *unaff_r5 + 1;
     }
-    iVar1 = func_0x0c152b88();
+    iVar1 = FUN_0c152b88();
     if (iVar1 != 0) break;
     unaff_r4 = *(int *)(unaff_r4 + 4);
   }

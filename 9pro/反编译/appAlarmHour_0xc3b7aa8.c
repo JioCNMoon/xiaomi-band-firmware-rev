@@ -12,8 +12,8 @@ char appAlarmHour(void)
     cVar3 = '\x01';
   }
   else {
-    iVar1 = func_0x0c417d3a(0x2c6ae445,0x2c62996e);
-    func_0x0c41d788();
+    iVar1 = FUN_0c417d3a(0x2c6ae445,0x2c62996e);
+    widget_read_data();
     if (iVar1 == 0) {
       cRam200c9ab4 = '\0';
       if (cRam200c9ab5 != '\0') {
@@ -25,7 +25,7 @@ char appAlarmHour(void)
         else {
           uVar2 = 0x2c6c2bb5;
         }
-        func_0x0c06b0e8(6,uVar2,0x2c6c299a,0x2c74c5a4,0x2c74b745);
+        FUN_0c06b0e8(6,uVar2,0x2c6c299a,0x2c74c5a4,0x2c74b745);
       }
       systemSensorFusionAltitude();
       bg_img_opa(0x10,0);

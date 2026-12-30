@@ -1,4 +1,4 @@
-//  @ 0xc35bb14  (thumb)
+// FUN_0c35bb14 @ 0xc35bb14  (thumb)
 
 void FUN_0c35bb14(int param_1,int param_2)
 
@@ -12,7 +12,7 @@ void FUN_0c35bb14(int param_1,int param_2)
     uVar1 = *puVar2;
     FUN_0c35baf8(uVar1,param_2,puVar2[4],puVar2[5]);
     FUN_0c35baf8(uVar1,extraout_r1,puVar2[2],puVar2[3]);
-    func_0x0c070790(puVar2);
+    FUN_0c070790(puVar2);
   }
   return;
 }

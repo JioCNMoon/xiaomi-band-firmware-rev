@@ -1,4 +1,4 @@
-// property_set_cb @ 0xc817914  (FUN_0c3a2658)
+// property_set_cb @ 0xc817914  (thumb)
 
 undefined4 * property_set_cb(int param_1)
 
@@ -12,8 +12,8 @@ undefined4 * property_set_cb(int param_1)
     (**(code **)(**(int **)(param_1 + 0x20) + 0x18))();
     return (undefined4 *)0x0;
   }
-  iVar1 = func_0x0c12bcb8();
-  puVar2 = (undefined4 *)func_0x0c689664(0x28);
+  iVar1 = heapcheck();
+  puVar2 = (undefined4 *)FUN_0c689664(0x28);
   if (puVar2 != (undefined4 *)0x0) {
     uVar4 = *(undefined4 *)(iVar1 + 8);
     piVar3 = *(int **)(iVar1 + 0x20);

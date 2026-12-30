@@ -1,4 +1,4 @@
-//  @ 0xc24ef54  (thumb)
+// FUN_0c24ef54 @ 0xc24ef54  (thumb)
 
 void FUN_0c24ef54(int param_1)
 
@@ -12,7 +12,7 @@ void FUN_0c24ef54(int param_1)
     }
     func_0x0c4349c0(auStack_34,0,0x2c);
     uStack_2e = 0xf;
-    func_0x0c3ca7b4(auStack_34);
+    FUN_0c3ca7b4(auStack_34);
   }
   return;
 }

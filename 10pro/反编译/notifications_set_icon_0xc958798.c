@@ -1,4 +1,4 @@
-// notifications_set_icon @ 0xc958798  (FUN_0c3a2658)
+// notifications_set_icon @ 0xc958798  (thumb)
 
 void notifications_set_icon(void)
 

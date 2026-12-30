@@ -1,4 +1,4 @@
-//  @ 0xc3bda20  (thumb)
+// FUN_0c3bda20 @ 0xc3bda20  (thumb)
 
 void FUN_0c3bda20(void)
 
@@ -14,7 +14,7 @@ void FUN_0c3bda20(void)
     for (puVar2 = *(undefined4 **)(unaff_r4 + 0x3c); puVar2 != (undefined4 *)0x0;
         puVar2 = *(undefined4 **)((int)puVar2 + *(int *)(unaff_r4 + 0x38) + 4)) {
       if (unaff_r6 == iVar1) {
-        func_0x0c1c2c40(*puVar2,1);
+        FUN_0c1c2c40(*puVar2,1);
         *(undefined4 **)(unaff_r4 + 0x34) = puVar2;
         *(undefined4 *)(unaff_r4 + 0x24) = *(undefined4 *)(unaff_r4 + 0x28);
         *(undefined4 *)(unaff_r4 + 0x28) = *puVar2;

@@ -1,4 +1,4 @@
-//  @ 0xc4ca478  (thumb)
+// FUN_0c4ca478 @ 0xc4ca478  (thumb)
 
 undefined4 FUN_0c4ca478(undefined4 *param_1)
 

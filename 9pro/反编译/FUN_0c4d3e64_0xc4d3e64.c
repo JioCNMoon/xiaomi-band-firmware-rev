@@ -1,4 +1,4 @@
-//  @ 0xc4d3e64  (thumb)
+// FUN_0c4d3e64 @ 0xc4d3e64  (thumb)
 
 undefined4 FUN_0c4d3e64(int param_1,byte *param_2)
 
@@ -83,7 +83,7 @@ undefined4 FUN_0c4d3e64(int param_1,byte *param_2)
       iVar6 = 0x200ee550;
       do {
         func_0x0c4349f0(param_1,iVar6,6);
-        func_0x0c0669b4(param_1 + 0xe,iVar6 + 0xf);
+        FUN_0c0669b4(param_1 + 0xe,iVar6 + 0xf);
         *(undefined1 *)(param_1 + 6) = *(undefined1 *)(iVar6 + 0xe);
         iVar5 = iVar5 + 1;
         *(undefined4 *)(param_1 + 8) = *(undefined4 *)(iVar6 + 8);

@@ -1,11 +1,11 @@
-// FUN_0c070774 @ 0xc070774  (FUN_0c3a2658)
+// FUN_0c070774 @ 0xc070774  (thumb)
 
 void FUN_0c070774(int param_1,undefined4 param_2)
 
 {
   int iVar1;
   
-  func_0x0c064d14(param_1,param_1 + 0x13e6,param_2);
+  FUN_0c064d14(param_1,param_1 + 0x13e6,param_2);
   if (*(int *)(param_1 + 0x11b0) < 0xd) {
     *(undefined1 *)(param_1 + 0x1299) = 0;
     iVar1 = *(int *)(param_1 + 0x17c0) + 1;

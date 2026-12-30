@@ -1,4 +1,4 @@
-//  @ 0xc39f562  (thumb)
+// FUN_0c39f562 @ 0xc39f562  (thumb)
 
 void FUN_0c39f562(void)
 
@@ -8,7 +8,7 @@ void FUN_0c39f562(void)
   
   iVar1 = func_0x0c434c78();
   if (iVar1 == 0) {
-    func_0x0c0783be(unaff_r5 + 0x274);
+    FUN_0c0783be(unaff_r5 + 0x274);
   }
   return;
 }

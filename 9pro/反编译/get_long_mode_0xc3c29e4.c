@@ -18,7 +18,7 @@ void get_long_mode(int param_1,undefined4 param_2,int param_3)
     iVar4 = (**(code **)(param_1 + 0x50))(param_1,param_2,*(undefined4 *)(param_1 + 0x48));
   }
   else {
-    func_0x0c1d8498();
+    FUN_0c1d8498();
     if (param_3 != 0) {
       FUN_0c3bdd6c(iVar4,param_1);
       (**(code **)(param_1 + 0x54))(param_1,iVar4,param_2,*(undefined4 *)(param_1 + 0x48));
@@ -27,9 +27,9 @@ void get_long_mode(int param_1,undefined4 param_2,int param_3)
     FUN_0c3bdd6c(iVar4,param_1);
     (**(code **)(param_1 + 0x54))(param_1,iVar4,param_2,*(undefined4 *)(param_1 + 0x48));
   }
-  func_0x0c1c0ed0(iVar4,0);
-  sVar1 = func_0x0c1ba65a(iVar4,0);
-  sVar2 = func_0x0c434ef0(param_1);
+  FUN_0c1c0ed0(iVar4,0);
+  sVar1 = FUN_0c1ba65a(iVar4,0);
+  sVar2 = FUN_0c434ef0(param_1);
   *(short *)(*(int *)(param_1 + 8) + 0x12) =
        *(short *)(*(int *)(param_1 + 8) + 0x12) - (sVar2 + sVar1);
 LAB_0c3c2a40:

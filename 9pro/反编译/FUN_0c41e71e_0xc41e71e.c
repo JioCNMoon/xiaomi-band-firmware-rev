@@ -1,4 +1,4 @@
-//  @ 0xc41e71e  (thumb)
+// FUN_0c41e71e @ 0xc41e71e  (thumb)
 
 void FUN_0c41e71e(int param_1)
 
@@ -18,14 +18,14 @@ void FUN_0c41e71e(int param_1)
   char in_CY;
   
   if (in_CY != '\0') {
-    param_1 = func_0x0c064b80();
+    param_1 = FUN_0c064b80();
   }
-  iVar3 = func_0x0c4916d8(param_1 << 2);
+  iVar3 = FUN_0c4916d8(param_1 << 2);
   iVar2 = iRam200d5d14;
   bVar1 = iRam200d5d14 != 0;
   iRam200d5d14 = iVar3;
   if (bVar1) {
-    func_0x0c4908d4(iVar2,uRam200d5d18 << 2);
+    FUN_0c4908d4(iVar2,uRam200d5d18 << 2);
   }
   uRam200d5d18 = unaff_r5;
   if (unaff_r5 != 0) {

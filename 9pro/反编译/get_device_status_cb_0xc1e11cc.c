@@ -45,7 +45,7 @@ LAB_0c1e125a:
       iVar8 = iVar8 + 0x100;
     }
     if (*(char *)(iVar9 + 0x1e6) != '\0') {
-      func_0x0c03c146(iRam200bfc68 + 0x1e8);
+      FUN_0c03c146(iRam200bfc68 + 0x1e8);
     }
     *(undefined1 *)(iVar9 + 0x1e6) = 1;
     *(undefined4 *)(iVar9 + 0x1e0) = *(undefined4 *)(iVar9 + 0x98);
@@ -66,17 +66,17 @@ LAB_0c1e125a:
     }
     *(undefined1 *)(iVar9 + 0x1e5) = uVar6;
     if (cRam200a1d00 != '\0') {
-      iVar12 = func_0x0c2fe1b4(*(undefined4 *)(iRam200bfc68 + 0x1a8),0x2808,0);
+      iVar12 = FUN_0c2fe1b4(*(undefined4 *)(iRam200bfc68 + 0x1a8),0x2808,0);
       if (iVar12 != 0) {
-        puVar3 = (undefined4 *)func_0x0c064120();
-        func_0x0c1d97ec(3,0x2c6843f8,0x1ae,0x2c684eeb,0x2c684507,iVar12,*puVar3);
+        puVar3 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+        FUN_0c1d97ec(3,0x2c6843f8,0x1ae,0x2c684eeb,0x2c684507,iVar12,*puVar3);
       }
       cRam200a1d00 = '\0';
     }
     if (iVar14 != 0) {
       cRam200a1d00 = '\x01';
     }
-    func_0x0c4988e0(iVar8,uVar4,0x3b100,&UNK_0c2613d5);
+    FUN_0c4988e0(iVar8,uVar4,0x3b100,&UNK_0c2613d5);
   }
   if (*(int *)(*(int *)(param_1 + 0xc) + 0x14) != 0) {
     iVar12 = *(int *)(iVar9 + 0x90);

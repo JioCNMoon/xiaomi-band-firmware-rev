@@ -1,4 +1,4 @@
-//  @ 0xc3a09fc  (thumb)
+// FUN_0c3a09fc @ 0xc3a09fc  (thumb)
 
 int * FUN_0c3a09fc(int *param_1,int *param_2)
 
@@ -12,7 +12,7 @@ int * FUN_0c3a09fc(int *param_1,int *param_2)
   int iStack_1c;
   
   iStack_1c = *param_2;
-  uVar1 = func_0x0c452ae0(&iStack_1c);
+  uVar1 = FUN_0c452ae0(&iStack_1c);
   uVar4 = param_1[1];
   if (uVar4 == 0) {
     piVar2 = (int *)0x0;

@@ -1,4 +1,4 @@
-//  @ 0xc3a63c8  (thumb)
+// FUN_0c3a63c8 @ 0xc3a63c8  (thumb)
 
 void FUN_0c3a63c8(int *param_1)
 
@@ -20,9 +20,9 @@ void FUN_0c3a63c8(int *param_1)
   
   if (param_1[0x94] != param_1[0x93]) {
     aiStack_2c[0] = 0xab;
-    iVar1 = func_0x0c37e178(param_1 + 0x84,aiStack_2c);
+    iVar1 = miwear_media_session_player_control(param_1 + 0x84,aiStack_2c);
     aiStack_2c[0] = 0x42;
-    iVar2 = func_0x0c37e178(param_1 + 0x84,aiStack_2c);
+    iVar2 = miwear_media_session_player_control(param_1 + 0x84,aiStack_2c);
     if ((iVar1 == 0) || (iVar2 == 0)) {
       iVar3 = (**(code **)(*param_1 + 0x30))(param_1);
       FUN_0c39e67c(param_1,&iStack_38,&iStack_34);
@@ -36,12 +36,12 @@ void FUN_0c3a63c8(int *param_1)
         iVar9 = iStack_38;
       }
       iVar5 = *(int *)param_1[0x93];
-      func_0x0c390340(piVar10,iVar5 + 0x224);
-      func_0x0c4690dc(*(undefined4 *)(iVar3 + 0x22c),iVar3 + 0xb0);
-      func_0x0c38ebec(piVar10,&iStack_30,aiStack_2c);
+      watchface_set_slot_pos(piVar10,iVar5 + 0x224);
+      FUN_0c4690dc(*(undefined4 *)(iVar3 + 0x22c),iVar3 + 0xb0);
+      FUN_0c38ebec(piVar10,&iStack_30,aiStack_2c);
       iVar4 = aiStack_2c[0];
       iVar3 = iStack_30;
-      func_0x0c39039e(piVar10,iVar5 + 0x224);
+      data_manager_set_fake_time(piVar10,iVar5 + 0x224);
       if (iVar1 == 0) {
         if (iVar9 <= iVar3) {
           param_1[0x2e] = iVar3;
@@ -60,20 +60,20 @@ void FUN_0c3a63c8(int *param_1)
       }
     }
   }
-  func_0x0c1baf58(param_1[5],(int)(short)param_1[0x2e],(int)(short)param_1[0x2f]);
-  func_0x0c1baf58(param_1[0x90],(int)(short)param_1[0x2e],(int)(short)param_1[0x2f]);
+  FUN_0c1baf58(param_1[5],(int)(short)param_1[0x2e],(int)(short)param_1[0x2f]);
+  FUN_0c1baf58(param_1[0x90],(int)(short)param_1[0x2e],(int)(short)param_1[0x2f]);
   FUN_0c3a636c(param_1);
   iVar3 = param_1[0xac];
-  func_0x0c1c96c0(iVar3,(char)param_1[0xab]);
+  compass_test(iVar3,(char)param_1[0xab]);
   piVar10 = param_1 + 0xad;
-  func_0x0c1d9e50(piVar10,param_1[0x9d]);
-  func_0x0c1d9e5e(piVar10,*(undefined1 *)((int)param_1 + 0x277));
-  func_0x0c1d9de0(piVar10,(int)(short)param_1[0x9f]);
-  func_0x0c1d9dee(piVar10,(int)(short)param_1[0x9f]);
-  func_0x0c1d9e50(param_1 + 0xaf,param_1[0x9e]);
-  func_0x0c1d9e5e(param_1 + 0xaf,*(undefined1 *)((int)param_1 + 0x27b));
-  iVar1 = func_0x0c4335f8(param_1[0x90]);
-  iVar2 = func_0x0c433608(param_1[0x90]);
+  FUN_0c1d9e50(piVar10,param_1[0x9d]);
+  FUN_0c1d9e5e(piVar10,*(undefined1 *)((int)param_1 + 0x277));
+  FUN_0c1d9de0(piVar10,(int)(short)param_1[0x9f]);
+  FUN_0c1d9dee(piVar10,(int)(short)param_1[0x9f]);
+  FUN_0c1d9e50(param_1 + 0xaf,param_1[0x9e]);
+  FUN_0c1d9e5e(param_1 + 0xaf,*(undefined1 *)((int)param_1 + 0x27b));
+  iVar1 = FUN_0c4335f8(param_1[0x90]);
+  iVar2 = FUN_0c433608(param_1[0x90]);
   FUN_0c39e67c(param_1,&iStack_34,&iStack_30);
   if ((char)param_1[0xab] == '\0') {
     iVar7 = iVar2 - iStack_30;
@@ -110,10 +110,10 @@ void FUN_0c3a63c8(int *param_1)
   else {
     uVar6 = (ushort)aiStack_2c[0];
   }
-  func_0x0c1b90c2(iVar3,(int)(short)uVar8);
-  func_0x0c1b90fe(iVar3,(int)(short)uVar6);
-  func_0x0c1b913a(iVar3,(int)(short)iStack_34);
-  func_0x0c1b916c(iVar3,(int)(short)iStack_30);
+  nfccard_add_more_byd_key_success(iVar3,(int)(short)uVar8);
+  nfc_nfcid_crack_sector_callback(iVar3,(int)(short)uVar6);
+  FUN_0c1b913a(iVar3,(int)(short)iStack_34);
+  FUN_0c1b916c(iVar3,(int)(short)iStack_30);
   *(undefined1 *)(param_1 + 0x9b) = 1;
   FUN_0c39ed94(param_1);
   if ((char)param_1[0xa9] == '\0') {

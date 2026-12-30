@@ -1,5 +1,7 @@
 // miwear_init_appdata @ 0xc1f22b0  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 void miwear_init_appdata(uint param_1)
 
 {
@@ -41,7 +43,7 @@ void miwear_init_appdata(uint param_1)
       uVar11 = uVar9;
       uVar4 = (uint)*(byte *)(iVar12 + 0x68);
 LAB_0c1f2310:
-      func_0x0c06b0e8(6,uVar1,uVar2,0x2c68d3c5,uVar11,uVar4);
+      FUN_0c06b0e8(6,uVar1,uVar2,0x2c68d3c5,uVar11,uVar4);
     }
     else {
       if ((param_1 != 4) && (param_1 != uVar9)) {
@@ -51,12 +53,12 @@ LAB_0c1f2310:
         uVar4 = uVar9;
         goto LAB_0c1f2310;
       }
-      func_0x0c1baf58(*(undefined4 *)(iVar10 + 0x14),0x148,0x27d1);
-      uVar11 = 99999;
-      if (*(uint *)(iVar12 + 4) < 100000) {
+      FUN_0c1baf58(*(undefined4 *)(iVar10 + 0x14),0x148,0x27d1);
+      uVar11 = _miwear_dfx_file_manager_start_clean_file;
+      if (*(uint *)(iVar12 + 4) <= _miwear_dfx_file_manager_start_clean_file) {
         uVar11 = *(uint *)(iVar12 + 4);
       }
-      func_0x0c433dc0(*(undefined4 *)(iVar10 + 8),0,0x2c69c717,uVar11);
+      FUN_0c433dc0(*(undefined4 *)(iVar10 + 8),0,0x2c69c717,uVar11);
       if (uVar9 == 2) {
         uVar2 = 0x2c68a4b1;
         uVar1 = 0x2c68a4c4;
@@ -77,7 +79,7 @@ LAB_0c1f2310:
         uVar1 = 0x2c68a53a;
         uVar11 = uVar8;
       }
-      uVar1 = func_0x0c0645fa(uVar1,uVar2,uVar11);
+      uVar1 = FUN_0c0645fa(uVar1,uVar2,uVar11);
       uVar2 = 0;
       if ((cRam200c9008 == '\t') || (cRam200c9008 == '\x11')) {
         uVar2 = 0xfffffff6;
@@ -86,15 +88,16 @@ LAB_0c1f2310:
       else {
         uVar3 = 0xd;
       }
-      func_0x0c1bc8b8(*(undefined4 *)(piRam200c8d64[uVar9] + 0xc),
-                      *(undefined4 *)(piRam200c8d64[uVar9] + 8),uVar3,uVar2,0);
-      uVar2 = func_0x0c1c073c(*(undefined4 *)(piRam200c8d64[uVar9] + 0xc),0);
+      watch_sport_swim_outdoor
+                (*(undefined4 *)(piRam200c8d64[uVar9] + 0xc),
+                 *(undefined4 *)(piRam200c8d64[uVar9] + 8),uVar3,uVar2,0);
+      uVar2 = FUN_0c1c073c(*(undefined4 *)(piRam200c8d64[uVar9] + 0xc),0);
       check_support_language(uVar2,uVar1,auStack_38[uVar9]);
-      func_0x0c1b913a(uVar2,0x128);
+      FUN_0c1b913a(uVar2,0x128);
       get_connect_state(uVar2,0);
       uVar1 = FUN_0c1ef464(uVar9 & 0xff);
-      func_0x0c3be5f2(*(undefined4 *)(iVar10 + 0x18),1,0);
-      func_0x0c3be5f2(*(undefined4 *)(iVar10 + 0x18),0,0,(int)(short)uVar1);
+      FUN_0c3be5f2(*(undefined4 *)(iVar10 + 0x18),1,0);
+      FUN_0c3be5f2(*(undefined4 *)(iVar10 + 0x18),0,0,(int)(short)uVar1);
       if (uVar9 == 2) {
         uVar11 = 0;
         psVar14 = (short *)0x200a0352;
@@ -108,29 +111,29 @@ LAB_0c1f2310:
             uVar1 = 100;
           }
           uVar11 = uVar11 + 1;
-          func_0x0c3be688(*(undefined4 *)(iVar10 + 0x18),*(undefined4 *)(iVar10 + 0x20),uVar4,uVar1)
-          ;
+          FUN_0c3be688(*(undefined4 *)(iVar10 + 0x18),*(undefined4 *)(iVar10 + 0x20),uVar4,uVar1);
         } while (uVar11 != 0x18);
       }
       else {
         check_support_language(*(undefined4 *)(iVar10 + 0x1c),0x2c69c717,uVar1);
         uVar11 = 0;
-        func_0x0c1bc8b8(*(undefined4 *)(iVar10 + 0x1c),*(undefined4 *)(piRam200c8d64[uVar9] + 0xc),
-                        0xf,0,8);
-        func_0x0c1bc8b8(*(undefined4 *)(uVar9 * 4 + 0x200c8b54),*(undefined4 *)(iVar10 + 0x1c),0xf,4
-                        ,0);
+        watch_sport_swim_outdoor
+                  (*(undefined4 *)(iVar10 + 0x1c),*(undefined4 *)(piRam200c8d64[uVar9] + 0xc),0xf,0,
+                   8);
+        watch_sport_swim_outdoor
+                  (*(undefined4 *)(uVar9 * 4 + 0x200c8b54),*(undefined4 *)(iVar10 + 0x1c),0xf,4,0);
         iVar13 = iVar12;
         do {
           uVar4 = uVar11 & 0xffff;
           uVar11 = uVar11 + 1;
-          func_0x0c3be688(*(undefined4 *)(iVar10 + 0x18),*(undefined4 *)(iVar10 + 0x20),uVar4,
-                          (int)(short)(*(short *)(iVar13 + 8) + *(short *)(iVar13 + 10)));
+          FUN_0c3be688(*(undefined4 *)(iVar10 + 0x18),*(undefined4 *)(iVar10 + 0x20),uVar4,
+                       (int)(short)(*(short *)(iVar13 + 8) + *(short *)(iVar13 + 10)));
           iVar13 = iVar13 + 4;
         } while (uVar11 != 0x18);
       }
-      func_0x0c3be500(*(undefined4 *)(iVar10 + 0x18));
+      FUN_0c3be500(*(undefined4 *)(iVar10 + 0x18));
       if (uVar9 == 0) {
-        func_0x0c1bafe2(*(undefined4 *)(iVar10 + 0x14),2,0,0x1e0);
+        FUN_0c1bafe2(*(undefined4 *)(iVar10 + 0x14),2,0,0x1e0);
 LAB_0c1f24aa:
         uVar1 = *(undefined4 *)(iVar10 + 0x14);
         if ((uVar9 == 2) || (uVar9 == 3)) {
@@ -143,11 +146,11 @@ LAB_0c1f24aa:
         if (uVar9 != 1) goto LAB_0c1f24aa;
         iVar13 = *piRam200c8d64;
 LAB_0c1f24c4:
-        func_0x0c1bc8b8(uVar1,*(undefined4 *)(iVar13 + 0x14),0xf,0,10);
+        watch_sport_swim_outdoor(uVar1,*(undefined4 *)(iVar13 + 0x14),0xf,0,10);
       }
-      func_0x0c06b0e8(3,0x2c68a54f,0x2c690538,0x2c68d3c5,
-                      (int)(short)((*(short *)(*(int *)(iVar10 + 0x14) + 0x1a) + 1) -
-                                  *(short *)(*(int *)(iVar10 + 0x14) + 0x16)));
+      FUN_0c06b0e8(3,0x2c68a54f,0x2c690538,0x2c68d3c5,
+                   (int)(short)((*(short *)(*(int *)(iVar10 + 0x14) + 0x1a) + 1) -
+                               *(short *)(*(int *)(iVar10 + 0x14) + 0x16)));
     }
     uVar9 = uVar9 + 1;
     iVar12 = iVar12 + 0x6c;

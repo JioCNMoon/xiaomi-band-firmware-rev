@@ -10,7 +10,7 @@ undefined4 disconnect_devs_cb(int param_1,code *param_2,undefined4 param_3)
   
   iVar1 = iRam200bf2c4;
   if (param_1 == 0) {
-    for (; iVar1 != 0; iVar1 = func_0x0c1d7964(iVar1)) {
+    for (; iVar1 != 0; iVar1 = FUN_0c1d7964(iVar1)) {
       for (uVar4 = 0; uVar4 < *(uint *)(iVar1 + 0x24); uVar4 = uVar4 + 1) {
         disconnect_devs_cb(*(undefined4 *)(*(int *)(iVar1 + 0xc) + uVar4 * 4),param_2,param_3);
       }

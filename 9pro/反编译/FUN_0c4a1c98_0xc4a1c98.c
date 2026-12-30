@@ -1,4 +1,4 @@
-//  @ 0xc4a1c98  (thumb)
+// FUN_0c4a1c98 @ 0xc4a1c98  (thumb)
 
 int FUN_0c4a1c98(uint param_1,int param_2)
 
@@ -8,7 +8,7 @@ int FUN_0c4a1c98(uint param_1,int param_2)
   uint uVar3;
   undefined4 *puVar4;
   
-  func_0x0c4a2a80();
+  FUN_0c4a2a80();
   if (param_1 < 0x11) {
     if ((param_1 < 2) || (-1 < (int)((0x10014U >> (param_1 & 0xff)) << 0x1f))) {
       return 1;
@@ -18,15 +18,15 @@ int FUN_0c4a1c98(uint param_1,int param_2)
     return 1;
   }
   uVar3 = param_1;
-  iVar1 = func_0x0c49de48();
+  iVar1 = FUN_0c49de48();
   if (iVar1 == 0) {
     iVar1 = 3;
   }
   else {
     uVar3 = uVar3 + 2 & 0xfffffffe;
     if ((*(int *)((iRam200e527c + 0x1be) * 4 + 0x200e4b7c) + uVar3 * 4 + 8 < uRam200e5270) ||
-       ((iVar1 = func_0x0c49e6a0(0x200e4b7c), iVar1 == 0 &&
-        (iVar1 = func_0x0c49e664(0x200e4b7c), iVar1 == 0)))) {
+       ((iVar1 = FUN_0c49e6a0(0x200e4b7c), iVar1 == 0 &&
+        (iVar1 = FUN_0c49e664(0x200e4b7c), iVar1 == 0)))) {
       uVar2 = 0;
       *(uint *)(*(int *)(iRam200e527c * 4 + 0x200e5268) + *(int *)(iRam200e527c * 4 + 0x200e5274)) =
            param_1 << 0x10 | 0x30000b00;

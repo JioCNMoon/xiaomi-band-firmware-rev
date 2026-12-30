@@ -18,7 +18,7 @@ undefined8 timeMinuteLow(undefined4 param_1)
       timeHour(*unaff_r10,unaff_r10[1],0,0);
     }
     if (*(int *)(unaff_r4 + 0x6c) != 0) {
-      func_0x0c06b0e8(6,0x2c74adf9,0x2c6eea2e,0x2c74c52b);
+      FUN_0c06b0e8(6,0x2c74adf9,0x2c6eea2e,0x2c74c52b);
       *(undefined1 *)(*(int *)(unaff_r4 + 0x6c) + unaff_r6 * 0x10 + 8) = 1;
       *(undefined1 *)(*(int *)(unaff_r4 + 0x6c) + unaff_r6 * 0x10 + 9) = 1;
       *(short *)(unaff_r4 + 0x74) = (short)unaff_r6;

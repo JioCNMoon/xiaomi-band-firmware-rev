@@ -1,4 +1,4 @@
-// FUN_0c141fe0 @ 0xc141fe0  (FUN_0c3a2658)
+// FUN_0c141fe0 @ 0xc141fe0  (thumb)
 
 undefined4 FUN_0c141fe0(uint param_1,uint *param_2)
 
@@ -18,16 +18,16 @@ undefined4 FUN_0c141fe0(uint param_1,uint *param_2)
   int iStack_20;
   
   if ((param_2 == (uint *)0x0) || (4 < param_1)) {
-    puVar5 = (undefined4 *)func_0x0c1245bc();
+    puVar5 = (undefined4 *)FUN_0c1245bc();
     uVar3 = 0xffffffff;
     *puVar5 = 0x16;
   }
   else {
     if ((param_1 == 1) || (param_1 == 4)) {
-      func_0x0c142194(param_2);
+      FUN_0c142194(param_2);
     }
     else if (param_1 == 0) {
-      func_0x0c142194(&uStack_28);
+      FUN_0c142194(&uStack_28);
       bVar2 = 0;
       bVar10 = (bool)isCurrentModePrivileged();
       if (bVar10) {
@@ -87,11 +87,11 @@ undefined4 FUN_0c141fe0(uint param_1,uint *param_2)
         if (bVar10) {
           setBasePriority((uint)bVar2);
         }
-        func_0x0c0ee54c(uVar4,iVar6,param_2,(uint)bVar2);
+        FUN_0c0ee54c(uVar4,iVar6,param_2,(uint)bVar2);
       }
       else {
-        func_0x0c0ee54c(*(undefined4 *)(iRam200b24d4 + 0xb0),*(undefined4 *)(iRam200b24d4 + 0xb4),
-                        param_2);
+        FUN_0c0ee54c(*(undefined4 *)(iRam200b24d4 + 0xb0),*(undefined4 *)(iRam200b24d4 + 0xb4),
+                     param_2);
       }
     }
     uVar3 = 0;

@@ -1,4 +1,4 @@
-//  @ 0xc35f100  (thumb)
+// FUN_0c35f100 @ 0xc35f100  (thumb)
 
 void FUN_0c35f100(int *param_1,int *param_2)
 
@@ -37,16 +37,16 @@ void FUN_0c35f100(int *param_1,int *param_2)
     }
     iVar4 = (**(code **)(**(int **)(iVar3 + 0xc) + 0x24))();
     uVar2 = *(undefined4 *)(iVar4 + 0x14);
-    uVar12 = func_0x0c14dd80(uVar2);
+    uVar12 = FUN_0c14dd80(uVar2);
     uVar9 = (undefined4)((ulonglong)uVar12 >> 0x20);
-    uVar13 = func_0x0c14dd80(uVar2);
+    uVar13 = FUN_0c14dd80(uVar2);
     uStack_34 = 0;
     uVar14 = (**(code **)(*param_1 + 8))(param_1);
     uVar5 = (undefined4)((ulonglong)uVar14 >> 0x20);
     if ((int)uVar14 != 0x3d) {
 LAB_0c35f188:
       if (*param_2 == 0x4000000 && param_2[1] == 0) {
-        func_0x0c469a76(uVar2,uVar5,(int)uVar12,uVar9,0x2c66164f,*(undefined4 *)param_2[2]);
+        FUN_0c469a76(uVar2,uVar5,(int)uVar12,uVar9,0x2c66164f,*(undefined4 *)param_2[2]);
       }
       puVar1 = (undefined4 *)(iVar3 + 0x1c);
       puVar8 = puVar1;
@@ -72,7 +72,7 @@ LAB_0c35f188:
       uVar7 = (undefined4)((ulonglong)uVar14 >> 0x20);
       if ((int)uVar14 != 0) {
         uStack_30 = uVar12;
-        uVar14 = func_0x0c15e46c(uVar2,uVar7,uVar5,uVar11,uVar13,1,&uStack_30);
+        uVar14 = sport_set_algo_stop_args(uVar2,uVar7,uVar5,uVar11,uVar13,1,&uStack_30);
         iVar6 = (int)((ulonglong)uVar14 >> 0x20);
         iVar4 = iVar6;
         if (iVar6 == 6) {

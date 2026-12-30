@@ -1,4 +1,4 @@
-//  @ 0xc1875ec  (thumb)
+// FUN_0c1875ec @ 0xc1875ec  (thumb)
 
 int * FUN_0c1875ec(int param_1,int *param_2,uint *param_3)
 

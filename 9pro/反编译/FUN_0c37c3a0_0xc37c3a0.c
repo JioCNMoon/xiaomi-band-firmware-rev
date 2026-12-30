@@ -1,4 +1,4 @@
-//  @ 0xc37c3a0  (thumb)
+// FUN_0c37c3a0 @ 0xc37c3a0  (thumb)
 
 undefined4 FUN_0c37c3a0(undefined4 param_1,int *param_2,undefined4 param_3,code *param_4)
 
@@ -25,7 +25,7 @@ LAB_0c37c3ce:
     *(undefined4 *)(unaff_r7 + 4) = *(undefined4 *)(unaff_r7 + 4);
     iVar1 = (**(code **)(iVar1 + 8))(param_2);
     if (iVar1 != 0x42) {
-      uVar3 = func_0x0c382fc4();
+      uVar3 = FUN_0c382fc4();
       return uVar3;
     }
     if (unaff_r4[0x96] == 0) {

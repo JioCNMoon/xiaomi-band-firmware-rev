@@ -7,7 +7,7 @@ void fromJSObject(undefined4 param_1,int param_2,undefined4 param_3)
   uint uVar2;
   bool bVar3;
   
-  iVar1 = func_0x0c1c098c(0x2c6b9848);
+  iVar1 = FUN_0c1c098c(0x2c6b9848);
   if (iVar1 == 1) {
     uVar2 = *(byte *)(param_2 + 8) & 0x7f;
     bVar3 = uVar2 == 10;

@@ -1,4 +1,4 @@
-//  @ 0xc3e5180  (thumb)
+// FUN_0c3e5180 @ 0xc3e5180  (thumb)
 
 undefined4 FUN_0c3e5180(int param_1,int param_2)
 
@@ -12,7 +12,7 @@ undefined4 FUN_0c3e5180(int param_1,int param_2)
   }
   else {
     fVar3 = (float)FUN_0c3e4fe8((float)(longlong)*(int *)(param_2 + 8) / 1000.0);
-    func_0x0c1dee00(iVar2,(int)(short)(int)(fVar3 * *(float *)(param_2 + 4) * 10.0 + 0.5));
+    pl_PL(iVar2,(int)(short)(int)(fVar3 * *(float *)(param_2 + 4) * 10.0 + 0.5));
     uVar1 = 0;
   }
   return uVar1;

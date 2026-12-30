@@ -3,7 +3,7 @@
 undefined4 update_sku_watchface_config(undefined4 param_1)
 
 {
-  func_0x0c392a60();
+  FUN_0c392a60();
   return param_1;
 }
 

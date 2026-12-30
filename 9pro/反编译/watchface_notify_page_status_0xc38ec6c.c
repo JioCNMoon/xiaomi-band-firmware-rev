@@ -18,7 +18,7 @@ void watchface_notify_page_status(int param_1)
   for (; iVar2 != param_1; iVar2 = *(int *)(iVar2 + 4)) {
     FUN_0c38de00(&pppuStack_24,*(undefined4 *)(iVar2 + 8));
   }
-  func_0x0c19fa88(param_1);
+  retry_btn_cb(param_1);
   for (ppppuVar4 = (undefined4 ****)pppuStack_20; ppppuVar3 = (undefined4 ****)pppuStack_20,
       ppppuVar4 != &pppuStack_24; ppppuVar4 = (undefined4 ****)ppppuVar4[1]) {
     fill_base_info(ppppuVar4[2]);
@@ -26,14 +26,14 @@ void watchface_notify_page_status(int param_1)
   for (; ppppuVar4 = (undefined4 ****)pppuStack_20, ppppuVar3 != &pppuStack_24;
       ppppuVar3 = (undefined4 ****)ppppuVar3[1]) {
     pppuVar1 = ppppuVar3[2];
-    func_0x0c418628(pppuVar1,pppuVar1 + 0x2c);
+    FUN_0c418628(pppuVar1,pppuVar1 + 0x2c);
     FUN_0c38ec3c(pppuVar1);
   }
   for (; ppppuVar4 != &pppuStack_24; ppppuVar4 = (undefined4 ****)ppppuVar4[1]) {
     FUN_0c38c324(ppppuVar4[2]);
   }
-  func_0x0c19fa88(param_1);
-  func_0x0c19fa88(ppppuVar4);
+  retry_btn_cb(param_1);
+  retry_btn_cb(ppppuVar4);
   return;
 }
 

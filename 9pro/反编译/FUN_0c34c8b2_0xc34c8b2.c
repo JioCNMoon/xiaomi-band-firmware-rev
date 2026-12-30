@@ -1,4 +1,4 @@
-//  @ 0xc34c8b2  (thumb)
+// FUN_0c34c8b2 @ 0xc34c8b2  (thumb)
 
 undefined4 *
 FUN_0c34c8b2(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
@@ -25,10 +25,10 @@ FUN_0c34c8b2(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined
   }
   param_1[0xf] = iVar2;
   if (param_1[0x11] != 0) {
-    func_0x0c4908d4(param_1[0x11],0x10);
+    FUN_0c4908d4(param_1[0x11],0x10);
   }
-  func_0x0c0761d8(param_1 + 0x15);
-  func_0x0c187518(param_1 + 0xe);
+  FUN_0c0761d8(param_1 + 0x15);
+  FUN_0c187518(param_1 + 0xe);
   return param_1;
 }
 

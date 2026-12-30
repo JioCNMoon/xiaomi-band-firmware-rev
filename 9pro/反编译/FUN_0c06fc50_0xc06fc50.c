@@ -1,4 +1,4 @@
-//  @ 0xc06fc50  (thumb)
+// FUN_0c06fc50 @ 0xc06fc50  (thumb)
 
 void FUN_0c06fc50(int param_1)
 
@@ -41,12 +41,12 @@ void FUN_0c06fc50(int param_1)
       *(uint *)(param_1 + 0x94) = uVar4;
       iVar1 = redirect_url(param_1);
       if (iVar1 == 0) {
-        func_0x0c49884c(*puVar6,iVar5,uVar4);
-        func_0x0c03c134(puVar6 + 0x30);
+        FUN_0c49884c(*puVar6,iVar5,uVar4);
+        FUN_0c03c134(puVar6 + 0x30);
       }
       else {
-        func_0x0c498848(iVar5,uVar4);
-        func_0x0c046e58(param_1);
+        FUN_0c498848(iVar5,uVar4);
+        FUN_0c046e58(param_1);
       }
     }
   }

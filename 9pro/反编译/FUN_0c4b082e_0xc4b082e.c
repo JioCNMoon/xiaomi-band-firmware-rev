@@ -1,4 +1,4 @@
-//  @ 0xc4b082e  (thumb)
+// FUN_0c4b082e @ 0xc4b082e  (thumb)
 
 undefined4 FUN_0c4b082e(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c4b082e(int param_1,undefined4 param_2,undefined4 param_3,undefi
   
   if (in_CY && !in_ZR) {
     func_0x0c434630(0x11,0x2c7acffa,param_1,param_4,param_1,param_2);
-    func_0x0c064b8a(0x2c7ad2c4,0x26f,0x2c7ad00e);
+    FUN_0c064b8a(0x2c7ad2c4,0x26f,0x2c7ad00e);
     param_2 = extraout_r1;
   }
   iVar1 = FUN_0c4b04e4();

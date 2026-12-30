@@ -1,4 +1,4 @@
-//  @ 0xc45ea6a  (thumb)
+// FUN_0c45ea6a @ 0xc45ea6a  (thumb)
 
 undefined4 FUN_0c45ea6a(int *param_1,int param_2,undefined4 param_3,undefined1 param_4)
 
@@ -8,7 +8,7 @@ undefined4 FUN_0c45ea6a(int *param_1,int param_2,undefined4 param_3,undefined1 p
   
   *(undefined1 *)(param_1 + 4) = param_4;
   iVar1 = param_2;
-  if ((param_2 == 0) || (iVar1 = func_0x0c0711f4(), iVar1 != 0)) {
+  if ((param_2 == 0) || (iVar1 = FUN_0c0711f4(), iVar1 != 0)) {
     *param_1 = iVar1;
     param_1[1] = param_2;
     uVar2 = 0;

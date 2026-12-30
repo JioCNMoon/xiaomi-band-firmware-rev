@@ -1,4 +1,4 @@
-//  @ 0xc45f82c  (thumb)
+// FUN_0c45f82c @ 0xc45f82c  (thumb)
 
 int FUN_0c45f82c(int param_1,undefined4 param_2)
 
@@ -12,21 +12,21 @@ int FUN_0c45f82c(int param_1,undefined4 param_2)
   int iVar7;
   
   if (iRam200afb14 == 0) {
-    pcVar2 = (char *)func_0x0c071170(0x400);
+    pcVar2 = (char *)FUN_0c071170(0x400);
     if (pcVar2 == (char *)0x0) {
-      func_0x0c06b0e8(3,0x2c77edd8,0x400);
+      FUN_0c06b0e8(3,0x2c77edd8,0x400);
       return 0;
     }
-    func_0x0c480584();
-    func_0x0c0bca08();
+    FUN_0c480584();
+    font_manager_create_font_family();
     iVar4 = 0;
     iVar6 = -1;
     do {
       iVar7 = param_1 + iVar4;
       *pcVar2 = '\0';
-      iVar3 = func_0x0c0bcab0(iVar7,pcVar2,1);
+      iVar3 = FUN_0c0bcab0(iVar7,pcVar2,1);
       if (iVar3 == 0) {
-        func_0x0c06b0e8(3,0x2c77ee02);
+        FUN_0c06b0e8(3,0x2c77ee02);
         iVar7 = iVar6;
         break;
       }
@@ -38,30 +38,30 @@ int FUN_0c45f82c(int param_1,undefined4 param_2)
     if (iVar7 != -1) {
 LAB_0c45f8ac:
       func_0x0c4349c0(pcVar2,0,0x400);
-      iVar4 = func_0x0c0bcab0(iVar6,pcVar2,0x400);
+      iVar4 = FUN_0c0bcab0(iVar6,pcVar2,0x400);
       if (iVar4 != 0) {
         func_0x0c4349f0(param_2,pcVar2,0x400);
-        cVar1 = func_0x0c0b4ed2(pcVar2,0x3fe);
+        cVar1 = FUN_0c0b4ed2(pcVar2,0x3fe);
         if (cVar1 != pcVar2[0x3fe]) {
-          func_0x0c06b0e8(3,0x2c77ee69);
+          FUN_0c06b0e8(3,0x2c77ee69);
         }
-        func_0x0c0bc978();
-        func_0x0c070790(pcVar2);
+        FUN_0c0bc978();
+        FUN_0c070790(pcVar2);
         return iVar4;
       }
-      func_0x0c0bc978();
-      func_0x0c070790(pcVar2);
-      func_0x0c06b0e8(3,0x2c77ee4e);
+      FUN_0c0bc978();
+      FUN_0c070790(pcVar2);
+      FUN_0c06b0e8(3,0x2c77ee4e);
       return 0;
     }
-    func_0x0c0bc978();
-    func_0x0c070790(pcVar2);
+    FUN_0c0bc978();
+    FUN_0c070790(pcVar2);
     uVar5 = 0x2c77ee27;
   }
   else {
     uVar5 = 0x2c77edb5;
   }
-  func_0x0c06b0e8(3,uVar5);
+  FUN_0c06b0e8(3,uVar5);
   return 0;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc07b254  (thumb)
+// FUN_0c07b254 @ 0xc07b254  (thumb)
 
 int * FUN_0c07b254(int *param_1)
 
@@ -12,7 +12,7 @@ int * FUN_0c07b254(int *param_1)
   undefined4 uStack_2c;
   char acStack_28 [8];
   
-  func_0x0c477f96(acStack_28,param_1);
+  FUN_0c477f96(acStack_28,param_1);
   if (acStack_28[0] != '\0') {
     uStack_2c = *(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x1c);
     FUN_0c076d6a(uStack_2c,0x200b85fc);
@@ -29,14 +29,14 @@ int * FUN_0c07b254(int *param_1)
       *(undefined4 *)(iVar5 + 0x4c) = uVar4;
     }
     uVar1 = *(undefined1 *)(iVar5 + 0x4c);
-    uVar4 = func_0x0c486028();
+    uVar4 = FUN_0c486028();
     iVar5 = (**(code **)(*piVar2 + 0x20))(uVar4,piVar2,uVar6,iVar5,uVar1);
     if (iVar5 == 0) {
       iVar5 = *(int *)(*param_1 + -0xc) + (int)param_1;
-      getUTCMinutes(iVar5,*(uint *)(iVar5 + 0x10) | 5);
+      FUN_0c0785a8(iVar5,*(uint *)(iVar5 + 0x10) | 5);
     }
   }
-  func_0x0c477ef4(acStack_28);
+  FUN_0c477ef4(acStack_28);
   return param_1;
 }
 

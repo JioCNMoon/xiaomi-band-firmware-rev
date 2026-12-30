@@ -1,4 +1,4 @@
-//  @ 0xc2898a0  (thumb)
+// FUN_0c2898a0 @ 0xc2898a0  (thumb)
 
 int FUN_0c2898a0(uint param_1)
 
@@ -10,7 +10,7 @@ int FUN_0c2898a0(uint param_1)
   int aiStack_1a4 [97];
   undefined1 auStack_20 [8];
   
-  func_0x0c066740(&iStack_1ac,0x194);
+  FUN_0c066740(&iStack_1ac,0x194);
   iVar1 = FUN_0c283e78(&iStack_1ac);
   if (iVar1 < 0) {
     iVar1 = -1;

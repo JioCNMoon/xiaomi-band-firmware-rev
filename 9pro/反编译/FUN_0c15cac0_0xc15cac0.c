@@ -1,4 +1,4 @@
-//  @ 0xc15cac0  (thumb)
+// FUN_0c15cac0 @ 0xc15cac0  (thumb)
 
 undefined8 FUN_0c15cac0(undefined4 param_1,undefined4 param_2)
 
@@ -24,8 +24,8 @@ undefined8 FUN_0c15cac0(undefined4 param_1,undefined4 param_2)
   uStack00000014 = *(undefined4 *)(unaff_r7 + 0x48);
   uStack00000008 = *(uint *)(unaff_r7 + 0x80);
   uStack00000000 = *(uint *)(unaff_r7 + 0x84);
-  iVar3 = on_create(param_1,param_2,*(undefined4 *)(unaff_r7 + 0x40),
-                    *(undefined4 *)(unaff_r7 + 0x44));
+  iVar3 = FUN_0c15540c(param_1,param_2,*(undefined4 *)(unaff_r7 + 0x40),
+                       *(undefined4 *)(unaff_r7 + 0x44));
   uVar10 = FUN_0c14c0d0();
   if (*(int *)(unaff_r7 + 0x78) != 0) {
     FUN_0c14ae90();

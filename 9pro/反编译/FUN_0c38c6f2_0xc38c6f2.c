@@ -1,4 +1,4 @@
-//  @ 0xc38c6f2  (thumb)
+// FUN_0c38c6f2 @ 0xc38c6f2  (thumb)
 
 void FUN_0c38c6f2(int param_1,undefined4 *param_2,undefined4 *param_3,undefined4 *param_4)
 
@@ -30,25 +30,25 @@ void FUN_0c38c6f2(int param_1,undefined4 *param_2,undefined4 *param_3,undefined4
   *(undefined4 *)(param_1 + 0x94) = uVar3;
   *(undefined4 *)(param_1 + 0x98) = uVar4;
   *(undefined4 *)(param_1 + 0x9c) = uVar5;
-  iVar2 = func_0x0c418618(*(undefined4 *)(param_1 + 0x14));
+  iVar2 = FUN_0c418618(*(undefined4 *)(param_1 + 0x14));
   if (iVar2 != *(int *)(param_1 + 0x80)) {
-    func_0x0c1c2faa(*(undefined4 *)(param_1 + 0x14),(int)(short)*(int *)(param_1 + 0x80),0);
+    FUN_0c1c2faa(*(undefined4 *)(param_1 + 0x14),(int)(short)*(int *)(param_1 + 0x80),0);
   }
-  sVar1 = func_0x0c1c427c(*(undefined4 *)(param_1 + 0x14),0,0x12);
+  sVar1 = FUN_0c1c427c(*(undefined4 *)(param_1 + 0x14),0,0x12);
   if ((int)sVar1 != *(int *)(param_1 + 0x90)) {
-    func_0x0c1c2f0a(*(undefined4 *)(param_1 + 0x14),(int)(short)*(int *)(param_1 + 0x90),0);
+    FUN_0c1c2f0a(*(undefined4 *)(param_1 + 0x14),(int)(short)*(int *)(param_1 + 0x90),0);
   }
-  iVar2 = func_0x0c418608(*(undefined4 *)(param_1 + 0x14));
+  iVar2 = FUN_0c418608(*(undefined4 *)(param_1 + 0x14));
   if (iVar2 != *(int *)(param_1 + 0x98)) {
-    func_0x0c1c2eea(*(undefined4 *)(param_1 + 0x14),(int)(short)*(int *)(param_1 + 0x98),0);
+    FUN_0c1c2eea(*(undefined4 *)(param_1 + 0x14),(int)(short)*(int *)(param_1 + 0x98),0);
   }
-  sVar1 = func_0x0c1c427c(*(undefined4 *)(param_1 + 0x14),0,0x13);
+  sVar1 = FUN_0c1c427c(*(undefined4 *)(param_1 + 0x14),0,0x13);
   if ((int)sVar1 != *(int *)(param_1 + 0x94)) {
-    func_0x0c1c2f1a(*(undefined4 *)(param_1 + 0x14),(int)(short)*(int *)(param_1 + 0x94),0);
+    FUN_0c1c2f1a(*(undefined4 *)(param_1 + 0x14),(int)(short)*(int *)(param_1 + 0x94),0);
   }
-  iVar2 = func_0x0c4185f8(*(undefined4 *)(param_1 + 0x14));
+  iVar2 = FUN_0c4185f8(*(undefined4 *)(param_1 + 0x14));
   if (iVar2 != *(int *)(param_1 + 0x9c)) {
-    func_0x0c1c2efa(*(undefined4 *)(param_1 + 0x14),(int)(short)*(int *)(param_1 + 0x9c),0);
+    FUN_0c1c2efa(*(undefined4 *)(param_1 + 0x14),(int)(short)*(int *)(param_1 + 0x9c),0);
   }
   return;
 }

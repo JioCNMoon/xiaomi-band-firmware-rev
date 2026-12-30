@@ -1,4 +1,4 @@
-// dfx_uploader_set_enabled @ 0xc4304a4  (FUN_0c3a2658)
+// dfx_uploader_set_enabled @ 0xc4304a4  (thumb)
 
 void dfx_uploader_set_enabled(int param_1,int param_2,int param_3,int param_4)
 

@@ -1,4 +1,4 @@
-//  @ 0xc2a5c36  (thumb)
+// FUN_0c2a5c36 @ 0xc2a5c36  (thumb)
 
 undefined4 FUN_0c2a5c36(int param_1,uint param_2,uint *param_3)
 
@@ -16,7 +16,7 @@ undefined4 FUN_0c2a5c36(int param_1,uint param_2,uint *param_3)
     uVar3 = uVar2;
   }
   else {
-    uVar1 = func_0x0c06756c(param_1 + uVar2);
+    uVar1 = FUN_0c06756c(param_1 + uVar2);
   }
   *param_3 = uVar3 + 1;
   return uVar1;

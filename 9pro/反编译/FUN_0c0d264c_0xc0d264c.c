@@ -1,4 +1,4 @@
-//  @ 0xc0d264c  (thumb)
+// FUN_0c0d264c @ 0xc0d264c  (thumb)
 
 undefined4 FUN_0c0d264c(void)
 

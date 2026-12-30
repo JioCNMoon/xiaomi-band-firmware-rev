@@ -1,4 +1,6 @@
-//  @ 0xc3ba474  (thumb)
+// FUN_0c3ba474 @ 0xc3ba474  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined8 FUN_0c3ba474(undefined4 param_1,uint param_2,uint param_3,uint param_4)
 
@@ -30,7 +32,7 @@ LAB_0c3ba42c:
       uStack00000004 = (uint)*(byte *)(unaff_r7 + 0xf);
       uVar5 = timeHourHigh();
       _iStack00000000 = uVar5;
-      func_0x0c06b0e8(6,0x2c74afa3,0x2c6eea2e,0x2c74c42d);
+      FUN_0c06b0e8(6,_angleStart,0x2c6eea2e,0x2c74c42d);
       return uVar5;
     }
     if (param_3 == param_4) {

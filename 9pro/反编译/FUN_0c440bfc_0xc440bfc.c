@@ -1,4 +1,4 @@
-//  @ 0xc440bfc  (thumb)
+// FUN_0c440bfc @ 0xc440bfc  (thumb)
 
 void FUN_0c440bfc(void)
 
@@ -91,7 +91,7 @@ LAB_0c44088e:
     } while ((sVar1 < *(short *)(unaff_r4 + iVar4 * 2 + 0xc0)) ||
             (sVar1 <= *(short *)(unaff_r4 + iVar5 * 2 + 0xc0)));
     if ((5 < unaff_r5) && (5 < in_r12 - unaff_r5)) {
-      func_0x0c3f3afc(unaff_r4 + 0xb8);
+      FUN_0c3f3afc(unaff_r4 + 0xb8);
       iVar4 = (char)(*(char *)(unaff_r4 + 0xb8) + -1) * 0x28 + unaff_r4;
       sVar1 = *(short *)(iVar6 + 0xc0);
       *(short *)(iVar4 + 0x168) = (short)cVar2;

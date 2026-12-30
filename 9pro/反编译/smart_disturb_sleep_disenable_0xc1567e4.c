@@ -52,7 +52,7 @@ undefined8 smart_disturb_sleep_disenable(undefined4 param_1)
           default:
 LAB_0c1568be:
             if ((uVar2 < 0x20) || (uVar2 - 0xd800 < 0x800)) {
-              func_0x0c068350(auStack_48,0x10,0x2c661799);
+              FUN_0c068350(auStack_48,0x10,0x2c661799);
               uVar5 = FUN_0c14e6e8(auStack_38,auStack_48);
             }
             else {

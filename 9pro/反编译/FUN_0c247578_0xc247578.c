@@ -1,4 +1,4 @@
-//  @ 0xc247578  (thumb)
+// FUN_0c247578 @ 0xc247578  (thumb)
 
 void FUN_0c247578(void)
 
@@ -11,7 +11,7 @@ void FUN_0c247578(void)
   else {
     iVar1 = (uint)(cRam200cb4c4 == '\x01') * 2;
   }
-  func_0x0c3be240(*(undefined4 *)(*(int *)(iRam200cc860 + (iVar1 + 2) * 4) + 0x60));
+  FUN_0c3be240(*(undefined4 *)(*(int *)(iRam200cc860 + (iVar1 + 2) * 4) + 0x60));
   return;
 }
 

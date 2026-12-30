@@ -1,4 +1,4 @@
-//  @ 0xc2214d4  (thumb)
+// FUN_0c2214d4 @ 0xc2214d4  (thumb)
 
 void FUN_0c2214d4(uint param_1,undefined4 param_2,int param_3,uint param_4)
 
@@ -23,13 +23,13 @@ void FUN_0c2214d4(uint param_1,undefined4 param_2,int param_3,uint param_4)
     while (param_1 <= param_4) {
       uVar2 = (**(code **)(unaff_r7[2] + 0x28))(0);
       unaff_r9[1] = uVar2;
-      func_0x0c06b0e8(6,0x2c69c6fa,0x2c6ea7f5,0x2c69e7d1);
-      func_0x0c1d8498(unaff_r5);
+      FUN_0c06b0e8(6,0x2c69c6fa,0x2c6ea7f5,0x2c69e7d1);
+      FUN_0c1d8498(unaff_r5);
       unaff_r7[3] = unaff_r7[3] + 1;
       uVar2 = (uint)*(byte *)(unaff_r7 + 3);
       if (iRam200cade8 <= (int)uVar2) {
-        func_0x0c44f53e(unaff_r7 + 4);
-        func_0x0c1d8498();
+        FUN_0c44f53e(unaff_r7 + 4);
+        FUN_0c1d8498();
         return;
       }
       iVar3 = *unaff_r10;
@@ -40,9 +40,9 @@ void FUN_0c2214d4(uint param_1,undefined4 param_2,int param_3,uint param_4)
       unaff_r7[2] = iVar3;
       iVar3 = (*pcVar4)(uVar1);
       *unaff_r7 = iVar3 << 2;
-      unaff_r5 = func_0x0c1d78e8(iVar3 << 2);
+      unaff_r5 = FUN_0c1d78e8(iVar3 << 2);
       if (unaff_r5 == 0) {
-        func_0x0c06b0e8(3,0x2c69a986,0x2c6ea7f5,0x2c69e7d1);
+        FUN_0c06b0e8(3,0x2c69a986,0x2c6ea7f5,0x2c69e7d1);
         return;
       }
       func_0x0c4349c0(unaff_r5,0,*unaff_r7);

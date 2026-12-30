@@ -1,9 +1,9 @@
-// le_ht @ 0xc36f190  (FUN_0c3a2658)
+// le_ht @ 0xc36f190  (thumb)
 
 void le_ht(void)
 
 {
-  func_0x0c684794();
+  FUN_0c684794();
   return;
 }
 

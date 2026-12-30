@@ -1,4 +1,4 @@
-//  @ 0xc1d2d14  (thumb)
+// FUN_0c1d2d14 @ 0xc1d2d14  (thumb)
 
 void FUN_0c1d2d14(void)
 
@@ -22,7 +22,7 @@ void FUN_0c1d2d14(void)
   int iVar11;
   uint uVar12;
   
-  piVar4 = (int *)func_0x0c1d78e8();
+  piVar4 = (int *)FUN_0c1d78e8();
   if (piVar4 != (int *)0x0) {
     piVar4[1] = unaff_r7[10] + 2;
     piVar4[2] = (int)(piVar4 + 3);
@@ -59,9 +59,9 @@ LAB_0c1d3050:
       iVar7 = piVar4[1];
       if (iVar7 == *piVar4) {
         *piVar4 = iVar7 * 2;
-        piVar6 = (int *)func_0x0c1d998c(piVar4,iVar7 * 0xc + 0xc);
+        piVar6 = (int *)FUN_0c1d998c(piVar4,iVar7 * 0xc + 0xc);
         if (piVar6 == (int *)0x0) {
-          func_0x0c1d8498(piVar4);
+          FUN_0c1d8498(piVar4);
           goto LAB_0c1d3084;
         }
         piVar6[2] = (int)(piVar6 + 3);
@@ -156,14 +156,14 @@ LAB_0c1d3050:
       }
     }
   }
-  func_0x0c1d8498(piVar6);
+  FUN_0c1d8498(piVar6);
   if (unaff_r7[4] == uVar5) {
     FUN_0c1cfc00();
   }
   FUN_0c1cfcf6();
 LAB_0c1d3084:
   FUN_0c1cf874(*(undefined4 *)(unaff_r11 + 0x3c),*(undefined4 *)(unaff_r11 + 0x4c));
-  uorb_wrist_tilt_handler(*(undefined4 *)(unaff_r11 + 0x24));
+  FUN_0c1c1c88(*(undefined4 *)(unaff_r11 + 0x24));
   FUN_0c1bb38a();
   return;
 }

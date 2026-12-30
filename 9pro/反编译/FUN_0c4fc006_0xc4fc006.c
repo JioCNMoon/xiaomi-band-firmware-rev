@@ -1,4 +1,4 @@
-//  @ 0xc4fc006  (thumb)
+// FUN_0c4fc006 @ 0xc4fc006  (thumb)
 
 undefined4 FUN_0c4fc006(int param_1,int param_2,int param_3)
 
@@ -29,16 +29,16 @@ undefined4 FUN_0c4fc006(int param_1,int param_2,int param_3)
   func_0x0c500f60(uVar3,param_3 + 0x10,2,param_1);
   func_0x0c500bfc(uVar4,uVar3,4);
   iVar6 = param_2 + 0x20;
-  FUN_0c500c50(uVar4,uVar4,param_3);
-  FUN_0c500e10(uVar4,uVar4,param_1);
+  func_0x0c500c50(uVar4,uVar4,param_3);
+  func_0x0c500e10(uVar4,uVar4,param_1);
   func_0x0c500bfc(iVar6,param_3 + 0x20,2);
-  FUN_0c500c50(iVar6,iVar6,param_3 + 0x10);
-  FUN_0c500e10(iVar6,iVar6,param_1);
+  func_0x0c500c50(iVar6,iVar6,param_3 + 0x10);
+  func_0x0c500e10(iVar6,iVar6,param_1);
   func_0x0c500f60(param_2,uVar2,2,param_1);
   func_0x0c500d94(param_2,uVar4,2);
   iVar6 = param_2 + 0x10;
-  FUN_0c500e10(param_2,param_2,param_1);
-  FUN_0c5005a6(iVar6,uVar4,param_2);
+  func_0x0c500e10(param_2,param_2,param_1);
+  func_0x0c5005a6(iVar6,uVar4,param_2);
   FUN_0c4fbf48(iVar6,iVar6,uVar2,param_1);
   func_0x0c500f60(uVar5,uVar3,2,param_1);
   func_0x0c500d94(iVar6,uVar5,8);

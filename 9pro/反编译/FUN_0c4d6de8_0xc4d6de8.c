@@ -1,4 +1,4 @@
-//  @ 0xc4d6de8  (thumb)
+// FUN_0c4d6de8 @ 0xc4d6de8  (thumb)
 
 void FUN_0c4d6de8(int param_1,undefined4 param_2)
 
@@ -11,9 +11,9 @@ void FUN_0c4d6de8(int param_1,undefined4 param_2)
   *(undefined1 *)(param_1 + 1) = 6;
   *(undefined2 *)(param_1 + 0x40) = 0;
   *(undefined2 *)(param_1 + 0x42) = 0;
-  func_0x0c0e9300(param_1 + 0x44,0xc5571a5,0);
-  func_0x0c0e9300(param_1 + 0x48,0xc556fe5,0);
-  uVar1 = func_0x0c0ec33c();
+  common_utils_get_widget_canvas_cont(param_1 + 0x44,&UNK_0c5571a5,0);
+  common_utils_get_widget_canvas_cont(param_1 + 0x48,&UNK_0c556fe5,0);
+  uVar1 = refresh_pay_nfc_page_for_language();
   *(int *)(param_1 + 0x50) = param_1 + 0x50;
   *(int *)(param_1 + 0x54) = param_1 + 0x50;
   *(int *)(param_1 + 0x58) = param_1 + 0x58;

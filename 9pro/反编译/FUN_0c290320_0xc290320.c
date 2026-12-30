@@ -1,4 +1,4 @@
-//  @ 0xc290320  (thumb)
+// FUN_0c290320 @ 0xc290320  (thumb)
 
 void FUN_0c290320(void)
 
@@ -23,7 +23,7 @@ void FUN_0c290320(void)
     uVar4 = 0x2c63b1de;
   }
   else {
-    iVar3 = func_0x0c3bea48();
+    iVar3 = FUN_0c3bea48();
     if (iVar3 == 0) {
       return;
     }
@@ -32,14 +32,14 @@ void FUN_0c290320(void)
       return;
     }
     bVar1 = *(byte *)(iVar3 + 0x93);
-    uVar4 = func_0x0c0e10b8();
+    uVar4 = FUN_0c0e10b8();
     iVar6 = iVar3 + 8;
     if (*(char *)(iVar3 + 0x92) != '\0') {
       func_0x0c4349f0(0x200ce884,iVar6,0x40);
       cRam200ce8c4 = cRam200ce8dc;
       func_0x0c4349c0(auStack_44,0,0x2c);
       if (bVar1 == 0) {
-        iVar3 = func_0x0c3b73dc(0x2c6c44c9,0x2c6c472b);
+        iVar3 = weatherCurrentHumidity(0x2c6c44c9,0x2c6c472b);
         if (iVar3 == 1) {
           uVar5 = 0x2c6c472b;
           goto LAB_0c2903da;
@@ -48,11 +48,11 @@ LAB_0c2903a0:
         cRam200ce97d = '\0';
       }
       else {
-        iVar3 = func_0x0c3b73dc(0x2c6c44c9,0x2c6c46d2);
+        iVar3 = weatherCurrentHumidity(0x2c6c44c9,0x2c6c46d2);
         if (iVar3 != 1) goto LAB_0c2903a0;
         uVar5 = 0x2c6c46d2;
 LAB_0c2903da:
-        iVar3 = func_0x0c3b7514(0x2c6c44c9,uVar5,0x200ce97d,1);
+        iVar3 = weatherCurrentChanceOfRain(0x2c6c44c9,uVar5,0x200ce97d,1);
         if (iVar3 != 1) goto LAB_0c2903a0;
       }
       if ((cRam200ce8dc == '\0') && (cRam200ce97d == '\0')) {
@@ -66,8 +66,8 @@ LAB_0c2903da:
       }
       uStack_3e = 2;
       uStack_3c = 9;
-      func_0x0c3ca7b4(auStack_44);
-      iVar6 = func_0x0c1d967e(uVar4);
+      FUN_0c3ca7b4(auStack_44);
+      iVar6 = min_label(uVar4);
       uVar5 = 0x2c6c4bc8;
       uVar2 = 6;
       uVar4 = 0x2c6c545a;
@@ -78,7 +78,7 @@ LAB_0c2903da:
   }
   uVar2 = 3;
 LAB_0c29033a:
-  func_0x0c06b0e8(uVar2,uVar4,uVar5,0x2c6c607c,iVar6);
+  FUN_0c06b0e8(uVar2,uVar4,uVar5,0x2c6c607c,iVar6);
   return;
 }
 

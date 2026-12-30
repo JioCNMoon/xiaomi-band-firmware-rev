@@ -1,4 +1,4 @@
-//  @ 0xc2fa0c4  (thumb)
+// FUN_0c2fa0c4 @ 0xc2fa0c4  (thumb)
 
 int FUN_0c2fa0c4(undefined4 param_1,int param_2,undefined4 param_3,int param_4)
 
@@ -31,7 +31,7 @@ int FUN_0c2fa0c4(undefined4 param_1,int param_2,undefined4 param_3,int param_4)
     uVar3 = 0x45;
     while( true ) {
       param_3 = 0;
-      func_0x0c064b8a(0x2c6f04b7,uVar3,0);
+      FUN_0c064b8a(0x2c6f04b7,uVar3,0);
       param_2 = extraout_r1;
 LAB_0c2fa102:
       uVar4 = *(ushort *)(iVar1 + 0xe) & 0xf;
@@ -66,7 +66,7 @@ LAB_0c2fa120:
     iVar2 = param_4;
   }
   if (iStack_20 != 0) {
-    func_0x0c0707a4();
+    FUN_0c0707a4();
   }
   return iVar2;
 }

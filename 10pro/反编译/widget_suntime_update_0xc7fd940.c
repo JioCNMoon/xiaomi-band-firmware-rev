@@ -1,4 +1,4 @@
-// widget_suntime_update @ 0xc7fd940  (FUN_0c3a2658)
+// widget_suntime_update @ 0xc7fd940  (thumb)
 
 void widget_suntime_update(int param_1)
 
@@ -26,7 +26,7 @@ void widget_suntime_update(int param_1)
       iVar2 = (iVar4 - iVar2 >> 2) * 0x1000 + -1;
     }
     if (0x1fff < (uint)(iVar2 - (iVar3 + -1 + *(int *)(param_1 + 0x10)))) {
-      func_0x0c688864(*(undefined4 *)(iVar4 + -4),0x1000);
+      FUN_0c688864(*(undefined4 *)(iVar4 + -4),0x1000);
       *(int *)(param_1 + 8) = *(int *)(param_1 + 8) + -4;
       return;
     }

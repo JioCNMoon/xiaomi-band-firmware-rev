@@ -1,4 +1,4 @@
-//  @ 0xc1c25d8  (thumb)
+// FUN_0c1c25d8 @ 0xc1c25d8  (thumb)
 
 void FUN_0c1c25d8(undefined4 param_1,int param_2,int param_3,undefined4 param_4)
 
@@ -22,7 +22,7 @@ void FUN_0c1c25d8(undefined4 param_1,int param_2,int param_3,undefined4 param_4)
   if (iVar6 == 1) {
     if (0 < (int)uVar8) {
       sVar3 = interconnect_state_set(param_1);
-      sVar4 = func_0x0c1c0824(param_1);
+      sVar4 = FUN_0c1c0824(param_1);
       uVar7 = (int)(short)(sVar3 + sVar4) & ~((int)(short)(sVar3 + sVar4) >> 0x1f);
       if ((int)uVar7 <= (int)uVar8) {
         uVar8 = uVar7;
@@ -32,7 +32,7 @@ void FUN_0c1c25d8(undefined4 param_1,int param_2,int param_3,undefined4 param_4)
   }
   else if ((int)uVar8 < 0) {
     sVar3 = interconnect_state_set(param_1);
-    sVar4 = func_0x0c1c0824(param_1);
+    sVar4 = FUN_0c1c0824(param_1);
     uVar7 = (int)(short)(sVar3 + sVar4) & ~((int)(short)(sVar3 + sVar4) >> 0x1f);
     iVar6 = -uVar7;
     if ((int)(uVar8 + uVar7) < 0 != SBORROW4(uVar8,iVar6)) {
@@ -46,7 +46,7 @@ LAB_0c1c2630:
   iVar6 = (int)(short)((short)param_3 - uVar5);
   if (iVar6 < 0) {
     sVar3 = FUN_0c1bbd02(param_1);
-    sVar4 = delay_btn_event_cb(param_1);
+    sVar4 = FUN_0c1c1d68(param_1);
     uVar7 = (int)(short)(sVar3 + sVar4) & ~((int)(short)(sVar3 + sVar4) >> 0x1f);
     iVar1 = -uVar7;
     if ((int)(iVar6 + uVar7) < 0 != SBORROW4(iVar6,iVar1)) {

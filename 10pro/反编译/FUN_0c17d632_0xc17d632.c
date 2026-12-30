@@ -1,4 +1,4 @@
-// FUN_0c17d632 @ 0xc17d632  (FUN_0c3a2658)
+// FUN_0c17d632 @ 0xc17d632  (thumb)
 
 undefined4 FUN_0c17d632(int param_1,int param_2,undefined4 *param_3,uint param_4)
 
@@ -26,7 +26,7 @@ undefined4 FUN_0c17d632(int param_1,int param_2,undefined4 *param_3,uint param_4
       uStack_2c = 6;
       dnKcJnI(0xff05,&uStack_2c);
       (**(code **)(param_1 + 0x1c))(param_1,0x2cb2e474,uVar3,uStack_24);
-      uVar1 = func_0x0c17e1a8(param_1,*param_3,0x2cb2e494,&UNK_0c23d575,*param_3);
+      uVar1 = FUN_0c17e1a8(param_1,*param_3,0x2cb2e494,&UNK_0c23d575,*param_3);
       return uVar1;
     }
     (**(code **)(param_1 + 0x18))(param_1,0x2ccdb1e8,param_3[1]);

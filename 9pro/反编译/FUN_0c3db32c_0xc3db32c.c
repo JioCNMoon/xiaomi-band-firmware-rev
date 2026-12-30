@@ -1,4 +1,4 @@
-//  @ 0xc3db32c  (thumb)
+// FUN_0c3db32c @ 0xc3db32c  (thumb)
 
 void FUN_0c3db32c(int param_1)
 
@@ -12,7 +12,7 @@ void FUN_0c3db32c(int param_1)
   *(undefined1 *)(unaff_r7 + 0xb) = *(undefined1 *)(param_1 + 0xf);
   *(undefined1 *)(unaff_r7 + 0xc) = *(undefined1 *)(param_1 + 0x11);
   *(undefined1 *)(unaff_r7 + 0xd) = *(undefined1 *)(param_1 + 0x12);
-  func_0x0c065cf0();
+  FUN_0c065cf0();
   return;
 }
 

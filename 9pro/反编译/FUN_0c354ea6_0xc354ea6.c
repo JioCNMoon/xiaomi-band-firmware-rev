@@ -1,4 +1,4 @@
-//  @ 0xc354ea6  (thumb)
+// FUN_0c354ea6 @ 0xc354ea6  (thumb)
 
 int FUN_0c354ea6(byte *param_1,undefined4 *param_2)
 
@@ -21,7 +21,7 @@ int FUN_0c354ea6(byte *param_1,undefined4 *param_2)
   if (uVar3 <= uVar4) {
     uVar2 = uVar3;
   }
-  iVar1 = func_0x0c06ee02(param_1,*param_2,uVar2);
+  iVar1 = FUN_0c06ee02(param_1,*param_2,uVar2);
   if (iVar1 == 0) {
     if (uVar3 < uVar4) {
       iVar1 = -1;

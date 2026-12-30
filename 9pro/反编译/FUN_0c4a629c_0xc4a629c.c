@@ -1,4 +1,4 @@
-//  @ 0xc4a629c  (thumb)
+// FUN_0c4a629c @ 0xc4a629c  (thumb)
 
 /* WARNING: Possible PIC construction at 0x0c4a7818: Changing call to branch */
 /* WARNING: Possible PIC construction at 0x0c4a7892: Changing call to branch */
@@ -22,10 +22,10 @@ void FUN_0c4a629c(void)
 
 {
   uRamd0220c04 = uRamd0220c04 & 0xff9fffff;
-  func_0x0c4ab4e0();
+  FUN_0c4ab4e0();
   uRamd03300a0 = uRamd03300a0 | 0x80000;
   FUN_0c4a534c();
-  func_0x0c4a7718();
+  hwtimer_alloc();
   func_0x0c4349d0();
   (*(code *)0x27f367)();
   return;

@@ -1,4 +1,4 @@
-//  @ 0xc39f3c8  (thumb)
+// FUN_0c39f3c8 @ 0xc39f3c8  (thumb)
 
 void FUN_0c39f3c8(void)
 

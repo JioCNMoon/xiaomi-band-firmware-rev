@@ -1,4 +1,6 @@
-//  @ 0xc2d60e0  (thumb)
+// FUN_0c2d60e0 @ 0xc2d60e0  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c2d60e0(undefined4 param_1,int param_2,undefined4 param_3)
 
@@ -18,7 +20,7 @@ void FUN_0c2d60e0(undefined4 param_1,int param_2,undefined4 param_3)
   iVar2 = *(int *)(param_2 + 0x38);
   if (*(short *)(iVar1 + 0x30) == 0) {
     if (iVar2 != 0) {
-      func_0x0c1e3e08(iVar2,0x2c62996e);
+      vibrate_custom_timer_cb(iVar2,0x2c62996e);
       *(undefined4 *)(param_2 + 0x38) = 0;
     }
   }
@@ -31,7 +33,7 @@ void FUN_0c2d60e0(undefined4 param_1,int param_2,undefined4 param_3)
   iVar2 = *(int *)(param_2 + 0x2c);
   if (*(char *)(iVar1 + 0x14) == '\x0f') {
     if (iVar2 != 0) {
-      func_0x0c1e3e08(iVar2,0x2c62996e);
+      vibrate_custom_timer_cb(iVar2,0x2c62996e);
       *(undefined4 *)(param_2 + 0x2c) = 0;
     }
   }
@@ -46,23 +48,23 @@ void FUN_0c2d60e0(undefined4 param_1,int param_2,undefined4 param_3)
   if (iVar2 != 0) {
     uVar3 = *(undefined4 *)(param_2 + 0x24);
     if (*(int *)(param_2 + 0x38) != 0) {
-      func_0x0c1bc8b8(*(int *)(param_2 + 0x38),uVar3,0xd,0,2);
+      watch_sport_swim_outdoor(*(int *)(param_2 + 0x38),uVar3,0xd,0,2);
       uVar3 = *(undefined4 *)(param_2 + 0x38);
       iVar2 = *(int *)(param_2 + 0x2c);
     }
-    func_0x0c1bc8b8(iVar2,uVar3,0xd,0,2);
+    watch_sport_swim_outdoor(iVar2,uVar3,0xd,0,2);
   }
-  func_0x0c1c11e4(param_2,&UNK_0c34c789);
-  func_0x0c1c11e4(param_2,&UNK_0c34fae1);
+  FUN_0c1c11e4(param_2,&UNK_0c34c789);
+  FUN_0c1c11e4(param_2,&UNK_0c34fae1);
   if (*(short *)(iVar1 + 0x30) == 0) {
     puVar4 = &UNK_0c34fae1;
   }
   else {
     puVar4 = &UNK_0c34c789;
   }
-  func_0x0c1c1158(param_2,puVar4,7,param_3);
-  func_0x0c1c11e4(*(undefined4 *)(param_2 + 0x34),&UNK_0c354a59);
-  func_0x0c1c1158(*(undefined4 *)(param_2 + 0x34),&UNK_0c354a59,7,param_3);
+  close_sync_timer(param_2,puVar4,7,param_3);
+  FUN_0c1c11e4(*(undefined4 *)(param_2 + 0x34),_FUN_0c2d61fc);
+  close_sync_timer(*(undefined4 *)(param_2 + 0x34),_FUN_0c2d61fc,7,param_3);
   return;
 }
 

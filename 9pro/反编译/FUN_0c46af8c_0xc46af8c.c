@@ -1,4 +1,4 @@
-//  @ 0xc46af8c  (thumb)
+// FUN_0c46af8c @ 0xc46af8c  (thumb)
 
 void FUN_0c46af8c(undefined4 param_1)
 
@@ -11,11 +11,11 @@ void FUN_0c46af8c(undefined4 param_1)
   func_0x0c4349c0(auStack_160,0,0x150);
   auStack_160[0] = 0x130c11;
   uStack_158 = 0xd;
-  iVar1 = func_0x0c292894(param_1);
+  iVar1 = FUN_0c292894(param_1);
   if (iVar1 < 0) {
     uStack_150 = 1;
   }
-  func_0x0c44f53e(auStack_160);
+  FUN_0c44f53e(auStack_160);
   return;
 }
 

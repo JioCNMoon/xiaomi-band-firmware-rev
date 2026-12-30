@@ -1,4 +1,4 @@
-//  @ 0xc19fc54  (thumb)
+// FUN_0c19fc54 @ 0xc19fc54  (thumb)
 
 void FUN_0c19fc54(int param_1,int param_2,undefined4 param_3)
 
@@ -17,8 +17,8 @@ void FUN_0c19fc54(int param_1,int param_2,undefined4 param_3)
       uVar3 = 0x2c6782f8;
     }
   }
-  func_0x0c06b0e8(6,0x2c6764ef,0x2c6764e7,uVar3,param_3);
-  uVar3 = func_0x0c181344();
+  FUN_0c06b0e8(6,0x2c6764ef,0x2c6764e7,uVar3,param_3);
+  uVar3 = refresh_cur_watchface();
   if (param_2 == 3) {
     uVar2 = 0xe;
   }
@@ -28,8 +28,8 @@ void FUN_0c19fc54(int param_1,int param_2,undefined4 param_3)
   else {
     uVar2 = 0x10;
   }
-  func_0x0c182bb4(uVar3,uVar2,param_3);
-  uVar3 = func_0x0c181344();
+  FUN_0c182bb4(uVar3,uVar2,param_3);
+  uVar3 = refresh_cur_watchface();
   if (param_2 == 3) {
     uVar2 = 0xf;
   }
@@ -39,8 +39,8 @@ void FUN_0c19fc54(int param_1,int param_2,undefined4 param_3)
   else {
     uVar2 = 0x11;
   }
-  uVar1 = func_0x0c06b470(0);
-  func_0x0c182bb4(uVar3,uVar2,uVar1);
+  uVar1 = num_connects(0);
+  FUN_0c182bb4(uVar3,uVar2,uVar1);
   if (param_2 == 3) {
     puVar4 = (undefined1 *)(param_1 + 0x12);
   }

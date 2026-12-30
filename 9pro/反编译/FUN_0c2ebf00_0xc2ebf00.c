@@ -1,4 +1,4 @@
-//  @ 0xc2ebf00  (thumb)
+// FUN_0c2ebf00 @ 0xc2ebf00  (thumb)
 
 undefined4 FUN_0c2ebf00(void)
 
@@ -10,31 +10,31 @@ undefined4 FUN_0c2ebf00(void)
   int unaff_r6;
   undefined1 *unaff_r9;
   
-  uVar1 = func_0x0c1d28d0(*(undefined4 *)(unaff_r5 + 0xc),7);
-  func_0x0c1d9dfc(*unaff_r4 + 8,uVar1);
-  uVar1 = func_0x0c1d28d0(*(undefined4 *)(unaff_r5 + 0xc),5);
-  func_0x0c1d2836(*unaff_r4 + 8,uVar1);
-  func_0x0c1d9e5e(*unaff_r4 + 8,0x66);
-  func_0x0c1d920c(*unaff_r4 + 0x10);
-  func_0x0c1d9e5e(*unaff_r4 + 0x10,0xff);
-  func_0x0c1d920c(*unaff_r4 + 0x18);
-  func_0x0c1d9edc(*unaff_r4 + 0x18,0x26);
+  uVar1 = FUN_0c1d28d0(*(undefined4 *)(unaff_r5 + 0xc),7);
+  FUN_0c1d9dfc(*unaff_r4 + 8,uVar1);
+  uVar1 = FUN_0c1d28d0(*(undefined4 *)(unaff_r5 + 0xc),5);
+  FUN_0c1d2836(*unaff_r4 + 8,uVar1);
+  FUN_0c1d9e5e(*unaff_r4 + 8,0x66);
+  FUN_0c1d920c(*unaff_r4 + 0x10);
+  FUN_0c1d9e5e(*unaff_r4 + 0x10,0xff);
+  FUN_0c1d920c(*unaff_r4 + 0x18);
+  FUN_0c1d9edc(*unaff_r4 + 0x18,0x26);
   iVar2 = *unaff_r4;
-  uVar1 = func_0x0c1c13ec();
-  func_0x0c1d9ece(iVar2 + 0x18,uVar1);
-  uVar1 = func_0x0c1d28d0(*(undefined4 *)(unaff_r5 + 0xc),2);
-  func_0x0c1d9ec0(*unaff_r4 + 0x18,uVar1);
+  uVar1 = async_cb();
+  FUN_0c1d9ece(iVar2 + 0x18,uVar1);
+  uVar1 = FUN_0c1d28d0(*(undefined4 *)(unaff_r5 + 0xc),2);
+  notice_label(*unaff_r4 + 0x18,uVar1);
   iVar2 = *unaff_r4;
-  uVar1 = func_0x0c1d28d0(*(undefined4 *)(unaff_r5 + 0xc),7);
-  func_0x0c1d9dd0(iVar2 + 0x18,0x4a,uVar1);
+  uVar1 = FUN_0c1d28d0(*(undefined4 *)(unaff_r5 + 0xc),7);
+  FUN_0c1d9dd0(iVar2 + 0x18,0x4a,uVar1);
   iVar2 = *unaff_r4;
-  uVar1 = func_0x0c1d28d0(*(undefined4 *)(unaff_r5 + 0xc),3);
-  func_0x0c1d9dd0(iVar2 + 0x18,0x4b,uVar1);
-  func_0x0c1d920c(*unaff_r4 + 0x28);
-  func_0x0c1d9dd0(*unaff_r4 + 0x28,9,1);
+  uVar1 = FUN_0c1d28d0(*(undefined4 *)(unaff_r5 + 0xc),3);
+  FUN_0c1d9dd0(iVar2 + 0x18,0x4b,uVar1);
+  FUN_0c1d920c(*unaff_r4 + 0x28);
+  FUN_0c1d9dd0(*unaff_r4 + 0x28,9,1);
   *unaff_r9 = 1;
   if (((unaff_r6 == 0) || (*(int *)(unaff_r6 + 8) == unaff_r5)) && (cRam200a1cc5 != '\0')) {
-    func_0x0c434ff4();
+    FUN_0c434ff4();
   }
   return 0x200d1790;
 }

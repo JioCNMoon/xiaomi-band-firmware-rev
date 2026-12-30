@@ -1,4 +1,4 @@
-//  @ 0xc2f6328  (thumb)
+// FUN_0c2f6328 @ 0xc2f6328  (thumb)
 
 short FUN_0c2f6328(int param_1)
 

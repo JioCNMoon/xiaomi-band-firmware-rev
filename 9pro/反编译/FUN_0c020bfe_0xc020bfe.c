@@ -1,4 +1,4 @@
-//  @ 0xc020bfe  (thumb)
+// FUN_0c020bfe @ 0xc020bfe  (thumb)
 
 int FUN_0c020bfe(int param_1,undefined4 param_2,undefined4 param_3,int param_4)
 

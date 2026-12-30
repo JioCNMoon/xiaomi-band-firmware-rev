@@ -14,7 +14,7 @@ int _suspendTimers(int param_1,undefined4 *param_2)
   param_1 = 0;
   uVar3 = 0x9d;
   do {
-    func_0x0c064b8a(0x2c6f0474,uVar3);
+    FUN_0c064b8a(0x2c6f0474,uVar3);
     puVar4 = extraout_r1;
 LAB_0c2f9f1c:
     iVar5 = 9;
@@ -28,7 +28,7 @@ LAB_0c2f9f36:
       }
       uVar3 = *(undefined4 *)(param_1 + 0x10);
       if (param_2[5] != 0) {
-        func_0x0c0707a4();
+        FUN_0c0707a4();
       }
       *param_2 = uVar3;
       param_2[1] = 0;

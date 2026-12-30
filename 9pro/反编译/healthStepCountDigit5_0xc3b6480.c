@@ -10,7 +10,7 @@ void healthStepCountDigit5(undefined4 param_1,code *param_2)
   undefined4 uStack_30;
   undefined4 uStack_2c;
   
-  func_0x0c1d9218(&uStack_5c);
+  FUN_0c1d9218(&uStack_5c);
   uStack_30 = 0;
   uStack_2c = 0;
   puStack_58 = &UNK_0c432bd5;

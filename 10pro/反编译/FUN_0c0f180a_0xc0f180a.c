@@ -1,4 +1,4 @@
-// FUN_0c0f180a @ 0xc0f180a  (FUN_0c3a2658)
+// FUN_0c0f180a @ 0xc0f180a  (thumb)
 
 uint FUN_0c0f180a(void)
 
@@ -35,7 +35,7 @@ uint FUN_0c0f180a(void)
   int iStack_20;
   
   uVar4 = 0;
-  uVar7 = func_0x0c124180(0x2cb25830,0x641,0);
+  uVar7 = FUN_0c124180(0x2cb25830,0x641,0);
   VectorHalvingAdd(extraout_d4,unaff_d14,4,0);
   uVar1 = *(uint *)(unaff_r6 + (int)uVar7);
   if (uVar1 < 10) {
@@ -49,11 +49,11 @@ uint FUN_0c0f180a(void)
     if (iVar2 == unaff_r7 * uVar1) {
       return 0;
     }
-    func_0x0c130d20(3,0x2cb23ffc,0x2ccbeda0,iVar2);
+    FUN_0c130d20(3,0x2cb23ffc,0x2ccbeda0,iVar2);
     return 1;
   }
   uVar4 = 0;
-  uVar7 = func_0x0c124180(0x2cb25830,0x674,0);
+  uVar7 = FUN_0c124180(0x2cb25830,0x674,0);
   VectorHalvingAdd(extraout_d4_00,unaff_d14,4,0);
   iVar2 = (int)uVar7 + 0x32c;
   coprocessor_store(0xc,in_cr2,iVar2);
@@ -69,21 +69,21 @@ uint FUN_0c0f180a(void)
     if (iVar2 == iStack_20 * uVar1) {
       return 0;
     }
-    func_0x0c130d20(3,0x2cb23fa4,0x2ccbed94,iVar2);
+    FUN_0c130d20(3,0x2cb23fa4,0x2ccbed94,iVar2);
     return 1;
   }
   piVar5 = (int *)0x0;
-  uVar7 = func_0x0c124180(0x2cb25830,0x698);
+  uVar7 = FUN_0c124180(0x2cb25830,0x698);
   iVar2 = (int)((ulonglong)uVar7 >> 0x20);
   VectorHalvingAdd(extraout_d4_01,unaff_d14,4,0);
   coprocessor_load(0xc,in_cr2,unaff_r4 + 0x32c);
   uVar1 = *(uint *)(unaff_r6 + (int)uVar7);
   if (9 < uVar1) {
-    func_0x0c124180(0x2cb25830,0x6bb,0);
+    FUN_0c124180(0x2cb25830,0x6bb,0);
     VectorHalvingAdd(extraout_d4_02,unaff_d14,4,0);
     coprocessor_store(0xc,in_cr2,unaff_r8 + 0x32c);
-    uStack_110 = func_0x0c131664(0);
-    func_0x0c134a70(&uStack_110,&iStack_104);
+    uStack_110 = FUN_0c131664(0);
+    FUN_0c134a70(&uStack_110,&iStack_104);
     return (iStack_100 << 5 | iStack_fc << 0xb | iStack_104 >> 1) & 0xffffU |
            ((iStack_f4 + 1) * 0x20 | (iStack_f0 + -0x50) * 0x200 | uStack_f8) << 0x10;
   }
@@ -94,7 +94,7 @@ uint FUN_0c0f180a(void)
       if (-1 < iVar3) {
         iVar3 = *(int *)(uVar1 * 8 + 0x200eef28);
         if (iVar2 == 1) {
-          uVar7 = func_0x0c67e7f8(uStack_c0,uStack_bc,iVar3,iVar3 >> 0x1f);
+          uVar7 = FUN_0c67e7f8(uStack_c0,uStack_bc,iVar3,iVar3 >> 0x1f);
           *(undefined8 *)piVar5 = uVar7;
           return 0;
         }
@@ -105,7 +105,7 @@ uint FUN_0c0f180a(void)
         *(short *)piVar5 = sStack_b8 * (short)iVar3;
         return 0;
       }
-      func_0x0c130d20(3,0x2cb23ed4,0x2ccbed88);
+      FUN_0c130d20(3,0x2cb23ed4,0x2ccbed88);
     }
     return 1;
   }

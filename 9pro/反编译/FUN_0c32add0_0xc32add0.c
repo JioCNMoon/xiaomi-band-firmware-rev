@@ -1,4 +1,4 @@
-//  @ 0xc32add0  (thumb)
+// FUN_0c32add0 @ 0xc32add0  (thumb)
 
 void FUN_0c32add0(int param_1,undefined4 param_2,int param_3)
 
@@ -20,10 +20,10 @@ void FUN_0c32add0(int param_1,undefined4 param_2,int param_3)
     for (; uVar3 = (uint)bVar4, uVar3 < *(byte *)(param_3 + 0x10); bVar4 = bVar4 + 1) {
       iVar1 = FUN_0c3288f8(param_3 + 0x18,uVar5);
       if (iVar1 == 0) {
-        puVar2 = (undefined2 *)func_0x0c071170(4);
+        puVar2 = (undefined2 *)FUN_0c071170(4);
         func_0x0c4349c0(puVar2,0,4);
         *puVar2 = *(undefined2 *)(param_3 + uVar3 * 2 + 6);
-        func_0x0c31a180(puVar2);
+        FUN_0c31a180(puVar2);
       }
       else if (*(short *)(param_3 + 2) == 0) {
         *(undefined2 *)(iVar1 + 0xc) = *(undefined2 *)(param_3 + uVar3 * 2 + 6);
@@ -33,7 +33,7 @@ void FUN_0c32add0(int param_1,undefined4 param_2,int param_3)
       }
     }
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

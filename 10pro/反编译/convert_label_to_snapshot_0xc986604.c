@@ -1,4 +1,4 @@
-// convert_label_to_snapshot @ 0xc986604  (FUN_0c3a2658)
+// convert_label_to_snapshot @ 0xc986604  (thumb)
 
 void convert_label_to_snapshot(undefined4 param_1,undefined4 param_2,int *param_3)
 
@@ -65,7 +65,7 @@ void convert_label_to_snapshot(undefined4 param_1,undefined4 param_2,int *param_
       iStack_1c = param_3[0xd];
     }
   }
-  func_0x0c986d20(param_1,param_2,&iStack_50);
+  FUN_0c986d20(param_1,param_2,&iStack_50);
   return;
 }
 

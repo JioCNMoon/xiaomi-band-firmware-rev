@@ -1,4 +1,4 @@
-// get_factory_test_result @ 0xc92fafc  (FUN_0c3a2658)
+// get_factory_test_result @ 0xc92fafc  (thumb)
 
 undefined4 * get_factory_test_result(undefined4 *param_1)
 

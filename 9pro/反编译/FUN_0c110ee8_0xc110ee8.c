@@ -1,4 +1,4 @@
-//  @ 0xc110ee8  (thumb)
+// FUN_0c110ee8 @ 0xc110ee8  (thumb)
 
 undefined2 FUN_0c110ee8(void)
 
@@ -16,14 +16,14 @@ undefined2 FUN_0c110ee8(void)
   if ((cRam200bbce5 == '\x01') && (cRam200bbce8 == '\0')) {
     return 0;
   }
-  iVar1 = func_0x0c454bb0(&uStack_1c);
+  iVar1 = FUN_0c454bb0(&uStack_1c);
   if (iVar1 != 0) {
     return 0xff;
   }
   uRam200bbcea = 1;
   cRam200bbcf0 = cRam200bbcf0 + '\x01';
   sRam200bbcfc = sRam200bbcfc + 1;
-  iVar1 = func_0x0c44e7e0(0,&UNK_0c18da45,&uStack_1c);
+  iVar1 = FUN_0c44e7e0(0,&UNK_0c18da45,&uStack_1c);
   if ((cRam200bbcee == '\0') && (iVar1 != 0xd)) {
     cRam200bbd04 = cRam200bbcee;
     sRam200bbd00 = sRam200bbd00 + 1;

@@ -1,4 +1,4 @@
-//  @ 0xc3e6eba  (thumb)
+// FUN_0c3e6eba @ 0xc3e6eba  (thumb)
 
 bool FUN_0c3e6eba(int *param_1)
 
@@ -13,7 +13,7 @@ bool FUN_0c3e6eba(int *param_1)
   *(int *)(iVar1 + 4) = param_1[1];
   *param_1 = 0;
   param_1[1] = 0;
-  func_0x0c070790();
+  FUN_0c070790();
   piVar2 = (int *)piVar3[0xb];
   if (piVar2 == piVar3 + 10) {
     iVar1 = *piVar3;
@@ -21,7 +21,7 @@ bool FUN_0c3e6eba(int *param_1)
     *(int *)(iVar1 + 4) = piVar3[1];
     piVar3[1] = 0;
     *piVar3 = 0;
-    func_0x0c46fc84(piVar3 + 2,piVar3[9]);
+    FUN_0c46fc84(piVar3 + 2,piVar3[9]);
   }
   return piVar2 == piVar3 + 10;
 }

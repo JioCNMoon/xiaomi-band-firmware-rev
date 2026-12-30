@@ -6,12 +6,12 @@ longlong widget_update_record(void)
   int iVar1;
   uint uVar2;
   
-  iVar1 = on_language_changed();
+  iVar1 = FUN_0c154e5c();
   if (iVar1 == 0) {
     FUN_0c14c0d0();
   }
   else {
-    iVar1 = on_create();
+    iVar1 = FUN_0c15540c();
     FUN_0c14c0d0();
     FUN_0c14ae90();
     if (-1 < iVar1) {

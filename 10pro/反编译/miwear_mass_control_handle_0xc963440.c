@@ -1,4 +1,4 @@
-// miwear_mass_control_handle @ 0xc963440  (FUN_0c3a2658)
+// miwear_mass_control_handle @ 0xc963440  (thumb)
 
 undefined4
 miwear_mass_control_handle(undefined4 param_1,uint param_2,undefined4 param_3,undefined4 param_4)
@@ -58,7 +58,7 @@ LAB_0c963494:
     }
   }
 LAB_0c9634d2:
-  uVar1 = func_0x0c8c83e8(param_1,param_2,param_3,piVar3,param_4);
+  uVar1 = FUN_0c8c83e8(param_1,param_2,param_3,piVar3,param_4);
   return uVar1;
 }
 

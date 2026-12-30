@@ -1,4 +1,4 @@
-//  @ 0xc310096  (thumb)
+// FUN_0c310096 @ 0xc310096  (thumb)
 
 void FUN_0c310096(int *param_1,undefined4 param_2)
 
@@ -13,7 +13,7 @@ void FUN_0c310096(int *param_1,undefined4 param_2)
   
   if (((char)param_1[3] == '\x01') || ((char)param_1[3] == -0x3e)) {
     iVar6 = *param_1;
-    piVar2 = (int *)func_0x0c071170(0x1c);
+    piVar2 = (int *)FUN_0c071170(0x1c);
     func_0x0c4349c0(piVar2,0,0x1c);
     *(char *)((int)piVar2 + 0x17) = (char)param_2;
     *piVar2 = (int)param_1;

@@ -1,4 +1,4 @@
-//  @ 0xc1ff47c  (thumb)
+// FUN_0c1ff47c @ 0xc1ff47c  (thumb)
 
 void FUN_0c1ff47c(void)
 
@@ -16,7 +16,7 @@ void FUN_0c1ff47c(void)
   uStack_d4 = 0;
   uStack_d0 = 0;
   uStack_cc = 0;
-  func_0x0c433d4c(auStack_d8);
+  FUN_0c433d4c(auStack_d8);
   return;
 }
 

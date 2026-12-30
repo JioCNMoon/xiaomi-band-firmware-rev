@@ -1,4 +1,4 @@
-//  @ 0xc328c50  (thumb)
+// FUN_0c328c50 @ 0xc328c50  (thumb)
 
 void FUN_0c328c50(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -23,10 +23,10 @@ void FUN_0c328c50(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
       }
       (*pcRam200d528c)(*(undefined4 *)(iVar1 + 0xc),0x14,uVar2);
     }
-    func_0x0c30ea04(0x200d52f8,iVar1);
-    func_0x0c070790(iVar1 + -4);
+    FUN_0c30ea04(0x200d52f8,iVar1);
+    FUN_0c070790(iVar1 + -4);
   }
-  func_0x0c070790(param_4);
+  FUN_0c070790(param_4);
   return;
 }
 

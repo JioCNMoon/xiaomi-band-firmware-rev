@@ -1,4 +1,4 @@
-//  @ 0xc1b9fe4  (thumb)
+// FUN_0c1b9fe4 @ 0xc1b9fe4  (thumb)
 
 void FUN_0c1b9fe4(int param_1)
 
@@ -12,7 +12,7 @@ void FUN_0c1b9fe4(int param_1)
   if (((int)uVar3 == 0) && (uVar2 = *(byte *)(iVar1 + 5) & 8, (*(byte *)(iVar1 + 5) & 8) == 0)) {
     uRam200bf38c = *(undefined4 *)(iVar1 + 0x24);
     uRam200bf388 = iVar1;
-    func_0x0c482050(iVar1);
+    FUN_0c482050(iVar1);
     uRam200bf388 = uVar2;
     uRam200bf38c = uVar2;
   }

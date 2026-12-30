@@ -1,4 +1,4 @@
-//  @ 0xc008074  (thumb)
+// FUN_0c008074 @ 0xc008074  (thumb)
 
 undefined4 FUN_0c008074(char param_1)
 
@@ -9,7 +9,7 @@ undefined4 FUN_0c008074(char param_1)
   bVar1 = param_1 - 1;
   if (bVar1 < 3) {
     bRam20080a51 = bVar1;
-    uVar2 = (*(code *)0xc53053d)(bVar1,0x20080ac0);
+    uVar2 = (*(code *)&UNK_0c53053d)(bVar1,0x20080ac0);
     return uVar2;
   }
   return 0xffffffff;

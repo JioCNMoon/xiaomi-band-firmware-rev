@@ -22,7 +22,7 @@ int lv_disp_enable_invalidation(char *param_1,int param_2)
       *pcVar3 = cVar1 + '\x01';
       if ((char)(cVar1 + '\x01') != '\0') break;
     } while (pcVar3 != param_1);
-    iVar2 = func_0x0c0b1498(param_1 + 0x20,param_1,abStack_50 + iVar5);
+    iVar2 = FUN_0c0b1498(param_1 + 0x20,param_1,abStack_50 + iVar5);
     if (iVar2 != 0) goto LAB_0c0a7608;
     iVar5 = iVar5 + 0x10;
   } while (iVar5 != 0x30);
@@ -33,7 +33,7 @@ int lv_disp_enable_invalidation(char *param_1,int param_2)
     *pbVar6 = *pbVar6 ^ *pbVar4;
     pbVar6 = pbVar6 + 1;
   } while (pbVar4 != (byte *)(param_2 + 0x2f));
-  iVar2 = func_0x0c0b115c(param_1 + 0x20,abStack_50,0x100);
+  iVar2 = fs_seek(param_1 + 0x20,abStack_50,0x100);
   if (iVar2 == 0) {
     func_0x0c4349f0(param_1,auStack_30,0x10);
   }

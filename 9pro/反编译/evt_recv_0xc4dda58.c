@@ -167,7 +167,7 @@ undefined4 evt_recv(uint param_1,uint param_2)
           }
         }
         else if (uVar7 == 0x40) {
-          uVar6 = func_0x0c4de0ac(param_1,param_2);
+          uVar6 = FUN_0c4de0ac(param_1,param_2);
           return uVar6;
         }
       }

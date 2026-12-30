@@ -27,8 +27,8 @@ undefined4 healthExerciseProgress(void)
   else {
     unaff_r10[4] = piVar2[4];
   }
-  func_0x0c070790(piVar2[1]);
-  func_0x0c070790(piVar2);
+  FUN_0c070790(piVar2[1]);
+  FUN_0c070790(piVar2);
   return 0;
 }
 

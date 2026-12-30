@@ -1,4 +1,4 @@
-//  @ 0xc4b195c  (thumb)
+// FUN_0c4b195c @ 0xc4b195c  (thumb)
 
 void FUN_0c4b195c(void)
 
@@ -67,7 +67,7 @@ void FUN_0c4b195c(void)
             pcVar5 = *(code **)(iVar11 * 4 + 0x200eafd0);
             if (pcVar5 != (code *)0x0) break;
             func_0x0c434630(0x10,0x2c7ad4dd);
-            func_0x0c064b8a(0x2c7ad550,0x13f);
+            FUN_0c064b8a(0x2c7ad550,0x13f);
             puVar4 = extraout_r1;
           }
           *pcVar12 = (char)uVar6;

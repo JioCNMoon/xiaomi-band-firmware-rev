@@ -1,4 +1,4 @@
-// bt_parse_convert_file @ 0xc430020  (FUN_0c3a2658)
+// bt_parse_convert_file @ 0xc430020  (thumb)
 
 void bt_parse_convert_file(void)
 

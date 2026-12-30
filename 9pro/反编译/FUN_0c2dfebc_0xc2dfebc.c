@@ -1,4 +1,4 @@
-//  @ 0xc2dfebc  (thumb)
+// FUN_0c2dfebc @ 0xc2dfebc  (thumb)
 
 void FUN_0c2dfebc(int param_1)
 
@@ -18,9 +18,9 @@ void FUN_0c2dfebc(int param_1)
     uVar3 = 0xe;
     uVar2 = 0xf000c;
   }
-  func_0x0c3b466c(uVar2,uVar3,iVar1 == 0);
+  bg_img_opa(uVar2,uVar3,iVar1 == 0);
   FUN_0c2dd18c(iVar4);
-  func_0x0c3b466c(0x430004,0,1);
+  bg_img_opa(0x430004,0,1);
   FUN_0c2dfe74(param_1);
   FUN_0c2dd698(1);
   return;

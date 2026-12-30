@@ -137,7 +137,7 @@ LAB_0c1e8626:
   unaff_r5 = unaff_r5 + 3;
   goto LAB_0c1e88a8;
 code_r0x0c1e870a:
-  if (puVar8 != (undefined1 *)0x0) goto code_r0x0c1e87ba;
+  if (puVar8 != (undefined1 *)0x0) goto LAB_0c1e87ba;
   for (uVar6 = 0; unaff_r6 != uVar6; uVar6 = uVar6 + 1) {
     param_4[uVar6] = *(char *)(unaff_r9 + uVar6);
   }
@@ -147,7 +147,7 @@ code_r0x0c1e870a:
     param_4[uVar6] = *(char *)(unaff_r9 + uVar6) + *pcVar5;
   }
   goto LAB_0c1e8626;
-code_r0x0c1e87ba:
+LAB_0c1e87ba:
   iVar7 = 0;
   while (*(int *)(unaff_r7 + 0x34) = iVar7, unaff_r6 != *(uint *)(unaff_r7 + 0x34)) {
     iVar7 = *(int *)(unaff_r7 + 0x34);

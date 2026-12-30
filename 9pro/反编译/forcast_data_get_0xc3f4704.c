@@ -1,5 +1,7 @@
 // forcast_data_get @ 0xc3f4704  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 undefined4 forcast_data_get(void)
 
 {
@@ -19,7 +21,7 @@ undefined4 forcast_data_get(void)
       if ((*unaff_r5 != 0) && (iVar2 = unaff_r5[2], unaff_r4 < iVar2)) break;
       uStack00000004 = 0x2c75c448;
       uStack00000008 = 0x7e;
-      func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc,0x45);
+      city_list_create(4,0x2c75c420,_weather_write_data_async_work,0x45);
       in_lr = unaff_r5[1];
       unaff_r4 = unaff_r4 + 1;
       unaff_d8 = CONCAT44(fVar3,(float)unaff_d8 + fVar3);

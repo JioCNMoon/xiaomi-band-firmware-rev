@@ -1,4 +1,4 @@
-//  @ 0xc0b0c20  (thumb)
+// FUN_0c0b0c20 @ 0xc0b0c20  (thumb)
 
 int FUN_0c0b0c20(undefined4 *param_1,undefined4 param_2,uint param_3)
 
@@ -18,11 +18,11 @@ int FUN_0c0b0c20(undefined4 *param_1,undefined4 param_2,uint param_3)
     if ((((*(int *)(pcVar4 + 0x10) << 0x1f < 0) ||
          (uVar5 = *(uint *)(pcVar4 + 0xc), *(uint *)(pcVar4 + 0xc) <= param_3)) &&
         ((*pcVar4 != 'Q' ||
-         ((param_3 == 0xc && (iVar2 = func_0x0c459b78(param_1[0xf],param_2,0), iVar2 == 0)))))) &&
+         ((param_3 == 0xc && (iVar2 = FUN_0c459b78(param_1[0xf],param_2,0), iVar2 == 0)))))) &&
        ((*(char *)*param_1 != 'R' || (param_3 == 0xc)))) {
       cVar1 = ((char *)*param_1)[1];
       if (cVar1 == '\x06') {
-        iVar2 = func_0x0c0b0b48(param_1[0xf],(int)*(char *)(param_1 + 2),param_2,param_3);
+        iVar2 = FUN_0c0b0b48(param_1[0xf],(int)*(char *)(param_1 + 2),param_2,param_3);
         return iVar2;
       }
       if (cVar1 == '\t') {

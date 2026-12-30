@@ -1,9 +1,9 @@
-// loadPageStyle @ 0xc533812  (FUN_0c3a2658)
+// loadPageStyle @ 0xc533812  (thumb)
 
 void loadPageStyle(void)
 
 {
-  func_0x0c9d5abc();
+  FUN_0c9d5abc();
   return;
 }
 

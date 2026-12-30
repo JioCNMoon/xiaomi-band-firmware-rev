@@ -1,4 +1,4 @@
-// handle_devices_list_data @ 0xc74ca48  (FUN_0c3a2658)
+// handle_devices_list_data @ 0xc74ca48  (thumb)
 
 void handle_devices_list_data(uint param_1,uint param_2,int param_3)
 
@@ -17,7 +17,7 @@ void handle_devices_list_data(uint param_1,uint param_2,int param_3)
     iVar4 = *(int *)(*piRam2013c118 + 0x50);
     if ((iVar4 != 0) && ((uint)*(ushort *)(iVar4 + 8) == param_1 >> 0x10)) {
       auStack_19[0] = (undefined1)param_1;
-      iVar1 = func_0x0c72ad7c(*piRam2013c118 + 0x58,0,1,auStack_19);
+      iVar1 = FUN_0c72ad7c(*piRam2013c118 + 0x58,0,1,auStack_19);
       if ((iVar1 != 0) && (param_2 != 0)) {
         if (*(char *)(iVar4 + 5) == '\a') {
           bVar3 = *(byte *)(iVar1 + 2) | 4;

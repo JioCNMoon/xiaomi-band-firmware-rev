@@ -1,4 +1,4 @@
-//  @ 0xc405588  (thumb)
+// FUN_0c405588 @ 0xc405588  (thumb)
 
 undefined8 FUN_0c405588(float param_1,int param_2,int param_3)
 

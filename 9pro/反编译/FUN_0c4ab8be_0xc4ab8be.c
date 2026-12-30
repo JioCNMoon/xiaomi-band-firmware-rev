@@ -1,4 +1,4 @@
-//  @ 0xc4ab8be  (thumb)
+// FUN_0c4ab8be @ 0xc4ab8be  (thumb)
 
 uint FUN_0c4ab8be(int param_1)
 
@@ -11,7 +11,7 @@ uint FUN_0c4ab8be(int param_1)
   iVar2 = param_1;
   if (in_CY && !in_ZR) {
     func_0x0c434630(0x12,0x2c7aba9a,param_1,0x52);
-    iVar2 = func_0x0c064b8a(0x2c7abb91,0x14e,0x2c7abab8);
+    iVar2 = FUN_0c064b8a(0x2c7abb91,0x14e,0x2c7abab8);
   }
   if (1 < iVar2 - 0x50U) {
     iVar2 = FUN_0c4ab5fc();

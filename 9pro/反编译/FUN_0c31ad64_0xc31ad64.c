@@ -1,4 +1,4 @@
-//  @ 0xc31ad64  (thumb)
+// FUN_0c31ad64 @ 0xc31ad64  (thumb)
 
 int FUN_0c31ad64(byte *param_1,byte *param_2,uint *param_3,uint param_4)
 
@@ -41,7 +41,7 @@ code_r0x0c31ad86:
   case 7:
     uVar6 = (uint)abStack_29[0];
     param_1 = param_1 + uVar6;
-    uVar3 = func_0x0c31ae74(param_1,param_2,param_3,param_4);
+    uVar3 = FUN_0c31ae74(param_1,param_2,param_3,param_4);
     iVar8 = iVar8 + uVar6;
     if ((uVar3 != 0) || (uVar3 = *param_3, uVar3 == 0)) {
       return iVar8 + uVar3;
@@ -88,7 +88,7 @@ code_r0x0c31ae2a:
   default:
     goto LAB_0c31ae68;
   }
-  func_0x0c45d4b4(param_2,param_1 + 1,uVar5);
+  FUN_0c45d4b4(param_2,param_1 + 1,uVar5);
   return iVar2;
 code_r0x0c31addc:
   iVar7 = abStack_29[0] + uVar3;

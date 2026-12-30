@@ -22,22 +22,22 @@ void watchface_config_update_trial_period(undefined4 param_1,undefined4 param_2)
   undefined1 *puVar14;
   
 code_r0x0c18ca3c:
-  func_0x0c06b0e8(param_1,param_2);
+  FUN_0c06b0e8(param_1,param_2);
   do {
     unaff_r7[4] = unaff_r7[4] + 1;
     if ((int)(uint)*(ushort *)(unaff_r7[2] + 0x18) <= unaff_r7[4]) {
-      uVar6 = func_0x0c06b470(0);
+      uVar6 = num_connects(0);
       *(undefined4 *)(*(int *)(unaff_r6 + 0x40) + 8) = uVar6;
       uVar6 = *(undefined4 *)(unaff_r6 + 0x2c);
       unaff_r7[5] = unaff_r6 + 0x20;
-      func_0x0c47db20(unaff_r6 + 0x20,uVar6,0x194);
+      FUN_0c47db20(unaff_r6 + 0x20,uVar6,0x194);
       FUN_0c18a204(unaff_r7[5]);
       uVar6 = *(undefined4 *)(unaff_r6 + 0x10);
       *(undefined1 *)(unaff_r7 + 0x14) = 0xb;
       iVar7 = FUN_0c187aaa(0x2c67301c,uVar6,unaff_r7 + 0x14);
       if (iVar7 < 0) {
-        puVar8 = (undefined4 *)func_0x0c064120();
-        func_0x0c06b0e8(3,0x2c67179c,0x2c6711dc,*puVar8);
+        puVar8 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+        FUN_0c06b0e8(3,0x2c67179c,0x2c6711dc,*puVar8);
       }
       update_tz_label();
       return;
@@ -71,7 +71,7 @@ LAB_0c18c9aa:
       iVar9 = unaff_r7[3];
       uVar12 = (uint)*(byte *)(*(int *)(unaff_r6 + 0x44) + 0x1a);
     }
-    func_0x0c06b0e8(6,0x2c67243b);
+    FUN_0c06b0e8(6,0x2c67243b);
     if ((*(char *)(iVar13 + unaff_r7[5]) != '\x04') && (iVar9 < (int)(uint)*(ushort *)(iVar7 + 10)))
     {
       *(int *)(iVar7 + 4) = *(int *)(iVar7 + 4) - *(int *)(*(int *)(iVar7 + 0xc) + iVar9 * 4);
@@ -159,7 +159,7 @@ LAB_0c18c9aa:
       uVar6 = 6;
       uVar10 = 0x2c67246c;
     }
-    func_0x0c06b0e8(uVar6,uVar10);
+    FUN_0c06b0e8(uVar6,uVar10);
   } while( true );
   param_1 = 3;
   param_2 = 0x2c672427;

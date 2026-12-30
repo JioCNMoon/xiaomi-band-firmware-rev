@@ -1,4 +1,4 @@
-//  @ 0xc068780  (thumb)
+// FUN_0c068780 @ 0xc068780  (thumb)
 
 int FUN_0c068780(byte *param_1,int param_2,byte *param_3,int *param_4)
 
@@ -180,7 +180,7 @@ code_r0x0c068860:
       iStack_34 = param_4[8];
       iStack_30 = param_4[9];
       iStack_2c = param_4[10];
-      func_0x0c0712f4(&iStack_54);
+      FUN_0c0712f4(&iStack_54);
       iVar1 = FUN_0c068350(param_1,iVar7,0x2c5e41fe);
       goto LAB_0c06894a;
     case 0x33:

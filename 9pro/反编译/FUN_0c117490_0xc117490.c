@@ -1,4 +1,4 @@
-//  @ 0xc117490  (thumb)
+// FUN_0c117490 @ 0xc117490  (thumb)
 
 int FUN_0c117490(uint param_1)
 

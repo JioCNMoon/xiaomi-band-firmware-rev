@@ -1,4 +1,4 @@
-//  @ 0xc44f936  (thumb)
+// FUN_0c44f936 @ 0xc44f936  (thumb)
 
 int FUN_0c44f936(int param_1,undefined4 param_2)
 
@@ -26,7 +26,7 @@ int FUN_0c44f936(int param_1,undefined4 param_2)
         else {
           pcVar2 = *(code **)(iVar3 + 0x5c);
           if (pcVar2 == (code *)0x0) {
-            func_0x0c0b57f8(param_1);
+            FUN_0c0b57f8(param_1);
           }
           else {
             iVar1 = (*pcVar2)(*(undefined4 *)(param_1 + 0x58));
@@ -35,7 +35,7 @@ int FUN_0c44f936(int param_1,undefined4 param_2)
       }
     }
     else {
-      func_0x0c0b5896();
+      FUN_0c0b5896();
       iVar1 = 0;
     }
   }

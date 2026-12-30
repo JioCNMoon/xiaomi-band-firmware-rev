@@ -1,4 +1,4 @@
-//  @ 0xc06674e  (thumb)
+// FUN_0c06674e @ 0xc06674e  (thumb)
 
 undefined4 FUN_0c06674e(byte *param_1,int param_2,int param_3)
 

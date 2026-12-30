@@ -1,4 +1,4 @@
-//  @ 0xc2ee2c0  (thumb)
+// FUN_0c2ee2c0 @ 0xc2ee2c0  (thumb)
 
 void FUN_0c2ee2c0(int param_1,int param_2)
 
@@ -8,7 +8,7 @@ void FUN_0c2ee2c0(int param_1,int param_2)
       if (param_2 != 0) {
         FUN_0c2ee194();
       }
-      func_0x0c09996e(0x200d2910);
+      FUN_0c09996e(0x200d2910);
     }
   }
   else {

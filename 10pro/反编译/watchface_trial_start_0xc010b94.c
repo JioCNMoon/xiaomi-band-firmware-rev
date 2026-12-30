@@ -1,4 +1,4 @@
-// watchface_trial_start @ 0xc010b94  (FUN_0c3a2658)
+// watchface_trial_start @ 0xc010b94  (thumb)
 
 void watchface_trial_start(int param_1)
 

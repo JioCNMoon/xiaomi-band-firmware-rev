@@ -1,4 +1,4 @@
-// gattc_connected_callback @ 0xc312b9c  (FUN_0c3a2658)
+// gattc_connected_callback @ 0xc312b9c  (thumb)
 
 undefined4 gattc_connected_callback(int param_1)
 

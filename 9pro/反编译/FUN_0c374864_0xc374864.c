@@ -1,4 +1,4 @@
-//  @ 0xc374864  (thumb)
+// FUN_0c374864 @ 0xc374864  (thumb)
 
 bool FUN_0c374864(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -7,7 +7,7 @@ bool FUN_0c374864(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 
   bool bVar2;
   
   if (param_1 == (int *)0x0) {
-    func_0x0c35e5e0(3,0x2c741ce6,0x2c741cd8,199,param_4);
+    FUN_0c35e5e0(3,0x2c741ce6,0x2c741cd8,199,param_4);
     bVar2 = false;
   }
   else {

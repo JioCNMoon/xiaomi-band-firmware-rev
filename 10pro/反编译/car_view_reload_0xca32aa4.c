@@ -1,14 +1,41 @@
-// car_view_reload @ 0xca32aa4  (FUN_0c3a2658)
+// car_view_reload @ 0xca32aa4  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
-void car_view_reload(undefined4 param_1,undefined4 param_2,int param_3)
+void car_view_reload(void)
 
 {
-  int unaff_r5;
+  uint unaff_r7;
+  bool in_ZR;
+  bool in_CY;
+  bool in_OV;
   
-  *(short *)(param_3 + 4) = (short)(unaff_r5 << 10);
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  if (!in_OV) {
+    software_interrupt(0x86b5d4);
+  }
+  if (in_CY && !in_ZR) {
+    in_CY = 0xff9ae6aa < unaff_r7;
+    in_OV = SCARRY4(unaff_r7,0x651955);
+    in_ZR = unaff_r7 == 0xff9ae6ab;
+  }
+  if (!in_OV) {
+    software_interrupt(0x86b8dc);
+  }
+  if (in_CY && !in_ZR) {
+    in_CY = false;
+    in_OV = SCARRY4(unaff_r7,0);
+    in_ZR = unaff_r7 == 0;
+  }
+  if (!in_OV) {
+    software_interrupt(0x86bad0);
+  }
+  if (in_CY && !in_ZR) {
+    in_OV = SCARRY4(unaff_r7,6);
+  }
+  if (!in_OV) {
+    software_interrupt(0x86bbac);
+  }
+                    /* WARNING: Bad instruction - Truncating control flow here */
   halt_baddata();
 }
 

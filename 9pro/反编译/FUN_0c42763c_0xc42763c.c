@@ -1,4 +1,4 @@
-//  @ 0xc42763c  (thumb)
+// FUN_0c42763c @ 0xc42763c  (thumb)
 
 void FUN_0c42763c(undefined4 param_1,int *param_2)
 
@@ -30,7 +30,7 @@ void FUN_0c42763c(undefined4 param_1,int *param_2)
   }
   pbVar2[0xb] = pbVar2[3];
 LAB_0c427626:
-  func_0x0c0761d8(unaff_r7 + 4);
+  FUN_0c0761d8(unaff_r7 + 4);
   return;
 }
 

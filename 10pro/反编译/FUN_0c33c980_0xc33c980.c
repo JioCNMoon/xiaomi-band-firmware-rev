@@ -1,4 +1,4 @@
-// FUN_0c33c980 @ 0xc33c980  (FUN_0c3a2658)
+// FUN_0c33c980 @ 0xc33c980  (thumb)
 
 void FUN_0c33c980(int param_1,undefined4 param_2,uint param_3)
 
@@ -30,10 +30,10 @@ void FUN_0c33c980(int param_1,undefined4 param_2,uint param_3)
     iVar3 = (param_3 & 0x7f) << 1;
     break;
   default:
-    func_0x0c130d20(3,0x2cb67290,0x2cd065e0,param_2);
+    FUN_0c130d20(3,0x2cb67290,0x2cd065e0,param_2);
     return;
   }
-  func_0x0c33d46c(param_1,0xc,uVar2,iVar3);
+  FUN_0c33d46c(param_1,0xc,uVar2,iVar3);
   return;
 }
 

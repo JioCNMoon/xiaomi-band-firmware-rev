@@ -1,4 +1,4 @@
-// create_literal_dir @ 0xc97daf0  (FUN_0c3a2658)
+// create_literal_dir @ 0xc97daf0  (thumb)
 
 void create_literal_dir(void)
 

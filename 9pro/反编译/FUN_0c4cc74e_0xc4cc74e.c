@@ -1,4 +1,4 @@
-//  @ 0xc4cc74e  (thumb)
+// FUN_0c4cc74e @ 0xc4cc74e  (thumb)
 
 void FUN_0c4cc74e(undefined4 param_1,undefined4 param_2,ushort param_3)
 
@@ -13,7 +13,7 @@ void FUN_0c4cc74e(undefined4 param_1,undefined4 param_2,ushort param_3)
   uStack_10 = (uint)param_3;
   uStack_c = 0;
   uStack_14 = param_2;
-  func_0x0c4cd6ec(2,&uStack_18);
+  FUN_0c4cd6ec(2,&uStack_18);
   return;
 }
 

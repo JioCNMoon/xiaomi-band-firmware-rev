@@ -1,4 +1,4 @@
-//  @ 0xc0fede4  (thumb)
+// FUN_0c0fede4 @ 0xc0fede4  (thumb)
 
 undefined4
 FUN_0c0fede4(undefined4 param_1,int param_2,undefined8 *param_3,undefined8 *param_4,
@@ -77,7 +77,7 @@ LAB_0c0fee08:
       return 1;
     }
 LAB_0c0feed6:
-    uVar6 = func_0x0c48607c(uVar3,uVar5);
+    uVar6 = FUN_0c48607c(uVar3,uVar5);
   }
   if (*(char *)(param_4 + 1) == '\x13') {
     uVar7 = *param_4;
@@ -86,7 +86,7 @@ LAB_0c0feed6:
     if (*(char *)(param_4 + 1) != '\x03') {
       return 0;
     }
-    uVar7 = func_0x0c48607c(*(undefined4 *)param_4,*(undefined4 *)((int)param_4 + 4));
+    uVar7 = FUN_0c48607c(*(undefined4 *)param_4,*(undefined4 *)((int)param_4 + 4));
   }
   uVar6 = FUN_0c0fe542(param_1,param_2,(int)uVar6,(int)((ulonglong)uVar6 >> 0x20),uVar7);
   uVar4 = 0x13;

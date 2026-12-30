@@ -1,4 +1,4 @@
-// LE_Set_Connectionless_CTE_Transmit_Enable @ 0xc3a1e5a  (FUN_0c3a2658)
+// LE_Set_Connectionless_CTE_Transmit_Enable @ 0xc3a1e5a  (thumb)
 
 undefined4
 LE_Set_Connectionless_CTE_Transmit_Enable

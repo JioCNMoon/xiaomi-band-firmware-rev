@@ -1,4 +1,6 @@
-//  @ 0xc0c0a28  (thumb)
+// FUN_0c0c0a28 @ 0xc0c0a28  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 int FUN_0c0c0a28(void)
 
@@ -32,10 +34,10 @@ int FUN_0c0c0a28(void)
   
   iVar4 = FUN_0c0be6d4();
   if ((iVar4 == 0) ||
-     (((unaff_r7[7] == -1 || (iVar4 = func_0x0c44f6ca(), iVar4 == 0)) &&
+     (((unaff_r7[7] == -1 || (iVar4 = FUN_0c44f6ca(), iVar4 == 0)) &&
       ((unaff_r7[8] == -1 ||
-       (iVar4 = func_0x0c44f620(*(undefined4 *)(unaff_r4 + 100),*(undefined4 *)(unaff_r4 + 0x170),
-                                unaff_r7[8] * 0x14 + *(int *)(unaff_r4 + 0x164)), iVar4 == 0)))))) {
+       (iVar4 = FUN_0c44f620(*(undefined4 *)(unaff_r4 + 100),*(undefined4 *)(unaff_r4 + 0x170),
+                             unaff_r7[8] * 0x14 + *(int *)(unaff_r4 + 0x164)), iVar4 == 0)))))) {
 LAB_0c0c0a3a:
     iVar4 = 0;
     goto LAB_0c0c0a3e;
@@ -53,7 +55,7 @@ LAB_0c0c0afc:
     iVar13 = *(int *)(unaff_r7[6] + 0xc);
     iVar4 = lv_chart_get_point_pos_by_id();
     if (unaff_r7[3] != 0) goto LAB_0c0c0a3a;
-    func_0x0c0669b4(iVar4,*(undefined4 *)(unaff_r4 + 0x2e8));
+    FUN_0c0669b4(iVar4,*(undefined4 *)(unaff_r4 + 0x2e8));
     pbVar12 = (byte *)(iVar4 + *(int *)(unaff_r4 + 0x2ec));
     for (uVar2 = 0; uVar2 < (uint)unaff_r7[4]; uVar2 = uVar2 + 1) {
       if (*(int *)unaff_r7[5] != *(int *)(iVar13 + 8)) {
@@ -179,7 +181,7 @@ LAB_0c0c0cc0:
       func_0x0c434888();
       iVar4 = lv_chart_get_point_pos_by_id();
       if (unaff_r7[3] != 0) goto LAB_0c0c0a3a;
-      func_0x0c0669b4(iVar4,*(undefined4 *)(unaff_r4 + 0x2e8));
+      FUN_0c0669b4(iVar4,*(undefined4 *)(unaff_r4 + 0x2e8));
       iVar13 = *(int *)(unaff_r4 + 0x2ec);
       *(undefined1 *)(iVar4 + iVar13) = 0x2d;
       pbVar12 = (byte *)(unaff_r7[10] + -1);
@@ -219,10 +221,11 @@ LAB_0c0c0cc0:
     pbVar16 = pbVar16 + 0x10;
     uVar19 = ((uint)(iVar14 * 0x239b961b) >> 0x11 | iVar14 * -0x34f28000) * -0x54f16877 ^ uVar19;
     uVar19 = (uVar3 + (uVar19 >> 0xd | uVar19 << 0x13)) * 5 + 0x561ccd1b;
-    uVar3 = ((uint)(unaff_r7[1] * -0x54f16877) >> 0x10 | unaff_r7[1] * -0x68770000) * 0x38b34ae5 ^
-            uVar3;
+    uVar3 = _FUN_0c0c0af0 * ((uint)(unaff_r7[1] * -0x54f16877) >> 0x10 | unaff_r7[1] * -0x68770000)
+            ^ uVar3;
     uVar3 = (uVar20 + (uVar3 >> 0xf | uVar3 << 0x11)) * 5 + 0xbcaa747;
-    uVar20 = ((uint)(iVar13 * 0x38b34ae5) >> 0xf | iVar13 * -0x6a360000) * -0x5e1c746d ^ uVar20;
+    uVar20 = ((uint)(_FUN_0c0c0af0 * iVar13) >> 0xf | _FUN_0c0c0af0 * iVar13 * 0x20000) *
+             -0x5e1c746d ^ uVar20;
     uVar20 = (uVar18 + (uVar20 >> 0x11 | uVar20 << 0xf)) * 5 + 0x96cd1c35;
     uVar18 = ((uint)(*unaff_r7 * -0x5e1c746d) >> 0xe | *unaff_r7 * 0x2e4c0000) * 0x239b961b ^ uVar18
     ;
@@ -234,7 +237,7 @@ LAB_0c0c0cc0:
     goto code_r0x0c0c0d56;
   case 2:
     uVar5 = 0;
-    goto code_r0x0c0c0d50;
+    goto lv_gpu_load_vgbuf;
   case 3:
     uVar5 = 0;
     goto code_r0x0c0c0d4a;
@@ -285,8 +288,8 @@ code_r0x0c0c0d04:
 code_r0x0c0c0d0a:
   uVar5 = uVar5 ^ (uint)pbVar12[9] << 8;
 code_r0x0c0c0d10:
-  uVar20 = uVar20 ^ ((pbVar12[8] ^ uVar5) * 0x38b34ae5 >> 0xf | (pbVar12[8] ^ uVar5) * -0x6a360000)
-                    * -0x5e1c746d;
+  uVar5 = _FUN_0c0c0af0 * (pbVar12[8] ^ uVar5);
+  uVar20 = uVar20 ^ (uVar5 >> 0xf | uVar5 * 0x20000) * -0x5e1c746d;
 code_r0x0c0c0d24:
   uVar5 = (uint)pbVar12[7] << 0x18;
 code_r0x0c0c0d28:
@@ -294,13 +297,13 @@ code_r0x0c0c0d28:
 code_r0x0c0c0d2e:
   uVar5 = uVar5 ^ (uint)pbVar12[5] << 8;
 code_r0x0c0c0d34:
-  uVar3 = uVar3 ^ ((uVar5 ^ pbVar12[4]) * -0x54f16877 >> 0x10 | (uVar5 ^ pbVar12[4]) * -0x68770000)
-                  * 0x38b34ae5;
+  uVar3 = uVar3 ^ _FUN_0c0c0af0 *
+                  ((uVar5 ^ pbVar12[4]) * -0x54f16877 >> 0x10 | (uVar5 ^ pbVar12[4]) * -0x68770000);
 code_r0x0c0c0d46:
   uVar5 = (uint)pbVar12[3] << 0x18;
 code_r0x0c0c0d4a:
   uVar5 = uVar5 | (uint)pbVar12[2] << 0x10;
-code_r0x0c0c0d50:
+lv_gpu_load_vgbuf:
   uVar5 = uVar5 ^ (uint)pbVar12[1] << 8;
 code_r0x0c0c0d56:
   uVar19 = uVar19 ^ ((*pbVar12 ^ uVar5) * 0x239b961b >> 0x11 | (*pbVar12 ^ uVar5) * -0x34f28000) *
@@ -308,10 +311,10 @@ code_r0x0c0c0d56:
 LAB_0c0c0d6a:
   iVar13 = (uVar2 ^ uVar18) + (uVar2 ^ uVar19) + (uVar2 ^ uVar3) + (uVar2 ^ uVar20);
   iVar6 = (uVar2 ^ uVar3) + iVar13;
-  iVar14 = func_0x0c0be6b0(iVar13,(uVar2 ^ uVar18) + iVar13,iVar6);
-  iVar6 = func_0x0c0be6b0(iVar6);
-  uVar23 = func_0x0c0be6b0((uVar2 ^ uVar20) + iVar13);
-  iVar13 = func_0x0c0be6b0((int)((ulonglong)uVar23 >> 0x20));
+  iVar14 = FUN_0c0be6b0(iVar13,(uVar2 ^ uVar18) + iVar13,iVar6);
+  iVar6 = FUN_0c0be6b0(iVar6);
+  uVar23 = FUN_0c0be6b0((uVar2 ^ uVar20) + iVar13);
+  iVar13 = FUN_0c0be6b0((int)((ulonglong)uVar23 >> 0x20));
   iVar14 = iVar14 + iVar6 + (int)uVar23 + iVar13;
   unaff_r7[0xb] = iVar6 + iVar14;
   unaff_r7[10] = iVar14;

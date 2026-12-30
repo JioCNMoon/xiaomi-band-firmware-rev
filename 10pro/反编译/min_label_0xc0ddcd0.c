@@ -1,4 +1,4 @@
-// min_label @ 0xc0ddcd0  (FUN_0c3a2658)
+// min_label @ 0xc0ddcd0  (thumb)
 
 undefined4 min_label(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -10,7 +10,7 @@ undefined4 min_label(int param_1,undefined4 param_2,undefined4 param_3,undefined
   undefined4 uVar3;
   
   if (param_1 == 0) {
-    func_0x0c124180(0x2cb236ac,0x3c1,0,param_4,param_4);
+    FUN_0c124180(0x2cb236ac,0x3c1,0,param_4,param_4);
   }
   else if (*(int *)(param_1 + 0xc) != 0) {
     bVar2 = 0;
@@ -36,12 +36,12 @@ undefined4 min_label(int param_1,undefined4 param_2,undefined4 param_3,undefined
         *(char *)(*(int *)(param_1 + 8) + 1) = (char)*(undefined4 *)(*(int *)(param_1 + 4) + 4);
         *(undefined4 *)(*(int *)(param_1 + 8) + 4) = *(undefined4 *)(*(int *)(param_1 + 4) + 8);
         *(undefined1 *)(*(int *)(param_1 + 8) + 9) = *(undefined1 *)(*(int *)(param_1 + 4) + 0xd);
-        func_0x0c1610de(*(undefined4 *)(param_1 + 8));
+        FUN_0c1610de(*(undefined4 *)(param_1 + 8));
       }
       else {
-        func_0x0c1610ce(*(char *)(param_1 + 0x1c),param_2,uVar4);
+        FUN_0c1610ce(*(char *)(param_1 + 0x1c),param_2,uVar4);
       }
-      func_0x0c14690c(param_1 + 0x10);
+      FUN_0c14690c(param_1 + 0x10);
     }
     else {
       bVar1 = (bool)isCurrentModePrivileged();

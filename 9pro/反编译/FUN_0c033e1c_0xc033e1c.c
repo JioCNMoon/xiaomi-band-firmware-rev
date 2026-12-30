@@ -1,4 +1,4 @@
-//  @ 0xc033e1c  (thumb)
+// FUN_0c033e1c @ 0xc033e1c  (thumb)
 
 /* WARNING: Restarted to delay deadcode elimination for space: stack */
 
@@ -54,7 +54,7 @@ void FUN_0c033e1c(int param_1,uint *param_2,int param_3,int param_4,undefined4 p
   iVar25 = *(int *)(param_1 + 0x1268);
   param_4 = param_4 + *(int *)(param_1 + 0x11f4) * -2;
   param_2[0x60] = *(int *)(param_1 + 0x1254) + *(int *)(param_1 + 0x1258) >> 2;
-  iVar5 = func_0x0c026f78((iVar25 + -0xa00 >> 3) + 1 >> 1);
+  iVar5 = FUN_0c026f78((iVar25 + -0xa00 >> 3) + 1 >> 1);
   param_2[0x61] = iVar5 >> 1;
   if (*(int *)(param_1 + 0x1240) == 0) {
     iVar12 = 0x100 - *(int *)(param_1 + 0x11b0);
@@ -174,13 +174,13 @@ LAB_0c0349e2:
     do {
       iVar26 = *(int *)(param_1 + 0x11dc);
       iVar6 = iVar28 + iVar26 * -3 >> 1;
-      FUN_0c030368(iVar12,param_4,1,iVar6);
+      DLCHayMedium(iVar12,param_4,1,iVar6);
       func_0x0c034bec(iVar12 + iVar6 * 2,param_4 + iVar6 * 2,iVar26 * 6);
       iVar28 = iVar26 * 3 + iVar6;
-      FUN_0c030368(iVar12 + iVar28 * 2,param_4 + iVar28 * 2,2,iVar6);
+      DLCHayMedium(iVar12 + iVar28 * 2,param_4 + iVar28 * 2,2,iVar6);
       param_4 = param_4 + *(int *)(param_1 + 0x11e8) * 2;
       if (*(int *)(param_1 + 0x123c) < 1) {
-        FUN_0c031ba8(aiStack_94,&uStack_15c,iVar12,*(undefined4 *)(param_1 + 0x11f8),
+        DLCKaiMedium(aiStack_94,&uStack_15c,iVar12,*(undefined4 *)(param_1 + 0x11f8),
                      *(int *)(param_1 + 0x1218) + 1,param_5,param_6 + (param_6 & 1) + iVar5);
       }
       else {
@@ -194,8 +194,8 @@ LAB_0c0349e2:
       else {
         aiStack_94[0] = aiStack_94[0] + iVar28;
       }
-      uStack_158 = FUN_0c031918(auStack_154,aiStack_94,*(undefined4 *)(param_1 + 0x1218));
-      FUN_0c0330c0(auStack_f4,auStack_154,*(undefined4 *)(param_1 + 0x1218));
+      uStack_158 = DLCHayBold(auStack_154,aiStack_94,*(undefined4 *)(param_1 + 0x1218));
+      DLCLiShu(auStack_f4,auStack_154,*(undefined4 *)(param_1 + 0x1218));
       uVar21 = -uStack_15c;
       if ((int)(uStack_15c << 0x1f) < 0) {
         uVar21 = ~uStack_15c;

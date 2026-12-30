@@ -1,4 +1,4 @@
-// heartrate_event_track_page_enter @ 0xc793000  (FUN_0c3a2658)
+// heartrate_event_track_page_enter @ 0xc793000  (thumb)
 
 undefined4
 heartrate_event_track_page_enter
@@ -38,7 +38,7 @@ heartrate_event_track_page_enter
       return uVar2;
     }
   }
-  func_0x0c130d20(3,0x2cc86edc,0x2cc87128,0x2cc87124,param_3,param_4);
+  FUN_0c130d20(3,0x2cc86edc,0x2cc87128,0x2cc87124,param_3,param_4);
   return 0x7e;
 }
 

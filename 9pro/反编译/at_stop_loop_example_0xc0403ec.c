@@ -12,9 +12,9 @@ int at_stop_loop_example(int param_1)
      (unaff_r5 = *(int *)(*(int *)(param_1 + 0x10) + 0x1c), unaff_r5 != 0)) goto LAB_0c040404;
   uVar2 = 0x9e;
   while( true ) {
-    func_0x0c064b8a(0x2c5d9c4e,uVar2,0);
+    FUN_0c064b8a(0x2c5d9c4e,uVar2,0);
 LAB_0c040404:
-    iVar1 = func_0x0c069dfc(unaff_r5 + 0x10);
+    iVar1 = ftp_entry_path(unaff_r5 + 0x10);
     if (iVar1 < 0) {
       return iVar1;
     }
@@ -31,7 +31,7 @@ LAB_0c040404:
   }
   iVar1 = -5;
 LAB_0c040442:
-  func_0x0c069e8c(unaff_r5 + 0x10);
+  FUN_0c069e8c(unaff_r5 + 0x10);
   return iVar1;
 }
 

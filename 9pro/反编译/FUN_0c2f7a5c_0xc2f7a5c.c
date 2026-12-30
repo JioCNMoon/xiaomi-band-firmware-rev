@@ -1,11 +1,11 @@
-//  @ 0xc2f7a5c  (thumb)
+// FUN_0c2f7a5c @ 0xc2f7a5c  (thumb)
 
 void FUN_0c2f7a5c(int param_1)
 
 {
   int *piVar1;
   
-  func_0x0c46a920();
+  FUN_0c46a920();
   piVar1 = (int *)0x200d2820;
   do {
     piVar1 = (int *)*piVar1;

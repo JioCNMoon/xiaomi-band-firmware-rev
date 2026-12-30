@@ -1,4 +1,4 @@
-//  @ 0xc14c3b0  (thumb)
+// FUN_0c14c3b0 @ 0xc14c3b0  (thumb)
 
 void FUN_0c14c3b0(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -9,7 +9,7 @@ void FUN_0c14c3b0(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   int iVar3;
   undefined8 uVar4;
   
-  uVar4 = func_0x0c152346(param_3,param_4,0xf);
+  uVar4 = FUN_0c152346(param_3,param_4,0xf);
   iVar2 = (int)uVar4;
   if (iVar2 != 0) {
     for (iVar3 = 0; iVar3 < (int)(uint)*(byte *)(iVar2 + 5); iVar3 = iVar3 + 1) {

@@ -1,4 +1,4 @@
-// _wearinput_update_device_detail @ 0xc67eee0  (FUN_0c3a2658)
+// _wearinput_update_device_detail @ 0xc67eee0  (thumb)
 
 int _wearinput_update_device_detail(undefined4 param_1,undefined4 param_2)
 
@@ -62,7 +62,7 @@ int _wearinput_update_device_detail(undefined4 param_1,undefined4 param_2)
     *(undefined4 *)((int)register0x00000054 + -0x1c0) = uVar7;
     *(undefined4 *)((int)register0x00000054 + -0x200) = 0xffffffff;
     do {
-      iVar3 = func_0x0c67ecbc(iVar1,*(undefined4 *)((int)register0x00000054 + -0x1c0));
+      iVar3 = FUN_0c67ecbc(iVar1,*(undefined4 *)((int)register0x00000054 + -0x1c0));
       if (iVar3 != 0) {
         return 9;
       }
@@ -70,7 +70,7 @@ int _wearinput_update_device_detail(undefined4 param_1,undefined4 param_2)
       puVar6 = (undefined1 *)((int)register0x00000054 + -0x200);
       iVar3 = (*pcVar8)(0,iVar1);
     } while (iVar3 == 8);
-    func_0x0c67ed54((undefined1 *)((int)register0x00000054 + -0x200));
+    FUN_0c67ed54((undefined1 *)((int)register0x00000054 + -0x200));
     if (iVar3 != 6) {
       return 9;
     }
@@ -124,7 +124,7 @@ int _wearinput_update_device_detail(undefined4 param_1,undefined4 param_2)
     *unaff_r5 = 0;
     do {
       unaff_r10 = 9;
-      iVar1 = func_0x0c67ecbc(unaff_r6,*(undefined4 *)((int)register0x00000054 + -0x5b0));
+      iVar1 = FUN_0c67ecbc(unaff_r6,*(undefined4 *)((int)register0x00000054 + -0x5b0));
       if (iVar1 != 0) {
         *(undefined4 *)((int)register0x00000054 + -0x5a8) =
              *(undefined4 *)((int)register0x00000054 + -0x5b8);
@@ -155,9 +155,9 @@ int _wearinput_update_device_detail(undefined4 param_1,undefined4 param_2)
     if (iVar1 != 7) {
       return 9;
     }
-    func_0x0c67edb8(0,*(undefined4 *)((int)register0x00000054 + -0x5b0));
+    FUN_0c67edb8(0,*(undefined4 *)((int)register0x00000054 + -0x5b0));
     in_lr = 0xc67eee1;
-    uVar9 = func_0x0c67f674((undefined1 *)((int)register0x00000054 + -0x5ec));
+    uVar9 = FUN_0c67f674((undefined1 *)((int)register0x00000054 + -0x5ec));
     unaff_r4 = 0;
     unaff_r9 = 7;
     register0x00000054 = (BADSPACEBASE *)((int)register0x00000054 + -0x600);

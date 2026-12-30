@@ -27,7 +27,7 @@ int alarm_need_display_update_holiday_prompt(int param_1,undefined4 param_2)
         return 0x2b;
       }
       if (uStack_130._1_1_ != '\0') {
-        alarm_confirm_cb((int)&uStack_130 + 1);
+        FUN_0c133710((int)&uStack_130 + 1);
       }
       iVar1 = remove_batch_alarm_clock_cb(param_2,pcStack_138,(byte)uStack_130 & 1);
     } while (iVar1 == 0);

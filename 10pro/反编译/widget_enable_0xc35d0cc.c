@@ -1,4 +1,4 @@
-// widget_enable @ 0xc35d0cc  (FUN_0c3a2658)
+// widget_enable @ 0xc35d0cc  (thumb)
 
 int widget_enable(int param_1)
 

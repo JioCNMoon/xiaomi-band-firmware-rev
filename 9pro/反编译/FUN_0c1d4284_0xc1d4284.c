@@ -1,4 +1,4 @@
-//  @ 0xc1d4284  (thumb)
+// FUN_0c1d4284 @ 0xc1d4284  (thumb)
 
 void FUN_0c1d4284(int param_1,undefined4 param_2,int param_3)
 
@@ -105,8 +105,8 @@ void FUN_0c1d4284(int param_1,undefined4 param_2,int param_3)
       psStack_48 = &sStack_cc;
       sStack_c8 = sVar11;
       sStack_c6 = sStack_ca;
-      uStack_30 = func_0x0c1d8286(uVar12 - uVar15,0,uVar12,(int)*(short *)(iVar13 + 0x6c),
-                                  (int)*(short *)(iVar13 + 0x70));
+      uStack_30 = FUN_0c1d8286(uVar12 - uVar15,0,uVar12,(int)*(short *)(iVar13 + 0x6c),
+                               (int)*(short *)(iVar13 + 0x70));
       if ((bVar16) || (-1 < *(char *)((int)piVar9 + 9))) {
         puStack_44 = (undefined1 *)0x0;
         uStack_40 = 0;
@@ -114,12 +114,12 @@ void FUN_0c1d4284(int param_1,undefined4 param_2,int param_3)
         FUN_0c1c0ad4(param_1,0x1b,auStack_70,uStack_30);
       }
       else {
-        func_0x0c068350(auStack_ac,0x10,0x2c683dc1);
+        FUN_0c068350(auStack_ac,0x10,0x2c683dc1);
         puStack_5c = auStack_9c;
         uStack_40 = 0x10;
         puStack_44 = auStack_ac;
         FUN_0c1c0ad4(param_1,0x1b,auStack_70);
-        func_0x0c1d9f40(&sStack_c4,puStack_44,uStack_98,(int)sStack_7e,(int)sStack_80,0x1fff,0);
+        FUN_0c1d9f40(&sStack_c4,puStack_44,uStack_98,(int)sStack_7e,(int)sStack_80,0x1fff,0);
         sStack_ba = (short)((uint)(((int)sStack_c2 - ((int)sStack_c2 >> 0x1f)) * 0x8000) >> 0x10);
         sStack_be = sStack_ca - sStack_ba;
         sStack_ba = sStack_ca + sStack_ba;

@@ -1,4 +1,4 @@
-//  @ 0xc3026da  (thumb)
+// FUN_0c3026da @ 0xc3026da  (thumb)
 
 int FUN_0c3026da(int param_1,int param_2,int param_3)
 
@@ -8,7 +8,7 @@ int FUN_0c3026da(int param_1,int param_2,int param_3)
   int iVar3;
   
   iVar3 = *(int *)(param_1 + 0x14);
-  iVar1 = func_0x0c069dfc(iVar3);
+  iVar1 = ftp_entry_path(iVar3);
   if (iVar1 < 0) {
     return iVar1;
   }
@@ -41,7 +41,7 @@ LAB_0c302748:
   }
   iVar1 = 0;
 LAB_0c302706:
-  func_0x0c069e8c(iVar3);
+  FUN_0c069e8c(iVar3);
   return iVar1;
 }
 

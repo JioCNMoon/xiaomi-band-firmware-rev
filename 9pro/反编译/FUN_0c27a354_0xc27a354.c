@@ -1,0 +1,26 @@
+// FUN_0c27a354 @ 0xc27a354  (thumb)
+
+void FUN_0c27a354(int param_1)
+
+{
+  int iVar1;
+  undefined4 uStack_1c;
+  undefined4 uStack_18;
+  undefined4 uStack_14;
+  
+  uRam200cdfbc = 0;
+  FUN_0c27a2e0();
+  iVar1 = *(int *)(param_1 + 4);
+  if (iVar1 != 0) {
+    iVar1 = *(int *)(iVar1 + 4);
+  }
+  FUN_0c1c2784(iVar1);
+  FUN_0c3e39a8(0x220005);
+  uStack_18 = 0;
+  uStack_14 = 0;
+  uStack_1c = 6;
+  FUN_0c3ddc68(&uStack_1c);
+  return;
+}
+
+

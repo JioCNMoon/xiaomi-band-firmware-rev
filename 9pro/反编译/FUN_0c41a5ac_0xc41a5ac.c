@@ -1,11 +1,11 @@
-//  @ 0xc41a5ac  (thumb)
+// FUN_0c41a5ac @ 0xc41a5ac  (thumb)
 
 void FUN_0c41a5ac(undefined4 param_1,undefined4 param_2)
 
 {
   undefined4 *unaff_r4;
   
-  func_0x0c18b3e0(4,param_2,0x2c76a04e,0x45);
+  city_list_create(4,param_2,0x2c76a04e,0x45);
   unaff_r4[2] = 0;
   unaff_r4[3] = 0;
   *unaff_r4 = 0;

@@ -23,7 +23,7 @@ void onDestroy(void)
   }
   FUN_0c2dd6f0(10,uVar2,iVar1,bVar3,in_r3);
   FUN_0c2dd6ca(8);
-  func_0x0c06b0e8(6,0x2c6e6232,0x2c6e6851,0x2c6e8839);
+  FUN_0c06b0e8(6,0x2c6e6232,0x2c6e6851,0x2c6e8839);
 LAB_0c2e12ba:
   if ((cRam200d0b3a != '\0') && (cRam200d0b3b != '\0')) {
     cRam200d0b3c = '\x01';

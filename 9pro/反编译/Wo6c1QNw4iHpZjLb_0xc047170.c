@@ -13,7 +13,7 @@ int Wo6c1QNw4iHpZjLb(int param_1,int param_2,int *param_3)
   if (iVar5 == 0) {
     return -9;
   }
-  iVar1 = func_0x0c069dfc(iVar5);
+  iVar1 = ftp_entry_path(iVar5);
   if (iVar1 < 0) {
     return iVar1;
   }
@@ -78,7 +78,7 @@ LAB_0c0471a8:
   }
   iVar1 = 0;
 LAB_0c0471be:
-  func_0x0c069e8c(iVar5);
+  FUN_0c069e8c(iVar5);
   return iVar1;
 }
 

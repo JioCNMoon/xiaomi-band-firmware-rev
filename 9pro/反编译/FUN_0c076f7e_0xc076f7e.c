@@ -1,4 +1,4 @@
-//  @ 0xc076f7e  (thumb)
+// FUN_0c076f7e @ 0xc076f7e  (thumb)
 
 int FUN_0c076f7e(byte *param_1,undefined1 param_2,uint param_3)
 
@@ -16,8 +16,8 @@ int FUN_0c076f7e(byte *param_1,undefined1 param_2,uint param_3)
     param_1 = param_1 + 1;
   }
   if ((param_3 < uVar2) &&
-     (uStack_11 = param_2,
-     iVar1 = propertyIsEnumerable(param_1 + param_3,uVar2 - param_3,&uStack_11), iVar1 != 0)) {
+     (uStack_11 = param_2, iVar1 = FUN_0c076f62(param_1 + param_3,uVar2 - param_3,&uStack_11),
+     iVar1 != 0)) {
     iVar1 = iVar1 - (int)param_1;
   }
   else {

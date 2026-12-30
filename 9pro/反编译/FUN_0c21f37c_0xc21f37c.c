@@ -1,4 +1,4 @@
-//  @ 0xc21f37c  (thumb)
+// FUN_0c21f37c @ 0xc21f37c  (thumb)
 
 void FUN_0c21f37c(undefined4 param_1,undefined4 param_2,int param_3,int *param_4)
 
@@ -23,7 +23,7 @@ void FUN_0c21f37c(undefined4 param_1,undefined4 param_2,int param_3,int *param_4
     in_ZR = unaff_r5 == param_3;
   }
   if ((unaff_r5 == *(int *)unaff_r6[3]) || (unaff_r4 == *(int *)unaff_r6[3])) {
-    func_0x0c1bb78e();
+    FUN_0c1bb78e();
   }
   return;
 }

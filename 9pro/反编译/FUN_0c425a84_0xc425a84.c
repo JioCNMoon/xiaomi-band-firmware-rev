@@ -1,4 +1,4 @@
-//  @ 0xc425a84  (thumb)
+// FUN_0c425a84 @ 0xc425a84  (thumb)
 
 void FUN_0c425a84(undefined4 param_1,byte *param_2)
 
@@ -12,7 +12,7 @@ void FUN_0c425a84(undefined4 param_1,byte *param_2)
   else {
     pbVar2 = param_2 + 1;
   }
-  iVar1 = func_0x0c34f874(param_1,pbVar2);
+  iVar1 = FUN_0c34f874(param_1,pbVar2);
   if (iVar1 != 0) {
     if ((int)((uint)*param_2 << 0x1f) < 0) {
       param_2 = *(byte **)(param_2 + 8);
@@ -20,8 +20,8 @@ void FUN_0c425a84(undefined4 param_1,byte *param_2)
     else {
       param_2 = param_2 + 1;
     }
-    func_0x0c34f7d8(param_1,param_2);
-    func_0x0c34f4d0();
+    transitionTimingFunction(param_1,param_2);
+    textOverflow();
   }
   return;
 }

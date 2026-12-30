@@ -1,4 +1,4 @@
-//  @ 0xc34fdb8  (thumb)
+// FUN_0c34fdb8 @ 0xc34fdb8  (thumb)
 
 void FUN_0c34fdb8(int *param_1,uint param_2)
 
@@ -28,15 +28,15 @@ void FUN_0c34fdb8(int *param_1,uint param_2)
   else {
     uVar12 = param_2;
     if (0x3fffffff < param_2) {
-      func_0x0c064b80();
+      FUN_0c064b80();
       uVar12 = extraout_r1;
     }
-    iVar3 = func_0x0c4916d8(uVar12 << 2);
+    iVar3 = FUN_0c4916d8(uVar12 << 2);
   }
   iVar9 = *param_1;
   *param_1 = iVar3;
   if (iVar9 != 0) {
-    func_0x0c4908d4(iVar9,param_1[1] << 2);
+    FUN_0c4908d4(iVar9,param_1[1] << 2);
   }
   param_1[1] = param_2;
   if (param_2 != 0) {
@@ -111,7 +111,7 @@ void FUN_0c34fdb8(int *param_1,uint param_2)
                   if (*pcVar5 != *pcVar6) goto LAB_0c34fef6;
                 }
               }
-              iVar3 = func_0x0c06ee02();
+              iVar3 = FUN_0c06ee02();
             } while (iVar3 == 0);
 LAB_0c34fef6:
             *puVar15 = puVar17;

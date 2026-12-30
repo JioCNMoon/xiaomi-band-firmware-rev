@@ -9,26 +9,26 @@ undefined4 open_app_timer_cb(void)
   undefined4 auStack_118 [65];
   
   puVar3 = auStack_118;
-  piVar1 = (int *)func_0x0c17fd9c(0x3c8);
+  piVar1 = (int *)FUN_0c17fd9c(0x3c8);
   if (piVar1 != (int *)0x0) {
-    func_0x0c474f64(piVar1,0x2c67cc64);
+    FUN_0c474f64(piVar1,0x2c67cc64);
     *piVar1 = 0x2c67c3f0;
     piVar1[0xee] = (int)(piVar1 + 0xee);
     piVar1[0xef] = (int)(piVar1 + 0xee);
     piVar1[0xf0] = 0;
     piVar1[0xf1] = -1;
     auStack_118[0] = 0;
-    iVar2 = func_0x0c084b24(0x2c67c700,0,puVar3,10,2);
+    iVar2 = FUN_0c084b24(0x2c67c700,0,puVar3,10,2);
     piVar1[0xf1] = iVar2;
   }
   func_0x0c4349c0(puVar3,0,0xff);
-  iVar2 = func_0x0c41d7c0(0x2c648d90,puVar3,0x2c62996e);
+  iVar2 = FUN_0c41d7c0(0x2c648d90,puVar3,0x2c62996e);
   if (iVar2 < 0) {
     puVar3 = (undefined4 *)0x2c67cc73;
   }
-  func_0x0c45f08c(0x2c5e5d58,puVar3);
-  func_0x0c071208();
-  puVar3 = (undefined4 *)func_0x0c17fd9c(0x14);
+  FUN_0c45f08c(0x2c5e5d58,puVar3);
+  FUN_0c071208();
+  puVar3 = (undefined4 *)FUN_0c17fd9c(0x14);
   if (puVar3 != (undefined4 *)0x0) {
     puVar3[2] = 0x2c67cc81;
     *(undefined1 *)(puVar3 + 3) = 1;
@@ -36,8 +36,8 @@ undefined4 open_app_timer_cb(void)
     *puVar3 = 0x2c67d390;
     puVar3[4] = 0;
   }
-  func_0x0c181bea(piVar1,puVar3);
-  puVar3 = (undefined4 *)func_0x0c17fd9c(0x170);
+  load_data_slot_from_file(piVar1,puVar3);
+  puVar3 = (undefined4 *)FUN_0c17fd9c(0x170);
   if (puVar3 != (undefined4 *)0x0) {
     puVar3[2] = 0x2c67cc94;
     *(undefined1 *)(puVar3 + 3) = 1;
@@ -65,15 +65,15 @@ undefined4 open_app_timer_cb(void)
     puVar3[0x55] = 0;
     puVar3[0x58] = 0;
   }
-  func_0x0c181bea(piVar1,puVar3);
-  puVar3 = (undefined4 *)func_0x0c17fd9c(0x10);
+  load_data_slot_from_file(piVar1,puVar3);
+  puVar3 = (undefined4 *)FUN_0c17fd9c(0x10);
   if (puVar3 != (undefined4 *)0x0) {
     puVar3[1] = 0;
     puVar3[2] = 0x2c67cca3;
     *(undefined1 *)(puVar3 + 3) = 1;
     *puVar3 = 0x2c67d3c0;
   }
-  func_0x0c181bea(piVar1,puVar3);
+  load_data_slot_from_file(piVar1,puVar3);
   (**(code **)(*piVar1 + 0xc))(piVar1);
   (**(code **)(*piVar1 + 4))(piVar1);
   return 0;

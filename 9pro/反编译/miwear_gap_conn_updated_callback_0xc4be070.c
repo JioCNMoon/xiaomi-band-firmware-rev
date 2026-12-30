@@ -38,7 +38,7 @@ undefined4 miwear_gap_conn_updated_callback(void)
   undefined4 in_stack_00000048;
   
   do {
-    if ((in_ZR != '\0') && (iVar3 = func_0x0c06674e((int)&stack0x00000024 + 1), iVar3 == 0)) {
+    if ((in_ZR != '\0') && (iVar3 = FUN_0c06674e((int)&stack0x00000024 + 1), iVar3 == 0)) {
       return unaff_r8;
     }
     iVar3 = 7;
@@ -114,7 +114,7 @@ undefined4 miwear_gap_conn_updated_callback(void)
       uStack0000002e = (undefined2)((uint)in_stack_00000040 >> 0x10);
       in_stack_00000030 = in_stack_00000044;
       in_stack_00000034 = (undefined1)in_stack_00000048;
-      if ((unaff_r6 == 0) && (iVar3 = func_0x0c06674e((int)&stack0x00000024 + 1), iVar3 == 0)) {
+      if ((unaff_r6 == 0) && (iVar3 = FUN_0c06674e((int)&stack0x00000024 + 1), iVar3 == 0)) {
         return 3;
       }
       iVar3 = 0x11;

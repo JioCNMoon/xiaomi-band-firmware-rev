@@ -20,7 +20,7 @@ undefined4 render_target_bar_cb(undefined4 param_1)
   if (iVar2 == 6) {
     return (int)uVar6;
   }
-  iVar2 = reset_setting(param_1,&iStack_a8,(int)uVar6,iVar2);
+  iVar2 = FUN_0c153d88(param_1,&iStack_a8,(int)uVar6,iVar2);
   if (iVar2 == 0) {
     if (in_stack_00000004[1] != 3) {
       iVar4 = create_timeout_wakelock(param_1,&iStack_ac,*in_stack_00000004);
@@ -28,15 +28,15 @@ undefined4 render_target_bar_cb(undefined4 param_1)
       iVar2 = iStack_a8;
       if (iVar4 != 0) goto LAB_0c169ee2;
       uVar5 = uStack_a4 & 0x7fffffff;
-      iVar4 = func_0x0c48660c(iStack_a8,uVar5,0xffffffff,0x7fefffff);
+      iVar4 = hal_codec_set_dac_hbf_bypass_cnt(iStack_a8,uVar5,0xffffffff,0x7fefffff);
       if (iVar4 == 0) {
-        uVar6 = func_0x0c4865f8(iVar2,uVar5,0xffffffff,0x7fefffff);
+        uVar6 = FUN_0c4865f8(iVar2,uVar5,0xffffffff,0x7fefffff);
         if ((int)uVar6 == 0) {
           if (99 < iStack_ac - 1U) {
             uVar3 = FUN_0c14d9ea(param_1,0x2c663301);
             return uVar3;
           }
-          on_pause(auStack_a0,(int)((ulonglong)uVar6 >> 0x20),iVar2,uVar1,10,iStack_ac,1);
+          FUN_0c1548fc(auStack_a0,(int)((ulonglong)uVar6 >> 0x20),iVar2,uVar1,10,iStack_ac,1);
           uVar3 = FUN_0c14ea7a(param_1,auStack_a0);
           return uVar3;
         }

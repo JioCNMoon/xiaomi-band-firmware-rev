@@ -8,7 +8,7 @@ undefined4 trial_period(undefined4 param_1)
   
   FUN_0c1ebecc(param_1,(int)*(short *)(unaff_r7 + 0x60),unaff_r7 + 0x24,unaff_r7 + 0x10);
   if (unaff_r5 == 2) {
-    func_0x0c1d99dc();
+    FUN_0c1d99dc();
   }
   return 1;
 }

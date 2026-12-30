@@ -8,8 +8,7 @@ int miwear_dfx_file_manager_append_line(int param_1,uint param_2,int param_3)
   int iVar3;
   uint uVar4;
   
-  uVar1 = func_0x0c1d8286(*(undefined4 *)(param_1 + 0x30),0,*(undefined4 *)(param_1 + 0x2c),0,0x400)
-  ;
+  uVar1 = FUN_0c1d8286(*(undefined4 *)(param_1 + 0x30),0,*(undefined4 *)(param_1 + 0x2c),0,0x400);
   if (param_2 - 1 < 0x3ff) {
     uVar2 = 0x400 / param_2;
   }

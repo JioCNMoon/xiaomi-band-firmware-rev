@@ -1,4 +1,4 @@
-//  @ 0xc07d8dc  (thumb)
+// FUN_0c07d8dc @ 0xc07d8dc  (thumb)
 
 int FUN_0c07d8dc(int param_1,int param_2,undefined4 *param_3)
 
@@ -28,7 +28,7 @@ int FUN_0c07d8dc(int param_1,int param_2,undefined4 *param_3)
   if (iVar2 != 0) {
     iVar1 = FUN_0c07c894(param_1,param_3[iVar1 + 1]);
     if (iVar1 != 0) {
-      iVar3 = func_0x0c2ffe90(iVar2,iVar1);
+      iVar3 = FUN_0c2ffe90(iVar2,iVar1);
       if (iVar3 < 0) {
         uVar5 = *param_3;
         pcVar7 = *(code **)(param_1 + 0x14);

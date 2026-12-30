@@ -1,4 +1,4 @@
-// switch_theme_data_slot_info @ 0xc0072c4  (FUN_0c3a2658)
+// switch_theme_data_slot_info @ 0xc0072c4  (thumb)
 
 undefined4
 switch_theme_data_slot_info(uint *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
@@ -21,7 +21,7 @@ switch_theme_data_slot_info(uint *param_1,undefined4 param_2,undefined4 param_3,
   uVar4 = param_1[1];
   if (uVar4 != 0 || uVar4 < (10 < uVar2)) {
     uVar6 = param_1[0x39a];
-    uVar7 = zC(uVar6,param_2,uVar2,uVar4 - (10 >= uVar2));
+    uVar7 = FUN_0c0069c0(uVar6,param_2,uVar2,uVar4 - (10 >= uVar2));
     param_2 = (undefined4)((ulonglong)uVar7 >> 0x20);
     if ((int)uVar7 != 0) {
       *(undefined4 *)(uVar6 + 0x290) = param_3;

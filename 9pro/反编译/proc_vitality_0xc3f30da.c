@@ -99,7 +99,7 @@ LAB_0c3f30e8:
   bVar3 = param_2 < in_stack_00000018;
   bVar1 = bVar3;
   if (param_1 < 0) goto LAB_0c3f33a6;
-LAB_0c3f30fc:
+FUN_0c3f30fc:
   bVar3 = bVar1;
   pfStack00000070 = unaff_r9;
   pfStack00000074 = unaff_r10;
@@ -574,7 +574,7 @@ LAB_0c3f28d2:
 LAB_0c3f339c:
     bVar3 = false;
     bVar1 = false;
-    if (-1 < param_1) goto LAB_0c3f30fc;
+    if (-1 < param_1) goto FUN_0c3f30fc;
 LAB_0c3f33a6:
     bVar1 = false;
     pfStack00000070 = unaff_r9;

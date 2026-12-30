@@ -1,4 +1,4 @@
-//  @ 0xc0040bc  (thumb)
+// FUN_0c0040bc @ 0xc0040bc  (thumb)
 
 undefined4 FUN_0c0040bc(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,7 +11,7 @@ undefined4 FUN_0c0040bc(int param_1,undefined4 param_2,undefined4 param_3,undefi
   uint uVar6;
   ulonglong uVar7;
   
-  uVar7 = func_0x0c003bdc();
+  uVar7 = FUN_0c003bdc();
   uVar1 = (uint)uVar7;
   uVar2 = (uint)(uVar7 >> 0x20) & uVar1;
   if ((int)(uVar2 << 0x1a) < 0) {
@@ -66,20 +66,20 @@ undefined4 FUN_0c0040bc(int param_1,undefined4 param_2,undefined4 param_3,undefi
   uinput_button_initialize(param_1,0);
   FUN_0c002be0(param_1,0);
   if ((int)(uVar4 << 0x1a) < 0) {
-    func_0x0c003ae4(param_1,1);
+    FUN_0c003ae4(param_1,1);
     uinput_button_initialize(param_1,1);
-    func_0x0c0029fc(param_1);
+    FUN_0c0029fc(param_1);
     if (*(int *)(*(int *)((uint)*(byte *)(param_1 + 0x200819c8) * 4 + 0x2007fe64) + 0x14) << 2 < 0)
     {
-      func_0x0c002ec8(param_1,8);
+      FUN_0c002ec8(param_1,8);
     }
   }
   else {
     if ((int)(uVar4 << 0x1b) < 0) {
-      func_0x0c003ae4(param_1,1);
+      FUN_0c003ae4(param_1,1);
       uVar3 = 0x6b;
 LAB_0c0041ea:
-      func_0x0c002d40(param_1,uVar3);
+      FUN_0c002d40(param_1,uVar3);
     }
     else {
       if (-1 < (int)(uVar4 << 0x1c)) {
@@ -97,12 +97,12 @@ LAB_0c0041ea:
       }
       FUN_0c002be0(param_1,1);
     }
-    func_0x0c0029fc(param_1);
+    FUN_0c0029fc(param_1);
   }
 LAB_0c00416e:
-  func_0x0c002f9c(param_1,0);
+  FUN_0c002f9c(param_1,0);
   if (param_1 == 0) {
-    func_0x0c00b614(0);
+    FUN_0c00b614(0);
   }
   if ((int)(uVar1 << 0x11) < 0) {
     if ((uVar5 & 0x4000) == 0) {
@@ -111,15 +111,15 @@ LAB_0c00416e:
     }
     FUN_0c003fec(param_1,0x20);
     if (param_1 == 0) {
-      func_0x0c00b634(0);
+      w11xx_set_interval(0);
     }
   }
   else {
-    func_0x0c002e7c(param_1);
-    func_0x0c002e90(param_1);
+    FUN_0c002e7c(param_1);
+    FUN_0c002e90(param_1);
 LAB_0c004224:
     if (param_1 == 0) {
-      func_0x0c00b654(0);
+      FUN_0c00b654(0);
     }
   }
   if ((int)(uVar4 << 0x13) < 0) {
@@ -128,7 +128,7 @@ LAB_0c004224:
   *(uint *)(param_1 * 4 + 0x200819cc) = uVar4;
 LAB_0c0041a8:
   FUN_0c002b04(param_1);
-  func_0x0c003ac0(param_1);
+  FUN_0c003ac0(param_1);
   return 0;
 }
 

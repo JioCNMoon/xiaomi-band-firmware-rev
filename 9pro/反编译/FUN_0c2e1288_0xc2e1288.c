@@ -1,4 +1,4 @@
-//  @ 0xc2e1288  (thumb)
+// FUN_0c2e1288 @ 0xc2e1288  (thumb)
 
 void FUN_0c2e1288(undefined4 param_1,undefined4 param_2,ushort *param_3,short param_4)
 
@@ -20,7 +20,7 @@ void FUN_0c2e1288(undefined4 param_1,undefined4 param_2,ushort *param_3,short pa
   }
   FUN_0c2dd6f0(10,uVar2);
   FUN_0c2dd6ca(8);
-  func_0x0c06b0e8(6,0x2c6e6232,0x2c6e6851,0x2c6e8839);
+  FUN_0c06b0e8(6,0x2c6e6232,0x2c6e6851,0x2c6e8839);
 LAB_0c2e12ba:
   if ((cRam200d0b3a != '\0') && (cRam200d0b3b != '\0')) {
     *unaff_r4 = '\x01';

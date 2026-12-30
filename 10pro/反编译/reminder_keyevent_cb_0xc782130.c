@@ -1,4 +1,4 @@
-// reminder_keyevent_cb @ 0xc782130  (FUN_0c3a2658)
+// reminder_keyevent_cb @ 0xc782130  (thumb)
 
 void reminder_keyevent_cb(undefined4 *param_1)
 
@@ -18,10 +18,10 @@ void reminder_keyevent_cb(undefined4 *param_1)
       puVar1 = puVar1 + 1;
       if ((undefined4 *)*puVar1 == param_1) {
         iVar3 = iRam2013c490 + iVar2 * 4;
-        func_0x0c138ff8(*param_1);
-        func_0x0c138ff8(*(undefined4 *)(iVar3 + 0x10));
+        aod_alarm_cb(*param_1);
+        aod_alarm_cb(*(undefined4 *)(iVar3 + 0x10));
         *(undefined4 *)(iVar3 + 0x10) = 0;
-        func_0x0c130d20(6,0x2cc84690,0x2cda0bb4,0x8c,iVar2);
+        FUN_0c130d20(6,0x2cc84690,0x2cda0bb4,0x8c,iVar2);
         return;
       }
       iVar2 = iVar2 + 1;

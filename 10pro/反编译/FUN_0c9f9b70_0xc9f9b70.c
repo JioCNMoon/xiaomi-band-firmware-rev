@@ -1,0 +1,132 @@
+// FUN_0c9f9b70 @ 0xc9f9b70  (thumb)
+
+undefined4 FUN_0c9f9b70(undefined4 param_1,int param_2,int param_3,undefined4 param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  undefined4 uVar4;
+  undefined1 uVar5;
+  uint uVar6;
+  char cVar7;
+  int *piVar8;
+  int iVar9;
+  bool bVar10;
+  
+  if (param_2 == 0) {
+    if (param_3 == 0) {
+      return 0xffffffff;
+    }
+  }
+  else {
+    *(undefined4 *)(param_3 + 0x10) = 0;
+    *(undefined4 *)(param_3 + 0x14) = 0;
+    FUN_0c1760d4(param_2,0x2cb2df40,param_3,0,param_4);
+    FUN_0c176aa0();
+    iVar1 = FUN_0c1760d4(param_2,0x2ccbd134);
+    if (iVar1 != 0) {
+      iVar2 = FUN_0c1760d4(iVar1,0x2cb3c60c);
+      iVar3 = FUN_0c176aa0();
+      if (iVar3 != 0) {
+        iVar2 = *(int *)(iVar2 + 0x18);
+        *(int *)(param_3 + 0xc) = iVar2;
+        if ((iVar2 == 0) || (iVar2 == 200)) {
+          iVar1 = FUN_0c1760d4(iVar1,0x2cb45790);
+          uVar4 = FUN_0c17607c();
+          *(undefined4 *)(param_3 + 0x10) = uVar4;
+          iVar2 = async_complete_screen_state_change(uVar4,0x10);
+          *(int *)(param_3 + 0x14) = iVar2;
+          if (iVar2 == 0) {
+            return 0xffffffff;
+          }
+          if ((iVar1 != 0) && (piVar8 = *(int **)(iVar1 + 8), piVar8 != (int *)0x0)) {
+            iVar1 = 0;
+            do {
+              iVar2 = FUN_0c1760d4(piVar8,0x2cb434f4);
+              iVar3 = FUN_0c176a6c();
+              if (iVar3 == 0) {
+                iVar3 = FUN_0c176aa0(iVar2);
+                if (iVar3 == 0) {
+                  iVar3 = FUN_0c176abc(iVar2);
+                  if (iVar3 == 0) {
+                    iVar3 = FUN_0c176af4(iVar2);
+                    if (iVar3 != 0) {
+                      *(undefined1 *)(*(int *)(param_3 + 0x14) + iVar1) = 4;
+                      iVar3 = *(int *)(param_3 + 0x14);
+                      uVar4 = FUN_0c175efc(iVar2);
+                      *(undefined4 *)(iVar3 + iVar1 + 8) = uVar4;
+                    }
+                  }
+                  else {
+                    *(undefined1 *)(*(int *)(param_3 + 0x14) + iVar1) = 3;
+                    iVar3 = *(int *)(param_3 + 0x14);
+                    uVar4 = FUN_0c1306b4(*(undefined4 *)(iVar2 + 0x10));
+                    *(undefined4 *)(iVar3 + iVar1 + 8) = uVar4;
+                  }
+                }
+                else {
+                  *(undefined1 *)(*(int *)(param_3 + 0x14) + iVar1) = 2;
+                  uVar4 = *(undefined4 *)(iVar2 + 0x24);
+                  iVar3 = *(int *)(param_3 + 0x14) + iVar1;
+                  *(undefined4 *)(iVar3 + 8) = *(undefined4 *)(iVar2 + 0x20);
+                  *(undefined4 *)(iVar3 + 0xc) = uVar4;
+                }
+              }
+              else {
+                *(undefined1 *)(*(int *)(param_3 + 0x14) + iVar1) = 1;
+                uVar6 = *(uint *)(iVar2 + 0x18) | *(uint *)(iVar2 + 0x1c);
+                bVar10 = uVar6 != 0;
+                if (bVar10) {
+                  uVar6 = 1;
+                }
+                uVar5 = (undefined1)uVar6;
+                if (!bVar10) {
+                  uVar5 = 0;
+                }
+                *(undefined1 *)(*(int *)(param_3 + 0x14) + iVar1 + 8) = uVar5;
+              }
+              piVar8 = (int *)*piVar8;
+              iVar1 = iVar1 + 0x10;
+            } while (piVar8 != (int *)0x0);
+          }
+        }
+        return 0;
+      }
+    }
+  }
+  iVar1 = *(int *)(param_3 + 0x14);
+  if (iVar1 != 0) {
+    if (0 < *(int *)(param_3 + 0x10)) {
+      iVar2 = 0;
+      do {
+        while( true ) {
+          iVar9 = iVar2 * 0x10;
+          cVar7 = *(char *)(iVar1 + iVar9);
+          iVar3 = iVar1 + iVar2 * 0x10;
+          if (cVar7 == '\x03') {
+            aod_alarm_cb(*(undefined4 *)(iVar3 + 8));
+            *(undefined4 *)(*(int *)(param_3 + 0x14) + iVar9 + 8) = 0;
+            iVar1 = *(int *)(param_3 + 0x14);
+            cVar7 = *(char *)(iVar1 + iVar9);
+            iVar3 = iVar1 + iVar9;
+          }
+          if (cVar7 == '\x04') break;
+          iVar2 = iVar2 + 1;
+          if (*(int *)(param_3 + 0x10) <= iVar2) goto LAB_0c9f9cc2;
+        }
+        aod_alarm_cb(*(undefined4 *)(iVar3 + 8));
+        iVar2 = iVar2 + 1;
+        *(undefined4 *)(*(int *)(param_3 + 0x14) + iVar9 + 8) = 0;
+        iVar1 = *(int *)(param_3 + 0x14);
+      } while (iVar2 < *(int *)(param_3 + 0x10));
+    }
+LAB_0c9f9cc2:
+    aod_alarm_cb();
+    *(undefined4 *)(param_3 + 0x10) = 0;
+    *(undefined4 *)(param_3 + 0x14) = 0;
+  }
+  return 0xffffffff;
+}
+
+

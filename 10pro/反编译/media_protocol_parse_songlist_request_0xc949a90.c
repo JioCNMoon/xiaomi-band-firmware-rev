@@ -1,4 +1,4 @@
-// media_protocol_parse_songlist_request @ 0xc949a90  (FUN_0c3a2658)
+// media_protocol_parse_songlist_request @ 0xc949a90  (thumb)
 
 void media_protocol_parse_songlist_request(int *param_1)
 
@@ -51,11 +51,11 @@ void media_protocol_parse_songlist_request(int *param_1)
     piVar3 = (int *)*piStack_1c;
     while( true ) {
       if ((int)((uint)bVar1 << 0x1f) < 0) {
-        func_0x0c688864(piVar2[7],piVar2[5] & 0xfffffffe);
-        func_0x0c688864(piVar2,0x24);
+        FUN_0c688864(piVar2[7],piVar2[5] & 0xfffffffe);
+        FUN_0c688864(piVar2,0x24);
       }
       else {
-        func_0x0c688864(piVar2,0x24);
+        FUN_0c688864(piVar2,0x24);
       }
       if (piVar3 == (int *)0x0) break;
       bVar1 = *(byte *)(piVar3 + 5);
@@ -64,7 +64,7 @@ void media_protocol_parse_songlist_request(int *param_1)
     }
   }
   if (iVar7 != 0) {
-    func_0x0c688864(iVar7,uVar4 << 2);
+    FUN_0c688864(iVar7,uVar4 << 2);
   }
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc1c5036  (thumb)
+// FUN_0c1c5036 @ 0xc1c5036  (thumb)
 
 undefined4 FUN_0c1c5036(void)
 
@@ -11,14 +11,14 @@ undefined4 FUN_0c1c5036(void)
   int unaff_r7;
   int unaff_r9;
   
-  func_0x0c066740();
+  FUN_0c066740();
   iVar1 = (*(short *)(unaff_r7 + 0xc) - unaff_r9) + 1;
   if (iVar1 < 1) {
     uVar2 = 0;
   }
   else {
     if (iVar1 < unaff_r5) {
-      func_0x0c066740(iVar1 + unaff_r6,unaff_r5 - iVar1);
+      FUN_0c066740(iVar1 + unaff_r6,unaff_r5 - iVar1);
     }
     else if ((unaff_r4 == 0) && (iVar1 == unaff_r5)) {
       return 1;

@@ -1,4 +1,4 @@
-//  @ 0xc3f0f62  (thumb)
+// FUN_0c3f0f62 @ 0xc3f0f62  (thumb)
 
 void FUN_0c3f0f62(void)
 
@@ -29,8 +29,8 @@ void FUN_0c3f0f62(void)
     uVar4 = 1 << (unaff_r10 & 0xff);
     uVar5 = uVar4 & 0xffff;
     fVar15 = (float)unaff_d8 / (float)uVar5;
-    fVar9 = (float)func_0x0c48c24c(fVar15);
-    fVar15 = (float)func_0x0c48c478(fVar15);
+    fVar9 = (float)FUN_0c48c24c(fVar15);
+    fVar15 = (float)FUN_0c48c478(fVar15);
     if (uVar5 != 0) {
       uVar2 = 0;
       fVar11 = (float)((ulonglong)unaff_d8 >> 0x20);

@@ -1,4 +1,4 @@
-// very_easy @ 0xc344618  (FUN_0c3a2658)
+// very_easy @ 0xc344618  (thumb)
 
 void very_easy(uint param_1)
 
@@ -8,10 +8,10 @@ void very_easy(uint param_1)
   uint uStack_20;
   
   if (bRam200cc429 == param_1) {
-    func_0x0c130d20(3,0x2cb6ba20,(uint)bRam200cc429);
+    FUN_0c130d20(3,0x2cb6ba20,(uint)bRam200cc429);
     return;
   }
-  iVar1 = func_0x0c110a98(0x2cb6b9e0,0x41);
+  iVar1 = FUN_0c110a98(0x2cb6b9e0,0x41);
   if (-1 < iVar1) {
     uStack_20 = param_1;
     if (param_1 != 0) {
@@ -19,11 +19,11 @@ void very_easy(uint param_1)
     }
     auStack_24[0] = 0xe;
     bRam200cc429 = (byte)param_1;
-    func_0x0c1101a4(iVar1,0xe08,auStack_24);
-    func_0x0c0f9e48(iVar1);
+    FUN_0c1101a4(iVar1,0xe08,auStack_24);
+    FUN_0c0f9e48(iVar1);
     return;
   }
-  func_0x0c130d20(3,0x2cb6ba48,0x2cd08e50,0xf9);
+  FUN_0c130d20(3,0x2cb6ba48,0x2cd08e50,0xf9);
   return;
 }
 

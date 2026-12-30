@@ -13,7 +13,7 @@ void miwear_remove_notification(int param_1)
   uVar1 = FUN_0c4c73a8(iVar4);
   uVar2 = FUN_0c4ca1c8(0x2c7b41a4);
   if (1 < uVar2) {
-    func_0x0c0ec318(0x2c7b41b4,0x2c7b49d4);
+    draw_alipay_select_list(0x2c7b41b4,0x2c7b49d4);
   }
   if ((*(char *)(param_1 + 0x11c) == '\x04') && (iVar3 = FUN_0c4c7288(iVar4), iVar3 == 5)) {
     *(undefined1 *)(iVar4 + 0x20) = 0;
@@ -27,7 +27,7 @@ void miwear_remove_notification(int param_1)
   }
   FUN_0c4c72bc(iVar4);
   if (*(int *)(param_1 + 0x118) != 0) {
-    func_0x0c0e0aa0();
+    FUN_0c0e0aa0();
     *(undefined4 *)(param_1 + 0x118) = 0;
   }
   return;

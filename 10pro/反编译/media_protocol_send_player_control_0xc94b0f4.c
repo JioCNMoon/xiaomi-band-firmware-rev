@@ -1,4 +1,4 @@
-// media_protocol_send_player_control @ 0xc94b0f4  (FUN_0c3a2658)
+// media_protocol_send_player_control @ 0xc94b0f4  (thumb)
 
 undefined4 * media_protocol_send_player_control(undefined4 *param_1)
 

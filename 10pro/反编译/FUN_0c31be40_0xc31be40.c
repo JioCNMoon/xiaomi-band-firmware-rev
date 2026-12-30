@@ -1,4 +1,4 @@
-// FUN_0c31be40 @ 0xc31be40  (FUN_0c3a2658)
+// FUN_0c31be40 @ 0xc31be40  (thumb)
 
 float FUN_0c31be40(void)
 
@@ -8,16 +8,16 @@ float FUN_0c31be40(void)
   float fVar3;
   float fVar4;
   
-  func_0x0c12693c(0x200ca8ac);
-  FUN_unresolved(5);
-  iVar1 = func_0x0c31bb54(5);
+  lv_cache_entry_dec_ref(0x200ca8ac);
+  FUN_0c31bac8(5);
+  iVar1 = FUN_0c31bb54(5);
   if (iVar1 < 0) {
-    func_0x0c130d20(3,0x2cb5f7c4,iVar1);
-    FUN_unresolved(5);
-    func_0x0c130d20(3,0x2cb5f814);
+    FUN_0c130d20(3,0x2cb5f7c4,iVar1);
+    FUN_0c31bb10(5);
+    FUN_0c130d20(3,0x2cb5f814);
   }
   else {
-    FUN_unresolved(5);
+    FUN_0c31bb10(5);
   }
   fVar3 = (float)(longlong)iVar1;
   pfVar2 = (float *)0x2cd05490;
@@ -42,7 +42,7 @@ float FUN_0c31be40(void)
     fVar4 = -667.0;
   }
 LAB_0c31beb6:
-  func_0x0c12697c(0x200ca8ac);
+  FUN_0c12697c(0x200ca8ac);
   if (cRam20124a21 != '\0') {
     fVar4 = (float)(longlong)iRam200de710;
   }

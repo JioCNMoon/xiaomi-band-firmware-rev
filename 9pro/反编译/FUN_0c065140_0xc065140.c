@@ -1,4 +1,4 @@
-//  @ 0xc065140  (thumb)
+// FUN_0c065140 @ 0xc065140  (thumb)
 
 int * FUN_0c065140(int *param_1,int param_2,int *param_3,undefined4 param_4)
 
@@ -23,7 +23,7 @@ int * FUN_0c065140(int *param_1,int param_2,int *param_3,undefined4 param_4)
          (uint)*(byte *)((int)piVar1 + (int)((ulonglong)uVar5 >> 0x20) + -1);
     if (*(int *)((int)uVar5 + 0x14) == 0) {
       do {
-        param_3 = (int *)func_0x0c04a87c(param_2,piVar1);
+        param_3 = (int *)FUN_0c04a87c(param_2,piVar1);
         if (-1 < (int)param_3) goto LAB_0c0651a4;
       } while (param_3 == (int *)0xfffffffc);
     }

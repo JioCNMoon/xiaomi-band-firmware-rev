@@ -1,4 +1,4 @@
-//  @ 0xc0b9464  (thumb)
+// FUN_0c0b9464 @ 0xc0b9464  (thumb)
 
 uint FUN_0c0b9464(int param_1,int *param_2,uint param_3,uint param_4)
 
@@ -214,10 +214,10 @@ uint FUN_0c0b9464(int param_1,int *param_2,uint param_3,uint param_4)
       FUN_0c0b66ba(iVar11,param_2[0x41]);
       param_2[0x41] = 0;
       if (param_2[0x4b] != 0) {
-        func_0x0c0bfba6();
+        FUN_0c0bfba6();
       }
       piVar22 = param_2 + 0x42;
-      func_0x0c0bfe0a(piVar22);
+      lv_freetype_on_font_create(piVar22);
       param_2[0x4c] = -1;
       param_2[0x4d] = -1;
       if (*(int *)(iVar17 + 0x60) == 0) {
@@ -242,7 +242,7 @@ LAB_0c0b97c2:
           puVar20[99] = 0;
         }
         else {
-          func_0x0c0bfba6(puVar20);
+          FUN_0c0bfba6(puVar20);
           if (uStack_11c != 0) goto LAB_0c0b97c2;
         }
       }
@@ -267,7 +267,7 @@ LAB_0c0b97c2:
       param_2[0x21] = iVar18;
       if (uStack_12c != 0) {
 LAB_0c0b9f1c:
-        func_0x0c0bfe56(param_2);
+        FUN_0c0bfe56(param_2);
         uVar19 = uStack_12c;
         goto LAB_0c0b973e;
       }
@@ -303,7 +303,7 @@ LAB_0c0b9f1c:
       }
       else {
 LAB_0c0b98b0:
-        func_0x0c0bfe0a(piVar22);
+        lv_freetype_on_font_create(piVar22);
       }
       uStack_12c = uStack_11c;
       if (uStack_11c != 0) goto LAB_0c0b9f1c;
@@ -316,7 +316,7 @@ LAB_0c0b98b0:
       *(undefined **)(iVar17 + 0x2c4) = puVar15;
       iVar17 = *param_2;
       iVar11 = param_2[0x4b];
-      uVar19 = func_0x0c0bfc2c(iVar11,iVar17,param_2);
+      uVar19 = FUN_0c0bfc2c(iVar11,iVar17,param_2);
       if (uVar19 != 0) {
         return uVar19;
       }
@@ -382,7 +382,7 @@ LAB_0c0b999e:
           *(undefined4 *)(param_2[0x41] + uVar19 * 4) = 0;
         }
         func_0x0c4349f0(param_2 + 0x2d,0x2c636e78,0x44);
-        uVar14 = func_0x0c0c65a8(param_2,uVar13);
+        uVar14 = FUN_0c0c65a8(param_2,uVar13);
       }
     }
     else {
@@ -441,7 +441,7 @@ LAB_0c0b973e:
         uVar19 = 1;
       }
     }
-    uVar14 = func_0x0c0bfc2c(iVar11,iVar8,param_2);
+    uVar14 = FUN_0c0bfc2c(iVar11,iVar8,param_2);
     if (uVar14 != 0) {
       return uVar14;
     }
@@ -462,7 +462,7 @@ LAB_0c0b973e:
     else {
       *(char *)(iVar11 + 0x264) = (char)uVar19;
 LAB_0c0b9ba8:
-      uVar19 = func_0x0c0c65a8(param_2,uVar13);
+      uVar19 = FUN_0c0c65a8(param_2,uVar13);
       if (uVar19 != 0) {
         return uVar19;
       }

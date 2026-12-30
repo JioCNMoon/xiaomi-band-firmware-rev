@@ -22,7 +22,7 @@ int allSettled(int param_1,undefined4 param_2,undefined4 *param_3)
       iVar5 = -1;
     }
     else {
-      iVar5 = func_0x0c2ff490(iVar1,iVar2);
+      iVar5 = FUN_0c2ff490(iVar1,iVar2);
       if (iVar5 < 0) {
         uVar4 = *param_3;
         pcVar6 = *(code **)(param_1 + 0x14);

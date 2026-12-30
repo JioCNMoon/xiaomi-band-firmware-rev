@@ -1,4 +1,4 @@
-// FUN_0c16941c @ 0xc16941c  (FUN_0c3a2658)
+// FUN_0c16941c @ 0xc16941c  (thumb)
 
 void FUN_0c16941c(int param_1)
 
@@ -11,7 +11,7 @@ void FUN_0c16941c(int param_1)
   }
   func_0x0c4c9400(iVar1);
   if (param_1 != 0) {
-    func_0x0c001914();
+    FUN_0c001914();
     func_0x0c4c86b8();
     func_0x0c4c85c0();
     func_0x0c4c8b00();

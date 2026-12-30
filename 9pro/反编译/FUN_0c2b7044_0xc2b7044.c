@@ -1,4 +1,4 @@
-//  @ 0xc2b7044  (thumb)
+// FUN_0c2b7044 @ 0xc2b7044  (thumb)
 
 void FUN_0c2b7044(undefined4 param_1,undefined4 param_2)
 
@@ -8,12 +8,12 @@ void FUN_0c2b7044(undefined4 param_1,undefined4 param_2)
   int iStack_24;
   int aiStack_20 [4];
   
-  func_0x0c03b094(1,aiStack_20);
+  FUN_0c03b094(1,aiStack_20);
   iRam200cf680 = iRam200cf680 + 1;
   uStack_2c = param_1;
   uStack_28 = param_2;
   iStack_24 = iRam200cf680;
-  func_0x0c3e23c4(6,iRam200cf780,uRam200cf7a8,uRam200cf7ac,aiStack_20[0] - iRam200cf780,&uStack_2c,3
+  loadBinaryValue(6,iRam200cf780,uRam200cf7a8,uRam200cf7ac,aiStack_20[0] - iRam200cf780,&uStack_2c,3
                  );
   return;
 }

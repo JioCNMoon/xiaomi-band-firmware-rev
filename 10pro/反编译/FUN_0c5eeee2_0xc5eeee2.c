@@ -1,4 +1,6 @@
-// FUN_0c5eeee2 @ 0xc5eeee2  (FUN_0c3a2658)
+// FUN_0c5eeee2 @ 0xc5eeee2  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0c5eeee2(void)
 
@@ -10,16 +12,16 @@ undefined4 FUN_0c5eeee2(void)
   undefined1 uStack_18;
   undefined1 uStack_17;
   
-  uVar1 = func_0x0c12bcd8();
-  func_0x0c5ed29c(0x2cbfb5a0,uVar1);
+  uVar1 = FUN_0c12bcd8();
+  FUN_0c5ed29c(_FUN_0c5eef28,uVar1);
   uStack_18 = 1;
   uStack_17 = (undefined1)uVar1;
   uStack_24 = 0;
-  iVar2 = func_0x0c2296fc(0x2cd46514,auStack_20,&uStack_24,1,0);
+  iVar2 = FUN_0c2296fc(0x2cd46514,auStack_20,&uStack_24,1,0);
   if (-1 < iVar2) {
-    func_0x0c229650();
+    FUN_0c229650();
   }
-  func_0x0c5ed29c(0x2cbfb5bc);
+  FUN_0c5ed29c(_FUN_0c5eef30);
   return 1;
 }
 

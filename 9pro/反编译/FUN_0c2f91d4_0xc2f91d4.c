@@ -1,4 +1,4 @@
-//  @ 0xc2f91d4  (thumb)
+// FUN_0c2f91d4 @ 0xc2f91d4  (thumb)
 
 int FUN_0c2f91d4(void)
 
@@ -14,7 +14,7 @@ int FUN_0c2f91d4(void)
   int unaff_r8;
   undefined4 uVar6;
   
-  func_0x0c42dfb4();
+  FUN_0c42dfb4();
   FUN_0c2f76e4();
   if (unaff_r4 != -0x19) {
     return unaff_r4;
@@ -79,7 +79,7 @@ LAB_0c2f901c:
       uVar6 = *(undefined4 *)(unaff_r5 + 2);
       uVar5 = *(undefined4 *)(unaff_r5 + 0x82);
       uVar4 = *(undefined4 *)(unaff_r5 + 0x42);
-      func_0x0c46a920();
+      FUN_0c46a920();
       puVar3 = puRam200afb20;
       if (puRam200afb20 != (undefined4 *)0x0) {
         if ((undefined4 *)puRam200afb20[3] == (undefined4 *)0x0) {
@@ -94,7 +94,7 @@ LAB_0c2f901c:
         *puVar3 = uVar6;
         puVar3[1] = uVar5;
         puVar3[2] = uVar4;
-        func_0x0c46a920();
+        FUN_0c46a920();
         puVar3[3] = 0;
         if (puRam200b0548 == (undefined4 *)0x0) {
           puRam200b0548 = puVar3;

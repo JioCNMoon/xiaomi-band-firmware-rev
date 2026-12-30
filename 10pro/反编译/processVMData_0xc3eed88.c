@@ -1,4 +1,4 @@
-// processVMData @ 0xc3eed88  (FUN_0c3a2658)
+// processVMData @ 0xc3eed88  (thumb)
 
 uint processVMData(byte *param_1)
 

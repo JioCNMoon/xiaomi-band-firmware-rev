@@ -1,4 +1,4 @@
-//  @ 0xc0cc0c4  (thumb)
+// FUN_0c0cc0c4 @ 0xc0cc0c4  (thumb)
 
 undefined4 FUN_0c0cc0c4(int param_1,int *param_2)
 
@@ -20,7 +20,7 @@ undefined4 FUN_0c0cc0c4(int param_1,int *param_2)
           return 0;
         }
       }
-      func_0x0c476f42(*(undefined4 *)(param_1 + 8));
+      FUN_0c476f42(*(undefined4 *)(param_1 + 8));
       return 1;
     }
   }

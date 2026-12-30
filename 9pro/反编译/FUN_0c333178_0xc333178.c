@@ -1,4 +1,4 @@
-//  @ 0xc333178  (thumb)
+// FUN_0c333178 @ 0xc333178  (thumb)
 
 int FUN_0c333178(undefined4 param_1,int param_2)
 
@@ -17,7 +17,7 @@ int FUN_0c333178(undefined4 param_1,int param_2)
     }
     piVar4 = piVar3 + 1;
   } while (((*piVar3 == 0) || ((*(uint *)(*piVar3 + 8) & 0xff00) != param_2 * 0x100)) ||
-          (iVar1 = func_0x0c31690c(param_1), iVar1 == 0));
+          (iVar1 = FUN_0c31690c(param_1), iVar1 == 0));
   return *piVar3;
 }
 

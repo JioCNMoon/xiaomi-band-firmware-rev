@@ -1,4 +1,4 @@
-//  @ 0xc3550c8  (thumb)
+// FUN_0c3550c8 @ 0xc3550c8  (thumb)
 
 void FUN_0c3550c8(int param_1,int param_2,uint param_3)
 
@@ -7,8 +7,8 @@ void FUN_0c3550c8(int param_1,int param_2,uint param_3)
   uint *puVar2;
   uint *puVar3;
   
-  uVar1 = func_0x0c47021c(*(undefined4 *)(param_1 + 0x10));
-  puVar2 = (uint *)func_0x0c426226(param_1 + 0x18);
+  uVar1 = FUN_0c47021c(*(undefined4 *)(param_1 + 0x10));
+  puVar2 = (uint *)FUN_0c426226(param_1 + 0x18);
   if (puVar2 != (uint *)0x0) {
     func_0x0c4349c0(puVar2,0,0x10);
     if (param_2 == 0) {

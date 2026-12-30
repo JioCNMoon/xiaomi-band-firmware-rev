@@ -1,4 +1,4 @@
-//  @ 0xc20f588  (thumb)
+// FUN_0c20f588 @ 0xc20f588  (thumb)
 
 void FUN_0c20f588(undefined4 param_1,int param_2)
 
@@ -18,8 +18,8 @@ void FUN_0c20f588(undefined4 param_1,int param_2)
   undefined4 uStack_34;
   undefined4 uStack_30;
   
-  uVar1 = func_0x0c1c073c(param_1,0);
-  func_0x0c1d9218(&uStack_5c);
+  uVar1 = FUN_0c1c073c(param_1,0);
+  FUN_0c1d9218(&uStack_5c);
   puStack_50 = &UNK_0c28f615;
   if (param_2 == 0) {
     uStack_3c = 100;
@@ -34,7 +34,7 @@ void FUN_0c20f588(undefined4 param_1,int param_2)
   puStack_58 = &UNK_0c28f555;
   uStack_5c = uVar1;
   uStack_38 = uStack_3c;
-  func_0x0c1d9218(&uStack_a8);
+  FUN_0c1d9218(&uStack_a8);
   if (param_2 == 0) {
     uStack_80 = 0x14;
     puStack_a4 = &UNK_0c28f191;

@@ -1,11 +1,11 @@
-// Advertising_Address_Type @ 0xc383978  (FUN_0c3a2658)
+// Advertising_Address_Type @ 0xc383978  (thumb)
 
 undefined4 *
 Advertising_Address_Type
           (undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
 {
-  func_0x0c38fd8c(param_1,0x2cb7559c,param_2,param_4,param_4);
+  FUN_0c38fd8c(param_1,0x2cb7559c,param_2,param_4,param_4);
   *param_1 = 0x2cd11a78;
   *(undefined4 *)((int)param_1 + 0x752) = 0;
   *(undefined4 *)((int)param_1 + 0x756) = 0;
@@ -24,7 +24,7 @@ Advertising_Address_Type
   *(byte *)param_1[0x2f] = *(byte *)param_1[0x2f] & 0xf;
   *(byte *)param_1[0x30] = *(byte *)param_1[0x30] & 0xf0;
   *(byte *)param_1[0x30] = *(byte *)param_1[0x30] & 0xf;
-  func_0x0c5fd294(param_1[0x30] + 1,0xc,0);
+  FUN_0c5fd294(param_1[0x30] + 1,0xc,0);
   return param_1;
 }
 

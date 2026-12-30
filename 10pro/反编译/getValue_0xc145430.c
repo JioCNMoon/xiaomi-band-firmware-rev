@@ -1,4 +1,4 @@
-// getValue @ 0xc145430  (FUN_0c3a2658)
+// getValue @ 0xc145430  (thumb)
 
 int getValue(undefined4 *param_1)
 
@@ -15,16 +15,16 @@ int getValue(undefined4 *param_1)
   
   if (param_1 == (undefined4 *)0x0) {
     puVar5 = param_1;
-    func_0x0c124180(0x2cb2bddc,0x120);
+    FUN_0c124180(0x2cb2bddc,0x120);
     bVar3 = extraout_r1_00;
 LAB_0c1454a2:
     puVar5[0x25] = *param_1;
   }
   else {
     unaff_r5 = param_1 + 2;
-    iVar2 = func_0x0c126a30(unaff_r5);
+    iVar2 = FUN_0c126a30(unaff_r5);
     if (iVar2 != 0) {
-      iVar2 = func_0x0c126ba0(unaff_r5);
+      iVar2 = FUN_0c126ba0(unaff_r5);
       return -iVar2;
     }
     bVar3 = 0;
@@ -41,7 +41,7 @@ LAB_0c1454a2:
     if (puVar6 == (undefined4 *)0x0) {
 LAB_0c145474:
       puVar5 = (undefined4 *)0x0;
-      func_0x0c124180(0x2cb2bddc,0x69);
+      FUN_0c124180(0x2cb2bddc,0x69);
       bVar3 = extraout_r1;
     }
     else {
@@ -60,7 +60,7 @@ LAB_0c145474:
   if (bVar1) {
     setBasePriority((uint)bVar3);
   }
-  iVar2 = func_0x0c126ba0(unaff_r5,(uint)bVar3);
+  iVar2 = FUN_0c126ba0(unaff_r5,(uint)bVar3);
   return -iVar2;
 }
 

@@ -1,9 +1,9 @@
-// decode_start_networking_frame @ 0xc1143a4  (FUN_0c3a2658)
+// decode_start_networking_frame @ 0xc1143a4  (thumb)
 
 void decode_start_networking_frame(void)
 
 {
-  func_0x0c12693c(0x200c8558);
+  lv_cache_entry_dec_ref(0x200c8558);
   return;
 }
 

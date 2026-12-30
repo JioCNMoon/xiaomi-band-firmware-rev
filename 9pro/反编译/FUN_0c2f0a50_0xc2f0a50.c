@@ -1,4 +1,4 @@
-//  @ 0xc2f0a50  (thumb)
+// FUN_0c2f0a50 @ 0xc2f0a50  (thumb)
 
 void FUN_0c2f0a50(void)
 
@@ -8,7 +8,7 @@ void FUN_0c2f0a50(void)
   int unaff_r4;
   
   do {
-    iVar1 = func_0x0c064b8a(0x2c6ede0b,0xaf);
+    iVar1 = FUN_0c064b8a(0x2c6ede0b,0xaf);
     *(undefined1 *)(iVar1 + 0x30) = 1;
   } while (*(int *)(unaff_r4 + 4) != 0);
   *(undefined4 *)(unaff_r4 + 4) = in_r3;

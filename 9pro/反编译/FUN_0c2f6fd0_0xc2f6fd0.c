@@ -1,4 +1,4 @@
-//  @ 0xc2f6fd0  (thumb)
+// FUN_0c2f6fd0 @ 0xc2f6fd0  (thumb)
 
 undefined4 FUN_0c2f6fd0(int param_1)
 
@@ -9,7 +9,7 @@ undefined4 FUN_0c2f6fd0(int param_1)
   if (param_1 == 0) {
     uVar2 = 0xfffffff7;
   }
-  else if ((sRam20097348 < 1) || (iVar1 = func_0x0c06e94c(0), iVar1 < 1)) {
+  else if ((sRam20097348 < 1) || (iVar1 = FUN_0c06e94c(0), iVar1 < 1)) {
     uVar2 = 0xfffffff5;
   }
   else {

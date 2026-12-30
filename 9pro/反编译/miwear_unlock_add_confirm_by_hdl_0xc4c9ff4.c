@@ -28,9 +28,9 @@ miwear_unlock_add_confirm_by_hdl
     if ((bVar3 & 8) != 0) {
       return 3;
     }
-    func_0x0c0ec354(*(undefined4 *)(iVar6 + 0x4c));
+    FUN_0c0ec354(*(undefined4 *)(iVar6 + 0x4c));
     *(byte *)(iVar6 + 0x40) = *(byte *)(iVar6 + 0x40) | 4;
-    func_0x0c0ec37c(*(undefined4 *)(iVar6 + 0x4c));
+    activity_widget_create(*(undefined4 *)(iVar6 + 0x4c));
     puVar1 = (undefined4 *)(iVar6 + 0x20);
     puVar2 = (uint *)(iVar6 + 0x44);
     if ((int)((uint)*(ushort *)(param_1 + 0x10) << 0x17) < 0) {
@@ -47,8 +47,8 @@ miwear_unlock_add_confirm_by_hdl
     uStack_28 = uVar8;
     uStack_24 = uVar8;
     if (param_4 == 0) {
-      uVar7 = func_0x0c0ebc28(iVar5,&uStack_2c,0xc,0,0,param_2,param_3 + -4,param_5,
-                              param_3 + -4 + (int)param_2,4);
+      uVar7 = FUN_0c0ebc28(iVar5,&uStack_2c,0xc,0,0,param_2,param_3 + -4,param_5,
+                           param_3 + -4 + (int)param_2,4);
     }
     else {
       uVar8 = *puVar2;
@@ -62,15 +62,15 @@ miwear_unlock_add_confirm_by_hdl
         return 0xffffffff;
       }
       *puVar9 = uVar8;
-      uVar8 = func_0x0c4ca1c8(0x2c7b855c);
+      uVar8 = FUN_0c4ca1c8(0x2c7b855c);
       if (4 < uVar8) {
-        func_0x0c0ec318(0x2c7b126c,0x2c7b12ac,param_3,(uint)uVar4,*puVar9);
+        draw_alipay_select_list(0x2c7b126c,0x2c7b12ac,param_3,(uint)uVar4,*puVar9);
       }
       uStack_24 = CONCAT13(*(undefined1 *)((int)puVar9 + 3),
                            CONCAT12((char)*(undefined2 *)((int)puVar9 + 2),
                                     CONCAT11((char)(*puVar9 >> 8),(char)*puVar9)));
-      uVar7 = func_0x0c0ebc28(iVar5,&uStack_2c,0xc,0,0,param_2 + 1,param_3 + -6,param_5,
-                              param_3 + -4 + (int)param_2,4);
+      uVar7 = FUN_0c0ebc28(iVar5,&uStack_2c,0xc,0,0,param_2 + 1,param_3 + -6,param_5,
+                           param_3 + -4 + (int)param_2,4);
     }
     *(byte *)(iVar6 + 0x40) = *(byte *)(iVar6 + 0x40) & 0xfb;
     return uVar7;

@@ -1,4 +1,4 @@
-//  @ 0xc3c998c  (thumb)
+// FUN_0c3c998c @ 0xc3c998c  (thumb)
 
 void FUN_0c3c998c(int *param_1)
 
@@ -17,8 +17,8 @@ void FUN_0c3c998c(int *param_1)
           ) {
         (*pcRam200a1d4c)(*(undefined4 *)(puVar2 + (iVar4 + 2) * 2));
       }
-      func_0x0c46fedc(*(undefined4 *)(puVar2 + 2));
-      func_0x0c070790(param_1[0xb]);
+      FUN_0c46fedc(*(undefined4 *)(puVar2 + 2));
+      FUN_0c070790(param_1[0xb]);
       param_1[0xb] = 0;
     }
     psVar3 = (short *)param_1[0xc];
@@ -27,8 +27,8 @@ void FUN_0c3c998c(int *param_1)
     }
     else {
       sVar5 = *psVar3;
-      func_0x0c46fedc(*(undefined4 *)(psVar3 + 2));
-      func_0x0c070790(param_1[0xc]);
+      FUN_0c46fedc(*(undefined4 *)(psVar3 + 2));
+      FUN_0c070790(param_1[0xc]);
       param_1[0xc] = 0;
     }
     sRam200a1ddc = sRam200a1ddc - (short)iVar4;
@@ -59,10 +59,10 @@ void FUN_0c3c998c(int *param_1)
   (**(code **)(iRam200a1de8 + 0x2c))(param_1,4);
   iVar4 = (**(code **)(iRam200a1de8 + 0x38))(param_1);
   if (iVar4 == 0) {
-    func_0x0c070790(param_1);
+    FUN_0c070790(param_1);
   }
   else {
-    func_0x0c06b0e8(6,0x2c74e9fc,0x2c703fd6,0x2c75076f);
+    FUN_0c06b0e8(6,0x2c74e9fc,0x2c703fd6,0x2c75076f);
     iVar4 = iRam200a1dd4;
     iVar1 = *(int *)(iRam200a1dd4 + 4);
     *param_1 = iRam200a1dd4;

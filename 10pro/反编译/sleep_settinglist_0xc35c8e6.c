@@ -1,4 +1,4 @@
-// sleep_settinglist @ 0xc35c8e6  (FUN_0c3a2658)
+// sleep_settinglist @ 0xc35c8e6  (thumb)
 
 void sleep_settinglist(void)
 
@@ -24,16 +24,16 @@ void sleep_settinglist(void)
   abStack_20[0] = bStack_18;
   bStack_1c = bStack_18;
   uStack_12 = uStack_16;
-  iVar1 = func_0x0c358284(0x31,abStack_20,1);
+  iVar1 = FUN_0c358284(0x31,abStack_20,1);
   if (iVar1 != 0) {
-    func_0x0c130d20(3,0x2cb6fc58);
+    FUN_0c130d20(3,0x2cb6fc58);
   }
   abStack_20[0] = abStack_20[0] | 2;
-  iVar1 = func_0x0c3581d8(0x31,abStack_20);
+  iVar1 = FUN_0c3581d8(0x31,abStack_20);
   if (iVar1 != 0) {
-    func_0x0c130d20(3,0x2cb6fc80);
+    FUN_0c130d20(3,0x2cb6fc80);
   }
-  iVar1 = func_0x0c358284(1,&bStack_1c,0xc);
+  iVar1 = FUN_0c358284(1,&bStack_1c,0xc);
   if (iVar1 == 0) {
     uRam2010905c = (uint)uStack_1b;
     uRam20109060 = (uint)CONCAT11(bStack_18,uStack_19);
@@ -41,16 +41,16 @@ void sleep_settinglist(void)
     uRam20109068 = uStack_12;
   }
   abStack_20[0] = 0;
-  iVar1 = func_0x0c358284(0x31,abStack_20,1);
+  iVar1 = FUN_0c358284(0x31,abStack_20,1);
   if (iVar1 != 0) {
-    func_0x0c130d20(3,0x2cb6fc58);
+    FUN_0c130d20(3,0x2cb6fc58);
   }
   abStack_20[0] = abStack_20[0] & 0xfd;
-  iVar1 = func_0x0c3581d8(0x31,abStack_20);
+  iVar1 = FUN_0c3581d8(0x31,abStack_20);
   if (iVar1 == 0) {
     return;
   }
-  func_0x0c130d20(3,0x2cb6fc80);
+  FUN_0c130d20(3,0x2cb6fc80);
   return;
 }
 

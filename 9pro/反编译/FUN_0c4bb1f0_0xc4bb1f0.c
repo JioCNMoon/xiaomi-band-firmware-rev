@@ -1,4 +1,4 @@
-//  @ 0xc4bb1f0  (thumb)
+// FUN_0c4bb1f0 @ 0xc4bb1f0  (thumb)
 
 void FUN_0c4bb1f0(int param_1,undefined4 *param_2,undefined4 *param_3,float *param_4,
                  undefined4 param_5,undefined4 param_6,undefined4 param_7,undefined4 param_8)
@@ -38,11 +38,11 @@ void FUN_0c4bb1f0(int param_1,undefined4 *param_2,undefined4 *param_3,float *par
     FUN_0c4bafb8(iVar3,iVar2,uStack_3c,0x7d,param_2,param_7);
     FUN_0c4bb088(iVar3,iVar2,uStack_3c,param_5);
   }
-  func_0x0c4b796c(iVar3);
+  FUN_0c4b796c(iVar3);
   fStack_38 = 0.0;
   gattc_on_notification(pfVar1,0x7d,&fStack_38);
   iVar3 = FUN_0c4b78bc(0xfa);
-  FUN_0c4b7360(iVar3,pfVar1,0x7d,0xc53735b);
+  FUN_0c4b7360(iVar3,pfVar1,0x7d,&UNK_0c53735b);
   FUN_0c4b7394(*(int *)(param_1 + 0xe8) + (*(ushort *)(param_1 + 0xec) - 0x7d) * 4,0x7d,pfVar1);
   FUN_0c4baf34(pfVar1,0x7d,0,0x3e,iVar2,&uStack_3c);
   iVar4 = FUN_0c4b78bc(0xfc);
@@ -60,8 +60,8 @@ void FUN_0c4bb1f0(int param_1,undefined4 *param_2,undefined4 *param_3,float *par
     FUN_0c4bafb8(iVar4,iVar2,uStack_3c,0x7d,param_3,param_8);
     FUN_0c4bb088(iVar4,iVar2,uStack_3c,param_6);
   }
-  func_0x0c4b796c(iVar4);
-  func_0x0c4b796c(iVar2);
+  FUN_0c4b796c(iVar4);
+  FUN_0c4b796c(iVar2);
   afStack_34[0] = 0.0;
   gattc_on_notification(pfVar1,0x7d,afStack_34);
   fVar10 = 0.0;
@@ -72,13 +72,13 @@ void FUN_0c4bb1f0(int param_1,undefined4 *param_2,undefined4 *param_3,float *par
     fVar10 = fVar10 + fVar9 * *pfVar6;
   }
   if (fStack_38 < 0.0 == NAN(fStack_38)) {
-    fStack_38 = (float)func_0x0c487eb0();
+    fStack_38 = (float)FUN_0c487eb0();
   }
   else {
     fStack_38 = 0.0;
   }
   if (afStack_34[0] < 0.0 == NAN(afStack_34[0])) {
-    afStack_34[0] = (float)func_0x0c487eb0();
+    afStack_34[0] = (float)FUN_0c487eb0();
   }
   else {
     afStack_34[0] = 0.0;
@@ -90,8 +90,8 @@ void FUN_0c4bb1f0(int param_1,undefined4 *param_2,undefined4 *param_3,float *par
     fVar10 = fVar10 / (fStack_38 * afStack_34[0]);
   }
   *param_4 = fVar10;
-  func_0x0c4b796c(iVar3);
-  func_0x0c4b796c(pfVar1);
+  FUN_0c4b796c(iVar3);
+  FUN_0c4b796c(pfVar1);
   return;
 }
 

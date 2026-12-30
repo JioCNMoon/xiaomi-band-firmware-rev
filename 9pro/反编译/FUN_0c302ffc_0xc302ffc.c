@@ -1,4 +1,4 @@
-//  @ 0xc302ffc  (thumb)
+// FUN_0c302ffc @ 0xc302ffc  (thumb)
 
 undefined4 FUN_0c302ffc(undefined4 param_1,int param_2)
 
@@ -15,7 +15,7 @@ undefined4 FUN_0c302ffc(undefined4 param_1,int param_2)
   *(int **)(iVar1 + 4) = piVar2;
   *piVar2 = iVar1;
   FUN_0c302580();
-  func_0x0c070790(param_2);
+  FUN_0c070790(param_2);
   return 0;
 }
 

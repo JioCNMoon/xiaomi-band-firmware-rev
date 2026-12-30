@@ -10,7 +10,7 @@ void elasticOut(uint param_1)
   puVar3 = puRam200a393c;
   while( true ) {
     if (puVar3 == (ushort *)0x0) {
-      func_0x0c06b0e8(6,0x2c69d493,0x2c69c996,0x2c69e632,param_1);
+      FUN_0c06b0e8(6,0x2c69d493,0x2c69c996,0x2c69e632,param_1);
       return;
     }
     if (*puVar3 == param_1) break;

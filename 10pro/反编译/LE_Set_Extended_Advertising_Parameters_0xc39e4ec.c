@@ -1,4 +1,4 @@
-// LE_Set_Extended_Advertising_Parameters @ 0xc39e4ec  (FUN_0c3a2658)
+// LE_Set_Extended_Advertising_Parameters @ 0xc39e4ec  (thumb)
 
 void LE_Set_Extended_Advertising_Parameters
                (undefined4 param_1,int param_2,undefined4 param_3,int param_4)
@@ -41,8 +41,8 @@ void LE_Set_Extended_Advertising_Parameters
       do {
         while( true ) {
           if (piVar2 == (int *)0x2010a1ec) {
-            func_0x0c370284();
-            func_0x0c130d20(6,0x2cb782e8,0x2cb78160);
+            FUN_0c370284();
+            FUN_0c130d20(6,0x2cb782e8,0x2cb78160);
             return;
           }
           if ((int *)piVar2[4] != (int *)0x0) {
@@ -66,7 +66,7 @@ void LE_Set_Extended_Advertising_Parameters
     }
   }
   else if (param_2 == 0x2cd11344) {
-    func_0x0c36f4d8();
+    FUN_0c36f4d8();
     return;
   }
   return;

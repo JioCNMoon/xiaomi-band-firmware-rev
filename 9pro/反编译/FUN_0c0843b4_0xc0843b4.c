@@ -1,4 +1,4 @@
-//  @ 0xc0843b4  (thumb)
+// FUN_0c0843b4 @ 0xc0843b4  (thumb)
 
 undefined4
 FUN_0c0843b4(int param_1,undefined4 param_2,int param_3,undefined4 param_4,undefined4 param_5,
@@ -20,15 +20,15 @@ FUN_0c0843b4(int param_1,undefined4 param_2,int param_3,undefined4 param_4,undef
       piVar3 = *(int **)(*(int *)(param_1 + 0x58) + 8);
       pcVar2 = *(code **)(*(int *)(*piVar3 + 4) + 0x20);
       if (pcVar2 == (code *)0x0) {
-        func_0x0c477534(param_1,0x2c5ea536);
+        FUN_0c477534(param_1,0x2c5ea536);
         uVar1 = 0xffffffef;
       }
       else {
         if (param_3 == -1) {
-          param_3 = func_0x0c08a4d0(param_2);
+          param_3 = FUN_0c08a4d0(param_2);
         }
         if (param_3 == 0) {
-          func_0x0c477534(param_1,0x2c5ea579);
+          FUN_0c477534(param_1,0x2c5ea579);
           uVar1 = 0xfffffffd;
         }
         else {

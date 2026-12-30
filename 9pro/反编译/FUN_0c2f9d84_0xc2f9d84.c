@@ -1,4 +1,4 @@
-//  @ 0xc2f9d84  (thumb)
+// FUN_0c2f9d84 @ 0xc2f9d84  (thumb)
 
 void FUN_0c2f9d84(int param_1)
 
@@ -16,7 +16,7 @@ void FUN_0c2f9d84(int param_1)
   } while (iVar2 == -0x7d);
   uVar3 = 0x41;
   while( true ) {
-    func_0x0c064b8a(0x2c6f045c,uVar3,0);
+    FUN_0c064b8a(0x2c6f045c,uVar3,0);
 LAB_0c2f9da0:
     if (((*(short *)(param_1 + 0xc) != 0) &&
         (sVar1 = *(short *)(param_1 + 0xc) + -1, *(short *)(param_1 + 0xc) = sVar1, 0 < sVar1)) ||

@@ -1,4 +1,4 @@
-// weatherCurrentWindAngle @ 0xc06a5cc  (FUN_0c3a2658)
+// weatherCurrentWindAngle @ 0xc06a5cc  (thumb)
 
 undefined4 weatherCurrentWindAngle(int param_1,int param_2,int param_3,undefined4 param_4)
 

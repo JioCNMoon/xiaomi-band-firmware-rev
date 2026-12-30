@@ -1,4 +1,4 @@
-// functional_training @ 0xc34a0a4  (FUN_0c3a2658)
+// functional_training @ 0xc34a0a4  (thumb)
 
 void functional_training(int param_1)
 
@@ -25,7 +25,7 @@ void functional_training(int param_1)
   undefined4 uStack_1c;
   
   if (param_1 != 0) {
-    func_0x0c142194(&uStack_30);
+    FUN_0c142194(&uStack_30);
     uVar2 = uStack_30 * 0x3e01;
     iVar5 = uStack_2c +
             ((((uStack_2c << 5 | uStack_30 >> 0x1b) - uStack_2c) -
@@ -40,7 +40,7 @@ void functional_training(int param_1)
                 (((iVar5 * 0x40 | uVar2 >> 0x1a) - iVar5) - (uint)(uVar7 < uVar2)) + (uint)bVar8 +
                 ((int)uVar6 >> 0x1f) + (uint)CARRY4(uVar1,uVar6);
     if (*(char *)(param_1 + 0xd1) != '\0') {
-      func_0x0c14a59c(0,param_1 + 0x98,&UNK_0c40a0a5,param_1,*(uint *)(param_1 + 0xc0) / 100,0);
+      FUN_0c14a59c(0,param_1 + 0x98,&UNK_0c40a0a5,param_1,*(uint *)(param_1 + 0xc0) / 100,0);
     }
     uVar6 = *(uint *)(param_1 + 0x1d8);
     uVar2 = *(uint *)(param_1 + 0x1dc);
@@ -56,7 +56,7 @@ void functional_training(int param_1)
         (*UNRECOVERED_JUMPTABLE)(piVar4,3);
       }
       uStack_1c = sit_ups(param_1);
-      func_0x0c349a7c(param_1,0x11,&uStack_40,6);
+      FUN_0c349a7c(param_1,0x11,&uStack_40,6);
       if (*(char *)(param_1 + 0x1e0) == '\x10') {
         uStack_38 = CONCAT22((ushort)((uStack_40._2_2_ & 0xff) << 8) | uStack_40._2_2_ >> 8,
                              (ushort)((uStack_40 & 0xff) << 8) | (ushort)uStack_40 >> 8);
@@ -66,7 +66,7 @@ void functional_training(int param_1)
         uStack_38 = uStack_40;
       }
       uStack_34 = uStack_3c;
-      func_0x0c349d7c(&uStack_38);
+      FUN_0c349d7c(&uStack_38);
       fVar9 = 32768.0 / *(float *)(param_1 + 0xcc);
       fStack_24 = *(float *)(param_1 + 0xd8) +
                   ((float)(longlong)(int)uStack_38._2_2_ / fVar9) / 57.0;
@@ -80,7 +80,7 @@ void functional_training(int param_1)
     }
     return;
   }
-  UNRECOVERED_JUMPTABLE = (code *)func_0x0c124180(0x2cb6d4e0,0xb92,0);
+  UNRECOVERED_JUMPTABLE = (code *)FUN_0c124180(0x2cb6d4e0,0xb92,0);
                     /* WARNING: Could not recover jumptable at 0x0c34a272. Too many branches */
                     /* WARNING: Treating indirect jump as call */
   (*UNRECOVERED_JUMPTABLE)(UNRECOVERED_JUMPTABLE,UNRECOVERED_JUMPTABLE,0);

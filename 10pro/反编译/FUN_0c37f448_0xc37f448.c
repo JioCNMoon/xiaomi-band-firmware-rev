@@ -1,4 +1,4 @@
-// FUN_0c37f448 @ 0xc37f448  (FUN_0c3a2658)
+// FUN_0c37f448 @ 0xc37f448  (thumb)
 
 undefined4 * FUN_0c37f448(undefined4 *param_1)
 
@@ -39,8 +39,8 @@ undefined4 * FUN_0c37f448(undefined4 *param_1)
     }
   }
 LAB_0c37f48c:
-  func_0x0c688860(param_1[1]);
-  func_0x0c688864(param_1,0x14);
+  FUN_0c688860(param_1[1]);
+  FUN_0c688864(param_1,0x14);
   return param_1;
 }
 

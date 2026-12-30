@@ -1,4 +1,4 @@
-//  @ 0xc25e99c  (thumb)
+// FUN_0c25e99c @ 0xc25e99c  (thumb)
 
 void FUN_0c25e99c(void)
 
@@ -6,7 +6,7 @@ void FUN_0c25e99c(void)
   undefined1 *unaff_r6;
   int unaff_r7;
   
-  func_0x0c267164();
+  FUN_0c267164();
   *unaff_r6 = 1;
   func_0x0c4349c0();
   *(undefined1 *)(unaff_r7 + 0x60) = 1;

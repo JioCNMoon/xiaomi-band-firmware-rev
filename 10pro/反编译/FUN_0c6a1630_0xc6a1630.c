@@ -1,0 +1,35 @@
+// FUN_0c6a1630 @ 0xc6a1630  (thumb)
+
+void FUN_0c6a1630(float *param_1,float *param_2,uint param_3,int param_4)
+
+{
+  uint uVar1;
+  uint uVar2;
+  float *pfVar3;
+  float *pfVar4;
+  int in_r12;
+  float fVar5;
+  
+  uVar1 = (param_3 << 0xe) >> 0x10;
+  for (; in_r12 < param_4; in_r12 = in_r12 + 1) {
+    fVar5 = 0.0;
+    pfVar4 = param_1 + param_4 * 2;
+    pfVar3 = param_1;
+    for (uVar2 = uVar1; uVar2 != 0; uVar2 = uVar2 - 1 & 0xffff) {
+      fVar5 = fVar5 + *pfVar3 + pfVar3[param_4] + *pfVar4 + pfVar4[param_4];
+      pfVar3 = pfVar3 + param_4 * 4;
+      pfVar4 = pfVar4 + param_4 * 4;
+    }
+    pfVar3 = param_1 + param_4 * uVar1 * 4;
+    for (uVar2 = param_3 & 3; uVar2 != 0; uVar2 = uVar2 - 1 & 0xffff) {
+      fVar5 = fVar5 + *pfVar3;
+      pfVar3 = pfVar3 + param_4;
+    }
+    *param_2 = fVar5 / (float)(longlong)(int)param_3;
+    param_2 = param_2 + 1;
+    param_1 = param_1 + 1;
+  }
+  return;
+}
+
+

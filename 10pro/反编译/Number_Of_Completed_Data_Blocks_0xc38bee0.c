@@ -1,4 +1,4 @@
-// Number_Of_Completed_Data_Blocks @ 0xc38bee0  (FUN_0c3a2658)
+// Number_Of_Completed_Data_Blocks @ 0xc38bee0  (thumb)
 
 void Number_Of_Completed_Data_Blocks(int param_1)
 
@@ -18,11 +18,11 @@ void Number_Of_Completed_Data_Blocks(int param_1)
     uVar3 = (uint)(0.0 < fVar4) * (int)fVar4 & 0xffff;
   }
   *(short *)(param_1 + 0x763) = (short)uVar3;
-  iVar1 = func_0x0c1110fc(*(undefined4 *)(param_1 + 0xc),param_1 + 0x752,0x13,
-                          (undefined8 *)(param_1 + 0x660),*(undefined8 *)(param_1 + 0x660));
+  iVar1 = FUN_0c1110fc(*(undefined4 *)(param_1 + 0xc),param_1 + 0x752,0x13,
+                       (undefined8 *)(param_1 + 0x660),*(undefined8 *)(param_1 + 0x660));
   if (iVar1 != 0x13) {
-    puVar2 = (undefined4 *)func_0x0c1245bc();
-    func_0x0c130d20(6,0x2cb75570,0x2cb71b50,*puVar2);
+    puVar2 = (undefined4 *)FUN_0c1245bc();
+    FUN_0c130d20(6,0x2cb75570,0x2cb71b50,*puVar2);
   }
   return;
 }

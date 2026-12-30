@@ -1,4 +1,4 @@
-//  @ 0xc4a842c  (thumb)
+// FUN_0c4a842c @ 0xc4a842c  (thumb)
 
 void FUN_0c4a842c(undefined4 param_1,undefined4 param_2)
 
@@ -51,7 +51,7 @@ void FUN_0c4a842c(undefined4 param_1,undefined4 param_2)
     }
     fVar12 = (float)(longlong)iVar5 / 580.0;
   }
-  fVar12 = (float)func_0x0c487df4(0x41200000,fVar12);
+  fVar12 = (float)FUN_0c487df4(0x41200000,fVar12);
   uVar6 = (uint)(0.0 < (float)uVar6 * fVar12) * (int)((float)uVar6 * fVar12) & 0xffff;
   uVar7 = 0;
 LAB_0c4a84be:

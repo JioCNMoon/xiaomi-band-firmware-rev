@@ -1,4 +1,4 @@
-// app_widget_manager_view_bound @ 0xc4229cc  (FUN_0c3a2658)
+// app_widget_manager_view_bound @ 0xc4229cc  (thumb)
 
 void app_widget_manager_view_bound(undefined4 param_1,undefined4 param_2)
 

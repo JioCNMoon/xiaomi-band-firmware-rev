@@ -1,4 +1,4 @@
-//  @ 0xc31df24  (thumb)
+// FUN_0c31df24 @ 0xc31df24  (thumb)
 
 void FUN_0c31df24(undefined4 param_1,uint param_2)
 
@@ -30,7 +30,7 @@ void FUN_0c31df24(undefined4 param_1,uint param_2)
           uVar4 = uVar4 - uVar2;
         }
         if ((*unaff_r6 & 0x3fff) * 4 == uVar4) {
-          func_0x0c317d70();
+          FUN_0c317d70();
         }
       }
       goto LAB_0c31df28;
@@ -38,11 +38,11 @@ void FUN_0c31df24(undefined4 param_1,uint param_2)
   }
   iVar5 = 0xe;
 LAB_0c31df28:
-  func_0x0c070790();
+  FUN_0c070790();
   if (iVar5 != 0xcccc) {
     FUN_0c31d8d8();
   }
-  func_0x0c070790(*(undefined4 *)(unaff_r7 + 0xc));
+  FUN_0c070790(*(undefined4 *)(unaff_r7 + 0xc));
   return;
 }
 

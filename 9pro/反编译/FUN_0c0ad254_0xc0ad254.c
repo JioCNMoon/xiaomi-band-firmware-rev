@@ -1,4 +1,4 @@
-//  @ 0xc0ad254  (thumb)
+// FUN_0c0ad254 @ 0xc0ad254  (thumb)
 
 int FUN_0c0ad254(int param_1)
 
@@ -16,7 +16,7 @@ int FUN_0c0ad254(int param_1)
   int iStack_30;
   int iStack_2c;
   
-  iVar1 = func_0x0c48468a(param_1,0xc);
+  iVar1 = FUN_0c48468a(param_1,0xc);
   if (iVar1 == 0) {
     iVar4 = *(int *)(param_1 + 8);
     piVar2 = &iStack_34;

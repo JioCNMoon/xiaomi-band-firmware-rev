@@ -1,4 +1,4 @@
-//  @ 0xc1dbcf4  (thumb)
+// FUN_0c1dbcf4 @ 0xc1dbcf4  (thumb)
 
 void FUN_0c1dbcf4(undefined4 param_1,int param_2)
 
@@ -18,8 +18,8 @@ void FUN_0c1dbcf4(undefined4 param_1,int param_2)
   *(undefined4 *)(param_2 + 0x50) = 0;
   *(undefined4 *)(param_2 + 0x54) = 0;
   *(undefined4 *)(param_2 + 0x44) = 0;
-  func_0x0c1bbaba(param_2,8);
-  func_0x0c1bbaba(param_2,0x10);
+  FUN_0c1bbaba(param_2,8);
+  FUN_0c1bbaba(param_2,0x10);
   FUN_0c1dbc38(param_2,0,0);
   return;
 }

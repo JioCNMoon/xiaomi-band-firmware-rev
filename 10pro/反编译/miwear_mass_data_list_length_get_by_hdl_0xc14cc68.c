@@ -1,4 +1,4 @@
-// miwear_mass_data_list_length_get_by_hdl @ 0xc14cc68  (FUN_0c3a2658)
+// miwear_mass_data_list_length_get_by_hdl @ 0xc14cc68  (thumb)
 
 undefined4 *
 miwear_mass_data_list_length_get_by_hdl
@@ -13,15 +13,14 @@ miwear_mass_data_list_length_get_by_hdl
   param_1[1] = 0x2ccca4bc;
   param_1[0xe] = 0x2ccca5dc;
   if (iVar1 < 0) {
-    func_0x0c688864(param_1[0xb],param_1[9] & 0xfffffffe,(uint)*(byte *)(param_1 + 9),iVar1,param_4)
-    ;
+    FUN_0c688864(param_1[0xb],param_1[9] & 0xfffffffe,(uint)*(byte *)(param_1 + 9),iVar1,param_4);
   }
   param_1[1] = 0x2ccca37c;
-  func_0x0c150fa0(param_1 + 2);
+  FUN_0c150fa0(param_1 + 2);
   *param_1 = 0x2ccca500;
   param_1[-2] = 0x2ccca528;
   param_1[0xe] = 0x2ccca36c;
-  func_0x0c14bcdc(param_1 + 0xe);
+  FUN_0c14bcdc(param_1 + 0xe);
   return param_1 + -2;
 }
 

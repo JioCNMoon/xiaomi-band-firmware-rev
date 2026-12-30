@@ -1,4 +1,4 @@
-//  @ 0xc2d8408  (thumb)
+// FUN_0c2d8408 @ 0xc2d8408  (thumb)
 
 ushort * FUN_0c2d8408(undefined4 param_1)
 
@@ -11,7 +11,7 @@ ushort * FUN_0c2d8408(undefined4 param_1)
   
   puVar3 = puRam200d05c4;
   if (puRam200d05c4 == (ushort *)0x0) {
-    func_0x0c06b0e8(3,0x2c6bacc4,0x2c68b4ac,0x2c6e4b7a);
+    FUN_0c06b0e8(3,0x2c6bacc4,0x2c68b4ac,0x2c6e4b7a);
     puVar3 = (ushort *)0x0;
   }
   else {
@@ -22,7 +22,7 @@ ushort * FUN_0c2d8408(undefined4 param_1)
       if (uVar1 <= uVar5) {
         return (ushort *)0x0;
       }
-      iVar2 = func_0x0c06674e(puVar3 + uVar5 * 0x1c + 3,param_1,6);
+      iVar2 = FUN_0c06674e(puVar3 + uVar5 * 0x1c + 3,param_1,6);
       bVar4 = bVar4 + 1;
     } while (iVar2 != 0);
     puVar3 = puVar3 + uVar5 * 0x1c + 2;

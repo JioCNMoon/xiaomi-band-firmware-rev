@@ -1,4 +1,4 @@
-// FUN_0c041514 @ 0xc041514  (FUN_0c3a2658)
+// FUN_0c041514 @ 0xc041514  (thumb)
 
 undefined4
 FUN_0c041514(undefined4 param_1,undefined4 param_2,float param_3,float param_4,int param_5,undefined1 param_6)
@@ -29,7 +29,7 @@ FUN_0c041514(undefined4 param_1,undefined4 param_2,float param_3,float param_4,i
     if (puVar4 == (undefined4 *)0x0) {
       return 5;
     }
-    func_0x0c0005d8((int)puVar4 + 9,0,0x17);
+    FUN_0c0005d8((int)puVar4 + 9,0,0x17);
     *puVar4 = param_1;
     puVar4[1] = param_2;
     *(undefined1 *)(puVar4 + 2) = param_6;
@@ -76,14 +76,14 @@ FUN_0c041514(undefined4 param_1,undefined4 param_2,float param_3,float param_4,i
           fVar8 = -param_4;
         }
         if (fVar9 < fVar8 == (NAN(fVar9) || NAN(fVar8))) {
-          fVar8 = (float)func_0x0c0412d4((fVar8 / fVar9) * (fVar8 / fVar9));
+          fVar8 = (float)FUN_0c0412d4((fVar8 / fVar9) * (fVar8 / fVar9));
           fVar10 = extraout_s9 / fVar8;
           fVar8 = extraout_s10 * fVar8;
           fVar11 = extraout_s12 * fVar10;
           fVar9 = extraout_s9;
         }
         else {
-          fVar8 = (float)func_0x0c0412d4((fVar9 / fVar8) * (fVar9 / fVar8));
+          fVar8 = (float)FUN_0c0412d4((fVar9 / fVar8) * (fVar9 / fVar8));
           fVar11 = extraout_s9_00 / fVar8;
           fVar8 = extraout_s11 * fVar8;
           fVar10 = extraout_s12_00 * fVar11;

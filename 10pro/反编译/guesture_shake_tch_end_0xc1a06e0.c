@@ -1,4 +1,4 @@
-// guesture_shake_tch_end @ 0xc1a06e0  (FUN_0c3a2658)
+// guesture_shake_tch_end @ 0xc1a06e0  (thumb)
 
 void guesture_shake_tch_end(undefined4 param_1)
 

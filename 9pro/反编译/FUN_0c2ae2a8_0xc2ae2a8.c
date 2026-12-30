@@ -1,4 +1,4 @@
-//  @ 0xc2ae2a8  (thumb)
+// FUN_0c2ae2a8 @ 0xc2ae2a8  (thumb)
 
 void FUN_0c2ae2a8(int param_1)
 
@@ -20,7 +20,7 @@ void FUN_0c2ae2a8(int param_1)
   }
   *(undefined1 *)(param_1 + 0x21) = uVar2;
   *(undefined1 *)(param_1 + 0x22) = uVar1;
-  func_0x0c06b0e8(6,0x2c6d3219,0x2c6d320a,0x2c6d4e79,uVar2,uVar1);
+  FUN_0c06b0e8(6,0x2c6d3219,0x2c6d320a,0x2c6d4e79,uVar2,uVar1);
   return;
 }
 

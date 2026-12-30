@@ -9,22 +9,22 @@ void parse_data_text_param(int param_1)
   undefined8 uVar4;
   
   uVar3 = *(undefined4 *)(param_1 + 0x14);
-  iVar1 = func_0x0c1bbd02(uVar3);
-  if ((iVar1 == 0) && (iVar1 = func_0x0c1c1d68(uVar3), iVar1 == 0)) {
-    uVar4 = func_0x0c1c076c(uVar3);
+  iVar1 = FUN_0c1bbd02(uVar3);
+  if ((iVar1 == 0) && (iVar1 = FUN_0c1c1d68(uVar3), iVar1 == 0)) {
+    uVar4 = interconnect_state_set(uVar3);
     uVar2 = (undefined4)((ulonglong)uVar4 >> 0x20);
     if ((int)uVar4 == 0) goto LAB_0c3995dc;
-    uVar4 = func_0x0c1c0824(uVar3);
+    uVar4 = FUN_0c1c0824(uVar3);
   }
   else {
-    uVar4 = func_0x0c1bbd02(uVar3);
+    uVar4 = FUN_0c1bbd02(uVar3);
     uVar2 = (undefined4)((ulonglong)uVar4 >> 0x20);
     if ((int)uVar4 == 0) {
 LAB_0c3995dc:
       uVar3 = 0x40000;
       goto LAB_0c3995e0;
     }
-    uVar4 = func_0x0c1c1d68(uVar3);
+    uVar4 = FUN_0c1c1d68(uVar3);
   }
   uVar2 = (undefined4)((ulonglong)uVar4 >> 0x20);
   if ((int)uVar4 == 0) {

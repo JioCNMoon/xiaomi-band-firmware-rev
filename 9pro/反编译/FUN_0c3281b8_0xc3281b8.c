@@ -1,4 +1,4 @@
-//  @ 0xc3281b8  (thumb)
+// FUN_0c3281b8 @ 0xc3281b8  (thumb)
 
 undefined4 FUN_0c3281b8(int param_1,undefined4 param_2,uint param_3)
 
@@ -12,9 +12,9 @@ undefined4 FUN_0c3281b8(int param_1,undefined4 param_2,uint param_3)
   func_0x0c4349c0(param_1 + 0xe7,0,0x10);
   *(undefined1 *)(unaff_r4 + 0xf7) = unaff_r9;
   if (*unaff_r5 != '\0') {
-    uVar1 = func_0x0c071170(6);
+    uVar1 = FUN_0c071170(6);
     func_0x0c4349f0();
-    func_0x0c316ca4(uVar1);
+    FUN_0c316ca4(uVar1);
     if (pcRam200d51c8 != (code *)0x0) {
       (*pcRam200d51c8)();
     }

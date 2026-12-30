@@ -1,4 +1,4 @@
-// touch_slide_up @ 0xc5c60a4  (FUN_0c3a2658)
+// touch_slide_up @ 0xc5c60a4  (thumb)
 
 void touch_slide_up(int param_1,undefined4 param_2)
 

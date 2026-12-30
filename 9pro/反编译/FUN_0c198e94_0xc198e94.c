@@ -1,4 +1,4 @@
-//  @ 0xc198e94  (thumb)
+// FUN_0c198e94 @ 0xc198e94  (thumb)
 
 void FUN_0c198e94(undefined4 param_1,undefined4 param_2,undefined2 param_3)
 
@@ -48,7 +48,7 @@ void FUN_0c198e94(undefined4 param_1,undefined4 param_2,undefined2 param_3)
   uStack00000008 = (uint)*(ushort *)(*(int *)(unaff_r4 + 8) + 0x24);
   uStack00000004 = (uint)*(ushort *)(*(int *)(unaff_r4 + 0xc) + 0x20);
   uStack00000000 = *(undefined4 *)(*(int *)(unaff_r4 + 8) + 0x20);
-  func_0x0c06b0e8(7,0x2c674e0a,0x2c674d55,*(undefined4 *)(*(int *)(unaff_r4 + 0xc) + 0x24));
+  FUN_0c06b0e8(7,0x2c674e0a,0x2c674d55,*(undefined4 *)(*(int *)(unaff_r4 + 0xc) + 0x24));
   return;
 }
 

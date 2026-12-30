@@ -1,4 +1,4 @@
-// silent_ota_data_cb @ 0xc9ee68c  (FUN_0c3a2658)
+// silent_ota_data_cb @ 0xc9ee68c  (thumb)
 
 void silent_ota_data_cb(undefined4 param_1)
 

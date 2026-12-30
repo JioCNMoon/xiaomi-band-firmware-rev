@@ -1,4 +1,4 @@
-//  @ 0xc1df058  (thumb)
+// FUN_0c1df058 @ 0xc1df058  (thumb)
 
 void FUN_0c1df058(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -13,8 +13,8 @@ void FUN_0c1df058(undefined4 param_1,int param_2,undefined4 param_3,undefined4 p
   *(undefined4 *)(param_2 + 0x34) = 0x1000000;
   uVar1 = *(ushort *)(param_2 + 0x38) & 0xfc00 | 0x83;
   *(ushort *)(param_2 + 0x38) = uVar1;
-  func_0x0c1bbaba(param_2,2,*(short *)(param_2 + 0x16),uVar1,param_4);
-  func_0x0c1bba44(param_2,0x10000);
+  FUN_0c1bbaba(param_2,2,*(short *)(param_2 + 0x16),uVar1,param_4);
+  FUN_0c1bba44(param_2,0x10000);
   return;
 }
 

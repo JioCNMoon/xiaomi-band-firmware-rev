@@ -1,4 +1,4 @@
-//  @ 0xc003eac  (thumb)
+// FUN_0c003eac @ 0xc003eac  (thumb)
 
 undefined4
 FUN_0c003eac(undefined4 param_1,uint param_2,int param_3,int param_4,int param_5,int param_6,
@@ -27,8 +27,8 @@ FUN_0c003eac(undefined4 param_1,uint param_2,int param_3,int param_4,int param_5
   show_tasks(param_1,param_2,param_4,param_7 * 2);
   uVar4 = 0;
   for (iVar6 = 0; iVar6 != param_7 * 2; iVar6 = iVar6 + 1) {
-    func_0x0c0029e8(param_1);
-    uVar3 = func_0x0c002948(param_1);
+    FUN_0c0029e8(param_1);
+    uVar3 = FUN_0c002948(param_1);
     *(undefined1 *)((int)&uStack_24 + uVar4) = uVar3;
     if (uVar4 != 0) {
       bVar1 = uStack_24._1_1_ >> 4;

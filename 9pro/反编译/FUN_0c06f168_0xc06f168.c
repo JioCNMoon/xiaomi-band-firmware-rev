@@ -1,4 +1,4 @@
-//  @ 0xc06f168  (thumb)
+// FUN_0c06f168 @ 0xc06f168  (thumb)
 
 bool FUN_0c06f168(char *param_1,int param_2,uint param_3)
 

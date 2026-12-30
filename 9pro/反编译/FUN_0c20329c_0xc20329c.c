@@ -1,4 +1,4 @@
-//  @ 0xc20329c  (thumb)
+// FUN_0c20329c @ 0xc20329c  (thumb)
 
 void FUN_0c20329c(void)
 
@@ -11,7 +11,7 @@ void FUN_0c20329c(void)
     *unaff_r6 = 0;
     *unaff_r4 = 0;
     FUN_0c20305c(uRam200ca540);
-    func_0x0c06b0e8(6,0x2c693341,0x2c63be27,0x2c694d5f);
+    FUN_0c06b0e8(6,0x2c693341,0x2c63be27,0x2c694d5f);
   }
   return;
 }

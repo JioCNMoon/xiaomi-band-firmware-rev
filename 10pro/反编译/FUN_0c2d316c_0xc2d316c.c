@@ -1,4 +1,4 @@
-// FUN_0c2d316c @ 0xc2d316c  (FUN_0c3a2658)
+// FUN_0c2d316c @ 0xc2d316c  (thumb)
 
 undefined4 FUN_0c2d316c(int param_1)
 
@@ -39,7 +39,7 @@ undefined4 FUN_0c2d316c(int param_1)
   if ((*(int *)(param_1 + 4) != 0) && (*(int *)(param_1 + 0x1c) != 0)) {
     (**(code **)(*(int *)(param_1 + 4) + 0x10))();
   }
-  puVar3 = (undefined2 *)func_0x0c2d0944(uVar7,0x100);
+  puVar3 = (undefined2 *)FUN_0c2d0944(uVar7,0x100);
   if ((*(int *)(param_1 + 4) != 0) && (*(int *)(param_1 + 0x1c) != 0)) {
     (**(code **)(*(int *)(param_1 + 4) + 0x18))();
   }

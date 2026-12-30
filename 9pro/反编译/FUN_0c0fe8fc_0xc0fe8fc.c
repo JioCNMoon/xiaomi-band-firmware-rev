@@ -1,4 +1,4 @@
-//  @ 0xc0fe8fc  (thumb)
+// FUN_0c0fe8fc @ 0xc0fe8fc  (thumb)
 
 undefined4 FUN_0c0fe8fc(undefined4 *param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,9 +11,9 @@ undefined4 FUN_0c0fe8fc(undefined4 *param_1,int param_2,undefined4 param_3,undef
       return 0;
     }
     uVar2 = *param_1;
-    pbVar1 = (byte *)func_0x0c4767f0(uVar2,param_2,param_3,param_2 + 1,param_4);
+    pbVar1 = (byte *)FUN_0c4767f0(uVar2,param_2,param_3,param_2 + 1,param_4);
     if ((*pbVar1 & 0x7f) != 0x43) break;
-    param_2 = func_0x0c476880(uVar2,param_2);
+    param_2 = FUN_0c476880(uVar2,param_2);
   }
   return 1;
 }

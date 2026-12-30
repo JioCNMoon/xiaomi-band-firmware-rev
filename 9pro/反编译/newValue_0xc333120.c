@@ -9,7 +9,7 @@ void newValue(byte param_1,undefined2 *param_2,undefined2 param_3,undefined1 par
   byte bStack_22;
   undefined1 uStack_21;
   
-  puVar1 = (undefined2 *)func_0x0c30e954(6);
+  puVar1 = (undefined2 *)FUN_0c30e954(6);
   *puVar1 = param_3;
   puVar1[1] = 2;
   *(undefined1 *)(puVar1 + 2) = param_4;
@@ -17,7 +17,7 @@ void newValue(byte param_1,undefined2 *param_2,undefined2 param_3,undefined1 par
   bStack_22 = param_1 & 0x1f | 0x40;
   puStack_28 = &UNK_0c3b6205;
   uStack_21 = 1;
-  func_0x0c426510(param_2 + 0x2c,&puStack_28);
+  FUN_0c426510(param_2 + 0x2c,&puStack_28);
   FUN_0c32a5a0(&puStack_28,puVar1);
   return;
 }

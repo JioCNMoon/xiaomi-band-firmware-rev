@@ -1,4 +1,4 @@
-//  @ 0xc4bf130  (thumb)
+// FUN_0c4bf130 @ 0xc4bf130  (thumb)
 
 void FUN_0c4bf130(void)
 
@@ -14,7 +14,7 @@ void FUN_0c4bf130(void)
   int iVar9;
   int iVar10;
   
-  iVar5 = func_0x0c4bf0bc();
+  iVar5 = FUN_0c4bf0bc();
   iVar6 = (**(code **)(iVar5 + 8))(0x18);
   iRam200edb4c = iVar6;
   func_0x0c4349c0(iVar6,0,0x18);
@@ -23,7 +23,7 @@ void FUN_0c4bf130(void)
   *(undefined4 *)(iVar6 + 0xc) = uVar7;
   iVar5 = iRam200edb4c;
   func_0x0c4349c0(*(undefined4 *)(iRam200edb4c + 0xc),0);
-  iVar1 = func_0x0c4bf0bc();
+  iVar1 = FUN_0c4bf0bc();
   iVar2 = (**(code **)(iVar1 + 8))(4);
   uVar3 = (**(code **)(iVar1 + 8))(4);
   iVar9 = uVar3 - iVar2;

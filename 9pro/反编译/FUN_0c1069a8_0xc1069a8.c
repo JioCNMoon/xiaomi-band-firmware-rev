@@ -1,4 +1,4 @@
-//  @ 0xc1069a8  (thumb)
+// FUN_0c1069a8 @ 0xc1069a8  (thumb)
 
 undefined4 FUN_0c1069a8(undefined4 param_1)
 
@@ -31,7 +31,7 @@ undefined4 FUN_0c1069a8(undefined4 param_1)
     bVar6 = 0xff < (uint)uVar7;
     iVar3 = uVar2 - !bVar6;
     if (uVar2 != 0 || uVar2 < bVar6) {
-      on_destroy(param_1,iVar4,0x2c64bb9e);
+      FUN_0c105334(param_1,iVar4,0x2c64bb9e);
       iVar3 = extraout_r1;
     }
     puVar5 = puVar5 + 1;

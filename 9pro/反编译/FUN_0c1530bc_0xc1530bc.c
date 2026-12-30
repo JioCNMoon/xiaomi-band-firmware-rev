@@ -1,4 +1,4 @@
-//  @ 0xc1530bc  (thumb)
+// FUN_0c1530bc @ 0xc1530bc  (thumb)
 
 undefined4
 FUN_0c1530bc(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,int param_5)
@@ -39,7 +39,7 @@ FUN_0c1530bc(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_
   else {
     uVar1 = iVar3 - 2;
     if (1 < uVar1) {
-      uVar7 = func_0x0c15e496(param_1,uVar1,(int)uVar7,iVar3,param_3,param_4,0,0,uVar8);
+      uVar7 = sports_stats_stop(param_1,uVar1,(int)uVar7,iVar3,param_3,param_4,0,0,uVar8);
       iVar2 = (int)((ulonglong)uVar7 >> 0x20);
       iVar3 = iVar2;
       if (param_5 == 0) {

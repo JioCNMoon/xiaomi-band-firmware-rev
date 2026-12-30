@@ -1,4 +1,4 @@
-//  @ 0xc43ea08  (thumb)
+// FUN_0c43ea08 @ 0xc43ea08  (thumb)
 
 undefined4 FUN_0c43ea08(int param_1,char *param_2)
 
@@ -30,7 +30,7 @@ undefined4 FUN_0c43ea08(int param_1,char *param_2)
   uStack_20 = 0;
   uStack_1c = 8000000;
 LAB_0c43ea30:
-  iVar1 = func_0x0c13bfb4(&uStack_28,pcVar2,uVar3);
+  iVar1 = FUN_0c13bfb4(&uStack_28,pcVar2,uVar3);
   pcVar2 = param_2;
   do {
     if (iVar1 != 0) {
@@ -49,7 +49,7 @@ LAB_0c43ea30:
         goto LAB_0c43ea30;
       }
     } while (*pcVar5 != *pcVar2);
-    iVar1 = func_0x0c13c7b0(&uStack_28,pcVar5 + 1);
+    iVar1 = FUN_0c13c7b0(&uStack_28,pcVar5 + 1);
     pcVar2 = param_2;
   } while( true );
 }

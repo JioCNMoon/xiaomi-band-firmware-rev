@@ -1,4 +1,4 @@
-//  @ 0xc3a8568  (thumb)
+// FUN_0c3a8568 @ 0xc3a8568  (thumb)
 
 void FUN_0c3a8568(int param_1)
 
@@ -10,7 +10,7 @@ void FUN_0c3a8568(int param_1)
   int iVar5;
   int unaff_r4;
   
-  uVar2 = func_0x0c1d37e0(*(undefined4 *)(param_1 + 0x29c));
+  uVar2 = FUN_0c1d37e0(*(undefined4 *)(param_1 + 0x29c));
   *(undefined4 *)(unaff_r4 + 0x2c0) = uVar2;
   FUN_0c3a844e();
   iVar3 = *(int *)(unaff_r4 + 0x2c0);
@@ -34,15 +34,15 @@ void FUN_0c3a8568(int param_1)
   *(int *)(unaff_r4 + 0x298) = iVar5;
   if ((iVar4 < iVar3) && (-1 < *(int *)(unaff_r4 + 0x2b8))) {
     sVar1 = (short)iVar3 + (short)*(int *)(unaff_r4 + 0x2b8);
-    func_0x0c1b90c2(*(undefined4 *)(unaff_r4 + 0x2a4),(int)sVar1);
-    func_0x0c1bbaba(*(undefined4 *)(unaff_r4 + 0x2a4),1);
+    nfccard_add_more_byd_key_success(*(undefined4 *)(unaff_r4 + 0x2a4),(int)sVar1);
+    FUN_0c1bbaba(*(undefined4 *)(unaff_r4 + 0x2a4),1);
     sVar1 = sVar1 + (short)*(undefined4 *)(unaff_r4 + 0x2c0);
   }
   else {
-    func_0x0c1bba44(*(undefined4 *)(unaff_r4 + 0x2a4),1);
+    FUN_0c1bba44(*(undefined4 *)(unaff_r4 + 0x2a4),1);
     sVar1 = *(short *)(unaff_r4 + 0x2c0);
   }
-  func_0x0c1b913a(*(undefined4 *)(unaff_r4 + 0x2ac),(int)sVar1);
+  FUN_0c1b913a(*(undefined4 *)(unaff_r4 + 0x2ac),(int)sVar1);
   FUN_0c3a82e0();
   if ((*(char *)(unaff_r4 + 0x2b4) == '\0') || (*(char *)(unaff_r4 + 0x2c4) == '\0')) {
     FUN_0c3a8398();

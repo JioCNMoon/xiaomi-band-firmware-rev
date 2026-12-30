@@ -1,4 +1,4 @@
-//  @ 0xc0a50a2  (thumb)
+// FUN_0c0a50a2 @ 0xc0a50a2  (thumb)
 
 undefined4 FUN_0c0a50a2(undefined4 param_1)
 
@@ -9,7 +9,7 @@ undefined4 FUN_0c0a50a2(undefined4 param_1)
   
   iVar1 = FUN_0c0a4fe4(auStack_28);
   if (iVar1 == 0) {
-    uVar2 = FUN_0c0a4e52(param_1,auStack_28);
+    uVar2 = AlgoQuickGuesture(param_1,auStack_28);
   }
   else {
     uVar2 = 1;

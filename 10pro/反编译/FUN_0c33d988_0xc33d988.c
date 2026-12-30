@@ -1,4 +1,4 @@
-// FUN_0c33d988 @ 0xc33d988  (FUN_0c3a2658)
+// FUN_0c33d988 @ 0xc33d988  (thumb)
 
 void FUN_0c33d988(int param_1)
 
@@ -15,8 +15,8 @@ void FUN_0c33d988(int param_1)
   else {
     uVar1 = *(undefined1 *)(param_1 + 0x3fc);
   }
-  func_0x0c130d20(6,0x2cb67864,0x2cd06838,uVar1);
-  func_0x0c14a59c(0,param_1 + 0x4e0,&UNK_0c3fda3d,param_1,0);
+  FUN_0c130d20(6,0x2cb67864,0x2cd06838,uVar1);
+  FUN_0c14a59c(0,param_1 + 0x4e0,&UNK_0c3fda3d,param_1,0);
   return;
 }
 

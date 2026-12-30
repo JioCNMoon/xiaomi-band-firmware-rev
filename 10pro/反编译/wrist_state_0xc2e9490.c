@@ -1,4 +1,4 @@
-// wrist_state @ 0xc2e9490  (FUN_0c3a2658)
+// wrist_state @ 0xc2e9490  (thumb)
 
 void wrist_state(char *param_1,char *param_2)
 
@@ -69,7 +69,7 @@ joined_r0x0c2e9530:
     uStack_18 = 0x1000;
     uStack_14 = (uint)*(ushort *)(param_2 + 4);
   }
-  func_0x0c130b48(&uStack_34,&uStack_20,0x10);
+  FUN_0c130b48(&uStack_34,&uStack_20,0x10);
   return;
 }
 

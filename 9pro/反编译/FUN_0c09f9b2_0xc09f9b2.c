@@ -1,4 +1,4 @@
-//  @ 0xc09f9b2  (thumb)
+// FUN_0c09f9b2 @ 0xc09f9b2  (thumb)
 
 void FUN_0c09f9b2(int param_1,int param_2,undefined4 param_3,int param_4)
 
@@ -7,7 +7,7 @@ void FUN_0c09f9b2(int param_1,int param_2,undefined4 param_3,int param_4)
   
   iVar1 = param_4 * param_2 + param_1;
   for (; param_1 != iVar1; param_1 = param_1 + 0xc) {
-    func_0x0c484664();
+    FUN_0c484664();
   }
   return;
 }

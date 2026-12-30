@@ -1,4 +1,4 @@
-//  @ 0xc4350d0  (thumb)
+// FUN_0c4350d0 @ 0xc4350d0  (thumb)
 
 int FUN_0c4350d0(void)
 
@@ -12,14 +12,14 @@ int FUN_0c4350d0(void)
   int iStack_44;
   
   func_0x0c4349c0(auStack_78,0,0x60);
-  iVar1 = func_0x0c2fe30c(0x2c5dc77d,0x441);
+  iVar1 = clearExcept(0x2c5dc77d,0x441);
   if (iVar1 < 0) {
-    func_0x0c06b0e8(6,0x2c76ddf9,0x2c6923b3,0x2c76ff14);
+    FUN_0c06b0e8(6,0x2c76ddf9,0x2c6923b3,0x2c76ff14);
   }
   else {
-    iVar2 = func_0x0c2fe038(iVar1,auStack_78);
+    iVar2 = FUN_0c2fe038(iVar1,auStack_78);
     if (-1 < iVar2) {
-      lVar4 = func_0x0c06b470(0);
+      lVar4 = num_connects(0);
       iVar2 = (int)((ulonglong)lVar4 >> 0x20);
       uVar3 = (uint)lVar4;
       if (((int)((iStack_44 - iVar2) - (uint)(uStack_48 < uVar3)) < 0 ==
@@ -28,12 +28,12 @@ int FUN_0c4350d0(void)
          (int)(uint)(0x3e66f < (uint)lVar4) <= -(int)((ulonglong)lVar4 >> 0x20))) {
         iVar2 = (uStack_48 + 0x3f47f) - uVar3;
       }
-      func_0x0c2fdba4(iVar1);
-      func_0x0c06b0e8(6,0x2c76de10,0x2c6923b3,0x2c76ff14,0x2c5dc77d);
+      FUN_0c2fdba4(iVar1);
+      FUN_0c06b0e8(6,0x2c76de10,0x2c6923b3,0x2c76ff14,0x2c5dc77d);
       return iVar2;
     }
-    func_0x0c06b0e8(6,0x2c6bd3e6,0x2c6923b3,0x2c76ff14);
-    func_0x0c2fdba4(iVar1);
+    FUN_0c06b0e8(6,0x2c6bd3e6,0x2c6923b3,0x2c76ff14);
+    FUN_0c2fdba4(iVar1);
   }
   return 0;
 }

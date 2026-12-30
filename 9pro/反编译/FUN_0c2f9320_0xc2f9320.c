@@ -1,4 +1,4 @@
-//  @ 0xc2f9320  (thumb)
+// FUN_0c2f9320 @ 0xc2f9320  (thumb)
 
 undefined4 FUN_0c2f9320(void)
 
@@ -13,12 +13,12 @@ undefined4 FUN_0c2f9320(void)
   int unaff_r6;
   undefined8 uVar7;
   
-  iVar1 = func_0x0c1e828c();
-  uVar2 = func_0x0c1e828c(unaff_r6 + 4);
+  iVar1 = FUN_0c1e828c();
+  uVar2 = FUN_0c1e828c(unaff_r6 + 4);
   uVar7 = CONCAT44(*(undefined4 *)(unaff_r4 + 0x70),uVar2);
   uVar6 = (uint)*(byte *)(unaff_r6 + 0xf) + (uint)*(byte *)(unaff_r6 + 0xe) * 0x100 & 0xffff;
   if ((*(byte *)(unaff_r6 + 0xd) & 0x10) == 0) {
-    uVar7 = func_0x0c064b8a(0x2c6f02bc,0xd7);
+    uVar7 = FUN_0c064b8a(0x2c6f02bc,0xd7);
   }
   iVar4 = (int)((ulonglong)uVar7 >> 0x20);
   iVar3 = (int)uVar7;

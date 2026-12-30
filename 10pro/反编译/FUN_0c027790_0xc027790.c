@@ -1,0 +1,38 @@
+// FUN_0c027790 @ 0xc027790  (thumb)
+
+void FUN_0c027790(int param_1,int param_2)
+
+{
+  ushort uVar1;
+  undefined4 uVar2;
+  undefined4 uVar3;
+  uint uVar4;
+  undefined4 uStack_14;
+  
+  if (param_1 - 0x50U < 2) {
+    if (param_2 == 0) {
+      uVar4 = 2;
+    }
+    else {
+      uVar4 = (uint)(param_2 == 1);
+    }
+    uStack_14 = param_2;
+    uVar2 = FUN_0c028ce8();
+    uVar1 = (ushort)(uVar4 << 8);
+    if (param_1 == 0x50) {
+      FUN_0c023edc(0x302b,(int)&uStack_14 + 2);
+      uVar3 = 0x302b;
+      uStack_14 = CONCAT22(uVar1 | uStack_14._2_2_ & 0xfcff,(undefined2)uStack_14);
+    }
+    else {
+      FUN_0c023edc(0x303e,(int)&uStack_14 + 2);
+      uVar3 = 0x303e;
+      uStack_14 = CONCAT22(uVar1 | uStack_14._2_2_ & 0xfcff,(undefined2)uStack_14);
+    }
+    FUN_0c023f8c(uVar3);
+    FUN_0c028cf6(uVar2);
+  }
+  return;
+}
+
+

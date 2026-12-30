@@ -1,4 +1,4 @@
-//  @ 0xc2d6728  (thumb)
+// FUN_0c2d6728 @ 0xc2d6728  (thumb)
 
 void FUN_0c2d6728(void)
 
@@ -7,11 +7,11 @@ void FUN_0c2d6728(void)
   char acStack_20 [8];
   char acStack_18 [8];
   
-  func_0x0c2ea340(acStack_18,2);
-  func_0x0c2ea340(acStack_20,1);
+  FUN_0c2ea340(acStack_18,2);
+  FUN_0c2ea340(acStack_20,1);
   cRam200abce4 = acStack_20[0];
   cRam200abce5 = acStack_18[0];
-  func_0x0c06b0e8(6,0x2c6e2226);
+  FUN_0c06b0e8(6,0x2c6e2226);
   if (cRam200abce5 == '\x01') {
     (*pcRam200abc9c)();
     (*pcRam200ab9dc)();

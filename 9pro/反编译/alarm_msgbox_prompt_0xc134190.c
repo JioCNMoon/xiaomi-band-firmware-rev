@@ -11,8 +11,8 @@ void alarm_msgbox_prompt(int param_1)
   (*pcVar1)(*(undefined4 *)(param_1 + 0x118));
   *(undefined4 *)(param_1 + 0x118) = 0;
   if (*(int *)(param_1 + 0x128) != 0) {
-    func_0x0c47ef10(*(int *)(param_1 + 0x128) + 4);
-    func_0x0c47ef10(*(int *)(param_1 + 0x128) + 0x220);
+    FUN_0c47ef10(*(int *)(param_1 + 0x128) + 4);
+    FUN_0c47ef10(*(int *)(param_1 + 0x128) + 0x220);
   }
   return;
 }

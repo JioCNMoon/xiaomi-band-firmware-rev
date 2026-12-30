@@ -17,7 +17,7 @@ void stopwatch_wiget_refresh(undefined4 param_1,undefined4 param_2)
   uStack_214 = param_1;
   do {
     uVar1 = FUN_0c100b5c(&puStack_220,0x200);
-    iVar2 = func_0x0c069f18(uVar1,1,0x200,param_2);
+    iVar2 = FUN_0c069f18(uVar1,1,0x200,param_2);
     iStack_218 = iStack_218 + iVar2;
   } while (iVar2 == 0x200);
   FUN_0c0ffd6e(&puStack_220);

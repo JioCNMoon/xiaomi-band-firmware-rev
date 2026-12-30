@@ -1,4 +1,4 @@
-//  @ 0xc03f35c  (thumb)
+// FUN_0c03f35c @ 0xc03f35c  (thumb)
 
 int FUN_0c03f35c(int *param_1,undefined4 param_2,uint param_3,int param_4)
 
@@ -18,7 +18,7 @@ int FUN_0c03f35c(int *param_1,undefined4 param_2,uint param_3,int param_4)
         return iVar2;
       }
     }
-    func_0x0c06b0e8(3,0x2c5d99b0,0x2c5da356);
+    FUN_0c06b0e8(3,0x2c5d99b0,0x2c5da356);
   }
   else {
     while (iVar2 = param_1[0x23],

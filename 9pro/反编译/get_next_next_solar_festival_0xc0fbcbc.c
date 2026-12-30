@@ -16,8 +16,8 @@ void get_next_next_solar_festival(int param_1,undefined4 param_2,undefined4 para
     uVar4 = *(undefined4 *)(param_1 + 0x34);
     uVar2 = FUN_0c0f793c(param_1,param_2);
     uVar3 = FUN_0c0f793c(param_1,param_3);
-    uVar2 = func_0x0c100dfc(uVar4,0x2c64abfe,uVar2,uVar3,param_4);
-    on_create(param_1,uVar2);
+    uVar2 = FUN_0c100dfc(uVar4,0x2c64abfe,uVar2,uVar3,param_4);
+    FUN_0c0f91b0(param_1,uVar2);
   }
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc071a78  (thumb)
+// FUN_0c071a78 @ 0xc071a78  (thumb)
 
 undefined4 FUN_0c071a78(undefined4 param_1,undefined4 param_2)
 
@@ -71,7 +71,7 @@ undefined4 FUN_0c071a78(undefined4 param_1,undefined4 param_2)
   if (bVar1) {
     setBasePriority(0x80);
   }
-  func_0x0c03e694(0x2c5e6189,0x71,0x2c5d8d27,param_2);
+  FUN_0c03e694(0x2c5e6189,0x71,0x2c5d8d27,param_2);
   return 0;
 }
 

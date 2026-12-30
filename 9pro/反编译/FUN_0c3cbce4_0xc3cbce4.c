@@ -1,4 +1,4 @@
-//  @ 0xc3cbce4  (thumb)
+// FUN_0c3cbce4 @ 0xc3cbce4  (thumb)
 
 void FUN_0c3cbce4(void)
 
@@ -6,7 +6,7 @@ void FUN_0c3cbce4(void)
   int unaff_r4;
   uint unaff_r5;
   
-  func_0x0c06b0e8();
+  FUN_0c06b0e8();
   if (*(byte *)(unaff_r4 + 0x10) != unaff_r5) {
     *(char *)(unaff_r4 + 0x10) = (char)unaff_r5;
     if (*(char *)(unaff_r4 + 0x1d) != '\0') {

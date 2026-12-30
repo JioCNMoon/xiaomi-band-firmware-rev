@@ -1,4 +1,4 @@
-//  @ 0xc178b66  (thumb)
+// FUN_0c178b66 @ 0xc178b66  (thumb)
 
 void FUN_0c178b66(int param_1,undefined4 param_2,int param_3)
 
@@ -16,7 +16,7 @@ void FUN_0c178b66(int param_1,undefined4 param_2,int param_3)
     else {
       (**(code **)(param_1 + 0xbc))(*(undefined4 *)(param_1 + 0xc4),*(undefined4 *)(iVar1 + 8));
     }
-    func_0x0c14ad54(param_1,iVar1);
+    FUN_0c14ad54(param_1,iVar1);
   }
   return;
 }

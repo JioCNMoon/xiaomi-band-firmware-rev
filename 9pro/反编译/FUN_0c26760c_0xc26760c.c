@@ -1,4 +1,4 @@
-//  @ 0xc26760c  (thumb)
+// FUN_0c26760c @ 0xc26760c  (thumb)
 
 undefined4 FUN_0c26760c(int param_1,int *param_2)
 
@@ -15,12 +15,12 @@ undefined4 FUN_0c26760c(int param_1,int *param_2)
       func_0x0c4349c0(auStack_3c,0,0x2c);
       uStack_38 = 0xf000d;
       piStack_30 = piVar2;
-      func_0x0c3ca7b4(auStack_3c);
+      FUN_0c3ca7b4(auStack_3c);
     }
     else {
       FUN_0c2673d4(piVar2);
     }
-    func_0x0c2605a4(3,1,0,0xe);
+    FUN_0c2605a4(3,1,0,0xe);
     uVar1 = 1;
   }
   else {

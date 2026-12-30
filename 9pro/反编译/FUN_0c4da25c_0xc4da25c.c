@@ -1,4 +1,4 @@
-//  @ 0xc4da25c  (thumb)
+// FUN_0c4da25c @ 0xc4da25c  (thumb)
 
 void FUN_0c4da25c(int param_1,undefined4 param_2,undefined4 param_3)
 
@@ -9,8 +9,8 @@ void FUN_0c4da25c(int param_1,undefined4 param_2,undefined4 param_3)
   
   uRam200ee940 = param_3;
   uRam200ee944 = param_2;
-  func_0x0c4da714(0xc55a211);
-  uVar1 = func_0x0c0ec33c();
+  FUN_0c4da714(&UNK_0c55a211);
+  uVar1 = refresh_pay_nfc_page_for_language();
   uVar3 = 0;
   *(undefined4 *)(param_1 + 0x328) = uVar1;
   *(int *)(param_1 + 0x32c) = param_1;
@@ -20,69 +20,69 @@ void FUN_0c4da25c(int param_1,undefined4 param_2,undefined4 param_3)
     FUN_0c4d9b2c(param_1 + 0x38U,uVar2);
   } while (uVar3 != 0xd);
   if ((param_1 + 0x38U & 7) == 0) {
-    *(undefined4 *)(param_1 + 0x2a8) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2ac) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2b0) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2b4) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2b8) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 700) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2c0) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2c4) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2c8) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2cc) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2d0) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2d4) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2d8) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2dc) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2e0) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2e4) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2e8) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2ec) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2f0) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2f4) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2f8) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2fc) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x300) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x304) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x308) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x30c) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x310) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x314) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x318) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x31c) = 0xc55a73d;
+    *(undefined **)(param_1 + 0x2a8) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2ac) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2b0) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2b4) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2b8) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 700) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2c0) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2c4) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2c8) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2cc) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2d0) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2d4) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2d8) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2dc) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2e0) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2e4) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2e8) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2ec) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2f0) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2f4) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2f8) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2fc) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x300) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x304) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x308) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x30c) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x310) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x314) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x318) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x31c) = &UNK_0c55a73d;
   }
   else {
-    *(undefined4 *)(param_1 + 0x2ac) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2b0) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2b4) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2b8) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2c4) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2c8) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2cc) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2d0) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2d4) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2d8) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2e0) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2e4) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2e8) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2ec) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2f0) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2f4) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2f8) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x2fc) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x30c) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x310) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 700) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x304) = 0xc55a73d;
-    *(undefined4 *)(param_1 + 0x314) = 0xc55a73d;
+    *(undefined **)(param_1 + 0x2ac) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2b0) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2b4) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2b8) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2c4) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2c8) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2cc) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2d0) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2d4) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2d8) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2e0) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2e4) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2e8) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2ec) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2f0) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2f4) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2f8) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x2fc) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x30c) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x310) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 700) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x304) = &UNK_0c55a73d;
+    *(undefined **)(param_1 + 0x314) = &UNK_0c55a73d;
   }
-  *(undefined4 *)(param_1 + 0x2a8) = 0xc55a731;
-  *(undefined4 *)(param_1 + 0x2c0) = 0xc55ab09;
-  *(undefined4 *)(param_1 + 0x308) = 0xc55aaa9;
-  *(undefined4 *)(param_1 + 0x300) = 0xc55b955;
-  *(undefined4 *)(param_1 + 0x318) = 0xc55bfad;
-  *(undefined4 *)(param_1 + 0x31c) = 0xc55b001;
-  *(undefined4 *)(param_1 + 0x2dc) = 0xc55b261;
+  *(undefined **)(param_1 + 0x2a8) = &UNK_0c55a731;
+  *(undefined **)(param_1 + 0x2c0) = &UNK_0c55ab09;
+  *(undefined **)(param_1 + 0x308) = &UNK_0c55aaa9;
+  *(undefined **)(param_1 + 0x300) = &UNK_0c55b955;
+  *(undefined **)(param_1 + 0x318) = &UNK_0c55bfad;
+  *(undefined **)(param_1 + 0x31c) = &UNK_0c55b001;
+  *(undefined **)(param_1 + 0x2dc) = &UNK_0c55b261;
   return;
 }
 

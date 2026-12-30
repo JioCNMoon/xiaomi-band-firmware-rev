@@ -1,4 +1,4 @@
-//  @ 0xc2498a8  (thumb)
+// FUN_0c2498a8 @ 0xc2498a8  (thumb)
 
 void FUN_0c2498a8(int param_1)
 
@@ -14,8 +14,8 @@ void FUN_0c2498a8(int param_1)
   }
   if (iVar2 == 0) {
     iVar2 = FUN_0c249890();
-    func_0x0c417d44(0x2c6ac34f,iVar2 == 0);
-    func_0x0c3b466c(0x160002,0,1);
+    FUN_0c417d44(0x2c6ac34f,iVar2 == 0);
+    bg_img_opa(0x160002,0,1);
   }
   return;
 }

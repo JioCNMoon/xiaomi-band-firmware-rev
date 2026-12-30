@@ -17,15 +17,15 @@ undefined4 lv_draw_label(int *param_1)
     }
     uVar1 = (uint)(*(char *)(iVar5 + 5) == '\x01');
     iVar4 = uVar1 * 2;
-    iVar2 = func_0x0c06674e(param_1[0x19] + iVar4);
-    iVar4 = func_0x0c06674e((int)param_1 + iVar4 + 0xe8,iVar4 + 0xc4 + iVar5,uVar1 * -2 + 8);
+    iVar2 = FUN_0c06674e(param_1[0x19] + iVar4);
+    iVar4 = FUN_0c06674e((int)param_1 + iVar4 + 0xe8,iVar4 + 0xc4 + iVar5,uVar1 * -2 + 8);
     if ((0 < iVar2) || (0 < iVar4)) {
       if (*(char *)(iVar5 + 4) != '\x01') {
         if (iVar6 != 1) {
-          uVar3 = func_0x0c0b3fcc();
+          uVar3 = FUN_0c0b3fcc();
           return uVar3;
         }
-        uVar3 = func_0x0c0b253c(param_1);
+        uVar3 = FUN_0c0b253c(param_1);
         return uVar3;
       }
       param_1[2] = 3;

@@ -1,4 +1,4 @@
-//  @ 0xc300bd8  (thumb)
+// FUN_0c300bd8 @ 0xc300bd8  (thumb)
 
 uint FUN_0c300bd8(int param_1,undefined4 param_2,uint param_3)
 
@@ -13,12 +13,12 @@ uint FUN_0c300bd8(int param_1,undefined4 param_2,uint param_3)
   if ((iVar5 != 0) && (iVar1 = param_1, *(int *)(param_1 + 0x10) != 0)) goto LAB_0c300bfe;
   uVar3 = 0x5c7;
   while( true ) {
-    iVar1 = func_0x0c064b8a(0x2c6f0d92,uVar3,0);
+    iVar1 = FUN_0c064b8a(0x2c6f0d92,uVar3,0);
 LAB_0c300bfe:
     if (-*(int *)(iVar1 + 0xc) < (int)(uint)(*(uint *)(iVar5 + 0x1c) < *(uint *)(iVar1 + 8))) {
       return 0;
     }
-    uVar2 = func_0x0c069e40(iVar5);
+    uVar2 = FUN_0c069e40(iVar5);
     if ((int)uVar2 < 0) {
       return uVar2;
     }
@@ -38,7 +38,7 @@ LAB_0c300bfe:
   *(uint *)(param_1 + 0xc) =
        *(int *)(param_1 + 0xc) + ((int)param_3 >> 0x1f) + (uint)CARRY4(uVar2,param_3);
 LAB_0c300c54:
-  func_0x0c069ed4(iVar5);
+  FUN_0c069ed4(iVar5);
   return param_3;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc2644b0  (thumb)
+// FUN_0c2644b0 @ 0xc2644b0  (thumb)
 
 void FUN_0c2644b0(undefined4 *param_1)
 
@@ -30,7 +30,7 @@ void FUN_0c2644b0(undefined4 *param_1)
   if (piVar3 == piVar5) {
     FUN_0c263e88(*puVar6,uVar7,iVar2,1);
     if (piVar4[0x18] != 0) {
-      func_0x0c3be240();
+      FUN_0c3be240();
     }
     if ((*piVar5 == 0x2c68da78) || (iVar2 == 0x20)) {
       FUN_0c261866(param_1);
@@ -39,7 +39,7 @@ void FUN_0c2644b0(undefined4 *param_1)
   else {
     FUN_0c263e88(*puVar6,uVar7,iVar2,1);
     if (piVar4[0x18] != 0) {
-      func_0x0c3be240();
+      FUN_0c3be240();
     }
   }
   return;

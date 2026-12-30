@@ -1,4 +1,4 @@
-//  @ 0xc2646ac  (thumb)
+// FUN_0c2646ac @ 0xc2646ac  (thumb)
 
 void FUN_0c2646ac(int param_1)
 
@@ -24,12 +24,12 @@ void FUN_0c2646ac(int param_1)
   puVar5 = (undefined4 *)((undefined4 *)piVar4[4])[1];
   uVar2 = *(undefined4 *)piVar4[4];
   uVar6 = puVar5[7];
-  func_0x0c261ac4(uVar6,uVar2);
+  FUN_0c261ac4(uVar6,uVar2);
   iVar7 = *(int *)(param_1 + 0xc);
-  func_0x0c263e88(*puVar5,uVar6,uVar2);
+  FUN_0c263e88(*puVar5,uVar6,uVar2);
   FUN_0c264668(*puVar5,uVar6,uVar2,iVar7);
   if ((piVar4[0x18] != 0) && (iVar7 - 1U < 5)) {
-    func_0x0c3be240();
+    FUN_0c3be240();
   }
   return;
 }

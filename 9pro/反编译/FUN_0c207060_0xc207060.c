@@ -1,4 +1,4 @@
-//  @ 0xc207060  (thumb)
+// FUN_0c207060 @ 0xc207060  (thumb)
 
 int FUN_0c207060(int param_1,int param_2,undefined4 param_3,uint param_4)
 

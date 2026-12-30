@@ -1,4 +1,4 @@
-// LE_Set_Periodic_Advertising_Parameters @ 0xc39f248  (FUN_0c3a2658)
+// LE_Set_Periodic_Advertising_Parameters @ 0xc39f248  (thumb)
 
 undefined4 *
 LE_Set_Periodic_Advertising_Parameters

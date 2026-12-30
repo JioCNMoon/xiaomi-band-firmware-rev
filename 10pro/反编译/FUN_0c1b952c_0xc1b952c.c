@@ -1,4 +1,4 @@
-// FUN_0c1b952c @ 0xc1b952c  (FUN_0c3a2658)
+// FUN_0c1b952c @ 0xc1b952c  (thumb)
 
 void FUN_0c1b952c(int *param_1,int *param_2)
 
@@ -13,7 +13,7 @@ void FUN_0c1b952c(int *param_1,int *param_2)
       iVar1 = *(int *)param_2[4] + -1;
       *(int *)param_2[4] = iVar1;
       if (iVar1 < 1) {
-        func_0x0c1b81e0(*(undefined4 *)(iVar2 + 0x10));
+        FUN_0c1b81e0(*(undefined4 *)(iVar2 + 0x10));
       }
       iVar2 = *param_1;
     }
@@ -24,7 +24,7 @@ void FUN_0c1b952c(int *param_1,int *param_2)
     *(int *)param_2[6] = iVar1;
 joined_r0x0c1b95aa:
     if (iVar1 < 1) {
-      func_0x0c1b81e0(*(undefined4 *)(iVar2 + 0x10));
+      FUN_0c1b81e0(*(undefined4 *)(iVar2 + 0x10));
       return;
     }
   }
@@ -47,7 +47,7 @@ joined_r0x0c1b95aa:
       goto joined_r0x0c1b95aa;
     }
     if (0xd3 < param_2[4]) {
-      func_0x0c1b64b4(*(undefined4 *)(*param_1 + 0x10));
+      FUN_0c1b64b4(*(undefined4 *)(*param_1 + 0x10));
       return;
     }
   }

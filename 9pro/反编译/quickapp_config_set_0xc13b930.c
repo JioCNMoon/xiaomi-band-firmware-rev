@@ -24,7 +24,7 @@ quickapp_config_set(undefined4 param_1,undefined4 *param_2,int param_3,undefined
   else {
     uVar3 = 0;
     uVar2 = 1000000;
-    uVar4 = func_0x0c486984(uStack_28,uStack_24);
+    uVar4 = FUN_0c486984(uStack_28,uStack_24);
     uStack_28 = uVar2;
     uStack_24 = uVar3;
     if (param_5 != '\0') {

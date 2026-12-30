@@ -1,4 +1,4 @@
-//  @ 0xc0f19f0  (thumb)
+// FUN_0c0f19f0 @ 0xc0f19f0  (thumb)
 
 int FUN_0c0f19f0(undefined4 param_1,undefined4 param_2,undefined4 param_3,int param_4)
 
@@ -17,7 +17,7 @@ int FUN_0c0f19f0(undefined4 param_1,undefined4 param_2,undefined4 param_3,int pa
   do {
     iVar2 = param_4 * unaff_r5 + unaff_r4;
     *unaff_r7 = param_2;
-    iVar1 = func_0x0c06674e(iVar2 + 1,param_2,0x10);
+    iVar1 = FUN_0c06674e(iVar2 + 1,param_2,0x10);
     if (iVar1 == 0) {
       return iVar2;
     }

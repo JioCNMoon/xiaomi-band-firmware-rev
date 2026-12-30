@@ -1,4 +1,4 @@
-//  @ 0xc3f4916  (thumb)
+// FUN_0c3f4916 @ 0xc3f4916  (thumb)
 
 undefined4 FUN_0c3f4916(void)
 
@@ -19,9 +19,9 @@ undefined4 FUN_0c3f4916(void)
       unaff_r4 = unaff_r4 + 1;
       if (in_lr <= unaff_r4) {
         fVar3 = (float)unaff_d8 / (float)(longlong)in_lr;
-        uVar4 = func_0x0c48cbac();
+        uVar4 = FUN_0c48cbac();
         if ((!NAN(fVar3)) && ((int)((uint)(fVar3 < 0.0) << 0x1f) < 0)) {
-          puVar1 = (undefined4 *)func_0x0c064120();
+          puVar1 = (undefined4 *)nfc_app_bridge_sem_timedwait();
           *puVar1 = 0x21;
           return 0xffc00000;
         }
@@ -34,7 +34,7 @@ undefined4 FUN_0c3f4916(void)
                                  iVar2 * ((unaff_r5[3] + unaff_r4) / iVar2)) * 4);
       unaff_d8 = CONCAT44(in_s15,(float)unaff_d8 + fVar3 * fVar3);
     }
-    func_0x0c18b3e0(4,0x2c75c420,0x2c75c3fc);
+    city_list_create(4,0x2c75c420,0x2c75c3fc);
     in_lr = unaff_r5[1];
   } while( true );
 }

@@ -1,4 +1,4 @@
-//  @ 0xc406cdc  (thumb)
+// FUN_0c406cdc @ 0xc406cdc  (thumb)
 
 void FUN_0c406cdc(int param_1)
 
@@ -52,7 +52,7 @@ void FUN_0c406cdc(int param_1)
     }
     uVar2 = 0x2c75e5c5;
   }
-  func_0x0c18b3e0(2,0x2c75e582,uVar2,0x49);
+  city_list_create(2,0x2c75e582,uVar2,0x49);
                     /* WARNING: Could not recover jumptable at 0x0c406d2a. Too many branches */
                     /* WARNING: Treating indirect jump as call */
   (**(code **)(unaff_r4 + 0x20))(2);

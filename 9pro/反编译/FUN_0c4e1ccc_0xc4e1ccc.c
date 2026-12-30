@@ -1,4 +1,4 @@
-//  @ 0xc4e1ccc  (thumb)
+// FUN_0c4e1ccc @ 0xc4e1ccc  (thumb)
 
 undefined1 FUN_0c4e1ccc(void)
 
@@ -7,7 +7,7 @@ undefined1 FUN_0c4e1ccc(void)
   undefined1 uVar2;
   bool bVar3;
   
-  iVar1 = func_0x0c4e4e60();
+  iVar1 = FUN_0c4e4e60();
   bVar3 = iVar1 == 0xa5;
   if (bVar3) {
     iVar1 = 1;

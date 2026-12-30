@@ -1,4 +1,4 @@
-//  @ 0xc3308dc  (thumb)
+// FUN_0c3308dc @ 0xc3308dc  (thumb)
 
 void FUN_0c3308dc(undefined4 param_1,undefined4 param_2,uint param_3,undefined2 *param_4,
                  short param_5)
@@ -24,11 +24,11 @@ void FUN_0c3308dc(undefined4 param_1,undefined4 param_2,uint param_3,undefined2 
     while (puVar5 = (ushort *)FUN_0c32732c(iVar1,puVar5,2), puVar5 != (ushort *)0x0) {
       if (param_3 == puVar5[2]) {
         if ((int)((uint)puVar5[1] << 0x1c) < 0) {
-          iVar4 = func_0x0c06674e((int)puVar5 + 7,0x2c6f7ffc,0xc);
+          iVar4 = FUN_0c06674e((int)puVar5 + 7,0x2c6f7ffc,0xc);
           if (iVar4 != 0) {
             return;
           }
-          iVar4 = func_0x0c06674e((int)puVar5 + 0x15,0x2c6f800a,2);
+          iVar4 = FUN_0c06674e((int)puVar5 + 0x15,0x2c6f800a,2);
           if (iVar4 != 0) {
             return;
           }

@@ -1,4 +1,4 @@
-//  @ 0xc03aa4c  (thumb)
+// FUN_0c03aa4c @ 0xc03aa4c  (thumb)
 
 undefined4 FUN_0c03aa4c(uint param_1,undefined *param_2,undefined4 param_3)
 
@@ -22,7 +22,7 @@ undefined4 FUN_0c03aa4c(uint param_1,undefined *param_2,undefined4 param_3)
       setBasePriority(0x80);
     }
     if (param_2 == (undefined *)0x0) {
-      iVar2 = func_0x0c06fa68(param_1,&puStack_18,&uStack_14,0x80);
+      iVar2 = FUN_0c06fa68(param_1,&puStack_18,&uStack_14,0x80);
       if (iVar2 == 0) {
         if ((int)param_1 < 0x10) {
           *puStack_18 = *puStack_18 & ~uStack_14;

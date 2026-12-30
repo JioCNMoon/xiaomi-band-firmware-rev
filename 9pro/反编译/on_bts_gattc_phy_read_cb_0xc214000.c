@@ -16,7 +16,7 @@ void on_bts_gattc_phy_read_cb(void)
   
   *unaff_r10 = in_r3;
   iVar3 = 0;
-  iVar2 = func_0x0c071170(0xe);
+  iVar2 = FUN_0c071170(0xe);
   iVar5 = 0;
   iVar4 = 0;
   *unaff_r10 = iVar2;
@@ -25,9 +25,9 @@ void on_bts_gattc_phy_read_cb(void)
     sVar1 = (short)iVar3;
     *(short *)(iVar2 + iVar3 * 2) = sVar1;
     *(int *)(unaff_r7 + 0x14) = iVar2 + iVar3 * 2;
-    iVar2 = func_0x0c209d38((int)sVar1);
+    iVar2 = bts_remove_bond((int)sVar1);
     if (iVar2 != 0) {
-      func_0x0c3be8d0(*unaff_r5);
+      FUN_0c3be8d0(*unaff_r5);
       if (*(short *)*unaff_r6 == iVar3) {
         iVar5 = iVar4;
       }
@@ -36,10 +36,10 @@ void on_bts_gattc_phy_read_cb(void)
     }
     iVar3 = iVar3 + 1;
   } while (iVar3 != 7);
-  func_0x0c3be6bc(*unaff_r5,1);
-  func_0x0c3bf400(*unaff_r5);
-  func_0x0c06b0e8(6,0x2c698988,0x2c69902c,0x2c699299);
-  func_0x0c3bff20(*unaff_r5,iVar5,0);
+  FUN_0c3be6bc(*unaff_r5,1);
+  lv_calendar(*unaff_r5);
+  FUN_0c06b0e8(6,0x2c698988,0x2c69902c,0x2c699299);
+  FUN_0c3bff20(*unaff_r5,iVar5,0);
   return;
 }
 

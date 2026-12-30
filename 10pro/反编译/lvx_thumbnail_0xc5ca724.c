@@ -1,4 +1,4 @@
-// lvx_thumbnail @ 0xc5ca724  (FUN_0c3a2658)
+// lvx_thumbnail @ 0xc5ca724  (thumb)
 
 void lvx_thumbnail(void)
 
@@ -13,7 +13,7 @@ void lvx_thumbnail(void)
   uVar3 = uRam2012043c;
   func_0x0c4c8090(uRam2012043c);
   uVar1 = func_0x0c4c81e0(uVar3,0);
-  func_0x0c3ff6c0();
+  chartDataSetsParse();
   uVar2 = func_0x0c4c8100(uVar3);
   uVar3 = func_0x0c4c79b0(uVar3);
   func_0x0c4c8628(uVar1,uVar2,uVar3);
@@ -21,7 +21,7 @@ void lvx_thumbnail(void)
   func_0x0c4c7fa0(uVar3,0x2cbf1edc);
   func_0x0c4c9188(uVar3,2,0,0x52);
   uVar3 = func_0x0c4c8f30(uVar1);
-  func_0x0c4004ac(uVar3,0);
+  FwErrCode(uVar3,0);
   uStack_1c = CONCAT13(uStack_1c._3_1_,0x990000);
   uStack_1c = CONCAT22(uStack_1c._2_2_,0x9999);
   func_0x0c4c8a70(uVar3,uStack_1c,0);
@@ -29,7 +29,7 @@ void lvx_thumbnail(void)
   func_0x0c4c9188(uVar3,2,0,0xc6);
   func_0x0c4c8830(uVar3,2,0);
   func_0x0c4c9490(uVar3,0x2cbf2d4c);
-  func_0x0c5c4e38(2);
+  FUN_0c5c4e38(2);
   lvx_imgbar(uRam2012043c);
   return;
 }

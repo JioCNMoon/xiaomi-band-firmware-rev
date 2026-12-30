@@ -1,4 +1,4 @@
-//  @ 0xc3cdbe4  (thumb)
+// FUN_0c3cdbe4 @ 0xc3cdbe4  (thumb)
 
 void FUN_0c3cdbe4(int *param_1)
 
@@ -17,10 +17,10 @@ void FUN_0c3cdbe4(int *param_1)
       goto LAB_0c3cdb3a;
     }
   }
-  func_0x0c06b0e8(4,0x2c7500c5,0x2c74ea2c,0x2c7508ed);
+  FUN_0c06b0e8(4,0x2c7500c5,0x2c74ea2c,0x2c7508ed);
 LAB_0c3cdb3a:
   if (unaff_r5[0xb] != 0) {
-    func_0x0c269430();
+    FUN_0c269430();
   }
   do {
     if ((code *)unaff_r5[0xc] != (code *)0x0) {

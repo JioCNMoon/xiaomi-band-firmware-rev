@@ -5,7 +5,7 @@ undefined4 dump_BTBondInfo(void)
 {
   undefined4 uVar1;
   
-  uVar1 = func_0x0c15e46c();
+  uVar1 = sport_set_algo_stop_args();
   return uVar1;
 }
 

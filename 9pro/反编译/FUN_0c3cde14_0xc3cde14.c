@@ -1,4 +1,4 @@
-//  @ 0xc3cde14  (thumb)
+// FUN_0c3cde14 @ 0xc3cde14  (thumb)
 
 void FUN_0c3cde14(int param_1,int param_2)
 
@@ -16,17 +16,17 @@ void FUN_0c3cde14(int param_1,int param_2)
   uint uStack_2c;
   
   if (param_1 != 0) {
-    puVar2 = (undefined1 *)func_0x0c06683a(param_2,0x2c6c85f3);
+    puVar2 = (undefined1 *)FUN_0c06683a(param_2,0x2c6c85f3);
     if (puVar2 == (undefined1 *)0x0) {
-      puVar2 = (undefined1 *)func_0x0c06683a(param_2,0x2c74e17b);
+      puVar2 = (undefined1 *)FUN_0c06683a(param_2,0x2c74e17b);
     }
-    puVar3 = (undefined1 *)func_0x0c06683a(param_2,0x2c6fc53a);
+    puVar3 = (undefined1 *)FUN_0c06683a(param_2,0x2c6fc53a);
     if (puVar3 == (undefined1 *)0x0) {
-      puVar3 = (undefined1 *)func_0x0c06683a(param_2,0x2c6e4483);
+      puVar3 = (undefined1 *)FUN_0c06683a(param_2,0x2c6e4483);
     }
-    puVar4 = (undefined1 *)func_0x0c06683a(param_2,0x2c6b86c0);
+    puVar4 = (undefined1 *)FUN_0c06683a(param_2,0x2c6b86c0);
     if (puVar4 == (undefined1 *)0x0) {
-      puVar4 = (undefined1 *)func_0x0c06683a(param_2,0x2c65eaff);
+      puVar4 = (undefined1 *)FUN_0c06683a(param_2,0x2c65eaff);
     }
     if (((puVar2 != (undefined1 *)0x0) || (puVar3 != (undefined1 *)0x0)) ||
        (puVar4 != (undefined1 *)0x0)) {
@@ -48,7 +48,7 @@ void FUN_0c3cde14(int param_1,int param_2)
         iVar6 = func_0x0c434888(0x2c6954a7);
         uVar10 = iVar6 + iVar5 + 2 + uVar10 & 0xff;
       }
-      iVar5 = func_0x0c1d78e8(uVar10);
+      iVar5 = FUN_0c1d78e8(uVar10);
       if (iVar5 != 0) {
         func_0x0c4349c0(iVar5,0,uVar10);
         uVar9 = 0;
@@ -65,7 +65,7 @@ void FUN_0c3cde14(int param_1,int param_2)
             uVar9 = uVar9 + 1;
           }
           else {
-            func_0x0c0665b6(iVar5,0x2c6954a7);
+            FUN_0c0665b6(iVar5,0x2c6954a7);
             iVar6 = func_0x0c434888(0x2c6954a7);
             uVar9 = uVar9 + iVar6;
             uStack_2c = uStack_2c + 1;
@@ -73,7 +73,7 @@ void FUN_0c3cde14(int param_1,int param_2)
           uStack_2c = uStack_2c + 1;
         }
         if (*(int *)(param_1 + 0x54) != 0) {
-          func_0x0c1d8498();
+          FUN_0c1d8498();
         }
         *(int *)(param_1 + 0x54) = iVar5;
         FUN_0c3c6cac(param_1,*(undefined4 *)(param_1 + 0x58));

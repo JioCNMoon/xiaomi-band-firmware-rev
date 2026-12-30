@@ -1,4 +1,4 @@
-//  @ 0xc333084  (thumb)
+// FUN_0c333084 @ 0xc333084  (thumb)
 
 int FUN_0c333084(int param_1,uint param_2,undefined4 param_3,int param_4)
 
@@ -21,7 +21,7 @@ int FUN_0c333084(int param_1,uint param_2,undefined4 param_3,int param_4)
     }
   }
   iVar8 = param_4;
-  iVar2 = func_0x0c30e954(0x70);
+  iVar2 = FUN_0c30e954(0x70);
   iVar5 = *piRam200d5140;
   *(int *)(iVar5 + (iVar7 + 2) * 4) = iVar2;
   func_0x0c4349f0(iVar2,param_1,8,iVar5,iVar8);

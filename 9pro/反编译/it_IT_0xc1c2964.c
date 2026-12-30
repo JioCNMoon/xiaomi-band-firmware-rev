@@ -43,8 +43,8 @@ void it_IT(ushort *param_1,int param_2,short *param_3,int param_4)
       puVar15 = (ushort *)(param_2 + 0x14);
     }
   }
-  uVar6 = func_0x0c45980e(iVar11);
-  uVar4 = func_0x0c45983a(iVar11);
+  uVar6 = merge_adjacent(iVar11);
+  uVar4 = FUN_0c45983a(iVar11);
   uVar5 = *(ushort *)(iVar11 + 0x16);
   sVar9 = (short)uVar6;
   uVar3 = *(ushort *)(iVar11 + 0x1a);
@@ -53,7 +53,7 @@ void it_IT(ushort *param_1,int param_2,short *param_3,int param_4)
   if ((int)uVar10 < 0) {
     if (0 < sVar8) {
       uVar10 = (uint)-sVar8;
-      iVar12 = delay_btn_event_cb(iVar11);
+      iVar12 = FUN_0c1c1d68(iVar11);
       if (-1 < (int)(iVar12 + uVar10)) goto LAB_0c1c2a12;
     }
 LAB_0c1c2a10:
@@ -90,15 +90,15 @@ LAB_0c1c2a2a:
       param_1 = (ushort *)(param_2 + 0x14);
     }
   }
-  uVar6 = func_0x0c4597b6(iVar11);
-  uVar5 = func_0x0c4597e2(iVar11);
+  uVar6 = FUN_0c4597b6(iVar11);
+  uVar5 = FUN_0c4597e2(iVar11);
   sVar9 = (short)uVar6;
   uVar14 = (uint)(short)(((*(short *)(iVar11 + 0x14) - *param_3) + sVar9) - *param_1);
   sVar8 = (*param_3 - *(short *)(iVar11 + 0x18)) + uVar5 + param_1[2];
   if ((int)uVar14 < 0) {
     if (0 < sVar8) {
       uVar14 = (uint)-sVar8;
-      iVar12 = func_0x0c1c0824(iVar11);
+      iVar12 = FUN_0c1c0824(iVar11);
       if (-1 < (int)(iVar12 + uVar14)) goto LAB_0c1c2a9a;
     }
   }
@@ -120,8 +120,8 @@ LAB_0c1c2a9a:
   else if (uVar13 == 1) {
     uVar14 = (uint)(short)((uVar3 + sVar9) - *param_1);
   }
-  iVar12 = func_0x0c1d8710(iVar11,&UNK_0c2424a1);
-  iVar7 = func_0x0c1d8710(iVar11,&UNK_0c240b6f);
+  iVar12 = FUN_0c1d8710(iVar11,&UNK_0c2424a1);
+  iVar7 = FUN_0c1d8710(iVar11,&UNK_0c240b6f);
   if (((iVar12 == 0) && (iVar7 == 0)) || (iVar12 = FUN_0c1c0ad4(iVar11,10,0), iVar12 == 1)) {
     if (-1 < (int)(uStack_2c << 0x1f)) {
       uVar14 = uVar14 & ~((int)uVar14 >> 0x1f);

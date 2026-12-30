@@ -1,4 +1,4 @@
-//  @ 0xc2ffa64  (thumb)
+// FUN_0c2ffa64 @ 0xc2ffa64  (thumb)
 
 int FUN_0c2ffa64(int param_1,int param_2,int param_3)
 
@@ -15,7 +15,7 @@ int FUN_0c2ffa64(int param_1,int param_2,int param_3)
   short sStack_80;
   
   if (param_1 == 0) {
-    func_0x0c064b8a(0x2c6f0b98,0xff,0);
+    FUN_0c064b8a(0x2c6f0b98,0xff,0);
   }
   func_0x0c4349c0(param_2,0,0x60);
   uVar3 = *(ushort *)(param_1 + 0xe) & 0xf;
@@ -43,7 +43,7 @@ LAB_0c2ffaca:
         if (8 < param_3) {
           return -0x28;
         }
-        iVar1 = func_0x0c2ffb9c(*(undefined4 *)(param_1 + 0x10),param_2,param_3 + 1);
+        iVar1 = FUN_0c2ffb9c(*(undefined4 *)(param_1 + 0x10),param_2,param_3 + 1);
         if (-1 < iVar1) {
           return iVar1;
         }

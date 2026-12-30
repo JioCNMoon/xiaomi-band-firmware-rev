@@ -1,4 +1,4 @@
-//  @ 0xc03bb00  (thumb)
+// FUN_0c03bb00 @ 0xc03bb00  (thumb)
 
 int FUN_0c03bb00(int param_1,int param_2)
 
@@ -11,7 +11,7 @@ int FUN_0c03bb00(int param_1,int param_2)
   int iVar6;
   
   if (param_1 == 0) {
-    func_0x0c064b8a(0x2c5d8e5d,0x47,0);
+    FUN_0c064b8a(0x2c5d8e5d,0x47,0);
   }
   FUN_0c03bacc();
   if (param_2 != 0) {
@@ -59,7 +59,7 @@ LAB_0c03bb9e:
   return param_2;
 LAB_0c03bbae:
   puVar5 = puVar5 + -1;
-  func_0x0c0669c8(iVar2,*puVar5,iVar6 + 1);
+  FUN_0c0669c8(iVar2,*puVar5,iVar6 + 1);
   iVar3 = iVar3 + -1;
   goto LAB_0c03bb56;
 }

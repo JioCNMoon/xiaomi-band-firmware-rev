@@ -1,4 +1,4 @@
-// media_data_check_add_song_md5 @ 0xc943930  (FUN_0c3a2658)
+// media_data_check_add_song_md5 @ 0xc943930  (thumb)
 
 undefined4
 media_data_check_add_song_md5(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
@@ -64,7 +64,7 @@ LAB_0c943994:
     }
   }
 LAB_0c94393e:
-  uVar2 = FUN_unresolved(param_1,param_2,param_3,piVar4,param_4);
+  uVar2 = FUN_0c8b1868(param_1,param_2,param_3,piVar4,param_4);
   return uVar2;
 }
 

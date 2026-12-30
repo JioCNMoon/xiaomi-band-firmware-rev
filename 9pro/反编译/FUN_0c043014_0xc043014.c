@@ -1,4 +1,4 @@
-//  @ 0xc043014  (thumb)
+// FUN_0c043014 @ 0xc043014  (thumb)
 
 undefined4 FUN_0c043014(int param_1,int param_2,int *param_3,int param_4)
 
@@ -19,7 +19,7 @@ undefined4 FUN_0c043014(int param_1,int param_2,int *param_3,int param_4)
     if (param_2 <= param_4) {
       if (param_2 == 0x501) {
         if (param_3 != (int *)0x0) {
-          iVar1 = func_0x0c06ec18(0);
+          iVar1 = FUN_0c06ec18(0);
           *param_3 = iVar1;
           return 0;
         }
@@ -41,7 +41,7 @@ undefined4 FUN_0c043014(int param_1,int param_2,int *param_3,int param_4)
       return 0xffffffea;
     }
     if (param_2 == 0x603) {
-      uVar2 = record_file_read_parse(param_1,0x603,0,0,iRam200b3758);
+      uVar2 = FUN_0c042f7c(param_1,0x603,0,0,iRam200b3758);
       return uVar2;
     }
     if (param_2 != 0x60a) {

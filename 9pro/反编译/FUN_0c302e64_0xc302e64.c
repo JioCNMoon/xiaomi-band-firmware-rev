@@ -1,4 +1,4 @@
-//  @ 0xc302e64  (thumb)
+// FUN_0c302e64 @ 0xc302e64  (thumb)
 
 undefined4 FUN_0c302e64(int param_1)
 
@@ -8,13 +8,13 @@ undefined4 FUN_0c302e64(int param_1)
   
   uVar1 = *(undefined4 *)(*(int *)(param_1 + 0x14) + 0x104);
   FUN_0c3029d4();
-  iVar2 = func_0x0c307754(uVar1);
+  iVar2 = setMode(uVar1);
   if (iVar2 == 0) {
     uVar1 = 0xfffffff7;
   }
   else {
     if (*(int *)(*(int *)(iVar2 + 8) + 0xe8) == 0) {
-      func_0x0c42efdc(iVar2,1,0);
+      setting_render_sub_page_title(iVar2,1,0);
       FUN_0c302580();
       return 0;
     }

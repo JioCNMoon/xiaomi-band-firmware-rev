@@ -1,4 +1,4 @@
-//  @ 0xc3e2d9c  (thumb)
+// FUN_0c3e2d9c @ 0xc3e2d9c  (thumb)
 
 undefined4 FUN_0c3e2d9c(undefined4 param_1,undefined4 param_2,code *param_3,undefined4 param_4)
 
@@ -20,7 +20,7 @@ undefined4 FUN_0c3e2d9c(undefined4 param_1,undefined4 param_2,code *param_3,unde
       uVar4 = 0;
       do {
         if (*puVar1 <= uVar4) {
-          func_0x0c27ab2c(puVar1);
+          FUN_0c27ab2c(puVar1);
           return 0;
         }
         uVar3 = *(undefined4 *)(uStack_34 + 8);
@@ -37,10 +37,10 @@ undefined4 FUN_0c3e2d9c(undefined4 param_1,undefined4 param_2,code *param_3,unde
           }
           iVar2 = (*param_3)(param_2,uStack_34,iVar2,param_4);
           if (iVar2 < 0) {
-            func_0x0c46d9a0(param_1,uVar3);
+            FUN_0c46d9a0(param_1,uVar3);
             goto LAB_0c3e2dc0;
           }
-          func_0x0c46d9a0(param_1,uVar3);
+          FUN_0c46d9a0(param_1,uVar3);
         }
         uVar4 = uVar4 + 1;
         uStack_34 = uStack_34 + 0x14;
@@ -49,9 +49,9 @@ undefined4 FUN_0c3e2d9c(undefined4 param_1,undefined4 param_2,code *param_3,unde
     uVar3 = 0x2c752f4c;
   }
 LAB_0c3e2dba:
-  func_0x0c06b0e8(3,uVar3,0x2c69dc67,0x2c7586fb);
+  FUN_0c06b0e8(3,uVar3,0x2c69dc67,0x2c7586fb);
 LAB_0c3e2dc0:
-  func_0x0c27ab2c(puVar1);
+  FUN_0c27ab2c(puVar1);
   return 0xffffffff;
 }
 

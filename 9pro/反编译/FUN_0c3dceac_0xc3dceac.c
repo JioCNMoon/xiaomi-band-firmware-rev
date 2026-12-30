@@ -1,4 +1,4 @@
-//  @ 0xc3dceac  (thumb)
+// FUN_0c3dceac @ 0xc3dceac  (thumb)
 
 void FUN_0c3dceac(int param_1)
 
@@ -9,7 +9,7 @@ void FUN_0c3dceac(int param_1)
   
   piVar3 = piRam200d1650;
   if (param_1 == 0) {
-    func_0x0c06b0e8(3,0x2c7553b6,0x2c6eb22e,0x2c75834a);
+    FUN_0c06b0e8(3,0x2c7553b6,0x2c6eb22e,0x2c75834a);
   }
   else {
     for (; piVar3 != (int *)0x0; piVar3 = *(int **)((int)piVar3 + iRam200d164c + 4)) {

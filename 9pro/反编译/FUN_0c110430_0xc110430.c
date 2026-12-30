@@ -1,4 +1,4 @@
-//  @ 0xc110430  (thumb)
+// FUN_0c110430 @ 0xc110430  (thumb)
 
 char FUN_0c110430(undefined4 param_1,uint param_2,uint param_3,int param_4)
 
@@ -26,11 +26,11 @@ char FUN_0c110430(undefined4 param_1,uint param_2,uint param_3,int param_4)
   *puVar2 = 0x206;
   *(undefined1 *)(puVar2 + 4) = 0xc0;
   *(undefined1 *)(unaff_r6 + 0x149) = unaff_r4;
-  func_0x0c1166b8();
+  FUN_0c1166b8();
   FUN_0c110210(uRam200bb7f0,12000);
   cVar1 = cRam200bbc30;
   if (cRam200bbc30 != '\0') {
-    func_0x0c06b0e8(3,0x2c64d3f6,cRam200bbc30);
+    FUN_0c06b0e8(3,0x2c64d3f6,cRam200bbc30);
     return cVar1;
   }
   return '\0';

@@ -1,4 +1,4 @@
-//  @ 0xc377fec  (thumb)
+// FUN_0c377fec @ 0xc377fec  (thumb)
 
 void FUN_0c377fec(uint *param_1,undefined4 param_2)
 
@@ -48,8 +48,8 @@ void FUN_0c377fec(uint *param_1,undefined4 param_2)
       if (iVar12 == 0) {
         iVar12 = 1;
       }
-      func_0x0c187df8(&uStack_3c,iVar12,iVar10,param_1 + 3);
-      uStack_40 = func_0x0c4916d8(0xff0);
+      FUN_0c187df8(&uStack_3c,iVar12,iVar10,param_1 + 3);
+      uStack_40 = FUN_0c4916d8(0xff0);
       FUN_0c36d6dc(&uStack_3c,&uStack_40);
       uVar9 = param_1[2];
       while (uVar9 != param_1[1]) {
@@ -67,15 +67,15 @@ void FUN_0c377fec(uint *param_1,undefined4 param_2)
       uStack_38 = uVar9;
       uStack_34 = uVar7;
       uStack_30 = uVar8;
-      func_0x0c18755e(&uStack_3c);
+      FUN_0c18755e(&uStack_3c);
       goto LAB_0c3780e4;
     }
     if (puVar5 != puVar2) {
-      uStack_3c = func_0x0c4916d8(0xff0);
+      uStack_3c = FUN_0c4916d8(0xff0);
       FUN_0c36d58c(param_1,&uStack_3c);
       goto LAB_0c3780e4;
     }
-    uStack_3c = func_0x0c4916d8(0xff0);
+    uStack_3c = FUN_0c4916d8(0xff0);
     FUN_0c36d636(param_1,&uStack_3c);
     uVar9 = param_1[2];
     puVar4 = (undefined4 *)param_1[1] + 1;
@@ -118,8 +118,8 @@ LAB_0c378082:
         if (uVar9 == 0) {
           uVar9 = 1;
         }
-        func_0x0c187df8(&uStack_3c,uVar9,uVar9 >> 2,param_1 + 3);
-        func_0x0c364106(&uStack_3c,param_1[1],param_1[2]);
+        FUN_0c187df8(&uStack_3c,uVar9,uVar9 >> 2,param_1 + 3);
+        FUN_0c364106(&uStack_3c,param_1[1],param_1[2]);
         uVar9 = *param_1;
         *param_1 = uStack_3c;
         uVar6 = param_1[1];
@@ -132,7 +132,7 @@ LAB_0c378082:
         uStack_38 = uVar6;
         uStack_34 = uVar7;
         uStack_30 = uVar8;
-        func_0x0c18755e(&uStack_3c);
+        FUN_0c18755e(&uStack_3c);
       }
     }
   }
@@ -145,7 +145,7 @@ LAB_0c3780e4:
     iVar10 = ((param_1[5] + param_1[4]) % 0x55) * 0x30 +
              *(int *)(param_1[1] + ((param_1[5] + param_1[4]) / 0x55) * 4);
     if (iVar10 != 0) {
-      func_0x0c46925c(iVar10,param_2);
+      FUN_0c46925c(iVar10,param_2);
     }
   }
   param_1[5] = param_1[5] + 1;

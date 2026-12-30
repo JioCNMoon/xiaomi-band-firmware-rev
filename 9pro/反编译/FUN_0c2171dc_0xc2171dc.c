@@ -1,4 +1,4 @@
-//  @ 0xc2171dc  (thumb)
+// FUN_0c2171dc @ 0xc2171dc  (thumb)
 
 undefined4 FUN_0c2171dc(undefined4 param_1,int *param_2)
 
@@ -9,7 +9,7 @@ undefined4 FUN_0c2171dc(undefined4 param_1,int *param_2)
     uVar1 = 0;
   }
   else {
-    func_0x0c3c90b8();
+    FUN_0c3c90b8();
     uVar1 = 1;
   }
   return uVar1;

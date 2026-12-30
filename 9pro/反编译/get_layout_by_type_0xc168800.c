@@ -53,7 +53,7 @@ void get_layout_by_type(void)
   *(short *)(unaff_r10 + 0x36) = (short)*(undefined4 *)(unaff_r7 + 0x1c);
   if ((int)((uint)*(byte *)(unaff_r4 + 0x6e) << 0x1e) < 0) {
     FUN_0c14ae90();
-    func_0x0c180db6(unaff_r4 + 0x174);
+    resource_manager_get_cur_theme_color_group_count(unaff_r4 + 0x174);
   }
   else {
     *(byte *)(unaff_r10 + 0x1a) = *(byte *)(unaff_r10 + 0x1a) | 4;

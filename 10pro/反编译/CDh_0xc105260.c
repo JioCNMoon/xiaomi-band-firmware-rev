@@ -1,0 +1,17 @@
+// CDh @ 0xc105260  (thumb)
+
+void CDh(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  int *piVar1;
+  
+  for (piVar1 = *(int **)(param_1 + 0x28); piVar1 != (int *)0x0; piVar1 = (int *)*piVar1) {
+    if (piVar1 == (int *)param_2) goto LAB_0c105284;
+  }
+  FUN_0c124180(0x2cb25a00,0x1788,0,param_4,param_4);
+LAB_0c105284:
+  FUN_0c101db8();
+  return;
+}
+
+

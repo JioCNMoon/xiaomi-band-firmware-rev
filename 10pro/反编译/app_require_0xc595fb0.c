@@ -1,4 +1,4 @@
-// app_require @ 0xc595fb0  (FUN_0c3a2658)
+// app_require @ 0xc595fb0  (thumb)
 
 void app_require(void)
 
@@ -9,11 +9,11 @@ void app_require(void)
   uRam2011eb54 = 0;
   uRam2011eb64 = 0;
   if (iRam2011eb50 != 0) {
-    func_0x0c9e5108();
+    FUN_0c9e5108();
     iRam2011eb50 = 0;
   }
   if (iRam2011eb4c != 0) {
-    func_0x0c138ff8();
+    aod_alarm_cb();
     iRam2011eb4c = 0;
   }
   return;

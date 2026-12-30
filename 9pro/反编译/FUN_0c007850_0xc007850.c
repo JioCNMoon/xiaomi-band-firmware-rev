@@ -1,4 +1,4 @@
-//  @ 0xc007850  (thumb)
+// FUN_0c007850 @ 0xc007850  (thumb)
 
 void FUN_0c007850(uint param_1)
 
@@ -29,7 +29,7 @@ void FUN_0c007850(uint param_1)
   uRam40160004 = 5;
   uRam4016000c = extraout_r1;
   do {
-    iVar1 = func_0x0c0077b4();
+    iVar1 = FUN_0c0077b4();
   } while (iVar1 != 8);
   do {
   } while (iRam40160404 << 0x1f < 0);

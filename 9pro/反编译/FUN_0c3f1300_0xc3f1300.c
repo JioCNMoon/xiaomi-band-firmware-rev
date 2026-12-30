@@ -1,4 +1,4 @@
-//  @ 0xc3f1300  (thumb)
+// FUN_0c3f1300 @ 0xc3f1300  (thumb)
 
 void FUN_0c3f1300(int param_1,int param_2,float *param_3,uint param_4,ushort param_5)
 

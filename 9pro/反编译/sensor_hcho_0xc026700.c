@@ -10,7 +10,7 @@ undefined4 sensor_hcho(int param_1,undefined4 param_2)
   
   func_0x0c034bd4(param_1,0,0x21b4);
   *(undefined4 *)(param_1 + 0x13e0) = param_2;
-  iVar1 = func_0x0c02c55c(0x3c0000);
+  iVar1 = FUN_0c02c55c(0x3c0000);
   iVar1 = (iVar1 + -0x800) * 0x100;
   *(int *)(param_1 + 8) = iVar1;
   *(int *)(param_1 + 0xc) = iVar1;

@@ -1,4 +1,4 @@
-// holiday_info_datas @ 0xc13b8ac  (FUN_0c3a2658)
+// holiday_info_datas @ 0xc13b8ac  (thumb)
 
 undefined4 holiday_info_datas(char *param_1,int param_2,int param_3,uint *param_4,int *param_5)
 
@@ -7,7 +7,7 @@ undefined4 holiday_info_datas(char *param_1,int param_2,int param_3,uint *param_
   uint uVar2;
   
   if (*param_1 != '\x01') {
-    func_0x0c124180(0x2cb2ad94,0x229,0,param_4,param_4);
+    FUN_0c124180(0x2cb2ad94,0x229,0,param_4,param_4);
     return 0xffffffea;
   }
   if (param_2 != 1) {

@@ -7,7 +7,7 @@ void unsubscribe_home_list(int *param_1,int param_2)
   
   uVar1 = sub_scene_list(param_2);
   if (((int)uVar1 == 0) && (*(char *)((int)((ulonglong)uVar1 >> 0x20) + -3) == '\x01')) {
-    on_pause();
+    FUN_0c10e5b0();
     if (*param_1 == 0) {
       *param_1 = param_2;
     }

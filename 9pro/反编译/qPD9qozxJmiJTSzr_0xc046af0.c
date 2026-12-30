@@ -26,7 +26,7 @@ uint qPD9qozxJmiJTSzr(int param_1,undefined1 param_2,undefined4 param_3,int para
     puVar1 = *(undefined4 **)(*(int *)(param_1 + 0x2c) + 8);
     uVar2 = (**(code **)*puVar1)(puVar1,&uStack_3c,1);
     if (-1 < (int)uVar2) break;
-    func_0x0c06b0e8(1,0x2c5dacb9,uVar2);
+    FUN_0c06b0e8(1,0x2c5dacb9,uVar2);
     iVar3 = iVar3 + -1;
   } while (iVar3 != 0);
   return uVar2 & (int)uVar2 >> 0x1f;

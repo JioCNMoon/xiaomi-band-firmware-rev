@@ -1,4 +1,4 @@
-//  @ 0xc40ab24  (thumb)
+// FUN_0c40ab24 @ 0xc40ab24  (thumb)
 
 void FUN_0c40ab24(undefined2 *param_1)
 
@@ -7,7 +7,7 @@ void FUN_0c40ab24(undefined2 *param_1)
   uint uVar2;
   undefined4 *puVar3;
   
-  func_0x0c3f0ab0(*(undefined4 *)(param_1 + 0x12a));
+  FUN_0c3f0ab0(*(undefined4 *)(param_1 + 0x12a));
   puVar3 = *(undefined4 **)(param_1 + 300);
   if (puVar3 != (undefined4 *)0x0) {
     *puVar3 = 0;
@@ -15,7 +15,7 @@ void FUN_0c40ab24(undefined2 *param_1)
     puVar3[2] = 0;
     puVar3[3] = 0x3e99999a;
   }
-  func_0x0c3f0940(*(undefined4 *)(param_1 + 0x12e));
+  FUN_0c3f0940(*(undefined4 *)(param_1 + 0x12e));
   param_1[3] = 0;
   param_1[4] = 0;
   *param_1 = 0;
@@ -26,7 +26,7 @@ void FUN_0c40ab24(undefined2 *param_1)
   *(undefined4 *)(param_1 + 0x126) = 0;
   *(undefined1 *)(param_1 + 0x10) = 0;
   *(undefined4 *)(param_1 + 0x11e) = 0;
-  func_0x0c3f0ab0(*(undefined4 *)(param_1 + 0x128));
+  FUN_0c3f0ab0(*(undefined4 *)(param_1 + 0x128));
   *(undefined1 *)((int)param_1 + 0x21) = 0;
   *(undefined1 *)(param_1 + 0x12) = 0;
   func_0x0c4349c0(param_1 + 0x2e,0,0xa0);

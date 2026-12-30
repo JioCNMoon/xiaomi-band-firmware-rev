@@ -1,4 +1,4 @@
-// getTodayCalorie @ 0xc6901d4  (FUN_0c3a2658)
+// getTodayCalorie @ 0xc6901d4  (thumb)
 
 int getTodayCalorie(int param_1,undefined4 param_2,int param_3,float *param_4)
 
@@ -13,9 +13,9 @@ int getTodayCalorie(int param_1,undefined4 param_2,int param_3,float *param_4)
   float *pfVar5;
   float fVar6;
   
-  iVar1 = func_0x0c6927dc(param_1 + 0x9a8);
-  if (((iVar1 != 0) || (iVar1 = func_0x0c692c0c(param_1 + 0xac,param_3,param_3,param_4), iVar1 != 0)
-      ) || (iVar1 = func_0x0c691830(param_1 + 0x1000,param_3,param_3,param_4), iVar1 != 0)) {
+  iVar1 = FUN_0c6927dc(param_1 + 0x9a8);
+  if (((iVar1 != 0) || (iVar1 = FUN_0c692c0c(param_1 + 0xac,param_3,param_3,param_4), iVar1 != 0))
+     || (iVar1 = FUN_0c691830(param_1 + 0x1000,param_3,param_3,param_4), iVar1 != 0)) {
     return iVar1;
   }
   if (param_1 + 0x56f4 == 0) {
@@ -37,8 +37,8 @@ int getTodayCalorie(int param_1,undefined4 param_2,int param_3,float *param_4)
       *pfVar2 = (float)(longlong)(int)*(short *)(param_3 + iVar1 * 2);
       pfVar2 = pfVar2 + 1;
     }
-    iVar1 = func_0x0c694a20(param_1 + 0x56f4,param_4,pfVar5,param_4,param_4,unaff_r4,unaff_r5,
-                            unaff_r6);
+    iVar1 = FUN_0c694a20(param_1 + 0x56f4,param_4,pfVar5,param_4,param_4,unaff_r4,unaff_r5,unaff_r6)
+    ;
     if (iVar1 == 0) {
       for (iVar3 = 0; iVar3 < *(int *)(param_1 + 0x570c); iVar3 = iVar3 + 1) {
         fVar6 = *pfVar5;

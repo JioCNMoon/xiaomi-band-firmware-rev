@@ -1,4 +1,4 @@
-//  @ 0xc3ca7ca  (thumb)
+// FUN_0c3ca7ca @ 0xc3ca7ca  (thumb)
 
 void FUN_0c3ca7ca(void)
 
@@ -21,7 +21,7 @@ void FUN_0c3ca7ca(void)
   if (iVar1 == 0) {
     iVar1 = unaff_r4[4];
     if (iVar1 == 0) {
-      func_0x0c06b0e8(3,0x2c74ef38,0x2c64c861,0x2c7507ab);
+      FUN_0c06b0e8(3,0x2c74ef38,0x2c64c861,0x2c7507ab);
       uRam200adb18 = 10;
       return;
     }
@@ -55,7 +55,7 @@ void FUN_0c3ca7ca(void)
     puVar6 = unaff_r4 + 8;
     puVar4 = unaff_r4 + 5;
   }
-  func_0x0c41e274(iVar1,uVar2,puVar4,puVar6);
+  lcd_recover_error_pin_init(iVar1,uVar2,puVar4,puVar6);
   FUN_0c3c6a58();
   uRam200adb18 = 10;
   return;

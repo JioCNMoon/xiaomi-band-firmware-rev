@@ -1,4 +1,4 @@
-//  @ 0xc303e64  (thumb)
+// FUN_0c303e64 @ 0xc303e64  (thumb)
 
 int FUN_0c303e64(undefined4 param_1,int param_2,int *param_3,int *param_4)
 
@@ -20,7 +20,7 @@ int FUN_0c303e64(undefined4 param_1,int param_2,int *param_3,int *param_4)
         FUN_0c300a3c(aiStack_1c[0]);
         if (param_4 != (int *)0x0) {
           *(char *)(*param_4 + 0x19) = *(char *)(*param_4 + 0x19) + -1;
-          func_0x0c069ed4();
+          FUN_0c069ed4();
         }
         iVar1 = -0x15;
       }

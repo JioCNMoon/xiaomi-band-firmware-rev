@@ -12,7 +12,7 @@ void deal_add_image_request(undefined4 param_1,int *param_2)
     if (iVar3 == 0x1f) {
       puVar2 = (undefined4 *)param_2[10];
       func_0x0c4349c0(puVar2,0,0x328);
-      uVar1 = func_0x0c06b470(0);
+      uVar1 = num_connects(0);
       *puVar2 = uVar1;
       *(char *)(puVar2 + 1) = (char)uRam200be260;
       uVar1 = widget_day22_enable();
@@ -21,12 +21,12 @@ void deal_add_image_request(undefined4 param_1,int *param_2)
     else if (iVar3 == 0x20) {
       puVar2 = (undefined4 *)param_2[10];
       func_0x0c4349c0(puVar2,0,0xc4);
-      uVar1 = func_0x0c06b470(0);
+      uVar1 = num_connects(0);
       *puVar2 = uVar1;
       *(char *)(puVar2 + 1) = (char)uRam200be260;
       *(undefined1 *)((int)puVar2 + 5) = uRam200be424;
     }
-    func_0x0c06b0e8(3,0x2c671d30,0x2c671465,0x2c671d1d,iVar3);
+    FUN_0c06b0e8(3,0x2c671d30,0x2c671465,0x2c671d1d,iVar3);
   }
   return;
 }

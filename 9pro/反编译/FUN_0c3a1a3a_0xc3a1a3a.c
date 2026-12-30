@@ -1,4 +1,4 @@
-//  @ 0xc3a1a3a  (thumb)
+// FUN_0c3a1a3a @ 0xc3a1a3a  (thumb)
 
 int FUN_0c3a1a3a(int param_1)
 
@@ -17,13 +17,13 @@ int FUN_0c3a1a3a(int param_1)
   if (*(char *)(param_1 + 0x2ac) == '\0') {
     iVar5 = *(int *)(param_1 + 0x2d4);
     if (iVar5 < 1) goto LAB_0c3a1a7a;
-    iVar1 = func_0x0c1bbcc8(*(undefined4 *)(param_1 + 0x240));
+    iVar1 = FUN_0c1bbcc8(*(undefined4 *)(param_1 + 0x240));
     iVar2 = *(int *)(param_1 + 0x2c4);
   }
   else {
     iVar5 = *(int *)(param_1 + 0x2d8);
     if (iVar5 < 1) goto LAB_0c3a1a7a;
-    iVar1 = func_0x0c1bbd02();
+    iVar1 = FUN_0c1bbd02();
     iVar2 = *(int *)(param_1 + 0x2c8);
   }
   iVar5 = (iVar1 + iVar2 / 2) / iVar5;

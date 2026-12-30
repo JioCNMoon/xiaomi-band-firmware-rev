@@ -1,4 +1,4 @@
-// bes_io_detach @ 0xc10a44c  (FUN_0c3a2658)
+// bes_io_detach @ 0xc10a44c  (thumb)
 
 undefined4 bes_io_detach(int param_1,uint *param_2)
 
@@ -20,7 +20,7 @@ undefined4 bes_io_detach(int param_1,uint *param_2)
       uVar2 = 8;
     }
     param_2[4] = uVar2;
-    uVar2 = func_0x0c13903c(uVar2 * *(ushort *)(param_1 + 10));
+    uVar2 = report_screen_on_count_power_event(uVar2 * *(ushort *)(param_1 + 10));
     param_2[5] = uVar2;
     if (uVar2 == 0) {
       return 0xfffffff4;

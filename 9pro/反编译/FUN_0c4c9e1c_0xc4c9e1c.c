@@ -1,4 +1,4 @@
-//  @ 0xc4c9e1c  (thumb)
+// FUN_0c4c9e1c @ 0xc4c9e1c  (thumb)
 
 undefined4 FUN_0c4c9e1c(undefined4 *param_1,undefined4 *param_2)
 
@@ -41,7 +41,7 @@ undefined4 FUN_0c4c9e1c(undefined4 *param_1,undefined4 *param_2)
   if (param_1[0x13] != 0) {
     return 0;
   }
-  uVar1 = func_0x0c0ec33c();
+  uVar1 = refresh_pay_nfc_page_for_language();
   param_1[0x13] = uVar1;
   return 0;
 }

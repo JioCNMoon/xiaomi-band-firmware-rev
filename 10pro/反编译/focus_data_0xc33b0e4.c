@@ -1,4 +1,4 @@
-// focus_data @ 0xc33b0e4  (FUN_0c3a2658)
+// focus_data @ 0xc33b0e4  (thumb)
 
 void focus_data(undefined4 param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -6,10 +6,10 @@ void focus_data(undefined4 param_1,int param_2,undefined4 param_3,undefined4 par
   char cVar1;
   int iVar2;
   
-  func_0x0c0de16c(uRam20106e5c,0,param_3,param_4,param_4);
-  func_0x0c0ee804(5);
-  func_0x0c0de16c(uRam20106e5c,1);
-  func_0x0c0ee804(param_1);
+  FUN_0c0de16c(uRam20106e5c,0,param_3,param_4,param_4);
+  FUN_0c0ee804(5);
+  FUN_0c0de16c(uRam20106e5c,1);
+  FUN_0c0ee804(param_1);
   if (param_2 != 0) {
     id_list(uRam20106e3a);
     reminder_list(uRam20106e39);
@@ -22,11 +22,11 @@ void focus_data(undefined4 param_1,int param_2,undefined4 param_3,undefined4 par
     }
     cRam20106e38 = cVar1;
     if (iVar2 < 0) {
-      func_0x0c130d20(3,0x2cb66790,0x2cd06414,iVar2);
+      FUN_0c130d20(3,0x2cb66790,0x2cd06414,iVar2);
     }
   }
   if (iRam20106e3c == 0) {
-    func_0x0c130d20(3,0x2cb66754,0x2cd06404);
+    FUN_0c130d20(3,0x2cb66754,0x2cd06404);
     return;
   }
   *(undefined1 *)(iRam20106e3c + 1) = 0;

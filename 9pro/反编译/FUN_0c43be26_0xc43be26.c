@@ -1,4 +1,4 @@
-//  @ 0xc43be26  (thumb)
+// FUN_0c43be26 @ 0xc43be26  (thumb)
 
 /* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
@@ -10,15 +10,15 @@ void FUN_0c43be26(void)
   bool in_CY;
   
   if (in_CY && !in_ZR) {
-    func_0x0c1bba44();
+    FUN_0c1bba44();
   }
   else {
-    func_0x0c1bbaba();
+    FUN_0c1bbaba();
   }
-  func_0x0c0645e0(_FUN_0c43b368);
-  uVar1 = func_0x0c22735c();
-  func_0x0c1c1158();
-  func_0x0c1bc8b8(uVar1);
+  FUN_0c0645e0(_FUN_0c43b368);
+  uVar1 = FUN_0c22735c();
+  close_sync_timer();
+  watch_sport_swim_outdoor(uVar1);
   return;
 }
 

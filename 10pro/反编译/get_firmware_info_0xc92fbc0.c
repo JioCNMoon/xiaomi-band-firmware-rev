@@ -1,4 +1,4 @@
-// get_firmware_info @ 0xc92fbc0  (FUN_0c3a2658)
+// get_firmware_info @ 0xc92fbc0  (thumb)
 
 void get_firmware_info(int param_1,int *param_2)
 
@@ -7,9 +7,9 @@ void get_firmware_info(int param_1,int *param_2)
   undefined4 uStack_20;
   undefined4 uStack_1c;
   
-  func_0x0c9712d8(&uStack_24,*(undefined1 *)(param_1 + 0x259));
+  FUN_0c9712d8(&uStack_24,*(undefined1 *)(param_1 + 0x259));
   if ((int)((uint)*(byte *)(param_1 + 0xd0) << 0x1f) < 0) {
-    func_0x0c688864(*(undefined4 *)(param_1 + 0xd8),*(uint *)(param_1 + 0xd0) & 0xfffffffe);
+    FUN_0c688864(*(undefined4 *)(param_1 + 0xd8),*(uint *)(param_1 + 0xd0) & 0xfffffffe);
   }
   *(undefined4 *)(param_1 + 0xd0) = uStack_24;
   *(undefined4 *)(param_1 + 0xd4) = uStack_20;

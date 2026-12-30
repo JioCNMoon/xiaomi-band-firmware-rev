@@ -3,7 +3,7 @@
 void hula_hoop(void)
 
 {
-  func_0x0c071170();
+  FUN_0c071170();
   return;
 }
 

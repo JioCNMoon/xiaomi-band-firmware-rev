@@ -1,4 +1,4 @@
-//  @ 0xc040654  (thumb)
+// FUN_0c040654 @ 0xc040654  (thumb)
 
 uint FUN_0c040654(int param_1,int param_2,uint param_3)
 
@@ -14,12 +14,12 @@ uint FUN_0c040654(int param_1,int param_2,uint param_3)
   
   if ((*(int *)(param_1 + 0x10) == 0) ||
      (unaff_r6 = *(int **)(*(int *)(param_1 + 0x10) + 0x1c), unaff_r6 == (int *)0x0)) {
-    func_0x0c064b8a(0x2c5d9c4e,0x147,0);
+    FUN_0c064b8a(0x2c5d9c4e,0x147,0);
   }
   if (*(char *)((int)unaff_r6 + 0x22) != '\0') {
     return 0xfffffff3;
   }
-  uVar1 = func_0x0c069dfc(unaff_r6 + 4);
+  uVar1 = ftp_entry_path(unaff_r6 + 4);
   if ((int)uVar1 < 0) {
     return uVar1;
   }
@@ -57,7 +57,7 @@ LAB_0c040712:
         }
         uVar2 = 0x2c5d9c9b;
       }
-      func_0x0c06b0e8(3,uVar2,0x2c5da2ad,uVar1);
+      FUN_0c06b0e8(3,uVar2,0x2c5da2ad,uVar1);
       goto LAB_0c040746;
     }
 LAB_0c040796:
@@ -98,7 +98,7 @@ LAB_0c0406f6:
          *(int *)(param_1 + 0xc) + ((int)uVar5 >> 0x1f) + (uint)CARRY4(uVar3,uVar5);
   }
 LAB_0c040746:
-  func_0x0c069e8c(unaff_r6 + 4);
+  FUN_0c069e8c(unaff_r6 + 4);
   return uVar1;
 }
 

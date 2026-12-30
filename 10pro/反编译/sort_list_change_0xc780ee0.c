@@ -1,4 +1,4 @@
-// sort_list_change @ 0xc780ee0  (FUN_0c3a2658)
+// sort_list_change @ 0xc780ee0  (thumb)
 
 void sort_list_change(void)
 
@@ -6,14 +6,14 @@ void sort_list_change(void)
   undefined4 uVar1;
   int iVar2;
   
-  uVar1 = func_0x0c7a282c();
-  iVar2 = func_0x0c7a2548(uVar1,0x2cc83eb8);
+  uVar1 = enable_charger_hiz();
+  iVar2 = FUN_0c7a2548(uVar1,0x2cc83eb8);
   if (iVar2 + -1 != 0) {
-    func_0x0c7a2480(uVar1,0x2cc83eb8,iVar2 + -1);
+    get_charger_state(uVar1,0x2cc83eb8,iVar2 + -1);
     return;
   }
-  func_0x0c7897d8();
-  func_0x0c7a2480(uVar1,0x2cc83eb8,0);
+  FUN_0c7897d8();
+  get_charger_state(uVar1,0x2cc83eb8,0);
   return;
 }
 

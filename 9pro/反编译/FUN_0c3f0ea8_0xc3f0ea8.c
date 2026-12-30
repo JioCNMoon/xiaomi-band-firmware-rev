@@ -1,4 +1,4 @@
-//  @ 0xc3f0ea8  (thumb)
+// FUN_0c3f0ea8 @ 0xc3f0ea8  (thumb)
 
 void FUN_0c3f0ea8(undefined4 param_1,uint param_2,undefined4 *param_3,int param_4)
 
@@ -70,8 +70,8 @@ void FUN_0c3f0ea8(undefined4 param_1,uint param_2,undefined4 *param_3,int param_
     do {
       uVar1 = 1 << (uVar8 & 0xff);
       uVar4 = uVar1 & 0xffff;
-      fVar13 = (float)func_0x0c48c24c(3.1415927 / (float)uVar4);
-      fVar14 = (float)func_0x0c48c478(3.1415927 / (float)uVar4);
+      fVar13 = (float)FUN_0c48c24c(3.1415927 / (float)uVar4);
+      fVar14 = (float)FUN_0c48c478(3.1415927 / (float)uVar4);
       if (uVar4 != 0) {
         uVar6 = 0;
         fVar16 = 0.0;

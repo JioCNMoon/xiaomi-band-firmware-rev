@@ -1,6 +1,6 @@
-//  @ 0xc4b1020  (thumb)
+// FUN_0c4b1020 @ 0xc4b1020  (thumb)
 
-void thunk_FUN_0c434680(void)
+void FUN_0c4b1020(void)
 
 {
   (*(code *)0x279d97)();

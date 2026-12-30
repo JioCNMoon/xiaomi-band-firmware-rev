@@ -1,4 +1,4 @@
-// control_btn_click_handler @ 0xc66b4ca  (FUN_0c3a2658)
+// control_btn_click_handler @ 0xc66b4ca  (thumb)
 
 void control_btn_click_handler(uint param_1,undefined4 param_2,undefined4 param_3,uint param_4)
 

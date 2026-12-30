@@ -1,4 +1,4 @@
-//  @ 0xc0dd03c  (thumb)
+// FUN_0c0dd03c @ 0xc0dd03c  (thumb)
 
 undefined4 * FUN_0c0dd03c(int *param_1,uint param_2,uint param_3)
 
@@ -13,21 +13,21 @@ undefined4 * FUN_0c0dd03c(int *param_1,uint param_2,uint param_3)
   
   iVar5 = param_1[1];
   if (1000000000 < param_3) {
-    func_0x0c0d88a8(param_1,8);
+    FUN_0c0d88a8(param_1,8);
   }
   uVar4 = param_3 + 7 & 0xfffffff8;
   uVar6 = uVar4 + 0x13;
   if (1000000000 < uVar6) {
-    func_0x0c0d88a8(param_1,3);
+    FUN_0c0d88a8(param_1,3);
   }
   if (1 < param_2) {
     *(undefined4 *)(*param_1 + 0x14) = 0xe;
     *(uint *)(*param_1 + 0x18) = param_2;
     (**(code **)*param_1)(param_1);
   }
-  puVar1 = (undefined4 *)func_0x0c071170(uVar6);
+  puVar1 = (undefined4 *)FUN_0c071170(uVar6);
   if (puVar1 == (undefined4 *)0x0) {
-    func_0x0c0d88a8(param_1,4);
+    FUN_0c0d88a8(param_1,4);
   }
   iVar3 = iVar5 + param_2 * 4;
   *(uint *)(iVar5 + 0x4c) = *(int *)(iVar5 + 0x4c) + uVar6;

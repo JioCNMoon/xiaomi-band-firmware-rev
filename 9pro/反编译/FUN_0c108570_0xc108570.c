@@ -1,4 +1,4 @@
-//  @ 0xc108570  (thumb)
+// FUN_0c108570 @ 0xc108570  (thumb)
 
 undefined4 FUN_0c108570(undefined4 param_1)
 
@@ -37,7 +37,7 @@ LAB_0c1085b4:
   else {
     uVar6 = uStack_23c + uStack_240;
     if (!CARRY4(uStack_23c,uStack_240)) {
-      uVar11 = func_0x0c486984(0x7fffffff,0,iVar5,iVar8);
+      uVar11 = FUN_0c486984(0x7fffffff,0,iVar5,iVar8);
       if ((int)(uint)((uint)uVar11 < uVar6) <= (int)((ulonglong)uVar11 >> 0x20)) {
         iVar8 = uVar1 * (iVar5 + -1) + iVar5 * uVar2;
         puStack_238 = auStack_228;

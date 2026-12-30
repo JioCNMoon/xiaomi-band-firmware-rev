@@ -1,5 +1,7 @@
 // set_amount @ 0xc0fb3e8  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 void set_amount(void)
 
 {
@@ -14,7 +16,7 @@ void set_amount(void)
   
   do {
     if (in_r3 == 0) {
-      uVar1 = func_0x0c10aa68(unaff_r4[0xe]);
+      uVar1 = FUN_0c10aa68(unaff_r4[0xe]);
     }
     else {
       pbVar4 = *(byte **)(unaff_r4[0xe] + 4);
@@ -26,7 +28,7 @@ LAB_0c0fb3c8:
     while (uVar1 = *unaff_r4, uVar1 == 0xd) {
 LAB_0c0fb45c:
       alipay_log_ext();
-      on_create();
+      FUN_0c0f9234();
       if (unaff_r5 == (undefined4 *)0x0) {
         *(undefined4 *)(unaff_r4[0xf] + 4) = 0;
       }
@@ -37,7 +39,7 @@ LAB_0c0fb45c:
         if (unaff_r5 != (undefined4 *)0x0) {
           uVar3 = 0x2c6618f6;
         }
-        func_0x0c100dfc(unaff_r4[0xd],0x2c64ab46,uVar3);
+        FUN_0c100dfc(unaff_r4[0xd],_alipay_reboot_deactive_cb,uVar3);
         FUN_0c0f9154();
         goto LAB_0c0fb454;
       }
@@ -57,7 +59,7 @@ LAB_0c0fb45c:
     *(int *)unaff_r4[0xe] = iVar2 + -1;
     if (iVar2 == 0) {
 LAB_0c0fb454:
-      uVar1 = func_0x0c10aa68(unaff_r4[0xe]);
+      uVar1 = FUN_0c10aa68(unaff_r4[0xe]);
     }
     else {
       pbVar4 = *(byte **)(unaff_r4[0xe] + 4);

@@ -1,4 +1,4 @@
-// FUN_0c163436 @ 0xc163436  (FUN_0c3a2658)
+// FUN_0c163436 @ 0xc163436  (thumb)
 
 int FUN_0c163436(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -16,7 +16,7 @@ int FUN_0c163436(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefi
   uVar1 = 0x22b;
   uVar3 = 0x2cccc5a0;
   while( true ) {
-    uVar4 = func_0x0c124180(0x2ccd4447,uVar1,uVar3);
+    uVar4 = FUN_0c124180(0x2ccd4447,uVar1,uVar3);
 LAB_0c163452:
     iVar2 = (int)(uVar4 >> 0x20);
     if (uVar4 < 0x200000000) break;

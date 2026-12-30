@@ -1,4 +1,4 @@
-// FUN_0c0dc464 @ 0xc0dc464  (FUN_0c3a2658)
+// FUN_0c0dc464 @ 0xc0dc464  (thumb)
 
 void FUN_0c0dc464(int param_1)
 
@@ -18,7 +18,7 @@ void FUN_0c0dc464(int param_1)
     setBasePriority(0x80);
   }
   if (**(char **)(param_1 + 0xa8) != *pcRam200c7b90) {
-    func_0x0c0ebf50();
+    FUN_0c0ebf50();
   }
   bVar1 = (bool)isCurrentModePrivileged();
   if (bVar1) {

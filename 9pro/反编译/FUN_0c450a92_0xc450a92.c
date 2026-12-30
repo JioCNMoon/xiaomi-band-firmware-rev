@@ -1,4 +1,4 @@
-//  @ 0xc450a92  (thumb)
+// FUN_0c450a92 @ 0xc450a92  (thumb)
 
 void FUN_0c450a92(void)
 

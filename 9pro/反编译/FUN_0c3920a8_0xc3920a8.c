@@ -1,4 +1,4 @@
-//  @ 0xc3920a8  (thumb)
+// FUN_0c3920a8 @ 0xc3920a8  (thumb)
 
 void FUN_0c3920a8(int *param_1,int param_2,undefined4 param_3,undefined4 param_4)
 

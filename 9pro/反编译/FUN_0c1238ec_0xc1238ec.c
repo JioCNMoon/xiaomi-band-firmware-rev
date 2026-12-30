@@ -1,4 +1,4 @@
-//  @ 0xc1238ec  (thumb)
+// FUN_0c1238ec @ 0xc1238ec  (thumb)
 
 uint FUN_0c1238ec(undefined4 param_1,uint param_2,undefined4 param_3,int param_4)
 

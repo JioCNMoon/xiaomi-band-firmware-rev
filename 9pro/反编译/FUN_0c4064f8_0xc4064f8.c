@@ -1,10 +1,9 @@
-//  @ 0xc4064f8  (thumb)
+// FUN_0c4064f8 @ 0xc4064f8  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
-/* WARNING: Possible PIC construction at 0x0c486ac6: Changing call to branch */
-/* WARNING: Removing unreachable block (ram,0x0c486aca) */
 /* WARNING: Removing unreachable block (ram,0x0c406906) */
 /* WARNING: Removing unreachable block (ram,0x0c40694a) */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 float FUN_0c4064f8(float param_1,float param_2,float param_3,float param_4,int param_5)
 
@@ -23,15 +22,14 @@ float FUN_0c4064f8(float param_1,float param_2,float param_3,float param_4,int p
   int iVar12;
   float unaff_r5;
   int iVar13;
-  undefined *unaff_r7;
+  undefined4 unaff_r7;
   undefined1 *puVar14;
-  undefined *puVar15;
+  float fVar15;
   float fVar16;
   float fVar17;
   float fVar18;
   float fVar19;
-  float fVar20;
-  undefined8 uVar21;
+  undefined8 uVar20;
   
   puVar14 = &stack0xffffffe8;
   uVar11 = *(uint *)((int)param_4 + 8);
@@ -39,7 +37,7 @@ float FUN_0c4064f8(float param_1,float param_2,float param_3,float param_4,int p
   *(uint *)((int)param_4 + 0xc) = *(int *)((int)param_4 + 0xc) + (uint)(0xfffffffe < uVar11);
   iVar6 = *(int *)((int)param_4 + 0x88);
   if (iVar6 == 0) {
-    func_0x0c18b3e0(2,0x2c75e40b,0x2c75e443);
+    city_list_create(2,0x2c75e40b,0x2c75e443);
     return 2.8026e-45;
   }
   uVar11 = (uint)*(byte *)(iVar6 + 0x4c) % 0x19;
@@ -66,11 +64,11 @@ LAB_0c4065d4:
     else {
       if ((int)((uint)(param_3 < 1e-06) << 0x1f) < 0) goto LAB_0c4065d4;
 LAB_0c406590:
-      fVar18 = param_3 - 9.806;
-      if (fVar18 == 0.0 || fVar18 < 0.0 != NAN(fVar18)) {
-        if (fVar18 != -1e-06 && fVar18 < -1e-06 == NAN(fVar18)) goto LAB_0c4065d4;
+      fVar17 = param_3 - 9.806;
+      if (fVar17 == 0.0 || fVar17 < 0.0 != NAN(fVar17)) {
+        if (fVar17 != -1e-06 && fVar17 < -1e-06 == NAN(fVar17)) goto LAB_0c4065d4;
       }
-      else if ((int)((uint)(fVar18 < 1e-06) << 0x1f) < 0) goto LAB_0c4065d4;
+      else if ((int)((uint)(fVar17 < 1e-06) << 0x1f) < 0) goto LAB_0c4065d4;
 LAB_0c4065b0:
       pfVar3 = (float *)(iVar6 + uVar1 * 4);
       *pfVar3 = param_3;
@@ -85,7 +83,7 @@ LAB_0c4065b0:
   iVar13 = *(int *)((int)param_4 + 0xc);
   iVar6 = 0x19;
   iVar12 = 0;
-  func_0x0c486a24(uVar11,iVar13);
+  FUN_0c486a24(uVar11,iVar13);
   if (iVar12 != 0 || iVar6 != 0) {
     return 0.0;
   }
@@ -99,7 +97,7 @@ LAB_0c4065b0:
   if (pfVar3 == (float *)0x0) {
     uVar7 = 0x2c75e47f;
 LAB_0c40661c:
-    func_0x0c18b3e0(2,0x2c75e40b,uVar7,iVar6);
+    city_list_create(2,0x2c75e40b,uVar7,iVar6);
     return 0.0;
   }
   uVar2 = *(uint *)((int)param_4 + 0x10);
@@ -119,30 +117,30 @@ LAB_0c40665c:
     *(uint *)((int)param_4 + 0x14) = uVar11;
     return 0.0;
   }
-  uVar21 = func_0x0c48606c(uVar1 - uVar2,(uVar11 - uVar4) - (uint)(uVar1 < uVar2));
-  func_0x0c48632c((int)uVar21,(int)((ulonglong)uVar21 >> 0x20),0,0x408f4000);
-  puVar15 = (undefined *)0xc406679;
-  uVar21 = func_0x0c4866c8();
-  pfVar5 = (float *)((ulonglong)uVar21 >> 0x20);
-  fVar18 = (float)uVar21;
-  if (fVar18 < 0.5 != NAN(fVar18)) {
+  uVar20 = FUN_0c48606c(uVar1 - uVar2,(uVar11 - uVar4) - (uint)(uVar1 < uVar2));
+  FUN_0c48632c((int)uVar20,(int)((ulonglong)uVar20 >> 0x20),0,0x408f4000);
+  uVar7 = 0xc406679;
+  uVar20 = FUN_0c4866c8();
+  pfVar5 = (float *)((ulonglong)uVar20 >> 0x20);
+  fVar17 = (float)uVar20;
+  if (fVar17 < 0.5 != NAN(fVar17)) {
     return 0.0;
   }
   if (*(char *)(pfVar3 + 0x15) != '\x01') goto LAB_0c40665c;
   if (*(char *)((int)pfVar3 + 0x4d) == '\a') {
-    fVar19 = 0.0;
+    fVar18 = 0.0;
     pfVar5 = pfVar3 + 8;
     for (pfVar8 = pfVar3; pfVar8 != pfVar5; pfVar8 = pfVar8 + 1) {
-      fVar19 = fVar19 + *pfVar8;
+      fVar18 = fVar18 + *pfVar8;
     }
-    fVar20 = 0.0;
-    for (pfVar8 = pfVar3; pfVar5 != pfVar8; pfVar8 = pfVar8 + 1) {
-      fVar16 = *pfVar8 - fVar19 * 0.125;
-      fVar20 = fVar20 + fVar16 * fVar16;
-    }
-    fVar20 = fVar20 * 0.125;
-    iVar6 = 0;
     fVar19 = 0.0;
+    for (pfVar8 = pfVar3; pfVar5 != pfVar8; pfVar8 = pfVar8 + 1) {
+      fVar15 = *pfVar8 - fVar18 * 0.125;
+      fVar19 = fVar19 + fVar15 * fVar15;
+    }
+    fVar19 = fVar19 * 0.125;
+    iVar6 = 0;
+    fVar18 = 0.0;
     pfVar8 = pfVar3 + 7;
     while( true ) {
       iVar6 = iVar6 + 1;
@@ -151,25 +149,25 @@ LAB_0c40665c:
       if ((int)pfVar5 < 0) {
         pfVar5 = (float *)-(int)pfVar5;
       }
-      fVar19 = fVar19 + (float)(longlong)(int)pfVar5;
+      fVar18 = fVar18 + (float)(longlong)(int)pfVar5;
       pfVar8 = pfVar8 + 1;
     }
-    fVar19 = fVar19 * 0.125;
-    if (fVar20 == 0.0 || fVar20 < 0.0 != NAN(fVar20)) {
-      if (fVar20 == -1e-06 || fVar20 < -1e-06 != NAN(fVar20)) goto LAB_0c4067c6;
+    fVar18 = fVar18 * 0.125;
+    if (fVar19 == 0.0 || fVar19 < 0.0 != NAN(fVar19)) {
+      if (fVar19 == -1e-06 || fVar19 < -1e-06 != NAN(fVar19)) goto LAB_0c4067c6;
 LAB_0c40673a:
       *(undefined1 *)(pfVar3 + 0x10) = 0;
     }
     else {
-      if ((int)((uint)(fVar20 < 1e-06) << 0x1f) < 0) goto LAB_0c40673a;
+      if ((int)((uint)(fVar19 < 1e-06) << 0x1f) < 0) goto LAB_0c40673a;
 LAB_0c4067c6:
-      fVar16 = 0.1;
-      if ((int)((uint)(fVar20 < 0.1) << 0x1f) < 0) goto LAB_0c40673a;
-      if ((int)((uint)(fVar19 < 0.8) << 0x1f) < 0) {
+      fVar15 = 0.1;
+      if ((int)((uint)(fVar19 < 0.1) << 0x1f) < 0) goto LAB_0c40673a;
+      if ((int)((uint)(fVar18 < 0.8) << 0x1f) < 0) {
         piVar9 = (int *)0x200d7374;
       }
       else {
-        iVar6 = (uint)(fVar19 < 1.2) << 0x1f;
+        iVar6 = (uint)(fVar18 < 1.2) << 0x1f;
         piVar9 = (int *)0x8;
         if (iVar6 < 0) {
           piVar9 = (int *)0x200d7378;
@@ -182,29 +180,29 @@ LAB_0c4067c6:
       cVar10 = '\x05';
       uVar2 = (uint)(byte)(*(char *)((int)pfVar3 + 0x41) + 1) % 5;
       *(char *)((int)pfVar3 + 0x41) = (char)uVar2;
-      if (4.0 < fVar20) {
-        if (fVar20 <= 15.0) {
-          if ((int)((uint)(fVar19 < 2.0) << 0x1f) < 0) goto LAB_0c406824;
+      if (4.0 < fVar19) {
+        if (fVar19 <= 15.0) {
+          if ((int)((uint)(fVar18 < 2.0) << 0x1f) < 0) goto LAB_0c406824;
           cVar10 = '\x01';
           goto LAB_0c40683a;
         }
-        if (fVar20 <= 30.0) {
+        if (fVar19 <= 30.0) {
           cVar10 = '\x02';
         }
-        else if (fVar20 <= 80.0) {
+        else if (fVar19 <= 80.0) {
           cVar10 = '\x03';
         }
-        else if (fVar20 <= 150.0) {
+        else if (fVar19 <= 150.0) {
           cVar10 = '\x04';
         }
-        else if (250.0 < fVar20) {
+        else if (250.0 < fVar19) {
           cVar10 = '\x06';
         }
 LAB_0c406924:
-        fVar19 = 1.0;
+        fVar18 = 1.0;
       }
       else {
-        if ((int)((uint)(fVar19 < 2.0) << 0x1f) < 0) {
+        if ((int)((uint)(fVar18 < 2.0) << 0x1f) < 0) {
           cVar10 = '\0';
         }
         else {
@@ -223,18 +221,18 @@ LAB_0c40683a:
           goto LAB_0c406924;
         }
         if (cVar10 == '\b') {
-          iVar6 = (uint)(fVar20 < 1.0) << 0x1f;
-          fVar19 = 0.5;
+          iVar6 = (uint)(fVar19 < 1.0) << 0x1f;
+          fVar18 = 0.5;
           if (iVar6 < 0) {
             cVar10 = '\0';
           }
           if (-1 < iVar6) {
             cVar10 = '\x01';
-            fVar19 = 1.0;
+            fVar18 = 1.0;
           }
         }
         else {
-          fVar19 = (float)((uint)(cVar10 == '\0') * 0x3f000000 + (uint)(cVar10 != '\0') * 0x3f800000
+          fVar18 = (float)((uint)(cVar10 == '\0') * 0x3f000000 + (uint)(cVar10 != '\0') * 0x3f800000
                           );
         }
       }
@@ -244,92 +242,92 @@ LAB_0c40683a:
       case '\x01':
         break;
       case '\x02':
-        fVar16 = 0.18;
+        fVar15 = 0.18;
         break;
       case '\x03':
-        fVar16 = 0.26;
+        fVar15 = 0.26;
         break;
       case '\x04':
-        fVar16 = 0.34;
+        fVar15 = 0.34;
         break;
       case '\x05':
-        fVar16 = 0.4;
+        fVar15 = 0.4;
         break;
       case '\x06':
-        fVar16 = 0.48;
+        fVar15 = 0.48;
         break;
       case '\a':
-        fVar16 = 0.54;
+        fVar15 = 0.54;
         break;
       case '\b':
-        fVar16 = 0.15;
+        fVar15 = 0.15;
         break;
       default:
-        fVar16 = 0.075;
+        fVar15 = 0.075;
       }
-      fVar20 = *(float *)((int)param_4 + 0x50) * 6.25 + *(float *)((int)param_4 + 0x54) * 10.0 +
+      fVar19 = *(float *)((int)param_4 + 0x50) * 6.25 + *(float *)((int)param_4 + 0x54) * 10.0 +
                -(float)*(byte *)((int)param_4 + 0x4b) * 5.0;
       if (*(char *)((int)param_4 + 0x4a) == '\x01') {
-        fVar20 = fVar20 + 5.0;
+        fVar19 = fVar19 + 5.0;
       }
       else {
-        fVar20 = fVar20 - 161.0;
+        fVar19 = fVar19 - 161.0;
       }
-      fVar20 = (fVar20 / 1440.0) / 60.0;
+      fVar19 = (fVar19 / 1440.0) / 60.0;
       if (cVar10 == '\0') {
-        fVar17 = 0.8;
+        fVar16 = 0.8;
       }
       else if ((byte)(cVar10 - 2) < 4) {
-        fVar17 = *(float *)((uint)(byte)(cVar10 - 2) * 4 + 0x2c75ed80);
+        fVar16 = *(float *)((uint)(byte)(cVar10 - 2) * 4 + 0x2c75ed80);
       }
       else {
-        fVar17 = 1.2;
+        fVar16 = 1.2;
       }
       if (*(char *)((int)param_4 + 0x8c) == '\0') {
         iVar6 = (int)(short)(int)(((float)(longlong)(int)pfVar5 +
-                                  (float)(longlong)(int)pfVar3[0x14] * fVar16) -
+                                  (float)(longlong)(int)pfVar3[0x14] * fVar15) -
                                  (float)(longlong)(int)pfVar5);
         if (iVar6 < 1) {
-          if (fVar20 == 0.0 || fVar20 < 0.0 != NAN(fVar20)) goto LAB_0c406a5e;
+          if (fVar19 == 0.0 || fVar19 < 0.0 != NAN(fVar19)) goto LAB_0c406a5e;
         }
         else {
-          fVar17 = ((*(float *)((int)param_4 + 0x54) / 60.0) * 1.673 * (float)(longlong)iVar6 *
-                    *(float *)((int)param_4 + 0x6c) * fVar17) / 1000.0;
-          fVar16 = fVar17 - fVar20;
-          fVar20 = fVar17;
-          if (fVar17 == 0.0 || fVar17 < 0.0 != NAN(fVar17)) {
-            fVar20 = 0.0;
+          fVar16 = ((*(float *)((int)param_4 + 0x54) / 60.0) * _FUN_0c406b18 *
+                    (float)(longlong)iVar6 * *(float *)((int)param_4 + 0x6c) * fVar16) / 1000.0;
+          fVar15 = fVar16 - fVar19;
+          fVar19 = fVar16;
+          if (fVar16 == 0.0 || fVar16 < 0.0 != NAN(fVar16)) {
+            fVar19 = 0.0;
           }
-          if (fVar16 != 0.0 && fVar16 < 0.0 == NAN(fVar16)) goto LAB_0c406a66;
+          if (fVar15 != 0.0 && fVar15 < 0.0 == NAN(fVar15)) goto LAB_0c406a66;
         }
-        fVar16 = 0.0;
+        fVar15 = 0.0;
       }
       else {
 LAB_0c406a5e:
-        fVar20 = 0.0;
-        fVar16 = fVar20;
+        fVar19 = 0.0;
+        fVar15 = fVar19;
       }
 LAB_0c406a66:
-      *(float *)((int)param_4 + 0x80) = fVar16;
-      fVar19 = fVar19 * fVar16;
-      *(float *)((int)param_4 + 0x84) = fVar20;
-      if (-1 < (int)((uint)(fVar19 < 0.0) << 0x1f)) goto LAB_0c40669e;
+      *(float *)((int)param_4 + 0x80) = fVar15;
+      fVar18 = fVar18 * fVar15;
+      *(float *)((int)param_4 + 0x84) = fVar19;
+      if (-1 < (int)((uint)(fVar18 < 0.0) << 0x1f)) goto LAB_0c40669e;
     }
-    fVar19 = 0.0;
+    fVar18 = 0.0;
   }
   else {
-    fVar19 = pfVar3[0x11];
+    fVar18 = pfVar3[0x11];
   }
 LAB_0c40669e:
   if (*(char *)(pfVar3 + 0x10) == '\x01') {
     iRam200d7384 = iRam200d7384 + 1;
 LAB_0c4066b0:
-    fVar19 = (float)((uint)(*(char *)((int)param_4 + 0x8c) == '\0') * (int)fVar19);
-    *(float *)((int)param_4 + 0x78) = *(float *)((int)param_4 + 0x78) + fVar19;
+    fVar18 = (float)((uint)(*(char *)((int)param_4 + 0x8c) == '\0') * (int)fVar18);
+    *(float *)((int)param_4 + 0x78) = *(float *)((int)param_4 + 0x78) + fVar18;
     *(uint *)((int)param_4 + 0x10) = uVar1;
     *(uint *)((int)param_4 + 0x14) = uVar11;
-    *(float *)((int)param_4 + 0x7c) = *(float *)((int)param_4 + 0x7c) + fVar19;
-    pfVar3[0x11] = fVar19;
+    *(float *)((int)param_4 + 0x7c) = *(float *)((int)param_4 + 0x7c) + fVar18;
+    pfVar3[0x11] = fVar18;
     *(undefined1 *)(pfVar3 + 0x15) = 0;
     return 0.0;
   }
@@ -337,43 +335,44 @@ LAB_0c4066b0:
   case '\x01':
     return 0.0;
   case '\x02':
-    fVar18 = param_4;
+    fVar17 = param_4;
     pfVar5 = pfVar3;
   case '\x03':
     puVar14 = &stack0xfffffff8;
     param_4 = unaff_r5;
-    puVar15 = unaff_r7;
+    uVar7 = unaff_r7;
   case '\0':
-    goto SUB_0c486b14;
+    *(undefined4 *)(puVar14 + -4) = uVar7;
+    *(uint *)(puVar14 + -8) = uVar11;
+    *(uint *)(puVar14 + -0xc) = uVar1;
+    *(float *)(puVar14 + -0x10) = param_4;
+    FUN_0c4860d8(fVar17,pfVar5,0,0x3df00000);
+    FUN_0c486688();
+    uVar20 = FUN_0c485fe4();
+    uVar20 = FUN_0c4860d8((int)uVar20,(int)((ulonglong)uVar20 >> 0x20),0,0x41f00000);
+    hal_codec_set_adc_hbf_bypass_cnt(fVar17,pfVar5,(int)uVar20,(int)((ulonglong)uVar20 >> 0x20));
+    fVar17 = (float)FUN_0c486688();
+    return fVar17;
   case '\x04':
     pfVar5 = pfVar3 + -0x20000000;
-    fVar18 = param_4;
     break;
   case '\x05':
-    fVar18 = (float)((int)fVar18 >> ((uint)fVar18 & 0xff));
+    param_4 = (float)((int)fVar17 >> ((uint)fVar17 & 0xff));
     break;
   case '\x06':
                     /* WARNING: Bad instruction - Truncating control flow here */
     halt_baddata();
   case '\a':
+    goto FUN_0c486acc;
   case '\b':
-    return fVar18;
+    return fVar17;
   default:
     goto LAB_0c4066b0;
   }
-  puVar15 = &UNK_0c486acb;
-SUB_0c486b14:
-  *(undefined **)(puVar14 + -4) = puVar15;
-  *(uint *)(puVar14 + -8) = uVar11;
-  *(uint *)(puVar14 + -0xc) = uVar1;
-  *(float *)(puVar14 + -0x10) = param_4;
-  func_0x0c4860d8(fVar18,pfVar5,0,0x3df00000);
-  func_0x0c486688();
-  uVar21 = func_0x0c485fe4();
-  uVar21 = func_0x0c4860d8((int)uVar21,(int)((ulonglong)uVar21 >> 0x20),0,0x41f00000);
-  func_0x0c485d68(fVar18,pfVar5,(int)uVar21,(int)((ulonglong)uVar21 >> 0x20));
-  fVar18 = (float)func_0x0c486688();
-  return fVar18;
+  iVar6 = FUN_0c486b14(param_4,pfVar5);
+  fVar17 = (float)-iVar6;
+FUN_0c486acc:
+  return fVar17;
 }
 
 

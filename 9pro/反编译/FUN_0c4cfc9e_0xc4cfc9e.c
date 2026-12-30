@@ -1,4 +1,4 @@
-//  @ 0xc4cfc9e  (thumb)
+// FUN_0c4cfc9e @ 0xc4cfc9e  (thumb)
 
 bool FUN_0c4cfc9e(void)
 
@@ -9,7 +9,7 @@ bool FUN_0c4cfc9e(void)
   undefined1 auStack_18 [24];
   
   uStack_1a = in_r3;
-  iVar1 = func_0x0c0e948c(0x2c7afab4,auStack_18,&uStack_1a);
+  iVar1 = FUN_0c0e948c(0x2c7afab4,auStack_18,&uStack_1a);
   return iVar1 == 0;
 }
 

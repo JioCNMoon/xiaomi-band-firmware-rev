@@ -1,4 +1,4 @@
-//  @ 0xc240ae0  (thumb)
+// FUN_0c240ae0 @ 0xc240ae0  (thumb)
 
 void FUN_0c240ae0(int param_1)
 
@@ -22,7 +22,7 @@ void FUN_0c240ae0(int param_1)
     iRam200cc03c = param_1;
     return;
   }
-  func_0x0c06b0e8(3,0x2c6a8fa2,0x2c6a600e,0x2c6abd8f,cRam200cc038,param_1);
+  FUN_0c06b0e8(3,0x2c6a8fa2,0x2c6a600e,0x2c6abd8f,cRam200cc038,param_1);
   return;
 }
 

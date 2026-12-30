@@ -1,4 +1,4 @@
-//  @ 0xc074c88  (thumb)
+// FUN_0c074c88 @ 0xc074c88  (thumb)
 
 int * FUN_0c074c88(int *param_1,int *param_2,int param_3,undefined4 param_4,char param_5)
 
@@ -14,7 +14,7 @@ int * FUN_0c074c88(int *param_1,int *param_2,int param_3,undefined4 param_4,char
   
   if (*(int *)(param_3 + 4) << 0x1f < 0) {
     uStack_24 = *(uint *)(param_3 + 0x1c);
-    func_0x0c076d6a();
+    FUN_0c076d6a();
     piVar1 = (int *)FUN_0c0735ec(&uStack_24,0x200b7944);
     FUN_0c06f082(&uStack_24);
     if (param_5 == '\0') {
@@ -42,7 +42,7 @@ LAB_0c074cee:
       if (param_2 != (int *)0x0) goto LAB_0c074d18;
       goto LAB_0c074d14;
     }
-    func_0x0c076980(&uStack_24);
+    FUN_0c076980(&uStack_24);
   }
   else {
     param_2 = (int *)(**(code **)(*param_1 + 0x18))();

@@ -1,4 +1,4 @@
-// analyze_vigor_detail @ 0xc98861c  (FUN_0c3a2658)
+// analyze_vigor_detail @ 0xc98861c  (thumb)
 
 void analyze_vigor_detail(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 

@@ -1,4 +1,4 @@
-//  @ 0xc44e380  (thumb)
+// FUN_0c44e380 @ 0xc44e380  (thumb)
 
 void FUN_0c44e380(void)
 
@@ -12,11 +12,11 @@ void FUN_0c44e380(void)
     if ((int)((uint)uRam200bbe96 << 0x1e) < 0) {
       uRam200bbe96 = uRam200bbe96 & 0xfffd;
       abStack_bc[0] = bVar1 & 0x20;
-      func_0x0c114d48(0x1f,abStack_bc);
+      launcher_data_reload_app_name(0x1f,abStack_bc);
     }
     if ((int)((uint)uRam200bbe96 << 0x1d) < 0) {
       uRam200bbe96 = uRam200bbe96 & 0xfffb;
-      func_0x0c11665c();
+      FUN_0c11665c();
     }
   }
   return;

@@ -16,12 +16,12 @@ void clientY(int param_1,undefined4 param_2,undefined4 *param_3)
       if (*(ushort *)(iVar2 + 0xe) < 4) goto LAB_0c3319bc;
       uVar1 = *(undefined2 *)(iVar2 + 0x10);
     }
-    func_0x0c31a1a8(param_3[2],uVar1);
+    FUN_0c31a1a8(param_3[2],uVar1);
     param_3[2] = 0;
   }
 LAB_0c3319bc:
-  func_0x0c070790(param_3[2]);
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3[2]);
+  FUN_0c070790(param_3);
   return;
 }
 

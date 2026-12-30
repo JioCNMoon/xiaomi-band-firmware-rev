@@ -10,7 +10,7 @@ undefined8 add_package_name(void)
   undefined8 unaff_d8;
   undefined8 uVar3;
   
-  uVar3 = func_0x0c16f2aa();
+  uVar3 = sport_course_type_get_by_order();
   if ((int)((ulonglong)uVar3 >> 0x20) == 6) {
     uVar3 = 0x600000000;
   }
@@ -20,15 +20,15 @@ undefined8 add_package_name(void)
     *(undefined4 *)(unaff_r7 + 0x14) = uVar2;
     *(undefined8 *)(unaff_r7 + 0x20) = unaff_d8;
     *(undefined8 *)(unaff_r7 + 0x18) = uVar3;
-    uVar3 = func_0x0c15e46c();
+    uVar3 = sport_set_algo_stop_args();
     iVar1 = (int)((ulonglong)uVar3 >> 0x20);
     if ((iVar1 != 6) && (iVar1 != -1)) {
-      func_0x0c14c0d0();
-      uVar3 = func_0x0c14d2cc();
+      FUN_0c14c0d0();
+      uVar3 = FUN_0c14d2cc();
     }
   }
-  func_0x0c14c0d0();
-  func_0x0c14c0d0();
+  FUN_0c14c0d0();
+  FUN_0c14c0d0();
   return uVar3;
 }
 

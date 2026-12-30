@@ -7,7 +7,7 @@ void changedTouches(undefined4 param_1,int param_2)
   
   if (iRam200d5144 == 0) {
 LAB_0c332924:
-    func_0x0c070790(param_2);
+    FUN_0c070790(param_2);
   }
   else {
     switch(param_1) {
@@ -31,7 +31,7 @@ LAB_0c332924:
     case 7:
       puVar1 = &UNK_0c3b6471;
     }
-    func_0x0c30ef08(iRam200d5144,puVar1,&UNK_0c38e351,param_2,1);
+    FUN_0c30ef08(iRam200d5144,puVar1,&UNK_0c38e351,param_2,1);
   }
   return;
 }

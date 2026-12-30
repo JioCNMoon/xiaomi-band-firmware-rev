@@ -16,20 +16,20 @@ undefined4 detail_get_time(undefined4 param_1)
   
   uVar1 = func_0x0c434888();
   if (uVar1 < 0x80) {
-    func_0x0c0669b4(&uStack_a0,param_1);
+    FUN_0c0669b4(&uStack_a0,param_1);
     puVar7 = &uStack_a0;
     for (uVar8 = 1; uVar8 <= uVar1; uVar8 = uVar8 + 1) {
       if ((puVar7[1] == '/') || (uVar8 == uVar1)) {
         puVar7[1] = 0;
-        iVar3 = func_0x0c2fe248(&uStack_a0,0x1ed);
+        iVar3 = FUN_0c2fe248(&uStack_a0,0x1ed);
         if (iVar3 == -1) {
-          piVar4 = (int *)func_0x0c064120();
+          piVar4 = (int *)nfc_app_bridge_sem_timedwait();
           if (*piVar4 != 0x11) {
-            puVar5 = (undefined4 *)func_0x0c064120();
+            puVar5 = (undefined4 *)nfc_app_bridge_sem_timedwait();
             uVar6 = *puVar5;
-            puVar5 = (undefined4 *)func_0x0c064120();
-            uVar2 = func_0x0c068494(*puVar5);
-            func_0x0c06b0e8(3,0x2c672489,0x2c667578,&uStack_a0,uVar6,uVar2);
+            puVar5 = (undefined4 *)nfc_app_bridge_sem_timedwait();
+            uVar2 = CURL_SSLVERSION_TLSv1_3(*puVar5);
+            FUN_0c06b0e8(3,0x2c672489,0x2c667578,&uStack_a0,uVar6,uVar2);
             goto LAB_0c18cc8c;
           }
         }

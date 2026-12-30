@@ -16,7 +16,7 @@ bool gap_smp_request_callback(undefined4 param_1,int param_2)
   uVar3 = 0x55f;
   while( true ) {
     while( true ) {
-      uVar6 = func_0x0c064b8a(0x2c5dc1a1,uVar3);
+      uVar6 = FUN_0c064b8a(0x2c5dc1a1,uVar3);
 LAB_0c051b12:
       iVar4 = (int)((ulonglong)uVar6 >> 0x20);
       puVar1 = (undefined1 *)uVar6;

@@ -1,4 +1,4 @@
-//  @ 0xc4642ea  (thumb)
+// FUN_0c4642ea @ 0xc4642ea  (thumb)
 
 void FUN_0c4642ea(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -7,8 +7,8 @@ void FUN_0c4642ea(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
   undefined4 uStack00000000;
   
   uStack00000000 = param_4;
-  func_0x0c1d97ec(3,0x2c6843f8,param_3,0x2c791839);
-  func_0x0c2fdba4(*(undefined4 *)(unaff_r7 + 0x1d0));
+  FUN_0c1d97ec(3,0x2c6843f8,param_3,0x2c791839);
+  FUN_0c2fdba4(*(undefined4 *)(unaff_r7 + 0x1d0));
   return;
 }
 

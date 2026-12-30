@@ -24,7 +24,7 @@ void FUN_0c2644d8(void)
     FUN_0c263e88(uVar1,uVar4,uVar2,1);
     iVar3 = *(int *)(unaff_r7 + 4);
     if (*(int *)(unaff_r4 + 0x60) != 0) {
-      func_0x0c3be240();
+      FUN_0c3be240();
       iVar3 = *(int *)(unaff_r7 + 4);
     }
     if ((*unaff_r5 == 0x2c68da78) || (iVar3 == 0x20)) {
@@ -34,7 +34,7 @@ void FUN_0c2644d8(void)
   else {
     FUN_0c263e88(*unaff_r8,uVar4,uVar2,1);
     if (*(int *)(unaff_r4 + 0x60) != 0) {
-      func_0x0c3be240();
+      FUN_0c3be240();
     }
   }
   return;

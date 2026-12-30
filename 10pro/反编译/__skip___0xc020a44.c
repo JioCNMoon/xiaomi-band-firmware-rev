@@ -1,4 +1,4 @@
-// __skip__ @ 0xc020a44  (FUN_0c3a2658)
+// __skip__ @ 0xc020a44  (thumb)
 
 void __skip__(int param_1)
 

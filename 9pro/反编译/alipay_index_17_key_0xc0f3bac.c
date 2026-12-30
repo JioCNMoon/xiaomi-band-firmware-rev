@@ -1,7 +1,5 @@
 // alipay_index_17_key @ 0xc0f3bac  (thumb)
 
-/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
-
 void alipay_index_17_key(void)
 
 {
@@ -14,7 +12,7 @@ void alipay_index_17_key(void)
   *(short *)(unaff_r4 + 8) = (short)unaff_r6;
   *(short *)(unaff_r7 + 8) = (short)unaff_r5;
                     /* WARNING: Read-only address (ram,0x0c0f3da2) is written */
-  _UNK_0c0f3da2 = 0x3e28;
+  uRam0c0f3da2 = 0x3e28;
   *(short *)(unaff_r5 + 10) = (short)unaff_r7;
   uVar1 = uRam2c649519;
   uRam000000bc = 0x3d98;
@@ -23,7 +21,7 @@ void alipay_index_17_key(void)
     *(undefined4 *)(unaff_r7 + 0x6c) = uVar1;
     *(undefined4 *)(unaff_r7 + 0x70) = uRam2c64951d;
     func_0x0c4349c0(unaff_r7 + 0x74);
-    widget_disable(unaff_r7 + 0x48);
+    FUN_0c0efa20(unaff_r7 + 0x48);
     *(undefined1 *)(unaff_r7 + 0x73) = *(undefined1 *)(unaff_r7 + 0x4d);
     *(undefined1 *)(unaff_r7 + 0x74) = *(undefined1 *)(unaff_r7 + 0x4c);
     *(undefined1 *)(unaff_r7 + 0x75) = *(undefined1 *)(unaff_r7 + 0x4b);

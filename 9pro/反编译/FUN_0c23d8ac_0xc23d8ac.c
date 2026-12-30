@@ -1,4 +1,4 @@
-//  @ 0xc23d8ac  (thumb)
+// FUN_0c23d8ac @ 0xc23d8ac  (thumb)
 
 void FUN_0c23d8ac(int param_1)
 
@@ -22,7 +22,7 @@ void FUN_0c23d8ac(int param_1)
   byte bStack_28;
   
   iVar12 = *(int *)(param_1 + 0xc);
-  func_0x0c1ba740(auStack_50,*(undefined4 *)(iVar12 + 0x68),0x38);
+  watch_breath(auStack_50,*(undefined4 *)(iVar12 + 0x68),0x38);
   puVar9 = *(undefined4 **)(iVar12 + 0x68);
   bStack_28 = *(byte *)(puVar9 + 0xe);
   uVar5 = (uint)bStack_28;
@@ -32,15 +32,15 @@ void FUN_0c23d8ac(int param_1)
     uVar6 = (uint)*(byte *)(puVar9 + 10);
     uVar7 = (uint)*(byte *)(puVar9 + 2);
     uVar4 = uVar8;
-    func_0x0c06b0e8(6,0x2c6a7a4f,0x2c6a5183,0x2c6a8744,puVar9[1],*puVar9,uVar8,uVar8,uVar7,uVar6,
-                    uVar5,uVar2);
+    FUN_0c06b0e8(6,0x2c6a7a4f,0x2c6a5183,0x2c6a8744,puVar9[1],*puVar9,uVar8,uVar8,uVar7,uVar6,uVar5,
+                 uVar2);
     iVar1 = iRam200cb8ec;
     for (iVar11 = 0; iVar11 < iVar1; iVar11 = iVar11 + 1) {
-      iVar3 = func_0x0c237528(iVar11);
+      iVar3 = FUN_0c237528(iVar11);
       if ((iVar3 != 0) &&
          (iVar10 = *(int *)(*(int *)(iVar12 + 0x68) + 0xc), iVar10 == *(int *)(iVar3 + 0x38))) {
-        func_0x0c06b0e8(6,0x2c6a7ab6,0x2c6a5183,0x2c6a8744,iVar10,*(undefined4 *)(iVar3 + 0xc),uVar8
-                        ,uVar4,uVar7,uVar6,uVar5,uVar2);
+        FUN_0c06b0e8(6,0x2c6a7ab6,0x2c6a5183,0x2c6a8744,iVar10,*(undefined4 *)(iVar3 + 0xc),uVar8,
+                     uVar4,uVar7,uVar6,uVar5,uVar2);
         uStack_48 = 1;
         __fromTo(iVar3,auStack_50);
         break;
@@ -51,14 +51,14 @@ void FUN_0c23d8ac(int param_1)
     uStack_48 = 1;
     uVar4 = FUN_0c23d610(auStack_50);
     puVar9 = *(undefined4 **)(iVar12 + 0x68);
-    func_0x0c06b0e8(6,0x2c6a7ae0,0x2c6a5183,0x2c6a8744,puVar9[1],*puVar9,puVar9[5],puVar9[5],
-                    *(undefined1 *)(puVar9 + 2),*(undefined1 *)(puVar9 + 10),
-                    *(undefined1 *)(puVar9 + 0xe),uVar4);
+    FUN_0c06b0e8(6,0x2c6a7ae0,0x2c6a5183,0x2c6a8744,puVar9[1],*puVar9,puVar9[5],puVar9[5],
+                 *(undefined1 *)(puVar9 + 2),*(undefined1 *)(puVar9 + 10),
+                 *(undefined1 *)(puVar9 + 0xe),uVar4);
   }
-  func_0x0c1ba740(*(undefined4 *)(iVar12 + 0x68),auStack_50,0x38);
+  watch_breath(*(undefined4 *)(iVar12 + 0x68),auStack_50,0x38);
   func_0x0c4349c0(auStack_7c,0,0x2c);
   uStack_76 = 0x28;
-  func_0x0c3ca7b4(auStack_7c);
+  FUN_0c3ca7b4(auStack_7c);
   return;
 }
 

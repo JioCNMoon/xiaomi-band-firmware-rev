@@ -1,4 +1,4 @@
-//  @ 0xc338dec  (thumb)
+// FUN_0c338dec @ 0xc338dec  (thumb)
 
 int FUN_0c338dec(uint param_1)
 

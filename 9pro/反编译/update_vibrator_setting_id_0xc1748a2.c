@@ -30,7 +30,7 @@ void update_vibrator_setting_id(undefined4 param_1,undefined4 param_2,uint param
     else {
       iVar3 = *(int *)(unaff_r5 + 0x14) << 1;
     }
-    iVar1 = func_0x0c14e3dc();
+    iVar1 = FUN_0c14e3dc();
     if (iVar1 != 0) {
       uVar4 = unaff_r7[5];
       iVar5 = iVar1;
@@ -43,7 +43,7 @@ void update_vibrator_setting_id(undefined4 param_1,undefined4 param_2,uint param
       *unaff_r7 = iVar6 - 1;
       for (; unaff_r7[1] != uVar4; uVar4 = *(uint *)(uVar4 + 4)) {
         if (*(int *)(uVar4 - 0xc) == 0) {
-          uVar2 = func_0x0c442be8(*(undefined4 *)(uVar4 + 0x10),*(undefined4 *)(uVar4 + 0x14));
+          uVar2 = FUN_0c442be8(*(undefined4 *)(uVar4 + 0x10),*(undefined4 *)(uVar4 + 0x14));
           uVar2 = uVar2 & *unaff_r7;
           iVar3 = *(int *)(iVar1 + uVar2 * 8);
           *(uint *)(iVar3 + 4) = uVar4 + 8;

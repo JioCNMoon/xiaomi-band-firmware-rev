@@ -1,4 +1,4 @@
-// hal_trace_output @ 0xc0264b2  (FUN_0c3a2658)
+// hal_trace_output @ 0xc0264b2  (thumb)
 
 void hal_trace_output(int param_1)
 

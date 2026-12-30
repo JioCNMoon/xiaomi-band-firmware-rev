@@ -1,4 +1,4 @@
-//  @ 0xc25049e  (thumb)
+// FUN_0c25049e @ 0xc25049e  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
@@ -17,15 +17,15 @@ void FUN_0c25049e(void)
     halt_baddata();
   }
   do {
-    func_0x0c1d9e50();
+    FUN_0c1d9e50();
     do {
-      func_0x0c1c2d28(unaff_r4);
-      uVar1 = func_0x0c1debbc(unaff_r4);
-      func_0x0c1c305a(uVar1,uRam200cd214,0);
+      FUN_0c1c2d28(unaff_r4);
+      uVar1 = FUN_0c1debbc(unaff_r4);
+      FUN_0c1c305a(uVar1,uRam200cd214,0);
       uVar2 = **(undefined4 **)(unaff_r7 + 4);
       *(undefined4 **)(unaff_r7 + 4) = *(undefined4 **)(unaff_r7 + 4) + 1;
-      func_0x0c1e3e08(uVar1,uVar2);
-      func_0x0c1efff6(uVar1);
+      vibrate_custom_timer_cb(uVar1,uVar2);
+      FUN_0c1efff6(uVar1);
       if (unaff_r6 == 10) {
         return;
       }
@@ -33,25 +33,25 @@ void FUN_0c25049e(void)
       if (*(uint *)(unaff_r7 + 0xc) % 3 == 0) {
         unaff_r8 = unaff_r8 + 1 & 0xff;
       }
-      unaff_r4 = func_0x0c1d8e0c();
-      func_0x0c1ba638();
+      unaff_r4 = FUN_0c1d8e0c();
+      FUN_0c1ba638();
       *(int *)(unaff_r7 + 8) = (int)(short)(unaff_r8 * 0x66 + 0x4b);
       *(uint *)(unaff_r7 + 0xc) = unaff_r6 & 0xff;
       if (unaff_r6 == 10) {
-        func_0x0c1c1158(unaff_r4);
-        func_0x0c1c1158(unaff_r4);
+        close_sync_timer(unaff_r4);
+        close_sync_timer(unaff_r4);
       }
       else {
-        func_0x0c1c1158(unaff_r4);
-        func_0x0c1c1158(unaff_r4);
+        close_sync_timer(unaff_r4);
+        close_sync_timer(unaff_r4);
       }
-      func_0x0c1bc8b8(unaff_r4);
-      func_0x0c1baf58(unaff_r4,0x68,0x60);
+      watch_sport_swim_outdoor(unaff_r4);
+      FUN_0c1baf58(unaff_r4,0x68,0x60);
     } while (cRam200ccf14 != '\0');
     cRam200ccf14 = '\x01';
-    func_0x0c1d920c();
-    func_0x0c1d9f22();
-    func_0x0c1d9e5e();
+    FUN_0c1d920c();
+    FUN_0c1d9f22();
+    FUN_0c1d9e5e();
   } while( true );
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc4469cc  (thumb)
+// FUN_0c4469cc @ 0xc4469cc  (thumb)
 
 void FUN_0c4469cc(undefined4 param_1,float param_2)
 
@@ -47,7 +47,7 @@ void FUN_0c4469cc(undefined4 param_1,float param_2)
     fVar8 = *(float *)(unaff_r4 + 0x90);
   }
   else {
-    fVar8 = (float)func_0x0c4014ec(*(undefined4 *)(unaff_r4 + 0x98));
+    fVar8 = (float)FUN_0c4014ec(*(undefined4 *)(unaff_r4 + 0x98));
     fVar8 = fVar8 * *(float *)(unaff_r4 + 0x224);
     *(float *)(unaff_r4 + 0x90) = fVar8;
   }
@@ -61,7 +61,7 @@ void FUN_0c4469cc(undefined4 param_1,float param_2)
     *(uint *)(unaff_r4 + 0x8c) = unaff_r10;
   }
   else {
-    fVar4 = (float)func_0x0c4868f8(unaff_r6 - uVar3,(unaff_r10 - uVar5) - (uint)(unaff_r6 < uVar3));
+    fVar4 = (float)FUN_0c4868f8(unaff_r6 - uVar3,(unaff_r10 - uVar5) - (uint)(unaff_r6 < uVar3));
     fVar4 = fVar4 / 1000.0;
     if (fVar4 != 0.9 && fVar4 < 0.9 == NAN(fVar4)) {
       uVar3 = *(uint *)(unaff_r4 + 0xd4);
@@ -100,9 +100,9 @@ void FUN_0c4469cc(undefined4 param_1,float param_2)
       *(uint *)(unaff_r4 + 0x8c) = unaff_r10;
       uVar3 = *(uint *)(unaff_r4 + 0xa8);
       *(float *)(unaff_r4 + 0x84) = fVar8;
-      fVar8 = (float)func_0x0c486908(unaff_r8 - *(uint *)(unaff_r4 + 0xa0),
-                                     (unaff_r9 - *(int *)(unaff_r4 + 0xa4)) -
-                                     (uint)(unaff_r8 < *(uint *)(unaff_r4 + 0xa0)));
+      fVar8 = (float)FUN_0c486908(unaff_r8 - *(uint *)(unaff_r4 + 0xa0),
+                                  (unaff_r9 - *(int *)(unaff_r4 + 0xa4)) -
+                                  (uint)(unaff_r8 < *(uint *)(unaff_r4 + 0xa0)));
       uVar5 = uVar3 + 1;
       *(float *)(unaff_r4 + (uVar3 % 10 + 0xc) * 4 + 0x7c) = fVar8 / fVar4;
       *(uint *)(unaff_r4 + 0xa8) = uVar5;
@@ -135,7 +135,7 @@ void FUN_0c4469cc(undefined4 param_1,float param_2)
       *(int *)(unaff_r4 + 0xa4) = unaff_r9;
     }
   }
-  func_0x0c18788a(unaff_r4 + 0x18);
+  FUN_0c18788a(unaff_r4 + 0x18);
   in_stack_00000078 = *unaff_r5;
   in_stack_0000007c = unaff_r5[1];
   in_stack_000000a0 = *(float *)(unaff_r4 + 0x7c);
@@ -147,7 +147,7 @@ void FUN_0c4469cc(undefined4 param_1,float param_2)
     in_stack_000000a8 = 0;
     in_stack_00000094 = 0.0;
   }
-  func_0x0c18788a(unaff_r4 + 0x1e0,&stack0x00000078,0x40);
+  FUN_0c18788a(unaff_r4 + 0x1e0,&stack0x00000078,0x40);
   *unaff_r7 = in_stack_00000078;
   unaff_r7[1] = in_stack_0000007c;
   unaff_r7[2] = in_stack_00000080;

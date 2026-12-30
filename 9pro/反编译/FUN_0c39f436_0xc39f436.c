@@ -1,4 +1,4 @@
-//  @ 0xc39f436  (thumb)
+// FUN_0c39f436 @ 0xc39f436  (thumb)
 
 void FUN_0c39f436(undefined4 param_1)
 
@@ -10,9 +10,9 @@ void FUN_0c39f436(undefined4 param_1)
   undefined4 *unaff_r5;
   int *unaff_r6;
   
-  func_0x0c3b3e8c(param_1,0xffffffff);
+  FUN_0c3b3e8c(param_1,0xffffffff);
   if ((int)((uint)*(byte *)(unaff_r4 + 0xd8) << 0x1f) < 0) {
-    func_0x0c4908d4(*(undefined4 *)(unaff_r4 + 0xe0),*(uint *)(unaff_r4 + 0xd8) & 0xfffffffe);
+    FUN_0c4908d4(*(undefined4 *)(unaff_r4 + 0xe0),*(uint *)(unaff_r4 + 0xd8) & 0xfffffffe);
   }
   uVar1 = unaff_r5[1];
   uVar2 = unaff_r5[2];

@@ -1,4 +1,4 @@
-//  @ 0xc1190d4  (thumb)
+// FUN_0c1190d4 @ 0xc1190d4  (thumb)
 
 void FUN_0c1190d4(int param_1,undefined1 *param_2)
 
@@ -22,7 +22,7 @@ void FUN_0c1190d4(int param_1,undefined1 *param_2)
       if (param_1 != 6) {
         return;
       }
-      func_0x0c47643c(*param_2);
+      FUN_0c47643c(*param_2);
       return;
     }
     uRam200bbe96 = uRam200bbe96 & 0xffbf;
@@ -41,11 +41,11 @@ void FUN_0c1190d4(int param_1,undefined1 *param_2)
         uRam200bbe98 = 1;
         return;
       }
-      func_0x0c476214(uVar1);
+      FUN_0c476214(uVar1);
       return;
     }
   }
-  func_0x0c44e380();
+  FUN_0c44e380();
   FUN_0c118b20();
   return;
 }

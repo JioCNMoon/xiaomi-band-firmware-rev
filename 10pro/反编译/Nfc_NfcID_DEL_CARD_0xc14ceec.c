@@ -1,4 +1,4 @@
-// Nfc_NfcID_DEL_CARD @ 0xc14ceec  (FUN_0c3a2658)
+// Nfc_NfcID_DEL_CARD @ 0xc14ceec  (thumb)
 
 int Nfc_NfcID_DEL_CARD(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -14,14 +14,14 @@ int Nfc_NfcID_DEL_CARD(int *param_1,undefined4 param_2,undefined4 param_3,undefi
   *(undefined4 *)(iVar2 + 0x38) = 0x2ccca63c;
   *(undefined4 *)(iVar2 + 4) = 0x2ccca4bc;
   if (iVar1 < 0) {
-    func_0x0c688864(*(undefined4 *)(iVar2 + 0x2c),*(uint *)(iVar2 + 0x24) & 0xfffffffe,0x2ccca4bc,
-                    iVar1,param_4);
+    FUN_0c688864(*(undefined4 *)(iVar2 + 0x2c),*(uint *)(iVar2 + 0x24) & 0xfffffffe,0x2ccca4bc,iVar1
+                 ,param_4);
   }
   *(undefined4 *)(iVar2 + 4) = 0x2ccca37c;
-  func_0x0c150fa0(iVar2 + 8);
+  FUN_0c150fa0(iVar2 + 8);
   *(undefined4 *)((int)param_1 + iVar3) = 0x2ccca5f0;
   *(undefined4 *)(iVar2 + 0x38) = 0x2ccca36c;
-  func_0x0c14bcdc((undefined4 *)(iVar2 + 0x38));
+  FUN_0c14bcdc((undefined4 *)(iVar2 + 0x38));
   return iVar2;
 }
 

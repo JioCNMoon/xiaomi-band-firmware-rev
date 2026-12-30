@@ -1,4 +1,4 @@
-//  @ 0xc3bc22e  (thumb)
+// FUN_0c3bc22e @ 0xc3bc22e  (thumb)
 
 void FUN_0c3bc22e(int param_1)
 
@@ -19,7 +19,7 @@ void FUN_0c3bc22e(int param_1)
       else {
         uVar2 = 0x7f;
       }
-      func_0x0c1c304a(iVar3,uVar2,0);
+      FUN_0c1c304a(iVar3,uVar2,0);
     }
   }
   return;

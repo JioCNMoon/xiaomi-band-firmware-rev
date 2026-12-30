@@ -19,11 +19,11 @@ void set_text_static(int param_1,int param_2,int param_3)
     iVar3 = (int)*(short *)(param_1 + 0x2d6);
     iVar5 = *(int *)(param_1 + 0x2d0);
     iVar4 = param_3 - iVar3 * (param_3 / iVar3);
-    uVar1 = func_0x0c1c073c(param_2,0,param_3,iVar3,unaff_r4);
-    uVar1 = func_0x0c1c073c(uVar1,0);
-    func_0x0c1e3e08(uVar1,*(undefined4 *)(iVar5 + iVar4 * 8));
-    uVar2 = func_0x0c1d1dec(param_1,0);
-    func_0x0c1c303a(uVar1,uVar2,0);
+    uVar1 = FUN_0c1c073c(param_2,0,param_3,iVar3,unaff_r4);
+    uVar1 = FUN_0c1c073c(uVar1,0);
+    vibrate_custom_timer_cb(uVar1,*(undefined4 *)(iVar5 + iVar4 * 8));
+    uVar2 = FUN_0c1d1dec(param_1,0);
+    FUN_0c1c303a(uVar1,uVar2,0);
     *(int *)(param_2 + 0x10) = iVar5 + iVar4 * 8;
     onClicked(param_2,1);
   }

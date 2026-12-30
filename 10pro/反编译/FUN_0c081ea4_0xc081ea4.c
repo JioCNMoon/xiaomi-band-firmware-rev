@@ -1,0 +1,17 @@
+// FUN_0c081ea4 @ 0xc081ea4  (thumb)
+
+void FUN_0c081ea4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  FUN_0c0ada24(param_1,0,0x8c,param_4,param_4);
+  *(undefined2 *)(param_1 + 0x20) = 0xffff;
+  *(undefined1 *)(param_1 + 0x22) = 0xff;
+  *(undefined2 *)(param_1 + 0x25) = 0;
+  *(undefined1 *)(param_1 + 0x27) = 0;
+  *(undefined1 *)(param_1 + 0x29) = 0xff;
+  *(undefined1 *)(param_1 + 0x70) = 2;
+  *(undefined4 *)(param_1 + 0x1c) = 0xffffffff;
+  return;
+}
+
+

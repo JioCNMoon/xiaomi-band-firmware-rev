@@ -1,5 +1,7 @@
 // sport_data_manager_pause @ 0xc43224c  (thumb)
 
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
 void sport_data_manager_pause(void)
 
 {
@@ -14,10 +16,10 @@ void sport_data_manager_pause(void)
     switch(unaff_r9) {
     case 0:
     case 99:
-      func_0x0c2929d4();
+      FUN_0c2929d4();
       break;
     case 1:
-      func_0x0c2929d4();
+      FUN_0c2929d4();
       break;
     case 2:
       break;
@@ -60,7 +62,7 @@ void sport_data_manager_pause(void)
     case 0x31:
     case 0x39:
     case 0x3a:
-      func_0x0c2929d4();
+      FUN_0c2929d4();
       break;
     case 0x14:
     case 0x1f:
@@ -76,19 +78,19 @@ void sport_data_manager_pause(void)
     case 0x38:
     }
   }
-  func_0x0c1e17d8();
-  uVar2 = func_0x0c1debbc();
-  func_0x0c2eee14(uVar2,0x200ceb60,0xff,0);
+  ingore_call_or_msg();
+  uVar2 = FUN_0c1debbc();
+  FUN_0c2eee14(uVar2,0x200ceb60,0xff,0);
   sVar1 = *(short *)(unaff_r6 + 4);
   *(undefined4 *)(unaff_r7 + 8) = 0;
   *(undefined4 *)(unaff_r7 + 0xc) = 0;
   *(undefined4 *)(unaff_r7 + 0x10) = 0;
   *(undefined4 *)(unaff_r7 + 0x14) = 0;
-  uVar3 = func_0x0c29b6d0((int)sVar1);
-  func_0x0c068350(unaff_r7 + 8,0xf,0x2c6c1e55,uVar3);
-  func_0x0c1e3e08(uVar2,unaff_r7 + 8);
-  func_0x0c1c308a(uVar2,2,0);
-  func_0x0c1bc8b8(uVar2);
+  uVar3 = FUN_0c29b6d0((int)sVar1);
+  FUN_0c068350(unaff_r7 + 8,0xf,0x2c6c1e55,uVar3);
+  vibrate_custom_timer_cb(uVar2,unaff_r7 + 8);
+  FUN_0c1c308a(uVar2,2,0);
+  watch_sport_swim_outdoor(uVar2);
   return;
 }
 

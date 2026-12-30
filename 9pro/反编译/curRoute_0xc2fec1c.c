@@ -15,7 +15,7 @@ undefined4 curRoute(int param_1,uint *param_2)
     }
     param_2[3] = 0xffffffff;
     param_2[4] = uVar2;
-    uVar2 = func_0x0c071170(uVar2 * *(ushort *)(param_1 + 10));
+    uVar2 = FUN_0c071170(uVar2 * *(ushort *)(param_1 + 10));
     param_2[5] = uVar2;
     if (uVar2 == 0) {
       uVar1 = 0xfffffff4;

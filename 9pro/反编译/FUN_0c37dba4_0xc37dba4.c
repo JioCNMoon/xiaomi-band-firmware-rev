@@ -1,4 +1,4 @@
-//  @ 0xc37dba4  (thumb)
+// FUN_0c37dba4 @ 0xc37dba4  (thumb)
 
 void FUN_0c37dba4(void)
 
@@ -8,11 +8,11 @@ void FUN_0c37dba4(void)
   int *unaff_r4;
   bool bVar3;
   
-  func_0x0c434ec0(unaff_r4[5],0);
-  func_0x0c434ea8(unaff_r4[5],0);
-  func_0x0c1c2e8a(unaff_r4[5],uRam200bf292,2,0);
+  FUN_0c434ec0(unaff_r4[5],0);
+  FUN_0c434ea8(unaff_r4[5],0);
+  ru_RU(unaff_r4[5],uRam200bf292,2,0);
   puVar1 = (undefined1 *)0x0;
-  func_0x0c1c2f2a(unaff_r4[5],0);
+  FUN_0c1c2f2a(unaff_r4[5],0);
   uVar2 = *(byte *)(unaff_r4 + 0x94) & 1;
   bVar3 = (*(byte *)(unaff_r4 + 0x94) & 1) == 0;
   if (!bVar3) {
@@ -47,7 +47,7 @@ void FUN_0c37dba4(void)
   unaff_r4[0x98] = 0;
   *(undefined1 *)(unaff_r4 + 0x90) = 0;
   (**(code **)(*unaff_r4 + 0x4c))();
-  func_0x0c382d38();
+  FUN_0c382d38();
   return;
 }
 

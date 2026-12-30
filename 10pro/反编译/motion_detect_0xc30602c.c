@@ -1,4 +1,4 @@
-// motion_detect @ 0xc30602c  (FUN_0c3a2658)
+// motion_detect @ 0xc30602c  (thumb)
 
 undefined4 motion_detect(void)
 

@@ -17,12 +17,12 @@ undefined4 FUN_0c07d1c6(int param_1)
       }
       uVar1 = FUN_0c06f898(param_1 + 0x14);
       if (*(uint *)(param_1 + 0x54) < uVar1) break;
-      func_0x0c03d79c(param_1 + 0x40,iVar3);
+      FUN_0c03d79c(param_1 + 0x40,iVar3);
     }
     iVar2 = FUN_0c07d152(param_1);
   } while (-1 < iVar2);
 LAB_0c07d20e:
-  func_0x0c03cc28(iVar3);
+  FUN_0c03cc28(iVar3);
   return 0;
 }
 

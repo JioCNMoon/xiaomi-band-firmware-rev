@@ -31,7 +31,7 @@ void apply_brightness_smoothly(int param_1,int param_2,int param_3,uint param_4)
     }
     *(int *)(unaff_r7 + 0x14) = param_3;
     *(uint *)(unaff_r7 + 0x18) = param_4;
-    iVar2 = func_0x0c354ea6(param_1,param_2);
+    iVar2 = FUN_0c354ea6(param_1,param_2);
     if (-1 < iVar2) {
       if ((int)((uint)*(byte *)(unaff_r7 + 0x1c) << 0x1f) < 0) {
         uVar6 = *(uint *)(unaff_r7 + 0x20);
@@ -43,7 +43,7 @@ void apply_brightness_smoothly(int param_1,int param_2,int param_3,uint param_4)
       }
       *(int *)(unaff_r7 + 0x14) = iVar2;
       *(uint *)(unaff_r7 + 0x18) = uVar6;
-      iVar2 = func_0x0c354ea6(unaff_r10 + 0xc,unaff_r7 + 0x14);
+      iVar2 = FUN_0c354ea6(unaff_r10 + 0xc,unaff_r7 + 0x14);
       if (-1 < iVar2) goto LAB_0c37f346;
     }
     unaff_r9 = unaff_r9 + 1;
@@ -60,9 +60,9 @@ void apply_brightness_smoothly(int param_1,int param_2,int param_3,uint param_4)
     }
     param_2 = unaff_r7 + 0x14;
   }
-  func_0x0c0761d8(unaff_r7 + 0x1c);
+  FUN_0c0761d8(unaff_r7 + 0x1c);
   if (*(int *)(unaff_r4 + 0x44) != *(int *)(unaff_r4 + 0x48)) {
-    func_0x0c421d60(unaff_r7 + 0x1c,unaff_r4 + 8,unaff_r7 + 0x10,unaff_r7 + 0x11);
+    FUN_0c421d60(unaff_r7 + 0x1c,unaff_r4 + 8,unaff_r7 + 0x10,unaff_r7 + 0x11);
     iVar10 = *(int *)(unaff_r4 + 0x44);
     *(int *)(unaff_r7 + 0xc) = (*(int *)(unaff_r4 + 0x48) - iVar10 >> 2) * -0x55555555;
     bVar1 = *(byte *)(unaff_r7 + 0x1c);
@@ -98,7 +98,7 @@ LAB_0c37f370:
         else {
           *(char **)(unaff_r7 + 4) = pcVar8;
           *(uint *)(unaff_r7 + 8) = uVar6;
-          iVar4 = func_0x0c06ee02(iVar2);
+          iVar4 = FUN_0c06ee02(iVar2);
           pcVar8 = *(char **)(unaff_r7 + 4);
           uVar6 = *(uint *)(unaff_r7 + 8);
           if (iVar4 == 0) goto LAB_0c37f346;
@@ -106,7 +106,7 @@ LAB_0c37f370:
       }
       iVar10 = iVar10 + 0xc;
     }
-    func_0x0c0761d8(unaff_r7 + 0x1c);
+    FUN_0c0761d8(unaff_r7 + 0x1c);
   }
   iVar2 = update_lv_root_pos(unaff_r4 + 8,*(undefined1 *)(unaff_r7 + 0x10),
                              *(undefined4 *)(unaff_r4 + 0x50));
@@ -129,7 +129,7 @@ LAB_0c37f142:
   unaff_r5[10] = uVar7;
   return;
 LAB_0c37f346:
-  func_0x0c0761d8(unaff_r7 + 0x1c);
+  FUN_0c0761d8(unaff_r7 + 0x1c);
   goto LAB_0c37f23e;
 }
 

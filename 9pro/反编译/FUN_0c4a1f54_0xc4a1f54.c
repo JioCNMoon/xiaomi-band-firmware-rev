@@ -1,4 +1,4 @@
-//  @ 0xc4a1f54  (thumb)
+// FUN_0c4a1f54 @ 0xc4a1f54  (thumb)
 
 void FUN_0c4a1f54(void)
 
@@ -38,7 +38,7 @@ void FUN_0c4a1f54(void)
     iRam200e5384 = iRam200e5374;
     uRam200e5378 = uVar4;
     uRam200e537c = uVar4;
-    piVar2 = (int *)func_0x0c4a27ec(0x18);
+    piVar2 = (int *)FUN_0c4a27ec(0x18);
     iVar3 = iRam200e53b4;
     if (piVar2 != (int *)0x0) {
       piVar2[2] = 0;

@@ -3,7 +3,7 @@
 void screen_turn_on(void)
 
 {
-  func_0x0c385dcc();
+  pos_table_index();
   return;
 }
 

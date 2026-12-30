@@ -1,4 +1,4 @@
-//  @ 0xc2c55b0  (thumb)
+// FUN_0c2c55b0 @ 0xc2c55b0  (thumb)
 
 void FUN_0c2c55b0(int param_1)
 
@@ -27,7 +27,7 @@ void FUN_0c2c55b0(int param_1)
   puStack_84 = &UNK_0c34a325;
   piStack_a8 = &iStack_b4;
   uStack_8b = 0xe0;
-  func_0x0c3e39b4(&uStack_b0);
+  FUN_0c3e39b4(&uStack_b0);
   uRam200cff08 = 1;
   return;
 }

@@ -1,4 +1,6 @@
-//  @ 0xc3b9f40  (thumb)
+// FUN_0c3b9f40 @ 0xc3b9f40  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c3b9f40(int param_1)
 
@@ -40,13 +42,13 @@ void FUN_0c3b9f40(int param_1)
     *(undefined1 *)(unaff_r6 + 8) = 3;
   }
   else {
-    func_0x0c28b398(unaff_r7 + 0x34);
+    FUN_0c28b398(unaff_r7 + 0x34);
     iVar14 = *(int *)(unaff_r7 + 0x48);
     if ((iVar14 + 0x76c <= (int)(uint)*(ushort *)(unaff_r5 + 0x10)) &&
        ((int)(uint)*(ushort *)(unaff_r5 + 0x10) <= iVar14 + 0x76d)) {
-      iVar4 = func_0x0c071170((uint)*(ushort *)(unaff_r5 + 0x12) << 2);
+      iVar4 = FUN_0c071170((uint)*(ushort *)(unaff_r5 + 0x12) << 2);
       if (iVar4 != 0) {
-        iVar5 = func_0x0c071170((uint)*(ushort *)(unaff_r5 + 0x18) << 2);
+        iVar5 = FUN_0c071170((uint)*(ushort *)(unaff_r5 + 0x18) << 2);
         if (iVar5 != 0) {
           uVar2 = *(undefined2 *)(unaff_r5 + 0x10);
           for (uVar13 = 0; uVar13 < *(ushort *)(unaff_r5 + 0x12); uVar13 = uVar13 + 1) {
@@ -63,8 +65,8 @@ void FUN_0c3b9f40(int param_1)
           piVar7 = piRam200cbc6c;
           while (piVar7 != (int *)0x200cbc68) {
             if ((uint)*(ushort *)(unaff_r5 + 0x10) == (uint)*(ushort *)(piVar7 + 2)) {
-              func_0x0c070790(piVar7[4]);
-              func_0x0c070790(piVar7[6]);
+              FUN_0c070790(piVar7[4]);
+              FUN_0c070790(piVar7[6]);
               goto LAB_0c3ba09c;
             }
             piVar11 = piVar10;
@@ -76,18 +78,18 @@ void FUN_0c3b9f40(int param_1)
               *(int *)(iVar6 + 4) = iVar9;
               *piVar7 = 0;
               piVar7[1] = 0;
-              func_0x0c070790(piVar7[4]);
+              FUN_0c070790(piVar7[4]);
               piVar7[4] = 0;
-              func_0x0c070790(piVar7[6]);
+              FUN_0c070790(piVar7[6]);
               piVar7[6] = 0;
-              func_0x0c070790(piVar7);
+              FUN_0c070790(piVar7);
               weatherTomorrowTemperatureMax(iVar14 + 0x76bU);
               piVar11 = *(int **)(unaff_r7 + 4);
             }
             piVar10 = (int *)piVar11[1];
             piVar7 = piVar11;
           }
-          piVar7 = (int *)func_0x0c07110c(1,0x1c);
+          piVar7 = (int *)FUN_0c07110c(1,0x1c);
           if (piVar7 != (int *)0x0) {
             *piVar7 = (int)piRam200cbc68;
             piVar7[1] = 0x200cbc68;
@@ -101,12 +103,12 @@ LAB_0c3ba09c:
             piVar7[6] = iVar5;
             piVar7[3] = (uint)uVar1;
             piVar7[5] = (uint)*(ushort *)(unaff_r5 + 0x18);
-            func_0x0c068350(unaff_r7 + 0xc,0x25,0x2c5ea4d9,0x2c74ab8b);
-            weatherCurrentWindSpeed(0x2c74b5f0,unaff_r7 + 0xc,piVar7[4],piVar7[3] << 2);
-            func_0x0c068350(unaff_r7 + 0x34,0x25,0x2c5ea4d9,0x2c74aba4);
-            weatherCurrentWindSpeed(0x2c74b5f0,unaff_r7 + 0x34,piVar7[6],piVar7[5] << 2);
-            uRam200cbd28 = func_0x0c06b470(0);
-            weatherCurrentWindSpeed(0x2c74b5f0,0x2c6eea0f,0x200cbd28,4);
+            FUN_0c068350(unaff_r7 + 0xc,0x25,0x2c5ea4d9,0x2c74ab8b);
+            weatherCurrentWindSpeed(_FUN_0c3ba168,unaff_r7 + 0xc,piVar7[4],piVar7[3] << 2);
+            FUN_0c068350(unaff_r7 + 0x34,0x25,0x2c5ea4d9,0x2c74aba4);
+            weatherCurrentWindSpeed(_FUN_0c3ba168,unaff_r7 + 0x34,piVar7[6],piVar7[5] << 2);
+            uRam200cbd28 = num_connects(0);
+            weatherCurrentWindSpeed(_FUN_0c3ba168,0x2c6eea0f,0x200cbd28,4);
             uVar3 = 6;
             uRam200d6a5b = 0;
             uVar8 = 0x2c74c019;
@@ -128,9 +130,9 @@ LAB_0c3ba09c:
 LAB_0c3ba116:
   iVar14 = 1;
 LAB_0c3ba118:
-  func_0x0c070790(iVar4);
+  FUN_0c070790(iVar4);
   if (iVar5 != 0) {
-    func_0x0c070790(iVar5);
+    FUN_0c070790(iVar5);
   }
   if (iVar14 != 2) goto LAB_0c3b9f0e;
 LAB_0c3b9fbe:
@@ -139,10 +141,10 @@ LAB_0c3b9fbe:
 LAB_0c3b9f4c:
   uVar3 = 3;
 LAB_0c3b9f62:
-  func_0x0c06b0e8(uVar3,uVar8,0x2c6eea2e,uVar12);
+  FUN_0c06b0e8(uVar3,uVar8,0x2c6eea2e,uVar12);
 LAB_0c3b9f0e:
-  func_0x0c44f53e();
-  func_0x0c070790();
+  FUN_0c44f53e();
+  FUN_0c070790();
   return;
 }
 

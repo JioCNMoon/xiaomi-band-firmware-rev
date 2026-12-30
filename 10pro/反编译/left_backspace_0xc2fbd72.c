@@ -1,4 +1,4 @@
-// left_backspace @ 0xc2fbd72  (FUN_0c3a2658)
+// left_backspace @ 0xc2fbd72  (thumb)
 
 undefined4 left_backspace(void)
 

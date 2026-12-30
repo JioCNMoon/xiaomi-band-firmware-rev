@@ -1,4 +1,4 @@
-//  @ 0xc19a44c  (thumb)
+// FUN_0c19a44c @ 0xc19a44c  (thumb)
 
 void FUN_0c19a44c(undefined4 *param_1,uint param_2)
 
@@ -8,10 +8,10 @@ void FUN_0c19a44c(undefined4 *param_1,uint param_2)
   undefined4 *puVar2;
   
   if (0x24924924 < param_2) {
-    func_0x0c064b80();
+    FUN_0c064b80();
     param_2 = extraout_r1;
   }
-  puVar1 = (undefined4 *)func_0x0c4916d8(param_2 * 7);
+  puVar1 = (undefined4 *)FUN_0c4916d8(param_2 * 7);
   puVar2 = (undefined4 *)(param_2 * 7 + (int)puVar1);
   *param_1 = puVar1;
   param_1[2] = puVar2;

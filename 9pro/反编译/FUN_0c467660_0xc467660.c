@@ -1,4 +1,6 @@
-//  @ 0xc467660  (thumb)
+// FUN_0c467660 @ 0xc467660  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c467660(int param_1,float *param_2,float *param_3,float *param_4,char param_5)
 
@@ -25,8 +27,8 @@ void FUN_0c467660(int param_1,float *param_2,float *param_3,float *param_4,char 
     if (fVar6 == 2.8026e-45) {
       *(undefined1 *)(param_3 + 4) = 0;
 LAB_0c4676ae:
-      uVar12 = func_0x0c486028(fVar9);
-      iVar4 = func_0x0c4865f8((int)uVar12,(int)((ulonglong)uVar12 >> 0x20),0xeb1c432d,0x3f1a36e2);
+      uVar12 = FUN_0c486028(fVar9);
+      iVar4 = FUN_0c4865f8((int)uVar12,(int)((ulonglong)uVar12 >> 0x20),0xeb1c432d,_FUN_0c467794);
       if (iVar4 == 0) {
         *(undefined1 *)((int)param_3 + 0x11) = 0;
         if (fVar11 <= 0.0) {
@@ -62,8 +64,8 @@ LAB_0c467778:
       if (bVar2 && bVar1 == bVar3) {
         param_3[3] = fVar6;
       }
-      uVar12 = func_0x0c486028(fVar9);
-      iVar4 = func_0x0c4865bc((int)uVar12,(int)((ulonglong)uVar12 >> 0x20),0xeb1c432d,0xbf1a36e2);
+      uVar12 = FUN_0c486028(fVar9);
+      iVar4 = FUN_0c4865bc((int)uVar12,(int)((ulonglong)uVar12 >> 0x20),0xeb1c432d,0xbf1a36e2);
       if (iVar4 == 0) {
         *(undefined1 *)((int)param_3 + 0x12) = 0;
         if (fVar11 == 0.0 || fVar11 < 0.0 != NAN(fVar11)) goto LAB_0c4676f2;

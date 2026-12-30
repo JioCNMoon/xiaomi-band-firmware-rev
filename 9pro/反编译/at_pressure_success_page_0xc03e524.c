@@ -39,7 +39,7 @@ void at_pressure_success_page(int param_1)
     uVar16 = uStack_90 / 10;
     uVar14 = uStack_90 % 10;
   }
-  uVar3 = func_0x0c06ed08(param_1);
+  uVar3 = FUN_0c06ed08(param_1);
   if (*(uint *)(param_1 + 0x40) == 0) {
     uVar3 = 0;
   }
@@ -47,8 +47,8 @@ void at_pressure_success_page(int param_1)
     uVar3 = (uVar3 * 1000) / *(uint *)(param_1 + 0x40);
   }
   FUN_0c03a9d4(param_1,&uStack_68,0x40);
-  func_0x0c45b6c8(param_1,auStack_88);
-  puVar4 = (undefined1 *)func_0x0c0667a4(auStack_88,0x2c);
+  FUN_0c45b6c8(param_1,auStack_88);
+  puVar4 = (undefined1 *)FUN_0c0667a4(auStack_88,0x2c);
   if (puVar4 != (undefined1 *)0x0) {
     *puVar4 = 0x20;
   }
@@ -84,16 +84,16 @@ void at_pressure_success_page(int param_1)
   uVar12 = *(undefined4 *)(param_1 + 0x48);
   uVar2 = *(undefined1 *)(param_1 + 0x10);
   uVar13 = *(undefined4 *)(param_1 + 0x40);
-  uVar5 = func_0x0c06ed08(param_1);
+  uVar5 = FUN_0c06ed08(param_1);
   if (uVar3 < 800) {
     uVar15 = 0x20;
   }
   else {
     uVar15 = 0x21;
   }
-  func_0x0c06b0e8(0,0x2c5d9281,0x2c5da1f7,uVar6,uVar17,uVar2,uVar7,uVar8,uVar18,uVar9,uVar10,
-                  auStack_88,uVar11,uVar12,uVar13,uVar5,uVar3 / 10,uVar3 % 10,uVar15,uVar16,uVar14,
-                  param_1 + 0x90,&uStack_68);
+  FUN_0c06b0e8(0,0x2c5d9281,0x2c5da1f7,uVar6,uVar17,uVar2,uVar7,uVar8,uVar18,uVar9,uVar10,auStack_88
+               ,uVar11,uVar12,uVar13,uVar5,uVar3 / 10,uVar3 % 10,uVar15,uVar16,uVar14,param_1 + 0x90
+               ,&uStack_68);
   return;
 }
 

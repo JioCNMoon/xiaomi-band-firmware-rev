@@ -27,7 +27,7 @@ void draw_focusv2_navigation_message_page(void)
          ((((uVar5 = (uint)*(ushort *)(unaff_r4[4] + 6), (int)(uVar5 << 0x1f) < 0 &&
             (-1 < (int)(uVar5 << 0x1c))) &&
            (*(char *)((int)unaff_r4 + 0x1f) != '\0' || *(char *)(unaff_r8 + 0x131) != '\0')) ||
-          (iVar2 = fetch_scene_list(unaff_r4 + 4), iVar2 == 0)))) {
+          (iVar2 = FUN_0c10e6cc(unaff_r4 + 4), iVar2 == 0)))) {
         return;
       }
       *(short *)(iVar2 + 4) = *(short *)(iVar2 + 4) + 3;

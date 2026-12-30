@@ -1,4 +1,4 @@
-// burial_point_page_view_event @ 0xc60a0e8  (FUN_0c3a2658)
+// burial_point_page_view_event @ 0xc60a0e8  (thumb)
 
 byte burial_point_page_view_event(int param_1,int param_2,undefined4 param_3)
 
@@ -24,7 +24,7 @@ byte burial_point_page_view_event(int param_1,int param_2,undefined4 param_3)
         }
 LAB_0c60a15e:
         iVar6 = *(int *)(param_1 + 0x10);
-        iVar2 = func_0x0c61d7cc(param_1,param_3);
+        iVar2 = FUN_0c61d7cc(param_1,param_3);
         cVar1 = *(char *)(iVar6 + 0x40);
         puVar5 = (undefined4 *)(iVar6 + 0x38);
         goto joined_r0x0c60a170;
@@ -40,11 +40,11 @@ LAB_0c60a15e:
     if (*(undefined4 **)(param_1 + 0xc) <= puVar5) goto LAB_0c60a15e;
   }
 LAB_0c60a106:
-  iVar2 = func_0x0c61d7cc(param_1,param_3);
+  iVar2 = FUN_0c61d7cc(param_1,param_3);
   cVar1 = *(char *)(puVar5 + 2);
 joined_r0x0c60a170:
   if (cVar1 == 'E') {
-    puVar7 = (undefined4 *)func_0x0c61dd58(*puVar5,iVar2);
+    puVar7 = (undefined4 *)FUN_0c61dd58(*puVar5,iVar2);
     if ((*(byte *)(puVar7 + 2) & 0xf) != 0) {
       uVar3 = puVar7[1];
       puVar5 = *(undefined4 **)(param_1 + 0xc);
@@ -64,7 +64,7 @@ joined_r0x0c60a170:
   *(byte *)(piVar4 + 2) = *(byte *)(iVar2 + 4) | 0x40;
   iVar2 = *(int *)(param_1 + 0xc);
   *(int *)(param_1 + 0xc) = iVar2 + 0x10;
-  func_0x0c620228(param_1,puVar5,iVar2,iVar2,puVar7);
+  FUN_0c620228(param_1,puVar5,iVar2,iVar2,puVar7);
   return *(byte *)(*(int *)(param_1 + 0xc) + -8) & 0xf;
 }
 

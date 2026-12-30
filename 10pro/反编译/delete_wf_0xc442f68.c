@@ -1,4 +1,4 @@
-// delete_wf @ 0xc442f68  (FUN_0c3a2658)
+// delete_wf @ 0xc442f68  (thumb)
 
 void delete_wf(void)
 

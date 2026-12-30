@@ -1,4 +1,4 @@
-//  @ 0xc4c0b50  (thumb)
+// FUN_0c4c0b50 @ 0xc4c0b50  (thumb)
 
 void FUN_0c4c0b50(int param_1,int *param_2)
 
@@ -37,7 +37,7 @@ void FUN_0c4c0b50(int param_1,int *param_2)
     fStack_58 = fStack_60;
     fStack_50 = fStack_54;
     fStack_4c = fStack_54;
-    func_0x0c4c1244(iRam200ee20c,auStack_64);
+    FUN_0c4c1244(iRam200ee20c,auStack_64);
   }
   return;
 }

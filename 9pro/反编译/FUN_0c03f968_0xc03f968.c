@@ -1,4 +1,6 @@
-//  @ 0xc03f968  (thumb)
+// FUN_0c03f968 @ 0xc03f968  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 void FUN_0c03f968(int param_1,undefined4 param_2)
 
@@ -6,8 +8,8 @@ void FUN_0c03f968(int param_1,undefined4 param_2)
   ushort uVar1;
   bool bVar2;
   int iVar3;
-  undefined4 uVar4;
-  uint *puVar5;
+  uint *puVar4;
+  undefined4 uVar5;
   int iVar6;
   uint uVar7;
   undefined4 uVar8;
@@ -45,7 +47,7 @@ void FUN_0c03f968(int param_1,undefined4 param_2)
           goto LAB_0c03f9e8;
         }
         uVar8 = 0x56;
-        uVar4 = 0x2c5d9a52;
+        uVar5 = _FUN_0c03fb00;
       }
       else {
 LAB_0c03f9e8:
@@ -58,7 +60,7 @@ LAB_0c03f9e8:
           if ((iVar11 == 0) || (*(short *)(iVar11 + 0x12) < 1)) {
             uVar8 = 0x4a;
 LAB_0c03fa04:
-            uVar4 = 0x2c5d9a6a;
+            uVar5 = 0x2c5d9a6a;
             goto LAB_0c03f9b6;
           }
           *(short *)(iVar11 + 0x12) = *(short *)(iVar11 + 0x12) + -1;
@@ -106,10 +108,10 @@ LAB_0c03fa04:
           }
           FUN_0c03b900();
           FUN_0c03f608(param_1);
-          while (iVar3 = func_0x0c064898(param_1 + 0x58), iVar3 != 0) {
+          while (iVar3 = FUN_0c064898(param_1 + 0x58), iVar3 != 0) {
             FUN_0c03a7b8();
           }
-          while (iVar3 = func_0x0c064898(param_1 + 0x60), iVar3 != 0) {
+          while (iVar3 = FUN_0c064898(param_1 + 0x60), iVar3 != 0) {
             FUN_0c03a7b8();
           }
           *(undefined4 *)(param_1 + 0x50) = 0xffffffff;
@@ -118,10 +120,10 @@ LAB_0c03fa04:
           return;
         }
         uVar8 = 0x10f;
-        uVar4 = 0x2c5d9a7e;
+        uVar5 = 0x2c5d9a7e;
       }
 LAB_0c03f9b6:
-      func_0x0c064b8a(uVar4,uVar8,0);
+      FUN_0c064b8a(uVar5,uVar8,0);
     }
     bVar10 = 0;
     bVar2 = (bool)isCurrentModePrivileged();
@@ -133,14 +135,14 @@ LAB_0c03f9b6:
     if (bVar2) {
       setBasePriority(0x80);
     }
-    puVar5 = *(uint **)(param_1 + 0x7c);
-    *(uint *)(param_1 + 0x7c) = *puVar5;
-    *puVar5 = uVar1 & 0x800;
+    puVar4 = *(uint **)(param_1 + 0x7c);
+    *(uint *)(param_1 + 0x7c) = *puVar4;
+    *puVar4 = uVar1 & 0x800;
     bVar2 = (bool)isCurrentModePrivileged();
     if (bVar2) {
       setBasePriority((uint)bVar10);
     }
-    *(byte *)(puVar5 + 5) = (byte)puVar5[5] | 2;
+    *(byte *)(puVar4 + 5) = (byte)puVar4[5] | 2;
     FUN_0c03cb70();
   } while( true );
 }

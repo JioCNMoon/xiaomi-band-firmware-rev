@@ -1,4 +1,4 @@
-//  @ 0xc391f70  (thumb)
+// FUN_0c391f70 @ 0xc391f70  (thumb)
 
 void FUN_0c391f70(int param_1,int param_2)
 
@@ -12,18 +12,18 @@ void FUN_0c391f70(int param_1,int param_2)
   short sStack_1c;
   short sStack_1a;
   
-  func_0x0c1ba580(&sStack_20,*(int *)(param_1 + 0x14) + 0x14);
+  FUN_0c1ba580(&sStack_20,*(int *)(param_1 + 0x14) + 0x14);
   puVar3 = *(undefined4 **)(param_2 + 4);
-  uVar1 = func_0x0c46913a(*(undefined4 *)(param_1 + 4),(int)sStack_20);
+  uVar1 = FUN_0c46913a(*(undefined4 *)(param_1 + 4),(int)sStack_20);
   *puVar3 = uVar1;
   iVar4 = *(int *)(param_2 + 4);
-  uVar1 = func_0x0c46913a(*(undefined4 *)(param_1 + 4),(int)sStack_1e);
+  uVar1 = FUN_0c46913a(*(undefined4 *)(param_1 + 4),(int)sStack_1e);
   *(undefined4 *)(iVar4 + 8) = uVar1;
   iVar4 = *(int *)(param_2 + 4);
-  uVar1 = func_0x0c46913a(*(undefined4 *)(param_1 + 4),((int)sStack_1c - (int)sStack_20) + 1);
+  uVar1 = FUN_0c46913a(*(undefined4 *)(param_1 + 4),((int)sStack_1c - (int)sStack_20) + 1);
   *(undefined4 *)(iVar4 + 0x10) = uVar1;
   iVar4 = *(int *)(param_2 + 4);
-  uVar1 = func_0x0c46913a(*(undefined4 *)(param_1 + 4),((int)sStack_1a - (int)sStack_1e) + 1);
+  uVar1 = FUN_0c46913a(*(undefined4 *)(param_1 + 4),((int)sStack_1a - (int)sStack_1e) + 1);
   *(undefined4 *)(iVar4 + 0x14) = uVar1;
   piVar2 = *(int **)(param_2 + 4);
   piVar2[1] = *piVar2 + piVar2[4];

@@ -26,7 +26,7 @@ undefined4 font_manager_set_base_path(int param_1,int param_2,undefined1 *param_
     uVar14 = *(undefined4 *)(param_1 + 0x68);
     iVar10 = param_1 + 0x33c;
     func_0x0c4349c0(iVar10,0,0x18);
-    iVar1 = func_0x0c0cc140(param_1,0x42444620,uVar14,auStack_2c);
+    iVar1 = FUN_0c0cc140(param_1,0x42444620,uVar14,auStack_2c);
     if (((iVar1 == 0) && (7 < auStack_2c[0])) &&
        (iVar1 = FUN_0c0b6d86(uVar14,auStack_2c[0],iVar10), iVar1 == 0)) {
       psVar5 = *(short **)(param_1 + 0x33c);
@@ -88,7 +88,7 @@ LAB_0c0c00b2:
     uVar13 = *(uint *)((int)puVar11 + 6);
     if ((uVar4 < uVar15) && (uVar7 < uVar15 - uVar4)) {
       iVar1 = *(int *)(param_1 + 0x344);
-      iVar12 = func_0x0c066608(param_2,uVar4 + iVar1);
+      iVar12 = FUN_0c066608(param_2,uVar4 + iVar1);
       if (iVar12 == 0) {
         uVar4 = uVar13 << 0x18 | (uVar13 >> 8 & 0xff) << 0x10 | (uVar13 >> 0x10 & 0xff) << 8 |
                 uVar13 >> 0x18;

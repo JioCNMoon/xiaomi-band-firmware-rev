@@ -1,4 +1,4 @@
-//  @ 0xc3c8e50  (thumb)
+// FUN_0c3c8e50 @ 0xc3c8e50  (thumb)
 
 void FUN_0c3c8e50(void)
 
@@ -15,14 +15,14 @@ void FUN_0c3c8e50(void)
   int *unaff_r8;
   int *unaff_r10;
   
-  func_0x0c1bbaba(*(undefined4 *)(unaff_r5 + 4),1);
+  FUN_0c1bbaba(*(undefined4 *)(unaff_r5 + 4),1);
   FUN_0c3ba874(unaff_r7 + 8);
   FUN_0c3ba874();
   iVar1 = FUN_0c3c7c18();
   if ((iVar1 != 0) && (unaff_r4 == iVar1)) {
     *(byte *)(iVar1 + 200) = *(byte *)(iVar1 + 200) | 1;
-    func_0x0c1bbaba(iVar1,1);
-    func_0x0c1bbaba(*(undefined4 *)(iVar1 + 4),1);
+    FUN_0c1bbaba(iVar1,1);
+    FUN_0c1bbaba(*(undefined4 *)(iVar1 + 4),1);
     if ((unaff_r10 == (int *)0x0) || (*unaff_r10 == 0)) {
       uVar2 = FUN_0c3ba840();
       unaff_r7[0xf] = uVar2;

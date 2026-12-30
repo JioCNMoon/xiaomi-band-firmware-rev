@@ -1,4 +1,4 @@
-//  @ 0xc2f8c70  (thumb)
+// FUN_0c2f8c70 @ 0xc2f8c70  (thumb)
 
 undefined4 FUN_0c2f8c70(undefined4 param_1,int param_2,int param_3)
 
@@ -18,7 +18,7 @@ undefined4 FUN_0c2f8c70(undefined4 param_1,int param_2,int param_3)
   uVar7 = CONCAT44(param_2,param_1);
   if (param_2 == 0) {
     param_3 = param_2;
-    uVar7 = func_0x0c064b8a(0x2c6f028b,0x41);
+    uVar7 = FUN_0c064b8a(0x2c6f028b,0x41);
   }
   iStack_24 = (int)((ulonglong)uVar7 >> 0x20);
   uStack_1c = (undefined4)uVar7;
@@ -35,13 +35,13 @@ undefined4 FUN_0c2f8c70(undefined4 param_1,int param_2,int param_3)
       setBasePriority(0x80);
     }
     iStack_20 = param_3;
-    puVar4 = (undefined4 *)func_0x0c0648b0(0x200b0e58);
+    puVar4 = (undefined4 *)FUN_0c0648b0(0x200b0e58);
     bVar1 = (bool)isCurrentModePrivileged();
     if (bVar1) {
       setBasePriority((uint)bVar5);
     }
     if ((puVar4 == (undefined4 *)0x0) &&
-       (puVar4 = (undefined4 *)func_0x0c0711f4(0x38), puVar4 == (undefined4 *)0x0)) {
+       (puVar4 = (undefined4 *)FUN_0c0711f4(0x38), puVar4 == (undefined4 *)0x0)) {
       uVar6 = 0xfffffff4;
     }
     else {

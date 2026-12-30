@@ -1,4 +1,4 @@
-// update_permission_view @ 0xc94c3f4  (FUN_0c3a2658)
+// update_permission_view @ 0xc94c3f4  (thumb)
 
 undefined4
 update_permission_view(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
@@ -16,7 +16,7 @@ update_permission_view(int param_1,undefined4 param_2,undefined4 param_3,undefin
     }
     return 0;
   }
-  uVar3 = func_0x0c8c7a9c(param_1,param_2);
+  uVar3 = FUN_0c8c7a9c(param_1,param_2);
   return uVar3;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc35f07c  (thumb)
+// FUN_0c35f07c @ 0xc35f07c  (thumb)
 
 void FUN_0c35f07c(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -17,7 +17,7 @@ void FUN_0c35f07c(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
   }
   FUN_0c35f034(param_1);
   if (bVar3) {
-    uVar4 = func_0x0c1520f8(param_1,0x2c7079f2,param_3,param_4,0x2c7079f2);
+    uVar4 = FUN_0c1520f8(param_1,0x2c7079f2,param_3,param_4,0x2c7079f2);
     iVar1 = (int)((ulonglong)uVar4 >> 0x20);
     iVar2 = iVar1;
     if (iVar1 != 3) {

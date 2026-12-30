@@ -1,4 +1,4 @@
-// FUN_0c0263e8 @ 0xc0263e8  (FUN_0c3a2658)
+// FUN_0c0263e8 @ 0xc0263e8  (thumb)
 
 void FUN_0c0263e8(ushort *param_1)
 
@@ -16,7 +16,7 @@ void FUN_0c0263e8(ushort *param_1)
   uStack_10 = uRam2009dd75;
   uStack_c = uRam2009dd79;
   if ((byte)param_1[2] - 1 < 7) goto LAB_0c026418;
-  func_0x0c028c48(0x11,0x2009dd19);
+  FUN_0c028c48(0x11,0x2009dd19);
   uVar2 = 0x2f8;
   do {
     while( true ) {
@@ -24,8 +24,8 @@ void FUN_0c0263e8(ushort *param_1)
 LAB_0c026418:
       if (((*(byte *)((int)param_1 + 5) < 0x18) && ((byte)param_1[3] < 0x3c)) &&
          (*(byte *)((int)param_1 + 7) < 0x3c)) break;
-      func_0x0c028c48(0x13,0x2009dd2f,*(byte *)((int)param_1 + 5),(byte)param_1[3],
-                      *(byte *)((int)param_1 + 7));
+      FUN_0c028c48(0x13,0x2009dd2f,*(byte *)((int)param_1 + 5),(byte)param_1[3],
+                   *(byte *)((int)param_1 + 7));
       uVar2 = 0x2fc;
     }
     uVar4 = (uint)(byte)param_1[1];
@@ -42,7 +42,7 @@ LAB_0c02646e:
       }
     }
     else if (uVar4 - 1 < 0xc) goto LAB_0c02646e;
-    func_0x0c028c48(0x12,0x2009dd53);
+    FUN_0c028c48(0x12,0x2009dd53);
     uVar2 = 0x308;
   } while( true );
 }

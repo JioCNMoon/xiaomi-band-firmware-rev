@@ -1,4 +1,4 @@
-// transform_height @ 0xc9b5c70  (FUN_0c3a2658)
+// transform_height @ 0xc9b5c70  (thumb)
 
 void transform_height(undefined4 param_1)
 

@@ -1,4 +1,4 @@
-//  @ 0xc3d48bc  (thumb)
+// FUN_0c3d48bc @ 0xc3d48bc  (thumb)
 
 void FUN_0c3d48bc(int param_1)
 
@@ -20,7 +20,7 @@ void FUN_0c3d48bc(int param_1)
   if (param_1 == 0) {
     uVar4 = 0x2c69a446;
 LAB_0c3d48ca:
-    func_0x0c06b0e8(3,uVar4,0x2c69dc67,0x2c753f71);
+    FUN_0c06b0e8(3,uVar4,0x2c69dc67,0x2c753f71);
     return;
   }
   pcVar8 = *(char **)(param_1 + 8);
@@ -35,7 +35,7 @@ LAB_0c3d48ca:
   uStack_24 = 0;
   iStack_20 = 0;
   uStack_1c = 0;
-  uVar3 = func_0x0c3d1574(uVar1);
+  uVar3 = FUN_0c3d1574(uVar1);
   uStack_1c._0_2_ = CONCAT11(uVar3,(undefined1)uStack_1c);
   if (*pcVar8 == '\0') {
     if (uVar1 == 0x3130) {

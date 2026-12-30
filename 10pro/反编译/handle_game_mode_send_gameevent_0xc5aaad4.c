@@ -1,4 +1,4 @@
-// handle_game_mode_send_gameevent @ 0xc5aaad4  (FUN_0c3a2658)
+// handle_game_mode_send_gameevent @ 0xc5aaad4  (thumb)
 
 void handle_game_mode_send_gameevent(int param_1)
 
@@ -32,22 +32,22 @@ void handle_game_mode_send_gameevent(int param_1)
     func_0x0c4c91b0(uVar1,1);
     func_0x0c4c91b0(*(undefined4 *)(param_1 + 0x20),1);
     func_0x0c4c91b0(*(undefined4 *)(param_1 + 0x24),1);
-    iVar3 = func_0x0c135784(0x2cbe7398,0);
+    iVar3 = FUN_0c135784(0x2cbe7398,0);
     if (iVar3 == 0) {
-      iVar3 = func_0x0c12abe0(0x2cbe7398);
+      iVar3 = hostname(0x2cbe7398);
       if (iVar3 < 0) {
-        puVar2 = (undefined4 *)func_0x0c1245bc();
-        func_0x0c130d20(6,0x2cbe73b4,0x2cbe6f9c,0x2cd3e3b8,*puVar2);
+        puVar2 = (undefined4 *)FUN_0c1245bc();
+        FUN_0c130d20(6,0x2cbe73b4,0x2cbe6f9c,0x2cd3e3b8,*puVar2);
       }
       else {
-        func_0x0c130d20(6,0x2cbe73dc,0x2cbe6f9c,0x2cd3e3b8);
+        FUN_0c130d20(6,0x2cbe73dc,0x2cbe6f9c,0x2cd3e3b8);
       }
     }
     uStack_7c = 0x2cbe7398;
     uStack_78 = 0x2cbe7404;
     uStack_74 = 0;
-    func_0x0c130d20(6,0x2cbe7430,0x2cbe6f9c,0x2cd3e3b8);
-    func_0x0c5aa220(&uStack_7c);
+    FUN_0c130d20(6,0x2cbe7430,0x2cbe6f9c,0x2cd3e3b8);
+    FUN_0c5aa220(&uStack_7c);
     func_0x0c4c80f0(*(undefined4 *)(param_1 + 0x28));
     func_0x0c4c82c0(*(undefined4 *)(param_1 + 0x28));
     func_0x0c4c90a8(*(undefined4 *)(param_1 + 0x24),0,0);

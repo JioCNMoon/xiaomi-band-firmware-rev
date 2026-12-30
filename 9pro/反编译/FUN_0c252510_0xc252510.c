@@ -1,4 +1,4 @@
-//  @ 0xc252510  (thumb)
+// FUN_0c252510 @ 0xc252510  (thumb)
 
 void FUN_0c252510(int param_1,int param_2,undefined4 param_3)
 
@@ -7,7 +7,7 @@ void FUN_0c252510(int param_1,int param_2,undefined4 param_3)
   char cVar2;
   
   if ((param_1 == 0) || (param_2 == 0)) {
-    func_0x0c06b0e8(3,0x2c69a1fe,0x2c6923b3,0x2c6afdf9);
+    FUN_0c06b0e8(3,0x2c69a1fe,0x2c6923b3,0x2c6afdf9);
   }
   else {
     puVar1 = (undefined4 *)FUN_0c252378(param_3);
@@ -16,10 +16,10 @@ void FUN_0c252510(int param_1,int param_2,undefined4 param_3)
       if (cVar2 != '\0') {
         cVar2 = '\x01';
       }
-      func_0x0c1f6ae4(param_2,*puVar1,puVar1[1],puVar1[2],0,cVar2);
+      FUN_0c1f6ae4(param_2,*puVar1,puVar1[1],puVar1[2],0,cVar2);
       FUN_0c24995c(param_2,0x130);
-      func_0x0c1c11e4(param_2,&UNK_0c2d23b9);
-      func_0x0c1c1158(param_2,&UNK_0c2d23b9,0,param_3);
+      FUN_0c1c11e4(param_2,&UNK_0c2d23b9);
+      close_sync_timer(param_2,&UNK_0c2d23b9,0,param_3);
     }
   }
   return;

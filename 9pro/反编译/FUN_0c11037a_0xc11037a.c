@@ -1,4 +1,4 @@
-//  @ 0xc11037a  (thumb)
+// FUN_0c11037a @ 0xc11037a  (thumb)
 
 int FUN_0c11037a(void)
 
@@ -12,7 +12,7 @@ int FUN_0c11037a(void)
     *unaff_r8 = *unaff_r8 + -1;
     func_0x0c4349f0();
   }
-  func_0x0c07bbb2();
+  FUN_0c07bbb2();
   return iVar1;
 }
 

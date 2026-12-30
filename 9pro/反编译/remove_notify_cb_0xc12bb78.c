@@ -3,7 +3,7 @@
 void remove_notify_cb(void)
 
 {
-  func_0x0c0a85dc();
+  FUN_0c0a85dc();
   return;
 }
 

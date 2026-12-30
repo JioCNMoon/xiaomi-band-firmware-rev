@@ -32,10 +32,10 @@ LAB_0c136f1c:
     piVar8 = unaff_r7 + 9;
     pbVar1 = unaff_r6;
     while (*pbVar1 - 0x30 < 10) {
-      iVar2 = func_0x0c0657ec(pbVar1,unaff_r7 + 0xd,0);
+      iVar2 = FUN_0c0657ec(pbVar1,unaff_r7 + 0xd,0);
       if (iVar2 == -1) {
         *unaff_r7 = -1;
-        piVar3 = (int *)func_0x0c064120();
+        piVar3 = (int *)nfc_app_bridge_sem_timedwait();
         iVar2 = *unaff_r7;
         if (*piVar3 == 0x22) break;
       }
@@ -60,8 +60,8 @@ LAB_0c136f1c:
           uVar5 = uVar5 >> 0x18;
         }
         FUN_0c13665c(unaff_r7 + 0xd,0x11,0x2c6575ee,uVar5);
-        func_0x0c13c6e0(unaff_r7 + 5);
-        iVar9 = func_0x0c13c7b0(unaff_r7 + 5,unaff_r7 + 0xd);
+        miwear_pb_msg_prepare_install(unaff_r7 + 5);
+        iVar9 = FUN_0c13c7b0(unaff_r7 + 5,unaff_r7 + 0xd);
         if (iVar9 != 0) goto LAB_0c136874;
         goto LAB_0c136dec;
       }
@@ -71,11 +71,11 @@ LAB_0c136f1c:
       pbVar1 = pbVar4 + 1;
     }
 LAB_0c136cca:
-    if ((*unaff_r6 != 0x5b) && (iVar9 = func_0x0c0667a4(), iVar9 != 0)) {
-      iVar9 = func_0x0c4578ac();
+    if ((*unaff_r6 != 0x5b) && (iVar9 = FUN_0c0667a4(), iVar9 != 0)) {
+      iVar9 = FUN_0c4578ac();
       if (iVar9 != 0) goto LAB_0c136f1c;
-      func_0x0c13c6e0(unaff_r7 + 5);
-      iVar9 = func_0x0c13bfb4(unaff_r7 + 5,unaff_r7[0xd],unaff_r7[9]);
+      miwear_pb_msg_prepare_install(unaff_r7 + 5);
+      iVar9 = FUN_0c13bfb4(unaff_r7 + 5,unaff_r7[0xd],unaff_r7[9]);
       (*pcRam200a19cc)(unaff_r7[0xd]);
       if (iVar9 != 0) goto LAB_0c136874;
     }
@@ -163,7 +163,7 @@ LAB_0c136874:
       if (unaff_r11 != 0) goto LAB_0c136c86;
     }
     else if (((pbVar1[1] - 0x30 < 10) &&
-             (iVar9 = func_0x0c065a9c(pbVar1 + 1,unaff_r7 + 9,10), iVar9 < 0x10000)) &&
+             (iVar9 = FUN_0c065a9c(pbVar1 + 1,unaff_r7 + 9,10), iVar9 < 0x10000)) &&
             (*(char *)unaff_r7[9] == '\0')) {
       FUN_0c13665c(unaff_r7 + 0xd,7,0x2c683dc1,iVar9);
       unaff_r7[0x27] = iVar9;
@@ -175,7 +175,7 @@ LAB_0c136874:
     iVar9 = 4;
   }
 LAB_0c1366e2:
-  func_0x0c13bf3c(unaff_r7 + 5);
+  FUN_0c13bf3c(unaff_r7 + 5);
   FUN_0c12dab8(unaff_r7 + 0x1d);
   return iVar9;
 }

@@ -9,7 +9,7 @@ void calendar_refresh_data_page(void)
   int unaff_r10;
   undefined8 uVar1;
   
-  uVar1 = func_0x0c485d6c(*(undefined4 *)(unaff_r7 + 0x20),*(undefined4 *)(unaff_r7 + 0x24));
+  uVar1 = FUN_0c485d6c(*(undefined4 *)(unaff_r7 + 0x20),*(undefined4 *)(unaff_r7 + 0x24));
   *unaff_r8 = uVar1;
   *(undefined1 *)(unaff_r8 + 1) = 0x13;
   if (unaff_r10 != 0) {

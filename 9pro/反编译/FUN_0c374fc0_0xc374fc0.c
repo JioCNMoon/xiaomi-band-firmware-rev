@@ -1,4 +1,4 @@
-//  @ 0xc374fc0  (thumb)
+// FUN_0c374fc0 @ 0xc374fc0  (thumb)
 
 void FUN_0c374fc0(void)
 
@@ -11,7 +11,7 @@ void FUN_0c374fc0(void)
   int *unaff_r8;
   
   do {
-    func_0x0c472672(unaff_r5);
+    FUN_0c472672(unaff_r5);
     unaff_r5 = unaff_r5 + 0x30;
     if (unaff_r5 - *unaff_r8 == 0xff0) {
       unaff_r5 = unaff_r8[1];
@@ -22,7 +22,7 @@ void FUN_0c374fc0(void)
   while( true ) {
     uVar1 = *(int *)(unaff_r4 + 8) - (int)*(undefined4 **)(unaff_r4 + 4);
     if (uVar1 < 9) break;
-    func_0x0c4908d4(**(undefined4 **)(unaff_r4 + 4),0xff0);
+    FUN_0c4908d4(**(undefined4 **)(unaff_r4 + 4),0xff0);
     *(int *)(unaff_r4 + 4) = *(int *)(unaff_r4 + 4) + 4;
   }
   if (uVar1 == 4) {

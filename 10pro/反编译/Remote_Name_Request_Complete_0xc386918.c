@@ -1,4 +1,4 @@
-// Remote_Name_Request_Complete @ 0xc386918  (FUN_0c3a2658)
+// Remote_Name_Request_Complete @ 0xc386918  (thumb)
 
 void Remote_Name_Request_Complete(int *param_1)
 
@@ -16,7 +16,7 @@ void Remote_Name_Request_Complete(int *param_1)
   float fVar11;
   undefined8 uVar12;
   
-  func_0x0c38e6f8(*(int *)(*param_1 + -0xc) + (int)param_1);
+  Flow_Spec_Modify_Complete(*(int *)(*param_1 + -0xc) + (int)param_1);
   iVar6 = *param_1;
   fVar11 = *(float *)((int)param_1 + *(int *)(iVar6 + -0xc) + 0x668);
   if (-1 < (int)((uint)(fVar11 < 65535.0) << 0x1f)) {
@@ -48,19 +48,19 @@ void Remote_Name_Request_Complete(int *param_1)
     uVar3 = 0;
   }
   else {
-    uVar12 = func_0x0c67ddfc(((float)*(uint *)(iVar7 + 0x714) * 36.0) /
-                             (float)*(uint *)(iVar7 + 0x710));
-    func_0x0c67db40((int)uVar12,(int)((ulonglong)uVar12 >> 0x20),0,0x3fe00000);
-    uVar3 = func_0x0c67e45c();
+    uVar12 = FUN_0c67ddfc(((float)*(uint *)(iVar7 + 0x714) * 36.0) / (float)*(uint *)(iVar7 + 0x710)
+                         );
+    fusion_center_subscribe_all((int)uVar12,(int)((ulonglong)uVar12 >> 0x20),0,0x3fe00000);
+    uVar3 = FUN_0c67e45c();
   }
   iVar7 = param_1[2];
   *(undefined2 *)((int)param_1 + 0x19) = uVar3;
-  func_0x0c130d20(6,0x2cb75a8c,0x2cb71b50,iVar8,iVar9,iVar7);
-  iVar6 = func_0x0c36741c((int)param_1 + *(int *)(*param_1 + -0xc) + 8,param_1 + 1,0x17);
+  FUN_0c130d20(6,0x2cb75a8c,0x2cb71b50,iVar8,iVar9,iVar7);
+  iVar6 = FUN_0c36741c((int)param_1 + *(int *)(*param_1 + -0xc) + 8,param_1 + 1,0x17);
   if (iVar6 != 0x17) {
     uVar10 = *(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x658);
-    puVar4 = (undefined4 *)func_0x0c1245bc();
-    func_0x0c130d20(3,0x2cb75510,0x2cb71b50,uVar10,*puVar4,iVar7);
+    puVar4 = (undefined4 *)FUN_0c1245bc();
+    FUN_0c130d20(3,0x2cb75510,0x2cb71b50,uVar10,*puVar4,iVar7);
   }
   param_1[0x31] = 0;
   param_1[2] = 0;

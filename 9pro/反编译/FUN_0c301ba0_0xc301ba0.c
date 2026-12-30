@@ -1,4 +1,4 @@
-//  @ 0xc301ba0  (thumb)
+// FUN_0c301ba0 @ 0xc301ba0  (thumb)
 
 undefined8 FUN_0c301ba0(int param_1,undefined4 param_2,int param_3,int param_4)
 
@@ -13,7 +13,7 @@ undefined8 FUN_0c301ba0(int param_1,undefined4 param_2,int param_3,int param_4)
   bool bVar4;
   
   while (param_3 = *(int *)(param_3 + 0x1c), param_3 == 0) {
-    param_1 = func_0x0c064b8a(0x2c6f0d6c,0x206);
+    param_1 = FUN_0c064b8a(0x2c6f0d6c,0x206);
   }
   if (param_4 == 1) {
     bVar4 = CARRY4(unaff_r5,*(uint *)(param_1 + 8));
@@ -26,12 +26,12 @@ undefined8 FUN_0c301ba0(int param_1,undefined4 param_2,int param_3,int param_4)
     unaff_r8 = unaff_r8 + (uint)bVar4;
   }
   else if (param_4 != 0) {
-    func_0x0c06b0e8(3,0x2c6f1259,0x2c6f1e2e);
+    FUN_0c06b0e8(3,0x2c6f1259,0x2c6f1e2e);
     iVar2 = -0x16;
     iVar3 = -1;
     goto LAB_0c301bf8;
   }
-  iVar2 = func_0x0c069e40(param_3 + 0xc);
+  iVar2 = FUN_0c069e40(param_3 + 0xc);
   if (-1 < iVar2) {
     iVar2 = FUN_0c3008f4(param_3);
     if (iVar2 == 0) {
@@ -45,9 +45,9 @@ undefined8 FUN_0c301ba0(int param_1,undefined4 param_2,int param_3,int param_4)
       *(int *)(unaff_r6 + 0xc) = iVar3;
     }
     else {
-      func_0x0c06b0e8(3,0x2c6f11e2,0x2c6f1e2e,iVar2);
+      FUN_0c06b0e8(3,0x2c6f11e2,0x2c6f1e2e,iVar2);
     }
-    func_0x0c069ed4(param_3 + 0xc);
+    FUN_0c069ed4(param_3 + 0xc);
   }
   iVar3 = iVar2 >> 0x1f;
 LAB_0c301bf8:

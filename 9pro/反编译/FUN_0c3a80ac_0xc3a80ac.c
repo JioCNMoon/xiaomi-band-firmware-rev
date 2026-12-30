@@ -1,4 +1,4 @@
-//  @ 0xc3a80ac  (thumb)
+// FUN_0c3a80ac @ 0xc3a80ac  (thumb)
 
 void FUN_0c3a80ac(int param_1,int *param_2)
 
@@ -8,10 +8,10 @@ void FUN_0c3a80ac(int param_1,int *param_2)
   undefined4 uStack_20;
   undefined4 uStack_1c;
   
-  uVar1 = func_0x0c46913a(*(undefined4 *)(param_1 + 4),*(undefined4 *)(param_1 + 0x2b8));
-  func_0x0c3b3f1c(&uStack_24,uVar1);
+  uVar1 = FUN_0c46913a(*(undefined4 *)(param_1 + 4),*(undefined4 *)(param_1 + 0x2b8));
+  FUN_0c3b3f1c(&uStack_24,uVar1);
   if ((int)((uint)*(byte *)(param_1 + 0xd8) << 0x1f) < 0) {
-    func_0x0c4908d4(*(undefined4 *)(param_1 + 0xe0),*(uint *)(param_1 + 0xd8) & 0xfffffffe);
+    FUN_0c4908d4(*(undefined4 *)(param_1 + 0xe0),*(uint *)(param_1 + 0xd8) & 0xfffffffe);
   }
   *(undefined4 *)(param_1 + 0xd8) = uStack_24;
   *(undefined4 *)(param_1 + 0xdc) = uStack_20;

@@ -20,13 +20,13 @@ void get_focus_cb(void)
   int unaff_r10;
   int unaff_r11;
   
-  func_0x0c1baae4();
+  FUN_0c1baae4();
   unaff_r7[3] = (int)*(short *)(unaff_r4 + 0x14);
-  iVar4 = func_0x0c1c076c();
+  iVar4 = interconnect_state_set();
   unaff_r7[1] = iVar4;
   if (unaff_r7[4] == 2) {
     if (*(char *)((int)unaff_r5 + 9) < '\0') {
-      iVar4 = func_0x0c1ba19a();
+      iVar4 = FUN_0c1ba19a();
       unaff_r7[5] = iVar4;
     }
     else {
@@ -43,7 +43,7 @@ void get_focus_cb(void)
   }
   else {
     if (*(char *)((int)unaff_r5 + 9) < '\0') {
-      iVar4 = func_0x0c1ba18c();
+      iVar4 = FUN_0c1ba18c();
       unaff_r7[5] = iVar4;
     }
     else {
@@ -54,11 +54,11 @@ void get_focus_cb(void)
   *unaff_r7 = iVar4;
   unaff_r7[2] = unaff_r11 * unaff_r8 * 0x100 >> 0x10;
   sVar2 = (unaff_r6 + unaff_r9 + (short)unaff_r7[3]) - (short)unaff_r7[1];
-  func_0x0c1c3e60(unaff_r7 + 0xc);
-  func_0x0c1bac18();
+  FUN_0c1c3e60(unaff_r7 + 0xc);
+  FUN_0c1bac18();
   *(undefined2 *)(unaff_r7 + 0xe) = 0;
   *(undefined2 *)((int)unaff_r7 + 0x36) = 0;
-  func_0x0c1bf0b8(unaff_r7 + 0x1e);
+  FUN_0c1bf0b8(unaff_r7 + 0x1e);
   unaff_r7[0x1f] = 0x2c6ed188;
   unaff_r7[0x20] = 6;
   unaff_r7[0x2b] = 0x60000;
@@ -72,7 +72,7 @@ void get_focus_cb(void)
   iVar7 = *unaff_r7;
   if ((*(byte *)(unaff_r4 + 0x88) & 7) == 2) {
     unaff_r7[3] = iVar7;
-    iVar5 = func_0x0c1c96b0();
+    iVar5 = FUN_0c1c96b0();
     iVar5 = (uint)*(ushort *)(unaff_r4 + 0x84) * iVar5;
     iVar7 = iVar5 >> 8;
     sVar6 = (short)((unaff_r7[2] + iVar7) / (int)(uint)*(ushort *)(unaff_r4 + 0x82));
@@ -113,15 +113,15 @@ void get_focus_cb(void)
     *(short *)((int)unaff_r7 + 0x1e) = *(short *)((int)unaff_r7 + 0x22) + sVar2;
     unaff_r7[0x27] = (int)(unaff_r7 + 8);
     unaff_r7[0x28] = (int)(unaff_r7 + 7);
-    iVar7 = func_0x0c1d8286(uVar8,0,unaff_r7[3],(int)*(short *)(unaff_r4 + iVar4 * 2 + 0x74));
+    iVar7 = FUN_0c1d8286(uVar8,0,unaff_r7[3],(int)*(short *)(unaff_r4 + iVar4 * 2 + 0x74));
     unaff_r7[0x2e] = iVar7;
     if ((uVar8 == uVar1) && (*(char *)((int)unaff_r5 + 9) < '\0')) {
-      func_0x0c068350(unaff_r7 + 0xf,0x10,0x2c683dc1,iVar7);
+      FUN_0c068350(unaff_r7 + 0xf,0x10,0x2c683dc1,iVar7);
       unaff_r7[0x23] = (int)(unaff_r7 + 0x13);
       unaff_r7[0x29] = (int)(unaff_r7 + 0xf);
-      func_0x0c1c0ad4();
-      func_0x0c1d9f40(unaff_r7 + 9,unaff_r7[0x29],unaff_r7[0x14],
-                      (int)*(short *)((int)unaff_r7 + 0x6a));
+      FUN_0c1c0ad4();
+      FUN_0c1d9f40(unaff_r7 + 9,unaff_r7[0x29],unaff_r7[0x14],(int)*(short *)((int)unaff_r7 + 0x6a))
+      ;
       sVar6 = (short)((uint)(((int)(short)unaff_r7[9] - ((int)(short)unaff_r7[9] >> 0x1f)) * 0x8000)
                      >> 0x10);
       sVar2 = (short)unaff_r7[7] - sVar6;
@@ -154,20 +154,20 @@ void get_focus_cb(void)
         *(short *)(unaff_r7 + 10) = ((short)unaff_r7[10] - (short)iVar7) + sVar6;
       }
       if ((sVar3 <= (short)unaff_r7[0xb]) && ((short)unaff_r7[10] <= sVar6)) {
-        func_0x0c1c5d14();
+        FUN_0c1c5d14();
       }
     }
     else {
       unaff_r7[0x23] = 0;
       unaff_r7[0x29] = 0;
-      func_0x0c1c0ad4();
+      FUN_0c1c0ad4();
     }
     iVar7 = (int)(short)unaff_r7[0xd] / 2;
     if (((int)*(short *)(unaff_r4 + 0x14) <= (short)unaff_r7[8] + iVar7) &&
        ((short)unaff_r7[7] - iVar7 <= (int)*(short *)(unaff_r4 + 0x18))) {
-      func_0x0c1c1904();
+      disconnect_all_devices();
     }
-    func_0x0c1c0ad4();
+    FUN_0c1c0ad4();
     uVar8 = uVar8 + 1;
   } while (uVar8 <= (uint)unaff_r7[3]);
   return;

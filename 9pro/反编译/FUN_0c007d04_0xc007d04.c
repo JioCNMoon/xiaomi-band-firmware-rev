@@ -1,4 +1,4 @@
-//  @ 0xc007d04  (thumb)
+// FUN_0c007d04 @ 0xc007d04  (thumb)
 
 void FUN_0c007d04(void)
 
@@ -59,7 +59,7 @@ void FUN_0c007d04(void)
       uVar15 = (uint)bVar5;
       uRam40168054 = uVar15 * uVar6 * 0x8000 & 0xf8000 |
                      uVar6 * (uVar11 & 0xff) * 0x20 & 0x3e0 | uVar7;
-      iVar2 = pm_prepare();
+      iVar2 = FUN_0c007c28();
       if (iVar2 < 0) {
         if ((!bVar1) && (uVar8 * uVar6 + uVar6 < 0x20)) {
           uVar8 = uVar8 + 1 & 0xff;
@@ -151,7 +151,7 @@ void FUN_0c007d04(void)
                            0xf8000 | uVar7;
             return;
           }
-          func_0x0c00b0ac(0x11,0x200808eb,0x200809b2);
+          BreamLtoData_Init(0x11,0x200808eb,0x200809b2);
           iVar2 = 0x2008092a;
           pbVar3 = (byte *)func_0x0c00b744(0x2008099c,0x844);
         }

@@ -1,4 +1,4 @@
-// Uppercase_Letter @ 0xc561acc  (FUN_0c3a2658)
+// Uppercase_Letter @ 0xc561acc  (thumb)
 
 void Uppercase_Letter(void)
 

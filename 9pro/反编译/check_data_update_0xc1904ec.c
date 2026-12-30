@@ -18,15 +18,15 @@ void check_data_update(int param_1,int param_2)
       uStack_58 = 5;
       uStack_60 = create_worldclock_list();
       FUN_0c187aaa(0x2c674c98,*(undefined4 *)(param_1 + 0x20),&uStack_60);
-      func_0x0c06b0e8(6,0x2c67311b,0x2c670e35,0x2c6730f8,uRam200be44e);
+      FUN_0c06b0e8(6,0x2c67311b,0x2c670e35,0x2c6730f8,uRam200be44e);
       return;
     }
     if (cVar1 != '\x02') {
       return;
     }
-    iVar2 = func_0x0c41d874(0x2c648662,0);
+    iVar2 = FUN_0c41d874(0x2c648662,0);
     if ((iVar2 == 0) || (*(int *)(param_1 + 0x2b8) == *(int *)(param_1 + 700))) {
-      func_0x0c06b0e8(4,0x2c673138,0x2c670e35,0x2c6730f8);
+      FUN_0c06b0e8(4,0x2c673138,0x2c670e35,0x2c6730f8);
     }
     else {
       on_notification_weather_destroy(param_1,param_1 + 0x2b8);
@@ -34,11 +34,11 @@ void check_data_update(int param_1,int param_2)
       iVar2 = *(int *)(param_1 + 700);
       while (iVar4 != iVar2) {
         iVar2 = iVar2 + -0xc;
-        func_0x0c0761d8(iVar2);
+        FUN_0c0761d8(iVar2);
       }
       *(int *)(param_1 + 700) = iVar4;
     }
-    func_0x0c09996e(*(int *)(param_1 + 0x2c4) + 0x18);
+    FUN_0c09996e(*(int *)(param_1 + 0x2c4) + 0x18);
     return;
   }
   func_0x0c4349c0(&uStack_60,0,0x48);
@@ -72,8 +72,8 @@ code_r0x0c19051a:
 LAB_0c190532:
   FUN_0c187aaa(0x2c674c98,*(undefined4 *)(param_1 + 0x20),&uStack_60);
   *(undefined1 *)(param_1 + 0x55) = 1;
-  func_0x0c09996e(*(int *)(param_1 + 0x10) + 0x18);
-  func_0x0c06b0e8(6,0x2c673101,0x2c670e35,0x2c6730f8,uStack_54 & 0xffff,uStack_54 >> 0x10);
+  FUN_0c09996e(*(int *)(param_1 + 0x10) + 0x18);
+  FUN_0c06b0e8(6,0x2c673101,0x2c670e35,0x2c6730f8,uStack_54 & 0xffff,uStack_54 >> 0x10);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc4a303c  (thumb)
+// FUN_0c4a303c @ 0xc4a303c  (thumb)
 
 undefined4 FUN_0c4a303c(void)
 
@@ -6,7 +6,7 @@ undefined4 FUN_0c4a303c(void)
   int iVar1;
   undefined4 uVar2;
   
-  iVar1 = func_0x0c4a3e90();
+  iVar1 = FUN_0c4a3e90();
   if (iVar1 != 0) {
     uVar2 = func_0x0c4349d0();
     iRam200e9b08 = iRam200e9b08 + 1;

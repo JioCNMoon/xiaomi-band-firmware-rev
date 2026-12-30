@@ -1,11 +1,11 @@
-// FUN_0c7897d8 @ 0xc7897d8  (FUN_0c3a2658)
+// FUN_0c7897d8 @ 0xc7897d8  (thumb)
 
 void FUN_0c7897d8(void)
 
 {
-  func_0x0c78a464(5);
-  func_0x0c78a464(6);
-  func_0x0c78a17c();
+  FUN_0c78a464(5);
+  FUN_0c78a464(6);
+  FUN_0c78a17c();
   return;
 }
 

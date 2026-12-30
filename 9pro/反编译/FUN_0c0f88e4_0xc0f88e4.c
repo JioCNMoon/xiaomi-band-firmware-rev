@@ -1,4 +1,4 @@
-//  @ 0xc0f88e4  (thumb)
+// FUN_0c0f88e4 @ 0xc0f88e4  (thumb)
 
 void FUN_0c0f88e4(undefined4 param_1,int param_2)
 

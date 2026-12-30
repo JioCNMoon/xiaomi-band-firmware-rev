@@ -15,7 +15,7 @@ undefined4 hal_uart_irq_set_mask(uint param_1)
     if (bRam20096540 == 0) {
       bRam20096540 = 1;
       uRam20096569 = (char)param_1;
-      func_0x0c4b1dcc(0,0x20096569);
+      FUN_0c4b1dcc(0,0x20096569);
     }
     else {
       *(char *)(bRam20096540 + 0x20096540) = (char)param_1;

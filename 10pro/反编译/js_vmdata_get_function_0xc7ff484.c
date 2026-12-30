@@ -1,4 +1,4 @@
-// js_vmdata_get_function @ 0xc7ff484  (FUN_0c3a2658)
+// js_vmdata_get_function @ 0xc7ff484  (thumb)
 
 undefined4 *
 js_vmdata_get_function(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
@@ -8,7 +8,7 @@ js_vmdata_get_function(undefined4 *param_1,undefined4 param_2,undefined4 param_3
   if ((uint)param_1[5] < 0xfffffff5) {
     return param_1;
   }
-  func_0x0c7d63f8(param_1[6],param_2,param_1[4],param_1[5],param_4);
+  FUN_0c7d63f8(param_1[6],param_2,param_1[4],param_1[5],param_4);
   return param_1;
 }
 

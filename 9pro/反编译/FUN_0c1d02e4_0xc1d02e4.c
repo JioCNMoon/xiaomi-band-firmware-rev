@@ -1,4 +1,4 @@
-//  @ 0xc1d02e4  (thumb)
+// FUN_0c1d02e4 @ 0xc1d02e4  (thumb)
 
 void FUN_0c1d02e4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -13,7 +13,7 @@ void FUN_0c1d02e4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
       FUN_0c1bba44(*(int *)(iVar2 + 0x38),1,param_3,iVar1,param_4);
     }
     else {
-      func_0x0c1e3e08();
+      vibrate_custom_timer_cb();
       FUN_0c1bbaba(*(undefined4 *)(iVar2 + 0x38),1);
     }
   }
@@ -23,7 +23,7 @@ void FUN_0c1d02e4(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
       FUN_0c1bba44(*(int *)(iVar2 + 0x4c),1,param_3,iVar1,param_4);
     }
     else {
-      func_0x0c1e3e08();
+      vibrate_custom_timer_cb();
       FUN_0c1bbaba(*(undefined4 *)(iVar2 + 0x4c),1);
     }
   }

@@ -1,4 +1,4 @@
-//  @ 0xc064a16  (thumb)
+// FUN_0c064a16 @ 0xc064a16  (thumb)
 
 int FUN_0c064a16(void)
 

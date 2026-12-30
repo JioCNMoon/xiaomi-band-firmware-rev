@@ -9,7 +9,7 @@ bool __bor(undefined4 param_1,undefined4 param_2)
   
   puVar1 = *(undefined4 **)(*(int *)(iRam200b4998 + 0x1a0) + 0xc);
   (**(code **)*puVar1)(puVar1,1);
-  iVar2 = func_0x0c056488(iRam200b4998);
+  iVar2 = bluelet_lescan_stop(iRam200b4998);
   if (iVar2 == 0) {
     piVar3 = *(int **)(*(int *)(iRam200b4998 + 0x1a0) + 0xc);
     (**(code **)(*piVar3 + 0x20))(piVar3,param_1,param_1,param_2);
@@ -17,7 +17,7 @@ bool __bor(undefined4 param_1,undefined4 param_2)
     (**(code **)*puVar1)(puVar1,0);
   }
   else {
-    func_0x0c06b0e8(3,0x2c5dd65b,0x2c5de4db);
+    FUN_0c06b0e8(3,0x2c5dd65b,0x2c5de4db);
     puVar1 = *(undefined4 **)(*(int *)(iRam200b4998 + 0x1a0) + 0xc);
     (**(code **)*puVar1)(puVar1,0);
   }

@@ -1,69 +1,70 @@
-//  @ 0xc004508  (thumb)
+// FUN_0c004508 @ 0xc004508  (thumb)
 
-undefined4 FUN_0c004508(int param_1,uint *param_2)
+undefined4 FUN_0c004508(int param_1,undefined4 *param_2)
 
 {
-  uint uVar1;
+  undefined *puVar1;
   int iVar2;
   uint uVar3;
-  uint uVar4;
-  uint uVar5;
-  uint uVar6;
+  undefined *puVar4;
+  undefined *puVar5;
+  undefined *puVar6;
   uint uVar7;
-  uint uVar8;
+  undefined *puVar8;
+  uint uVar9;
   
-  uVar5 = *param_2;
-  if (uVar5 == 208000000) {
-    uVar5 = 200000000;
+  puVar6 = (undefined *)*param_2;
+  if (puVar6 == &UNK_0c65d400) {
+    puVar6 = (undefined *)0xbebc200;
   }
   iVar2 = *(int *)((uint)*(byte *)(param_1 + 0x200819c8) * 4 + 0x2007fe64);
-  uVar4 = *(uint *)(iVar2 + 0x10);
+  puVar4 = *(undefined **)(iVar2 + 0x10);
   uVar3 = (uint)*(byte *)(iVar2 + 3);
-  if (uVar4 == 0) {
-    uVar4 = 104000000;
+  if (puVar4 == (undefined *)0x0) {
+    puVar4 = (undefined *)0x632ea00;
   }
-  uVar7 = param_2[1];
-  if (uVar5 <= param_2[1]) {
-    uVar7 = uVar5;
+  puVar8 = (undefined *)param_2[1];
+  if (puVar6 <= (undefined *)param_2[1]) {
+    puVar8 = puVar6;
   }
-  if (uVar4 <= uVar7) {
-    uVar7 = uVar4;
+  if (puVar4 <= puVar8) {
+    puVar8 = puVar4;
   }
-  uVar1 = (uVar3 & 7) * uVar4 + uVar4 >> 3;
-  uVar3 = ((uVar3 << 0x1a) >> 0x1d) * uVar4 + uVar4 >> 3;
-  if (uVar7 <= uVar1) {
-    uVar1 = uVar7;
+  puVar1 = (undefined *)((uint)(puVar4 + (uVar3 & 7) * (int)puVar4) >> 3);
+  if (puVar8 <= (undefined *)((uint)(puVar4 + (uVar3 & 7) * (int)puVar4) >> 3)) {
+    puVar1 = puVar8;
   }
-  uVar5 = uVar5 - 1;
-  if (uVar7 <= uVar3) {
-    uVar3 = uVar7;
+  puVar6 = puVar6 + -1;
+  puVar5 = (undefined *)((uint)(puVar4 + ((uVar3 << 0x1a) >> 0x1d) * (int)puVar4) >> 3);
+  if (puVar8 <= (undefined *)((uint)(puVar4 + ((uVar3 << 0x1a) >> 0x1d) * (int)puVar4) >> 3)) {
+    puVar5 = puVar8;
   }
-  uVar8 = (uVar7 + uVar5) / uVar7;
-  uVar4 = uVar8;
-  if (0xfe < uVar8) {
-    uVar4 = 0xff;
+  uVar9 = (uint)(puVar8 + (int)puVar6) / (uint)puVar8;
+  uVar3 = uVar9;
+  if (0xfe < uVar9) {
+    uVar3 = 0xff;
   }
-  *(char *)(param_1 + 0x200819c2) = (char)uVar4;
-  uVar4 = (uVar1 + uVar5) / uVar1;
-  if (0xfe < uVar4) {
-    uVar4 = 0xff;
+  *(char *)(param_1 + 0x200819c2) = (char)uVar3;
+  uVar3 = (uint)(puVar1 + (int)puVar6) / (uint)puVar1;
+  if (0xfe < uVar3) {
+    uVar3 = 0xff;
   }
-  uVar6 = (uVar3 + uVar5) / uVar3;
-  *(char *)(param_1 + 0x200819c4) = (char)uVar4;
-  if (0xfe < uVar6) {
-    uVar6 = 0xff;
+  uVar7 = (uint)(puVar5 + (int)puVar6) / (uint)puVar5;
+  *(char *)(param_1 + 0x200819c4) = (char)uVar3;
+  if (0xfe < uVar7) {
+    uVar7 = 0xff;
   }
-  *(char *)(param_1 + 0x200819c0) = (char)uVar6;
-  if ((uVar8 == 2) && (76999999 < uVar7)) {
+  *(char *)(param_1 + 0x200819c0) = (char)uVar7;
+  if ((uVar9 == 2) && ((undefined *)0x496ed3f < puVar8)) {
     *(undefined1 *)(param_1 + 0x200819d4) = 1;
   }
   else {
     *(undefined1 *)(param_1 + 0x200819d4) = 0;
-    if (CARRY4(uVar7,uVar5)) {
+    if (CARRY4((uint)puVar8,(uint)puVar6)) {
       return 1;
     }
   }
-  if ((!CARRY4(uVar1,uVar5)) && (!CARRY4(uVar3,uVar5))) {
+  if ((!CARRY4((uint)puVar1,(uint)puVar6)) && (!CARRY4((uint)puVar5,(uint)puVar6))) {
     FUN_0c0044cc(param_1);
     FUN_0c002b88(param_1,*(undefined1 *)(param_1 + 0x200819c0));
     return 0;

@@ -1,10 +1,10 @@
-//  @ 0xc423e3c  (thumb)
+// FUN_0c423e3c @ 0xc423e3c  (thumb)
 
 void FUN_0c423e3c(void)
 
 {
   if (iRam200d5d90 != 0) {
-    func_0x0c34d40c();
+    columnReverse();
     FUN_0c422c70();
   }
   return;

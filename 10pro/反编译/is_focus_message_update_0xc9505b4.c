@@ -1,4 +1,4 @@
-// is_focus_message_update @ 0xc9505b4  (FUN_0c3a2658)
+// is_focus_message_update @ 0xc9505b4  (thumb)
 
 undefined4 is_focus_message_update(int param_1)
 

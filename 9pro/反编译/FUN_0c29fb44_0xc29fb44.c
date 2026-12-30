@@ -1,4 +1,4 @@
-//  @ 0xc29fb44  (thumb)
+// FUN_0c29fb44 @ 0xc29fb44  (thumb)
 
 void FUN_0c29fb44(int param_1,int param_2)
 
@@ -43,7 +43,7 @@ void FUN_0c29fb44(int param_1,int param_2)
   }
   uStack_70 = param_1 * 0x15180 + *(int *)(iRam200cf018 + 0x4c);
   iStack_6c = 0;
-  func_0x0c06e72c(&uStack_70,auStack_54);
+  FUN_0c06e72c(&uStack_70,auStack_54);
   iVar2 = iStack_6c;
   uVar1 = uStack_70;
   piVar11[1] = iStack_48;
@@ -51,7 +51,7 @@ void FUN_0c29fb44(int param_1,int param_2)
   uVar8 = (uint)*(byte *)(iVar3 + 0x44);
   uVar12 = *(uint *)(iVar3 + 0x48);
   if (((uVar12 == 0) || (uVar14 = (uint)*(byte *)(iVar3 + 0x45), uVar14 == 0)) || (uVar8 == 0)) {
-    func_0x0c06b0e8(3,0x2c6cdb5a,0x2c6d1b07,0x2c6cf69f,uVar12,*(undefined1 *)(iVar3 + 0x45),uVar8);
+    FUN_0c06b0e8(3,0x2c6cdb5a,0x2c6d1b07,0x2c6cf69f,uVar12,*(undefined1 *)(iVar3 + 0x45),uVar8);
     piVar11[6] = 0;
   }
   else {
@@ -81,16 +81,16 @@ void FUN_0c29fb44(int param_1,int param_2)
         if (((int)(uint)(uStack_70 < uStack_60) <= iStack_6c) &&
            ((int)(uint)(*(uint *)(iVar5 + 0x200c923c) < uStack_70) <= -iStack_6c)) {
           iStack_5c = 0;
-          func_0x0c06e72c(&uStack_60,auStack_54);
+          FUN_0c06e72c(&uStack_60,auStack_54);
           piVar11[2] = iStack_44 + 1;
           piVar11[4] = iStack_48;
           uStack_60 = *(uint *)(iVar5 + 0x200c923c);
           iStack_5c = 0;
-          func_0x0c06e72c(&uStack_60,auStack_54);
+          FUN_0c06e72c(&uStack_60,auStack_54);
           piVar11[3] = iStack_44 + 1;
           piVar11[5] = iStack_48;
-          iVar4 = func_0x0c486984(uVar1 - *(uint *)(iVar5 + 0x200c9238),
-                                  iVar2 - (uint)(uVar1 < *(uint *)(iVar5 + 0x200c9238)),0x15180,0);
+          iVar4 = FUN_0c486984(uVar1 - *(uint *)(iVar5 + 0x200c9238),
+                               iVar2 - (uint)(uVar1 < *(uint *)(iVar5 + 0x200c9238)),0x15180,0);
           piVar11[6] = iVar4 + 1;
           *(undefined2 *)(piVar11 + 7) = 1;
           uVar8 = *(uint *)(iVar3 + 0x108);
@@ -126,23 +126,23 @@ LAB_0c29fcc6:
           iVar4 = iVar3 + (uint)CARRY4(uVar14 * 0x15180,uVar10);
         } while ((int)((iVar2 - iVar4) - (uint)(uVar1 < uVar12)) < 0 ==
                  (SBORROW4(iVar2,iVar4) != SBORROW4(iVar2 - iVar4,(uint)(uVar1 < uVar12))));
-        iVar4 = func_0x0c486984(uVar1 - uVar10,(iVar2 - iVar3) - (uint)(uVar1 < uVar10),0x15180,0);
+        iVar4 = FUN_0c486984(uVar1 - uVar10,(iVar2 - iVar3) - (uint)(uVar1 < uVar10),0x15180,0);
         *(undefined1 *)((int)piVar11 + 0x1e) = 1;
         if ((iVar4 < (int)uVar8) &&
            ((iVar13 == -1 || (iVar3 != 0 || *(uint *)(iVar13 * 0x14 + 0x200c9238) != uVar10)))) {
           uStack_60 = uVar10;
           iStack_5c = iVar3;
-          func_0x0c06e72c(&uStack_60,auStack_54);
+          FUN_0c06e72c(&uStack_60,auStack_54);
           piVar11[2] = iStack_44 + 1;
           piVar11[4] = iStack_48;
           uVar8 = (uVar8 - 1) * 0x15180;
           iStack_68 = uVar8 + uVar10;
           iStack_64 = iVar3 + ((int)uVar8 >> 0x1f) + (uint)CARRY4(uVar8,uVar10);
-          func_0x0c06e72c(&iStack_68,auStack_54);
+          FUN_0c06e72c(&iStack_68,auStack_54);
           piVar11[3] = iStack_44 + 1;
           piVar11[5] = iStack_48;
-          iVar3 = func_0x0c486984(uVar1 - uStack_60,(iVar2 - iStack_5c) - (uint)(uVar1 < uStack_60),
-                                  0x15180,0);
+          iVar3 = FUN_0c486984(uVar1 - uStack_60,(iVar2 - iStack_5c) - (uint)(uVar1 < uStack_60),
+                               0x15180,0);
           uVar7 = 1;
           piVar11[6] = iVar3 + 1;
           goto LAB_0c29fc94;
@@ -171,17 +171,17 @@ LAB_0c29fea6:
                   iStack_5c = iVar3 + (uint)CARRY4(uVar8 * 0x15180,uVar10);
                 }
               }
-              func_0x0c06e72c(&uStack_60,auStack_54);
+              FUN_0c06e72c(&uStack_60,auStack_54);
               piVar11[2] = iStack_44 + 1;
               uVar12 = uVar12 + 0xbdd80;
               iStack_68 = uVar12 + uVar10;
               piVar11[4] = iStack_48;
               iStack_64 = iVar3 + ((int)uVar12 >> 0x1f) + (uint)CARRY4(uVar12,uVar10);
-              func_0x0c06e72c(&iStack_68,auStack_54);
+              FUN_0c06e72c(&iStack_68,auStack_54);
               piVar11[3] = iStack_44 + 1;
               piVar11[5] = iStack_48;
-              iVar3 = func_0x0c486984(uVar1 - uStack_60,
-                                      (iVar2 - iStack_5c) - (uint)(uVar1 < uStack_60),0x15180,0);
+              iVar3 = FUN_0c486984(uVar1 - uStack_60,(iVar2 - iStack_5c) - (uint)(uVar1 < uStack_60)
+                                   ,0x15180,0);
               bVar16 = iStack_80 == iVar4;
               if (bVar16) {
                 iStack_80 = 2;

@@ -9,14 +9,14 @@ int miwear_notify_unlock_data(byte param_1,int param_2)
   bool bVar4;
   undefined8 uVar5;
   
-  iVar1 = func_0x0c0e0a8c(0x40);
+  iVar1 = hula_hoop(0x40);
   if (iVar1 != 0) {
     func_0x0c4349c0(iVar1,0,0x40);
-    uVar5 = func_0x0c0e0a8c(param_2 + 8);
+    uVar5 = hula_hoop(param_2 + 8);
     iVar2 = (int)uVar5;
     *(int *)(iVar1 + 0x10) = iVar2;
     if (iVar2 == 0) {
-      func_0x0c0e0aa0(iVar1,(int)((ulonglong)uVar5 >> 0x20),param_2 + 8);
+      FUN_0c0e0aa0(iVar1,(int)((ulonglong)uVar5 >> 0x20),param_2 + 8);
       iVar1 = 0;
     }
     else {

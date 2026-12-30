@@ -1,4 +1,4 @@
-//  @ 0xc31da2c  (thumb)
+// FUN_0c31da2c @ 0xc31da2c  (thumb)
 
 void FUN_0c31da2c(undefined4 param_1,undefined4 param_2,undefined2 *param_3)
 
@@ -6,7 +6,7 @@ void FUN_0c31da2c(undefined4 param_1,undefined4 param_2,undefined2 *param_3)
   undefined4 *puVar1;
   undefined8 uVar2;
   
-  uVar2 = func_0x0c317350(*param_3);
+  uVar2 = FUN_0c317350(*param_3);
   puVar1 = (undefined4 *)uVar2;
   if (puVar1 != (undefined4 *)0x0) {
     *puVar1 = 0;
@@ -17,7 +17,7 @@ void FUN_0c31da2c(undefined4 param_1,undefined4 param_2,undefined2 *param_3)
       FUN_0c31d9b4();
     }
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

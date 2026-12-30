@@ -50,7 +50,7 @@ edit_btn_event_cb(undefined4 *param_1,byte *param_2,int param_3,int param_4,int 
   *(byte **)((int)aiStack_60 + iVar1) = param_2 + 7;
   *(undefined4 *)((int)aiStack_60 + iVar1 + 8) = 0;
   uVar2 = edit_request_set_theme_handle(&iStack_4c,param_1,auStack_50 + iVar1,0);
-  func_0x0c170726(uStack_2c,uStack_24,0);
+  screen_off_cb(uStack_2c,uStack_24,0);
   return uVar2;
 }
 

@@ -13,14 +13,14 @@ void page_list_refresh(int param_1,undefined4 param_2,undefined4 param_3,undefin
   
   if (-1 < *(int *)(param_1 + 0x10)) {
     func_0x0c4349c0(&uStack_38,0,0x20);
-    uStack_38 = func_0x0c18c804();
+    uStack_38 = create_worldclock_list();
     uStack_20 = param_7;
     uStack_28 = param_5;
     uStack_24 = param_6;
     uStack_30 = param_3;
     uStack_2c = param_4;
-    func_0x0c187aaa(0x2c6784a0,*(undefined4 *)(param_1 + 0x10),&uStack_38);
-    func_0x0c06b0e8(6,0x2c67bcf7,0x2c67b098,uStack_20,uStack_30,uStack_2c,uStack_28,uStack_24);
+    FUN_0c187aaa(0x2c6784a0,*(undefined4 *)(param_1 + 0x10),&uStack_38);
+    FUN_0c06b0e8(6,0x2c67bcf7,0x2c67b098,uStack_20,uStack_30,uStack_2c,uStack_28,uStack_24);
   }
   return;
 }

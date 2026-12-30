@@ -6,7 +6,7 @@
 void read_chip_id(int param_1)
 
 {
-  (*(code *)0xc519809)(*(undefined4 *)(param_1 + 0x54));
+  (*(code *)&UNK_0c519809)(*(undefined4 *)(param_1 + 0x54));
   return;
 }
 

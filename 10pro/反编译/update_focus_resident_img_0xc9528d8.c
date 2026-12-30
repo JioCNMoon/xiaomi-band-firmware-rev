@@ -1,4 +1,4 @@
-// update_focus_resident_img @ 0xc9528d8  (FUN_0c3a2658)
+// update_focus_resident_img @ 0xc9528d8  (thumb)
 
 void update_focus_resident_img(int param_1,undefined4 param_2)
 

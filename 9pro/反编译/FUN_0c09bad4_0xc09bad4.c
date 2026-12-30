@@ -1,4 +1,4 @@
-//  @ 0xc09bad4  (thumb)
+// FUN_0c09bad4 @ 0xc09bad4  (thumb)
 
 void FUN_0c09bad4(int param_1,int param_2)
 
@@ -14,13 +14,13 @@ void FUN_0c09bad4(int param_1,int param_2)
   
   do {
     do {
-      iVar1 = func_0x0c2ff458(*(undefined4 *)(param_2 + 0x24),auStack_418,0x400);
+      iVar1 = FUN_0c2ff458(*(undefined4 *)(param_2 + 0x24),auStack_418,0x400);
     } while (iVar1 == 0x400);
-    if (((iVar1 != -1) || (piVar2 = (int *)func_0x0c064120(), *piVar2 == 0xb)) ||
-       (piVar2 = (int *)func_0x0c064120(), *piVar2 == 0xb)) goto LAB_0c09bb22;
-    piVar2 = (int *)func_0x0c064120();
+    if (((iVar1 != -1) || (piVar2 = (int *)nfc_app_bridge_sem_timedwait(), *piVar2 == 0xb)) ||
+       (piVar2 = (int *)nfc_app_bridge_sem_timedwait(), *piVar2 == 0xb)) goto LAB_0c09bb22;
+    piVar2 = (int *)nfc_app_bridge_sem_timedwait();
   } while (*piVar2 == 4);
-  func_0x0c064b8a(0x2c6263a9,0x68,0);
+  FUN_0c064b8a(0x2c6263a9,0x68,0);
 LAB_0c09bb22:
   piVar2 = *(int **)(param_1 + 0xf8);
   piVar5 = (int *)(param_1 + 0xf8);

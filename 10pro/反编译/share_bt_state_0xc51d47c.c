@@ -1,4 +1,4 @@
-// share_bt_state @ 0xc51d47c  (FUN_0c3a2658)
+// share_bt_state @ 0xc51d47c  (thumb)
 
 void share_bt_state(void)
 
@@ -15,12 +15,12 @@ void share_bt_state(void)
     uRam20118434 = 0;
     uRam20118430 = 0;
   }
-  func_0x0c51cfc8(iRam20118454);
+  FUN_0c51cfc8(iRam20118454);
   uRam200d87f8 = 0x66;
   if (uRam200d87f0._4_4_ != 0 || uRam200d87f0._4_4_ < (5 < (uint)uRam200d87f0)) {
-    func_0x0c980a70();
+    generate_other_slots_config();
   }
-  uRam200d87f0 = func_0x0c51de7c(&UNK_0c5dd659,5,0x2cd2d784);
+  uRam200d87f0 = view_page_create(&UNK_0c5dd659,5,0x2cd2d784);
   return;
 }
 

@@ -1,4 +1,4 @@
-// FUN_0c190f48 @ 0xc190f48  (FUN_0c3a2658)
+// FUN_0c190f48 @ 0xc190f48  (thumb)
 
 void FUN_0c190f48(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -19,7 +19,7 @@ void FUN_0c190f48(undefined4 *param_1,undefined4 param_2,undefined4 param_3,unde
   uint uVar14;
   int *piVar15;
   
-  iVar1 = func_0x0c18470c(param_1,0x19,param_3,param_4,param_4);
+  iVar1 = FUN_0c18470c(param_1,0x19,param_3,param_4,param_4);
   if (iVar1 == 0) {
     puVar3 = (uint *)param_1[2];
     uVar6 = *puVar3 + puVar3[0xc];

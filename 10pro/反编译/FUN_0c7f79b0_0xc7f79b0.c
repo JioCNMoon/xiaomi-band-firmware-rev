@@ -1,4 +1,4 @@
-// FUN_0c7f79b0 @ 0xc7f79b0  (FUN_0c3a2658)
+// FUN_0c7f79b0 @ 0xc7f79b0  (thumb)
 
 void FUN_0c7f79b0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -11,12 +11,12 @@ void FUN_0c7f79b0(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
   undefined8 uVar5;
   
   if (*(int *)(param_1 + 0x17c) != 0) {
-    uVar5 = func_0x0c8519c0();
+    uVar5 = FUN_0c8519c0();
     uVar1 = (undefined4)((ulonglong)uVar5 >> 0x20);
     piVar3 = *(int **)(param_1 + 0x174);
 LAB_0c7f79cc:
     if (piVar3 != (int *)(param_1 + 0x178)) {
-      func_0x0c7d63f8((int)uVar5,uVar1,piVar3[8],piVar3[9],param_4);
+      FUN_0c7d63f8((int)uVar5,uVar1,piVar3[8],piVar3[9],param_4);
       piVar2 = (int *)piVar3[1];
       uVar1 = extraout_r1;
       if ((int *)piVar3[1] == (int *)0x0) {

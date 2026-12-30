@@ -1,4 +1,4 @@
-//  @ 0xc418550  (thumb)
+// FUN_0c418550 @ 0xc418550  (thumb)
 
 void FUN_0c418550(void)
 
@@ -24,7 +24,7 @@ void FUN_0c418550(void)
     }
     iVar3 = (*unaff_r5)(iVar3);
     *(int *)(iVar3 + 0x10) = in_r3;
-    func_0x0c3ef840();
+    FUN_0c3ef840();
   }
   return;
 }

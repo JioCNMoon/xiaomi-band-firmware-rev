@@ -1,4 +1,4 @@
-//  @ 0xc20f634  (thumb)
+// FUN_0c20f634 @ 0xc20f634  (thumb)
 
 void FUN_0c20f634(undefined4 param_1)
 
@@ -11,7 +11,7 @@ void FUN_0c20f634(undefined4 param_1)
   undefined4 uStack_34;
   undefined4 uStack_30;
   
-  func_0x0c1d9218(&uStack_5c);
+  FUN_0c1d9218(&uStack_5c);
   uStack_30 = 0xf0;
   uStack_3c = 0;
   uStack_38 = 0;

@@ -1,9 +1,9 @@
-// FUN_0c3fbfb8 @ 0xc3fbfb8  (FUN_0c3a2658)
+// FUN_0c3fbfb8 @ 0xc3fbfb8  (thumb)
 
 void FUN_0c3fbfb8(void)
 
 {
-  FUN_0c3fbf54();
+  ROLLER_MODE();
   return;
 }
 

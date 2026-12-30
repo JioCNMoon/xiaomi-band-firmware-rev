@@ -1,4 +1,4 @@
-//  @ 0xc336960  (thumb)
+// FUN_0c336960 @ 0xc336960  (thumb)
 
 void FUN_0c336960(void)
 
@@ -27,7 +27,7 @@ void FUN_0c336960(void)
   *(undefined1 *)(iVar3 + 10) = *(undefined1 *)(unaff_r10 + 0xb);
   *(char *)(iVar3 + 0xb) = (char)*(undefined2 *)(unaff_r10 + 0xc);
   *(char *)(iVar3 + 0xc) = (char)((ushort)*(undefined2 *)(unaff_r10 + 0xc) >> 8);
-  func_0x0c31a1a8(iVar1,*(undefined2 *)(unaff_r4 + 0x10));
+  FUN_0c31a1a8(iVar1,*(undefined2 *)(unaff_r4 + 0x10));
   if (*(int *)(unaff_r7 + 0x14) == 0) {
     uVar2 = 0xc;
   }
@@ -38,7 +38,7 @@ void FUN_0c336960(void)
   if (unaff_r8 != 0) {
     FUN_0c331f98();
   }
-  func_0x0c070790();
+  FUN_0c070790();
   return;
 }
 

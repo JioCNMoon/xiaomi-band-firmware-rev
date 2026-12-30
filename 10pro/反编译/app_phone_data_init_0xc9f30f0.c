@@ -1,9 +1,9 @@
-// app_phone_data_init @ 0xc9f30f0  (FUN_0c3a2658)
+// app_phone_data_init @ 0xc9f30f0  (thumb)
 
 undefined4 app_phone_data_init(void)
 
 {
-  func_0x0c9f314c();
+  lvx_get_notification_reply_sms_list();
   return 0;
 }
 

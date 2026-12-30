@@ -7,7 +7,7 @@ int systemStatusScreenLock(void)
   int iStack_10;
   
   func_0x0c4349c0(aiStack_18,0,0x10);
-  func_0x0c03b094(1,aiStack_18);
+  FUN_0c03b094(1,aiStack_18);
   if (499999999 < iStack_10) {
     aiStack_18[0] = aiStack_18[0] + 1;
   }

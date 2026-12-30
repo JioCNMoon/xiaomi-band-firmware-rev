@@ -1,4 +1,4 @@
-//  @ 0xc06a374  (thumb)
+// FUN_0c06a374 @ 0xc06a374  (thumb)
 
 uint FUN_0c06a374(uint param_1)
 
@@ -81,7 +81,7 @@ LAB_0c06a3b2:
           pcVar5 = (char *)((int)uVar16 + 1);
           *pcVar5 = cVar8;
         } while (pbVar13 + (iVar1 - (int)pbVar4) != (byte *)0x0);
-        iVar12 = func_0x0c2ffc38(param_1,abStack_8a + 2);
+        iVar12 = maxSize(param_1,abStack_8a + 2);
         if ((iVar12 < 0) && (piVar6 = (int *)nfc_app_bridge_sem_timedwait(), *piVar6 == 2)) {
           puVar3 = (undefined4 *)nfc_app_bridge_sem_timedwait();
           *puVar3 = 0;

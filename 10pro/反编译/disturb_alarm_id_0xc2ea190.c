@@ -1,4 +1,4 @@
-// disturb_alarm_id @ 0xc2ea190  (FUN_0c3a2658)
+// disturb_alarm_id @ 0xc2ea190  (thumb)
 
 void disturb_alarm_id(undefined4 *param_1)
 

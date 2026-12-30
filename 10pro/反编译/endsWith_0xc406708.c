@@ -1,9 +1,9 @@
-// endsWith @ 0xc406708  (FUN_0c3a2658)
+// endsWith @ 0xc406708  (thumb)
 
 void endsWith(void)
 
 {
-  func_0x0c3f801c();
+  FUN_0c3f801c();
   return;
 }
 

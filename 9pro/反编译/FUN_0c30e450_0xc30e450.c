@@ -1,4 +1,4 @@
-//  @ 0xc30e450  (thumb)
+// FUN_0c30e450 @ 0xc30e450  (thumb)
 
 void FUN_0c30e450(int param_1,int param_2)
 
@@ -30,7 +30,7 @@ void FUN_0c30e450(int param_1,int param_2)
       uVar1 = 0x7800;
     }
   }
-  func_0x0c46a630(param_1,uVar1,0,iVar2,0);
+  FUN_0c46a630(param_1,uVar1,0,iVar2,0);
   return;
 }
 

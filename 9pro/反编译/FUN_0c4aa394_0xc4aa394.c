@@ -1,4 +1,4 @@
-//  @ 0xc4aa394  (thumb)
+// FUN_0c4aa394 @ 0xc4aa394  (thumb)
 
 void FUN_0c4aa394(uint param_1,undefined4 param_2,undefined4 param_3)
 
@@ -33,7 +33,7 @@ void FUN_0c4aa394(uint param_1,undefined4 param_2,undefined4 param_3)
       }
       while (uVar2 < param_1) {
         func_0x0c434630(0x13,0x2c7ab131,0x2c7ab7f9,param_1,uVar2,param_2,param_3);
-        func_0x0c064b8a(0x2c7ab79f,0x470,0x2c7ab155);
+        FUN_0c064b8a(0x2c7ab79f,0x470,0x2c7ab155);
 LAB_0c4aa3f0:
         uVar3 = 0x200;
         uVar2 = 96000000;

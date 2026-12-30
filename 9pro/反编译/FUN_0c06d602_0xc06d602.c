@@ -1,4 +1,4 @@
-//  @ 0xc06d602  (thumb)
+// FUN_0c06d602 @ 0xc06d602  (thumb)
 
 void FUN_0c06d602(int param_1)
 
@@ -18,7 +18,7 @@ void FUN_0c06d602(int param_1)
   uVar4 = *(undefined4 *)(param_1 + 0x9c);
   uVar6 = *(uint *)(puVar8 + 0x10);
   uVar5 = *(uint *)(puVar8 + 0x14);
-  iVar1 = func_0x0c4b0b48(*puVar8);
+  iVar1 = FUN_0c4b0b48(*puVar8);
   iVar2 = *(int *)(puVar8 + 0x18);
   uVar7 = iVar1 - iVar2;
   if (uVar7 < uVar6) {
@@ -63,12 +63,12 @@ LAB_0c06d640:
   *(undefined4 *)(param_1 + 0x9c) = uVar4;
   uVar5 = uVar3;
   if (uVar6 < uVar3) {
-    iVar1 = func_0x0c0441f8(param_1,uVar9,uVar6);
+    iVar1 = FUN_0c0441f8(param_1,uVar9,uVar6);
     if (iVar1 != 0) goto LAB_0c06d67c;
     uVar9 = uVar4;
     uVar5 = uVar3 - uVar6;
   }
-  iVar1 = func_0x0c0441f8(param_1,uVar9,uVar5);
+  iVar1 = FUN_0c0441f8(param_1,uVar9,uVar5);
 LAB_0c06d67c:
   uVar5 = (uint)*(short *)(param_1 + 0x7c);
   uVar3 = (int)*(short *)(param_1 + 0x78) + uVar3;
@@ -83,11 +83,11 @@ LAB_0c06d67c:
     uVar6 = (int)*(short *)(param_1 + 0x78) - (int)*(short *)(param_1 + 0x7a);
   }
   if ((*(byte *)(param_1 + 0xb4) <= uVar6) || (uVar6 == uVar5 - 1)) {
-    func_0x0c04a0b0(param_1);
+    FUN_0c04a0b0(param_1);
   }
   if (iVar1 != 0) {
-    func_0x0c03d2b8(*(undefined4 *)(param_1 + 4),iVar1);
-    func_0x0c04ad08(param_1);
+    miwear_rtc_checker_main(*(undefined4 *)(param_1 + 4),iVar1);
+    FUN_0c04ad08(param_1);
   }
   return;
 }

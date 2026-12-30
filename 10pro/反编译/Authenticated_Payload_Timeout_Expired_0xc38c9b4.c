@@ -1,4 +1,4 @@
-// Authenticated_Payload_Timeout_Expired @ 0xc38c9b4  (FUN_0c3a2658)
+// Authenticated_Payload_Timeout_Expired @ 0xc38c9b4  (thumb)
 
 undefined4 Authenticated_Payload_Timeout_Expired(int *param_1,int param_2)
 
@@ -85,18 +85,18 @@ undefined4 Authenticated_Payload_Timeout_Expired(int *param_1,int param_2)
   }
   *(undefined1 *)((int)param_1 + 0x9e) = uVar3;
   (**(code **)(iVar5 + 0x28))();
-  iVar5 = func_0x0c36741c((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30,param_1 + 9,0x7f);
+  iVar5 = FUN_0c36741c((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30,param_1 + 9,0x7f);
   if (iVar5 != 0x7f) {
     uVar6 = *(undefined4 *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0x658);
-    puVar2 = (undefined4 *)func_0x0c1245bc();
-    func_0x0c130d20(3,0x2cb75584,0x2cb71b50,uVar6,*puVar2);
+    puVar2 = (undefined4 *)FUN_0c1245bc();
+    FUN_0c130d20(3,0x2cb75584,0x2cb71b50,uVar6,*puVar2);
   }
   *(uint *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xd8) =
        *(uint *)((int)param_1 + *(int *)(*param_1 + -0xc) + 0xd8) & 0xff000000 |
        param_1[0xc] & 0xffffffU;
-  func_0x0c130d20(6,0x2cb75e90,0x2cb71b50,param_1[0xc],*(undefined2 *)((int)param_1 + 0x79));
+  FUN_0c130d20(6,0x2cb75e90,0x2cb71b50,param_1[0xc],*(undefined2 *)((int)param_1 + 0x79));
   FUN_0c366bd4((int)param_1 + *(int *)(*param_1 + -0xc) + 0x30);
-  FUN_0c366ce0((int)param_1 + *(int *)(*param_1 + -0xc) + 8);
+  READCARD((int)param_1 + *(int *)(*param_1 + -0xc) + 8);
   return 1;
 }
 

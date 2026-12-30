@@ -1,4 +1,4 @@
-//  @ 0xc0b6de8  (thumb)
+// FUN_0c0b6de8 @ 0xc0b6de8  (thumb)
 
 int FUN_0c0b6de8(int param_1,int param_2,int param_3,undefined4 param_4)
 
@@ -22,14 +22,14 @@ int FUN_0c0b6de8(int param_1,int param_2,int param_3,undefined4 param_4)
     switch(uVar4) {
     case 4:
       iVar7 = FUN_0c0b6cf8(param_1,*(undefined2 *)(param_2 + -2));
-      if (iVar7 != 0) goto LAB_0c0b6eda;
+      if (iVar7 != 0) goto code_r0x0c0b6eda;
       bVar2 = true;
       puVar6 = *(uint **)(param_1 + 0x20);
       break;
     default:
       iVar7 = 0;
       *(uint **)(param_1 + 0x20) = puVar3;
-LAB_0c0b6eda:
+code_r0x0c0b6eda:
       if (!bVar2) {
         return iVar7;
       }
@@ -98,7 +98,7 @@ code_r0x0c0b6ec0:
       puVar6 = (uint *)((int)puVar3 + (uint)*(byte *)(param_2 + -3));
       if (*(uint **)(param_1 + 0x24) < puVar6) {
         iVar7 = 0x55;
-        goto LAB_0c0b6eda;
+        goto code_r0x0c0b6eda;
       }
       if (uVar4 == 0x18) {
         func_0x0c4349f0(param_3 + (uint)*(ushort *)(param_2 + -2),puVar3,

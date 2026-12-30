@@ -19,7 +19,7 @@ void binary_parse_get_watchface_info(int param_1,undefined4 param_2,undefined4 p
   else {
     uVar2 = 0xc;
   }
-  func_0x0c1bea14(*(undefined4 *)(param_1 + 0x14),uVar1 | uVar2);
+  FUN_0c1bea14(*(undefined4 *)(param_1 + 0x14),uVar1 | uVar2);
   return;
 }
 

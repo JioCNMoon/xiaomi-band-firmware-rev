@@ -1,4 +1,4 @@
-// focus_total_time_label @ 0xc2d3bc8  (FUN_0c3a2658)
+// focus_total_time_label @ 0xc2d3bc8  (thumb)
 
 int * focus_total_time_label(int *param_1)
 
@@ -12,7 +12,7 @@ int * focus_total_time_label(int *param_1)
   if ((*param_1 != 0) && (param_1[6] != 0)) {
     (**(code **)(*param_1 + 0x10))();
   }
-  piVar1 = (int *)func_0x0c2d0944(param_1,0x14);
+  piVar1 = (int *)FUN_0c2d0944(param_1,0x14);
   if ((*param_1 != 0) && (param_1[6] != 0)) {
     (**(code **)(*param_1 + 0x18))();
   }
@@ -25,7 +25,7 @@ int * focus_total_time_label(int *param_1)
     if ((*param_1 != 0) && (param_1[6] != 0)) {
       (**(code **)(*param_1 + 0x10))();
     }
-    puVar2 = (undefined1 *)func_0x0c2d0944(param_1,0x100);
+    puVar2 = (undefined1 *)FUN_0c2d0944(param_1,0x100);
     if ((*param_1 != 0) && (param_1[6] != 0)) {
       (**(code **)(*param_1 + 0x18))();
     }
@@ -48,7 +48,7 @@ int * focus_total_time_label(int *param_1)
       *piVar1 = (int)param_1;
       return piVar1;
     }
-    func_0x0c2d1f94(param_1,piVar1);
+    FUN_0c2d1f94(param_1,piVar1);
   }
   return (int *)0x0;
 }

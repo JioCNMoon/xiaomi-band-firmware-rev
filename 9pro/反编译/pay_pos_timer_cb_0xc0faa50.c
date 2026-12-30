@@ -11,7 +11,7 @@ void pay_pos_timer_cb(void)
   
   while( true ) {
     iStack00000000 = in_r3;
-    calendar_destroy();
+    FUN_0c0fa54e();
     unaff_r6 = unaff_r6 + 1;
     if (*(int *)(unaff_r8 + 0x18) <= unaff_r6) break;
     if (*(char *)(*(int *)(unaff_r8 + 0x40) + unaff_r6) == -0x80) {

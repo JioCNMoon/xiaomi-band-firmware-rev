@@ -1,4 +1,4 @@
-//  @ 0xc4c02d4  (thumb)
+// FUN_0c4c02d4 @ 0xc4c02d4  (thumb)
 
 undefined4 FUN_0c4c02d4(undefined4 param_1,code *param_2)
 
@@ -12,9 +12,9 @@ undefined4 FUN_0c4c02d4(undefined4 param_1,code *param_2)
   uStack_20._0_4_ = param_1;
   uStack_20._4_4_ = param_2;
   uVar4 = FUN_0c4bf174();
-  iVar1 = func_0x0c4bf26c(8);
+  iVar1 = FUN_0c4bf26c(8);
   if (iVar1 != 0) {
-    uVar2 = func_0x0c486a24((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),1000000,0);
+    uVar2 = FUN_0c486a24((int)uVar4,(int)((ulonglong)uVar4 >> 0x20),1000000,0);
     FUN_0c4bf18c(0x2c7af24d,iRam200ee1dc,param_1,uVar2);
     iRam200ee1dc = iRam200ee1dc + 1;
   }
@@ -32,7 +32,7 @@ undefined4 FUN_0c4c02d4(undefined4 param_1,code *param_2)
     FUN_0c4befb4(0x200aee10);
   }
   FUN_0c4be8c0(0xffffffff,&uStack_20,uRam200aef00,0x200aee1c);
-  uStack_20 = func_0x0c4bf94c();
+  uStack_20 = FUN_0c4bf94c();
   if ((iRam200ee1c8 == 1) && ((uStack_20 == 99 || (uStack_20 == 0)))) {
     FUN_0c4bf2a8(0);
     uVar2 = 0;

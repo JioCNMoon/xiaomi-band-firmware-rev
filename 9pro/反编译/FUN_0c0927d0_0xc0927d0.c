@@ -1,4 +1,4 @@
-//  @ 0xc0927d0  (thumb)
+// FUN_0c0927d0 @ 0xc0927d0  (thumb)
 
 void FUN_0c0927d0(int param_1)
 
@@ -10,7 +10,7 @@ void FUN_0c0927d0(int param_1)
   if ((~uVar2 & 1) == 0) goto LAB_0c0927e8;
   uVar1 = 0xd7;
   while( true ) {
-    param_1 = func_0x0c064b8a(0x2c62466a,uVar1);
+    param_1 = FUN_0c064b8a(0x2c62466a,uVar1);
 LAB_0c0927e8:
     uVar2 = uVar2 << 0x1e;
     if (-1 < (int)uVar2) break;

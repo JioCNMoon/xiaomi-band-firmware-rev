@@ -1,4 +1,4 @@
-//  @ 0xc047a9c  (thumb)
+// FUN_0c047a9c @ 0xc047a9c  (thumb)
 
 uint FUN_0c047a9c(int param_1,undefined4 param_2,uint param_3)
 
@@ -13,7 +13,7 @@ uint FUN_0c047a9c(int param_1,undefined4 param_2,uint param_3)
   char cVar8;
   
   piVar7 = *(int **)(*(int *)(param_1 + 0x10) + 0x1c);
-  uVar2 = func_0x0c069dfc(piVar7 + 0x20a);
+  uVar2 = ftp_entry_path(piVar7 + 0x20a);
   if (-1 < (int)uVar2) {
     iVar6 = *(int *)*piVar7;
     uVar4 = piVar7[0x209] + param_3;
@@ -66,7 +66,7 @@ LAB_0c047b58:
         func_0x0c434b28(iVar6 + -1,(int)piVar7 + uVar4 + 0x24);
       }
     }
-    func_0x0c069e8c(piVar7 + 0x20a);
+    FUN_0c069e8c(piVar7 + 0x20a);
     uVar2 = uVar2 & (int)uVar2 >> 0x20;
     if (cVar8 == '\0') {
       uVar2 = param_3;

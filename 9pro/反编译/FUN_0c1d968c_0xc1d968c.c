@@ -1,4 +1,4 @@
-//  @ 0xc1d968c  (thumb)
+// FUN_0c1d968c @ 0xc1d968c  (thumb)
 
 void FUN_0c1d968c(undefined4 param_1,uint param_2)
 
@@ -24,7 +24,7 @@ void FUN_0c1d968c(undefined4 param_1,uint param_2)
       return;
     }
     iVar4 = min_label(puVar8[0x11],param_2);
-    uVar5 = func_0x0c0e10b8();
+    uVar5 = FUN_0c0e10b8();
     cRam200bf318 = '\0';
     uVar6 = (uint)bRam200bfbbd;
     param_2 = ((uint)*(byte *)(puVar8 + 0x12) << 0x1e) >> 0x1f;

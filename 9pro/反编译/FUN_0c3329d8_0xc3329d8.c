@@ -1,4 +1,4 @@
-//  @ 0xc3329d8  (thumb)
+// FUN_0c3329d8 @ 0xc3329d8  (thumb)
 
 void FUN_0c3329d8(void)
 
@@ -55,7 +55,7 @@ void FUN_0c3329d8(void)
   do {
     uVar16 = (uint)*(ushort *)(pcVar11 + 1);
     if (*pcVar11 == '\"') {
-      iVar10 = func_0x0c071170(0x30);
+      iVar10 = FUN_0c071170(0x30);
       if (iVar10 == 0) goto LAB_0c332ab6;
       func_0x0c4349c0(iVar10,0,0x30);
       pbVar12 = (byte *)(pcVar11 + 3);
@@ -114,9 +114,9 @@ LAB_0c332a52:
   }
   if (*(short *)(iVar10 + 0x28) != 0) {
 LAB_0c332ab6:
-    func_0x0c30e936(apcStack_38);
+    FUN_0c30e936(apcStack_38);
   }
-  func_0x0c070790(iVar10);
+  FUN_0c070790(iVar10);
 LAB_0c332acc:
   cVar6 = '\t';
   iVar10 = 0;
@@ -139,7 +139,7 @@ LAB_0c332ae4:
   if (*(int *)(*piRam200d5140 + 0x3c) != 0) {
     iVar18 = iVar18 + 0x23;
   }
-  iVar10 = func_0x0c071170(iVar18);
+  iVar10 = FUN_0c071170(iVar18);
   func_0x0c4349f0(iVar10,0x2c6f852f,9);
   func_0x0c4349f0(iVar10 + 9,0x2c6f84a0,0x2a);
   piVar3 = piRam200d5140;
@@ -187,7 +187,7 @@ LAB_0c332ae4:
     iVar19 = *piRam200d5140 + 0x42;
     pcVar11 = pcVar11 + 0x13;
     for (cVar6 = '\x13';
-        (pcVar4 = (char *)func_0x0c30e8ce(apcStack_38), pcVar4 != (char *)0x0 && (cVar6 != '3'));
+        (pcVar4 = (char *)FUN_0c30e8ce(apcStack_38), pcVar4 != (char *)0x0 && (cVar6 != '3'));
         cVar6 = cVar6 + '\x04') {
       *(char *)(iVar19 + -1) = pcVar4[1];
       cVar2 = *pcVar4;
@@ -218,11 +218,11 @@ LAB_0c332d50:
           pcVar11[0x21] = pcVar4[1];
         }
       }
-      func_0x0c070790(pcVar4 + -8);
+      FUN_0c070790(pcVar4 + -8);
       iVar19 = iVar19 + 2;
       pcVar11 = pcVar13;
     }
-    func_0x0c30e936(apcStack_38);
+    FUN_0c30e936(apcStack_38);
   }
   if (*(int *)(*piRam200d5140 + 0x3c) != 0) {
     func_0x0c4349f0(pcVar11,0x2c6f83d9,0x23);
@@ -235,7 +235,7 @@ LAB_0c332d50:
     pcVar11[0x22] = (char)((ushort)*(undefined2 *)(*(int *)(*piVar3 + 0x3c) + 0xe) >> 8);
     pcVar11[0x21] = (char)*(undefined2 *)(*(int *)(*piVar3 + 0x3c) + 0xe);
   }
-  func_0x0c426814(iVar10,iVar18,&UNK_0c3b3329,0x14);
+  trial_stop(iVar10,iVar18,&UNK_0c3b3329,0x14);
   return;
 }
 

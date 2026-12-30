@@ -1,4 +1,4 @@
-//  @ 0xc2ae3ee  (thumb)
+// FUN_0c2ae3ee @ 0xc2ae3ee  (thumb)
 
 void FUN_0c2ae3ee(undefined4 param_1,uint param_2,undefined4 param_3,int param_4)
 
@@ -24,16 +24,16 @@ void FUN_0c2ae3ee(undefined4 param_1,uint param_2,undefined4 param_3,int param_4
   puVar3[1] = (char)iVar2;
   *(uint *)register0x00000054 = param_2;
   iStack00000038 = param_4;
-  func_0x0c06b0e8(3,0x2c6d32fc,0x2c6d32ef,0x2c6d4c40);
+  FUN_0c06b0e8(3,0x2c6d32fc,0x2c6d32ef,0x2c6d4c40);
   *(uint *)register0x00000054 = (uint)(byte)puVar3[1];
-  func_0x0c06b0e8(3,0x2c6d331d,0x2c6d32ef,0x2c6d4c40);
+  FUN_0c06b0e8(3,0x2c6d331d,0x2c6d32ef,0x2c6d4c40);
   func_0x0c4349c0(puVar1,0,0x150);
   *puVar1 = 0xa0f08;
-  func_0x0c44f53e(puVar1);
-  func_0x0c45d47c(puVar3);
+  FUN_0c44f53e(puVar1);
+  FUN_0c45d47c(puVar3);
   FUN_0c2ae2f0(3);
-  func_0x0c3b466c(0x30001,1);
-  func_0x0c3b466c(0x30001,3,1);
+  bg_img_opa(0x30001,1);
+  bg_img_opa(0x30001,3,1);
   return;
 }
 

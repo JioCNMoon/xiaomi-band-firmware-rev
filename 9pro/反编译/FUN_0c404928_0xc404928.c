@@ -1,4 +1,4 @@
-//  @ 0xc404928  (thumb)
+// FUN_0c404928 @ 0xc404928  (thumb)
 
 undefined4 FUN_0c404928(void)
 
@@ -21,7 +21,7 @@ undefined4 FUN_0c404928(void)
   uint in_stack_0000001c;
   
   uStack00000008 = in_r3;
-  func_0x0c18b3e0(2,0x2c75e2ec,0x2c75e310,0x49);
+  city_list_create(2,0x2c75e2ec,0x2c75e310,0x49);
   iVar9 = 2;
   uVar2 = *(undefined1 *)(unaff_r4 + 0xdbc);
   *(undefined4 *)(unaff_r4 + 0xdc0) = 0;
@@ -79,7 +79,7 @@ undefined4 FUN_0c404928(void)
   bVar4 = *(byte *)(unaff_r4 + 0xddd);
   uStack00000008 = (uint)bVar4;
   if (uStack00000008 != (int)*(char *)(unaff_r4 + 0xdec)) {
-    func_0x0c18b3e0(2,0x2c75e2b1,0x2c75e325,0x49);
+    city_list_create(2,0x2c75e2b1,0x2c75e325,0x49);
     *(byte *)(unaff_r4 + 0xdec) = bVar4;
   }
   return 1;

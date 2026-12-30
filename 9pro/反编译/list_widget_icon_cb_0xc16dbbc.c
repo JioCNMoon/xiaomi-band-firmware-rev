@@ -38,14 +38,14 @@ undefined8 list_widget_icon_cb(undefined4 param_1)
         if ((int)uVar8 != 0) goto LAB_0c16dc76;
       }
       while (iVar7 = iStack_3c, iVar5 = iStack_40, -1 < iStack_3c) {
-        uVar8 = heartrate_record(param_1,iVar3,uVar1,uVar2,iStack_40,iStack_3c,auStack_30);
+        uVar8 = FUN_0c155034(param_1,iVar3,uVar1,uVar2,iStack_40,iStack_3c,auStack_30);
         iVar3 = (int)((ulonglong)uVar8 >> 0x20);
         if ((int)uVar8 < 0) goto LAB_0c16dc76;
         if ((int)uVar8 != 0) {
           if (0xfffffff4 < (uint)in_stack_00000004[1]) {
             *(int *)*in_stack_00000004 = *(int *)*in_stack_00000004 + 1;
           }
-          uVar8 = reset_setting(param_1);
+          uVar8 = FUN_0c152b88(param_1);
           iVar3 = (int)((ulonglong)uVar8 >> 0x20);
           if ((int)uVar8 != 0) goto LAB_0c16dbf2;
         }
@@ -62,7 +62,7 @@ LAB_0c16dbf2:
       iVar3 = 0;
     }
     else {
-      uVar8 = func_0x0c48607c(iVar5,iVar7);
+      uVar8 = FUN_0c48607c(iVar5,iVar7);
       uVar4 = (uint)((ulonglong)uVar8 >> 0x20);
       iVar5 = 0;
       uVar6 = uVar4 & 0x7fffffff;

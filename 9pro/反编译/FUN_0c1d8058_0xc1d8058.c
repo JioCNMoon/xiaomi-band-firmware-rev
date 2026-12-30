@@ -1,4 +1,4 @@
-//  @ 0xc1d8058  (thumb)
+// FUN_0c1d8058 @ 0xc1d8058  (thumb)
 
 void FUN_0c1d8058(short *param_1,int param_2,int param_3,short *param_4)
 

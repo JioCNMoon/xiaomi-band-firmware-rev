@@ -1,4 +1,4 @@
-// time_date_to_sec @ 0xc950848  (FUN_0c3a2658)
+// time_date_to_sec @ 0xc950848  (thumb)
 
 void time_date_to_sec(int param_1,undefined4 param_2)
 
@@ -16,7 +16,7 @@ void time_date_to_sec(int param_1,undefined4 param_2)
     func_0x0ca000c0(iVar2);
     iVar2 = func_0x0ca00ad8(*(undefined4 *)(param_1 + 0x25c),0x10);
     if (iVar2 == 0) {
-      func_0x0c9089b4(1,0x2cca7a28,0x2cca7204);
+      FUN_0c9089b4(1,0x2cca7a28,0x2cca7204);
       return;
     }
   }

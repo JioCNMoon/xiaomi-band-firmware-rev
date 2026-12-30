@@ -1,4 +1,4 @@
-//  @ 0xc0705ac  (thumb)
+// FUN_0c0705ac @ 0xc0705ac  (thumb)
 
 uint FUN_0c0705ac(undefined4 param_1,int param_2,int param_3,undefined4 param_4)
 
@@ -29,7 +29,7 @@ LAB_0c0705cc:
     FUN_0c064c94(uVar6);
     *(undefined4 *)(uVar6 + 0x150) = param_1;
     *(uint *)(uVar6 + 0x154) = uVar6;
-    iVar4 = FUN_unresolved(uVar6);
+    iVar4 = FUN_0c07053c(uVar6);
     if (-1 < iVar4) break;
     uVar2 = 0x88;
   }

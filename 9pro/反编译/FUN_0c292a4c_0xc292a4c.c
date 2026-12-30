@@ -1,4 +1,4 @@
-//  @ 0xc292a4c  (thumb)
+// FUN_0c292a4c @ 0xc292a4c  (thumb)
 
 int FUN_0c292a4c(void)
 
@@ -13,7 +13,7 @@ int FUN_0c292a4c(void)
       iVar2 = iVar2 + 1;
     }
   }
-  func_0x0c06b0e8(6,0x2c6c663e,0x2c6c58e6,0x2c6c97a8,iVar2);
+  FUN_0c06b0e8(6,0x2c6c663e,0x2c6c58e6,0x2c6c97a8,iVar2);
   return iVar2;
 }
 

@@ -3,7 +3,7 @@
 void hidd_app_state_changed(void)
 
 {
-  func_0x0c06b0e8();
+  FUN_0c06b0e8();
   return;
 }
 

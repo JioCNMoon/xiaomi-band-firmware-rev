@@ -1,4 +1,4 @@
-//  @ 0xc4bdbd0  (thumb)
+// FUN_0c4bdbd0 @ 0xc4bdbd0  (thumb)
 
 void FUN_0c4bdbd0(int param_1,int param_2,undefined4 param_3,undefined1 *param_4,int param_5)
 
@@ -15,16 +15,16 @@ void FUN_0c4bdbd0(int param_1,int param_2,undefined4 param_3,undefined1 *param_4
   acStack_38[0] = '\0';
   for (; iVar2 < param_2; iVar2 = iVar2 + 1) {
     if (acStack_38[0] != '\0') {
-      func_0x0c0665b6(param_4,0x2c62afc6);
+      FUN_0c0665b6(param_4,0x2c62afc6);
     }
     if ((param_1 == 0) || (param_5 <= iVar2)) {
-      func_0x0c0669b4(acStack_38,0x2c6797c4);
+      FUN_0c0669b4(acStack_38,0x2c6797c4);
     }
     else {
       uVar1 = FUN_0c4bdb28((int)*(undefined8 *)(param_1 + iVar2 * 8),param_3);
-      func_0x0c068300(acStack_38,0x2c7af0ac,uVar1);
+      FUN_0c068300(acStack_38,0x2c7af0ac,uVar1);
     }
-    func_0x0c0665b6(param_4,acStack_38);
+    FUN_0c0665b6(param_4,acStack_38);
   }
   return;
 }

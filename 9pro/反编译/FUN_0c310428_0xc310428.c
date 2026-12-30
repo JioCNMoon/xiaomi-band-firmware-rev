@@ -1,4 +1,4 @@
-//  @ 0xc310428  (thumb)
+// FUN_0c310428 @ 0xc310428  (thumb)
 
 byte * FUN_0c310428(byte *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -28,7 +28,7 @@ LAB_0c31043a:
     }
     bVar7 = 0;
   }
-  pbVar2 = (byte *)func_0x0c071170(bVar7 + 2);
+  pbVar2 = (byte *)FUN_0c071170(bVar7 + 2);
   bVar1 = *param_1;
   pbVar2[1] = bVar7;
   *pbVar2 = bVar1;

@@ -1,4 +1,4 @@
-//  @ 0xc341f68  (thumb)
+// FUN_0c341f68 @ 0xc341f68  (thumb)
 
 int FUN_0c341f68(int param_1,undefined4 param_2,int param_3,int param_4,int param_5)
 
@@ -15,7 +15,7 @@ int FUN_0c341f68(int param_1,undefined4 param_2,int param_3,int param_4,int para
   else {
     iVar1 = (**(code **)(iRam200d5620 + 0x30))(*(undefined1 *)(param_1 + 4));
     if ((iVar1 != 0) && (iVar2 = FUN_0c3413d0(3), iVar2 != 0)) {
-      func_0x0c06b0e8(3,0x2c6fe2be,iVar1);
+      FUN_0c06b0e8(3,0x2c6fe2be,iVar1);
     }
   }
   return iVar1;

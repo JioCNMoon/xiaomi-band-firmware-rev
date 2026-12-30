@@ -1,4 +1,4 @@
-// app_share_hide @ 0xc51d518  (FUN_0c3a2658)
+// app_share_hide @ 0xc51d518  (thumb)
 
 void app_share_hide(void)
 
@@ -9,7 +9,7 @@ void app_share_hide(void)
     }
     return;
   }
-  func_0x0c9d9860(0x220003);
+  FUN_0c9d9860(0x220003);
   return;
 }
 

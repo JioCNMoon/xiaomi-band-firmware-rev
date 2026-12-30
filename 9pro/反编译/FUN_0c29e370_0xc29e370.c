@@ -1,4 +1,4 @@
-//  @ 0xc29e370  (thumb)
+// FUN_0c29e370 @ 0xc29e370  (thumb)
 
 void FUN_0c29e370(void)
 
@@ -13,7 +13,7 @@ void FUN_0c29e370(void)
       iRam200cefe4 = *piRam200b9684;
       return;
     }
-    func_0x0c06b0e8(6,0x2c6c8f88,0x2c6ccdd8,0x2c6cf28a);
+    FUN_0c06b0e8(6,0x2c6c8f88,0x2c6ccdd8,0x2c6cf28a);
     *piRam200b9684 = piRam200b9684[1];
     if (*piRam200b9684 != 0) {
       iRam200cefe4 = *piRam200b9684;
@@ -27,7 +27,7 @@ void FUN_0c29e370(void)
     uVar2 = 4;
     uVar3 = 0x2c6cce2d;
   }
-  func_0x0c06b0e8(uVar2,uVar3,0x2c6ccdd8,0x2c6cf28a);
+  FUN_0c06b0e8(uVar2,uVar3,0x2c6ccdd8,0x2c6cf28a);
   return;
 }
 

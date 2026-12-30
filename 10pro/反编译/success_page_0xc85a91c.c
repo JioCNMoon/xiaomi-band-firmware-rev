@@ -1,9 +1,9 @@
-// success_page @ 0xc85a91c  (FUN_0c3a2658)
+// success_page @ 0xc85a91c  (thumb)
 
 void success_page(void)
 
 {
-  func_0x0c85f5c4();
+  FUN_0c85f5c4();
   return;
 }
 

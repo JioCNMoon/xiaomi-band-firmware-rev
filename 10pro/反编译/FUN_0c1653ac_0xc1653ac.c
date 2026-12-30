@@ -1,4 +1,4 @@
-// FUN_0c1653ac @ 0xc1653ac  (FUN_0c3a2658)
+// FUN_0c1653ac @ 0xc1653ac  (thumb)
 
 undefined4 FUN_0c1653ac(undefined4 param_1)
 

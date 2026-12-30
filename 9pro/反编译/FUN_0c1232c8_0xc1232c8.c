@@ -1,4 +1,4 @@
-//  @ 0xc1232c8  (thumb)
+// FUN_0c1232c8 @ 0xc1232c8  (thumb)
 
 bool FUN_0c1232c8(undefined4 param_1,int param_2,int param_3)
 
@@ -29,15 +29,15 @@ bool FUN_0c1232c8(undefined4 param_1,int param_2,int param_3)
     else {
       cVar4 = bVar3 + 0x37;
     }
-    func_0x0c068300(auStack_42c,0x2c688777,cVar2);
+    FUN_0c068300(auStack_42c,0x2c688777,cVar2);
     *puVar5 = auStack_42c[0];
-    func_0x0c068300(auStack_42c,0x2c688777,cVar4);
+    FUN_0c068300(auStack_42c,0x2c688777,cVar4);
     iVar6 = iVar6 + 1;
     puVar5[1] = auStack_42c[0];
     puVar5 = puVar5 + 2;
   } while (iVar6 < param_3);
   auStack_428[param_3 * 2] = 0;
-  func_0x0c06b0e8(7,0x2c653489,auStack_428);
+  FUN_0c06b0e8(7,0x2c653489,auStack_428);
   iVar6 = func_0x0c434c78(param_1,auStack_428);
   return iVar6 == 0;
 }

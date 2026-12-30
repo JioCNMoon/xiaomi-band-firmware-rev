@@ -1,4 +1,4 @@
-//  @ 0xc185be0  (thumb)
+// FUN_0c185be0 @ 0xc185be0  (thumb)
 
 void FUN_0c185be0(void)
 
@@ -20,10 +20,10 @@ void FUN_0c185be0(void)
               while( true ) {
                 while( true ) {
                   while( true ) {
-                    iVar1 = eventbus_handle_watch_only_mode_cb(unaff_r7 + 7);
+                    iVar1 = FUN_0c183340(unaff_r7 + 7);
                     if (iVar1 < 0) {
-                      func_0x0c06a1e0();
-                      func_0x0c06b0e8(6,0x2c6677f8,0x2c667578,*(undefined4 *)(unaff_r4 + 4));
+                      FUN_0c06a1e0();
+                      FUN_0c06b0e8(6,0x2c6677f8,0x2c667578,*(undefined4 *)(unaff_r4 + 4));
                       return;
                     }
                     if ((*(char *)(unaff_r7 + 7) != '\x01') ||

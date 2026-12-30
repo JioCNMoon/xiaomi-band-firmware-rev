@@ -1,4 +1,4 @@
-//  @ 0xc4f98a0  (thumb)
+// FUN_0c4f98a0 @ 0xc4f98a0  (thumb)
 
 undefined4
 FUN_0c4f98a0(int param_1,uint param_2,int param_3,uint param_4,int param_5,undefined4 param_6,
@@ -74,17 +74,17 @@ FUN_0c4f98a0(int param_1,uint param_2,int param_3,uint param_4,int param_5,undef
     for (iStack_14 = 0; iStack_14 < (int)uStack_20; iStack_14 = iStack_14 + 1) {
       aiStack_3c[6] = (param_5 * aiStack_8c[iStack_14] + aiStack_3c[iStack_14 % 6]) % 10;
       uStack_b0 = 0;
-      func_0x0c068300(&uStack_b0,0x2c7c1f20,aiStack_3c[6]);
-      func_0x0c0665b6(&uStack_ac,&uStack_b0);
+      FUN_0c068300(&uStack_b0,0x2c7c1f20,aiStack_3c[6]);
+      FUN_0c0665b6(&uStack_ac,&uStack_b0);
     }
     for (iStack_18 = 0; iStack_18 < 6; iStack_18 = iStack_18 + 1) {
       uStack_b4 = 0;
-      func_0x0c068300(&uStack_b4,0x2c7c1f20,aiStack_3c[iStack_18]);
-      func_0x0c0665b6(&uStack_ac,&uStack_b4);
+      FUN_0c068300(&uStack_b4,0x2c7c1f20,aiStack_3c[iStack_18]);
+      FUN_0c0665b6(&uStack_ac,&uStack_b4);
     }
     uVar1 = func_0x0c434888(&uStack_ac);
     *param_7 = uVar1;
-    func_0x0c0669b4(param_6,&uStack_ac);
+    FUN_0c0669b4(param_6,&uStack_ac);
     uVar1 = 0;
   }
   return uVar1;

@@ -20,7 +20,7 @@ void goto_destroy(int param_1)
   uVar1 = FUN_0c0f81c6(piVar8);
   iVar9 = 0;
   iVar7 = *piVar8;
-  func_0x0c0ff6c0(piVar8,0x47,uVar1,1,0,0);
+  FUN_0c0ff6c0(piVar8,0x47,uVar1,1,0,0);
   wxpay_send2bt(piVar8);
   iVar11 = *piVar8;
   do {
@@ -50,7 +50,7 @@ void goto_destroy(int param_1)
       *(undefined4 *)(iVar7 + 0x3c) = uVar1;
       *(int *)(param_1 + 0x30) = piVar8[1];
       if (0 < *(int *)(*(int *)(iVar10 + 0x10) + 0xc)) {
-        widget_enable(iVar10);
+        FUN_0c0f9e4e(iVar10);
       }
       return;
     }
@@ -69,7 +69,7 @@ void goto_destroy(int param_1)
             iVar3 = iVar3 + -1;
             iVar5 = iVar5 + ((uVar2 >> 7) - 0xfffffe);
           } while (iVar3 != 0);
-          func_0x0c0ff568(piVar8,iVar9);
+          FUN_0c0ff568(piVar8,iVar9);
         }
       }
       else {

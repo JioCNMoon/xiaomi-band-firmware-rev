@@ -1,4 +1,4 @@
-//  @ 0xc4b6602  (thumb)
+// FUN_0c4b6602 @ 0xc4b6602  (thumb)
 
 void FUN_0c4b6602(undefined4 *param_1,int *param_2,undefined4 param_3)
 
@@ -14,7 +14,7 @@ void FUN_0c4b6602(undefined4 *param_1,int *param_2,undefined4 param_3)
   *param_2 = (int)(puVar1 + 2);
   param_1[1] = uVar3;
   param_1[2] = uVar2;
-  param_1[3] = 0xc5364ed;
+  param_1[3] = &UNK_0c5364ed;
   return;
 }
 

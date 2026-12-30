@@ -6,7 +6,7 @@ undefined1 stopPullDownRefresh(undefined4 param_1,int param_2)
   undefined1 uVar1;
   int iVar2;
   
-  iVar2 = func_0x0c071170(0x1c);
+  iVar2 = FUN_0c071170(0x1c);
   if (param_2 != 0) {
     func_0x0c4349f0(iVar2,param_2,0x10);
     param_2 = iVar2;

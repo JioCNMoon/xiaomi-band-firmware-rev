@@ -1,4 +1,4 @@
-// coverUrl @ 0xc2e27c8  (FUN_0c3a2658)
+// coverUrl @ 0xc2e27c8  (thumb)
 
 void coverUrl(float param_1,int param_2)
 
@@ -30,11 +30,11 @@ LAB_0c2e2808:
     uVar2 = (int)param_1 + 0xe0000000U | 0x40000000;
   }
 LAB_0c2e282a:
-  iVar1 = func_0x0c2df3a0(param_2 + 0x18);
+  iVar1 = FUN_0c2df3a0(param_2 + 0x18);
   if (uVar2 != *(uint *)(iVar1 + 0xb0)) {
-    iVar1 = func_0x0c2df3a0(param_2 + 0x18);
+    iVar1 = FUN_0c2df3a0(param_2 + 0x18);
     *(uint *)(iVar1 + 0xb0) = uVar2;
-    func_0x0c2de3e4(param_2);
+    FUN_0c2de3e4(param_2);
     return;
   }
   return;

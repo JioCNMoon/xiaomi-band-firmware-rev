@@ -12,9 +12,9 @@ int remove_future_calendars_info(undefined4 param_1,char *param_2)
     if (*(int *)(param_2 + 0x10) == *(int *)(param_2 + 0x14)) {
       return iVar2;
     }
-    iVar1 = func_0x0c0f81c6(param_1);
+    iVar1 = FUN_0c0f81c6(param_1);
     if (iVar1 <= iVar2) {
-      detail_refresh(param_1,param_2,iVar2);
+      FUN_0c104918(param_1,param_2,iVar2);
       goto LAB_0c104a42;
     }
   }

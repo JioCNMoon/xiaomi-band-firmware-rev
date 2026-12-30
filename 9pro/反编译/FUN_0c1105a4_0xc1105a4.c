@@ -1,4 +1,4 @@
-//  @ 0xc1105a4  (thumb)
+// FUN_0c1105a4 @ 0xc1105a4  (thumb)
 
 uint FUN_0c1105a4(undefined2 param_1,int param_2,undefined4 param_3)
 
@@ -28,12 +28,12 @@ uint FUN_0c1105a4(undefined2 param_1,int param_2,undefined4 param_3)
     if (puVar3 != (undefined2 *)0x0) {
       *puVar3 = 0x106;
       puVar3[4] = param_1;
-      func_0x0c1166b8();
+      FUN_0c1166b8();
       FUN_0c110210(uRam200bb7e8,12000);
       uVar6 = (uint)bRam200bbc30;
       if (uVar6 == 0) {
         uRam200bbd18 = 0x1e;
-        uVar6 = func_0x0c1166d6();
+        uVar6 = trans_view_type_first();
         if (uVar6 == 0) {
           FUN_0c110210(uRam200bb7e8,12000);
           bVar5 = bRam200bbc30;
@@ -58,13 +58,13 @@ uint FUN_0c1105a4(undefined2 param_1,int param_2,undefined4 param_3)
       else {
         uVar4 = 0x2c64d52c;
       }
-      func_0x0c06b0e8(3,uVar4,uVar6);
+      FUN_0c06b0e8(3,uVar4,uVar6);
       goto LAB_0c110626;
     }
     bVar5 = 3;
     uVar4 = 0x2c64d500;
 LAB_0c1105f0:
-    func_0x0c06b0e8(3,uVar4,bVar5);
+    FUN_0c06b0e8(3,uVar4,bVar5);
   }
   uVar6 = 3;
 LAB_0c110626:

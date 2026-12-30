@@ -1,4 +1,4 @@
-//  @ 0xc1ffce4  (thumb)
+// FUN_0c1ffce4 @ 0xc1ffce4  (thumb)
 
 void FUN_0c1ffce4(int param_1,undefined4 param_2)
 
@@ -15,13 +15,14 @@ void FUN_0c1ffce4(int param_1,undefined4 param_2)
   else {
     uVar1 = 0xd;
   }
-  func_0x0c1bc8b8(*(undefined4 *)(param_1 + 0x34),*(undefined4 *)(param_1 + 0x2c),uVar1,0,8);
+  watch_sport_swim_outdoor
+            (*(undefined4 *)(param_1 + 0x34),*(undefined4 *)(param_1 + 0x2c),uVar1,0,8);
   uVar1 = FUN_0c1debbc(param_1);
   *(undefined4 *)(param_1 + 0x30) = uVar1;
-  func_0x0c2eee14(uVar1,0x200c90b8,0xff,0);
-  func_0x0c1c303a(*(undefined4 *)(param_1 + 0x30),0xff646464,0);
+  FUN_0c2eee14(uVar1,0x200c90b8,0xff,0);
+  FUN_0c1c303a(*(undefined4 *)(param_1 + 0x30),0xff646464,0);
   get_connect_state(*(undefined4 *)(param_1 + 0x30),1);
-  func_0x0c1baf58(*(undefined4 *)(param_1 + 0x30),0x105,0x25);
+  FUN_0c1baf58(*(undefined4 *)(param_1 + 0x30),0x105,0x25);
   if ((cRam200c9008 == '\t') || (cRam200c9008 == '\x11')) {
     uVar2 = 0xfffffffd;
     uVar1 = 0x11;
@@ -30,8 +31,9 @@ void FUN_0c1ffce4(int param_1,undefined4 param_2)
     uVar2 = 3;
     uVar1 = 0x14;
   }
-  func_0x0c1bc8b8(*(undefined4 *)(param_1 + 0x30),*(undefined4 *)(param_1 + 0x34),uVar1,uVar2,0);
-  func_0x0c1ffd8c(param_1,param_2);
+  watch_sport_swim_outdoor
+            (*(undefined4 *)(param_1 + 0x30),*(undefined4 *)(param_1 + 0x34),uVar1,uVar2,0);
+  FUN_0c1ffd8c(param_1,param_2);
   return;
 }
 

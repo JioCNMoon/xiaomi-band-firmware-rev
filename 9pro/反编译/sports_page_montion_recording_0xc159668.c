@@ -58,7 +58,7 @@ sports_page_montion_recording
   uStack_100 = param_7;
   uStack_104 = param_8;
   iStack_c8 = *(int *)(param_1 + 0x18);
-  uVar15 = main_reflush();
+  uVar15 = FUN_0c150a38();
   uVar3 = (undefined4)((ulonglong)uVar15 >> 0x20);
   if ((int)uVar15 != 0) {
     return 0x600000000;

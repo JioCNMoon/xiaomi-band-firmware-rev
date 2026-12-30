@@ -1,4 +1,4 @@
-//  @ 0xc23e880  (thumb)
+// FUN_0c23e880 @ 0xc23e880  (thumb)
 
 void FUN_0c23e880(undefined4 *param_1)
 
@@ -18,7 +18,7 @@ void FUN_0c23e880(undefined4 *param_1)
       cRam200cbf05 = '\0';
       uVar1 = 0x2c6a8b9a;
     }
-    func_0x0c1e17d8(*param_1,uVar1);
+    ingore_call_or_msg(*param_1,uVar1);
   }
   return;
 }

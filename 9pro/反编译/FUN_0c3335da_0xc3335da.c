@@ -1,4 +1,4 @@
-//  @ 0xc3335da  (thumb)
+// FUN_0c3335da @ 0xc3335da  (thumb)
 
 void FUN_0c3335da(int param_1,undefined4 param_2,undefined4 param_3,short *param_4)
 
@@ -27,7 +27,7 @@ LAB_0c333624:
       (**(code **)*puRam200d5140)(*(undefined4 *)(iStack_1c + 8),8,param_4 + 1);
     }
   }
-  func_0x0c070790(param_4);
+  FUN_0c070790(param_4);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc4bf8fc  (thumb)
+// FUN_0c4bf8fc @ 0xc4bf8fc  (thumb)
 
 undefined4 FUN_0c4bf8fc(undefined4 *param_1,int param_2,undefined4 param_3)
 
@@ -6,7 +6,7 @@ undefined4 FUN_0c4bf8fc(undefined4 *param_1,int param_2,undefined4 param_3)
   int iStack_c;
   undefined4 uStack_8;
   
-  *param_1 = 0xc53f725;
+  *param_1 = &UNK_0c53f725;
   iStack_c = param_2;
   uStack_8 = param_3;
   miwear_ble_net_fast_req(&iStack_c);

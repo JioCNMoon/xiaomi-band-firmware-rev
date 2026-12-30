@@ -1,4 +1,4 @@
-//  @ 0xc4b8268  (thumb)
+// FUN_0c4b8268 @ 0xc4b8268  (thumb)
 
 int FUN_0c4b8268(undefined4 param_1)
 
@@ -37,9 +37,9 @@ int FUN_0c4b8268(undefined4 param_1)
     *(undefined4 *)(iVar1 + 0x2e8) = uStack_34;
     *(undefined4 *)(iVar1 + 0x2ec) = uStack_30;
     *(undefined4 *)(iVar1 + 0x2f0) = uStack_2c;
-    uVar2 = func_0x0c4b4b20();
+    uVar2 = FUN_0c4b4b20();
     *(undefined4 *)(iVar1 + 0x2f4) = uVar2;
-    uVar2 = func_0x0c4b61e4(1);
+    uVar2 = FUN_0c4b61e4(1);
     *(undefined4 *)(iVar1 + 0x2f8) = uVar2;
     FUN_0c4b6c20(0,&uStack_58,0x10,0x7b,&uStack_24);
     *(undefined4 *)(iVar1 + 0x2fc) = uStack_58;

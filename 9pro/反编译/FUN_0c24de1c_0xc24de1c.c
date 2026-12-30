@@ -1,4 +1,4 @@
-//  @ 0xc24de1c  (thumb)
+// FUN_0c24de1c @ 0xc24de1c  (thumb)
 
 void FUN_0c24de1c(void)
 
@@ -22,13 +22,13 @@ void FUN_0c24de1c(void)
     }
     else {
       if (*(int *)(iVar1 + 0x60) != 0) {
-        func_0x0c3be240();
+        FUN_0c3be240();
         return;
       }
       uVar2 = 0x2c661f8e;
     }
   }
-  func_0x0c06b0e8(3,0x2c69f2c0,0x2c6b1b91,0x2c6adc00,uVar2);
+  FUN_0c06b0e8(3,0x2c69f2c0,0x2c6b1b91,0x2c6adc00,uVar2);
   return;
 }
 

@@ -1,4 +1,4 @@
-// as_master @ 0xc5c5080  (FUN_0c3a2658)
+// as_master @ 0xc5c5080  (thumb)
 
 undefined4
 as_master(undefined4 param_1,undefined4 *param_2,uint param_3,undefined4 *param_4,uint *param_5)

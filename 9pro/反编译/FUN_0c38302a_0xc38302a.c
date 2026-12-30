@@ -1,4 +1,4 @@
-//  @ 0xc38302a  (thumb)
+// FUN_0c38302a @ 0xc38302a  (thumb)
 
 undefined4 FUN_0c38302a(undefined4 param_1,int *param_2,int param_3,int *param_4)
 
@@ -22,7 +22,7 @@ undefined4 FUN_0c38302a(undefined4 param_1,int *param_2,int param_3,int *param_4
   for (; (param_2 != unaff_r5 && (unaff_r5[2] != param_3)); unaff_r5 = (int *)unaff_r5[1]) {
   }
   *(int *)(unaff_r7 + 4) = param_3;
-  piVar1 = (int *)func_0x0c4916d8(0xc);
+  piVar1 = (int *)FUN_0c4916d8(0xc);
   piVar1[2] = unaff_r6;
   *(int **)(*unaff_r5 + 4) = piVar1;
   *piVar1 = *unaff_r5;

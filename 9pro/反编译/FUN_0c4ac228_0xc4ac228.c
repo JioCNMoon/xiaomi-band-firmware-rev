@@ -1,4 +1,4 @@
-//  @ 0xc4ac228  (thumb)
+// FUN_0c4ac228 @ 0xc4ac228  (thumb)
 
 void FUN_0c4ac228(void)
 
@@ -28,11 +28,11 @@ void FUN_0c4ac228(void)
         (**(code **)(pcVar1 + 0x50))();
       }
       if (-1 < (int)uRam200aed2c) {
-        func_0x0c4ad11c(uRam200aed2c & 0xff);
+        FUN_0c4ad11c(uRam200aed2c & 0xff);
         uRam200aed2c = 0xffffffff;
       }
       if (-1 < (int)uRam200aed24) {
-        func_0x0c4ad11c(uRam200aed24 & 0xff);
+        FUN_0c4ad11c(uRam200aed24 & 0xff);
         uRam200aed24 = 0xffffffff;
       }
       uRam200ea208 = 0;

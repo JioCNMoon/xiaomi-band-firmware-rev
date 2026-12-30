@@ -1,4 +1,4 @@
-//  @ 0xc0fed50  (thumb)
+// FUN_0c0fed50 @ 0xc0fed50  (thumb)
 
 void FUN_0c0fed50(undefined4 param_1,int param_2,int param_3,undefined4 param_4,byte param_5)
 
@@ -30,8 +30,8 @@ void FUN_0c0fed50(undefined4 param_1,int param_2,int param_3,undefined4 param_4,
         if ((uVar3 == 3) || (iVar1 = FUN_0c0fed24(param_2,auStack_20,0,3,uVar6), iVar1 != 0)) {
           param_2 = param_3;
         }
-        uVar3 = func_0x0c0f7f2c(param_1,param_2);
-        func_0x0c0fa220(param_1,0x2c64b2f4);
+        uVar3 = FUN_0c0f7f2c(param_1,param_2);
+        FUN_0c0fa220(param_1,0x2c64b2f4);
         uVar2 = extraout_r1;
 LAB_0c0fedb0:
       } while (uVar5 == 0x13);
@@ -41,7 +41,7 @@ LAB_0c0fedb0:
     }
     uVar4 = 0x2c64b338;
 LAB_0c0fedc8:
-    func_0x0c0faaa4(param_1,param_3,uVar4);
+    nfc_tap_pay_success(param_1,param_3,uVar4);
   }
   return;
 }

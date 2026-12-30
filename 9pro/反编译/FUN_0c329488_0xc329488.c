@@ -1,4 +1,4 @@
-//  @ 0xc329488  (thumb)
+// FUN_0c329488 @ 0xc329488  (thumb)
 
 void FUN_0c329488(int param_1,undefined4 param_2,undefined2 *param_3)
 
@@ -21,7 +21,7 @@ void FUN_0c329488(int param_1,undefined4 param_2,undefined2 *param_3)
         iVar4 = FUN_0c32719c(iVar4,iVar1);
         if (iVar4 == 0) goto LAB_0c3294f2;
       } while (*(char *)(iVar4 + 9) != '\0');
-      iVar2 = func_0x0c46a0f4(*(undefined1 *)(iVar4 + 8),2);
+      iVar2 = FUN_0c46a0f4(*(undefined1 *)(iVar4 + 8),2);
     } while (-1 < iVar2 << 0x1f);
     uVar3 = FUN_0c3271e4(*(undefined2 *)(iVar4 + 6));
     FUN_0c3292b4(iVar4);
@@ -31,7 +31,7 @@ void FUN_0c329488(int param_1,undefined4 param_2,undefined2 *param_3)
     }
   }
 LAB_0c3294f2:
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

@@ -13,7 +13,7 @@ void view_chart_min_max_value_render(undefined4 param_1)
     }
   }
   else {
-    func_0x0c14d222(param_1,0x2c661d66);
+    FUN_0c14d222(param_1,0x2c661d66);
   }
   return;
 }

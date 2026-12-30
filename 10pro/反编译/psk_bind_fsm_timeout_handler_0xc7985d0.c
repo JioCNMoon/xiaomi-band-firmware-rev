@@ -1,4 +1,4 @@
-// psk_bind_fsm_timeout_handler @ 0xc7985d0  (FUN_0c3a2658)
+// psk_bind_fsm_timeout_handler @ 0xc7985d0  (thumb)
 
 void psk_bind_fsm_timeout_handler(int param_1,uint param_2)
 
@@ -13,9 +13,9 @@ void psk_bind_fsm_timeout_handler(int param_1,uint param_2)
   else {
     iVar2 = (uint)(param_2 == 0xc) * 0x3dcccccd + (uint)(param_2 != 0xc) * 0x3b03126f;
   }
-  iVar1 = func_0x0c689664(0x10);
+  iVar1 = FUN_0c689664(0x10);
   if (iVar1 != 0) {
-    func_0x0c79e3fc(iVar2);
+    FUN_0c79e3fc(iVar2);
   }
   *(int *)(param_1 + 0x44) = iVar1;
   return;

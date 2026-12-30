@@ -1,4 +1,4 @@
-// lv_vg_lite_draw_grad_helper @ 0xc04a40a  (FUN_0c3a2658)
+// lv_vg_lite_draw_grad_helper @ 0xc04a40a  (thumb)
 
 uint lv_vg_lite_draw_grad_helper(int param_1,uint param_2,undefined4 param_3,undefined4 param_4)
 
@@ -13,15 +13,15 @@ uint lv_vg_lite_draw_grad_helper(int param_1,uint param_2,undefined4 param_3,und
   bool in_CY;
   
   if (!in_CY || in_ZR) goto LAB_0c04a42a;
-  func_0x0c026cd0(0x12,0x200c3466,0x200c3486,param_1,param_4);
+  FUN_0c026cd0(0x12,0x200c3466,0x200c3486,param_1,param_4);
   uVar2 = 0xc81;
   while( true ) {
     func_0x0c04ced4(0x200c3486,uVar2,0x200c3264);
 LAB_0c04a42a:
-    func_0x0c049ca8();
+    FUN_0c049ca8();
     iVar3 = param_1 * 0x2c;
     if (*(char *)(iVar3 + 0x200f8ac0) != '\0') break;
-    func_0x0c026cd0(0x12,0x200c3466,0x200c3486,param_1,param_4);
+    FUN_0c026cd0(0x12,0x200c3466,0x200c3486,param_1,param_4);
     uVar2 = 0xc87;
   }
   uVar6 = param_2 & 1;
@@ -48,7 +48,7 @@ LAB_0c04a42a:
     }
     uVar6 = uVar6 + iVar5;
   }
-  func_0x0c049ccc();
+  FUN_0c049ccc();
   return uVar6;
 }
 

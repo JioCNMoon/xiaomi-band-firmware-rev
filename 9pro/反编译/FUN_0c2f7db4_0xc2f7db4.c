@@ -1,4 +1,4 @@
-//  @ 0xc2f7db4  (thumb)
+// FUN_0c2f7db4 @ 0xc2f7db4  (thumb)
 
 uint FUN_0c2f7db4(int param_1)
 
@@ -52,31 +52,31 @@ uint FUN_0c2f7db4(int param_1)
   if (uVar3 < 0x225) {
     if (uVar3 < 0x57) {
       func_0x0c434b28(iVar8 + 0x1c,iVar8,uVar3);
-      func_0x0c0721d0(*(undefined4 *)(param_1 + 0x30),uVar3 + 0x1c);
+      compareExchange(*(undefined4 *)(param_1 + 0x30),uVar3 + 0x1c);
       goto LAB_0c2f7ee4;
     }
   }
   else {
     uVar3 = 0x224;
-    func_0x0c072288(iVar1,*(int *)(iVar1 + 8) + -0x224);
+    FUN_0c072288(iVar1,*(int *)(iVar1 + 8) + -0x224);
   }
   iVar4 = *(int *)(param_1 + 0x30);
   *(undefined4 *)(param_1 + 0x30) = 0;
-  iVar1 = func_0x0c45b694(param_1);
+  iVar1 = FUN_0c45b694(param_1);
   if (iVar1 != 0) {
     *(undefined2 *)(param_1 + 0x3c) = 0;
     *(int *)(param_1 + 0x30) = iVar4;
     FUN_0c2f7010(param_1);
     return 0;
   }
-  iVar1 = func_0x0c07200c(*(undefined4 *)(param_1 + 0x30),iVar8,0x14,0,0,0);
+  iVar1 = forEach(*(undefined4 *)(param_1 + 0x30),iVar8,0x14,0,0,0);
   if (iVar1 != 0x14) {
     *(undefined2 *)(param_1 + 0x3c) = 0;
     FUN_0c2f7010(param_1);
-    func_0x0c072184(iVar4);
+    FUN_0c072184(iVar4);
     return 0;
   }
-  func_0x0c0721d0(*(int *)(param_1 + 0x30),*(int *)(*(int *)(param_1 + 0x30) + 8) + 8);
+  compareExchange(*(int *)(param_1 + 0x30),*(int *)(*(int *)(param_1 + 0x30) + 8) + 8);
   piVar5 = *(int **)(param_1 + 0x30);
   piVar5[2] = piVar5[2] + *(int *)(iVar4 + 8);
   *(undefined4 *)(iVar4 + 8) = 0;
@@ -88,8 +88,8 @@ uint FUN_0c2f7db4(int param_1)
   iVar8 = *(int *)(param_1 + 0x30) + *(byte *)(*(int *)(param_1 + 0x30) + 5) + 0xc;
 LAB_0c2f7ee4:
   *(ushort *)(param_1 + 0x3c) = uVar3 + 0x1c;
-  func_0x0c45bd30(*(byte *)(*(int *)(param_1 + 0x30) + 5) + 0xc + *(int *)(param_1 + 0x30),
-                  uVar3 + 0x1c,1,param_1 + 0x24,iVar8 + 0xc,0x40,0);
+  FUN_0c45bd30(*(byte *)(*(int *)(param_1 + 0x30) + 5) + 0xc + *(int *)(param_1 + 0x30),uVar3 + 0x1c
+               ,1,param_1 + 0x24,iVar8 + 0xc,0x40,0);
   *(undefined2 *)(iVar8 + 0x16) = 0;
   *(undefined2 *)(iVar8 + 0x14) = 0x303;
   *(undefined2 *)(iVar8 + 0x18) = 0;

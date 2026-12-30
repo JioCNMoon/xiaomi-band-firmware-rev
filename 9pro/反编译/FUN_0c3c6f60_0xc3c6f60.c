@@ -1,4 +1,4 @@
-//  @ 0xc3c6f60  (thumb)
+// FUN_0c3c6f60 @ 0xc3c6f60  (thumb)
 
 void FUN_0c3c6f60(int *param_1)
 
@@ -25,10 +25,10 @@ void FUN_0c3c6f60(int *param_1)
       break;
     case 5:
       if (*(int *)(iVar2 + 0x50) != 0) {
-        func_0x0c1d8698();
+        FUN_0c1d8698();
         *(undefined4 *)(iVar2 + 0x50) = 0;
       }
-      iVar3 = func_0x0c1da288(&UNK_0c446f27,200,iVar3);
+      iVar3 = FUN_0c1da288(&UNK_0c446f27,200,iVar3);
       *(int *)(iVar2 + 0x50) = iVar3;
       *(undefined4 *)(iVar3 + 0x10) = 1;
     }
@@ -39,7 +39,7 @@ void FUN_0c3c6f60(int *param_1)
     }
 code_r0x0c3c6f90:
     if (*(int *)(iVar2 + 0x50) != 0) {
-      func_0x0c1d8698();
+      FUN_0c1d8698();
       *(undefined4 *)(iVar2 + 0x50) = 0;
     }
   }

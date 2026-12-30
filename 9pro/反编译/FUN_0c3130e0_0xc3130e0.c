@@ -1,4 +1,4 @@
-//  @ 0xc3130e0  (thumb)
+// FUN_0c3130e0 @ 0xc3130e0  (thumb)
 
 void FUN_0c3130e0(undefined4 *param_1,int param_2)
 
@@ -8,7 +8,7 @@ void FUN_0c3130e0(undefined4 *param_1,int param_2)
   undefined4 uVar3;
   
   if (*(char *)(param_1 + 3) == '\x01') {
-    uVar1 = func_0x0c071170(6);
+    uVar1 = FUN_0c071170(6);
     func_0x0c4349f0(uVar1,param_1[1] + 0x38,6);
     uVar2 = 0x30a7c408;
   }

@@ -1,4 +1,4 @@
-// focus_total_label @ 0xc2d3420  (FUN_0c3a2658)
+// focus_total_label @ 0xc2d3420  (thumb)
 
 void focus_total_label(int param_1,char *param_2)
 
@@ -34,7 +34,7 @@ void focus_total_label(int param_1,char *param_2)
 joined_r0x0c2d34d4:
     if (apcStack_1c[0] != (char *)0x0) {
 LAB_0c2d3458:
-      iVar2 = func_0x0c2d22dc(iVar6 + 0x44,apcStack_1c);
+      iVar2 = FUN_0c2d22dc(iVar6 + 0x44,apcStack_1c);
       if (iVar2 == 0) {
         iVar3 = *(int *)(iVar6 + 0x4c);
         *(char **)(iVar6 + 0x4c) = apcStack_1c[0] + iVar3;
@@ -61,8 +61,8 @@ LAB_0c2d3458:
     }
   }
 LAB_0c2d34b4:
-  func_0x0c2d2584(iVar6 + 0x44,0x2cb32300);
-  func_0x0c130d20(3,0x2ccbbf4c,param_2);
+  FUN_0c2d2584(iVar6 + 0x44,0x2cb32300);
+  FUN_0c130d20(3,0x2ccbbf4c,param_2);
   return;
 }
 

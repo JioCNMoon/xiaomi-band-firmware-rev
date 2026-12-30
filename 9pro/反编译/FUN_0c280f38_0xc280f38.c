@@ -1,4 +1,4 @@
-//  @ 0xc280f38  (thumb)
+// FUN_0c280f38 @ 0xc280f38  (thumb)
 
 void FUN_0c280f38(undefined4 param_1,undefined1 *param_2)
 
@@ -22,7 +22,7 @@ void FUN_0c280f38(undefined4 param_1,undefined1 *param_2)
   }
   FUN_0c2807c4(uVar1,param_2);
   FUN_0c27cfd8(uVar1,param_2);
-  uVar2 = func_0x0c0645e0(0x2c6bf60b);
+  uVar2 = FUN_0c0645e0(0x2c6bf60b);
   FUN_0c280984(uVar1,param_2,uVar2);
   return;
 }

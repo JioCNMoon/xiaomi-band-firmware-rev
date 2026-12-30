@@ -1,4 +1,4 @@
-//  @ 0xc2198a0  (thumb)
+// FUN_0c2198a0 @ 0xc2198a0  (thumb)
 
 void FUN_0c2198a0(int param_1)
 
@@ -11,12 +11,12 @@ void FUN_0c2198a0(int param_1)
   
   pcVar1 = *(char **)(param_1 + 0xc);
   if (pcVar1 == (char *)0x0) {
-    func_0x0c06b0e8(3,0x2c69a606,0x2c6ea7f5,0x2c69be41);
+    FUN_0c06b0e8(3,0x2c69a606,0x2c6ea7f5,0x2c69be41);
   }
   else {
     func_0x0c4349c0(auStack_3c,0,0x2c);
     if (*pcVar1 == '\x01') {
-      func_0x0c06b0e8(6,0x2c69a62a,0x2c6ea7f5,0x2c69be41,*(undefined4 *)(pcVar1 + 4));
+      FUN_0c06b0e8(6,0x2c69a62a,0x2c6ea7f5,0x2c69be41,*(undefined4 *)(pcVar1 + 4));
       if (*(short *)(iRam200cacac + 0x16) == 2) {
         uStack_38 = 0x20007;
         uStack_34 = 9;
@@ -25,11 +25,11 @@ void FUN_0c2198a0(int param_1)
         uStack_38 = 0x100006;
       }
       uStack_30 = (uint)(byte)pcVar1[0xc];
-      func_0x0c3ca7b4(auStack_3c);
+      FUN_0c3ca7b4(auStack_3c);
     }
     else if (*pcVar1 == '\x02') {
-      func_0x0c06b0e8(6,0x2c69a653,0x2c6ea7f5,0x2c69be41,*(undefined4 *)(pcVar1 + 4));
-      func_0x0c3b466c(0x100002,*(undefined4 *)(pcVar1 + 0x10),1);
+      FUN_0c06b0e8(6,0x2c69a653,0x2c6ea7f5,0x2c69be41,*(undefined4 *)(pcVar1 + 4));
+      bg_img_opa(0x100002,*(undefined4 *)(pcVar1 + 0x10),1);
       if (iRam200cacac != 0) {
         (*pcRam200a1d54)(*(undefined4 *)(iRam200cacac + 0x14));
       }

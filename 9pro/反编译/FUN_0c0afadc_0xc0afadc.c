@@ -1,4 +1,4 @@
-//  @ 0xc0afadc  (thumb)
+// FUN_0c0afadc @ 0xc0afadc  (thumb)
 
 ushort FUN_0c0afadc(int *param_1)
 

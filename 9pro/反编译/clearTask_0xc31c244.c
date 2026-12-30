@@ -9,10 +9,10 @@ void clearTask(undefined4 param_1,undefined4 param_2,int param_3,undefined4 para
   int iVar4;
   int *piVar5;
   
-  iVar1 = func_0x0c316ef8(*(undefined2 *)(param_3 + 4),*(undefined1 *)(param_3 + 6),param_3,param_4,
-                          param_4);
+  iVar1 = FUN_0c316ef8(*(undefined2 *)(param_3 + 4),*(undefined1 *)(param_3 + 6),param_3,param_4,
+                       param_4);
   if (iVar1 != 0) {
-    func_0x0c46a6f2(*piRam200d4e88 + 0x10,iVar1);
+    FUN_0c46a6f2(*piRam200d4e88 + 0x10,iVar1);
     if (*(byte *)(param_3 + 6) < 4) {
       piVar5 = *(int **)*piRam200d4e88;
 LAB_0c31c280:
@@ -41,9 +41,9 @@ LAB_0c31c280:
         goto LAB_0c31c280;
       }
     }
-    func_0x0c070790(iVar1 + -8);
+    FUN_0c070790(iVar1 + -8);
   }
-  func_0x0c070790(param_3);
+  FUN_0c070790(param_3);
   return;
 }
 

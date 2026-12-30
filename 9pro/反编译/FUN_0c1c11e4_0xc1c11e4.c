@@ -1,4 +1,4 @@
-//  @ 0xc1c11e4  (thumb)
+// FUN_0c1c11e4 @ 0xc1c11e4  (thumb)
 
 undefined4 FUN_0c1c11e4(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -28,8 +28,8 @@ undefined4 FUN_0c1c11e4(int param_1,int param_2,undefined4 param_3,undefined4 pa
         uVar5 = *(byte *)(iVar3 + 0x1a) & 0xffffffc0 | uVar2 & 0x3f;
         *(char *)(iVar3 + 0x1a) = (char)uVar5;
         iVar3 = *(int *)(param_1 + 8);
-        uVar1 = func_0x0c1d998c(*(undefined4 *)(iVar3 + 0xc),(*(byte *)(iVar3 + 0x1a) & 0x3f) * 0xc,
-                                uVar2,uVar5,param_4);
+        uVar1 = FUN_0c1d998c(*(undefined4 *)(iVar3 + 0xc),(*(byte *)(iVar3 + 0x1a) & 0x3f) * 0xc,
+                             uVar2,uVar5,param_4);
         *(undefined4 *)(iVar3 + 0xc) = uVar1;
         return 1;
       }

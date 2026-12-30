@@ -26,14 +26,14 @@ undefined4 captrue_audio_callback(void)
   else {
     fVar6 = fVar6 * 0.0443 + fVar7 * 0.8569 + 0.5987;
   }
-  uVar3 = func_0x0c402ab0(fVar6);
+  uVar3 = FUN_0c402ab0(fVar6);
   if (unaff_r7 < 0x47) {
     if (unaff_r7 < 0x43) {
       if ((((unaff_r7 - 0xb < 0x33) && (uVar3 == 0x48)) &&
           (fVar6 != 5.5 && fVar6 < 5.5 == NAN(fVar6))) && (unaff_s22 < 3.0 == NAN(unaff_s22))) {
-        uVar4 = func_0x0c486028(-(unaff_s22 * 89.643) + unaff_s22 * 16.429 * unaff_s22 + 193.0);
-        uVar5 = func_0x0c48d444(uVar4);
-        bVar1 = func_0x0c486688((int)uVar5,(int)((ulonglong)uVar5 >> 0x20));
+        uVar4 = FUN_0c486028(-(unaff_s22 * 89.643) + unaff_s22 * 16.429 * unaff_s22 + 193.0);
+        uVar5 = FUN_0c48d444(uVar4);
+        bVar1 = FUN_0c486688((int)uVar5,(int)((ulonglong)uVar5 >> 0x20));
         uVar3 = (uint)bVar1;
         if (0x5f < uVar3) {
           uVar3 = 0x60;

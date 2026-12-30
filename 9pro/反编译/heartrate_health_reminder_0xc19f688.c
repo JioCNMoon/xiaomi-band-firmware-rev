@@ -33,9 +33,9 @@ void heartrate_health_reminder(int param_1,int param_2,int param_3)
   piStack_1c = piVar1;
   if ((piStack_1c != (int *)0x0) &&
      (cVar2 = (char)piStack_1c[2] + -1, *(char *)(piStack_1c + 2) = cVar2, cVar2 == '\0')) {
-    func_0x0c18779a(param_1 + 0x1c,&piStack_1c);
-    func_0x0c187988(param_1,param_2,0,param_3);
-    func_0x0c17fdac(piStack_1c);
+    FUN_0c18779a(param_1 + 0x1c,&piStack_1c);
+    FUN_0c187988(param_1,param_2,0,param_3);
+    FUN_0c17fdac(piStack_1c);
   }
   return;
 }

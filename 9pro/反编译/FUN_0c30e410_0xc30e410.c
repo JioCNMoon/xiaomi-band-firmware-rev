@@ -1,4 +1,4 @@
-//  @ 0xc30e410  (thumb)
+// FUN_0c30e410 @ 0xc30e410  (thumb)
 
 void FUN_0c30e410(int param_1,byte param_2,undefined4 param_3,undefined4 param_4)
 
@@ -12,8 +12,8 @@ void FUN_0c30e410(int param_1,byte param_2,undefined4 param_3,undefined4 param_4
     iVar3 = *(int *)(iVar2 + -8);
     if (((*(byte *)(iVar2 + 8) & param_2) != 0) &&
        (bVar1 = *(byte *)(iVar2 + 8) & ~param_2, *(byte *)(iVar2 + 8) = bVar1, (bVar1 & 3) == 0)) {
-      func_0x0c46a6f2((int *)(param_1 + 0x50),iVar2,param_3,0,param_4);
-      func_0x0c070790(iVar2 + -8);
+      FUN_0c46a6f2((int *)(param_1 + 0x50),iVar2,param_3,0,param_4);
+      FUN_0c070790(iVar2 + -8);
     }
   }
   return;

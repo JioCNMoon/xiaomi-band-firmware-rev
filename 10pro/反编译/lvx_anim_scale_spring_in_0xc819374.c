@@ -1,4 +1,4 @@
-// lvx_anim_scale_spring_in @ 0xc819374  (FUN_0c3a2658)
+// lvx_anim_scale_spring_in @ 0xc819374  (thumb)
 
 void lvx_anim_scale_spring_in(undefined4 param_1,uint param_2,int param_3,int *param_4)
 
@@ -103,7 +103,7 @@ LAB_0c819436:
     }
 LAB_0c819448:
     *(int *)((int)register0x00000054 + -0x58) = 0;
-    puVar2 = (undefined4 *)func_0x0c689664(0x28);
+    puVar2 = (undefined4 *)FUN_0c689664(0x28);
     if (puVar2 == (undefined4 *)0x0) goto LAB_0c819408;
     uVar6 = 0x2cda7e8c;
   }
@@ -121,7 +121,7 @@ LAB_0c819448:
     *(int *)((int)register0x00000054 + -0x38) = 0;
 LAB_0c8193de:
     *(int *)((int)register0x00000054 + -0x58) = 0;
-    puVar2 = (undefined4 *)func_0x0c689664(0x28);
+    puVar2 = (undefined4 *)FUN_0c689664(0x28);
     if (puVar2 == (undefined4 *)0x0) goto LAB_0c819408;
     uVar6 = 0x2cda7ed4;
   }

@@ -30,7 +30,7 @@ void perpt_update_sche_num
   iVar2 = FUN_0c1005f6();
   if (iVar2 == 0) {
 LAB_0c103eb8:
-    func_0x0c0fab24();
+    FUN_0c0fab24();
 LAB_0c103ebe:
     if (*(int *)(unaff_r7 + 0x20) < (int)(uint)(*(int *)(unaff_r7 + 0x1c) == 0)) {
       uVar5 = 0;
@@ -66,7 +66,7 @@ LAB_0c103e76:
           iVar2 = *(int *)(unaff_r7 + 0x1c);
           iVar10 = *(int *)(unaff_r7 + 0x20);
         }
-        uVar15 = func_0x0c486a24(iVar9,iVar3,iVar2,iVar10);
+        uVar15 = FUN_0c486a24(iVar9,iVar3,iVar2,iVar10);
         unaff_r8[2] = uVar15;
         *(undefined1 *)(unaff_r8 + 3) = 3;
         goto LAB_0c103f02;
@@ -78,9 +78,9 @@ LAB_0c103e76:
     uVar6 = 0;
     uVar4 = (undefined4)((ulonglong)uVar15 >> 0x20);
     puVar12 = (undefined4 *)uVar15;
-    iVar2 = func_0x0c4865a8(puVar12,uVar4,0,0,param_2,param_3,param_4);
+    iVar2 = FUN_0c4865a8(puVar12,uVar4,0,0,param_2,param_3,param_4);
     if (iVar2 != 0) {
-      func_0x0c0fa220();
+      FUN_0c0fa220();
       uVar4 = *(undefined4 *)(unaff_r7 + 0x18);
       *(undefined1 *)(unaff_r8 + 7) = uVar6;
       iVar2 = *(int *)(unaff_r7 + 0x20);
@@ -109,8 +109,7 @@ LAB_0c103e76:
           iVar2 = FUN_0c1005f6(puVar12,unaff_r7 + 0x58);
           if (iVar2 == 0) goto LAB_0c103eb8;
         }
-        iVar2 = func_0x0c4865f8(*(undefined4 *)(unaff_r7 + 0x58),*(undefined4 *)(unaff_r7 + 0x5c),0,
-                                0);
+        iVar2 = FUN_0c4865f8(*(undefined4 *)(unaff_r7 + 0x58),*(undefined4 *)(unaff_r7 + 0x5c),0,0);
         if (iVar2 == 0) goto LAB_0c103ebe;
         if (*(int *)(unaff_r7 + 0x20) < 0) goto LAB_0c103e98;
         uVar5 = 0xffffffff;
@@ -121,13 +120,13 @@ LAB_0c103e76:
     }
     *(undefined8 *)(unaff_r7 + 0x20) = *(undefined8 *)(unaff_r7 + 0x48);
     uVar13 = *(undefined8 *)(unaff_r7 + 0x50);
-    iVar2 = func_0x0c4865f8(puVar12,uVar4,0,0);
+    iVar2 = FUN_0c4865f8(puVar12,uVar4,0,0);
     if (iVar2 == 0) {
-      iVar2 = func_0x0c4865bc(*(undefined4 *)(unaff_r7 + 0x20),*(undefined4 *)(unaff_r7 + 0x24),
-                              (int)uVar13,(int)((ulonglong)uVar13 >> 0x20));
+      iVar2 = FUN_0c4865bc(*(undefined4 *)(unaff_r7 + 0x20),*(undefined4 *)(unaff_r7 + 0x24),
+                           (int)uVar13,(int)((ulonglong)uVar13 >> 0x20));
     }
     else {
-      iVar2 = func_0x0c4865f8(*(undefined4 *)(unaff_r7 + 0x20),*(undefined4 *)(unaff_r7 + 0x24));
+      iVar2 = FUN_0c4865f8(*(undefined4 *)(unaff_r7 + 0x20),*(undefined4 *)(unaff_r7 + 0x24));
     }
     if (iVar2 != 0) {
       iVar2 = 1;

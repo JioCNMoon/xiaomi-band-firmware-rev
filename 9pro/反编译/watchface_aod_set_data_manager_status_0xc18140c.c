@@ -9,8 +9,8 @@ void watchface_aod_set_data_manager_status(int param_1,uint param_2)
   char cStack_24;
   undefined8 uStack_20;
   
-  uStack_20 = func_0x0c06b470(0);
-  iVar1 = func_0x0c0712b4(&uStack_20);
+  uStack_20 = num_connects(0);
+  iVar1 = FUN_0c0712b4(&uStack_20);
   iVar2 = *(int *)(iVar1 + 0xc) - param_2 % 100;
   if (*(int *)(iVar1 + 0xc) < (int)(param_2 % 100)) {
     iVar2 = iVar2 + 0x1e;

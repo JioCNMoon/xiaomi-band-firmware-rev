@@ -1,4 +1,4 @@
-//  @ 0xc32f700  (thumb)
+// FUN_0c32f700 @ 0xc32f700  (thumb)
 
 void FUN_0c32f700(int param_1,int param_2)
 
@@ -37,7 +37,7 @@ void FUN_0c32f700(int param_1,int param_2)
       }
     }
   }
-  func_0x0c070790(param_2);
+  FUN_0c070790(param_2);
   return;
 }
 

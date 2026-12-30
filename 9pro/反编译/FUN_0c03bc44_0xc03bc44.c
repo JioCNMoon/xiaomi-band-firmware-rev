@@ -1,4 +1,4 @@
-//  @ 0xc03bc44  (thumb)
+// FUN_0c03bc44 @ 0xc03bc44  (thumb)
 
 int FUN_0c03bc44(undefined4 param_1,int *param_2,int param_3)
 

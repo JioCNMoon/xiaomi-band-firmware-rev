@@ -1,4 +1,4 @@
-//  @ 0xc3bd948  (thumb)
+// FUN_0c3bd948 @ 0xc3bd948  (thumb)
 
 void FUN_0c3bd948(undefined4 param_1,int *param_2)
 
@@ -7,7 +7,7 @@ void FUN_0c3bd948(undefined4 param_1,int *param_2)
   short sVar2;
   short *psVar3;
   
-  iVar1 = func_0x0c1c098c(0x2c74e5f0);
+  iVar1 = FUN_0c1c098c(0x2c74e5f0);
   if (iVar1 == 1) {
     iVar1 = *param_2;
     if ((*(byte *)(param_2 + 2) & 0x7f) == 0x2c) {

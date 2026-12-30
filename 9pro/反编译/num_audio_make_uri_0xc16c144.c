@@ -24,7 +24,7 @@ undefined8 num_audio_make_uri(undefined4 param_1)
     iVar1 = 0;
   }
   else {
-    iVar1 = on_language_changed(param_1,iVar1,*in_stack_00000004,in_stack_00000004[1]);
+    iVar1 = FUN_0c154e5c(param_1,iVar1,*in_stack_00000004,in_stack_00000004[1]);
     if (iVar1 != 0) {
       do {
         uVar6 = FUN_0c14d7a0(param_1,auStack_40,(int)uVar5,iVar1);
@@ -45,7 +45,7 @@ undefined8 num_audio_make_uri(undefined4 param_1)
               *piVar3 = *piVar3 + 1;
             }
           }
-          on_language_changed(param_1,auStack_40);
+          FUN_0c1521ee(param_1,auStack_40);
           goto LAB_0c16c1a2;
         }
         uVar5 = FUN_0c14d5f4(param_1,(int)((ulonglong)uVar6 >> 0x20),(int)uVar5,
@@ -57,7 +57,7 @@ undefined8 num_audio_make_uri(undefined4 param_1)
           uVar4 = 3;
           goto LAB_0c16c1a2;
         }
-        iVar2 = main_reflush(param_1);
+        iVar2 = FUN_0c150a38(param_1);
       } while (iVar2 == 0);
     }
   }

@@ -1,4 +1,4 @@
-// FUN_0c0270cc @ 0xc0270cc  (FUN_0c3a2658)
+// FUN_0c0270cc @ 0xc0270cc  (thumb)
 
 void FUN_0c0270cc(uint param_1,int param_2)
 
@@ -17,10 +17,10 @@ void FUN_0c0270cc(uint param_1,int param_2)
     bRam200b26b2 = (byte)param_1 | bRam200b26b2;
   }
   if (uVar1 == 0) {
-    func_0x0c023edc(0x3003,&stack0xfffffff6,0x200b26b2,0,param_1,param_2);
-    func_0x0c023f8c(0x3003);
+    FUN_0c023edc(0x3003,&stack0xfffffff6,0x200b26b2,0,param_1,param_2);
+    FUN_0c023f8c(0x3003);
     if (param_2 != 0) {
-      func_0x0c0291f0(200);
+      FUN_0c0291f0(200);
     }
   }
   return;

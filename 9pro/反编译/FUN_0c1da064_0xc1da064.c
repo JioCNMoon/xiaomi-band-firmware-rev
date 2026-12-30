@@ -1,4 +1,4 @@
-//  @ 0xc1da064  (thumb)
+// FUN_0c1da064 @ 0xc1da064  (thumb)
 
 void FUN_0c1da064(int param_1,undefined1 *param_2,int param_3)
 
@@ -27,7 +27,7 @@ void FUN_0c1da064(int param_1,undefined1 *param_2,int param_3)
   goto LAB_0c1da0b2;
   while( true ) {
     if (param_3 - 1U <= uVar3) {
-      func_0x0c1d97ec(2,0x2c683c3f,0x18b,0x2c683ee7,0x2c683c60);
+      FUN_0c1d97ec(2,0x2c683c3f,0x18b,0x2c683ee7,0x2c683c60);
       break;
     }
     param_2[uVar3] = cVar1;

@@ -1,4 +1,4 @@
-//  @ 0xc02af20  (thumb)
+// FUN_0c02af20 @ 0xc02af20  (thumb)
 
 void FUN_0c02af20(int param_1)
 

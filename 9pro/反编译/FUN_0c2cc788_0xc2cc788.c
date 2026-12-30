@@ -1,4 +1,4 @@
-//  @ 0xc2cc788  (thumb)
+// FUN_0c2cc788 @ 0xc2cc788  (thumb)
 
 void FUN_0c2cc788(int param_1)
 
@@ -19,7 +19,7 @@ void FUN_0c2cc788(int param_1)
     func_0x0c4349c0(auStack_34,0,0x2c);
     uStack_30 = 0x3c0003;
     puStack_28 = &uStack_44;
-    func_0x0c3ca7b4(auStack_34);
+    FUN_0c3ca7b4(auStack_34);
   }
   return;
 }

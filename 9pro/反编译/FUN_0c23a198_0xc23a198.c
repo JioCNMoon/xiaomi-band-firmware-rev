@@ -1,4 +1,4 @@
-//  @ 0xc23a198  (thumb)
+// FUN_0c23a198 @ 0xc23a198  (thumb)
 
 void FUN_0c23a198(int param_1,undefined1 *param_2,undefined1 *param_3)
 
@@ -27,27 +27,26 @@ void FUN_0c23a198(int param_1,undefined1 *param_2,undefined1 *param_3)
     *(undefined2 *)(param_3 + 2) = *(undefined2 *)(param_2 + 8);
     param_3[1] = param_2[0xc];
     if (*(int *)(param_2 + 0x10) != 0) {
-      func_0x0c0669c8(param_3 + 0x46,*(int *)(param_2 + 0x10),0x40);
-      func_0x0c0669c8(auStack_60,param_3 + 0x46,0x40);
+      FUN_0c0669c8(param_3 + 0x46,*(int *)(param_2 + 0x10),0x40);
+      FUN_0c0669c8(auStack_60,param_3 + 0x46,0x40);
     }
     if (*(int *)(param_2 + 0x14) != 0) {
-      func_0x0c0669c8(param_3 + 0x86,*(int *)(param_2 + 0x14),0x40);
+      FUN_0c0669c8(param_3 + 0x86,*(int *)(param_2 + 0x14),0x40);
     }
     if (*(int *)(param_2 + 4) != 0) {
-      func_0x0c0669c8(param_3 + 6,*(int *)(param_2 + 4),0x40);
-      func_0x0c0669c8(auStack_a0,param_3 + 6,0x40);
+      FUN_0c0669c8(param_3 + 6,*(int *)(param_2 + 4),0x40);
+      FUN_0c0669c8(auStack_a0,param_3 + 6,0x40);
     }
     cStack_ea = param_3[1];
     uStack_e8 = (uint)*(ushort *)(param_3 + 2);
     uStack_e4 = (uint)*(ushort *)(param_3 + 4);
   }
-  func_0x0c06b0e8(6,0x2c6a5c24,0x2c68b399,0x2c6a8261,uStack_eb,(int)cStack_ea,auStack_a0,auStack_60)
-  ;
+  FUN_0c06b0e8(6,0x2c6a5c24,0x2c68b399,0x2c6a8261,uStack_eb,(int)cStack_ea,auStack_a0,auStack_60);
   if (cRam200cb69c == '\0') {
     if (*(int *)(param_2 + 0x18) == 0) {
       return;
     }
-    func_0x0c0669c8(param_3 + 0xc6,*(int *)(param_2 + 0x18),0x40);
+    FUN_0c0669c8(param_3 + 0xc6,*(int *)(param_2 + 0x18),0x40);
   }
   else {
     iVar1 = FUN_0c239f60();
@@ -56,12 +55,12 @@ void FUN_0c23a198(int param_1,undefined1 *param_2,undefined1 *param_3)
     }
     iVar1 = iVar1 * 0x188 + iRam200cb698;
     uVar2 = func_0x0c434888(param_1);
-    iVar1 = func_0x0c066608(iVar1 + 1,param_1,uVar2);
+    iVar1 = FUN_0c066608(iVar1 + 1,param_1,uVar2);
     if (iVar1 != 0) {
       return;
     }
   }
-  func_0x0c3c8720(&uStack_ec);
+  FUN_0c3c8720(&uStack_ec);
   return;
 }
 

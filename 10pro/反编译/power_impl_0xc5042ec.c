@@ -1,4 +1,4 @@
-// power_impl @ 0xc5042ec  (FUN_0c3a2658)
+// power_impl @ 0xc5042ec  (thumb)
 
 void power_impl(void)
 

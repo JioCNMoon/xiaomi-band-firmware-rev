@@ -1,4 +1,4 @@
-//  @ 0xc429d1e  (thumb)
+// FUN_0c429d1e @ 0xc429d1e  (thumb)
 
 void FUN_0c429d1e(int param_1,int param_2,int param_3,int param_4)
 
@@ -92,10 +92,10 @@ LAB_0c429da6:
   if (iVar9 != 0) {
     *(short *)(iVar9 + 100) = (short)((int)uVar7 / 10);
     *(short *)(iVar9 + 0x66) = (short)((int)uVar2 / 10);
-    func_0x0c1bb38a(iVar9);
+    FUN_0c1bb38a(iVar9);
   }
   if ((param_4 != 0) && (*(int *)(param_1 + 0x50) != 0)) {
-    func_0x0c1dee00(*(int *)(param_1 + 0x50),(int)(short)((short)uVar5 + 900));
+    pl_PL(*(int *)(param_1 + 0x50),(int)(short)((short)uVar5 + 900));
   }
   return;
 }

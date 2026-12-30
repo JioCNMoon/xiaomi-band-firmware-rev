@@ -12,7 +12,7 @@ int quickapp_proxy_server_send(int param_1,int param_2)
     return 1;
   }
   if (param_2 == 0) {
-    iVar1 = func_0x0c125efc();
+    iVar1 = FUN_0c125efc();
     if (iVar1 != 0) {
       return iVar1;
     }
@@ -20,7 +20,7 @@ int quickapp_proxy_server_send(int param_1,int param_2)
     if (iVar1 == 0) {
       return 0x1b;
     }
-    on_create(param_1,0x2c657639);
+    FUN_0c12d600(param_1,0x2c657639);
     *(int *)(iVar2 + 0x2ac) = iVar1;
     *(undefined4 *)(iVar1 + 0x1bc) = 0;
     *(undefined4 *)(iVar1 + 0x1c0) = 0;

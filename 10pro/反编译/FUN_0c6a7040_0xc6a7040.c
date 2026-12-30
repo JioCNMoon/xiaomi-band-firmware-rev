@@ -1,0 +1,31 @@
+// FUN_0c6a7040 @ 0xc6a7040  (thumb)
+
+void FUN_0c6a7040(undefined4 *param_1)
+
+{
+  if (param_1 != (undefined4 *)0x0) {
+    param_1[4] = 1000;
+    param_1[8] = 0x1b;
+    *param_1 = 0;
+    param_1[1] = 0;
+    param_1[2] = 0;
+    param_1[3] = 0;
+    param_1[6] = 0;
+    param_1[7] = 0;
+    param_1[0x10] = 0xc0000000;
+    param_1[0x11] = 0x405954cc;
+    param_1[0x14] = 0;
+    param_1[0x15] = 0;
+    param_1[10] = 0;
+    param_1[0xb] = 0;
+    param_1[0xc] = 0;
+    param_1[0xd] = 0;
+    param_1[0xe] = 0;
+    *(undefined1 *)(param_1 + 0x12) = 0;
+    *(undefined1 *)(param_1 + 0x16) = 0;
+    param_1[0x17] = 0;
+  }
+  return;
+}
+
+

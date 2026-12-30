@@ -1,4 +1,4 @@
-//  @ 0xc3cdc3c  (thumb)
+// FUN_0c3cdc3c @ 0xc3cdc3c  (thumb)
 
 void FUN_0c3cdc3c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -46,7 +46,7 @@ void FUN_0c3cdc3c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undef
           }
         }
         if (iVar3 != 0) {
-          func_0x0c1d7f1e(0x200d1210,0x200d1104,puVar7,0);
+          FUN_0c1d7f1e(0x200d1210,0x200d1104,puVar7,0);
           sRam200d120e = sRam200d120e - *(short *)(puVar7 + 1);
           puVar7[2] = 0x200d1100;
           sRam200d1102 = *(short *)(puVar7 + 1) + sRam200d1102;

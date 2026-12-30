@@ -1,4 +1,4 @@
-// sepak_takraw @ 0xc3501fe  (FUN_0c3a2658)
+// sepak_takraw @ 0xc3501fe  (thumb)
 
 void sepak_takraw(int param_1)
 

@@ -1,4 +1,4 @@
-//  @ 0xc07bdcc  (thumb)
+// FUN_0c07bdcc @ 0xc07bdcc  (thumb)
 
 undefined4 FUN_0c07bdcc(int param_1,int param_2,int param_3)
 
@@ -31,7 +31,7 @@ undefined4 FUN_0c07bdcc(int param_1,int param_2,int param_3)
     if (iVar5 != 0) {
       iVar5 = func_0x0c434c78(*(undefined4 *)(param_3 + 4),0x2c706be7);
       if (iVar5 == 0) {
-        func_0x0c03bda4(&uStack_60);
+        FUN_0c03bda4(&uStack_60);
         num_connects(&uStack_68);
         bVar10 = (uint)uStack_68 < uStack_60;
         uStack_68._0_4_ = (uint)uStack_68 - uStack_60;
@@ -57,12 +57,12 @@ undefined4 FUN_0c07bdcc(int param_1,int param_2,int param_3)
     bVar10 = true;
     bVar1 = false;
   }
-  func_0x0c03bda4(&uStack_60);
-  iVar3 = func_0x0c486984(uStack_60,0,0x15180,0);
+  FUN_0c03bda4(&uStack_60);
+  iVar3 = FUN_0c486984(uStack_60,0,0x15180,0);
   uVar8 = uStack_60 + iVar3 * -0x15180;
   iVar5 = -(uint)(uStack_60 < (uint)(iVar3 * 0x15180));
-  uVar4 = func_0x0c486984(uVar8,iVar5,0xe10,0);
-  uVar8 = func_0x0c486984(uVar8 + uVar4 * -0xe10,iVar5 - (uint)(uVar8 < uVar4 * 0xe10),0x3c,0);
+  uVar4 = FUN_0c486984(uVar8,iVar5,0xe10,0);
+  uVar8 = FUN_0c486984(uVar8 + uVar4 * -0xe10,iVar5 - (uint)(uVar8 < uVar4 * 0xe10),0x3c,0);
   (**(code **)(param_1 + 0x18))(param_1,0x2c5e7df5);
   if (iVar3 != 0) {
     uVar6 = 0x2c62996e;

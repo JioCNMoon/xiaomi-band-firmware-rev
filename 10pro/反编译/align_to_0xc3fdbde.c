@@ -1,4 +1,4 @@
-// align_to @ 0xc3fdbde  (FUN_0c3a2658)
+// align_to @ 0xc3fdbde  (thumb)
 
 void align_to(int param_1,byte *param_2)
 
@@ -16,7 +16,7 @@ void align_to(int param_1,byte *param_2)
      (*pcVar3 == '\x02')) {
     *param_2 = (byte)(((uint)(byte)pcVar3[4] << 0x1c) >> 0x1c);
     uVar2 = (uint)bRam2010c971;
-    func_0x0c130d20(6,0x2cb87894,0x2cb877e8,0x2cd1977c,pcVar3[4] & 0xf,uVar2);
+    FUN_0c130d20(6,0x2cb87894,0x2cb877e8,0x2cd1977c,pcVar3[4] & 0xf,uVar2);
     bVar1 = *param_2;
     if (*param_2 == 1) {
       uVar4 = 0x2cb96a90;
@@ -24,13 +24,13 @@ void align_to(int param_1,byte *param_2)
         uVar4 = 0x2cbab0a0;
       }
       bRam2010c9b4 = (byte)(((uint)(byte)pcVar3[4] << 0x1b) >> 0x1f);
-      func_0x0c130d20(6,0x2cb878b4,0x2cb877e8,0x2cd1977c,uVar4,uVar2);
+      FUN_0c130d20(6,0x2cb878b4,0x2cb877e8,0x2cd1977c,uVar4,uVar2);
       bVar1 = *param_2;
       if ((bRam2010c970 == 2) && (bVar1 == 1)) {
-        func_0x0c130d20(6,0x2cb878cc,0x2cb877e8,0x2cd1977c,uVar4,uVar2);
+        FUN_0c130d20(6,0x2cb878cc,0x2cb877e8,0x2cd1977c,uVar4,uVar2);
         auStack_1c[0] = 4;
-        uVar5 = func_0x0c131664(0);
-        func_0x0c9e447c(0xf,0,(int)uVar5,(int)((ulonglong)uVar5 >> 0x20),0,auStack_1c,1);
+        uVar5 = FUN_0c131664(0);
+        FUN_0c9e447c(0xf,0,(int)uVar5,(int)((ulonglong)uVar5 >> 0x20),0,auStack_1c,1);
         bVar1 = *param_2;
       }
     }

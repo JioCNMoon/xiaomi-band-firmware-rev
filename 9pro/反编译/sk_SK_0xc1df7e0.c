@@ -18,14 +18,14 @@ void sk_SK(int param_1,int param_2)
   puVar2 = &uStack_38;
   puVar3 = *(undefined4 **)(param_1 + 0xc);
   if (*(char *)(puVar3 + 10) == '\0') {
-    iVar1 = func_0x0c2ff458(*puVar3,&uStack_38,0x20);
+    iVar1 = FUN_0c2ff458(*puVar3,&uStack_38,0x20);
     if (iVar1 != 0x20) goto LAB_0c1df836;
   }
   else {
     puVar2 = puVar3 + 2;
   }
   FUN_0c1dea02(param_1,param_2,puVar2);
-  iVar1 = func_0x0c2ff458(*puVar3,&uStack_38,0x20);
+  iVar1 = FUN_0c2ff458(*puVar3,&uStack_38,0x20);
   if (iVar1 == 0x20) {
     puVar3[2] = uStack_38;
     puVar3[3] = uStack_34;

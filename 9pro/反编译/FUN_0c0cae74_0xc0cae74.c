@@ -1,4 +1,4 @@
-//  @ 0xc0cae74  (thumb)
+// FUN_0c0cae74 @ 0xc0cae74  (thumb)
 
 int FUN_0c0cae74(int param_1,int param_2,uint param_3,uint param_4,undefined4 param_5,uint *param_6,
                 undefined2 *param_7)
@@ -182,7 +182,7 @@ LAB_0c0caf96:
     iVar11 = 6;
     goto LAB_0c0cb0b4;
   }
-  pbVar14 = (byte *)func_0x0c44f778(*puVar9,1,0,uVar7 * uVar3,0,&iStack_54);
+  pbVar14 = (byte *)FUN_0c44f778(*puVar9,1,0,uVar7 * uVar3,0,&iStack_54);
   iVar11 = iStack_54;
   if (iStack_54 != 0) goto LAB_0c0cb0b4;
   pbVar13 = (byte *)param_6[3];

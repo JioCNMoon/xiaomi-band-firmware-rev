@@ -12,7 +12,7 @@ void write_order_info_list_to_storage(undefined4 param_1,undefined4 param_2,int 
     *unaff_r7 = 0;
   }
   (*unaff_r4)(1);
-  func_0x0c114ebc();
+  FUN_0c114ebc();
   (*unaff_r4)(0xf);
   return;
 }

@@ -1,4 +1,4 @@
-//  @ 0xc39144a  (thumb)
+// FUN_0c39144a @ 0xc39144a  (thumb)
 
 undefined4 FUN_0c39144a(int *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -37,15 +37,15 @@ undefined4 FUN_0c39144a(int *param_1,undefined4 param_2,undefined4 param_3,undef
       uVar4 = 0x60;
       iVar3 = *(int *)(*param_1 + 0x14);
     }
-    bVar1 = func_0x0c1c427c(iVar3,0,uVar4);
+    bVar1 = FUN_0c1c427c(iVar3,0,uVar4);
     uVar5 = (uint)bVar1;
-    uStack_34 = func_0x0c3b4be0(param_2);
+    uStack_34 = clip_corner(param_2);
     if (uVar5 != uStack_34) {
-      func_0x0c468fc0(&uStack_48);
+      FUN_0c468fc0(&uStack_48);
       iStack_3c = iVar2 + 0x18;
       puStack_44 = &UNK_0c40dc19;
       piStack_40 = param_1;
-      uStack_48 = func_0x0c468e40(*(undefined1 *)(iVar2 + 0x18));
+      uStack_48 = FUN_0c468e40(*(undefined1 *)(iVar2 + 0x18));
       uStack_28 = 1;
       uStack_30 = *(undefined4 *)(iVar2 + 0x10);
       uStack_2c = *(undefined4 *)(iVar2 + 0x14);
@@ -56,14 +56,14 @@ undefined4 FUN_0c39144a(int *param_1,undefined4 param_2,undefined4 param_3,undef
         uVar7 = CONCAT44(0x6666666,iVar3 + 1U);
         uStack_38 = uVar5;
         if (0x6666666 < iVar3 + 1U) {
-          uVar7 = func_0x0c064b80();
+          uVar7 = FUN_0c064b80();
         }
         uVar5 = (uint)((ulonglong)uVar7 >> 0x20);
         if (((uint)((int)puVar6 - iVar2) < 0x7fffffd1) &&
            (uVar5 = iVar3 << 1, (uint)(iVar3 << 1) < (uint)uVar7)) {
           uVar5 = (uint)uVar7;
         }
-        func_0x0c470e98(auStack_5c,uVar5);
+        FUN_0c470e98(auStack_5c,uVar5);
         if (puStack_54 != (undefined4 *)0x0) {
           *puStack_54 = uStack_48;
           puStack_54[1] = puStack_44;
@@ -77,8 +77,8 @@ undefined4 FUN_0c39144a(int *param_1,undefined4 param_2,undefined4 param_3,undef
           puStack_54[9] = uStack_24;
         }
         puStack_54 = puStack_54 + 10;
-        func_0x0c187582(param_1 + 0x3e,auStack_5c);
-        func_0x0c468dfa(auStack_5c);
+        FUN_0c187582(param_1 + 0x3e,auStack_5c);
+        FUN_0c468dfa(auStack_5c);
       }
       else {
         if (puVar6 != (undefined4 *)0x0) {

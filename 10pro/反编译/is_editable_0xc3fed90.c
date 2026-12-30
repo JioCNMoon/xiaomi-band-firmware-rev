@@ -1,4 +1,4 @@
-// is_editable @ 0xc3fed90  (FUN_0c3a2658)
+// is_editable @ 0xc3fed90  (thumb)
 
 undefined8 is_editable(undefined4 param_1,undefined4 param_2,int param_3)
 

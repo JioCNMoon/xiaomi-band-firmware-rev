@@ -1,4 +1,4 @@
-//  @ 0xc246c0c  (thumb)
+// FUN_0c246c0c @ 0xc246c0c  (thumb)
 
 void FUN_0c246c0c(int param_1)
 
@@ -18,7 +18,7 @@ void FUN_0c246c0c(int param_1)
       func_0x0c4349c0(auStack_3c,0,0x2c);
       uStack_38 = CONCAT22(0x16,(short)uVar1);
     }
-    func_0x0c3ca7b4(auStack_3c);
+    FUN_0c3ca7b4(auStack_3c);
   }
   return;
 }

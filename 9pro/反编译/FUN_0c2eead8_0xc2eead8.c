@@ -1,4 +1,4 @@
-//  @ 0xc2eead8  (thumb)
+// FUN_0c2eead8 @ 0xc2eead8  (thumb)
 
 int FUN_0c2eead8(int param_1,int param_2,int *param_3)
 
@@ -14,10 +14,10 @@ int FUN_0c2eead8(int param_1,int param_2,int *param_3)
   cVar1 = *(char *)(param_1 + 1);
   if (cVar1 == '\x01') {
 LAB_0c2eeafc:
-    func_0x0c46a920();
+    FUN_0c46a920();
     if (param_2 != 0x306) {
       if (param_2 == 0x308) {
-        iVar2 = func_0x0c2f72ae(iVar3);
+        iVar2 = FUN_0c2f72ae(iVar3);
         iVar3 = *(int *)(iVar3 + 0x78);
         goto LAB_0c2eeb30;
       }
@@ -43,7 +43,7 @@ LAB_0c2eeb22:
     if (!bVar4) {
       return -0x16;
     }
-    func_0x0c46a920();
+    FUN_0c46a920();
     if (param_2 == 0x306) {
       if ((*(int *)(iVar3 + 0x44) == 0) ||
          (iVar3 = *(int *)(*(int *)(iVar3 + 0x44) + 4), iVar3 == 0)) {
@@ -56,14 +56,14 @@ LAB_0c2eeb64:
       goto LAB_0c2eeb22;
     }
     if (param_2 != 0x308) goto LAB_0c2eeb0e;
-    iVar2 = func_0x0c2f73e0(iVar3);
+    iVar2 = _requestCacheMap(iVar3);
     iVar3 = *(int *)(iVar3 + 0x34);
 LAB_0c2eeb30:
     *param_3 = iVar3 - iVar2;
   }
   iVar3 = 0;
 LAB_0c2eeb12:
-  func_0x0c2f76e4();
+  FUN_0c2f76e4();
   return iVar3;
 }
 

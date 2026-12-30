@@ -1,4 +1,4 @@
-// FUN_0c141518 @ 0xc141518  (FUN_0c3a2658)
+// FUN_0c141518 @ 0xc141518  (thumb)
 
 void FUN_0c141518(int param_1,int param_2)
 
@@ -12,10 +12,10 @@ void FUN_0c141518(int param_1,int param_2)
     uVar1 = *(undefined4 *)(param_2 + 4);
   }
   if (*(int *)(param_1 + 0x28) == 0) {
-    FUN_0c13c758();
+    pG8y();
     return;
   }
-  func_0x0c13c720(*(int *)(param_1 + 0x28),uVar1);
+  FUN_0c13c720(*(int *)(param_1 + 0x28),uVar1);
   return;
 }
 

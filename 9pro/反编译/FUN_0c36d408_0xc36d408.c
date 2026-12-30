@@ -1,4 +1,4 @@
-//  @ 0xc36d408  (thumb)
+// FUN_0c36d408 @ 0xc36d408  (thumb)
 
 int FUN_0c36d408(int param_1,int param_2,int *param_3)
 
@@ -45,9 +45,9 @@ LAB_0c36d448:
             piVar5[9] = 0;
             goto LAB_0c36d47e;
           }
-          iVar1 = func_0x0c375262(piVar5);
+          iVar1 = lvx_tileview_add_indicator(piVar5);
           piVar5[0xc] = *(int *)(iVar1 + 0x30);
-          aiStack_2c[0] = func_0x0c37527a(piVar5);
+          aiStack_2c[0] = FUN_0c37527a(piVar5);
           piVar2 = aiStack_2c;
           pcVar3 = *(code **)(*piVar5 + 0xc);
           goto LAB_0c36d448;
@@ -71,11 +71,11 @@ LAB_0c36d508:
             else {
               iVar1 = (int)piVar5 + 0x49;
             }
-            func_0x0c35e5e0(3,0x2c73e968,0x2c73e95a,0x71,piVar5[1],iVar1);
+            FUN_0c35e5e0(3,0x2c73e968,0x2c73e95a,0x71,piVar5[1],iVar1);
             iVar1 = extraout_r1_00;
           }
           else {
-            iVar4 = func_0x0c37527a(piVar5);
+            iVar4 = FUN_0c37527a(piVar5);
             if (iVar4 != 0) {
               (**(code **)(**(int **)(param_1 + 0x30) + 0x14))
                         (*(int **)(param_1 + 0x30),iVar1,*(undefined4 *)(iVar4 + 0x30));

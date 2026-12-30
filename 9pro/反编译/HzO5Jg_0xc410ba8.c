@@ -11,10 +11,10 @@ void HzO5Jg(float param_1,float param_2,int param_3,int param_4)
   undefined4 uVar5;
   
   if (in_fpscr < 0) {
-    func_0x0c18b3e0(2,0x2c75e665,0x2c7649e1,0x49,0x2c75e665,
-                    (uint)(0.0 < param_2 * 100.0) * (int)(param_2 * 100.0) & 0xff,
-                    (uint)(0.0 < param_1 * 100.0) * (int)(param_1 * 100.0) & 0xff);
-    iVar2 = func_0x0c0653c0();
+    city_list_create(2,0x2c75e665,0x2c7649e1,0x49,0x2c75e665,
+                     (uint)(0.0 < param_2 * 100.0) * (int)(param_2 * 100.0) & 0xff,
+                     (uint)(0.0 < param_1 * 100.0) * (int)(param_1 * 100.0) & 0xff);
+    iVar2 = FUN_0c0653c0();
     sVar1 = (short)(int)((((float)(longlong)(iVar2 % 5) + 0.5) / 50.0 + (0.25 - param_1)) *
                         (float)(longlong)param_4);
     uVar5 = 0;
@@ -25,10 +25,10 @@ void HzO5Jg(float param_1,float param_2,int param_3,int param_4)
     if (param_1 == 0.4 || param_1 < 0.4 != NAN(param_1)) {
       return;
     }
-    func_0x0c18b3e0(2,0x2c75e665,0x2c7649f5,0x49,0x2c75e665,
-                    (uint)(0.0 < param_2 * 100.0) * (int)(param_2 * 100.0) & 0xff,
-                    (uint)(0.0 < param_1 * 100.0) * (int)(param_1 * 100.0) & 0xff);
-    iVar2 = func_0x0c0653c0();
+    city_list_create(2,0x2c75e665,0x2c7649f5,0x49,0x2c75e665,
+                     (uint)(0.0 < param_2 * 100.0) * (int)(param_2 * 100.0) & 0xff,
+                     (uint)(0.0 < param_1 * 100.0) * (int)(param_1 * 100.0) & 0xff);
+    iVar2 = FUN_0c0653c0();
     sVar1 = (short)(int)((((float)(longlong)(iVar2 % 5) + 0.5) / 50.0 + (param_1 - 0.4)) *
                         (float)(longlong)param_4);
     uVar4 = 1;

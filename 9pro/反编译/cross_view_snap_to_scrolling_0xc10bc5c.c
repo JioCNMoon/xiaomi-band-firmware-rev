@@ -29,9 +29,9 @@ byte * cross_view_snap_to_scrolling(undefined4 *param_1,byte *param_2,byte *para
       }
     default:
 LAB_0c10bd34:
-      pbVar5 = (byte *)updata_info_time(param_1,param_3);
+      pbVar5 = (byte *)FUN_0c105da4(param_1,param_3);
       uVar7 = param_1[1];
-      iVar6 = func_0x0c476714(uVar7,param_2,param_3,pbVar5);
+      iVar6 = FUN_0c476714(uVar7,param_2,param_3,pbVar5);
       bVar1 = *pbVar5;
       if (iVar6 == 0) {
         if ((0x15 < (byte)(bVar1 - 0x2a)) || ((-0x20000a >> (uint)(byte)(bVar1 - 0x2a)) << 0x1f < 0)
@@ -48,7 +48,7 @@ LAB_0c10bd34:
             param_2 = param_2 + 1;
           }
           iVar6 = 0;
-          while (iVar3 = func_0x0c476714(uVar7,param_2 + iVar6,param_3,pbVar5), iVar3 != 0) {
+          while (iVar3 = FUN_0c476714(uVar7,param_2 + iVar6,param_3,pbVar5), iVar3 != 0) {
             iVar6 = iVar6 + 1;
           }
           do {
@@ -103,7 +103,7 @@ LAB_0c10be5e:
         }
         uVar2 = param_1[iVar6 * 2 + 7];
         if ((((uint)(param_1[1] - (int)param_2) < uVar2) ||
-            (iVar6 = func_0x0c06674e(param_1[iVar6 * 2 + 6],param_2,uVar2), iVar6 != 0)) ||
+            (iVar6 = FUN_0c06674e(param_1[iVar6 * 2 + 6],param_2,uVar2), iVar6 != 0)) ||
            (param_2 = param_2 + uVar2, param_2 == (byte *)0x0)) goto LAB_0c10bd1e;
         param_3 = param_3 + 2;
       }
@@ -113,7 +113,7 @@ LAB_0c10be5e:
         if (param_3[2] != 0x5b) {
           FUN_0c100968(param_1[3],0x2c64c462);
         }
-        param_3 = (byte *)updata_info_time(param_1,pbVar4);
+        param_3 = (byte *)FUN_0c105da4(param_1,pbVar4);
         if ((byte *)*param_1 == param_2) {
           bVar1 = 0;
         }
@@ -134,7 +134,7 @@ LAB_0c10be5e:
         uVar7 = 0xffffffff;
         param_3 = param_3 + 1;
       }
-      pbVar4 = (byte *)func_0x0c10bf00(param_1,param_2,param_3,uVar7);
+      pbVar4 = (byte *)FUN_0c10bf00(param_1,param_2,param_3,uVar7);
       goto LAB_0c10bcf6;
     case 0x29:
       uVar2 = (uint)*(byte *)(param_1 + 5);
@@ -144,7 +144,7 @@ LAB_0c10be5e:
 LAB_0c10bebe:
   pbVar4 = (byte *)cross_view_snap_to_scrolling(param_1,param_2,pbVar5 + 1);
   if (pbVar4 != (byte *)0x0) goto LAB_0c10bcf6;
-  iVar6 = func_0x0c476714(param_1[1],param_2,param_3,pbVar5);
+  iVar6 = FUN_0c476714(param_1[1],param_2,param_3,pbVar5);
   if (iVar6 == 0) goto LAB_0c10bd1e;
   param_2 = param_2 + 1;
   goto LAB_0c10bebe;

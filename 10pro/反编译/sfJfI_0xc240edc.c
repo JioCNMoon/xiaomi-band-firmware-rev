@@ -1,4 +1,4 @@
-// sfJfI @ 0xc240edc  (FUN_0c3a2658)
+// sfJfI @ 0xc240edc  (thumb)
 
 void sfJfI(int *param_1)
 

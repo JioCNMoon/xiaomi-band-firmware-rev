@@ -1,4 +1,4 @@
-// city_name @ 0xc0230ae  (FUN_0c3a2658)
+// city_name @ 0xc0230ae  (thumb)
 
 void city_name(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -34,7 +34,7 @@ void city_name(uint param_1,undefined4 param_2,undefined4 param_3,undefined4 par
   if ((uRam40000158 & 0x80) != 0) {
     return;
   }
-  (*(code *)&UNK_0c0c1e65)(0,3,param_3,param_4);
+  FUN_0c0c1e64(0,3,param_3,param_4);
   return;
 }
 

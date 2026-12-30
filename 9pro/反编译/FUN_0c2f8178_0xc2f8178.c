@@ -1,4 +1,4 @@
-//  @ 0xc2f8178  (thumb)
+// FUN_0c2f8178 @ 0xc2f8178  (thumb)
 
 int * FUN_0c2f8178(int param_1,int param_2,int param_3)
 
@@ -21,18 +21,18 @@ int * FUN_0c2f8178(int param_1,int param_2,int param_3)
   undefined1 auStack_60 [16];
   undefined1 uStack_50;
   
-  func_0x0c46a920();
+  FUN_0c46a920();
   piVar9 = piRam200d2828;
   if (piRam200d2828 != (int *)0x0) {
     if (*(char *)(param_1 + 10) == '\0') {
-      iVar4 = func_0x0c068350(param_2,param_3,0x2c6f0199,0x17,0x2c6f014b,0x17,0x2c6f013c);
+      iVar4 = FUN_0c068350(param_2,param_3,0x2c6f0199,0x17,0x2c6f014b,0x17,0x2c6f013c);
       *(undefined1 *)(param_1 + 10) = 1;
     }
     else {
       iVar4 = 0;
     }
     iVar10 = 0;
-    func_0x0c46a920();
+    FUN_0c46a920();
     uStack_50 = 0;
     uStack_80 = 0;
     iStack_94 = 1;
@@ -56,16 +56,16 @@ int * FUN_0c2f8178(int param_1,int param_2,int param_3)
       for (piVar7 = (int *)piVar8[0x11]; piVar7 != (int *)0x0; piVar7 = (int *)*piVar7) {
         iVar11 = iVar11 + *(int *)(piVar7[1] + 8);
       }
-      iVar11 = func_0x0c068350(param_2 + iVar4 + iVar10,(int)((ulonglong)uVar12 >> 0x20),0x2c6f01be,
-                               (uint)bVar3,uVar1,(int)uVar12,iVar11);
+      iVar11 = FUN_0c068350(param_2 + iVar4 + iVar10,(int)((ulonglong)uVar12 >> 0x20),0x2c6f01be,
+                            (uint)bVar3,uVar1,(int)uVar12,iVar11);
       iVar10 = iVar10 + iVar11;
-      uVar5 = func_0x0c068438(2,piVar8 + 8,auStack_60,0x10);
+      uVar5 = FUN_0c068438(2,piVar8 + 8,auStack_60,0x10);
       uVar2 = *(ushort *)(piVar8 + 10);
-      uVar6 = func_0x0c068438(2,piVar8 + 9,auStack_90);
-      iVar11 = func_0x0c068350(param_2 + iVar4 + iVar10,(param_3 - iVar4) - iVar10,0x2c6f0185,0x10,
-                               uVar5,(uVar2 & 0xff) << 8 | (uint)(uVar2 >> 8),0x10,uVar6,
-                               (*(ushort *)((int)piVar8 + 0x2a) & 0xff) << 8 |
-                               (uint)(*(ushort *)((int)piVar8 + 0x2a) >> 8));
+      uVar6 = FUN_0c068438(2,piVar8 + 9,auStack_90);
+      iVar11 = FUN_0c068350(param_2 + iVar4 + iVar10,(param_3 - iVar4) - iVar10,0x2c6f0185,0x10,
+                            uVar5,(uVar2 & 0xff) << 8 | (uint)(uVar2 >> 8),0x10,uVar6,
+                            (*(ushort *)((int)piVar8 + 0x2a) & 0xff) << 8 |
+                            (uint)(*(ushort *)((int)piVar8 + 0x2a) >> 8));
       iVar10 = iVar10 + iVar11;
     }
 LAB_0c2f8200:

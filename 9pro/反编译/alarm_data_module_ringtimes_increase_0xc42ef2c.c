@@ -10,11 +10,11 @@ byte * alarm_data_module_ringtimes_increase
   undefined8 uVar4;
   
   uVar3 = *(undefined4 *)(param_2 + 8);
-  iVar1 = func_0x0c30abe4(param_2,param_3);
+  iVar1 = FUN_0c30abe4(param_2,param_3);
   if (iVar1 == 0) {
-    pbVar2 = (byte *)func_0x0c308668(uVar3,0xffffffff,param_1);
+    pbVar2 = (byte *)FUN_0c308668(uVar3,0xffffffff,param_1);
     if (pbVar2 == (byte *)0x0) {
-      func_0x0c070790();
+      FUN_0c070790();
       return (byte *)0x0;
     }
     pbVar2[0x28] = 0;
@@ -24,7 +24,7 @@ byte * alarm_data_module_ringtimes_increase
     *pbVar2 = *pbVar2 | 0x80;
     *(undefined4 *)(pbVar2 + 0x78) = param_1;
     *(undefined4 *)(pbVar2 + 0x34) = param_4;
-    uVar4 = func_0x0c06b470(0);
+    uVar4 = num_connects(0);
     *(undefined8 *)(pbVar2 + 0x60) = uVar4;
     pbVar2[0x48] = 0;
     pbVar2[0x49] = 0;
@@ -52,16 +52,16 @@ byte * alarm_data_module_ringtimes_increase
     pbVar2[0x2d] = 0;
     pbVar2[0x2e] = 0;
     pbVar2[0x2f] = 0;
-    func_0x0c308ca4(pbVar2,param_3);
+    FUN_0c308ca4(pbVar2,param_3);
     *pbVar2 = *pbVar2 | 0x40;
-    func_0x0c3085bc(param_2,pbVar2);
+    FUN_0c3085bc(param_2,pbVar2);
     *(undefined4 *)(pbVar2 + 8) = *(undefined4 *)(param_2 + 8);
     iVar1 = FUN_0c42eca4(pbVar2,param_3,0,0,0);
     if (-1 < iVar1) {
-      func_0x0c307f1c(param_2);
+      FUN_0c307f1c(param_2);
       return pbVar2;
     }
-    func_0x0c46e854(pbVar2);
+    FUN_0c46e854(pbVar2);
   }
   return (byte *)0x0;
 }

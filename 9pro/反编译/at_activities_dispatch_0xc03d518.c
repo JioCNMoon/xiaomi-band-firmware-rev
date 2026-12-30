@@ -15,7 +15,7 @@ int at_activities_dispatch(int param_1,int param_2)
     unaff_r10 = iRam200afb14;
     if (iRam200afb14 == 0) goto LAB_0c03d53c;
   }
-  func_0x0c064b8a(0x2c5d90f1,0x49,0);
+  FUN_0c064b8a(0x2c5d90f1,0x49,0);
 LAB_0c03d53c:
   iVar2 = iRam200b11d0;
   bVar4 = 0;

@@ -1,4 +1,4 @@
-//  @ 0xc33cf74  (thumb)
+// FUN_0c33cf74 @ 0xc33cf74  (thumb)
 
 void FUN_0c33cf74(int param_1)
 
@@ -6,15 +6,15 @@ void FUN_0c33cf74(int param_1)
   int iVar1;
   
   if (param_1 == 0) {
-    iVar1 = func_0x0c3413d0(3);
+    iVar1 = FUN_0c3413d0(3);
     if (iVar1 != 0) {
-      func_0x0c06b0e8(3,0x2c6f9ed1,0x2c6fd043);
+      FUN_0c06b0e8(3,0x2c6f9ed1,0x2c6fd043);
     }
   }
   else if (iRam200d5478 == 0) {
-    iVar1 = func_0x0c3413d0(3);
+    iVar1 = FUN_0c3413d0(3);
     if (iVar1 != 0) {
-      func_0x0c06b0e8(3,0x2c6f9ef9);
+      FUN_0c06b0e8(3,0x2c6f9ef9);
     }
   }
   else {

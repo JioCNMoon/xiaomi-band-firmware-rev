@@ -1,4 +1,4 @@
-//  @ 0xc0965d4  (thumb)
+// FUN_0c0965d4 @ 0xc0965d4  (thumb)
 
 void FUN_0c0965d4(int param_1)
 
@@ -16,8 +16,7 @@ void FUN_0c0965d4(int param_1)
   uVar5 = 0;
   uVar4 = 0;
   do {
-    iVar1 = func_0x0c2ff458(*(undefined4 *)(param_1 + 0x148),(int)aiStack_120 + uVar4,0x100 - uVar4)
-    ;
+    iVar1 = FUN_0c2ff458(*(undefined4 *)(param_1 + 0x148),(int)aiStack_120 + uVar4,0x100 - uVar4);
     if (iVar1 != -1) {
       uVar4 = uVar4 + iVar1;
       unaff_r10 = 0;
@@ -25,13 +24,13 @@ void FUN_0c0965d4(int param_1)
       unaff_r8 = aiStack_120;
       goto LAB_0c096646;
     }
-    piVar2 = (int *)func_0x0c064120();
+    piVar2 = (int *)nfc_app_bridge_sem_timedwait();
     if (*piVar2 != 4) {
-      piVar2 = (int *)func_0x0c064120();
-      if ((*piVar2 != 0xb) && (piVar2 = (int *)func_0x0c064120(), *piVar2 != 0xb)) {
+      piVar2 = (int *)nfc_app_bridge_sem_timedwait();
+      if ((*piVar2 != 0xb) && (piVar2 = (int *)nfc_app_bridge_sem_timedwait(), *piVar2 != 0xb)) {
         uVar3 = 0x1b3;
         do {
-          func_0x0c064b8a(0x2c624f10,uVar3,0);
+          FUN_0c064b8a(0x2c624f10,uVar3,0);
           do {
             (**(code **)(unaff_r4 + 0x30))(unaff_r4);
             do {

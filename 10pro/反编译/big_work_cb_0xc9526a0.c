@@ -1,4 +1,4 @@
-// big_work_cb @ 0xc9526a0  (FUN_0c3a2658)
+// big_work_cb @ 0xc9526a0  (thumb)
 
 void big_work_cb(int param_1)
 
@@ -39,7 +39,7 @@ joined_r0x0c9526e6:
   if (iVar3 <= iVar2 >> 1) {
     return;
   }
-  notifications_set_focus_v2_data(param_1,(int)uVar4 < 1);
+  FUN_0c951db4(param_1,(int)uVar4 < 1);
   if (*(char *)(param_1 + 0x2cc) != '\0') {
     iVar3 = *(int *)(param_1 + 0x300);
     if (0 < (int)uVar4) {

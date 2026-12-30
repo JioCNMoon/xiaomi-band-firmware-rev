@@ -1,4 +1,4 @@
-// Read_Page_Scan_Type @ 0xc39275c  (FUN_0c3a2658)
+// Read_Page_Scan_Type @ 0xc39275c  (thumb)
 
 undefined4 *
 Read_Page_Scan_Type(undefined4 *param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
@@ -8,26 +8,26 @@ Read_Page_Scan_Type(undefined4 *param_1,undefined4 param_2,undefined4 param_3,un
   param_1[0x92] = 0x2cd12850;
   param_1[0x60] = 0x2cd12954;
   param_1[0x174] = 0x2cd129e4;
-  FUN_unresolved(param_1,0x2cd12b58,0x2cd129e4,0x2cd12954,param_4);
+  Read_Number_Of_Supported_IAC(param_1,0x2cd12b58,0x2cd129e4,0x2cd12954,param_4);
   param_1[0x174] = 0x2cd12224;
   param_1[0x18e] = 0x2cd11464;
   if (0 < (int)param_1[399]) {
-    func_0x0c366f1c(param_1 + 0x18e);
+    FUN_0c366f1c(param_1 + 0x18e);
   }
   g_mnfc_hashmap_id(param_1 + 0x18e);
   param_1[0x187] = 0x2cd11464;
   if (0 < (int)param_1[0x188]) {
-    func_0x0c366f1c(param_1 + 0x187);
+    FUN_0c366f1c(param_1 + 0x187);
   }
   g_mnfc_hashmap_id(param_1 + 0x187);
   param_1[0x180] = 0x2cd11464;
   if (0 < (int)param_1[0x181]) {
-    func_0x0c366f1c(param_1 + 0x180);
+    FUN_0c366f1c(param_1 + 0x180);
   }
   g_mnfc_hashmap_id(param_1 + 0x180);
   param_1[0x176] = 0x2cd11464;
   if (0 < (int)param_1[0x177]) {
-    func_0x0c366f1c(param_1 + 0x176);
+    FUN_0c366f1c(param_1 + 0x176);
   }
   g_mnfc_hashmap_id(param_1 + 0x176);
   return param_1;

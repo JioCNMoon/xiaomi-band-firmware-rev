@@ -1,4 +1,4 @@
-//  @ 0xc4ade98  (thumb)
+// FUN_0c4ade98 @ 0xc4ade98  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c4ade8c) */
 
@@ -37,7 +37,7 @@ void FUN_0c4ade98(uint param_1,undefined4 param_2,int param_3)
   uVar2 = 0x45d;
   iVar4 = 0x2c7ac447;
   while( true ) {
-    uVar8 = func_0x0c064b8a(0x2c7accd8,uVar2);
+    uVar8 = FUN_0c064b8a(0x2c7accd8,uVar2);
     uVar5 = uVar3;
 LAB_0c4adee8:
     uVar3 = uVar5;

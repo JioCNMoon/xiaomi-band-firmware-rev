@@ -1,4 +1,4 @@
-//  @ 0xc03c6c0  (thumb)
+// FUN_0c03c6c0 @ 0xc03c6c0  (thumb)
 
 undefined4 FUN_0c03c6c0(int param_1,char *param_2,int param_3)
 
@@ -31,7 +31,7 @@ undefined4 FUN_0c03c6c0(int param_1,char *param_2,int param_3)
     cVar7 = *pcVar15;
     pcVar12 = pcVar11;
     if (cVar7 == '\0') break;
-    iVar1 = func_0x0c06403c(cVar7);
+    iVar1 = SeApi_WiredEnable_lower_layer(cVar7);
     if (iVar1 != 0) {
       cVar7 = '_';
     }
@@ -48,17 +48,17 @@ undefined4 FUN_0c03c6c0(int param_1,char *param_2,int param_3)
     piVar8 = (int *)0x0;
 LAB_0c03c70c:
     iVar1 = ((int)piVar8 + 2) * 4;
-    piVar2 = (int *)func_0x0c06ec44(param_1,uVar13 + ((int)piVar8 + 2) * 4);
+    piVar2 = (int *)FUN_0c06ec44(param_1,uVar13 + ((int)piVar8 + 2) * 4);
     piVar8 = piVar2;
     if (piVar2 == (int *)0x0) {
       uVar5 = 0x250;
 LAB_0c03c756:
-      piVar2 = (int *)func_0x0c064b8a(0x2c5d8fc3,uVar5,0);
+      piVar2 = (int *)FUN_0c064b8a(0x2c5d8fc3,uVar5,0);
     }
     iVar16 = (int)piVar2 + iVar1;
     *piVar2 = iVar16;
     iVar3 = func_0x0c434888(pcVar10);
-    func_0x0c0669c8(iVar16,pcVar10,uVar13);
+    FUN_0c0669c8(iVar16,pcVar10,uVar13);
     iVar6 = uVar13 - (iVar3 + 1);
     iVar3 = iVar16 + iVar3 + 1;
     puVar9 = (undefined4 *)(param_3 + -4);
@@ -68,7 +68,7 @@ LAB_0c03c756:
       *piVar2 = iVar3;
       puVar9 = puVar9 + 1;
       iVar4 = func_0x0c434888(*puVar9);
-      func_0x0c0669c8(iVar3,*puVar9,iVar6);
+      FUN_0c0669c8(iVar3,*puVar9,iVar6);
       iVar3 = iVar3 + iVar4 + 1;
       iVar6 = iVar6 - (iVar4 + 1);
     }

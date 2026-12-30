@@ -1,4 +1,4 @@
-//  @ 0xc3dc9cc  (thumb)
+// FUN_0c3dc9cc @ 0xc3dc9cc  (thumb)
 
 void FUN_0c3dc9cc(int param_1,int param_2)
 
@@ -22,11 +22,11 @@ void FUN_0c3dc9cc(int param_1,int param_2)
         }
       }
       if (iRam200d6dfc != 0) {
-        func_0x0c1bbaba(iRam200d6dfc,1);
+        FUN_0c1bbaba(iRam200d6dfc,1);
       }
     }
     else if ((param_2 == 1) && (iRam200d6dfc != 0)) {
-      func_0x0c1bba44();
+      FUN_0c1bba44();
     }
   }
   return;

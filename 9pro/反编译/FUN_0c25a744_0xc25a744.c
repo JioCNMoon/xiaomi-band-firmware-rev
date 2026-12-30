@@ -1,4 +1,4 @@
-//  @ 0xc25a744  (thumb)
+// FUN_0c25a744 @ 0xc25a744  (thumb)
 
 undefined4 * FUN_0c25a744(undefined4 *param_1)
 
@@ -11,11 +11,11 @@ undefined4 * FUN_0c25a744(undefined4 *param_1)
   undefined4 uStack_20;
   undefined4 uStack_1c;
   
-  cVar1 = func_0x0c2606ac(2);
-  uVar2 = func_0x0c2606ac(3);
+  cVar1 = FUN_0c2606ac(2);
+  uVar2 = FUN_0c2606ac(3);
   if (cVar1 == '\0') {
-    cVar1 = func_0x0c260800(4,2);
-    uVar2 = func_0x0c260800(4,3);
+    cVar1 = FUN_0c260800(4,2);
+    uVar2 = FUN_0c260800(4,3);
   }
   func_0x0c4349c0(&uStack_30,0,0x18);
   uStack_28 = CONCAT44(uStack_28._4_4_,(undefined4)uStack_28);

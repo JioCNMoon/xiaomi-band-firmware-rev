@@ -1,4 +1,4 @@
-//  @ 0xc05d224  (thumb)
+// FUN_0c05d224 @ 0xc05d224  (thumb)
 
 /* WARNING: Type propagation algorithm not settling */
 
@@ -49,13 +49,13 @@ undefined4 FUN_0c05d224(void)
         pbVar2[0x13] = 0;
         uVar10 = uStack_20 >> 0x10 & 0xff;
         if (uVar10 != 0xab) {
-          func_0x0c06b0e8(7,0x2c5dffec,0x2c5e2e00,_auStack_24 & 0xff,_auStack_24 >> 8 & 0xff,
-                          _auStack_24 >> 0x10 & 0xff,_auStack_24 >> 0x18,uStack_20 & 0xff,
-                          uStack_20 >> 8 & 0xff,uVar10);
+          FUN_0c06b0e8(7,0x2c5dffec,0x2c5e2e00,_auStack_24 & 0xff,_auStack_24 >> 8 & 0xff,
+                       _auStack_24 >> 0x10 & 0xff,_auStack_24 >> 0x18,uStack_20 & 0xff,
+                       uStack_20 >> 8 & 0xff,uVar10);
           return 0xffffffff;
         }
         if ((uStack_20 & 0xf0) != 0) {
-          func_0x0c06b0e8(7,0x2c5e002c,0x2c5e2e00);
+          FUN_0c06b0e8(7,0x2c5e002c,0x2c5e2e00);
           pbVar2 = pbRam200b6750;
           if ((uStack_20 & 0xf0) != 0) {
             bVar1 = -((char)(byte)uStack_20 >> 7);
@@ -71,7 +71,7 @@ undefined4 FUN_0c05d224(void)
         }
         uVar10 = uStack_20._1_1_ & 0x7f;
         if ((uStack_20 & 0x7e00) != 0) {
-          func_0x0c06b0e8(3,0x2c5e0053,0x2c5e2e00);
+          FUN_0c06b0e8(3,0x2c5e0053,0x2c5e2e00);
           return 0xffffffff;
         }
         uVar6 = uVar10;
@@ -112,7 +112,7 @@ undefined4 FUN_0c05d224(void)
   else {
     uVar8 = 0x2c5dff97;
   }
-  func_0x0c06b0e8(3,uVar8,0x2c5e2e00);
+  FUN_0c06b0e8(3,uVar8,0x2c5e2e00);
   return 0xffffffff;
 }
 

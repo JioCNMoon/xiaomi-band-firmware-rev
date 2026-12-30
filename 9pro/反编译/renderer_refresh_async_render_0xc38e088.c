@@ -46,7 +46,7 @@ int * renderer_refresh_async_render(int *param_1,uint *param_2)
       }
     }
   }
-  piVar7 = (int *)func_0x0c4916d8(0x14);
+  piVar7 = (int *)FUN_0c4916d8(0x14);
   if (piVar7 != (int *)0xfffffff8) {
     piVar7[2] = *param_2;
     *(undefined1 *)(piVar7 + 3) = 0;
@@ -68,7 +68,7 @@ int * renderer_refresh_async_render(int *param_1,uint *param_2)
       uVar1 = 0;
     }
     uVar1 = (uVar1 ^ 1) + uVar6 * 2;
-    fVar9 = (float)func_0x0c488238(fVar9 / fVar10);
+    fVar9 = (float)FUN_0c488238(fVar9 / fVar10);
     uVar6 = (uint)(0.0 < fVar9) * (int)fVar9;
     if (uVar6 < uVar1) {
       uVar6 = uVar1;

@@ -1,4 +1,4 @@
-//  @ 0xc2309fe  (thumb)
+// FUN_0c2309fe @ 0xc2309fe  (thumb)
 
 bool FUN_0c2309fe(void)
 
@@ -20,7 +20,7 @@ bool FUN_0c2309fe(void)
     iVar1 = iRam200bd310;
   }
   *(int *)register0x00000054 = iVar1;
-  func_0x0c06b0e8(6,0x2c6a2197,0x2c6b6236,0x2c6a4567);
+  FUN_0c06b0e8(6,0x2c6a2197,0x2c6b6236,0x2c6a4567);
   return *(int *)(unaff_r4 + 0x80) < 0x14;
 }
 

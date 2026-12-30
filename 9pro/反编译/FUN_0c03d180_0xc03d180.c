@@ -1,4 +1,4 @@
-//  @ 0xc03d180  (thumb)
+// FUN_0c03d180 @ 0xc03d180  (thumb)
 
 int FUN_0c03d180(undefined4 param_1,undefined4 *param_2)
 
@@ -10,7 +10,7 @@ int FUN_0c03d180(undefined4 param_1,undefined4 *param_2)
   iVar1 = FUN_0c03ab74();
   if (((iVar1 == 0) || (*(int *)(iVar1 + 8) == 0)) || (iVar2 = iVar1, param_2 == (undefined4 *)0x0))
   {
-    iVar2 = func_0x0c064b8a(0x2c5d90dc,0x54,0);
+    iVar2 = FUN_0c064b8a(0x2c5d90dc,0x54,0);
   }
   if (param_2[1] == 0) {
     param_2[1] = iVar2;

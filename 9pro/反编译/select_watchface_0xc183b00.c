@@ -11,14 +11,14 @@ void select_watchface(int param_1)
   undefined1 uStack_1d;
   int iStack_1c;
   
-  iVar1 = func_0x0c064ea8(*(undefined4 *)(param_1 + 4),0x2c65c1cc);
+  iVar1 = FUN_0c064ea8(*(undefined4 *)(param_1 + 4),0x2c65c1cc);
   if (iVar1 == 0) {
     uVar3 = 4;
     uVar5 = *(undefined4 *)(param_1 + 4);
     uVar4 = 0x2c6677c9;
   }
   else {
-    while (iVar2 = eventbus_handle_watch_only_mode_cb(&uStack_1d,iVar1), -1 < iVar2) {
+    while (iVar2 = FUN_0c183340(&uStack_1d,iVar1), -1 < iVar2) {
       switch(uStack_1d) {
       case 1:
         iVar2 = init_cache_data(&iStack_1c,iVar1);
@@ -209,15 +209,15 @@ void select_watchface(int param_1)
         }
         break;
       default:
-        func_0x0c06b0e8(3,0x2c6677de,0x2c667578);
+        FUN_0c06b0e8(3,0x2c6677de,0x2c667578);
       }
     }
-    func_0x0c06a1e0(iVar1);
+    FUN_0c06a1e0(iVar1);
     uVar3 = 6;
     uVar5 = *(undefined4 *)(param_1 + 4);
     uVar4 = 0x2c6677f8;
   }
-  func_0x0c06b0e8(uVar3,uVar4,0x2c667578,uVar5);
+  FUN_0c06b0e8(uVar3,uVar4,0x2c667578,uVar5);
   return;
 }
 

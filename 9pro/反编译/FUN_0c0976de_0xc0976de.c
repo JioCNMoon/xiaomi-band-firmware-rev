@@ -1,4 +1,4 @@
-//  @ 0xc0976de  (thumb)
+// FUN_0c0976de @ 0xc0976de  (thumb)
 
 void FUN_0c0976de(int param_1,int param_2,int param_3)
 

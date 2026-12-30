@@ -1,4 +1,4 @@
-//  @ 0xc260630  (thumb)
+// FUN_0c260630 @ 0xc260630  (thumb)
 
 int FUN_0c260630(code *param_1,undefined4 param_2)
 

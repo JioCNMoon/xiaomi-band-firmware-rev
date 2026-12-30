@@ -13,8 +13,8 @@ void reminder_data_list_add(int param_1,int param_2)
   undefined2 auStack_c [2];
   int aiStack_8 [2];
   
-  func_0x0c06b0e8(6,0x2c673869,0x2c670e35,0x2c6730f8,uRam200be44e,*(undefined1 *)(param_1 + 0x2c),
-                  param_2);
+  FUN_0c06b0e8(6,0x2c673869,0x2c670e35,0x2c6730f8,uRam200be44e,*(undefined1 *)(param_1 + 0x2c),
+               param_2);
   bVar1 = *(byte *)(param_1 + 0x2c);
   *(char *)(param_1 + 0x2c) = (char)param_2;
   if ((int)((uint)bVar1 << 0x1d) < 0) {
@@ -56,7 +56,7 @@ void reminder_data_list_add(int param_1,int param_2)
             bVar6 = 8 < *(byte *)((int)piVar4 + 0x10);
           }
           if (!bVar6) {
-            uVar3 = func_0x0c19c658(iVar2 + 0x13c,auStack_c);
+            uVar3 = tv_nodata_create(iVar2 + 0x13c,auStack_c);
             FUN_0c18779a(uVar3,aiStack_8);
           }
         }

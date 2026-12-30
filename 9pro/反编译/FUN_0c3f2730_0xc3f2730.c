@@ -1,4 +1,4 @@
-//  @ 0xc3f2730  (thumb)
+// FUN_0c3f2730 @ 0xc3f2730  (thumb)
 
 void FUN_0c3f2730(undefined4 param_1,undefined4 param_2,int param_3,uint param_4)
 
@@ -423,7 +423,7 @@ LAB_0c3f3392:
 LAB_0c3f339c:
               bVar2 = false;
               bVar3 = false;
-              if (-1 < iVar9) goto LAB_0c3f30fc;
+              if (-1 < iVar9) goto FUN_0c3f30fc;
 LAB_0c3f33a6:
               bVar3 = false;
             }
@@ -441,7 +441,7 @@ LAB_0c3f30e8:
               bVar2 = iVar10 < in_stack_00000018;
               bVar3 = bVar2;
               if (iVar9 < 0) goto LAB_0c3f33a6;
-LAB_0c3f30fc:
+FUN_0c3f30fc:
               bVar2 = bVar3;
               if (iVar9 < in_stack_00000018) {
                 bVar3 = true;

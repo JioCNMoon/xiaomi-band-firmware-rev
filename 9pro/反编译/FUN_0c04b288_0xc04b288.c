@@ -1,52 +1,50 @@
-//  @ 0xc04b288  (thumb)
+// FUN_0c04b288 @ 0xc04b288  (thumb)
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
 
 undefined4 FUN_0c04b288(undefined4 param_1,int param_2,int param_3)
 
 {
   int iVar1;
-  int iVar2;
-  undefined4 uVar3;
+  undefined4 uVar2;
+  int iVar3;
   int *piVar4;
   
   if ((param_2 - 1U < 2) && (-1 < param_3)) {
-    if (cRam200b094c == param_3) {
-      uVar3 = 0x2c5db560;
-      param_3 = (int)cRam200b094c;
+    iVar3 = (int)cRam200b094c;
+    uVar2 = _FUN_0c04b338;
+    if ((iVar3 == param_3) ||
+       (iVar1 = FUN_0c03c16c(0x200b0934), uVar2 = _FUN_0c04b33c, iVar3 = param_3, iVar1 < 0)) {
+      FUN_0c06b0e8(4,uVar2,0x2c5db712,0x2c5db76d,iVar3);
     }
     else {
-      iVar1 = FUN_0c03c16c(0x200b0934);
-      if (-1 < iVar1) {
-        if (param_3 == 0) {
-          iVar1 = 3;
-          piVar4 = (int *)0x200b095c;
-          do {
-            piVar4 = piVar4 + -1;
-            iVar2 = *piVar4;
-            if (iVar2 != 0) {
-              (**(code **)(iVar2 + 8))(iVar2,param_2,0);
-            }
-            iVar1 = iVar1 + -1;
-          } while (iVar1 != 0);
-        }
-        else {
-          iVar1 = 0;
-          piVar4 = (int *)0x200b094c;
-          do {
-            piVar4 = piVar4 + 1;
-            iVar2 = *piVar4;
-            if (iVar2 != 0) {
-              (**(code **)(iVar2 + 8))(iVar2,param_2,param_3);
-            }
-            iVar1 = iVar1 + 1;
-          } while (iVar1 != 3);
-        }
-        func_0x0c06b0e8(4,0x2c5db619,0x2c5db712,(int)cRam200b094c,param_3);
-        FUN_0c03caf8(0x200b0934);
-        return 0;
+      if (param_3 == 0) {
+        iVar3 = 3;
+        piVar4 = (int *)0x200b095c;
+        do {
+          piVar4 = piVar4 + -1;
+          iVar1 = *piVar4;
+          if (iVar1 != 0) {
+            (**(code **)(iVar1 + 8))(iVar1,param_2,0);
+          }
+          iVar3 = iVar3 + -1;
+        } while (iVar3 != 0);
       }
-      uVar3 = 0x2c5db595;
+      else {
+        iVar3 = 0;
+        piVar4 = (int *)0x200b094c;
+        do {
+          piVar4 = piVar4 + 1;
+          iVar1 = *piVar4;
+          if (iVar1 != 0) {
+            (**(code **)(iVar1 + 8))(iVar1,param_2,param_3);
+          }
+          iVar3 = iVar3 + 1;
+        } while (iVar3 != 3);
+      }
+      FUN_0c06b0e8(4,0x2c5db619,0x2c5db712,(int)cRam200b094c,param_3);
+      FUN_0c03caf8(0x200b0934);
     }
-    func_0x0c06b0e8(4,uVar3,0x2c5db712,0x2c5db76d,param_3);
   }
   return 0;
 }

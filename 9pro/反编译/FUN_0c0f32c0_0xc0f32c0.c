@@ -1,4 +1,4 @@
-//  @ 0xc0f32c0  (thumb)
+// FUN_0c0f32c0 @ 0xc0f32c0  (thumb)
 
 void FUN_0c0f32c0(void)
 
@@ -54,14 +54,14 @@ void FUN_0c0f32c0(void)
     iVar3 = iRam200a1808;
     if (iVar1 == 0) goto LAB_0c0f3384;
     for (; iVar3 != 0x200a1804; iVar3 = *(int *)(iVar3 + 4)) {
-      iVar2 = func_0x0c3451cc(iVar3 + 8,0x200bb315);
+      iVar2 = FUN_0c3451cc(iVar3 + 8,0x200bb315);
       if (iVar2 != 0) {
-        func_0x0c3413a6(iVar1 + 6,iVar3 + 0x10);
+        FUN_0c3413a6(iVar1 + 6,iVar3 + 0x10);
         break;
       }
     }
     FUN_0c0ef784(0x200bb315,iVar1 + 0x38);
-    func_0x0c44ebe4(0x200bb315,iVar1 + 0x18,0x1f,iVar1 + 0x3d);
+    FUN_0c44ebe4(0x200bb315,iVar1 + 0x18,0x1f,iVar1 + 0x3d);
     iVar3 = FUN_0c0f05fc(iVar1,0x200bb315);
     if (iVar3 == 0) {
       barcode_pay_create_refresh(0x200bb315,1);
@@ -70,13 +70,13 @@ void FUN_0c0f32c0(void)
       set_current_alipay_settings_page_state(0x200bb315,5,0,0);
       goto LAB_0c0f2b7a;
     }
-    func_0x0c06b0e8(3,0x2c6409ff,0x2c7439c5,0x2c649dc6);
+    FUN_0c06b0e8(3,0x2c6409ff,0x2c7439c5,0x2c649dc6);
     FUN_0c0e8f5c(iVar1);
   }
   else {
-    func_0x0c06b0e8(3,0x2c642b80,0x2c7439c5,0x2c649d94);
+    FUN_0c06b0e8(3,0x2c642b80,0x2c7439c5,0x2c649d94);
 LAB_0c0f3384:
-    func_0x0c06b0e8(3,0x2c647f30,0x2c7439c5,0x2c649dc6);
+    FUN_0c06b0e8(3,0x2c647f30,0x2c7439c5,0x2c649dc6);
   }
   FUN_0c0ef964(0x200bb315,0);
   set_current_alipay_settings_page_state(0x200bb315,4,4,0);

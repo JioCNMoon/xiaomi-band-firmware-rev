@@ -1,4 +1,4 @@
-//  @ 0xc22e928  (thumb)
+// FUN_0c22e928 @ 0xc22e928  (thumb)
 
 void FUN_0c22e928(undefined4 param_1)
 
@@ -22,9 +22,9 @@ void FUN_0c22e928(undefined4 param_1)
   uStack_b0 = 0x190001;
   uStack_94 = 5;
   uStack_a8 = param_1;
-  func_0x0c3dca68();
-  uRam200cbb80 = func_0x0c3dbca6(0x2c67c6f0,&UNK_0c2b0989,0);
-  func_0x0c3e39b4(&uStack_b0);
+  FUN_0c3dca68();
+  uRam200cbb80 = FUN_0c3dbca6(0x2c67c6f0,&UNK_0c2b0989,0);
+  FUN_0c3e39b4(&uStack_b0);
   return;
 }
 

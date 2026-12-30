@@ -1,4 +1,4 @@
-//  @ 0xc002700  (thumb)
+// FUN_0c002700 @ 0xc002700  (thumb)
 
 int FUN_0c002700(uint *param_1,uint *param_2,undefined4 param_3,uint param_4)
 

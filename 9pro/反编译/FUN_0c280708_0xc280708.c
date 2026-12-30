@@ -1,13 +1,13 @@
-//  @ 0xc280708  (thumb)
+// FUN_0c280708 @ 0xc280708  (thumb)
 
 void FUN_0c280708(void)
 
 {
-  func_0x0c1e3e08();
-  func_0x0c0645e0(0x2c6bf36f);
-  func_0x0c1e3e08();
-  func_0x0c1bbaba();
-  func_0x0c26081c();
+  vibrate_custom_timer_cb();
+  FUN_0c0645e0(0x2c6bf36f);
+  vibrate_custom_timer_cb();
+  FUN_0c1bbaba();
+  FUN_0c26081c();
   return;
 }
 

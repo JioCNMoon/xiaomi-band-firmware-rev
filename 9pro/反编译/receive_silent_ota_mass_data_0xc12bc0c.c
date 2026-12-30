@@ -33,7 +33,7 @@ receive_silent_ota_mass_data(int param_1,int param_2,undefined4 param_3,undefine
   *(int *)(iVar3 + 0x870) = param_2;
   *(int *)(param_1 + 0x89c) = iVar2 + 1;
 LAB_0c12bc68:
-  iVar2 = func_0x0c13bfb4(iVar4 * 0x14 + param_1 + 0x860,param_3,param_4,iVar1,param_4);
+  iVar2 = FUN_0c13bfb4(iVar4 * 0x14 + param_1 + 0x860,param_3,param_4,iVar1,param_4);
   if (iVar2 != 0) {
     return 0x1b;
   }

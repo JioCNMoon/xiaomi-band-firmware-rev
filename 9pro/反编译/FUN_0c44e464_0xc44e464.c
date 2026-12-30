@@ -1,4 +1,4 @@
-//  @ 0xc44e464  (thumb)
+// FUN_0c44e464 @ 0xc44e464  (thumb)
 
 byte FUN_0c44e464(char *param_1,undefined1 param_2,int param_3)
 
@@ -30,7 +30,7 @@ byte FUN_0c44e464(char *param_1,undefined1 param_2,int param_3)
       uStack_1b = param_2;
       func_0x0c4349f0(auStack_1a,param_1,4);
       func_0x0c4349f0(auStack_16,param_3,6);
-      bVar2 = func_0x0c110260(&uStack_1c,0xc,1,&bStack_1f,auStack_1e,0x32);
+      bVar2 = FUN_0c110260(&uStack_1c,0xc,1,&bStack_1f,auStack_1e,0x32);
       bVar2 = bVar2 | bStack_1f;
       if (bVar2 != 0) {
         bVar2 = 3;

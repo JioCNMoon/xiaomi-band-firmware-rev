@@ -1,13 +1,13 @@
-// system_folme_onCompleteCallback @ 0xc5245bc  (FUN_0c3a2658)
+// system_folme_onCompleteCallback @ 0xc5245bc  (thumb)
 
 void system_folme_onCompleteCallback(void)
 
 {
   undefined4 in_r3;
   
-  func_0x0c130d20(6,0x2cbc7818,0x2cbc7e14,0x2cd2df7c,in_r3);
+  FUN_0c130d20(6,0x2cbc7818,0x2cbc7e14,0x2cd2df7c,in_r3);
   if (iRam20118ec8 != 0) {
-    func_0x0c9ae908();
+    FUN_0c9ae908();
     iRam20118ec8 = 0;
   }
   if (cRam20118de5 != '\0') {
@@ -51,7 +51,7 @@ void system_folme_onCompleteCallback(void)
   }
   iRam20118ed0 = 0;
   if (iRam20118de8 != 0) {
-    func_0x0c98151c();
+    FUN_0c98151c();
   }
   iRam20118de8 = 0;
   if (iRam20118ed4 != 0) {
@@ -62,11 +62,11 @@ void system_folme_onCompleteCallback(void)
     func_0x0c4c8c08();
   }
   iRam20118ecc = 0;
-  func_0x0c984ccc();
-  func_0x0c9d9d5c(0x2cbc7e24);
-  func_0x0c984eac(0x2cbc7e14);
-  func_0x0c985080(0x2cbc7e14);
-  func_0x0c981584(0x22,0x20118ded,0);
+  FUN_0c984ccc();
+  SeApi_Set_DefaulCard_lower_layer(0x2cbc7e24);
+  FUN_0c984eac(0x2cbc7e14);
+  FUN_0c985080(0x2cbc7e14);
+  FUN_0c981584(0x22,0x20118ded,0);
   return;
 }
 

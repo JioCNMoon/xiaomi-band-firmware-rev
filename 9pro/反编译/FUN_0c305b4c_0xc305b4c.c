@@ -1,4 +1,4 @@
-//  @ 0xc305b4c  (thumb)
+// FUN_0c305b4c @ 0xc305b4c  (thumb)
 
 bool FUN_0c305b4c(int *param_1,char *param_2)
 
@@ -20,7 +20,7 @@ bool FUN_0c305b4c(int *param_1,char *param_2)
     goto LAB_0c305b62;
   }
   pcVar4 = (char *)0x0;
-  func_0x0c064b8a(0x2c6f0e1e,0x536);
+  FUN_0c064b8a(0x2c6f0e1e,0x536);
   pcVar3 = extraout_r1;
   do {
     param_2 = pcVar3;

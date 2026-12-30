@@ -25,7 +25,7 @@ int getCur(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined1 p
     *(int *)(unaff_r6 + 0x164) = iVar3;
     FUN_0c2fa58c(unaff_r6 + 0xf4,2,1);
     if (*(short *)(unaff_r6 + 0xd8) < 1) {
-      func_0x0c03caf8(unaff_r6 + 0xd8);
+      FUN_0c03caf8(unaff_r6 + 0xd8);
     }
     if (unaff_r9 == 0) {
       unaff_r6 = unaff_r5 + 0xd8;
@@ -45,7 +45,7 @@ LAB_0c2fd92c:
     iVar3 = FUN_0c2fce0e();
     if (iVar3 < 0) goto LAB_0c2fd938;
     if (*(int *)(unaff_r5 + 0x38) != 0) {
-      func_0x0c03caf8(unaff_r5 + 0xe4);
+      FUN_0c03caf8(unaff_r5 + 0xe4);
       if (unaff_r9 == 0) {
         uVar2 = 5;
 LAB_0c2fd96a:
@@ -58,7 +58,7 @@ LAB_0c2fd96a:
       FUN_0c2f76e4();
       return iVar3;
     }
-    func_0x0c064b8a(0x2c6f08ca,0xa5);
+    FUN_0c064b8a(0x2c6f08ca,0xa5);
     param_3 = 0;
     *(undefined4 *)(unaff_r5 + 0x15c) = 0xfffffff0;
     param_4 = 3;

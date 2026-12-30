@@ -1,4 +1,4 @@
-// FUN_0c106ba4 @ 0xc106ba4  (FUN_0c3a2658)
+// FUN_0c106ba4 @ 0xc106ba4  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
@@ -19,7 +19,7 @@ void FUN_0c106ba4(int param_1,undefined4 param_2,undefined4 param_3)
   
   iVar1 = *(int *)(param_1 + 0x14);
   if (iVar1 == 0) {
-    func_0x0c124180(0x2cb261d8,0x1d5,0);
+    FUN_0c124180(0x2cb261d8,0x1d5,0);
   }
   else {
     uStack_20 = *(undefined8 *)(param_1 + 8);
@@ -32,7 +32,7 @@ void FUN_0c106ba4(int param_1,undefined4 param_2,undefined4 param_3)
     uStack_2c = param_3;
     uStack_28 = param_3;
     if (*(byte *)(iVar1 + 4) < 3) {
-      func_0x0c106858(*(undefined4 *)((uint)*(byte *)(iVar1 + 4) * 4 + 0x2ccbf4ec),&iStack_38);
+      FUN_0c106858(*(undefined4 *)((uint)*(byte *)(iVar1 + 4) * 4 + 0x2ccbf4ec),&iStack_38);
       if (0 < (int)uStack_24) {
         uVar2 = *(uint *)(param_1 + 8);
         *(uint *)(param_1 + 8) = uVar2 + uStack_24;
@@ -41,8 +41,8 @@ void FUN_0c106ba4(int param_1,undefined4 param_2,undefined4 param_3)
       return;
     }
   }
-  func_0x0c124180(0x2cb261d8,0x1f7,0x2cb22bec);
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+  FUN_0c124180(0x2cb261d8,0x1f7,0x2cb22bec);
+                    /* WARNING: Bad instruction - Truncating control flow here */
   halt_baddata();
 }
 

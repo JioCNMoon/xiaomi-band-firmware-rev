@@ -1,4 +1,4 @@
-// FUN_0c17281c @ 0xc17281c  (FUN_0c3a2658)
+// FUN_0c17281c @ 0xc17281c  (thumb)
 
 void FUN_0c17281c(int param_1,uint param_2)
 
@@ -32,7 +32,7 @@ void FUN_0c17281c(int param_1,uint param_2)
     uVar2 = uVar4 >> 6;
     if (uVar2 - 1 < 0xfffe) break;
     func_0x0c4c83c0(0x11,0x2cccfd63,param_2);
-    func_0x0c124180(0x2ccdafda,0x106,0x2cccbfbc);
+    FUN_0c124180(0x2ccdafda,0x106,0x2cccbfbc);
 code_r0x0c172874:
     func_0x0c4c93c8();
   }

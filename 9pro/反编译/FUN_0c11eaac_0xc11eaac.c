@@ -1,4 +1,4 @@
-//  @ 0xc11eaac  (thumb)
+// FUN_0c11eaac @ 0xc11eaac  (thumb)
 
 void FUN_0c11eaac(void)
 
@@ -16,7 +16,7 @@ void FUN_0c11eaac(void)
   int unaff_r6;
   int unaff_r7;
   
-  iVar6 = func_0x0c06674e(unaff_r5 + 0x96);
+  iVar6 = FUN_0c06674e(unaff_r5 + 0x96);
   if (iVar6 == 0) {
     pbVar7 = (byte *)(unaff_r6 + 0xb);
     sVar5 = 0;

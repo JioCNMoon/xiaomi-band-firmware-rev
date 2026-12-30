@@ -1,4 +1,4 @@
-//  @ 0xc2f90ec  (thumb)
+// FUN_0c2f90ec @ 0xc2f90ec  (thumb)
 
 /* WARNING: Removing unreachable block (ram,0x0c2f8fc0) */
 /* WARNING: Removing unreachable block (ram,0x0c2f91ec) */
@@ -41,7 +41,7 @@
 /* WARNING: Removing unreachable block (ram,0x0c2f9058) */
 /* WARNING: Removing unreachable block (ram,0x0c2f92c2) */
 
-undefined4 thunk_FUN_0c2f90b0(void)
+undefined4 FUN_0c2f90ec(void)
 
 {
   undefined4 in_r3;

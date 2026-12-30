@@ -1,20 +1,20 @@
-// FUN_0c405380 @ 0xc405380  (FUN_0c3a2658)
+// FUN_0c405380 @ 0xc405380  (thumb)
 
 void FUN_0c405380(void)
 
 {
-  func_0x0c9e0ce4();
-  FUN_0c4052d4(0x2cb890c8);
-  func_0x0c4052d8(0x2cb890d8);
-  func_0x0c4052d8(0x2cb890ec);
-  func_0x0c4052d8(0x2cb89104);
-  func_0x0c4052d8(0x2cb89118);
-  func_0x0c4052d8(0x2cb89130);
-  func_0x0c4052d8(0x2cb89140);
-  func_0x0c4052d8(0x2cb89158);
-  func_0x0c4052d8(0x2cb89170);
-  func_0x0c4052d8(0x2cb89180);
-  func_0x0c4052d8(0x2cb89194);
+  FUN_0c9e0ce4();
+  FUN_0c4052d8(0x2cb890c8);
+  FUN_0c4052d8(0x2cb890d8);
+  FUN_0c4052d8(0x2cb890ec);
+  FUN_0c4052d8(0x2cb89104);
+  FUN_0c4052d8(0x2cb89118);
+  FUN_0c4052d8(0x2cb89130);
+  FUN_0c4052d8(0x2cb89140);
+  FUN_0c4052d8(0x2cb89158);
+  FUN_0c4052d8(0x2cb89170);
+  FUN_0c4052d8(0x2cb89180);
+  FUN_0c4052d8(0x2cb89194);
   return;
 }
 

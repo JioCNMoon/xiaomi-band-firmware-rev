@@ -1,4 +1,4 @@
-//  @ 0xc15498c  (thumb)
+// FUN_0c15498c @ 0xc15498c  (thumb)
 
 void FUN_0c15498c(int param_1)
 
@@ -43,7 +43,7 @@ void FUN_0c15498c(int param_1)
       uVar12 = (uint)((ulonglong)uVar15 >> 0x20);
       uVar11 = (uint)uVar15;
       iVar4 = *(int *)(unaff_r7 + 0x1c0);
-      uVar15 = func_0x0c486a24(uVar11,uVar12,iVar4,0);
+      uVar15 = FUN_0c486a24(uVar11,uVar12,iVar4,0);
       uVar6 = *(uint *)(unaff_r7 + 0x1c0);
       iVar5 = iVar4;
       if (iVar4 < 10) {
@@ -59,18 +59,18 @@ void FUN_0c15498c(int param_1)
     if (*(int *)(unaff_r7 + 0x1c8) != 0) {
       *(undefined1 *)(iVar10 + -2) = 0x2d;
     }
-    func_0x0c0669b4();
+    FUN_0c0669b4();
     return;
   }
   if ((*(uint *)(unaff_r7 + 0x1c8) & 3) == 1) {
     *(uint *)(unaff_r7 + 4) = unaff_r6 + 1;
-    func_0x0c44c210();
+    FUN_0c44c210();
     uVar6 = unaff_r6;
     if (*(char *)(unaff_r7 + 0x98 + unaff_r6) == '5') {
       *(undefined4 *)(unaff_r7 + 4) = *(undefined4 *)(unaff_r7 + 4);
-      func_0x0c44c210();
-      func_0x0c44c210();
-      func_0x0c06674e(unaff_r7 + 0x98,unaff_r7 + 0x118,*(undefined4 *)(unaff_r7 + 4));
+      FUN_0c44c210();
+      FUN_0c44c210();
+      FUN_0c06674e(unaff_r7 + 0x98,unaff_r7 + 0x118,*(undefined4 *)(unaff_r7 + 4));
     }
   }
   else {
@@ -78,9 +78,9 @@ void FUN_0c15498c(int param_1)
     uVar6 = 1;
     do {
       uVar11 = unaff_r6 + uVar6 >> 1;
-      func_0x0c44c210();
-      func_0x0c066578(unaff_r7 + 0x18,0);
-      iVar5 = func_0x0c4865a8();
+      FUN_0c44c210();
+      FUN_0c066578(unaff_r7 + 0x18,0);
+      iVar5 = FUN_0c4865a8();
       if (iVar5 == 0) {
         uVar6 = uVar11 + 1;
       }
@@ -95,7 +95,7 @@ void FUN_0c15498c(int param_1)
     uVar6 = 0x15;
   }
   puVar9 = (undefined1 *)(unaff_r7 + 0x118);
-  puVar1 = (undefined1 *)func_0x0c44c210();
+  puVar1 = (undefined1 *)FUN_0c44c210();
   iVar5 = *(int *)(unaff_r7 + 0x14);
   puVar8 = unaff_r4;
   if (*(int *)(unaff_r7 + 0x98) != 0) {
@@ -170,7 +170,7 @@ void FUN_0c15498c(int param_1)
     puVar7[1] = uVar2;
     puVar1 = puVar7 + 2;
   }
-  func_0x0c068300(puVar1,0x2c7af0ac);
+  FUN_0c068300(puVar1,0x2c7af0ac);
   return;
 }
 

@@ -1,4 +1,4 @@
-//  @ 0xc3246f4  (thumb)
+// FUN_0c3246f4 @ 0xc3246f4  (thumb)
 
 int FUN_0c3246f4(int param_1,int param_2,uint param_3)
 
@@ -14,7 +14,7 @@ int FUN_0c3246f4(int param_1,int param_2,uint param_3)
       param_2 = 0xff;
       param_1 = 0;
     }
-    func_0x0c338af4(uRam200d4ea0);
+    FUN_0c338af4(uRam200d4ea0);
     iVar1 = 0;
     iVar2 = iRam200d5150;
     while ((iVar2 != 0 && (iVar1 < param_2))) {
@@ -27,7 +27,7 @@ int FUN_0c3246f4(int param_1,int param_2,uint param_3)
       }
       iVar2 = *(int *)(iVar2 + -8);
     }
-    func_0x0c338b00(uRam200d4ea0);
+    FUN_0c338b00(uRam200d4ea0);
   }
   else {
     iVar1 = 0;

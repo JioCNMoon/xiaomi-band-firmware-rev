@@ -1,4 +1,4 @@
-//  @ 0xc3cb2b0  (thumb)
+// FUN_0c3cb2b0 @ 0xc3cb2b0  (thumb)
 
 void FUN_0c3cb2b0(void)
 
@@ -20,7 +20,7 @@ void FUN_0c3cb2b0(void)
   coprocessor_function(0xc,0,3,in_cr2,in_cr2,in_cr14);
   if (cRam200b5d94 == '\0') {
     if (iRam200bd2a8 == 0) {
-      func_0x0c06b0e8(6,0x2c74f4c6,0x2c6eee02,0x2c750ec1,0xb);
+      FUN_0c06b0e8(6,0x2c74f4c6,0x2c6eee02,0x2c750ec1,0xb);
       iVar1 = FUN_0c3c8910();
       cRam200b5d94 = '\x01';
       FUN_0c3cb248();
@@ -35,7 +35,7 @@ void FUN_0c3cb2b0(void)
     else {
       uVar3 = 0x2c74f499;
     }
-    func_0x0c06b0e8(6,uVar3,0x2c6eee02,0x2c750ec1);
+    FUN_0c06b0e8(6,uVar3,0x2c6eee02,0x2c750ec1);
   }
   return;
 }

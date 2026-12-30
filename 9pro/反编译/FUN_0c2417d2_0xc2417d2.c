@@ -1,4 +1,4 @@
-//  @ 0xc2417d2  (thumb)
+// FUN_0c2417d2 @ 0xc2417d2  (thumb)
 
 void FUN_0c2417d2(undefined4 param_1,undefined4 param_2,undefined4 param_3)
 
@@ -13,9 +13,9 @@ void FUN_0c2417d2(undefined4 param_1,undefined4 param_2,undefined4 param_3)
     switch(cRam200cbea8) {
     case '\x01':
       uRam200cbf04 = 0;
-      func_0x0c1bba44(uRam200cbefc,1);
+      FUN_0c1bba44(uRam200cbefc,1);
       FUN_0c241748();
-      func_0x0c1d8698(uRam200cbf00);
+      FUN_0c1d8698(uRam200cbf00);
       uRam200cbf00 = 0;
       return;
     case '\x02':
@@ -31,7 +31,7 @@ void FUN_0c2417d2(undefined4 param_1,undefined4 param_2,undefined4 param_3)
       goto LAB_0c2417f0;
     }
   }
-  func_0x0c1e17d8(uRam200cbefc,uVar1);
+  ingore_call_or_msg(uRam200cbefc,uVar1);
   FUN_0c241628();
 LAB_0c2417f0:
   cRam200cbea8 = cRam200cbea8 + -1;

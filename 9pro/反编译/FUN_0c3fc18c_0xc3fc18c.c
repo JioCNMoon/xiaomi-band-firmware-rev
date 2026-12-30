@@ -1,4 +1,4 @@
-//  @ 0xc3fc18c  (thumb)
+// FUN_0c3fc18c @ 0xc3fc18c  (thumb)
 
 undefined8 FUN_0c3fc18c(undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
 
@@ -16,9 +16,9 @@ undefined8 FUN_0c3fc18c(undefined4 param_1,undefined4 param_2,undefined4 param_3
   
   uVar3 = CONCAT44(unaff_r5,unaff_r4);
   while( true ) {
-    uVar2 = func_0x0c4860d8(*unaff_r7,unaff_r7[1],param_3,param_4);
-    uVar3 = func_0x0c485d6c((int)uVar3,(int)((ulonglong)uVar3 >> 0x20),(int)uVar2,
-                            (int)((ulonglong)uVar2 >> 0x20));
+    uVar2 = FUN_0c4860d8(*unaff_r7,unaff_r7[1],param_3,param_4);
+    uVar3 = FUN_0c485d6c((int)uVar3,(int)((ulonglong)uVar3 >> 0x20),(int)uVar2,
+                         (int)((ulonglong)uVar2 >> 0x20));
     if (unaff_r6 == unaff_r8) break;
     param_3 = unaff_r6[-2];
     param_4 = unaff_r6[-1];

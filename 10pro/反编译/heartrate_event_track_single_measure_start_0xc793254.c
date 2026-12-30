@@ -1,4 +1,4 @@
-// heartrate_event_track_single_measure_start @ 0xc793254  (FUN_0c3a2658)
+// heartrate_event_track_single_measure_start @ 0xc793254  (thumb)
 
 void heartrate_event_track_single_measure_start(int param_1,int param_2)
 

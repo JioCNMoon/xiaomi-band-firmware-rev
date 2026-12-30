@@ -9,10 +9,10 @@ void userinfo_add_sedentary_config(void)
   
   iVar1 = iRam200bad98;
   if (iRam200bad98 == 0) {
-    func_0x0c06b0e8(3,0x2c640b9a,0x2c640109,0x2c64671b,0x2c641b8f);
+    FUN_0c06b0e8(3,0x2c640b9a,0x2c640109,0x2c64671b,0x2c641b8f);
   }
   else {
-    iVar2 = func_0x0c0f1b90(0x200ba4d0,auStack_14);
+    iVar2 = FUN_0c0f1b90(0x200ba4d0,auStack_14);
     if (iVar2 == 0) {
       (**(code **)(iVar1 + 0x10))(auStack_14[0],0x200babbc);
     }

@@ -61,7 +61,7 @@ LAB_0c223ca2:
     uVar1 = 0x2c69cfa7;
   }
 LAB_0c223c74:
-  func_0x0c06b0e8(3,uVar1,0x2c69cf80,0x2c69e46d,param_1);
+  FUN_0c06b0e8(3,uVar1,0x2c69cf80,0x2c69e46d,param_1);
   return 0;
 }
 

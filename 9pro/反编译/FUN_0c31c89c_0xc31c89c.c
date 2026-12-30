@@ -1,4 +1,4 @@
-//  @ 0xc31c89c  (thumb)
+// FUN_0c31c89c @ 0xc31c89c  (thumb)
 
 void FUN_0c31c89c(int param_1,uint param_2,uint param_3)
 
@@ -25,7 +25,7 @@ void FUN_0c31c89c(int param_1,uint param_2,uint param_3)
   if ((char)piVar8[0x1e] == -0x7d) {
     if (param_2 == 0) {
       if (*(char *)((int)piVar8 + 0x7a) == '\0') {
-        puVar1 = (undefined2 *)func_0x0c071170(0x44);
+        puVar1 = (undefined2 *)FUN_0c071170(0x44);
         func_0x0c4349c0(puVar1,0,0x44);
         func_0x0c4349f0(puVar1 + 8,param_1 + 0x10,8);
         *puVar1 = (short)piVar8[0x1d];
@@ -35,13 +35,13 @@ void FUN_0c31c89c(int param_1,uint param_2,uint param_3)
         pcVar6 = (code *)piVar8[5];
       }
       else {
-        puVar1 = (undefined2 *)func_0x0c071170(0x28);
+        puVar1 = (undefined2 *)FUN_0c071170(0x28);
         func_0x0c4349c0(puVar1,0,0x28);
         func_0x0c4349f0(puVar1 + 0xc,param_1 + 0x10,8);
         iVar3 = 0;
         bVar4 = 0;
         while( true ) {
-          iVar3 = func_0x0c31984c(iVar3,*(undefined1 *)((int)piVar8 + 0x7a));
+          iVar3 = FUN_0c31984c(iVar3,*(undefined1 *)((int)piVar8 + 0x7a));
           if (iVar3 == 0) break;
           puVar1[bVar4 + 3] = *(undefined2 *)(iVar3 + 0x74);
           *(undefined1 *)(iVar3 + 0x78) = 2;
@@ -85,7 +85,7 @@ void FUN_0c31c89c(int param_1,uint param_2,uint param_3)
   }
   else if (param_2 == 0) {
     *(undefined1 *)(piVar8 + 0x1e) = 5;
-    func_0x0c319798(param_1,0);
+    FUN_0c319798(param_1,0);
   }
   else if (-1 < (int)(param_2 << 0xf)) {
     if ((int)((uint)*(byte *)(param_1 + 0x2b) << 0x1f) < 0) {

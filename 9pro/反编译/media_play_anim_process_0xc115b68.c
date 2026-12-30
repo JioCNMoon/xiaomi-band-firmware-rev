@@ -37,7 +37,7 @@ void media_play_anim_process(void)
     else {
 LAB_0c115bde:
       if (cRam200bbe98 != '\0') {
-        func_0x0c4761d8(0);
+        FUN_0c4761d8(0);
       }
       auStack_20[0] = 0x219;
       update_order_info_list_cb(auStack_20);

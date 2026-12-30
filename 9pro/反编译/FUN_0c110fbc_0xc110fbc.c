@@ -1,4 +1,4 @@
-//  @ 0xc110fbc  (thumb)
+// FUN_0c110fbc @ 0xc110fbc  (thumb)
 
 short FUN_0c110fbc(short param_1)
 

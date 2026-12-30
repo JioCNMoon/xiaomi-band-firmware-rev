@@ -1,4 +1,4 @@
-//  @ 0xc1bbcd8  (thumb)
+// FUN_0c1bbcd8 @ 0xc1bbcd8  (thumb)
 
 int FUN_0c1bbcd8(int param_1)
 
@@ -14,7 +14,7 @@ int FUN_0c1bbcd8(int param_1)
   if (iVar4 != 0) {
     sVar2 = FUN_0c1bbcc8(iVar4);
     sVar1 = *(short *)(iVar4 + 0x14);
-    sVar3 = func_0x0c4597b6(iVar4);
+    sVar3 = FUN_0c4597b6(iVar4);
     iVar5 = (int)(short)((sVar2 + ((short)iVar5 - sVar1)) - sVar3);
   }
   return iVar5;

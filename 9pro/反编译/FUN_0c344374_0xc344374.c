@@ -1,4 +1,4 @@
-//  @ 0xc344374  (thumb)
+// FUN_0c344374 @ 0xc344374  (thumb)
 
 int FUN_0c344374(int param_1,int param_2,int param_3,int param_4)
 
@@ -22,7 +22,7 @@ int FUN_0c344374(int param_1,int param_2,int param_3,int param_4)
       if (iVar2 == 0) {
         return iVar1;
       }
-      func_0x0c06b0e8(3,0x2c6ffea9,iVar1);
+      FUN_0c06b0e8(3,0x2c6ffea9,iVar1);
       return iVar1;
     }
     FUN_0c3440f8();

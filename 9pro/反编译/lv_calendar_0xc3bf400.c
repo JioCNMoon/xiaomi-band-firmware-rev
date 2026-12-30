@@ -12,7 +12,7 @@ void lv_calendar(int param_1)
   
   uVar5 = *(byte *)(param_1 + 0x69) & 1;
   if ((*(byte *)(param_1 + 0x69) & 1) != 0) {
-    func_0x0c1d97ec(2,0x2c6c54a5,0x176,0x2c74e51a,0x2c6c54c0);
+    FUN_0c1d97ec(2,0x2c6c54a5,0x176,0x2c74e51a,0x2c6c54c0);
     return;
   }
   sVar1 = *(short *)(param_1 + 0x58);
@@ -37,7 +37,7 @@ void lv_calendar(int param_1)
     if (uVar5 == 0) {
 LAB_0c3bf470:
       uVar5 = uVar2;
-      if (uVar2 == 0) goto LAB_0c3bf474;
+      if (uVar2 == 0) goto FUN_0c3bf474;
     }
   }
   else {
@@ -49,9 +49,9 @@ LAB_0c3bf470:
   }
   *(byte *)(param_1 + 0x69) = *(byte *)(param_1 + 0x69) | 8;
   *(uint *)(param_1 + 0x4c) = uVar5;
-  func_0x0c1c2c40(uVar5,0);
+  FUN_0c1c2c40(uVar5,0);
   *(byte *)(param_1 + 0x69) = *(byte *)(param_1 + 0x69) & 0xf7;
-LAB_0c3bf474:
+FUN_0c3bf474:
   *(undefined2 *)(param_1 + 0x50) = 0;
   lv_checkbox(**(undefined4 **)(param_1 + 0x54),1);
   FUN_0c3bed62(param_1);

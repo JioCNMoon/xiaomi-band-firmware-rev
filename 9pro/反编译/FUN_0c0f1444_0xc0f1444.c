@@ -1,4 +1,4 @@
-//  @ 0xc0f1444  (thumb)
+// FUN_0c0f1444 @ 0xc0f1444  (thumb)
 
 undefined4 FUN_0c0f1444(void)
 
@@ -16,7 +16,7 @@ undefined4 FUN_0c0f1444(void)
   sVar1 = func_0x0c434888(unaff_r7 + 8);
   *(short *)(unaff_r7 + 0x8c) = sVar1 + 2;
   uVar2 = FUN_0c0f110c(unaff_r7 + 0x68);
-  func_0x0c06b0e8(6,0x2c64787f);
+  FUN_0c06b0e8(6,0x2c64787f);
   return uVar2;
 }
 

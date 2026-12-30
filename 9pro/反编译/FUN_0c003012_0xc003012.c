@@ -1,17 +1,19 @@
-//  @ 0xc003012  (thumb)
+// FUN_0c003012 @ 0xc003012  (thumb)
 
-/* WARNING: Possible PIC construction at 0x0c003018: Changing call to branch */
-/* WARNING: Removing unreachable block (ram,0x0c00301c) */
-/* WARNING: Removing unreachable block (ram,0x0c00302e) */
-/* WARNING: Removing unreachable block (ram,0x0c003024) */
 /* WARNING: Removing unreachable block (ram,0x0c00b4dc) */
 
-void FUN_0c003012(void)
+void FUN_0c003012(undefined4 param_1)
 
 {
-                    /* WARNING: Do nothing block with infinite loop */
-  do {
-  } while( true );
+  int iVar1;
+  
+  FUN_0c00b4d0(4);
+  iVar1 = FUN_0c002b20(param_1);
+  if (iVar1 != 0) {
+    do {
+    } while( true );
+  }
+  return;
 }
 
 

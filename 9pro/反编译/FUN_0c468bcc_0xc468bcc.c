@@ -1,4 +1,4 @@
-//  @ 0xc468bcc  (thumb)
+// FUN_0c468bcc @ 0xc468bcc  (thumb)
 
 void FUN_0c468bcc(undefined4 param_1,int param_2)
 
@@ -9,7 +9,7 @@ void FUN_0c468bcc(undefined4 param_1,int param_2)
   int unaff_r7;
   
   if (*(int **)(param_2 + 0x240) == (int *)0x0) {
-    func_0x0c1d97ec(3,0x2c74281b,0x7b,0x2c65e94f);
+    FUN_0c1d97ec(3,0x2c74281b,0x7b,0x2c65e94f);
     do {
                     /* WARNING: Do nothing block with infinite loop */
     } while( true );
@@ -25,7 +25,7 @@ void FUN_0c468bcc(undefined4 param_1,int param_2)
     }
     iVar1 = unaff_r4 + 0x1c;
   }
-  func_0x0c19f738(iVar1,unaff_r7 + 4);
+  create_zoon_view(iVar1,unaff_r7 + 4);
   return;
 }
 

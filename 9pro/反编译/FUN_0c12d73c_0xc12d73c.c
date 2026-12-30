@@ -1,4 +1,4 @@
-//  @ 0xc12d73c  (thumb)
+// FUN_0c12d73c @ 0xc12d73c  (thumb)
 
 int FUN_0c12d73c(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
 
@@ -20,7 +20,7 @@ int FUN_0c12d73c(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
       iVar6 = iVar6 + 1;
     }
     if (1 < iVar6) {
-      on_create(param_1,0x2c6556fc,iVar6);
+      FUN_0c12d600(param_1,0x2c6556fc,iVar6);
       iVar4 = iVar6 * 4;
       piVar1 = (int *)(*pcRam200a19d0)(iVar4);
       if (piVar1 == (int *)0x0) {
@@ -39,7 +39,7 @@ int FUN_0c12d73c(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
         iVar4 = 0x1b;
       }
       else {
-        iVar4 = func_0x0c134570(param_1,iVar2,iVar4);
+        iVar4 = FUN_0c134570(param_1,iVar2,iVar4);
         if (iVar4 == 0) {
           iVar6 = iVar6 + -1;
           do {
@@ -72,16 +72,16 @@ int FUN_0c12d73c(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
   if (piVar1 == (int *)0x0) {
     return 0;
   }
-  func_0x0c45200c(param_3,param_4,auStack_138);
+  FUN_0c45200c(param_3,param_4,auStack_138);
   iVar4 = func_0x0c434888(auStack_138);
   piVar1[4] = 1;
   *piVar1 = param_2;
-  func_0x0c06b470(piVar1 + 2);
+  num_connects(piVar1 + 2);
   if (piVar1[2] == 0 && piVar1[3] == 0) {
     piVar1[2] = 1;
     piVar1[3] = 0;
   }
-  iVar4 = reminder_pop_from_tray(*(undefined4 *)(param_1 + 100),auStack_138,iVar4 + 1,piVar1);
+  iVar4 = FUN_0c12d1a8(*(undefined4 *)(param_1 + 100),auStack_138,iVar4 + 1,piVar1);
   if (iVar4 != 0) {
     *(int *)(iVar4 + 0x10) = *(int *)(iVar4 + 0x10) + 1;
     return iVar4;

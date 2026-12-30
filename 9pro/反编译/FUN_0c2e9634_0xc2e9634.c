@@ -1,4 +1,4 @@
-//  @ 0xc2e9634  (thumb)
+// FUN_0c2e9634 @ 0xc2e9634  (thumb)
 
 void FUN_0c2e9634(char *param_1)
 
@@ -17,7 +17,7 @@ void FUN_0c2e9634(char *param_1)
     if (*pcVar3 == '\b') goto LAB_0c2e9666;
     uVar1 = 0xb2;
     while( true ) {
-      func_0x0c064b8a(0x2c6e9eb6,uVar1,uVar2);
+      FUN_0c064b8a(0x2c6e9eb6,uVar1,uVar2);
       uVar2 = extraout_r1;
 LAB_0c2e9666:
       pcVar3 = (char *)(uint)(byte)pcVar3[1];
@@ -28,11 +28,11 @@ LAB_0c2e9666:
     auStack_158[0] = 0xa1d08;
     uStack_150 = 0x18;
     func_0x0c4349c0(auStack_148,uVar2,0x58);
-    func_0x0c44f53e(auStack_158);
-    func_0x0c06b0e8(6,0x2c6e9f18,0x2c6e919f,0x2c6ec234);
+    FUN_0c44f53e(auStack_158);
+    FUN_0c06b0e8(6,0x2c6e9f18,0x2c6e919f,0x2c6ec234);
   }
   else {
-    func_0x0c06b0e8(3,0x2c69264e,0x2c6e919f,0x2c6ec234,*param_1);
+    FUN_0c06b0e8(3,0x2c69264e,0x2c6e919f,0x2c6ec234,*param_1);
   }
   return;
 }

@@ -1,4 +1,4 @@
-// register_release @ 0xc2a6434  (FUN_0c3a2658)
+// register_release @ 0xc2a6434  (thumb)
 
 void register_release(int *param_1,int param_2,int param_3)
 
@@ -25,7 +25,7 @@ void register_release(int *param_1,int param_2,int param_3)
   param_1[3] = iVar1;
   param_1[4] = 1;
   *param_1 = iVar2;
-  func_0x0c2b8634(param_1);
+  FUN_0c2b8634(param_1);
   param_1[0x29] = 0;
   param_1[0x2a] = 0;
   param_1[0x2b] = 0;
@@ -41,8 +41,8 @@ void register_release(int *param_1,int param_2,int param_3)
   param_1[2] = 0;
   param_1[6] = 0;
   param_1[0x4c] = 0;
-  func_0x0c2afebc(param_1);
-  func_0x0c2ae020(param_1);
+  FUN_0c2afebc(param_1);
+  FUN_0c2ae020(param_1);
   param_1[5] = 200;
   iVar1 = (**(code **)param_1[1])(param_1,0,0x7c);
   param_1[0x69] = iVar1;

@@ -12,8 +12,8 @@ void get_sport_history_unsync_cnt(undefined4 param_1,int param_2)
   bool bVar8;
   undefined4 uVar6;
   
-  iVar1 = func_0x0c0657ec(*(undefined4 *)(param_2 + 4),0);
-  iVar2 = func_0x0c0657ec(*(undefined4 *)(param_2 + 8),0);
+  iVar1 = FUN_0c0657ec(*(undefined4 *)(param_2 + 4),0);
+  iVar2 = FUN_0c0657ec(*(undefined4 *)(param_2 + 8),0);
   bVar5 = 0;
   bVar8 = (bool)isCurrentModePrivileged();
   if (bVar8) {
@@ -27,7 +27,7 @@ void get_sport_history_unsync_cnt(undefined4 param_1,int param_2)
   }
   do {
     do {
-      while (iVar3 = func_0x0c0648b0(iVar1), iVar3 == 0) {
+      while (iVar3 = FUN_0c0648b0(iVar1), iVar3 == 0) {
         FUN_0c03c134(iVar1 + 8);
       }
       pcVar4 = *(code **)(iVar3 + 0x18);

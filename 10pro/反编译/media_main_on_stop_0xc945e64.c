@@ -1,9 +1,9 @@
-// media_main_on_stop @ 0xc945e64  (FUN_0c3a2658)
+// media_main_on_stop @ 0xc945e64  (thumb)
 
 void media_main_on_stop(void)
 
 {
-  func_0x0c8d17f8();
+  FUN_0c8d17f8();
   return;
 }
 

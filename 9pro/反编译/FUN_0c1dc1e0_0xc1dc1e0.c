@@ -1,4 +1,4 @@
-//  @ 0xc1dc1e0  (thumb)
+// FUN_0c1dc1e0 @ 0xc1dc1e0  (thumb)
 
 void FUN_0c1dc1e0(int param_1,uint param_2,uint param_3,undefined4 param_4)
 
@@ -27,7 +27,7 @@ void FUN_0c1dc1e0(int param_1,uint param_2,uint param_3,undefined4 param_4)
   short sVar2;
   
   uVar12 = param_3;
-  iVar3 = func_0x0c1bbb2e();
+  iVar3 = FUN_0c1bbb2e();
   uVar6 = (ushort)uVar12;
   if (iVar3 == 0) {
     return;
@@ -56,9 +56,9 @@ void FUN_0c1dc1e0(int param_1,uint param_2,uint param_3,undefined4 param_4)
   if (0x168 < uVar9) {
     uVar10 = uVar10 & 0xffff;
   }
-  func_0x0c1d8d18(param_1,&sStack_3c,&sStack_3e);
-  iVar3 = func_0x0c1ba7ae(param_1,param_4);
-  iVar4 = func_0x0c1ba7bc(param_1,param_4);
+  FUN_0c1d8d18(param_1,&sStack_3c,&sStack_3e);
+  iVar3 = watch_temp(param_1,param_4);
+  iVar4 = FUN_0c1ba7bc(param_1,param_4);
   iVar11 = (int)sStack_3e;
   if (uVar10 == (uVar12 + 0x168 & 0xffff)) goto LAB_0c1dc29a;
   if (0x168 < uVar12) {
@@ -89,13 +89,13 @@ void FUN_0c1dc1e0(int param_1,uint param_2,uint param_3,undefined4 param_4)
     }
     if (uVar9 < uVar12) goto LAB_0c1dc29a;
 code_r0x0c1dc5de:
-    iVar3 = func_0x0c1d8000((int)(short)(sVar1 + 0x5a));
+    iVar3 = FUN_0c1d8000((int)(short)(sVar1 + 0x5a));
     sStack_38 = (sStack_3c - sVar8) + (short)(iVar13 * iVar3 >> 0xf);
-    iVar3 = func_0x0c1d8000((int)sVar1);
+    iVar3 = FUN_0c1d8000((int)sVar1);
     sStack_36 = (sStack_3a - sVar8) + (short)(iVar11 * iVar3 >> 0xf);
-    iVar3 = func_0x0c1d8000((int)(short)(sVar2 + 0x5a));
+    iVar3 = FUN_0c1d8000((int)(short)(sVar2 + 0x5a));
     sStack_34 = sStack_3c + sVar8 + (short)(iVar3 * iVar11 >> 0xf);
-    iVar3 = func_0x0c1d8000((int)sVar2);
+    iVar3 = FUN_0c1d8000((int)sVar2);
     iVar3 = iVar3 * iVar13;
 LAB_0c1dc630:
     sStack_32 = sVar8 + sStack_3a + (short)(iVar3 >> 0xf);
@@ -108,33 +108,33 @@ LAB_0c1dc2f4:
     if ((uVar7 == uVar10) && (uVar12 <= uVar9)) {
       switch(uVar7) {
       case 0:
-        iVar3 = func_0x0c1d8000((int)sVar1);
+        iVar3 = FUN_0c1d8000((int)sVar1);
         sStack_36 = (sStack_3a - sVar8) + (short)(iVar13 * iVar3 >> 0xf);
-        iVar3 = func_0x0c1d8000((int)(short)(sVar1 + 0x5a));
+        iVar3 = FUN_0c1d8000((int)(short)(sVar1 + 0x5a));
         sStack_34 = sVar8 + sStack_3c + (short)(iVar11 * iVar3 >> 0xf);
-        iVar3 = func_0x0c1d8000((int)sVar2,sStack_3c);
+        iVar3 = FUN_0c1d8000((int)sVar2,sStack_3c);
         sStack_32 = sStack_3a + sVar8 + (short)(iVar3 * iVar11 >> 0xf);
-        uVar15 = func_0x0c1d8000((int)(short)(sVar2 + 0x5a));
+        uVar15 = FUN_0c1d8000((int)(short)(sVar2 + 0x5a));
         sStack_38 = ((short)((uint6)uVar15 >> 0x20) - sVar8) + (short)((int)uVar15 * iVar13 >> 0xf);
         break;
       case 1:
-        iVar3 = func_0x0c1d8000((int)sVar1);
+        iVar3 = FUN_0c1d8000((int)sVar1);
         sStack_32 = sVar8 + sStack_3a + (short)(iVar11 * iVar3 >> 0xf);
-        iVar3 = func_0x0c1d8000((int)(short)(sVar1 + 0x5a),sStack_3a);
+        iVar3 = FUN_0c1d8000((int)(short)(sVar1 + 0x5a),sStack_3a);
         sStack_34 = sVar8 + sStack_3c + (short)(iVar13 * iVar3 >> 0xf);
-        uVar15 = func_0x0c1d8000((int)sVar2);
+        uVar15 = FUN_0c1d8000((int)sVar2);
         sStack_36 = ((short)((uint6)uVar15 >> 0x20) - sVar8) + (short)((int)uVar15 * iVar13 >> 0xf);
-        iVar3 = func_0x0c1d8000((int)(short)(sVar2 + 0x5a));
+        iVar3 = FUN_0c1d8000((int)(short)(sVar2 + 0x5a));
         sStack_38 = (sStack_3c - sVar8) + (short)(iVar3 * iVar11 >> 0xf);
         break;
       case 2:
-        iVar3 = func_0x0c1d8000((int)(short)(sVar1 + 0x5a));
+        iVar3 = FUN_0c1d8000((int)(short)(sVar1 + 0x5a));
         sStack_38 = (sStack_3c - sVar8) + (short)(iVar11 * iVar3 >> 0xf);
-        iVar3 = func_0x0c1d8000((int)sVar1);
+        iVar3 = FUN_0c1d8000((int)sVar1);
         sStack_32 = sVar8 + sStack_3a + (short)(iVar13 * iVar3 >> 0xf);
-        uVar15 = func_0x0c1d8000((int)sVar2,sStack_3a);
+        uVar15 = FUN_0c1d8000((int)sVar2,sStack_3a);
         sStack_36 = ((short)((uint6)uVar15 >> 0x20) - sVar8) + (short)((int)uVar15 * iVar11 >> 0xf);
-        iVar3 = func_0x0c1d8000((int)(short)(sVar2 + 0x5a));
+        iVar3 = FUN_0c1d8000((int)(short)(sVar2 + 0x5a));
         sStack_34 = sStack_3c + sVar8 + (short)(iVar3 * iVar13 >> 0xf);
         break;
       case 3:
@@ -144,15 +144,15 @@ LAB_0c1dc2f4:
     }
     if (uVar10 == 0) {
       if (uVar7 == 1) {
-        iVar3 = func_0x0c1d8000((int)(short)(sVar2 + 0x5a));
+        iVar3 = FUN_0c1d8000((int)(short)(sVar2 + 0x5a));
         sStack_38 = (sStack_3c - sVar8) + (short)(iVar11 * iVar3 >> 0xf);
-        iVar4 = func_0x0c1d8000((int)sVar2);
-        iVar3 = func_0x0c1d8000((int)sVar1);
+        iVar4 = FUN_0c1d8000((int)sVar2);
+        iVar3 = FUN_0c1d8000((int)sVar1);
         if (iVar4 <= iVar3) {
           iVar3 = iVar4;
         }
         sStack_36 = (sStack_3a - sVar8) + (short)(iVar13 * iVar3 >> 0xf);
-        uVar15 = func_0x0c1d8000((int)(short)(sVar1 + 0x5a));
+        uVar15 = FUN_0c1d8000((int)(short)(sVar1 + 0x5a));
         sStack_34 = sStack_3c + sVar8 + (short)((int)uVar15 * iVar11 >> 0xf);
         sStack_32 = sVar8 + (short)((uint6)uVar15 >> 0x20) + sStack_3a;
         goto LAB_0c1dc374;
@@ -161,10 +161,10 @@ LAB_0c1dc2f4:
     else if (uVar10 == 1) {
       if (uVar7 == 2) {
         sStack_38 = (sStack_3c - sStack_3e) - sVar8;
-        iVar3 = func_0x0c1d8000((int)sVar2);
+        iVar3 = FUN_0c1d8000((int)sVar2);
         sStack_36 = (sStack_3a - sVar8) + (short)(iVar11 * iVar3 >> 0xf);
-        uVar5 = func_0x0c1d8000((int)(short)(sVar1 + 0x5a));
-        uVar14 = func_0x0c1d8000((int)(short)(sVar2 + 0x5a),uVar5);
+        uVar5 = FUN_0c1d8000((int)(short)(sVar1 + 0x5a));
+        uVar14 = FUN_0c1d8000((int)(short)(sVar2 + 0x5a),uVar5);
         iVar4 = (int)((ulonglong)uVar14 >> 0x20);
         iVar3 = (int)uVar14;
         if ((int)uVar14 < iVar4) {
@@ -173,20 +173,20 @@ LAB_0c1dc2f4:
         sStack_34 = sStack_3c + sVar8 + (short)(iVar13 * iVar3 >> 0xf);
         sVar2 = sVar1;
 LAB_0c1dc508:
-        iVar3 = func_0x0c1d8000((int)sVar2);
+        iVar3 = FUN_0c1d8000((int)sVar2);
         iVar3 = iVar3 * iVar11;
         goto LAB_0c1dc630;
       }
     }
     else if (uVar10 == 2) {
       if (uVar7 == 3) {
-        uVar15 = func_0x0c1d8000((int)(short)(sVar1 + 0x5a));
+        uVar15 = FUN_0c1d8000((int)(short)(sVar1 + 0x5a));
         sStack_38 = (sStack_3c - sVar8) + (short)(iVar11 * (int)uVar15 >> 0xf);
         sStack_36 = (sStack_3a - (short)((uint6)uVar15 >> 0x20)) - sVar8;
-        iVar3 = func_0x0c1d8000((int)(short)(sVar2 + 0x5a));
+        iVar3 = FUN_0c1d8000((int)(short)(sVar2 + 0x5a));
         sStack_34 = sStack_3c + sVar8 + (short)(iVar3 * iVar11 >> 0xf);
-        iVar3 = func_0x0c1d8000((int)sVar2);
-        uVar14 = func_0x0c1d8000((int)sVar1,iVar13 * iVar3);
+        iVar3 = FUN_0c1d8000((int)sVar2);
+        uVar14 = FUN_0c1d8000((int)sVar1,iVar13 * iVar3);
         iVar3 = (int)((ulonglong)uVar14 >> 0x20);
         iVar13 = (int)uVar14 * iVar13;
         if (iVar13 < iVar3) {
@@ -200,13 +200,13 @@ LAB_0c1dc508:
       }
     }
     else if ((uVar10 == 3) && (uVar7 == 0)) {
-      iVar4 = func_0x0c1d8000((int)(short)(sVar2 + 0x5a));
-      iVar3 = func_0x0c1d8000((int)(short)(sVar1 + 0x5a));
+      iVar4 = FUN_0c1d8000((int)(short)(sVar2 + 0x5a));
+      iVar3 = FUN_0c1d8000((int)(short)(sVar1 + 0x5a));
       if (iVar4 <= iVar3) {
         iVar3 = iVar4;
       }
       sStack_38 = (sStack_3c - sVar8) + (short)(iVar13 * iVar3 >> 0xf);
-      uVar15 = func_0x0c1d8000((int)sVar1);
+      uVar15 = FUN_0c1d8000((int)sVar1);
       sStack_36 = (sStack_3a - sVar8) + (short)(iVar11 * (int)uVar15 >> 0xf);
       sStack_34 = (short)((uint6)uVar15 >> 0x20) + sStack_3c + sVar8;
       goto LAB_0c1dc508;
@@ -218,7 +218,7 @@ LAB_0c1dc29a:
     sStack_32 = sStack_3a + sStack_3e;
   }
 LAB_0c1dc374:
-  func_0x0c1bb34e(param_1,&sStack_38);
+  FUN_0c1bb34e(param_1,&sStack_38);
   return;
 }
 

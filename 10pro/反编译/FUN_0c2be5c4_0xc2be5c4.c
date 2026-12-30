@@ -1,4 +1,4 @@
-// FUN_0c2be5c4 @ 0xc2be5c4  (FUN_0c3a2658)
+// FUN_0c2be5c4 @ 0xc2be5c4  (thumb)
 
 /* WARNING: Control flow encountered bad instruction data */
 
@@ -9,8 +9,8 @@ void FUN_0c2be5c4(int param_1,char *param_2,undefined4 param_3,undefined4 param_
   code *pcVar2;
   
   if (-1 < *(int *)(param_1 + 0xa4) << 9) {
-    func_0x0c2be4d4();
-                    /* WARNING: Bad instruction - Truncating FUN_0c124fd8 flow here */
+    FUN_0c2be4d4();
+                    /* WARNING: Bad instruction - Truncating control flow here */
     halt_baddata();
   }
   if (*param_2 == '#') {
@@ -65,10 +65,10 @@ void FUN_0c2be5c4(int param_1,char *param_2,undefined4 param_3,undefined4 param_
     (*pcVar2)(param_1,param_2,pcVar2,param_1,param_4);
     return;
   }
-  uVar1 = env(2);
-  je(uVar1,0x2cb4f194,param_2);
-  uVar1 = env(2);
-  j2j(10,uVar1);
+  uVar1 = FUN_0c12bc8c(2);
+  FUN_0c12b9ac(uVar1,0x2cb4f194,param_2);
+  uVar1 = FUN_0c12bc8c(2);
+  FUN_0c12b8a4(10,uVar1);
   return;
 }
 

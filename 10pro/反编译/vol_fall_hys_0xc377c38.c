@@ -1,4 +1,4 @@
-// vol_fall_hys @ 0xc377c38  (FUN_0c3a2658)
+// vol_fall_hys @ 0xc377c38  (thumb)
 
 void vol_fall_hys(int param_1)
 
@@ -20,7 +20,7 @@ void vol_fall_hys(int param_1)
     *(undefined1 *)(iVar3 + 5) = 0;
     *(undefined1 *)(iVar3 + 6) = 0;
     *(undefined1 *)(iVar3 + 7) = 0;
-    uVar2 = func_0x0c131664(0);
+    uVar2 = FUN_0c131664(0);
     *(undefined4 *)(*(int *)(param_1 + 0x40) + 8) = uVar2;
     iVar3 = *(int *)(param_1 + 0x40);
     *(undefined1 *)(iVar3 + 0xc) = 0;
@@ -34,20 +34,20 @@ void vol_fall_hys(int param_1)
     *(undefined1 *)(iVar3 + 0x12) = 0;
     *(undefined1 *)(iVar3 + 0x13) = 0;
     *(undefined1 *)(*(int *)(param_1 + 0x40) + 3) = 0xb;
-    uVar1 = func_0x0c5fc20c();
+    uVar1 = FUN_0c5fc20c();
     *(undefined1 *)(*(int *)(param_1 + 0x40) + 2) = uVar1;
     uStack_48 = *(undefined4 *)(*(int *)(param_1 + 0x40) + 8);
     uStack_44 = 0;
     func_0x0c4c8980(auStack_3c,0,0x2c);
-    func_0x0c36f52c(&uStack_48,auStack_3c);
+    FUN_0c36f52c(&uStack_48,auStack_3c);
     *(undefined4 *)(param_1 + 0x1c) = uStack_30;
     func_0x0c4c8980(*(undefined4 *)(param_1 + 0x44),0,0x16c);
     puVar4 = *(undefined4 **)(param_1 + 0x44);
-    func_0x0c130d20(6,0x2cb73068,0x2cb7304c,*(undefined4 *)(param_1 + 0x1c),*puVar4,puVar4[1],
-                    *(undefined2 *)(puVar4 + 2),*(undefined1 *)((int)puVar4 + 10));
+    FUN_0c130d20(6,0x2cb73068,0x2cb7304c,*(undefined4 *)(param_1 + 0x1c),*puVar4,puVar4[1],
+                 *(undefined2 *)(puVar4 + 2),*(undefined1 *)((int)puVar4 + 10));
     return;
   }
-  func_0x0c130d20(3,0x2cb73054,0x2cb7304c);
+  FUN_0c130d20(3,0x2cb73054,0x2cb7304c);
   return;
 }
 

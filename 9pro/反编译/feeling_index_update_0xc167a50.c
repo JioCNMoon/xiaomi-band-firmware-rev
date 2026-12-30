@@ -4,7 +4,7 @@ undefined8 feeling_index_update(void)
 
 {
   FUN_0c14da34();
-  on_signal();
+  FUN_0c162168();
   return 0x600000000;
 }
 

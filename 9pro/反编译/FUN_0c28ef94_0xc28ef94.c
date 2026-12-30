@@ -1,4 +1,4 @@
-//  @ 0xc28ef94  (thumb)
+// FUN_0c28ef94 @ 0xc28ef94  (thumb)
 
 void FUN_0c28ef94(undefined4 *param_1)
 
@@ -23,8 +23,8 @@ void FUN_0c28ef94(undefined4 *param_1)
     if (*(int *)(iVar2 + 0x34) != 0) {
       *(int *)(iRam200ce858 + 8) = iVar2;
       uVar1 = *(undefined4 *)(iVar2 + 0x34);
-      func_0x0c44f140(uVar1,0xff0d84ff);
-      func_0x0c44f130(uVar1,0xff);
+      FUN_0c44f140(uVar1,0xff0d84ff);
+      FUN_0c44f130(uVar1,0xff);
     }
     func_0x0c4349c0(auStack_3c,0,0x2c);
     uStack_38 = 0x20005;
@@ -32,7 +32,7 @@ void FUN_0c28ef94(undefined4 *param_1)
     puStack_28 = &UNK_0c30a825;
     puStack_1c = &UNK_0c4364bd;
     uStack_30 = uVar5;
-    func_0x0c3ca7b4(auStack_3c);
+    FUN_0c3ca7b4(auStack_3c);
   }
   else if (bVar3 == 0x32) {
     *(undefined4 *)(iVar4 + 8) = *(undefined4 *)(iVar2 + 0x1c);
@@ -40,8 +40,8 @@ void FUN_0c28ef94(undefined4 *param_1)
     FUN_0c28eed8(iVar4);
   }
   else if (bVar3 == 3) {
-    uVar5 = func_0x0c1c1260();
-    func_0x0c1ba178(uVar5,0);
+    uVar5 = move_device_to_index();
+    FUN_0c1ba178(uVar5,0);
   }
   return;
 }

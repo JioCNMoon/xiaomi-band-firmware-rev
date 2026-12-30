@@ -6,7 +6,7 @@ void get_worldclock_data(void)
   longlong lVar1;
   longlong lVar2;
   
-  lVar1 = parse_uorb();
+  lVar1 = FUN_0c18b490();
   lVar2 = add_list_refresh();
   lRam200bde68 = lVar1 - lVar2;
   return;
